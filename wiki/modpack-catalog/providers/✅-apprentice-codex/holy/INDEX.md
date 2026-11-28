@@ -2,21 +2,21 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ recorte documental de 6/11; conclusão integral do escopo ainda não comprovada.
+**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
 **Fichas catalogadas (somente fichas detectadas): 6/11.**
 
-**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 54.5%`
+**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 54.5%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
 **Homologadas para perks (somente fichas detectadas): 6/11.**
 
-**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 54.5%`
+**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░ 54.5%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ✅ 6/11 raízes com contrato estático SHA-exato certificado; 5/11 permanecem ⚠️ pendentes.
+**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
