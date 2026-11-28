@@ -39,7 +39,7 @@ Classfile SHA-256 `589f2f1732b353a52aed025d20b29d0f4e8234e58c4cb0fe9072df6a5d975
 
 ## Evidência complementar — #1235
 
-[Prova nativa](https://github.com/Gustavaopere/Black-Arcana/actions/runs/45796533259/job/139828495853), HEAD `9c16b9c73452706148f666156a815b75696311de`, dois relatórios 765.144 bytes SHA-256 `6c8e0c98af51b60fe40d3bd0b326fb909525f1780b2086740748e158b6bd20ea`; [referência vanilla](https://github.com/Gustavaopere/Black-Arcana/actions/runs/45796533259/job/139828496659), 149.285 bytes SHA `41e941487c560cc8deb700af7952801d31731c83986e56770c13f29d0dea8e67`. [Dossiê](../EXACT-FOOD-IDENTITY-KEYBIND-CLOSURE-1.0.10.md). 1555 classfiles, Fieldref exato e valores JSON; sem inferência de tags transitivas ou modpack transformado. Permanece parcial.
+[Prova nativa](https://github.com/Gustavaopere/Black-Arcana/actions/runs/45796533259/job/139828495853), HEAD `9c16b9c73452706148f666156a815b75696311de`, dois relatórios 765.144 bytes SHA-256 `6c8e0c98af51b60fe40d3bd0b326fb909525f1780b2086740748e158b6bd20ea`; [referência vanilla](https://github.com/Gustavaopere/Black-Arcana/actions/runs/45796533259/job/139828496659), 149.285 bytes SHA `41e941487c560cc8deb700af7952801d31731c83986e56770c13f29d0dea8e67`. [Dossiê](../EXACT-FOOD-IDENTITY-KEYBIND-CLOSURE-1.0.10.md). 1555 classfiles, Fieldref exato e valores JSON; sem inferência de tags transitivas ou modpack transformado. Este checkpoint histórico permaneceu parcial.
 
 ACCompat.food Code `49c3062c4a6ee9829b530154697caa1dd8dc98766d46b57c24b5f08d61a3ab0c` lê DataComponents.FOOD diretamente da stack @4, não lê LivingEntity. nutrition Code `38bea96f4f8b84f6c701adb5a85836930a6c46a57dd3e9885192ee4d55422781` chama nutrition() @1. Referência vanilla setHealth(F)V Code `e34add7af630cfd86f0b5d3f20d4cf9f3100f0d95568e030c434876a3faa3e43`: clamp 0..maxHealth @13, escrita SynchedEntityData @19; sem chamada heal ou gate vida>0. heal tem gate vida>0 separado. Não estender essa prova a patches externos. SLAM: censo Fieldref localiza inicializador e aba criativa; nenhuma outra referência direta ao campo encontrada no recorte (não exclui consumers genéricos). ACFoods perfil selado: N4, m bits 3f000000, DAMAGE_BOOST 400t p bits 3f800000, supplier Code `67122e697b0510ed6998ce9b2ae8e9a86ad10a93f2f3afc4134c2583a3e40c93`. Recorte encontra recipe/slam.json e loot/tags por valores, condições e referências transitivas pendentes.
 
@@ -49,7 +49,7 @@ Fronteira de consumo distribuída: [EXACT-FOOD-STATUS-SETTLEMENT-21.1.250](../EX
 
 ACFoods N=4, m=0.5F: saturação nominal 4; DAMAGE_BOOST duração 400 ticks, amplifier default 0, probabilidade declarada 1; pedido adicional +7 HP. Probabilidade declarada não elimina veto de aplicabilidade. Duração do status não é duração do ato de comer.
 
-Evidência compartilhada: [matriz de reconciliação](../EXACT-CATALOG-INHERITED-BOUNDARIES-1.0.10.md). Mantidos NOT_CERTIFIED, NO_MUTATION e NOT_TESTED; nenhuma promoção por herança isolada.
+Evidência compartilhada: [matriz de reconciliação](../EXACT-CATALOG-INHERITED-BOUNDARIES-1.0.10.md). Neste checkpoint histórico não houve promoção por herança isolada. O fechamento estático individual candidato decorre do censo causal por identidade documentado a seguir; NO_MUTATION e NOT_TESTED permanecem.
 
 
 ## Resultado do censo causal — #1240

@@ -1,98 +1,122 @@
 # Totem of Permafrost
 
-- **Provider:** Apprentice's Codex
-- **Mod ID:** `apprenticecodex`
-- **Installed JAR:** `apprentice_codex-0.9.7.1+mc1.21.1.jar`
-- **Registry ID:** `apprenticecodex:totem_of_permafrost`
-- **Iron's school:** Ice
-- **Levels:** 1–5
-- **Minimum rarity:** Uncommon
-- **Cast type:** Instant
-- **Cooldown:** 12 s
-- **Resource:** Iron's mana
-- **Source pin:** `hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e`
+**Estado do contrato:** ✅ `COMPLETE_PERK_READY` — `STATIC_TECHNICAL_CATALOG_ONLY` · `SHA_EXACT_BINARY_BEHAVIOR` · `mutating_hook=NOT_VERIFIED` · `mutation=NO_MUTATION` · `physical_qa=NOT_TESTED` · `perk_certification=NOT_CERTIFIED`.
 
-## Exact source coefficients
+> O ✅ cobre exclusivamente a documentação estática SHA-exata deste objeto. Não homologa hook mutador, execução no pack, configuração efetiva, universo integral do provider nem QA físico.
 
-- `baseSpellPower = 200`
-- `spellPowerPerLevel = 150`
-- `baseManaCost = 30`
-- `manaCostPerLevel = 15`
-- `castTime = 0`
-- recast count: `2`
+## 1. Identidade e proveniência
 
-Raw damage per pulse is `spellPower / 100`, then multiplied by `DamageMultiplierKey.TOTEM_OF_PERMAFROST`.
+| Campo | Valor verificado |
+|---|---|
+| Provider | Apprentice's Codex |
+| Mod ID | `apprenticecodex` |
+| Registry ID | `apprenticecodex:totem_of_permafrost` |
+| Host | Iron's Spells 'n Spellbooks (`AbstractSpell`) |
+| Interfaces | `IClientBlockTargetingSpell`; `IClientBlockTargetCaptureSpell`; `IClientPlacementPreviewSpell`; `TotemOfPermafrostCastData` pertence à raiz |
+| Escola | `SchoolRegistry.ICE_RESOURCE` (Ice) |
+| Raridade mínima declarada | `UNCOMMON` |
+| Níveis declarados | 1–5 (`setMaxLevel(5)`) |
+| Tipo de cast | `INSTANT` |
+| Cooldown declarado | `12.0 s` |
+| Recurso | Mana do Iron's (`baseManaCost=30`, `manaCostPerLevel=15`) |
+| JAR exato | `apprentice_codex-1.0.1.1-mc1.21.1.jar` |
+| SHA-256 do JAR | `9C5244E75DBCA95BDAF48A85F0C189F8456149D1220BAD5FF339A86BCE04AC86` |
+| SHA-1 do JAR | `A3F9C73EBD77D15B7E77AE14F4D0F695FEC3B7CF` |
+| Ambiente | Minecraft 1.21.1 · NeoForge · Java 21 (JDK 21.0.12 na inspeção) |
+| Classe de implementação | `jp.aquafactory.apprenticecodex.spell.totemofpermafrost.TotemOfPermafrost` |
+| Auxiliares da mesma raiz | `TotemOfPermafrostCastData`, `TotemOfPermafrostTotemEntity`, `PlacementHelper`, `TotemOfPermafrostPulsePacket`, `TotemOfPermafrostPulseRenderEvent`, `EntityRegistry.TOTEM_OF_PERMAFROST_TOTEM`, `DamageTypes.TOTEM_OF_PERMAFROST` |
+| Evidência compartilhada | [`EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md`](../EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md) |
 
-The provider fixes:
+As versões 0.9.7.1 e 1.0.1 permanecem como histórico; nenhum valor foi reaproveitado sem confirmação no artefato físico 1.0.1.1. Coeficientes/defaults lidos no JAR não são os valores efetivos instalados: mana, cooldown, spell power, nível, raridade e multiplicadores do host permanecem `NÃO VERIFICADOS`. Para chaves de `DamageMultiplierKey`, o `DamageMultiplierServerConfig` declara default `1.0` e faixa `[0.1,10.0]`; o valor efetivo da configuração instalada não foi verificado.
 
-- radius: **3 blocks**;
-- targeting range: **8 blocks**;
-- nominal duration: **120 ticks / 6 s**;
-- Slowness amplifier: `min(2, round(spellPower / 500))`.
+## 2. Localizadores para o Codex
 
-The user's server-config damage multiplier remains runtime/config QA.
+| Elemento | Localizador |
+|---|---|
+| Registro | `SpellRegistry.reg("totem_of_permafrost", TotemOfPermafrost::new)` |
+| Config | `UNCOMMON`, nível 5, cooldown `12.0`, `ICE_RESOURCE`, `CastType.INSTANT` |
+| Coeficientes | <init>: `baseSpellPower=200`, `spellPowerPerLevel=150`, `baseManaCost=30`, `manaCostPerLevel=15`, `castTime=0`; recast `2` |
+| Dano | `power/100 * DamageMultiplierServerConfig.damageMultiplier(TOTEM_OF_PERMAFROST)` |
+| Geometria | raio `3`, targeting `8`, `getDuration()=120` ticks passados ao `RecastInstance` |
+| Slowness | `min(2, Math.round(power/500))` |
+| Pulsos | `FIRST_PULSE_TICK=10`, `PULSE_INTERVAL_TICK=15` |
+| Congelamento | `FREEZE_TICK_INCREMENT=40`, `MAX_FREEZE_TICK=300`, `SLOWNESS_DURATION_TICK=40` |
+| consumidor | `setTicksFrozen(Math.min(300, getTicksFrozen()+40))` e `addEffect(MOVEMENT_SLOWDOWN, 40, amp, false, true, true)` |
+| AABB / LOS | `AABB.ofSize(posicao, radius*2+1, 3, radius*2+1)`; `RaycastTools.hasLineOfSight`; `NO_KNOCKBACK` |
+| Recast | `PlayerRecasts.getRecastInstance("totem_of_permafrost")` remove o totem salvo em cast data |
 
-## Placement and recast lifecycle
+Bytecode: scratch/ice3_evidence/javap1011_ice3.txt (`javap -classpath <JAR> -p -s -c`, 32 classes, 734.130 bytes, EXIT=0, SHA-256 `E0D702021ECD09375BF4B6A47008BC92DECE3EDB7B88F6C4C5A8381AF025D9AD`, SHA-1 `8BACC9A01FD090D3215AD818EAB27E59C6C28849`). Decompilação de apoio: scratch/ice3_sources.txt (fontes Vineflower 1.12.0 das três raízes e auxiliares, 3.664 linhas, 172.733 bytes, EXIT=0, SHA-256 `CEC63CE934C8CC34A7F4B2DC9EBB5C5B2DB852A0C8FC53D37A5CADD9168E55A1`, SHA-1 `985C4A7AB623459EB6193DA11352DA09615AD9CA`). Os IDs textuais foram confirmados como `reg(...)` em `SpellRegistry.java` do artefato 1.0.1.1; números de registry não foram inferidos e permanecem `NÃO VERIFICADOS`. Constantes e fórmulas decisivas foram confrontadas com o bytecode; em divergência, o bytecode prevalece.
 
-Initial placement is server-resolved and rejects invalid/supportless placement or a nearby conflicting totem. The spell stores server cast data for the chosen location.
+## 3. Casting / execução
 
-When an active recast exists, casting again removes the stored totem instead of placing a second independent instance. This lifecycle is provider-owned; Black Arcana must not duplicate cleanup, cooldown or ownership settlement.
+1. `checkPreCastConditions` usa `PlacementHelper` para resolver a posição e rejeita outro totem na caixa de placement.
+2. `onCast` revalida o alvo, cria `TotemOfPermafrostTotemEntity` com owner, âncora, dano, lentidão e raio, grava o UUID em cast data e registra `RecastInstance` com contagem `2`.
+3. Recast consulta `PlayerRecasts`; `onRecastFinished` remove a entidade armazenada em vez de criar uma segunda instância independente.
+4. `tickOnServer` descarta o totem se o owner morreu ou mudou de nível; mantém a âncora enquanto `PlacementHelper.hasSupportBelow` é verdadeiro.
+5. O pulso começa no tick `10` e repete a cada `15` ticks enquanto a entidade não é descartada; `getDuration()=120` alimenta o `RecastInstance`, sem consumo direto demonstrado no `tickOnServer`.
+6. `pulse` cria AABB `radius*2+1 / 3 / radius*2+1`, resolve alvos únicos e exige linha de visão.
+7. `CombatTools.applySpellDamage(..., DamageTypes.TOTEM_OF_PERMAFROST, NO_KNOCKBACK)` é executado; somente após sucesso o alvo recebe `setTicksFrozen(min(300, atual+40))` e `MOVEMENT_SLOWDOWN` `40/amp`.
+8. `TotemOfPermafrostPulsePacket` e `TotemOfPermafrostPulseRenderEvent` são apresentação de cliente. A entidade tem `shouldBeSaved()=false`, `removeWhenFarAway=false`, `isPushable=false` e não é atacável normalmente.
 
-## Exact totem pulse behavior
+## 4. Targeting / geometria
 
-The exact totem entity establishes:
+| Propriedade | Valor e consumidor |
+|---|---|
+| Alvo | entidades válidas no AABB do pulso, com linha de visão |
+| Filtro | `CombatTools.resolveUniqueCombatTargets` e `RaycastTools.hasLineOfSight` |
+| Área | `radius*2+1 / 3 / radius*2+1` com raio `3`; targeting `8` blocos |
+| Dano / tipo de dano | `power/100 * TOTEM_OF_PERMAFROST`; `DamageTypes.TOTEM_OF_PERMAFROST`; `NO_KNOCKBACK` |
+| Tempo | `RecastInstance` `120` ticks; primeiro pulso `10`; intervalo `15`; slow `40`; freeze até `300` |
+| Persistência | entidade não salva (`shouldBeSaved()=false`); recast guarda apenas UUID/cast data |
 
-- first pulse: **tick 10** after creation;
-- pulse interval: **15 ticks**;
-- freeze increment per successful pulse: **40 ticks**;
-- frozen-tick cap: **300 ticks**;
-- Slowness duration per successful pulse: **40 ticks**;
-- combat radius: provider radius 3 with a fixed-height AABB and line-of-sight requirement;
-- no knockback from pulse damage;
-- pulse targets are filtered through provider combat-target rules;
-- owner must remain alive and in the same level, otherwise the totem discards itself.
+## 5. Resultado
 
-The entity is stationary while its support remains valid, cannot be attacked/pushed normally, is not saved persistently, and is not a permanent world object.
+- Ocupa o nicho de totem temporário de área com pulsos repetidos, dano frio e restrição de movimento.
+- Cada pulso é efeito-filho do mesmo cast; não debita mana nem cooldown adicionais.
+- `setTicksFrozen` e `MOVEMENT_SLOWDOWN` são condicionados ao sucesso de dano e pertencem à mesma raiz.
+- Sem invocação salva, projétil próprio ou cura (`N/A` com justificativa: entidade de área não salva, ligada ao owner e ao recast).
 
-## What it does
+## 6. Scaling e caps
 
-Provider guide semantics: place a temporary totem strongly imbued with Ice magic. It repeatedly damages nearby enemies and attempts to restrict their movement. The guide explicitly notes that Greater Conjurer's Talisman cannot prevent this spell from entering cooldown.
+| Parâmetro | Fórmula literal | Unidade / ownership |
+|---|---|---|
+| Spell power | `200 + 150*(level-1)` declarado; efetivo **NÃO VERIFICADO** |
+| Dano por pulso | `power/100 * TOTEM_OF_PERMAFROST`; default `1.0`, faixa `[0.1,10.0]`; instalado **NÃO VERIFICADO** |
+| Slowness amp | `min(2, round(power/500))`; depende do poder efetivo |
+| Raio / targeting | `3` blocos / `8` blocos, declarados no JAR |
+| Duração do `RecastInstance` | `120` ticks no construtor; efeito efetivo no recast **NÃO VERIFICADO** |
+| Mana | `30 + 15*(level-1)` declarado; efetivo **NÃO VERIFICADO** |
+| Cooldown | `12.0` s declarado; efetivo **NÃO VERIFICADO** |
+| Cast time | `0` ticks, coerente com `CastType.INSTANT` |
 
-## Acquisition
+## 7. Possibilidades de perks
 
-Registered through Iron's spell registry. Exact 0.9.7.1 acquisition is tracked separately in the provider-wide scroll/loot/recipe audit.
+- **A — atributo nativo:** dano e amplificador respondem a `getSpellPower`; valores reais dependem do host/config.
+- **B — callback verificado:** `tickOnServer`, `pulse` e `onRecastFinished` são call sites internos, não hook externo de mutação.
+- **C — adapter condicionado:** alterar raio, intervalo de pulso ou duração exigiria substituir a entidade com risco de duplicar pulses/cleanup. **CONDICIONADO**.
+- **D — sem hook demonstrado:** nenhuma API segura para converter o totem em área permanente ou mudar o recast por perk. **NO_MUTATION** / fail-closed.
 
-## Deduplication
+- `mutating_hook = NOT_VERIFIED`; `mutation = NO_MUTATION` (fail-closed).
 
-Occupies the **temporary placed Ice area-denial totem / repeated pulse / freeze + Slowness** niche. Black Arcana should not create an equivalent persistent-ish cold ward merely by renaming the object. Any Black Arcana ward/ritual must retain its own authority, world-safety policy and materially different lifecycle.
+## 8. Causalidade
 
-## Confidence
+`pre-cast valida posicao → onCast cria entidade e RecastInstance → tick 10 e cada 15 ticks gera pulso em AABB com LOS → dano bem-sucedido congela e aplica Slowness → recast remove`.
 
-`SOURCE-PINNED SPELL + TOTEM ENTITY / PACK CONFIG MULTIPLIER + FULL RUNTIME QA PENDING`
+## 9. Concepção de nova magia
 
-## Localizadores para Codex — source exato
+Assinatura ocupada: área temporária recastável com pulsos periódicos, freeze incremental e lentidão. Nenhuma implementação foi realizada.
 
-- **Registry + identidade:** `apprenticecodex:totem_of_permafrost` → `SpellRegistry.reg("totem_of_permafrost", TotemOfPermafrost::new)` no source 0.9.7.1.
-- **Classe Java verificável:** [`jp.aquafactory.apprenticecodex.spell.totemofpermafrost.TotemOfPermafrost`](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/totemofpermafrost/TotemOfPermafrost.java) (`hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e`).
-- **Leitura para perks:** consultar os coeficientes, fórmulas, condições de alvo e relações causa→efeito já registrados nesta ficha; rastrear métodos da classe e classes auxiliares antes de afirmar que qualquer área, alvo, número de entidades ou duração é modificável externamente.
-- **Contrato:** host Iron's controla casting e mana; Apprentice's Codex controla o efeito; RPG Skill Tree controla perks/Mastery/gates; Black Arcana só integra via boundary real, sem segunda liquidação de custo/efeito. Sem hook comprovado para a mutação: **⚠️ condicionado/fail-closed**.
-- **Pendências:** classificar hooks com signature e validar entidades/efeitos secundários, QA no JAR físico e Survival. O link é prova de localização estática, não de interoperabilidade implementada.
+## 10. Verificação e pendências
 
----
+- ✅ identidade/hash, `UNCOMMON/5/12.0`, `ICE_RESOURCE`, `INSTANT`, `200/150/30/15/0`, recast `2`, raio `3`, targeting `8`, `getDuration()=120` no `RecastInstance`, `min(2,round(power/500))`, `10/15/40/300/40`, AABB `radius*2+1/3/radius*2+1`, LOS, `NO_KNOCKBACK` e `shouldBeSaved()=false` confirmados no artefato 1.0.1.1.
+- ✅ registry ID textual `totem_of_permafrost` confirmado; IDs numéricos não inferidos.
+- ⚠️ multiplicador instalado, mana/cooldown/poder efetivos e pulses reais não verificados.
+- ⚠️ `physical_qa=NOT_TESTED`: sem Survival, placement real, recast real, PvP ou reload.
+- ⚠️ Universo integral do provider não encerrado; homologação integral permanece `NOT_CERTIFIED`.
 
-## Engenharia causal aprofundada — lote persistente 0.9.7.1
+## Localizadores para Codex — resumo operacional
 
-**Classes verificadas:** [`totemofpermafrost/TotemOfPermafrost.java`](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/totemofpermafrost/TotemOfPermafrost.java) · [`totemofpermafrost/TotemOfPermafrostTotemEntity.java`](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/totemofpermafrost/TotemOfPermafrostTotemEntity.java). Source `hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e` declarado 0.9.7.1; **não** há prova de equivalência bytecode dos métodos com o JAR físico da modlist. A inspeção não é um QA provider-native.
+Assinatura ocupada: área temporária recastável com pulsos periódicos, freeze incremental e lentidão. Nenhuma implementação foi realizada.
 
-### Execução e integridade
-
-- **Admissão e recast:** `TotemOfPermafrost.checkPreCastConditions` consulta `PlacementHelper` para posição adequada e não permite outro totem na placement box. `onCast` revalida target, cria `TotemOfPermafrostTotemEntity` com owner/anchor/dano/lentidão/raio, persiste UUID da entidade em cast data e registra `RecastInstance`. Em `onRecastFinished` remove a entidade correspondente se carregada.
-- **Pulse por tick:** `TotemOfPermafrostTotemEntity.tickOnServer` descarta totem sem owner vivo e no mesmo nível, ancora enquanto `PlacementHelper.hasSupportBelow`, ou permite queda sem suporte. `FIRST_PULSE_TICK=10` e `PULSE_INTERVAL_TICK=15` definem os disparos da aura.
-- **Targeting e efeitos:** `pulse` cria área `AABB.ofSize` horizontal `radius*2+1`, vertical **3 blocos**, resolve alvos únicos e exige linha de visão. Usa `CombatTools.applyDamage` com `DamageTypes.TOTEM_OF_PERMAFROST`. **Somente se houve sucesso de dano** incrementa freezing por 40 ticks com cap `MAX_FREEZE_TICK=300` e aplica `MOVEMENT_SLOWDOWN` por 40 ticks.
-- **Riscos:** targets aliados, claims, LOS, múltiplos totems/owners, tick budget, limpeza de recast e unload. O pulse periódico não é uma nova spell, nem o freezing permite Mastery por status sem receipt seguro.
-
-### Interoperabilidade e QA
-
-**Raiz contável:** `apprenticecodex:totem_of_permafrost`, já presente nas 83 spells. Efeitos secundários/ticks/entidades continuam provider-owned (Iron's/Apprentice's). **⛔** RPG Skill Tree só pode oferecer progressão/atributos/gates via contrato real; nenhum adapter de perks/Mastery foi implementado. Black Arcana não reexecuta nem debita recursos/cooldowns do provider. **⚠️** Persistem QA físico, modpack Survival, server+client, config, multiplayer, claims, lifecycle NBT e método de JAR. Stage 06.05 sem promoção.
-
-[Matriz técnica da etapa](../PERK-ENGINEERING-MATRIX-PERSISTENT-0.9.7.1.md).
+- Artefato exato: `apprentice_codex-1.0.1.1-mc1.21.1.jar`, SHA-256 `9C5244E75DBCA95BDAF48A85F0C189F8456149D1220BAD5FF339A86BCE04AC86`.
+- Consultar [`EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md`](../EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md).
