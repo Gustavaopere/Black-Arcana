@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 50/81.**
+**Fichas catalogadas (somente fichas detectadas): 52/81.**
 
-**Barra das fichas catalogadas:** `████████████░░░░░░░░ 61.7%`
+**Barra das fichas catalogadas:** `████████████░░░░░░░░ 64.2%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 50/81.**
+**Homologadas para perks (somente fichas detectadas): 52/81.**
 
-**Barra dos contratos técnicos estáticos:** `████████████░░░░░░░░ 61.7%`
+**Barra dos contratos técnicos estáticos:** `████████████░░░░░░░░ 64.2%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -29,7 +29,7 @@
 | ✅ | Cave Map | [ficha/cave-map.md](cave-map.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Charred Remnant | [ficha/charred-remnant.md](charred-remnant.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Chocolate Ice Cream Scoop | [ficha/chocolate-ice-cream-scoop.md](chocolate-ice-cream-scoop.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Cinder Brick | [ficha/cinder-brick.md](cinder-brick.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Cinder Brick | [ficha/cinder-brick.md](cinder-brick.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cloak Of Darkness | [ficha/cloak-of-darkness.md](cloak-of-darkness.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Darkened Apple | [ficha/darkened-apple.md](darkened-apple.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Depth Charge | [ficha/depth-charge.md](depth-charge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -48,7 +48,7 @@
 | ✅ | Glow Ink Bomb | [ficha/glow-ink-bomb.md](glow-ink-bomb.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gossamer Worm Bucket | [ficha/gossamer-worm-bucket.md](gossamer-worm-bucket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Green Soylent | [ficha/green-soylent.md](green-soylent.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Guano | [ficha/guano.md](guano.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Guano | [ficha/guano.md](guano.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Hazmat Boots | [ficha/hazmat-boots.md](hazmat-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Hazmat Chestplate | [ficha/hazmat-chestplate.md](hazmat-chestplate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Hazmat Leggings | [ficha/hazmat-leggings.md](hazmat-leggings.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

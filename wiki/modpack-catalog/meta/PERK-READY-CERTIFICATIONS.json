@@ -15240,6 +15240,96 @@
           "reason": "Exact publisher and NeoForge 21.1.250, two deterministic schema1/2 reports, run 46049220797 job 140676063704; consolidated CI pending."
         }
       }
+    },
+    "✅-alexs-caves-continued/items/cinder-brick.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Individual native thrown projectile, manual and dispenser, entity damage and single-position block destruction request; no additional cast root or runtime authorization.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/cinder-brick.md",
+          "reason": "Exact alexscaves:cinder_brick item factory, projectile registry and owner, resource pins."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/cinder-brick.md",
+          "reason": "Native hurt(thrown, 2F + nextInt(2)); server impact discard then one BlockPos destruction request only when resistance <5, not UNMOVEABLE, not air."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/cinder-brick.md",
+          "reason": "Manual angle -20F, speed .65F, randomness .9F, entity .4x.4, inherited gravity .03; dispenser power 1.1F, uncertainty 6F, facing Y+.1; no fixed range, AOE or native cooldown."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/cinder-brick.md",
+          "reason": "Individual hit entity or block position, inherited projectile owner/leftOwner and cancel/deflect gates; no radius or global block authorization."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/cinder-brick.md",
+          "reason": "One requested item debit, manual creative exception; dispenser shrink(1); no own mana, durability or cooldown, no spawn receipt; recipe eight concrete ->16."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/cinder-brick.md",
+          "reason": "Provider owns damage and destruction requests, dispenser has no player owner; LevelWriter delegates with null entity and limit 512, drops with empty tool; events, external permissions and accepted settlement not verified. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/cinder-brick.md",
+          "reason": "Publisher and NeoForge 21.1.250 scoped replay; run 46049868378 job 140678243247 report SHA c88879f9611e7fb4c53699bed5fa319d582c3200fe811fc59718c515da643e4d, two identical outputs; consolidated CI pending."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/items/guano.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Individual native thrown projectile, manual and dispenser, zero-value impact request with scoped downstream damage boundary; not a new magical root, not a guarantee of absent events or positive damage.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/guano.md",
+          "reason": "Exact alexscaves:guano item factory, projectile registry distinct from falling_guano, class and resource pins."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/guano.md",
+          "reason": "GuanoEntity requests thrown hurt(0F), ignores return, broadcasts event 3 and discards on server; inherited event pipeline can alter outcomes, no native positive damage."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/guano.md",
+          "reason": "Manual angle 0F, speed 1F, randomness 1F, entity .5x.5, inherited drag/gravity .03; dispenser 1.1F/6F; no own fixed range, area, positive damage, status or cooldown."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/guano.md",
+          "reason": "Single hit entity, inherited owner/vehicle and deflection/impact gates; Player.hurt zero gate distinct from LivingEntity path; not a hostility filter."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/guano.md",
+          "reason": "One requested item debit unless manual instabuild; dispenser shrink(1) without spawn receipt; no own mana or durability, resource acquisition and crafting boundaries documented."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/guano.md",
+          "reason": "Provider owns spawn, debit and hurt request. CommonHooks incoming/pre/post, shield, knockback and invulnerability boundaries; no automatic Mastery, runtime listeners, transformed tag order or mutating hooks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/guano.md",
+          "reason": "Publisher and NeoForge 21.1.250 schema3 deterministic replays run 46084971784 job 140792307398 report SHA 260ddba557d586e16514c629a423f9e29d92e5ca7aacee7662f67a262818f638 2033103 bytes; consolidated CI pending."
+        }
+      }
     }
   },
   "providers": {},
