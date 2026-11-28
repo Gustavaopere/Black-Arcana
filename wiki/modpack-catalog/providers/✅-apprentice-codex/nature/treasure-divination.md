@@ -1,79 +1,109 @@
 # Treasure Divination
 
-- **Provider:** Apprentice's Codex
-- **Registry ID:** `apprenticecodex:treasure_divination`
-- **School:** Nature
-- **Levels:** 1–3
-- **Minimum rarity:** Epic
-- **Cast type:** Continuous
-- **Cooldown:** 30 s
-- **Resource:** Iron's mana
-- **Source pin:** `hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e`
+**Estado do contrato:** ✅ `COMPLETE_PERK_READY` — `STATIC_TECHNICAL_CATALOG_ONLY` · `SHA_EXACT_BINARY_BEHAVIOR` · `mutating_hook=NOT_VERIFIED` · `mutation=NO_MUTATION` · `physical_qa=NOT_TESTED` · `perk_certification=NOT_CERTIFIED`.
 
-## Exact source coefficients
+> O ✅ cobre exclusivamente a documentação estática SHA-exata deste objeto. Não homologa hook mutador, execução no pack, configuração efetiva, universo integral do provider nem QA físico.
 
-- `baseSpellPower = 400`
-- `spellPowerPerLevel = 400`
-- `baseManaCost = 20`
-- `manaCostPerLevel = 0`
-- `castTime = 600 ticks / 30 s`
-- scan interval constant: **20 ticks**
-- maximum search range: **32 blocks**
-- maximum detectable target count before overload: **64**
+## 1. Identidade e proveniência
 
-Search range:
+| Campo | Valor verificado |
+|---|---|
+| Provider | Apprentice's Codex |
+| Mod ID | `apprenticecodex` |
+| Registry ID | `apprenticecodex:treasure_divination` |
+| Host | Iron's Spells 'n Spellbooks (`AbstractSpell`) |
+| Interfaces | N/A — não declara interface adicional; o resultado de scan é mensagem no próprio cast tick |
+| Escola | `SchoolRegistry.NATURE_RESOURCE` (Nature) |
+| Raridade mínima declarada | `EPIC` |
+| Níveis declarados | 1-3 (`setMaxLevel(3)`) |
+| Tipo de cast | `CONTINUOUS` |
+| Cooldown declarado | `30.0 s` |
+| Recurso | Mana do Iron's (`baseSpellPower=400`, `spellPowerPerLevel=400`, `baseManaCost=20`, `manaCostPerLevel=0`, `castTime=600`) |
+| JAR exato | `apprentice_codex-1.0.1.1-mc1.21.1.jar` |
+| SHA-256 do JAR | `9C5244E75DBCA95BDAF48A85F0C189F8456149D1220BAD5FF339A86BCE04AC86` |
+| SHA-1 do JAR | `A3F9C73EBD77D15B7E77AE14F4D0F695FEC3B7CF` |
+| Ambiente | Minecraft 1.21.1 · NeoForge · Java 21 |
+| Classe de implementação | `jp.aquafactory.apprenticecodex.spell.treasuredivination.TreasureDivination` |
+| Auxiliares da mesma raiz | `TreasureDivination$ScanResult`, `Blocks.TREASURE_DIVINATION_TARGETS`, `LootrTreasureDivinationCompatBridge`, `EffectRegistry.CASTING_MOBILITY` |
+| Evidência compartilhada | [`EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md`](../EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md) |
 
-`max(0, min(32, floor(spellPower / 100)))`
+As versões 0.9.7.1 e 1.0.1 permanecem como histórico; nenhum valor foi reaproveitado sem confirmação no artefato físico 1.0.1.1. Os coeficientes abaixo são valores declarados/constantes lidos no JAR 1.0.1.1; mana, cooldown, spell power, nível, raridade e escola efetivos são produzidos por `AbstractSpell`/`SpellConfigManager`, atributos, Curios e eventos do host e permanecem **NÃO VERIFICADOS**. Chaves de `DamageMultiplierKey` têm default declarado `1.0` e faixa `[0.1,10.0]` em `DamageMultiplierServerConfig`; o valor instalado não foi lido. `ApprenticeCodexServerConfig.savedAbsoluteTickClampMaxTicks=6000` é config separada do servidor, não duração desta magia. Nenhum ID numérico de registry foi inferido.
 
-## Bounded server scan
+## 2. Localizadores para o Codex
 
-Only a `ServerPlayer` performs the scan. At each scan interval the provider:
+| Elemento | Localizador |
+|---|---|
+| Registro | `SpellRegistry.reg("treasure_divination", TreasureDivination::new)` |
+| Config | `EPIC`, nível 3, cooldown `30.0`, `NATURE_RESOURCE`, `CONTINUOUS` |
+| Coeficientes | <init>: `400/400/20/0/600` |
+| Alcance | `clamp(floor(power/100), 0, 32)` |
+| Intervalo | scan a cada `20` ticks |
+| Limite | `64` alvos; distância de Manhattan; `tooNoisy` cancela o cast |
 
-1. computes the bounded cube around the player;
-2. iterates only chunk coordinates intersecting that cube;
-3. calls `getChunkNow(...)`, therefore **never synchronously loading an unloaded chunk**;
-4. skips empty chunk sections;
-5. checks only blocks tagged `TREASURE_DIVINATION_TARGETS`;
-6. asks the Lootr compatibility bridge whether an already-opened target should be ignored;
-7. counts detectable targets and aborts immediately if the count exceeds 64;
-8. keeps the nearest result using **Manhattan distance**.
+Bytecode: `javap -classpath <JAR 1.0.1.1> -p -s -c`: `scratch/nature12_evidence/javap1011_nature12.txt` (142 classes, 3.126.814 bytes, EXIT=0, SHA-256 `BF1979643C026938E8CFDA7024D93631AAFA49B95BD08F850174E636BB99AAE9`). Decompilação de apoio: `scratch/nature12_sources.txt` (84 fontes Vineflower 1.12.0, 780.048 bytes, SHA-256 `E4CE3A61EEFA6B0278E496826A29D01F8F7B9C12969225FCFF2584BD77021EC9`) e `scratch/nature12_extract.txt` (3.547 linhas, 178.162 bytes, SHA-256 `19685AA5A128C22204DCCCC49BAAB6F6B77771E494110603498C15E0C1D1A251`). Os IDs textuais foram confirmados como `reg(...)` em `SpellRegistry.java` do artefato 1.0.1.1; números de registry não foram inferidos. Constantes e fórmulas decisivas foram confrontadas com o bytecode; em divergência, o bytecode prevalece.
 
-If overload/noise is detected, the spell tells the player the area is too noisy and cancels the channel.
+## 3. Casting / execução
 
-### Source-comment discrepancy
+1. `onServerCastTick` aplica mobilidade e só varre quando o tick de cast é múltiplo de `20`.
+2. `scanNearestTreasure` limita chunks e Y ao alcance, ignora chunks não carregados e seções somente ar.
+3. Cada bloco de `TREASURE_DIVINATION_TARGETS` não ignorado é contado; acima de `64` o scan retorna sobrecarga.
+4. O melhor alvo usa distância de Manhattan; `tooNoisy` chama `MagicTools.cancelCasting(serverPlayer, true)`.
 
-The executable constant is `SEARCH_INTERVAL_TICKS = 20`, i.e. one second at 20 TPS. An inline developer comment later says the loaded area is scanned "every 2 seconds". The catalog treats the executable 20-tick constant as source behavior and records the comment mismatch for runtime QA instead of silently reconciling it.
+## 4. Targeting / geometria
 
-## What it does
+| Propriedade | Valor e consumidor |
+|---|---|
+| Alvo | bloco de `TREASURE_DIVINATION_TARGETS` mais próximo por Manhattan |
+| Filtro | chunks carregados, seções não vazias, limites de alcance/Y e ponte Lootr |
+| Área | caixa cúbica de raio `range` em torno de `entity.blockPosition()` |
+| Dano / tipo de dano | `N/A` — scan informativo, não dano |
+| Tempo | `castTime=600`; `CastType.CONTINUOUS`; scan a cada `20` ticks |
+| Persistência | sem entidade persistente; apenas mensagens e efeito de mobilidade |
 
-Provider guide semantics: focus mana to learn how far away the nearest valuable-looking target is. The spell intentionally does not promise that every detected object is actually valuable, and its detectable target set is provider/tag controlled.
+## 5. Resultado
 
-## Performance/authority
+- Ocupa o nicho de adivinhação contínua do baú/tesouro mais próximo dentro de um raio limitado.
+- O resultado é enviado ao jogador; nenhum item é criado ou movido pela raiz.
+- Sem dano, cura ou criatura (`N/A` com justificativa: varredura informativa).
 
-This is a useful positive reference for Black Arcana Divination: bounded range, loaded-chunk-only access, periodic—not per-tick—scanning and an overload ceiling. Black Arcana must not launch a second treasure scan after observing this provider cast.
+## 6. Scaling e caps
 
-## Deduplication
+| Parâmetro | Fôrmula literal | Unidade / ownership |
+|---|---|---|
+| Spell power | `400 + 400*(level-1)` declarado; efetivo **NÃO VERIFICADO** | declarado no JAR 1.0.1.1; consumo verificado, efetivo **NÃO VERIFICADO** |
+| Alcance | `max(0, min(32, floor(power/100)))` blocos | declarado no JAR 1.0.1.1; consumo verificado, efetivo **NÃO VERIFICADO** |
+| Limite de alvos | `64`; acima disso o scan é considerado sobrecarregado | declarado no JAR 1.0.1.1; consumo verificado, efetivo **NÃO VERIFICADO** |
+| Intervalo | `20` ticks entre scans | declarado no JAR 1.0.1.1; consumo verificado, efetivo **NÃO VERIFICADO** |
+| Mana / cooldown | `20 + 0*(level-1)` e `30.0 s` declarados; efetivos **NÃO VERIFICADOS** | declarado no JAR 1.0.1.1; consumo verificado, efetivo **NÃO VERIFICADO** |
 
-Direct Divination overlap. One scan result/message is part of one continuous provider cast, not a separate magical action per found block.
+## 7. Possibilidades de perks
 
-## Confidence
+- **A - atributo nativo:** parâmetros respondem a `getSpellPower`, nível e config declarados pelo host; valores efetivos dependem do ambiente instalado.
+- **B - callback verificado:** os métodos citados são call sites internos da raiz/auxiliares, não hook externo de mutação homologado.
+- **C - adapter condicionado:** qualquer mudança de dano, geometria, custo ou agendamento exigiria substituir a raiz/auxiliares com risco de duplicar efeitos. **CONDICIONADO**.
+- **D - sem hook demonstrado:** nenhuma API segura de mutação por perk foi demonstrada neste recorte. **NO_MUTATION** / fail-closed.
 
-`SOURCE-PINNED SCAN LOOP / TAG CONTENT + LOOTR EXACT PACK BEHAVIOR + 20-TICK VS COMMENT RUNTIME QA PENDING`
+- `mutating_hook = NOT_VERIFIED`; `mutation = NO_MUTATION` (fail-closed).
 
-## Localizadores para Codex — source exato
+## 8. Causalidade
 
-- **Registry + identidade:** `apprenticecodex:treasure_divination` → `SpellRegistry.reg("treasure_divination", TreasureDivination::new)` no source 0.9.7.1.
-- **Classe Java verificável:** [`jp.aquafactory.apprenticecodex.spell.treasuredivination.TreasureDivination`](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/treasuredivination/TreasureDivination.java) (`hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e`).
-- **Leitura para perks:** consultar os coeficientes, fórmulas, condições de alvo e relações causa→efeito já registrados nesta ficha; rastrear métodos da classe e classes auxiliares antes de afirmar que qualquer área, alvo, número de entidades ou duração é modificável externamente.
-- **Contrato:** host Iron's controla casting e mana; Apprentice's Codex controla o efeito; RPG Skill Tree controla perks/Mastery/gates; Black Arcana só integra via boundary real, sem segunda liquidação de custo/efeito. Sem hook comprovado para a mutação: **⚠️ condicionado/fail-closed**.
-- **Pendências:** classificar hooks com signature e validar entidades/efeitos secundários, QA no JAR físico e Survival. O link é prova de localização estática, não de interoperabilidade implementada.
+`tick de cast a cada 20 ticks → varre chunks carregados até 32 blocos → filtra TREASURE_DIVINATION_TARGETS → escolhe menor distância de Manhattan → mensagem ou cancelamento quando tooNoisy`.
 
-## Engenharia causal aprofundada — fechamento das nove fichas (2026-10-14)
+## 9. Concepção de nova magia
 
-**Source:** [`treasuredivination/TreasureDivination.java`](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/treasuredivination/TreasureDivination.java) · [`treasuredivination/TreasureDivination.java`](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/treasuredivination/TreasureDivination.java).
+Assinatura ocupada: adivinhação de tesouro por scan cúbico limitado, ranqueamento por Manhattan e cancelamento por ruído. Nenhuma implementação foi realizada.
 
-- **Busca bounded, mas não gratuita:** `TreasureDivination.onServerCastTick` só varre para `ServerPlayer`, em intervalos de **20 ticks de cast**; o scanner `scanNearestTreasure` examina chunks já carregados com `getChunkNow`, pula seções vazias e inspeciona blocos em volume limitado ao range, máximo **32**. O limite **64** aplica-se a **alvos correspondentes detectados**, não ao total de blocos visitados; ao 65º retorna `ScanResult.overloaded` e `MagicTools.cancelCasting(...,true)`.
-- **Contratos de resultado:** `isTarget` usa tag `TREASURE_DIVINATION_TARGETS` e filtro opcional `LootrTreasureDivinationCompatBridge.shouldIgnoreOpenedTarget`; `sendScanMessage` mostra distância **Manhattan** da posição mais próxima em action bar, sem coordenada. `CASTING_MOBILITY` é renovado por **5 ticks** durante o cast.
-- **QA:** custo de scan em região com poucos tesouros, chunks após unload, filtro Lootr, 64/65 hits e cancelamento, cadência no tick sob TPS real; não considerar descoberta de loot como pagamento progressivo automático.
+## 10. Verificação e pendências
 
-🟡 Dossiê causal source-level; ⚠️ equivalência bytecode/JAR/config, PvP/claims e QA Survival/dedicated pendentes; ⛔ sem adapter Mastery/perks real. Black Arcana não apropria casts, mana ou efeitos do provider.
+- ✅ identidade/hash, `EPIC/3/30.0`, `NATURE_RESOURCE`, `CONTINUOUS`, `400/400/20/0/600`, alcance `clamp(floor(power/100),0,32)`, intervalo `20`, limite `64`, Manhattan e cancelamento `tooNoisy` confirmados no artefato 1.0.1.1.
+- ✅ registry ID textual confirmado em `SpellRegistry.java`; IDs numéricos não inferidos.
+- ⚠️ multiplicador instalado, mana/cooldown/poder/nível/raridade efetivos e comportamento em execução permanecem `NÃO VERIFICADOS`.
+- ⚠️ `physical_qa=NOT_TESTED`: sem Survival, cast real, PvP, servidor dedicado ou reload.
+- ⚠️ Universo integral do provider não encerrado; o recorte SHA-exato cobre apenas as doze raízes Nature com ficha neste lote. Homologação integral permanece `NOT_CERTIFIED`.
+
+## Localizadores para Codex - resumo operacional
+
+Assinatura ocupada: adivinhação de tesouro por scan cúbico limitado, ranqueamento por Manhattan e cancelamento por ruído. Nenhuma implementação foi realizada.
+
+- Artefato exato: `apprentice_codex-1.0.1.1-mc1.21.1.jar`, SHA-256 `9C5244E75DBCA95BDAF48A85F0C189F8456149D1220BAD5FF339A86BCE04AC86`.
+- Consultar [`EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md`](../EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md).

@@ -1,100 +1,109 @@
 # Heavenly Fist
 
-- **Provider:** Apprentice's Codex
-- **Registry ID:** `apprenticecodex:heavenly_fist`
-- **School:** Nature
-- **Levels:** 1–3
-- **Minimum rarity:** Rare
-- **Cast type:** Instant
-- **Cooldown:** 20 s
-- **Resource:** Iron's mana
-- **Source pin:** `hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e`
+**Estado do contrato:** ✅ `COMPLETE_PERK_READY` — `STATIC_TECHNICAL_CATALOG_ONLY` · `SHA_EXACT_BINARY_BEHAVIOR` · `mutating_hook=NOT_VERIFIED` · `mutation=NO_MUTATION` · `physical_qa=NOT_TESTED` · `perk_certification=NOT_CERTIFIED`.
 
-## Exact source coefficients
+> O ✅ cobre exclusivamente a documentação estática SHA-exata deste objeto. Não homologa hook mutador, execução no pack, configuração efetiva, universo integral do provider nem QA físico.
 
-- `baseSpellPower = 100`
-- `spellPowerPerLevel = 50`
-- `baseManaCost = 80`
-- `manaCostPerLevel = 20`
-- `castTime = 0`
-- target range: **32 blocks**
+## 1. Identidade e proveniência
 
-Damage:
+| Campo | Valor verificado |
+|---|---|
+| Provider | Apprentice's Codex |
+| Mod ID | `apprenticecodex` |
+| Registry ID | `apprenticecodex:heavenly_fist` |
+| Host | Iron's Spells 'n Spellbooks (`AbstractSpell`) |
+| Interfaces | `ICraftsmansDelightAffectedSpell` |
+| Escola | `SchoolRegistry.NATURE_RESOURCE` (Nature) |
+| Raridade mínima declarada | `RARE` |
+| Níveis declarados | 1-3 (`setMaxLevel(3)`) |
+| Tipo de cast | `INSTANT` |
+| Cooldown declarado | `20.0 s` |
+| Recurso | Mana do Iron's (`baseSpellPower=100`, `spellPowerPerLevel=50`, `baseManaCost=80`, `manaCostPerLevel=20`, `castTime=0`) |
+| JAR exato | `apprentice_codex-1.0.1.1-mc1.21.1.jar` |
+| SHA-256 do JAR | `9C5244E75DBCA95BDAF48A85F0C189F8456149D1220BAD5FF339A86BCE04AC86` |
+| SHA-1 do JAR | `A3F9C73EBD77D15B7E77AE14F4D0F695FEC3B7CF` |
+| Ambiente | Minecraft 1.21.1 · NeoForge · Java 21 |
+| Classe de implementação | `jp.aquafactory.apprenticecodex.spell.heavenlyfist.HeavenlyFist` |
+| Auxiliares da mesma raiz | `HeavenlyFistFistEntity`, `HeavenlyFistPressingProcessor`, `HeavenlyFistCrystalHarvestProcessor`, `EntityRegistry.HEAVENLY_FIST_FIST`, `DamageMultiplierKey.HEAVENLY_FIST` |
+| Evidência compartilhada | [`EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md`](../EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md) |
 
-`(4 + 6 * spellPower / 100) * HEAVENLY_FIST damage multiplier`
+As versões 0.9.7.1 e 1.0.1 permanecem como histórico; nenhum valor foi reaproveitado sem confirmação no artefato físico 1.0.1.1. Os coeficientes abaixo são valores declarados/constantes lidos no JAR 1.0.1.1; mana, cooldown, spell power, nível, raridade e escola efetivos são produzidos por `AbstractSpell`/`SpellConfigManager`, atributos, Curios e eventos do host e permanecem **NÃO VERIFICADOS**. Chaves de `DamageMultiplierKey` têm default declarado `1.0` e faixa `[0.1,10.0]` em `DamageMultiplierServerConfig`; o valor instalado não foi lido. `ApprenticeCodexServerConfig.savedAbsoluteTickClampMaxTicks=6000` é config separada do servidor, não duração desta magia. Nenhum ID numérico de registry foi inferido.
 
-Impact radius:
+## 2. Localizadores para o Codex
 
-`2.5 + 2.0 * spellPower / 100`
+| Elemento | Localizador |
+|---|---|
+| Registro | `SpellRegistry.reg("heavenly_fist", HeavenlyFist::new)` |
+| Config | `RARE`, nível 3, cooldown `20.0`, `NATURE_RESOURCE`, `INSTANT` |
+| Coeficientes | <init>: `100/50/80/20/0` |
+| Dano | `(4 + 6*power/100)*HEAVENLY_FIST` |
+| Raio | `2.5 + 2*power/100` blocos |
+| Capacidade de processamento | `floor(8*power/100)`, com bônus opcional de `CraftsmansDelight` |
 
-Optional pressing capacity before flooring:
+Bytecode: `javap -classpath <JAR 1.0.1.1> -p -s -c`: `scratch/nature12_evidence/javap1011_nature12.txt` (142 classes, 3.126.814 bytes, EXIT=0, SHA-256 `BF1979643C026938E8CFDA7024D93631AAFA49B95BD08F850174E636BB99AAE9`). Decompilação de apoio: `scratch/nature12_sources.txt` (84 fontes Vineflower 1.12.0, 780.048 bytes, SHA-256 `E4CE3A61EEFA6B0278E496826A29D01F8F7B9C12969225FCFF2584BD77021EC9`) e `scratch/nature12_extract.txt` (3.547 linhas, 178.162 bytes, SHA-256 `19685AA5A128C22204DCCCC49BAAB6F6B77771E494110603498C15E0C1D1A251`). Os IDs textuais foram confirmados como `reg(...)` em `SpellRegistry.java` do artefato 1.0.1.1; números de registry não foram inferidos. Constantes e fórmulas decisivas foram confrontadas com o bytecode; em divergência, o bytecode prevalece.
 
-`8 * spellPower / 100`, then optionally modified by Craftsman's Delight process-speed logic.
+## 3. Casting / execução
 
-## Target resolution
+1. `checkPreCastConditions` exige um alvo resolvido em servidor; sem alvo envia mensagem de erro.
+2. `resolveTarget` faz raycast de olho até `32`, com AABB de entidade inflada `0.3`, e prioriza alvo de combate.
+3. Se o processamento estiver disponível, um `ItemEntity` no raycast é o próximo alvo; por fim, usa bloco adjacente ao impacto.
+4. `onCast` cria `HeavenlyFistFistEntity` no centro do alvo com dano, raio e capacidade de processamento calculados.
 
-The server resolves a single locked center along the caster's view line. Resolution precedence is:
+## 4. Targeting / geometria
 
-1. valid combat entity before the first blocking block;
-2. processable dropped item when Create pressing support is active;
-3. adjacent center of the hit block face;
-4. otherwise the cast is denied.
+| Propriedade | Valor e consumidor |
+|---|---|
+| Alvo | entidade de combate, item processável ou bloco adjacente ao impacto |
+| Filtro | `CombatTools.isValidCombatTarget`, `resolutePartEntity`, `HeavenlyFistPressingProcessor.canProcessItems()` |
+| Área | raio `2.5 + 2*power/100` na entidade punho |
+| Dano / tipo de dano | `(4 + 6*power/100)*HEAVENLY_FIST`; multiplicador de config declarado |
+| Tempo | `castTime=0`; `CastType.INSTANT`; liquidação e processamento na entidade |
+| Persistência | entidade punho em memória; sem NBT próprio demonstrado na raiz |
 
-The client does not author the final AoE center.
+## 5. Resultado
 
-## Delayed provider-owned impact
+- Ocupa o nicho de golpe instantâneo com prioridade de alvo e processamento de itens.
+- A liquidação de dano e o processamento pertencem à entidade punho; a raiz apenas resolve e parametriza.
+- Sem cura, invocação persistente ou área permanente (`N/A` com justificativa: golpe instantâneo).
 
-A short-lived `HeavenlyFistFistEntity` is spawned at the locked center. Its exact lifecycle is bounded:
+## 6. Scaling e caps
 
-- attack animation begins at tick 4;
-- impact settles once at tick **25**;
-- entity discards at tick **30**;
-- entity is non-persistent, non-pickable and cannot be damaged by normal gameplay.
+| Parâmetro | Fôrmula literal | Unidade / ownership |
+|---|---|---|
+| Spell power | `100 + 50*(level-1)` declarado; efetivo **NÃO VERIFICADO** | declarado no JAR 1.0.1.1; consumo verificado, efetivo **NÃO VERIFICADO** |
+| Dano | `(4 + 6*power/100)*HEAVENLY_FIST`; instalado **NÃO VERIFICADO** | declarado no JAR 1.0.1.1; consumo verificado, efetivo **NÃO VERIFICADO** |
+| Raio | `2.5 + 2*power/100` blocos | declarado no JAR 1.0.1.1; consumo verificado, efetivo **NÃO VERIFICADO** |
+| Capacidade | `floor(8*power/100)`; `CraftsmansDelight.applyProcessSpeedBonus` opcional | declarado no JAR 1.0.1.1; consumo verificado, efetivo **NÃO VERIFICADO** |
+| Mana / cooldown | `80 + 20*(level-1)` e `20.0 s` declarados; efetivos **NÃO VERIFICADOS** | declarado no JAR 1.0.1.1; consumo verificado, efetivo **NÃO VERIFICADO** |
 
-At the single impact, the provider:
+## 7. Possibilidades de perks
 
-- resolves unique combat targets inside the configured radius;
-- applies Heavenly Fist damage without knockback;
-- applies `GRAVITY_BOUND` for **200 ticks / 10 s** to successfully damaged living targets;
-- optionally processes dropped items through the provider's Create pressing processor;
-- optionally runs the provider crystal-harvest processor for a valid real player owner;
-- emits bounded visual tremor particles, with a visual block limit of **18**.
+- **A - atributo nativo:** parâmetros respondem a `getSpellPower`, nível e config declarados pelo host; valores efetivos dependem do ambiente instalado.
+- **B - callback verificado:** os métodos citados são call sites internos da raiz/auxiliares, não hook externo de mutação homologado.
+- **C - adapter condicionado:** qualquer mudança de dano, geometria, custo ou agendamento exigiria substituir a raiz/auxiliares com risco de duplicar efeitos. **CONDICIONADO**.
+- **D - sem hook demonstrado:** nenhuma API segura de mutação por perk foi demonstrada neste recorte. **NO_MUTATION** / fail-closed.
 
-## Causality / ownership
+- `mutating_hook = NOT_VERIFIED`; `mutation = NO_MUTATION` (fail-closed).
 
-The delayed fist entity is downstream execution of one already-admitted cast. Damage targets, pressed item stacks, harvested crystals and visual tremor blocks are not independent magical casts.
+## 8. Causalidade
 
-Create recipe semantics and Craftsman's Delight modifiers remain provider-owned. Black Arcana must not re-run pressing/compacting, reapply damage, or treat the particle tremor as terrain destruction.
+`pré-cast resolve alvo → raycast de olho até 32 prioriza combate, item e bloco adjacente → cast cria punho com dano/raio/capacidade → entidade aplica dano e processa itens`.
 
-For any future Mastery/progression bridge, the safe causal unit is the original Heavenly Fist cast unless a provider-native discrete processing event is explicitly contracted.
+## 9. Concepção de nova magia
 
-## Confidence
+Assinatura ocupada: punho celestial instantâneo com prioridade de alvo, processamento de itens e raio escalado por poder. Nenhuma implementação foi realizada.
 
-`SOURCE-PINNED TARGETING + COEFFICIENTS + IMPACT ENTITY LIFECYCLE / OPTIONAL CREATE PROCESSING + CRYSTAL HARVEST FULL PACK QA PENDING`
+## 10. Verificação e pendências
 
-## Localizadores para Codex — source exato
+- ✅ identidade/hash, `RARE/3/20.0`, `NATURE_RESOURCE`, `INSTANT`, `100/50/80/20/0`, dano `(4+6*power/100)*HEAVENLY_FIST`, raio `2.5+2*power/100`, capacidade `floor(8*power/100)`, raycast `32` e inflação `0.3` confirmados no artefato 1.0.1.1.
+- ✅ registry ID textual confirmado em `SpellRegistry.java`; IDs numéricos não inferidos.
+- ⚠️ multiplicador instalado, mana/cooldown/poder/nível/raridade efetivos e comportamento em execução permanecem `NÃO VERIFICADOS`.
+- ⚠️ `physical_qa=NOT_TESTED`: sem Survival, cast real, PvP, servidor dedicado ou reload.
+- ⚠️ Universo integral do provider não encerrado; o recorte SHA-exato cobre apenas as doze raízes Nature com ficha neste lote. Homologação integral permanece `NOT_CERTIFIED`.
 
-- **Registry + identidade:** `apprenticecodex:heavenly_fist` → `SpellRegistry.reg("heavenly_fist", HeavenlyFist::new)` no source 0.9.7.1.
-- **Classe Java verificável:** [`jp.aquafactory.apprenticecodex.spell.heavenlyfist.HeavenlyFist`](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/heavenlyfist/HeavenlyFist.java) (`hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e`).
-- **Leitura para perks:** consultar os coeficientes, fórmulas, condições de alvo e relações causa→efeito já registrados nesta ficha; rastrear métodos da classe e classes auxiliares antes de afirmar que qualquer área, alvo, número de entidades ou duração é modificável externamente.
-- **Contrato:** host Iron's controla casting e mana; Apprentice's Codex controla o efeito; RPG Skill Tree controla perks/Mastery/gates; Black Arcana só integra via boundary real, sem segunda liquidação de custo/efeito. Sem hook comprovado para a mutação: **⚠️ condicionado/fail-closed**.
-- **Pendências:** classificar hooks com signature e validar entidades/efeitos secundários, QA no JAR físico e Survival. O link é prova de localização estática, não de interoperabilidade implementada.
+## Localizadores para Codex - resumo operacional
 
----
+Assinatura ocupada: punho celestial instantâneo com prioridade de alvo, processamento de itens e raio escalado por poder. Nenhuma implementação foi realizada.
 
-## Engenharia causal aprofundada — lote persistente 0.9.7.1
-
-**Evidência source-located:** [`heavenlyfist/HeavenlyFist.java`](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/heavenlyfist/HeavenlyFist.java) · [`heavenlyfist/HeavenlyFistFistEntity.java`](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/heavenlyfist/HeavenlyFistFistEntity.java) · [`heavenlyfist/HeavenlyFistPressingProcessor.java`](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/heavenlyfist/HeavenlyFistPressingProcessor.java) · [`heavenlyfist/HeavenlyFistCrystalHarvestProcessor.java`](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/heavenlyfist/HeavenlyFistCrystalHarvestProcessor.java). Source declarado `hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e`, alinhado à release 0.9.7.1. **Não há demonstração de equivalência dos corpos de métodos compilados no JAR da modlist**, nem GameTest provider-native neste dossiê.
-
-### Sequência e ownership
-
-- **Impacto único:** `HeavenlyFistFistEntity.tickServer` marca `impacted=true` e chama `impact` quando chega `IMPACT_TICK`, impedindo repetição por ticks seguintes no objeto; descarta ao alcançar `DISCARD_TICK`. `impact` busca alvos únicos via `CombatTools.resolveUniqueCombatTargets` na `AABB` do centro congelado e raio, aplica `DamageTypes.HEAVENLY_FIST` e, somente quando `applyDamage` retorna verdadeiro, `GRAVITY_BOUND` por `20*10` ticks a living target.
-- **Subações de material:** o mesmo impacto chama `HeavenlyFistPressingProcessor.processItems` para itens no chão e `HeavenlyFistCrystalHarvestProcessor.harvest` quando há `ServerPlayer` real disponível. Este resolvedor evita confiar em `FakePlayer` para permissão/equipamento, procurando UUID do player online para harvesting. Create Pressing é integração condicional: o processor tem tratamento separado de recipe e reflection; não assumir Create habilitado.
-- **Efeito de tremor:** `spawnTremorBlocks` amostra **no máximo 18** posições distintas dentro de `TREMOR_RADIUS=2.35` para pacotes/partículas; no corpo de `spawnTremorBlock` lido, a operação chama `sendTremorParticle`, não posicionamento persistente de blocos. Não classificar esses visuais como world mutation confirmada.
-- **Riscos:** claims para harvest real, outputs e duplicação de drops com Create, crash entre efeitos, limite de itens e target selection exigem QA. Dano, pressing e colheita são consequências da mesma `heavenly_fist`, sem recompensa independente por subação.
-
-### Integração com perks e QA
-
-O evento original `apprenticecodex:heavenly_fist` já está catalogado. Spawn, processamento por tick, efeitos atrasados, partículas, loot, custo e cleanup pertencem ao Iron's/Apprentice's. **⛔** Não há adapter RPG Skill Tree de Mastery/perks com contrato testado; Black Arcana não cria segundo cast, segundo recurso ou efeito substituto do addon. **⚠️** Dados físicos de métodos, configuração, Survival, multiplayer/claims, save/reload e ordem intermod seguem pendentes. Stage 06.05 não é promovido.
-
-[Engenharia source-level da etapa](../PERK-ENGINEERING-MATRIX-PERSISTENT-0.9.7.1.md).
+- Artefato exato: `apprentice_codex-1.0.1.1-mc1.21.1.jar`, SHA-256 `9C5244E75DBCA95BDAF48A85F0C189F8456149D1220BAD5FF339A86BCE04AC86`.
+- Consultar [`EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md`](../EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md).

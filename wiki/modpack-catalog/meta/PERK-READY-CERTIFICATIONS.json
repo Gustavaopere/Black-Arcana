@@ -14878,6 +14878,558 @@
         }
       }
     },
+    "✅-apprentice-codex/nature/compound-phial.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de Compound Phial no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+          "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.compoundphial ancorados no dossie do lote Nature."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/compound-phial.md",
+          "reason": "Thrown phial with splash damage (4+2*power/100)*COMPOUND_PHIAL and radius 1.75+max(0,spellLevel-1)/9; projectile speed 1.0."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/compound-phial.md",
+          "reason": "COMMON/level 10/1.0 s/LONG and coefficients 100/15/10/4/10 declared in the exact 1.0.1.1 bytecode."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/compound-phial.md",
+          "reason": "Projectile flight and splash radius consume spellLevel and damage multiplier; installed combat target resolution belongs to the projectile."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/compound-phial.md",
+          "reason": "Mana 10+4*(level-1), cooldown 1.0 s and castTime 10 are declared coefficients; effective host values remain unverified."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/compound-phial.md",
+          "reason": "Call sites internos da raiz e auxiliares documentados como pontos observaveis; nenhum hook mutador seguro foi demonstrado neste recorte."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/compound-phial.md",
+          "reason": "Bytecode SHA-exato, fontes de apoio e limites de verificacao registrados na ficha; config efetiva e QA fisico permanecem nao verificados."
+        }
+      }
+    },
+    "✅-apprentice-codex/nature/earth-forge.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de Earth Forge no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+          "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.earthforge ancorados no dossie do lote Nature."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/earth-forge.md",
+          "reason": "Validated placement plan rebuilt at cast; job places center first and eligible dirt replacements every 2 ticks."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/earth-forge.md",
+          "reason": "UNCOMMON/level 1/1.0 s/INSTANT, range 8*power/100, radius max(1,1+floor(power/100)) and Shift=1 in exact bytecode."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/earth-forge.md",
+          "reason": "Block face validation and EarthForgePlacementRules.canReplaceWithDirt run in planning and again in the placement job."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/earth-forge.md",
+          "reason": "Mana 20 and cooldown 1.0 s are declared coefficients; effective host values remain unverified."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/earth-forge.md",
+          "reason": "Call sites internos da raiz e auxiliares documentados como pontos observaveis; nenhum hook mutador seguro foi demonstrado neste recorte."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/earth-forge.md",
+          "reason": "Bytecode SHA-exato, fontes de apoio e limites de verificacao registrados na ficha; config efetiva e QA fisico permanecem nao verificados."
+        }
+      }
+    },
+    "✅-apprentice-codex/nature/extract.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de Extract no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+          "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.extract ancorados no dossie do lote Nature."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/extract.md",
+          "reason": "Filled AlchemistsFlask in either hand gates extraction; amplify max(0,floor((power-100)/100)) feeds the potion projectile."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/extract.md",
+          "reason": "RARE/level 1/0.5 s/LONG with no crafting/looting and coefficients 100/100/30/90/10; shootFromRotation(-20.0,0.5,1.0)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/extract.md",
+          "reason": "Flask hand/item in ExtractCastData is revalidated at cast; dose is consumed only when addFreshEntity accepts the projectile."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/extract.md",
+          "reason": "Mana 30+90*(level-1), cooldown 0.5 s and castTime 10 are declared; effective host values remain unverified."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/extract.md",
+          "reason": "Call sites internos da raiz e auxiliares documentados como pontos observaveis; nenhum hook mutador seguro foi demonstrado neste recorte."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/extract.md",
+          "reason": "Bytecode SHA-exato, fontes de apoio e limites de verificacao registrados na ficha; config efetiva e QA fisico permanecem nao verificados."
+        }
+      }
+    },
+    "✅-apprentice-codex/nature/graced-rain.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de Graced Rain no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+          "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.gracedrain ancorados no dossie do lote Nature."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/graced-rain.md",
+          "reason": "Healing cloud follows a combat target or anchors to a block/position; CloudEntity applies 2*power/100 per pulse."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/graced-rain.md",
+          "reason": "EPIC/level 3/20.0 s/CONTINUOUS, coefficients 100/50/15/5/400, radius 1+floor(power/200) and growth max(1,5-round(power/100))."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/graced-rain.md",
+          "reason": "Eye raycast to 16 with CombatTools filter selects entity; block fallback uses validated placement and cloud anchor."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/graced-rain.md",
+          "reason": "Mana 15+5*(level-1), cooldown 20.0 s and castTime 400 are declared; effective host values remain unverified."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/graced-rain.md",
+          "reason": "Call sites internos da raiz e auxiliares documentados como pontos observaveis; nenhum hook mutador seguro foi demonstrado neste recorte."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/graced-rain.md",
+          "reason": "Bytecode SHA-exato, fontes de apoio e limites de verificacao registrados na ficha; config efetiva e QA fisico permanecem nao verificados."
+        }
+      }
+    },
+    "✅-apprentice-codex/nature/grind-runner.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de Grind Runner no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+          "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.grindrunner ancorados no dossie do lote Nature."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/grind-runner.md",
+          "reason": "Invoked wheel processes nearby items every 10 ticks and deals contact damage with axial 1.1 and lateral 0.3 extents."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/grind-runner.md",
+          "reason": "RARE/level 3/20.0 s/CONTINUOUS, coefficients 100/50/20/5/100, damage 2*power/100*GRIND_RUNNER and 8*power/100 items/s."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/grind-runner.md",
+          "reason": "Requires ground within 4 blocks; launch 0.9+0.05*power/100 and final sustain min(30,castTicks/2) are consumed by the weapon entity."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/grind-runner.md",
+          "reason": "Mana 20+5*(level-1), cooldown 20.0 s and castTime 100 are declared; effective host values remain unverified."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/grind-runner.md",
+          "reason": "Call sites internos da raiz e auxiliares documentados como pontos observaveis; nenhum hook mutador seguro foi demonstrado neste recorte."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/grind-runner.md",
+          "reason": "Bytecode SHA-exato, fontes de apoio e limites de verificacao registrados na ficha; config efetiva e QA fisico permanecem nao verificados."
+        }
+      }
+    },
+    "✅-apprentice-codex/nature/harvest-moon.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de Harvest Moon no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+          "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.harvestmoon ancorados no dossie do lote Nature."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/harvest-moon.md",
+          "reason": "Collector enumerates mature crops and optional sheep; bounded job consumes at most 32 actions per tick."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/harvest-moon.md",
+          "reason": "UNCOMMON/level 4/20.0 s/LONG, coefficients 12/12/60/20/50, range 8*power/10 with floor 1 and block scan y-1..y+3."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/harvest-moon.md",
+          "reason": "Denylist, position dedupe and world limits filter targets; sheep require CraftsmansDelight and a separate AABB."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/harvest-moon.md",
+          "reason": "Mana 60+20*(level-1), cooldown 20.0 s and castTime 50 are declared; effective host values remain unverified."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/harvest-moon.md",
+          "reason": "Call sites internos da raiz e auxiliares documentados como pontos observaveis; nenhum hook mutador seguro foi demonstrado neste recorte."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/harvest-moon.md",
+          "reason": "Bytecode SHA-exato, fontes de apoio e limites de verificacao registrados na ficha; config efetiva e QA fisico permanecem nao verificados."
+        }
+      }
+    },
+    "✅-apprentice-codex/nature/healing-bloom.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de Healing Bloom no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+          "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.healingbloom ancorados no dossie do lote Nature."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/healing-bloom.md",
+          "reason": "One managed bloom per player; placement is validated and Shift permits explicit replacement of an existing bloom."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/healing-bloom.md",
+          "reason": "RARE/level 3/300.0 s/LONG, coefficients 100/100/100/20/50, health round(20*power/100), effect range min(16,round(4*power/100))."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/healing-bloom.md",
+          "reason": "BlockTargeting placement helper and cast data fix position/forceReplace; fruit interval max(600,round(1200*(4-power/100))) ticks."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/healing-bloom.md",
+          "reason": "Mana 100+20*(level-1), cooldown 300.0 s and castTime 50 are declared; effective host values remain unverified."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/healing-bloom.md",
+          "reason": "Call sites internos da raiz e auxiliares documentados como pontos observaveis; nenhum hook mutador seguro foi demonstrado neste recorte."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/healing-bloom.md",
+          "reason": "Bytecode SHA-exato, fontes de apoio e limites de verificacao registrados na ficha; config efetiva e QA fisico permanecem nao verificados."
+        }
+      }
+    },
+    "✅-apprentice-codex/nature/heavenly-fist.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de Heavenly Fist no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+          "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.heavenlyfist ancorados no dossie do lote Nature."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/heavenly-fist.md",
+          "reason": "Eye raycast to 32 prioritizes combat target, then processable item, then adjacent block; spawns HeavenlyFistFistEntity."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/heavenly-fist.md",
+          "reason": "RARE/level 3/20.0 s/INSTANT, coefficients 100/50/80/20/0, damage (4+6*power/100)*HEAVENLY_FIST and radius 2.5+2*power/100."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/heavenly-fist.md",
+          "reason": "Entity AABB inflated by 0.3; processing capacity floor(8*power/100) can receive the CraftsmansDelight bonus."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/heavenly-fist.md",
+          "reason": "Mana 80+20*(level-1), cooldown 20.0 s and castTime 0 are declared; effective host values remain unverified."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/heavenly-fist.md",
+          "reason": "Call sites internos da raiz e auxiliares documentados como pontos observaveis; nenhum hook mutador seguro foi demonstrado neste recorte."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/heavenly-fist.md",
+          "reason": "Bytecode SHA-exato, fontes de apoio e limites de verificacao registrados na ficha; config efetiva e QA fisico permanecem nao verificados."
+        }
+      }
+    },
+    "✅-apprentice-codex/nature/terra-resonance.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de Terra Resonance no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+          "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.terraresonance ancorados no dossie do lote Nature."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/terra-resonance.md",
+          "reason": "Validated block face seeds two pulses and a chunk-bounded search job with 1024 nearest retained targets."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/terra-resonance.md",
+          "reason": "RARE/level 3/10.0 s/LONG, coefficients 12/8/80/10/30, targeting 8 and odd box side min(36+round(power),127)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/terra-resonance.md",
+          "reason": "Loaded chunks, non-empty sections and TERRA_RESONANCE_TARGETS filter candidates; budget 40000 blocks/tick in 4000 slices."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/terra-resonance.md",
+          "reason": "Mana 80+10*(level-1), cooldown 10.0 s and castTime 30 are declared; effective host values remain unverified."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/terra-resonance.md",
+          "reason": "Call sites internos da raiz e auxiliares documentados como pontos observaveis; nenhum hook mutador seguro foi demonstrado neste recorte."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/terra-resonance.md",
+          "reason": "Bytecode SHA-exato, fontes de apoio e limites de verificacao registrados na ficha; config efetiva e QA fisico permanecem nao verificados."
+        }
+      }
+    },
+    "✅-apprentice-codex/nature/tiny-lumberjack.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de Tiny Lumberjack no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+          "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.tinylumberjack ancorados no dossie do lote Nature."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/tiny-lumberjack.md",
+          "reason": "Saw keeps an entity target or resolves block target; connected canopy processing scales with log count."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/tiny-lumberjack.md",
+          "reason": "RARE/level 3/20.0 s/CONTINUOUS, coefficients 100/50/10/5/400, damage power/100*TINY_LUMBERJACK and break speed 2+1.5*power/100."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/tiny-lumberjack.md",
+          "reason": "Classifier accepts LOGS, forced logs and Malum Runewood/Soulwood; non-persistent LEAVES are breakable; reach 8 blocks / 3 entities."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/tiny-lumberjack.md",
+          "reason": "Mana 10+5*(level-1), cooldown 20.0 s and castTime 400 are declared; effective host values remain unverified."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/tiny-lumberjack.md",
+          "reason": "Call sites internos da raiz e auxiliares documentados como pontos observaveis; nenhum hook mutador seguro foi demonstrado neste recorte."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/tiny-lumberjack.md",
+          "reason": "Bytecode SHA-exato, fontes de apoio e limites de verificacao registrados na ficha; config efetiva e QA fisico permanecem nao verificados."
+        }
+      }
+    },
+    "✅-apprentice-codex/nature/treasure-divination.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de Treasure Divination no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+          "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.treasuredivination ancorados no dossie do lote Nature."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/treasure-divination.md",
+          "reason": "Every 20 cast ticks the scan ranks TREASURE_DIVINATION_TARGETS by Manhattan distance and may cancel on tooNoisy."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/treasure-divination.md",
+          "reason": "EPIC/level 3/30.0 s/CONTINUOUS, coefficients 400/400/20/0/600 and range clamp(floor(power/100),0,32)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/treasure-divination.md",
+          "reason": "Loaded chunks, non-empty sections, Y limits and Lootr bridge constrain the scan; more than 64 targets is overload."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/treasure-divination.md",
+          "reason": "Mana 20 and cooldown 30.0 s are declared; effective host values remain unverified."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/treasure-divination.md",
+          "reason": "Call sites internos da raiz e auxiliares documentados como pontos observaveis; nenhum hook mutador seguro foi demonstrado neste recorte."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/treasure-divination.md",
+          "reason": "Bytecode SHA-exato, fontes de apoio e limites de verificacao registrados na ficha; config efetiva e QA fisico permanecem nao verificados."
+        }
+      }
+    },
+    "✅-apprentice-codex/nature/world-flatter.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de World Flatter no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+          "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.worldflatter ancorados no dossie do lote Nature."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/world-flatter.md",
+          "reason": "Drill entity liquidates damage and block breaking with a fictitious iron/netherite tool and inherited enchantments."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/world-flatter.md",
+          "reason": "RARE/level 3/20.0 s/CONTINUOUS, coefficients 100/50/10/5/200, damage (3+2*power/100)*WORLD_FLATTER and break speed 4*power/100."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/world-flatter.md",
+          "reason": "Entity range 8+4*power/100 and armor amplification (min(3,max(0,floor(power/200)))+1)*20% are consumed by the drill."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/world-flatter.md",
+          "reason": "Mana 10+5*(level-1), cooldown 20.0 s and castTime 200 are declared; effective host values remain unverified."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/world-flatter.md",
+          "reason": "Call sites internos da raiz e auxiliares documentados como pontos observaveis; nenhum hook mutador seguro foi demonstrado neste recorte."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/nature/world-flatter.md",
+          "reason": "Bytecode SHA-exato, fontes de apoio e limites de verificacao registrados na ficha; config efetiva e QA fisico permanecem nao verificados."
+        }
+      }
+    },
     "✅-alexs-caves-continued/items/depth-charge.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
