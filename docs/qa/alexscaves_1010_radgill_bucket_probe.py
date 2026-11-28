@@ -62,6 +62,30 @@ def refs_json(value, path=()):
     elif value in (ID,ENTITY_ID):
         yield [list(path),"VALUE",value]
 
+
+FLUID_TYPE=P+"block/fluid/AcidFluidType"
+FLUID_HELPER=P+"misc/ACFluids"
+COMPAT=P+"misc/ACCompat"
+PLATFORM=P+"misc/ACPlatform"
+ACID_PINS={FR:"2bc0e0b11c397ddc5d1b512c87f1263eefdf43838b93944221ef1cf79c4b3ff5",
+           P+"entity/living/RadgillEntity":"fff81d3a6ed0e3fc3012ae6dec6f424c2be744af55284790b99c096370a20bbf"}
+def acid_context(z,jar,javap):
+    classes={}
+    select={FR:{"acidProperties","lambda$static$0","lambda$static$1"},
+            FLUID_TYPE:None,FLUID_HELPER:{"acidHeight"},
+            IR:{"lambda$static$54"},
+            COMPAT:{"getOrCreateTag","setTag","getCompound","getBoolean","asInput","asOutput","setHoverName"},
+            PLATFORM:{"bucketItem"}}
+    for owner,names in sorted(select.items()):
+        raw,rd=read_owner(z,owner)
+        parsed=disassemble(jar,javap,owner)
+        keys={(d["name"],d["descriptor"]) for d in rd.methods if "code_sha256" in d and (names is None or d["name"] in names)}
+        require(bool(keys) and keys<=set(parsed) and len(keys)<=80,"acid context method selection "+owner)
+        if names is not None:require({k[0] for k in keys}==names,"named methods "+owner)
+        methods=[row(rd,parsed,key) for key in sorted(keys)]
+        classes[owner]={"class_sha256":digest(raw),"parent":rd.parent,"declarations":rd.methods,"methods":methods}
+    return classes
+
 def inspect(jar,javap):
     verify_artifact(jar)
     with ZipFile(jar) as z:
@@ -70,6 +94,8 @@ def inspect(jar,javap):
         require(len(names)==len(set(names)) and len(roster)==1555,"publisher roster")
         require(digest(("\n".join(roster)+"\n").encode())==ROSTER_SHA,"roster hash")
         available=set(roster)
+        for owner,sha in ACID_PINS.items():require(digest(z.read(owner+'.class'))==sha,'additional class pin '+owner)
+        acid=acid_context(z,jar,javap)
         _,ir=read_owner(z,IR)
         _,er=read_owner(z,ER)
         read_owner(z,ITEM)
@@ -155,7 +181,7 @@ def inspect(jar,javap):
         require(len(resources)<=100,"resource hit budget")
         model="assets/alexscaves/models/item/radgill_bucket.json"
         require(digest(z.read(model))=="455f241e4831a32153c1c710dd27f080908d24d1c2d54e12bd183f82d7b2164e","model pin")
-        return {"schema":2,"artifact":{"sha1":SHA1,"sha256":SHA256,"size_bytes":SIZE},
+        return {"schema":3,"acid_context":acid,"artifact":{"sha1":SHA1,"sha256":SHA256,"size_bytes":SIZE},
                 "class_roster_sha256":ROSTER_SHA,"factory":factory,"fluid_supplier":fluid,
                 "entity_factory":entity_factory,"entity":entity,
                 "registry_window":[{"offset":q,"opcode":v[0],"operand":v[1],"symbol":v[2]} for q,v in window.items()],
@@ -190,4 +216,7 @@ if __name__=="__main__":
             print("LINEAGE",json.dumps({k:x for k,x in v.items() if k!="methods"},sort_keys=True))
             for m in v["methods"]:
                 print("SEMANTIC",json.dumps({"owner":v["owner"],**m},sort_keys=True))
+        for owner,entry in result["acid_context"].items():
+            print("ACID_OWNER",owner,entry["class_sha256"],"PARENT",entry["parent"])
+            for method in entry["methods"]:print("ACID_METHOD",json.dumps({"owner":owner,**method},sort_keys=True))
         print("DISCOVERY_ONLY NO_MUTATION NO_PHYSICAL_QA")
