@@ -1,85 +1,109 @@
 # Tiny Lumberjack
 
-- **Provider:** Apprentice's Codex
-- **Registry ID:** `apprenticecodex:tiny_lumberjack`
-- **School:** Nature
-- **Levels:** 1–3
-- **Minimum rarity:** Rare
-- **Cast type:** Continuous
-- **Cooldown:** 20 s
-- **Resource:** Iron's mana
-- **Source pin:** `hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e`
+**Estado do contrato:** ✅ `COMPLETE_PERK_READY` — `STATIC_TECHNICAL_CATALOG_ONLY` · `SHA_EXACT_BINARY_BEHAVIOR` · `mutating_hook=NOT_VERIFIED` · `mutation=NO_MUTATION` · `physical_qa=NOT_TESTED` · `perk_certification=NOT_CERTIFIED`.
 
-## Exact source coefficients
+> O ✅ cobre exclusivamente a documentação estática SHA-exata deste objeto. Não homologa hook mutador, execução no pack, configuração efetiva, universo integral do provider nem QA físico.
 
-- `baseSpellPower = 100`
-- `spellPowerPerLevel = 50`
-- `baseManaCost = 10`
-- `manaCostPerLevel = 5`
-- `castTime = 400 ticks / 20 s`
-- block/log target range: **8 blocks**
-- combat-entity target range: **3 blocks**
-- entity raycast width: **0.5**
-- summoned saw reach-speed setting: **10**
+## 1. Identidade e proveniência
 
-Raw combat damage is `spellPower / 100`, then multiplied by `DamageMultiplierKey.TINY_LUMBERJACK`.
+| Campo | Valor verificado |
+|---|---|
+| Provider | Apprentice's Codex |
+| Mod ID | `apprenticecodex` |
+| Registry ID | `apprenticecodex:tiny_lumberjack` |
+| Host | Iron's Spells 'n Spellbooks (`AbstractSpell`) |
+| Interfaces | `ICraftsmansDelightAffectedSpell` via `AbstractSummonWeaponSpell<TinyLumberjackSawEntity>` |
+| Escola | `SchoolRegistry.NATURE_RESOURCE` (Nature) |
+| Raridade mínima declarada | `RARE` |
+| Níveis declarados | 1-3 (`setMaxLevel(3)`) |
+| Tipo de cast | `CONTINUOUS` |
+| Cooldown declarado | `20.0 s` |
+| Recurso | Mana do Iron's (`baseSpellPower=100`, `spellPowerPerLevel=50`, `baseManaCost=10`, `manaCostPerLevel=5`, `castTime=400`) |
+| JAR exato | `apprentice_codex-1.0.1.1-mc1.21.1.jar` |
+| SHA-256 do JAR | `9C5244E75DBCA95BDAF48A85F0C189F8456149D1220BAD5FF339A86BCE04AC86` |
+| SHA-1 do JAR | `A3F9C73EBD77D15B7E77AE14F4D0F695FEC3B7CF` |
+| Ambiente | Minecraft 1.21.1 · NeoForge · Java 21 |
+| Classe de implementação | `jp.aquafactory.apprenticecodex.spell.tinylumberjack.TinyLumberjack` |
+| Auxiliares da mesma raiz | `TinyLumberjackSawEntity`, `TinyLumberjackJob`, `TinyLumberjackJobManager`, `TinyLumberjackBlockClassifier`, `TinyLumberjackDropMover`, `MalumCompatibility` |
+| Evidência compartilhada | [`EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md`](../EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md) |
 
-Base block break-speed input:
+As versões 0.9.7.1 e 1.0.1 permanecem como histórico; nenhum valor foi reaproveitado sem confirmação no artefato físico 1.0.1.1. Os coeficientes abaixo são valores declarados/constantes lidos no JAR 1.0.1.1; mana, cooldown, spell power, nível, raridade e escola efetivos são produzidos por `AbstractSpell`/`SpellConfigManager`, atributos, Curios e eventos do host e permanecem **NÃO VERIFICADOS**. Chaves de `DamageMultiplierKey` têm default declarado `1.0` e faixa `[0.1,10.0]` em `DamageMultiplierServerConfig`; o valor instalado não foi lido. `ApprenticeCodexServerConfig.savedAbsoluteTickClampMaxTicks=6000` é config separada do servidor, não duração desta magia. Nenhum ID numérico de registry foi inferido.
 
-`2 + 1.5 * spellPower / 100`
+## 2. Localizadores para o Codex
 
-If provider **Craftsman's Delight** break-speed bonuses are enabled, it modifies that speed. The spell can also build a dummy Iron Axe carrying eligible main-hand enchantments through that provider accessory path.
+| Elemento | Localizador |
+|---|---|
+| Registro | `SpellRegistry.reg("tiny_lumberjack", TinyLumberjack::new)` |
+| Config | `RARE`, nível 3, cooldown `20.0`, `NATURE_RESOURCE`, `CONTINUOUS` |
+| Coeficientes | <init>: `100/50/10/5/400` |
+| Dano | `power/100*TINY_LUMBERJACK` |
+| Quebra | `2 + 1.5*power/100`; melhor tempo `round(60/speed)` |
+| Alcances | bloco `8.0`; entidade `3.0`; `reachSpeed=10` |
 
-Displayed best-case log break time is:
+Bytecode: `javap -classpath <JAR 1.0.1.1> -p -s -c`: `scratch/nature12_evidence/javap1011_nature12.txt` (142 classes, 3.126.814 bytes, EXIT=0, SHA-256 `BF1979643C026938E8CFDA7024D93631AAFA49B95BD08F850174E636BB99AAE9`). Decompilação de apoio: `scratch/nature12_sources.txt` (84 fontes Vineflower 1.12.0, 780.048 bytes, SHA-256 `E4CE3A61EEFA6B0278E496826A29D01F8F7B9C12969225FCFF2584BD77021EC9`) e `scratch/nature12_extract.txt` (3.547 linhas, 178.162 bytes, SHA-256 `19685AA5A128C22204DCCCC49BAAB6F6B77771E494110603498C15E0C1D1A251`). Os IDs textuais foram confirmados como `reg(...)` em `SpellRegistry.java` do artefato 1.0.1.1; números de registry não foram inferidos. Constantes e fórmulas decisivas foram confrontadas com o bytecode; em divergência, o bytecode prevalece.
 
-`round(60 / breakSpeed)` ticks.
+## 3. Casting / execução
 
-## Targeting and world interaction
+1. `onCastNoWeapon` cria a serra com dano, velocidade de quebra e `reachSpeed=10`.
+2. Durante o cast, a serra mantém alvo de combate travado ou atualiza o alvo por raycast de olho até `3` blocos.
+3. Sem alvo de entidade, o alvo de bloco é resolvido até `8` blocos com `ignoresClientBlockTargetingRange()=true`.
+4. O job classifica troncos e folhas com `TinyLumberjackBlockClassifier` e aplica escala de quebra por quantidade de troncos.
 
-During channeling the summoned saw prefers a still-valid locked combat target. Otherwise it checks for a nearby valid living target, then a log block target through the provider's log classifier/raycast/outlined-target path.
+## 4. Targeting / geometria
 
-The saw entity owns the actual tree/block-break workflow and its protection/drop semantics. The spell itself does not directly replace blocks.
+| Propriedade | Valor e consumidor |
+|---|---|
+| Alvo | entidades a até `3` blocos ou troncos/folhas a até `8` blocos |
+| Filtro | `CombatTools.isValidCombatTarget`; classificador aceita `BlockTags.LOGS`, `TINY_LUMBERJACK_FORCED_LOGS` e Runewood/Soulwood do Malum |
+| Área | copa conectada a partir do tronco; folhas quebráveis exigem tag forçada ou `BlockTags.LEAVES` não persistente |
+| Dano / tipo de dano | `power/100*TINY_LUMBERJACK`; multiplicador de config declarado |
+| Tempo | `castTime=400`; `CastType.CONTINUOUS`; escala de quebra `1/(1+7*((min(count,128)-1)/127)^2)` para `count>1` |
+| Persistência | arma/job em memória; drops são movidos pelo `TinyLumberjackDropMover` |
 
-Provider guide semantics: shred the entity in line of sight or aim the saw at a tree to fell/process it.
+## 5. Resultado
 
-## Authority
+- Ocupa o nicho de serra canalizada que derruba árvores completas com escala de quebra por quantidade de troncos.
+- A classificação e o movimento de drops pertencem aos auxiliares da mesma raiz.
+- Sem cura, invocação persistente ou área permanente (`N/A` com justificativa: arma e job de derrubada).
 
-This is a provider-native magical tool. Black Arcana must not replay block breaks, drops or durability/enchantment effects after the saw has already processed them. Any Black Arcana-originated destructive magic still needs Black Arcana `WorldEffectPolicy`.
+## 6. Scaling e caps
 
-## Deduplication
+| Parâmetro | Fôrmula literal | Unidade / ownership |
+|---|---|---|
+| Spell power | `100 + 50*(level-1)` declarado; efetivo **NÃO VERIFICADO** | declarado no JAR 1.0.1.1; consumo verificado, efetivo **NÃO VERIFICADO** |
+| Dano | `power/100*TINY_LUMBERJACK`; instalado **NÃO VERIFICADO** | declarado no JAR 1.0.1.1; consumo verificado, efetivo **NÃO VERIFICADO** |
+| Velocidade de quebra | `2 + 1.5*power/100`, com bônus opcional de `CraftsmansDelight` | declarado no JAR 1.0.1.1; consumo verificado, efetivo **NÃO VERIFICADO** |
+| Escala por troncos | `1/(1+7*((min(count,128)-1)/127)^2)` para `count>1`; `1` para `count<=1` | declarado no JAR 1.0.1.1; consumo verificado, efetivo **NÃO VERIFICADO** |
+| Mana / cooldown | `10 + 5*(level-1)` e `20.0 s` declarados; efetivos **NÃO VERIFICADOS** | declarado no JAR 1.0.1.1; consumo verificado, efetivo **NÃO VERIFICADO** |
 
-Occupies the **continuous magical saw / log-felling + close combat** niche.
+## 7. Possibilidades de perks
 
-## Confidence
+- **A - atributo nativo:** parâmetros respondem a `getSpellPower`, nível e config declarados pelo host; valores efetivos dependem do ambiente instalado.
+- **B - callback verificado:** os métodos citados são call sites internos da raiz/auxiliares, não hook externo de mutação homologado.
+- **C - adapter condicionado:** qualquer mudança de dano, geometria, custo ou agendamento exigiria substituir a raiz/auxiliares com risco de duplicar efeitos. **CONDICIONADO**.
+- **D - sem hook demonstrado:** nenhuma API segura de mutação por perk foi demonstrada neste recorte. **NO_MUTATION** / fail-closed.
 
-`SOURCE-PINNED SPELL TARGETING + BREAK-SPEED INPUT / SAW BLOCK-JOB + PROTECTION/DROP QA PENDING`
+- `mutating_hook = NOT_VERIFIED`; `mutation = NO_MUTATION` (fail-closed).
 
-## Localizadores para Codex — source exato
+## 8. Causalidade
 
-- **Registry + identidade:** `apprenticecodex:tiny_lumberjack` → `SpellRegistry.reg("tiny_lumberjack", TinyLumberjack::new)` no source 0.9.7.1.
-- **Classe Java verificável:** [`jp.aquafactory.apprenticecodex.spell.tinylumberjack.TinyLumberjack`](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/tinylumberjack/TinyLumberjack.java) (`hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e`).
-- **Leitura para perks:** consultar os coeficientes, fórmulas, condições de alvo e relações causa→efeito já registrados nesta ficha; rastrear métodos da classe e classes auxiliares antes de afirmar que qualquer área, alvo, número de entidades ou duração é modificável externamente.
-- **Contrato:** host Iron's controla casting e mana; Apprentice's Codex controla o efeito; RPG Skill Tree controla perks/Mastery/gates; Black Arcana só integra via boundary real, sem segunda liquidação de custo/efeito. Sem hook comprovado para a mutação: **⚠️ condicionado/fail-closed**.
-- **Pendências:** classificar hooks com signature e validar entidades/efeitos secundários, QA no JAR físico e Survival. O link é prova de localização estática, não de interoperabilidade implementada.
+`cast cria serra → tick mantém alvo de entidade ou bloco → job classifica troncos/folhas → escala de quebra por quantidade acelera a derrubada → drops são movidos ao iniciador`.
 
----
+## 9. Concepção de nova magia
 
-## Engenharia causal aprofundada — entidades 0.9.7.1
+Assinatura ocupada: serra contínua de derrubada com classificador de troncos/folhas e escala de quebra por quantidade. Nenhuma implementação foi realizada.
 
-**Fonte lida:** [`tinylumberjack/TinyLumberjack.java`](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/tinylumberjack/TinyLumberjack.java) · [`tinylumberjack/TinyLumberjackJob.java`](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/tinylumberjack/TinyLumberjackJob.java) · [`tinylumberjack/TinyLumberjackJobManager.java`](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/tinylumberjack/TinyLumberjackJobManager.java) · [`tinylumberjack/TinyLumberjackDropMover.java`](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/tinylumberjack/TinyLumberjackDropMover.java) · [`tinylumberjack/TinyLumberjackBlockClassifier.java`](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/tinylumberjack/TinyLumberjackBlockClassifier.java). Source `hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e` alinhado à release declarada 0.9.7.1. Versão e SHA do JAR são da modlist física; **corpos de bytecode destes métodos não foram provados como equivalentes ao source**.
+## 10. Verificação e pendências
 
-### Execução, persistência e efeitos secundários
+- ✅ identidade/hash, `RARE/3/20.0`, `NATURE_RESOURCE`, `CONTINUOUS`, `100/50/10/5/400`, dano `power/100*TINY_LUMBERJACK`, velocidade `2+1.5*power/100`, melhor tempo `round(60/speed)`, alcances `8`/`3`, classificador Malum/tags e escala `1/(1+7*((min(count,128)-1)/127)^2)` confirmados no artefato 1.0.1.1.
+- ✅ registry ID textual confirmado em `SpellRegistry.java`; IDs numéricos não inferidos.
+- ⚠️ multiplicador instalado, mana/cooldown/poder/nível/raridade efetivos e comportamento em execução permanecem `NÃO VERIFICADOS`.
+- ⚠️ `physical_qa=NOT_TESTED`: sem Survival, cast real, PvP, servidor dedicado ou reload.
+- ⚠️ Universo integral do provider não encerrado; o recorte SHA-exato cobre apenas as doze raízes Nature com ficha neste lote. Homologação integral permanece `NOT_CERTIFIED`.
 
-- **Fila causal:** `TinyLumberjackJob` conserva posição original, `logsPerTick=max(1,requested)`, `starter=ServerPlayer`, `logQueue` e `leafQueue`, conjuntos de visitados e `dropAttractPos`. `tick` processa até `logsPerTick` nós de log naquele ciclo; rejeita posições abaixo do Y original, testa classe de `TinyLumberjackBlockClassifier`, quebra logs e insere vizinhos e folhas próximos. Somente quando **ambas** filas ficam vazias marca job como completo.
-- **Gerenciador de jobs:** `TinyLumberjackJobManager.submit` armazena jobs por `ServerLevel` em `WeakHashMap`; `onLevelTick(LevelTickEvent.Post)` percorre a lista, executa `job.tick` e remove jobs completados. O source observado não impõe nesse gerenciador um limite global de quantidade de jobs simultâneos. Portanto, `logsPerTick` limita trabalho **por job**, não orçamento agregado de todos os players.
-- **Block break:** `breakBlock` chama `TinyLumberjackDropMover.breakBlockByPlayerHands` com dummy axe gerado pelo provider. Quando `CraftsmansDelight.isEquippedBy(player)` é falso, usa apenas `BlockTools.breakBlockByPlayerHands`; quando é verdadeiro, captura IDs de `ItemEntity` ao redor (AABB 1.5), executa break e move somente **novos** drops aos pés/centro do corte. Esse movimento de drops não é nova spell nem garante pickup.
-- **Risco de segurança:** a interação depende da `ServerPlayer` original para break; é preciso testar remoção do jogador, logout, chunk unload, proteção de claim, múltiplos jobs simultâneos, folhas conectadas, regras de tree/leaves e custos/balancing antes de perk de área. Black Arcana não deve duplicar corte, jobs, mana nem XP por log.
+## Localizadores para Codex - resumo operacional
 
-### Boundary para perks e QA
+Assinatura ocupada: serra contínua de derrubada com classificador de troncos/folhas e escala de quebra por quantidade. Nenhuma implementação foi realizada.
 
-- **Raiz:** `apprenticecodex:tiny_lumberjack`, já contabilizada no registry 83/83. Spawn, cleanup, tick, drop, item handling e efeitos causais **não** são novos casts contáveis.
-- **Autoridade:** Iron's mantém escola, casting, mana e recast padrão; Apprentice's Codex detém entidades, itens e efeitos auxiliares; Black Arcana mantém apenas sua própria pipeline de magia/rituais, política de efeitos de mundo, Corruption e Strain.
-- **Bloqueio:** ⛔ nenhuma API ou bridge de Mastery/perks confirmada para executar intervenções seguras; não deduzir rewards de eventos locais.
-- **Pendências:** ⚠️ equivalência source/JAR, configuração, servidor dedicado com modpack real, multiplayer/PvP, inventários de terceiros, proteção de claims, save/reload e edge cases de entidades. Nenhuma prova de QA físico do provider nesta atualização.
-
-[Matriz de lifecycle](../PERK-ENGINEERING-MATRIX-LIFECYCLE-0.9.7.1.md).
+- Artefato exato: `apprentice_codex-1.0.1.1-mc1.21.1.jar`, SHA-256 `9C5244E75DBCA95BDAF48A85F0C189F8456149D1220BAD5FF339A86BCE04AC86`.
+- Consultar [`EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md`](../EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md).

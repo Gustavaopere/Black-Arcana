@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 67/84.**
+**Fichas catalogadas (somente fichas detectadas): 79/84.**
 
-**Barra das fichas catalogadas:** `███████████████░░░░░ 79.8%`
+**Barra das fichas catalogadas:** `██████████████████░░ 94.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 67/84.**
+**Homologadas para perks (somente fichas detectadas): 79/84.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████░░░░░ 79.8%`
+**Barra dos contratos técnicos estáticos:** `██████████████████░░ 94.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -92,18 +92,18 @@
 | ✅ | Shiden | [lightning/shiden.md](lightning/shiden.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Shock | [lightning/shock.md](lightning/shock.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sky Edge | [lightning/sky-edge.md](lightning/sky-edge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Compound Phial | [nature/compound-phial.md](nature/compound-phial.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Earth Forge | [nature/earth-forge.md](nature/earth-forge.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Extract | [nature/extract.md](nature/extract.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Graced Rain | [nature/graced-rain.md](nature/graced-rain.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Grind Runner | [nature/grind-runner.md](nature/grind-runner.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Harvest Moon | [nature/harvest-moon.md](nature/harvest-moon.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Healing Bloom | [nature/healing-bloom.md](nature/healing-bloom.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Heavenly Fist | [nature/heavenly-fist.md](nature/heavenly-fist.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Terra Resonance | [nature/terra-resonance.md](nature/terra-resonance.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Tiny Lumberjack | [nature/tiny-lumberjack.md](nature/tiny-lumberjack.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Treasure Divination | [nature/treasure-divination.md](nature/treasure-divination.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | World Flatter | [nature/world-flatter.md](nature/world-flatter.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Compound Phial | [nature/compound-phial.md](nature/compound-phial.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Earth Forge | [nature/earth-forge.md](nature/earth-forge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Extract | [nature/extract.md](nature/extract.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Graced Rain | [nature/graced-rain.md](nature/graced-rain.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Grind Runner | [nature/grind-runner.md](nature/grind-runner.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Harvest Moon | [nature/harvest-moon.md](nature/harvest-moon.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Healing Bloom | [nature/healing-bloom.md](nature/healing-bloom.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Heavenly Fist | [nature/heavenly-fist.md](nature/heavenly-fist.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Terra Resonance | [nature/terra-resonance.md](nature/terra-resonance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Tiny Lumberjack | [nature/tiny-lumberjack.md](nature/tiny-lumberjack.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Treasure Divination | [nature/treasure-divination.md](nature/treasure-divination.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | World Flatter | [nature/world-flatter.md](nature/world-flatter.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
@@ -117,7 +117,7 @@
 | ⚠️ | Holy | 6/11 (54.5%) | 6 | [Abrir índice](holy/INDEX.md) |
 | ✅ | Ice | 3/3 (100.0%) | 3 | [Abrir índice](ice/INDEX.md) |
 | ✅ | Lightning | 10/10 (100.0%) | 10 | [Abrir índice](lightning/INDEX.md) |
-| ⚠️ | Nature | 0/12 (0.0%) | 0 | [Abrir índice](nature/INDEX.md) |
+| ✅ | Nature | 12/12 (100.0%) | 12 | [Abrir índice](nature/INDEX.md) |
 
 ## Critério do ✅
 
