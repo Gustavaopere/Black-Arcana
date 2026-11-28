@@ -2,6 +2,99 @@
   "schema_version": 1,
   "definition": "COMPLETE_PERK_READY denotes complete scoped STATIC technical catalog of one object with version, targeting applicability and bounded evidence; it NEVER certifies a mutating hook, live gameplay, installed config or provider-wide 100%.",
   "objects": {
+    "✅-apprentice-codex/ice/frost-rune.md": {
+       "status": "COMPLETE_PERK_READY",
+       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+       "version": "1.0.1.1",
+       "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+       "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+       "artifact_size_bytes": 11870671,
+       "mutating_hook": "NOT_VERIFIED",
+       "physical_qa": "NOT_TESTED",
+       "perk_certification": "NOT_CERTIFIED",
+       "runtime_dispatch": "NOT_VERIFIED",
+       "mutation": "NO_MUTATION",
+       "provider_universe_closed": false,
+       "scope_note": "Contrato tecnico estatico de frost rune no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+       "evidence": {
+         "identity": {
+           "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+           "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.frostrune ancorados no dossie do lote Ice."
+         },
+         "behavior": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/ice/frost-rune.md", "reason": "Armadilha de terreno validada no servidor; apos 60 ticks de armamento, gatilho valido detona um blast frio unico." },
+         "parameters": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/ice/frost-rune.md", "reason": "Construtor 1200/200/50/10/20, dano power/100*FROST_RUNE, sobrevida round(20*power/2), alcance 4+power/150, arm 60, remove 20, slow 40/4, FrostTrapped 100/0." },
+         "targeting": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/ice/frost-rune.md", "reason": "Deteccao 1.5/2.0 e blast AABB +-2.5; owner excluido do gatilho; itens e projeteis podem disparar; dano NO_KNOCKBACK." },
+         "costs": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/ice/frost-rune.md", "reason": "Multiplicador instalado, mana/cooldown/poder efetivos e trigger real permanecem NAO VERIFICADOS; IDs numericos nao inferidos." },
+         "integration": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/ice/frost-rune.md", "reason": "Block, BlockEntity, renderer, model, PlacementHelper, FrostTrapped e DamageTypes pertencem a raiz; sem segunda detonacao." },
+         "validation": {
+           "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+           "reason": "Segunda leitura confirmou que Slowness/FrostTrapped dependem de dano bem-sucedido e que Detonating/Expired impedem blast duplo."
+         }
+       }
+     },
+    "✅-apprentice-codex/ice/inscribe-ice.md": {
+       "status": "COMPLETE_PERK_READY",
+       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+       "version": "1.0.1.1",
+       "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+       "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+       "artifact_size_bytes": 11870671,
+       "mutating_hook": "NOT_VERIFIED",
+       "physical_qa": "NOT_TESTED",
+       "perk_certification": "NOT_CERTIFIED",
+       "runtime_dispatch": "NOT_VERIFIED",
+       "mutation": "NO_MUTATION",
+       "provider_universe_closed": false,
+       "scope_note": "Contrato tecnico estatico de inscribe ice no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+       "evidence": {
+         "identity": {
+           "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+           "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.inscribeice ancorados no dossie do lote Ice."
+         },
+         "behavior": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/ice/inscribe-ice.md", "reason": "Leque de daggers que marca alvos; a terceira aplicacao de NotchedFrozen dispara burst com cadeia limitada." },
+         "parameters": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/ice/inscribe-ice.md", "reason": "Construtor 100/30/30/15/0, dagger (1+2*power/100)*INSCRIBE_ICE, burst 12*power/100*INSCRIBE_ICE, count impar de round(3*power/100), arco 60..120, SPEED 1.68, vida 100, chain 0.5, mark 300/1." },
+         "targeting": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/ice/inscribe-ice.md", "reason": "Daggers com grace 4 ticks e AntiMagicSusceptible; burst AABB +-2.5; Player excluido em candidatos secundarios; NO_KNOCKBACK." },
+         "costs": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/ice/inscribe-ice.md", "reason": "Multiplicador instalado, mana/cooldown/poder efetivos e colisao real permanecem NAO VERIFICADOS; IDs numericos nao inferidos." },
+         "integration": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/ice/inscribe-ice.md", "reason": "FixedLaunchGeometry, job, manager, dagger, burst, NotchedFrozenEffect e DamageTypes pertencem a raiz unica." },
+         "validation": {
+           "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+           "reason": "Segunda leitura confirmou burstChain com dedupe por ID, dano 0.5 e exclusao de Player apenas no burst secundario."
+         }
+       }
+     },
+    "✅-apprentice-codex/ice/totem-of-permafrost.md": {
+       "status": "COMPLETE_PERK_READY",
+       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+       "version": "1.0.1.1",
+       "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+       "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+       "artifact_size_bytes": 11870671,
+       "mutating_hook": "NOT_VERIFIED",
+       "physical_qa": "NOT_TESTED",
+       "perk_certification": "NOT_CERTIFIED",
+       "runtime_dispatch": "NOT_VERIFIED",
+       "mutation": "NO_MUTATION",
+       "provider_universe_closed": false,
+       "scope_note": "Contrato tecnico estatico de totem of permafrost no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+       "evidence": {
+         "identity": {
+           "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+           "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.totemofpermafrost ancorados no dossie do lote Ice."
+         },
+         "behavior": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/ice/totem-of-permafrost.md", "reason": "Totem temporario recastavel que pulsa dano frio, congela incrementalmente e aplica Slowness com LOS." },
+         "parameters": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/ice/totem-of-permafrost.md", "reason": "Construtor 200/150/30/15/0, recast 2, dano power/100*TOTEM_OF_PERMAFROST, raio 3, targeting 8, duracao 120, amp min(2,round(power/500)), pulsos 10/15, freeze +40 ate 300, slow 40." },
+         "targeting": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/ice/totem-of-permafrost.md", "reason": "AABB radius*2+1/3/radius*2+1, RaycastTools.hasLineOfSight, resolveUniqueCombatTargets e NO_KNOCKBACK; shouldBeSaved()=false." },
+         "costs": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/ice/totem-of-permafrost.md", "reason": "Multiplicador instalado, mana/cooldown/poder efetivos e pulses reais permanecem NAO VERIFICADOS; IDs numericos nao inferidos." },
+         "integration": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/ice/totem-of-permafrost.md", "reason": "CastData, entidade, PlacementHelper, packet de pulso, render event, EntityRegistry e DamageTypes pertencem a raiz." },
+         "validation": {
+           "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+           "reason": "Segunda leitura confirmou que freeze e Slowness ocorrem somente apos applySpellDamage bem-sucedido e que recast remove o totem salvo."
+         }
+       }
+     },
     "✅-apprentice-codex/holy/divine-possession.md": {
        "status": "COMPLETE_PERK_READY",
        "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
