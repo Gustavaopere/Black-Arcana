@@ -8,7 +8,7 @@ from zipfile import ZipFile
 from alexscaves_1010_armor_material_audit import ClassReader,AuditError,canonical,digest,require,verify_artifact,SHA1,SHA256,SIZE
 from alexscaves_1010_enchantable_item_probe import disassemble
 from alexscaves_1010_four_items_downstream_250_probe import projection,identified,verify_universal,ARTIFACTS
-from alexscaves_1010_galena_211248_spawn_denial_guards_probe import refs, SELECT_OPS
+from alexscaves_1010_galena_211248_spawn_denial_guards_probe import refs as project_typed_refs, SELECT_OPS
 P="com/github/alexmodguy/alexscaves/server/"
 M="net/minecraft/"
 N="net/neoforged/neoforge/"
@@ -122,7 +122,7 @@ def inspect(a):
                     typed=[]
                     for start in range(0,len(offsets),120):
                         chunk={q:body[q] for q in offsets[start:start+120]}
-                        typed.extend(refs(rd,chunk))
+                        typed.extend(project_typed_refs(rd,chunk))
                     require(len(typed)==sum(body[q][0] in SELECT_OPS for q in offsets),"typed census coverage")
                     require(len(typed)<=1200,"deferred member budget")
                     pivots={"setTarget","getTarget","setLastHurtByMob","getLastHurtByMob","getLastHurtByMobTimestamp","canAttack","canBeSeenAsEnemy","canBeHitByProjectile","isAlliedTo","releaseUsing","releaseUsingItem","onLivingChangeTarget"}

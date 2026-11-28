@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 0/11.**
+**Fichas catalogadas (somente fichas detectadas): 6/11.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 54.5%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/11.**
+**Homologadas para perks (somente fichas detectadas): 6/11.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░ 54.5%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -20,12 +20,12 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Divine Possession | [ficha/divine-possession.md](divine-possession.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Force Field | [ficha/force-field.md](force-field.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Illuminate Stellar | [ficha/illuminate-stellar.md](illuminate-stellar.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Mage Light | [ficha/mage-light.md](mage-light.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Mana Charge | [ficha/mana-charge.md](mana-charge.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Mana Mending | [ficha/mana-mending.md](mana-mending.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Divine Possession | [ficha/divine-possession.md](divine-possession.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Force Field | [ficha/force-field.md](force-field.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Illuminate Stellar | [ficha/illuminate-stellar.md](illuminate-stellar.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mage Light | [ficha/mage-light.md](mage-light.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mana Charge | [ficha/mana-charge.md](mana-charge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mana Mending | [ficha/mana-mending.md](mana-mending.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Mystic Shield | [ficha/mystic-shield.md](mystic-shield.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Phalanx Charge | [ficha/phalanx-charge.md](phalanx-charge.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Sense Evil | [ficha/sense-evil.md](sense-evil.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
