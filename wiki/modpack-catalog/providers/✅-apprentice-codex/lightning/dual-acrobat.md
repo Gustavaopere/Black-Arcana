@@ -1,68 +1,113 @@
 # Dual Acrobat
 
-- **Provider:** Apprentice's Codex
-- **Mod ID:** `apprenticecodex`
-- **Installed JAR:** `apprentice_codex-0.9.7.1+mc1.21.1.jar`
-- **Registry ID:** `apprenticecodex:dual_acrobat`
-- **Iron's school:** Lightning
-- **Levels:** 1–5
-- **Minimum rarity:** Uncommon
-- **Cast type:** Continuous
-- **Cooldown:** 12 s
-- **Resource:** Iron's mana
-- **Source pin:** `hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e`
+**Estado do contrato:** ✅ `COMPLETE_PERK_READY` — `STATIC_TECHNICAL_CATALOG_ONLY` · `SHA_EXACT_BINARY_BEHAVIOR` · `mutating_hook=NOT_VERIFIED` · `mutation=NO_MUTATION` · `physical_qa=NOT_TESTED` · `perk_certification=NOT_CERTIFIED`.
 
-## Exact source coefficients
+> O ✅ cobre exclusivamente a documentação estática SHA-exata deste objeto. Não homologa hook mutador, execução no pack, configuração efetiva, universo integral do provider nem QA físico.
 
-- `baseSpellPower = 75`
-- `spellPowerPerLevel = 65`
-- `baseManaCost = 5`
-- `manaCostPerLevel = 5`
-- `castTime = 60 ticks / 3 s`
-- range: **16 blocks**
+## 1. Identidade e proveniência
 
-Raw shot damage is `spellPower / 100`, then multiplied by `DamageMultiplierKey.DUAL_ACROBAT`.
+| Campo | Valor verificado |
+|---|---|
+| Provider | Apprentice's Codex |
+| Mod ID | `apprenticecodex` |
+| Registry ID | `apprenticecodex:dual_acrobat` |
+| Host | Iron's Spells 'n Spellbooks (`AbstractSummonWeaponSpell`) |
+| Interfaces | `DualAcrobatCounterSpellEvent` pertence à raiz; `DualAcrobatSmgEntity` é a entidade invocada |
+| Escola | `SchoolRegistry.LIGHTNING_RESOURCE` (Lightning) |
+| Raridade mínima declarada | `UNCOMMON` |
+| Níveis declarados | 1–5 (`setMaxLevel(5)`) |
+| Tipo de cast | `CONTINUOUS` |
+| Cooldown declarado | `12.0 s` |
+| Recurso | Mana do Iron's (`baseManaCost=5`, `manaCostPerLevel=5`) |
+| JAR exato | `apprentice_codex-1.0.1.1-mc1.21.1.jar` |
+| SHA-256 do JAR | `9C5244E75DBCA95BDAF48A85F0C189F8456149D1220BAD5FF339A86BCE04AC86` |
+| SHA-1 do JAR | `A3F9C73EBD77D15B7E77AE14F4D0F695FEC3B7CF` |
+| Ambiente | Minecraft 1.21.1 · NeoForge · Java 21 |
+| Classe de implementação | `jp.aquafactory.apprenticecodex.spell.dualacrobat.DualAcrobat` |
+| Auxiliares da mesma raiz | `DualAcrobatSmgEntity`, `DualAcrobatCounterSpellEvent`, `EntityRegistry.DUAL_ACROBAT_SMG`, `DamageTypes.DUAL_ACROBAT` |
+| Evidência compartilhada | [`EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md`](../EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md) |
 
-## Cast lifecycle
+As versões 0.9.7.1 e 1.0.1 permanecem como histórico; nenhum valor foi reaproveitado sem confirmação no artefato físico 1.0.1.1. Coeficientes/defaults lidos no JAR não são os valores efetivos instalados: mana, cooldown, spell power, nível, raridade e multiplicadores do host permanecem `NÃO VERIFICADOS`. Para chaves de `DamageMultiplierKey`, o `DamageMultiplierServerConfig` declara default `1.0` e faixa `[0.1,10.0]`; o valor efetivo da configuração instalada não foi verificado. `ApprenticeCodexServerConfig.savedAbsoluteTickClampMaxTicks=6000` (faixa `[0, Integer.MAX_VALUE]`) é um limite de config do servidor, não duração desta magia.
 
-The spell summons a dual-SMG entity for the duration of continuous casting. While channeling it refreshes the weapon's damage from current spell power every cast tick so provider item effects such as Focus Staffbow adjustments remain reflected.
+## 2. Localizadores para o Codex
 
-Cast completion or cancellation releases the summoned weapon. The weapon entity owns actual firing cadence and hit settlement.
+| Elemento | Localizador |
+|---|---|
+| Registro | `SpellRegistry.reg("dual_acrobat", DualAcrobat::new)` |
+| Config | `UNCOMMON`, nível 5, cooldown `12.0`, `LIGHTNING_RESOURCE`, `CastType.CONTINUOUS` |
+| Coeficientes | <init>: `baseSpellPower=75`, `spellPowerPerLevel=65`, `baseManaCost=5`, `manaCostPerLevel=5`, `castTime=60` |
+| Dano | `power/100 * DamageMultiplierServerConfig.damageMultiplier(DUAL_ACROBAT)` |
+| Alcance | `16` blocos |
+| Reajuste | `onCastTickWithWeapon` chama `weapon.setDamage(this.getDamage(...))` a cada tick de cast |
+| Conclusão | `CompleteCastTypes.RELEASE_WEAPON` |
+| Evento | `DualAcrobatCounterSpellEvent` é evento provider-owned da raiz, sem hook mutador homologado |
 
-The spell is marked as affected by the provider's Magi Agent Suit contract; that provider equipment may change interruptibility and is not RPG Skill Tree authority.
+Bytecode: `javap -classpath <JAR 1.0.1.1> -p -s -c`: `scratch/lightning10_evidence/javap1011_lightning10.txt` (dez raízes, 1.602.909 bytes, EXIT=0, SHA-256 `AB14457E4EBA0F2ED2F00A30F24E6D7C127580991E5F639499815BFC006C0056`) e `scratch/lightning10_evidence/javap1011_common.txt` (classes comuns, 156.665 bytes, EXIT=0, SHA-256 `A73D7501E979FBAB5B546024A086CE01EA682444DFCE3FD384B8A67AFB449FC3`). Decompilação de apoio: `scratch/lightning10_sources.txt` (Vineflower 1.12.0, 47 fontes, 405.336 bytes, SHA-256 `FEDE931C022B69B372AAC7AD3CDA07190D8B8DCDB3A69E116A0C416301DF592B`) e `scratch/lightning10_extract.txt` (1.974 linhas, 161.244 bytes, SHA-256 `2C3E1B290801A7B52D0522FE30D601CA3CF9C171E0EC7DA1DE0B6566963FEED1`). O ID textual `dual_acrobat` foi confirmado como `reg(...)` em `SpellRegistry.java` do artefato 1.0.1.1; números de registry não foram inferidos e permanecem `NÃO VERIFICADOS`. `DamageTypes.java` registra a chave de dano desta raiz. Constantes e fórmulas decisivas foram confrontadas com o bytecode; em divergência, o bytecode prevalece.
 
-## What it does
+## 3. Casting / execução
 
-Provider guide semantics: summons two magical SMGs and sprays fire forward after a brief charge. The shots cause no knockback and can ignore target invulnerability frames.
+1. `onCastNoWeapon` cria a SMG com dano e alcance `16` calculados no cast.
+2. `onCastTickWithWeapon` reaplica o dano a cada tick de cast, preservando a dependência do poder atual.
+3. `onCastCompleteWithWeapon` libera a arma em qualquer desfecho.
+4. `DualAcrobatCounterSpellEvent` é um evento interno da raiz; nenhum ponto de mutação externa seguro foi demonstrado.
+5. Cada disparo da SMG é efeito-filho do mesmo cast contínuo.
 
-A three-second barrage is one continuous provider cast. Per-shot callbacks must not be promoted into independent Black Arcana/RPG casts or proc chains.
+## 4. Targeting / geometria
 
-## Acquisition
+| Propriedade | Valor e consumidor |
+|---|---|
+| Alvo | entidades válidas no caminho de tiro da SMG, até `16` blocos |
+| Filtro | resolvido em `DualAcrobatSmgEntity`; a raiz não declara filtro próprio |
+| Área | sem AOE; barragem contínua de tiros pontuais |
+| Dano / tipo de dano | `power/100 * DUAL_ACROBAT`; `DamageTypes.DUAL_ACROBAT` |
+| Tempo | `castTime=60`; dano reajustado a cada tick de cast |
+| Persistência | arma em memória, liberada ao concluir |
 
-Registered through Iron's spell registry. Exact 0.9.7.1 scroll/loot availability remains in the provider-wide acquisition audit.
+## 5. Resultado
 
-## Deduplication
+- Ocupa o nicho de barragem dupla contínua com dano dependente do poder vigente.
+- Cada tiro é efeito-filho do mesmo cast; sem custo por tiro demonstrado na raiz.
+- Sem projétil independente, cura ou área (`N/A` com justificativa: fluxo de arma invocada).
 
-Occupies the **short continuous dual-SMG Lightning barrage / no-knockback i-frame bypass** niche.
+## 6. Scaling e caps
 
-## Confidence
+| Parâmetro | Fórmula literal | Unidade / ownership |
+|---|---|---|
+| Spell power | `75 + 65*(level-1)` declarado; efetivo **NÃO VERIFICADO** |
+| Dano | `power/100 * DUAL_ACROBAT`; default `1.0`, faixa `[0.1,10.0]`; instalado **NÃO VERIFICADO** |
+| Alcance | `16` blocos |
+| Mana | `5 + 5*(level-1)` declarado; efetivo **NÃO VERIFICADO** |
+| Cooldown | `12.0` s declarado; efetivo **NÃO VERIFICADO** |
+| Cast time | `60` ticks em `CastType.CONTINUOUS` |
 
-`SOURCE-PINNED SPELL + PROVIDER GUIDE / SMG FIRING ENTITY + PACK CONFIG MULTIPLIER QA PENDING`
+## 7. Possibilidades de perks
 
-## Localizadores para Codex — source exato
+- **A — atributo nativo:** parâmetros respondem a `getSpellPower` e ao nível declarados pelo host; valores reais dependem de host/config.
+- **B — callback verificado:** os métodos listados são call sites internos da raiz/entidade, não hook externo de mutação homologado.
+- **C — adapter condicionado:** alterar dano, contagem ou geometria exigiria substituir raiz/entidade com risco de duplicar disparos ou dano. **CONDICIONADO**.
+- **D — sem hook demonstrado:** nenhuma API segura de mutação por perk foi demonstrada neste recorte. **NO_MUTATION** / fail-closed.
 
-- **Registry + identidade:** `apprenticecodex:dual_acrobat` → `SpellRegistry.reg("dual_acrobat", DualAcrobat::new)` no source 0.9.7.1.
-- **Classe Java verificável:** [`jp.aquafactory.apprenticecodex.spell.dualacrobat.DualAcrobat`](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/dualacrobat/DualAcrobat.java) (`hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e`).
-- **Leitura para perks:** consultar os coeficientes, fórmulas, condições de alvo e relações causa→efeito já registrados nesta ficha; rastrear métodos da classe e classes auxiliares antes de afirmar que qualquer área, alvo, número de entidades ou duração é modificável externamente.
-- **Contrato:** host Iron's controla casting e mana; Apprentice's Codex controla o efeito; RPG Skill Tree controla perks/Mastery/gates; Black Arcana só integra via boundary real, sem segunda liquidação de custo/efeito. Sem hook comprovado para a mutação: **⚠️ condicionado/fail-closed**.
-- **Pendências:** classificar hooks com signature e validar entidades/efeitos secundários, QA no JAR físico e Survival. O link é prova de localização estática, não de interoperabilidade implementada.
+- `mutating_hook = NOT_VERIFIED`; `mutation = NO_MUTATION` (fail-closed).
 
-## Engenharia causal aprofundada — armas conjuradas e efeitos derivados (2026-10-14)
+## 8. Causalidade
 
-**Registry ID:** `apprenticecodex:dual_acrobat`. **Source fixado:** `hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e` (versão declarada 0.9.7.1). Classe e helpers: [DualAcrobat.java](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/dualacrobat/DualAcrobat.java); [DualAcrobatSmgEntity.java](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/dualacrobat/DualAcrobatSmgEntity.java); [DualAcrobatCounterSpellEvent.java](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/dualacrobat/DualAcrobatCounterSpellEvent.java).
+`cast CONTINUOUS cria SMG (alcance 16) → a cada tick reaplica dano power/100*DUAL_ACROBAT → conclusão RELEASE_WEAPON; evento interno não é hook homologado`.
 
-**Cadeia causal verificada no source:** DualAcrobat.onCastNoWeapon cria SMG; onCastTickWithWeapon recalcula dano; onCastCompleteWithWeapon libera a arma. DualAcrobatSmgEntity.tickOnServer mantém formação, inicia shooting após startup, alterna lado a cada FIRE_INTERVAL_TICKS=2, realiza raycast e dano pelo CombatTools; releaseWeapon descarta. DualAcrobatCounterSpellEvent.onCounterSpell, prioridade LOWEST, descarta a arma do cast ou as armas do mesmo owner num fallback limitado a 16 blocos somente se o evento não foi cancelado.
+## 9. Concepção de nova magia
 
-**QA direcionado (pendente):** Contramágica coexistindo com cancelamentos anteriores, múltiplas entidades por owner, startup e shots ao relogar, ownership e performance.
+Assinatura ocupada: SMG contínua com dano recalculado por tick. Nenhuma implementação foi realizada.
 
-**Authority/boundary:** o cast, mana, recast e cooldown base permanecem no Iron's; armas, projetos e efeitos são do Apprentice's Codex. Uma rajada, hit, hitbox, tracer, loot extra ou counterspell derivado **não é novo cast** e não autoriza recompensa/XP/Mastery independente. Black Arcana não replica custos, damage, loot, hit ou efeitos externos. Integração com RPG Skill Tree ⛔ fail-closed até receipt/callback server-side unívoco e homologado. ⚠️ Esta inspeção source-level não comprova o corpo dos métodos no JAR compilado, configs ativas ou QA físico de modpack.
+## 10. Verificação e pendências
+
+- ✅ identidade/hash, `UNCOMMON/5/12.0`, `LIGHTNING_RESOURCE`, `CONTINUOUS`, `75/65/5/5/60`, dano `power/100*DUAL_ACROBAT`, alcance `16`, reajuste por tick e `RELEASE_WEAPON` confirmados no artefato 1.0.1.1.
+- ✅ registry ID textual confirmado em `SpellRegistry.java`; IDs numéricos não inferidos.
+- ⚠️ multiplicador instalado, mana/cooldown/poder/nível/raridade efetivos e comportamento em execução permanecem `NÃO VERIFICADOS`.
+- ⚠️ `physical_qa=NOT_TESTED`: sem Survival, cast real, PvP, servidor dedicado ou reload.
+- ⚠️ Universo integral do provider não encerrado; `lightning_arrow` existe no mesmo JAR sem ficha neste lote. Homologação integral permanece `NOT_CERTIFIED`.
+
+## Localizadores para Codex — resumo operacional
+
+Assinatura ocupada: SMG contínua com dano recalculado por tick. Nenhuma implementação foi realizada.
+
+- Artefato exato: `apprentice_codex-1.0.1.1-mc1.21.1.jar`, SHA-256 `9C5244E75DBCA95BDAF48A85F0C189F8456149D1220BAD5FF339A86BCE04AC86`.
+- Consultar [`EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md`](../EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md).

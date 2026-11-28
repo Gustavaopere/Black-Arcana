@@ -1,76 +1,114 @@
 # Quick Arms
 
-- **Provider:** Apprentice's Codex
-- **Mod ID:** `apprenticecodex`
-- **Installed JAR:** `apprentice_codex-0.9.7.1+mc1.21.1.jar`
-- **Registry ID:** `apprenticecodex:quick_arms`
-- **Iron's school:** Lightning
-- **Levels:** 1–5
-- **Minimum rarity:** Common
-- **Cast type:** Instant + recast weapon lifecycle
-- **Cooldown:** 8 s
-- **Resource:** Iron's mana
-- **Source pin:** `hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e`
+**Estado do contrato:** ✅ `COMPLETE_PERK_READY` — `STATIC_TECHNICAL_CATALOG_ONLY` · `SHA_EXACT_BINARY_BEHAVIOR` · `mutating_hook=NOT_VERIFIED` · `mutation=NO_MUTATION` · `physical_qa=NOT_TESTED` · `perk_certification=NOT_CERTIFIED`.
 
-## Exact source coefficients
+> O ✅ cobre exclusivamente a documentação estática SHA-exata deste objeto. Não homologa hook mutador, execução no pack, configuração efetiva, universo integral do provider nem QA físico.
 
-- `baseSpellPower = 100`
-- `spellPowerPerLevel = 20`
-- `baseManaCost = 75`
-- `manaCostPerLevel = 20`
-- `castTime = 0`
-- summoned/recast lifetime: **60 ticks / 3 s**
-- range: **24 blocks**
-- initial firing standby: **20 ticks**
+## 1. Identidade e proveniência
 
-Raw shot damage:
+| Campo | Valor verificado |
+|---|---|
+| Provider | Apprentice's Codex |
+| Mod ID | `apprenticecodex` |
+| Registry ID | `apprenticecodex:quick_arms` |
+| Host | Iron's Spells 'n Spellbooks (`AbstractSummonWeaponSpell`) |
+| Interfaces | N/A — usa `PendingSummonCastData`; `QuickArmsHandgunEntity` pertence à raiz |
+| Escola | `SchoolRegistry.LIGHTNING_RESOURCE` (Lightning) |
+| Raridade mínima declarada | `COMMON` |
+| Níveis declarados | 1–5 (`setMaxLevel(5)`) |
+| Tipo de cast | `INSTANT` |
+| Cooldown declarado | `8.0 s` |
+| Recurso | Mana do Iron's (`baseManaCost=75`, `manaCostPerLevel=20`) |
+| JAR exato | `apprentice_codex-1.0.1.1-mc1.21.1.jar` |
+| SHA-256 do JAR | `9C5244E75DBCA95BDAF48A85F0C189F8456149D1220BAD5FF339A86BCE04AC86` |
+| SHA-1 do JAR | `A3F9C73EBD77D15B7E77AE14F4D0F695FEC3B7CF` |
+| Ambiente | Minecraft 1.21.1 · NeoForge · Java 21 |
+| Classe de implementação | `jp.aquafactory.apprenticecodex.spell.quickarms.QuickArms` |
+| Auxiliares da mesma raiz | `QuickArmsHandgunEntity`, `EntityRegistry.QUICK_ARMS_HANDGUN`, `DamageTypes.QUICK_ARMS` |
+| Evidência compartilhada | [`EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md`](../EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md) |
 
-`4 * spellPower / 100`
+As versões 0.9.7.1 e 1.0.1 permanecem como histórico; nenhum valor foi reaproveitado sem confirmação no artefato físico 1.0.1.1. Coeficientes/defaults lidos no JAR não são os valores efetivos instalados: mana, cooldown, spell power, nível, raridade e multiplicadores do host permanecem `NÃO VERIFICADOS`. Para chaves de `DamageMultiplierKey`, o `DamageMultiplierServerConfig` declara default `1.0` e faixa `[0.1,10.0]`; o valor efetivo da configuração instalada não foi verificado. `ApprenticeCodexServerConfig.savedAbsoluteTickClampMaxTicks=6000` (faixa `[0, Integer.MAX_VALUE]`) é um limite de config do servidor, não duração desta magia.
 
-then multiplied by `DamageMultiplierKey.QUICK_ARMS`.
+## 2. Localizadores para o Codex
 
-Maximum activation count:
+| Elemento | Localizador |
+|---|---|
+| Registro | `SpellRegistry.reg("quick_arms", QuickArms::new)` |
+| Config | `COMMON`, nível 5, cooldown `8.0`, `LIGHTNING_RESOURCE`, `CastType.INSTANT` |
+| Coeficientes | <init>: `baseSpellPower=100`, `spellPowerPerLevel=20`, `baseManaCost=75`, `manaCostPerLevel=20`, `castTime=0` |
+| Dano | `4.0 * power/100 * DamageMultiplierServerConfig.damageMultiplier(QUICK_ARMS)` |
+| Recast | `min(10, 5+spellLevel)`; `getDurationTick()=100` |
+| Arma | `setFireStandby(firstDelay=5, damage)`; `fire(level, damage)` em cada recast |
+| Gates | recast exige `weapon.canFire()` e `!weapon.duringRecoil()`; mensagens actionbar nos ramos negados |
+| Alcance | `24` blocos na raiz |
 
-`min(16, 2 + round(4 * spellPower / 100))`
+Bytecode: `javap -classpath <JAR 1.0.1.1> -p -s -c`: `scratch/lightning10_evidence/javap1011_lightning10.txt` (dez raízes, 1.602.909 bytes, EXIT=0, SHA-256 `AB14457E4EBA0F2ED2F00A30F24E6D7C127580991E5F639499815BFC006C0056`) e `scratch/lightning10_evidence/javap1011_common.txt` (classes comuns, 156.665 bytes, EXIT=0, SHA-256 `A73D7501E979FBAB5B546024A086CE01EA682444DFCE3FD384B8A67AFB449FC3`). Decompilação de apoio: `scratch/lightning10_sources.txt` (Vineflower 1.12.0, 47 fontes, 405.336 bytes, SHA-256 `FEDE931C022B69B372AAC7AD3CDA07190D8B8DCDB3A69E116A0C416301DF592B`) e `scratch/lightning10_extract.txt` (1.974 linhas, 161.244 bytes, SHA-256 `2C3E1B290801A7B52D0522FE30D601CA3CF9C171E0EC7DA1DE0B6566963FEED1`). O ID textual `quick_arms` foi confirmado como `reg(...)` em `SpellRegistry.java` do artefato 1.0.1.1; números de registry não foram inferidos e permanecem `NÃO VERIFICADOS`. `DamageTypes.java` registra a chave de dano desta raiz. Constantes e fórmulas decisivas foram confrontadas com o bytecode; em divergência, o bytecode prevalece.
 
-## Recast lifecycle
+## 3. Casting / execução
 
-The initial cast summons a handgun and seeds range/standby/damage. Recasts are rejected until the weapon reports that it can fire, and a recast cannot proceed if the weapon entity has disappeared.
+1. `onCastNoWeapon` cria a handgun com alcance `24` e standby de `5` ticks já carregado com o dano do cast.
+2. `onCastWithWeapon` dispara com `weapon.fire(level, damage)`; o dano é recalculado na raiz a cada recast.
+3. `onPreRecastWithWeapon` bloqueia o recast se a arma ainda não pode disparar ou está em recoil.
+4. `onRecastFinishedWithWeapon` retorna `RELEASE_WEAPON`; a contagem declarada é `min(10, 5+nível)`.
+5. Cada disparo pertence ao mesmo cast; não há custo por recast demonstrado na raiz.
 
-At every valid shot, damage is recalculated from the caster's current spell power before the provider entity fires. The source explicitly does this so temporary Focus Staffbow recast power is reflected correctly.
+## 4. Targeting / geometria
 
-## What it does
+| Propriedade | Valor e consumidor |
+|---|---|
+| Alvo | entidade válida na mira da arma, até `24` blocos |
+| Filtro | resolvido em `QuickArmsHandgunEntity`; a raiz não declara filtro próprio |
+| Área | sem AOE; tiro pontual |
+| Dano / tipo de dano | `4.0*power/100*QUICK_ARMS`; `DamageTypes.QUICK_ARMS` |
+| Tempo | `castTime=0`, standby `5` ticks, `100` ticks declarados, até `10` recasts |
+| Persistência | arma em memória, liberada ao concluir |
 
-Provider guide semantics: summons a magical handgun and allows rapid repeated shots for a short period.
+## 5. Resultado
 
-All repeated handgun shots belong to the same provider recast lifecycle. They are not new Black Arcana cast intents.
+- Ocupa o nicho de pistola instantânea com rajada curta e limitada de recasts.
+- Cada disparo é efeito-filho do mesmo cast; sem nova cobrança de mana/cooldown na raiz.
+- Sem projétil independente, duração persistente ou cura (`N/A` com justificativa: fluxo de arma invocada).
 
-## Acquisition
+## 6. Scaling e caps
 
-Registered through Iron's spell registry. Exact 0.9.7.1 scroll/loot availability remains in the provider-wide acquisition audit.
+| Parâmetro | Fórmula literal | Unidade / ownership |
+|---|---|---|
+| Spell power | `100 + 20*(level-1)` declarado; efetivo **NÃO VERIFICADO** |
+| Dano | `4.0*power/100*QUICK_ARMS`; default `1.0`, faixa `[0.1,10.0]`; instalado **NÃO VERIFICADO** |
+| Recasts | `min(10, 5+level)`; duração `100` ticks |
+| Alcance / standby | `24` blocos; primeiro disparo após `5` ticks |
+| Mana | `75 + 20*(level-1)` declarado; efetivo **NÃO VERIFICADO** |
+| Cooldown | `8.0` s declarado; efetivo **NÃO VERIFICADO** |
+| Cast time | `0` ticks, coerente com `CastType.INSTANT` |
 
-## Deduplication
+## 7. Possibilidades de perks
 
-Occupies the **short-duration magical handgun / rapid bounded recast** niche. Black Arcana should not add an equivalent conjured sidearm unless its domain and lifecycle are materially different.
+- **A — atributo nativo:** parâmetros respondem a `getSpellPower` e ao nível declarados pelo host; valores reais dependem de host/config.
+- **B — callback verificado:** os métodos listados são call sites internos da raiz/entidade, não hook externo de mutação homologado.
+- **C — adapter condicionado:** alterar dano, contagem ou geometria exigiria substituir raiz/entidade com risco de duplicar disparos ou dano. **CONDICIONADO**.
+- **D — sem hook demonstrado:** nenhuma API segura de mutação por perk foi demonstrada neste recorte. **NO_MUTATION** / fail-closed.
 
-## Confidence
+- `mutating_hook = NOT_VERIFIED`; `mutation = NO_MUTATION` (fail-closed).
 
-`SOURCE-PINNED SPELL + RECAST WEAPON / PACK CONFIG MULTIPLIER + ENTITY SHOT QA PENDING`
+## 8. Causalidade
 
-## Localizadores para Codex — source exato
+`cast INSTANT cria handgun → standby 5 ticks → dispara 4.0*power/100*QUICK_ARMS → gates de canFire/recoil → até min(10,5+level) recasts → RELEASE_WEAPON`.
 
-- **Registry + identidade:** `apprenticecodex:quick_arms` → `SpellRegistry.reg("quick_arms", QuickArms::new)` no source 0.9.7.1.
-- **Classe Java verificável:** [`jp.aquafactory.apprenticecodex.spell.quickarms.QuickArms`](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/quickarms/QuickArms.java) (`hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e`).
-- **Leitura para perks:** consultar os coeficientes, fórmulas, condições de alvo e relações causa→efeito já registrados nesta ficha; rastrear métodos da classe e classes auxiliares antes de afirmar que qualquer área, alvo, número de entidades ou duração é modificável externamente.
-- **Contrato:** host Iron's controla casting e mana; Apprentice's Codex controla o efeito; RPG Skill Tree controla perks/Mastery/gates; Black Arcana só integra via boundary real, sem segunda liquidação de custo/efeito. Sem hook comprovado para a mutação: **⚠️ condicionado/fail-closed**.
-- **Pendências:** classificar hooks com signature e validar entidades/efeitos secundários, QA no JAR físico e Survival. O link é prova de localização estática, não de interoperabilidade implementada.
+## 9. Concepção de nova magia
 
-## Engenharia causal aprofundada — fechamento das nove fichas (2026-10-14)
+Assinatura ocupada: pistola de rajada curta com recast limitado por nível. Nenhuma implementação foi realizada.
 
-**Source:** [`quickarms/QuickArms.java`](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/quickarms/QuickArms.java) · [`quickarms/QuickArmsHandgunEntity.java`](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/quickarms/QuickArmsHandgunEntity.java).
+## 10. Verificação e pendências
 
-- **Uma arma, vários disparos:** `QuickArms` estende `AbstractSummonWeaponRecastSpell`, janela de **60 ticks**, `getActivateCount=min(16,2+round(4*spellPower/100))`; no cast inicial invoca `QuickArmsHandgunEntity` com `standbyTick=20`. `onPreRecastWithWeapon` bloqueia recast enquanto `weapon.canFire()` é falso, e `onPreRecastNoWeapon` é falso; `onRecastFinishedWithWeapon` libera arma.
-- **Hit/cliente:** `QuickArmsHandgunEntity.tickOnServer` dispara automaticamente primeira vez ao esgotar standby; `fire(level,getDamage(...))` resolve raycast a **24 blocos**, aplica dano na autoridade e envia `GunSpellTracerPacket` visual ao tracking. A entidade salva `Range`, `StandbyDamage`, `IsStandbyFirstFire` e `StandbyTick` em NBT.
-- **QA:** recast vs primeira shot, desligamento owner, cooldown, sincronização visual e dedup de progresso. Recast é contrato do provider; não inventar nova cobrança ou receipt de mana BA.
+- ✅ identidade/hash, `COMMON/5/8.0`, `LIGHTNING_RESOURCE`, `INSTANT`, `100/20/75/20/0`, dano `4.0*power/100*QUICK_ARMS`, `min(10,5+level)`, `100` ticks, alcance `24`, standby `5` e gates `canFire`/`duringRecoil` confirmados no artefato 1.0.1.1.
+- ✅ registry ID textual confirmado em `SpellRegistry.java`; IDs numéricos não inferidos.
+- ⚠️ multiplicador instalado, mana/cooldown/poder/nível/raridade efetivos e comportamento em execução permanecem `NÃO VERIFICADOS`.
+- ⚠️ `physical_qa=NOT_TESTED`: sem Survival, cast real, PvP, servidor dedicado ou reload.
+- ⚠️ Universo integral do provider não encerrado; `lightning_arrow` existe no mesmo JAR sem ficha neste lote. Homologação integral permanece `NOT_CERTIFIED`.
 
-🟡 Dossiê causal source-level; ⚠️ equivalência bytecode/JAR/config, PvP/claims e QA Survival/dedicated pendentes; ⛔ sem adapter Mastery/perks real. Black Arcana não apropria casts, mana ou efeitos do provider.
+## Localizadores para Codex — resumo operacional
+
+Assinatura ocupada: pistola de rajada curta com recast limitado por nível. Nenhuma implementação foi realizada.
+
+- Artefato exato: `apprentice_codex-1.0.1.1-mc1.21.1.jar`, SHA-256 `9C5244E75DBCA95BDAF48A85F0C189F8456149D1220BAD5FF339A86BCE04AC86`.
+- Consultar [`EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md`](../EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md).

@@ -1,6 +1,12 @@
 # Alex's Caves Continued 1.0.10 — índice de 51 encantamentos para perks
 
-**Recorte atual — Primitive Club:** **145/184 contratos estáticos entre fichas observadas**, 16/16 suportes, **42/81 itens concretos**, 9/9 equipamentos observados. [Ficha e replays](equipment/primitive-club.md). +1 contrato candidato, zero novas raízes, 51/51 encantamentos preservados; provider OPEN, NO_MUTATION, hook/QA não verificados. CI final e merge obrigatórios.
+**Recorte histórico — Green Soylent, Slam e três Ice Cream Scoops (#1240 + #1247 consolidados):** **153/184 contratos estáticos entre fichas observadas**, 16/16 suportes, **50/81 itens concretos**, 9/9 equipamentos. [Alimentos](EXACT-BLOCK-RESOURCE-ATTRIBUTION-1.0.10.md), [Chocolate](items/chocolate-ice-cream-scoop.md), [Sweetberry](items/sweetberry-ice-cream-scoop.md), [Vanilla](items/vanilla-ice-cream-scoop.md). +5 candidatos sobre main ba3b4f39e7f1c13156721c84263bf226eee6cd67; zero novas raízes; provider OPEN, NO_MUTATION, QA NOT_TESTED. CI final e merge obrigatórios.
+
+**Recorte anterior — Green Soylent e Slam (#1240 reconciliado):** **150/184 contratos estáticos entre fichas observadas**, 16/16 suportes, **47/81 itens concretos**, 9/9 equipamentos observados. [Dossiê e selo](EXACT-BLOCK-RESOURCE-ATTRIBUTION-1.0.10.md). +2 candidatos individuais sobre main 081afc2ae81747352fb2b85b5ccdf6b965c9648c; zero novas raízes, provider OPEN, NO_MUTATION, hook/QA não verificados. CI final e merge obrigatórios.
+
+**Recorte anterior — Depth Charge, Gossamer Worm Bucket e Lanternfish Bucket:** **148/184 contratos estáticos entre fichas observadas**, 16/16 suportes, **45/81 itens concretos**, 9/9 equipamentos observados. [Depth Charge](items/depth-charge.md), [Gossamer](items/gossamer-worm-bucket.md), [Lanternfish](items/lanternfish-bucket.md). +3 contratos estáticos individuais candidatos à main; zero novas raízes, 51/51 encantamentos preservados; provider OPEN, NO_MUTATION, hook/QA não verificados. CI final e merge obrigatórios.
+
+**Recorte anterior — Primitive Club:** **145/184 contratos estáticos entre fichas observadas**, 16/16 suportes, **42/81 itens concretos**, 9/9 equipamentos observados. [Ficha e replays](equipment/primitive-club.md). +1 contrato candidato, zero novas raízes, 51/51 encantamentos preservados; provider OPEN, NO_MUTATION, hook/QA não verificados. CI final e merge obrigatórios.
 
 **Recorte anterior — Ortholance:** **144/184 contratos estáticos entre fichas observadas**, 16/16 suportes, **42/81 itens concretos**, 8/9 equipamentos. [Ficha e replay](equipment/ortholance.md). +1 contrato candidato, zero novas raízes, 51/51 encantamentos preservados; provider OPEN, NO_MUTATION, hook/QA não verificados. CI final e merge obrigatórios.
 
@@ -235,3 +241,5 @@ Para receber ✅ **na coluna de contrato técnico estático**, verificar no JAR 
 **Gamma Ray (✅ contrato estático):** [ficha](enchantments/gamma-ray.md) e [selo/prova](EXACT-GAMMA-RAY-CAUSAL-1.0.10.md) separam dano solicitado, radiação e visual da seleção de alvos e dos custos nativos. Rede, hooks e QA física pendentes; `NO_MUTATION`.
 
 **X-Ray (✅ contrato estático):** [ficha](enchantments/x-ray.md) e [selo/prova](EXACT-XRAY-CAUSAL-1.0.10.md) documentam o laço de segmentos, extremos, fallback e limites de targeting. Fechamento dos 51 recursos publisher com `NO_MUTATION`; sem promoção de provider, hooks ou QA física.
+
+**Recorte atual — Cinder Brick e Guano (#1248 + #1252 consolidados):** **155/184 contratos estáticos entre fichas observadas**, 16/16 suportes, **52/81 itens concretos**, 9/9 equipamentos. [Cinder Brick](items/cinder-brick.md), [Guano](items/guano.md). +2 candidatos sobre main 75af60ae59a50c1d3e7d521ad457eb67fafade97; zero novas raízes; provider OPEN, NO_MUTATION, QA NOT_TESTED. CI final e merge obrigatórios.
