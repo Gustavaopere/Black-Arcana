@@ -1,68 +1,114 @@
 # Sky Edge
 
-- **Provider:** Apprentice's Codex
-- **Mod ID:** `apprenticecodex`
-- **Installed JAR:** `apprentice_codex-0.9.7.1+mc1.21.1.jar`
-- **Registry ID:** `apprenticecodex:sky_edge`
-- **Iron's school:** Lightning
-- **Levels:** 1–5
-- **Minimum rarity:** Rare
-- **Cast type:** Long
-- **Cooldown:** 8 s
-- **Resource:** Iron's mana
-- **Source pin:** `hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e`
+**Estado do contrato:** ✅ `COMPLETE_PERK_READY` — `STATIC_TECHNICAL_CATALOG_ONLY` · `SHA_EXACT_BINARY_BEHAVIOR` · `mutating_hook=NOT_VERIFIED` · `mutation=NO_MUTATION` · `physical_qa=NOT_TESTED` · `perk_certification=NOT_CERTIFIED`.
 
-## Exact source coefficients
+> O ✅ cobre exclusivamente a documentação estática SHA-exata deste objeto. Não homologa hook mutador, execução no pack, configuração efetiva, universo integral do provider nem QA físico.
 
-- `baseSpellPower = 500`
-- `spellPowerPerLevel = 0`
-- `baseManaCost = 80`
-- `manaCostPerLevel = 15`
-- `castTime = 30 ticks`
-- targeting/raycast range: **64 blocks**
-- inaccuracy scalar: **0.75**
+## 1. Identidade e proveniência
 
-Raw per-projectile damage is `spellPower / 100`, then multiplied by `DamageMultiplierKey.SKY_EDGE`.
+| Campo | Valor verificado |
+|---|---|
+| Provider | Apprentice's Codex |
+| Mod ID | `apprenticecodex` |
+| Registry ID | `apprenticecodex:sky_edge` |
+| Host | Iron's Spells 'n Spellbooks (`AbstractSpell`) |
+| Interfaces | N/A — não declara interface adicional; a geometria de spawn e o projétil pertencem à raiz |
+| Escola | `SchoolRegistry.LIGHTNING_RESOURCE` (Lightning) |
+| Raridade mínima declarada | `RARE` |
+| Níveis declarados | 1–5 (`setMaxLevel(5)`) |
+| Tipo de cast | `LONG` |
+| Cooldown declarado | `8.0 s` |
+| Recurso | Mana do Iron's (`baseManaCost=80`, `manaCostPerLevel=15`) |
+| JAR exato | `apprentice_codex-1.0.1.1-mc1.21.1.jar` |
+| SHA-256 do JAR | `9C5244E75DBCA95BDAF48A85F0C189F8456149D1220BAD5FF339A86BCE04AC86` |
+| SHA-1 do JAR | `A3F9C73EBD77D15B7E77AE14F4D0F695FEC3B7CF` |
+| Ambiente | Minecraft 1.21.1 · NeoForge · Java 21 |
+| Classe de implementação | `jp.aquafactory.apprenticecodex.spell.skyedge.SkyEdge` |
+| Auxiliares da mesma raiz | `SkyEdgeProjectileEntity`, `EntityRegistry.SKY_EDGE_PROJECTILE`, `DamageTypes.SKY_EDGE` |
+| Evidência compartilhada | [`EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md`](../EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md) |
 
-Projectile count begins at `spellLevel + 3`, with source-pinned bonuses:
+As versões 0.9.7.1 e 1.0.1 permanecem como histórico; nenhum valor foi reaproveitado sem confirmação no artefato físico 1.0.1.1. Coeficientes/defaults lidos no JAR não são os valores efetivos instalados: mana, cooldown, spell power, nível, raridade e multiplicadores do host permanecem `NÃO VERIFICADOS`. Para chaves de `DamageMultiplierKey`, o `DamageMultiplierServerConfig` declara default `1.0` e faixa `[0.1,10.0]`; o valor efetivo da configuração instalada não foi verificado. `ApprenticeCodexServerConfig.savedAbsoluteTickClampMaxTicks=6000` (faixa `[0, Integer.MAX_VALUE]`) é um limite de config do servidor, não duração desta magia.
 
-- level 4+ and spell power >= 700: +1 projectile;
-- level 5 and spell power >= 900: another +1.
+## 2. Localizadores para o Codex
 
-Each projectile receives a random standby delay of roughly **10–15 ticks** and a speed between **2.4–2.5**. Spawn points are selected around the caster with collision checks and a fallback toward eye position.
+| Elemento | Localizador |
+|---|---|
+| Registro | `SpellRegistry.reg("sky_edge", SkyEdge::new)` |
+| Config | `RARE`, nível 5, cooldown `8.0`, `LIGHTNING_RESOURCE`, `CastType.LONG` |
+| Coeficientes | <init>: `baseSpellPower=500`, `spellPowerPerLevel=0`, `baseManaCost=80`, `manaCostPerLevel=15`, `castTime=30` |
+| Dano | `power/100 * DamageMultiplierServerConfig.damageMultiplier(DamageMultiplierKey.SKY_EDGE)` |
+| Contagem | `level+3`; `+1` se `level>=maxLevel-1` e `power>=700`; `+1` se `level>=maxLevel` e `power>=900` |
+| Mira | `RaycastTools.raycastFromEye` com alcance `64` e largura `1.0`; jitter `rand-0.5` em cada eixo, escalado por `inaccuracy=0.75` |
+| Spawn | até `8` tentativas atrás do caster (`0.5–1.0`, raio `1.25–2.0`, ângulo `π*(1.0–1.6667)`), empurrão máximo `0.6` em passos `0.1`, fallback na posição dos olhos |
+| Projétil | `standbyTicks=round(rand*5)+10`; velocidade `Mth.lerp(rand, 2.4, 2.5)` |
 
-## What it does
+Bytecode: `javap -classpath <JAR 1.0.1.1> -p -s -c`: `scratch/lightning10_evidence/javap1011_lightning10.txt` (dez raízes, 1.602.909 bytes, EXIT=0, SHA-256 `AB14457E4EBA0F2ED2F00A30F24E6D7C127580991E5F639499815BFC006C0056`) e `scratch/lightning10_evidence/javap1011_common.txt` (classes comuns, 156.665 bytes, EXIT=0, SHA-256 `A73D7501E979FBAB5B546024A086CE01EA682444DFCE3FD384B8A67AFB449FC3`). Decompilação de apoio: `scratch/lightning10_sources.txt` (Vineflower 1.12.0, 47 fontes, 405.336 bytes, SHA-256 `FEDE931C022B69B372AAC7AD3CDA07190D8B8DCDB3A69E116A0C416301DF592B`) e `scratch/lightning10_extract.txt` (1.974 linhas, 161.244 bytes, SHA-256 `2C3E1B290801A7B52D0522FE30D601CA3CF9C171E0EC7DA1DE0B6566963FEED1`). O ID textual `sky_edge` foi confirmado como `reg(...)` em `SpellRegistry.java` do artefato 1.0.1.1; números de registry não foram inferidos e permanecem `NÃO VERIFICADOS`. `DamageTypes.java` registra a chave de dano desta raiz. Constantes e fórmulas decisivas foram confrontadas com o bytecode; em divergência, o bytecode prevalece.
 
-Provider guide semantics: summons multiple weapon-like projectiles, winds them up, then fires toward the caster's line of sight. The attacks cause no knockback and can ignore the target's normal invulnerability frames according to the provider guide.
+## 3. Casting / execução
 
-The spell is one cast with multiple child projectiles. Integration/mastery logic must deduplicate those child hits rather than counting them as independent spell casts.
+1. `onCast` calcula a contagem e repete o spawn uma vez por projétil; a raiz não debita custo adicional por disparo.
+2. A mira é resolvida com raycast de olho de `64` blocos; o ponto de impacto recebe jitter independente por eixo multiplicado por `0.75`.
+3. `pickSpawnPosition` testa até oito posições traseiras com AABB inflada `0.05`; se nenhuma for segura, usa a posição dos olhos.
+4. Cada `SkyEdgeProjectileEntity` recebe dano, posição, direção normalizada, velocidade `2.4–2.5` e atraso `10–15` ticks antes de voar.
+5. A liquidação de dano pertence ao projétil; o `DamageTypes.SKY_EDGE` é o tipo registrado na raiz.
 
-## Acquisition
+## 4. Targeting / geometria
 
-Registered through Iron's spell registry. Exact 0.9.7.1 scroll/loot availability remains in the provider-wide acquisition audit.
+| Propriedade | Valor e consumidor |
+|---|---|
+| Alvo | entidade válida no raycast de olho e, depois, entidade atingida pelo projétil |
+| Filtro | `CombatTools.isValidCombatTarget(e, caster)` no raycast; `resolutePartEntity` no impacto do projétil |
+| Área | sem AOE declarado; alvo pontual por projétil, alcance de mira `64` |
+| Dano / tipo de dano | `power/100 * SKY_EDGE`; `DamageTypes.SKY_EDGE` |
+| Tempo | atraso `10–15` ticks por projétil; `castTime=30` é valor do construtor |
+| Persistência | projétil em memória, sem NBT próprio demonstrado na raiz |
 
-## Deduplication
+## 5. Resultado
 
-Occupies the **delayed Lightning multi-projectile volley / i-frame-bypassing barrage** niche. Black Arcana should not recreate an equivalent orbiting/wind-up projectile volley merely with different VFX.
+- Ocupa o nicho de salva de projéteis atrasados e levemente imprecisos, com contagem escalada por nível e poder.
+- Cada projétil é efeito-filho do mesmo cast; não gera novo custo, XP ou Mastery.
+- Sem invocação de criatura, cura ou área permanente (`N/A` com justificativa: fluxo de projétil).
 
-## Confidence
+## 6. Scaling e caps
 
-`SOURCE-PINNED SPELL + PROVIDER GUIDE / PROJECTILE DAMAGE-TYPE RUNTIME QA PENDING`
+| Parâmetro | Fórmula literal | Unidade / ownership |
+|---|---|---|
+| Spell power | `500 + 0*(level-1)` declarado; efetivo **NÃO VERIFICADO** |
+| Dano por projétil | `power/100 * SKY_EDGE`; default `1.0`, faixa `[0.1,10.0]`; instalado **NÃO VERIFICADO** |
+| Contagem | `level+3`, com dois bônus condicionais em `power>=700` e `power>=900` nos níveis altos |
+| Mira / velocidade | alcance `64`, largura `1.0`, inaccuracy `0.75`; velocidade `2.4–2.5` |
+| Mana | `80 + 15*(level-1)` declarado; efetivo **NÃO VERIFICADO** |
+| Cooldown | `8.0` s declarado; efetivo **NÃO VERIFICADO** |
+| Cast time | `30` ticks no construtor, com `CastType.LONG` |
 
-## Localizadores para Codex — source exato
+## 7. Possibilidades de perks
 
-- **Registry + identidade:** `apprenticecodex:sky_edge` → `SpellRegistry.reg("sky_edge", SkyEdge::new)` no source 0.9.7.1.
-- **Classe Java verificável:** [`jp.aquafactory.apprenticecodex.spell.skyedge.SkyEdge`](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/skyedge/SkyEdge.java) (`hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e`).
-- **Leitura para perks:** consultar os coeficientes, fórmulas, condições de alvo e relações causa→efeito já registrados nesta ficha; rastrear métodos da classe e classes auxiliares antes de afirmar que qualquer área, alvo, número de entidades ou duração é modificável externamente.
-- **Contrato:** host Iron's controla casting e mana; Apprentice's Codex controla o efeito; RPG Skill Tree controla perks/Mastery/gates; Black Arcana só integra via boundary real, sem segunda liquidação de custo/efeito. Sem hook comprovado para a mutação: **⚠️ condicionado/fail-closed**.
-- **Pendências:** classificar hooks com signature e validar entidades/efeitos secundários, QA no JAR físico e Survival. O link é prova de localização estática, não de interoperabilidade implementada.
+- **A — atributo nativo:** parâmetros respondem a `getSpellPower` e ao nível declarados pelo host; valores reais dependem de host/config.
+- **B — callback verificado:** os métodos listados são call sites internos da raiz/entidade, não hook externo de mutação homologado.
+- **C — adapter condicionado:** alterar dano, contagem ou geometria exigiria substituir raiz/entidade com risco de duplicar disparos ou dano. **CONDICIONADO**.
+- **D — sem hook demonstrado:** nenhuma API segura de mutação por perk foi demonstrada neste recorte. **NO_MUTATION** / fail-closed.
 
-## Engenharia causal aprofundada — fechamento das nove fichas (2026-10-14)
+- `mutating_hook = NOT_VERIFIED`; `mutation = NO_MUTATION` (fail-closed).
 
-**Source:** [`skyedge/SkyEdge.java`](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/skyedge/SkyEdge.java) · [`skyedge/SkyEdgeProjectileEntity.java`](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/skyedge/SkyEdgeProjectileEntity.java).
+## 8. Causalidade
 
-- **Fan e standby:** `SkyEdge.onCast` invoca `spellLevel + 3` projéteis, podendo ganhar +1 em nível 4 com spell power ≥700 e outro +1 em nível 5 com power ≥900. Cada lançamento escolhe posição por tentativas de `noCollision` e fallback no olho; direção deriva de raycast até 64 blocos + dispersão, velocidade de **2.4–2.5**, espera randômica **10–15 ticks**.
-- **Entidade/impacto:** `SkyEdgeProjectileEntity.tick` expira acima de **100 ticks** e só movimenta/colide após standby; respeita cancelamento de impacto por `EventHooks.onProjectileImpact` inclusive com `ProjectileCollisionTools.continueAfterCancelledImpact` para certos hits de bloco físicos. `onHitEntity` aplica dano sem knockback e descarta; `onAntiMagic` descarta. NBT salva dano e standby.
-- **QA:** PvP/claims, posições de fallback, impacto cancelado, multi-alvo e contagem de projéteis por spell power; não multiplicar crédito de progressão por flecha.
+`pre-cast/cast resolve alvo → calcula contagem → escolhe spawn seguro → dispara projéteis com atraso 10–15 → projétil liquida power/100*SKY_EDGE`.
 
-🟡 Dossiê causal source-level; ⚠️ equivalência bytecode/JAR/config, PvP/claims e QA Survival/dedicated pendentes; ⛔ sem adapter Mastery/perks real. Black Arcana não apropria casts, mana ou efeitos do provider.
+## 9. Concepção de nova magia
+
+Assinatura ocupada: volley atrasado de projéteis com contagem condicional e imprecisão controlada. Nenhuma implementação foi realizada.
+
+## 10. Verificação e pendências
+
+- ✅ identidade/hash, `RARE/5/8.0`, `LIGHTNING_RESOURCE`, `LONG`, `500/0/80/15/30`, dano `power/100*SKY_EDGE`, contagem `level+3` com bônus `700/900`, alcance `64`, inaccuracy `0.75`, atraso `10+round(rand*5)`, velocidade `2.4–2.5` e geometria de spawn confirmados no artefato 1.0.1.1.
+- ✅ registry ID textual confirmado em `SpellRegistry.java`; IDs numéricos não inferidos.
+- ⚠️ multiplicador instalado, mana/cooldown/poder/nível/raridade efetivos e comportamento em execução permanecem `NÃO VERIFICADOS`.
+- ⚠️ `physical_qa=NOT_TESTED`: sem Survival, cast real, PvP, servidor dedicado ou reload.
+- ⚠️ Universo integral do provider não encerrado; `lightning_arrow` existe no mesmo JAR sem ficha neste lote. Homologação integral permanece `NOT_CERTIFIED`.
+
+## Localizadores para Codex — resumo operacional
+
+Assinatura ocupada: volley atrasado de projéteis com contagem condicional e imprecisão controlada. Nenhuma implementação foi realizada.
+
+- Artefato exato: `apprentice_codex-1.0.1.1-mc1.21.1.jar`, SHA-256 `9C5244E75DBCA95BDAF48A85F0C189F8456149D1220BAD5FF339A86BCE04AC86`.
+- Consultar [`EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md`](../EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md).

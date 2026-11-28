@@ -2,6 +2,466 @@
   "schema_version": 1,
   "definition": "COMPLETE_PERK_READY denotes complete scoped STATIC technical catalog of one object with version, targeting applicability and bounded evidence; it NEVER certifies a mutating hook, live gameplay, installed config or provider-wide 100%.",
   "objects": {
+    "✅-apprentice-codex/lightning/sky-edge.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de sky edge no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+          "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.skyedge ancorados no dossie do lote Lightning."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/sky-edge.md",
+          "reason": "Delayed projectile volley with conditional count, jittered eye raycast and safe rear spawn positions."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/sky-edge.md",
+          "reason": "Constructor 500/0/80/15/30, damage power/100*SKY_EDGE, count level+3 with 700/900 bonuses, range 64, inaccuracy 0.75, delay 10+round(rand*5), speed 2.4-2.5."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/sky-edge.md",
+          "reason": "Raycast width 1.0 from eyes, per-axis jitter, up to eight rear spawn attempts, projectile resolves damage on impact."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/sky-edge.md",
+          "reason": "Installed multiplier, effective mana/cooldown/power/level/rarity and live behavior NAO VERIFICADOS; numeric IDs not inferred."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/sky-edge.md",
+          "reason": "Projectile, entity registry and damage type belong to the same root; no extra cast or cost per projectile."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+          "reason": "Second pass confirmed all constructor coefficients, count bonuses, range, jitter, delay, speed and spawn geometry in the SHA-exact source/bytecode."
+        }
+      }
+    },
+    "✅-apprentice-codex/lightning/commence-fire.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de commence fire no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+          "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.commencefire ancorados no dossie do lote Lightning."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/commence-fire.md",
+          "reason": "Summoned rifle with six recasts, headshot amplification and a recoil gate before each recast."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/commence-fire.md",
+          "reason": "Constructor 100/30/100/30/30, damage 3.5*power/100*COMMENCE_FIRE, six activations, 200 ticks, range 64, headshot 200, boots recast time 10/1."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/commence-fire.md",
+          "reason": "Assisted aim at 64 blocks with CombatTools target predicate, point damage, reticle updates and error message on recoil."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/commence-fire.md",
+          "reason": "Installed multiplier, effective mana/cooldown/power and actual headshot application NAO VERIFICADOS; numeric IDs not inferred."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/commence-fire.md",
+          "reason": "Rifle entity, SummonedFirearmTools, MagiAgentSuitEffects and damage type belong to the root; RELEASE_WEAPON ends the cycle."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+          "reason": "Second pass confirmed six activations, 200 ticks, 64 range, headshot 200, recoil gate and boots recast arguments."
+        }
+      }
+    },
+    "✅-apprentice-codex/lightning/quick-arms.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de quick arms no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+          "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.quickarms ancorados no dossie do lote Lightning."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/quick-arms.md",
+          "reason": "Instant handgun with short burst, first-shot standby and canFire/recoil gates."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/quick-arms.md",
+          "reason": "Constructor 100/20/75/20/0, damage 4.0*power/100*QUICK_ARMS, min(10,5+level) recasts, 100 ticks, range 24, first delay 5."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/quick-arms.md",
+          "reason": "Handgun resolves point targets within 24 blocks; root blocks recast while weapon cannot fire or is in recoil."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/quick-arms.md",
+          "reason": "Installed multiplier, effective mana/cooldown/power and live shots NAO VERIFICADOS; numeric IDs not inferred."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/quick-arms.md",
+          "reason": "Handgun entity and damage type belong to the root; RELEASE_WEAPON ends the cycle."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+          "reason": "Second pass confirmed all coefficients, recast count, duration, range, standby and both recast gates."
+        }
+      }
+    },
+    "✅-apprentice-codex/lightning/breaching-enemy.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de breaching enemy no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+          "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.breachingenemy ancorados no dossie do lote Lightning."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/breaching-enemy.md",
+          "reason": "Short-range shotgun with twelve pellets, prepared fire and weapon retention on success."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/breaching-enemy.md",
+          "reason": "Constructor 100/100/60/15/20, damage power/100*BREACHING_ENEMY, twelve pellets, range 8, prepareForFire, fire(level), KEEP_WEAPON on success."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/breaching-enemy.md",
+          "reason": "Shotgun entity resolves twelve pellets within eight blocks; cancelled cast releases the weapon without firing."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/breaching-enemy.md",
+          "reason": "Installed multiplier, effective mana/cooldown/power and pellet collisions NAO VERIFICADOS; numeric IDs not inferred."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/breaching-enemy.md",
+          "reason": "Shotgun entity and damage type belong to the root; no extra cast or cost per pellet."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+          "reason": "Second pass confirmed twelve pellets, range 8, preparation call, fire call and both completion branches."
+        }
+      }
+    },
+    "✅-apprentice-codex/lightning/bullet-stream.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de bullet stream no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+          "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.bulletstream ancorados no dossie do lote Lightning."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/bullet-stream.md",
+          "reason": "Continuous minigun with spin-up and additive power damage."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/bullet-stream.md",
+          "reason": "Constructor 20/100/3/2/600, damage 0.5+power/100 times BULLET_STREAM, range 32, spin-up 40, raw effective cast time, RELEASE_WEAPON."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/bullet-stream.md",
+          "reason": "Minigun resolves point shots to range 32; root always releases the weapon on completion, including cancellation."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/bullet-stream.md",
+          "reason": "Installed multiplier, effective mana/cooldown/power and actual shot cadence NAO VERIFICADOS; numeric IDs not inferred."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/bullet-stream.md",
+          "reason": "Minigun entity and damage type belong to the root; each shot is a child effect of the same cast."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+          "reason": "Second pass confirmed additive damage formula, spin-up, range, raw cast time and unconditional release."
+        }
+      }
+    },
+    "✅-apprentice-codex/lightning/fly-swatter.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de fly swatter no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+          "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.flyswatter ancorados no dossie do lote Lightning."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/fly-swatter.md",
+          "reason": "Lock-on launcher with bounded activations and explicit synchronization packet."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/fly-swatter.md",
+          "reason": "Constructor 100/50/70/20/30, damage 3.0*power/100*FLY_SWATTER, clamp(level+3,1,8), 120 ticks, lock range 128, radius 3.0, boots recast time 10/5."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/fly-swatter.md",
+          "reason": "findLookCombatTarget(caster,128,1.0) gates recast; SyncTargetingDataPacket sends resolved target; launcher adds lock and fires on timeout or exhaustion."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/fly-swatter.md",
+          "reason": "Installed multiplier, effective mana/cooldown/power and guided projectile behavior NAO VERIFICADOS; numeric IDs not inferred."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/fly-swatter.md",
+          "reason": "PendingLock, launcher, projectile, trajectory, packet and damage type belong to the root; no extra cast per missile."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+          "reason": "Second pass confirmed the four recast outcomes, 128-block lock, radius 3.0, activation clamp and boots arguments."
+        }
+      }
+    },
+    "✅-apprentice-codex/lightning/shock.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de shock no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+          "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.shock ancorados no dossie do lote Lightning."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/shock.md",
+          "reason": "Instant shock with two raycast widths, empty-shot fallback and visual bolt."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/shock.md",
+          "reason": "Constructor 500/50/15/2/0, damage power/100*SHOCK, range 24, widths 1.0 and 4.0, empty segment 16, bolt life 5+nextInt(4), knockback DEFAULT."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/shock.md",
+          "reason": "Server-only onCast resolves thin then wide aim-assisted raycasts; empty shots use a clip segment and spawn a visual bolt with hasImpact=false."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/shock.md",
+          "reason": "Installed multiplier, effective mana/cooldown/power and live bolt rendering NAO VERIFICADOS; numeric IDs not inferred."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/shock.md",
+          "reason": "ShockBoltEntity, RotationTools and damage type belong to the root; empty bolt is presentation, not a second damage source."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+          "reason": "Second pass confirmed both raycast widths, 24 range, 16-block empty segment, bolt life formula and origin offset."
+        }
+      }
+    },
+    "✅-apprentice-codex/lightning/dual-acrobat.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de dual acrobat no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+          "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.dualacrobat ancorados no dossie do lote Lightning."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/dual-acrobat.md",
+          "reason": "Continuous SMG whose damage is reapplied on each cast tick."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/dual-acrobat.md",
+          "reason": "Constructor 75/65/5/5/60, damage power/100*DUAL_ACROBAT, range 16, per-tick setDamage, RELEASE_WEAPON; internal counter event is not a mutating hook."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/dual-acrobat.md",
+          "reason": "SMG resolves point shots to range 16; root reapplies current power-derived damage each cast tick."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/dual-acrobat.md",
+          "reason": "Installed multiplier, effective mana/cooldown/power and actual cadence NAO VERIFICADOS; numeric IDs not inferred."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/dual-acrobat.md",
+          "reason": "SMG entity, counter spell event and damage type belong to the root; no external mutation API demonstrated."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+          "reason": "Second pass confirmed coefficients, range, per-tick damage update and unconditional release."
+        }
+      }
+    },
+    "✅-apprentice-codex/lightning/field-overseer.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de field overseer no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+          "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.fieldoverseer ancorados no dossie do lote Lightning."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/field-overseer.md",
+          "reason": "Positioned temporary staff with internal mana, autonomous attacks and two recasts."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/field-overseer.md",
+          "reason": "Constructor 1200/200/50/20/40, damage power/100*FIELD_OVERSEER, radius 24, targeting 12, staff HP 10+5*(level-1), mana 40+20*(level-1) per attack, max five times, duration 6000, recast 2."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/field-overseer.md",
+          "reason": "PlacementHelper validates 12-block placement; staff attacks entities within radius 24 and consumes internal mana; cast data stores Position, Staff and Dimension."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/field-overseer.md",
+          "reason": "Installed multiplier, effective mana/cooldown/power and actual staff lifetime NAO VERIFICADOS; numeric IDs not inferred."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/field-overseer.md",
+          "reason": "Cast data, staff entity, manager, events, placement helper, jade provider and damage type belong to the root."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+          "reason": "Second pass confirmed that 6000 is getDuration() passed to RecastInstance and is distinct from the server tick clamp."
+        }
+      }
+    },
+    "✅-apprentice-codex/lightning/shiden.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de shiden no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+          "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.shiden ancorados no dossie do lote Lightning."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/shiden.md",
+          "reason": "Charged katana slash with level-scaled block penetration and retained weapon."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/shiden.md",
+          "reason": "Constructor 1600/400/50/15/30, damage power/100*SHIDEN, penetration clamp(20+level*5,10,90)/100, getRange()=getAttackDepth()=5.0, standby scale 1.5*max(1,scale), slash(level), KEEP_WEAPON."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/shiden.md",
+          "reason": "Katana resolves melee slash targets; blocked damage uses the declared penetration multiplier; ATTACK_DEPTH=4.5 has no demonstrated consumer."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/shiden.md",
+          "reason": "Installed multiplier, effective mana/cooldown/power and actual slash geometry NAO VERIFICADOS; numeric IDs not inferred."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/shiden.md",
+          "reason": "Katana entity and damage type belong to the root; cancelled cast releases the weapon."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+          "reason": "Second pass confirmed penetration formula, 5.0 attack depth consumer and both completion branches."
+        }
+      }
+    },
     "✅-apprentice-codex/ice/frost-rune.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
@@ -14643,6 +15103,141 @@
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-BLOCK-RESOURCE-ATTRIBUTION-1.0.10.md",
           "reason": "Two identical SHA-exact reports, per-ID resource and field-site seal, prior native food reference and final CI gate."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/items/chocolate-ice-cream-scoop.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Individual native manually launched projectile and effect-removal producer; no additional cast root, mutating hook or transformed gameplay claim.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/chocolate-ice-cream-scoop.md",
+          "reason": "Exact alexscaves:chocolate_ice_cream_scoop, factory/supplier/model pins and shared entity type."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/chocolate-ice-cream-scoop.md",
+          "reason": "Manual launch produces a projectile, zero-value thrown hurt request and independent removeAllEffects on LivingEntity; null-cure cancellable removal per effect."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/chocolate-ice-cream-scoop.md",
+          "reason": "Angle -10F, speed 1F, randomness .2F, entity .4x.4; inherited drag/gravity and collision; no fixed range, own cooldown, positive damage or area."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/chocolate-ice-cream-scoop.md",
+          "reason": "Single hit target, inherited projectile collision/owner filters, LivingEntity gate for general status removal, not AOE or MILK-specific."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/chocolate-ice-cream-scoop.md",
+          "reason": "One requested stack debit outside instabuild; no separate mana or durability debit; addFreshEntity return ignored; variant resources."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/chocolate-ice-cream-scoop.md",
+          "reason": "Provider owns spawn, debit, collision and removal; inherited owner UUID and variant stack. No mutation/runtime authorization or duplicate Mastery."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/chocolate-ice-cream-scoop.md",
+          "reason": "Exact publisher and NeoForge 21.1.250, two deterministic schema1/2 reports, run 46049220797 job 140676063704; consolidated CI pending."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/items/sweetberry-ice-cream-scoop.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Individual native manually launched projectile and effect-removal producer; no additional cast root, mutating hook or transformed gameplay claim.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sweetberry-ice-cream-scoop.md",
+          "reason": "Exact alexscaves:sweetberry_ice_cream_scoop, factory/supplier/model pins and shared entity type."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sweetberry-ice-cream-scoop.md",
+          "reason": "Manual launch produces a projectile, zero-value thrown hurt request and independent removeAllEffects on LivingEntity; null-cure cancellable removal per effect."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sweetberry-ice-cream-scoop.md",
+          "reason": "Angle -10F, speed 1F, randomness .2F, entity .4x.4; inherited drag/gravity and collision; no fixed range, own cooldown, positive damage or area."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sweetberry-ice-cream-scoop.md",
+          "reason": "Single hit target, inherited projectile collision/owner filters, LivingEntity gate for general status removal, not AOE or MILK-specific."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sweetberry-ice-cream-scoop.md",
+          "reason": "One requested stack debit outside instabuild; no separate mana or durability debit; addFreshEntity return ignored; variant resources."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sweetberry-ice-cream-scoop.md",
+          "reason": "Provider owns spawn, debit, collision and removal; inherited owner UUID and variant stack. No mutation/runtime authorization or duplicate Mastery."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sweetberry-ice-cream-scoop.md",
+          "reason": "Exact publisher and NeoForge 21.1.250, two deterministic schema1/2 reports, run 46049220797 job 140676063704; consolidated CI pending."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/items/vanilla-ice-cream-scoop.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Individual native manually launched projectile and effect-removal producer; no additional cast root, mutating hook or transformed gameplay claim.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/vanilla-ice-cream-scoop.md",
+          "reason": "Exact alexscaves:vanilla_ice_cream_scoop, factory/supplier/model pins and shared entity type."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/vanilla-ice-cream-scoop.md",
+          "reason": "Manual launch produces a projectile, zero-value thrown hurt request and independent removeAllEffects on LivingEntity; null-cure cancellable removal per effect."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/vanilla-ice-cream-scoop.md",
+          "reason": "Angle -10F, speed 1F, randomness .2F, entity .4x.4; inherited drag/gravity and collision; no fixed range, own cooldown, positive damage or area."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/vanilla-ice-cream-scoop.md",
+          "reason": "Single hit target, inherited projectile collision/owner filters, LivingEntity gate for general status removal, not AOE or MILK-specific."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/vanilla-ice-cream-scoop.md",
+          "reason": "One requested stack debit outside instabuild; no separate mana or durability debit; addFreshEntity return ignored; variant resources."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/vanilla-ice-cream-scoop.md",
+          "reason": "Provider owns spawn, debit, collision and removal; inherited owner UUID and variant stack. No mutation/runtime authorization or duplicate Mastery."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/vanilla-ice-cream-scoop.md",
+          "reason": "Exact publisher and NeoForge 21.1.250, two deterministic schema1/2 reports, run 46049220797 job 140676063704; consolidated CI pending."
         }
       }
     }

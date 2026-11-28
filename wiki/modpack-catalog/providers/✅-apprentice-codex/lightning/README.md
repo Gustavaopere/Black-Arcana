@@ -1,35 +1,39 @@
-# Apprentice's Codex 0.9.7.1 — Lightning
+# Apprentice's Codex 1.0.1.1 — Lightning
 
-Exact source pin: `hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e`.
+Artefato físico: `apprentice_codex-1.0.1.1-mc1.21.1.jar` (SHA-256 `9C5244E75DBCA95BDAF48A85F0C189F8456149D1220BAD5FF339A86BCE04AC86`; SHA-1 `A3F9C73EBD77D15B7E77AE14F4D0F695FEC3B7CF`). Versão declarada: `1.0.1.1`.
 
-Exact registry count: **10/10**.
+Registry Lightning observado no `SpellRegistry.java` do artefato: **10/10** no recorte examinado. `lightning_arrow` também aparece no artefato 1.0.1.1 e não possui ficha neste lote; a contagem não encerra o universo integral do provider. IDs numéricos de registry não foram inferidos.
 
-| ID | Name | Max level | Min rarity | Cooldown | Cast |
-|---|---|---:|---|---:|---|
-| `apprenticecodex:sky_edge` | Sky Edge | 5 | Rare | 8 s | Long |
-| `apprenticecodex:commence_fire` | Commence Fire | 5 | Uncommon | 12 s | Long + recast |
-| `apprenticecodex:quick_arms` | Quick Arms | 5 | Common | 8 s | Instant + recast |
-| `apprenticecodex:breaching_enemy` | Breaching Enemy | 5 | Rare | 12 s | Long |
-| `apprenticecodex:bullet_stream` | Bullet Stream | 3 | Epic | 12 s | Continuous |
-| `apprenticecodex:fly_swatter` | Fly Swatter | 3 | Epic | 12 s | Continuous lock-on |
-| `apprenticecodex:shock` | Shock | 10 | Common | 1 s | Instant |
-| `apprenticecodex:dual_acrobat` | Dual Acrobat | 5 | Uncommon | 12 s | Continuous |
-| `apprenticecodex:field_overseer` | Field Overseer | 5 | Uncommon | 30 s | Long + recast lifecycle |
-| `apprenticecodex:shiden` | Shiden | 5 | Rare | 10 s | Long |
+| Registry ID | Nome | Nível máx. declarado | Raridade mín. declarada | Cooldown declarado | Cast | Poder declarado | Mana declarada |
+|---|---|---|---|---|---|---|---|
+| `apprenticecodex:sky_edge` | Sky Edge | 5 | Rare | 8.0 s | Long | `500 + 0*(n-1)` | `80 + 15*(n-1)` |
+| `apprenticecodex:commence_fire` | Commence Fire | 5 | Uncommon | 12.0 s | Long | `100 + 30*(n-1)` | `100 + 30*(n-1)` |
+| `apprenticecodex:quick_arms` | Quick Arms | 5 | Common | 8.0 s | Instant | `100 + 20*(n-1)` | `75 + 20*(n-1)` |
+| `apprenticecodex:breaching_enemy` | Breaching Enemy | 5 | Rare | 12.0 s | Long | `100 + 100*(n-1)` | `60 + 15*(n-1)` |
+| `apprenticecodex:bullet_stream` | Bullet Stream | 3 | Epic | 12.0 s | Continuous | `20 + 100*(n-1)` | `3 + 2*(n-1)` |
+| `apprenticecodex:fly_swatter` | Fly Swatter | 3 | Epic | 12.0 s | Long | `100 + 50*(n-1)` | `70 + 20*(n-1)` |
+| `apprenticecodex:shock` | Shock | 10 | Common | 1.0 s | Instant | `500 + 50*(n-1)` | `15 + 2*(n-1)` |
+| `apprenticecodex:dual_acrobat` | Dual Acrobat | 5 | Uncommon | 12.0 s | Continuous | `75 + 65*(n-1)` | `5 + 5*(n-1)` |
+| `apprenticecodex:field_overseer` | Field Overseer | 5 | Uncommon | 30.0 s | Long | `1200 + 200*(n-1)` | `50 + 20*(n-1)` |
+| `apprenticecodex:shiden` | Shiden | 5 | Rare | 10.0 s | Long | `1600 + 400*(n-1)` | `50 + 15*(n-1)` |
 
-All ten use Iron's canonical Lightning school and Iron's mana.
+Todos os valores acima são coeficientes/defaults lidos no JAR 1.0.1.1. Mana, cooldown, spell power, nível, raridade e escola efetivos são produzidos por `AbstractSpell`/`SpellConfigManager`, atributos, Curios e eventos do host; permanecem **NÃO VERIFICADOS**. As chaves de `DamageMultiplierKey` desta raiz têm default declarado `1.0` e faixa `[0.1,10.0]`; os valores instalados não foram lidos. `ApprenticeCodexServerConfig.savedAbsoluteTickClampMaxTicks=6000` é configuração separada do servidor, não duração de magia.
 
-## Capability summary
+## Resumo das raízes
 
-- **Sky Edge** — delayed multi-projectile weapon volley aimed toward line of sight.
-- **Commence Fire** — summoned DMR-like rifle with a bounded recast/fire count and headshot scaling.
-- **Quick Arms** — short-lived summoned handgun with repeated recasts.
-- **Breaching Enemy** — short-range 12-pellet magical shotgun with strong knockback semantics.
-- **Bullet Stream** — fixed-duration minigun channel after a spin-up, firing every server tick.
-- **Fly Swatter** — continuous target-lock acquisition followed by homing explosive attacks.
-- **Shock** — low-cooldown direct lightning hit with assisted targeting.
-- **Dual Acrobat** — continuous dual-SMG barrage.
-- **Field Overseer** — persistent temporary placed staff with internal mana, owner-mana transfer and multi-target lightning strikes.
-- **Shiden** — charged katana rising slash with reduced damage through block obstruction.
+- **Sky Edge** — salva atrasada de projéteis com contagem condicional e imprecisão controlada.
+- **Commence Fire** — rifle invocado com seis recasts, headshot amplificado e gate de recoil.
+- **Quick Arms** — pistola instantânea de rajada curta com gates de disparo.
+- **Breaching Enemy** — escopeta de curto alcance com doze pellets e arma retida após o disparo.
+- **Bullet Stream** — metralhadora canalizada com spin-up e dano aditivo fixo.
+- **Fly Swatter** — lançador com trava de alvo, até oito ativações e sincronização dedicada.
+- **Shock** — choque instantâneo com dupla assistência de raio e bolt de fallback visual.
+- **Dual Acrobat** — SMG contínua com dano recalculado a cada tick de cast.
+- **Field Overseer** — torre posicionada com recursos próprios, raio 24 e dois recasts.
+- **Shiden** — katana de corte com penetração de bloqueio dependente de nível.
 
-Several spells use provider-owned multi-hit/recast/autonomous-entity causal chains. A future Black Arcana/RPG observer must deduplicate one player intent from its child shots, recasts and summoned entities rather than treating every callback as a new cast.
+Componentes como projéteis, armas invocadas, cast data, entidades, pacotes, eventos internos, tipos de dano e callbacks pertencem à raiz semântica correspondente; não são contados como magias adicionais.
+
+## Limites
+
+Cada ficha reancorada é `STATIC_TECHNICAL_CATALOG_ONLY` / `SHA_EXACT_BINARY_BEHAVIOR`, com `mutating_hook=NOT_VERIFIED`, `mutation=NO_MUTATION`, `physical_qa=NOT_TESTED` e `perk_certification=NOT_CERTIFIED`. Nenhuma homologação de perk, configuração instalada, QA físico, universo integral do provider ou implementação na `main` é afirmada.

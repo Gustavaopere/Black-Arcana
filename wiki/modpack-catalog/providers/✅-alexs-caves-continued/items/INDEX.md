@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 47/81.**
+**Fichas catalogadas (somente fichas detectadas): 50/81.**
 
-**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 58.0%`
+**Barra das fichas catalogadas:** `████████████░░░░░░░░ 61.7%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 47/81.**
+**Homologadas para perks (somente fichas detectadas): 50/81.**
 
-**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 58.0%`
+**Barra dos contratos técnicos estáticos:** `████████████░░░░░░░░ 61.7%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -28,7 +28,7 @@
 | ✅ | Cave Book | [ficha/cave-book.md](cave-book.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cave Map | [ficha/cave-map.md](cave-map.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Charred Remnant | [ficha/charred-remnant.md](charred-remnant.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Chocolate Ice Cream Scoop | [ficha/chocolate-ice-cream-scoop.md](chocolate-ice-cream-scoop.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Chocolate Ice Cream Scoop | [ficha/chocolate-ice-cream-scoop.md](chocolate-ice-cream-scoop.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Cinder Brick | [ficha/cinder-brick.md](cinder-brick.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cloak Of Darkness | [ficha/cloak-of-darkness.md](cloak-of-darkness.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Darkened Apple | [ficha/darkened-apple.md](darkened-apple.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -86,7 +86,7 @@
 | ✅ | Slam | [ficha/slam.md](slam.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Spelunkie | [ficha/spelunkie.md](spelunkie.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Submarine | [ficha/submarine.md](submarine.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Sweetberry Ice Cream Scoop | [ficha/sweetberry-ice-cream-scoop.md](sweetberry-ice-cream-scoop.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sweetberry Ice Cream Scoop | [ficha/sweetberry-ice-cream-scoop.md](sweetberry-ice-cream-scoop.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Sweetish Fish Blue Bucket | [ficha/sweetish-fish-blue-bucket.md](sweetish-fish-blue-bucket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Sweetish Fish Green Bucket | [ficha/sweetish-fish-green-bucket.md](sweetish-fish-green-bucket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Sweetish Fish Pink Bucket | [ficha/sweetish-fish-pink-bucket.md](sweetish-fish-pink-bucket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -99,7 +99,7 @@
 | ⚠️ | Unrefined Waste | [ficha/unrefined-waste.md](unrefined-waste.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Uranium Shard | [ficha/uranium-shard.md](uranium-shard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Uranium | [ficha/uranium.md](uranium.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Vanilla Ice Cream Scoop | [ficha/vanilla-ice-cream-scoop.md](vanilla-ice-cream-scoop.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Vanilla Ice Cream Scoop | [ficha/vanilla-ice-cream-scoop.md](vanilla-ice-cream-scoop.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Waste Drum | [ficha/waste-drum.md](waste-drum.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅

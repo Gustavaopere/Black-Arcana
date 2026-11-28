@@ -34,3 +34,7 @@ O ledger candidato avança de 142 a 144 contratos em 184 fichas observadas (40 r
 ## Reconciliação com a main — 2026-11-28
 
 Base `081afc2ae81747352fb2b85b5ccdf6b965c9648c`: 148/184 contratos estáticos observados, 45/81 itens, 346/2497 contratos globais. Este PR preserva as certificações posteriores e acrescenta somente Green Soylent e Slam ao ledger candidato: 150/184, 47/81 itens e 348/2497 globais. Os demais oito itens continuam parciais. Denominadores inalterados; zero novas raízes. O checkpoint 142→144 acima é histórico, não o estado atual. Nova CI obrigatória no HEAD reconciliado; NO_MUTATION, hooks NOT_VERIFIED, QA NOT_TESTED.
+
+## Consolidação — 2026-11-28
+
+Base atual `ba3b4f39e7f1c13156721c84263bf226eee6cd67` incorpora dez contratos Lightning de Apprentice Codex; preservados no ledger. Lote #1247 de três Ice Cream Scoops incorporado sem sobreposição de arquivos específicos, com commits de prova e ferramenta/workflow preservados na ancestralidade do merge (HEAD fonte `960fa33068dc437333a48b0a6506426744c367b9`). Candidato consolidado #1240: cinco certificados sobre a main, 153/184 no provider, 50/81 itens, 361/2497 globais. Checkpoint anterior permanece histórico. Sem mudança de universo. CI anterior passou Gradle test, mas diff check identificou espaço final em waste-drum.md, corrigido nesta consolidação. Gates finais obrigatórios.
