@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 48/84.**
+**Fichas catalogadas (somente fichas detectadas): 54/84.**
 
-**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 57.1%`
+**Barra das fichas catalogadas:** `████████████░░░░░░░░ 64.3%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 48/84.**
+**Homologadas para perks (somente fichas detectadas): 54/84.**
 
-**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 57.1%`
+**Barra dos contratos técnicos estáticos:** `████████████░░░░░░░░ 64.3%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -68,12 +68,12 @@
 | ✅ | Magic Spear | [fire/magic-spear.md](fire/magic-spear.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Thermal Process | [fire/thermal-process.md](fire/thermal-process.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Thermal Slice | [fire/thermal-slice.md](fire/thermal-slice.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Divine Possession | [holy/divine-possession.md](holy/divine-possession.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Force Field | [holy/force-field.md](holy/force-field.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Illuminate Stellar | [holy/illuminate-stellar.md](holy/illuminate-stellar.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Mage Light | [holy/mage-light.md](holy/mage-light.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Mana Charge | [holy/mana-charge.md](holy/mana-charge.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Mana Mending | [holy/mana-mending.md](holy/mana-mending.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Divine Possession | [holy/divine-possession.md](holy/divine-possession.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Force Field | [holy/force-field.md](holy/force-field.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Illuminate Stellar | [holy/illuminate-stellar.md](holy/illuminate-stellar.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mage Light | [holy/mage-light.md](holy/mage-light.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mana Charge | [holy/mana-charge.md](holy/mana-charge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mana Mending | [holy/mana-mending.md](holy/mana-mending.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Mystic Shield | [holy/mystic-shield.md](holy/mystic-shield.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Phalanx Charge | [holy/phalanx-charge.md](holy/phalanx-charge.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Sense Evil | [holy/sense-evil.md](holy/sense-evil.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -114,7 +114,7 @@
 | ✅ | Ender | 15/15 (100.0%) | 15 | [Abrir índice](ender/INDEX.md) |
 | ✅ | Evocation | 17/17 (100.0%) | 17 | [Abrir índice](evocation/INDEX.md) |
 | ✅ | Fire | 6/6 (100.0%) | 6 | [Abrir índice](fire/INDEX.md) |
-| ⚠️ | Holy | 0/11 (0.0%) | 0 | [Abrir índice](holy/INDEX.md) |
+| ⚠️ | Holy | 6/11 (54.5%) | 6 | [Abrir índice](holy/INDEX.md) |
 | ⚠️ | Ice | 0/3 (0.0%) | 0 | [Abrir índice](ice/INDEX.md) |
 | ⚠️ | Lightning | 0/10 (0.0%) | 0 | [Abrir índice](lightning/INDEX.md) |
 | ⚠️ | Nature | 0/12 (0.0%) | 0 | [Abrir índice](nature/INDEX.md) |

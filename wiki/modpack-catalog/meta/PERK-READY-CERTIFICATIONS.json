@@ -2,6 +2,192 @@
   "schema_version": 1,
   "definition": "COMPLETE_PERK_READY denotes complete scoped STATIC technical catalog of one object with version, targeting applicability and bounded evidence; it NEVER certifies a mutating hook, live gameplay, installed config or provider-wide 100%.",
   "objects": {
+    "✅-apprentice-codex/holy/divine-possession.md": {
+       "status": "COMPLETE_PERK_READY",
+       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+       "version": "1.0.1.1",
+       "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+       "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+       "artifact_size_bytes": 11870671,
+       "mutating_hook": "NOT_VERIFIED",
+       "physical_qa": "NOT_TESTED",
+       "perk_certification": "NOT_CERTIFIED",
+       "runtime_dispatch": "NOT_VERIFIED",
+       "mutation": "NO_MUTATION",
+       "provider_universe_closed": false,
+       "scope_note": "Contrato tecnico estatico de divine possession no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+       "evidence": {
+         "identity": {
+           "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+           "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.divinepossession ancorados no dossie do lote Holy."
+         },
+         "behavior": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/divine-possession.md", "reason": "Buff instantaneo no caster sob gate de armadura completa; efeito emite particulas a cada 4 ticks e eleva o poder de escola no ramo verificado do mixin." },
+         "parameters": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/divine-possession.md", "reason": "Construtor 0/50/600/200/0, duracao 400+round(200*power/100), MobEffectInstance 0/false/false/true, cooldown 300.0." },
+         "targeting": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/divine-possession.md", "reason": "Alvo e caster sao a mesma entidade; sem AABB, raycast, dano ou projetil; efeito persiste como MobEffectInstance." },
+         "costs": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/divine-possession.md", "reason": "Mana, cooldown, nivel, poder e multiplicadores efetivos permanecem NAO VERIFICADOS; IDs numericos nao inferidos." },
+         "integration": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/divine-possession.md", "reason": "Helper, ZenithStaffPowerHelper, efeito, robe e mixin pertencem a raiz unica; ganho demonstrado apenas no contexto de arco elementar." },
+         "validation": {
+           "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+           "reason": "Segunda leitura confirmou os dois ramos do helper e que o redirect cobre getSpellPower/getEntityPowerMultiplier."
+         }
+       }
+     },
+    "✅-apprentice-codex/holy/force-field.md": {
+       "status": "COMPLETE_PERK_READY",
+       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+       "version": "1.0.1.1",
+       "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+       "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+       "artifact_size_bytes": 11870671,
+       "mutating_hook": "NOT_VERIFIED",
+       "physical_qa": "NOT_TESTED",
+       "perk_certification": "NOT_CERTIFIED",
+       "runtime_dispatch": "NOT_VERIFIED",
+       "mutation": "NO_MUTATION",
+       "provider_universe_closed": false,
+       "scope_note": "Contrato tecnico estatico de force field no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+       "evidence": {
+         "identity": {
+           "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+           "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.forcefield ancorados no dossie do lote Holy."
+         },
+         "behavior": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/force-field.md", "reason": "Cast continuo que intercepta dano e projeteis em HIGHEST, com counterspell, deflexao, captura e dreno de mana por acerto." },
+         "parameters": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/force-field.md", "reason": "Construtor 100/20/15/0/100, dreno base/max(1,power/100), supporter divide por 2 e dobra cast time; config 150.0 em [0,10000]." },
+         "targeting": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/force-field.md", "reason": "AABB inflate(3.0), raio quadrado 9.0, distancia corpo a corpo 0.5 e knockback 2.2F; mesma fonte 10 ticks e paredes 5/3." },
+         "costs": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/force-field.md", "reason": "Config instalada, mana/cooldown/poder efetivos e PvP permanecem NAO VERIFICADOS; presentation counts nao sao dano." },
+         "integration": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/force-field.md", "reason": "Evento de defesa, render, estado, config, supporter e tags pertencem a raiz; renderer nao expoe mutador." },
+         "validation": {
+           "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+           "reason": "Segunda leitura confirmou setMana/cancelCasting ao zerar mana e que CounterSpellEvent pode ser cancelado externamente."
+         }
+       }
+     },
+    "✅-apprentice-codex/holy/illuminate-stellar.md": {
+       "status": "COMPLETE_PERK_READY",
+       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+       "version": "1.0.1.1",
+       "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+       "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+       "artifact_size_bytes": 11870671,
+       "mutating_hook": "NOT_VERIFIED",
+       "physical_qa": "NOT_TESTED",
+       "perk_certification": "NOT_CERTIFIED",
+       "runtime_dispatch": "NOT_VERIFIED",
+       "mutation": "NO_MUTATION",
+       "provider_universe_closed": false,
+       "scope_note": "Contrato tecnico estatico de illuminate stellar no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+       "evidence": {
+         "identity": {
+           "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+           "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.illuminatestellar ancorados no dossie do lote Holy."
+         },
+         "behavior": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/illuminate-stellar.md", "reason": "Cast instantaneo gera 3-4 estrelas em leque com fases de deriva, espera e lancamento; impacto causa dano unico por estrela." },
+         "parameters": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/illuminate-stellar.md", "reason": "Construtor 100/50/80/80/0, dano 2*power/100*ILLUMINATE_STELLAR, spread 120 graus +/-10, fallback 64/2, fases 20-25/10-15/60." },
+         "targeting": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/illuminate-stellar.md", "reason": "Busca 32/16/16 na fase LAUNCH, hitbox de spawn em 0.55/0.35/0.18/0.0, velocidade 1.48 e colisao direta com nocao de owner." },
+         "costs": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/illuminate-stellar.md", "reason": "Multiplicador instalado, mana/cooldown/poder efetivos e colisao real permanecem NAO VERIFICADOS; tipos de dano e knockback confirmados." },
+         "integration": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/illuminate-stellar.md", "reason": "Entidade de estrela, staff, model, DamageTypes e SoundRegistry pertencem a raiz; impacto visual nao cria nova raiz." },
+         "validation": {
+           "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+           "reason": "Segunda leitura separou raycast de fallback 64/2 da busca 32/16/16 e confirmou NBT de fase, dano e direcoes."
+         }
+       }
+     },
+    "✅-apprentice-codex/holy/mage-light.md": {
+       "status": "COMPLETE_PERK_READY",
+       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+       "version": "1.0.1.1",
+       "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+       "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+       "artifact_size_bytes": 11870671,
+       "mutating_hook": "NOT_VERIFIED",
+       "physical_qa": "NOT_TESTED",
+       "perk_certification": "NOT_CERTIFIED",
+       "runtime_dispatch": "NOT_VERIFIED",
+       "mutation": "NO_MUTATION",
+       "provider_universe_closed": false,
+       "scope_note": "Contrato tecnico estatico de mage light no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+       "evidence": {
+         "identity": {
+           "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+           "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.magelight ancorados no dossie do lote Holy."
+         },
+         "behavior": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/mage-light.md", "reason": "Magia de placement: valida bloco por raycast/canSurvive e coloca tocha luminosa com custo por distancia." },
+         "parameters": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/mage-light.md", "reason": "Construtor 100/25/20/0/0, alcance max(0,min(8*power/100,configuredMaxRange)), config 32.0 em [1,64], perfil ceil(20*max(1,d/normal))." },
+         "targeting": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/mage-light.md", "reason": "Alvo e bloco; ClipContext COLLIDER/NONE, voxel 6/4/6-10/16/10 e coordenada salva em MageLightCastData." },
+         "costs": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/mage-light.md", "reason": "Config sincronizada, custo efetivo e poder real permanecem NAO VERIFICADOS; mageLightExtendedRange e provider-owned." },
+         "integration": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/mage-light.md", "reason": "Torre, BlockEntity, estado cliente, pacote de sync, perfil e LuminousDeviceServerConfig pertencem a raiz." },
+         "validation": {
+           "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+           "reason": "Segunda leitura separou maxRange do servidor do estado cliente e confirmou tol 1.0E-6 em extendsRange."
+         }
+       }
+     },
+    "✅-apprentice-codex/holy/mana-charge.md": {
+       "status": "COMPLETE_PERK_READY",
+       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+       "version": "1.0.1.1",
+       "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+       "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+       "artifact_size_bytes": 11870671,
+       "mutating_hook": "NOT_VERIFIED",
+       "physical_qa": "NOT_TESTED",
+       "perk_certification": "NOT_CERTIFIED",
+       "runtime_dispatch": "NOT_VERIFIED",
+       "mutation": "NO_MUTATION",
+       "provider_universe_closed": false,
+       "scope_note": "Contrato tecnico estatico de mana charge no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+       "evidence": {
+         "identity": {
+           "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+           "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.manacharge ancorados no dossie do lote Holy."
+         },
+         "behavior": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/mana-charge.md", "reason": "Canalizacao contínua que recupera mana em pulsos de 10 ticks e emite particulas no servidor." },
+         "parameters": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/mana-charge.md", "reason": "Construtor 50/25/0/0/100, taxa por segundo power*MANA_CHARGE, pulso com metade da taxa e particulas 10/0.01 a cada 3 ticks." },
+         "targeting": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/mana-charge.md", "reason": "Alvo e caster; sem AABB, dano ou projétil; MagicData e o estado de cast do host sao os consumidores." },
+         "costs": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/mana-charge.md", "reason": "Multiplicador instalado e mana efetiva recuperada permanecem NAO VERIFICADOS; castTime 100 nao e duracao medida." },
+         "integration": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/mana-charge.md", "reason": "DamageMultiplierKey, MagicTools.recoverManaSafely e SoundRegistry pertencem a raiz sem entidade propria." },
+         "validation": {
+           "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+           "reason": "Segunda leitura confirmou o modulo remaining%10==0 e que a recuperacao e produzida por getSpellPower."
+         }
+       }
+     },
+    "✅-apprentice-codex/holy/mana-mending.md": {
+       "status": "COMPLETE_PERK_READY",
+       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+       "version": "1.0.1.1",
+       "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+       "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+       "artifact_size_bytes": 11870671,
+       "mutating_hook": "NOT_VERIFIED",
+       "physical_qa": "NOT_TESTED",
+       "perk_certification": "NOT_CERTIFIED",
+       "runtime_dispatch": "NOT_VERIFIED",
+       "mutation": "NO_MUTATION",
+       "provider_universe_closed": false,
+       "scope_note": "Contrato tecnico estatico de mana mending no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+       "evidence": {
+         "identity": {
+           "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+           "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.manamending ancorados no dossie do lote Holy."
+         },
+         "behavior": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/mana-mending.md", "reason": "Reparo continuo de um ItemStack travado no pre-cast, com fracao pendente e bônus de processo provider-owned." },
+         "parameters": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/mana-mending.md", "reason": "Construtor 100/50/25/0/200, intervalo 10 ticks, floor(pending+power/100*bonus), exibicao 2*repairPerProcess e marcos 10..90." },
+         "targeting": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/mana-mending.md", "reason": "Alvo e item danificado na mao; prioridade offhand->mainhand, denylist, elegibilidade UNBREAKING/MENDING e identidade por referencia." },
+         "costs": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/mana-mending.md", "reason": "Bonus efetivo, config instalada e mana/poder reais permanecem NAO VERIFICADOS; targetStack transient nao serializa." },
+         "integration": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/mana-mending.md", "reason": "CastData, CraftsmansDelight, denylist e encantos pertencem a raiz; mobilidade e callback interno, nao hook externo." },
+         "validation": {
+           "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+           "reason": "Segunda leitura confirmou matchesTarget por identidade, cancelamento ao completar e a acumulacao fracionaria."
+         }
+       }
+     },
     "✅-apprentice-codex/fire/artisan-smash.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
