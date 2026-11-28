@@ -1,90 +1,109 @@
 # World Flatter
 
-- **Provider:** Apprentice's Codex
-- **Registry ID:** `apprenticecodex:world_flatter`
-- **School:** Nature
-- **Levels:** 1–3
-- **Minimum rarity:** Rare
-- **Cast type:** Continuous
-- **Cooldown:** 20 s
-- **Resource:** Iron's mana
-- **Source pin:** `hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e`
+**Estado do contrato:** ✅ `COMPLETE_PERK_READY` — `STATIC_TECHNICAL_CATALOG_ONLY` · `SHA_EXACT_BINARY_BEHAVIOR` · `mutating_hook=NOT_VERIFIED` · `mutation=NO_MUTATION` · `physical_qa=NOT_TESTED` · `perk_certification=NOT_CERTIFIED`.
 
-## Exact source coefficients
+> O ✅ cobre exclusivamente a documentação estática SHA-exata deste objeto. Não homologa hook mutador, execução no pack, configuração efetiva, universo integral do provider nem QA físico.
 
-- `baseSpellPower = 100`
-- `spellPowerPerLevel = 50`
-- `baseManaCost = 10`
-- `manaCostPerLevel = 5`
-- `castTime = 200 ticks / 10 s`
-- block target range: **8 blocks**
+## 1. Identidade e proveniência
 
-Raw combat damage:
+| Campo | Valor verificado |
+|---|---|
+| Provider | Apprentice's Codex |
+| Mod ID | `apprenticecodex` |
+| Registry ID | `apprenticecodex:world_flatter` |
+| Host | Iron's Spells 'n Spellbooks (`AbstractSpell`) |
+| Interfaces | `IClientBlockHitTargetingSpell`, `ICraftsmansDelightAffectedSpell` via `AbstractSummonWeaponSpell<WorldFlatterDrillEntity>` |
+| Escola | `SchoolRegistry.NATURE_RESOURCE` (Nature) |
+| Raridade mínima declarada | `RARE` |
+| Níveis declarados | 1-3 (`setMaxLevel(3)`) |
+| Tipo de cast | `CONTINUOUS` |
+| Cooldown declarado | `20.0 s` |
+| Recurso | Mana do Iron's (`baseSpellPower=100`, `spellPowerPerLevel=50`, `baseManaCost=10`, `manaCostPerLevel=5`, `castTime=200`) |
+| JAR exato | `apprentice_codex-1.0.1.1-mc1.21.1.jar` |
+| SHA-256 do JAR | `9C5244E75DBCA95BDAF48A85F0C189F8456149D1220BAD5FF339A86BCE04AC86` |
+| SHA-1 do JAR | `A3F9C73EBD77D15B7E77AE14F4D0F695FEC3B7CF` |
+| Ambiente | Minecraft 1.21.1 · NeoForge · Java 21 |
+| Classe de implementação | `jp.aquafactory.apprenticecodex.spell.worldflatter.WorldFlatter` |
+| Auxiliares da mesma raiz | `WorldFlatterDrillEntity`, `EntityRegistry.WORLD_FLATTER_DRILL`, `CraftsmansDelight`, `DamageMultiplierKey.WORLD_FLATTER` |
+| Evidência compartilhada | [`EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md`](../EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md) |
 
-`3 + 2 * spellPower / 100`
+As versões 0.9.7.1 e 1.0.1 permanecem como histórico; nenhum valor foi reaproveitado sem confirmação no artefato físico 1.0.1.1. Os coeficientes abaixo são valores declarados/constantes lidos no JAR 1.0.1.1; mana, cooldown, spell power, nível, raridade e escola efetivos são produzidos por `AbstractSpell`/`SpellConfigManager`, atributos, Curios e eventos do host e permanecem **NÃO VERIFICADOS**. Chaves de `DamageMultiplierKey` têm default declarado `1.0` e faixa `[0.1,10.0]` em `DamageMultiplierServerConfig`; o valor instalado não foi lido. `ApprenticeCodexServerConfig.savedAbsoluteTickClampMaxTicks=6000` é config separada do servidor, não duração desta magia. Nenhum ID numérico de registry foi inferido.
 
-then multiplied by `DamageMultiplierKey.WORLD_FLATTER`.
+## 2. Localizadores para o Codex
 
-Entity reach:
+| Elemento | Localizador |
+|---|---|
+| Registro | `SpellRegistry.reg("world_flatter", WorldFlatter::new)` |
+| Config | `RARE`, nível 3, cooldown `20.0`, `NATURE_RESOURCE`, `CONTINUOUS` |
+| Coeficientes | <init>: `100/50/10/5/200` |
+| Dano | `(3 + 2*power/100)*WORLD_FLATTER` |
+| Alcances | bloco `8.0`; entidade `8 + 4*power/100` |
+| Armadura / quebra | `min(3,max(0,floor(power/200)))+1` × 20%; quebra `4*power/100`, melhor tempo `round(90/speed)` |
 
-`8 + 4 * spellPower / 100` blocks.
+Bytecode: `javap -classpath <JAR 1.0.1.1> -p -s -c`: `scratch/nature12_evidence/javap1011_nature12.txt` (142 classes, 3.126.814 bytes, EXIT=0, SHA-256 `BF1979643C026938E8CFDA7024D93631AAFA49B95BD08F850174E636BB99AAE9`). Decompilação de apoio: `scratch/nature12_sources.txt` (84 fontes Vineflower 1.12.0, 780.048 bytes, SHA-256 `E4CE3A61EEFA6B0278E496826A29D01F8F7B9C12969225FCFF2584BD77021EC9`) e `scratch/nature12_extract.txt` (3.547 linhas, 178.162 bytes, SHA-256 `19685AA5A128C22204DCCCC49BAAB6F6B77771E494110603498C15E0C1D1A251`). Os IDs textuais foram confirmados como `reg(...)` em `SpellRegistry.java` do artefato 1.0.1.1; números de registry não foram inferidos. Constantes e fórmulas decisivas foram confrontadas com o bytecode; em divergência, o bytecode prevalece.
 
-Armor-penetration/reduction tier:
+## 3. Casting / execução
 
-- amplifier = `min(3, max(0, floor(spellPower / 200)))`;
-- displayed armor-reduction percent = `(amplifier + 1) * 20`, bounded by implementation to 20–80% across amplifier values.
+1. `onCastNoWeapon` cria a broca com dano, amplificador de penetração e velocidade de quebra.
+2. `onCastTickWithWeapon` reaplica mobilidade e atualiza o alvo: entidade por raycast ou bloco pendente ignoring range.
+3. A broca usa ferramenta fictícia de ferro ou netherita conforme `CraftsmansDelight` e herda encantamentos da mão principal.
+4. O dano e a quebra de blocos são liquidados pela entidade, não pela raiz.
 
-Base break speed:
+## 4. Targeting / geometria
 
-`4 * spellPower / 100`
+| Propriedade | Valor e consumidor |
+|---|---|
+| Alvo | entidade de combate por raycast ou bloco válido no cliente |
+| Filtro | `CombatTools.isValidCombatTarget`; bloco validado por `BlockTargetingHelper.getPendingHitTargetIgnoringRange` |
+| Área | alcance de entidade `8 + 4*power/100`; targeting de bloco `8.0` |
+| Dano / tipo de dano | `(3 + 2*power/100)*WORLD_FLATTER`; penetração até `80%` |
+| Tempo | `castTime=200`; `CastType.CONTINUOUS`; melhor tempo de quebra `round(90/speed)` |
+| Persistência | arma invocada em memória; sem NBT próprio demonstrado na raiz |
 
-with optional provider Craftsman's Delight break-speed bonus.
+## 5. Resultado
 
-## Tool semantics
+- Ocupa o nicho de broca canalizada que perfura entidades e acelera quebra de blocos.
+- A penetração de armadura é amplificador passado à entidade; o multiplicador de dano permanece config do servidor.
+- Sem cura, criatura persistente ou área permanente (`N/A` com justificativa: arma invocada).
 
-Without Craftsman's Delight, the provider uses an **Iron Pickaxe / Iron tier** as the dummy tool/harvest baseline. With the accessory equipped it upgrades that baseline to **Netherite Pickaxe / Netherite tier** and may copy eligible main-hand enchantments.
+## 6. Scaling e caps
 
-The spell targets a valid living entity first; otherwise it resolves a provider-approved breakable block through outlined/raycast target paths. `WorldFlatterDrillEntity.canBreakTarget(...)` owns the block eligibility check.
+| Parâmetro | Fôrmula literal | Unidade / ownership |
+|---|---|---|
+| Spell power | `100 + 50*(level-1)` declarado; efetivo **NÃO VERIFICADO** | declarado no JAR 1.0.1.1; consumo verificado, efetivo **NÃO VERIFICADO** |
+| Dano | `(3 + 2*power/100)*WORLD_FLATTER`; instalado **NÃO VERIFICADO** | declarado no JAR 1.0.1.1; consumo verificado, efetivo **NÃO VERIFICADO** |
+| Alcance de entidade | `8 + 4*power/100` blocos | declarado no JAR 1.0.1.1; consumo verificado, efetivo **NÃO VERIFICADO** |
+| Penetração | `(min(3,max(0,floor(power/200)))+1)*20%` | declarado no JAR 1.0.1.1; consumo verificado, efetivo **NÃO VERIFICADO** |
+| Quebra | `4*power/100`, com bônus opcional de `CraftsmansDelight`; melhor tempo `round(90/speed)` | declarado no JAR 1.0.1.1; consumo verificado, efetivo **NÃO VERIFICADO** |
 
-## What it does
+## 7. Possibilidades de perks
 
-Provider guide semantics: summons a magical drill that pierces enemies through armor and, when aimed into the ground, excavates a large hole.
+- **A - atributo nativo:** parâmetros respondem a `getSpellPower`, nível e config declarados pelo host; valores efetivos dependem do ambiente instalado.
+- **B - callback verificado:** os métodos citados são call sites internos da raiz/auxiliares, não hook externo de mutação homologado.
+- **C - adapter condicionado:** qualquer mudança de dano, geometria, custo ou agendamento exigiria substituir a raiz/auxiliares com risco de duplicar efeitos. **CONDICIONADO**.
+- **D - sem hook demonstrado:** nenhuma API segura de mutação por perk foi demonstrada neste recorte. **NO_MUTATION** / fail-closed.
 
-## World safety
+- `mutating_hook = NOT_VERIFIED`; `mutation = NO_MUTATION` (fail-closed).
 
-The drill entity is authoritative for actual break scheduling/protection/drop behavior. Black Arcana must not replay or widen those breaks. Black Arcana-originated excavation remains subject to `WorldEffectPolicy`.
+## 8. Causalidade
 
-## Deduplication
+`cast cria broca com dano/penetração/velocidade → tick atualiza entidade ou bloco alvo → entidade liquida dano com penetração e quebra blocos com ferramenta fictícia`.
 
-Occupies the **armor-penetrating magical drill + terrain excavation** niche.
+## 9. Concepção de nova magia
 
-## Confidence
+Assinatura ocupada: broca contínua com penetração de armadura escalada por poder e ferramenta fictícia adaptada a Craftsmans Delight. Nenhuma implementação foi realizada.
 
-`SOURCE-PINNED SPELL + TOOL/TIER INPUT / DRILL BREAK JOB + PROTECTION/DROP QA PENDING`
+## 10. Verificação e pendências
 
-## Localizadores para Codex — source exato
+- ✅ identidade/hash, `RARE/3/20.0`, `NATURE_RESOURCE`, `CONTINUOUS`, `100/50/10/5/200`, dano `(3+2*power/100)*WORLD_FLATTER`, alcance entidade `8+4*power/100`, penetração `(min(3,max(0,floor(power/200)))+1)*20`, quebra `4*power/100` e melhor tempo `round(90/speed)` confirmados no artefato 1.0.1.1.
+- ✅ registry ID textual confirmado em `SpellRegistry.java`; IDs numéricos não inferidos.
+- ⚠️ multiplicador instalado, mana/cooldown/poder/nível/raridade efetivos e comportamento em execução permanecem `NÃO VERIFICADOS`.
+- ⚠️ `physical_qa=NOT_TESTED`: sem Survival, cast real, PvP, servidor dedicado ou reload.
+- ⚠️ Universo integral do provider não encerrado; o recorte SHA-exato cobre apenas as doze raízes Nature com ficha neste lote. Homologação integral permanece `NOT_CERTIFIED`.
 
-- **Registry + identidade:** `apprenticecodex:world_flatter` → `SpellRegistry.reg("world_flatter", WorldFlatter::new)` no source 0.9.7.1.
-- **Classe Java verificável:** [`jp.aquafactory.apprenticecodex.spell.worldflatter.WorldFlatter`](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/worldflatter/WorldFlatter.java) (`hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e`).
-- **Leitura para perks:** consultar os coeficientes, fórmulas, condições de alvo e relações causa→efeito já registrados nesta ficha; rastrear métodos da classe e classes auxiliares antes de afirmar que qualquer área, alvo, número de entidades ou duração é modificável externamente.
-- **Contrato:** host Iron's controla casting e mana; Apprentice's Codex controla o efeito; RPG Skill Tree controla perks/Mastery/gates; Black Arcana só integra via boundary real, sem segunda liquidação de custo/efeito. Sem hook comprovado para a mutação: **⚠️ condicionado/fail-closed**.
-- **Pendências:** classificar hooks com signature e validar entidades/efeitos secundários, QA no JAR físico e Survival. O link é prova de localização estática, não de interoperabilidade implementada.
+## Localizadores para Codex - resumo operacional
 
----
+Assinatura ocupada: broca contínua com penetração de armadura escalada por poder e ferramenta fictícia adaptada a Craftsmans Delight. Nenhuma implementação foi realizada.
 
-## Engenharia causal aprofundada — lote persistente 0.9.7.1
-
-**Classes verificadas:** [`worldflatter/WorldFlatter.java`](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/worldflatter/WorldFlatter.java) · [`worldflatter/WorldFlatterDrillEntity.java`](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/worldflatter/WorldFlatterDrillEntity.java). Source `hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e` declarado 0.9.7.1; **não** há prova de equivalência bytecode dos métodos com o JAR físico da modlist. A inspeção não é um QA provider-native.
-
-### Execução e integridade
-
-- **Channel e duplo targeting:** `WorldFlatter.onCastNoWeapon` instancia `WorldFlatterDrillEntity` e `onCastTickWithWeapon` atualiza seu target; target de bloco (alcance client indicado de 8) e de `LivingEntity` são tratados por caminhos distintos, com state de perfuração no drill. Os ticks da ferramenta não geram roots adicionais.
-- **Progresso da mineração:** `WorldFlatterDrillEntity.processBlockBreak` revalida `breakCenterPos`, normal da superfície, state representativo e hardness. Progresso aumenta `toolSpeed/(hardness*30)` (ou 1 para dureza 0), sincroniza cracks e, quando `breakProgress>=1`, só prossegue com `owner instanceof ServerPlayer`.
-- **Plano limitado:** `collectBreakableBlocks` percorre offsets `-1..1` nos dois eixos do plano paralelo à face, máximo **9 posições**. `canBreakTarget` exige estado não ar, tag de pickaxe ou shovel, dureza >=0, bloqueia minério que não corresponde ao bloco representativo, e exige dummy tool correto onde `requiresCorrectToolForDrops`. Antes de cada quebra repete a validação; `BlockTools.breakBlockByPlayerHands` aplica ação do player provider-native.
-- **Riscos:** não assumir proteção plena de claim pelo conjunto de tags; preciso testar proteção de terceiros, updates de block state durante channel, ferramenta efetiva, enchantments, offhand, PvP em alvo vivo, limites TPS e world effects. Black Arcana não quebra os nove blocos outra vez nem concede Mastery por cada progresso de crack.
-
-### Interoperabilidade e QA
-
-**Raiz contável:** `apprenticecodex:world_flatter`, já presente nas 83 spells. Efeitos secundários/ticks/entidades continuam provider-owned (Iron's/Apprentice's). **⛔** RPG Skill Tree só pode oferecer progressão/atributos/gates via contrato real; nenhum adapter de perks/Mastery foi implementado. Black Arcana não reexecuta nem debita recursos/cooldowns do provider. **⚠️** Persistem QA físico, modpack Survival, server+client, config, multiplayer, claims, lifecycle NBT e método de JAR. Stage 06.05 sem promoção.
-
-[Matriz técnica da etapa](../PERK-ENGINEERING-MATRIX-PERSISTENT-0.9.7.1.md).
+- Artefato exato: `apprentice_codex-1.0.1.1-mc1.21.1.jar`, SHA-256 `9C5244E75DBCA95BDAF48A85F0C189F8456149D1220BAD5FF339A86BCE04AC86`.
+- Consultar [`EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md`](../EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md).

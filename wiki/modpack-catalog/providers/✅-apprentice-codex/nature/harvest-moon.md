@@ -1,80 +1,109 @@
 # Harvest Moon
 
-- **Provider:** Apprentice's Codex
-- **Registry ID:** `apprenticecodex:harvest_moon`
-- **School:** Nature
-- **Levels:** 1–4
-- **Minimum rarity:** Uncommon
-- **Cast type:** Long
-- **Cooldown:** 20 s
-- **Resource:** Iron's mana
-- **Source pin:** `hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e`
+**Estado do contrato:** ✅ `COMPLETE_PERK_READY` — `STATIC_TECHNICAL_CATALOG_ONLY` · `SHA_EXACT_BINARY_BEHAVIOR` · `mutating_hook=NOT_VERIFIED` · `mutation=NO_MUTATION` · `physical_qa=NOT_TESTED` · `perk_certification=NOT_CERTIFIED`.
 
-## Exact source coefficients
+> O ✅ cobre exclusivamente a documentação estática SHA-exata deste objeto. Não homologa hook mutador, execução no pack, configuração efetiva, universo integral do provider nem QA físico.
 
-- `baseSpellPower = 12`
-- `spellPowerPerLevel = 12`
-- `baseManaCost = 60`
-- `manaCostPerLevel = 20`
-- `castTime = 50 ticks / 2.5 s`
-- job budget: **32 harvest actions per tick**
+## 1. Identidade e proveniência
 
-Search range:
+| Campo | Valor verificado |
+|---|---|
+| Provider | Apprentice's Codex |
+| Mod ID | `apprenticecodex` |
+| Registry ID | `apprenticecodex:harvest_moon` |
+| Host | Iron's Spells 'n Spellbooks (`AbstractSpell`) |
+| Interfaces | N/A — não declara interface adicional; o coletor e o job pertencem à raiz |
+| Escola | `SchoolRegistry.NATURE_RESOURCE` (Nature) |
+| Raridade mínima declarada | `UNCOMMON` |
+| Níveis declarados | 1-4 (`setMaxLevel(4)`) |
+| Tipo de cast | `LONG` |
+| Cooldown declarado | `20.0 s` |
+| Recurso | Mana do Iron's (`baseSpellPower=12`, `spellPowerPerLevel=12`, `baseManaCost=60`, `manaCostPerLevel=20`, `castTime=50`) |
+| JAR exato | `apprentice_codex-1.0.1.1-mc1.21.1.jar` |
+| SHA-256 do JAR | `9C5244E75DBCA95BDAF48A85F0C189F8456149D1220BAD5FF339A86BCE04AC86` |
+| SHA-1 do JAR | `A3F9C73EBD77D15B7E77AE14F4D0F695FEC3B7CF` |
+| Ambiente | Minecraft 1.21.1 · NeoForge · Java 21 |
+| Classe de implementação | `jp.aquafactory.apprenticecodex.spell.harvestmoon.HarvestMoon` |
+| Auxiliares da mesma raiz | `HarvestMoonTargetCollector`, `HarvestMoonAction`, `HarvestMoonJob`, `HarvestMoonJobManager`, `CraftsmansDelight` |
+| Evidência compartilhada | [`EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md`](../EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md) |
 
-`8 * spellPower / 10`
+As versões 0.9.7.1 e 1.0.1 permanecem como histórico; nenhum valor foi reaproveitado sem confirmação no artefato físico 1.0.1.1. Os coeficientes abaixo são valores declarados/constantes lidos no JAR 1.0.1.1; mana, cooldown, spell power, nível, raridade e escola efetivos são produzidos por `AbstractSpell`/`SpellConfigManager`, atributos, Curios e eventos do host e permanecem **NÃO VERIFICADOS**. Chaves de `DamageMultiplierKey` têm default declarado `1.0` e faixa `[0.1,10.0]` em `DamageMultiplierServerConfig`; o valor instalado não foi lido. `ApprenticeCodexServerConfig.savedAbsoluteTickClampMaxTicks=6000` é config separada do servidor, não duração desta magia. Nenhum ID numérico de registry foi inferido.
 
-The executable cast floors this range to an integer of at least 1 block before collecting targets.
+## 2. Localizadores para o Codex
 
-## Target collection
+| Elemento | Localizador |
+|---|---|
+| Registro | `SpellRegistry.reg("harvest_moon", HarvestMoon::new)` |
+| Config | `UNCOMMON`, nível 4, cooldown `20.0`, `NATURE_RESOURCE`, `LONG` |
+| Coeficientes | <init>: `12/12/60/20/50` |
+| Alcance | `8*power/10`, com piso inteiro `1` no cast |
+| Orçamento | `32` ações/tick no `HarvestMoonJob` |
+| Ovelhas | AABB `x±range`, `y-1..y+4`, `z±range`, somente com `CraftsmansDelight` equipado |
 
-The provider collects mature harvestable targets around the caster using a bounded cuboid:
+Bytecode: `javap -classpath <JAR 1.0.1.1> -p -s -c`: `scratch/nature12_evidence/javap1011_nature12.txt` (142 classes, 3.126.814 bytes, EXIT=0, SHA-256 `BF1979643C026938E8CFDA7024D93631AAFA49B95BD08F850174E636BB99AAE9`). Decompilação de apoio: `scratch/nature12_sources.txt` (84 fontes Vineflower 1.12.0, 780.048 bytes, SHA-256 `E4CE3A61EEFA6B0278E496826A29D01F8F7B9C12969225FCFF2584BD77021EC9`) e `scratch/nature12_extract.txt` (3.547 linhas, 178.162 bytes, SHA-256 `19685AA5A128C22204DCCCC49BAAB6F6B77771E494110603498C15E0C1D1A251`). Os IDs textuais foram confirmados como `reg(...)` em `SpellRegistry.java` do artefato 1.0.1.1; números de registry não foram inferidos. Constantes e fórmulas decisivas foram confrontadas com o bytecode; em divergência, o bytecode prevalece.
 
-- X/Z: `origin ± range`;
-- Y: from one block below the player through three blocks above;
-- out-of-world positions are skipped;
-- already-visited positions are deduplicated;
-- blocks in the provider `HARVEST_MOON_DENYLIST` are excluded.
+## 3. Casting / execução
 
-The collector has provider-specific handling for mature vanilla crops, Nether Wart, Sweet Berry Bushes, Comfort Berry Bushes, attached melons/pumpkins, root-preserving columns such as sugar cane/cactus/bamboo, chorus clusters and supported generic age-based crops. Actions are sorted nearest-first before the job starts.
+1. `onCast` calcula `max(1, floor(8*power/10))` e chama `HarvestMoonTargetCollector.collect(...)`.
+2. Com `CraftsmansDelight` equipado, ovelhas na AABB delimitada também entram na fila de tosquia.
+3. Se houver ações, um `HarvestMoonJob` é submetido com cópia da ferramenta da mão principal e orçamento `32`.
+4. O job processa ovelhas e ações até esgotar o orçamento; a conclusão ocorre quando ambas as filas esvaziam ou o iniciador deixa de ser válido.
 
-## Bounded harvesting job
+## 4. Targeting / geometria
 
-On a successful server cast by a real `ServerPlayer`, the spell freezes a copy of the caster's current main-hand stack and submits the collected actions to `HarvestMoonJobManager`/`HarvestMoonJob` with a fixed **32-block/action budget per tick**.
+| Propriedade | Valor e consumidor |
+|---|---|
+| Alvo | cultivos maduros, blocos colhíveis e ovelhas tosquiáveis na caixa limitada |
+| Filtro | `HARVEST_MOON_DENYLIST`, dedupe de posição, limites de mundo e regras de `HarvestMoonAction` |
+| Área | X/Z `origin±range`; Y `origin.y-1..origin.y+3` para blocos; AABB separada para ovelhas |
+| Dano / tipo de dano | `N/A` — colheita e tosquia, não dano |
+| Tempo | `castTime=50`; `CastType.LONG`; job em até `32` ações por tick |
+| Persistência | job em memória; itens coletados são movidos para a posição do iniciador |
 
-That copied tool context is intentional: later job ticks do not silently adopt a different main-hand item after the cast.
+## 5. Resultado
 
-The spell is therefore one cast followed by provider-owned bounded follow-up work. Individual harvested blocks/crops are not separate casts or separate progression-authority events.
+- Ocupa o nicho de colheita em lote com orçamento por tick e suporte opcional à tosquia.
+- A execução pertence ao job; a raiz apenas coleta alvos e submete o trabalho.
+- Sem dano, cura direta ou área permanente (`N/A` com justificativa: job de colheita).
 
-## What it does
+## 6. Scaling e caps
 
-Provider semantics are mass harvesting rather than destructive area clearing. Mature plants are processed through specialized actions intended to preserve roots/stems or normal harvesting behavior where applicable.
+| Parâmetro | Fôrmula literal | Unidade / ownership |
+|---|---|---|
+| Spell power | `12 + 12*(level-1)` declarado; efetivo **NÃO VERIFICADO** | declarado no JAR 1.0.1.1; consumo verificado, efetivo **NÃO VERIFICADO** |
+| Alcance | `8*power/10`, com `max(1, floor(...))` no consumidor do cast | declarado no JAR 1.0.1.1; consumo verificado, efetivo **NÃO VERIFICADO** |
+| Orçamento | `32` ações/tick no job (piso `max(1,32)` no construtor) | declarado no JAR 1.0.1.1; consumo verificado, efetivo **NÃO VERIFICADO** |
+| Mana / cooldown | `60 + 20*(level-1)` e `20.0 s` declarados; efetivos **NÃO VERIFICADOS** | declarado no JAR 1.0.1.1; consumo verificado, efetivo **NÃO VERIFICADO** |
+| Bônus de Craftsmans Delight | apenas mobilidade de cast; bônus de quebra/processamento desativados (`false`) | declarado no JAR 1.0.1.1; consumo verificado, efetivo **NÃO VERIFICADO** |
 
-## World safety / integration boundary
+## 7. Possibilidades de perks
 
-Harvest Moon is a provider-owned world-processing mechanic. Black Arcana must not reuse its collector/job as a bypass around Black Arcana `WorldEffectPolicy`, nor re-harvest the same targets after observing the provider cast.
+- **A - atributo nativo:** parâmetros respondem a `getSpellPower`, nível e config declarados pelo host; valores efetivos dependem do ambiente instalado.
+- **B - callback verificado:** os métodos citados são call sites internos da raiz/auxiliares, não hook externo de mutação homologado.
+- **C - adapter condicionado:** qualquer mudança de dano, geometria, custo ou agendamento exigiria substituir a raiz/auxiliares com risco de duplicar efeitos. **CONDICIONADO**.
+- **D - sem hook demonstrado:** nenhuma API segura de mutação por perk foi demonstrada neste recorte. **NO_MUTATION** / fail-closed.
 
-Any future RPG/Mastery integration must collapse the entire submitted harvest job back to the single causal Harvest Moon cast unless a separate provider contract explicitly exposes a safer discrete milestone.
+- `mutating_hook = NOT_VERIFIED`; `mutation = NO_MUTATION` (fail-closed).
 
-## Confidence
+## 8. Causalidade
 
-`SOURCE-PINNED CAST + TARGET COLLECTOR + JOB BUDGET / DATAPACK DENYLIST CONTENT + FULL MODPACK HARVEST COMPAT RUNTIME QA PENDING`
+`cast calcula alcance → coletor enumera blocos e ovelhas elegíveis → job submetido com ferramenta copiada → job processa até 32 ações/tick → drops movidos ao iniciador`.
 
-## Localizadores para Codex — source exato
+## 9. Concepção de nova magia
 
-- **Registry + identidade:** `apprenticecodex:harvest_moon` → `SpellRegistry.reg("harvest_moon", HarvestMoon::new)` no source 0.9.7.1.
-- **Classe Java verificável:** [`jp.aquafactory.apprenticecodex.spell.harvestmoon.HarvestMoon`](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/harvestmoon/HarvestMoon.java) (`hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e`).
-- **Leitura para perks:** consultar os coeficientes, fórmulas, condições de alvo e relações causa→efeito já registrados nesta ficha; rastrear métodos da classe e classes auxiliares antes de afirmar que qualquer área, alvo, número de entidades ou duração é modificável externamente.
-- **Contrato:** host Iron's controla casting e mana; Apprentice's Codex controla o efeito; RPG Skill Tree controla perks/Mastery/gates; Black Arcana só integra via boundary real, sem segunda liquidação de custo/efeito. Sem hook comprovado para a mutação: **⚠️ condicionado/fail-closed**.
-- **Pendências:** classificar hooks com signature e validar entidades/efeitos secundários, QA no JAR físico e Survival. O link é prova de localização estática, não de interoperabilidade implementada.
+Assinatura ocupada: colheita lunar em lote com varredura limitada, orçamento por tick e tosquia condicionada a Craftsmans Delight. Nenhuma implementação foi realizada.
 
-## Engenharia causal aprofundada — mundo, channel e defesa (2026-10-14)
+## 10. Verificação e pendências
 
-**ID causal:** `apprenticecodex:harvest_moon` — uma magia Iron's-native; ticks/jobs/entidades/impactos são efeitos-filhos, nunca um novo cast.
+- ✅ identidade/hash, `UNCOMMON/4/20.0`, `NATURE_RESOURCE`, `LONG`, `12/12/60/20/50`, alcance `8*power/10`, piso `1`, orçamento `32`, caixa Y `origin.y-1..origin.y+3` e AABB de ovelhas com Craftsmans Delight confirmados no artefato 1.0.1.1.
+- ✅ registry ID textual confirmado em `SpellRegistry.java`; IDs numéricos não inferidos.
+- ⚠️ multiplicador instalado, mana/cooldown/poder/nível/raridade efetivos e comportamento em execução permanecem `NÃO VERIFICADOS`.
+- ⚠️ `physical_qa=NOT_TESTED`: sem Survival, cast real, PvP, servidor dedicado ou reload.
+- ⚠️ Universo integral do provider não encerrado; o recorte SHA-exato cobre apenas as doze raízes Nature com ficha neste lote. Homologação integral permanece `NOT_CERTIFIED`.
 
-**Source pin:** [HarvestMoon.java](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/harvestmoon/HarvestMoon.java); [HarvestMoonJob.java](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/harvestmoon/HarvestMoonJob.java); [HarvestMoonJobManager.java](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/harvestmoon/HarvestMoonJobManager.java); [HarvestMoonAction.java](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/harvestmoon/HarvestMoonAction.java); [HarvestMoonTargetCollector.java](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/harvestmoon/HarvestMoonTargetCollector.java).
+## Localizadores para Codex - resumo operacional
 
-**Cadeia verificada em source:** HarvestMoon.onCast em ServerPlayer coleta ações, copia mainhand e agenda HarvestMoonJob com BLOCK_BUDGET_PER_TICK = 32. HarvestMoonJob.tick encerra quando starter morre/sai de nível e remove ações até o orçamento por job; manager percorre a lista por ServerLevel (WeakHashMap) em LevelTickEvent.Post e não apresenta cap global de jobs nesse método. TargetCollector e HarvestMoonAction aplicam a denylist HARVEST_MOON_DENYLIST e ações específicas de colheita/drops.
+Assinatura ocupada: colheita lunar em lote com varredura limitada, orçamento por tick e tosquia condicionada a Craftsmans Delight. Nenhuma implementação foi realizada.
 
-**QA prioritário (não executado):** Muitos jobs em paralelo, chunks descarregados, claims/plantas modded, drops duplicados e interrupção/crash: job em memória não é durável.
-
-**Boundary:** mana/casting Iron's e efeitos Apprentice's; nenhuma segunda liquidação/XP/Mastery por Black Arcana; contrato RPG sem hook comprovado: ⛔ fail-closed. ⚠️ Sem prova de bytecode do JAR instalado, config nem QA físico.
+- Artefato exato: `apprentice_codex-1.0.1.1-mc1.21.1.jar`, SHA-256 `9C5244E75DBCA95BDAF48A85F0C189F8456149D1220BAD5FF339A86BCE04AC86`.
+- Consultar [`EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md`](../EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md).
