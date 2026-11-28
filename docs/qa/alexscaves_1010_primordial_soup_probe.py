@@ -165,6 +165,71 @@ def inspect_goal(z,roster,jar,javap):
     require(observed==set(GOAL_CODES),"goal Code pins not observed")
     return {"classes":classes,"direct_provider_callee_candidates":direct_calls}
 
+
+TREE=P+"entity/item/FallingTreeBlockEntity"
+TREE_SHA="ea3084767f956134c6ec501d3af2b73bbba4d60b7472db74c8529a970762438a"
+TREE_DIRECTION_SHA="075c7c657923aeb9fb0d2598b250dfa3c085c85fa03f1cb764698fb97dcf4c9c"
+TAG=P+"misc/ACTagRegistry"
+TREE_TAGS={"RELICHEIRUS_KNOCKABLE_LOGS","RELICHEIRUS_KNOCKABLE_LEAVES","UNMOVEABLE"}
+
+def inspect_tree(z,roster,jar,javap):
+    import re
+    entries=set(roster);classes={};cursor=TREE
+    while cursor+".class" in entries:
+        require(len(classes)<8 and cursor not in classes,"tree lineage budget")
+        raw=z.read(cursor+".class");rd=ClassReader(raw)
+        require(rd.name==cursor and rd.major==65,"tree owner identity")
+        if cursor==TREE:require(digest(raw)==TREE_SHA,"tree class pin")
+        parsed=disassemble(jar,javap,cursor)
+        keys={(d["name"],d["descriptor"]) for d in rd.methods if "code_sha256" in d}
+        require(len(keys)<=160 and keys<=set(parsed),"tree executable roster")
+        records=[goal_record(rd,k,parsed[k]) for k in sorted(keys)]
+        if cursor==TREE:
+            require(any(m["name"]=="setFallDirection" and m["descriptor"]=="(Lnet/minecraft/core/Direction;)V" and m["code_sha256"]==TREE_DIRECTION_SHA for m in records),"tree direction Code pin")
+        classes[cursor]={"class_sha256":digest(raw),"parent":rd.parent,"fields":rd.fields,
+                         "declarations":rd.methods,"methods":records}
+        cursor=rd.parent
+    require(TREE in classes and sum(len(v["methods"]) for v in classes.values())<=220,"tree total method budget")
+    # Census of typed references to tree lineage, not proof of virtual dispatch.
+    candidates=[]
+    for path in roster:
+        rd=ClassReader(z.read(path))
+        refs=[]
+        for i,v in enumerate(rd.pool):
+            if not v or v[0] not in (9,10,11):continue
+            member=rd.resolve(i)
+            if isinstance(member,list) and len(member)==3 and member[1] in classes:
+                refs.append(member)
+        if refs:candidates.append({"owner":rd.name,"refs":refs})
+    require(len(candidates)<=180,"tree references budget")
+    raw=z.read(TAG+".class");rd=ClassReader(raw)
+    require(rd.name==TAG,"tag owner")
+    body=disassemble(jar,javap,TAG)[("<clinit>","()V")];offsets=sorted(body);tags={}
+    for at,(op,arg,_) in sorted(body.items()):
+        m=re.match(r"#(\d+)(?:\s|,|$)",arg)
+        if not m or op!="putstatic":continue
+        v=rd.resolve(int(m[1]))
+        if not isinstance(v,list) or len(v)!=3 or v[0]!=9 or v[1]!=TAG or v[2][1] not in TREE_TAGS:continue
+        key=v[2][1];require(key not in tags,"duplicate tag write")
+        pos=offsets.index(at);window=[]
+        for o in offsets[max(0,pos-8):pos+1]:
+            op2,arg2,sym2=body[o]
+            m2=re.match(r"#(\d+)(?:\s|,|$)",arg2)
+            window.append({"offset":o,"opcode":op2,"symbol":sym2,"operand":arg2,
+                           "constant":rd.resolve(int(m2[1])) if m2 else None})
+        tags[key]={"offset":at,"window":window}
+    require(set(tags)==TREE_TAGS,"all tag writes")
+    resources={}
+    names={x["constant"].split(":")[-1] for v in tags.values() for x in v["window"]
+           if isinstance(x["constant"],str) and x["opcode"] in ("ldc","ldc_w")}
+    for path in sorted(z.namelist()):
+        if path.startswith("data/") and path.endswith(".json") and path.rsplit("/",1)[-1][:-5] in names:
+            raw=z.read(path);require(len(raw)<=1_000_000,"tree tag resource size")
+            resources[path]={"sha256":digest(raw),"data":json.loads(raw)}
+    require(len(resources)<=100,"tree tag resource budget")
+    return {"classes":classes,"external_parent":cursor,"typed_reference_candidates":candidates,
+            "tag_class_sha256":digest(z.read(TAG+".class")),"tag_writes":tags,"resources":resources}
+
 def refs_json(value, path=()):
     if isinstance(value, dict):
         for k, v in sorted(value.items()):
@@ -246,7 +311,8 @@ def inspect(jar, javap):
         require(len(resources) <= 100, "resource hit budget")
         timer=timer_census(z,roster,jar,javap)
         goal=inspect_goal(z,roster,jar,javap)
-        return {"schema": 4, "goal_state":goal, "timer_census": timer, "food_class_sha256": class_hashes[FOODS], "artifact": {"sha1": SHA1, "sha256": SHA256, "size_bytes": SIZE},
+        tree=inspect_tree(z,roster,jar,javap)
+        return {"schema": 5, "tree_state":tree, "goal_state":goal, "timer_census": timer, "food_class_sha256": class_hashes[FOODS], "artifact": {"sha1": SHA1, "sha256": SHA256, "size_bytes": SIZE},
                 "class_roster_sha256": ROSTER_SHA, "callback_declarations": declarations,
                 "methods": projected, "data_json_count": len(data_paths),
                 "resources": resources, "limits": LIMITS}
@@ -287,4 +353,9 @@ if __name__ == "__main__":
             for method in row["methods"]:
                 print("GOAL_METHOD",json.dumps({"owner":owner,**method},sort_keys=True))
         print("GOAL_DIRECT_CALLS",json.dumps(result["goal_state"]["direct_provider_callee_candidates"],sort_keys=True))
+        for owner,row in result["tree_state"]["classes"].items():
+            print("TREE_OWNER",owner,row["class_sha256"],"PARENT",row["parent"],"METHODS",len(row["methods"]))
+            for method in row["methods"]:
+                print("TREE_METHOD",json.dumps({"owner":owner,**method},sort_keys=True))
+        print("TREE_BOUNDARIES",json.dumps({k:v for k,v in result["tree_state"].items() if k!="classes"},sort_keys=True))
         print("DISCOVERY_ONLY NO_MUTATION NO_PHYSICAL_QA")
