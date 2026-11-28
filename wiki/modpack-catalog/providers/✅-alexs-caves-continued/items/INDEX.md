@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 52/81.**
+**Fichas catalogadas (somente fichas detectadas): 56/81.**
 
-**Barra das fichas catalogadas:** `████████████░░░░░░░░ 64.2%`
+**Barra das fichas catalogadas:** `█████████████░░░░░░░ 69.1%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 52/81.**
+**Homologadas para perks (somente fichas detectadas): 56/81.**
 
-**Barra dos contratos técnicos estáticos:** `████████████░░░░░░░░ 64.2%`
+**Barra dos contratos técnicos estáticos:** `█████████████░░░░░░░ 69.1%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -57,18 +57,18 @@
 | ✅ | Hood Of Darkness | [ficha/hood-of-darkness.md](hood-of-darkness.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Hot Chocolate Bottle | [ficha/hot-chocolate-bottle.md](hot-chocolate-bottle.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ink Bomb | [ficha/ink-bomb.md](ink-bomb.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Jelly Bean | [ficha/jelly-bean.md](jelly-bean.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Jelly Bean | [ficha/jelly-bean.md](jelly-bean.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Lanternfish Bucket | [ficha/lanternfish-bucket.md](lanternfish-bucket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Licowitch Radiant Essence | [ficha/licowitch-radiant-essence.md](licowitch-radiant-essence.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Marine Snow | [ficha/marine-snow.md](marine-snow.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Moth Dust | [ficha/moth-dust.md](moth-dust.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Marine Snow | [ficha/marine-snow.md](marine-snow.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Moth Dust | [ficha/moth-dust.md](moth-dust.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Pewen Boat | [ficha/pewen-boat.md](pewen-boat.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Pewen Chest Boat | [ficha/pewen-chest-boat.md](pewen-chest-boat.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Primordial Helmet | [ficha/primordial-helmet.md](primordial-helmet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Primordial Pants | [ficha/primordial-pants.md](primordial-pants.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Primordial Soup | [ficha/primordial-soup.md](primordial-soup.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Primordial Tunic | [ficha/primordial-tunic.md](primordial-tunic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Purple Soda Bottle Rocket | [ficha/purple-soda-bottle-rocket.md](purple-soda-bottle-rocket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Purple Soda Bottle Rocket | [ficha/purple-soda-bottle-rocket.md](purple-soda-bottle-rocket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Purple Soda Bottle | [ficha/purple-soda-bottle.md](purple-soda-bottle.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Quarry Smasher | [ficha/quarry-smasher.md](quarry-smasher.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Radgill Bucket | [ficha/radgill-bucket.md](radgill-bucket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |

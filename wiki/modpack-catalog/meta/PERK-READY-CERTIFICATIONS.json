@@ -15882,6 +15882,187 @@
           "reason": "Publisher and NeoForge 21.1.250 schema3 deterministic replays run 46084971784 job 140792307398 report SHA 260ddba557d586e16514c629a423f9e29d92e5ca7aacee7662f67a262818f638 2033103 bytes; consolidated CI pending."
         }
       }
+    },
+    "✅-alexs-caves-continued/items/jelly-bean.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Consumível com efeitos parametrizados pelos componentes da stack e produtores observados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/jelly-bean.md",
+          "reason": "Exact registry item and factory, publisher class hashes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/jelly-bean.md",
+          "reason": "Own 16-tick consumption and variable potion/custom effects, instant and non-instant settlement paths."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/jelly-bean.md",
+          "reason": "Stack 16; nominal nutrition 1/m0.05 without own FoodData settlement; duration/amplifier from individual effects."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/jelly-bean.md",
+          "reason": "LivingEntity consumer, no remote target, projectile or own AOE."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/jelly-bean.md",
+          "reason": "Shrink 1 for Player unless instabuild; no own non-Player debit; Gummy Bear producer and resources."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/jelly-bean.md",
+          "reason": "POTION_CONTENTS, effect dispatch, consumer attribution and producer persistence; NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/jelly-bean.md",
+          "reason": "Replay 46085223794/job 140793111170 SHA 9c678d559a86e6120c609f014e743b03c93a54c0a15c8c62b73c887af557de52; main #1240 attribution preserved. Consolidated CI and merge pending."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/items/marine-snow.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Native block use, growth, conditional duplication and mussel increment; no world mutation authorization.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/marine-snow.md",
+          "reason": "Exact item registry/factory, class, resources."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/marine-snow.md",
+          "reason": "20 coral growth transitions, 25 duplication entries, MUSSELS increment below 5."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/marine-snow.md",
+          "reason": "50% duplication attempt; stack nominal 64; prototype alias; no own damage, duration or cooldown."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/marine-snow.md",
+          "reason": "Clicked block, water at clicked/adjacent positions, contextual upstream reach."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/marine-snow.md",
+          "reason": "One unit outside creative even if no drop; sea pig digestion/loot and crafting resources."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/marine-snow.md",
+          "reason": "Shared maps, wall fan bindings, snapshot and insertion boundaries; WORLD_SAFETY_BLOCKED, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/marine-snow.md",
+          "reason": "Replay 46097382884/job 140831762990 SHA a4f4c8c6502978237ca647cc6c4dd7557e3c6879b9ee81343258fa74c7cfe883. Consolidated CI and merge pending."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/items/moth-dust.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Native charge/release targeting and aggression memory requests, not a guarantee of attack or fixed AI lifetime.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/moth-dust.md",
+          "reason": "Exact registry, item class, six methods, tag and resources."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/moth-dust.md",
+          "reason": "Independent target change and last-hurt writes; target event cancelable/redirectable."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/moth-dust.md",
+          "reason": "t=elapsed/20, range 5*min(1,(t²+2t)/3), AABB ±32, max use 72000 ticks, nominal stack 64, no own effect timer."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/moth-dust.md",
+          "reason": "COLLIDER/NONE raycast, margin 0, LivingEntity hit, eligible Mob tag and alliance/vehicle filters."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/moth-dust.md",
+          "reason": "Shrink 1 outside creative even MISS, non-Player exit; stop-use gate and acquisition resources."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/moth-dust.md",
+          "reason": "Target and memory authority of mob AI; no own persisted effect or Mastery receipt, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/moth-dust.md",
+          "reason": "Replay 46198711341/job 141145728595 SHA dae355d30287e59c28645064f0042b76fa48a39dc4515019b1b45aae81a36850. Consolidated CI and merge pending."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/items/purple-soda-bottle-rocket.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "artifact_size_bytes": 75279314,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático individual delimitado ao uso, lançamento e propulsão do item e à detonação condicional da entidade no publisher 1.0.10/engine distribuída 21.1.250; sem certificar listeners, blocos externos, runtime, hook ou QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/purple-soda-bottle-rocket.md",
+          "reason": "Registro item purple_soda_bottle_rocket, factory $191, entidade soda_bottle_rocket factory $81 e hashes dos classfiles e corpos no publisher 1.0.10."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/purple-soda-bottle-rocket.md",
+          "reason": "Uso em bloco e durante voo, estado sincronizado, propulsão, tick, deflexão, detonação, efeitos visuais distintos do dano e callbacks de mundo da engine distribuída."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/purple-soda-bottle-rocket.md",
+          "reason": "Stack nominal 64, lifetime 18–31, dimensão 0.5×0.5, boost v'=0.5v+0.85L, dano condicional B=5+2N, raio 5, queda sqrt; N=0 no default."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/purple-soda-bottle-rocket.md",
+          "reason": "Contexto de bloco, attachment a LivingEntity, ProjectileUtil com predicado canHitEntity, raycast COLLIDER/NONE e filtro radial/oclusão de dano."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/purple-soda-bottle-rocket.md",
+          "reason": "Uma solicitação de spawn, débito de uma unidade fora de creative/instabuild sem receipt de inserção; receita 3+1 para três, sem mana/cooldown próprio."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/purple-soda-bottle-rocket.md",
+          "reason": "Owner UUID versus attachment ID, evento de impacto e deflexão, perda da cópia custom no getter virtual de NBT; boundaries de spawn, hurt e block callbacks; NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/purple-soda-bottle-rocket.md",
+          "reason": "Schema 2 run 46151522451/job 140998990630, dois relatórios SHA-256 69e1d35672bb4fe8cf1646d3ae54e8b2e6b4fdddcae4565bd178f422da6b6d64; engine 21.1.250 reutilizada com hashes e replays; CI da revisão candidata pendente."
+        }
+      }
     }
   },
   "providers": {},
