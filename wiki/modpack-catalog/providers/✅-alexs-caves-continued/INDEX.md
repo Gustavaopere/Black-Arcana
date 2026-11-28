@@ -4,17 +4,17 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 148/184.**
+**Fichas catalogadas (somente fichas detectadas): 162/184.**
 
-**Barra das fichas catalogadas:** `████████████████░░░░ 80.4%`
+**Barra das fichas catalogadas:** `█████████████████░░░ 88.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
 **Fila alfabética:** 🟡 próximo provider a concluir. Não presumir 100% a partir de inventário agregado.
 
-**Homologadas para perks (somente fichas detectadas): 148/184.**
+**Homologadas para perks (somente fichas detectadas): 162/184.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 80.4%`
+**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 88.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -119,8 +119,8 @@
 | ✅ | Cave Book | [items/cave-book.md](items/cave-book.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cave Map | [items/cave-map.md](items/cave-map.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Charred Remnant | [items/charred-remnant.md](items/charred-remnant.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Chocolate Ice Cream Scoop | [items/chocolate-ice-cream-scoop.md](items/chocolate-ice-cream-scoop.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Cinder Brick | [items/cinder-brick.md](items/cinder-brick.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Chocolate Ice Cream Scoop | [items/chocolate-ice-cream-scoop.md](items/chocolate-ice-cream-scoop.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Cinder Brick | [items/cinder-brick.md](items/cinder-brick.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cloak Of Darkness | [items/cloak-of-darkness.md](items/cloak-of-darkness.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Darkened Apple | [items/darkened-apple.md](items/darkened-apple.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Depth Charge | [items/depth-charge.md](items/depth-charge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -138,8 +138,8 @@
 | ✅ | Gingerbread Leggings | [items/gingerbread-leggings.md](items/gingerbread-leggings.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Glow Ink Bomb | [items/glow-ink-bomb.md](items/glow-ink-bomb.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gossamer Worm Bucket | [items/gossamer-worm-bucket.md](items/gossamer-worm-bucket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Green Soylent | [items/green-soylent.md](items/green-soylent.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Guano | [items/guano.md](items/guano.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Green Soylent | [items/green-soylent.md](items/green-soylent.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Guano | [items/guano.md](items/guano.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Hazmat Boots | [items/hazmat-boots.md](items/hazmat-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Hazmat Chestplate | [items/hazmat-chestplate.md](items/hazmat-chestplate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Hazmat Leggings | [items/hazmat-leggings.md](items/hazmat-leggings.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -148,21 +148,21 @@
 | ✅ | Hood Of Darkness | [items/hood-of-darkness.md](items/hood-of-darkness.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Hot Chocolate Bottle | [items/hot-chocolate-bottle.md](items/hot-chocolate-bottle.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ink Bomb | [items/ink-bomb.md](items/ink-bomb.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Jelly Bean | [items/jelly-bean.md](items/jelly-bean.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Jelly Bean | [items/jelly-bean.md](items/jelly-bean.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Lanternfish Bucket | [items/lanternfish-bucket.md](items/lanternfish-bucket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Licowitch Radiant Essence | [items/licowitch-radiant-essence.md](items/licowitch-radiant-essence.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Marine Snow | [items/marine-snow.md](items/marine-snow.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Moth Dust | [items/moth-dust.md](items/moth-dust.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Marine Snow | [items/marine-snow.md](items/marine-snow.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Moth Dust | [items/moth-dust.md](items/moth-dust.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Pewen Boat | [items/pewen-boat.md](items/pewen-boat.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Pewen Chest Boat | [items/pewen-chest-boat.md](items/pewen-chest-boat.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Primordial Helmet | [items/primordial-helmet.md](items/primordial-helmet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Primordial Pants | [items/primordial-pants.md](items/primordial-pants.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Primordial Soup | [items/primordial-soup.md](items/primordial-soup.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Primordial Soup | [items/primordial-soup.md](items/primordial-soup.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Primordial Tunic | [items/primordial-tunic.md](items/primordial-tunic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Purple Soda Bottle Rocket | [items/purple-soda-bottle-rocket.md](items/purple-soda-bottle-rocket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Purple Soda Bottle Rocket | [items/purple-soda-bottle-rocket.md](items/purple-soda-bottle-rocket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Purple Soda Bottle | [items/purple-soda-bottle.md](items/purple-soda-bottle.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Quarry Smasher | [items/quarry-smasher.md](items/quarry-smasher.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Radgill Bucket | [items/radgill-bucket.md](items/radgill-bucket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Quarry Smasher | [items/quarry-smasher.md](items/quarry-smasher.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Radgill Bucket | [items/radgill-bucket.md](items/radgill-bucket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Radiant Essence | [items/radiant-essence.md](items/radiant-essence.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Radrock Uranium Ore | [items/radrock-uranium-ore.md](items/radrock-uranium-ore.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rainbounce Boots | [items/rainbounce-boots.md](items/rainbounce-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -174,10 +174,10 @@
 | ⚠️ | Seething Stew | [items/seething-stew.md](items/seething-stew.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Serene Salad | [items/serene-salad.md](items/serene-salad.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Sharpened Candy Cane | [items/sharpened-candy-cane.md](items/sharpened-candy-cane.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Slam | [items/slam.md](items/slam.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Slam | [items/slam.md](items/slam.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Spelunkie | [items/spelunkie.md](items/spelunkie.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Submarine | [items/submarine.md](items/submarine.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Sweetberry Ice Cream Scoop | [items/sweetberry-ice-cream-scoop.md](items/sweetberry-ice-cream-scoop.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sweetberry Ice Cream Scoop | [items/sweetberry-ice-cream-scoop.md](items/sweetberry-ice-cream-scoop.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Sweetish Fish Blue Bucket | [items/sweetish-fish-blue-bucket.md](items/sweetish-fish-blue-bucket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Sweetish Fish Green Bucket | [items/sweetish-fish-green-bucket.md](items/sweetish-fish-green-bucket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Sweetish Fish Pink Bucket | [items/sweetish-fish-pink-bucket.md](items/sweetish-fish-pink-bucket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -190,7 +190,7 @@
 | ⚠️ | Unrefined Waste | [items/unrefined-waste.md](items/unrefined-waste.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Uranium Shard | [items/uranium-shard.md](items/uranium-shard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Uranium | [items/uranium.md](items/uranium.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Vanilla Ice Cream Scoop | [items/vanilla-ice-cream-scoop.md](items/vanilla-ice-cream-scoop.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Vanilla Ice Cream Scoop | [items/vanilla-ice-cream-scoop.md](items/vanilla-ice-cream-scoop.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Waste Drum | [items/waste-drum.md](items/waste-drum.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Anvil Combination | [systems/anvil-combination.md](systems/anvil-combination.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Armor Material | [systems/armor-material.md](systems/armor-material.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -218,7 +218,7 @@
 | ✅ | Effects | 8/8 (100.0%) | 8 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Enchantments | 51/51 (100.0%) | 51 | [Abrir índice](enchantments/INDEX.md) |
 | ✅ | Equipment | 9/9 (100.0%) | 9 | [Abrir índice](equipment/INDEX.md) |
-| ⚠️ | Items | 45/81 (55.6%) | 45 | [Abrir índice](items/INDEX.md) |
+| ⚠️ | Items | 59/81 (72.8%) | 59 | [Abrir índice](items/INDEX.md) |
 | ✅ | Systems | 16/16 (100.0%) | 16 | [Abrir índice](systems/INDEX.md) |
 
 ## Critério do ✅

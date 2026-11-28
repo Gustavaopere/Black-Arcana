@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 54/84.**
+**Fichas catalogadas (somente fichas detectadas): 79/84.**
 
-**Barra das fichas catalogadas:** `████████████░░░░░░░░ 64.3%`
+**Barra das fichas catalogadas:** `██████████████████░░ 94.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 54/84.**
+**Homologadas para perks (somente fichas detectadas): 79/84.**
 
-**Barra dos contratos técnicos estáticos:** `████████████░░░░░░░░ 64.3%`
+**Barra dos contratos técnicos estáticos:** `██████████████████░░ 94.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -79,31 +79,31 @@
 | ⚠️ | Sense Evil | [holy/sense-evil.md](holy/sense-evil.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Unite Luna | [holy/unite-luna.md](holy/unite-luna.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Wizardlamp | [holy/wizardlamp.md](holy/wizardlamp.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Frost Rune | [ice/frost-rune.md](ice/frost-rune.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Inscribe Ice | [ice/inscribe-ice.md](ice/inscribe-ice.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Totem Of Permafrost | [ice/totem-of-permafrost.md](ice/totem-of-permafrost.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Breaching Enemy | [lightning/breaching-enemy.md](lightning/breaching-enemy.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Bullet Stream | [lightning/bullet-stream.md](lightning/bullet-stream.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Commence Fire | [lightning/commence-fire.md](lightning/commence-fire.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Dual Acrobat | [lightning/dual-acrobat.md](lightning/dual-acrobat.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Field Overseer | [lightning/field-overseer.md](lightning/field-overseer.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Fly Swatter | [lightning/fly-swatter.md](lightning/fly-swatter.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Quick Arms | [lightning/quick-arms.md](lightning/quick-arms.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Shiden | [lightning/shiden.md](lightning/shiden.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Shock | [lightning/shock.md](lightning/shock.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Sky Edge | [lightning/sky-edge.md](lightning/sky-edge.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Compound Phial | [nature/compound-phial.md](nature/compound-phial.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Earth Forge | [nature/earth-forge.md](nature/earth-forge.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Extract | [nature/extract.md](nature/extract.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Graced Rain | [nature/graced-rain.md](nature/graced-rain.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Grind Runner | [nature/grind-runner.md](nature/grind-runner.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Harvest Moon | [nature/harvest-moon.md](nature/harvest-moon.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Healing Bloom | [nature/healing-bloom.md](nature/healing-bloom.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Heavenly Fist | [nature/heavenly-fist.md](nature/heavenly-fist.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Terra Resonance | [nature/terra-resonance.md](nature/terra-resonance.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Tiny Lumberjack | [nature/tiny-lumberjack.md](nature/tiny-lumberjack.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Treasure Divination | [nature/treasure-divination.md](nature/treasure-divination.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | World Flatter | [nature/world-flatter.md](nature/world-flatter.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Frost Rune | [ice/frost-rune.md](ice/frost-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Inscribe Ice | [ice/inscribe-ice.md](ice/inscribe-ice.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Totem Of Permafrost | [ice/totem-of-permafrost.md](ice/totem-of-permafrost.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Breaching Enemy | [lightning/breaching-enemy.md](lightning/breaching-enemy.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Bullet Stream | [lightning/bullet-stream.md](lightning/bullet-stream.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Commence Fire | [lightning/commence-fire.md](lightning/commence-fire.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Dual Acrobat | [lightning/dual-acrobat.md](lightning/dual-acrobat.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Field Overseer | [lightning/field-overseer.md](lightning/field-overseer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Fly Swatter | [lightning/fly-swatter.md](lightning/fly-swatter.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Quick Arms | [lightning/quick-arms.md](lightning/quick-arms.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Shiden | [lightning/shiden.md](lightning/shiden.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Shock | [lightning/shock.md](lightning/shock.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sky Edge | [lightning/sky-edge.md](lightning/sky-edge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Compound Phial | [nature/compound-phial.md](nature/compound-phial.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Earth Forge | [nature/earth-forge.md](nature/earth-forge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Extract | [nature/extract.md](nature/extract.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Graced Rain | [nature/graced-rain.md](nature/graced-rain.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Grind Runner | [nature/grind-runner.md](nature/grind-runner.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Harvest Moon | [nature/harvest-moon.md](nature/harvest-moon.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Healing Bloom | [nature/healing-bloom.md](nature/healing-bloom.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Heavenly Fist | [nature/heavenly-fist.md](nature/heavenly-fist.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Terra Resonance | [nature/terra-resonance.md](nature/terra-resonance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Tiny Lumberjack | [nature/tiny-lumberjack.md](nature/tiny-lumberjack.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Treasure Divination | [nature/treasure-divination.md](nature/treasure-divination.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | World Flatter | [nature/world-flatter.md](nature/world-flatter.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
@@ -115,9 +115,9 @@
 | ✅ | Evocation | 17/17 (100.0%) | 17 | [Abrir índice](evocation/INDEX.md) |
 | ✅ | Fire | 6/6 (100.0%) | 6 | [Abrir índice](fire/INDEX.md) |
 | ⚠️ | Holy | 6/11 (54.5%) | 6 | [Abrir índice](holy/INDEX.md) |
-| ⚠️ | Ice | 0/3 (0.0%) | 0 | [Abrir índice](ice/INDEX.md) |
-| ⚠️ | Lightning | 0/10 (0.0%) | 0 | [Abrir índice](lightning/INDEX.md) |
-| ⚠️ | Nature | 0/12 (0.0%) | 0 | [Abrir índice](nature/INDEX.md) |
+| ✅ | Ice | 3/3 (100.0%) | 3 | [Abrir índice](ice/INDEX.md) |
+| ✅ | Lightning | 10/10 (100.0%) | 10 | [Abrir índice](lightning/INDEX.md) |
+| ✅ | Nature | 12/12 (100.0%) | 12 | [Abrir índice](nature/INDEX.md) |
 
 ## Critério do ✅
 

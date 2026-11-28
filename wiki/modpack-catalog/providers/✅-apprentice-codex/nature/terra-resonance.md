@@ -1,88 +1,109 @@
 # Terra Resonance
 
-- **Provider:** Apprentice's Codex
-- **Registry ID:** `apprenticecodex:terra_resonance`
-- **School:** Nature
-- **Levels:** 1–3
-- **Minimum rarity:** Rare
-- **Cast type:** Long
-- **Cooldown:** 10 s
-- **Resource:** Iron's mana
-- **Source pin:** `hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e`
+**Estado do contrato:** ✅ `COMPLETE_PERK_READY` — `STATIC_TECHNICAL_CATALOG_ONLY` · `SHA_EXACT_BINARY_BEHAVIOR` · `mutating_hook=NOT_VERIFIED` · `mutation=NO_MUTATION` · `physical_qa=NOT_TESTED` · `perk_certification=NOT_CERTIFIED`.
 
-## Exact source coefficients
+> O ✅ cobre exclusivamente a documentação estática SHA-exata deste objeto. Não homologa hook mutador, execução no pack, configuração efetiva, universo integral do provider nem QA físico.
 
-- `baseSpellPower = 12`
-- `spellPowerPerLevel = 8`
-- `baseManaCost = 80`
-- `manaCostPerLevel = 10`
-- `castTime = 30 ticks / 1.5 s`
-- client/server block-target admission range: **8 blocks**
+## 1. Identidade e proveniência
 
-Search cube side length:
+| Campo | Valor verificado |
+|---|---|
+| Provider | Apprentice's Codex |
+| Mod ID | `apprenticecodex` |
+| Registry ID | `apprenticecodex:terra_resonance` |
+| Host | Iron's Spells 'n Spellbooks (`AbstractSpell`) |
+| Interfaces | `IClientBlockHitTargetingSpell` |
+| Escola | `SchoolRegistry.NATURE_RESOURCE` (Nature) |
+| Raridade mínima declarada | `RARE` |
+| Níveis declarados | 1-3 (`setMaxLevel(3)`) |
+| Tipo de cast | `LONG` |
+| Cooldown declarado | `10.0 s` |
+| Recurso | Mana do Iron's (`baseSpellPower=12`, `spellPowerPerLevel=8`, `baseManaCost=80`, `manaCostPerLevel=10`, `castTime=30`) |
+| JAR exato | `apprentice_codex-1.0.1.1-mc1.21.1.jar` |
+| SHA-256 do JAR | `9C5244E75DBCA95BDAF48A85F0C189F8456149D1220BAD5FF339A86BCE04AC86` |
+| SHA-1 do JAR | `A3F9C73EBD77D15B7E77AE14F4D0F695FEC3B7CF` |
+| Ambiente | Minecraft 1.21.1 · NeoForge · Java 21 |
+| Classe de implementação | `jp.aquafactory.apprenticecodex.spell.terraresonance.TerraResonance` |
+| Auxiliares da mesma raiz | `BlockTargetData`, `BlockTargetingHelper`, `TerraResonanceSearch`, `TerraResonanceJobManager`, `Blocks.TERRA_RESONANCE_TARGETS` |
+| Evidência compartilhada | [`EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md`](../EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md) |
 
-`min(36 + round(spellPower), 127)`, then forced odd by adding 1 when the result is even.
+As versões 0.9.7.1 e 1.0.1 permanecem como histórico; nenhum valor foi reaproveitado sem confirmação no artefato físico 1.0.1.1. Os coeficientes abaixo são valores declarados/constantes lidos no JAR 1.0.1.1; mana, cooldown, spell power, nível, raridade e escola efetivos são produzidos por `AbstractSpell`/`SpellConfigManager`, atributos, Curios e eventos do host e permanecem **NÃO VERIFICADOS**. Chaves de `DamageMultiplierKey` têm default declarado `1.0` e faixa `[0.1,10.0]` em `DamageMultiplierServerConfig`; o valor instalado não foi lido. `ApprenticeCodexServerConfig.savedAbsoluteTickClampMaxTicks=6000` é config separada do servidor, não duração desta magia. Nenhum ID numérico de registry foi inferido.
 
-The source explicitly hard-limits the search size to avoid catastrophic performance growth.
+## 2. Localizadores para o Codex
 
-## Server-authoritative target admission
+| Elemento | Localizador |
+|---|---|
+| Registro | `SpellRegistry.reg("terra_resonance", TerraResonance::new)` |
+| Config | `RARE`, nível 3, cooldown `10.0`, `NATURE_RESOURCE`, `LONG` |
+| Coeficientes | <init>: `12/8/80/10/30` |
+| Targeting | `getClientBlockTargetingRange()=8.0`, com validação de distância da AABB do bloco |
+| Tamanho | `min(36+round(power),127)`, normalizado para ímpar |
+| Busca | caixa centrada no bloco com extensão total `range` para dentro da face; `1024` candidatos mais próximos |
 
-Terra Resonance requires a `ServerPlayer` and a validated pending block-hit target. The server verifies that the selected block remains within the 8-block admission range before storing the block position/face in cast data.
+Bytecode: `javap -classpath <JAR 1.0.1.1> -p -s -c`: `scratch/nature12_evidence/javap1011_nature12.txt` (142 classes, 3.126.814 bytes, EXIT=0, SHA-256 `BF1979643C026938E8CFDA7024D93631AAFA49B95BD08F850174E636BB99AAE9`). Decompilação de apoio: `scratch/nature12_sources.txt` (84 fontes Vineflower 1.12.0, 780.048 bytes, SHA-256 `E4CE3A61EEFA6B0278E496826A29D01F8F7B9C12969225FCFF2584BD77021EC9`) e `scratch/nature12_extract.txt` (3.547 linhas, 178.162 bytes, SHA-256 `19685AA5A128C22204DCCCC49BAAB6F6B77771E494110603498C15E0C1D1A251`). Os IDs textuais foram confirmados como `reg(...)` em `SpellRegistry.java` do artefato 1.0.1.1; números de registry não foram inferidos. Constantes e fórmulas decisivas foram confrontadas com o bytecode; em divergência, o bytecode prevalece.
 
-The detailed client hit position can influence presentation, but it cannot move the actual search anchor outside the server-approved range.
+## 3. Casting / execução
 
-## Bounded search scheduler
+1. `checkPreCastConditions` valida bloco e face pendentes dentro de `8.0` e serializa `BlockTargetData`.
+2. `onServerPreCast` e `onCast` iniciam o par de pulsos; `onCast` também inicia a busca no servidor.
+3. `TerraResonanceSearch` percorre chunks carregados e seções não vazias, filtrando `Blocks.TERRA_RESONANCE_TARGETS`.
+4. O job usa orçamento de `40000` blocos/tick em fatias de `4000`; pulsos em `t0` e `t+5`, resultado em `>=t+60`.
 
-The provider starts a pair of visual resonance pulses and submits the search to `TerraResonanceJobManager`.
+## 4. Targeting / geometria
 
-Exact scheduler limits at the pinned source:
+| Propriedade | Valor e consumidor |
+|---|---|
+| Alvo | bloco/face validada e alvos de `TERRA_RESONANCE_TARGETS` na caixa de busca |
+| Filtro | chunks carregados, seções não vazias, tag de alvo e distanceSqr contra o âncora |
+| Área | caixa de lado `range` centrada no bloco, estendida `range-1` para dentro da face; `range` ímpar ≤127 |
+| Dano / tipo de dano | `N/A` na raiz — revelação/ressonância, não dano direto |
+| Tempo | `castTime=30`; `CastType.LONG`; pulsos `t0`/`t+5`, resultado `>=t+60` |
+| Persistência | `BlockTargetData` em cast data; job de busca em memória |
 
-- second pulse delay: **5 ticks**;
-- result delay floor: **60 ticks**;
-- total search block budget per level tick: **40,000 inspected blocks**;
-- per-job slice: **4,000 inspected blocks**;
-- maximum search cube: **127 × 127 × 127**;
-- pulse tracking range: **64 blocks**.
+## 5. Resultado
 
-Multiple searches share the same level-wide budget. Jobs are rotated through a queue and only receive another slice while budget remains. Results are delivered only to an online, alive, non-removed player still in the same level.
+- Ocupa o nicho de sondagem temporária de alvos de terra a partir de uma face escolhida.
+- A busca e os pulsos pertencem ao job/manager; a raiz apenas valida o alvo e inicia o trabalho.
+- Sem dano, cura ou criatura (`N/A` com justificativa: varredura de blocos).
 
-## What it does
+## 6. Scaling e caps
 
-Provider semantics are a through-wall resonance/search utility for configured gem/ore-like targets, returning a found/not-found result and provider-defined highlights after the bounded search completes.
+| Parâmetro | Fôrmula literal | Unidade / ownership |
+|---|---|---|
+| Spell power | `12 + 8*(level-1)` declarado; efetivo **NÃO VERIFICADO** | declarado no JAR 1.0.1.1; consumo verificado, efetivo **NÃO VERIFICADO** |
+| Tamanho da caixa | `min(36+round(power),127)`; par é promovido a ímpar | declarado no JAR 1.0.1.1; consumo verificado, efetivo **NÃO VERIFICADO** |
+| Orçamento | `40000` blocos/tick em fatias de `4000` no job | declarado no JAR 1.0.1.1; consumo verificado, efetivo **NÃO VERIFICADO** |
+| Retenção | `1024` candidatos mais próximos pelo `distanceSqr` | declarado no JAR 1.0.1.1; consumo verificado, efetivo **NÃO VERIFICADO** |
+| Mana / cooldown | `80 + 10*(level-1)` e `10.0 s` declarados; efetivos **NÃO VERIFICADOS** | declarado no JAR 1.0.1.1; consumo verificado, efetivo **NÃO VERIFICADO** |
 
-The search is delayed and budgeted deliberately; it is not an unbounded synchronous world scan.
+## 7. Possibilidades de perks
 
-## Authority / deduplication
+- **A - atributo nativo:** parâmetros respondem a `getSpellPower`, nível e config declarados pelo host; valores efetivos dependem do ambiente instalado.
+- **B - callback verificado:** os métodos citados são call sites internos da raiz/auxiliares, não hook externo de mutação homologado.
+- **C - adapter condicionado:** qualquer mudança de dano, geometria, custo ou agendamento exigiria substituir a raiz/auxiliares com risco de duplicar efeitos. **CONDICIONADO**.
+- **D - sem hook demonstrado:** nenhuma API segura de mutação por perk foi demonstrada neste recorte. **NO_MUTATION** / fail-closed.
 
-Terra Resonance is one provider cast plus one provider-owned bounded search job. Each inspected block and each highlighted target must not be converted into separate cast, mastery or Black Arcana divination events.
+- `mutating_hook = NOT_VERIFIED`; `mutation = NO_MUTATION` (fail-closed).
 
-Black Arcana must not:
+## 8. Causalidade
 
-- launch a second scan after observing this cast;
-- widen the provider's 127-cube cap;
-- bypass its 8-block anchor validation;
-- reinterpret its result packet as authority for Black Arcana world state.
+`pré-cast valida bloco/face → cast dispara pulsos e busca → job varre chunks carregados com orçamento → mantém 1024 alvos mais próximos → resultado após pelo menos 60 ticks`.
 
-This source is a useful positive reference for bounded divination architecture, but Black Arcana-originated scans must still use Black Arcana-owned contracts and budgets.
+## 9. Concepção de nova magia
 
-## Confidence
+Assinatura ocupada: ressonância de terreno com caixa ímpar centrada na face, pulsos duplos e busca orçamentada em chunks carregados. Nenhuma implementação foi realizada.
 
-`SOURCE-PINNED TARGET ADMISSION + SEARCH-SIZE CAP + LEVEL/JOB BUDGETS / EXACT TARGET TAG/CONTENT + FULL MODPACK RUNTIME QA PENDING`
+## 10. Verificação e pendências
 
-## Localizadores para Codex — source exato
+- ✅ identidade/hash, `RARE/3/10.0`, `NATURE_RESOURCE`, `LONG`, `12/8/80/10/30`, targeting `8`, tamanho `min(36+round(power),127)` ímpar, caixa estendida para dentro da face, `1024` alvos, orçamento `40000`/tick em fatias `4000` e janela `t0`/`t+5`/`>=t+60` confirmados no artefato 1.0.1.1.
+- ✅ registry ID textual confirmado em `SpellRegistry.java`; IDs numéricos não inferidos.
+- ⚠️ multiplicador instalado, mana/cooldown/poder/nível/raridade efetivos e comportamento em execução permanecem `NÃO VERIFICADOS`.
+- ⚠️ `physical_qa=NOT_TESTED`: sem Survival, cast real, PvP, servidor dedicado ou reload.
+- ⚠️ Universo integral do provider não encerrado; o recorte SHA-exato cobre apenas as doze raízes Nature com ficha neste lote. Homologação integral permanece `NOT_CERTIFIED`.
 
-- **Registry + identidade:** `apprenticecodex:terra_resonance` → `SpellRegistry.reg("terra_resonance", TerraResonance::new)` no source 0.9.7.1.
-- **Classe Java verificável:** [`jp.aquafactory.apprenticecodex.spell.terraresonance.TerraResonance`](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/terraresonance/TerraResonance.java) (`hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e`).
-- **Leitura para perks:** consultar os coeficientes, fórmulas, condições de alvo e relações causa→efeito já registrados nesta ficha; rastrear métodos da classe e classes auxiliares antes de afirmar que qualquer área, alvo, número de entidades ou duração é modificável externamente.
-- **Contrato:** host Iron's controla casting e mana; Apprentice's Codex controla o efeito; RPG Skill Tree controla perks/Mastery/gates; Black Arcana só integra via boundary real, sem segunda liquidação de custo/efeito. Sem hook comprovado para a mutação: **⚠️ condicionado/fail-closed**.
-- **Pendências:** classificar hooks com signature e validar entidades/efeitos secundários, QA no JAR físico e Survival. O link é prova de localização estática, não de interoperabilidade implementada.
+## Localizadores para Codex - resumo operacional
 
-## Engenharia causal aprofundada — utilidades, persistência e recursos (2026-10-14)
+Assinatura ocupada: ressonância de terreno com caixa ímpar centrada na face, pulsos duplos e busca orçamentada em chunks carregados. Nenhuma implementação foi realizada.
 
-**Registry:** `apprenticecodex:terra_resonance`. **Proveniência source:** `hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e` (versão declarada 0.9.7.1); classes e helpers: [TerraResonance.java](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/terraresonance/TerraResonance.java); [TerraResonanceJobManager.java](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/terraresonance/TerraResonanceJobManager.java); [TerraResonanceSearch.java](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/terraresonance/TerraResonanceSearch.java).
-
-**Cadeia causal no código-fonte:** TerraResonance.checkPreCastConditions recebe BlockTargetData validado por BlockTargetingHelper e ainda revalida alcance ao bloco. onServerPreCast programa um par de pulsos visuais; onCast programa novo par e pesquisa, sem criar cast independente. TerraResonanceJobManager mantém buscas em deque por ServerLevel, processa em LevelTickEvent.Post com orçamento total SEARCH_BLOCK_BUDGET_PER_TICK=40_000 e fatias SEARCH_JOB_SLICE=4_000 para jobs concorrentes; agenda resultado após RESULT_DELAY_TICKS=60. Mapas WeakHashMap em memória não provam persistência de busca/resultado em crash.
-
-**QA prioritário pendente:** Prova de limite agregado em mundo grande, múltiplos players/chunks, target packet falsificado, duplicação de pulsos visual, atraso de resultados/restart, vazamento de busca em desconexão.
-
-**Governança:** o host Iron's controla cast/mana/recast; o addon controla o estado/efeito/custo especializado verificado. Um pulso, dano periódico, bloco, item gerado, job tick, cast visual ou cast derivado não é uma identidade semântica nova nem gatilho de Mastery/XP automático. Black Arcana não reprocessa recursos, eventos, mutação do mundo ou callback dos providers. ⚠️ Source-level não comprova bytecode idêntico/config efetiva/teste físico. ⛔ Nenhum contrato de RPG Skill Tree perks/Mastery homologado: fail-closed.
+- Artefato exato: `apprentice_codex-1.0.1.1-mc1.21.1.jar`, SHA-256 `9C5244E75DBCA95BDAF48A85F0C189F8456149D1220BAD5FF339A86BCE04AC86`.
+- Consultar [`EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md`](../EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md).

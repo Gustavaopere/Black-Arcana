@@ -1,80 +1,109 @@
 # Grind Runner
 
-- **Provider:** Apprentice's Codex
-- **Registry ID:** `apprenticecodex:grind_runner`
-- **School:** Nature
-- **Levels:** 1–3
-- **Minimum rarity:** Rare
-- **Cast type:** Continuous
-- **Cooldown:** 20 s
-- **Resource:** Iron's mana
-- **Source pin:** `hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e`
+**Estado do contrato:** ✅ `COMPLETE_PERK_READY` — `STATIC_TECHNICAL_CATALOG_ONLY` · `SHA_EXACT_BINARY_BEHAVIOR` · `mutating_hook=NOT_VERIFIED` · `mutation=NO_MUTATION` · `physical_qa=NOT_TESTED` · `perk_certification=NOT_CERTIFIED`.
 
-## Exact source coefficients
+> O ✅ cobre exclusivamente a documentação estática SHA-exata deste objeto. Não homologa hook mutador, execução no pack, configuração efetiva, universo integral do provider nem QA físico.
 
-- `baseSpellPower = 100`
-- `spellPowerPerLevel = 50`
-- `baseManaCost = 20`
-- `manaCostPerLevel = 5`
-- `castTime = 100 ticks / 5 s`
-- summon targeting range: **8 blocks**
-- ground search below candidate: **4 blocks**
-- summon drop height: **4 blocks** over **5 ticks**.
+## 1. Identidade e proveniência
 
-Raw combat damage:
+| Campo | Valor verificado |
+|---|---|
+| Provider | Apprentice's Codex |
+| Mod ID | `apprenticecodex` |
+| Registry ID | `apprenticecodex:grind_runner` |
+| Host | Iron's Spells 'n Spellbooks (`AbstractSpell`) |
+| Interfaces | `ICraftsmansDelightAffectedSpell` via `AbstractSummonWeaponSpell<GrindRunnerWheelEntity>` |
+| Escola | `SchoolRegistry.NATURE_RESOURCE` (Nature) |
+| Raridade mínima declarada | `RARE` |
+| Níveis declarados | 1-3 (`setMaxLevel(3)`) |
+| Tipo de cast | `CONTINUOUS` |
+| Cooldown declarado | `20.0 s` |
+| Recurso | Mana do Iron's (`baseSpellPower=100`, `spellPowerPerLevel=50`, `baseManaCost=20`, `manaCostPerLevel=5`, `castTime=100`) |
+| JAR exato | `apprentice_codex-1.0.1.1-mc1.21.1.jar` |
+| SHA-256 do JAR | `9C5244E75DBCA95BDAF48A85F0C189F8456149D1220BAD5FF339A86BCE04AC86` |
+| SHA-1 do JAR | `A3F9C73EBD77D15B7E77AE14F4D0F695FEC3B7CF` |
+| Ambiente | Minecraft 1.21.1 · NeoForge · Java 21 |
+| Classe de implementação | `jp.aquafactory.apprenticecodex.spell.grindrunner.GrindRunner` |
+| Auxiliares da mesma raiz | `GrindRunnerWheelEntity`, `EntityRegistry.GRIND_RUNNER_WHEEL`, `CraftsmansDelight`, `RaycastTools` |
+| Evidência compartilhada | [`EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md`](../EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md) |
 
-`2 * spellPower / 100`
+As versões 0.9.7.1 e 1.0.1 permanecem como histórico; nenhum valor foi reaproveitado sem confirmação no artefato físico 1.0.1.1. Os coeficientes abaixo são valores declarados/constantes lidos no JAR 1.0.1.1; mana, cooldown, spell power, nível, raridade e escola efetivos são produzidos por `AbstractSpell`/`SpellConfigManager`, atributos, Curios e eventos do host e permanecem **NÃO VERIFICADOS**. Chaves de `DamageMultiplierKey` têm default declarado `1.0` e faixa `[0.1,10.0]` em `DamageMultiplierServerConfig`; o valor instalado não foi lido. `ApprenticeCodexServerConfig.savedAbsoluteTickClampMaxTicks=6000` é config separada do servidor, não duração desta magia. Nenhum ID numérico de registry foi inferido.
 
-then multiplied by `DamageMultiplierKey.GRIND_RUNNER`.
+## 2. Localizadores para o Codex
 
-Item processing rate:
+| Elemento | Localizador |
+|---|---|
+| Registro | `SpellRegistry.reg("grind_runner", GrindRunner::new)` |
+| Config | `RARE`, nível 3, cooldown `20.0`, `NATURE_RESOURCE`, `CONTINUOUS` |
+| Coeficientes | <init>: `100/50/20/5/100` |
+| Dano | `2*power/100*GRIND_RUNNER` |
+| Processamento | `8*power/100` itens/s, com bônus opcional de `CraftsmansDelight` |
+| Sustentação | `min(30, castTicks/2)` ticks após a conclusão do cast |
 
-`8 * spellPower / 100 items/s`, then optional Craftsman's Delight process-speed modifier.
+Bytecode: `javap -classpath <JAR 1.0.1.1> -p -s -c`: `scratch/nature12_evidence/javap1011_nature12.txt` (142 classes, 3.126.814 bytes, EXIT=0, SHA-256 `BF1979643C026938E8CFDA7024D93631AAFA49B95BD08F850174E636BB99AAE9`). Decompilação de apoio: `scratch/nature12_sources.txt` (84 fontes Vineflower 1.12.0, 780.048 bytes, SHA-256 `E4CE3A61EEFA6B0278E496826A29D01F8F7B9C12969225FCFF2584BD77021EC9`) e `scratch/nature12_extract.txt` (3.547 linhas, 178.162 bytes, SHA-256 `19685AA5A128C22204DCCCC49BAAB6F6B77771E494110603498C15E0C1D1A251`). Os IDs textuais foram confirmados como `reg(...)` em `SpellRegistry.java` do artefato 1.0.1.1; números de registry não foram inferidos. Constantes e fórmulas decisivas foram confrontadas com o bytecode; em divergência, o bytecode prevalece.
 
-Launch speed:
+## 3. Casting / execução
 
-`0.9 + 0.05 * spellPower / 100`.
+1. `checkPreCastConditions` exige solo válido até 4 blocos abaixo da posição de invocação.
+2. `onCastNoWeapon` cria a roda com dano, velocidade de processamento e velocidade de lançamento `0.9+0.05*power/100`.
+3. `onCastCompleteWithWeapon` calcula `min(30, (castDuration-castDurationRemaining)/2)` ticks de sustentação e libera a arma.
+4. A roda processa itens a cada 10 ticks com orçamento acumulado `max(0, grindItemPerSecond/2)` e ordena itens por distância.
 
-## Placement and release
+## 4. Targeting / geometria
 
-The wheel cannot be summoned without valid ground. Candidate position is derived from target entity hit, block face or maximum look range, then the provider raycasts downward and requires a real collision surface.
+| Propriedade | Valor e consumidor |
+|---|---|
+| Alvo | entidades no caminho da roda e itens processáveis a cada 10 ticks |
+| Filtro | `CombatTools.isValidCombatTarget` para entidades; processamento limitado pelo orçamento da roda |
+| Área | dano encaixado a cada 2 ticks com raio axial `1.1` e raio lateral `0.3` |
+| Dano / tipo de dano | `2*power/100*GRIND_RUNNER`; multiplicador de config declarado |
+| Tempo | `castTime=100`; `CastType.CONTINUOUS`; processamento a cada 10 ticks |
+| Persistência | arma invocada em memória; sem NBT próprio demonstrado na raiz |
 
-On cast completion/cancellation, launch sustain time is derived from actual elapsed channel time:
+## 5. Resultado
 
-`min(30, elapsedCastTicks / 2)`.
+- Ocupa o nicho de roda canalizada que processa itens e causa dano por contato.
+- O processamento e o dano pertencem à entidade; a raiz fornece parâmetros e a sustentação final.
+- Sem cura, criatura persistente ou área permanente (`N/A` com justificativa: arma invocada).
 
-The wheel entity then owns travel, damage and item-processing behavior.
+## 6. Scaling e caps
 
-## Create compatibility
+| Parâmetro | Fôrmula literal | Unidade / ownership |
+|---|---|---|
+| Spell power | `100 + 50*(level-1)` declarado; efetivo **NÃO VERIFICADO** | declarado no JAR 1.0.1.1; consumo verificado, efetivo **NÃO VERIFICADO** |
+| Dano | `2*power/100*GRIND_RUNNER`; instalado **NÃO VERIFICADO** | declarado no JAR 1.0.1.1; consumo verificado, efetivo **NÃO VERIFICADO** |
+| Itens/s | `8*power/100`, opcionalmente amplificado por `CraftsmansDelight.applyProcessSpeedBonus` | declarado no JAR 1.0.1.1; consumo verificado, efetivo **NÃO VERIFICADO** |
+| Velocidade de lançamento | `0.9 + 0.05*power/100` | declarado no JAR 1.0.1.1; consumo verificado, efetivo **NÃO VERIFICADO** |
+| Mana / cooldown | `20 + 5*(level-1)` e `20.0 s` declarados; efetivos **NÃO VERIFICADOS** | declarado no JAR 1.0.1.1; consumo verificado, efetivo **NÃO VERIFICADO** |
 
-Provider guide semantics state that when Create is present, supported item grinding is handled as if processed by Crushing Wheels or a Millstone. That is a provider-native optional compatibility seam and must not be replaced with a second Black Arcana/Create processing pipeline.
+## 7. Possibilidades de perks
 
-## What it does
+- **A - atributo nativo:** parâmetros respondem a `getSpellPower`, nível e config declarados pelo host; valores efetivos dependem do ambiente instalado.
+- **B - callback verificado:** os métodos citados são call sites internos da raiz/auxiliares, não hook externo de mutação homologado.
+- **C - adapter condicionado:** qualquer mudança de dano, geometria, custo ou agendamento exigiria substituir a raiz/auxiliares com risco de duplicar efeitos. **CONDICIONADO**.
+- **D - sem hook demonstrado:** nenhuma API segura de mutação por perk foi demonstrada neste recorte. **NO_MUTATION** / fail-closed.
 
-Summons an arcane wheel to grind entities and supported items, then releases it forward. The launched wheel can also hit the caster according to provider guide semantics.
+- `mutating_hook = NOT_VERIFIED`; `mutation = NO_MUTATION` (fail-closed).
 
-## Deduplication
+## 8. Causalidade
 
-Occupies the **summoned grinder / item processing / released damaging wheel** niche.
+`pré-cast valida solo → cast cria roda com dano/processamento/velocidade → ticks canalizados atualizam mobilidade → conclusão fixa sustentação ≤30 ticks → roda processa itens e aplica dano por contato`.
 
-## Confidence
+## 9. Concepção de nova magia
 
-`SOURCE-PINNED SPELL + SUMMON/GROUND/LAUNCH PARAMETERS / WHEEL PROCESSING + EXACT CREATE RECIPE BRIDGE QA PENDING`
+Assinatura ocupada: roda de moer canalizada com processamento por segundo, sustentação limitada e dano de contato. Nenhuma implementação foi realizada.
 
-## Localizadores para Codex — source exato
+## 10. Verificação e pendências
 
-- **Registry + identidade:** `apprenticecodex:grind_runner` → `SpellRegistry.reg("grind_runner", GrindRunner::new)` no source 0.9.7.1.
-- **Classe Java verificável:** [`jp.aquafactory.apprenticecodex.spell.grindrunner.GrindRunner`](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/grindrunner/GrindRunner.java) (`hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e`).
-- **Leitura para perks:** consultar os coeficientes, fórmulas, condições de alvo e relações causa→efeito já registrados nesta ficha; rastrear métodos da classe e classes auxiliares antes de afirmar que qualquer área, alvo, número de entidades ou duração é modificável externamente.
-- **Contrato:** host Iron's controla casting e mana; Apprentice's Codex controla o efeito; RPG Skill Tree controla perks/Mastery/gates; Black Arcana só integra via boundary real, sem segunda liquidação de custo/efeito. Sem hook comprovado para a mutação: **⚠️ condicionado/fail-closed**.
-- **Pendências:** classificar hooks com signature e validar entidades/efeitos secundários, QA no JAR físico e Survival. O link é prova de localização estática, não de interoperabilidade implementada.
+- ✅ identidade/hash, `RARE/3/20.0`, `NATURE_RESOURCE`, `CONTINUOUS`, `100/50/20/5/100`, dano `2*power/100*GRIND_RUNNER`, `8*power/100` itens/s, velocidade `0.9+0.05*power/100`, solo até 4 blocos, sustentação `min(30,castTicks/2)` e janela de processamento de 10 ticks confirmados no artefato 1.0.1.1.
+- ✅ registry ID textual confirmado em `SpellRegistry.java`; IDs numéricos não inferidos.
+- ⚠️ multiplicador instalado, mana/cooldown/poder/nível/raridade efetivos e comportamento em execução permanecem `NÃO VERIFICADOS`.
+- ⚠️ `physical_qa=NOT_TESTED`: sem Survival, cast real, PvP, servidor dedicado ou reload.
+- ⚠️ Universo integral do provider não encerrado; o recorte SHA-exato cobre apenas as doze raízes Nature com ficha neste lote. Homologação integral permanece `NOT_CERTIFIED`.
 
-## Engenharia causal aprofundada — utilidades, persistência e recursos (2026-10-14)
+## Localizadores para Codex - resumo operacional
 
-**Registry:** `apprenticecodex:grind_runner`. **Proveniência source:** `hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e` (versão declarada 0.9.7.1); classes e helpers: [GrindRunner.java](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/grindrunner/GrindRunner.java); [GrindRunnerWheelEntity.java](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/grindrunner/GrindRunnerWheelEntity.java).
+Assinatura ocupada: roda de moer canalizada com processamento por segundo, sustentação limitada e dano de contato. Nenhuma implementação foi realizada.
 
-**Cadeia causal no código-fonte:** GrindRunner.checkPreCastConditions requer piso para invocação; onCastNoWeapon cria GrindRunnerWheelEntity com drop/launch settings, damage e grindItemPerSecond; onCastCompleteWithWeapon chama setLaunchSustainTicks e RELEASE_WEAPON. A wheel.tickOnServer administra DROPPING/HOLDING/LAUNCHED, danos periódicos e processNearbyItems. O processamento de itens a cada ITEM_PROCESS_INTERVAL_TICKS=10 acumula pendingItemProcessBudget, consome uma quantidade por execução, consulta receitas GrindRunner e compatibilidade Create crushing/milling (incluindo bridge/reflexão de outputs), e aplica resultados dentro da lógica do provider.
-
-**QA prioritário pendente:** Atomicidade de consumo de ItemEntity e transportados Create, drop duplication, limites simultâneos de wheels, receitas/datapack reload, entitlements de claims e fase launched sob logout.
-
-**Governança:** o host Iron's controla cast/mana/recast; o addon controla o estado/efeito/custo especializado verificado. Um pulso, dano periódico, bloco, item gerado, job tick, cast visual ou cast derivado não é uma identidade semântica nova nem gatilho de Mastery/XP automático. Black Arcana não reprocessa recursos, eventos, mutação do mundo ou callback dos providers. ⚠️ Source-level não comprova bytecode idêntico/config efetiva/teste físico. ⛔ Nenhum contrato de RPG Skill Tree perks/Mastery homologado: fail-closed.
+- Artefato exato: `apprentice_codex-1.0.1.1-mc1.21.1.jar`, SHA-256 `9C5244E75DBCA95BDAF48A85F0C189F8456149D1220BAD5FF339A86BCE04AC86`.
+- Consultar [`EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md`](../EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md).
