@@ -113,5 +113,5 @@ Revisão da main 7c5d7c9b43ffc91bc394aa5fed5b5be8af5ed631, modlist b05e2536461bc
 | costs | Uma solicitação de spawn, débito de uma unidade fora de creative/instabuild sem receipt de inserção; receita 3+1 para três, sem mana/cooldown próprio. |
 | integration | Owner UUID versus attachment ID, evento de impacto e deflexão, perda da cópia custom no getter virtual de NBT; boundaries de spawn, hurt e block callbacks; NO_MUTATION. |
 | validation | Schema 2 run 46151522451/job 140998990630, dois relatórios SHA-256 69e1d35672bb4fe8cf1646d3ae54e8b2e6b4fdddcae4565bd178f422da6b6d64; engine 21.1.250 reutilizada com hashes e replays; CI da revisão candidata pendente. |
- 
+
 O recorte cobre a ação do item, seus efeitos próprios e os consumidores diretamente pertinentes da engine distribuída, não todas as reações externas de blocos, eventos ou estados de voo. A prova estática não habilita mutadores. Certificado individual proposto no ledger/índices desta branch; somente após CI e merge passa a integrar a main. `STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED`.
