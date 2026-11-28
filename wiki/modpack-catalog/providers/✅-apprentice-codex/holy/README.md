@@ -1,37 +1,31 @@
-# Apprentice's Codex 0.9.7.1 — Holy
+# Apprentice's Codex 1.0.1.1 — Holy
 
-Exact source pin: `hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e`.
+Artefato físico: `apprentice_codex-1.0.1.1-mc1.21.1.jar` (SHA-256 `9C5244E75DBCA95BDAF48A85F0C189F8456149D1220BAD5FF339A86BCE04AC86`; SHA-1 `A3F9C73EBD77D15B7E77AE14F4D0F695FEC3B7CF`). Versão declarada: `1.0.1.1`.
 
-Exact registry count: **11/11**.
+Registry Holy observado no `SpellRegistry.java` do artefato: **6/6** no recorte examinado. IDs numéricos de registry não foram inferidos. A contagem é documental e não encerra o universo integral do provider.
 
-| ID | Name | Max level | Min rarity | Cooldown | Cast |
-|---|---|---:|---|---:|---|
-| `apprenticecodex:mage_light` | Mage Light | 1 | Uncommon | 0.5 s | Instant |
-| `apprenticecodex:phalanx_charge` | Phalanx Charge | 4 | Uncommon | 4 s | Continuous |
-| `apprenticecodex:mana_charge` | Mana Charge | 3 | Legendary | 120 s | Continuous |
-| `apprenticecodex:force_field` | Force Field | 3 | Epic | 15 s | Continuous |
-| `apprenticecodex:sense_evil` | Sense Evil | 3 | Epic | 10 s | Instant |
-| `apprenticecodex:illuminate_stellar` | Illuminate Stellar | 1 | Legendary | 0 s | Instant / item-bound |
-| `apprenticecodex:unite_luna` | Unite Luna | 1 | Legendary | 0 s | Instant / item-bound |
-| `apprenticecodex:mystic_shield` | Mystic Shield | 3 | Rare | 15 s | Continuous |
-| `apprenticecodex:divine_possession` | Divine Possession | 1 | Legendary | 300 s | Instant / armor-bound |
-| `apprenticecodex:mana_mending` | Mana Mending | 3 | Legendary | 30 s | Continuous |
-| `apprenticecodex:wizardlamp` | Wizardlamp | 1 | Rare | 0.5 s | Instant |
+| Registry ID | Nome | Nível máx. declarado | Raridade mín. declarada | Cooldown declarado | Cast | Poder declarado | Mana declarada |
+|---|---|---|---|---|---|---|---|
+| `apprenticecodex:divine_possession` | Divine Possession | 1 | Legendary | 300.0 s | Instant | `0 + 50*(n-1)` | `600 + 200*(n-1)` |
+| `apprenticecodex:force_field` | Force Field | 3 | Epic | 15.0 s | Continuous | `100 + 20*(n-1)` | `15 + 0*(n-1)` |
+| `apprenticecodex:illuminate_stellar` | Illuminate Stellar | 1 | Legendary | 0.0 s | Instant | `100 + 50*(n-1)` | `80 + 80*(n-1)` |
+| `apprenticecodex:mage_light` | Mage Light | 1 | Uncommon | 0.5 s | Instant | `100 + 25*(n-1)` | `20 + 0*(n-1)` |
+| `apprenticecodex:mana_charge` | Mana Charge | 3 | Legendary | 120.0 s | Continuous | `50 + 25*(n-1)` | `0 + 0*(n-1)` |
+| `apprenticecodex:mana_mending` | Mana Mending | 3 | Legendary | 30.0 s | Continuous | `100 + 50*(n-1)` | `25 + 0*(n-1)` |
 
-All eleven use Iron's canonical Holy school and Iron's mana semantics unless explicitly noted (Mana Charge has zero cast mana cost and recovers Iron's mana).
+Todos os valores acima são coeficientes/defaults lidos no JAR 1.0.1.1. Mana, cooldown, spell power, nível, raridade e escola efetivos são produzidos por `AbstractSpell`/`SpellConfigManager`, atributos, Curios e eventos do host; permanecem **NÃO VERIFICADOS**. As chaves `MANA_CHARGE` e `ILLUMINATE_STELLAR` de `DamageMultiplierKey` têm default declarado `1.0` e faixa `[0.1,10.0]`; os valores instalados não foram lidos.
 
-## Capability summary
+## Resumo das raízes
 
-- **Mage Light** — server-validated placement of a magical torch with provider-configured range.
-- **Phalanx Charge** — uninterruptible spear/shield guarding channel followed by a thrust.
-- **Mana Charge** — direct recovery of canonical Iron's mana during channeling.
-- **Force Field** — all-direction defensive interception with per-hit mana drain.
-- **Sense Evil** — bounded snapshot detection/highlighting of undead/configured entities and loaded spawners.
-- **Illuminate Stellar** — latent staff attack spawning 3–4 target-seeking stars.
-- **Unite Luna** — latent staff attack spawning a high-damage crescent/moon projectile.
-- **Mystic Shield** — frontal barrier that stores absorbed attack information and releases a counterattack.
-- **Divine Possession** — full-armor-set gated temporary all-school power equalization/possession effect.
-- **Mana Mending** — continuous repair of a locked held damaged item.
-- **Wizardlamp** — server-validated floating/waterloggable magical lantern placement.
+- **Divine Possession** — buff de caster com gate de armadura completa que eleva o poder de escola considerado no ramo verificado do mixin.
+- **Force Field** — barreira contínua que cancela dano, intercepta projéteis e drena mana por acerto.
+- **Illuminate Stellar** — salva de 3–4 estrelas em leque com atraso de drift/espera e dano único por impacto.
+- **Mage Light** — tocha luminosa posicionável por raycast, com alcance escalado por poder e custo por distância.
+- **Mana Charge** — canalização que recupera mana em pulsos de 10 ticks.
+- **Mana Mending** — reparo contínuo de um item travado, com fração pendente e bônus de processo provider-owned.
 
-Holy therefore already occupies lighting, guard/charge, mana recovery, projectile defense, detection, item-bound attacks, reflective shielding, school equalization and item repair. Black Arcana Order/Holy-adjacent concepts must remain materially distinct.
+Componentes como entidades, eventos, tipos de dano, efeitos, blocos e callbacks pertencem à raiz semântica correspondente; não são contados como magias adicionais. As cinco raízes Holy restantes permanecem em estado documental antigo, sem contrato SHA-exato certificado neste lote.
+
+## Limites
+
+Cada ficha reancorada é `STATIC_TECHNICAL_CATALOG_ONLY` / `SHA_EXACT_BINARY_BEHAVIOR`, com `mutating_hook=NOT_VERIFIED`, `mutation=NO_MUTATION`, `physical_qa=NOT_TESTED` e `perk_certification=NOT_CERTIFIED`. Nenhuma homologação de perk, configuração instalada, QA físico, universo integral do provider ou implementação na `main` é afirmada.

@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 42/81.**
+**Fichas catalogadas (somente fichas detectadas): 56/81.**
 
-**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 51.9%`
+**Barra das fichas catalogadas:** `█████████████░░░░░░░ 69.1%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 42/81.**
+**Homologadas para perks (somente fichas detectadas): 56/81.**
 
-**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░ 51.9%`
+**Barra dos contratos técnicos estáticos:** `█████████████░░░░░░░ 69.1%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -28,11 +28,11 @@
 | ✅ | Cave Book | [ficha/cave-book.md](cave-book.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cave Map | [ficha/cave-map.md](cave-map.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Charred Remnant | [ficha/charred-remnant.md](charred-remnant.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Chocolate Ice Cream Scoop | [ficha/chocolate-ice-cream-scoop.md](chocolate-ice-cream-scoop.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Cinder Brick | [ficha/cinder-brick.md](cinder-brick.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Chocolate Ice Cream Scoop | [ficha/chocolate-ice-cream-scoop.md](chocolate-ice-cream-scoop.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Cinder Brick | [ficha/cinder-brick.md](cinder-brick.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cloak Of Darkness | [ficha/cloak-of-darkness.md](cloak-of-darkness.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Darkened Apple | [ficha/darkened-apple.md](darkened-apple.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Depth Charge | [ficha/depth-charge.md](depth-charge.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Depth Charge | [ficha/depth-charge.md](depth-charge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Diving Boots | [ficha/diving-boots.md](diving-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Diving Chestplate | [ficha/diving-chestplate.md](diving-chestplate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Diving Helmet | [ficha/diving-helmet.md](diving-helmet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -46,9 +46,9 @@
 | ✅ | Gingerbread Helmet | [ficha/gingerbread-helmet.md](gingerbread-helmet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gingerbread Leggings | [ficha/gingerbread-leggings.md](gingerbread-leggings.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Glow Ink Bomb | [ficha/glow-ink-bomb.md](glow-ink-bomb.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gossamer Worm Bucket | [ficha/gossamer-worm-bucket.md](gossamer-worm-bucket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Green Soylent | [ficha/green-soylent.md](green-soylent.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Guano | [ficha/guano.md](guano.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gossamer Worm Bucket | [ficha/gossamer-worm-bucket.md](gossamer-worm-bucket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Green Soylent | [ficha/green-soylent.md](green-soylent.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Guano | [ficha/guano.md](guano.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Hazmat Boots | [ficha/hazmat-boots.md](hazmat-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Hazmat Chestplate | [ficha/hazmat-chestplate.md](hazmat-chestplate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Hazmat Leggings | [ficha/hazmat-leggings.md](hazmat-leggings.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -57,18 +57,18 @@
 | ✅ | Hood Of Darkness | [ficha/hood-of-darkness.md](hood-of-darkness.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Hot Chocolate Bottle | [ficha/hot-chocolate-bottle.md](hot-chocolate-bottle.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ink Bomb | [ficha/ink-bomb.md](ink-bomb.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Jelly Bean | [ficha/jelly-bean.md](jelly-bean.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Lanternfish Bucket | [ficha/lanternfish-bucket.md](lanternfish-bucket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Jelly Bean | [ficha/jelly-bean.md](jelly-bean.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Lanternfish Bucket | [ficha/lanternfish-bucket.md](lanternfish-bucket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Licowitch Radiant Essence | [ficha/licowitch-radiant-essence.md](licowitch-radiant-essence.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Marine Snow | [ficha/marine-snow.md](marine-snow.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Moth Dust | [ficha/moth-dust.md](moth-dust.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Marine Snow | [ficha/marine-snow.md](marine-snow.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Moth Dust | [ficha/moth-dust.md](moth-dust.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Pewen Boat | [ficha/pewen-boat.md](pewen-boat.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Pewen Chest Boat | [ficha/pewen-chest-boat.md](pewen-chest-boat.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Primordial Helmet | [ficha/primordial-helmet.md](primordial-helmet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Primordial Pants | [ficha/primordial-pants.md](primordial-pants.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Primordial Soup | [ficha/primordial-soup.md](primordial-soup.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Primordial Tunic | [ficha/primordial-tunic.md](primordial-tunic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Purple Soda Bottle Rocket | [ficha/purple-soda-bottle-rocket.md](purple-soda-bottle-rocket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Purple Soda Bottle Rocket | [ficha/purple-soda-bottle-rocket.md](purple-soda-bottle-rocket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Purple Soda Bottle | [ficha/purple-soda-bottle.md](purple-soda-bottle.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Quarry Smasher | [ficha/quarry-smasher.md](quarry-smasher.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Radgill Bucket | [ficha/radgill-bucket.md](radgill-bucket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -83,10 +83,10 @@
 | ⚠️ | Seething Stew | [ficha/seething-stew.md](seething-stew.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Serene Salad | [ficha/serene-salad.md](serene-salad.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Sharpened Candy Cane | [ficha/sharpened-candy-cane.md](sharpened-candy-cane.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Slam | [ficha/slam.md](slam.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Slam | [ficha/slam.md](slam.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Spelunkie | [ficha/spelunkie.md](spelunkie.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Submarine | [ficha/submarine.md](submarine.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Sweetberry Ice Cream Scoop | [ficha/sweetberry-ice-cream-scoop.md](sweetberry-ice-cream-scoop.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sweetberry Ice Cream Scoop | [ficha/sweetberry-ice-cream-scoop.md](sweetberry-ice-cream-scoop.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Sweetish Fish Blue Bucket | [ficha/sweetish-fish-blue-bucket.md](sweetish-fish-blue-bucket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Sweetish Fish Green Bucket | [ficha/sweetish-fish-green-bucket.md](sweetish-fish-green-bucket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Sweetish Fish Pink Bucket | [ficha/sweetish-fish-pink-bucket.md](sweetish-fish-pink-bucket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -99,7 +99,7 @@
 | ⚠️ | Unrefined Waste | [ficha/unrefined-waste.md](unrefined-waste.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Uranium Shard | [ficha/uranium-shard.md](uranium-shard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Uranium | [ficha/uranium.md](uranium.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Vanilla Ice Cream Scoop | [ficha/vanilla-ice-cream-scoop.md](vanilla-ice-cream-scoop.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Vanilla Ice Cream Scoop | [ficha/vanilla-ice-cream-scoop.md](vanilla-ice-cream-scoop.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Waste Drum | [ficha/waste-drum.md](waste-drum.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅

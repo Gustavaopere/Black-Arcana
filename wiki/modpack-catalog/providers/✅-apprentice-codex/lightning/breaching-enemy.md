@@ -1,67 +1,112 @@
 # Breaching Enemy
 
-- **Provider:** Apprentice's Codex
-- **Mod ID:** `apprenticecodex`
-- **Installed JAR:** `apprentice_codex-0.9.7.1+mc1.21.1.jar`
-- **Registry ID:** `apprenticecodex:breaching_enemy`
-- **Iron's school:** Lightning
-- **Levels:** 1–5
-- **Minimum rarity:** Rare
-- **Cast type:** Long
-- **Cooldown:** 12 s
-- **Resource:** Iron's mana
-- **Source pin:** `hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e`
+**Estado do contrato:** ✅ `COMPLETE_PERK_READY` — `STATIC_TECHNICAL_CATALOG_ONLY` · `SHA_EXACT_BINARY_BEHAVIOR` · `mutating_hook=NOT_VERIFIED` · `mutation=NO_MUTATION` · `physical_qa=NOT_TESTED` · `perk_certification=NOT_CERTIFIED`.
 
-## Exact source coefficients
+> O ✅ cobre exclusivamente a documentação estática SHA-exata deste objeto. Não homologa hook mutador, execução no pack, configuração efetiva, universo integral do provider nem QA físico.
 
-- `baseSpellPower = 100`
-- `spellPowerPerLevel = 100`
-- `baseManaCost = 60`
-- `manaCostPerLevel = 15`
-- `castTime = 20 ticks`
-- pellet count: **12**
-- range: **8 blocks**
+## 1. Identidade e proveniência
 
-Raw per-provider damage input is `spellPower / 100`, then multiplied by `DamageMultiplierKey.BREACHING_ENEMY` before being seeded into the summoned shotgun entity.
+| Campo | Valor verificado |
+|---|---|
+| Provider | Apprentice's Codex |
+| Mod ID | `apprenticecodex` |
+| Registry ID | `apprenticecodex:breaching_enemy` |
+| Host | Iron's Spells 'n Spellbooks (`AbstractSummonWeaponSpell`) |
+| Interfaces | N/A — usa `PendingSummonCastData`; `BreachingEnemyShotgunEntity` pertence à raiz |
+| Escola | `SchoolRegistry.LIGHTNING_RESOURCE` (Lightning) |
+| Raridade mínima declarada | `RARE` |
+| Níveis declarados | 1–5 (`setMaxLevel(5)`) |
+| Tipo de cast | `LONG` |
+| Cooldown declarado | `12.0 s` |
+| Recurso | Mana do Iron's (`baseManaCost=60`, `manaCostPerLevel=15`) |
+| JAR exato | `apprentice_codex-1.0.1.1-mc1.21.1.jar` |
+| SHA-256 do JAR | `9C5244E75DBCA95BDAF48A85F0C189F8456149D1220BAD5FF339A86BCE04AC86` |
+| SHA-1 do JAR | `A3F9C73EBD77D15B7E77AE14F4D0F695FEC3B7CF` |
+| Ambiente | Minecraft 1.21.1 · NeoForge · Java 21 |
+| Classe de implementação | `jp.aquafactory.apprenticecodex.spell.breachingenemy.BreachingEnemy` |
+| Auxiliares da mesma raiz | `BreachingEnemyShotgunEntity`, `EntityRegistry.BREACHING_ENEMY_SHOTGUN`, `DamageTypes.BREACHING_ENEMY` |
+| Evidência compartilhada | [`EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md`](../EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md) |
 
-## Cast lifecycle
+As versões 0.9.7.1 e 1.0.1 permanecem como histórico; nenhum valor foi reaproveitado sem confirmação no artefato físico 1.0.1.1. Coeficientes/defaults lidos no JAR não são os valores efetivos instalados: mana, cooldown, spell power, nível, raridade e multiplicadores do host permanecem `NÃO VERIFICADOS`. Para chaves de `DamageMultiplierKey`, o `DamageMultiplierServerConfig` declara default `1.0` e faixa `[0.1,10.0]`; o valor efetivo da configuração instalada não foi verificado. `ApprenticeCodexServerConfig.savedAbsoluteTickClampMaxTicks=6000` (faixa `[0, Integer.MAX_VALUE]`) é um limite de config do servidor, não duração desta magia.
 
-The spell summons the shotgun during the cast. On successful completion it refreshes the weapon damage from current spell power, fires once and keeps the weapon only for its provider firing animation/lifecycle. Cancelling the cast releases the weapon without firing.
+## 2. Localizadores para o Codex
 
-The spell is marked as affected by the provider's Magi Agent Suit contract, which may modify interruptibility. That equipment behavior is provider-owned and is not an RPG Skill Tree perk.
+| Elemento | Localizador |
+|---|---|
+| Registro | `SpellRegistry.reg("breaching_enemy", BreachingEnemy::new)` |
+| Config | `RARE`, nível 5, cooldown `12.0`, `LIGHTNING_RESOURCE`, `CastType.LONG` |
+| Coeficientes | <init>: `baseSpellPower=100`, `spellPowerPerLevel=100`, `baseManaCost=60`, `manaCostPerLevel=15`, `castTime=20` |
+| Dano | `power/100 * DamageMultiplierServerConfig.damageMultiplier(BREACHING_ENEMY)` |
+| Escopeta | `12` pellets (`getPellets()`); alcance `8` (`getRange()`) |
+| Preparação | `prepareWeaponForRelease` chama `weapon.prepareForFire()` |
+| Conclusão | `weapon.setDamage(...)` e `weapon.fire(level)`; sucesso retorna `KEEP_WEAPON`, cancelamento retorna `RELEASE_WEAPON` |
 
-## What it does
+Bytecode: `javap -classpath <JAR 1.0.1.1> -p -s -c`: `scratch/lightning10_evidence/javap1011_lightning10.txt` (dez raízes, 1.602.909 bytes, EXIT=0, SHA-256 `AB14457E4EBA0F2ED2F00A30F24E6D7C127580991E5F639499815BFC006C0056`) e `scratch/lightning10_evidence/javap1011_common.txt` (classes comuns, 156.665 bytes, EXIT=0, SHA-256 `A73D7501E979FBAB5B546024A086CE01EA682444DFCE3FD384B8A67AFB449FC3`). Decompilação de apoio: `scratch/lightning10_sources.txt` (Vineflower 1.12.0, 47 fontes, 405.336 bytes, SHA-256 `FEDE931C022B69B372AAC7AD3CDA07190D8B8DCDB3A69E116A0C416301DF592B`) e `scratch/lightning10_extract.txt` (1.974 linhas, 161.244 bytes, SHA-256 `2C3E1B290801A7B52D0522FE30D601CA3CF9C171E0EC7DA1DE0B6566963FEED1`). O ID textual `breaching_enemy` foi confirmado como `reg(...)` em `SpellRegistry.java` do artefato 1.0.1.1; números de registry não foram inferidos e permanecem `NÃO VERIFICADOS`. `DamageTypes.java` registra a chave de dano desta raiz. Constantes e fórmulas decisivas foram confrontadas com o bytecode; em divergência, o bytecode prevalece.
 
-Provider guide semantics: summons a magical shotgun and fires a short-range 12-pellet blast. Its defining behavior is extremely strong knockback at close range.
+## 3. Casting / execução
 
-The exact pellet spread/individual hit/knockback settlement lives in the provider shotgun entity. Black Arcana must not independently replay 12 damage/proc events from one completed cast.
+1. `onCastNoWeapon` cria a escopeta com dano, alcance `8` e contagem `12`.
+2. Durante o cast, `onCastTickWithWeapon` não altera a arma; a preparação para tiro ocorre na liberacao do cast.
+3. `onCastCompleteWithWeapon` atualiza o dano com o poder atual antes de `fire(level)`.
+4. Um cast não cancelado mantém a arma (`KEEP_WEAPON`); o cancelamento libera a arma sem disparar.
+5. A liquidação dos pellets pertence à entidade; `DamageTypes.BREACHING_ENEMY` é o tipo registrado na raiz.
 
-## Acquisition
+## 4. Targeting / geometria
 
-Registered through Iron's spell registry. Exact 0.9.7.1 scroll/loot availability remains in the provider-wide acquisition audit.
+| Propriedade | Valor e consumidor |
+|---|---|
+| Alvo | entidades atingidas pelos `12` pellets da escopeta |
+| Filtro | resolvido em `BreachingEnemyShotgunEntity`; a raiz não declara filtro próprio |
+| Área | alcance `8`, sem AOE permanente; `12` disparos por ativação |
+| Dano / tipo de dano | `power/100 * BREACHING_ENEMY` por pellet; `DamageTypes.BREACHING_ENEMY` |
+| Tempo | `castTime=20` ticks no construtor; tiro único na conclusão |
+| Persistência | arma mantida após tiro bem-sucedido (`KEEP_WEAPON`) |
 
-## Deduplication
+## 5. Resultado
 
-Occupies the **short-range magical shotgun / multi-pellet / heavy knockback** niche. A Chaos-force shotgun would not be distinct merely by changing damage school or VFX.
+- Ocupa o nicho de escopeta mágica de curto alcance com doze pellets e arma retida após o disparo.
+- Os pellets são efeitos-filho do mesmo cast; não geram custo adicional.
+- Sem cura ou área persistente (`N/A` com justificativa: fluxo de arma invocada).
 
-## Confidence
+## 6. Scaling e caps
 
-`SOURCE-PINNED SPELL + PROVIDER GUIDE / SHOTGUN PELLET ENTITY SETTLEMENT + PACK CONFIG MULTIPLIER QA PENDING`
+| Parâmetro | Fórmula literal | Unidade / ownership |
+|---|---|---|
+| Spell power | `100 + 100*(level-1)` declarado; efetivo **NÃO VERIFICADO** |
+| Dano por pellet | `power/100 * BREACHING_ENEMY`; default `1.0`, faixa `[0.1,10.0]`; instalado **NÃO VERIFICADO** |
+| Pellets / alcance | `12` pellets; `8` blocos |
+| Mana | `60 + 15*(level-1)` declarado; efetivo **NÃO VERIFICADO** |
+| Cooldown | `12.0` s declarado; efetivo **NÃO VERIFICADO** |
+| Cast time | `20` ticks no construtor, com `CastType.LONG` |
 
-## Localizadores para Codex — source exato
+## 7. Possibilidades de perks
 
-- **Registry + identidade:** `apprenticecodex:breaching_enemy` → `SpellRegistry.reg("breaching_enemy", BreachingEnemy::new)` no source 0.9.7.1.
-- **Classe Java verificável:** [`jp.aquafactory.apprenticecodex.spell.breachingenemy.BreachingEnemy`](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/breachingenemy/BreachingEnemy.java) (`hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e`).
-- **Leitura para perks:** consultar os coeficientes, fórmulas, condições de alvo e relações causa→efeito já registrados nesta ficha; rastrear métodos da classe e classes auxiliares antes de afirmar que qualquer área, alvo, número de entidades ou duração é modificável externamente.
-- **Contrato:** host Iron's controla casting e mana; Apprentice's Codex controla o efeito; RPG Skill Tree controla perks/Mastery/gates; Black Arcana só integra via boundary real, sem segunda liquidação de custo/efeito. Sem hook comprovado para a mutação: **⚠️ condicionado/fail-closed**.
-- **Pendências:** classificar hooks com signature e validar entidades/efeitos secundários, QA no JAR físico e Survival. O link é prova de localização estática, não de interoperabilidade implementada.
+- **A — atributo nativo:** parâmetros respondem a `getSpellPower` e ao nível declarados pelo host; valores reais dependem de host/config.
+- **B — callback verificado:** os métodos listados são call sites internos da raiz/entidade, não hook externo de mutação homologado.
+- **C — adapter condicionado:** alterar dano, contagem ou geometria exigiria substituir raiz/entidade com risco de duplicar disparos ou dano. **CONDICIONADO**.
+- **D — sem hook demonstrado:** nenhuma API segura de mutação por perk foi demonstrada neste recorte. **NO_MUTATION** / fail-closed.
 
-## Engenharia causal aprofundada — armas conjuradas e efeitos derivados (2026-10-14)
+- `mutating_hook = NOT_VERIFIED`; `mutation = NO_MUTATION` (fail-closed).
 
-**Registry ID:** `apprenticecodex:breaching_enemy`. **Source fixado:** `hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e` (versão declarada 0.9.7.1). Classe e helpers: [BreachingEnemy.java](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/breachingenemy/BreachingEnemy.java); [BreachingEnemyShotgunEntity.java](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/breachingenemy/BreachingEnemyShotgunEntity.java).
+## 8. Causalidade
 
-**Cadeia causal verificada no source:** BreachingEnemy.onCastNoWeapon instancia a shotgun e parâmetros de dano/range/count; onCastCompleteWithWeapon recalcula dano e chama fire apenas sem cancelamento, preservando entidade durante liberação. BreachingEnemyShotgunEntity.fire faz um raycast por pellet, agrega contagens de pellets por entity ID e block position, resolve multipart e chama CombatTools.applyDamage uma vez por entrada com dano multiplicado pelo total de pellets. Tracers e efeitos de impacto por pellet são visuais, não casts.
+`cast LONG cria escopeta (12 pellets, alcance 8) → prepareForFire → conclusão reaplica dano → fire(level) → KEEP_WEAPON; cancelamento libera sem disparo`.
 
-**QA direcionado (pendente):** Amplificação de dano/knockback e agregação multipart, prova do impacto em bloco sob claims, volume de packets tracer por pellet, cancelamento/reload.
+## 9. Concepção de nova magia
 
-**Authority/boundary:** o cast, mana, recast e cooldown base permanecem no Iron's; armas, projetos e efeitos são do Apprentice's Codex. Uma rajada, hit, hitbox, tracer, loot extra ou counterspell derivado **não é novo cast** e não autoriza recompensa/XP/Mastery independente. Black Arcana não replica custos, damage, loot, hit ou efeitos externos. Integração com RPG Skill Tree ⛔ fail-closed até receipt/callback server-side unívoco e homologado. ⚠️ Esta inspeção source-level não comprova o corpo dos métodos no JAR compilado, configs ativas ou QA físico de modpack.
+Assinatura ocupada: escopeta de doze pellets com retenção da arma após o disparo. Nenhuma implementação foi realizada.
+
+## 10. Verificação e pendências
+
+- ✅ identidade/hash, `RARE/5/12.0`, `LIGHTNING_RESOURCE`, `LONG`, `100/100/60/15/20`, dano `power/100*BREACHING_ENEMY`, `12` pellets, alcance `8`, `prepareForFire`, `fire(level)` e `KEEP_WEAPON` confirmados no artefato 1.0.1.1. A ficha legada 0.9.7.1 foi substituída; nenhum valor foi herdado sem confirmação.
+- ✅ registry ID textual confirmado em `SpellRegistry.java`; IDs numéricos não inferidos.
+- ⚠️ multiplicador instalado, mana/cooldown/poder/nível/raridade efetivos e comportamento em execução permanecem `NÃO VERIFICADOS`.
+- ⚠️ `physical_qa=NOT_TESTED`: sem Survival, cast real, PvP, servidor dedicado ou reload.
+- ⚠️ Universo integral do provider não encerrado; `lightning_arrow` existe no mesmo JAR sem ficha neste lote. Homologação integral permanece `NOT_CERTIFIED`.
+
+## Localizadores para Codex — resumo operacional
+
+Assinatura ocupada: escopeta de doze pellets com retenção da arma após o disparo. Nenhuma implementação foi realizada.
+
+- Artefato exato: `apprentice_codex-1.0.1.1-mc1.21.1.jar`, SHA-256 `9C5244E75DBCA95BDAF48A85F0C189F8456149D1220BAD5FF339A86BCE04AC86`.
+- Consultar [`EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md`](../EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md).
