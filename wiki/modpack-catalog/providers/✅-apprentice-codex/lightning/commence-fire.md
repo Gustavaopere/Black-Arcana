@@ -1,81 +1,115 @@
 # Commence Fire
 
-- **Provider:** Apprentice's Codex
-- **Mod ID:** `apprenticecodex`
-- **Installed JAR:** `apprentice_codex-0.9.7.1+mc1.21.1.jar`
-- **Registry ID:** `apprenticecodex:commence_fire`
-- **Iron's school:** Lightning
-- **Levels:** 1–5
-- **Minimum rarity:** Uncommon
-- **Cast type:** Long + recast weapon lifecycle
-- **Cooldown:** 12 s
-- **Resource:** Iron's mana
-- **Source pin:** `hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e`
+**Estado do contrato:** ✅ `COMPLETE_PERK_READY` — `STATIC_TECHNICAL_CATALOG_ONLY` · `SHA_EXACT_BINARY_BEHAVIOR` · `mutating_hook=NOT_VERIFIED` · `mutation=NO_MUTATION` · `physical_qa=NOT_TESTED` · `perk_certification=NOT_CERTIFIED`.
 
-## Exact source coefficients
+> O ✅ cobre exclusivamente a documentação estática SHA-exata deste objeto. Não homologa hook mutador, execução no pack, configuração efetiva, universo integral do provider nem QA físico.
 
-- `baseSpellPower = 100`
-- `spellPowerPerLevel = 30`
-- `baseManaCost = 100`
-- `manaCostPerLevel = 30`
-- `castTime = 30 ticks`
-- summoned/recast lifetime: **200 ticks / 10 s**
-- aim range: **64 blocks**
+## 1. Identidade e proveniência
 
-Raw shot damage:
+| Campo | Valor verificado |
+|---|---|
+| Provider | Apprentice's Codex |
+| Mod ID | `apprenticecodex` |
+| Registry ID | `apprenticecodex:commence_fire` |
+| Host | Iron's Spells 'n Spellbooks (`AbstractSummonWeaponSpell`) |
+| Interfaces | N/A — usa `PendingSummonCastData`; `CommenceFireRifleEntity` e `SummonedFirearmTools` pertencem à raiz |
+| Escola | `SchoolRegistry.LIGHTNING_RESOURCE` (Lightning) |
+| Raridade mínima declarada | `UNCOMMON` |
+| Níveis declarados | 1–5 (`setMaxLevel(5)`) |
+| Tipo de cast | `LONG` |
+| Cooldown declarado | `12.0 s` |
+| Recurso | Mana do Iron's (`baseManaCost=100`, `manaCostPerLevel=30`) |
+| JAR exato | `apprentice_codex-1.0.1.1-mc1.21.1.jar` |
+| SHA-256 do JAR | `9C5244E75DBCA95BDAF48A85F0C189F8456149D1220BAD5FF339A86BCE04AC86` |
+| SHA-1 do JAR | `A3F9C73EBD77D15B7E77AE14F4D0F695FEC3B7CF` |
+| Ambiente | Minecraft 1.21.1 · NeoForge · Java 21 |
+| Classe de implementação | `jp.aquafactory.apprenticecodex.spell.commencefire.CommenceFire` |
+| Auxiliares da mesma raiz | `CommenceFireRifleEntity`, `EntityRegistry.COMMENCE_FIRE_RIFLE`, `DamageTypes.COMMENCE_FIRE`, `MagiAgentSuitEffects`, `SummonedFirearmTools` |
+| Evidência compartilhada | [`EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md`](../EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md) |
 
-`3.5 * (spellPower / 100)`
+As versões 0.9.7.1 e 1.0.1 permanecem como histórico; nenhum valor foi reaproveitado sem confirmação no artefato físico 1.0.1.1. Coeficientes/defaults lidos no JAR não são os valores efetivos instalados: mana, cooldown, spell power, nível, raridade e multiplicadores do host permanecem `NÃO VERIFICADOS`. Para chaves de `DamageMultiplierKey`, o `DamageMultiplierServerConfig` declara default `1.0` e faixa `[0.1,10.0]`; o valor efetivo da configuração instalada não foi verificado. `ApprenticeCodexServerConfig.savedAbsoluteTickClampMaxTicks=6000` (faixa `[0, Integer.MAX_VALUE]`) é um limite de config do servidor, não duração desta magia.
 
-then multiplied by `DamageMultiplierKey.COMMENCE_FIRE`.
+## 2. Localizadores para o Codex
 
-Maximum activation/recast count:
+| Elemento | Localizador |
+|---|---|
+| Registro | `SpellRegistry.reg("commence_fire", CommenceFire::new)` |
+| Config | `UNCOMMON`, nível 5, cooldown `12.0`, `LIGHTNING_RESOURCE`, `CastType.LONG` |
+| Coeficientes | <init>: `baseSpellPower=100`, `spellPowerPerLevel=30`, `baseManaCost=100`, `manaCostPerLevel=30`, `castTime=30` |
+| Dano | `3.5 * power/100 * DamageMultiplierServerConfig.damageMultiplier(COMMENCE_FIRE)` |
+| Recast | `getActivateCount()=6`; `getDurationTick()=200`; recast com botas usa `MagiAgentSuitEffects.applyBootsRecastCastTime(..., 10, 1, entity)` |
+| Mira | `SummonedFirearmTools.resolveAssistedAim(caster, 64, isValidCombatTarget)` |
+| Headshot | multiplicador percentual declarado `200` |
+| Recoil | `onPreRecastWithWeapon` bloqueia recast se `weapon.duringRecoil()`; `onRecastFinishedWithWeapon` retorna `RELEASE_WEAPON` |
+| HUD | `onServerCastTick` atualiza reticle com `castDuration` e hit position; `onServerCastComplete` limpa o reticle |
 
-`min(10, 3 + round(2 * spellPower / 100))`
+Bytecode: `javap -classpath <JAR 1.0.1.1> -p -s -c`: `scratch/lightning10_evidence/javap1011_lightning10.txt` (dez raízes, 1.602.909 bytes, EXIT=0, SHA-256 `AB14457E4EBA0F2ED2F00A30F24E6D7C127580991E5F639499815BFC006C0056`) e `scratch/lightning10_evidence/javap1011_common.txt` (classes comuns, 156.665 bytes, EXIT=0, SHA-256 `A73D7501E979FBAB5B546024A086CE01EA682444DFCE3FD384B8A67AFB449FC3`). Decompilação de apoio: `scratch/lightning10_sources.txt` (Vineflower 1.12.0, 47 fontes, 405.336 bytes, SHA-256 `FEDE931C022B69B372AAC7AD3CDA07190D8B8DCDB3A69E116A0C416301DF592B`) e `scratch/lightning10_extract.txt` (1.974 linhas, 161.244 bytes, SHA-256 `2C3E1B290801A7B52D0522FE30D601CA3CF9C171E0EC7DA1DE0B6566963FEED1`). O ID textual `commence_fire` foi confirmado como `reg(...)` em `SpellRegistry.java` do artefato 1.0.1.1; números de registry não foram inferidos e permanecem `NÃO VERIFICADOS`. `DamageTypes.java` registra a chave de dano desta raiz. Constantes e fórmulas decisivas foram confrontadas com o bytecode; em divergência, o bytecode prevalece.
 
-Headshot multiplier percentage:
+## 3. Casting / execução
 
-`min(500, 200 + round(30 * spellPower / 100))`
+1. O primeiro cast cria `CommenceFireRifleEntity` com dano e headshot já calculados.
+2. `onCastWithWeapon` reaplica dano/headshot, resolve a mira assistida e chama `damageTarget` apenas se houver entidade válida.
+3. `weapon.fire(...)` registra o tipo lógico do impacto (`MISS`/`BLOCK`/`ENTITY`) para a apresentação da arma.
+4. Recasts são permitidos somente fora de recoil; em recoil o servidor envia mensagem de erro e não recasta.
+5. A conclusão dos recasts libera a arma (`RELEASE_WEAPON`); os `6` disparos são efeitos-filho do mesmo intent de cast.
 
-## Recast and firing semantics
+## 4. Targeting / geometria
 
-The initial long cast summons the rifle. Subsequent use enters the provider's recast path; firing uses a fixed base recast cast time of **10 ticks / 0.5 s**, with the provider's Magi Agent Suit boots helper allowed to modify that path.
+| Propriedade | Valor e consumidor |
+|---|---|
+| Alvo | entidade válida na mira assistida de `64` blocos |
+| Filtro | `CombatTools.isValidCombatTarget(e, caster)` passado a `resolveAssistedAim` |
+| Área | sem AOE; tiro pontual, com headshot `200` |
+| Dano / tipo de dano | `3.5*power/100*COMMENCE_FIRE`; `DamageTypes.COMMENCE_FIRE` |
+| Tempo | `6` recasts; `200` ticks declarados; `30` ticks de cast time no construtor |
+| Persistência | arma invocada em memória, liberada ao fim do ciclo de recast |
 
-Recast is rejected while the summoned rifle is in recoil. Damage/headshot values are recalculated immediately before the shot so temporary cast-time/Focus Staffbow spell-power context is reflected at firing time.
+## 5. Resultado
 
-The rifle resolves assisted aim, determines whether the hit is a headshot, settles damage through the provider entity, then emits the matching miss/block/entity firing result.
+- Ocupa o nicho de rifle invocável com ciclo limitado de recasts e dano de cabeça amplificado.
+- Cada tiro é efeito-filho do mesmo cast; não debita mana nem cooldown adicionais.
+- Sem projétil physical independente, cura ou área (`N/A` com justificativa: arma resolvida por raycast assistido).
 
-## What it does
+## 6. Scaling e caps
 
-Provider guide semantics: summons a magical rifle that follows the caster; using the spell again unleashes a powerful shot.
+| Parâmetro | Fórmula literal | Unidade / ownership |
+|---|---|---|
+| Spell power | `100 + 30*(level-1)` declarado; efetivo **NÃO VERIFICADO** |
+| Dano | `3.5*power/100*COMMENCE_FIRE`; default `1.0`, faixa `[0.1,10.0]`; instalado **NÃO VERIFICADO** |
+| Headshot | multiplicador percentual `200` declarado; aplicação real **NÃO VERIFICADA** |
+| Recasts / duração | `6` ativações; `200` ticks no `getDurationTick()` |
+| Mana | `100 + 30*(level-1)` declarado; efetivo **NÃO VERIFICADO** |
+| Cooldown | `12.0` s declarado; efetivo **NÃO VERIFICADO** |
+| Cast time | `30` ticks; recast com botas reduz conforme `applyBootsRecastCastTime(...,10,1,...)` |
 
-One summon plus its recasts remains one provider lifecycle. Black Arcana/RPG progression must not count the initial summon and every internal rifle callback as unrelated spell identities.
+## 7. Possibilidades de perks
 
-## Acquisition
+- **A — atributo nativo:** parâmetros respondem a `getSpellPower` e ao nível declarados pelo host; valores reais dependem de host/config.
+- **B — callback verificado:** os métodos listados são call sites internos da raiz/entidade, não hook externo de mutação homologado.
+- **C — adapter condicionado:** alterar dano, contagem ou geometria exigiria substituir raiz/entidade com risco de duplicar disparos ou dano. **CONDICIONADO**.
+- **D — sem hook demonstrado:** nenhuma API segura de mutação por perk foi demonstrada neste recorte. **NO_MUTATION** / fail-closed.
 
-Registered through Iron's spell registry. Exact 0.9.7.1 scroll/loot availability remains in the provider-wide acquisition audit.
+- `mutating_hook = NOT_VERIFIED`; `mutation = NO_MUTATION` (fail-closed).
 
-## Deduplication
+## 8. Causalidade
 
-Occupies the **summon persistent rifle → bounded recast precision shot/headshot** niche. Generic magical rifle or remote follow-up shot designs overlap directly.
+`cast LONG cria rifle → mira assistida 64 blocos → dano 3.5*power/100*COMMENCE_FIRE com headshot 200 → recast bloqueado em recoil → 6 ativações → RELEASE_WEAPON`.
 
-## Confidence
+## 9. Concepção de nova magia
 
-`SOURCE-PINNED SPELL + RECAST PATH / HEADSHOT GEOMETRY + PACK CONFIG MULTIPLIER RUNTIME QA PENDING`
+Assinatura ocupada: rifle com ciclo de seis recasts, headshot amplificado e gate de recoil. Nenhuma implementação foi realizada.
 
-## Localizadores para Codex — source exato
+## 10. Verificação e pendências
 
-- **Registry + identidade:** `apprenticecodex:commence_fire` → `SpellRegistry.reg("commence_fire", CommenceFire::new)` no source 0.9.7.1.
-- **Classe Java verificável:** [`jp.aquafactory.apprenticecodex.spell.commencefire.CommenceFire`](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/commencefire/CommenceFire.java) (`hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e`).
-- **Leitura para perks:** consultar os coeficientes, fórmulas, condições de alvo e relações causa→efeito já registrados nesta ficha; rastrear métodos da classe e classes auxiliares antes de afirmar que qualquer área, alvo, número de entidades ou duração é modificável externamente.
-- **Contrato:** host Iron's controla casting e mana; Apprentice's Codex controla o efeito; RPG Skill Tree controla perks/Mastery/gates; Black Arcana só integra via boundary real, sem segunda liquidação de custo/efeito. Sem hook comprovado para a mutação: **⚠️ condicionado/fail-closed**.
-- **Pendências:** classificar hooks com signature e validar entidades/efeitos secundários, QA no JAR físico e Survival. O link é prova de localização estática, não de interoperabilidade implementada.
+- ✅ identidade/hash, `UNCOMMON/5/12.0`, `LIGHTNING_RESOURCE`, `LONG`, `100/30/100/30/30`, dano `3.5*power/100*COMMENCE_FIRE`, `6` recasts, `200` ticks, alcance `64`, headshot `200`, gate de recoil e `applyBootsRecastCastTime(...,10,1,...)` confirmados no artefato 1.0.1.1.
+- ✅ registry ID textual confirmado em `SpellRegistry.java`; IDs numéricos não inferidos.
+- ⚠️ multiplicador instalado, mana/cooldown/poder/nível/raridade efetivos e comportamento em execução permanecem `NÃO VERIFICADOS`.
+- ⚠️ `physical_qa=NOT_TESTED`: sem Survival, cast real, PvP, servidor dedicado ou reload.
+- ⚠️ Universo integral do provider não encerrado; `lightning_arrow` existe no mesmo JAR sem ficha neste lote. Homologação integral permanece `NOT_CERTIFIED`.
 
-## Engenharia causal aprofundada — armas conjuradas e efeitos derivados (2026-10-14)
+## Localizadores para Codex — resumo operacional
 
-**Registry ID:** `apprenticecodex:commence_fire`. **Source fixado:** `hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e` (versão declarada 0.9.7.1). Classe e helpers: [CommenceFire.java](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/commencefire/CommenceFire.java); [CommenceFireRifleEntity.java](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/commencefire/CommenceFireRifleEntity.java).
+Assinatura ocupada: rifle com ciclo de seis recasts, headshot amplificado e gate de recoil. Nenhuma implementação foi realizada.
 
-**Cadeia causal verificada no source:** CommenceFire.onCastNoWeapon cria rifle; onServerCastTick atualiza o retículo a partir do alvo server-side. onPreRecastWithWeapon impede disparar novamente durante recoil; onPreRecastNoWeapon rejeita recast sem rifle, e getEffectiveCastTime diferencia o recast. onCastWithWeapon resolve assisted aim e headshot, chama damageTarget somente se há hit entity e então fire para recoil/áudio/tracer; CommenceFireRifleEntity.fire não é uma segunda aplicação de dano (VFX).
-
-**QA direcionado (pendente):** Recast spam/recoil, coerência do raycast e tracer, headshot em alvos multipart, FocusStaffbow e delayed power; remoção da arma/relogin.
-
-**Authority/boundary:** o cast, mana, recast e cooldown base permanecem no Iron's; armas, projetos e efeitos são do Apprentice's Codex. Uma rajada, hit, hitbox, tracer, loot extra ou counterspell derivado **não é novo cast** e não autoriza recompensa/XP/Mastery independente. Black Arcana não replica custos, damage, loot, hit ou efeitos externos. Integração com RPG Skill Tree ⛔ fail-closed até receipt/callback server-side unívoco e homologado. ⚠️ Esta inspeção source-level não comprova o corpo dos métodos no JAR compilado, configs ativas ou QA físico de modpack.
+- Artefato exato: `apprentice_codex-1.0.1.1-mc1.21.1.jar`, SHA-256 `9C5244E75DBCA95BDAF48A85F0C189F8456149D1220BAD5FF339A86BCE04AC86`.
+- Consultar [`EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md`](../EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md).
