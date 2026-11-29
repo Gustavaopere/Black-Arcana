@@ -6,9 +6,9 @@
 
 **Barra dos providers catalogados:** `░░░░░░░░░░░░░░░░░░░░ 2.4%`
 
-**Fichas catalogadas (somente fichas detectadas): 696/2508.**
+**Fichas catalogadas (somente fichas detectadas): 709/2509.**
 
-**Barra das fichas catalogadas:** `█████░░░░░░░░░░░░░░░ 27.8%`
+**Barra das fichas catalogadas:** `█████░░░░░░░░░░░░░░░ 28.3%`
 
 **Escopo:** pastas atuais de providers; a modlist pode conter outros mods/sistemas ainda não representados. Objetos ausentes do catálogo não são presumidos inexistentes.
 
@@ -18,9 +18,9 @@
 
 **Próximo na fila alfabética:** Alexs Caves Continued.
 
-**Fichas com contrato técnico estático certificado: 446/2508.**
+**Fichas com contrato técnico estático certificado: 459/2509.**
 
-**Barra das fichas estáticas observadas:** `███░░░░░░░░░░░░░░░░░ 17.8%`
+**Barra das fichas estáticas observadas:** `███░░░░░░░░░░░░░░░░░ 18.3%`
 
 **Mods com escopo integral certificado: 0/164.**
 
@@ -50,7 +50,7 @@
 | ⚠️ | Ars Controle | 9/15 (60.0%) | 9 | ⚠️ | ⚠️ 0/15 verificados | ⚠️ 0/15 testados | [Ver fichas](✅-ars-controle/INDEX.md) |
 | ⚠️ | Ars Creo | 7/7 (100.0%) | 7 | ⚠️ | ⚠️ 0/7 verificados | ⚠️ 0/7 testados | [Ver fichas](✅-ars-creo/INDEX.md) |
 | ⚠️ | Ars Elemancy | 7/7 (100.0%) | 7 | ⚠️ | ⚠️ 0/7 verificados | ⚠️ 0/7 testados | [Ver fichas](✅-ars-elemancy/INDEX.md) |
-| ⚠️ | Ars Elemental | 0/47 (0.0%) | 0 | ⚠️ | ⚠️ 0/47 verificados | ⚠️ 0/47 testados | [Ver fichas](✅-ars-elemental/INDEX.md) |
+| ⚠️ | Ars Elemental | 13/48 (27.1%) | 13 | ⚠️ | ⚠️ 0/48 verificados | ⚠️ 0/48 testados | [Ver fichas](✅-ars-elemental/INDEX.md) |
 | ⚠️ | Ars Hex | 0/5 (0.0%) | 0 | ⚠️ | ⚠️ 0/5 verificados | ⚠️ 0/5 testados | [Ver fichas](✅-ars-hex/INDEX.md) |
 | ⚠️ | Ars Morph | 0/8 (0.0%) | 0 | ⚠️ | ⚠️ 0/8 verificados | ⚠️ 0/8 testados | [Ver fichas](✅-ars-morph/INDEX.md) |
 | ⚠️ | Ars N Spells | 0/9 (0.0%) | 0 | ⚠️ | ⚠️ 0/9 verificados | ⚠️ 0/9 testados | [Ver fichas](✅-ars-n-spells/INDEX.md) |
