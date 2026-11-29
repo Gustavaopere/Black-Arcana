@@ -1,6 +1,6 @@
 # Bosses of Mass Destruction — 1.3.3
 
-Status: `✅ CATALOGED / EXACT PHYSICAL=PUBLISHER ARTIFACT / 5 SUPERNATURAL ACTION ROOTS / 3 COUNTED_EXACT + 2 CONDITIONAL / RUNTIME QA SEPARATE`
+Status: `✅ CATALOGED / EXACT PHYSICAL=PUBLISHER ARTIFACT / 5 SUPERNATURAL ACTION ROOTS / 3 COUNTED_EXACT + 2 CONDITIONAL / 5 STATIC CONTRACTS L2 / RUNTIME QA SEPARATE`
 
 ## Current physical identity
 
@@ -33,6 +33,8 @@ The exact artifact contains **763 archive entries / 287 classes / 476 resources 
 
 See [`EXACT-1.3.3-ARTIFACT-AUDIT.md`](EXACT-1.3.3-ARTIFACT-AUDIT.md).
 
+The static technical contracts (level 2) for all five roots are certified in [`EXACT-1.3.3-BYTECODE-ACTION-CONTRACTS.md`](EXACT-1.3.3-BYTECODE-ACTION-CONTRACTS.md), read with `javap -p -c -s` on the exact SHA-1 artifact. These are SHA-exact, static-only findings: operand literals, gates, costs, consumers and reachability. The file also documents the four `StructureRepair` implementations as consumers of the single Brimstone Nectar root (+0 new identities). The work remains `NO_MUTATION`, `STATIC_TECHNICAL_CATALOG_ONLY`; no mutating hook, server-accepted effect, physical QA or full-perk homologation is asserted.
+
 ## Semantic inventory — five supernatural roots
 
 Detailed cards:
@@ -45,6 +47,8 @@ Detailed cards:
 - [Charged Ender Pearl Teleport](actions/charged-ender-pearl-teleport.md).
 
 Individual-card checkpoint: [`INDIVIDUAL-ACTION-CARDS-CHECKPOINT.md`](INDIVIDUAL-ACTION-CARDS-CHECKPOINT.md).
+
+Each individual card carries a `## Auditoria SHA-exata (2026-11-29)` section pointing to the contract dossier.
 
 ### Strict exact-current — 3
 

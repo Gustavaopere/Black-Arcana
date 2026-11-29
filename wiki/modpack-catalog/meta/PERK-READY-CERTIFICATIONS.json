@@ -25331,6 +25331,236 @@
           "reason": "Segunda leitura propria com javap -p -c -s, javap -p -v e leitura direta de dreamless.mixins.json/neoforge.mods.toml no artefato SHA-exato confirmou alvo, override, required e divergencia de registro."
         }
       }
+    },
+    "✅-bosses-of-mass-destruction/actions/obsidilith-summoning.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.3.3",
+      "artifact_sha1": "446ff63afb858ad49149d24b72541739de83d38d",
+      "artifact_sha256": "93da8753a00229e41c5ed399e6cf849737e7bd9b4109d5d8e4ad3a20136deb82",
+      "artifact_size_bytes": 1952017,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico da raiz bosses_of_mass_destruction:obsidilith_summoning no JAR fisico 1.3.3; nao homologa mutacao, efeito em servidor, QA fisico, universo integral do provider nem implementacao na main. Gate HAS_EYE=false via EnderEyeUseMixin, shrink(1), TimedEvent(100), spawn OBSIDILITH.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-of-mass-destruction/EXACT-1.3.3-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "ID e raiz provados no JAR SHA-exato: EnderEyeUseMixin registrado em bosses_of_mass_destruction.mixins.json chama ObsidilithSummonBlock.onEnderEyeUsed."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-of-mass-destruction/actions/obsidilith-summoning.md",
+          "reason": "Cadeia causal uso->mixin->agendamento->spawn documentada, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-of-mass-destruction/EXACT-1.3.3-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "Operandos literais lidos do bytecode: HAS_EYE=false, levelEvent 1503, TimedEvent(100), pos+(0.5,0,0.5)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-of-mass-destruction/actions/obsidilith-summoning.md",
+          "reason": "Alvo e gate documentados: bloco OBSIDILITH_SUMMON_BLOCK com EndPortalFrameBlock.HAS_EYE=false."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-of-mass-destruction/EXACT-1.3.3-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "Consumo de um Eye of Ender via itemStack.shrink(1) no servidor; debito efetivo depende do runtime do provider."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-of-mass-destruction/actions/obsidilith-summoning.md",
+          "reason": "Frame, scheduler, entidade e efeitos pertencem a mesma raiz BOMD; nenhum custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-of-mass-destruction/EXACT-1.3.3-ARTIFACT-AUDIT.md",
+          "reason": "Segunda leitura propria com javap -p -c -s no artefato SHA-exato confirmou wiring, gate, custo e spawn."
+        }
+      }
+    },
+    "✅-bosses-of-mass-destruction/actions/earthdive-wall-teleport.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.3.3",
+      "artifact_sha1": "446ff63afb858ad49149d24b72541739de83d38d",
+      "artifact_sha256": "93da8753a00229e41c5ed399e6cf849737e7bd9b4109d5d8e4ad3a20136deb82",
+      "artifact_size_bytes": 1952017,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico da raiz bosses_of_mass_destruction:earthdive_wall_teleport no JAR fisico 1.3.3; nao homologa mutacao, teleporte aceito em servidor, QA fisico, universo integral do provider nem implementacao na main. Carga 72000-10, varredura 3.0/20.0, hurtAndBreak(1).",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-of-mass-destruction/EXACT-1.3.3-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "ID e raiz provados no JAR SHA-exato: EarthdiveSpear.releaseUsing delega a WallTeleport.tryTeleport."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-of-mass-destruction/actions/earthdive-wall-teleport.md",
+          "reason": "Cadeia causal carga->release->varredura->teleporte documentada, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-of-mass-destruction/EXACT-1.3.3-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "Operandos literais lidos do bytecode: getUseDuration 72000, limiar 10, varredura 3.0d/20.0d, teleportTo pos+0.5."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-of-mass-destruction/actions/earthdive-wall-teleport.md",
+          "reason": "Geometria documentada: start isRedstoneConductor, end isAir e above isAir, defaultDestroyTime>=0."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-of-mass-destruction/EXACT-1.3.3-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "Por teleporte aceito: hurtAndBreak(1,MAINHAND), awardStat(ITEM_USED), som e particulas documentados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-of-mass-destruction/actions/earthdive-wall-teleport.md",
+          "reason": "Item, carga, particulas e teleporte pertencem a mesma raiz BOMD; nenhum custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-of-mass-destruction/EXACT-1.3.3-ARTIFACT-AUDIT.md",
+          "reason": "Segunda leitura propria com javap -p -c -s no artefato SHA-exato confirmou classe, geometria e custo."
+        }
+      }
+    },
+    "✅-bosses-of-mass-destruction/actions/brimstone-structure-restoration.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.3.3",
+      "artifact_sha1": "446ff63afb858ad49149d24b72541739de83d38d",
+      "artifact_sha256": "93da8753a00229e41c5ed399e6cf849737e7bd9b4109d5d8e4ad3a20136deb82",
+      "artifact_size_bytes": 1952017,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico da raiz bosses_of_mass_destruction:brimstone_structure_restoration no JAR fisico 1.3.3; nao homologa mutacao, reparo aceito em servidor, QA fisico, universo integral do provider nem implementacao na main. Quatro StructureRepair consomem a mesma raiz (+0); shrink(1), cooldown 80, TimedEvent(30).",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-of-mass-destruction/EXACT-1.3.3-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "ID e raiz provados no JAR SHA-exato: BMDItems.lambda$static$8 registra BrimstoneNectarItem com quatro reparos."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-of-mass-destruction/actions/brimstone-structure-restoration.md",
+          "reason": "Cadeia causal uso->scan->schedule->reparo documentada, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-of-mass-destruction/EXACT-1.3.3-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "Operandos literais lidos do bytecode: TimedEvent(30), distanceToSqr<10000.0d, 16 eventos i*5, raios e contagens."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-of-mass-destruction/actions/brimstone-structure-restoration.md",
+          "reason": "Elegibilidade documentada: StructureStart.isValid e shouldRepairStructure dos quatro reparos."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-of-mass-destruction/EXACT-1.3.3-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "Consumo de um Brimstone Nectar via shrink(1) fora criativo, cooldown 80 e awardStat(ITEM_USED)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-of-mass-destruction/actions/brimstone-structure-restoration.md",
+          "reason": "Os quatro StructureRepair sao consumidores de uma unica raiz Brimstone Nectar, nao quatro identidades."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-of-mass-destruction/EXACT-1.3.3-ARTIFACT-AUDIT.md",
+          "reason": "Segunda leitura propria com javap -p -c -s no artefato SHA-exato confirmou registro, gate, custo e reparos."
+        }
+      }
+    },
+    "✅-bosses-of-mass-destruction/actions/night-lich-summoning.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.3.3",
+      "artifact_sha1": "446ff63afb858ad49149d24b72541739de83d38d",
+      "artifact_sha256": "93da8753a00229e41c5ed399e6cf849737e7bd9b4109d5d8e4ad3a20136deb82",
+      "artifact_size_bytes": 1952017,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico da raiz bosses_of_mass_destruction:night_lich_summoning no JAR fisico 1.3.3; nao homologa mutacao, spawn aceito, QA fisico, universo integral do provider nem implementacao na main. Gate lit=false, 3 altares, TimedEvent(20), tryPlacement(200); config efetiva nao capturada, CONDITIONAL +0.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-of-mass-destruction/EXACT-1.3.3-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "ID e raiz provados no JAR SHA-exato: SoulStarItem.useOn reconhece CHISELED_STONE_ALTAR lit=false."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-of-mass-destruction/actions/night-lich-summoning.md",
+          "reason": "Cadeia causal uso->lit->contagem 3->spawnLich documentada, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-of-mass-destruction/EXACT-1.3.3-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "Operandos literais lidos do bytecode: lit true flag 2, 3 altares, TimedEvent(20), 15.0/30.0, tryPlacement(200)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-of-mass-destruction/actions/night-lich-summoning.md",
+          "reason": "Gate de altar documentado e separacao da branch de localizador, que nao pertence a esta raiz."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-of-mass-destruction/EXACT-1.3.3-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "Um Soul Star por altar via shrink(1) e gate de producao NeoEvents.onLivingDeath por isEnabled."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-of-mass-destruction/actions/night-lich-summoning.md",
+          "reason": "Altares, counter de mortes, Soul Star e Lich pertencem a mesma raiz BOMD; nenhum custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-of-mass-destruction/EXACT-1.3.3-ARTIFACT-AUDIT.md",
+          "reason": "Segunda leitura propria com javap -p -c -s no artefato SHA-exato confirmou gate, contagem, spawn e defaults."
+        }
+      }
+    },
+    "✅-bosses-of-mass-destruction/actions/charged-ender-pearl-teleport.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.3.3",
+      "artifact_sha1": "446ff63afb858ad49149d24b72541739de83d38d",
+      "artifact_sha256": "93da8753a00229e41c5ed399e6cf849737e7bd9b4109d5d8e4ad3a20136deb82",
+      "artifact_size_bytes": 1952017,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico da raiz bosses_of_mass_destruction:charged_ender_pearl_teleport no JAR fisico 1.3.3; nao homologa mutacao, teleporte/efeito aceito, QA fisico, universo integral do provider nem implementacao na main. Cooldown 180, hurt 0.0F, RESISTANCE 120/1, SLOW_FALLING 20/0, knockback 0.4; AABB 6.0, CONDITIONAL +0.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-of-mass-destruction/EXACT-1.3.3-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "ID e raiz provados no JAR SHA-exato: ChargedEnderPearlItem.use cria ChargedEnderPearlEntity."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-of-mass-destruction/actions/charged-ender-pearl-teleport.md",
+          "reason": "Cadeia causal use->projutil->serverCollision->teleport documentada, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-of-mass-destruction/EXACT-1.3.3-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "Operandos literais lidos do bytecode: cooldown 180, hurt 0.0F, RESISTANCE 120/1, SLOW_FALLING 20/0, knockback 0.4, AABB 6.0."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-of-mass-destruction/actions/charged-ender-pearl-teleport.md",
+          "reason": "Requisitos de teleporte documentados: ServerPlayer aceitando mensagens, mesmo level e nao dormindo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-of-mass-destruction/EXACT-1.3.3-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "Cooldown 180 ticks por uso; Ancient Anima vem de loot do Lich e herda o gate CONDITIONAL."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-of-mass-destruction/actions/charged-ender-pearl-teleport.md",
+          "reason": "Projetil, efeitos, knockback e pacote pertencem a mesma raiz BOMD; nenhum custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-of-mass-destruction/EXACT-1.3.3-ARTIFACT-AUDIT.md",
+          "reason": "Segunda leitura propria com javap -p -c -s no artefato SHA-exato confirmou uso, impacto, efeitos e custos."
+        }
+      }
     }
   },
   "providers": {},
