@@ -22,3 +22,7 @@ Classfile SHA-256 `e3c3520856d39179f5be0bb8c8ae878db404e1a2ce1cdb3a99a292bf7b099
 | `lambda$getDefaultAttributeModifiers$0(Lnet/minecraft/world/item/ItemStack;)Lnet/minecraft/world/item/component/ItemAttributeModifiers;` | 4 | `e0b654c4894a46bfed1eac6e45134ec4708967610a893ab2ee931dcd7cf423e9` |
 
 Limites gerais: inspeção estática do publisher, sem prova de runtime transformado, aceitação de chamadas, compatibilidade ou proteção de mundo. `NO_MUTATION / FAIL_CLOSED / PHYSICAL_QA_NOT_TESTED`.
+
+## Fronteira alimentar reutilizada — 29/11/2026
+
+[Engine distribuída 21.1.250](../EXACT-FOOD-STATUS-SETTLEMENT-21.1.250.md), run 45479066017/job 138746986320, SHA `ac206f62678acd71876df7df3321eb16ee51832a15325515bf23db71bc566464`. LivingEntity.completeUsingItem chama finishUsingItem antes de onItemUseFinish, depois resultado distinto e stop; Player.eat delega FoodData.eat, stats/criterion, LivingEntity.eat e conversão de recipiente; LivingEntity.eat solicita efeitos e consume; ItemStack.consume não reduz para materiais infinitos. A probabilidade declarada de Sugar Rush é avaliada no caminho de comida servidor, não por acHurtEnemy. Custo alimentar e custo de quebrar a bengala durante ataque são caminhos distintos. A projeção complementar seleciona Player.attack, ItemStack.hurtEnemy, atributos por slot, LivingEntity.knockback e ACCompat.itemAttributes. Não certificar até leitura dos resultados. NOT_CERTIFIED / NO_MUTATION / NOT_TESTED.

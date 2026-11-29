@@ -1,6 +1,6 @@
 # Alex's Caves Continued 1.0.10 — índice de 51 encantamentos para perks
 
-**Checkpoint atual candidato — PR #1273:** 177/184 contratos estáticos observados, 74/81 itens concretos, 51/51 encantamentos preservados. Cinco Sweetish Fish Buckets, [replay tail e contrato](EXACT-LATE-CONCRETE-ITEMS-1.0.10.md); Sack Of Sating segue parcial, sete itens pendentes. Zero raízes ou mudança de universo. CI e merge obrigatórios; NO_MUTATION, QA NOT_TESTED.
+**Checkpoint atual candidato — PR #1273:** 177/184 contratos estáticos entre fichas observadas, 74/81 itens concretos, 51/51 encantamentos preservados. Cinco Sweetish Fish Buckets, [replay tail e contrato](EXACT-LATE-CONCRETE-ITEMS-1.0.10.md); Sack Of Sating segue parcial, sete itens pendentes. Zero raízes ou mudança de universo. CI e merge obrigatórios; NO_MUTATION, QA NOT_TESTED.
 
 **Recorte histórico — Green Soylent, Slam e três Ice Cream Scoops (#1240 + #1247 consolidados):** **153/184 contratos estáticos entre fichas observadas**, 16/16 suportes, **50/81 itens concretos**, 9/9 equipamentos. [Alimentos](EXACT-BLOCK-RESOURCE-ATTRIBUTION-1.0.10.md), [Chocolate](items/chocolate-ice-cream-scoop.md), [Sweetberry](items/sweetberry-ice-cream-scoop.md), [Vanilla](items/vanilla-ice-cream-scoop.md). +5 candidatos sobre main ba3b4f39e7f1c13156721c84263bf226eee6cd67; zero novas raízes; provider OPEN, NO_MUTATION, QA NOT_TESTED. CI final e merge obrigatórios.
 

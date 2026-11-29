@@ -37,3 +37,7 @@ overrideOtherStackedOnMe `e8ddd4f888f339fac8059e185c0a3d15a8c382514cbff07969d244
 ## Estado
 
 Auditoria estática distribuída, não runtime transformado, uso observado, round-trip, hook ou QA. Fichas e índices mantêm status anterior até integração do conjunto de evidências e certificação individual. NO_MUTATION; physical_qa=NOT_TESTED; magic_roots_delta=0.
+
+## Complemento delimitado — sete itens restantes (29/11/2026)
+
+Base `e0a65eb6de8164260702ef1076e22b1fda2e7b8d`, HEAD anterior `6a9036775b011e02730241a0ef474f826acaaf8b`; modlist sibling 95115406c2b8ec3b87b4e67a3be75dd474d31ca9, #001 21.1.250 e #019 1.0.10. O mesmo probe recebe --remaining-only e produz relatório separado. Selo histórico de 647857 bytes permanece obrigatório; suplemento usa as quatro distribuições e o JAR publisher pinados, com dois replays idênticos. Seleção: Sack (clique/slot/inventário/FoodConstants), Seeking Arrow (arma, AbstractArrow/Projectile), Sharpened Candy Cane (ataque, atributos, knockback), Spelunkie (estado fed e setHealth), Submarine (tick próprio deferred), Unrefined Waste (colocação/queda, consumidores diretos), Waste Drum (colocação, Nuclear Furnace/Brainiac/Tremorzilla). Seletores ausentes registrados, sem inventar declarações. Reuso das provas existentes; a seleção não garante resolução de todas as lacunas. Coleta e interpretação pendentes, nenhum novo certificado, runtime ou QA. NO_MUTATION.
