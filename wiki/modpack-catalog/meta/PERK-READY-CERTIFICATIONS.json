@@ -21973,6 +21973,834 @@
           "reason": "Segunda leitura critica de javap -p -s -c confirmou descritores e offsets do contrato vigente 2.7.6 de EffectWhirl no artefato SHA-exato."
         }
       }
+    },
+    "✅-ars-zero/glyphs/temporal-context-form.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.0.2",
+      "artifact_sha1": "ac9b6e6f7a2bd403ee7cdc16023509fde7c4e1d0",
+      "artifact_sha256": "4682b08eb150672666d82370baa8c64a9e543989b5af6f5c164834e02fcf741c",
+      "artifact_size_bytes": 6774561,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de ars_zero:temporal_context_form no JAR fisico 2.0.2 (classe TemporalContextForm); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/EXACT-BINARY-GLYPHS-2.0.2.md",
+          "reason": "ID e classe provados no construtor e no registro estatico COUNTED_EXACT do JAR SHA-exato 2.0.2."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/temporal-context-form.md",
+          "reason": "Branch de resolucao e efeitos lidos de bytecode local com offsets citados no contrato vigente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/temporal-context-form.md",
+          "reason": "Mana, tier, escola, augments e limites declarados no bytecode; config efetiva nao verificada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/temporal-context-form.md",
+          "reason": "Targeting observado em onResolve*/onCast* e seus gates, sem inferencia de comportamento runtime."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/temporal-context-form.md",
+          "reason": "Custo padrao declarado no bytecode; custo debitado, Source e performance NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/temporal-context-form.md",
+          "reason": "Produtor GlyphRegistry.registerSpell e consumidores observados; nenhum consumidor Black Arcana criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/EXACT-BINARY-GLYPHS-2.0.2.md",
+          "reason": "Segunda leitura propria de javap -p -s -c no artefato SHA-exato confirmou descritores e offsets."
+        }
+      }
+    },
+    "✅-ars-zero/glyphs/near-form.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.0.2",
+      "artifact_sha1": "ac9b6e6f7a2bd403ee7cdc16023509fde7c4e1d0",
+      "artifact_sha256": "4682b08eb150672666d82370baa8c64a9e543989b5af6f5c164834e02fcf741c",
+      "artifact_size_bytes": 6774561,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de ars_zero:near_form no JAR fisico 2.0.2 (classe NearForm); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/EXACT-BINARY-GLYPHS-2.0.2.md",
+          "reason": "ID e classe provados no construtor e no registro estatico COUNTED_EXACT do JAR SHA-exato 2.0.2."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/near-form.md",
+          "reason": "Branch de resolucao e efeitos lidos de bytecode local com offsets citados no contrato vigente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/near-form.md",
+          "reason": "Mana, tier, escola, augments e limites declarados no bytecode; config efetiva nao verificada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/near-form.md",
+          "reason": "Targeting observado em onResolve*/onCast* e seus gates, sem inferencia de comportamento runtime."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/near-form.md",
+          "reason": "Custo padrao declarado no bytecode; custo debitado, Source e performance NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/near-form.md",
+          "reason": "Produtor GlyphRegistry.registerSpell e consumidores observados; nenhum consumidor Black Arcana criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/EXACT-BINARY-GLYPHS-2.0.2.md",
+          "reason": "Segunda leitura propria de javap -p -s -c no artefato SHA-exato confirmou descritores e offsets."
+        }
+      }
+    },
+    "✅-ars-zero/glyphs/conjure-voxel.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.0.2",
+      "artifact_sha1": "ac9b6e6f7a2bd403ee7cdc16023509fde7c4e1d0",
+      "artifact_sha256": "4682b08eb150672666d82370baa8c64a9e543989b5af6f5c164834e02fcf741c",
+      "artifact_size_bytes": 6774561,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de ars_zero:conjure_voxel_effect no JAR fisico 2.0.2 (classe ConjureVoxelEffect); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/EXACT-BINARY-GLYPHS-2.0.2.md",
+          "reason": "ID e classe provados no construtor e no registro estatico COUNTED_EXACT do JAR SHA-exato 2.0.2."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/conjure-voxel.md",
+          "reason": "Branch de resolucao e efeitos lidos de bytecode local com offsets citados no contrato vigente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/conjure-voxel.md",
+          "reason": "Mana, tier, escola, augments e limites declarados no bytecode; config efetiva nao verificada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/conjure-voxel.md",
+          "reason": "Targeting observado em onResolve*/onCast* e seus gates, sem inferencia de comportamento runtime."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/conjure-voxel.md",
+          "reason": "Custo padrao declarado no bytecode; custo debitado, Source e performance NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/conjure-voxel.md",
+          "reason": "Produtor GlyphRegistry.registerSpell e consumidores observados; nenhum consumidor Black Arcana criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/EXACT-BINARY-GLYPHS-2.0.2.md",
+          "reason": "Segunda leitura propria de javap -p -s -c no artefato SHA-exato confirmou descritores e offsets."
+        }
+      }
+    },
+    "✅-ars-zero/glyphs/conjure-arcane-shield.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.0.2",
+      "artifact_sha1": "ac9b6e6f7a2bd403ee7cdc16023509fde7c4e1d0",
+      "artifact_sha256": "4682b08eb150672666d82370baa8c64a9e543989b5af6f5c164834e02fcf741c",
+      "artifact_size_bytes": 6774561,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de ars_zero:conjure_arcane_shield_effect no JAR fisico 2.0.2 (classe ConjureArcaneShieldEffect); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/EXACT-BINARY-GLYPHS-2.0.2.md",
+          "reason": "ID e classe provados no construtor e no registro estatico COUNTED_EXACT do JAR SHA-exato 2.0.2."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/conjure-arcane-shield.md",
+          "reason": "Branch de resolucao e efeitos lidos de bytecode local com offsets citados no contrato vigente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/conjure-arcane-shield.md",
+          "reason": "Mana, tier, escola, augments e limites declarados no bytecode; config efetiva nao verificada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/conjure-arcane-shield.md",
+          "reason": "Targeting observado em onResolve*/onCast* e seus gates, sem inferencia de comportamento runtime."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/conjure-arcane-shield.md",
+          "reason": "Custo padrao declarado no bytecode; custo debitado, Source e performance NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/conjure-arcane-shield.md",
+          "reason": "Produtor GlyphRegistry.registerSpell e consumidores observados; nenhum consumidor Black Arcana criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/EXACT-BINARY-GLYPHS-2.0.2.md",
+          "reason": "Segunda leitura propria de javap -p -s -c no artefato SHA-exato confirmou descritores e offsets."
+        }
+      }
+    },
+    "✅-ars-zero/glyphs/select.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.0.2",
+      "artifact_sha1": "ac9b6e6f7a2bd403ee7cdc16023509fde7c4e1d0",
+      "artifact_sha256": "4682b08eb150672666d82370baa8c64a9e543989b5af6f5c164834e02fcf741c",
+      "artifact_size_bytes": 6774561,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de ars_zero:select_effect no JAR fisico 2.0.2 (classe SelectEffect); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/EXACT-BINARY-GLYPHS-2.0.2.md",
+          "reason": "ID e classe provados no construtor e no registro estatico COUNTED_EXACT do JAR SHA-exato 2.0.2."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/select.md",
+          "reason": "Branch de resolucao e efeitos lidos de bytecode local com offsets citados no contrato vigente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/select.md",
+          "reason": "Mana, tier, escola, augments e limites declarados no bytecode; config efetiva nao verificada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/select.md",
+          "reason": "Targeting observado em onResolve*/onCast* e seus gates, sem inferencia de comportamento runtime."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/select.md",
+          "reason": "Custo padrao declarado no bytecode; custo debitado, Source e performance NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/select.md",
+          "reason": "Produtor GlyphRegistry.registerSpell e consumidores observados; nenhum consumidor Black Arcana criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/EXACT-BINARY-GLYPHS-2.0.2.md",
+          "reason": "Segunda leitura propria de javap -p -s -c no artefato SHA-exato confirmou descritores e offsets."
+        }
+      }
+    },
+    "✅-ars-zero/glyphs/anchor.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.0.2",
+      "artifact_sha1": "ac9b6e6f7a2bd403ee7cdc16023509fde7c4e1d0",
+      "artifact_sha256": "4682b08eb150672666d82370baa8c64a9e543989b5af6f5c164834e02fcf741c",
+      "artifact_size_bytes": 6774561,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de ars_zero:anchor_effect no JAR fisico 2.0.2 (classe AnchorEffect); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/EXACT-BINARY-GLYPHS-2.0.2.md",
+          "reason": "ID e classe provados no construtor e no registro estatico COUNTED_EXACT do JAR SHA-exato 2.0.2."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/anchor.md",
+          "reason": "Branch de resolucao e efeitos lidos de bytecode local com offsets citados no contrato vigente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/anchor.md",
+          "reason": "Mana, tier, escola, augments e limites declarados no bytecode; config efetiva nao verificada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/anchor.md",
+          "reason": "Targeting observado em onResolve*/onCast* e seus gates, sem inferencia de comportamento runtime."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/anchor.md",
+          "reason": "Custo padrao declarado no bytecode; custo debitado, Source e performance NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/anchor.md",
+          "reason": "Produtor GlyphRegistry.registerSpell e consumidores observados; nenhum consumidor Black Arcana criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/EXACT-BINARY-GLYPHS-2.0.2.md",
+          "reason": "Segunda leitura propria de javap -p -s -c no artefato SHA-exato confirmou descritores e offsets."
+        }
+      }
+    },
+    "✅-ars-zero/glyphs/sustain.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.0.2",
+      "artifact_sha1": "ac9b6e6f7a2bd403ee7cdc16023509fde7c4e1d0",
+      "artifact_sha256": "4682b08eb150672666d82370baa8c64a9e543989b5af6f5c164834e02fcf741c",
+      "artifact_size_bytes": 6774561,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de ars_zero:sustain_effect no JAR fisico 2.0.2 (classe SustainEffect); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/EXACT-BINARY-GLYPHS-2.0.2.md",
+          "reason": "ID e classe provados no construtor e no registro estatico COUNTED_EXACT do JAR SHA-exato 2.0.2."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/sustain.md",
+          "reason": "Branch de resolucao e efeitos lidos de bytecode local com offsets citados no contrato vigente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/sustain.md",
+          "reason": "Mana, tier, escola, augments e limites declarados no bytecode; config efetiva nao verificada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/sustain.md",
+          "reason": "Targeting observado em onResolve*/onCast* e seus gates, sem inferencia de comportamento runtime."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/sustain.md",
+          "reason": "Custo padrao declarado no bytecode; custo debitado, Source e performance NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/sustain.md",
+          "reason": "Produtor GlyphRegistry.registerSpell e consumidores observados; nenhum consumidor Black Arcana criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/EXACT-BINARY-GLYPHS-2.0.2.md",
+          "reason": "Segunda leitura propria de javap -p -s -c no artefato SHA-exato confirmou descritores e offsets."
+        }
+      }
+    },
+    "✅-ars-zero/glyphs/push.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.0.2",
+      "artifact_sha1": "ac9b6e6f7a2bd403ee7cdc16023509fde7c4e1d0",
+      "artifact_sha256": "4682b08eb150672666d82370baa8c64a9e543989b5af6f5c164834e02fcf741c",
+      "artifact_size_bytes": 6774561,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de ars_zero:push_effect no JAR fisico 2.0.2 (classe PushEffect); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/EXACT-BINARY-GLYPHS-2.0.2.md",
+          "reason": "ID e classe provados no construtor e no registro estatico COUNTED_EXACT do JAR SHA-exato 2.0.2."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/push.md",
+          "reason": "Branch de resolucao e efeitos lidos de bytecode local com offsets citados no contrato vigente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/push.md",
+          "reason": "Mana, tier, escola, augments e limites declarados no bytecode; config efetiva nao verificada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/push.md",
+          "reason": "Targeting observado em onResolve*/onCast* e seus gates, sem inferencia de comportamento runtime."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/push.md",
+          "reason": "Custo padrao declarado no bytecode; custo debitado, Source e performance NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/push.md",
+          "reason": "Produtor GlyphRegistry.registerSpell e consumidores observados; nenhum consumidor Black Arcana criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/EXACT-BINARY-GLYPHS-2.0.2.md",
+          "reason": "Segunda leitura propria de javap -p -s -c no artefato SHA-exato confirmou descritores e offsets."
+        }
+      }
+    },
+    "✅-ars-zero/glyphs/beam.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.0.2",
+      "artifact_sha1": "ac9b6e6f7a2bd403ee7cdc16023509fde7c4e1d0",
+      "artifact_sha256": "4682b08eb150672666d82370baa8c64a9e543989b5af6f5c164834e02fcf741c",
+      "artifact_size_bytes": 6774561,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de ars_zero:effect_beam no JAR fisico 2.0.2 (classe EffectBeam); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/EXACT-BINARY-GLYPHS-2.0.2.md",
+          "reason": "ID e classe provados no construtor e no registro estatico COUNTED_EXACT do JAR SHA-exato 2.0.2."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/beam.md",
+          "reason": "Branch de resolucao e efeitos lidos de bytecode local com offsets citados no contrato vigente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/beam.md",
+          "reason": "Mana, tier, escola, augments e limites declarados no bytecode; config efetiva nao verificada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/beam.md",
+          "reason": "Targeting observado em onResolve*/onCast* e seus gates, sem inferencia de comportamento runtime."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/beam.md",
+          "reason": "Custo padrao declarado no bytecode; custo debitado, Source e performance NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/beam.md",
+          "reason": "Produtor GlyphRegistry.registerSpell e consumidores observados; nenhum consumidor Black Arcana criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/EXACT-BINARY-GLYPHS-2.0.2.md",
+          "reason": "Segunda leitura propria de javap -p -s -c no artefato SHA-exato confirmou descritores e offsets."
+        }
+      }
+    },
+    "✅-ars-zero/glyphs/remove-gravity.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.0.2",
+      "artifact_sha1": "ac9b6e6f7a2bd403ee7cdc16023509fde7c4e1d0",
+      "artifact_sha256": "4682b08eb150672666d82370baa8c64a9e543989b5af6f5c164834e02fcf741c",
+      "artifact_size_bytes": 6774561,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de ars_zero:zero_gravity_effect no JAR fisico 2.0.2 (classe ZeroGravityEffect); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/EXACT-BINARY-GLYPHS-2.0.2.md",
+          "reason": "ID e classe provados no construtor e no registro estatico COUNTED_EXACT do JAR SHA-exato 2.0.2."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/remove-gravity.md",
+          "reason": "Branch de resolucao e efeitos lidos de bytecode local com offsets citados no contrato vigente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/remove-gravity.md",
+          "reason": "Mana, tier, escola, augments e limites declarados no bytecode; config efetiva nao verificada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/remove-gravity.md",
+          "reason": "Targeting observado em onResolve*/onCast* e seus gates, sem inferencia de comportamento runtime."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/remove-gravity.md",
+          "reason": "Custo padrao declarado no bytecode; custo debitado, Source e performance NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/remove-gravity.md",
+          "reason": "Produtor GlyphRegistry.registerSpell e consumidores observados; nenhum consumidor Black Arcana criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/EXACT-BINARY-GLYPHS-2.0.2.md",
+          "reason": "Segunda leitura propria de javap -p -s -c no artefato SHA-exato confirmou descritores e offsets."
+        }
+      }
+    },
+    "✅-ars-zero/glyphs/convergence.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.0.2",
+      "artifact_sha1": "ac9b6e6f7a2bd403ee7cdc16023509fde7c4e1d0",
+      "artifact_sha256": "4682b08eb150672666d82370baa8c64a9e543989b5af6f5c164834e02fcf741c",
+      "artifact_size_bytes": 6774561,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de ars_zero:effect_convergence no JAR fisico 2.0.2 (classe EffectConvergence); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/EXACT-BINARY-GLYPHS-2.0.2.md",
+          "reason": "ID e classe provados no construtor e no registro estatico COUNTED_EXACT do JAR SHA-exato 2.0.2."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/convergence.md",
+          "reason": "Branch de resolucao e efeitos lidos de bytecode local com offsets citados no contrato vigente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/convergence.md",
+          "reason": "Mana, tier, escola, augments e limites declarados no bytecode; config efetiva nao verificada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/convergence.md",
+          "reason": "Targeting observado em onResolve*/onCast* e seus gates, sem inferencia de comportamento runtime."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/convergence.md",
+          "reason": "Custo padrao declarado no bytecode; custo debitado, Source e performance NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/convergence.md",
+          "reason": "Produtor GlyphRegistry.registerSpell e consumidores observados; nenhum consumidor Black Arcana criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/EXACT-BINARY-GLYPHS-2.0.2.md",
+          "reason": "Segunda leitura propria de javap -p -s -c no artefato SHA-exato confirmou descritores e offsets."
+        }
+      }
+    },
+    "✅-ars-zero/glyphs/geometrize.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.0.2",
+      "artifact_sha1": "ac9b6e6f7a2bd403ee7cdc16023509fde7c4e1d0",
+      "artifact_sha256": "4682b08eb150672666d82370baa8c64a9e543989b5af6f5c164834e02fcf741c",
+      "artifact_size_bytes": 6774561,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de ars_zero:effect_geometrize no JAR fisico 2.0.2 (classe EffectGeometrize); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/EXACT-BINARY-GLYPHS-2.0.2.md",
+          "reason": "ID e classe provados no construtor e no registro estatico COUNTED_EXACT do JAR SHA-exato 2.0.2."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/geometrize.md",
+          "reason": "Branch de resolucao e efeitos lidos de bytecode local com offsets citados no contrato vigente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/geometrize.md",
+          "reason": "Mana, tier, escola, augments e limites declarados no bytecode; config efetiva nao verificada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/geometrize.md",
+          "reason": "Targeting observado em onResolve*/onCast* e seus gates, sem inferencia de comportamento runtime."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/geometrize.md",
+          "reason": "Custo padrao declarado no bytecode; custo debitado, Source e performance NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/geometrize.md",
+          "reason": "Produtor GlyphRegistry.registerSpell e consumidores observados; nenhum consumidor Black Arcana criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/EXACT-BINARY-GLYPHS-2.0.2.md",
+          "reason": "Segunda leitura propria de javap -p -s -c no artefato SHA-exato confirmou descritores e offsets."
+        }
+      }
+    },
+    "✅-ars-zero/glyphs/discard.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.0.2",
+      "artifact_sha1": "ac9b6e6f7a2bd403ee7cdc16023509fde7c4e1d0",
+      "artifact_sha256": "4682b08eb150672666d82370baa8c64a9e543989b5af6f5c164834e02fcf741c",
+      "artifact_size_bytes": 6774561,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de ars_zero:discard_effect no JAR fisico 2.0.2 (classe DiscardEffect); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/EXACT-BINARY-GLYPHS-2.0.2.md",
+          "reason": "ID e classe provados no construtor e no registro estatico COUNTED_EXACT do JAR SHA-exato 2.0.2."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/discard.md",
+          "reason": "Branch de resolucao e efeitos lidos de bytecode local com offsets citados no contrato vigente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/discard.md",
+          "reason": "Mana, tier, escola, augments e limites declarados no bytecode; config efetiva nao verificada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/discard.md",
+          "reason": "Targeting observado em onResolve*/onCast* e seus gates, sem inferencia de comportamento runtime."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/discard.md",
+          "reason": "Custo padrao declarado no bytecode; custo debitado, Source e performance NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/discard.md",
+          "reason": "Produtor GlyphRegistry.registerSpell e consumidores observados; nenhum consumidor Black Arcana criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/EXACT-BINARY-GLYPHS-2.0.2.md",
+          "reason": "Segunda leitura propria de javap -p -s -c no artefato SHA-exato confirmou descritores e offsets."
+        }
+      }
+    },
+    "✅-ars-zero/glyphs/hollow.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.0.2",
+      "artifact_sha1": "ac9b6e6f7a2bd403ee7cdc16023509fde7c4e1d0",
+      "artifact_sha256": "4682b08eb150672666d82370baa8c64a9e543989b5af6f5c164834e02fcf741c",
+      "artifact_size_bytes": 6774561,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de ars_zero:augment_hollow no JAR fisico 2.0.2 (classe AugmentHollow); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/EXACT-BINARY-GLYPHS-2.0.2.md",
+          "reason": "ID e classe provados no construtor e no registro estatico COUNTED_EXACT do JAR SHA-exato 2.0.2."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/hollow.md",
+          "reason": "Branch de resolucao e efeitos lidos de bytecode local com offsets citados no contrato vigente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/hollow.md",
+          "reason": "Mana, tier, escola, augments e limites declarados no bytecode; config efetiva nao verificada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/hollow.md",
+          "reason": "Targeting observado em onResolve*/onCast* e seus gates, sem inferencia de comportamento runtime."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/hollow.md",
+          "reason": "Custo padrao declarado no bytecode; custo debitado, Source e performance NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/hollow.md",
+          "reason": "Produtor GlyphRegistry.registerSpell e consumidores observados; nenhum consumidor Black Arcana criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/EXACT-BINARY-GLYPHS-2.0.2.md",
+          "reason": "Segunda leitura propria de javap -p -s -c no artefato SHA-exato confirmou descritores e offsets."
+        }
+      }
+    },
+    "✅-ars-zero/glyphs/sphere.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.0.2",
+      "artifact_sha1": "ac9b6e6f7a2bd403ee7cdc16023509fde7c4e1d0",
+      "artifact_sha256": "4682b08eb150672666d82370baa8c64a9e543989b5af6f5c164834e02fcf741c",
+      "artifact_size_bytes": 6774561,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de ars_zero:augment_sphere no JAR fisico 2.0.2 (classe AugmentSphere); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/EXACT-BINARY-GLYPHS-2.0.2.md",
+          "reason": "ID e classe provados no construtor e no registro estatico COUNTED_EXACT do JAR SHA-exato 2.0.2."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/sphere.md",
+          "reason": "Branch de resolucao e efeitos lidos de bytecode local com offsets citados no contrato vigente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/sphere.md",
+          "reason": "Mana, tier, escola, augments e limites declarados no bytecode; config efetiva nao verificada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/sphere.md",
+          "reason": "Targeting observado em onResolve*/onCast* e seus gates, sem inferencia de comportamento runtime."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/sphere.md",
+          "reason": "Custo padrao declarado no bytecode; custo debitado, Source e performance NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/sphere.md",
+          "reason": "Produtor GlyphRegistry.registerSpell e consumidores observados; nenhum consumidor Black Arcana criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/EXACT-BINARY-GLYPHS-2.0.2.md",
+          "reason": "Segunda leitura propria de javap -p -s -c no artefato SHA-exato confirmou descritores e offsets."
+        }
+      }
+    },
+    "✅-ars-zero/glyphs/cube.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.0.2",
+      "artifact_sha1": "ac9b6e6f7a2bd403ee7cdc16023509fde7c4e1d0",
+      "artifact_sha256": "4682b08eb150672666d82370baa8c64a9e543989b5af6f5c164834e02fcf741c",
+      "artifact_size_bytes": 6774561,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de ars_zero:augment_cube no JAR fisico 2.0.2 (classe AugmentCube); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/EXACT-BINARY-GLYPHS-2.0.2.md",
+          "reason": "ID e classe provados no construtor e no registro estatico COUNTED_EXACT do JAR SHA-exato 2.0.2."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/cube.md",
+          "reason": "Branch de resolucao e efeitos lidos de bytecode local com offsets citados no contrato vigente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/cube.md",
+          "reason": "Mana, tier, escola, augments e limites declarados no bytecode; config efetiva nao verificada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/cube.md",
+          "reason": "Targeting observado em onResolve*/onCast* e seus gates, sem inferencia de comportamento runtime."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/cube.md",
+          "reason": "Custo padrao declarado no bytecode; custo debitado, Source e performance NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/cube.md",
+          "reason": "Produtor GlyphRegistry.registerSpell e consumidores observados; nenhum consumidor Black Arcana criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/EXACT-BINARY-GLYPHS-2.0.2.md",
+          "reason": "Segunda leitura propria de javap -p -s -c no artefato SHA-exato confirmou descritores e offsets."
+        }
+      }
+    },
+    "✅-ars-zero/glyphs/flatten.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.0.2",
+      "artifact_sha1": "ac9b6e6f7a2bd403ee7cdc16023509fde7c4e1d0",
+      "artifact_sha256": "4682b08eb150672666d82370baa8c64a9e543989b5af6f5c164834e02fcf741c",
+      "artifact_size_bytes": 6774561,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de ars_zero:augment_flatten no JAR fisico 2.0.2 (classe AugmentFlatten); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/EXACT-BINARY-GLYPHS-2.0.2.md",
+          "reason": "ID e classe provados no construtor e no registro estatico COUNTED_EXACT do JAR SHA-exato 2.0.2."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/flatten.md",
+          "reason": "Branch de resolucao e efeitos lidos de bytecode local com offsets citados no contrato vigente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/flatten.md",
+          "reason": "Mana, tier, escola, augments e limites declarados no bytecode; config efetiva nao verificada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/flatten.md",
+          "reason": "Targeting observado em onResolve*/onCast* e seus gates, sem inferencia de comportamento runtime."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/flatten.md",
+          "reason": "Custo padrao declarado no bytecode; custo debitado, Source e performance NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/flatten.md",
+          "reason": "Produtor GlyphRegistry.registerSpell e consumidores observados; nenhum consumidor Black Arcana criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/EXACT-BINARY-GLYPHS-2.0.2.md",
+          "reason": "Segunda leitura propria de javap -p -s -c no artefato SHA-exato confirmou descritores e offsets."
+        }
+      }
+    },
+    "✅-ars-zero/glyphs/conjure-blight.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.0.2",
+      "artifact_sha1": "ac9b6e6f7a2bd403ee7cdc16023509fde7c4e1d0",
+      "artifact_sha256": "4682b08eb150672666d82370baa8c64a9e543989b5af6f5c164834e02fcf741c",
+      "artifact_size_bytes": 6774561,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de ars_zero:effect_conjure_blight no JAR fisico 2.0.2 (classe EffectConjureBlight); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/EXACT-BINARY-GLYPHS-2.0.2.md",
+          "reason": "ID e classe provados no construtor e no registro estatico COUNTED_EXACT do JAR SHA-exato 2.0.2."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/conjure-blight.md",
+          "reason": "Branch de resolucao e efeitos lidos de bytecode local com offsets citados no contrato vigente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/conjure-blight.md",
+          "reason": "Mana, tier, escola, augments e limites declarados no bytecode; config efetiva nao verificada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/conjure-blight.md",
+          "reason": "Targeting observado em onResolve*/onCast* e seus gates, sem inferencia de comportamento runtime."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/conjure-blight.md",
+          "reason": "Custo padrao declarado no bytecode; custo debitado, Source e performance NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/glyphs/conjure-blight.md",
+          "reason": "Produtor GlyphRegistry.registerSpell e consumidores observados; nenhum consumidor Black Arcana criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-zero/EXACT-BINARY-GLYPHS-2.0.2.md",
+          "reason": "Segunda leitura propria de javap -p -s -c no artefato SHA-exato confirmou descritores e offsets."
+        }
+      }
     }
   },
   "providers": {},

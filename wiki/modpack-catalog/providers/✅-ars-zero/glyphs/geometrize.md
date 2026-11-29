@@ -33,3 +33,23 @@ Os quatro glifos compatíveis e desativados por padrão (`AOE II`, `AOE III`, `A
 **Fonte canônica:** [matriz das 12 capacidades](../GLYPH-CATALOG.md) · [proveniência da release 2.0.2](../EVIDENCE-AND-PROVENANCE.md) · [sistemas e equipamentos](../SYSTEMS-AND-EQUIPMENT.md).
 
 **Clean-room:** apenas nome e semântica factual resumidos do catálogo já auditado, sem copiar implementação, código, assets ou textos protegidos.
+
+---
+
+## Contrato vigente 2.0.2 (`SHA_EXACT_BINARY_BEHAVIOR`)
+
+1. **Identidade e proveniência:** efeito (AbstractEffect) de geometria com ISubsequentEffectProvider; ID `ars_zero:effect_geometrize`; classe `com.github.ars_zero.common.glyph.geometrize.EffectGeometrize`; litais `effect_geometrize` (1) e `Geometrize` (6); `INSTANCE` (7) e `ResourceLocation[]` estático (11/32) no init. Artefato `ars_zero-1.21.1-2.0.2.jar` (6.774.561 bytes; SHA-1 `ac9b6e6f7a2bd403ee7cdc16023509fde7c4e1d0`; SHA-256 `4682b08eb150672666d82370baa8c64a9e543989b5af6f5c164834e02fcf741c`). Comandos reproduzíveis: `Get-FileHash -Algorithm SHA1 -LiteralPath <jar>`, `Get-FileHash -Algorithm SHA256 -LiteralPath <jar>`, `jar tf <jar>` e `javap -classpath <jar> -p -s -c com.github.ars_zero.common.glyph.geometrize.EffectGeometrize`. Todos os valores abaixo vêm do bytecode local SHA-exato; o texto anterior permanece como checkpoint histórico/source-pinned, sem equivalência byte-a-byte presumida. Offset é do `javap -c` do JAR instalado.
+
+2. **Ativação, causalidade e condições:** `onResolve` exige servidor (1), usa `safelyGetHitPos` (26) e `findFirstGeometryEffect` (34); roteia conforme o efeito seguinte para `GeometrizeTerrainHelper.handleConjureTerrain` (58), `GeometrizeBreakHelper.handleBreak` (92) ou `GeometrizeMageBlockHelper.handleMageBlock` (109). `updateTemporalContext` lê `AbstractGeometryProcessEntity.getUserOffset` (65), `getDepth` (75) e `SpellResult.depth` (78).
+
+3. **Efeitos primários e secundários:** o array estático registra `EffectConjureTerrain` (11/16/19) e `EffectBreak` (25/28) como efeitos seguintes elegíveis. `consumeEffect` clona o contexto (1), percorre os próximos efeitos (6–25) e consome o primeiro que corresponde (34/38). `triggerResolveEffects` instala `GeometrizeTimeline` (18/31) e `createStaticEmitter` (40). A construção/demolição efetiva pertence aos helpers e à entidade de geometria, não a esta classe.
+
+4. **Parâmetros e fórmulas exatos:** `getDefaultManaCost()` 0–2 = `bipush 100`; `defaultTier()` = THREE; `getSchools()` = ELEMENTAL_EARTH; `getCompatibleAugments()` = Hollow (8), Sphere (14), Cube (20), Flatten (26), Sensitive (32), Accelerate (38), Decelerate (45). `addDefaultAugmentLimits()` chama o pai (2) e declara Hollow=1 (12), Sphere=1 (29), Cube=1 (46), Flatten=1 (63).
+
+5. **Grafo técnico e consumidores:** `ModGlyphs.registerGlyphs()` → `GlyphRegistry.registerSpell` → `EffectGeometrize.onResolve` → `GeometrizeTerrainHelper`/`GeometrizeBreakHelper`/`GeometrizeMageBlockHelper` → `AbstractGeometryProcessEntity`. Os quatro augments de geometria desta release são consumidos por `getCompatibleAugments`/`addDefaultAugmentLimits` desta classe.
+
+6. **Autoria, estado e persistência:** autor `com.github.ars_zero`; `INSTANCE` e array estático. `N/A` para NBT: deslocamento e profundidade vivem em `AbstractGeometryProcessEntity`/`SpellResult`.
+
+7. **Interoperabilidade e design de perks:** observáveis são os dois efeitos seguintes, os quatro augments de forma e os limites 1. Um perk não deve criar geometria fora do consumidor do provider nem duplicar procs de construção; fail-closed.
+
+8. **Validação e pendências:** `javap -classpath <jar> -p -s -c com.github.ars_zero.common.glyph.geometrize.EffectGeometrize` e dossiê `../EXACT-BINARY-GLYPHS-2.0.2.md`. Corpo dos helpers e da entidade de geometria, config, claims/protection e QA físico: `NÃO VERIFICADO`. Config efetiva, manifests instalados, recipes implantadas, entidades executoras, claims/protection, networking, custo debitado, multiplayer e QA físico: `NÃO VERIFICADO`. `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `perk_certification=NOT_CERTIFIED`, `runtime_dispatch=NOT_VERIFIED`, `mutation=NO_MUTATION`, `provider_universe_closed=false`.
