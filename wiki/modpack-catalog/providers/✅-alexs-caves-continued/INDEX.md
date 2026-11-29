@@ -4,17 +4,17 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 172/184.**
+**Fichas catalogadas (somente fichas detectadas): 177/184.**
 
-**Barra das fichas catalogadas:** `██████████████████░░ 93.5%`
+**Barra das fichas catalogadas:** `███████████████████░ 96.2%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
 **Fila alfabética:** 🟡 próximo provider a concluir. Não presumir 100% a partir de inventário agregado.
 
-**Homologadas para perks (somente fichas detectadas): 172/184.**
+**Homologadas para perks (somente fichas detectadas): 177/184.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████████░░ 93.5%`
+**Barra dos contratos técnicos estáticos:** `███████████████████░ 96.2%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -178,11 +178,11 @@
 | ⚠️ | Spelunkie | [items/spelunkie.md](items/spelunkie.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Submarine | [items/submarine.md](items/submarine.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sweetberry Ice Cream Scoop | [items/sweetberry-ice-cream-scoop.md](items/sweetberry-ice-cream-scoop.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Sweetish Fish Blue Bucket | [items/sweetish-fish-blue-bucket.md](items/sweetish-fish-blue-bucket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Sweetish Fish Green Bucket | [items/sweetish-fish-green-bucket.md](items/sweetish-fish-green-bucket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Sweetish Fish Pink Bucket | [items/sweetish-fish-pink-bucket.md](items/sweetish-fish-pink-bucket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Sweetish Fish Red Bucket | [items/sweetish-fish-red-bucket.md](items/sweetish-fish-red-bucket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Sweetish Fish Yellow Bucket | [items/sweetish-fish-yellow-bucket.md](items/sweetish-fish-yellow-bucket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sweetish Fish Blue Bucket | [items/sweetish-fish-blue-bucket.md](items/sweetish-fish-blue-bucket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sweetish Fish Green Bucket | [items/sweetish-fish-green-bucket.md](items/sweetish-fish-green-bucket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sweetish Fish Pink Bucket | [items/sweetish-fish-pink-bucket.md](items/sweetish-fish-pink-bucket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sweetish Fish Red Bucket | [items/sweetish-fish-red-bucket.md](items/sweetish-fish-red-bucket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sweetish Fish Yellow Bucket | [items/sweetish-fish-yellow-bucket.md](items/sweetish-fish-yellow-bucket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Thornwood Boat | [items/thornwood-boat.md](items/thornwood-boat.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Thornwood Chest Boat | [items/thornwood-chest-boat.md](items/thornwood-chest-boat.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Trilocaris Bucket | [items/trilocaris-bucket.md](items/trilocaris-bucket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -218,7 +218,7 @@
 | ✅ | Effects | 8/8 (100.0%) | 8 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Enchantments | 51/51 (100.0%) | 51 | [Abrir índice](enchantments/INDEX.md) |
 | ✅ | Equipment | 9/9 (100.0%) | 9 | [Abrir índice](equipment/INDEX.md) |
-| ⚠️ | Items | 69/81 (85.2%) | 69 | [Abrir índice](items/INDEX.md) |
+| ⚠️ | Items | 74/81 (91.4%) | 74 | [Abrir índice](items/INDEX.md) |
 | ✅ | Systems | 16/16 (100.0%) | 16 | [Abrir índice](systems/INDEX.md) |
 
 ## Critério do ✅

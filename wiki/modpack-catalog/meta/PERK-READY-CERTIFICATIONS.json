@@ -16878,6 +16878,231 @@
           "reason": "Run 46260761526/job 141339665935 success: two identical 1015471-byte supplemental reports SHA 1089efda576c05ba885a838739ce6ba5d3ac761b0509536a6488c28cac6427e7, original 425337-byte seal reproduced. Shared distributed food or bucket evidence linked in individual card; final HEAD CI mandatory."
         }
       }
+    },
+    "✅-alexs-caves-continued/items/sweetish-fish-blue-bucket.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c32e9f2e95bffae0e7c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Purple Soda bucket transport of SweetishFishEntity, BLUE variant; no new cast.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sweetish-fish-blue-bucket.md",
+          "reason": "Exact factory $151, BLUE ordinal 3, source Purple Soda and entity registry; individual class and publisher pins."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sweetish-fish-blue-bucket.md",
+          "reason": "Native mobInteract super-first, live Purple Soda bucket capture; shared engine placement/vaporization and one spawn request, no receipt; native variant override."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sweetish-fish-blue-bucket.md",
+          "reason": "Stack 1, declared movement .25 and HP4, air400 after load, BLUE ordinal 3; effective BLOCK_INTERACTION_RANGE; no independent damage, AOE, mana or cooldown."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sweetish-fish-blue-bucket.md",
+          "reason": "Clicked live animal and correct hand; block raycast permission/placement, dispenser facing adjacency."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sweetish-fish-blue-bucket.md",
+          "reason": "Shared createFilledResult(false) consume/creative/inventory/drop; release empty bucket or original; no magical cost."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sweetish-fish-blue-bucket.md",
+          "reason": "FishBucketTag CUSTOM_DATA, name, FromBucket, ordinal clamp, variant override, UltraWarm vaporization requests AIR; no owner, spawn guarantee, mutation or physical QA."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sweetish-fish-blue-bucket.md",
+          "reason": "Run 46261925016/job 141343319988 success; identical 129184-byte tail SHA 63e71736d615e2ed13cba837f3935eebeacaedbf78b628809b6d7702749c1ccb; original and supplementary reports sealed, reused engine evidence in card. Final HEAD CI mandatory."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/items/sweetish-fish-green-bucket.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c32e9f2e95bffae0e7c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Purple Soda bucket transport of SweetishFishEntity, GREEN variant; no new cast.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sweetish-fish-green-bucket.md",
+          "reason": "Exact factory $150, GREEN ordinal 1, source Purple Soda and entity registry; individual class and publisher pins."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sweetish-fish-green-bucket.md",
+          "reason": "Native mobInteract super-first, live Purple Soda bucket capture; shared engine placement/vaporization and one spawn request, no receipt; native variant override."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sweetish-fish-green-bucket.md",
+          "reason": "Stack 1, declared movement .25 and HP4, air400 after load, GREEN ordinal 1; effective BLOCK_INTERACTION_RANGE; no independent damage, AOE, mana or cooldown."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sweetish-fish-green-bucket.md",
+          "reason": "Clicked live animal and correct hand; block raycast permission/placement, dispenser facing adjacency."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sweetish-fish-green-bucket.md",
+          "reason": "Shared createFilledResult(false) consume/creative/inventory/drop; release empty bucket or original; no magical cost."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sweetish-fish-green-bucket.md",
+          "reason": "FishBucketTag CUSTOM_DATA, name, FromBucket, ordinal clamp, variant override, UltraWarm vaporization requests AIR; no owner, spawn guarantee, mutation or physical QA."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sweetish-fish-green-bucket.md",
+          "reason": "Run 46261925016/job 141343319988 success; identical 129184-byte tail SHA 63e71736d615e2ed13cba837f3935eebeacaedbf78b628809b6d7702749c1ccb; original and supplementary reports sealed, reused engine evidence in card. Final HEAD CI mandatory."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/items/sweetish-fish-pink-bucket.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c32e9f2e95bffae0e7c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Purple Soda bucket transport of SweetishFishEntity, PINK variant; no new cast.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sweetish-fish-pink-bucket.md",
+          "reason": "Exact factory $153, PINK ordinal 4, source Purple Soda and entity registry; individual class and publisher pins."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sweetish-fish-pink-bucket.md",
+          "reason": "Native mobInteract super-first, live Purple Soda bucket capture; shared engine placement/vaporization and one spawn request, no receipt; native variant override."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sweetish-fish-pink-bucket.md",
+          "reason": "Stack 1, declared movement .25 and HP4, air400 after load, PINK ordinal 4; effective BLOCK_INTERACTION_RANGE; no independent damage, AOE, mana or cooldown."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sweetish-fish-pink-bucket.md",
+          "reason": "Clicked live animal and correct hand; block raycast permission/placement, dispenser facing adjacency."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sweetish-fish-pink-bucket.md",
+          "reason": "Shared createFilledResult(false) consume/creative/inventory/drop; release empty bucket or original; no magical cost."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sweetish-fish-pink-bucket.md",
+          "reason": "FishBucketTag CUSTOM_DATA, name, FromBucket, ordinal clamp, variant override, UltraWarm vaporization requests AIR; no owner, spawn guarantee, mutation or physical QA."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sweetish-fish-pink-bucket.md",
+          "reason": "Run 46261925016/job 141343319988 success; identical 129184-byte tail SHA 63e71736d615e2ed13cba837f3935eebeacaedbf78b628809b6d7702749c1ccb; original and supplementary reports sealed, reused engine evidence in card. Final HEAD CI mandatory."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/items/sweetish-fish-red-bucket.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c32e9f2e95bffae0e7c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Purple Soda bucket transport of SweetishFishEntity, RED variant; no new cast.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sweetish-fish-red-bucket.md",
+          "reason": "Exact factory $149, RED ordinal 0, source Purple Soda and entity registry; individual class and publisher pins."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sweetish-fish-red-bucket.md",
+          "reason": "Native mobInteract super-first, live Purple Soda bucket capture; shared engine placement/vaporization and one spawn request, no receipt; native variant override."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sweetish-fish-red-bucket.md",
+          "reason": "Stack 1, declared movement .25 and HP4, air400 after load, RED ordinal 0; effective BLOCK_INTERACTION_RANGE; no independent damage, AOE, mana or cooldown."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sweetish-fish-red-bucket.md",
+          "reason": "Clicked live animal and correct hand; block raycast permission/placement, dispenser facing adjacency."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sweetish-fish-red-bucket.md",
+          "reason": "Shared createFilledResult(false) consume/creative/inventory/drop; release empty bucket or original; no magical cost."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sweetish-fish-red-bucket.md",
+          "reason": "FishBucketTag CUSTOM_DATA, name, FromBucket, ordinal clamp, variant override, UltraWarm vaporization requests AIR; no owner, spawn guarantee, mutation or physical QA."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sweetish-fish-red-bucket.md",
+          "reason": "Run 46261925016/job 141343319988 success; identical 129184-byte tail SHA 63e71736d615e2ed13cba837f3935eebeacaedbf78b628809b6d7702749c1ccb; original and supplementary reports sealed, reused engine evidence in card. Final HEAD CI mandatory."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/items/sweetish-fish-yellow-bucket.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c32e9f2e95bffae0e7c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Purple Soda bucket transport of SweetishFishEntity, YELLOW variant; no new cast.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sweetish-fish-yellow-bucket.md",
+          "reason": "Exact factory $152, YELLOW ordinal 2, source Purple Soda and entity registry; individual class and publisher pins."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sweetish-fish-yellow-bucket.md",
+          "reason": "Native mobInteract super-first, live Purple Soda bucket capture; shared engine placement/vaporization and one spawn request, no receipt; native variant override."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sweetish-fish-yellow-bucket.md",
+          "reason": "Stack 1, declared movement .25 and HP4, air400 after load, YELLOW ordinal 2; effective BLOCK_INTERACTION_RANGE; no independent damage, AOE, mana or cooldown."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sweetish-fish-yellow-bucket.md",
+          "reason": "Clicked live animal and correct hand; block raycast permission/placement, dispenser facing adjacency."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sweetish-fish-yellow-bucket.md",
+          "reason": "Shared createFilledResult(false) consume/creative/inventory/drop; release empty bucket or original; no magical cost."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sweetish-fish-yellow-bucket.md",
+          "reason": "FishBucketTag CUSTOM_DATA, name, FromBucket, ordinal clamp, variant override, UltraWarm vaporization requests AIR; no owner, spawn guarantee, mutation or physical QA."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sweetish-fish-yellow-bucket.md",
+          "reason": "Run 46261925016/job 141343319988 success; identical 129184-byte tail SHA 63e71736d615e2ed13cba837f3935eebeacaedbf78b628809b6d7702749c1ccb; original and supplementary reports sealed, reused engine evidence in card. Final HEAD CI mandatory."
+        }
+      }
     }
   },
   "providers": {},
