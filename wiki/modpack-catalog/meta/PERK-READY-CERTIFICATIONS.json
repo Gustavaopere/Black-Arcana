@@ -23537,6 +23537,788 @@
           "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou os valores e offsets."
         }
       }
+    },
+    "✅-bloodlines/actions/bloodknight-blood-extraction-action.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.0.9",
+      "artifact_sha1": "b14ff359c7530c0e40ca289cc023bd1c19a070af",
+      "artifact_sha256": "bfe0554df759a68d4603e23f05838adf812e8368a2e78d2ffa9b5645a761b1fc",
+      "artifact_size_bytes": 849399,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de bloodlines:bloodknight_blood_extraction_action (BloodknightBloodExtraction) no JAR fisico 3.0.9; nao homologa mutacao, config efetiva, debito de sangue, rank/skill carregado, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "ID bloodlines:bloodknight_blood_extraction_action e classe BloodknightBloodExtraction provados no DeferredRegister BloodlineActions do JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/bloodknight-blood-extraction-action.md",
+          "reason": "Cadeia causal de activate/onUpdate e efeitos locais documentada na ficha, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "Defaults declarados lidos de CommonConfig.<clinit> com operandos e chaves de config."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/bloodknight-blood-extraction-action.md",
+          "reason": "Gate de alvo/estado documentado; onde nao aplicavel, registrado como N/A com justificativa na ficha."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/bloodknight-blood-extraction-action.md",
+          "reason": "Custo em sangue e cooldown declarados; debito efetivo pertence ao IActionHandler do Vampirism e permanece NAO VERIFICADO."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/bloodknight-blood-extraction-action.md",
+          "reason": "Actions, efeitos e VFX pertencem a mesma raiz Vampirism/Bloodlines; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-BINARY-PLAYER-ACTIONS-3.0.9.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou 17 classes, 17 IDs e defaults."
+        }
+      }
+    },
+    "✅-bloodlines/actions/bloodknight-blood-hunt-action.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.0.9",
+      "artifact_sha1": "b14ff359c7530c0e40ca289cc023bd1c19a070af",
+      "artifact_sha256": "bfe0554df759a68d4603e23f05838adf812e8368a2e78d2ffa9b5645a761b1fc",
+      "artifact_size_bytes": 849399,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de bloodlines:bloodknight_blood_hunt_action (BloodknightBloodHunt) no JAR fisico 3.0.9; nao homologa mutacao, config efetiva, debito de sangue, rank/skill carregado, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "ID bloodlines:bloodknight_blood_hunt_action e classe BloodknightBloodHunt provados no DeferredRegister BloodlineActions do JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/bloodknight-blood-hunt-action.md",
+          "reason": "Cadeia causal de activate/onUpdate e efeitos locais documentada na ficha, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "Defaults declarados lidos de CommonConfig.<clinit> com operandos e chaves de config."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/bloodknight-blood-hunt-action.md",
+          "reason": "Gate de alvo/estado documentado; onde nao aplicavel, registrado como N/A com justificativa na ficha."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/bloodknight-blood-hunt-action.md",
+          "reason": "Custo em sangue e cooldown declarados; debito efetivo pertence ao IActionHandler do Vampirism e permanece NAO VERIFICADO."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/bloodknight-blood-hunt-action.md",
+          "reason": "Actions, efeitos e VFX pertencem a mesma raiz Vampirism/Bloodlines; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-BINARY-PLAYER-ACTIONS-3.0.9.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou 17 classes, 17 IDs e defaults."
+        }
+      }
+    },
+    "✅-bloodlines/actions/bloodknight-crimson-leap-action.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.0.9",
+      "artifact_sha1": "b14ff359c7530c0e40ca289cc023bd1c19a070af",
+      "artifact_sha256": "bfe0554df759a68d4603e23f05838adf812e8368a2e78d2ffa9b5645a761b1fc",
+      "artifact_size_bytes": 849399,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de bloodlines:bloodknight_crimson_leap_action (BloodknightCrimsonLeap) no JAR fisico 3.0.9; nao homologa mutacao, config efetiva, debito de sangue, rank/skill carregado, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "ID bloodlines:bloodknight_crimson_leap_action e classe BloodknightCrimsonLeap provados no DeferredRegister BloodlineActions do JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/bloodknight-crimson-leap-action.md",
+          "reason": "Cadeia causal de activate/onUpdate e efeitos locais documentada na ficha, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "Defaults declarados lidos de CommonConfig.<clinit> com operandos e chaves de config."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/bloodknight-crimson-leap-action.md",
+          "reason": "Gate de alvo/estado documentado; onde nao aplicavel, registrado como N/A com justificativa na ficha."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/bloodknight-crimson-leap-action.md",
+          "reason": "Custo em sangue e cooldown declarados; debito efetivo pertence ao IActionHandler do Vampirism e permanece NAO VERIFICADO."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/bloodknight-crimson-leap-action.md",
+          "reason": "Actions, efeitos e VFX pertencem a mesma raiz Vampirism/Bloodlines; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-BINARY-PLAYER-ACTIONS-3.0.9.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou 17 classes, 17 IDs e defaults."
+        }
+      }
+    },
+    "✅-bloodlines/actions/bloodknight-day-walker-action.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.0.9",
+      "artifact_sha1": "b14ff359c7530c0e40ca289cc023bd1c19a070af",
+      "artifact_sha256": "bfe0554df759a68d4603e23f05838adf812e8368a2e78d2ffa9b5645a761b1fc",
+      "artifact_size_bytes": 849399,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de bloodlines:bloodknight_day_walker_action (BloodknightDayWalker) no JAR fisico 3.0.9; nao homologa mutacao, config efetiva, debito de sangue, rank/skill carregado, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "ID bloodlines:bloodknight_day_walker_action e classe BloodknightDayWalker provados no DeferredRegister BloodlineActions do JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/bloodknight-day-walker-action.md",
+          "reason": "Cadeia causal de activate/onUpdate e efeitos locais documentada na ficha, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "Defaults declarados lidos de CommonConfig.<clinit> com operandos e chaves de config."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/bloodknight-day-walker-action.md",
+          "reason": "Gate de alvo/estado documentado; onde nao aplicavel, registrado como N/A com justificativa na ficha."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/bloodknight-day-walker-action.md",
+          "reason": "Custo em sangue e cooldown declarados; debito efetivo pertence ao IActionHandler do Vampirism e permanece NAO VERIFICADO."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/bloodknight-day-walker-action.md",
+          "reason": "Actions, efeitos e VFX pertencem a mesma raiz Vampirism/Bloodlines; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-BINARY-PLAYER-ACTIONS-3.0.9.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou 17 classes, 17 IDs e defaults."
+        }
+      }
+    },
+    "✅-bloodlines/actions/bloodknight-sanguine-infusion-action.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.0.9",
+      "artifact_sha1": "b14ff359c7530c0e40ca289cc023bd1c19a070af",
+      "artifact_sha256": "bfe0554df759a68d4603e23f05838adf812e8368a2e78d2ffa9b5645a761b1fc",
+      "artifact_size_bytes": 849399,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de bloodlines:bloodknight_sanguine_infusion_action (BloodknightSanguineInfusion) no JAR fisico 3.0.9; nao homologa mutacao, config efetiva, debito de sangue, rank/skill carregado, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "ID bloodlines:bloodknight_sanguine_infusion_action e classe BloodknightSanguineInfusion provados no DeferredRegister BloodlineActions do JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/bloodknight-sanguine-infusion-action.md",
+          "reason": "Cadeia causal de activate/onUpdate e efeitos locais documentada na ficha, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "Defaults declarados lidos de CommonConfig.<clinit> com operandos e chaves de config."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/bloodknight-sanguine-infusion-action.md",
+          "reason": "Gate de alvo/estado documentado; onde nao aplicavel, registrado como N/A com justificativa na ficha."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/bloodknight-sanguine-infusion-action.md",
+          "reason": "Custo em sangue e cooldown declarados; debito efetivo pertence ao IActionHandler do Vampirism e permanece NAO VERIFICADO."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/bloodknight-sanguine-infusion-action.md",
+          "reason": "Actions, efeitos e VFX pertencem a mesma raiz Vampirism/Bloodlines; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-BINARY-PLAYER-ACTIONS-3.0.9.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou 17 classes, 17 IDs e defaults."
+        }
+      }
+    },
+    "✅-bloodlines/actions/ectotherm-dolphin-leap-action.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.0.9",
+      "artifact_sha1": "b14ff359c7530c0e40ca289cc023bd1c19a070af",
+      "artifact_sha256": "bfe0554df759a68d4603e23f05838adf812e8368a2e78d2ffa9b5645a761b1fc",
+      "artifact_size_bytes": 849399,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de bloodlines:ectotherm_dolphin_leap_action (EctothermDolphinLeap) no JAR fisico 3.0.9; nao homologa mutacao, config efetiva, debito de sangue, rank/skill carregado, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "ID bloodlines:ectotherm_dolphin_leap_action e classe EctothermDolphinLeap provados no DeferredRegister BloodlineActions do JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/ectotherm-dolphin-leap-action.md",
+          "reason": "Cadeia causal de activate/onUpdate e efeitos locais documentada na ficha, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "Defaults declarados lidos de CommonConfig.<clinit> com operandos e chaves de config."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/ectotherm-dolphin-leap-action.md",
+          "reason": "Gate de alvo/estado documentado; onde nao aplicavel, registrado como N/A com justificativa na ficha."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/ectotherm-dolphin-leap-action.md",
+          "reason": "Custo em sangue e cooldown declarados; debito efetivo pertence ao IActionHandler do Vampirism e permanece NAO VERIFICADO."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/ectotherm-dolphin-leap-action.md",
+          "reason": "Actions, efeitos e VFX pertencem a mesma raiz Vampirism/Bloodlines; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-BINARY-PLAYER-ACTIONS-3.0.9.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou 17 classes, 17 IDs e defaults."
+        }
+      }
+    },
+    "✅-bloodlines/actions/ectotherm-frostlord-action.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.0.9",
+      "artifact_sha1": "b14ff359c7530c0e40ca289cc023bd1c19a070af",
+      "artifact_sha256": "bfe0554df759a68d4603e23f05838adf812e8368a2e78d2ffa9b5645a761b1fc",
+      "artifact_size_bytes": 849399,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de bloodlines:ectotherm_frostlord_action (EctothermFrostLord) no JAR fisico 3.0.9; nao homologa mutacao, config efetiva, debito de sangue, rank/skill carregado, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "ID bloodlines:ectotherm_frostlord_action e classe EctothermFrostLord provados no DeferredRegister BloodlineActions do JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/ectotherm-frostlord-action.md",
+          "reason": "Cadeia causal de activate/onUpdate e efeitos locais documentada na ficha, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "Defaults declarados lidos de CommonConfig.<clinit> com operandos e chaves de config."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/ectotherm-frostlord-action.md",
+          "reason": "Gate de alvo/estado documentado; onde nao aplicavel, registrado como N/A com justificativa na ficha."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/ectotherm-frostlord-action.md",
+          "reason": "Custo em sangue e cooldown declarados; debito efetivo pertence ao IActionHandler do Vampirism e permanece NAO VERIFICADO."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/ectotherm-frostlord-action.md",
+          "reason": "Actions, efeitos e VFX pertencem a mesma raiz Vampirism/Bloodlines; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-BINARY-PLAYER-ACTIONS-3.0.9.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou 17 classes, 17 IDs e defaults."
+        }
+      }
+    },
+    "✅-bloodlines/actions/ectotherm-ink-splash-action.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.0.9",
+      "artifact_sha1": "b14ff359c7530c0e40ca289cc023bd1c19a070af",
+      "artifact_sha256": "bfe0554df759a68d4603e23f05838adf812e8368a2e78d2ffa9b5645a761b1fc",
+      "artifact_size_bytes": 849399,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de bloodlines:ectotherm_ink_splash_action (EctothermInkSplash) no JAR fisico 3.0.9; nao homologa mutacao, config efetiva, debito de sangue, rank/skill carregado, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "ID bloodlines:ectotherm_ink_splash_action e classe EctothermInkSplash provados no DeferredRegister BloodlineActions do JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/ectotherm-ink-splash-action.md",
+          "reason": "Cadeia causal de activate/onUpdate e efeitos locais documentada na ficha, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "Defaults declarados lidos de CommonConfig.<clinit> com operandos e chaves de config."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/ectotherm-ink-splash-action.md",
+          "reason": "Gate de alvo/estado documentado; onde nao aplicavel, registrado como N/A com justificativa na ficha."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/ectotherm-ink-splash-action.md",
+          "reason": "Custo em sangue e cooldown declarados; debito efetivo pertence ao IActionHandler do Vampirism e permanece NAO VERIFICADO."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/ectotherm-ink-splash-action.md",
+          "reason": "Actions, efeitos e VFX pertencem a mesma raiz Vampirism/Bloodlines; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-BINARY-PLAYER-ACTIONS-3.0.9.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou 17 classes, 17 IDs e defaults."
+        }
+      }
+    },
+    "✅-bloodlines/actions/noble-celerity-action.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.0.9",
+      "artifact_sha1": "b14ff359c7530c0e40ca289cc023bd1c19a070af",
+      "artifact_sha256": "bfe0554df759a68d4603e23f05838adf812e8368a2e78d2ffa9b5645a761b1fc",
+      "artifact_size_bytes": 849399,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de bloodlines:noble_celerity_action (NobleCelerityAction) no JAR fisico 3.0.9; nao homologa mutacao, config efetiva, debito de sangue, rank/skill carregado, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "ID bloodlines:noble_celerity_action e classe NobleCelerityAction provados no DeferredRegister BloodlineActions do JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/noble-celerity-action.md",
+          "reason": "Cadeia causal de activate/onUpdate e efeitos locais documentada na ficha, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "Defaults declarados lidos de CommonConfig.<clinit> com operandos e chaves de config."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/noble-celerity-action.md",
+          "reason": "Gate de alvo/estado documentado; onde nao aplicavel, registrado como N/A com justificativa na ficha."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/noble-celerity-action.md",
+          "reason": "Custo em sangue e cooldown declarados; debito efetivo pertence ao IActionHandler do Vampirism e permanece NAO VERIFICADO."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/noble-celerity-action.md",
+          "reason": "Actions, efeitos e VFX pertencem a mesma raiz Vampirism/Bloodlines; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-BINARY-PLAYER-ACTIONS-3.0.9.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou 17 classes, 17 IDs e defaults."
+        }
+      }
+    },
+    "✅-bloodlines/actions/noble-flank-action.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.0.9",
+      "artifact_sha1": "b14ff359c7530c0e40ca289cc023bd1c19a070af",
+      "artifact_sha256": "bfe0554df759a68d4603e23f05838adf812e8368a2e78d2ffa9b5645a761b1fc",
+      "artifact_size_bytes": 849399,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de bloodlines:noble_flank_action (NobleFlankAction) no JAR fisico 3.0.9; nao homologa mutacao, config efetiva, debito de sangue, rank/skill carregado, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "ID bloodlines:noble_flank_action e classe NobleFlankAction provados no DeferredRegister BloodlineActions do JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/noble-flank-action.md",
+          "reason": "Cadeia causal de activate/onUpdate e efeitos locais documentada na ficha, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "Defaults declarados lidos de CommonConfig.<clinit> com operandos e chaves de config."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/noble-flank-action.md",
+          "reason": "Gate de alvo/estado documentado; onde nao aplicavel, registrado como N/A com justificativa na ficha."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/noble-flank-action.md",
+          "reason": "Custo em sangue e cooldown declarados; debito efetivo pertence ao IActionHandler do Vampirism e permanece NAO VERIFICADO."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/noble-flank-action.md",
+          "reason": "Actions, efeitos e VFX pertencem a mesma raiz Vampirism/Bloodlines; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-BINARY-PLAYER-ACTIONS-3.0.9.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou 17 classes, 17 IDs e defaults."
+        }
+      }
+    },
+    "✅-bloodlines/actions/noble-invisibility-action.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.0.9",
+      "artifact_sha1": "b14ff359c7530c0e40ca289cc023bd1c19a070af",
+      "artifact_sha256": "bfe0554df759a68d4603e23f05838adf812e8368a2e78d2ffa9b5645a761b1fc",
+      "artifact_size_bytes": 849399,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de bloodlines:noble_invisibility_action (NobleInvisibilityAction) no JAR fisico 3.0.9; nao homologa mutacao, config efetiva, debito de sangue, rank/skill carregado, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "ID bloodlines:noble_invisibility_action e classe NobleInvisibilityAction provados no DeferredRegister BloodlineActions do JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/noble-invisibility-action.md",
+          "reason": "Cadeia causal de activate/onUpdate e efeitos locais documentada na ficha, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "Defaults declarados lidos de CommonConfig.<clinit> com operandos e chaves de config."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/noble-invisibility-action.md",
+          "reason": "Gate de alvo/estado documentado; onde nao aplicavel, registrado como N/A com justificativa na ficha."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/noble-invisibility-action.md",
+          "reason": "Custo em sangue e cooldown declarados; debito efetivo pertence ao IActionHandler do Vampirism e permanece NAO VERIFICADO."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/noble-invisibility-action.md",
+          "reason": "Actions, efeitos e VFX pertencem a mesma raiz Vampirism/Bloodlines; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-BINARY-PLAYER-ACTIONS-3.0.9.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou 17 classes, 17 IDs e defaults."
+        }
+      }
+    },
+    "✅-bloodlines/actions/noble-leeching-action.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.0.9",
+      "artifact_sha1": "b14ff359c7530c0e40ca289cc023bd1c19a070af",
+      "artifact_sha256": "bfe0554df759a68d4603e23f05838adf812e8368a2e78d2ffa9b5645a761b1fc",
+      "artifact_size_bytes": 849399,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de bloodlines:noble_leeching_action (NobleLeechingAction) no JAR fisico 3.0.9; nao homologa mutacao, config efetiva, debito de sangue, rank/skill carregado, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "ID bloodlines:noble_leeching_action e classe NobleLeechingAction provados no DeferredRegister BloodlineActions do JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/noble-leeching-action.md",
+          "reason": "Cadeia causal de activate/onUpdate e efeitos locais documentada na ficha, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "Defaults declarados lidos de CommonConfig.<clinit> com operandos e chaves de config."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/noble-leeching-action.md",
+          "reason": "Gate de alvo/estado documentado; onde nao aplicavel, registrado como N/A com justificativa na ficha."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/noble-leeching-action.md",
+          "reason": "Custo em sangue e cooldown declarados; debito efetivo pertence ao IActionHandler do Vampirism e permanece NAO VERIFICADO."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/noble-leeching-action.md",
+          "reason": "Actions, efeitos e VFX pertencem a mesma raiz Vampirism/Bloodlines; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-BINARY-PLAYER-ACTIONS-3.0.9.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou 17 classes, 17 IDs e defaults."
+        }
+      }
+    },
+    "✅-bloodlines/actions/noble-mesmerise-action.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.0.9",
+      "artifact_sha1": "b14ff359c7530c0e40ca289cc023bd1c19a070af",
+      "artifact_sha256": "bfe0554df759a68d4603e23f05838adf812e8368a2e78d2ffa9b5645a761b1fc",
+      "artifact_size_bytes": 849399,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de bloodlines:noble_mesmerise_action (NobleMesmeriseAction) no JAR fisico 3.0.9; nao homologa mutacao, config efetiva, debito de sangue, rank/skill carregado, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "ID bloodlines:noble_mesmerise_action e classe NobleMesmeriseAction provados no DeferredRegister BloodlineActions do JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/noble-mesmerise-action.md",
+          "reason": "Cadeia causal de activate/onUpdate e efeitos locais documentada na ficha, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "Defaults declarados lidos de CommonConfig.<clinit> com operandos e chaves de config."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/noble-mesmerise-action.md",
+          "reason": "Gate de alvo/estado documentado; onde nao aplicavel, registrado como N/A com justificativa na ficha."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/noble-mesmerise-action.md",
+          "reason": "Custo em sangue e cooldown declarados; debito efetivo pertence ao IActionHandler do Vampirism e permanece NAO VERIFICADO."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/noble-mesmerise-action.md",
+          "reason": "Actions, efeitos e VFX pertencem a mesma raiz Vampirism/Bloodlines; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-BINARY-PLAYER-ACTIONS-3.0.9.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou 17 classes, 17 IDs e defaults."
+        }
+      }
+    },
+    "✅-bloodlines/actions/zealot-darkcloak-action.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.0.9",
+      "artifact_sha1": "b14ff359c7530c0e40ca289cc023bd1c19a070af",
+      "artifact_sha256": "bfe0554df759a68d4603e23f05838adf812e8368a2e78d2ffa9b5645a761b1fc",
+      "artifact_size_bytes": 849399,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de bloodlines:zealot_darkcloak_action (ZealotDarkCloakAction) no JAR fisico 3.0.9; nao homologa mutacao, config efetiva, debito de sangue, rank/skill carregado, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "ID bloodlines:zealot_darkcloak_action e classe ZealotDarkCloakAction provados no DeferredRegister BloodlineActions do JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/zealot-darkcloak-action.md",
+          "reason": "Cadeia causal de activate/onUpdate e efeitos locais documentada na ficha, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "Defaults declarados lidos de CommonConfig.<clinit> com operandos e chaves de config."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/zealot-darkcloak-action.md",
+          "reason": "Gate de alvo/estado documentado; onde nao aplicavel, registrado como N/A com justificativa na ficha."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/zealot-darkcloak-action.md",
+          "reason": "Custo em sangue e cooldown declarados; debito efetivo pertence ao IActionHandler do Vampirism e permanece NAO VERIFICADO."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/zealot-darkcloak-action.md",
+          "reason": "Actions, efeitos e VFX pertencem a mesma raiz Vampirism/Bloodlines; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-BINARY-PLAYER-ACTIONS-3.0.9.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou 17 classes, 17 IDs e defaults."
+        }
+      }
+    },
+    "✅-bloodlines/actions/zealot-frenzy-action.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.0.9",
+      "artifact_sha1": "b14ff359c7530c0e40ca289cc023bd1c19a070af",
+      "artifact_sha256": "bfe0554df759a68d4603e23f05838adf812e8368a2e78d2ffa9b5645a761b1fc",
+      "artifact_size_bytes": 849399,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de bloodlines:zealot_frenzy_action (ZealotFrenzyAction) no JAR fisico 3.0.9; nao homologa mutacao, config efetiva, debito de sangue, rank/skill carregado, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "ID bloodlines:zealot_frenzy_action e classe ZealotFrenzyAction provados no DeferredRegister BloodlineActions do JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/zealot-frenzy-action.md",
+          "reason": "Cadeia causal de activate/onUpdate e efeitos locais documentada na ficha, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "Defaults declarados lidos de CommonConfig.<clinit> com operandos e chaves de config."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/zealot-frenzy-action.md",
+          "reason": "Gate de alvo/estado documentado; onde nao aplicavel, registrado como N/A com justificativa na ficha."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/zealot-frenzy-action.md",
+          "reason": "Custo em sangue e cooldown declarados; debito efetivo pertence ao IActionHandler do Vampirism e permanece NAO VERIFICADO."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/zealot-frenzy-action.md",
+          "reason": "Actions, efeitos e VFX pertencem a mesma raiz Vampirism/Bloodlines; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-BINARY-PLAYER-ACTIONS-3.0.9.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou 17 classes, 17 IDs e defaults."
+        }
+      }
+    },
+    "✅-bloodlines/actions/zealot-shadowwalk-action.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.0.9",
+      "artifact_sha1": "b14ff359c7530c0e40ca289cc023bd1c19a070af",
+      "artifact_sha256": "bfe0554df759a68d4603e23f05838adf812e8368a2e78d2ffa9b5645a761b1fc",
+      "artifact_size_bytes": 849399,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de bloodlines:zealot_shadowwalk_action (ZealotShadowwalkAction) no JAR fisico 3.0.9; nao homologa mutacao, config efetiva, debito de sangue, rank/skill carregado, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "ID bloodlines:zealot_shadowwalk_action e classe ZealotShadowwalkAction provados no DeferredRegister BloodlineActions do JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/zealot-shadowwalk-action.md",
+          "reason": "Cadeia causal de activate/onUpdate e efeitos locais documentada na ficha, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "Defaults declarados lidos de CommonConfig.<clinit> com operandos e chaves de config."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/zealot-shadowwalk-action.md",
+          "reason": "Gate de alvo/estado documentado; onde nao aplicavel, registrado como N/A com justificativa na ficha."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/zealot-shadowwalk-action.md",
+          "reason": "Custo em sangue e cooldown declarados; debito efetivo pertence ao IActionHandler do Vampirism e permanece NAO VERIFICADO."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/zealot-shadowwalk-action.md",
+          "reason": "Actions, efeitos e VFX pertencem a mesma raiz Vampirism/Bloodlines; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-BINARY-PLAYER-ACTIONS-3.0.9.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou 17 classes, 17 IDs e defaults."
+        }
+      }
+    },
+    "✅-bloodlines/actions/zealot-wall-climb-action.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.0.9",
+      "artifact_sha1": "b14ff359c7530c0e40ca289cc023bd1c19a070af",
+      "artifact_sha256": "bfe0554df759a68d4603e23f05838adf812e8368a2e78d2ffa9b5645a761b1fc",
+      "artifact_size_bytes": 849399,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de bloodlines:zealot_wall_climb_action (ZealotWallClimbAction) no JAR fisico 3.0.9; nao homologa mutacao, config efetiva, debito de sangue, rank/skill carregado, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "ID bloodlines:zealot_wall_climb_action e classe ZealotWallClimbAction provados no DeferredRegister BloodlineActions do JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/zealot-wall-climb-action.md",
+          "reason": "Cadeia causal de activate/onUpdate e efeitos locais documentada na ficha, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-BYTECODE-ACTION-CONTRACTS.md",
+          "reason": "Defaults declarados lidos de CommonConfig.<clinit> com operandos e chaves de config."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/zealot-wall-climb-action.md",
+          "reason": "Gate de alvo/estado documentado; onde nao aplicavel, registrado como N/A com justificativa na ficha."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/zealot-wall-climb-action.md",
+          "reason": "Custo em sangue e cooldown declarados; debito efetivo pertence ao IActionHandler do Vampirism e permanece NAO VERIFICADO."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/zealot-wall-climb-action.md",
+          "reason": "Actions, efeitos e VFX pertencem a mesma raiz Vampirism/Bloodlines; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-BINARY-PLAYER-ACTIONS-3.0.9.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou 17 classes, 17 IDs e defaults."
+        }
+      }
     }
   },
   "providers": {},
