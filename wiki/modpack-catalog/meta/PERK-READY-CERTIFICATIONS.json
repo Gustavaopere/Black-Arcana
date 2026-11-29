@@ -24549,6 +24549,98 @@
           "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou 5 classes, 5 procedimentos e operandos."
         }
       }
+    },
+    "✅-born-in-chaos/actions/bone-heart-bone-barrier.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.7.6",
+      "artifact_sha1": "73704f38ac368c03716f9cc8f537470d3b352fa2",
+      "artifact_sha256": "a0271a24db8622434d9573c5e789d451a05c9211173885049284e1911e2499c7",
+      "artifact_size_bytes": 11842184,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de born_in_chaos_v1:bone_heart no JAR fisico 1.7.6; nao homologa mutacao, config/loot efetivo, dano/efeito aceito em servidor, QA fisico, universo integral do provider nem implementacao na main. Consumidores reativos pertencem a mesma raiz. The thin-card phrase 'one-hit protective ward' is a semantic label from the source audit. Bytecode proves removal on incoming damage plus continuous per-tick DAMAGE_RESISTANCE; no explicit damage-event cancellation or healing exists in BoneBarrierProProcedure.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-BYTECODE-WARD-CONTRACTS.md",
+          "reason": "ID born_in_chaos_v1:bone_heart, classe BoneHeartItem, procedimento BoneHeartPriShchielchkiePKMProcedure e efeitos consumidores provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/bone-heart-bone-barrier.md",
+          "reason": "Cadeia causal use()->execute(), gate, custo, efeito primario e liquidacao documentada, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-BYTECODE-WARD-CONTRACTS.md",
+          "reason": "Operandos literais de duracao, amplifier, cooldown, volumes, particulas e AOE lidos do bytecode."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/bone-heart-bone-barrier.md",
+          "reason": "Gate de entidade/efeito preexistente documentado; alvo reativo e filtro de Monster documentados no dossie."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/bone-heart-bone-barrier.md",
+          "reason": "shrink(1), cooldowns e condicoes de gate declarados; debito efetivo depende do runtime do provider."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/bone-heart-bone-barrier.md",
+          "reason": "Item, efeitos, sons, particulas e advancement pertencem a mesma raiz Born in Chaos; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-ARTIFACT-ACTION-AUDIT.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou classes, procedimentos e operandos."
+        }
+      }
+    },
+    "✅-born-in-chaos/actions/dark-atrium-dark-ward.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.7.6",
+      "artifact_sha1": "73704f38ac368c03716f9cc8f537470d3b352fa2",
+      "artifact_sha256": "a0271a24db8622434d9573c5e789d451a05c9211173885049284e1911e2499c7",
+      "artifact_size_bytes": 11842184,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de born_in_chaos_v1:dark_atrium no JAR fisico 1.7.6; nao homologa mutacao, config/loot efetivo, dano/efeito aceito em servidor, QA fisico, universo integral do provider nem implementacao na main. Consumidores reativos pertencem a mesma raiz. The ward response is settlement of the same activated root, not a second semantic identity. The applied LIFESTEAL per-tick lifecycle, config/loot actually loaded and runtime damage acceptance remain outside this static claim.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-BYTECODE-WARD-CONTRACTS.md",
+          "reason": "ID born_in_chaos_v1:dark_atrium, classe DarkAtriumItem, procedimento DarkAtriumPriShchielchkiePKMProcedure e efeitos consumidores provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/dark-atrium-dark-ward.md",
+          "reason": "Cadeia causal use()->execute(), gate, custo, efeito primario e liquidacao documentada, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-BYTECODE-WARD-CONTRACTS.md",
+          "reason": "Operandos literais de duracao, amplifier, cooldown, volumes, particulas e AOE lidos do bytecode."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/dark-atrium-dark-ward.md",
+          "reason": "Gate de entidade/efeito preexistente documentado; alvo reativo e filtro de Monster documentados no dossie."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/dark-atrium-dark-ward.md",
+          "reason": "shrink(1), cooldowns e condicoes de gate declarados; debito efetivo depende do runtime do provider."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/dark-atrium-dark-ward.md",
+          "reason": "Item, efeitos, sons, particulas e advancement pertencem a mesma raiz Born in Chaos; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-ARTIFACT-ACTION-AUDIT.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou classes, procedimentos e operandos."
+        }
+      }
     }
   },
   "providers": {},
