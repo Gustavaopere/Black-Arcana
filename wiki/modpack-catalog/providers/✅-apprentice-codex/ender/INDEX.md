@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 15/15.**
+**Fichas catalogadas (somente fichas detectadas): 17/17.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 15/15.**
+**Homologadas para perks (somente fichas detectadas): 17/17.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -32,9 +32,11 @@
 | ✅ | Mantis Leap | [ficha/mantis-leap.md](mantis-leap.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mirage Avoidance | [ficha/mirage-avoidance.md](mirage-avoidance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Personal Shelf | [ficha/personal-shelf.md](personal-shelf.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Quick Blink | [ficha/quick-blink.md](quick-blink.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Remote Eye | [ficha/remote-eye.md](remote-eye.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rift Hole | [ficha/rift-hole.md](rift-hole.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Servant Gaze | [ficha/servant-gaze.md](servant-gaze.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wavering Star | [ficha/wavering-star.md](wavering-star.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 
