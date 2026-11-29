@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 0/36.**
+**Fichas catalogadas (somente fichas detectadas): 5/36.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `██░░░░░░░░░░░░░░░░░░ 13.9%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/36.**
+**Homologadas para perks (somente fichas detectadas): 5/36.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `██░░░░░░░░░░░░░░░░░░ 13.9%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -33,9 +33,9 @@
 | ⚠️ | Unyielding Magic | [charms/unyielding-magic.md](charms/unyielding-magic.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Voids Salvation | [charms/voids-salvation.md](charms/voids-salvation.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Marked | [effects/marked.md](effects/marked.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Mark | [glyphs/mark.md](glyphs/mark.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Recall | [glyphs/recall.md](glyphs/recall.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Retaliate | [glyphs/retaliate.md](glyphs/retaliate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mark | [glyphs/mark.md](glyphs/mark.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Recall | [glyphs/recall.md](glyphs/recall.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Retaliate | [glyphs/retaliate.md](glyphs/retaliate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Codex Entries | [items/codex-entries.md](items/codex-entries.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Exploration Warp Scroll | [items/exploration-warp-scroll.md](items/exploration-warp-scroll.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Imbued Spell Parchment | [items/imbued-spell-parchment.md](items/imbued-spell-parchment.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -43,8 +43,8 @@
 | ⚠️ | Unstable Reliquary | [items/unstable-reliquary.md](items/unstable-reliquary.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Wayfinder | [items/wayfinder.md](items/wayfinder.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Reach | [perks/reach.md](perks/reach.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Arcane Permanence | [rituals/arcane-permanence.md](rituals/arcane-permanence.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Locate Structure | [rituals/locate-structure.md](rituals/locate-structure.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Arcane Permanence | [rituals/arcane-permanence.md](rituals/arcane-permanence.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Locate Structure | [rituals/locate-structure.md](rituals/locate-structure.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Advanced Dominion Wand | [systems/advanced-dominion-wand.md](systems/advanced-dominion-wand.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Bulk Scribing | [systems/bulk-scribing.md](systems/bulk-scribing.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Enchanting Wixie | [systems/enchanting-wixie.md](systems/enchanting-wixie.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -63,10 +63,10 @@
 |---|---|---:|---:|---|
 | ⚠️ | Charms | 0/12 (0.0%) | 0 | [Abrir índice](charms/INDEX.md) |
 | ⚠️ | Effects | 0/1 (0.0%) | 0 | [Abrir índice](effects/INDEX.md) |
-| ⚠️ | Glyphs | 0/3 (0.0%) | 0 | [Abrir índice](glyphs/INDEX.md) |
+| ✅ | Glyphs | 3/3 (100.0%) | 3 | [Abrir índice](glyphs/INDEX.md) |
 | ⚠️ | Items | 0/6 (0.0%) | 0 | [Abrir índice](items/INDEX.md) |
 | ⚠️ | Perks | 0/1 (0.0%) | 0 | [Abrir índice](perks/INDEX.md) |
-| ⚠️ | Rituals | 0/2 (0.0%) | 0 | [Abrir índice](rituals/INDEX.md) |
+| ✅ | Rituals | 2/2 (100.0%) | 2 | [Abrir índice](rituals/INDEX.md) |
 | ⚠️ | Systems | 0/11 (0.0%) | 0 | [Abrir índice](systems/INDEX.md) |
 
 ## Critério do ✅

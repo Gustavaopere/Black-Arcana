@@ -1679,6 +1679,211 @@
         }
       }
     },
+    "✅-ars-additions/glyphs/mark.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "21.3.0",
+      "artifact_sha1": "ce2440b606acb20b79a42bf7c6c24d163c93241f",
+      "source_revision": "Jarva/Ars-Additions@91f102a90dc058cf40e4eac5a67a881e48b856b4",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estatico de `ars_additions:glyph_mark` = `EffectMark`, tier III. no JAR SHA-exato 21.3.0 com host Ars 5.13.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/HOST-GLYPH-IDS-EXACT-5.13.1.md",
+          "reason": "Cinco raizes magicas com IDs binarios exatos, ambos os JARs SHA-1 conferidos e prefixo do host verificado sem branch."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/glyphs/mark.md",
+          "reason": "Comportamento causal da classe source-pinned documentado na ficha e limites de resolucao explicitados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/PERK-ENGINEERING-MATRIX-21.3.0.md",
+          "reason": "Parametros, formulas, limites e configuracoes default da raiz 21.3.0 mapeados na matriz de engenharia."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/glyphs/mark.md",
+          "reason": "Alvo/area/duracao ou nao aplicabilidade estao classificados na ficha, inclusive delegacao downstream."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/glyphs/mark.md",
+          "reason": "Mana/custo/reacao e aprendizagem source-pinned separados de valores efetivos de config, explicitamente NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/PERK-ENGINEERING-MATRIX-21.3.0.md",
+          "reason": "Autoridade provider-owned, ausencia de adapter RPG/Black Arcana verificado e fail-closed documentados."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/BINARY-REGISTRATION-21.3.0.md",
+          "reason": "Identidade compilada no artefato SHA-exato por javap/Java 21; execucao real, compatibilidade de host e QA fisico pendentes."
+        }
+      }
+    },
+    "✅-ars-additions/glyphs/recall.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "21.3.0",
+      "artifact_sha1": "ce2440b606acb20b79a42bf7c6c24d163c93241f",
+      "source_revision": "Jarva/Ars-Additions@91f102a90dc058cf40e4eac5a67a881e48b856b4",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estatico de `ars_additions:glyph_recall` = `MethodRecall`, tier III. no JAR SHA-exato 21.3.0 com host Ars 5.13.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/HOST-GLYPH-IDS-EXACT-5.13.1.md",
+          "reason": "Cinco raizes magicas com IDs binarios exatos, ambos os JARs SHA-1 conferidos e prefixo do host verificado sem branch."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/glyphs/recall.md",
+          "reason": "Comportamento causal da classe source-pinned documentado na ficha e limites de resolucao explicitados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/PERK-ENGINEERING-MATRIX-21.3.0.md",
+          "reason": "Parametros, formulas, limites e configuracoes default da raiz 21.3.0 mapeados na matriz de engenharia."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/glyphs/recall.md",
+          "reason": "Alvo/area/duracao ou nao aplicabilidade estao classificados na ficha, inclusive delegacao downstream."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/glyphs/recall.md",
+          "reason": "Mana/custo/reacao e aprendizagem source-pinned separados de valores efetivos de config, explicitamente NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/PERK-ENGINEERING-MATRIX-21.3.0.md",
+          "reason": "Autoridade provider-owned, ausencia de adapter RPG/Black Arcana verificado e fail-closed documentados."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/BINARY-REGISTRATION-21.3.0.md",
+          "reason": "Identidade compilada no artefato SHA-exato por javap/Java 21; execucao real, compatibilidade de host e QA fisico pendentes."
+        }
+      }
+    },
+    "✅-ars-additions/glyphs/retaliate.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "21.3.0",
+      "artifact_sha1": "ce2440b606acb20b79a42bf7c6c24d163c93241f",
+      "source_revision": "Jarva/Ars-Additions@91f102a90dc058cf40e4eac5a67a881e48b856b4",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estatico de `ars_additions:glyph_retaliate` = `MethodRetaliate`, tier III. no JAR SHA-exato 21.3.0 com host Ars 5.13.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/HOST-GLYPH-IDS-EXACT-5.13.1.md",
+          "reason": "Cinco raizes magicas com IDs binarios exatos, ambos os JARs SHA-1 conferidos e prefixo do host verificado sem branch."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/glyphs/retaliate.md",
+          "reason": "Comportamento causal da classe source-pinned documentado na ficha e limites de resolucao explicitados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/PERK-ENGINEERING-MATRIX-21.3.0.md",
+          "reason": "Parametros, formulas, limites e configuracoes default da raiz 21.3.0 mapeados na matriz de engenharia."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/glyphs/retaliate.md",
+          "reason": "Alvo/area/duracao ou nao aplicabilidade estao classificados na ficha, inclusive delegacao downstream."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/glyphs/retaliate.md",
+          "reason": "Mana/custo/reacao e aprendizagem source-pinned separados de valores efetivos de config, explicitamente NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/PERK-ENGINEERING-MATRIX-21.3.0.md",
+          "reason": "Autoridade provider-owned, ausencia de adapter RPG/Black Arcana verificado e fail-closed documentados."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/BINARY-REGISTRATION-21.3.0.md",
+          "reason": "Identidade compilada no artefato SHA-exato por javap/Java 21; execucao real, compatibilidade de host e QA fisico pendentes."
+        }
+      }
+    },
+    "✅-ars-additions/rituals/arcane-permanence.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "21.3.0",
+      "artifact_sha1": "ce2440b606acb20b79a42bf7c6c24d163c93241f",
+      "source_revision": "Jarva/Ars-Additions@91f102a90dc058cf40e4eac5a67a881e48b856b4",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estatico de `ars_additions:ritual_chunk_loading` = `RitualChunkLoading`. no JAR SHA-exato 21.3.0 com host Ars 5.13.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/HOST-GLYPH-IDS-EXACT-5.13.1.md",
+          "reason": "Cinco raizes magicas com IDs binarios exatos, ambos os JARs SHA-1 conferidos e prefixo do host verificado sem branch."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/rituals/arcane-permanence.md",
+          "reason": "Comportamento causal da classe source-pinned documentado na ficha e limites de resolucao explicitados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/PERK-ENGINEERING-MATRIX-21.3.0.md",
+          "reason": "Parametros, formulas, limites e configuracoes default da raiz 21.3.0 mapeados na matriz de engenharia."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/rituals/arcane-permanence.md",
+          "reason": "Alvo/area/duracao ou nao aplicabilidade estao classificados na ficha, inclusive delegacao downstream."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/rituals/arcane-permanence.md",
+          "reason": "Mana/custo/reacao e aprendizagem source-pinned separados de valores efetivos de config, explicitamente NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/PERK-ENGINEERING-MATRIX-21.3.0.md",
+          "reason": "Autoridade provider-owned, ausencia de adapter RPG/Black Arcana verificado e fail-closed documentados."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/BINARY-REGISTRATION-21.3.0.md",
+          "reason": "Identidade compilada no artefato SHA-exato por javap/Java 21; execucao real, compatibilidade de host e QA fisico pendentes."
+        }
+      }
+    },
+    "✅-ars-additions/rituals/locate-structure.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "21.3.0",
+      "artifact_sha1": "ce2440b606acb20b79a42bf7c6c24d163c93241f",
+      "source_revision": "Jarva/Ars-Additions@91f102a90dc058cf40e4eac5a67a881e48b856b4",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estatico de `ars_additions:ritual_locate_structure` = `RitualLocateStructure`. no JAR SHA-exato 21.3.0 com host Ars 5.13.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/HOST-GLYPH-IDS-EXACT-5.13.1.md",
+          "reason": "Cinco raizes magicas com IDs binarios exatos, ambos os JARs SHA-1 conferidos e prefixo do host verificado sem branch."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/rituals/locate-structure.md",
+          "reason": "Comportamento causal da classe source-pinned documentado na ficha e limites de resolucao explicitados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/PERK-ENGINEERING-MATRIX-21.3.0.md",
+          "reason": "Parametros, formulas, limites e configuracoes default da raiz 21.3.0 mapeados na matriz de engenharia."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/rituals/locate-structure.md",
+          "reason": "Alvo/area/duracao ou nao aplicabilidade estao classificados na ficha, inclusive delegacao downstream."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/rituals/locate-structure.md",
+          "reason": "Mana/custo/reacao e aprendizagem source-pinned separados de valores efetivos de config, explicitamente NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/PERK-ENGINEERING-MATRIX-21.3.0.md",
+          "reason": "Autoridade provider-owned, ausencia de adapter RPG/Black Arcana verificado e fail-closed documentados."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/BINARY-REGISTRATION-21.3.0.md",
+          "reason": "Identidade compilada no artefato SHA-exato por javap/Java 21; execucao real, compatibilidade de host e QA fisico pendentes."
+        }
+      }
+    },
     "✅-ars-nouveau/glyphs/augments/amplify.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
