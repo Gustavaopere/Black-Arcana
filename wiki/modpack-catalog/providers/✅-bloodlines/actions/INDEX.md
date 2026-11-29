@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 0/29.**
+**Fichas catalogadas (somente fichas detectadas): 17/29.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 58.6%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/29.**
+**Homologadas para perks (somente fichas detectadas): 17/29.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 58.6%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -20,14 +20,14 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Bloodknight Blood Extraction Action | [ficha/bloodknight-blood-extraction-action.md](bloodknight-blood-extraction-action.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Bloodknight Blood Hunt Action | [ficha/bloodknight-blood-hunt-action.md](bloodknight-blood-hunt-action.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Bloodknight Crimson Leap Action | [ficha/bloodknight-crimson-leap-action.md](bloodknight-crimson-leap-action.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Bloodknight Day Walker Action | [ficha/bloodknight-day-walker-action.md](bloodknight-day-walker-action.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Bloodknight Sanguine Infusion Action | [ficha/bloodknight-sanguine-infusion-action.md](bloodknight-sanguine-infusion-action.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ectotherm Dolphin Leap Action | [ficha/ectotherm-dolphin-leap-action.md](ectotherm-dolphin-leap-action.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ectotherm Frostlord Action | [ficha/ectotherm-frostlord-action.md](ectotherm-frostlord-action.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ectotherm Ink Splash Action | [ficha/ectotherm-ink-splash-action.md](ectotherm-ink-splash-action.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Bloodknight Blood Extraction Action | [ficha/bloodknight-blood-extraction-action.md](bloodknight-blood-extraction-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Bloodknight Blood Hunt Action | [ficha/bloodknight-blood-hunt-action.md](bloodknight-blood-hunt-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Bloodknight Crimson Leap Action | [ficha/bloodknight-crimson-leap-action.md](bloodknight-crimson-leap-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Bloodknight Day Walker Action | [ficha/bloodknight-day-walker-action.md](bloodknight-day-walker-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Bloodknight Sanguine Infusion Action | [ficha/bloodknight-sanguine-infusion-action.md](bloodknight-sanguine-infusion-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ectotherm Dolphin Leap Action | [ficha/ectotherm-dolphin-leap-action.md](ectotherm-dolphin-leap-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ectotherm Frostlord Action | [ficha/ectotherm-frostlord-action.md](ectotherm-frostlord-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ectotherm Ink Splash Action | [ficha/ectotherm-ink-splash-action.md](ectotherm-ink-splash-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gravebound Crit Action | [ficha/gravebound-crit-action.md](gravebound-crit-action.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gravebound Devour Soul Action | [ficha/gravebound-devour-soul-action.md](gravebound-devour-soul-action.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gravebound End Mist Form Action | [ficha/gravebound-end-mist-form-action.md](gravebound-end-mist-form-action.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -40,15 +40,15 @@
 | ⚠️ | Gravebound Possession Swap Action | [ficha/gravebound-possession-swap-action.md](gravebound-possession-swap-action.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gravebound Soul Claiming | [ficha/gravebound-soul-claiming.md](gravebound-soul-claiming.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gravebound Soul Infusion Action | [ficha/gravebound-soul-infusion-action.md](gravebound-soul-infusion-action.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Noble Celerity Action | [ficha/noble-celerity-action.md](noble-celerity-action.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Noble Flank Action | [ficha/noble-flank-action.md](noble-flank-action.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Noble Invisibility Action | [ficha/noble-invisibility-action.md](noble-invisibility-action.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Noble Leeching Action | [ficha/noble-leeching-action.md](noble-leeching-action.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Noble Mesmerise Action | [ficha/noble-mesmerise-action.md](noble-mesmerise-action.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Zealot Darkcloak Action | [ficha/zealot-darkcloak-action.md](zealot-darkcloak-action.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Zealot Frenzy Action | [ficha/zealot-frenzy-action.md](zealot-frenzy-action.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Zealot Shadowwalk Action | [ficha/zealot-shadowwalk-action.md](zealot-shadowwalk-action.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Zealot Wall Climb Action | [ficha/zealot-wall-climb-action.md](zealot-wall-climb-action.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Noble Celerity Action | [ficha/noble-celerity-action.md](noble-celerity-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Noble Flank Action | [ficha/noble-flank-action.md](noble-flank-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Noble Invisibility Action | [ficha/noble-invisibility-action.md](noble-invisibility-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Noble Leeching Action | [ficha/noble-leeching-action.md](noble-leeching-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Noble Mesmerise Action | [ficha/noble-mesmerise-action.md](noble-mesmerise-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Zealot Darkcloak Action | [ficha/zealot-darkcloak-action.md](zealot-darkcloak-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Zealot Frenzy Action | [ficha/zealot-frenzy-action.md](zealot-frenzy-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Zealot Shadowwalk Action | [ficha/zealot-shadowwalk-action.md](zealot-shadowwalk-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Zealot Wall Climb Action | [ficha/zealot-wall-climb-action.md](zealot-wall-climb-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 
