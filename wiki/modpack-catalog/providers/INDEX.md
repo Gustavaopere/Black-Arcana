@@ -6,9 +6,9 @@
 
 **Barra dos providers catalogados:** `░░░░░░░░░░░░░░░░░░░░ 2.4%`
 
-**Fichas catalogadas (somente fichas detectadas): 812/2514.**
+**Fichas catalogadas (somente fichas detectadas): 817/2514.**
 
-**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 32.3%`
+**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 32.5%`
 
 **Escopo:** pastas atuais de providers; a modlist pode conter outros mods/sistemas ainda não representados. Objetos ausentes do catálogo não são presumidos inexistentes.
 
@@ -18,9 +18,9 @@
 
 **Próximo na fila alfabética:** Alexs Caves Continued.
 
-**Fichas com contrato técnico estático certificado: 562/2514.**
+**Fichas com contrato técnico estático certificado: 567/2514.**
 
-**Barra das fichas estáticas observadas:** `████░░░░░░░░░░░░░░░░ 22.4%`
+**Barra das fichas estáticas observadas:** `████░░░░░░░░░░░░░░░░ 22.6%`
 
 **Mods com escopo integral certificado: 0/164.**
 
@@ -68,7 +68,7 @@
 | ⚠️ | Betterend | 0/48 (0.0%) | 0 | ⚠️ | ⚠️ 0/48 verificados | ⚠️ 0/48 testados | [Ver fichas](✅-betterend/INDEX.md) |
 | ⚠️ | Betternether | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-betternether/INDEX.md) |
 | ⚠️ | Bloodlines | 17/29 (58.6%) | 17 | ⚠️ | ⚠️ 0/29 verificados | ⚠️ 0/29 testados | [Ver fichas](✅-bloodlines/INDEX.md) |
-| ⚠️ | Born In Chaos | 0/17 (0.0%) | 0 | ⚠️ | ⚠️ 0/17 verificados | ⚠️ 0/17 testados | [Ver fichas](✅-born-in-chaos/INDEX.md) |
+| ⚠️ | Born In Chaos | 5/17 (29.4%) | 5 | ⚠️ | ⚠️ 0/17 verificados | ⚠️ 0/17 testados | [Ver fichas](✅-born-in-chaos/INDEX.md) |
 | ⚠️ | Bosses Of Mass Destruction | 0/5 (0.0%) | 0 | ⚠️ | ⚠️ 0/5 verificados | ⚠️ 0/5 testados | [Ver fichas](✅-bosses-of-mass-destruction/INDEX.md) |
 | ⚠️ | Bosses Rise | 0/8 (0.0%) | 0 | ⚠️ | ⚠️ 0/8 verificados | ⚠️ 0/8 testados | [Ver fichas](✅-bosses-rise/INDEX.md) |
 | ⚠️ | Cataclysm | 0/27 (0.0%) | 0 | ⚠️ | ⚠️ 0/27 verificados | ⚠️ 0/27 testados | [Ver fichas](✅-cataclysm/INDEX.md) |
