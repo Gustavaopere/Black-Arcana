@@ -7542,6 +7542,375 @@
         }
       }
     },
+    "✅-ars-controle/glyphs/filter-above.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.6.16",
+      "artifact_sha1": "795567371450debec83fe634fd0114c295f7da5a",
+      "source_revision": "Vonr/Ars-Controle@14c5f4770a9ec265491fb9a7ae1a60a2123dfbc0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estatico de `ars_controle:glyph_filter_above` = `FilterYLevel.ABOVE`, filtro Tier I. no JAR SHA-exato 1.6.16 com host Ars 5.13.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/EXACT-BINARY-GLYPHS-1.6.16.md",
+          "reason": "Nove spell parts com IDs prefixados provados nos bytes do JAR fisico e do publicador, SHA-1 conferido."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/glyphs/filter-above.md",
+          "reason": "Comportamento causal source-pinned da classe descrito na ficha, incluindo fail-closed e delegacao ao host."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/PERK-ENGINEERING-MATRIX-1.6.16.md",
+          "reason": "Formulas, comparacoes, limites, augments e parametros default dos nove glifos mapeados na matriz."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/glyphs/filter-above.md",
+          "reason": "Alvo/area/duracao ou nao aplicabilidade classificados na ficha, incluindo limites de autoridade do filtro."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/glyphs/filter-above.md",
+          "reason": "Mana base, XP, receitas e overrides de augment separados de custos efetivos de config, explicitamente NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/PERK-ENGINEERING-MATRIX-1.6.16.md",
+          "reason": "Autoridade do resolver/scheduler do Ars, validadores de gramatica, ausencia de adapter RPG e fail-closed documentados."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/SOURCE-1.6.16-REVALIDATION.md",
+          "reason": "Source release exato 1.6.16 e cadeia de registry revalidada; execucao real, reentrancia e QA fisico pendentes."
+        }
+      }
+    },
+    "✅-ars-controle/glyphs/filter-below.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.6.16",
+      "artifact_sha1": "795567371450debec83fe634fd0114c295f7da5a",
+      "source_revision": "Vonr/Ars-Controle@14c5f4770a9ec265491fb9a7ae1a60a2123dfbc0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estatico de `ars_controle:glyph_filter_below` = `FilterYLevel.BELOW`, filtro Tier I. no JAR SHA-exato 1.6.16 com host Ars 5.13.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/EXACT-BINARY-GLYPHS-1.6.16.md",
+          "reason": "Nove spell parts com IDs prefixados provados nos bytes do JAR fisico e do publicador, SHA-1 conferido."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/glyphs/filter-below.md",
+          "reason": "Comportamento causal source-pinned da classe descrito na ficha, incluindo fail-closed e delegacao ao host."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/PERK-ENGINEERING-MATRIX-1.6.16.md",
+          "reason": "Formulas, comparacoes, limites, augments e parametros default dos nove glifos mapeados na matriz."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/glyphs/filter-below.md",
+          "reason": "Alvo/area/duracao ou nao aplicabilidade classificados na ficha, incluindo limites de autoridade do filtro."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/glyphs/filter-below.md",
+          "reason": "Mana base, XP, receitas e overrides de augment separados de custos efetivos de config, explicitamente NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/PERK-ENGINEERING-MATRIX-1.6.16.md",
+          "reason": "Autoridade do resolver/scheduler do Ars, validadores de gramatica, ausencia de adapter RPG e fail-closed documentados."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/SOURCE-1.6.16-REVALIDATION.md",
+          "reason": "Source release exato 1.6.16 e cadeia de registry revalidada; execucao real, reentrancia e QA fisico pendentes."
+        }
+      }
+    },
+    "✅-ars-controle/glyphs/filter-level.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.6.16",
+      "artifact_sha1": "795567371450debec83fe634fd0114c295f7da5a",
+      "source_revision": "Vonr/Ars-Controle@14c5f4770a9ec265491fb9a7ae1a60a2123dfbc0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estatico de `ars_controle:glyph_filter_level` = `FilterYLevel.LEVEL`, filtro Tier I. no JAR SHA-exato 1.6.16 com host Ars 5.13.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/EXACT-BINARY-GLYPHS-1.6.16.md",
+          "reason": "Nove spell parts com IDs prefixados provados nos bytes do JAR fisico e do publicador, SHA-1 conferido."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/glyphs/filter-level.md",
+          "reason": "Comportamento causal source-pinned da classe descrito na ficha, incluindo fail-closed e delegacao ao host."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/PERK-ENGINEERING-MATRIX-1.6.16.md",
+          "reason": "Formulas, comparacoes, limites, augments e parametros default dos nove glifos mapeados na matriz."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/glyphs/filter-level.md",
+          "reason": "Alvo/area/duracao ou nao aplicabilidade classificados na ficha, incluindo limites de autoridade do filtro."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/glyphs/filter-level.md",
+          "reason": "Mana base, XP, receitas e overrides de augment separados de custos efetivos de config, explicitamente NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/PERK-ENGINEERING-MATRIX-1.6.16.md",
+          "reason": "Autoridade do resolver/scheduler do Ars, validadores de gramatica, ausencia de adapter RPG e fail-closed documentados."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/SOURCE-1.6.16-REVALIDATION.md",
+          "reason": "Source release exato 1.6.16 e cadeia de registry revalidada; execucao real, reentrancia e QA fisico pendentes."
+        }
+      }
+    },
+    "✅-ars-controle/glyphs/filter-not.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.6.16",
+      "artifact_sha1": "795567371450debec83fe634fd0114c295f7da5a",
+      "source_revision": "Vonr/Ars-Controle@14c5f4770a9ec265491fb9a7ae1a60a2123dfbc0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estatico de `ars_controle:glyph_filter_not` = `FilterUnary.NOT`, filtro unário adaptativo Tier I. no JAR SHA-exato 1.6.16 com host Ars 5.13.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/EXACT-BINARY-GLYPHS-1.6.16.md",
+          "reason": "Nove spell parts com IDs prefixados provados nos bytes do JAR fisico e do publicador, SHA-1 conferido."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/glyphs/filter-not.md",
+          "reason": "Comportamento causal source-pinned da classe descrito na ficha, incluindo fail-closed e delegacao ao host."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/PERK-ENGINEERING-MATRIX-1.6.16.md",
+          "reason": "Formulas, comparacoes, limites, augments e parametros default dos nove glifos mapeados na matriz."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/glyphs/filter-not.md",
+          "reason": "Alvo/area/duracao ou nao aplicabilidade classificados na ficha, incluindo limites de autoridade do filtro."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/glyphs/filter-not.md",
+          "reason": "Mana base, XP, receitas e overrides de augment separados de custos efetivos de config, explicitamente NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/PERK-ENGINEERING-MATRIX-1.6.16.md",
+          "reason": "Autoridade do resolver/scheduler do Ars, validadores de gramatica, ausencia de adapter RPG e fail-closed documentados."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/SOURCE-1.6.16-REVALIDATION.md",
+          "reason": "Source release exato 1.6.16 e cadeia de registry revalidada; execucao real, reentrancia e QA fisico pendentes."
+        }
+      }
+    },
+    "✅-ars-controle/glyphs/filter-or.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.6.16",
+      "artifact_sha1": "795567371450debec83fe634fd0114c295f7da5a",
+      "source_revision": "Vonr/Ars-Controle@14c5f4770a9ec265491fb9a7ae1a60a2123dfbc0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estatico de `ars_controle:glyph_filter_or` = `FilterBinary.OR`, filtro binário adaptativo Tier I. no JAR SHA-exato 1.6.16 com host Ars 5.13.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/EXACT-BINARY-GLYPHS-1.6.16.md",
+          "reason": "Nove spell parts com IDs prefixados provados nos bytes do JAR fisico e do publicador, SHA-1 conferido."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/glyphs/filter-or.md",
+          "reason": "Comportamento causal source-pinned da classe descrito na ficha, incluindo fail-closed e delegacao ao host."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/PERK-ENGINEERING-MATRIX-1.6.16.md",
+          "reason": "Formulas, comparacoes, limites, augments e parametros default dos nove glifos mapeados na matriz."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/glyphs/filter-or.md",
+          "reason": "Alvo/area/duracao ou nao aplicabilidade classificados na ficha, incluindo limites de autoridade do filtro."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/glyphs/filter-or.md",
+          "reason": "Mana base, XP, receitas e overrides de augment separados de custos efetivos de config, explicitamente NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/PERK-ENGINEERING-MATRIX-1.6.16.md",
+          "reason": "Autoridade do resolver/scheduler do Ars, validadores de gramatica, ausencia de adapter RPG e fail-closed documentados."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/SOURCE-1.6.16-REVALIDATION.md",
+          "reason": "Source release exato 1.6.16 e cadeia de registry revalidada; execucao real, reentrancia e QA fisico pendentes."
+        }
+      }
+    },
+    "✅-ars-controle/glyphs/filter-xor.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.6.16",
+      "artifact_sha1": "795567371450debec83fe634fd0114c295f7da5a",
+      "source_revision": "Vonr/Ars-Controle@14c5f4770a9ec265491fb9a7ae1a60a2123dfbc0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estatico de `ars_controle:glyph_filter_xor` = `FilterBinary.XOR`, filtro binário adaptativo Tier I. no JAR SHA-exato 1.6.16 com host Ars 5.13.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/EXACT-BINARY-GLYPHS-1.6.16.md",
+          "reason": "Nove spell parts com IDs prefixados provados nos bytes do JAR fisico e do publicador, SHA-1 conferido."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/glyphs/filter-xor.md",
+          "reason": "Comportamento causal source-pinned da classe descrito na ficha, incluindo fail-closed e delegacao ao host."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/PERK-ENGINEERING-MATRIX-1.6.16.md",
+          "reason": "Formulas, comparacoes, limites, augments e parametros default dos nove glifos mapeados na matriz."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/glyphs/filter-xor.md",
+          "reason": "Alvo/area/duracao ou nao aplicabilidade classificados na ficha, incluindo limites de autoridade do filtro."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/glyphs/filter-xor.md",
+          "reason": "Mana base, XP, receitas e overrides de augment separados de custos efetivos de config, explicitamente NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/PERK-ENGINEERING-MATRIX-1.6.16.md",
+          "reason": "Autoridade do resolver/scheduler do Ars, validadores de gramatica, ausencia de adapter RPG e fail-closed documentados."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/SOURCE-1.6.16-REVALIDATION.md",
+          "reason": "Source release exato 1.6.16 e cadeia de registry revalidada; execucao real, reentrancia e QA fisico pendentes."
+        }
+      }
+    },
+    "✅-ars-controle/glyphs/filter-xnor.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.6.16",
+      "artifact_sha1": "795567371450debec83fe634fd0114c295f7da5a",
+      "source_revision": "Vonr/Ars-Controle@14c5f4770a9ec265491fb9a7ae1a60a2123dfbc0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estatico de `ars_controle:glyph_filter_xnor` = `FilterBinary.XNOR`, filtro binário adaptativo Tier I. no JAR SHA-exato 1.6.16 com host Ars 5.13.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/EXACT-BINARY-GLYPHS-1.6.16.md",
+          "reason": "Nove spell parts com IDs prefixados provados nos bytes do JAR fisico e do publicador, SHA-1 conferido."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/glyphs/filter-xnor.md",
+          "reason": "Comportamento causal source-pinned da classe descrito na ficha, incluindo fail-closed e delegacao ao host."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/PERK-ENGINEERING-MATRIX-1.6.16.md",
+          "reason": "Formulas, comparacoes, limites, augments e parametros default dos nove glifos mapeados na matriz."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/glyphs/filter-xnor.md",
+          "reason": "Alvo/area/duracao ou nao aplicabilidade classificados na ficha, incluindo limites de autoridade do filtro."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/glyphs/filter-xnor.md",
+          "reason": "Mana base, XP, receitas e overrides de augment separados de custos efetivos de config, explicitamente NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/PERK-ENGINEERING-MATRIX-1.6.16.md",
+          "reason": "Autoridade do resolver/scheduler do Ars, validadores de gramatica, ausencia de adapter RPG e fail-closed documentados."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/SOURCE-1.6.16-REVALIDATION.md",
+          "reason": "Source release exato 1.6.16 e cadeia de registry revalidada; execucao real, reentrancia e QA fisico pendentes."
+        }
+      }
+    },
+    "✅-ars-controle/glyphs/filter-random.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.6.16",
+      "artifact_sha1": "795567371450debec83fe634fd0114c295f7da5a",
+      "source_revision": "Vonr/Ars-Controle@14c5f4770a9ec265491fb9a7ae1a60a2123dfbc0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estatico de `ars_controle:glyph_filter_random` = `FilterRandom.INSTANCE`, filtro Tier I. no JAR SHA-exato 1.6.16 com host Ars 5.13.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/EXACT-BINARY-GLYPHS-1.6.16.md",
+          "reason": "Nove spell parts com IDs prefixados provados nos bytes do JAR fisico e do publicador, SHA-1 conferido."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/glyphs/filter-random.md",
+          "reason": "Comportamento causal source-pinned da classe descrito na ficha, incluindo fail-closed e delegacao ao host."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/PERK-ENGINEERING-MATRIX-1.6.16.md",
+          "reason": "Formulas, comparacoes, limites, augments e parametros default dos nove glifos mapeados na matriz."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/glyphs/filter-random.md",
+          "reason": "Alvo/area/duracao ou nao aplicabilidade classificados na ficha, incluindo limites de autoridade do filtro."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/glyphs/filter-random.md",
+          "reason": "Mana base, XP, receitas e overrides de augment separados de custos efetivos de config, explicitamente NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/PERK-ENGINEERING-MATRIX-1.6.16.md",
+          "reason": "Autoridade do resolver/scheduler do Ars, validadores de gramatica, ausencia de adapter RPG e fail-closed documentados."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/SOURCE-1.6.16-REVALIDATION.md",
+          "reason": "Source release exato 1.6.16 e cadeia de registry revalidada; execucao real, reentrancia e QA fisico pendentes."
+        }
+      }
+    },
+    "✅-ars-controle/glyphs/precise-delay.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.6.16",
+      "artifact_sha1": "795567371450debec83fe634fd0114c295f7da5a",
+      "source_revision": "Vonr/Ars-Controle@14c5f4770a9ec265491fb9a7ae1a60a2123dfbc0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estatico de `ars_controle:glyph_precise_delay` = `EffectPreciseDelay`, efeito Tier II Manipulation. no JAR SHA-exato 1.6.16 com host Ars 5.13.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/EXACT-BINARY-GLYPHS-1.6.16.md",
+          "reason": "Nove spell parts com IDs prefixados provados nos bytes do JAR fisico e do publicador, SHA-1 conferido."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/glyphs/precise-delay.md",
+          "reason": "Comportamento causal source-pinned da classe descrito na ficha, incluindo fail-closed e delegacao ao host."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/PERK-ENGINEERING-MATRIX-1.6.16.md",
+          "reason": "Formulas, comparacoes, limites, augments e parametros default dos nove glifos mapeados na matriz."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/glyphs/precise-delay.md",
+          "reason": "Alvo/area/duracao ou nao aplicabilidade classificados na ficha, incluindo limites de autoridade do filtro."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/glyphs/precise-delay.md",
+          "reason": "Mana base, XP, receitas e overrides de augment separados de custos efetivos de config, explicitamente NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/PERK-ENGINEERING-MATRIX-1.6.16.md",
+          "reason": "Autoridade do resolver/scheduler do Ars, validadores de gramatica, ausencia de adapter RPG e fail-closed documentados."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/SOURCE-1.6.16-REVALIDATION.md",
+          "reason": "Source release exato 1.6.16 e cadeia de registry revalidada; execucao real, reentrancia e QA fisico pendentes."
+        }
+      }
+    },
     "✅-alexs-caves-continued/actions/sea-staff-water-bolt.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
