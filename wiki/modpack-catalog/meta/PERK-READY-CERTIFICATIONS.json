@@ -24641,6 +24641,190 @@
           "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou classes, procedimentos e operandos."
         }
       }
+    },
+    "✅-born-in-chaos/actions/ethereal-spirit-pumpkin-spirit.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.7.6",
+      "artifact_sha1": "73704f38ac368c03716f9cc8f537470d3b352fa2",
+      "artifact_sha256": "a0271a24db8622434d9573c5e789d451a05c9211173885049284e1911e2499c7",
+      "artifact_size_bytes": 11842184,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de born_in_chaos_v1:ethereal_spirit no JAR fisico 1.7.6; nao homologa mutacao, config/loot efetivo, advancement aceito, efeito em servidor, QA fisico, universo integral do provider nem implementacao na main. Estrutura, advancement e summon pertencem a mesma raiz. O consumidor BottleOfMagicalEnergy limpa MAGIC_DEPLETION/DIG_SLOWDOWN/WEAKNESS; esta raiz nao aplica MAGIC_DEPLETION.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-BYTECODE-INVOCATION-SUMMON-CONTRACTS.md",
+          "reason": "ID born_in_chaos_v1:ethereal_spirit, classe EtherealSpiritItem e procedimento EtherealSpiritPriShchielchkiePravoiKnopkoiMyshiNaBlokieProcedure provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/ethereal-spirit-pumpkin-spirit.md",
+          "reason": "Cadeia causal use/useOn->execute(), gates, custo, efeito primario e consumidores documentada, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-BYTECODE-INVOCATION-SUMMON-CONTRACTS.md",
+          "reason": "Operandos literais de gates de bloco, advancement, destroyBlock, summon, particulas e som lidos do bytecode."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/ethereal-spirit-pumpkin-spirit.md",
+          "reason": "Gates de estrutura (pumpkin/hay/dark-oak/occlusor) e mao principal documentados no dossie."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/ethereal-spirit-pumpkin-spirit.md",
+          "reason": "shrink(1), swing e consumo de estrutura declarados; debito efetivo depende do runtime do provider."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/ethereal-spirit-pumpkin-spirit.md",
+          "reason": "Item, bloco, advancement, entidade PUMPKIN_SPIRIT, sons e particulas pertencem a mesma raiz Born in Chaos; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-ARTIFACT-ACTION-AUDIT.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou classes, procedimentos e operandos."
+        }
+      }
+    },
+    "✅-born-in-chaos/actions/fel-lamp-summon-felsteed.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.7.6",
+      "artifact_sha1": "73704f38ac368c03716f9cc8f537470d3b352fa2",
+      "artifact_sha256": "a0271a24db8622434d9573c5e789d451a05c9211173885049284e1911e2499c7",
+      "artifact_size_bytes": 11842184,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de born_in_chaos_v1:fel_lamp no JAR fisico 1.7.6; nao homologa mutacao, config/loot efetivo, efeito aceito em servidor, QA fisico, universo integral do provider nem implementacao na main. Captura/recarga e estado da montaria pertencem a mesma raiz. Correcao semantica: a lamparina cheia nao aplica MAGIC_DEPLETION; quem aplica e a liquidacao de captura.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-BYTECODE-INVOCATION-SUMMON-CONTRACTS.md",
+          "reason": "ID born_in_chaos_v1:fel_lamp, classe FelLampItem e procedimento FelLampPriShchielchkiePravoiKnopkoiMyshiNaBlokieProcedure provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/fel-lamp-summon-felsteed.md",
+          "reason": "Cadeia causal use/useOn->execute(), gates, custo, efeito primario e consumidores documentada, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-BYTECODE-INVOCATION-SUMMON-CONTRACTS.md",
+          "reason": "Operandos literais de gates, troca de item, summon, cooldown, particulas, som, MOVEMENT_SPEED 2400 amp 2 e MAGIC_DEPLETION 30 amp 0 lidos do bytecode."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/fel-lamp-summon-felsteed.md",
+          "reason": "Gates de mao principal, ausencia de MAGIC_DEPLETION e blocos nao oclusivos documentados no dossie."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/fel-lamp-summon-felsteed.md",
+          "reason": "shrink(1), troca por EMPTY_FEL_LAMP e cooldown 30 declarados; debito efetivo depende do runtime do provider."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/fel-lamp-summon-felsteed.md",
+          "reason": "Item, lamparina vazia, RIDING_FELSTEED, efeitos, sons e particulas pertencem a mesma raiz Born in Chaos; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-ARTIFACT-ACTION-AUDIT.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou classes, procedimentos e operandos."
+        }
+      }
+    },
+    "✅-born-in-chaos/actions/lord-pumpkinheads-lamp-summon.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.7.6",
+      "artifact_sha1": "73704f38ac368c03716f9cc8f537470d3b352fa2",
+      "artifact_sha256": "a0271a24db8622434d9573c5e789d451a05c9211173885049284e1911e2499c7",
+      "artifact_size_bytes": 11842184,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de born_in_chaos_v1:lord_pumpkinheads_lamp no JAR fisico 1.7.6; nao homologa mutacao, config/loot efetivo, efeito aceito em servidor, QA fisico, universo integral do provider nem implementacao na main. Logica identica a Fel Lamp apos normalizacao de tokens, mas identidade e entidade invocada sao distintas. Captura/recarga pertence a mesma raiz.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-BYTECODE-INVOCATION-SUMMON-CONTRACTS.md",
+          "reason": "ID born_in_chaos_v1:lord_pumpkinheads_lamp, classe LordPumpkinheadsLampItem e procedimento LordPumpkinheadsLampclicProcedure provados no JAR SHA-exato; equivalencia normalizada de 249 linhas com a lamparina ordinaria documentada."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/lord-pumpkinheads-lamp-summon.md",
+          "reason": "Cadeia causal use/useOn->execute(), gates, custo, efeito primario e consumidores documentada, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-BYTECODE-INVOCATION-SUMMON-CONTRACTS.md",
+          "reason": "Operandos literais de gates, troca de item, summon, cooldown, particulas, som e efeitos lidos do bytecode."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/lord-pumpkinheads-lamp-summon.md",
+          "reason": "Gates de mao principal, ausencia de MAGIC_DEPLETION e blocos nao oclusivos documentados no dossie."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/lord-pumpkinheads-lamp-summon.md",
+          "reason": "shrink(1), troca por LORD_PUMPKINHEADS_EMPTY_LAMP e cooldown 30 declarados; debito efetivo depende do runtime do provider."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/lord-pumpkinheads-lamp-summon.md",
+          "reason": "Item, lamparina vazia, RIDING_LORDS_FELSTEED, efeitos, sons e particulas pertencem a mesma raiz Born in Chaos; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-ARTIFACT-ACTION-AUDIT.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou classes, procedimentos e operandos."
+        }
+      }
+    },
+    "✅-born-in-chaos/actions/pumpkin-staff-arcane-shot.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.7.6",
+      "artifact_sha1": "73704f38ac368c03716f9cc8f537470d3b352fa2",
+      "artifact_sha256": "a0271a24db8622434d9573c5e789d451a05c9211173885049284e1911e2499c7",
+      "artifact_size_bytes": 11842184,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de born_in_chaos_v1:pumpkinstaffa no JAR fisico 1.7.6; nao homologa mutacao, config/loot efetivo, dano/efeito aceito em servidor, IA da entidade, QA fisico, universo integral do provider nem implementacao na main. Projétil, explosao e summon em bloco pertencem a mesma raiz. Correcao semantica: o tiro nao exige ausencia de MAGIC_DEPLETION; quem verifica e aplica o efeito e o ramo de acerto em bloco.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-BYTECODE-INVOCATION-SUMMON-CONTRACTS.md",
+          "reason": "ID born_in_chaos_v1:pumpkinstaffa, classe PumpkinstaffaItem, procedimento PumpkinStaffAtacProcedure, entidade PumpkinStaffProjectileEntity e consumidores provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/pumpkin-staff-arcane-shot.md",
+          "reason": "Cadeia causal use/useOn->execute(), gates, custo, efeito primario e consumidores documentada, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-BYTECODE-INVOCATION-SUMMON-CONTRACTS.md",
+          "reason": "Operandos literais de cooldown 25/45, dano EXPLOSION 6.0f/3.0f, inflate 3.0/2.0, MAGIC_DEPLETION 500 amp 1, DAMAGE_RESISTANCE 2400 amp 1, particulas e sons lidos do bytecode."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/pumpkin-staff-arcane-shot.md",
+          "reason": "Gate de entidade do tiro, gates de bloco do acerto e filtro de capacete da AOE documentados no dossie."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/pumpkin-staff-arcane-shot.md",
+          "reason": "durability 360, hurtAndBreak(1), cooldowns e gates declarados; debito efetivo depende do runtime do provider."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/pumpkin-staff-arcane-shot.md",
+          "reason": "Item, projétil, explosao, MR_PUMPKIN_CONTROLLED, efeitos, sons e particulas pertencem a mesma raiz Born in Chaos; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-ARTIFACT-ACTION-AUDIT.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou classes, procedimentos e operandos."
+        }
+      }
     }
   },
   "providers": {},
