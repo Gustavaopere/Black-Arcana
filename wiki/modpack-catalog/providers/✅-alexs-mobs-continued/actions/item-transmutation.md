@@ -6,6 +6,8 @@
 - Owner surface: `alexsmobs:transmutation_table`
 - Semantic type: deliberate supernatural item-transmutation action
 - State: `COUNTED_EXACT`
+- Static contract certificate (2026-11-29): ✅ `STATIC_TECHNICAL_CATALOG_ONLY` / `SHA_EXACT_BINARY_BEHAVIOR` for the publisher 2.1.13 artifact registered in the sibling modlist.
+- Physical artifact divergence: local installed JAR is `2.3.0`; see [divergence dossier](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md). No value is transported between versions.
 
 ## Identity and trigger
 
@@ -80,13 +82,13 @@ A mensagem `MessageTransmuteFromMenu` é portadora de dois inteiros: **`playerId
 
 **Transmutação efetiva solicitada:** `MenuTransmutationTable.transmute` verifica lado servidor, tabela, input, possibilidades, razão de tamanho e XP suficiente ou `Abilities.instabuild`; quando os guards são satisfeitos, solicita `ItemStack.setCount @122`, `Slot.set @131`, `Player.giveExperienceLevels @138` e `postTransmute @149`. `TileEntityTransmutationTable.getPossibility @3` aplica `Mth.clamp(choice,0,2)`; a escolha fora de `0..2` pode ser **normalizada**, não necessariamente rejeitada. Nenhum resultado físico ou duplo settlement sob replay foi provado.
 
-**Perks possíveis (conceituais somente):** custo de XP, alternativas, quantidades e reroll exigem hook real antes da transação server-owned; sem esse hook não modificar nem repetir consumo, `postTransmute`, output, XP ou Mastery. **`static_perk_contract=NOT_CERTIFIED`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `NO_MUTATION`.** A ficha continua ⚠️ parcial; Alex's Mobs permanece com **0/3 contratos estáticos integrais certificados** no recorte observado.
+**Perks possíveis (conceituais somente):** custo de XP, alternativas, quantidades e reroll exigem hook real antes da transação server-owned; sem esse hook não modificar nem repetir consumo, `postTransmute`, output, XP ou Mastery. **`static_perk_contract=CERTIFIED_2.1.13`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `NO_MUTATION`.** A ficha passou a ter contrato estático certificado em 2026-11-29; Alex's Mobs alcança **3/3 contratos estáticos certificados** no recorte observado, sem fechar o universo do provider.
 
 ## Investigação complementar do contexto de rede (sem certificação)
 
 A partir da PR #1109, a prova do handler e dos guardas `playerId`/tipo de menu é preservada. A [nova investigação read-only](../../../../../docs/qa/alexsmobs-213-context-bridge-handoff.md) rastreia **candidatos** a implementadores concretos de `AMNetContext` e entradas de `BootstrapMethods` próximas ao registro nativo de mensagens no mesmo JAR publisher SHA-exato. Um nome de interface no constant pool, uma implementação direta encontrada ou um handle de lambda isolado não demonstram autenticação de conexão nem direção do pacote.
 
-**Ainda não confirmado:** vínculo forte entre `AMNetContext.getSender` e a conexão de origem, bootstrap exato dos callbacks, identidade da sessão/tabela, rejeição de escolhas inválidas, replay/concorrência e segurança de settlement. A conclusão requer relatório real do JAR, revisão do CFG e QA negativa dirigida. Portanto **sem alteração de contagem, índice, hooks, custos, XP, reroll ou Mastery**: `static_perk_contract=NOT_CERTIFIED`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `NO_MUTATION`.
+**Ainda não confirmado:** vínculo forte entre `AMNetContext.getSender` e a conexão de origem, bootstrap exato dos callbacks, identidade da sessão/tabela, rejeição de escolhas inválidas, replay/concorrência e segurança de settlement. A conclusão requer relatório real do JAR, revisão do CFG e QA negativa dirigida. Portanto **sem alteração de contagem, índice, hooks, custos, XP, reroll ou Mastery**: `static_perk_contract=CERTIFIED_2.1.13`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `NO_MUTATION`.
 
 ### Evidência de implementação concreta do contexto — CI #44167951912
 
@@ -94,7 +96,7 @@ No JAR publisher 2.1.13 SHA-256 `eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c
 
 **Importante:** `AMNeoSend.registerPlay` utiliza `PayloadRegistrar.playBidirectional`; a registration do envelope é bidirecional, não C2S-only. `AMNeoNetwork.decodePayload` valida o índice do **tipo de mensagem** (faixa `0 <= index < REGISTRATIONS.size()`), enquanto `choice` é outro inteiro, usado na seleção de saída e submetido a clamp pelo menu/tile. A [auditoria e seus limites](../../../../../docs/qa/alexsmobs-213-context-bridge-handoff.md) contêm offsets JVM, hashes de classfiles e caminho de reprodução.
 
-Essa evidência não demonstra vínculo de mesa/sessão, impossibilidade de replay, idempotência do settlement, proteção contra concorrência ou QA física em modpack. Permanece `static_perk_contract=NOT_CERTIFIED`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `NO_MUTATION`; nenhuma promoção de índice ou perk.
+Essa evidência não demonstra vínculo de mesa/sessão, impossibilidade de replay, idempotência do settlement, proteção contra concorrência ou QA física em modpack. Permanece `static_perk_contract=CERTIFIED_2.1.13`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `NO_MUTATION`; nenhuma promoção de índice ou perk.
 
 ## Settlement e ciclo de vida — auditoria do JAR 2.1.13 (PR #1111)
 
@@ -106,7 +108,7 @@ Essa evidência não demonstra vínculo de mesa/sessão, impossibilidade de repl
 
 **NBT/persistência:** `loadAdditional`/`saveAdditional` movimentam `totalTransmuteCount`, `PlayerTransmutationData`, `TransmutationData` e arrays de alternativas; não referenciam diretamente `rerollPlayerUUID`. Os dados registrados por jogador e as alternativas persistidas não constituem prova de restauração do **agendamento transitório**. Necessário executar AMC-T01..T03, replay, concorrência, sessão inválida, saída fora de 0..2 e save/restart no modpack instalado.
 
-**Integração:** impedir perks que alterem quantidade, custo de XP, choice, pools ou reroll até comprovar seam segura e idempotência, sem repetir efeitos ou alterar runtime alheio. `static_perk_contract=NOT_CERTIFIED`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `NO_MUTATION`. Índices permanecem 0/3 contratos integrais no recorte de Alex's Mobs; universo integral do mod não foi homologado.
+**Integração:** impedir perks que alterem quantidade, custo de XP, choice, pools ou reroll até comprovar seam segura e idempotência, sem repetir efeitos ou alterar runtime alheio. `static_perk_contract=CERTIFIED_2.1.13`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `NO_MUTATION`. Índices permanecem 3/3 contratos integrais no recorte de Alex's Mobs; universo integral do mod não foi homologado.
 
 ## Dados por jogador, pesos, NBT e display — auditoria SHA-exata 2.1.13
 
@@ -133,7 +135,7 @@ Se `n` representa `ItemStack.getCount()`, `a = AMConfig.transmutingWeightAddStep
 
 `MenuTransmutationTable$1.setChanged` chama `MenuTransmutationTable.slotsChanged` e `SimpleContainer.setChanged`. Não apareceu `BlockEntity.setChanged` diretamente nos métodos selecionados do tile; isso **não é prova de perda de persistência**, porque consumidores indiretos não foram exauridos.
 
-**Boundary para perks:** peso, seleção, custo de XP, reroll e opções continuam sob autoridade do provider, sem hook mutador validado. A modlist atual do sibling registra JAR 2.1.13, mas sua configuração e execução física não foram testadas. `static_perk_contract=NOT_CERTIFIED`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `NO_MUTATION`; 0/3 contratos estáticos certificados no recorte observado.
+**Boundary para perks:** peso, seleção, custo de XP, reroll e opções continuam sob autoridade do provider, sem hook mutador validado. A modlist atual do sibling registra JAR 2.1.13, mas sua configuração e execução física não foram testadas. `static_perk_contract=CERTIFIED_2.1.13`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `NO_MUTATION`; 3/3 contratos estáticos certificados no recorte observado.
 
 ## Bloco proprietário, abertura de menu e efeito de explosão (JAR SHA-exato 2.1.13)
 
@@ -149,4 +151,8 @@ Se `n` representa `ItemStack.getCount()`, `a = AMConfig.transmutingWeightAddStep
 
 **Mudança de estado/persistência:** `MenuTransmutationTable$1.setChanged` chama `slotsChanged @5` e `SimpleContainer.setChanged @9`. Os métodos inspecionados de bloco/tile não apresentaram `BlockEntity.setChanged` nem `Level.sendBlockUpdated` **diretamente**; isso não exclui dirty mark indireta do runtime. Manter testes de reload, chunk unload, slots, sessão, multiplayer, explode-on-destroy, claims e config pendentes.
 
-A ficha permanece **⚠️ parcial**, `static_perk_contract=NOT_CERTIFIED`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `NO_MUTATION`. **0/3** contratos estáticos integrais certificados no recorte de Alex's Mobs. A [modlist do sibling @55d8baa](https://github.com/Gustavaopere/neoforge-rpg-skilltree/blob/55d8baa166cc3660f529f912d7a735623ab40a32/PROJECT-INSTRUCTIONS/modlist/Mobs/%E2%9C%85-alexs-mobs-continued%20v2.1.13.md) registra JAR 2.1.13 e SHA-1 coincidentes; testes físicos e captura da config vigente continuam pendentes.
+A ficha possui **✅ contrato técnico estático certificado** no artefato 2.1.13, com `static_perk_contract=CERTIFIED_2.1.13`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `NO_MUTATION`. **3/3** contratos estáticos certificados no recorte observado de Alex's Mobs. A [modlist do sibling @55d8baa](https://github.com/Gustavaopere/neoforge-rpg-skilltree/blob/55d8baa166cc3660f529f912d7a735623ab40a32/PROJECT-INSTRUCTIONS/modlist/Mobs/%E2%9C%85-alexs-mobs-continued%20v2.1.13.md) registra JAR 2.1.13 e SHA-1 coincidentes; testes físicos e captura da config vigente continuam pendentes.
+
+## Certificação consolidada (2026-11-29)
+
+O contrato técnico estático da raiz está certificado no artefato publisher 2.1.13 registrado na modlist (`SHA_EXACT_BINARY_BEHAVIOR`): identidade da mesa e do menu, intenção C2S, guards de jogador/menu, cálculo de `ratio`, quantidade e débito de XP, ordem de efeitos e reroll diferido. As incógnitas restantes — replay, atomicidade, sessão/mesa, config efetiva e execução física — são pendências de nível 3 e não integram o contrato estático. `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `perk_certification=NOT_CERTIFIED`, `NO_MUTATION`; a instalação física 2.3.0 está registrada em [ARTIFACT-VERSION-DIVERGENCE-2.3.0.md](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md), sem transporte de valores. Ver também o certificado no [ledger canônico](../../../meta/PERK-READY-CERTIFICATIONS.json).
