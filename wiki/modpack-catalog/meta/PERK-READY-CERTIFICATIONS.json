@@ -16698,6 +16698,186 @@
           "reason": "Original replay 45745854148/job 139661611420 exact recipe and factory; callbacks 46098019418/job 140833792490 89931 bytes SHA ad683a0c8729d933f7d9229077fad9a7078e5a15cf083d2a407ce04a60299489, same publisher; distributed food settlement 45479066017/job 138746986320 647857 bytes SHA ac206f62678acd71876df7df3321eb16ee51832a15325515bf23db71bc566464; Rage static certificate reused; candidate CI required."
         }
       }
+    },
+    "✅-alexs-caves-continued/items/sea-pig-bucket.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c32e9f2e95bffae0e7c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Water bucket transport of SeaPigEntity; no summoned owner or offensive cast.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sea-pig-bucket.md",
+          "reason": "Exact item factory $88, water supplier $87, entity registry $37, class pins and publisher."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sea-pig-bucket.md",
+          "reason": "Capture Bucketable.bucketMobPickup; superclass mobInteract is eagerly evaluated as Optional.orElse fallback; subsequent feeding branch only if SEA_PIG_DIGESTS, not digesting and prior result not consumesAction. Release via ModFishBucketItem and engine; water vaporization may still precede spawn request."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sea-pig-bucket.md",
+          "reason": "Stack1, entity dimensions 0.5×0.65, declared movement 0.05 and HP8, air2000 on load; reach via effective BLOCK_INTERACTION_RANGE; no independent cast cooldown or AOE."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sea-pig-bucket.md",
+          "reason": "Live clicked animal with water bucket, release raycast permission/placement; dispenser facing adjacency; one requested entity, no player passed to spawn."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sea-pig-bucket.md",
+          "reason": "Capture ItemUtils.createFilledResult(false), consume and creative behavior, inventory/drop, release empty bucket in survival; loot/advancement are separate."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sea-pig-bucket.md",
+          "reason": "FishBucketTag CUSTOM_DATA, custom name, FromBucket boolean saved/read, persistence super OR flag, distance removal !flag&&!name. No guaranteed receipt, owner, physical QA or world safety."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/sea-pig-bucket.md",
+          "reason": "Run 46260761526/job 141339665935 success: two identical 1015471-byte supplemental reports SHA 1089efda576c05ba885a838739ce6ba5d3ac761b0509536a6488c28cac6427e7, original 425337-byte seal reproduced. Shared distributed food or bucket evidence linked in individual card; final HEAD CI mandatory."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/items/serene-salad.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c32e9f2e95bffae0e7c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Self food, manual Mob feed and native species-specific ride/tame callbacks; no new independent magic root.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/serene-salad.md",
+          "reason": "Exact $35 PrehistoricMixtureItem and ACFoods.SERENE_SALAD, recipe and publisher."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/serene-salad.md",
+          "reason": "Self finish removes Stunned then super food settlement. Manual heal before callback; Atlatitan requests ride timer; Tremorsaurus with Stunned removes it and increments attempt counter, conditional tame; untamed relaxed Vallumraptor requests extra heal5, timer0, tame, command1, sit true."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/serene-salad.md",
+          "reason": "N5 m0.35 saturation nominal3.5, stack1, regular32 ticks, no builder effect; Atlatitan timer12000 and decrement positive; Tremor tame if postincrement attempts>3 and nextInt(2)==0 or attempts>8; Vallum manual nominal total heal10 in successful branch, not guaranteed."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/serene-salad.md",
+          "reason": "Self or clicked eligible Mob, Tremorsaurus stunned exception; relaxed/tame checks and Atlatitan adult passenger gates; no AOE/projectile/mana/range constant."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/serene-salad.md",
+          "reason": "Shapeless fiddlehead/tree star/pine nuts/bowl; manual shrink1 outside creative/bowl fallback; separate Atlatitan mobInteract fallback uses usePlayerItem and crafting remainder, not additional guaranteed consumption."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/serene-salad.md",
+          "reason": "State RideableTime, TameAttempts, RelaxedTime; setters and persistence pinned, tame/player argument and event requests, no guaranteed domestication, mount, status removal, owner of spell or Mastery."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/serene-salad.md",
+          "reason": "Run 46260761526/job 141339665935 success: two identical 1015471-byte supplemental reports SHA 1089efda576c05ba885a838739ce6ba5d3ac761b0509536a6488c28cac6427e7, original 425337-byte seal reproduced. Shared distributed food or bucket evidence linked in individual card; final HEAD CI mandatory."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/items/trilocaris-bucket.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c32e9f2e95bffae0e7c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Water bucket transport of TrilocarisEntity; distinguish BUCKET_ENTITY_DATA producer and CUSTOM_DATA read route.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/trilocaris-bucket.md",
+          "reason": "Exact item factory $28 and water $27; entity registry $15, class and publisher pins."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/trilocaris-bucket.md",
+          "reason": "Bucketable capture + eager super fallback; release server spawnFish, loadFromBucketTag calls Bucketable.loadDefaultDataFromBucketTag, marks FromBucket; water placement/vaporization shared engine."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/trilocaris-bucket.md",
+          "reason": "Stack1, dimensions0.9×0.4, declared speed0.15 HP10 ATTACK_DAMAGE1 (animal not cast); no explicit air reset in load callback."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/trilocaris-bucket.md",
+          "reason": "Live clicked entity, WATER_BUCKET, release raycast effective reach and gates, dispenser facing; no offensive targeting."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/trilocaris-bucket.md",
+          "reason": "Shared capture consume/creative/inventory/drop and release empty bucket; death loot tail0–1 with conditional smelt distinct; advancement inventory."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/trilocaris-bucket.md",
+          "reason": "saveToBucketTag default writes BUCKET_ENTITY_DATA; loadFromBucketTag gets CUSTOM_DATA via ModFishBucketItem, default reads named flags and health; no claim roundtrip or loss; FromBucket save/read and persistence guards proven."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/trilocaris-bucket.md",
+          "reason": "Run 46260761526/job 141339665935 success: two identical 1015471-byte supplemental reports SHA 1089efda576c05ba885a838739ce6ba5d3ac761b0509536a6488c28cac6427e7, original 425337-byte seal reproduced. Shared distributed food or bucket evidence linked in individual card; final HEAD CI mandatory."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/items/tripodfish-bucket.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c32e9f2e95bffae0e7c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Water bucket transport of TripodfishEntity; no new cast.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/tripodfish-bucket.md",
+          "reason": "Exact factory $84, water $83, entity registry $41; class and publisher pins."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/tripodfish-bucket.md",
+          "reason": "Bucketable capture with eager super fallback; release via ModFishBucketItem and engine water placement/vaporization; one requested entity."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/tripodfish-bucket.md",
+          "reason": "Stack1, dimensions0.95×0.5, movement0.3 HP8 declared, air2000 after load; range via effective BLOCK_INTERACTION_RANGE, no own AOE/damage/cooldown."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/tripodfish-bucket.md",
+          "reason": "Live clicked animal WATER_BUCKET; release raycast gates and dispenser facing adjacency."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/tripodfish-bucket.md",
+          "reason": "Shared capture consume/creative/inventory/drop and release empty bucket; death loot fish, conditional smelt; abyssal advancement not gate."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/tripodfish-bucket.md",
+          "reason": "FishBucketTag CUSTOM_DATA, optional name, FromBucket flag save/read and persistence, standing synced default false but not explicitly saved in own bodies. No guarantee spawn or roundtrip."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/tripodfish-bucket.md",
+          "reason": "Run 46260761526/job 141339665935 success: two identical 1015471-byte supplemental reports SHA 1089efda576c05ba885a838739ce6ba5d3ac761b0509536a6488c28cac6427e7, original 425337-byte seal reproduced. Shared distributed food or bucket evidence linked in individual card; final HEAD CI mandatory."
+        }
+      }
     }
   },
   "providers": {},

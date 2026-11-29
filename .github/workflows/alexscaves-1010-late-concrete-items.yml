@@ -35,12 +35,15 @@ jobs:
           curl --fail --silent --show-error --location --retry 3 --max-time 180 'https://edge.forgecdn.net/files/8856/293/alexscaves-1.0.10-neoforge%2B1.21.1.jar' --output build/late-concrete-items/publisher.jar
       - name: Project bounded exact item classes and typed consumers
         run: |
-          python3 docs/qa/alexscaves_1010_late_concrete_items_probe.py --jar build/late-concrete-items/publisher.jar --javap "$JAVA_HOME/bin/javap" --output build/late-concrete-items/report.json --remaining-output build/late-concrete-items/remaining.json
+          python3 docs/qa/alexscaves_1010_late_concrete_items_probe.py --jar build/late-concrete-items/publisher.jar --javap "$JAVA_HOME/bin/javap" --output build/late-concrete-items/report.json --remaining-output build/late-concrete-items/remaining.json --tail-output build/late-concrete-items/tail.json
       - name: Replay identical bounded projection
         run: |
-          python3 docs/qa/alexscaves_1010_late_concrete_items_probe.py --jar build/late-concrete-items/publisher.jar --javap "$JAVA_HOME/bin/javap" --output build/late-concrete-items/replay.json --remaining-output build/late-concrete-items/remaining-replay.json
+          python3 docs/qa/alexscaves_1010_late_concrete_items_probe.py --jar build/late-concrete-items/publisher.jar --javap "$JAVA_HOME/bin/javap" --output build/late-concrete-items/replay.json --remaining-output build/late-concrete-items/remaining-replay.json --tail-output build/late-concrete-items/tail-replay.json
           cmp build/late-concrete-items/report.json build/late-concrete-items/replay.json
           cmp build/late-concrete-items/remaining.json build/late-concrete-items/remaining-replay.json
+          test "$(wc -c < build/late-concrete-items/remaining.json)" -eq 1015471
+          echo '1089efda576c05ba885a838739ce6ba5d3ac761b0509536a6488c28cac6427e7  build/late-concrete-items/remaining.json' | sha256sum -c -
+          cmp build/late-concrete-items/tail.json build/late-concrete-items/tail-replay.json
           test "$(wc -c < build/late-concrete-items/report.json)" -eq 425337
           echo 'aa6b3b052b975590f56dd2fa62773fe907346495093ef1842b0405de17b585a2  build/late-concrete-items/report.json' | sha256sum -c -
       - name: Archive read-only report
@@ -51,5 +54,6 @@ jobs:
           path: |
             build/late-concrete-items/report.json
             build/late-concrete-items/remaining.json
+            build/late-concrete-items/tail.json
           if-no-files-found: warn
           retention-days: 14

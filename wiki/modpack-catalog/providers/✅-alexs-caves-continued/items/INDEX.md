@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 65/81.**
+**Fichas catalogadas (somente fichas detectadas): 69/81.**
 
-**Barra das fichas catalogadas:** `████████████████░░░░ 80.2%`
+**Barra das fichas catalogadas:** `█████████████████░░░ 85.2%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 65/81.**
+**Homologadas para perks (somente fichas detectadas): 69/81.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 80.2%`
+**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 85.2%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -78,10 +78,10 @@
 | ✅ | Remote Detonator | [ficha/remote-detonator.md](remote-detonator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Resistor Shield | [ficha/resistor-shield.md](resistor-shield.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Sack Of Sating | [ficha/sack-of-sating.md](sack-of-sating.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Sea Pig Bucket | [ficha/sea-pig-bucket.md](sea-pig-bucket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sea Pig Bucket | [ficha/sea-pig-bucket.md](sea-pig-bucket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Seeking Arrow | [ficha/seeking-arrow.md](seeking-arrow.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Seething Stew | [ficha/seething-stew.md](seething-stew.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Serene Salad | [ficha/serene-salad.md](serene-salad.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Serene Salad | [ficha/serene-salad.md](serene-salad.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Sharpened Candy Cane | [ficha/sharpened-candy-cane.md](sharpened-candy-cane.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Slam | [ficha/slam.md](slam.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Spelunkie | [ficha/spelunkie.md](spelunkie.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -94,8 +94,8 @@
 | ⚠️ | Sweetish Fish Yellow Bucket | [ficha/sweetish-fish-yellow-bucket.md](sweetish-fish-yellow-bucket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Thornwood Boat | [ficha/thornwood-boat.md](thornwood-boat.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Thornwood Chest Boat | [ficha/thornwood-chest-boat.md](thornwood-chest-boat.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Trilocaris Bucket | [ficha/trilocaris-bucket.md](trilocaris-bucket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Tripodfish Bucket | [ficha/tripodfish-bucket.md](tripodfish-bucket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Trilocaris Bucket | [ficha/trilocaris-bucket.md](trilocaris-bucket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Tripodfish Bucket | [ficha/tripodfish-bucket.md](tripodfish-bucket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Unrefined Waste | [ficha/unrefined-waste.md](unrefined-waste.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Uranium Shard | [ficha/uranium-shard.md](uranium-shard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Uranium | [ficha/uranium.md](uranium.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

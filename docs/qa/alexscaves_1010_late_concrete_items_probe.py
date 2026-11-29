@@ -240,11 +240,44 @@ def inspect_remaining(jar,javap):
         require(len(out["resources"])<=180,"remaining resource roster")
     return out
 
+
+# Small remaining dependency closure; do not alter either sealed report.
+def inspect_tail(jar,javap):
+    verify_artifact(jar)
+    from alexscaves_1010_primordial_soup_probe import goal_record
+    from alexscaves_1010_armor_material_audit import AuditError
+    with ZipFile(jar) as z:
+        paths=z.namelist();roster=sorted(p for p in paths if p.endswith(".class"))
+        require(len(paths)==len(set(paths)) and len(roster)==1555,"tail roster")
+        require(digest(("\n".join(roster)+"\n").encode())==ROSTER_SHA,"tail roster digest")
+        selected={"PurpleSodaFluidType":None,"GummyColors":{"fromOrdinal","<clinit>"},
+                  "SweetishFishEntity$2":{"<clinit>"},"ACCompat":{"lambda$returnsBowl$3"}}
+        out={}
+        for basename,names in sorted(selected.items()):
+            owners=[p[:-6] for p in roster if p.endswith("/"+basename+".class")]
+            require(len(owners)==1,"tail owner "+basename)
+            owner=owners[0];raw=z.read(owner+".class");rd=ClassReader(raw)
+            require(rd.name==owner and rd.major==65,"tail identity")
+            bodies=disassemble(jar,javap,owner)
+            keys={(d["name"],d["descriptor"]) for d in rd.methods if "code_sha256" in d and (names is None or d["name"] in names)}
+            require(bool(keys) and len(keys)<=40 and keys<=set(bodies),"tail selection "+owner)
+            if names is not None:require({k[0] for k in keys}==names,"tail required members "+owner)
+            methods=[]
+            for key in sorted(keys):
+                d=next(m for m in rd.methods if (m["name"],m["descriptor"])==key)
+                require(0<len(bodies[key])<=1000,"tail method budget")
+                try:row=projection(rd,key,bodies[key],d)
+                except AuditError:row=goal_record(rd,key,bodies[key])
+                methods.append(row)
+            out[owner]={"class_sha256":digest(raw),"parent":rd.parent,"declarations":rd.methods,"methods":methods}
+        return {"scope":"TARGETED_TAIL_DISCOVERY_ONLY","mutation":"NO_MUTATION","classes":out}
+
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--jar",type=Path);p.add_argument("--output",type=Path)
     p.add_argument("--javap",default="javap");p.add_argument("--self-test",action="store_true")
     p.add_argument("--remaining-output",type=Path)
+    p.add_argument("--tail-output",type=Path)
     a=p.parse_args()
     if a.self_test:self_test()
     else:
@@ -273,3 +306,12 @@ if __name__=="__main__":
             for path,row in report["resources"].items():print("REMAINING_RESOURCE",json.dumps({"path":path,**row},sort_keys=True))
             print("REMAINING_EXTERNAL_LINEAGE",json.dumps(report["external_lineage"],sort_keys=True))
             print("END_REMAINING_DISCOVERY NO_MUTATION")
+        if a.tail_output:
+            report=inspect_tail(a.jar,a.javap);data=canonical(report).encode()
+            require(len(data)<=1000000,"tail report budget")
+            with a.tail_output.open("xb") as f:f.write(data)
+            print("TAIL_REPORT_SHA256",digest(data),"BYTES",len(data))
+            for owner,row in report["classes"].items():
+                print("TAIL_OWNER",json.dumps({"owner":owner,"parent":row["parent"],"class_sha256":row["class_sha256"],"declarations":row["declarations"]},sort_keys=True))
+                for method in row["methods"]:print("TAIL_METHOD",json.dumps({"owner":owner,**method},sort_keys=True))
+            print("END_TAIL_DISCOVERY NO_MUTATION")
