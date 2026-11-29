@@ -1,6 +1,6 @@
 # Unrefined Waste
 
-**Estado:** ⚠️ PARCIAL / STATIC_DISCOVERY_ONLY. `static_contract=NOT_CERTIFIED; mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED; NO_MUTATION`. Item de bloco; sem nova raiz semântica certificada.
+**Contrato estático:** ✅ `CERTIFIED_STATIC_7_AXES / STATIC_TECHNICAL_CATALOG_ONLY` (candidato à CI e merge). `mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED; perk_certification=NOT_CERTIFIED; NO_MUTATION`. Sem nova raiz semântica.
 
 ## Identidade e evidência
 
@@ -62,3 +62,15 @@ Fieldrefs de gameplay: NuclearFurnaceBlockEntity.destroyWhileCritical @18 lê de
 | `data/minecraft/tags/block/mineable/shovel.json` | `["values",1]` · DIRECT_ID_REGISTRY_CONTEXT_REQUIRED | `4e5ec0ebe7259c65a96dd89934e0a54d91c082e3ae0c154486e3314d1760dff2` |
 
 **Estado:** NOT_CERTIFIED / NO_MUTATION / NOT_TESTED; as lacunas indicadas acima não foram promovidas.
+
+## Fechamento técnico estático candidato — 29/11/2026
+
+[Replay SHA-exato distribuído 21.1.250](https://github.com/Gustavaopere/Black-Arcana/actions/runs/46264111457/job/141350103530), HEAD `0e923570a32fdc2eef74ae90c8217943ae788a85`, success em todos os steps; dois relatórios idênticos de 1.842.358 bytes SHA-256 `42f123241f2552d1cdbcbebdb56bd61e603c4263cea1863a671bb4665c93d5e5`, selo histórico 647.857 bytes reproduzido. [Dossiê](../EXACT-FOOD-STATUS-SETTLEMENT-21.1.250.md). Modlist sibling `95115406c2b8ec3b87b4e67a3be75dd474d31ca9`, #001/#019, sem novo dump físico.
+
+Os checkpoints NOT_CERTIFIED anteriores são históricos.
+
+**Colocação:** BlockItem.place `91e09154f8bf9704eaa87d424aceb5585158324aeb34711f3dac685f7ff0b336`: features, context.canPlace, updatePlacementContext, getPlacementState não nulos, placeBlock true; tags/components/setPlacedBy condicionados, som, BLOCK_PLACE e consume(1,player) @277. getPlacementState `434d1e5ae18570b7d16a5963631e09fa36e979953a651a3c881b72171fa0fd48` e canPlace `25aa53fa3b01dae1e5866432320e200ad8f3e27ea42f88fee966a50629fa94bb` consultam sobrevivência/colisão; placeBlock `84fe9b3cfcb18e415b4967915ce9650b42ceff43184c1c14f9f1531a49507985` Level.setBlock flags11. FallingBlock.onPlace `ad1e99532b847333c8a7e0a545dc7ee9f4db96bbf9cf2e6a954b583c8a85709a` e updateShape `5e407d4b55e9abe698252aeb8355f901a1b84b5f167f2b941ac3a3c12b1696c6` agendam tick; tick `08dfb69f63364fb2cee7a7960812c3c7eeb40f3a31650950d71360a073077328` isFree(below), y≥minBuildHeight, FallingBlockEntity.fall @29/falling @37. isFree `6fde1371a5bf770e6220e4bd4b0b8e3a1c682f6dcc55e557ec5be4c68ec522f0` ar, tag, líquido ou replaceable. Sem dano de queda customizado demonstrado.
+
+**Produtores:** NuclearFurnaceBlockEntity.destroyWhileCritical `e354ae78664f5167d9de96453ae69aab7127eecfbcd41f80bba944538cca575c`: calcula MAX_WASTE/getWastePerBarrel (idiv), zera currentWaste, resolve exhaust e UNREFINED_WASTE.defaultBlockState @29; destroyBlock sem drops para posições da estrutura; laço até contador calculado, cria FALLING_BLOCK, se instância correta solicita state via accessor @144, posição aleatória em torno do escape, vetor normalizado×.75D, addFreshEntity @246 retorno ignorado. Explosão/nuvem da máquina independentes. AcidFluidType.onVaporize `3065c4ada2540a1fcb0443062ea37a42b189618dd00468280c16a8d8925ab872` após som/partículas solicita UNREFINED_WASTE.defaultBlockState e setBlockAndUpdate @164, ignora retorno; não prova que todo ácido se transforma. TremorzillaEntity.createEggBeddingBlockState `f0560e61af0b64a782ae929e838e59b56a484e445593f5ae11c56c0dac02aaac` retorna default state, não prova colocação. Fechados Fieldrefs relevantes do bloco. Exposição inventário chance count×.001×(1−Hazmat/4), 1800 ticks amp0; contato colocado fora RESISTS_RADIATION reduz vx/vz×.9 e solicita 4000 ticks amp0, sem Hazmat local. Forma, luz3, força.5, stack64, receitas/loot já comprovados. Consumo de colocação distinto da exposição; sem owner, dano direto, AOE, cast, mana próprios. World Safety bloqueada para intervenção.
+
+Somente contrato estático delimitado; sem homologar aceitação no runtime, claims, listeners, hooks, Mastery ou QA física. `STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / fail-closed / NOT_TESTED`.

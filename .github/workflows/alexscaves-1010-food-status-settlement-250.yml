@@ -101,6 +101,8 @@ jobs:
               --output "build/food-status-settlement-250/$out.json"
           done
           cmp build/food-status-settlement-250/remaining.json build/food-status-settlement-250/remaining-replay.json
+          test "$(wc -c < build/food-status-settlement-250/remaining.json)" -eq 1842358
+          echo '42f123241f2552d1cdbcbebdb56bd61e603c4263cea1863a671bb4665c93d5e5  build/food-status-settlement-250/remaining.json' | sha256sum -c -
       - name: Archive bounded discovery report
         if: always()
         uses: actions/upload-artifact@v7

@@ -44,6 +44,8 @@ jobs:
           test "$(wc -c < build/late-concrete-items/remaining.json)" -eq 1015471
           echo '1089efda576c05ba885a838739ce6ba5d3ac761b0509536a6488c28cac6427e7  build/late-concrete-items/remaining.json' | sha256sum -c -
           cmp build/late-concrete-items/tail.json build/late-concrete-items/tail-replay.json
+          test "$(wc -c < build/late-concrete-items/tail.json)" -eq 129184
+          echo '63e71736d615e2ed13cba837f3935eebeacaedbf78b628809b6d7702749c1ccb  build/late-concrete-items/tail.json' | sha256sum -c -
           test "$(wc -c < build/late-concrete-items/report.json)" -eq 425337
           echo 'aa6b3b052b975590f56dd2fa62773fe907346495093ef1842b0405de17b585a2  build/late-concrete-items/report.json' | sha256sum -c -
       - name: Archive read-only report

@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 3/3.**
+**Fichas catalogadas (somente fichas detectadas): 4/4.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 3/3.**
+**Homologadas para perks (somente fichas detectadas): 4/4.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -22,6 +22,7 @@
 |---|---|---|---|---|---|
 | ✅ | Frost Rune | [ficha/frost-rune.md](frost-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Inscribe Ice | [ficha/inscribe-ice.md](inscribe-ice.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Lunar Aim | [ficha/lunar-aim.md](lunar-aim.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Totem Of Permafrost | [ficha/totem-of-permafrost.md](totem-of-permafrost.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
