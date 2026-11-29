@@ -23261,6 +23261,282 @@
           "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou os valores."
         }
       }
+    },
+    "✅-backported-spellbooks/spells/slime-aspect.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "0.1.2",
+      "artifact_sha1": "747847c1f38c73250ebac05ea06b41a381187850",
+      "artifact_sha256": "79043d11518e07d8076519ecb2a46598b9f1139903be5b7791cc577825357efe",
+      "artifact_size_bytes": 209868,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de backportedspellbooks:slime_aspect no JAR fisico 0.1.2 (AspectOfTheSlimeSpell; metadata interno 0.1.0); nao homologa mutacao, config efetiva, custo debitado, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-backported-spellbooks/EXACT-0.1.2-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "ID slime_aspect, classe AspectOfTheSlimeSpell e namespace provados no construtor do JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-backported-spellbooks/spells/slime-aspect.md",
+          "reason": "Cadeia causal de projeteis/efeitos e consumidores documentada na ficha, sem prometer dano entregue."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-backported-spellbooks/EXACT-0.1.2-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Rarity, escola, nivel, cooldown, mana, power, cast time e CastType lidos de bytecode com offsets."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-backported-spellbooks/spells/slime-aspect.md",
+          "reason": "Geometria, AABB, distancia, LOS e filtros documentados; candidatos nao-vivos seguem NAO VERIFICADO."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-backported-spellbooks/spells/slime-aspect.md",
+          "reason": "Custo e cooldown declarados; multiplicador efetivo e custo debitado pelo host permanecem NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-backported-spellbooks/spells/slime-aspect.md",
+          "reason": "Entidades e VFX sao componentes da mesma raiz; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-backported-spellbooks/EXACT-0.1.2-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou os valores e offsets."
+        }
+      }
+    },
+    "✅-backported-spellbooks/spells/pale-thorn.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "0.1.2",
+      "artifact_sha1": "747847c1f38c73250ebac05ea06b41a381187850",
+      "artifact_sha256": "79043d11518e07d8076519ecb2a46598b9f1139903be5b7791cc577825357efe",
+      "artifact_size_bytes": 209868,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de backportedspellbooks:pale_thorn no JAR fisico 0.1.2 (PaleThornSpell; metadata interno 0.1.0); nao homologa mutacao, config efetiva, custo debitado, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-backported-spellbooks/EXACT-0.1.2-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "ID pale_thorn, classe PaleThornSpell e namespace provados no construtor do JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-backported-spellbooks/spells/pale-thorn.md",
+          "reason": "Cadeia causal de projeteis/efeitos e consumidores documentada na ficha, sem prometer dano entregue."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-backported-spellbooks/EXACT-0.1.2-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Rarity, escola, nivel, cooldown, mana, power, cast time e CastType lidos de bytecode com offsets."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-backported-spellbooks/spells/pale-thorn.md",
+          "reason": "Geometria, AABB, distancia, LOS e filtros documentados; candidatos nao-vivos seguem NAO VERIFICADO."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-backported-spellbooks/spells/pale-thorn.md",
+          "reason": "Custo e cooldown declarados; multiplicador efetivo e custo debitado pelo host permanecem NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-backported-spellbooks/spells/pale-thorn.md",
+          "reason": "Entidades e VFX sao componentes da mesma raiz; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-backported-spellbooks/EXACT-0.1.2-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou os valores e offsets."
+        }
+      }
+    },
+    "✅-backported-spellbooks/spells/resin-spray.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "0.1.2",
+      "artifact_sha1": "747847c1f38c73250ebac05ea06b41a381187850",
+      "artifact_sha256": "79043d11518e07d8076519ecb2a46598b9f1139903be5b7791cc577825357efe",
+      "artifact_size_bytes": 209868,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de backportedspellbooks:resin_spray no JAR fisico 0.1.2 (ResinSpraySpell; metadata interno 0.1.0); nao homologa mutacao, config efetiva, custo debitado, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-backported-spellbooks/EXACT-0.1.2-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "ID resin_spray, classe ResinSpraySpell e namespace provados no construtor do JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-backported-spellbooks/spells/resin-spray.md",
+          "reason": "Cadeia causal de projeteis/efeitos e consumidores documentada na ficha, sem prometer dano entregue."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-backported-spellbooks/EXACT-0.1.2-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Rarity, escola, nivel, cooldown, mana, power, cast time e CastType lidos de bytecode com offsets."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-backported-spellbooks/spells/resin-spray.md",
+          "reason": "Geometria, AABB, distancia, LOS e filtros documentados; candidatos nao-vivos seguem NAO VERIFICADO."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-backported-spellbooks/spells/resin-spray.md",
+          "reason": "Custo e cooldown declarados; multiplicador efetivo e custo debitado pelo host permanecem NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-backported-spellbooks/spells/resin-spray.md",
+          "reason": "Entidades e VFX sao componentes da mesma raiz; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-backported-spellbooks/EXACT-0.1.2-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou os valores e offsets."
+        }
+      }
+    },
+    "✅-backported-spellbooks/spells/sulfur-bomb.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "0.1.2",
+      "artifact_sha1": "747847c1f38c73250ebac05ea06b41a381187850",
+      "artifact_sha256": "79043d11518e07d8076519ecb2a46598b9f1139903be5b7791cc577825357efe",
+      "artifact_size_bytes": 209868,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de backportedspellbooks:sulfur_bomb no JAR fisico 0.1.2 (SulfurBombSPell; metadata interno 0.1.0); nao homologa mutacao, config efetiva, custo debitado, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-backported-spellbooks/EXACT-0.1.2-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "ID sulfur_bomb, classe SulfurBombSPell e namespace provados no construtor do JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-backported-spellbooks/spells/sulfur-bomb.md",
+          "reason": "Cadeia causal de projeteis/efeitos e consumidores documentada na ficha, sem prometer dano entregue."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-backported-spellbooks/EXACT-0.1.2-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Rarity, escola, nivel, cooldown, mana, power, cast time e CastType lidos de bytecode com offsets."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-backported-spellbooks/spells/sulfur-bomb.md",
+          "reason": "Geometria, AABB, distancia, LOS e filtros documentados; candidatos nao-vivos seguem NAO VERIFICADO."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-backported-spellbooks/spells/sulfur-bomb.md",
+          "reason": "Custo e cooldown declarados; multiplicador efetivo e custo debitado pelo host permanecem NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-backported-spellbooks/spells/sulfur-bomb.md",
+          "reason": "Entidades e VFX sao componentes da mesma raiz; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-backported-spellbooks/EXACT-0.1.2-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou os valores e offsets."
+        }
+      }
+    },
+    "✅-backported-spellbooks/spells/sulfur-clouds.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "0.1.2",
+      "artifact_sha1": "747847c1f38c73250ebac05ea06b41a381187850",
+      "artifact_sha256": "79043d11518e07d8076519ecb2a46598b9f1139903be5b7791cc577825357efe",
+      "artifact_size_bytes": 209868,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de backportedspellbooks:sulfur_clouds no JAR fisico 0.1.2 (SulfurCloudSpell; metadata interno 0.1.0); nao homologa mutacao, config efetiva, custo debitado, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-backported-spellbooks/EXACT-0.1.2-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "ID sulfur_clouds, classe SulfurCloudSpell e namespace provados no construtor do JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-backported-spellbooks/spells/sulfur-clouds.md",
+          "reason": "Cadeia causal de projeteis/efeitos e consumidores documentada na ficha, sem prometer dano entregue."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-backported-spellbooks/EXACT-0.1.2-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Rarity, escola, nivel, cooldown, mana, power, cast time e CastType lidos de bytecode com offsets."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-backported-spellbooks/spells/sulfur-clouds.md",
+          "reason": "Geometria, AABB, distancia, LOS e filtros documentados; candidatos nao-vivos seguem NAO VERIFICADO."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-backported-spellbooks/spells/sulfur-clouds.md",
+          "reason": "Custo e cooldown declarados; multiplicador efetivo e custo debitado pelo host permanecem NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-backported-spellbooks/spells/sulfur-clouds.md",
+          "reason": "Entidades e VFX sao componentes da mesma raiz; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-backported-spellbooks/EXACT-0.1.2-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou os valores e offsets."
+        }
+      }
+    },
+    "✅-backported-spellbooks/spells/sulfur-release.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "0.1.2",
+      "artifact_sha1": "747847c1f38c73250ebac05ea06b41a381187850",
+      "artifact_sha256": "79043d11518e07d8076519ecb2a46598b9f1139903be5b7791cc577825357efe",
+      "artifact_size_bytes": 209868,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de backportedspellbooks:sulfur_release no JAR fisico 0.1.2 (SulfurReleaseSpell; metadata interno 0.1.0); nao homologa mutacao, config efetiva, custo debitado, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-backported-spellbooks/EXACT-0.1.2-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "ID sulfur_release, classe SulfurReleaseSpell e namespace provados no construtor do JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-backported-spellbooks/spells/sulfur-release.md",
+          "reason": "Cadeia causal de projeteis/efeitos e consumidores documentada na ficha, sem prometer dano entregue."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-backported-spellbooks/EXACT-0.1.2-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Rarity, escola, nivel, cooldown, mana, power, cast time e CastType lidos de bytecode com offsets."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-backported-spellbooks/spells/sulfur-release.md",
+          "reason": "Geometria, AABB, distancia, LOS e filtros documentados; candidatos nao-vivos seguem NAO VERIFICADO."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-backported-spellbooks/spells/sulfur-release.md",
+          "reason": "Custo e cooldown declarados; multiplicador efetivo e custo debitado pelo host permanecem NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-backported-spellbooks/spells/sulfur-release.md",
+          "reason": "Entidades e VFX sao componentes da mesma raiz; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-backported-spellbooks/EXACT-0.1.2-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou os valores e offsets."
+        }
+      }
     }
   },
   "providers": {},

@@ -35,3 +35,9 @@ A descrição de gameplay é uma leitura limitada da fonte oficial [`@07cb65efca
 - **Authority:** Iron's para cast, mana, cooldown; addon para efeitos/projéteis; Black Arcana não replica o settlement.
 - **⚠️ Não verificados no modpack:** parâmetros finais de dano/mana/cooldown, targeting, friendly-fire/PvP, duração, rareza, nível máximo efetivo, aquisição, sincronização MP e Survival.
 - **Deduplicação:** esta identidade já estava contada antes da prova; **+0** novas magias.
+
+## Auditoria bytecode SHA-exata (29/11/2026)
+
+Artefato `backportedspellbooks-0.1.2.jar`, 209868 bytes, SHA-1 `747847c1f38c73250ebac05ea06b41a381187850`, SHA-256 `79043d11518e07d8076519ecb2a46598b9f1139903be5b7791cc577825357efe`. Comando reproduzível: `javap -classpath '<JAR>' -p -c -constants net.redreaper.backported_spellbooks.spells.nature.ResinSpraySpell`. Valores **declarados** confirmados no `<init>`/`getCastType()` do JAR físico para `backportedspellbooks:resin_spray` (`ResinSpraySpell`): rarity `COMMON`, escola `ModSpellSubSchool.PALE_FLORA_RESOURCE`, nível máximo `10`, cooldown `12.0d`, mana base/por nível `5 / 1`, power base/por nível `0 / 1`, cast time `100` ticks e CastType `CONTINUOUS`. O construtor usa namespace `backportedspellbooks` e o próprio ID. Isso **não** prova config implantada, multiplicadores, custo debitado ou gameplay. Divergência `0.1.2` (arquivo) / `0.1.0` (metadata) registrada sem correção artificial. [Dossiê SHA-exato compartilhado](../EXACT-0.1.2-BYTECODE-SPELL-CONTRACTS.md).
+
+Limites inalterados: `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `mutation=NO_MUTATION`, `provider_universe_closed=false`. Nenhum hook, adapter, runtime ou QA físico foi homologado.
