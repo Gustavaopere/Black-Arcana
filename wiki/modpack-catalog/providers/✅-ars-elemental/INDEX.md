@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 25/48.**
+**Fichas catalogadas (somente fichas detectadas): 40/48.**
 
-**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 52.1%`
+**Barra das fichas catalogadas:** `████████████████░░░░ 83.3%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 25/48.**
+**Homologadas para perks (somente fichas detectadas): 40/48.**
 
-**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░ 52.1%`
+**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 83.3%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -37,29 +37,29 @@
 | ✅ | Homing Projectile | [glyphs/homing-projectile.md](glyphs/homing-projectile.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Insect | [glyphs/insect.md](glyphs/insect.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Life Link | [glyphs/life-link.md](glyphs/life-link.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Mist Cloud | [glyphs/mist-cloud.md](glyphs/mist-cloud.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mist Cloud | [glyphs/mist-cloud.md](glyphs/mist-cloud.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Not Aerial | [glyphs/not-aerial.md](glyphs/not-aerial.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Not Aquatic | [glyphs/not-aquatic.md](glyphs/not-aquatic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Not Fiery | [glyphs/not-fiery.md](glyphs/not-fiery.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Not Insect | [glyphs/not-insect.md](glyphs/not-insect.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Not Summon | [glyphs/not-summon.md](glyphs/not-summon.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Not Undead | [glyphs/not-undead.md](glyphs/not-undead.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Nullify Defense | [glyphs/nullify-defense.md](glyphs/nullify-defense.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Oxidize | [glyphs/oxidize.md](glyphs/oxidize.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Phantom Grasp | [glyphs/phantom-grasp.md](glyphs/phantom-grasp.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Poison Spores | [glyphs/poison-spores.md](glyphs/poison-spores.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Propagate Arc | [glyphs/propagate-arc.md](glyphs/propagate-arc.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Propagate Homing | [glyphs/propagate-homing.md](glyphs/propagate-homing.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Rage | [glyphs/rage.md](glyphs/rage.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Sliding | [glyphs/sliding.md](glyphs/sliding.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Spark | [glyphs/spark.md](glyphs/spark.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Spike | [glyphs/spike.md](glyphs/spike.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Summon Bee | [glyphs/summon-bee.md](glyphs/summon-bee.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Summon Slime | [glyphs/summon-slime.md](glyphs/summon-slime.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Nullify Defense | [glyphs/nullify-defense.md](glyphs/nullify-defense.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Oxidize | [glyphs/oxidize.md](glyphs/oxidize.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Phantom Grasp | [glyphs/phantom-grasp.md](glyphs/phantom-grasp.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Poison Spores | [glyphs/poison-spores.md](glyphs/poison-spores.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Propagate Arc | [glyphs/propagate-arc.md](glyphs/propagate-arc.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Propagate Homing | [glyphs/propagate-homing.md](glyphs/propagate-homing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Rage | [glyphs/rage.md](glyphs/rage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sliding | [glyphs/sliding.md](glyphs/sliding.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Spark | [glyphs/spark.md](glyphs/spark.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Spike | [glyphs/spike.md](glyphs/spike.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Summon Bee | [glyphs/summon-bee.md](glyphs/summon-bee.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Summon Slime | [glyphs/summon-slime.md](glyphs/summon-slime.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Summon | [glyphs/summon.md](glyphs/summon.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Undead | [glyphs/undead.md](glyphs/undead.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Water Jet | [glyphs/water-jet.md](glyphs/water-jet.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Watery Grave | [glyphs/watery-grave.md](glyphs/watery-grave.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Water Jet | [glyphs/water-jet.md](glyphs/water-jet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Watery Grave | [glyphs/watery-grave.md](glyphs/watery-grave.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Ritual Archwood Forest | [rituals/cards/ritual_archwood_forest.md](rituals/cards/ritual_archwood_forest.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Ritual Archwood Forestation | [rituals/cards/ritual_archwood_forestation.md](rituals/cards/ritual_archwood_forestation.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Ritual Attraction | [rituals/cards/ritual_attraction.md](rituals/cards/ritual_attraction.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -73,7 +73,7 @@
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ⚠️ | Glyphs | 25/40 (62.5%) | 25 | [Abrir índice](glyphs/INDEX.md) |
+| ✅ | Glyphs | 40/40 (100.0%) | 40 | [Abrir índice](glyphs/INDEX.md) |
 | ⚠️ | Rituals | 0/8 (0.0%) | 0 | [Abrir índice](rituals/INDEX.md) |
 
 ## Critério do ✅
