@@ -35,3 +35,24 @@ Do not infer that every arbitrary item with Ars/Iron's data is a valid uninscrip
 - **Settlement:** somente após validar chama `IronsBookBindingUtil.removeAllArsEntries(stack)` e atualiza `inscribedEntity.setItem(stack)`; essa rotina também limpa proxies do wheel e sidecar/export marker, mas a ordem e o detalhe do helper precisam ser consultados para modificar estado. Partículas/som e mensagem são pós-operação, não events de sucesso compartilhados com RPG.
 - **Perks/QA:** a limpeza é a operação nativa ANS, não um ritual Black Arcana nem exclusão genérica de dados de outro mod. Falhas de validação não devem gerar Mastery; progresso do tempo não é prova de remoção.
 - **Estados separados:** ✅ identidade física 3.3.4, ✅ métodos localizados **na linha 3.3.3**, ⚠️ método exato 3.3.4/config instalada/teste Survival/CI ainda não demonstrados; ⛔ adapter RPG de custo/progressão/perk não implementado. Fonte somente para interoperabilidade, clean-room sem replicar implementação.
+
+## Contrato técnico estático — certificação 3.4.3 (artefato SHA-exato)
+
+Artefato: `ars_n_spells-3.4.3.jar`, SHA-1 `540b166576e47c5995e52b1389471846eecf881d`, SHA-256 `872c33575f3be24846c5a8f731f0bb79bcbdd39be4a43dce93e32953bb1192c4`. Evidência agregada: [EXACT-BINARY-3.4.3.md](../EXACT-BINARY-3.4.3.md). As seções 3.3.4/3.3.3 acima são histórico superado e não sustentam esta certificação.
+1. **Identidade e proveniência:** `ars_n_spells:spell_uninscription`; classe `com.otectus.arsnspells.rituals.SpellUninscriptionRitual`; registrada em `RitualRegistryHandler` offsets 19–26; **único ritual incondicional** — registrado mesmo sem Iron's. Tablet por `recipe/apparatus/spell_uninscription.json`: reagent `blank_parchment`, pedestais `water_bucket`, `source_gem`, `c:logs/archwood`, custo 500 Source, sem condição de mod.
+
+2. **Ativação, causalidade e condições:** `AnsRitual` one-shot, 60 ticks, somente servidor. `onEnd()` usa `AABB.inflate(3.0d)` e `InscriptionInputs.classify(..., Operation.UNINSCRIPTION)`. Ramos de recusa: `empty_range`, `unexpected_source`, `unexpected_blank`, `no_inscribed`, `multiple_inscribed`, `future_format`. O ramo `future_format` impede processar um formato de dados mais novo que o suportado.
+
+3. **Efeitos primários e secundários:** remove a inscrição/carga cross-mod do portador aceito e remove slots de proxy nativos correspondentes, conforme a mensagem observável `Uninscribe removed {} native proxy slot(s) from {}`. Em seguida publica `success`.Não há dano, movimento ou alteração de mundo além do portador e dos slots removidos.
+
+4. **Parâmetros e fórmulas exatos:** raio `AABB.inflate(3.0d)` em bytecode. Efeitos visuais de `playUninscribeEffects` usam constantes `0.5d`, `1.2d`, `0.7d`, `0.04d`, `80`, `24`, `0.4d`, `0.3d` — parâmetros de partículas/som, sem efeito funcional no contrato de remoção. Nenhum custo de Source é cobrado no `onEnd()`; o custo 500 pertence à recipe da tablet.
+
+5. **Grafo técnico e consumidores:** `SpellUninscriptionRitual.onEnd()` → `InscriptionInputs.classify(UNINSCRIPTION)` → validação de `future_format` → remoção de slots via `IronsBookBindingUtil`/proxy → `RitualFeedback` → `playUninscribeEffects`. Consumidores finais são o portador e o registro de proxies nativo.
+
+6. **Autoria, estado e persistência:** iniciador persistido via `AnsRitual` UUID; a remoção de slots altera o estado do portador e o registro nativo de proxy. Sincronização de cliente e NBT detalhado não foram verificados (`NÃO VERIFICADO`).
+
+7. **Interoperabilidade e design de perks:** é a única rota incondicional de limpeza de inscrição; perks não devem reexecutar a remoção após a conclusão do provider nem recriar proxies. Ponto observável é a mensagem de slots removidos e `success`. `NO_MUTATION`/fail-closed.
+
+8. **Validação e pendências:** `javap -classpath <jar> -p -s -c com.otectus.arsnspells.rituals.SpellUninscriptionRitual` e `...RitualRegistryHandler` (offsets 19–26). Dossiê 3.4.3. QA de altar e estado real de proxy `NOT_TESTED`.
+
+**Estados separados:** ✅ contrato estático 3.4.3 no JAR exato; ⚠️ config efetiva da instalação `NÃO VERIFICADO`; ⚠️ hook mutador `NOT_VERIFIED` / `NO_MUTATION` / fail-closed; ⚠️ QA físico `NOT_TESTED`; ⛔ implementação/adapter na `main` não reivindicada. Autoauditoria não é revisão independente.
