@@ -6,6 +6,8 @@
 - Owner item: `alexsmobs:mysterious_worm`
 - Semantic type: deliberate supernatural boss-summoning setup/action
 - State: `CONDITIONAL`
+- Static contract certificate (2026-11-29): ✅ `STATIC_TECHNICAL_CATALOG_ONLY` / `SHA_EXACT_BINARY_BEHAVIOR` for the publisher 2.1.13 artifact registered in the sibling modlist.
+- Physical artifact divergence: local installed JAR is `2.3.0`; see [divergence dossier](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md). No config value is transported between versions.
 
 ## Identity and trigger
 
@@ -70,4 +72,8 @@ Source: `../EXACT-2.1.13-ARTIFACT-AUDIT.md`.
 - **Sequência relevante:** `AMCompat.kill(itemEntity)` aparece antes da verificação `Level.isClientSide`; `Level.addFreshEntity(voidWorm)` ocorre no caminho do servidor. Isso não prova efeito de cliente, nem idempotência sob múltiplos ticks.
 - A saída do método é `false`, inclusive no caminho inspecionado de spawn. Significado do retorno no ciclo completo, pós-spawn/IA, gameplay, e hooks mutadores ainda precisam de prova.
 
-**Proveniência:** [mapa de bytecode SHA-exato](../EXACT-CONTROL-OPERANDS-2.1.13.md). Estado `CONDITIONAL` preservado; não promover sem config efetiva e QA.
+**Proveniência:** [mapa de bytecode SHA-exato](../EXACT-CONTROL-OPERANDS-2.1.13.md). Estado semântico `CONDITIONAL` preservado; contrato estático certificado em 2026-11-29, sem promoção de strict, config efetiva ou QA física.
+
+## Certificação consolidada (2026-11-29)
+
+O contrato técnico estático da raiz está certificado no artefato publisher 2.1.13: gatilho por item dropado, `voidWormSummonable`, dimensão em `voidWormSpawnDimensions`, `Y < -60`, liveness do item, consumo da entidade-item, configuração do boss (`25 + Random.nextInt(15)` segmentos, `setXRot(-90.0f)`, `updatePostSummon=true`, `setBaseMaxHealth`), advancement ao owner e spawn no lado servidor. A elegibilidade implantada continua `NÃO VERIFICADA`, portanto a raiz permanece `CONDITIONAL` com contribuição estrita **+0**. Replay, idempotência, AI/pós-spawn, config vigente e QA física são pendências de nível 3. `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `perk_certification=NOT_CERTIFIED`, `NO_MUTATION`. Ver o [ledger canônico](../../../meta/PERK-READY-CERTIFICATIONS.json).
