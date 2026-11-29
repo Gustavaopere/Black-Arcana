@@ -16653,6 +16653,51 @@
           "reason": "Run 46220971645/job 141215355836 success, original report SHA 9708b284726f23dded9e4ad5268296f5ae437bd7aa115ea1bf62e7bc0abdd7a2 (227057 bytes) unchanged and native food seal verified; two matching support replays SHA 0bdc6f320e938f493064c6f1fa9012f1678fd8a1df2ef2530c565809d8613b5b (343612 bytes). Final candidate CI required."
         }
       }
+    },
+    "✅-alexs-caves-continued/items/seething-stew.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c32e9f2e95bffae0e7c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Native food and manual feeding item; Rage downstream shared certified effect; no new magic root.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/seething-stew.md",
+          "reason": "Exact factory $36, PrehistoricMixtureItem, ACFoods.SEETHING_STEW, publisher pins and exact shapeless recipe."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/seething-stew.md",
+          "reason": "Self consumption through distributed food pipeline; manual server Mob feed requests heal(nutrition) then onFeedMixture. Five native callback declarations in prior census: all return false for nominal SEETHING_STEW, leaving generic foodEffects loop; no Serene Salad removal or Primordial Soup timer."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/seething-stew.md",
+          "reason": "Nutrition6, saturation modifier0.6, nominal saturation7.2 before clamp, Rage duration2200 amplifier0 probability1, stack1 and regular food use32 ticks; manual heal6 nominal. Rage ADD_VALUE formula and conditional target acquisition documented separately."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/seething-stew.md",
+          "reason": "Self consumer or clicked eligible Mob not currently targeting feeding player, no own AOE/projectile/range constant; Rage downstream AI AABB80 only for targetless eligible mob, not feeding range."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/seething-stew.md",
+          "reason": "Recipe cooked dinosaur chop, flytrap, heavy bone and bowl; manual feed shrink1 outside creative and bowl add/drop; self pipeline uses consume and usingConvertsTo, separate acceptance and effect events."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/seething-stew.md",
+          "reason": "ACCompat.food reads FOOD component, foodEffects maps PossibleEffect.effect without probability roll on manual branch; no duplicate heal/status/bowl or Rage modifier, no independent mana/cooldown/owner or XP/Mastery receipt. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/seething-stew.md",
+          "reason": "Original replay 45745854148/job 139661611420 exact recipe and factory; callbacks 46098019418/job 140833792490 89931 bytes SHA ad683a0c8729d933f7d9229077fad9a7078e5a15cf083d2a407ce04a60299489, same publisher; distributed food settlement 45479066017/job 138746986320 647857 bytes SHA ac206f62678acd71876df7df3321eb16ee51832a15325515bf23db71bc566464; Rage static certificate reused; candidate CI required."
+        }
+      }
     }
   },
   "providers": {},

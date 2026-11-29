@@ -51,3 +51,7 @@ Run 45794089694/job 139820167569, HEAD `27c5bbc7780abbb2efe9bf2c4db615be5d0e7b3c
 - [Sweetish Fish Blue Bucket](items/sweetish-fish-blue-bucket.md)
 - [Sweetish Fish Yellow Bucket](items/sweetish-fish-yellow-bucket.md)
 - [Sweetish Fish Pink Bucket](items/sweetish-fish-pink-bucket.md)
+
+## Continuação delimitada — alimentação e transporte pendentes
+
+Base main `e0a65eb6de8164260702ef1076e22b1fda2e7b8d`, #1272 merged com 80/80 checks. O relatório original permanece selado. Modo opcional `--remaining-output` no mesmo auditor/workflow seleciona os quatro tipos de entidade dos oito baldes pendentes por field/handle de registry, fronteiras nativas de captura/soltura, persistência e variante, factories de item/suppliers de fluido e recursos por ID; reutilizar a engine distribuída comprovada nas fichas Gossamer e Radgill. Para Sack of Sating, seleciona os campos de tags e bridges ACCompat pertinentes; para Serene Salad, consumidores de estado de montaria/domesticação/relaxamento dos três callbacks específicos já identificados no censo de Primordial Soup. Coleta ainda não executada; não presumir métodos ou dispatch pela seleção. Saída suplementar tem replay e orçamento próprios. Seething Stew é o único novo candidato deste checkpoint por reuso causal comprovado dos relatórios anteriores. Sem novo workflow, gameplay, hook ou alteração de universo. NO_MUTATION / NOT_TESTED.

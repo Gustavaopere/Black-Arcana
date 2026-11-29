@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 64/81.**
+**Fichas catalogadas (somente fichas detectadas): 65/81.**
 
-**Barra das fichas catalogadas:** `███████████████░░░░░ 79.0%`
+**Barra das fichas catalogadas:** `████████████████░░░░ 80.2%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 64/81.**
+**Homologadas para perks (somente fichas detectadas): 65/81.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████░░░░░ 79.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 80.2%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -80,7 +80,7 @@
 | ⚠️ | Sack Of Sating | [ficha/sack-of-sating.md](sack-of-sating.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Sea Pig Bucket | [ficha/sea-pig-bucket.md](sea-pig-bucket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Seeking Arrow | [ficha/seeking-arrow.md](seeking-arrow.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Seething Stew | [ficha/seething-stew.md](seething-stew.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Seething Stew | [ficha/seething-stew.md](seething-stew.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Serene Salad | [ficha/serene-salad.md](serene-salad.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Sharpened Candy Cane | [ficha/sharpened-candy-cane.md](sharpened-candy-cane.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Slam | [ficha/slam.md](slam.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
