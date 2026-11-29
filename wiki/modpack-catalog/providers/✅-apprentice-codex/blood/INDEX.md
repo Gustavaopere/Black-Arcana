@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 3/3.**
+**Fichas catalogadas (somente fichas detectadas): 4/4.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 3/3.**
+**Homologadas para perks (somente fichas detectadas): 4/4.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -20,6 +20,7 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
+| ✅ | Blood Arrow | [ficha/blood-arrow.md](blood-arrow.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Blood Brand | [ficha/blood-brand.md](blood-brand.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Higanbana | [ficha/higanbana.md](higanbana.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mist Form | [ficha/mist-form.md](mist-form.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

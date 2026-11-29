@@ -2,6 +2,316 @@
   "schema_version": 1,
   "definition": "COMPLETE_PERK_READY denotes complete scoped STATIC technical catalog of one object with version, targeting applicability and bounded evidence; it NEVER certifies a mutating hook, live gameplay, installed config or provider-wide 100%.",
   "objects": {
+    "✅-apprentice-codex/blood/blood-arrow.md": {
+         "status": "COMPLETE_PERK_READY",
+         "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+         "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+         "version": "1.0.1.1",
+         "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+         "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+         "artifact_size_bytes": 11870671,
+         "mutating_hook": "NOT_VERIFIED",
+         "physical_qa": "NOT_TESTED",
+         "perk_certification": "NOT_CERTIFIED",
+         "runtime_dispatch": "NOT_VERIFIED",
+         "mutation": "NO_MUTATION",
+         "provider_universe_closed": false,
+         "scope_note": "Contrato tecnico estatico de Bloody Arrow no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+         "evidence": {
+           "identity": {
+             "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+             "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.bloodyarrow ancorados no dossie do lote AC10."
+           },
+           "behavior": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/blood/blood-arrow.md", "reason": "Flecha de sangue que gera orbes coletáveis e cura o caster por orbe; matar o alvo do impacto dobra a quantidade." },
+           "parameters": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/blood/blood-arrow.md", "reason": "UNCOMMON/10/8.0s LONG; 800+150*(n-1) poder, 35+5*(n-1) mana, castTime 30; dano power/100*BLOODY_ARROW, orbes 3+level/2, cura damage*0.05, velocidade 2.5 e vida 200." },
+           "targeting": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/blood/blood-arrow.md", "reason": "Origem eye+forward-0.4Y; flecha sem gravidade até o tick 11; orbes usam âncora de profundidade 32, fallback 4, raio 0.75 em passos 0.5 e amostra +1.25Y." },
+           "costs": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/blood/blood-arrow.md", "reason": "Multiplicador instalado, mana/cooldown/power/nível/raridade efetivos e comportamento em execução NÃO VERIFICADOS; IDs numéricos não inferidos." },
+           "integration": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/blood/blood-arrow.md", "reason": "BloodyArrowEntity, BloodyArrowOrbEntity e BloodOrbPlacement pertencem à mesma raiz; nenhum cast ou custo extra por orbe." },
+           "validation": {
+             "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+             "reason": "Bytecode principal e segunda passa -constants confirmaram coeficientes, fórmula de orbes, fração de cura e transição de gravidade no JAR SHA-exato."
+           }
+         }
+       },
+    "✅-apprentice-codex/eldritch/echo-arrow.md": {
+         "status": "COMPLETE_PERK_READY",
+         "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+         "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+         "version": "1.0.1.1",
+         "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+         "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+         "artifact_size_bytes": 11870671,
+         "mutating_hook": "NOT_VERIFIED",
+         "physical_qa": "NOT_TESTED",
+         "perk_certification": "NOT_CERTIFIED",
+         "runtime_dispatch": "NOT_VERIFIED",
+         "mutation": "NO_MUTATION",
+         "provider_universe_closed": false,
+         "scope_note": "Contrato tecnico estatico de Echo Arrow no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+         "evidence": {
+           "identity": {
+             "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+             "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.echoarrow ancorados no dossie do lote AC10."
+           },
+           "behavior": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/eldritch/echo-arrow.md", "reason": "Flecha inicial que eclode uma sequência curta de seguimentos guiados pelo mesmo core, sem dano dependente de poder." },
+           "parameters": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/eldritch/echo-arrow.md", "reason": "LEGENDARY/4/8.0s LONG; 1500+500*(n-1) poder, 120+30*(n-1) mana, castTime 30; dano constante 3.0*ECHO_ARROW, seguimentos max(0,round(power/100)), duração count==0?0:10+count-1." },
+           "targeting": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/eldritch/echo-arrow.md", "reason": "Core dispara no tick gameTime+10, usa deadline nextShot+max(0,count-1), fase 2pi/3 e offset 0.12; velocidades 2.5 inicial e 2.4+random*0.2 nos seguimentos." },
+           "costs": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/eldritch/echo-arrow.md", "reason": "Multiplicador instalado, mana/cooldown/power/nível/raridade efetivos e comportamento em execução NÃO VERIFICADOS; IDs numéricos não inferidos." },
+           "integration": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/eldritch/echo-arrow.md", "reason": "EchoArrowEntity e EchoArrowCoreEntity pertencem à raiz; o core é descartado se addFreshEntity(arrow) falhar, sem novo cast." },
+           "validation": {
+             "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+             "reason": "Bytecode principal e segunda passa confirmaram dano constante, contagem, janela, fase, velocidades e desfecho de falha do core."
+           }
+         }
+       },
+    "✅-apprentice-codex/holy/idol-reconstruction.md": {
+         "status": "COMPLETE_PERK_READY",
+         "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+         "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+         "version": "1.0.1.1",
+         "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+         "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+         "artifact_size_bytes": 11870671,
+         "mutating_hook": "NOT_VERIFIED",
+         "physical_qa": "NOT_TESTED",
+         "perk_certification": "NOT_CERTIFIED",
+         "runtime_dispatch": "NOT_VERIFIED",
+         "mutation": "NO_MUTATION",
+         "provider_universe_closed": false,
+         "scope_note": "Contrato tecnico estatico de Idol Reconstruction no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+         "evidence": {
+           "identity": {
+             "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+             "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.idolreconstruction ancorados no dossie do lote AC10."
+           },
+           "behavior": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/idol-reconstruction.md", "reason": "Cast contínuo que acelera a reconstrução do Undying Emblem durante o cooldown, sem alvo hostil ou dano." },
+           "parameters": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/idol-reconstruction.md", "reason": "EPIC/1/10.0s CONTINUOUS, allowCrafting(false) e allowLooting()=false; 0/0/10/0/24000; duração efetiva clamp(ceil10(ceil(remaining/multiplier)),10,24000), com remaining<=0 resultando em 10." },
+           "targeting": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/idol-reconstruction.md", "reason": "Exige Player, emblema equipado e cooldown ativo; avança 10*max(0,multiplier-1) ticks por onCast; invalidate cancela; ao zerar, o runtime cancela com serverSideCancelCast(player,false)." },
+           "costs": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/idol-reconstruction.md", "reason": "Multiplicador de velocidade instalado, mana/cooldown/power/nível/raridade efetivos e comportamento em execução NÃO VERIFICADOS; IDs numéricos não inferidos." },
+           "integration": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/idol-reconstruction.md", "reason": "UndyingEmblemRuntime/ClientState/ConfigState e ItemRegistry.UNDYING_EMBLEM pertencem à raiz; estado fica em UNDYING_EMBLEM_STATE, sem hook homologado." },
+           "validation": {
+             "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+             "reason": "Bytecode principal e segunda passa confirmaram a fórmula de duração, os gates, o avanço em blocos de 10 e a constante 24000."
+           }
+         }
+       },
+    "✅-apprentice-codex/lightning/lightning-arrow.md": {
+         "status": "COMPLETE_PERK_READY",
+         "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+         "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+         "version": "1.0.1.1",
+         "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+         "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+         "artifact_size_bytes": 11870671,
+         "mutating_hook": "NOT_VERIFIED",
+         "physical_qa": "NOT_TESTED",
+         "perk_certification": "NOT_CERTIFIED",
+         "runtime_dispatch": "NOT_VERIFIED",
+         "mutation": "NO_MUTATION",
+         "provider_universe_closed": false,
+         "scope_note": "Contrato tecnico estatico de Lightning Arrow no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+         "evidence": {
+           "identity": {
+             "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+             "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.lightningarrow ancorados no dossie do lote AC10."
+           },
+           "behavior": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/lightning-arrow.md", "reason": "Flecha de relâmpago de voo rápido com varredura tubular dedicada e dano pontual por alvo atingido." },
+           "parameters": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/lightning-arrow.md", "reason": "UNCOMMON/10/8.0s LONG; 1000+200*(n-1) poder, 40+10*(n-1) mana, castTime 30; dano power/100*LIGHTNING_ARROW, alcance 64, SPEED=5.0, RADIUS=1.0, EPSILON=1.0E-7." },
+           "targeting": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/lightning-arrow.md", "reason": "Origem eye+forward-0.4Y; NBT X/Y/Z/DX/DY/DZ/Speed/Range/Seed; AABB inflate(1.0), dedupe por UUID, TRAIL_TICKS=4, STOP_TICKS=1 e descarte em age>=4; pacote de impacto em raio 96." },
+           "costs": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/lightning-arrow.md", "reason": "Multiplicador instalado, mana/cooldown/power/nível/raridade efetivos e comportamento em execução NÃO VERIFICADOS; IDs numéricos não inferidos." },
+           "integration": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/lightning/lightning-arrow.md", "reason": "LightningArrowEntity, Flight, Collision e ImpactPacket pertencem à raiz; o raio 96 é apresentação, não AOE de dano." },
+           "validation": {
+             "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+             "reason": "Bytecode principal e segunda passa confirmaram coeficientes, voo, NBT, geometria de colisão, dedupe e constantes de descarte."
+           }
+         }
+       },
+    "✅-apprentice-codex/holy/lock-on-ray.md": {
+         "status": "COMPLETE_PERK_READY",
+         "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+         "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+         "version": "1.0.1.1",
+         "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+         "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+         "artifact_size_bytes": 11870671,
+         "mutating_hook": "NOT_VERIFIED",
+         "physical_qa": "NOT_TESTED",
+         "perk_certification": "NOT_CERTIFIED",
+         "runtime_dispatch": "NOT_VERIFIED",
+         "mutation": "NO_MUTATION",
+         "provider_universe_closed": false,
+         "scope_note": "Contrato tecnico estatico de Lock On Ray no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+         "evidence": {
+           "identity": {
+             "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+             "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.lockonray ancorados no dossie do lote AC10."
+           },
+           "behavior": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/lock-on-ray.md", "reason": "Raio contínuo com trava persistente e lasers periódicos, não um feixe de dano contínuo." },
+           "parameters": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/lock-on-ray.md", "reason": "LEGENDARY/3/12.0s CONTINUOUS; 200+50*(n-1) poder, 15+5*(n-1) mana, castTime 100; dano power/100*LOCK_ON_RAY; trava findLookCombatTarget(caster,48.0,1.0)." },
+           "targeting": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/lock-on-ray.md", "reason": "Disparo quando ++elapsedTicks>=20 e (elapsedTicks-20)%4==0; origem eye-0.4Y+look*0.5; laser LIFETIME=40 e arrivalTicks=5+round(offset.length()/16.0)." },
+           "costs": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/lock-on-ray.md", "reason": "Multiplicador instalado, mana/cooldown/power/nível/raridade efetivos e comportamento em execução NÃO VERIFICADOS; IDs numéricos não inferidos." },
+           "integration": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/lock-on-ray.md", "reason": "LockOnRayCastData, Curve, LaserEntity, Events e SyncTargetingDataPacket pertencem à raiz; interrupção é bloqueada por Netherite Swingcast Staff ou Concentration Amulet." },
+           "validation": {
+             "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+             "reason": "Bytecode principal e segunda passa confirmaram trava 48/1.0, cadência 20+4k, origem, exceções de interrupção e temporização do laser."
+           }
+         }
+       },
+    "✅-apprentice-codex/ice/lunar-aim.md": {
+         "status": "COMPLETE_PERK_READY",
+         "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+         "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+         "version": "1.0.1.1",
+         "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+         "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+         "artifact_size_bytes": 11870671,
+         "mutating_hook": "NOT_VERIFIED",
+         "physical_qa": "NOT_TESTED",
+         "perk_certification": "NOT_CERTIFIED",
+         "runtime_dispatch": "NOT_VERIFIED",
+         "mutation": "NO_MUTATION",
+         "provider_universe_closed": false,
+         "scope_note": "Contrato tecnico estatico de Lunar Aim no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+         "evidence": {
+           "identity": {
+             "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+             "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.lunaraim ancorados no dossie do lote AC10."
+           },
+           "behavior": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/ice/lunar-aim.md", "reason": "Salva de quatro setas de gelo em leque com homing tardio e burst transitório por seta." },
+           "parameters": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/ice/lunar-aim.md", "reason": "EPIC/5/8.0s LONG; 400+100*(n-1) poder, 60+15*(n-1) mana, castTime 40; dano power/100*LUNAR_AIM; quatro direções yRot-60+40*i; SPEED=2.0, LIFETIME=200." },
+           "targeting": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/ice/lunar-aim.md", "reason": "Trava findLookCombatTarget(caster,128.0,1.0) com dimensão em cast data; reto por 5 ticks; homing max 6+24*min((tick-5)/20,1) graus; burst AABB inflate(2.5), dedupe por getId() e descarte em 20 ticks." },
+           "costs": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/ice/lunar-aim.md", "reason": "Multiplicador instalado, mana/cooldown/power/nível/raridade efetivos e comportamento em execução NÃO VERIFICADOS; IDs numéricos não inferidos." },
+           "integration": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/ice/lunar-aim.md", "reason": "LunarAimCastData, ArrowEntity, renderer e evento de mira pertencem à raiz; quatro setas são uma única raiz semântica." },
+           "validation": {
+             "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+             "reason": "Bytecode principal e segunda passa confirmaram contagem/leque, trava 128, SPEED, LIFETIME, STRAIGHT/BURST ticks, homing e geometria do burst."
+           }
+         }
+       },
+    "✅-apprentice-codex/ender/quick-blink.md": {
+         "status": "COMPLETE_PERK_READY",
+         "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+         "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+         "version": "1.0.1.1",
+         "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+         "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+         "artifact_size_bytes": 11870671,
+         "mutating_hook": "NOT_VERIFIED",
+         "physical_qa": "NOT_TESTED",
+         "perk_certification": "NOT_CERTIFIED",
+         "runtime_dispatch": "NOT_VERIFIED",
+         "mutation": "NO_MUTATION",
+         "provider_universe_closed": false,
+         "scope_note": "Contrato tecnico estatico de Quick Blink no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+         "evidence": {
+           "identity": {
+             "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+             "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.quickblink ancorados no dossie do lote AC10."
+           },
+           "behavior": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/ender/quick-blink.md", "reason": "Teleporte curto recastável com exclusão mútua entre a magia e o blink do manto." },
+           "parameters": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/ender/quick-blink.md", "reason": "EPIC/3/12.0s INSTANT; 0/0/100/0/0; recasts 1+level em 40 ticks; distância 5 blocos, sem dano ou chave de dano." },
+           "targeting": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/ender/quick-blink.md", "reason": "Exige ServerPlayer, !QuickBlinkRuntime.active(player) e blink do manto inativo; direção de SpellMovementInput.recent via MantleMovement.direction; blink interno distance/4.0 e cliente 1.25; MantleBlink 3/7/10 ticks e SPEED=1.5." },
+           "costs": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/ender/quick-blink.md", "reason": "Mana/cooldown/power/nível/raridade efetivos, configuração instalada e comportamento em execução NÃO VERIFICADOS; IDs numéricos não inferidos." },
+           "integration": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/ender/quick-blink.md", "reason": "QuickBlinkRuntime/Events/Client, SyncQuickBlinkPacket e ShootingStarMantleRuntime pertencem ao contrato observado; nenhum hook mutador homologado." },
+           "validation": {
+             "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+             "reason": "Bytecode principal e segunda passa confirmaram recasts, distância, gates duplos, direção por input e constantes do blink do manto."
+           }
+         }
+       },
+    "✅-apprentice-codex/holy/sacred-arrow.md": {
+         "status": "COMPLETE_PERK_READY",
+         "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+         "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+         "version": "1.0.1.1",
+         "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+         "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+         "artifact_size_bytes": 11870671,
+         "mutating_hook": "NOT_VERIFIED",
+         "physical_qa": "NOT_TESTED",
+         "perk_certification": "NOT_CERTIFIED",
+         "runtime_dispatch": "NOT_VERIFIED",
+         "mutation": "NO_MUTATION",
+         "provider_universe_closed": false,
+         "scope_note": "Contrato tecnico estatico de Sacred Arrow no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+         "evidence": {
+           "identity": {
+             "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+             "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.sacredarrow ancorados no dossie do lote AC10."
+           },
+           "behavior": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/sacred-arrow.md", "reason": "Flecha sagrada de marcação com perseguição curta e penetração reduzida em acerto não primário." },
+           "parameters": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/sacred-arrow.md", "reason": "RARE/10/8.0s LONG; 800+150*(n-1) poder, 40+10*(n-1) mana, castTime 20; dano power/100*SACRED_ARROW, penetração 0.25, SACRED_SIGN por 300 ticks." },
+           "targeting": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/sacred-arrow.md", "reason": "Seleção em AABB inflate(48.0) com dot>=0.4999999, exige SACRED_SIGN ou GUIDING_BOLT e desempata por distanceToSqr/getId(); SPEED=2.0, LIFETIME=200, homing 6+24*min(tickCount/20,1) e TARGET_HALF_ANGLE_COS=0.5." },
+           "costs": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/sacred-arrow.md", "reason": "Multiplicador instalado, mana/cooldown/power/nível/raridade efetivos e comportamento em execução NÃO VERIFICADOS; IDs numéricos não inferidos." },
+           "integration": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/sacred-arrow.md", "reason": "SacredArrowCastData, Entity, renderer e EffectRegistry.SACRED_SIGN pertencem à raiz; no pré-cast a marca é pré-requisito, e a entidade aplica/renova SACRED_SIGN por 300 ticks no acerto direto não chasing com dano aceito." },
+           "validation": {
+             "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+             "reason": "Bytecode principal, fonte e segunda passa -constants confirmaram 0.5, limiar 0.4999999, AABB 48, penetração 0.25 e duração 300."
+           }
+         }
+       },
+    "✅-apprentice-codex/eldritch/soul-conversion.md": {
+         "status": "COMPLETE_PERK_READY",
+         "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+         "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+         "version": "1.0.1.1",
+         "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+         "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+         "artifact_size_bytes": 11870671,
+         "mutating_hook": "NOT_VERIFIED",
+         "physical_qa": "NOT_TESTED",
+         "perk_certification": "NOT_CERTIFIED",
+         "runtime_dispatch": "NOT_VERIFIED",
+         "mutation": "NO_MUTATION",
+         "provider_universe_closed": false,
+         "scope_note": "Contrato tecnico estatico de Soul Conversion no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+         "evidence": {
+           "identity": {
+             "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+             "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.soulconversion ancorados no dossie do lote AC10."
+           },
+           "behavior": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/eldritch/soul-conversion.md", "reason": "Conversão de mana em recarga completa da staff do Malum, condicionada a mod opcional, sem dano." },
+           "parameters": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/eldritch/soul-conversion.md", "reason": "LEGENDARY/1/30.0s LONG, allowCrafting(false); 0/0/500/0/30; nenhuma chave DamageMultiplierKey consumida; modificadores apprenticecodex:mana_soul_transducer_duration (ADD_MULTIPLIED_TOTAL) e ..._recovery (ADD_MULTIPLIED_BASE)." },
+           "targeting": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/eldritch/soul-conversion.md", "reason": "isEnabled exige ModList.get().isLoaded('malum'); ordem de falha not_installed_malum → not_found_transducer → already_fully_charged → disabled; needsRecovery exige STAFF_ABILITIES com debt>0; recoverFully grava StaffAbilityData(0,0.0F) e sincroniza." },
+           "costs": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/eldritch/soul-conversion.md", "reason": "Malum e transdutor não foram executados; disponibilidade efetiva, sincronização, mana/cooldown/power/nível/raridade e comportamento NÃO VERIFICADOS; IDs numéricos não inferidos." },
+           "integration": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/eldritch/soul-conversion.md", "reason": "MalumStaffChargeBridge e ManaSoulTransducerEvents são pontos observados da ponte provider-owned; nenhum adaptador ou hook mutador homologado." },
+           "validation": {
+             "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+             "reason": "Bytecode principal e segunda passa confirmaram gate do mod, ordem das quatro falhas, escrita (0,0.0F) e requisito debt>0."
+           }
+         }
+       },
+    "✅-apprentice-codex/ender/wavering-star.md": {
+         "status": "COMPLETE_PERK_READY",
+         "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+         "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+         "version": "1.0.1.1",
+         "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+         "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+         "artifact_size_bytes": 11870671,
+         "mutating_hook": "NOT_VERIFIED",
+         "physical_qa": "NOT_TESTED",
+         "perk_certification": "NOT_CERTIFIED",
+         "runtime_dispatch": "NOT_VERIFIED",
+         "mutation": "NO_MUTATION",
+         "provider_universe_closed": false,
+         "scope_note": "Contrato tecnico estatico de Wavering Star no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+         "evidence": {
+           "identity": {
+             "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+             "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.waveringstar ancorados no dossie do lote AC10."
+           },
+           "behavior": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/ender/wavering-star.md", "reason": "Gatilho instantâneo de alternância do modo de voo do Shooting Star Mantle, não um projétil." },
+           "parameters": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/ender/wavering-star.md", "reason": "LEGENDARY/1/1.0s INSTANT, allowCrafting(false) e allowLooting()=false; 0/0/50/0/0; sem dano ou AOE; blink do manto 3/7/10 ticks e SPEED=1.5." },
+           "targeting": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/ender/wavering-star.md", "reason": "onCast exige ServerPlayer e chama ShootingStarMantleRuntime.toggle; castError vira ui.apprenticecodex.wavering_star.<error>; manto exige Curio back, sem elytra/Angel Wings/Spectral Wing e contexto de voo válido; alterna hovering e bloqueia QuickBlink." },
+           "costs": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/ender/wavering-star.md", "reason": "Mana/cooldown/power/nível/raridade efetivos, equipamento Curios real, voo em execução e servidor dedicado NÃO VERIFICADOS; IDs numéricos não inferidos." },
+           "integration": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/ender/wavering-star.md", "reason": "ShootingStarMantleRuntime/State, MantleBlink e SoundRegistry.STELLAR_LAUNCH pertencem ao contrato observado; nenhum hook mutador homologado." },
+           "validation": {
+             "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+             "reason": "Bytecode principal e segunda passa confirmaram gates, toggle(ServerPlayer), prefixo de erro, exclusão com QuickBlink e constantes do blink."
+           }
+         }
+       },
     "✅-apprentice-codex/lightning/sky-edge.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",

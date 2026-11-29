@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 84/84.**
+**Fichas catalogadas (somente fichas detectadas): 94/94.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 84/84.**
+**Homologadas para perks (somente fichas detectadas): 94/94.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -20,15 +20,18 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
+| ✅ | Blood Arrow | [blood/blood-arrow.md](blood/blood-arrow.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Blood Brand | [blood/blood-brand.md](blood/blood-brand.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Higanbana | [blood/higanbana.md](blood/higanbana.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mist Form | [blood/mist-form.md](blood/mist-form.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Deep Sensor | [eldritch/deep-sensor.md](eldritch/deep-sensor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Echo Arrow | [eldritch/echo-arrow.md](eldritch/echo-arrow.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Echo Cast | [eldritch/echo-cast.md](eldritch/echo-cast.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mana Transcription | [eldritch/mana-transcription.md](eldritch/mana-transcription.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Moonlight | [eldritch/moonlight.md](eldritch/moonlight.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Otherworld Lens | [eldritch/otherworld-lens.md](eldritch/otherworld-lens.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Palette Shift | [eldritch/palette-shift.md](eldritch/palette-shift.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Soul Conversion | [eldritch/soul-conversion.md](eldritch/soul-conversion.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Spectral Wing | [eldritch/spectral-wing.md](eldritch/spectral-wing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Anchor Blink | [ender/anchor-blink.md](ender/anchor-blink.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Arcane Beam | [ender/arcane-beam.md](ender/arcane-beam.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -42,9 +45,11 @@
 | ✅ | Mantis Leap | [ender/mantis-leap.md](ender/mantis-leap.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mirage Avoidance | [ender/mirage-avoidance.md](ender/mirage-avoidance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Personal Shelf | [ender/personal-shelf.md](ender/personal-shelf.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Quick Blink | [ender/quick-blink.md](ender/quick-blink.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Remote Eye | [ender/remote-eye.md](ender/remote-eye.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rift Hole | [ender/rift-hole.md](ender/rift-hole.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Servant Gaze | [ender/servant-gaze.md](ender/servant-gaze.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wavering Star | [ender/wavering-star.md](ender/wavering-star.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Archer Multiple | [evocation/archer-multiple.md](evocation/archer-multiple.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Auto Turret | [evocation/auto-turret.md](evocation/auto-turret.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Bound Bow | [evocation/bound-bow.md](evocation/bound-bow.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -70,17 +75,21 @@
 | ✅ | Thermal Slice | [fire/thermal-slice.md](fire/thermal-slice.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Divine Possession | [holy/divine-possession.md](holy/divine-possession.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Force Field | [holy/force-field.md](holy/force-field.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Idol Reconstruction | [holy/idol-reconstruction.md](holy/idol-reconstruction.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Illuminate Stellar | [holy/illuminate-stellar.md](holy/illuminate-stellar.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Lock On Ray | [holy/lock-on-ray.md](holy/lock-on-ray.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mage Light | [holy/mage-light.md](holy/mage-light.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mana Charge | [holy/mana-charge.md](holy/mana-charge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mana Mending | [holy/mana-mending.md](holy/mana-mending.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mystic Shield | [holy/mystic-shield.md](holy/mystic-shield.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Phalanx Charge | [holy/phalanx-charge.md](holy/phalanx-charge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sacred Arrow | [holy/sacred-arrow.md](holy/sacred-arrow.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sense Evil | [holy/sense-evil.md](holy/sense-evil.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Unite Luna | [holy/unite-luna.md](holy/unite-luna.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Wizardlamp | [holy/wizardlamp.md](holy/wizardlamp.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Frost Rune | [ice/frost-rune.md](ice/frost-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Inscribe Ice | [ice/inscribe-ice.md](ice/inscribe-ice.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Lunar Aim | [ice/lunar-aim.md](ice/lunar-aim.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Totem Of Permafrost | [ice/totem-of-permafrost.md](ice/totem-of-permafrost.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Breaching Enemy | [lightning/breaching-enemy.md](lightning/breaching-enemy.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Bullet Stream | [lightning/bullet-stream.md](lightning/bullet-stream.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -88,6 +97,7 @@
 | ✅ | Dual Acrobat | [lightning/dual-acrobat.md](lightning/dual-acrobat.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Field Overseer | [lightning/field-overseer.md](lightning/field-overseer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Fly Swatter | [lightning/fly-swatter.md](lightning/fly-swatter.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Lightning Arrow | [lightning/lightning-arrow.md](lightning/lightning-arrow.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Quick Arms | [lightning/quick-arms.md](lightning/quick-arms.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Shiden | [lightning/shiden.md](lightning/shiden.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Shock | [lightning/shock.md](lightning/shock.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -109,14 +119,14 @@
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ✅ | Blood | 3/3 (100.0%) | 3 | [Abrir índice](blood/INDEX.md) |
-| ✅ | Eldritch | 7/7 (100.0%) | 7 | [Abrir índice](eldritch/INDEX.md) |
-| ✅ | Ender | 15/15 (100.0%) | 15 | [Abrir índice](ender/INDEX.md) |
+| ✅ | Blood | 4/4 (100.0%) | 4 | [Abrir índice](blood/INDEX.md) |
+| ✅ | Eldritch | 9/9 (100.0%) | 9 | [Abrir índice](eldritch/INDEX.md) |
+| ✅ | Ender | 17/17 (100.0%) | 17 | [Abrir índice](ender/INDEX.md) |
 | ✅ | Evocation | 17/17 (100.0%) | 17 | [Abrir índice](evocation/INDEX.md) |
 | ✅ | Fire | 6/6 (100.0%) | 6 | [Abrir índice](fire/INDEX.md) |
-| ✅ | Holy | 11/11 (100.0%) | 11 | [Abrir índice](holy/INDEX.md) |
-| ✅ | Ice | 3/3 (100.0%) | 3 | [Abrir índice](ice/INDEX.md) |
-| ✅ | Lightning | 10/10 (100.0%) | 10 | [Abrir índice](lightning/INDEX.md) |
+| ✅ | Holy | 14/14 (100.0%) | 14 | [Abrir índice](holy/INDEX.md) |
+| ✅ | Ice | 4/4 (100.0%) | 4 | [Abrir índice](ice/INDEX.md) |
+| ✅ | Lightning | 11/11 (100.0%) | 11 | [Abrir índice](lightning/INDEX.md) |
 | ✅ | Nature | 12/12 (100.0%) | 12 | [Abrir índice](nature/INDEX.md) |
 
 ## Critério do ✅

@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 10/10.**
+**Fichas catalogadas (somente fichas detectadas): 11/11.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 10/10.**
+**Homologadas para perks (somente fichas detectadas): 11/11.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -26,6 +26,7 @@
 | ✅ | Dual Acrobat | [ficha/dual-acrobat.md](dual-acrobat.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Field Overseer | [ficha/field-overseer.md](field-overseer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Fly Swatter | [ficha/fly-swatter.md](fly-swatter.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Lightning Arrow | [ficha/lightning-arrow.md](lightning-arrow.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Quick Arms | [ficha/quick-arms.md](quick-arms.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Shiden | [ficha/shiden.md](shiden.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Shock | [ficha/shock.md](shock.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
