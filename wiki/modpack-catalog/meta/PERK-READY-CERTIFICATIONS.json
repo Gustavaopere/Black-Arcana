@@ -24963,6 +24963,144 @@
           "reason": "Segunda leitura propria de javap -p -c -constants e de descompilacao de apoio no artefato SHA-exato confirmou classes, procedimentos e operandos."
         }
       }
+    },
+    "✅-born-in-chaos/actions/dark-ritual-dagger-sacrifice.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.7.6",
+      "artifact_sha1": "73704f38ac368c03716f9cc8f537470d3b352fa2",
+      "artifact_sha256": "a0271a24db8622434d9573c5e789d451a05c9211173885049284e1911e2499c7",
+      "artifact_size_bytes": 11842184,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de born_in_chaos_v1:dark_ritual_dagger no JAR fisico 1.7.6; nao homologa mutacao, config/loot efetivo, dano/efeito aceito em servidor, QA fisico, universo integral do provider nem implementacao na main. Os cinco ramos de beneficio e o lockout SACRIFICE sao liquidacao da mesma raiz ativada. O dano GENERIC aceito em servidor e o efeito SacrificeMobEffect oculto permanecem fora desta afirmacao estatica.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-BYTECODE-SACRIFICE-TRANSMUTATION-SUMMON-CONTRACTS.md",
+          "reason": "ID born_in_chaos_v1:dark_ritual_dagger, classe DarkRitualDaggerItem, procedimento DarkRitualDaggerPProcedure e SacrificeMobEffect provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/dark-ritual-dagger-sacrifice.md",
+          "reason": "Cadeia causal listener->execute(), gate Player e !SACRIFICE, dano e beneficio documentados, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-BYTECODE-SACRIFICE-TRANSMUTATION-SUMMON-CONTRACTS.md",
+          "reason": "Operandos literais de GENERIC 100.0F, REGEN/DAMAGE_BOOST 1000/500/300/1500, SACRIFICE 30/0, cooldown 30 e particulas lidos do bytecode."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-BYTECODE-SACRIFICE-TRANSMUTATION-SUMMON-CONTRACTS.md",
+          "reason": "Filtros Animal por maxHealth, entidades controladas, conjunto Nightmare completo e lockout SACRIFICE documentados no dossie."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/dark-ritual-dagger-sacrifice.md",
+          "reason": "hurtAndBreak(1), cooldown 30 e durabilidade 700 declarados; debito efetivo depende do runtime do provider."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/dark-ritual-dagger-sacrifice.md",
+          "reason": "Item, efeitos, sons, particulas, entidades controladas e conjunto Nightmare pertencem a mesma raiz Born in Chaos; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-ARTIFACT-ACTION-AUDIT.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants e de descompilacao de apoio no artefato SHA-exato confirmou classes, procedimentos e operandos."
+        }
+      }
+    },
+    "✅-born-in-chaos/actions/transmuting-elixir.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.7.6",
+      "artifact_sha1": "73704f38ac368c03716f9cc8f537470d3b352fa2",
+      "artifact_sha256": "a0271a24db8622434d9573c5e789d451a05c9211173885049284e1911e2499c7",
+      "artifact_size_bytes": 11842184,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de born_in_chaos_v1:transmuting_elixir no JAR fisico 1.7.6; nao homologa mutacao, config/loot efetivo, transformacao aceita em servidor, QA fisico, universo integral do provider nem implementacao na main. As 9 rotas de entidade e 7 de bloco sao destinos da mesma acao, nao 16 identidades. Nenhum MAGIC_DEPLETION aparece no procedimento auditado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-BYTECODE-SACRIFICE-TRANSMUTATION-SUMMON-CONTRACTS.md",
+          "reason": "ID born_in_chaos_v1:transmuting_elixir, classe TransmutingElixirItem, procedimentos de bloco/entidade e avancos provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/transmuting-elixir.md",
+          "reason": "Cadeia causal useOn/rota-entidade->execute(), gate de mao principal, shrink(1) e tabelas documentadas, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-BYTECODE-SACRIFICE-TRANSMUTATION-SUMMON-CONTRACTS.md",
+          "reason": "Operandos literais das 9 entidades e 7 blocos, INTOXICATIND_BOMB_PART 10, som zombie_clown_attack 1.0/1.0 e wither.spawn 1.0/0.8 lidos do bytecode."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-BYTECODE-SACRIFICE-TRANSMUTATION-SUMMON-CONTRACTS.md",
+          "reason": "Exclusoes de Salmon/TropicalFish/Cod/DreadHound/SearedSpirit e lista exata de blocos documentadas no dossie."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/transmuting-elixir.md",
+          "reason": "shrink(1) em cada rota e stacksTo(64) declarados; debito efetivo depende do runtime do provider."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/transmuting-elixir.md",
+          "reason": "Item, entidades, blocos, particulas, sons e avancos pertencem a mesma raiz Born in Chaos; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-ARTIFACT-ACTION-AUDIT.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants e de descompilacao de apoio no artefato SHA-exato confirmou classes, procedimentos e operandos."
+        }
+      }
+    },
+    "✅-born-in-chaos/actions/bonescaller-staff-controlled-summon.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.7.6",
+      "artifact_sha1": "73704f38ac368c03716f9cc8f537470d3b352fa2",
+      "artifact_sha256": "a0271a24db8622434d9573c5e789d451a05c9211173885049284e1911e2499c7",
+      "artifact_size_bytes": 11842184,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de born_in_chaos_v1:bonescaller_staff no JAR fisico 1.7.6; nao homologa mutacao, config/loot efetivo, spawn/efeito aceito em servidor, QA fisico, universo integral do provider nem implementacao na main. Os seis ramos de invocacao e a domesticacao per-tick sao liquidacao da mesma raiz. BonecallProcedure nao pertence a esta raiz: sua unica referencia no JAR e SupremeBonescallerStage2Entity.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-BYTECODE-SACRIFICE-TRANSMUTATION-SUMMON-CONTRACTS.md",
+          "reason": "ID born_in_chaos_v1:bonescaller_staff, classe BonescallerStaffItem, procedimentos de invocacao/per-tick e entidades controladas provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/bonescaller-staff-controlled-summon.md",
+          "reason": "Cadeia causal useOn/inventoryTick/onCraftedBy->execute(), gate de bloco e MAGIC_DEPLETION documentada, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-BYTECODE-SACRIFICE-TRANSMUTATION-SUMMON-CONTRACTS.md",
+          "reason": "Operandos literais de MAGIC_DEPLETION 460/0, hurtAndBreak(1), AABB 5.0, quantidades/posicoes de spawn, sons e particulas lidos do bytecode."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-BYTECODE-SACRIFICE-TRANSMUTATION-SUMMON-CONTRACTS.md",
+          "reason": "Gate canOcclude, conjunto Nightmare, sombrero, mao principal/secundaria e filtro de TamableAnimal documentados no dossie."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/bonescaller-staff-controlled-summon.md",
+          "reason": "hurtAndBreak(1), MAGIC_DEPLETION 460/0 e durabilidade 150 declarados; debito efetivo depende do runtime do provider."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/bonescaller-staff-controlled-summon.md",
+          "reason": "Item, entidades controladas, efeito, particulas, sons e conjunto Nightmare pertencem a mesma raiz Born in Chaos; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-ARTIFACT-ACTION-AUDIT.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants, descompilacao de apoio e varredura de constantes no artefato SHA-exato confirmou classes, procedimentos e operandos."
+        }
+      }
     }
   },
   "providers": {},
