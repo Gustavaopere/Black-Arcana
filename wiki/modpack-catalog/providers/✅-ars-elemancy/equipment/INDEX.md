@@ -2,31 +2,31 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 0/7.**
+**Fichas catalogadas (somente fichas detectadas): 7/7.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/7.**
+**Homologadas para perks (somente fichas detectadas): 7/7.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Cinder | [ficha/cinder.md](cinder.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Elemancer | [ficha/elemancer.md](elemancer.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Lava | [ficha/lava.md](lava.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Mire | [ficha/mire.md](mire.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Silt | [ficha/silt.md](silt.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Tempest | [ficha/tempest.md](tempest.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Vapor | [ficha/vapor.md](vapor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Cinder | [ficha/cinder.md](cinder.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Elemancer | [ficha/elemancer.md](elemancer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Lava | [ficha/lava.md](lava.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mire | [ficha/mire.md](mire.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Silt | [ficha/silt.md](silt.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Tempest | [ficha/tempest.md](tempest.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Vapor | [ficha/vapor.md](vapor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

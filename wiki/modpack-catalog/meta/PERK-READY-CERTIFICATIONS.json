@@ -18604,6 +18604,293 @@
           "reason": "Dumps javap SHA-exatos, comandos reproduziveis e limites de execucao, host e QA fisico explicitados; nada foi executado em runtime."
         }
       }
+    },
+    "✅-ars-elemancy/equipment/cinder.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.18.3",
+      "artifact_sha1": "f7e01437c86fc74e2abb2ad93554dc20c30b214b",
+      "source_revision": "Lyrellion/Ars-Elemancy@dfb18286106aca1ca39a9b0053d64a1ef5041751",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estatico da familia cinder (Air + Fire) do ars_elemancy 1.18.3: foco, bangle e 12 armaduras com condicoes, defaults e atributos conferidos no bytecode do JAR fisico; nao homologa mutacao, config efetiva, hosts, QA fisico ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/EXACT-BINARY-EQUIPMENT-1.18.3.md",
+          "reason": "Hash SHA-1/SHA-256, tamanho, manifesto e revisao de source conferidos; classes da familia presentes nos bytes do JAR fisico."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/equipment/cinder.md",
+          "reason": "Cadeia do foco, do bangle e das armaduras descrita na ficha e confirmada por javap: filtro de escola, tick 20, condicoes ambientais e ramos de defesa/poder."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/PERK-CAUSAL-EQUIPMENT-MATRIX-1.18.3.md",
+          "reason": "Defaults 0.25, 1.0, 100, 4, 0.06, 1.2, 0.035 e 12.5/25/50 separados de valores efetivos de host e de QA pendente."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/equipment/cinder.md",
+          "reason": "Alvo e o proprio portador Curios/equipamento via atributos e efeitos do Ars; sem projectile, hit, AOE ou damage type de spell propria nesta familia."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/equipment/cinder.md",
+          "reason": "Desconto e mana pertencem ao Ars Nouveau; getManaDiscount usa Mth.ceil sobre getDiscount e nao cria recurso paralelo do RPG."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/PERK-CAUSAL-EQUIPMENT-MATRIX-1.18.3.md",
+          "reason": "Autoridade provider/host, ausencia de adapter homologado e fail-closed documentados sem promover hook mutador."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/EXACT-BINARY-EQUIPMENT-1.18.3.md",
+          "reason": "Dumps javap SHA-exatos, comandos reproduziveis e limites de execucao, host e QA fisico explicitados; nada foi executado em runtime."
+        }
+      }
+    },
+    "✅-ars-elemancy/equipment/elemancer.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.18.3",
+      "artifact_sha1": "f7e01437c86fc74e2abb2ad93554dc20c30b214b",
+      "source_revision": "Lyrellion/Ars-Elemancy@dfb18286106aca1ca39a9b0053d64a1ef5041751",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estatico da familia elemancer (SpellSchools.ELEMENTAL) do ars_elemancy 1.18.3: foco, bangle e 12 armaduras com condicoes, defaults e atributos conferidos no bytecode do JAR fisico; nao homologa mutacao, config efetiva, hosts, QA fisico ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/EXACT-BINARY-EQUIPMENT-1.18.3.md",
+          "reason": "Hash SHA-1/SHA-256, tamanho, manifesto e revisao de source conferidos; classes da familia presentes nos bytes do JAR fisico."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/equipment/elemancer.md",
+          "reason": "Cadeia do foco, do bangle e das armaduras descrita na ficha e confirmada por javap: filtro de escola, tick 20, condicoes ambientais e ramos de defesa/poder."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/PERK-CAUSAL-EQUIPMENT-MATRIX-1.18.3.md",
+          "reason": "Defaults 0.25, 1.0, 100, 4, 0.06, 1.2, 0.035 e 12.5/25/50 separados de valores efetivos de host e de QA pendente."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/equipment/elemancer.md",
+          "reason": "Alvo e o proprio portador Curios/equipamento via atributos e efeitos do Ars; sem projectile, hit, AOE ou damage type de spell propria nesta familia."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/equipment/elemancer.md",
+          "reason": "Desconto e mana pertencem ao Ars Nouveau; getManaDiscount usa Mth.ceil sobre getDiscount e nao cria recurso paralelo do RPG."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/PERK-CAUSAL-EQUIPMENT-MATRIX-1.18.3.md",
+          "reason": "Autoridade provider/host, ausencia de adapter homologado e fail-closed documentados sem promover hook mutador."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/EXACT-BINARY-EQUIPMENT-1.18.3.md",
+          "reason": "Dumps javap SHA-exatos, comandos reproduziveis e limites de execucao, host e QA fisico explicitados; nada foi executado em runtime."
+        }
+      }
+    },
+    "✅-ars-elemancy/equipment/lava.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.18.3",
+      "artifact_sha1": "f7e01437c86fc74e2abb2ad93554dc20c30b214b",
+      "source_revision": "Lyrellion/Ars-Elemancy@dfb18286106aca1ca39a9b0053d64a1ef5041751",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estatico da familia lava (Fire + Earth) do ars_elemancy 1.18.3: foco, bangle e 12 armaduras com condicoes, defaults e atributos conferidos no bytecode do JAR fisico; nao homologa mutacao, config efetiva, hosts, QA fisico ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/EXACT-BINARY-EQUIPMENT-1.18.3.md",
+          "reason": "Hash SHA-1/SHA-256, tamanho, manifesto e revisao de source conferidos; classes da familia presentes nos bytes do JAR fisico."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/equipment/lava.md",
+          "reason": "Cadeia do foco, do bangle e das armaduras descrita na ficha e confirmada por javap: filtro de escola, tick 20, condicoes ambientais e ramos de defesa/poder."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/PERK-CAUSAL-EQUIPMENT-MATRIX-1.18.3.md",
+          "reason": "Defaults 0.25, 1.0, 100, 4, 0.06, 1.2, 0.035 e 12.5/25/50 separados de valores efetivos de host e de QA pendente."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/equipment/lava.md",
+          "reason": "Alvo e o proprio portador Curios/equipamento via atributos e efeitos do Ars; sem projectile, hit, AOE ou damage type de spell propria nesta familia."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/equipment/lava.md",
+          "reason": "Desconto e mana pertencem ao Ars Nouveau; getManaDiscount usa Mth.ceil sobre getDiscount e nao cria recurso paralelo do RPG."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/PERK-CAUSAL-EQUIPMENT-MATRIX-1.18.3.md",
+          "reason": "Autoridade provider/host, ausencia de adapter homologado e fail-closed documentados sem promover hook mutador."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/EXACT-BINARY-EQUIPMENT-1.18.3.md",
+          "reason": "Dumps javap SHA-exatos, comandos reproduziveis e limites de execucao, host e QA fisico explicitados; nada foi executado em runtime."
+        }
+      }
+    },
+    "✅-ars-elemancy/equipment/mire.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.18.3",
+      "artifact_sha1": "f7e01437c86fc74e2abb2ad93554dc20c30b214b",
+      "source_revision": "Lyrellion/Ars-Elemancy@dfb18286106aca1ca39a9b0053d64a1ef5041751",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estatico da familia mire (Earth + Water) do ars_elemancy 1.18.3: foco, bangle e 12 armaduras com condicoes, defaults e atributos conferidos no bytecode do JAR fisico; nao homologa mutacao, config efetiva, hosts, QA fisico ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/EXACT-BINARY-EQUIPMENT-1.18.3.md",
+          "reason": "Hash SHA-1/SHA-256, tamanho, manifesto e revisao de source conferidos; classes da familia presentes nos bytes do JAR fisico."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/equipment/mire.md",
+          "reason": "Cadeia do foco, do bangle e das armaduras descrita na ficha e confirmada por javap: filtro de escola, tick 20, condicoes ambientais e ramos de defesa/poder."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/PERK-CAUSAL-EQUIPMENT-MATRIX-1.18.3.md",
+          "reason": "Defaults 0.25, 1.0, 100, 4, 0.06, 1.2, 0.035 e 12.5/25/50 separados de valores efetivos de host e de QA pendente."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/equipment/mire.md",
+          "reason": "Alvo e o proprio portador Curios/equipamento via atributos e efeitos do Ars; sem projectile, hit, AOE ou damage type de spell propria nesta familia."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/equipment/mire.md",
+          "reason": "Desconto e mana pertencem ao Ars Nouveau; getManaDiscount usa Mth.ceil sobre getDiscount e nao cria recurso paralelo do RPG."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/PERK-CAUSAL-EQUIPMENT-MATRIX-1.18.3.md",
+          "reason": "Autoridade provider/host, ausencia de adapter homologado e fail-closed documentados sem promover hook mutador."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/EXACT-BINARY-EQUIPMENT-1.18.3.md",
+          "reason": "Dumps javap SHA-exatos, comandos reproduziveis e limites de execucao, host e QA fisico explicitados; nada foi executado em runtime."
+        }
+      }
+    },
+    "✅-ars-elemancy/equipment/silt.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.18.3",
+      "artifact_sha1": "f7e01437c86fc74e2abb2ad93554dc20c30b214b",
+      "source_revision": "Lyrellion/Ars-Elemancy@dfb18286106aca1ca39a9b0053d64a1ef5041751",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estatico da familia silt (Air + Earth) do ars_elemancy 1.18.3: foco, bangle e 12 armaduras com condicoes, defaults e atributos conferidos no bytecode do JAR fisico; nao homologa mutacao, config efetiva, hosts, QA fisico ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/EXACT-BINARY-EQUIPMENT-1.18.3.md",
+          "reason": "Hash SHA-1/SHA-256, tamanho, manifesto e revisao de source conferidos; classes da familia presentes nos bytes do JAR fisico."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/equipment/silt.md",
+          "reason": "Cadeia do foco, do bangle e das armaduras descrita na ficha e confirmada por javap: filtro de escola, tick 20, condicoes ambientais e ramos de defesa/poder."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/PERK-CAUSAL-EQUIPMENT-MATRIX-1.18.3.md",
+          "reason": "Defaults 0.25, 1.0, 100, 4, 0.06, 1.2, 0.035 e 12.5/25/50 separados de valores efetivos de host e de QA pendente."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/equipment/silt.md",
+          "reason": "Alvo e o proprio portador Curios/equipamento via atributos e efeitos do Ars; sem projectile, hit, AOE ou damage type de spell propria nesta familia."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/equipment/silt.md",
+          "reason": "Desconto e mana pertencem ao Ars Nouveau; getManaDiscount usa Mth.ceil sobre getDiscount e nao cria recurso paralelo do RPG."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/PERK-CAUSAL-EQUIPMENT-MATRIX-1.18.3.md",
+          "reason": "Autoridade provider/host, ausencia de adapter homologado e fail-closed documentados sem promover hook mutador."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/EXACT-BINARY-EQUIPMENT-1.18.3.md",
+          "reason": "Dumps javap SHA-exatos, comandos reproduziveis e limites de execucao, host e QA fisico explicitados; nada foi executado em runtime."
+        }
+      }
+    },
+    "✅-ars-elemancy/equipment/tempest.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.18.3",
+      "artifact_sha1": "f7e01437c86fc74e2abb2ad93554dc20c30b214b",
+      "source_revision": "Lyrellion/Ars-Elemancy@dfb18286106aca1ca39a9b0053d64a1ef5041751",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estatico da familia tempest (Air + Water) do ars_elemancy 1.18.3: foco, bangle e 12 armaduras com condicoes, defaults e atributos conferidos no bytecode do JAR fisico; nao homologa mutacao, config efetiva, hosts, QA fisico ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/EXACT-BINARY-EQUIPMENT-1.18.3.md",
+          "reason": "Hash SHA-1/SHA-256, tamanho, manifesto e revisao de source conferidos; classes da familia presentes nos bytes do JAR fisico."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/equipment/tempest.md",
+          "reason": "Cadeia do foco, do bangle e das armaduras descrita na ficha e confirmada por javap: filtro de escola, tick 20, condicoes ambientais e ramos de defesa/poder."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/PERK-CAUSAL-EQUIPMENT-MATRIX-1.18.3.md",
+          "reason": "Defaults 0.25, 1.0, 100, 4, 0.06, 1.2, 0.035 e 12.5/25/50 separados de valores efetivos de host e de QA pendente."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/equipment/tempest.md",
+          "reason": "Alvo e o proprio portador Curios/equipamento via atributos e efeitos do Ars; sem projectile, hit, AOE ou damage type de spell propria nesta familia."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/equipment/tempest.md",
+          "reason": "Desconto e mana pertencem ao Ars Nouveau; getManaDiscount usa Mth.ceil sobre getDiscount e nao cria recurso paralelo do RPG."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/PERK-CAUSAL-EQUIPMENT-MATRIX-1.18.3.md",
+          "reason": "Autoridade provider/host, ausencia de adapter homologado e fail-closed documentados sem promover hook mutador."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/EXACT-BINARY-EQUIPMENT-1.18.3.md",
+          "reason": "Dumps javap SHA-exatos, comandos reproduziveis e limites de execucao, host e QA fisico explicitados; nada foi executado em runtime."
+        }
+      }
+    },
+    "✅-ars-elemancy/equipment/vapor.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.18.3",
+      "artifact_sha1": "f7e01437c86fc74e2abb2ad93554dc20c30b214b",
+      "source_revision": "Lyrellion/Ars-Elemancy@dfb18286106aca1ca39a9b0053d64a1ef5041751",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estatico da familia vapor (Fire + Water) do ars_elemancy 1.18.3: foco, bangle e 12 armaduras com condicoes, defaults e atributos conferidos no bytecode do JAR fisico; nao homologa mutacao, config efetiva, hosts, QA fisico ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/EXACT-BINARY-EQUIPMENT-1.18.3.md",
+          "reason": "Hash SHA-1/SHA-256, tamanho, manifesto e revisao de source conferidos; classes da familia presentes nos bytes do JAR fisico."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/equipment/vapor.md",
+          "reason": "Cadeia do foco, do bangle e das armaduras descrita na ficha e confirmada por javap: filtro de escola, tick 20, condicoes ambientais e ramos de defesa/poder."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/PERK-CAUSAL-EQUIPMENT-MATRIX-1.18.3.md",
+          "reason": "Defaults 0.25, 1.0, 100, 4, 0.06, 1.2, 0.035 e 12.5/25/50 separados de valores efetivos de host e de QA pendente."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/equipment/vapor.md",
+          "reason": "Alvo e o proprio portador Curios/equipamento via atributos e efeitos do Ars; sem projectile, hit, AOE ou damage type de spell propria nesta familia."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/equipment/vapor.md",
+          "reason": "Desconto e mana pertencem ao Ars Nouveau; getManaDiscount usa Mth.ceil sobre getDiscount e nao cria recurso paralelo do RPG."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/PERK-CAUSAL-EQUIPMENT-MATRIX-1.18.3.md",
+          "reason": "Autoridade provider/host, ausencia de adapter homologado e fail-closed documentados sem promover hook mutador."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemancy/EXACT-BINARY-EQUIPMENT-1.18.3.md",
+          "reason": "Dumps javap SHA-exatos, comandos reproduziveis e limites de execucao, host e QA fisico explicitados; nada foi executado em runtime."
+        }
+      }
     }
   },
   "providers": {},
