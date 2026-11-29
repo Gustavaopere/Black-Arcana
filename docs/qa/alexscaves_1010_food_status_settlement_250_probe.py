@@ -84,7 +84,61 @@ LIMITS={"static_contract":"NOT_CERTIFIED","mutating_hook":"NOT_VERIFIED","physic
 def selected(owner,name):
     return owner in ALL_BODIES or name in SELECTED.get(owner,())
 
-def scan(installer,server,srg,universal,publisher,javap):
+
+# Supplemental causal selection on the same pinned distributed artifacts.
+# Candidate names are discovery selectors, not assertions of presence.
+REMAINING_ENGINE = {
+    MC+"world/inventory/AbstractContainerMenu":{"clicked","doClick","tryItemClickBehaviourOverride"},
+    MC+"world/inventory/Slot":{"mayPlace","mayPickup","allowModification","setChanged","safeTake","safeInsert"},
+    MC+"world/entity/player/Inventory":{"add","addResource","getSlotWithRemainingSpace","getFreeSlot"},
+    PLAYER:{"canEat","attack","getAttackStrengthScale","getCurrentItemAttackStrengthDelay"},
+    MC+"world/food/FoodConstants":{"saturationByModifier"},
+    MC+"world/item/ItemStack":{"overrideStackedOnOther","overrideOtherStackedOnMe","hurtEnemy","getAttributeModifiers","forEachModifier"},
+    MC+"world/item/Item":{"overrideStackedOnOther","overrideOtherStackedOnMe","hurtEnemy","getDefaultAttributeModifiers"},
+    LIVING:{"knockback","getAttributeValue","setHealth"},
+    MC+"world/entity/ai/attributes/AttributeInstance":{"calculateValue"},
+    MC+"world/entity/projectile/AbstractArrow":{"<init>","tick","canHitEntity","onHitEntity","onHitBlock","tickDespawn","addAdditionalSaveData","readAdditionalSaveData","playerTouch","tryPickup","getPickupItem","getBaseDamage"},
+    MC+"world/entity/projectile/Projectile":{"setOwner","getOwner","ownedBy","canHitEntity","shoot","shootFromRotation","addAdditionalSaveData","readAdditionalSaveData"},
+    MC+"world/item/ProjectileWeaponItem":{"createProjectile","useAmmo","draw","shoot","shootProjectile"},
+    MC+"world/item/BowItem":{"releaseUsing","getPowerForTime","shootProjectile","getAllSupportedProjectiles"},
+    MC+"world/item/CrossbowItem":{"performShooting","shootProjectile","tryLoadProjectiles","releaseUsing","getAllSupportedProjectiles"},
+    MC+"world/item/ArrowItem":{"createArrow","asProjectile"},
+    MC+"world/item/BlockItem":{"useOn","place","getPlacementState","canPlace","placeBlock"},
+    MC+"world/level/block/FallingBlock":{"tick","onPlace","updateShape","isFree"},
+    COMMON:{"onPlayerTossEvent"},
+    NF+"common/extensions/IItemExtension":{"getDefaultAttributeModifiers","onLeftClickEntity"},
+}
+REMAINING_NATIVE = {
+    "ACCompat":{"itemAttributes","getInt","getDouble"},
+    "GammaroachEntity":{"mobInteract","isFed","setFed","tick","aiStep","defineSynchedData","addAdditionalSaveData","readAdditionalSaveData","registerGoals","canAttack"},
+    "SubmarineEntity":{"tick"},
+    "NuclearFurnaceBlockEntity":{"destroyWhileCritical","tick","canFitInResultSlot"},
+    "AcidFluidType":{"onVaporize"},
+    "TremorzillaEntity":{"createEggBeddingBlockState","mobInteract"},
+    "BrainiacEntity":{"dropEquipment"},
+    "BrainiacEntity$PickupBarrelGoal":{"isValidTarget","tick","canUse","canContinueToUse","stop"},
+}
+REMAINING_REQUIRED = {
+    MC+"world/inventory/AbstractContainerMenu":{"doClick"},
+    PLAYER:{"attack"},
+    MC+"world/entity/projectile/AbstractArrow":{"onHitEntity"},
+}
+def remaining_scope(mod):
+    selected_map={owner:set(names) for owner,names in REMAINING_ENGINE.items()}
+    roster=sorted(p for p in mod.namelist() if p.endswith(".class"))
+    require(len(roster)==1555,"remaining publisher roster")
+    require(digest(("\n".join(roster)+"\n").encode())=="2296d31ecc7fabb375922b8ad23c7a25c3e969bdfd80d5e1aa602034ae5d62ed","remaining publisher roster pin")
+    unresolved={}
+    for basename,names in sorted(REMAINING_NATIVE.items()):
+        hits=[p[:-6] for p in roster if p.endswith("/"+basename+".class")]
+        if len(hits)!=1:
+            unresolved[basename]=hits
+            continue
+        selected_map[hits[0]]=set(names)
+    require(len(selected_map)<=35,"remaining owner budget")
+    return selected_map,unresolved
+
+def scan(installer,server,srg,universal,publisher,javap,remaining_only=False):
     identity={'neoforge_version':'21.1.250','minecraft_version':'1.21.1'}
     for label,path,expected,expected_size in (
         ('installer',installer,'0e47a91ba2139a8db4bf7627af081f7b5789b508bb039ee8dea1272b79693d60',6972109),
@@ -99,7 +153,6 @@ def scan(installer,server,srg,universal,publisher,javap):
     data=universal.read_bytes()
     require(len(data)==UNIVERSAL_SIZE and hashlib.sha256(data).hexdigest()==UNIVERSAL_SHA,"universal pin mismatch")
     identity.update({"universal_sha256":UNIVERSAL_SHA,"universal_bytes":UNIVERSAL_SIZE})
-    owners=sorted(ALL_BODIES|set(SELECTED))
     with ZipFile(server) as overlay, ZipFile(universal) as uni, ZipFile(srg) as vanilla, ZipFile(publisher) as mod:
         archives=[("NEOFORGE_OVERLAY",overlay),("NEOFORGE_UNIVERSAL",uni),("INSTALLED_MINECRAFT_SRG",vanilla),("PUBLISHER",mod)]
         for _,z in archives:
@@ -107,10 +160,14 @@ def scan(installer,server,srg,universal,publisher,javap):
         roster=[(name,z,set(z.namelist())) for name,z in archives]
         classpath=":".join(map(str,(server,universal,srg,publisher)))
         classes={}
+        selection,unresolved=remaining_scope(mod) if remaining_only else (SELECTED,{})
+        all_bodies=set() if remaining_only else ALL_BODIES
+        required=REMAINING_REQUIRED if remaining_only else REQUIRED
+        owners=sorted(all_bodies|set(selection))
         for owner in owners:
             found=[(name,z) for name,z,entries in roster if owner+".class" in entries]
             if not found:
-                require(owner not in REQUIRED,"required owner absent "+owner)
+                require(owner not in required,"required owner absent "+owner)
                 classes[owner]={"present":False}
                 continue
             source,z=found[0]
@@ -119,8 +176,8 @@ def scan(installer,server,srg,universal,publisher,javap):
             require(owner not in PIN or sha==PIN[owner],"class SHA drift "+owner)
             reader=ClassReader(raw)
             require(reader.name==owner and reader.major==65,"owner/Java drift "+owner)
-            declarations=[m for m in reader.methods if selected(owner,m["name"])]
-            missing=REQUIRED.get(owner,set())-{m["name"] for m in declarations}
+            declarations=[m for m in reader.methods if owner in all_bodies or m["name"] in selection.get(owner,())]
+            missing=required.get(owner,set())-{m["name"] for m in declarations}
             require(not missing,"required declared method absent "+owner+" "+str(sorted(missing)))
             require(len(declarations)<=100,"method roster budget "+owner)
             parsed=disassemble(classpath,javap,owner)
@@ -133,6 +190,17 @@ def scan(installer,server,srg,universal,publisher,javap):
                 require(key in parsed and bool(parsed[key]),"missing body "+owner+str(key))
                 body=parsed[key]
                 print("PROJECT_METHOD",owner,*key,flush=True)
+                if remaining_only:
+                    from alexscaves_1010_armor_material_audit import AuditError
+                    from alexscaves_1010_four_items_downstream_250_probe import projection
+                    from alexscaves_1010_primordial_soup_probe import goal_record
+                    try:
+                        row=projection(reader,key,body,d)
+                    except AuditError:
+                        row=goal_record(reader,key,body)
+                    row["executable"]=True
+                    methods.append(row)
+                    continue
                 row=analyze(reader,body,d)
                 row["instruction_sha256"]=summarize(reader,key,body)["instruction_sha256"]
                 row["executable"]=True
@@ -149,6 +217,10 @@ def scan(installer,server,srg,universal,publisher,javap):
         food_dispatch={}
         for owner in (MC+"world/item/ItemStack",MC+"world/item/Item",NF+"common/extensions/IItemStackExtension",NF+"common/extensions/IItemExtension"):
             food_dispatch[owner]=[m for m in classes.get(owner,{}).get("methods",[]) if m["name"]=="getFoodProperties"]
+        if remaining_only:
+            absent={o:sorted(selection[o]-{m["name"] for m in classes[o].get("methods",[])}) for o in owners}
+            require(sum(len(c.get("methods",[])) for c in classes.values())<=220,"remaining method budget")
+            return {"schema_version":1,"scope":"REMAINING_ITEM_CAUSAL_BOUNDARIES_DISCOVERY_ONLY","artifact":identity,"classes":classes,"unresolved_native_owners":unresolved,"unresolved_method_candidates":{o:n for o,n in absent.items() if n},"limits":LIMITS}
         require(any(v for v in food_dispatch.values()),"contextual food properties entrypoint absent")
     return {"schema_version":1,"scope":"FOOD_STATUS_SETTLEMENT_250_DISTRIBUTED_DISCOVERY_ONLY","artifact":identity,"classes":classes,"food_properties_declarations":{o:[{"name":m["name"],"descriptor":m["descriptor"],"code_sha256":m.get("code_sha256")} for m in ms] for o,ms in food_dispatch.items()},"limits":LIMITS}
 
@@ -159,7 +231,10 @@ def self_test():
     require(selected(PHANTOM,"shouldSpawnPhantoms"),"phantom rule")
     require(not selected("foreign/ItemStack","consume"),"owner scope")
     require(LIMITS["mutation"]=="NO_MUTATION","policy")
-    print("PASS: five scope checks and policy")
+    require("doClick" in REMAINING_ENGINE[MC+"world/inventory/AbstractContainerMenu"],"remaining click selector")
+    require(REMAINING_NATIVE["SubmarineEntity"]=={"tick"},"remaining submarine scope")
+    require("isFed" in REMAINING_NATIVE["GammaroachEntity"],"remaining feed state")
+    print("PASS: five scope checks, policy and three remaining scope checks")
 
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
@@ -171,14 +246,15 @@ if __name__=="__main__":
     p.add_argument("--javap",default="javap")
     p.add_argument("--output",type=Path)
     p.add_argument("--self-test",action="store_true")
+    p.add_argument("--remaining-only",action="store_true")
     a=p.parse_args()
     if a.self_test:
         self_test()
     else:
         require(all((a.installer,a.server,a.srg,a.universal,a.publisher,a.output)) and not a.output.exists(),"write-once report and artifacts required")
-        result=scan(a.installer,a.server,a.srg,a.universal,a.publisher,a.javap)
+        result=scan(a.installer,a.server,a.srg,a.universal,a.publisher,a.javap,a.remaining_only)
         data=canonical(result).encode()
-        require(len(data)<=4_000_000,"report budget")
+        require(len(data)<=(16_000_000 if a.remaining_only else 4_000_000),"report budget")
         a.output.parent.mkdir(parents=True,exist_ok=True)
         with a.output.open("xb") as f:
             f.write(data)
@@ -189,4 +265,6 @@ if __name__=="__main__":
                 print("METHOD",owner,m["name"],m["descriptor"],m.get("code_sha256"),m.get("instruction_count"))
                 if m["executable"]:
                     print("SEMANTIC",json.dumps({"owner":owner,**m},sort_keys=True))
+        if a.remaining_only:
+            print("UNRESOLVED_CANDIDATES",json.dumps({"owners":result["unresolved_native_owners"],"methods":result["unresolved_method_candidates"]},sort_keys=True))
         print("DISCOVERY_ONLY NO_MUTATION")

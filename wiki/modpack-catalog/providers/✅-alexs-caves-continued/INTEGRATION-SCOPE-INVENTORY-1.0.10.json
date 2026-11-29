@@ -1053,33 +1053,19 @@
     "next_scope": "server/item/GalenaGauntletItem"
   },
   "latest_individual_contract_checkpoint": {
-    "scope": "FIVE_STATIC_CONTRACT_CANDIDATES_REMOTE_DETONATOR_AND_SUPPORT_ITEMS",
-    "provider_observed_static_contracts": 167,
+    "scope": "FOURTEEN_STATIC_CANDIDATES_RECONCILED_AFTER_APPRENTICE",
+    "provider_observed_static_contracts": 181,
     "provider_observed_cards": 184,
     "integration_support_contracts": 16,
-    "concrete_item_contracts": 64,
+    "concrete_item_contracts": 78,
     "equipment_contracts": 9,
     "semantic_magic_roots_added": 0,
     "whole_provider_catalog_closed": false,
     "mutating_hook": "NOT_VERIFIED",
     "physical_qa": "NOT_TESTED",
     "remaining_observed_partial_cards": [
-      "items/sack-of-sating.md",
-      "items/sea-pig-bucket.md",
-      "items/seeking-arrow.md",
-      "items/seething-stew.md",
-      "items/serene-salad.md",
-      "items/sharpened-candy-cane.md",
       "items/spelunkie.md",
       "items/submarine.md",
-      "items/sweetish-fish-blue-bucket.md",
-      "items/sweetish-fish-green-bucket.md",
-      "items/sweetish-fish-pink-bucket.md",
-      "items/sweetish-fish-red-bucket.md",
-      "items/sweetish-fish-yellow-bucket.md",
-      "items/trilocaris-bucket.md",
-      "items/tripodfish-bucket.md",
-      "items/unrefined-waste.md",
       "items/waste-drum.md"
     ],
     "evidence": [
@@ -1124,9 +1110,23 @@
       "items/block-of-uranium.md",
       "items/licowitch-radiant-essence.md",
       "items/radiant-essence.md",
-      "items/radrock-uranium-ore.md"
+      "items/radrock-uranium-ore.md",
+      "items/seething-stew.md",
+      "items/sea-pig-bucket.md",
+      "items/serene-salad.md",
+      "items/trilocaris-bucket.md",
+      "items/tripodfish-bucket.md",
+      "items/sweetish-fish-blue-bucket.md",
+      "items/sweetish-fish-green-bucket.md",
+      "items/sweetish-fish-pink-bucket.md",
+      "items/sweetish-fish-red-bucket.md",
+      "items/sweetish-fish-yellow-bucket.md",
+      "items/sack-of-sating.md",
+      "items/seeking-arrow.md",
+      "items/sharpened-candy-cane.md",
+      "items/unrefined-waste.md"
     ],
-    "historical_checkpoint_note": "Prior checkpoint 144/184 merged at c7e8959621c318e433f7b90d5897785aa224a8c1; reconciled Apprentice Codex merge 2e6c0adc0b72cf2e57ddfa0638b309a1c94070fa. Primitive Club schema 1/2 replays approved; candidate 145/184, equipment 9/9 observed. Final CI and merge required. Main 081afc2ae81747352fb2b85b5ccdf6b965c9648c records 148/184 (45/81 items); #1240 adds two non-overlapping food certificates, candidate 150/184 (47/81 items). No universe delta. Final CI and merge required. Main ba3b4f39e7f1c13156721c84263bf226eee6cd67 incorporates ten Apprentice Codex Lightning certificates. #1247 contributes three exact manual launch/dissipation contracts to #1240; candidate 153/184, 50/81 items, global 361/2497. No universe delta. Final CI and merge required. PR #1240 merged at 75af60ae59a50c1d3e7d521ad457eb67fafade97 with 80/80 pre-merge checks; 153/184 and 50/81. PR #1248 consolidates #1252: Cinder Brick and Guano static candidates 155/184, 52/81, global 363/2497; no universe delta. Final CI and merge required. #1248 merged at 9abb646aef6510e2c423c144422dfb0077e89376 with 80/80 premerge checks. #1254 consolidates #1259, #1260 and #1262: four static contracts proposed (159/184, 56/81, global 367/2497), no denominator change; CI and merge required. Jelly Bean preserves main #1240 attribution. Reconciled main 8e29d91e49637e4ed5600a3a058c95c255699fc1 (+12 Apprentice Codex Nature static certificates); all 375 existing certificates unchanged, candidate 379/2497, Alex's Caves 159/184 and items 56/81. Source HEAD 622b9b9b2b505cc93e95e7814be47fc48bc0bd94 passed 82/82 checks; final reconciled HEAD CI mandatory. No universe delta. Next dependent candidate consolidates #1261, #1264 and #1267 over #1254 reconciled HEAD 81e62023d484898acda13a8fb802aba4e308a85e; 382/2497, provider 162/184, items 59/81; no universe delta, final CI and merge required. Main must first incorporate #1254 before branch activation/merge. #1261 merged at b6760ca80ca32b072f19f4ee01bf1324cb0649ea (81/81 checks before merge; 57/57 after merge), global 387/2497. Remote Detonator candidate reuses exact publisher, engine parity and sealed dimension/position reports; candidate 163/184, 60/81 items, global 388/2497; no universe delta, world safety remains blocked, final CI and merge mandatory. PR #1272 first HEAD 6e0307382dd26e9785b40850833719aea8f2787b passed 80/80 checks. Support replay run 46220971645/job 141215355836 produced 343612 bytes SHA 0bdc6f320e938f493064c6f1fa9012f1678fd8a1df2ef2530c565809d8613b5b, 26 resources, ten projected consumer bodies and zero deferred, original seal preserved. Four support items join Remote Detonator: candidate 167/184, 64/81 items, 392/2497 globally, 17 remaining, no universe delta; CI and merge required."
+    "historical_checkpoint_note": "Prior checkpoint 144/184 merged at c7e8959621c318e433f7b90d5897785aa224a8c1; reconciled Apprentice Codex merge 2e6c0adc0b72cf2e57ddfa0638b309a1c94070fa. Primitive Club schema 1/2 replays approved; candidate 145/184, equipment 9/9 observed. Final CI and merge required. Main 081afc2ae81747352fb2b85b5ccdf6b965c9648c records 148/184 (45/81 items); #1240 adds two non-overlapping food certificates, candidate 150/184 (47/81 items). No universe delta. Final CI and merge required. Main ba3b4f39e7f1c13156721c84263bf226eee6cd67 incorporates ten Apprentice Codex Lightning certificates. #1247 contributes three exact manual launch/dissipation contracts to #1240; candidate 153/184, 50/81 items, global 361/2497. No universe delta. Final CI and merge required. PR #1240 merged at 75af60ae59a50c1d3e7d521ad457eb67fafade97 with 80/80 pre-merge checks; 153/184 and 50/81. PR #1248 consolidates #1252: Cinder Brick and Guano static candidates 155/184, 52/81, global 363/2497; no universe delta. Final CI and merge required. #1248 merged at 9abb646aef6510e2c423c144422dfb0077e89376 with 80/80 premerge checks. #1254 consolidates #1259, #1260 and #1262: four static contracts proposed (159/184, 56/81, global 367/2497), no denominator change; CI and merge required. Jelly Bean preserves main #1240 attribution. Reconciled main 8e29d91e49637e4ed5600a3a058c95c255699fc1 (+12 Apprentice Codex Nature static certificates); all 375 existing certificates unchanged, candidate 379/2497, Alex's Caves 159/184 and items 56/81. Source HEAD 622b9b9b2b505cc93e95e7814be47fc48bc0bd94 passed 82/82 checks; final reconciled HEAD CI mandatory. No universe delta. Next dependent candidate consolidates #1261, #1264 and #1267 over #1254 reconciled HEAD 81e62023d484898acda13a8fb802aba4e308a85e; 382/2497, provider 162/184, items 59/81; no universe delta, final CI and merge required. Main must first incorporate #1254 before branch activation/merge. #1261 merged at b6760ca80ca32b072f19f4ee01bf1324cb0649ea (81/81 checks before merge; 57/57 after merge), global 387/2497. Remote Detonator candidate reuses exact publisher, engine parity and sealed dimension/position reports; candidate 163/184, 60/81 items, global 388/2497; no universe delta, world safety remains blocked, final CI and merge mandatory. PR #1272 first HEAD 6e0307382dd26e9785b40850833719aea8f2787b passed 80/80 checks. Support replay run 46220971645/job 141215355836 produced 343612 bytes SHA 0bdc6f320e938f493064c6f1fa9012f1678fd8a1df2ef2530c565809d8613b5b, 26 resources, ten projected consumer bodies and zero deferred, original seal preserved. Four support items join Remote Detonator: candidate 167/184, 64/81 items, 392/2497 globally, 17 remaining, no universe delta; CI and merge required. #1272 merged at e0a65eb6de8164260702ef1076e22b1fda2e7b8d after 80/80 premerge checks. Seething Stew reuses complete native callback census and food settlement from prior exact reports; candidate 168/184, 65/81 items, 393/2497 globally, 16 pending. No universe delta; CI and merge required. PR #1273 first HEAD 2762f03dcb7642a25b8ac03a8dd5c6d1b9479b3b: supplemental replay run 46260761526/job 141339665935 success, 1015471 bytes SHA 1089efda576c05ba885a838739ce6ba5d3ac761b0509536a6488c28cac6427e7, 13 projected owners, 120 distinct method records and 28 resources; original 425337-byte seal preserved. General CI detected global index rendering drift (643/2497 should round to 25.8%, not 25.7%). Recomputed canonical bar formula, add Sea Pig Bucket, Serene Salad, Trilocaris Bucket and Tripodfish Bucket alongside Seething Stew: candidate 172/184, 69/81 items, global 397/2497, 12 remaining. No universe delta; new CI and merge required. Tail replay run 46261925016/job 141343319988 success, 129184 bytes SHA 63e71736d615e2ed13cba837f3935eebeacaedbf78b628809b6d7702749c1ccb, both earlier seals reproduced. Five Sweetish Fish bucket candidates; Sack remains partial with bowl/tag closure and targeted click/slot/dispatch gap. Candidate 177/184, 74/81 items, 402/2497 globally, seven partial; no denominator delta. Final CI and merge required. Reconciled main 7070f766a02fc21d9f08bd555898e3ee00c80172 (#1274, ten Apprentice Codex contracts and ten newly observed cards, global 402/2507). Existing 402 main certificates and ten earlier branch additions preserved; four new candidate contracts, replay 42f123241f2552d1cdbcbebdb56bd61e603c4263cea1863a671bb4665c93d5e5, 1842358 bytes. Candidate 416/2507, 181/184, 78/81, three partial. No local universe delta. CI and merge mandatory."
   },
   "item_class_reconciliation_checkpoint": {
     "scope": "ALL_81_OBSERVED_ITEM_OUTER_CLASSES_WITH_DOCUMENTED_DISPOSITION_NOT_CERTIFICATION",
