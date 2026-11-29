@@ -20133,6 +20133,696 @@
           "reason": "Comandos javap/jar/Get-FileHash reproduzem hashes, classes, callsites e offsets citados."
         }
       }
+    },
+    "✅-ars-elemental/glyphs/mist-cloud.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.11.3",
+      "artifact_sha1": "7757f06e39eb976172e813ff4899411636b4943b",
+      "artifact_sha256": "f2cae385ccf7f84b321537dad00c41d8c4a461b66ec240fa9c1b72c18f1adc7d",
+      "artifact_size_bytes": 2383221,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Static contract of Mist Cloud in ars_elemental 0.7.11.3: server-only ticks=(int)(100+20*duration), radius 3+aoe, EntityMistCloud; no direct damage or potion from the glyph; no hook or physical QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Identidade, namespace, recipe de ID e registro incondicional provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Efeitos primarios/secundarios, gates e ramos rastreados no bytecode do JAR atual."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Mana, tier, augments, formulas e defaults distinguem constante declarada de config nao verificada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Predicados, AABB, filtros e heranca de escola documentados com offsets."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Custo de cast, recursos do provedor e ausencia de custo de nivel 3 distinguidos."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Limites de authority, ausencia de hook mutador verificado e fail-closed documentados."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Comandos javap/jar/Get-FileHash reproduzem hashes, classes, callsites e offsets citados."
+        }
+      }
+    },
+    "✅-ars-elemental/glyphs/nullify-defense.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.11.3",
+      "artifact_sha1": "7757f06e39eb976172e813ff4899411636b4943b",
+      "artifact_sha256": "f2cae385ccf7f84b321537dad00c41d8c4a461b66ec240fa9c1b72c18f1adc7d",
+      "artifact_size_bytes": 2383221,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Static contract of Nullify Defense in ars_elemental 0.7.11.3: LivingEntity.invulnerableTime=0 with no config gate and empty augment set; static identity and registration proven in the exact JAR; no hook or physical QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Identidade, namespace, recipe de ID e registro incondicional provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Efeitos primarios/secundarios, gates e ramos rastreados no bytecode do JAR atual."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Mana, tier, augments, formulas e defaults distinguem constante declarada de config nao verificada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Predicados, AABB, filtros e heranca de escola documentados com offsets."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Custo de cast, recursos do provedor e ausencia de custo de nivel 3 distinguidos."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Limites de authority, ausencia de hook mutador verificado e fail-closed documentados."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Comandos javap/jar/Get-FileHash reproduzem hashes, classes, callsites e offsets citados."
+        }
+      }
+    },
+    "✅-ars-elemental/glyphs/oxidize.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.11.3",
+      "artifact_sha1": "7757f06e39eb976172e813ff4899411636b4943b",
+      "artifact_sha256": "f2cae385ccf7f84b321537dad00c41d8c4a461b66ec240fa9c1b72c18f1adc7d",
+      "artifact_size_bytes": 2383221,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Static contract of Oxidize in ars_elemental 0.7.11.3: calcAOEBlocks with aoe and Pierce, destroyRespectsClaim gate, ChangeOverTimeBlock.getNext block transform and RUST potion on entities; no hook or physical QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Identidade, namespace, recipe de ID e registro incondicional provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Efeitos primarios/secundarios, gates e ramos rastreados no bytecode do JAR atual."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Mana, tier, augments, formulas e defaults distinguem constante declarada de config nao verificada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Predicados, AABB, filtros e heranca de escola documentados com offsets."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Custo de cast, recursos do provedor e ausencia de custo de nivel 3 distinguidos."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Limites de authority, ausencia de hook mutador verificado e fail-closed documentados."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Comandos javap/jar/Get-FileHash reproduzem hashes, classes, callsites e offsets citados."
+        }
+      }
+    },
+    "✅-ars-elemental/glyphs/phantom-grasp.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.11.3",
+      "artifact_sha1": "7757f06e39eb976172e813ff4899411636b4943b",
+      "artifact_sha256": "f2cae385ccf7f84b321537dad00c41d8c4a461b66ec240fa9c1b72c18f1adc7d",
+      "artifact_size_bytes": 2383221,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Static contract of Phantom Grasp in ars_elemental 0.7.11.3: heal/damage branch on isInvertedHealAndHarm, base_heal 3.0 plus amp and Magic damage source; exhaustion 2.5*(1.5+amp) only on accepted damage to Player; no hook or physical QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Identidade, namespace, recipe de ID e registro incondicional provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Efeitos primarios/secundarios, gates e ramos rastreados no bytecode do JAR atual."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Mana, tier, augments, formulas e defaults distinguem constante declarada de config nao verificada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Predicados, AABB, filtros e heranca de escola documentados com offsets."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Custo de cast, recursos do provedor e ausencia de custo de nivel 3 distinguidos."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Limites de authority, ausencia de hook mutador verificado e fail-closed documentados."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Comandos javap/jar/Get-FileHash reproduzem hashes, classes, callsites e offsets citados."
+        }
+      }
+    },
+    "✅-ars-elemental/glyphs/poison-spores.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.11.3",
+      "artifact_sha1": "7757f06e39eb976172e813ff4899411636b4943b",
+      "artifact_sha256": "f2cae385ccf7f84b321537dad00c41d8c4a461b66ec240fa9c1b72c18f1adc7d",
+      "artifact_size_bytes": 2383221,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Static contract of Poison Spores in ars_elemental 0.7.11.3: damage 6.0+2.5*amp+aoe, UNDEAD x1.25, canDamage requires POISON/HUNGER/VENOM, 5 percent GROUND_BLOSSOM and HUNGER 20*amplifier; no hook or physical QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Identidade, namespace, recipe de ID e registro incondicional provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Efeitos primarios/secundarios, gates e ramos rastreados no bytecode do JAR atual."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Mana, tier, augments, formulas e defaults distinguem constante declarada de config nao verificada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Predicados, AABB, filtros e heranca de escola documentados com offsets."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Custo de cast, recursos do provedor e ausencia de custo de nivel 3 distinguidos."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Limites de authority, ausencia de hook mutador verificado e fail-closed documentados."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Comandos javap/jar/Get-FileHash reproduzem hashes, classes, callsites e offsets citados."
+        }
+      }
+    },
+    "✅-ars-elemental/glyphs/propagate-arc.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.11.3",
+      "artifact_sha1": "7757f06e39eb976172e813ff4899411636b4943b",
+      "artifact_sha256": "f2cae385ccf7f84b321537dad00c41d8c4a461b66ec240fa9c1b72c18f1adc7d",
+      "artifact_size_bytes": 2383221,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Static contract of Propagate Arc in ars_elemental 0.7.11.3: 1+Split projectiles, Extract/FakePlayer shoot(dir,speed,0.8f) versus spread 0.3f, IPropagator direction and copied resolver; no own damage resolution; no hook or physical QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Identidade, namespace, recipe de ID e registro incondicional provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Efeitos primarios/secundarios, gates e ramos rastreados no bytecode do JAR atual."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Mana, tier, augments, formulas e defaults distinguem constante declarada de config nao verificada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Predicados, AABB, filtros e heranca de escola documentados com offsets."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Custo de cast, recursos do provedor e ausencia de custo de nivel 3 distinguidos."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Limites de authority, ausencia de hook mutador verificado e fail-closed documentados."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Comandos javap/jar/Get-FileHash reproduzem hashes, classes, callsites e offsets citados."
+        }
+      }
+    },
+    "✅-ars-elemental/glyphs/propagate-homing.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.11.3",
+      "artifact_sha1": "7757f06e39eb976172e813ff4899411636b4943b",
+      "artifact_sha256": "f2cae385ccf7f84b321537dad00c41d8c4a461b66ec240fa9c1b72c18f1adc7d",
+      "artifact_size_bytes": 2383221,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Static contract of Propagate Homing in ars_elemental 0.7.11.3: 1+Split homing projectiles, Dampen gravity, spread round(index/2)*5*sign, basicIgnores and copied resolver; no own damage resolution; no hook or physical QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Identidade, namespace, recipe de ID e registro incondicional provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Efeitos primarios/secundarios, gates e ramos rastreados no bytecode do JAR atual."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Mana, tier, augments, formulas e defaults distinguem constante declarada de config nao verificada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Predicados, AABB, filtros e heranca de escola documentados com offsets."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Custo de cast, recursos do provedor e ausencia de custo de nivel 3 distinguidos."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Limites de authority, ausencia de hook mutador verificado e fail-closed documentados."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Comandos javap/jar/Get-FileHash reproduzem hashes, classes, callsites e offsets citados."
+        }
+      }
+    },
+    "✅-ars-elemental/glyphs/rage.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.11.3",
+      "artifact_sha1": "7757f06e39eb976172e813ff4899411636b4943b",
+      "artifact_sha256": "f2cae385ccf7f84b321537dad00c41d8c4a461b66ec240fa9c1b72c18f1adc7d",
+      "artifact_size_bytes": 2383221,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Static contract of Rage in ars_elemental 0.7.11.3: applies ModRegistry.RAGE only to Mob with literal durations 60/120 and Fire plus Necromancy schools; no augments; no hook or physical QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Identidade, namespace, recipe de ID e registro incondicional provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Efeitos primarios/secundarios, gates e ramos rastreados no bytecode do JAR atual."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Mana, tier, augments, formulas e defaults distinguem constante declarada de config nao verificada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Predicados, AABB, filtros e heranca de escola documentados com offsets."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Custo de cast, recursos do provedor e ausencia de custo de nivel 3 distinguidos."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Limites de authority, ausencia de hook mutador verificado e fail-closed documentados."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Comandos javap/jar/Get-FileHash reproduzem hashes, classes, callsites e offsets citados."
+        }
+      }
+    },
+    "✅-ars-elemental/glyphs/sliding.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.11.3",
+      "artifact_sha1": "7757f06e39eb976172e813ff4899411636b4943b",
+      "artifact_sha256": "f2cae385ccf7f84b321537dad00c41d8c4a461b66ec240fa9c1b72c18f1adc7d",
+      "artifact_size_bytes": 2383221,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Static contract of Sliding in ars_elemental 0.7.11.3: applies ICE_SLIDE to any LivingEntity with potion 10 / extend 10 defaults and Water plus Abjuration schools; no hook or physical QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Identidade, namespace, recipe de ID e registro incondicional provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Efeitos primarios/secundarios, gates e ramos rastreados no bytecode do JAR atual."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Mana, tier, augments, formulas e defaults distinguem constante declarada de config nao verificada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Predicados, AABB, filtros e heranca de escola documentados com offsets."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Custo de cast, recursos do provedor e ausencia de custo de nivel 3 distinguidos."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Limites de authority, ausencia de hook mutador verificado e fail-closed documentados."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Comandos javap/jar/Get-FileHash reproduzem hashes, classes, callsites e offsets citados."
+        }
+      }
+    },
+    "✅-ars-elemental/glyphs/spark.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.11.3",
+      "artifact_sha1": "7757f06e39eb976172e813ff4899411636b4943b",
+      "artifact_sha256": "f2cae385ccf7f84b321537dad00c41d8c4a461b66ec240fa9c1b72c18f1adc7d",
+      "artifact_size_bytes": 2383221,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Static contract of Spark in ars_elemental 0.7.11.3: damage 3+1.5*amp plus 2 on wet target, LIGHTNING_LURE or SHOCKED by airCheck regardless of accepted damage, and inherited tier ONE from AbstractSpellPart; no hook or physical QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Identidade, namespace, recipe de ID e registro incondicional provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Efeitos primarios/secundarios, gates e ramos rastreados no bytecode do JAR atual."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Mana, tier, augments, formulas e defaults distinguem constante declarada de config nao verificada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Predicados, AABB, filtros e heranca de escola documentados com offsets."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Custo de cast, recursos do provedor e ausencia de custo de nivel 3 distinguidos."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Limites de authority, ausencia de hook mutador verificado e fail-closed documentados."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Comandos javap/jar/Get-FileHash reproduzem hashes, classes, callsites e offsets citados."
+        }
+      }
+    },
+    "✅-ars-elemental/glyphs/spike.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.11.3",
+      "artifact_sha1": "7757f06e39eb976172e813ff4899411636b4943b",
+      "artifact_sha256": "f2cae385ccf7f84b321537dad00c41d8c4a461b66ec240fa9c1b72c18f1adc7d",
+      "artifact_size_bytes": 2383221,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Static contract of Spike in ars_elemental 0.7.11.3: below(3) plus isAir gate, waterCheck choosing IceSpikeEntity or DripstoneSpikeEntity, damage 8+2.5*amp and maxFallDamage 40; no hook or physical QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Identidade, namespace, recipe de ID e registro incondicional provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Efeitos primarios/secundarios, gates e ramos rastreados no bytecode do JAR atual."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Mana, tier, augments, formulas e defaults distinguem constante declarada de config nao verificada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Predicados, AABB, filtros e heranca de escola documentados com offsets."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Custo de cast, recursos do provedor e ausencia de custo de nivel 3 distinguidos."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Limites de authority, ausencia de hook mutador verificado e fail-closed documentados."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Comandos javap/jar/Get-FileHash reproduzem hashes, classes, callsites e offsets citados."
+        }
+      }
+    },
+    "✅-ars-elemental/glyphs/summon-bee.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.11.3",
+      "artifact_sha1": "7757f06e39eb976172e813ff4899411636b4943b",
+      "artifact_sha256": "f2cae385ccf7f84b321537dad00c41d8c4a461b66ec240fa9c1b72c18f1adc7d",
+      "artifact_size_bytes": 2383221,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Static contract of Summon Bee in ars_elemental 0.7.11.3: canSummon gate, 1+Split SummonBee entities, caster owner and getLastHurtMob target, aggressive flag and summoning sickness; no hook or physical QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Identidade, namespace, recipe de ID e registro incondicional provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Efeitos primarios/secundarios, gates e ramos rastreados no bytecode do JAR atual."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Mana, tier, augments, formulas e defaults distinguem constante declarada de config nao verificada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Predicados, AABB, filtros e heranca de escola documentados com offsets."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Custo de cast, recursos do provedor e ausencia de custo de nivel 3 distinguidos."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Limites de authority, ausencia de hook mutador verificado e fail-closed documentados."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Comandos javap/jar/Get-FileHash reproduzem hashes, classes, callsites e offsets citados."
+        }
+      }
+    },
+    "✅-ars-elemental/glyphs/summon-slime.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.11.3",
+      "artifact_sha1": "7757f06e39eb976172e813ff4899411636b4943b",
+      "artifact_sha256": "f2cae385ccf7f84b321537dad00c41d8c4a461b66ec240fa9c1b72c18f1adc7d",
+      "artifact_size_bytes": 2383221,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Static contract of Summon Slime in ars_elemental 0.7.11.3: canSummon gate, 1+Split SummonSlime entities, setSize(1+(int)amp,true), getVariant(resolver) and tryResetGoals; static mk UUID; no hook or physical QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Identidade, namespace, recipe de ID e registro incondicional provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Efeitos primarios/secundarios, gates e ramos rastreados no bytecode do JAR atual."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Mana, tier, augments, formulas e defaults distinguem constante declarada de config nao verificada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Predicados, AABB, filtros e heranca de escola documentados com offsets."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Custo de cast, recursos do provedor e ausencia de custo de nivel 3 distinguidos."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Limites de authority, ausencia de hook mutador verificado e fail-closed documentados."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Comandos javap/jar/Get-FileHash reproduzem hashes, classes, callsites e offsets citados."
+        }
+      }
+    },
+    "✅-ars-elemental/glyphs/water-jet.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.11.3",
+      "artifact_sha1": "7757f06e39eb976172e813ff4899411636b4943b",
+      "artifact_sha256": "f2cae385ccf7f84b321537dad00c41d8c4a461b66ec240fa9c1b72c18f1adc7d",
+      "artifact_size_bytes": 2383221,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Static contract of Water Jet in ars_elemental 0.7.11.3: damage 4+1.0*amp, AABB targets sorted by distanceToSqr, 1+Split jets, SPLASH particles and WATER_JET damage source; no hook or physical QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Identidade, namespace, recipe de ID e registro incondicional provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Efeitos primarios/secundarios, gates e ramos rastreados no bytecode do JAR atual."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Mana, tier, augments, formulas e defaults distinguem constante declarada de config nao verificada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Predicados, AABB, filtros e heranca de escola documentados com offsets."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Custo de cast, recursos do provedor e ausencia de custo de nivel 3 distinguidos."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Limites de authority, ausencia de hook mutador verificado e fail-closed documentados."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Comandos javap/jar/Get-FileHash reproduzem hashes, classes, callsites e offsets citados."
+        }
+      }
+    },
+    "✅-ars-elemental/glyphs/watery-grave.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.11.3",
+      "artifact_sha1": "7757f06e39eb976172e813ff4899411636b4943b",
+      "artifact_sha256": "f2cae385ccf7f84b321537dad00c41d8c4a461b66ec240fa9c1b72c18f1adc7d",
+      "artifact_size_bytes": 2383221,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Static contract of Watery Grave in ars_elemental 0.7.11.3: WATER_GRAVE potion, Zombie to Drowned conversion at 20 ticks, airSupply clamp -19, DROWN damage and hurtMarked; no hook or physical QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Identidade, namespace, recipe de ID e registro incondicional provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Efeitos primarios/secundarios, gates e ramos rastreados no bytecode do JAR atual."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Mana, tier, augments, formulas e defaults distinguem constante declarada de config nao verificada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Predicados, AABB, filtros e heranca de escola documentados com offsets."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Custo de cast, recursos do provedor e ausencia de custo de nivel 3 distinguidos."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Limites de authority, ausencia de hook mutador verificado e fail-closed documentados."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-STATIC-CONTRACTS-0.7.11.3.md",
+          "reason": "Comandos javap/jar/Get-FileHash reproduzem hashes, classes, callsites e offsets citados."
+        }
+      }
     }
   },
   "providers": {},
