@@ -1,6 +1,6 @@
 # Drained
 
-**Status do registro:** ✅ `COUNTED_EXACT` para ID estático no JAR físico — [evidência](../EXACT-BINARY-SPELLS-1.1.9.md) ([run #38302406303](https://github.com/Gustavaopere/Black-Arcana/actions/runs/38302406303)). As fórmulas, efeitos, gate, custos e duração abaixo continuam source-pinned, sem QA física de execução/Survival.
+**Status do registro:** ✅ `COUNTED_EXACT` para ID estático no JAR físico — [evidência](../EXACT-BINARY-SPELLS-1.1.9.md) ([run #38302406303](https://github.com/Gustavaopere/Black-Arcana/actions/runs/38302406303)). Contrato técnico estático de nível 2 certificado em [bytecode SHA-exato](../EXACT-1.1.9-BYTECODE-SPELL-CONTRACTS.md); QA física de execução/Survival permanece `NOT_TESTED`.
 
 - ID: `dreamless_spells:drained`
 - escola: Empty (`dreamless_spells:empty`)
@@ -78,4 +78,16 @@ A [auditoria do JAR físico dreamless_spells-1.1.9.jar](../EXACT-1.1.9-SPELL-CAS
 
 O classfile `DrainedSpell` confirma `checkPreCastConditions` e `onCast` com referência a `DSSEffects.EMPTIED_EFFECT`. O `onCast` usa `TargetedTargetAreaCastData.getTarget`; o método compilado `lambda$onCast$0` referencia `DSSEffects.DRAINED_EFFECT` e `LivingEntity.addEffect`. O binário não certifica neste probe o raio final, o limite de cinco vítimas ou a duração descritos na fonte 1.1.9.
 
-**Status:** `EXACT_BINARY_METHOD_REFERENCES` (estático) · `SOURCE_ALIGNED_NUMBERS_NOT_BINARY_PROVEN` · `physical_qa=NOT_TESTED` · `mutating_hook=NOT_VERIFIED`. Nenhum registro novo, certificação de perk, custo adicional ou segundo pipeline Black Arcana. O provider permanece autoridade do efeito, e Iron's da transação de casting.
+**Status histórico (27/10/2026):** `EXACT_BINARY_METHOD_REFERENCES` (estático) · `SOURCE_ALIGNED_NUMBERS_NOT_BINARY_PROVEN` · `physical_qa=NOT_TESTED` · `mutating_hook=NOT_VERIFIED`. Registro mantido apenas como histórico do probe de ABI; superado pela leitura de bytecode abaixo.
+
+## Certificação de contrato técnico estático — 29/11/2026
+
+Fonte: [dossiê de bytecode 1.1.9](../EXACT-1.1.9-BYTECODE-SPELL-CONTRACTS.md), lido do JAR `dreamless_spells-1.1.9.jar` (443.506 bytes; SHA-1 `d51960bfb8af1aafa5d716ef9a48c3135f36b956`; SHA-256 `0bba022b47c2a2c1fda896fb3c68e34f23364ef987970e0a29c87eb3b8162f47`) com `javap -classpath $jar -p -c -s net.Iceforkkk.DreamlessAditions.spells.empty.DrainedSpell`.
+
+- **Configuração comprovada:** `ResourceLocation("dreamless_spells","drained")` (offsets 4–12), `LEGENDARY`, escola `DSSSchoolRegistry.EMPTY_RESOURCE`, `maxLevel=3`, `cooldownSeconds=180.0` (15–45); `manaCostPerLevel=0`, `baseSpellPower=5`, `spellPowerPerLevel=5`, `castTime=30`, `baseManaCost=0` (51–74).
+- **Gate comprovado:** `checkPreCastConditions` exige `DSSEffects.EMPTIED_EFFECT` (0–7); sem ele, mensagem `ui.dreamless_spells.unforsaken_status` ao `ServerPlayer` e retorno false (10–63). Com ele, `preCastTargetHelper(...,32,0.35f)` e magnitude visual `3.0f` (64–81); alvo via `TargetedTargetAreaCastData` (105–184).
+- **Settlement comprovado:** `onCast` revalida `EMPTIED_EFFECT` (0–7), envia `ui.dreamless_spells.forsaken_status` (10–59) e busca `LivingEntity` com `getBoundingBox().inflate(2.0d)` (133–151). Filtros lidos em `lambda$onCast$0`: `AtomicInteger.get() < 5`, entidade diferente do caster, `distanceToSqr(caster) < 4.0d` e `!isFriendlyFireBetween` (0–33). Aplicação de `DRAINED_EFFECT` com duração `(int)(getSpellPower * 40.0f)`, amplifier `level-1`, `ambient=false`, `visible=false`, `showIcon=true` (36–66).
+- **Divergência comprovada:** `AtomicInteger` é criado em zero (104–109) e nunca incrementado em `lambda$onCast$0`; o cap `MAX_TARGETS=5` não é imposto. Visual `3.0f`, busca `inflate(2.0d)` e `distanceToSqr < 4.0d` também são distintos no bytecode. Nenhuma afirmação de 20% por nível é feita aqui: o literal do effect é `-0.10000000149011612 ADD_MULTIPLIED_TOTAL`, e o escalonamento por amplifier depende do modelo de `MobEffect`.
+- **Fronteira:** duração observada, aceitação do efeito em servidor, aquisição de `Emptied`, config efetiva e QA física permanecem `NOT_VERIFIED`/`NOT_TESTED`. Nenhum hook mutador homologado.
+
+**Status final:** ✅ `COMPLETE_PERK_READY` somente como contrato técnico estático; `evidence_grade=SHA_EXACT_BINARY_BEHAVIOR`, `claim_scope=STATIC_TECHNICAL_CATALOG_ONLY`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `perk_certification=NOT_CERTIFIED`, `runtime_dispatch=NOT_VERIFIED`, `mutation=NO_MUTATION`, `provider_universe_closed=false`.

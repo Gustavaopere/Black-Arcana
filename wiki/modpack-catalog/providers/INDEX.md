@@ -6,9 +6,9 @@
 
 **Barra dos providers catalogados:** `░░░░░░░░░░░░░░░░░░░░ 2.4%`
 
-**Fichas catalogadas (somente fichas detectadas): 829/2514.**
+**Fichas catalogadas (somente fichas detectadas): 834/2514.**
 
-**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 33.0%`
+**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 33.2%`
 
 **Escopo:** pastas atuais de providers; a modlist pode conter outros mods/sistemas ainda não representados. Objetos ausentes do catálogo não são presumidos inexistentes.
 
@@ -18,9 +18,9 @@
 
 **Próximo na fila alfabética:** Alexs Caves Continued.
 
-**Fichas com contrato técnico estático certificado: 579/2514.**
+**Fichas com contrato técnico estático certificado: 584/2514.**
 
-**Barra das fichas estáticas observadas:** `████░░░░░░░░░░░░░░░░ 23.0%`
+**Barra das fichas estáticas observadas:** `████░░░░░░░░░░░░░░░░ 23.2%`
 
 **Mods com escopo integral certificado: 0/164.**
 
@@ -101,7 +101,7 @@
 | ⚠️ | Dis Enchanting Table | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-dis-enchanting-table/INDEX.md) |
 | ⚠️ | Discerning The Eldritch | 0/22 (0.0%) | 0 | ⚠️ | ⚠️ 0/22 verificados | ⚠️ 0/22 testados | [Ver fichas](✅-discerning-the-eldritch/INDEX.md) |
 | ⚠️ | Dragon Care | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-dragon-care/INDEX.md) |
-| ⚠️ | Dreamless Spells | 0/5 (0.0%) | 0 | ⚠️ | ⚠️ 0/5 verificados | ⚠️ 0/5 testados | [Ver fichas](✅-dreamless-spells/INDEX.md) |
+| ⚠️ | Dreamless Spells | 5/5 (100.0%) | 5 | ⚠️ | ⚠️ 0/5 verificados | ⚠️ 0/5 testados | [Ver fichas](✅-dreamless-spells/INDEX.md) |
 | ⚠️ | Dungeons Delight | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-dungeons-delight/INDEX.md) |
 | ⚠️ | Dynamic Rpg Resource Bars | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-dynamic-rpg-resource-bars/INDEX.md) |
 | ⚠️ | Efiscompat | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-efiscompat/INDEX.md) |
