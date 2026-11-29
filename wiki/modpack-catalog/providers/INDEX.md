@@ -6,9 +6,9 @@
 
 **Barra dos providers catalogados:** `░░░░░░░░░░░░░░░░░░░░ 2.4%`
 
-**Fichas catalogadas (somente fichas detectadas): 750/2514.**
+**Fichas catalogadas (somente fichas detectadas): 761/2514.**
 
-**Barra das fichas catalogadas:** `█████░░░░░░░░░░░░░░░ 29.8%`
+**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 30.3%`
 
 **Escopo:** pastas atuais de providers; a modlist pode conter outros mods/sistemas ainda não representados. Objetos ausentes do catálogo não são presumidos inexistentes.
 
@@ -18,9 +18,9 @@
 
 **Próximo na fila alfabética:** Alexs Caves Continued.
 
-**Fichas com contrato técnico estático certificado: 500/2514.**
+**Fichas com contrato técnico estático certificado: 511/2514.**
 
-**Barra das fichas estáticas observadas:** `███░░░░░░░░░░░░░░░░░ 19.9%`
+**Barra das fichas estáticas observadas:** `████░░░░░░░░░░░░░░░░ 20.3%`
 
 **Mods com escopo integral certificado: 0/164.**
 
@@ -58,7 +58,7 @@
 | ⚠️ | Ars Polymorphia | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-ars-polymorphia/INDEX.md) |
 | ⚠️ | Ars Sable | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-ars-sable/INDEX.md) |
 | ⚠️ | Ars Sophisticated Compat | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-ars-sophisticated-compat/INDEX.md) |
-| ⚠️ | Ars Technica | 0/11 (0.0%) | 0 | ⚠️ | ⚠️ 0/11 verificados | ⚠️ 0/11 testados | [Ver fichas](✅-ars-technica/INDEX.md) |
+| ⚠️ | Ars Technica | 11/11 (100.0%) | 11 | ⚠️ | ⚠️ 0/11 verificados | ⚠️ 0/11 testados | [Ver fichas](✅-ars-technica/INDEX.md) |
 | ⚠️ | Ars Two Way Portals | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-ars-two-way-portals/INDEX.md) |
 | ⚠️ | Ars Zero | 0/18 (0.0%) | 0 | ⚠️ | ⚠️ 0/18 verificados | ⚠️ 0/18 testados | [Ver fichas](✅-ars-zero/INDEX.md) |
 | ⚠️ | Arsdelight | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-arsdelight/INDEX.md) |
