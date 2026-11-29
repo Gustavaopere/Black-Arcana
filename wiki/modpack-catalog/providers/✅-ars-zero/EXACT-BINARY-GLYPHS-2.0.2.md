@@ -47,3 +47,45 @@ As quatro compat copied são `augment_aoe_two`, `augment_aoe_three`, `augment_am
 Ars Nouveau/Ars Zero retêm mana, Source e spell execution do provider. Black Arcana mantém casting, hazards, Arcane Danger e `WorldEffectPolicy` próprios, sem duplicar casts, cobranças ou efeitos. RPG Skill Tree permanece sibling de progressão/Mastery/perks/gates somente por contrato real.
 
 **Clean-room:** extração factual de identificadores e pontos de registro para interoperabilidade, sem importar código, assets ou bytecode do provider.
+
+## Contratos estáticos locais 2.0.2 — bytecode SHA-exato
+
+Dezoito fichas do inventário `COUNTED_EXACT` receberam contrato técnico estático certificado contra o artefato físico instalado, sem reabrir o dossiê histórico source-pinned e sem alterar denominadores de identidade. **Novas identidades: +0.** As 18 raízes já constavam das 22 inscrições; as quatro variantes copied/optional continuam fora do recorte de capacidade própria. O host usado no bytecode é `ars_nouveau-1.21.1-5.13.5.jar`; a modlist vigente declara 5.13.1, divergência registrada, sem escolha silenciosa de versão.
+
+**Artefato:** `ars_zero-1.21.1-2.0.2.jar`, 6.774.561 bytes, SHA-1 `ac9b6e6f7a2bd403ee7cdc16023509fde7c4e1d0`, SHA-256 `4682b08eb150672666d82370baa8c64a9e543989b5af6f5c164834e02fcf741c`. Comandos reproduzíveis, executados somente-leitura:
+
+```powershell
+$jar = 'C:\Users\gusta\curseforge\minecraft\Instances\Mods\mods\ars_zero-1.21.1-2.0.2.jar'
+Get-FileHash -Algorithm SHA1 -LiteralPath $jar
+Get-FileHash -Algorithm SHA256 -LiteralPath $jar
+jar tf $jar
+javap -classpath $jar -p -s -c com.github.ars_zero.common.glyph.TemporalContextForm
+javap -classpath $jar -p -s -c com.github.ars_zero.common.glyph.augment.AugmentHollow
+```
+
+As fichas `glyphs/*.md` agora contêm a seção ``## Contrato vigente 2.0.2 (`SHA_EXACT_BINARY_BEHAVIOR`)`` com oito campos: identidade/proveniência, ativação/causalidade, efeitos, parâmetros/fórmulas, grafo técnico, autoria/estado, interoperabilidade e validação/pendências. Cada afirmação material cita classe, método/descritor e offsets do `javap -c` do JAR instalado; valores de config efetiva não são tratados como constantes de bytecode.
+
+| ID | Ficha | Contrato estático observado |
+|---|---|---|
+| `ars_zero:temporal_context_form` | [ficha](glyphs/temporal-context-form.md) | redirecionamento dependente de `SpellPhase.TICK`/`END` via `WrappedSpellResolver.extractPhase`; mana 0, augments vazios |
+| `ars_zero:near_form` | [ficha](glyphs/near-form.md) | `1.0 + 0.5*ampMultiplier`; `BlockHitResult` sintético com `miss=false` (`iconst_0` 80); Amplify/Dampen |
+| `ars_zero:conjure_voxel_effect` | [ficha](glyphs/conjure-voxel.md) | mana 5, tier ONE, MANIPULATION; duração `(mult>0?mult:1)*1200`; Split≤3, Amplify≤2, sete efeitos seguintes |
+| `ars_zero:conjure_arcane_shield_effect` | [ficha](glyphs/conjure-arcane-shield.md) | mana 50, tier TWO; duração base `1200.0d`; cap por `AABB.inflate(256.0d)`; Split≤3, AOE≤1 |
+| `ars_zero:select_effect` | [ficha](glyphs/select.md) | mana 0; AOE/Pierce/Sensitive; filtros de claim, imutabilidade e pistão; centro com `+0.5d` por eixo |
+| `ars_zero:anchor_effect` | [ficha](glyphs/anchor.md) | mana 0, tier TWO; gates de config/permissão/immutability/`blocksMotion`; override de custo Extract=0 |
+| `ars_zero:sustain_effect` | [ficha](glyphs/sustain.md) | mana 0, tier TWO; exige `ILifespanExtendable`; ExtendTime; descrição de +1 tick é texto do provider |
+| `ars_zero:push_effect` | [ficha](glyphs/push.md) | mana 25, tier ONE, ELEMENTAL_AIR; força `1.5 + 0.5*amp`; Randomize `10.0d` por nível; Extract≤1 |
+| `ars_zero:effect_beam` | [ficha](glyphs/beam.md) | mana 50, tier THREE; defaults de dano `0.5f` quando config ausente; seis augments, Amplify≤10 |
+| `ars_zero:zero_gravity_effect` | [ficha](glyphs/remove-gravity.md) | mana 35, tier TWO; `round((mult>0?mult:1)*1200)`; ExtendTime/DurationDown; hit de bloco apenas loga |
+| `ars_zero:effect_convergence` | [ficha](glyphs/convergence.md) | mana 200, tier THREE; Explosion/Conjure Water; tag `ars_zero:turret_pos`; augments vazios no bytecode |
+| `ars_zero:effect_geometrize` | [ficha](glyphs/geometrize.md) | mana 100, tier THREE, ELEMENTAL_EARTH; Conjure Terrain/Break; Hollow/Sphere/Cube/Flatten limitados a 1 |
+| `ars_zero:discard_effect` | [ficha](glyphs/discard.md) | mana 5, tier TWO; só não-vivos; blacklist padrão `minecraft:tnt`; augments vazios |
+| `ars_zero:augment_hollow` | [ficha](glyphs/hollow.md) | mana 10, tier THREE; `FillMode.HOLLOW`; consumido por Geometrize, limite 1 |
+| `ars_zero:augment_sphere` | [ficha](glyphs/sphere.md) | mana 15, tier THREE; `BaseShape.SPHERE`; limite 1 |
+| `ars_zero:augment_cube` | [ficha](glyphs/cube.md) | mana 0, tier THREE; `BaseShape.CUBE` (padrão declarado); limite 1 |
+| `ars_zero:augment_flatten` | [ficha](glyphs/flatten.md) | mana 5, tier THREE; `ProjectionMode.FLATTENED`; limite 1 |
+| `ars_zero:effect_conjure_blight` | [ficha](glyphs/conjure-blight.md) | mana 100, tier THREE, NECROMANCY; AOE/Pierce/Sensitive, Sensitive≤1; gates de claim e `canPlaceLiquid` |
+
+A segunda leitura crítica corrigiu o rascunho antes da publicação: `miss=false` em NearForm (o `iconst_0` do construtor), offsets dos métodos herdados do host e conversão `DoubleValue.get()`→`float` nos dois defaults de dano de Beam. Os quatro augments de geometria foram confirmados diretamente nos construtores/`getFillMode`/`getShape`/`getProjectionMode`, não apenas por descrição.
+
+**Limites dos certificados:** `evidence_grade=SHA_EXACT_BINARY_BEHAVIOR`, `claim_scope=STATIC_TECHNICAL_CATALOG_ONLY`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `perk_certification=NOT_CERTIFIED`, `runtime_dispatch=NOT_VERIFIED`, `mutation=NO_MUTATION`, `provider_universe_closed=false`. Config efetiva, manifests instalados, recipes, entidades executoras, networking, custo debitado, multiplayer e QA físico permanecem `NÃO VERIFICADO`. Nenhum machote mutador, hook de runtime, adapter, bridge ou implementação de perk foi homologado.
