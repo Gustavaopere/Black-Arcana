@@ -22801,6 +22801,466 @@
           "reason": "Segunda leitura propria de javap -p -s -c no artefato SHA-exato confirmou descritores e offsets."
         }
       }
+    },
+    "✅-asterism-arcanum/astral/astral-echo.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "0.1.0",
+      "artifact_sha1": "4a25ba80116168ddcc812f71467c0598127e774a",
+      "artifact_sha256": "191422cf3096a79e158d3262b52ea98fb1abc745847d4eb356548a5a5f58eebc",
+      "artifact_size_bytes": 987245,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de asterismarcanum:astral_echo no JAR fisico 0.1.0 (AstralEchoSpell); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/EXACT-0.1.0-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "ID astral_echo, classe e escola Astral provados no construtor do JAR SHA-exato 0.1.0."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/astral/astral-echo.md",
+          "reason": "Cadeia causal observada na ficha, com produtores, consumidores e frases de efeito distinguidas."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/EXACT-0.1.0-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Rarity, nivel, cooldown, mana, power, cast time e CastType lidos de bytecode com offsets."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/astral/astral-echo.md",
+          "reason": "Filtros, raycast, AABB, aliados e autoridade documentados na ficha sem prometer HP entregue."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/astral/astral-echo.md",
+          "reason": "Custo e cooldown declarados; multiplier efetivo, config e custo debitado permanecem NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/astral/astral-echo.md",
+          "reason": "Entidades, VFX e impactos sao componentes da mesma raiz; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/EXACT-0.1.0-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou os valores."
+        }
+      }
+    },
+    "✅-asterism-arcanum/astral/brightburst.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "0.1.0",
+      "artifact_sha1": "4a25ba80116168ddcc812f71467c0598127e774a",
+      "artifact_sha256": "191422cf3096a79e158d3262b52ea98fb1abc745847d4eb356548a5a5f58eebc",
+      "artifact_size_bytes": 987245,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de asterismarcanum:brightburst no JAR fisico 0.1.0 (BrightburstSpell); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/EXACT-0.1.0-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "ID brightburst, classe e escola Astral provados no construtor do JAR SHA-exato 0.1.0."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/astral/brightburst.md",
+          "reason": "Cadeia causal observada na ficha, com produtores, consumidores e frases de efeito distinguidas."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/EXACT-0.1.0-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Rarity, nivel, cooldown, mana, power, cast time e CastType lidos de bytecode com offsets."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/astral/brightburst.md",
+          "reason": "Filtros, raycast, AABB, aliados e autoridade documentados na ficha sem prometer HP entregue."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/astral/brightburst.md",
+          "reason": "Custo e cooldown declarados; multiplier efetivo, config e custo debitado permanecem NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/astral/brightburst.md",
+          "reason": "Entidades, VFX e impactos sao componentes da mesma raiz; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/EXACT-0.1.0-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou os valores."
+        }
+      }
+    },
+    "✅-asterism-arcanum/astral/celestial-tether.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "0.1.0",
+      "artifact_sha1": "4a25ba80116168ddcc812f71467c0598127e774a",
+      "artifact_sha256": "191422cf3096a79e158d3262b52ea98fb1abc745847d4eb356548a5a5f58eebc",
+      "artifact_size_bytes": 987245,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de asterismarcanum:celestial_tether no JAR fisico 0.1.0 (CelestialTetherSpell); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/EXACT-0.1.0-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "ID celestial_tether, classe e escola Astral provados no construtor do JAR SHA-exato 0.1.0."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/astral/celestial-tether.md",
+          "reason": "Cadeia causal observada na ficha, com produtores, consumidores e frases de efeito distinguidas."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/EXACT-0.1.0-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Rarity, nivel, cooldown, mana, power, cast time e CastType lidos de bytecode com offsets."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/astral/celestial-tether.md",
+          "reason": "Filtros, raycast, AABB, aliados e autoridade documentados na ficha sem prometer HP entregue."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/astral/celestial-tether.md",
+          "reason": "Custo e cooldown declarados; multiplier efetivo, config e custo debitado permanecem NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/astral/celestial-tether.md",
+          "reason": "Entidades, VFX e impactos sao componentes da mesma raiz; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/EXACT-0.1.0-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou os valores."
+        }
+      }
+    },
+    "✅-asterism-arcanum/astral/luminous-beam.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "0.1.0",
+      "artifact_sha1": "4a25ba80116168ddcc812f71467c0598127e774a",
+      "artifact_sha256": "191422cf3096a79e158d3262b52ea98fb1abc745847d4eb356548a5a5f58eebc",
+      "artifact_size_bytes": 987245,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de asterismarcanum:luminous_beam no JAR fisico 0.1.0 (LuminousBeamSpell); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/EXACT-0.1.0-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "ID luminous_beam, classe e escola Astral provados no construtor do JAR SHA-exato 0.1.0."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/astral/luminous-beam.md",
+          "reason": "Cadeia causal observada na ficha, com produtores, consumidores e frases de efeito distinguidas."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/EXACT-0.1.0-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Rarity, nivel, cooldown, mana, power, cast time e CastType lidos de bytecode com offsets."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/astral/luminous-beam.md",
+          "reason": "Filtros, raycast, AABB, aliados e autoridade documentados na ficha sem prometer HP entregue."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/astral/luminous-beam.md",
+          "reason": "Custo e cooldown declarados; multiplier efetivo, config e custo debitado permanecem NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/astral/luminous-beam.md",
+          "reason": "Entidades, VFX e impactos sao componentes da mesma raiz; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/EXACT-0.1.0-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou os valores."
+        }
+      }
+    },
+    "✅-asterism-arcanum/astral/piercing-light.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "0.1.0",
+      "artifact_sha1": "4a25ba80116168ddcc812f71467c0598127e774a",
+      "artifact_sha256": "191422cf3096a79e158d3262b52ea98fb1abc745847d4eb356548a5a5f58eebc",
+      "artifact_size_bytes": 987245,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de asterismarcanum:piercing_light no JAR fisico 0.1.0 (PiercingLightSpell); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/EXACT-0.1.0-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "ID piercing_light, classe e escola Astral provados no construtor do JAR SHA-exato 0.1.0."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/astral/piercing-light.md",
+          "reason": "Cadeia causal observada na ficha, com produtores, consumidores e frases de efeito distinguidas."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/EXACT-0.1.0-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Rarity, nivel, cooldown, mana, power, cast time e CastType lidos de bytecode com offsets."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/astral/piercing-light.md",
+          "reason": "Filtros, raycast, AABB, aliados e autoridade documentados na ficha sem prometer HP entregue."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/astral/piercing-light.md",
+          "reason": "Custo e cooldown declarados; multiplier efetivo, config e custo debitado permanecem NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/astral/piercing-light.md",
+          "reason": "Entidades, VFX e impactos sao componentes da mesma raiz; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/EXACT-0.1.0-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou os valores."
+        }
+      }
+    },
+    "✅-asterism-arcanum/astral/silvery-barbs.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "0.1.0",
+      "artifact_sha1": "4a25ba80116168ddcc812f71467c0598127e774a",
+      "artifact_sha256": "191422cf3096a79e158d3262b52ea98fb1abc745847d4eb356548a5a5f58eebc",
+      "artifact_size_bytes": 987245,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de asterismarcanum:silvery_barbs no JAR fisico 0.1.0 (SilveryBarbsSpell); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/EXACT-0.1.0-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "ID silvery_barbs, classe e escola Astral provados no construtor do JAR SHA-exato 0.1.0."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/astral/silvery-barbs.md",
+          "reason": "Cadeia causal observada na ficha, com produtores, consumidores e frases de efeito distinguidas."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/EXACT-0.1.0-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Rarity, nivel, cooldown, mana, power, cast time e CastType lidos de bytecode com offsets."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/astral/silvery-barbs.md",
+          "reason": "Filtros, raycast, AABB, aliados e autoridade documentados na ficha sem prometer HP entregue."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/astral/silvery-barbs.md",
+          "reason": "Custo e cooldown declarados; multiplier efetivo, config e custo debitado permanecem NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/astral/silvery-barbs.md",
+          "reason": "Entidades, VFX e impactos sao componentes da mesma raiz; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/EXACT-0.1.0-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou os valores."
+        }
+      }
+    },
+    "✅-asterism-arcanum/astral/star-swarm.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "0.1.0",
+      "artifact_sha1": "4a25ba80116168ddcc812f71467c0598127e774a",
+      "artifact_sha256": "191422cf3096a79e158d3262b52ea98fb1abc745847d4eb356548a5a5f58eebc",
+      "artifact_size_bytes": 987245,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de asterismarcanum:star_swarm no JAR fisico 0.1.0 (StarSwarmSpell); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/EXACT-0.1.0-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "ID star_swarm, classe e escola Astral provados no construtor do JAR SHA-exato 0.1.0."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/astral/star-swarm.md",
+          "reason": "Cadeia causal observada na ficha, com produtores, consumidores e frases de efeito distinguidas."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/EXACT-0.1.0-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Rarity, nivel, cooldown, mana, power, cast time e CastType lidos de bytecode com offsets."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/astral/star-swarm.md",
+          "reason": "Filtros, raycast, AABB, aliados e autoridade documentados na ficha sem prometer HP entregue."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/astral/star-swarm.md",
+          "reason": "Custo e cooldown declarados; multiplier efetivo, config e custo debitado permanecem NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/astral/star-swarm.md",
+          "reason": "Entidades, VFX e impactos sao componentes da mesma raiz; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/EXACT-0.1.0-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou os valores."
+        }
+      }
+    },
+    "✅-asterism-arcanum/astral/starcutter.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "0.1.0",
+      "artifact_sha1": "4a25ba80116168ddcc812f71467c0598127e774a",
+      "artifact_sha256": "191422cf3096a79e158d3262b52ea98fb1abc745847d4eb356548a5a5f58eebc",
+      "artifact_size_bytes": 987245,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de asterismarcanum:starcutter no JAR fisico 0.1.0 (StarcutterSpell); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/EXACT-0.1.0-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "ID starcutter, classe e escola Astral provados no construtor do JAR SHA-exato 0.1.0."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/astral/starcutter.md",
+          "reason": "Cadeia causal observada na ficha, com produtores, consumidores e frases de efeito distinguidas."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/EXACT-0.1.0-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Rarity, nivel, cooldown, mana, power, cast time e CastType lidos de bytecode com offsets."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/astral/starcutter.md",
+          "reason": "Filtros, raycast, AABB, aliados e autoridade documentados na ficha sem prometer HP entregue."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/astral/starcutter.md",
+          "reason": "Custo e cooldown declarados; multiplier efetivo, config e custo debitado permanecem NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/astral/starcutter.md",
+          "reason": "Entidades, VFX e impactos sao componentes da mesma raiz; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/EXACT-0.1.0-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou os valores."
+        }
+      }
+    },
+    "✅-asterism-arcanum/astral/starfire.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "0.1.0",
+      "artifact_sha1": "4a25ba80116168ddcc812f71467c0598127e774a",
+      "artifact_sha256": "191422cf3096a79e158d3262b52ea98fb1abc745847d4eb356548a5a5f58eebc",
+      "artifact_size_bytes": 987245,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de asterismarcanum:starfire no JAR fisico 0.1.0 (StarfireSpell); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/EXACT-0.1.0-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "ID starfire, classe e escola Astral provados no construtor do JAR SHA-exato 0.1.0."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/astral/starfire.md",
+          "reason": "Cadeia causal observada na ficha, com produtores, consumidores e frases de efeito distinguidas."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/EXACT-0.1.0-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Rarity, nivel, cooldown, mana, power, cast time e CastType lidos de bytecode com offsets."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/astral/starfire.md",
+          "reason": "Filtros, raycast, AABB, aliados e autoridade documentados na ficha sem prometer HP entregue."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/astral/starfire.md",
+          "reason": "Custo e cooldown declarados; multiplier efetivo, config e custo debitado permanecem NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/astral/starfire.md",
+          "reason": "Entidades, VFX e impactos sao componentes da mesma raiz; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/EXACT-0.1.0-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou os valores."
+        }
+      }
+    },
+    "✅-asterism-arcanum/astral/summon-lunar-moth.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "0.1.0",
+      "artifact_sha1": "4a25ba80116168ddcc812f71467c0598127e774a",
+      "artifact_sha256": "191422cf3096a79e158d3262b52ea98fb1abc745847d4eb356548a5a5f58eebc",
+      "artifact_size_bytes": 987245,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de asterismarcanum:summon_lunar_moths no JAR fisico 0.1.0 (SummonLunarMothsSpell); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/EXACT-0.1.0-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "ID summon_lunar_moths, classe e escola Astral provados no construtor do JAR SHA-exato 0.1.0."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/astral/summon-lunar-moth.md",
+          "reason": "Cadeia causal observada na ficha, com produtores, consumidores e frases de efeito distinguidas."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/EXACT-0.1.0-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Rarity, nivel, cooldown, mana, power, cast time e CastType lidos de bytecode com offsets."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/astral/summon-lunar-moth.md",
+          "reason": "Filtros, raycast, AABB, aliados e autoridade documentados na ficha sem prometer HP entregue."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/astral/summon-lunar-moth.md",
+          "reason": "Custo e cooldown declarados; multiplier efetivo, config e custo debitado permanecem NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/astral/summon-lunar-moth.md",
+          "reason": "Entidades, VFX e impactos sao componentes da mesma raiz; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-asterism-arcanum/EXACT-0.1.0-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou os valores."
+        }
+      }
     }
   },
   "providers": {},

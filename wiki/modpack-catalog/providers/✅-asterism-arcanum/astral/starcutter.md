@@ -69,3 +69,9 @@ Fonte concreta: [Astral Scroll do Astromancer][loot]; config/loot/crafting efeti
 [host-builder]: https://github.com/iron431/irons-spells-n-spellbooks/blob/e4056af90302d37eb1739f5ff05020b020e6e252/src/main/java/io/redspace/ironsspellbooks/api/util/RaycastBuilder.java#L25-L27
 [host-builder-run]: https://github.com/iron431/irons-spells-n-spellbooks/blob/e4056af90302d37eb1739f5ff05020b020e6e252/src/main/java/io/redspace/ironsspellbooks/api/util/RaycastBuilder.java#L92-L122
 [host-ray-filter]: https://github.com/iron431/irons-spells-n-spellbooks/blob/e4056af90302d37eb1739f5ff05020b020e6e252/src/main/java/io/redspace/ironsspellbooks/api/util/Utils.java#L459-L462
+
+## Auditoria bytecode SHA-exata (28/11/2026)
+
+Artefato `asterismarcanum-1.21.1-0.1.0.jar`, 987245 bytes, SHA-1 `4a25ba80116168ddcc812f71467c0598127e774a`, SHA-256 `191422cf3096a79e158d3262b52ea98fb1abc745847d4eb356548a5a5f58eebc`. Comando reproduzível: `javap -classpath '<JAR>' -p -c -constants com.birdie.asterismarcanum.spells.StarcutterSpell`. Valores **declarados** confirmados no bytecode de `asterismarcanum:starcutter` (`StarcutterSpell`): rarity `UNCOMMON`, nível máximo `8`, cooldown `13.0d`, mana base/por nível `20 / 5`, power base/por nível `1 / 1`, cast time `0` ticks e CastType `INSTANT`. Todas as classes declaram namespace `asterismarcanum`, o próprio ID e `DefaultConfig.setSchoolResource(ASARSchoolRegistry.ASTRAL_RESOURCE)` no `<init>`; isso não prova config implantada ou custo debitado. [Dossiê SHA-exato compartilhado](../EXACT-0.1.0-BYTECODE-SPELL-CONTRACTS.md).
+
+Limites inalterados: `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `mutation=NO_MUTATION`, `provider_universe_closed=false`. Nenhum hook, adapter, runtime ou QA físico foi homologado.
