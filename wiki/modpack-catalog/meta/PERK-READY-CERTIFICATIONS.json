@@ -243,7 +243,7 @@
            "parameters": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/sacred-arrow.md", "reason": "RARE/10/8.0s LONG; 800+150*(n-1) poder, 40+10*(n-1) mana, castTime 20; dano power/100*SACRED_ARROW, penetração 0.25, SACRED_SIGN por 300 ticks." },
            "targeting": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/sacred-arrow.md", "reason": "Seleção em AABB inflate(48.0) com dot>=0.4999999, exige SACRED_SIGN ou GUIDING_BOLT e desempata por distanceToSqr/getId(); SPEED=2.0, LIFETIME=200, homing 6+24*min(tickCount/20,1) e TARGET_HALF_ANGLE_COS=0.5." },
            "costs": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/sacred-arrow.md", "reason": "Multiplicador instalado, mana/cooldown/power/nível/raridade efetivos e comportamento em execução NÃO VERIFICADOS; IDs numéricos não inferidos." },
-           "integration": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/sacred-arrow.md", "reason": "SacredArrowCastData, Entity, renderer e EffectRegistry.SACRED_SIGN pertencem à raiz; a marca é pré-requisito consumido, não criada pela raiz." },
+           "integration": { "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/sacred-arrow.md", "reason": "SacredArrowCastData, Entity, renderer e EffectRegistry.SACRED_SIGN pertencem à raiz; no pré-cast a marca é pré-requisito, e a entidade aplica/renova SACRED_SIGN por 300 ticks no acerto direto não chasing com dano aceito." },
            "validation": {
              "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
              "reason": "Bytecode principal, fonte e segunda passa -constants confirmaram 0.5, limiar 0.4999999, AABB 48, penetração 0.25 e duração 300."

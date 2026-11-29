@@ -51,7 +51,7 @@ Bytecode: `javap -classpath <JAR 1.0.1.1> -p -s -c`: `scratch/ac10_evidence/java
 2. `SacredArrowCastData` guarda o UUID; na conclusão, a raiz recupera a entidade e cria `SacredArrowEntity`.
 3. A seta nasce em `eye+forward+(0,-0.4,0)` com dano, multiplicador de penetração `0.25`, duração `300` e alvo opcional.
 4. Sem perseguição, a seta perde gravidade no tick 11; com alvo válido, gira com limite angular progressivo.
-5. O acerto aplica `SACRED_SIGN` por `300` ticks; acertos penetração usam `dano*0.25`. A conclusão limpa o cast data.
+5. O acerto direto fora de `chasing`, com dano aceito em entidade viva, aplica/renova `SACRED_SIGN` por `300` ticks (`onHitEntity`, offsets 142–197); acertos de penetração (`chasing` contra alvo diferente de `targetId`) usam `dano*0.25` e não aplicam a marca. A conclusão limpa o cast data.
 
 ## 4. Targeting / geometria
 
@@ -62,12 +62,12 @@ Bytecode: `javap -classpath <JAR 1.0.1.1> -p -s -c`: `scratch/ac10_evidence/java
 | Área | sem AOE; seta pontual com perseguição e penetração |
 | Dano / tipo de dano | `power/100 * SACRED_ARROW`; penetração `0.25`; tipo de dano da raiz |
 | Tempo | cast `20` ticks; efeito `300` ticks; seta `200` ticks |
-| Persistência | cast data transitório; efeito `SACRED_SIGN` no alvo |
+| Persistência | cast data transitório; `SACRED_SIGN` aplicado/renovado no acerto direto não `chasing` |
 
 ## 5. Resultado
 
-- Nicho ocupado: flecha sagrada de marcação com perseguição curta e dano de penetração reduzido.
-- A marca não é criada pela raiz: é pré-requisito consumido de `SACRED_SIGN` ou `GUIDING_BOLT`.
+- Nicho ocupado: flecha sagrada que exige marca prévia para perseguir e pode aplicá-la/renová-la no acerto direto, com dano de penetração reduzido.
+- No pré-cast a raiz não cria a marca: exige `SACRED_SIGN` ou `GUIDING_BOLT` já presente (`lambda$selectTarget$0`, offsets 160–197). A aplicação/renovação ocorre na entidade, em acerto direto não `chasing` com dano aceito (`onHitEntity`, offsets 142–197).
 - Sem cura, AOE ou invocação (`N/A` com justificativa: projétil de marcação).
 
 ## 6. Scaling e caps
@@ -77,7 +77,7 @@ Bytecode: `javap -classpath <JAR 1.0.1.1> -p -s -c`: `scratch/ac10_evidence/java
 | Spell power | `800 + 150*(level-1)` declarado; efetivo **NÃO VERIFICADO** |
 | Dano | `power/100 * SACRED_ARROW`; default `1.0`, faixa `[0.1,10.0]`; instalado **NÃO VERIFICADO** |
 | Penetração | `0.25` do dano em acerto não primária durante perseguição |
-| Marca / duração | `SACRED_SIGN` por `300` ticks; alvo em até `48` blocos |
+| Marca / duração | pré-requisito no pré-cast; `SACRED_SIGN` por `300` ticks aplicado/renovado no acerto direto não `chasing` |
 | Mana | `40 + 10*(level-1)` declarado; efetivo **NÃO VERIFICADO** |
 | Cooldown | `8.0` s declarado; efetivo **NÃO VERIFICADO** |
 | Cast time | `20` ticks no construtor, com `CastType.LONG` |
@@ -93,14 +93,15 @@ Bytecode: `javap -classpath <JAR 1.0.1.1> -p -s -c`: `scratch/ac10_evidence/java
 
 ## 8. Causalidade
 
-`pré-cast escolhe alvo marcado em 48 → seta SPEED=2 → homing até 30 graus → acerto aplica SACRED_SIGN 300 ticks e penetração 0.25`.
+`pré-cast escolhe alvo já marcado em 48 → seta SPEED=2 → homing até 30 graus → acerto direto não-chasing aplica/renova SACRED_SIGN 300 ticks; acerto de penetração usa 0.25 e não marca`.
 
 ## 9. Concepção de nova magia
 
-Assinatura ocupada: flecha de marcação sagrada com penetração reduzida e homing limitado. Nenhuma implementação foi realizada.
+Assinatura ocupada: flecha sagrada que exige marca prévia para homing, aplica/renova a marca em acerto direto não `chasing` e tem penetração reduzida. Nenhuma implementação foi realizada.
 
 ## 10. Verificação e pendências
 
+- ✅ cadeia da marca reconciliada no bytecode: `lambda$selectTarget$0` exige `SACRED_SIGN`/`GUIDING_BOLT` antes do cast (offsets 160–197) e `SacredArrowEntity.onHitEntity(EntityHitResult)` aplica `SACRED_SIGN` somente fora de `chasing`, após dano aceito em entidade viva (offsets 123–197); não são etapas contraditórias.
 - ✅ identidade/hash, `RARE/10/8.0`, `HOLY_RESOURCE`, `LONG`, `800/150/40/10/20`, dano `power/100*SACRED_ARROW`, penetração `0.25`, duração `300`, limiar `dot>=0.4999999`, AABB `inflate(48.0)`, desempate por distância/ID, `SPEED=2.0`, `LIFETIME=200` e `TARGET_HALF_ANGLE_COS=0.5` em `-constants` confirmados no artefato 1.0.1.1.
 - ⚠️ multiplicador instalado, mana/cooldown/poder/nível/raridade efetivos e comportamento em execução permanecem `NÃO VERIFICADOS`.
 - ⚠️ `physical_qa=NOT_TESTED`: sem Survival, cast real, PvP, servidor dedicado ou reload.
@@ -108,7 +109,7 @@ Assinatura ocupada: flecha de marcação sagrada com penetração reduzida e hom
 
 ## Localizadores para Codex — resumo operacional
 
-`raiz → SacredArrowCastData → SacredArrowEntity → EffectRegistry.SACRED_SIGN`.
+`raiz → SacredArrowCastData → SacredArrowEntity → (acerto direto não-chasing) EffectRegistry.SACRED_SIGN`.
 
 - Artefato exato: `apprentice_codex-1.0.1.1-mc1.21.1.jar`, SHA-256 `9C5244E75DBCA95BDAF48A85F0C189F8456149D1220BAD5FF339A86BCE04AC86`.
 - Consultar [`EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md`](../EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md).
