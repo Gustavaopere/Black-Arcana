@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 56/81.**
+**Fichas catalogadas (somente fichas detectadas): 59/81.**
 
-**Barra das fichas catalogadas:** `█████████████░░░░░░░ 69.1%`
+**Barra das fichas catalogadas:** `██████████████░░░░░░ 72.8%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 56/81.**
+**Homologadas para perks (somente fichas detectadas): 59/81.**
 
-**Barra dos contratos técnicos estáticos:** `█████████████░░░░░░░ 69.1%`
+**Barra dos contratos técnicos estáticos:** `██████████████░░░░░░ 72.8%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -66,12 +66,12 @@
 | ✅ | Pewen Chest Boat | [ficha/pewen-chest-boat.md](pewen-chest-boat.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Primordial Helmet | [ficha/primordial-helmet.md](primordial-helmet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Primordial Pants | [ficha/primordial-pants.md](primordial-pants.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Primordial Soup | [ficha/primordial-soup.md](primordial-soup.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Primordial Soup | [ficha/primordial-soup.md](primordial-soup.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Primordial Tunic | [ficha/primordial-tunic.md](primordial-tunic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Purple Soda Bottle Rocket | [ficha/purple-soda-bottle-rocket.md](purple-soda-bottle-rocket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Purple Soda Bottle | [ficha/purple-soda-bottle.md](purple-soda-bottle.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Quarry Smasher | [ficha/quarry-smasher.md](quarry-smasher.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Radgill Bucket | [ficha/radgill-bucket.md](radgill-bucket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Quarry Smasher | [ficha/quarry-smasher.md](quarry-smasher.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Radgill Bucket | [ficha/radgill-bucket.md](radgill-bucket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Radiant Essence | [ficha/radiant-essence.md](radiant-essence.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Radrock Uranium Ore | [ficha/radrock-uranium-ore.md](radrock-uranium-ore.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rainbounce Boots | [ficha/rainbounce-boots.md](rainbounce-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

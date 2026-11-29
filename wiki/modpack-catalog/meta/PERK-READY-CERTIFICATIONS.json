@@ -16293,6 +16293,141 @@
           "reason": "Schema 2 run 46151522451/job 140998990630, dois relatórios SHA-256 69e1d35672bb4fe8cf1646d3ae54e8b2e6b4fdddcae4565bd178f422da6b6d64; engine 21.1.250 reutilizada com hashes e replays; CI da revisão candidata pendente."
         }
       }
+    },
+    "✅-alexs-caves-continued/items/primordial-soup.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Native consumption and mob feeding, Relicheirus tree-authorization timer and native goal/tree settlement; no additional semantic magic root.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/primordial-soup.md",
+          "reason": "Exact alexscaves:primordial_soup factory, PrehistoricMixtureItem, ACFoods.PRIMORDIAL_SOUP, component and recipe."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/primordial-soup.md",
+          "reason": "Own consumption delegates Item.finishUsingItem; manual feeding requests heal(nutrition), then effects except handled dinosaur callback. Relicheirus requests pushingTreesFor=1200 and suppresses generic effect loop; tree goal captures blocks and spawns FallingTreeBlockEntity which settles loot, not replacement."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/primordial-soup.md",
+          "reason": "Default N6/m0.6, nominal saturation 7.2, Haste amp0 800t p1, stack1 and bowl, normal use duration 32t reference; timer1200 decremented per eligible tick, goal threshold horizontal d²<4, gather cap300 and d²<12, tree progression +.05F, no own combat damage/AOE."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/primordial-soup.md",
+          "reason": "Self or clicked eligible Mob; native canFeedMob and target/Relicheirus timer gates; no fixed item range or hostility-wide area. Native AI uses specific log/leaves tags and excludes UNMOVEABLE; tree part selection is not a spell radius."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/primordial-soup.md",
+          "reason": "One soup, manual mob feed shrink and bowl insert/drop except creative; own consume and usingConvertsTo via engine; recipe and lack of transaction receipt documented."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/primordial-soup.md",
+          "reason": "Authority remains food/item, dinosaur goal and world/loot pipeline. No duplicate heal, status, stack, tree spawn or loot; state timer, own NBT boundaries and FallProgress reset documented; no owner receipt or safe mutation."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/primordial-soup.md",
+          "reason": "Publisher/NeoForge21.1.250 existing exact schema2–5 replays; latest specific job 141083413541 run 46178779132 report SHA d0afdee293888caaa0f7eeaa2178f64bcff580bdbc90e3f236694dc451631df0, 1043358 bytes, byte-identical; consolidated CI pending."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/items/quarry-smasher.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Native quarry installation, marker-bounded mining, world-write request and transport/lifecycle; not a new spell or player-owned summon.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/quarry-smasher.md",
+          "reason": "Exact alexscaves:quarry_smasher factory, item/entity/block/block-entity registry, recipe and magnetic marker bindings."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/quarry-smasher.md",
+          "reason": "Manual spawn request with initial inactive flag; quarry searches magnetic markers, selects nearest smasher, chooses highest mineable column position, native slam requests single block destroy then transport and cooldown; damage to machine and completion advancement distinct."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/quarry-smasher.md",
+          "reason": "Entity .9x1.2, marker scan distance20, X/Z integer bounds from box, starting Y+3, horizontal threshold .5, head threshold1.1, cooldown35/pull20 decremented same tick, transport AABB inflation (2,4,2), accumulated damage threshold10 and decay every500 ticks; no fixed spell AOE."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/quarry-smasher.md",
+          "reason": "Item raycast BLOCK_INTERACTION_RANGE with Fluid.ANY, separate 5D entity pick check, noCollision; native marker/column area and UNMOVEABLE/air/replaceable/hardness gates; no owner hostility or fixed magic range."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/quarry-smasher.md",
+          "reason": "One item request unless instabuild, recipe 3 azure/3 chain/2 scarlet/1 heavyweight; no mana or fuel debit proved in native mining loop; no receipt of spawn, break or item delivery."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/quarry-smasher.md",
+          "reason": "No installer ownership; transient proximity link and own empty save/load; Level.destroyBlock null actor, empty tool, BlockDropsEvent and independent loot; transport does not prove inventory delivery. NO_MUTATION/WORLD_SAFETY_BLOCKED."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/quarry-smasher.md",
+          "reason": "Existing exact native/distributed reports, latest specific run 46178271658/job 141081816456, SHA 9c7bc3e1e26fa07ef9d50c81eca5fd926172dfb48d498bbe478ca05c3e2248f4, 951408 bytes, identical replays; consolidated CI pending."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/items/radgill-bucket.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Native capture/transport item with acid fluid and ultraWarm vaporization boundary; not a combat cast or owner-bound summon.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/radgill-bucket.md",
+          "reason": "Exact alexscaves:radgill_bucket, ACItemRegistry.lambda$static$55, RadgillEntity, acid source/type/bucket/block suppliers and resources."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/radgill-bucket.md",
+          "reason": "Radgill capture requires ACID_BUCKET, alive and non-consuming super response; save FishBucketTag then filled result and discard. Manual/dispenser emptyContents success invokes spawnFish; acid FluidType ultraWarm callback requests UNREFINED_WASTE instead of fluid and still returns through extra content."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/radgill-bucket.md",
+          "reason": "Stack1, entity .9x.6, health8/movement .25 declared animal attrs, FromBucket and air2000 restoration; acid light5 density/viscosity1024; no native spell damage/radius/duration/cooldown."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/radgill-bucket.md",
+          "reason": "Clicked live Radgill for capture; manual release block raycast BLOCK_INTERACTION_RANGE/Fluid.NONE and placement/permission gates; dispenser adjacent facing; one spawn request, no AOE or player owner."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/radgill-bucket.md",
+          "reason": "ACID_BUCKET exchanged for RADGILL_BUCKET by createFilledResult false, no creative debit via consume; manual release standard empty bucket/creative path; dispenser returns empty bucket or fallback ejection; no spawn receipt."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/radgill-bucket.md",
+          "reason": "Native BucketItem/ModFishBucketItem authority; CUSTOM_DATA and FromBucket NBT, air load; acid vaporization world-write independent of spawn acceptance; no global fluid/tag mutation or duplicate spawn/Mastery."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/radgill-bucket.md",
+          "reason": "Exact publisher and shared 21.1.250 engine replays; schema3 run 46178870510/job 141083687753 two identical 610252-byte reports SHA 6b52ae92dbead55a80c825d7be988ac2d8ddcfe07ee331f9d1d376f50e3546f8; consolidated CI pending."
+        }
+      }
     }
   },
   "providers": {},
