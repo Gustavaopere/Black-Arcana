@@ -218,11 +218,96 @@ def self_test():
     print("PASS seven exact scope and resource checks")
 
 
+
+# Optional targeted continuation: preserve the original sealed report and schema.
+def inspect_support(jar, javap, original):
+    identities = {"alexscaves:block_of_uranium", "alexscaves:radrock_uranium_ore",
+                  "alexscaves:radiant_essence", "alexscaves:licowitch_radiant_essence"}
+    tag_registry = ROOT + "server/misc/ACTagRegistry"
+    crucible = ROOT + "server/block/blockentity/ConversionCrucibleBlockEntity"
+    tags = {"gloomoth_light_sources", "gingerbread_man_steals"}
+    out = {"scope": "TARGETED_SUPPORT_ITEM_CONSUMERS_DISCOVERY_ONLY",
+           "mutation": "NO_MUTATION", "static_contract": "NOT_CERTIFIED",
+           "physical_qa": "NOT_TESTED", "resources": {}, "tag_bindings": {},
+           "consumers": {}, "deferred": []}
+    with ZipFile(jar) as z:
+        for path, row in sorted(original["resources"].items()):
+            if any(hit["id"] in identities for hit in row["hits"]):
+                raw = z.read(path)
+                require(digest(raw) == row["sha256"], "resource identity " + path)
+                out["resources"][path] = {"sha256": digest(raw), "decoded": json.loads(raw)}
+        tag_reader = ClassReader(z.read(tag_registry + ".class"))
+        tag_init = disassemble(jar, javap, tag_registry)[("<clinit>", "()V")]
+        offsets = sorted(tag_init)
+        for i, at in enumerate(offsets):
+            op, arg, sym = tag_init[at]
+            if not op.startswith("ldc"):
+                continue
+            for token in tags:
+                if sym not in {"String " + token, "String alexscaves:" + token}:
+                    continue
+                for q in offsets[i+1:i+12]:
+                    if tag_init[q][0] != "putstatic":
+                        continue
+                    m = re.match(r"#(\d+)(?:\s|,|$)", tag_init[q][1])
+                    require(m is not None, "tag binding operand")
+                    entry = tag_reader.resolve(int(m[1]))
+                    require(entry[0] == 9 and entry[1] == tag_registry, "tag binding owner")
+                    field = entry[2][1]
+                    require(token not in out["tag_bindings"], "ambiguous tag binding " + token)
+                    out["tag_bindings"][token] = {"literal_offset": at, "field_offset": q,
+                        "field": field, "descriptor": entry[2][2]}
+                    break
+        require(set(out["tag_bindings"]) == tags, "unresolved tag bindings")
+        out["tag_registry_sha256"] = digest(z.read(tag_registry + ".class"))
+        be = ClassReader(z.read(crucible + ".class"))
+        relevant = {m["name"] for m in be.methods
+                    if re.search(r"witch|want|fill", m["name"], re.I)}
+        require("setWitchModeDuration" in relevant, "witch mode setter absent")
+        out["crucible_methods_considered"] = sorted(relevant)
+        fields = {v["field"] for v in out["tag_bindings"].values()}
+        for path in sorted(p for p in z.namelist() if p.endswith(".class")):
+            raw = z.read(path)
+            rd = ClassReader(raw)
+            if rd.name == tag_registry or "/client/" in rd.name:
+                continue
+            refs = [r for r in rd.typed_refs(tag_registry)
+                    if r["kind"] == "field_reference" and r["name"] in fields]
+            refs += [r for r in rd.typed_refs(crucible)
+                     if rd.name != crucible and r["kind"] in {"method_reference", "interface_method_reference"}
+                     and r["name"] in relevant]
+            if not refs:
+                continue
+            selected = {r["index"] for r in refs}
+            bodies = disassemble(jar, javap, rd.name)
+            for key, body in sorted(bodies.items()):
+                sites = []
+                for at, (op, arg, sym) in sorted(body.items()):
+                    m = re.match(r"#(\d+)(?:\s|,|$)", arg)
+                    if m and int(m[1]) in selected:
+                        sites.append({"offset": at, "opcode": op, "member": rd.resolve(int(m[1]))})
+                if not sites:
+                    continue
+                rec = {"owner": rd.name, "name": key[0], "descriptor": key[1],
+                       "class_sha256": digest(raw), "sites": sites}
+                require(len(body) <= 2500, "consumer method budget " + rd.name)
+                try:
+                    rec["projection"] = project(rd, key, body)
+                except AuditError as err:
+                    rec["reason"] = str(err)
+                    out["deferred"].append(rec)
+                    continue
+                out["consumers"].setdefault(rd.name, []).append(rec)
+        require(sum(map(len, out["consumers"].values())) + len(out["deferred"]) <= 80,
+                "targeted consumer budget")
+    return out
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--jar", type=Path)
     ap.add_argument("--javap", default="javap")
     ap.add_argument("--output", type=Path)
+    ap.add_argument("--support-output", type=Path)
     ap.add_argument("--self-test", action="store_true")
     a = ap.parse_args()
     if a.self_test:
@@ -251,3 +336,19 @@ if __name__ == "__main__":
         for path, row in report["resources"].items():
             print("RESOURCE_ID", json.dumps({"path": path, **row}, sort_keys=True))
         print("END_BLOCK_AND_RESOURCE_DISCOVERY NO_MUTATION")
+        if a.support_output:
+            support = inspect_support(a.jar, a.javap, report)
+            data = canonical(support).encode()
+            require(len(data) <= 6000000, "support report byte budget")
+            with a.support_output.open("xb") as f:
+                f.write(data)
+            print("SUPPORT_REPORT_SHA256", digest(data), "BYTES", len(data))
+            print("SUPPORT_BINDINGS", json.dumps(support["tag_bindings"], sort_keys=True))
+            for path, row in support["resources"].items():
+                print("SUPPORT_RESOURCE", json.dumps({"path": path, **row}, sort_keys=True))
+            for rows in support["consumers"].values():
+                for rec in rows:
+                    print("SUPPORT_METHOD", json.dumps(rec, sort_keys=True))
+            for rec in support["deferred"]:
+                print("SUPPORT_DEFERRED", json.dumps(rec, sort_keys=True))
+            print("END_TARGETED_SUPPORT_DISCOVERY NO_MUTATION")

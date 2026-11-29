@@ -1,6 +1,6 @@
 # Block Of Uranium
 
-**Estado:** ⚠️ PARCIAL / STATIC_DISCOVERY_ONLY. `static_contract=NOT_CERTIFIED; mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED; NO_MUTATION`. Item de bloco; sem nova raiz semântica certificada.
+**Contrato estático:** ✅ `CERTIFIED_STATIC_7_AXES / STATIC_TECHNICAL_CATALOG_ONLY` (candidato à CI e merge). `mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED; perk_certification=NOT_CERTIFIED; NO_MUTATION`. Sem nova raiz semântica; estados de descoberta anteriores são históricos.
 
 ## Identidade e evidência
 
@@ -61,3 +61,13 @@ Os recursos acima foram relidos no log SHA-exato da prova suplementar (job 13981
 | `data/minecraft/tags/block/needs_iron_tool.json` | `["values",2]` · DIRECT_ID_REGISTRY_CONTEXT_REQUIRED | `5fc249e25f5b3b98b6783ba19be2fba34cc6eee1f1b7829156e41054c22dd8cf` |
 
 **Estado:** NOT_CERTIFIED / NO_MUTATION / NOT_TESTED; as lacunas indicadas acima não foram promovidas.
+
+## Fechamento estático delimitado — 29/11/2026
+
+[Run 46220971645/job 141215355836](https://github.com/Gustavaopere/Black-Arcana/actions/runs/46220971645/job/141215355836), HEAD `6e0307382dd26e9785b40850833719aea8f2787b`, success: dois replays idênticos de 343.612 bytes SHA-256 `0bdc6f320e938f493064c6f1fa9012f1678fd8a1df2ef2530c565809d8613b5b`; relatório original 227.057 bytes com digest preservado, selo de recursos/Fieldrefs anterior validado. [Dossiê e reprodução](../EXACT-BLOCK-RESOURCE-ATTRIBUTION-1.0.10.md). Modlist sibling `b05e2536461bc0a9c526dc47a38e3b9af62d941c`, #001 21.1.250, #019 1.0.10. Sem dump instalado novo. Os checkpoints NOT_CERTIFIED acima são históricos.
+
+**Consumidor da luz:** ACTagRegistry.<clinit> literal gloomoth_light_sources @240, Fieldref GLOOMOTH_LIGHT_SOURCES @245, descriptor TagKey. GloomothFindLightGoal.isValidTarget(LevelReader,BlockPos)Z Code `9327bbda53c1915990974ec1e22c0258ea7cda717ca0d46f5697361ee17c0c92`: posição não nula @1, BlockState.is(tag) @14, emissão >0 @22/27, ServerLevel @31/34, getNearestMothBall(ServerLevel,BlockPos,I) @53 com blockPos do goal e argumento 10; retorna true se resultado null. O valor 10 não é alcance do bloco nem raio de aquisição do Gloomoth. GloomothEntity.tick()V Code `e3fda3623393382205e6f01af170e520a2d3064d87c40411f23bff9ab9234672`: para lightPos não nula, vivo, servidor, decrementa refreshLightPosIn; no ramo <0 redefine contador com 40+nextInt(100), invalida lightPos se distanceToSqr(center)>=256D, tag inválida ou emissão <=0 @319–375. 256D é distância quadrada de revalidação do alvo já armazenado (limiar 16 blocos), não distância garantida de aquisição. Nenhum efeito próprio no portador por esse caminho. A mecânica completa de movimento/busca da entidade não é atribuída ao bloco.
+
+**Recursos:** recipe nuclear_bomb IFI/UBU/IFI, B = tag de item c:storage_blocks/uranium, I = tag de ferro, F = fissile_core, U = uranium_rod. Compressão 9→1, descompressão 1→9; loot de bloco um roll com entrada própria. Pickaxe e needs_iron_tool incluem este bloco, não certificam ferramenta efetiva. Stack nominal 64 sem durabilidade explícita pela referência distribuída. Placement genérico não constitui efeito mágico próprio.
+
+**Sete eixos:** identidade = supplier/registry e classe colocada pinados; behavior = exposição por inventário e luz nativa em tag; parameters = q, mitigação, efeito 1800 amp0, luz4, força3.5 e revalidação acima; targeting = portador elegível e predicado de fonte de luz, não AOE; costs = receitas/loot e ausência de débito por exposição; integration = não confundir item/bloco, não alterar tag/proteção global ou duplicar status; validation = replays exatos acima e provas anteriores. Não atribuir alcance de busca, dano ofensivo, cast, owner ou cooldown próprio (N/A). A autoridade de colocação, seleção efetiva da IA, tags merged e aceite de efeitos pertencem à integração/QA. `STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / fail-closed / NOT_TESTED`.
