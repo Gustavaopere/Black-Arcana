@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 0/6.**
+**Fichas catalogadas (somente fichas detectadas): 6/6.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/6.**
+**Homologadas para perks (somente fichas detectadas): 6/6.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -20,18 +20,18 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Pale Thorn | [spells/pale-thorn.md](spells/pale-thorn.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Resin Spray | [spells/resin-spray.md](spells/resin-spray.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Slime Aspect | [spells/slime-aspect.md](spells/slime-aspect.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Sulfur Bomb | [spells/sulfur-bomb.md](spells/sulfur-bomb.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Sulfur Clouds | [spells/sulfur-clouds.md](spells/sulfur-clouds.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Sulfur Release | [spells/sulfur-release.md](spells/sulfur-release.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Pale Thorn | [spells/pale-thorn.md](spells/pale-thorn.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Resin Spray | [spells/resin-spray.md](spells/resin-spray.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Slime Aspect | [spells/slime-aspect.md](spells/slime-aspect.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sulfur Bomb | [spells/sulfur-bomb.md](spells/sulfur-bomb.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sulfur Clouds | [spells/sulfur-clouds.md](spells/sulfur-clouds.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sulfur Release | [spells/sulfur-release.md](spells/sulfur-release.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ⚠️ | Spells | 0/6 (0.0%) | 0 | [Abrir índice](spells/INDEX.md) |
+| ✅ | Spells | 6/6 (100.0%) | 6 | [Abrir índice](spells/INDEX.md) |
 
 ## Critério do ✅
 
