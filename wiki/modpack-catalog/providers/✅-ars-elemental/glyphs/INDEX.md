@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 13/40.**
+**Fichas catalogadas (somente fichas detectadas): 25/40.**
 
-**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 32.5%`
+**Barra das fichas catalogadas:** `████████████░░░░░░░░ 62.5%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 13/40.**
+**Homologadas para perks (somente fichas detectadas): 25/40.**
 
-**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 32.5%`
+**Barra dos contratos técnicos estáticos:** `████████████░░░░░░░░ 62.5%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -22,21 +22,21 @@
 |---|---|---|---|---|---|
 | ✅ | Aerial | [ficha/aerial.md](aerial.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Aquatic | [ficha/aquatic.md](aquatic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Arc Projectile | [ficha/arc-projectile.md](arc-projectile.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Bubble Shield | [ficha/bubble-shield.md](bubble-shield.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Arc Projectile | [ficha/arc-projectile.md](arc-projectile.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Bubble Shield | [ficha/bubble-shield.md](bubble-shield.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Carian Phalanx | [ficha/carian-phalanx.md](carian-phalanx.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Cauterize | [ficha/cauterize.md](cauterize.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Cavitate | [ficha/cavitate.md](cavitate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Charm | [ficha/charm.md](charm.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Conflagrate | [ficha/conflagrate.md](conflagrate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Conjure Terrain | [ficha/conjure-terrain.md](conjure-terrain.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Create Geyser | [ficha/create-geyser.md](create-geyser.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Discharge | [ficha/discharge.md](discharge.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Envenom | [ficha/envenom.md](envenom.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Cauterize | [ficha/cauterize.md](cauterize.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Cavitate | [ficha/cavitate.md](cavitate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Charm | [ficha/charm.md](charm.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Conflagrate | [ficha/conflagrate.md](conflagrate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Conjure Terrain | [ficha/conjure-terrain.md](conjure-terrain.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Create Geyser | [ficha/create-geyser.md](create-geyser.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Discharge | [ficha/discharge.md](discharge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Envenom | [ficha/envenom.md](envenom.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Fiery | [ficha/fiery.md](fiery.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Homing Projectile | [ficha/homing-projectile.md](homing-projectile.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Homing Projectile | [ficha/homing-projectile.md](homing-projectile.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Insect | [ficha/insect.md](insect.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Life Link | [ficha/life-link.md](life-link.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Life Link | [ficha/life-link.md](life-link.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Mist Cloud | [ficha/mist-cloud.md](mist-cloud.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Not Aerial | [ficha/not-aerial.md](not-aerial.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Not Aquatic | [ficha/not-aquatic.md](not-aquatic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

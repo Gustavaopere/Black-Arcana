@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 13/48.**
+**Fichas catalogadas (somente fichas detectadas): 25/48.**
 
-**Barra das fichas catalogadas:** `█████░░░░░░░░░░░░░░░ 27.1%`
+**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 52.1%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 13/48.**
+**Homologadas para perks (somente fichas detectadas): 25/48.**
 
-**Barra dos contratos técnicos estáticos:** `█████░░░░░░░░░░░░░░░ 27.1%`
+**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░ 52.1%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -22,21 +22,21 @@
 |---|---|---|---|---|---|
 | ✅ | Aerial | [glyphs/aerial.md](glyphs/aerial.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Aquatic | [glyphs/aquatic.md](glyphs/aquatic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Arc Projectile | [glyphs/arc-projectile.md](glyphs/arc-projectile.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Bubble Shield | [glyphs/bubble-shield.md](glyphs/bubble-shield.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Arc Projectile | [glyphs/arc-projectile.md](glyphs/arc-projectile.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Bubble Shield | [glyphs/bubble-shield.md](glyphs/bubble-shield.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Carian Phalanx | [glyphs/carian-phalanx.md](glyphs/carian-phalanx.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Cauterize | [glyphs/cauterize.md](glyphs/cauterize.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Cavitate | [glyphs/cavitate.md](glyphs/cavitate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Charm | [glyphs/charm.md](glyphs/charm.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Conflagrate | [glyphs/conflagrate.md](glyphs/conflagrate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Conjure Terrain | [glyphs/conjure-terrain.md](glyphs/conjure-terrain.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Create Geyser | [glyphs/create-geyser.md](glyphs/create-geyser.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Discharge | [glyphs/discharge.md](glyphs/discharge.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Envenom | [glyphs/envenom.md](glyphs/envenom.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Cauterize | [glyphs/cauterize.md](glyphs/cauterize.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Cavitate | [glyphs/cavitate.md](glyphs/cavitate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Charm | [glyphs/charm.md](glyphs/charm.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Conflagrate | [glyphs/conflagrate.md](glyphs/conflagrate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Conjure Terrain | [glyphs/conjure-terrain.md](glyphs/conjure-terrain.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Create Geyser | [glyphs/create-geyser.md](glyphs/create-geyser.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Discharge | [glyphs/discharge.md](glyphs/discharge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Envenom | [glyphs/envenom.md](glyphs/envenom.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Fiery | [glyphs/fiery.md](glyphs/fiery.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Homing Projectile | [glyphs/homing-projectile.md](glyphs/homing-projectile.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Homing Projectile | [glyphs/homing-projectile.md](glyphs/homing-projectile.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Insect | [glyphs/insect.md](glyphs/insect.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Life Link | [glyphs/life-link.md](glyphs/life-link.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Life Link | [glyphs/life-link.md](glyphs/life-link.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Mist Cloud | [glyphs/mist-cloud.md](glyphs/mist-cloud.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Not Aerial | [glyphs/not-aerial.md](glyphs/not-aerial.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Not Aquatic | [glyphs/not-aquatic.md](glyphs/not-aquatic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -73,7 +73,7 @@
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ⚠️ | Glyphs | 13/40 (32.5%) | 13 | [Abrir índice](glyphs/INDEX.md) |
+| ⚠️ | Glyphs | 25/40 (62.5%) | 25 | [Abrir índice](glyphs/INDEX.md) |
 | ⚠️ | Rituals | 0/8 (0.0%) | 0 | [Abrir índice](rituals/INDEX.md) |
 
 ## Critério do ✅
