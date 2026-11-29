@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 5/17.**
+**Fichas catalogadas (somente fichas detectadas): 7/17.**
 
-**Barra das fichas catalogadas:** `█████░░░░░░░░░░░░░░░ 29.4%`
+**Barra das fichas catalogadas:** `████████░░░░░░░░░░░░ 41.2%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 5/17.**
+**Homologadas para perks (somente fichas detectadas): 7/17.**
 
-**Barra dos contratos técnicos estáticos:** `█████░░░░░░░░░░░░░░░ 29.4%`
+**Barra dos contratos técnicos estáticos:** `████████░░░░░░░░░░░░ 41.2%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -20,14 +20,14 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Bone Heart Bone Barrier | [ficha/bone-heart-bone-barrier.md](bone-heart-bone-barrier.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Bone Heart Bone Barrier | [ficha/bone-heart-bone-barrier.md](bone-heart-bone-barrier.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Bonescaller Staff Controlled Summon | [ficha/bonescaller-staff-controlled-summon.md](bonescaller-staff-controlled-summon.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Charm Endurance | [ficha/charm-endurance.md](charm-endurance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Charm Fury | [ficha/charm-fury.md](charm-fury.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Charm Resistance | [ficha/charm-resistance.md](charm-resistance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Charm Stealth | [ficha/charm-stealth.md](charm-stealth.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Charm Strength | [ficha/charm-strength.md](charm-strength.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Dark Atrium Dark Ward | [ficha/dark-atrium-dark-ward.md](dark-atrium-dark-ward.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Dark Atrium Dark Ward | [ficha/dark-atrium-dark-ward.md](dark-atrium-dark-ward.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Dark Ritual Dagger Sacrifice | [ficha/dark-ritual-dagger-sacrifice.md](dark-ritual-dagger-sacrifice.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Ethereal Spirit Pumpkin Spirit | [ficha/ethereal-spirit-pumpkin-spirit.md](ethereal-spirit-pumpkin-spirit.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Fel Lamp Summon Felsteed | [ficha/fel-lamp-summon-felsteed.md](fel-lamp-summon-felsteed.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
