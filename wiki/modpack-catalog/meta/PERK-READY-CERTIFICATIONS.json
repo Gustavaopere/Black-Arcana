@@ -21467,6 +21467,512 @@
           "reason": "Comandos javap/jar/Get-FileHash reproduzem hashes, classes, callsites e offsets citados."
         }
       }
+    },
+    "✅-ars-technica/glyphs/apply.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.7.6",
+      "artifact_sha1": "adb2641d538375f6eff6a22f0196bb330ab0b171",
+      "artifact_sha256": "64b70f39f8c8ca38262c69e2b84a6494a8a11c8ef7e570d8136b1818d5d3159d",
+      "artifact_size_bytes": 3691171,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de glyph_apply no JAR fisico 2.7.6 (classe EffectApply); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/EXACT-BINARY-GLYPHS-2.7.6.md",
+          "reason": "ID ars_technica:glyph_apply e classe EffectApply provados no init estatico e em GlyphRegistry.registerGlyphs() do JAR SHA-exato 2.7.6."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/apply.md",
+          "reason": "onResolve despacha BlockHitResult para handleBlockApplication e delega o resto a AbstractItemResolveEffect; calcula AOE via SpellUtil.calcAOEBlocks e aplica ItemApplicationRecipe/DeployerApplicationRecipe."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/apply.md",
+          "reason": "Tier ONE, mana 80, escola Manipulation, augments AOE e Pierce; maxAmount 4*(1+round(aoeMultiplier)); shouldKeepHeldItem decide consumeItem."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/apply.md",
+          "reason": "Bloco: cada calcAOEBlocks; item: ItemEntity em AABB 2.0+aoe; Pierce aumenta o numero de blocos; resultado vira bloco via setBlock(...,3) ou ItemEntity."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/apply.md",
+          "reason": "Mana 80 e custos de Pierce/AOE sao defaults de bytecode; custo debitado efetivo, config e survival NAO VERIFICADOS; nenhum ID numerico inferido."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/apply.md",
+          "reason": "Produtor GlyphRegistry.registerGlyphs; consumidores SpellUtil.calcAOEBlocks, ItemApplicationRecipe, setBlock, ItemEntity e playSound; nenhum consumidor Black Arcana."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/EXACT-BINARY-GLYPHS-2.7.6.md",
+          "reason": "Segunda leitura critica de javap -p -s -c confirmou descritores e offsets do contrato vigente 2.7.6 de EffectApply no artefato SHA-exato."
+        }
+      }
+    },
+    "✅-ars-technica/glyphs/carve.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.7.6",
+      "artifact_sha1": "adb2641d538375f6eff6a22f0196bb330ab0b171",
+      "artifact_sha256": "64b70f39f8c8ca38262c69e2b84a6494a8a11c8ef7e570d8136b1818d5d3159d",
+      "artifact_size_bytes": 3691171,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de glyph_carve no JAR fisico 2.7.6 (classe EffectCarve); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/EXACT-BINARY-GLYPHS-2.7.6.md",
+          "reason": "ID ars_technica:glyph_carve e classe EffectCarve provados no init estatico e em GlyphRegistry.registerGlyphs() do JAR SHA-exato 2.7.6."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/carve.md",
+          "reason": "Herda onResolve com AABB 2.0+aoe e chama onResolveEntities; consulta getAllRecipesFor de STONECUTTING e do tipo de serra Create; reparte output em stacks."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/carve.md",
+          "reason": "Tier ONE, mana 10, escola Manipulation, augments Amplify/AOE/Dampen, limites Amplify=1 e Dampen=1; matching por contains slab/wall/stairs no descriptionId."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/carve.md",
+          "reason": "Itens da AABB agrupados por Item; amplifier negativo seleciona slab, positivo wall/stairs, zero stairs; Math.min limita a contagem antes de setCount."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/carve.md",
+          "reason": "Mana 10 e limites 1/1 sao declarados; custo efetivo, traducoes, datapacks e survival NAO VERIFICADOS; nenhum numero de loot inferido."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/carve.md",
+          "reason": "Produtor registerGlyphs; consumidores RecipeManager.getAllRecipesFor, ItemEntity e setCount; metodos auxiliares de slab/stair/wall nao sao chamados no recorte."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/EXACT-BINARY-GLYPHS-2.7.6.md",
+          "reason": "Segunda leitura critica de javap -p -s -c confirmou descritores e offsets do contrato vigente 2.7.6 de EffectCarve no artefato SHA-exato."
+        }
+      }
+    },
+    "✅-ars-technica/glyphs/fuse.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.7.6",
+      "artifact_sha1": "adb2641d538375f6eff6a22f0196bb330ab0b171",
+      "artifact_sha256": "64b70f39f8c8ca38262c69e2b84a6494a8a11c8ef7e570d8136b1818d5d3159d",
+      "artifact_size_bytes": 3691171,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de glyph_fuse no JAR fisico 2.7.6 (classe EffectFuse); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/EXACT-BINARY-GLYPHS-2.7.6.md",
+          "reason": "ID ars_technica:glyph_fuse e classe EffectFuse provados no init estatico e em GlyphRegistry.registerGlyphs() do JAR SHA-exato 2.7.6."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/fuse.md",
+          "reason": "onResolveEntity/onResolveBlock constroem ArcaneFusionEntity, fazem makeChildContext, setCanceled(true) e getNewResolver; modo depende de Superheat e do proximo efeito."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/fuse.md",
+          "reason": "Tier ONE, mana 75, escola Manipulation, augments AOE e Superheat; tooltips Mixing/Heated Mixing/Superheated Mixing e array SUBSEQUENT."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/fuse.md",
+          "reason": "Alvo entidade ou bloco; scan de efeitos seguintes decide o modo; o contexto pai e cancelado e o filho e passado ao resolver da entidade."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/fuse.md",
+          "reason": "Mana 75 e os tres modus sao declarados; chance de receita, saldo de itens e custo debitado efetivo NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/fuse.md",
+          "reason": "Produtor registerGlyphs; consumidores ArcaneFusionEntity, makeChildContext, setCanceled, getNewResolver e addFreshEntity; nenhum consumidor Black Arcana."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/EXACT-BINARY-GLYPHS-2.7.6.md",
+          "reason": "Segunda leitura critica de javap -p -s -c confirmou descritores e offsets do contrato vigente 2.7.6 de EffectFuse no artefato SHA-exato."
+        }
+      }
+    },
+    "✅-ars-technica/glyphs/insert.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.7.6",
+      "artifact_sha1": "adb2641d538375f6eff6a22f0196bb330ab0b171",
+      "artifact_sha256": "64b70f39f8c8ca38262c69e2b84a6494a8a11c8ef7e570d8136b1818d5d3159d",
+      "artifact_size_bytes": 3691171,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de glyph_insert no JAR fisico 2.7.6 (classe EffectInsert); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/EXACT-BINARY-GLYPHS-2.7.6.md",
+          "reason": "ID ars_technica:glyph_insert e classe EffectInsert provados no init estatico e em GlyphRegistry.registerGlyphs() do JAR SHA-exato 2.7.6."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/insert.md",
+          "reason": "AbstractItemResolveEffect reune itens em AABB 2.0+aoe; onResolveEntities usa StorageHelpers.getValidStorePos(itions) e ItemHandlerHelper.insertItemStacked."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/insert.md",
+          "reason": "Mana 15, escola Manipulation, augments AOE e Split; defaultTier ausente, herdado de AbstractSpellPart (ONE no host Ars 5.13.5 verificado)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/insert.md",
+          "reason": "Containers validos no cubo ao redor do impacto; sem Split insere em um alvo, com Split reparte total/validPositions e resto, reconciliando residual por setCount."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/insert.md",
+          "reason": "Mana 15 e a divisao por posicoes validas sao declaradas; custo efetivo, lista vazia do helper e survival NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/insert.md",
+          "reason": "Produtor registerGlyphs; consumidores StorageHelpers, ItemHandlerHelper.insertItemStacked e setCount; capacidades pertencem a NeoForge."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/EXACT-BINARY-GLYPHS-2.7.6.md",
+          "reason": "Segunda leitura critica de javap -p -s -c confirmou descritores e offsets do contrato vigente 2.7.6 de EffectInsert no artefato SHA-exato."
+        }
+      }
+    },
+    "✅-ars-technica/glyphs/obliterate.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.7.6",
+      "artifact_sha1": "adb2641d538375f6eff6a22f0196bb330ab0b171",
+      "artifact_sha256": "64b70f39f8c8ca38262c69e2b84a6494a8a11c8ef7e570d8136b1818d5d3159d",
+      "artifact_size_bytes": 3691171,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de glyph_obliterate no JAR fisico 2.7.6 (classe EffectObliterate); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/EXACT-BINARY-GLYPHS-2.7.6.md",
+          "reason": "ID ars_technica:glyph_obliterate e classe EffectObliterate provados no init estatico e em GlyphRegistry.registerGlyphs() do JAR SHA-exato 2.7.6."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/obliterate.md",
+          "reason": "onResolveEntity/onResolveBlock chamam o helper resolve, que faz makeChildContext, setCanceled(true), constroi ArcaneHammerEntity e aplica setYaw; Depot chama bindDepot."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/obliterate.md",
+          "reason": "Tier THREE, mana 100, escola Manipulation, augments Sensitive/Amplify/Fortune com limite Fortune=4; descricoes de augment no bytecode."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/obliterate.md",
+          "reason": "Alvo entidade ou bloco; Sensitive processa itens em vez de destruir, Amplify aumenta tamanho/dano e Fortune aumenta itens extras; Depot e vinculado."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/obliterate.md",
+          "reason": "Mana 100 e Fortune=4 sao declarados; formula de dano/loot, custo debitado e survival NAO VERIFICADOS; nenhum dano de lava atribuido nesta classe."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/obliterate.md",
+          "reason": "Produtor registerGlyphs; consumidores ArcaneHammerEntity, bindDepot, makeChildContext e setCanceled; nenhum consumidor Black Arcana."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/EXACT-BINARY-GLYPHS-2.7.6.md",
+          "reason": "Segunda leitura critica de javap -p -s -c confirmou descritores e offsets do contrato vigente 2.7.6 de EffectObliterate no artefato SHA-exato."
+        }
+      }
+    },
+    "✅-ars-technica/glyphs/pack.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.7.6",
+      "artifact_sha1": "adb2641d538375f6eff6a22f0196bb330ab0b171",
+      "artifact_sha256": "64b70f39f8c8ca38262c69e2b84a6494a8a11c8ef7e570d8136b1818d5d3159d",
+      "artifact_size_bytes": 3691171,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de glyph_pack no JAR fisico 2.7.6 (classe EffectPack); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/EXACT-BINARY-GLYPHS-2.7.6.md",
+          "reason": "ID ars_technica:glyph_pack e classe EffectPack provados no init estatico e em GlyphRegistry.registerGlyphs() do JAR SHA-exato 2.7.6."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/pack.md",
+          "reason": "Herda onResolve com AABB 2.0+aoe; onResolveEntities agrupa itens e exige RecipeType.CRAFTING para a grade cheia via getRecipeFor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/pack.md",
+          "reason": "Tier ONE, mana 10, escola Manipulation, augments Amplify/AOE/Dampen, limites 1/1; getPackGridSize usa clamp(amp+2,1,3)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/pack.md",
+          "reason": "Grid 1x1 (Dampen), 2x2 (base) ou 3x3 (Amplify); totalPacks=floor(sum/grid²); subtractItemsFromItemEntities remove totalPacks*grid² unidades."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/pack.md",
+          "reason": "Mana 10, limites e clamp sao declarados; validade de receitas, output efetivo e custo debitado NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/pack.md",
+          "reason": "Produtor registerGlyphs; consumidores RecipeManager.getRecipeFor(CRAFTING), CraftingHelpers.getItem e ItemHelpers.subtractItemsFromItemEntities."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/EXACT-BINARY-GLYPHS-2.7.6.md",
+          "reason": "Segunda leitura critica de javap -p -s -c confirmou descritores e offsets do contrato vigente 2.7.6 de EffectPack no artefato SHA-exato."
+        }
+      }
+    },
+    "✅-ars-technica/glyphs/polish.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.7.6",
+      "artifact_sha1": "adb2641d538375f6eff6a22f0196bb330ab0b171",
+      "artifact_sha256": "64b70f39f8c8ca38262c69e2b84a6494a8a11c8ef7e570d8136b1818d5d3159d",
+      "artifact_size_bytes": 3691171,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de glyph_polish no JAR fisico 2.7.6 (classe EffectPolish); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/EXACT-BINARY-GLYPHS-2.7.6.md",
+          "reason": "ID ars_technica:glyph_polish e classe EffectPolish provados no init estatico e em GlyphRegistry.registerGlyphs() do JAR SHA-exato 2.7.6."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/polish.md",
+          "reason": "Hit em DepotBlock cria ArcanePolishEntity vinculada; caso contrario filtra itens com SandPaperPolishingRecipe.getMatchingRecipes e cria entidade no item valido."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/polish.md",
+          "reason": "Tier TWO, mana 120, escola Manipulation, apenas AOE; maxAmount=round(4*(1+round(aoe)))*(focus?2:1); DEFAULT_SPEED=2.0f com fator 2.5f."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/polish.md",
+          "reason": "Depot ou ItemEntity na AABB 2.0+aoe; SpellResolverHelpers.hasTransmutationFocus multiplica throughput e velocidade; centro com constante 0.5d."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/polish.md",
+          "reason": "Mana 120, DEFAULT_SPEED 2.0f e fator 2.5f sao literais; foco efetivo, custo debitado e survival NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/polish.md",
+          "reason": "Produtor registerGlyphs; consumidores ArcanePolishEntity, SandPaperPolishingRecipe, hasTransmutationFocus e addFreshEntity; nenhum consumidor Black Arcana."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/EXACT-BINARY-GLYPHS-2.7.6.md",
+          "reason": "Segunda leitura critica de javap -p -s -c confirmou descritores e offsets do contrato vigente 2.7.6 de EffectPolish no artefato SHA-exato."
+        }
+      }
+    },
+    "✅-ars-technica/glyphs/press.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.7.6",
+      "artifact_sha1": "adb2641d538375f6eff6a22f0196bb330ab0b171",
+      "artifact_sha256": "64b70f39f8c8ca38262c69e2b84a6494a8a11c8ef7e570d8136b1818d5d3159d",
+      "artifact_size_bytes": 3691171,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de glyph_press no JAR fisico 2.7.6 (classe EffectPress); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/EXACT-BINARY-GLYPHS-2.7.6.md",
+          "reason": "ID ars_technica:glyph_press e classe EffectPress provados no init estatico e em GlyphRegistry.registerGlyphs() do JAR SHA-exato 2.7.6."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/press.md",
+          "reason": "Depot cria ArcanePressEntity; em itens Sensitive tem prioridade com ArcanePackEntity, Extract agrega fluidos e cria ArcaneCompactEntity, default cria ArcanePressEntity."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/press.md",
+          "reason": "Tier TWO, mana 100, escola Manipulation, augments AOE/Extract/Sensitive/Superheat; raio de fluidos 8, speed 4.0f*(focus?2.5f:1) e heat SUPERHEATED/HEATED/NONE."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/press.md",
+          "reason": "getSuppliedHeatForCompact verifica hasBuff(AugmentSuperheat) e proximo EffectSmelt; pickupFluidsAround usa 8; findCompactingMatch consome o HeatCondition."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/press.md",
+          "reason": "Mana 100, raio 8 e heat sao declarados; saldo de fluidos/itens, foco efetivo e custo debitado NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/press.md",
+          "reason": "Produtor registerGlyphs; consumidores ArcanePressEntity, ArcanePackEntity, ArcaneCompactEntity, ArcaneFusionFluids e RecipeHelpers.findCompactingMatch."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/EXACT-BINARY-GLYPHS-2.7.6.md",
+          "reason": "Segunda leitura critica de javap -p -s -c confirmou descritores e offsets do contrato vigente 2.7.6 de EffectPress no artefato SHA-exato."
+        }
+      }
+    },
+    "✅-ars-technica/glyphs/superheat.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.7.6",
+      "artifact_sha1": "adb2641d538375f6eff6a22f0196bb330ab0b171",
+      "artifact_sha256": "64b70f39f8c8ca38262c69e2b84a6494a8a11c8ef7e570d8136b1818d5d3159d",
+      "artifact_size_bytes": 3691171,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de glyph_superheat no JAR fisico 2.7.6 (classe AugmentSuperheat); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/EXACT-BINARY-GLYPHS-2.7.6.md",
+          "reason": "ID ars_technica:glyph_superheat e classe AugmentSuperheat provados no init estatico e em GlyphRegistry.registerGlyphs() do JAR SHA-exato 2.7.6."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/superheat.md",
+          "reason": "Augment sem onResolve proprio: atua como modificador de gramatica; consumidores no mesmo JAR sao EffectFuse (modo super) e EffectPress (HeatCondition.SUPERHEATED)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/superheat.md",
+          "reason": "Tier THREE, mana 150 (sipush), escola ELEMENTAL_FIRE, getCompatibleAugments vazio e nenhum limite declarado; descricao cita combinacao com Fuse."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/superheat.md",
+          "reason": "Presenca em SpellStats.getAugments/hasBuff; nao seleciona alvo nem cria entidade; efeito depende do efeito consumidor seguinte."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/superheat.md",
+          "reason": "Mana 150 e escola Fire sao declarados; custo debitado efetivo e config instalada NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/superheat.md",
+          "reason": "Produtor registerGlyphs; consumidores EffectFuse.getSpellContextAdditionalTooltip e EffectPress.getSuppliedHeatForCompact; nenhum consumidor Black Arcana."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/EXACT-BINARY-GLYPHS-2.7.6.md",
+          "reason": "Segunda leitura critica de javap -p -s -c confirmou descritores e offsets do contrato vigente 2.7.6 de AugmentSuperheat no artefato SHA-exato."
+        }
+      }
+    },
+    "✅-ars-technica/glyphs/telefeast.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.7.6",
+      "artifact_sha1": "adb2641d538375f6eff6a22f0196bb330ab0b171",
+      "artifact_sha256": "64b70f39f8c8ca38262c69e2b84a6494a8a11c8ef7e570d8136b1818d5d3159d",
+      "artifact_size_bytes": 3691171,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de glyph_telefeast no JAR fisico 2.7.6 (classe EffectTelefeast); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/EXACT-BINARY-GLYPHS-2.7.6.md",
+          "reason": "ID ars_technica:glyph_telefeast e classe EffectTelefeast provados no init estatico e em GlyphRegistry.registerGlyphs() do JAR SHA-exato 2.7.6."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/telefeast.md",
+          "reason": "onResolveBlock exige BlockEntity e le FluidHandler.BLOCK antes de ItemHandler.BLOCK; Pierce encaminha consumivel via forwardItem/ItemProjectileEntity."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/telefeast.md",
+          "reason": "Tier TWO, mana 10, escola Manipulation, augments Sensitive e Pierce via Set.of; drain(250) e hurt com dano 50.0f no ramo de lava."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/telefeast.md",
+          "reason": "Bloco com capacidade de fluido ou item; Sensitive permite itens nao food/drink; Pierce usa getBuffCount(Pierce)>0; restante via getCraftingRemainingItem."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/telefeast.md",
+          "reason": "Mana 10, drain 250 e dano 50.0f sao literais; dano final, effects de potion e custo debitado NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/telefeast.md",
+          "reason": "Produtor registerGlyphs; consumidores FluidHandler/ItemHandler, DamageTypes.LAVA, ConsumptionHelper, PotionProviderRegistry e ItemProjectileEntity."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/EXACT-BINARY-GLYPHS-2.7.6.md",
+          "reason": "Segunda leitura critica de javap -p -s -c confirmou descritores e offsets do contrato vigente 2.7.6 de EffectTelefeast no artefato SHA-exato."
+        }
+      }
+    },
+    "✅-ars-technica/glyphs/whirl.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.7.6",
+      "artifact_sha1": "adb2641d538375f6eff6a22f0196bb330ab0b171",
+      "artifact_sha256": "64b70f39f8c8ca38262c69e2b84a6494a8a11c8ef7e570d8136b1818d5d3159d",
+      "artifact_size_bytes": 3691171,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de glyph_whirl no JAR fisico 2.7.6 (classe EffectWhirl); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/EXACT-BINARY-GLYPHS-2.7.6.md",
+          "reason": "ID ars_technica:glyph_whirl e classe EffectWhirl provados no init estatico e em GlyphRegistry.registerGlyphs() do JAR SHA-exato 2.7.6."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/whirl.md",
+          "reason": "Branches Block/Entity criam ArcaneWhirlEntity com raio 1.5+0.33*aoe e duracao 360+round(40*durationMult); Depot recebe bindDepot."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/whirl.md",
+          "reason": "Tier TWO, mana 40, escolas Manipulation e ELEMENTAL_AIR, augments AOE e ExtendTime; tooltip mapeia Conjure Water/Flare/Smelt/Hex."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/whirl.md",
+          "reason": "Area persistente centrada no impacto ou caster; AOE aumenta raio, ExtendTime aumenta duracao; constantes 0.5d e -1.0d distribuem pontos."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/whirl.md",
+          "reason": "Mana 40, raio e duracao sao declarados; custo de performance, custo debitado e survival NAO VERIFICADOS."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/glyphs/whirl.md",
+          "reason": "Produtor registerGlyphs; consumidores ArcaneWhirlEntity, SUBSEQUENT e bindDepot; nenhum consumidor Black Arcana."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-technica/EXACT-BINARY-GLYPHS-2.7.6.md",
+          "reason": "Segunda leitura critica de javap -p -s -c confirmou descritores e offsets do contrato vigente 2.7.6 de EffectWhirl no artefato SHA-exato."
+        }
+      }
     }
   },
   "providers": {},
