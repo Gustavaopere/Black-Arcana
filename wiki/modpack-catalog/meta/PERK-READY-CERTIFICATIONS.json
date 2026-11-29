@@ -16473,6 +16473,186 @@
           "reason": "Exact native report and 21.1.248 engine reference with verified 21.1.250 byte parity; sealed run 45643306586/job 139307458721 two identical 346498-byte reports SHA 71b02a8b441053971148bc7168f40976784a4a93940186e83d27c4a666bbce86; CI of candidate pending."
         }
       }
+    },
+    "✅-alexs-caves-continued/items/block-of-uranium.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c32e9f2e95bffae0e7c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Native carried radioactive item and placed luminous storage block; light-source tag participation, not independent magic or a full Gloomoth AI contract.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/block-of-uranium.md",
+          "reason": "Exact ACBlockRegistry selector4 and supplier UraniumFullBlock, RadioactiveBlockItem, resources and publisher pins."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/block-of-uranium.md",
+          "reason": "Carried eligible LivingEntity passive irradiation; placed block animateTick sound/particles, no native contact status. GloomothFindLightGoal.isValidTarget checks tag, positive emission, ServerLevel and mothball lookup; GloomothEntity.tick revalidates cached light."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/block-of-uranium.md",
+          "reason": "Rate count×0.001F×(1−Hazmat count/4F), 1800 ticks amp0, stack nominal64, light4, strength3.5F. Cached position distance squared <256 required at revalidation; not search radius."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/block-of-uranium.md",
+          "reason": "Carrier only for irradiation; placed block accepted by light predicate under conditions; mothball lookup argument10 is not light acquisition range; no offensive AOE or projectile."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/block-of-uranium.md",
+          "reason": "Nine uranium to block, reverse yields nine; recipe Nuclear Bomb uses item storage tag. No native exposure debit; placed loot and mining tags declarative."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/block-of-uranium.md",
+          "reason": "No ambient radiation or duplicate status, global tag/protection mutation, owner or Mastery receipt. Generic placement and effective tags/QA outside scoped native effect; NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/block-of-uranium.md",
+          "reason": "Run 46220971645/job 141215355836 success, original report SHA 9708b284726f23dded9e4ad5268296f5ae437bd7aa115ea1bf62e7bc0abdd7a2 (227057 bytes) unchanged and native food seal verified; two matching support replays SHA 0bdc6f320e938f493064c6f1fa9012f1678fd8a1df2ef2530c565809d8613b5b (343612 bytes). Final candidate CI required."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/items/licowitch-radiant-essence.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c32e9f2e95bffae0e7c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Witch-mode requested offering and native NPC-produced stack; not ordinary Radiant Essence, player spell or a new root.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/licowitch-radiant-essence.md",
+          "reason": "Exact distinct registry field and factory $182, RadiantEssenceItem constructor/tooltip, publisher pins and zero exact data/ occurrences in prior censo."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/licowitch-radiant-essence.md",
+          "reason": "LicowitchUseCrucibleGoal.tick sets witch mode duration10, rerolls wanted item on transition, copies requested stack into hand then creates tossed ItemEntity at swing tick4; server Crucible accepts matching identity and consumes offering."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/licowitch-radiant-essence.md",
+          "reason": "Fill cap6, scan every fifth server BE tick, witch refresh10, NPC toss cooldown50; copied wanted stack, toss vector normalized×0.12999999523162842 plus Y0.4000000059604645; no independent damage, mana, AOE or cooldown of item."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/licowitch-radiant-essence.md",
+          "reason": "NPC goal selected Crucible and LOS condition; normal conversion suppressed in witch mode; dropped-item scan or non-sneaking matching manual offer, not player cast."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/licowitch-radiant-essence.md",
+          "reason": "NPC creates copy of wantStack, requests setNeverPickUp and spawn, no inventory debit shown for this production; manual noncreative shrink1 or dropped consumption; no declared acquisition recipe/loot for this variant."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/licowitch-radiant-essence.md",
+          "reason": "Crucible owns want/display/fill and witch duration; expiry resets state. No guaranteed spawn, pickup, ownership, world-write, hook or Mastery."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/licowitch-radiant-essence.md",
+          "reason": "Run 46220971645/job 141215355836 success, original report SHA 9708b284726f23dded9e4ad5268296f5ae437bd7aa115ea1bf62e7bc0abdd7a2 (227057 bytes) unchanged and native food seal verified; two matching support replays SHA 0bdc6f320e938f493064c6f1fa9012f1678fd8a1df2ef2530c565809d8613b5b (343612 bytes). Final candidate CI required."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/items/radiant-essence.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c32e9f2e95bffae0e7c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Ordinary resource ingredient and tagged loot/stealable item; no independent cast or combat effect.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/radiant-essence.md",
+          "reason": "Exact registry factory $181, distinct from Licowitch variant; two native methods, rainbow rarity and exact declarative resources."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/radiant-essence.md",
+          "reason": "Four recipes, three loot tables, inventory advancement; GingerbreadManStealGoal finds eligible handler slots by tag and requests takeOne, dropped-target predicate and barrel storage use tag."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/radiant-essence.md",
+          "reason": "Biome Treat consumes2; Confection Oven, Conversion Crucible and Sundrop consume1 each; tower rolls3–8 weight3, secret rolls12–14 weight36 count1–3; Licowitch pool roll1 count0–1; barrel checks nine distinct tagged item identities before requesting armor."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/radiant-essence.md",
+          "reason": "Inventory slots of eligible entity via handler, tag-matching stacks and GingerbreadManEntity.canTargetItem; oven-spawn/limb branches; no cast radius, projectile or player owner."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/radiant-essence.md",
+          "reason": "Declarative recipes/loot and ACItemAccess.takeOne request, barrel addItem and shrink1 per eligible slot in conversion branch; no item-owned mana, cooldown or durability; acceptance unverified."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/radiant-essence.md",
+          "reason": "Separate crafting, acquisition, stealing and barrel mechanics. Tag membership not a receipt or authorization; no ordinary essence ritual sacrifice, no duplicate inventory/armor or XP/Mastery."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/radiant-essence.md",
+          "reason": "Run 46220971645/job 141215355836 success, original report SHA 9708b284726f23dded9e4ad5268296f5ae437bd7aa115ea1bf62e7bc0abdd7a2 (227057 bytes) unchanged and native food seal verified; two matching support replays SHA 0bdc6f320e938f493064c6f1fa9012f1678fd8a1df2ef2530c565809d8613b5b (343612 bytes). Final candidate CI required."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/items/radrock-uranium-ore.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c32e9f2e95bffae0e7c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Native radioactive carried ore and placed mining/worldgen resource; no independent magic root.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/radrock-uranium-ore.md",
+          "reason": "Exact ACBlockRegistry selector4 and RadrockUraniumOreBlock factory, class and publisher pins; separate block/item contexts."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/radrock-uranium-ore.md",
+          "reason": "Carried passive irradiation; placed block sound, no native contact status; getExpDrop tests ACCompat.enchantLevel(SILK_TOUCH); declarative loot alternative and furnace/worldgen."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/radrock-uranium-ore.md",
+          "reason": "Rate count×0.001F×(1−Hazmat count/4F), status1800 amp0, strength5F/resistance11F, stack64 nominal; XP0/1 when Silk Touch level0 else0; blasting100/smelting200 ticks, recipe XP1; feature size17 count30."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/radrock-uranium-ore.md",
+          "reason": "Eligible carrier only, mined block/tool and feature matching radrock; no offensive AOE, projectile, caster or ambient irradiation."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/radrock-uranium-ore.md",
+          "reason": "Silk Touch >=1 loot alternative ore, otherwise uranium with fortune ore_drops and explosion_decay; correct-tool and pickaxe/needs_iron_tool tags. No native radiation debit; furnace recipe separate."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/radrock-uranium-ore.md",
+          "reason": "No duplicate status, drop or XP/Mastery; engine generic mining/placement, effective tags/config and physical outcome separate. No mutating hook."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/radrock-uranium-ore.md",
+          "reason": "Run 46220971645/job 141215355836 success, original report SHA 9708b284726f23dded9e4ad5268296f5ae437bd7aa115ea1bf62e7bc0abdd7a2 (227057 bytes) unchanged and native food seal verified; two matching support replays SHA 0bdc6f320e938f493064c6f1fa9012f1678fd8a1df2ef2530c565809d8613b5b (343612 bytes). Final candidate CI required."
+        }
+      }
     }
   },
   "providers": {},

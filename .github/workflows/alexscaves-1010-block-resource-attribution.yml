@@ -41,6 +41,8 @@ jobs:
           python3 docs/qa/alexscaves_1010_block_resource_attribution_probe.py --jar build/block-resource/publisher.jar --javap "$JAVA_HOME/bin/javap" --output build/block-resource/replay.json --support-output build/block-resource/support-replay.json
           cmp build/block-resource/report.json build/block-resource/replay.json
           cmp build/block-resource/support.json build/block-resource/support-replay.json
+          test "$(wc -c < build/block-resource/support.json)" -eq 343612
+          echo '0bdc6f320e938f493064c6f1fa9012f1678fd8a1df2ef2530c565809d8613b5b  build/block-resource/support.json' | sha256sum -c -
       - name: Replay native food reference and verify individual certificate seal
         run: |
           python3 -m py_compile docs/qa/alexscaves_1010_block_resource_attribution_seal.py

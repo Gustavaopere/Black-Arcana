@@ -1,6 +1,6 @@
 # Radrock Uranium Ore
 
-**Estado:** ⚠️ PARCIAL / STATIC_DISCOVERY_ONLY. `static_contract=NOT_CERTIFIED; mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED; NO_MUTATION`. Item de bloco; sem nova raiz semântica certificada.
+**Contrato estático:** ✅ `CERTIFIED_STATIC_7_AXES / STATIC_TECHNICAL_CATALOG_ONLY` (candidato à CI e merge). `mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED; perk_certification=NOT_CERTIFIED; NO_MUTATION`. Sem nova raiz semântica; estados de descoberta anteriores são históricos.
 
 ## Identidade e evidência
 
@@ -60,3 +60,11 @@ Os recursos acima foram relidos no log SHA-exato da prova suplementar (job 13981
 | `data/minecraft/tags/block/needs_iron_tool.json` | `["values",0]` · DIRECT_ID_REGISTRY_CONTEXT_REQUIRED | `5fc249e25f5b3b98b6783ba19be2fba34cc6eee1f1b7829156e41054c22dd8cf` |
 
 **Estado:** NOT_CERTIFIED / NO_MUTATION / NOT_TESTED; as lacunas indicadas acima não foram promovidas.
+
+## Fechamento estático delimitado — 29/11/2026
+
+[Run 46220971645/job 141215355836](https://github.com/Gustavaopere/Black-Arcana/actions/runs/46220971645/job/141215355836), HEAD `6e0307382dd26e9785b40850833719aea8f2787b`, success: dois replays idênticos de 343.612 bytes SHA-256 `0bdc6f320e938f493064c6f1fa9012f1678fd8a1df2ef2530c565809d8613b5b`; relatório original 227.057 bytes com digest preservado, selo de recursos/Fieldrefs anterior validado. [Dossiê e reprodução](../EXACT-BLOCK-RESOURCE-ATTRIBUTION-1.0.10.md). Modlist sibling `b05e2536461bc0a9c526dc47a38e3b9af62d941c`, #001 21.1.250, #019 1.0.10. Sem dump instalado novo. Os checkpoints NOT_CERTIFIED acima são históricos.
+
+**Mineração e geração:** os JSONs foram decodificados no replay complementar; loot alternatives com match_tool Silk Touch min1 → entrada ore, senão uranium com apply_bonus fortune/ore_drops e explosion_decay. Sem quantidade extra fixa declarada no ramo fortune. getExpDrop local (Code hash acima) é caminho separado: nível Silk Touch exatamente zero → nextInt(2), caso contrário zero. A exigência de ferramenta correta vem do construtor e pickaxe/needs_iron_tool dos recursos; não presumir efetivação ou XP concedida. Blasting 100 e smelting 200 ticks, XP declarada1, saída uranium. Feature minecraft:ore size17, substitui radrock, descarte por exposição ao ar0; placement count30, in_square, altura uniform acima do bottom0 a absoluto256, biome filter. Toxic Caves features[6][30] referencia a feature; não equiparar tentativas a quantidade de minério. Não existe callback próprio de contato/dano no owner colocado; exposição por inventário é separada. Generic BlockItem placement/mining, loot engine, tags merged e runtime não são novas habilidades do provider.
+
+**Sete eixos:** identidade = registry/factory e bloco pinados; behavior = exposição por inventário e mineração, sem aura ambiente; parameters = rate/mitigação/1800 amp0, stack nominal64, força5/resistência11, XP0/1, fornalhas e worldgen acima; targeting = portador e bloco/ferramenta, sem AOE; costs = loot/receita/XP declarativos, sem débito por exposição; integration = não duplicar tick/status/drop/XP/Mastery nem alterar Hazmat/tag global; validation = dois replays novos, selo e provas anteriores. Não homologar placement transformado, hooks, aceite físico ou configuração efetiva; nenhuma raiz nova. `STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / fail-closed / NOT_TESTED`.

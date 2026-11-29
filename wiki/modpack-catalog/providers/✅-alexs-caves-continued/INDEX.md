@@ -4,17 +4,17 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 163/184.**
+**Fichas catalogadas (somente fichas detectadas): 167/184.**
 
-**Barra das fichas catalogadas:** `█████████████████░░░ 88.6%`
+**Barra das fichas catalogadas:** `██████████████████░░ 90.8%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
 **Fila alfabética:** 🟡 próximo provider a concluir. Não presumir 100% a partir de inventário agregado.
 
-**Homologadas para perks (somente fichas detectadas): 163/184.**
+**Homologadas para perks (somente fichas detectadas): 167/184.**
 
-**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 88.6%`
+**Barra dos contratos técnicos estáticos:** `██████████████████░░ 90.8%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -113,7 +113,7 @@
 | ✅ | Shot Gum | [equipment/shot-gum.md](equipment/shot-gum.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Alex Meal | [items/alex-meal.md](items/alex-meal.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Biome Treat | [items/biome-treat.md](items/biome-treat.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Block Of Uranium | [items/block-of-uranium.md](items/block-of-uranium.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Block Of Uranium | [items/block-of-uranium.md](items/block-of-uranium.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Burrowing Arrow | [items/burrowing-arrow.md](items/burrowing-arrow.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Candy Cane Hook | [items/candy-cane-hook.md](items/candy-cane-hook.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cave Book | [items/cave-book.md](items/cave-book.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -150,7 +150,7 @@
 | ✅ | Ink Bomb | [items/ink-bomb.md](items/ink-bomb.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Jelly Bean | [items/jelly-bean.md](items/jelly-bean.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Lanternfish Bucket | [items/lanternfish-bucket.md](items/lanternfish-bucket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Licowitch Radiant Essence | [items/licowitch-radiant-essence.md](items/licowitch-radiant-essence.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Licowitch Radiant Essence | [items/licowitch-radiant-essence.md](items/licowitch-radiant-essence.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Marine Snow | [items/marine-snow.md](items/marine-snow.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Moth Dust | [items/moth-dust.md](items/moth-dust.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Pewen Boat | [items/pewen-boat.md](items/pewen-boat.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -163,8 +163,8 @@
 | ✅ | Purple Soda Bottle | [items/purple-soda-bottle.md](items/purple-soda-bottle.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Quarry Smasher | [items/quarry-smasher.md](items/quarry-smasher.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Radgill Bucket | [items/radgill-bucket.md](items/radgill-bucket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Radiant Essence | [items/radiant-essence.md](items/radiant-essence.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Radrock Uranium Ore | [items/radrock-uranium-ore.md](items/radrock-uranium-ore.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Radiant Essence | [items/radiant-essence.md](items/radiant-essence.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Radrock Uranium Ore | [items/radrock-uranium-ore.md](items/radrock-uranium-ore.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rainbounce Boots | [items/rainbounce-boots.md](items/rainbounce-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Remote Detonator | [items/remote-detonator.md](items/remote-detonator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Resistor Shield | [items/resistor-shield.md](items/resistor-shield.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -218,7 +218,7 @@
 | ✅ | Effects | 8/8 (100.0%) | 8 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Enchantments | 51/51 (100.0%) | 51 | [Abrir índice](enchantments/INDEX.md) |
 | ✅ | Equipment | 9/9 (100.0%) | 9 | [Abrir índice](equipment/INDEX.md) |
-| ⚠️ | Items | 60/81 (74.1%) | 60 | [Abrir índice](items/INDEX.md) |
+| ⚠️ | Items | 64/81 (79.0%) | 64 | [Abrir índice](items/INDEX.md) |
 | ✅ | Systems | 16/16 (100.0%) | 16 | [Abrir índice](systems/INDEX.md) |
 
 ## Critério do ✅
