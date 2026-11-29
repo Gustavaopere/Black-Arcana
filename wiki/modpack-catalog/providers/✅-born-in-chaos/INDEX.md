@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 11/17.**
+**Fichas catalogadas (somente fichas detectadas): 14/17.**
 
-**Barra das fichas catalogadas:** `████████████░░░░░░░░ 64.7%`
+**Barra das fichas catalogadas:** `████████████████░░░░ 82.4%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 11/17.**
+**Homologadas para perks (somente fichas detectadas): 14/17.**
 
-**Barra dos contratos técnicos estáticos:** `████████████░░░░░░░░ 64.7%`
+**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 82.4%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -31,18 +31,18 @@
 | ⚠️ | Dark Ritual Dagger Sacrifice | [actions/dark-ritual-dagger-sacrifice.md](actions/dark-ritual-dagger-sacrifice.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ethereal Spirit Pumpkin Spirit | [actions/ethereal-spirit-pumpkin-spirit.md](actions/ethereal-spirit-pumpkin-spirit.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Fel Lamp Summon Felsteed | [actions/fel-lamp-summon-felsteed.md](actions/fel-lamp-summon-felsteed.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Icy Splash | [actions/icy-splash.md](actions/icy-splash.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Icy Splash | [actions/icy-splash.md](actions/icy-splash.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Lord Pumpkinheads Lamp Summon | [actions/lord-pumpkinheads-lamp-summon.md](actions/lord-pumpkinheads-lamp-summon.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Pumpkin Staff Arcane Shot | [actions/pumpkin-staff-arcane-shot.md](actions/pumpkin-staff-arcane-shot.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Staff Magic Arrows | [actions/staff-magic-arrows.md](actions/staff-magic-arrows.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Stormcallers Horn Snow Storm | [actions/stormcallers-horn-snow-storm.md](actions/stormcallers-horn-snow-storm.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Staff Magic Arrows | [actions/staff-magic-arrows.md](actions/staff-magic-arrows.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Stormcallers Horn Snow Storm | [actions/stormcallers-horn-snow-storm.md](actions/stormcallers-horn-snow-storm.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Transmuting Elixir | [actions/transmuting-elixir.md](actions/transmuting-elixir.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ⚠️ | Actions | 11/17 (64.7%) | 11 | [Abrir índice](actions/INDEX.md) |
+| ⚠️ | Actions | 14/17 (82.4%) | 14 | [Abrir índice](actions/INDEX.md) |
 
 ## Critério do ✅
 

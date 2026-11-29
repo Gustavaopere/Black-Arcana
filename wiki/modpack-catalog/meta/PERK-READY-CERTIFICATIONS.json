@@ -24825,6 +24825,144 @@
           "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou classes, procedimentos e operandos."
         }
       }
+    },
+    "✅-born-in-chaos/actions/staff-magic-arrows.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.7.6",
+      "artifact_sha1": "73704f38ac368c03716f9cc8f537470d3b352fa2",
+      "artifact_sha256": "a0271a24db8622434d9573c5e789d451a05c9211173885049284e1911e2499c7",
+      "artifact_size_bytes": 11842184,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de born_in_chaos_v1:staff_of_magic_arrows no JAR fisico 1.7.6; nao homologa mutacao, config/loot efetivo, dano aceito em servidor, fisica de projetil, QA fisico, universo integral do provider nem implementacao na main. Projetil, particulas e cooldown pertencem a mesma raiz. Nenhum MAGIC_DEPLETION aparece no procedimento auditado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-BYTECODE-INVOCATION-UTILITY-CONTRACTS.md",
+          "reason": "ID born_in_chaos_v1:staff_of_magic_arrows, classe StaffOfMagicArrowsAItem, procedimento StaffofMagicArrowsPriIspolzovaniiStrielkovoghoPriedmietaProcedure e consumidores provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/staff-magic-arrows.md",
+          "reason": "Cadeia causal use/finishUsing/releaseUsing/hurtEnemy->execute(), gates, custo, efeito primario e consumidores documentada, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-BYTECODE-INVOCATION-UTILITY-CONTRACTS.md",
+          "reason": "Operandos literais de dano 3.0f/1.8f, knockback 1, piercing 5, velocidade 5.0, cooldowns 25/40, SPIRITUAL_DUST 1, particulas e som lidos do bytecode."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/staff-magic-arrows.md",
+          "reason": "Gate de inventario e conjunto completo Nightmare (HEAD/LEGS/CHEST/FEET) documentados no dossie."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/staff-magic-arrows.md",
+          "reason": "durability 150, clearOrCountMatchingItems 1 fora de creative e hurtAndBreak(1) declarados; debito efetivo depende do runtime do provider."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/staff-magic-arrows.md",
+          "reason": "Item, SPIRITUAL_DUST, projétil, MAGICHIT/MAGICTRAIL, geckoAnim, Nightmare set, som e particulas pertencem a mesma raiz Born in Chaos; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-ARTIFACT-ACTION-AUDIT.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants e de descompilacao de apoio no artefato SHA-exato confirmou classes, procedimentos e operandos."
+        }
+      }
+    },
+    "✅-born-in-chaos/actions/stormcallers-horn-snow-storm.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.7.6",
+      "artifact_sha1": "73704f38ac368c03716f9cc8f537470d3b352fa2",
+      "artifact_sha256": "a0271a24db8622434d9573c5e789d451a05c9211173885049284e1911e2499c7",
+      "artifact_size_bytes": 11842184,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de born_in_chaos_v1:stormcallers_horn no JAR fisico 1.7.6; nao homologa mutacao, config/loot efetivo, efeito aceito em servidor, QA fisico, universo integral do provider nem implementacao na main. SNOW_STORM, animacao rage e per-tick pertencem a mesma raiz. Nenhum MAGIC_DEPLETION aparece nos procedimentos auditados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-BYTECODE-INVOCATION-UTILITY-CONTRACTS.md",
+          "reason": "ID born_in_chaos_v1:stormcallers_horn, classe StormcallersHornItem, procedimentos de clique/conclusao e SnowStormMobEffect provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/stormcallers-horn-snow-storm.md",
+          "reason": "Cadeia causal use/finishUsing/releaseUsing/hurtEnemy->execute(), gates, custo, efeito primario e consumidores documentada, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-BYTECODE-INVOCATION-UTILITY-CONTRACTS.md",
+          "reason": "Operandos literais de duracao de uso 60, cooldowns 1000/1500, SNOW_STORM 900/800 amp 0, relogio freezing 40, AOE 3.75, dano FREEZE 1.0-4.0 e congelamento de bloco lidos do bytecode."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/stormcallers-horn-snow-storm.md",
+          "reason": "Gate de ausencia de SNOW_STORM, conjunto completo Nightmare (HEAD/CHEST/LEGS/FEET) e filtros de entidades da AOE documentados no dossie."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/stormcallers-horn-snow-storm.md",
+          "reason": "durability 150, hurtAndBreak(1) nos dois ramos e cooldowns declarados; debito efetivo depende do runtime do provider."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/stormcallers-horn-snow-storm.md",
+          "reason": "Item, chifre, SNOW_STORM, Krampus rage, efeitos, sons, particulas e bloco FROSTED_ICE pertencem a mesma raiz Born in Chaos; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-ARTIFACT-ACTION-AUDIT.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants e de descompilacao de apoio no artefato SHA-exato confirmou classes, procedimentos e operandos."
+        }
+      }
+    },
+    "✅-born-in-chaos/actions/icy-splash.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.7.6",
+      "artifact_sha1": "73704f38ac368c03716f9cc8f537470d3b352fa2",
+      "artifact_sha256": "a0271a24db8622434d9573c5e789d451a05c9211173885049284e1911e2499c7",
+      "artifact_size_bytes": 11842184,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico da raiz compartilhada born_in_chaos_v1:frostbitten_blade + born_in_chaos_v1:icy_sweetness no JAR fisico 1.7.6; nao homologa mutacao, config/loot efetivo, dano/efeito aceito em servidor, QA fisico, universo integral do provider nem implementacao na main. Ambos os owners chamam os mesmos procedimentos; um root, nao duas identidades.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-BYTECODE-INVOCATION-UTILITY-CONTRACTS.md",
+          "reason": "ID compartilhado, classes FrostbittenBladeItem/IcySweetnessItem e os dois procedimentos FrostbittenBladePriShchielchkiePKMProcedure e FrostbittenBladePriUdariePoSushchnostiInstrumientomProcedure provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/icy-splash.md",
+          "reason": "Cadeia causal use/finishUsing/releaseUsing/hurtEnemy->execute(), gates, custo, efeito primario e consumidores documentada, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-BYTECODE-INVOCATION-UTILITY-CONTRACTS.md",
+          "reason": "Operandos literais de cooldown 240, AOE 3.75, dano FREEZE amp+2/amp+4, BONE_CHILLING 240/80 e escalonamentos amp+1/amp+2/clamp 6 lidos do bytecode."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/icy-splash.md",
+          "reason": "Exclusao de Krampus apenas no acerto da espada; AOE exclui self e tamables domesticados. Conjunto completo Nightmare documentado no dossie."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/icy-splash.md",
+          "reason": "hurtAndBreak(1), cooldown 240 e tiers 1100/2000 declarados; debito efetivo depende do runtime do provider."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/icy-splash.md",
+          "reason": "Duas espadas, BONE_CHILLING, particulas, sons e conjunto Nightmare pertencem a mesma raiz Born in Chaos; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-ARTIFACT-ACTION-AUDIT.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants e de descompilacao de apoio no artefato SHA-exato confirmou classes, procedimentos e operandos."
+        }
+      }
     }
   },
   "providers": {},
