@@ -16428,6 +16428,51 @@
           "reason": "Exact publisher and shared 21.1.250 engine replays; schema3 run 46178870510/job 141083687753 two identical 610252-byte reports SHA 6b52ae92dbead55a80c825d7be988ac2d8ddcfe07ee331f9d1d376f50e3546f8; consolidated CI pending."
         }
       }
+    },
+    "✅-alexs-caves-continued/items/remote-detonator.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Bounded static remote block-control contract; WORLD_SAFETY_BLOCKED for mutation, not a new semantic magic root; physical ticket cleanup and claim acceptance remain unverified.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/remote-detonator.md",
+          "reason": "Exact publisher, alexscaves:remote_detonator, ACItemRegistry.lambda$static$75, 11 declared executable methods, bound block and dimension."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/remote-detonator.md",
+          "reason": "useOn binds tagged block; use resolves destination, requests nine tickets before block validation, onCaughtFire and original-level AIR write; tick invalidation; TNT and Nuclear Bomb callbacks separately traced."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/remote-detonator.md",
+          "reason": "Stack 1, nominal 3x3 chunk requests, advancement distance squared >1000, inventory phase modulo 20, no native maximum remote detonation range, TTL, mana or cooldown; downstream TNT/nuclear damage and geometry are separate contracts."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/remote-detonator.md",
+          "reason": "Current-world bind ingress and stored GlobalPos with declared TNT/Nuclear Bomb tag, destination-world lookup; no creature/AOE selection by item; malformed position and dimension fallbacks documented."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/remote-detonator.md",
+          "reason": "Binding may split/shrink a stack, copy components and add/drop replacement; detonation does not shrink or debit durability; clear binding after eligible callback, no atomic settlement or guaranteed callback acceptance; recipe 1 fissile core, 3 polymer plates, 1 redstone storage tag item."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/remote-detonator.md",
+          "reason": "CUSTOM_DATA copy/write, UUID ticket requests and distinct downstream owner paths; no direct unforce caller, original-world write and destination mismatch risks; WORLD_SAFETY_BLOCKED, NO_MUTATION, no XP/Mastery on attempted effects."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/remote-detonator.md",
+          "reason": "Exact native report and 21.1.248 engine reference with verified 21.1.250 byte parity; sealed run 45643306586/job 139307458721 two identical 346498-byte reports SHA 71b02a8b441053971148bc7168f40976784a4a93940186e83d27c4a666bbce86; CI of candidate pending."
+        }
+      }
     }
   },
   "providers": {},

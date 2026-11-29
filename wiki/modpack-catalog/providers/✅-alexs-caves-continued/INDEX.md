@@ -4,17 +4,17 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 162/184.**
+**Fichas catalogadas (somente fichas detectadas): 163/184.**
 
-**Barra das fichas catalogadas:** `█████████████████░░░ 88.0%`
+**Barra das fichas catalogadas:** `█████████████████░░░ 88.6%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
 **Fila alfabética:** 🟡 próximo provider a concluir. Não presumir 100% a partir de inventário agregado.
 
-**Homologadas para perks (somente fichas detectadas): 162/184.**
+**Homologadas para perks (somente fichas detectadas): 163/184.**
 
-**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 88.0%`
+**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 88.6%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -166,7 +166,7 @@
 | ⚠️ | Radiant Essence | [items/radiant-essence.md](items/radiant-essence.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Radrock Uranium Ore | [items/radrock-uranium-ore.md](items/radrock-uranium-ore.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rainbounce Boots | [items/rainbounce-boots.md](items/rainbounce-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Remote Detonator | [items/remote-detonator.md](items/remote-detonator.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Remote Detonator | [items/remote-detonator.md](items/remote-detonator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Resistor Shield | [items/resistor-shield.md](items/resistor-shield.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Sack Of Sating | [items/sack-of-sating.md](items/sack-of-sating.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Sea Pig Bucket | [items/sea-pig-bucket.md](items/sea-pig-bucket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -218,7 +218,7 @@
 | ✅ | Effects | 8/8 (100.0%) | 8 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Enchantments | 51/51 (100.0%) | 51 | [Abrir índice](enchantments/INDEX.md) |
 | ✅ | Equipment | 9/9 (100.0%) | 9 | [Abrir índice](equipment/INDEX.md) |
-| ⚠️ | Items | 59/81 (72.8%) | 59 | [Abrir índice](items/INDEX.md) |
+| ⚠️ | Items | 60/81 (74.1%) | 60 | [Abrir índice](items/INDEX.md) |
 | ✅ | Systems | 16/16 (100.0%) | 16 | [Abrir índice](systems/INDEX.md) |
 
 ## Critério do ✅

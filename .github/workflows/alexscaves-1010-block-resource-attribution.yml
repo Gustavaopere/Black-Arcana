@@ -37,9 +37,10 @@ jobs:
           curl --fail --silent --show-error --location --retry 3 --max-time 180 'https://edge.forgecdn.net/files/8856/293/alexscaves-1.0.10-neoforge%2B1.21.1.jar' --output build/block-resource/publisher.jar
       - name: Audit and replay exact bindings, owners and resource attribution
         run: |
-          python3 docs/qa/alexscaves_1010_block_resource_attribution_probe.py --jar build/block-resource/publisher.jar --javap "$JAVA_HOME/bin/javap" --output build/block-resource/report.json
-          python3 docs/qa/alexscaves_1010_block_resource_attribution_probe.py --jar build/block-resource/publisher.jar --javap "$JAVA_HOME/bin/javap" --output build/block-resource/replay.json
+          python3 docs/qa/alexscaves_1010_block_resource_attribution_probe.py --jar build/block-resource/publisher.jar --javap "$JAVA_HOME/bin/javap" --output build/block-resource/report.json --support-output build/block-resource/support.json
+          python3 docs/qa/alexscaves_1010_block_resource_attribution_probe.py --jar build/block-resource/publisher.jar --javap "$JAVA_HOME/bin/javap" --output build/block-resource/replay.json --support-output build/block-resource/support-replay.json
           cmp build/block-resource/report.json build/block-resource/replay.json
+          cmp build/block-resource/support.json build/block-resource/support-replay.json
       - name: Replay native food reference and verify individual certificate seal
         run: |
           python3 -m py_compile docs/qa/alexscaves_1010_block_resource_attribution_seal.py
@@ -49,6 +50,8 @@ jobs:
         if: always()
         with:
           name: block-resource-attribution
-          path: build/block-resource/report.json
+          path: |
+            build/block-resource/report.json
+            build/block-resource/support.json
           if-no-files-found: warn
           retention-days: 14

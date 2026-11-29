@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 59/81.**
+**Fichas catalogadas (somente fichas detectadas): 60/81.**
 
-**Barra das fichas catalogadas:** `██████████████░░░░░░ 72.8%`
+**Barra das fichas catalogadas:** `██████████████░░░░░░ 74.1%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 59/81.**
+**Homologadas para perks (somente fichas detectadas): 60/81.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████░░░░░░ 72.8%`
+**Barra dos contratos técnicos estáticos:** `██████████████░░░░░░ 74.1%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -75,7 +75,7 @@
 | ⚠️ | Radiant Essence | [ficha/radiant-essence.md](radiant-essence.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Radrock Uranium Ore | [ficha/radrock-uranium-ore.md](radrock-uranium-ore.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rainbounce Boots | [ficha/rainbounce-boots.md](rainbounce-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Remote Detonator | [ficha/remote-detonator.md](remote-detonator.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Remote Detonator | [ficha/remote-detonator.md](remote-detonator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Resistor Shield | [ficha/resistor-shield.md](resistor-shield.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Sack Of Sating | [ficha/sack-of-sating.md](sack-of-sating.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Sea Pig Bucket | [ficha/sea-pig-bucket.md](sea-pig-bucket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
