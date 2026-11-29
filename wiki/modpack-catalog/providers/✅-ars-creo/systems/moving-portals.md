@@ -27,3 +27,14 @@ This proves moving Ars portal support, not Black Arcana displacement authorizati
 **Âncoras verificáveis:** [PortalBehavior.java](https://github.com/baileyholl/Ars-Creo/blob/6a99d36fab441653478fc49de8f28164f0894eb2/src/main/java/com/hollingsworth/ars_creo/contraption/PortalBehavior.java#L26-L89) · [PortalMovingInteraction.java](https://github.com/baileyholl/Ars-Creo/blob/6a99d36fab441653478fc49de8f28164f0894eb2/src/main/java/com/hollingsworth/ars_creo/contraption/PortalMovingInteraction.java#L9-L18) · [CreateCompat.java](https://github.com/baileyholl/Ars-Creo/blob/6a99d36fab441653478fc49de8f28164f0894eb2/src/main/java/com/hollingsworth/ars_creo/CreateCompat.java#L38-L48).
 
 **Aceitação pendente:** Cross-dimension (destino válido, missing, dimensão descarregada), jogadores/animais/projéteis, portal parado e atravessamento múltiplo, duplicates tick+collision, claims/proteção, fallDistance antes/depois, retry após cancelamento, reload e portal de outro addon. O RPG Skill Tree não controla o runtime Ars/Create. **0 adapters homologados, +0 IDs de magia.**
+
+## Certificação técnica estática — 29/11/2026
+
+**Estado:** ✅ contrato técnico estático concluído para o recorte desta família; ⚠️ runtime/QA físico pendente.
+
+- **Grau:** `PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY`.
+- **Artefato:** `ars_creo-1.21.1-5.4.0.jar`, mod ID `ars_creo`, v5.4.0, SHA-1 `22a6afd4fbe76354acc9c1ba076c89a94d120d94`; source `baileyholl/Ars-Creo@6a99d36fab441653478fc49de8f28164f0894eb2`.
+- **Evidência reproduzível:** [EXACT-BINARY-SYSTEMS-5.4.0.md](../EXACT-BINARY-SYSTEMS-5.4.0.md) registra classes, métodos, offsets `javap` e comandos; a cadeia causal permanece ancorada na [matriz](../PERK-CAUSAL-ENGINEERING-MATRIX-5.4.0.md) e na [auditoria](../TECHNICAL-AUDIT.md).
+- **Ledger:** entrada `✅-ars-creo/systems/moving-portals.md` em [PERK-READY-CERTIFICATIONS.json](../../../meta/PERK-READY-CERTIFICATIONS.json).
+- **Limites:** `mutating_hook=NOT_VERIFIED`, `mutation=NO_MUTATION`, `physical_qa=NOT_TESTED`, `perk_certification=NOT_CERTIFIED`; config efetiva, hosts Ars 5.13.1/Create 6.0.10 e Survival não testados. Universo integral do provider não fechado: +0 glyphs/IDs mágicos próprios.
+- **Limite material específico:** `PortalTile.teleportEntityTo` é a autoridade de destino; o zeramento de `fallDistance` ocorre após a tentativa mesmo sem sucesso confirmado no método auditado. Isso não autoriza teleporte, retarget ou isenção de queda do Black Arcana.

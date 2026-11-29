@@ -2,30 +2,31 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 0/6.**
+**Fichas catalogadas (somente fichas detectadas): 7/7.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/6.**
+**Homologadas para perks (somente fichas detectadas): 7/7.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Display Sources | [ficha/display-sources.md](display-sources.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Moving Portals | [ficha/moving-portals.md](moving-portals.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Moving Rituals | [ficha/moving-rituals.md](moving-rituals.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Moving Spell Turrets | [ficha/moving-spell-turrets.md](moving-spell-turrets.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Potion Jar Fluid Bridge | [ficha/potion-jar-fluid-bridge.md](potion-jar-fluid-bridge.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Starbuncle Wheel | [ficha/starbuncle-wheel.md](starbuncle-wheel.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Contraption Source Provider | [ficha/contraption-source-provider.md](contraption-source-provider.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Display Sources | [ficha/display-sources.md](display-sources.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Moving Portals | [ficha/moving-portals.md](moving-portals.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Moving Rituals | [ficha/moving-rituals.md](moving-rituals.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Moving Spell Turrets | [ficha/moving-spell-turrets.md](moving-spell-turrets.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Potion Jar Fluid Bridge | [ficha/potion-jar-fluid-bridge.md](potion-jar-fluid-bridge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Starbuncle Wheel | [ficha/starbuncle-wheel.md](starbuncle-wheel.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

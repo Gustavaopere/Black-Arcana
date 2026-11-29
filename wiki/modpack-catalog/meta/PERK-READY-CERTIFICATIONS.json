@@ -18317,6 +18317,293 @@
           "reason": "Run 46264111457/job 141350103530 success; two identical 1842358-byte reports SHA 42f123241f2552d1cdbcbebdb56bd61e603c4263cea1863a671bb4665c93d5e5, historical seal reproduced, shared evidence linked. Final CI mandatory."
         }
       }
+    },
+    "✅-ars-creo/systems/contraption-source-provider.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "5.4.0",
+      "artifact_sha1": "22a6afd4fbe76354acc9c1ba076c89a94d120d94",
+      "source_revision": "baileyholl/Ars-Creo@6a99d36fab441653478fc49de8f28164f0894eb2",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estatico do provider de Source de contraptions do ars_creo 5.4.0: agregacao sobre blocos, maxSource 10000, transfer maximo, Creative Jar e refund via mixin; nao homologa mutacao, ledger paralelo de Source, config efetiva, QA fisico ou universo integral do provider.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/EXACT-BINARY-SYSTEMS-5.4.0.md",
+          "reason": "Hash SHA-1/SHA-256, tamanho e revisao de source conferidos; classes da familia presentes nos bytes do JAR fisico."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/systems/contraption-source-provider.md",
+          "reason": "SourceJarBehavior registra/remove um provider por contraption; ContraptionSource soma saldos e escolhe a taxa maxima; SourceUtilMixin devolve valores ja debitados quando o provider criativo e selecionado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/PERK-CAUSAL-ENGINEERING-MATRIX-5.4.0.md",
+          "reason": "Limites 10000/1000000 e regra Math.max documentados na matriz, separando defaults declarados de valores efetivos de host."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/systems/contraption-source-provider.md",
+          "reason": "Alvo e nao aplicabilidade: alvo e o proprio ISpecialSourceProvider/SourceManager, sem target de dano, FEITICO ou entidade do Black Arcana."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/systems/contraption-source-provider.md",
+          "reason": "Custo e debito/credito pertencem ao Source do Ars; o refund do mixin nao e reducao de custo do RPG e nao constitui mana infinita para perks."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/PERK-CAUSAL-ENGINEERING-MATRIX-5.4.0.md",
+          "reason": "Autoridade Ars/Create, ausencia de adapter homologado e fail-closed documentados na matriz e na auditoria tecnica do provider."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/EXACT-BINARY-SYSTEMS-5.4.0.md",
+          "reason": "Dumps javap SHA-exatos, comandos reproduziveis e limites de execucao, host e QA fisico explicitados; nada foi executado em runtime."
+        }
+      }
+    },
+    "✅-ars-creo/systems/display-sources.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "5.4.0",
+      "artifact_sha1": "22a6afd4fbe76354acc9c1ba076c89a94d120d94",
+      "source_revision": "baileyholl/Ars-Creo@6a99d36fab441653478fc49de8f28164f0894eb2",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estatico das duas Display Sources do ars_creo 5.4.0: ars_creo:turret e ars_creo:source_jar como dados observacionais de UI; nao homologa mutacao, prova de cast/settlement, QA fisico ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/EXACT-BINARY-SYSTEMS-5.4.0.md",
+          "reason": "Hash SHA-1/SHA-256, tamanho e revisao de source conferidos; classes da familia presentes nos bytes do JAR fisico."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/systems/display-sources.md",
+          "reason": "TurretDisplaySource le SpellCaster.getSpell e SourceJarDisplaySource le getSource; nenhum corpo auditado chama cast, takeSource, teleporte ou ritual."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/PERK-CAUSAL-ENGINEERING-MATRIX-5.4.0.md",
+          "reason": "Chaves de traducao, maxRows e campos exibidos mapeados na matriz; ausencia de parametros de dano, custo ou area explicitada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/systems/display-sources.md",
+          "reason": "Nao aplicavel: leitura de tile via Create Display Link, sem targeting de feitico, dano ou entidade."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/systems/display-sources.md",
+          "reason": "Nao aplicavel: nenhum custo, mana, cooldown ou carga e cobrado pelas classes de display inspecionadas."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/PERK-CAUSAL-ENGINEERING-MATRIX-5.4.0.md",
+          "reason": "Autoridade Ars/Create, ausencia de adapter homologado e fail-closed documentados na matriz e na auditoria tecnica do provider."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/EXACT-BINARY-SYSTEMS-5.4.0.md",
+          "reason": "Dumps javap SHA-exatos, comandos reproduziveis e limites de execucao, host e QA fisico explicitados; nada foi executado em runtime."
+        }
+      }
+    },
+    "✅-ars-creo/systems/moving-portals.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "5.4.0",
+      "artifact_sha1": "22a6afd4fbe76354acc9c1ba076c89a94d120d94",
+      "source_revision": "baileyholl/Ars-Creo@6a99d36fab441653478fc49de8f28164f0894eb2",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estatico do bridge de Portal Blocks em contraptions do ars_creo 5.4.0; autoridade de destino permanece no PortalTile do Ars; nao homologa retarget, mutacao, QA fisico ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/EXACT-BINARY-SYSTEMS-5.4.0.md",
+          "reason": "Hash SHA-1/SHA-256, tamanho e revisao de source conferidos; classes da familia presentes nos bytes do JAR fisico."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/systems/moving-portals.md",
+          "reason": "PortalBehavior.handleEntity delega a PortalTile.teleportEntityTo e zera fallDistance mesmo no ramo final sem sucesso confirmado no metodo."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/PERK-CAUSAL-ENGINEERING-MATRIX-5.4.0.md",
+          "reason": "AABB de um bloco por tick/new-position e leitura de warpPos/dimID registradas na matriz; geometria provider-owned."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/systems/moving-portals.md",
+          "reason": "Entidades no AABB local da contraption, filtradas pelo proprio PortalTile; nenhum alvo do Black Arcana e selecionado."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/systems/moving-portals.md",
+          "reason": "Nao aplicavel no corpo auditado: nao ha mana, XP ou cooldown de perk cobrados pelo bridge de portal."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/PERK-CAUSAL-ENGINEERING-MATRIX-5.4.0.md",
+          "reason": "Autoridade Ars/Create, ausencia de adapter homologado e fail-closed documentados na matriz e na auditoria tecnica do provider."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/EXACT-BINARY-SYSTEMS-5.4.0.md",
+          "reason": "Dumps javap SHA-exatos, comandos reproduziveis e limites de execucao, host e QA fisico explicitados; nada foi executado em runtime."
+        }
+      }
+    },
+    "✅-ars-creo/systems/moving-rituals.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "5.4.0",
+      "artifact_sha1": "22a6afd4fbe76354acc9c1ba076c89a94d120d94",
+      "source_revision": "baileyholl/Ars-Creo@6a99d36fab441653478fc49de8f28164f0894eb2",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estatico parcial do bridge de Ritual Blocks em contraptions do ars_creo 5.4.0: tile mockada, tryTick e onEnd sem guard geral de cliente; nao homologa execucao de ritual do Black Arcana, mutacao, QA fisico ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/EXACT-BINARY-SYSTEMS-5.4.0.md",
+          "reason": "Hash SHA-1/SHA-256, tamanho e revisao de source conferidos; classes da familia presentes nos bytes do JAR fisico."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/systems/moving-rituals.md",
+          "reason": "RitualBehavior le ritualID, varre ItemEntity em AABB inflate(1), chama SourceUtil e AbstractRitual.tryTick; RitualInteraction nao habilita interacao custom."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/PERK-CAUSAL-ENGINEERING-MATRIX-5.4.0.md",
+          "reason": "Periodo gameTime % 5, raio SourceUtil 6 e AABB inflate(1) documentados na matriz; compatibilidade e por ritual, nao universal."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/systems/moving-rituals.md",
+          "reason": "ItemEntity local ao bloco mockado; nenhum alvo, efeito ou WorldEffectPolicy do Black Arcana e derivado deste bridge."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/systems/moving-rituals.md",
+          "reason": "Consumo de item e Source e feito pelo Ars; o bridge nao define custo de perk, cooldown ou carga reutilizavel."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/PERK-CAUSAL-ENGINEERING-MATRIX-5.4.0.md",
+          "reason": "Autoridade Ars/Create, ausencia de adapter homologado e fail-closed documentados na matriz e na auditoria tecnica do provider."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/EXACT-BINARY-SYSTEMS-5.4.0.md",
+          "reason": "Dumps javap SHA-exatos, comandos reproduziveis e limites de execucao, host e QA fisico explicitados; nada foi executado em runtime."
+        }
+      }
+    },
+    "✅-ars-creo/systems/moving-spell-turrets.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "5.4.0",
+      "artifact_sha1": "22a6afd4fbe76354acc9c1ba076c89a94d120d94",
+      "source_revision": "baileyholl/Ars-Creo@6a99d36fab441653478fc49de8f28164f0894eb2",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estatico das torres moveis do ars_creo 5.4.0: cobranca de Source antes da selecao de MethodProjectile/MethodTouch e caster OTHER via FakePlayer; nao homologa mutacao de cast, atribuicao de Mastery, QA fisico ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/EXACT-BINARY-SYSTEMS-5.4.0.md",
+          "reason": "Hash SHA-1/SHA-256, tamanho e revisao de source conferidos; classes da familia presentes nos bytes do JAR fisico."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/systems/moving-spell-turrets.md",
+          "reason": "ITurretBehavior.castSpell resolve o spell, debita Source e só entao testa MethodProjectile/MethodTouch; ContraptionCaster.expendMana e no-op."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/PERK-CAUSAL-ENGINEERING-MATRIX-5.4.0.md",
+          "reason": "shoot(...,0.4f,0), busca de Source em raio 6 e Timer gameTime % time registrados na matriz."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/systems/moving-spell-turrets.md",
+          "reason": "MethodProjectile e MethodTouch suportados; outros castTypes nao tem branch de efeito nem refund no corpo auditado."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/systems/moving-spell-turrets.md",
+          "reason": "Source e debitada antes da selecao do metodo; ausencia de refund para castType nao suportado e hipotese de QA, nao resultado observado."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/PERK-CAUSAL-ENGINEERING-MATRIX-5.4.0.md",
+          "reason": "Autoridade Ars/Create, ausencia de adapter homologado e fail-closed documentados na matriz e na auditoria tecnica do provider."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/EXACT-BINARY-SYSTEMS-5.4.0.md",
+          "reason": "Dumps javap SHA-exatos, comandos reproduziveis e limites de execucao, host e QA fisico explicitados; nada foi executado em runtime."
+        }
+      }
+    },
+    "✅-ars-creo/systems/potion-jar-fluid-bridge.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "5.4.0",
+      "artifact_sha1": "22a6afd4fbe76354acc9c1ba076c89a94d120d94",
+      "source_revision": "baileyholl/Ars-Creo@6a99d36fab441653478fc49de8f28164f0894eb2",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estatico da capability de fluido da Potion Jar do ars_creo 5.4.0; identidade e quantidade permanecem no Ars; nao homologa duplicacao, mutacao, conservacao em runtime, QA fisico ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/EXACT-BINARY-SYSTEMS-5.4.0.md",
+          "reason": "Hash SHA-1/SHA-256, tamanho e revisao de source conferidos; classes da familia presentes nos bytes do JAR fisico."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/systems/potion-jar-fluid-bridge.md",
+          "reason": "PotionTank expoe Capabilities.FluidHandler.BLOCK, valida POTION_CONTENTS/canAccept e converte via PotionFluidHandler com ceil em fill e drain."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/PERK-CAUSAL-ENGINEERING-MATRIX-5.4.0.md",
+          "reason": "Conversoes 2.5 mB/unidade e 0.4 unidade/mB, capacidade int(maxFill*2.5) e arredondamento ceiling mapeados na matriz."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/systems/potion-jar-fluid-bridge.md",
+          "reason": "Nao aplicavel: filtro por tipo de fluido e POTION_CONTENTS aceito pela jar, sem targeting de entidade ou efeito."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/systems/potion-jar-fluid-bridge.md",
+          "reason": "Nao aplicavel como custo de perk; volumes e unidades pertencem ao inventario da jar Ars e ao transporte Create."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/PERK-CAUSAL-ENGINEERING-MATRIX-5.4.0.md",
+          "reason": "Autoridade Ars/Create, ausencia de adapter homologado e fail-closed documentados na matriz e na auditoria tecnica do provider."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/EXACT-BINARY-SYSTEMS-5.4.0.md",
+          "reason": "Dumps javap SHA-exatos, comandos reproduziveis e limites de execucao, host e QA fisico explicitados; nada foi executado em runtime."
+        }
+      }
+    },
+    "✅-ars-creo/systems/starbuncle-wheel.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "5.4.0",
+      "artifact_sha1": "22a6afd4fbe76354acc9c1ba076c89a94d120d94",
+      "source_revision": "baileyholl/Ars-Creo@6a99d36fab441653478fc49de8f28164f0894eb2",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estatico da rota cinetica Starbuncle Wheel do ars_creo 5.4.0: defaults 16/24/16 e bonus por bloco de ouro; nao homologa conversao em mana/Source, mutacao, config efetiva, QA fisico ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/EXACT-BINARY-SYSTEMS-5.4.0.md",
+          "reason": "Hash SHA-1/SHA-256, tamanho e revisao de source conferidos; classes da familia presentes nos bytes do JAR fisico."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/systems/starbuncle-wheel.md",
+          "reason": "StarbuncleWheelTile.findGoldBlock usa Direction.getClockWise e Tags.Blocks.STORAGE_BLOCKS_GOLD; vertical cai no speed base; nenhuma entidade Starbuncle e vinculada."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/PERK-CAUSAL-ENGINEERING-MATRIX-5.4.0.md",
+          "reason": "Defaults declarados em CreoConfig e bonus por tag registrados na matriz; valores efetivos dependem da config do pack."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/systems/starbuncle-wheel.md",
+          "reason": "Nao aplicavel: condicao posicional de bloco, sem alvo de feitico, entidade viva ou dano."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/systems/starbuncle-wheel.md",
+          "reason": "Nao aplicavel: geracao cinetica e estresse pertencem a Create; nenhum custo de mana, XP ou carga de perk."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/PERK-CAUSAL-ENGINEERING-MATRIX-5.4.0.md",
+          "reason": "Autoridade Ars/Create, ausencia de adapter homologado e fail-closed documentados na matriz e na auditoria tecnica do provider."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-creo/EXACT-BINARY-SYSTEMS-5.4.0.md",
+          "reason": "Dumps javap SHA-exatos, comandos reproduziveis e limites de execucao, host e QA fisico explicitados; nada foi executado em runtime."
+        }
+      }
     }
   },
   "providers": {},
