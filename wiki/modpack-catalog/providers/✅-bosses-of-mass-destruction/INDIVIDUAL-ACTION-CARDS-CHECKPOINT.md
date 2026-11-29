@@ -1,6 +1,6 @@
 # Bosses of Mass Destruction 1.3.3 — individual action-card materialization checkpoint
 
-Status: `5/5 ROOTS INDIVIDUALLY MATERIALIZED / 3 COUNTED_EXACT + 2 CONDITIONAL / NO NUMERATOR DELTA`
+Status: `5/5 ROOTS INDIVIDUALLY MATERIALIZED / 5 STATIC CONTRACTS L2 CERTIFIED / 3 COUNTED_EXACT + 2 CONDITIONAL / NO NUMERATOR DELTA`
 
 ## Authority
 
@@ -25,7 +25,7 @@ Conditional:
 4. [Night Lich Summoning](actions/night-lich-summoning.md) — deployed Lich summon-mechanic gate unresolved;
 5. [Charged Ender Pearl Teleport](actions/charged-ender-pearl-teleport.md) — normal Ancient Anima acquisition inherits the unresolved Lich gate.
 
-The aggregate [SUPERNATURAL-ACTION-CARDS.md](actions/SUPERNATURAL-ACTION-CARDS.md) remains the compact overview.
+The aggregate [SUPERNATURAL-ACTION-CARDS.md](actions/SUPERNATURAL-ACTION-CARDS.md) remains the compact overview. Each card now carries a `## Auditoria SHA-exata (2026-11-29)` section backed by the [level-2 contract dossier](EXACT-1.3.3-BYTECODE-ACTION-CONTRACTS.md), read with `javap -p -c -s` on the exact SHA-1 artifact; the four `StructureRepair` implementations are documented as consumers of one Brimstone Nectar root. This tranche certifies static contracts only — `NO_MUTATION`, `STATIC_TECHNICAL_CATALOG_ONLY`; no mutating hook, server-accepted effect, physical QA or full-perk homologation is asserted.
 
 ## Accounting
 
