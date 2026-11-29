@@ -15430,6 +15430,236 @@
         }
       }
     },
+    "✅-apprentice-codex/holy/mystic-shield.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de Mystic Shield no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+          "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.mysticshield ancorados no dossie do lote Holy final."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/mystic-shield.md",
+          "reason": "Continuous frontal shield cancels incoming damage and accumulates it in persistent data; the stored amount is released as one reflected projectile when the cast completes."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/mystic-shield.md",
+          "reason": "Reflect = accumulated * (power/100) * MYSTIC_SHIELD, doubled with ProtectionSpellSupporter; frontal threshold dot>=0.25, per-source dedupe 10 ticks, fade 4 ticks, castTime 200 declared."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/mystic-shield.md",
+          "reason": "Frontal damage source against defender facing; projectile spawns at eye+0.6*look-0.15Y and hits a valid combat target with DamageTypes.MYSTIC_SHIELD; onAntiMagic discards without damage."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/mystic-shield.md",
+          "reason": "RARE/level 3/15.0 s CONTINUOUS; mana 15+3*(level-1), spell power 50+25*(level-1) and castTime 200 are declared coefficients; effective host values remain unverified."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/mystic-shield.md",
+          "reason": "Call sites internos da raiz e auxiliares documentados como pontos observaveis; nenhum hook mutador seguro foi demonstrado neste recorte."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/mystic-shield.md",
+          "reason": "Bytecode SHA-exato, fontes de apoio e limites de verificacao registrados na ficha; config efetiva e QA fisico permanecem nao verificados."
+        }
+      }
+    },
+    "✅-apprentice-codex/holy/phalanx-charge.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de Phalanx Charge no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+          "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.phalanxcharge ancorados no dossie do lote Holy final."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/phalanx-charge.md",
+          "reason": "Continuous summoned-weapon charge holds a stance guard, then performs one thrust that spawns a short-lived beam resolving damage once along the sampled segment."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/phalanx-charge.md",
+          "reason": "Damage (3+6*power/100)*PHALANX_CHARGE and beam length 6+1.5*power/100; guard 5 ticks amp 0/1, standby 8 ticks, beam radius 0.5, counterspell block dot>=0.25."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/phalanx-charge.md",
+          "reason": "Beam sampled from weapon position with step 0.2 against valid combat targets; DamageTypes.PHALANX_CHARGE with default knockback; virtual shield from PhalanxStanceGuardEvent."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/phalanx-charge.md",
+          "reason": "UNCOMMON/level 4/4.0 s CONTINUOUS; mana 15+5*(level-1), spell power 100+30*(level-1), castTime 200 doubled by supporter; effective host values remain unverified."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/phalanx-charge.md",
+          "reason": "Call sites internos da raiz e auxiliares documentados como pontos observaveis; nenhum hook mutador seguro foi demonstrado neste recorte."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/phalanx-charge.md",
+          "reason": "Bytecode SHA-exato, fontes de apoio e limites de verificacao registrados na ficha; config efetiva e QA fisico permanecem nao verificados."
+        }
+      }
+    },
+    "✅-apprentice-codex/holy/sense-evil.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de Sense Evil no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+          "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.senseevil ancorados no dossie do lote Holy final."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/sense-evil.md",
+          "reason": "Instant scan collects living undead/configured entities and spawners in an axis-aligned cube and sends a highlight list to the casting player; it applies no damage or status."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/sense-evil.md",
+          "reason": "Range 16+16*power/100; box half-extent range+half caster AABB height; highlight scale clamp(width*1.2,0.85,1.35), spawner scale 1.1; variant max() by enum ordinal."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/sense-evil.md",
+          "reason": "Entity filter alive, not caster, configured variant or UndeadTools.isUndead; spawner NBT SpawnData/SpawnPotentials with entity/data keys; data pack list is conditional and unverified."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/sense-evil.md",
+          "reason": "EPIC/level 3/10.0 s INSTANT; mana 70+25*(level-1), spell power 100+50*(level-1), castTime 0 declared; effective host values remain unverified."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/sense-evil.md",
+          "reason": "Call sites internos da raiz e auxiliares documentados como pontos observaveis; nenhum hook mutador seguro foi demonstrado neste recorte."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/sense-evil.md",
+          "reason": "Bytecode SHA-exato, fontes de apoio e limites de verificacao registrados na ficha; config efetiva e QA fisico permanecem nao verificados."
+        }
+      }
+    },
+    "✅-apprentice-codex/holy/unite-luna.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de Unite Luna no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+          "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.uniteluna ancorados no dossie do lote Holy final."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/unite-luna.md",
+          "reason": "Instant legendary spell launches a moon entity through deceleration and homing phases; collision with a valid target or block triggers a cubic burst with one damage application per entity id."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/unite-luna.md",
+          "reason": "Damage 20*power/100*UNITE_LUNA; spawn offsets 0.9/0.7/0.48/0.24/0.0 with 0.75 half-extent collision box; common cube lerp(7,11) at 1.0x, anti-magic cube 22 at 3.0x."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/unite-luna.md",
+          "reason": "Cubic AABB centered on burst, owner excluded, CombatTools.isValidCombatTarget and dedupe by getId(); DamageTypes.UNITE_LUNA with no knockback."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/unite-luna.md",
+          "reason": "LEGENDARY/level 1/0.0 s INSTANT, allowCrafting(false) and allowLooting()=false declared; mana 160+160*(level-1), spell power 100+100*(level-1), castTime 0; effective host values unverified."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/unite-luna.md",
+          "reason": "Call sites internos da raiz e auxiliares documentados como pontos observaveis; nenhum hook mutador seguro foi demonstrado neste recorte."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/unite-luna.md",
+          "reason": "Bytecode SHA-exato, fontes de apoio e limites de verificacao registrados na ficha; config efetiva e QA fisico permanecem nao verificados."
+        }
+      }
+    },
+    "✅-apprentice-codex/holy/wizardlamp.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de Wizardlamp no JAR fisico 1.0.1.1; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md",
+          "reason": "Identidade SHA-exata do JAR 1.0.1.1 e pacote spell.wizardlamp ancorados no dossie do lote Holy final."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/wizardlamp.md",
+          "reason": "Instant placement spell freezes a validated block position in cast data and places a floating lantern block only after the host placement gate accepts it."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/wizardlamp.md",
+          "reason": "Range 6.0 on client and server, power 0 with no scaling, client target clamped to 6, block strength 0.3, light level 15, WATERLOGGED from fluid, 4 END_ROD and 2 FIREWORK particles."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/wizardlamp.md",
+          "reason": "Raycast from eye with COLLIDER/NONE, replaceable block or relative neighbor, MISS uses BlockPos.containing(end); canPlaceAt checks bounds, replaceability and canSurvive; Direction.UP placement."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/wizardlamp.md",
+          "reason": "RARE/level 1/0.5 s INSTANT; mana 50+0*(level-1), spell power 0, castTime 0 declared; effective host values remain unverified."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/wizardlamp.md",
+          "reason": "Call sites internos da raiz e auxiliares documentados como pontos observaveis; nenhum hook mutador seguro foi demonstrado neste recorte."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/holy/wizardlamp.md",
+          "reason": "Bytecode SHA-exato, fontes de apoio e limites de verificacao registrados na ficha; config efetiva e QA fisico permanecem nao verificados."
+        }
+      }
+    },
     "✅-alexs-caves-continued/items/depth-charge.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",

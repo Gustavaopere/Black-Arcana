@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 79/84.**
+**Fichas catalogadas (somente fichas detectadas): 84/84.**
 
-**Barra das fichas catalogadas:** `██████████████████░░ 94.0%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 79/84.**
+**Homologadas para perks (somente fichas detectadas): 84/84.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████████░░ 94.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -74,11 +74,11 @@
 | ✅ | Mage Light | [holy/mage-light.md](holy/mage-light.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mana Charge | [holy/mana-charge.md](holy/mana-charge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mana Mending | [holy/mana-mending.md](holy/mana-mending.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Mystic Shield | [holy/mystic-shield.md](holy/mystic-shield.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Phalanx Charge | [holy/phalanx-charge.md](holy/phalanx-charge.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Sense Evil | [holy/sense-evil.md](holy/sense-evil.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Unite Luna | [holy/unite-luna.md](holy/unite-luna.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Wizardlamp | [holy/wizardlamp.md](holy/wizardlamp.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mystic Shield | [holy/mystic-shield.md](holy/mystic-shield.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Phalanx Charge | [holy/phalanx-charge.md](holy/phalanx-charge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sense Evil | [holy/sense-evil.md](holy/sense-evil.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Unite Luna | [holy/unite-luna.md](holy/unite-luna.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wizardlamp | [holy/wizardlamp.md](holy/wizardlamp.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Frost Rune | [ice/frost-rune.md](ice/frost-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Inscribe Ice | [ice/inscribe-ice.md](ice/inscribe-ice.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Totem Of Permafrost | [ice/totem-of-permafrost.md](ice/totem-of-permafrost.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -114,7 +114,7 @@
 | ✅ | Ender | 15/15 (100.0%) | 15 | [Abrir índice](ender/INDEX.md) |
 | ✅ | Evocation | 17/17 (100.0%) | 17 | [Abrir índice](evocation/INDEX.md) |
 | ✅ | Fire | 6/6 (100.0%) | 6 | [Abrir índice](fire/INDEX.md) |
-| ⚠️ | Holy | 6/11 (54.5%) | 6 | [Abrir índice](holy/INDEX.md) |
+| ✅ | Holy | 11/11 (100.0%) | 11 | [Abrir índice](holy/INDEX.md) |
 | ✅ | Ice | 3/3 (100.0%) | 3 | [Abrir índice](ice/INDEX.md) |
 | ✅ | Lightning | 10/10 (100.0%) | 10 | [Abrir índice](lightning/INDEX.md) |
 | ✅ | Nature | 12/12 (100.0%) | 12 | [Abrir índice](nature/INDEX.md) |
