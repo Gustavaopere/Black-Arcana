@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 0/5.**
+**Fichas catalogadas (somente fichas detectadas): 5/5.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/5.**
+**Homologadas para perks (somente fichas detectadas): 5/5.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -20,19 +20,19 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Drained | [empty/drained.md](empty/drained.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Dullard | [empty/dullard.md](empty/dullard.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Mute Doorway Effect | [empty/mute-doorway-effect.md](empty/mute-doorway-effect.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Jadeskin | [ice/jadeskin.md](ice/jadeskin.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Counterspell Empty School | [overlays/counterspell-empty-school.md](overlays/counterspell-empty-school.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Drained | [empty/drained.md](empty/drained.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Dullard | [empty/dullard.md](empty/dullard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mute Doorway Effect | [empty/mute-doorway-effect.md](empty/mute-doorway-effect.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Jadeskin | [ice/jadeskin.md](ice/jadeskin.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Counterspell Empty School | [overlays/counterspell-empty-school.md](overlays/counterspell-empty-school.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ⚠️ | Empty | 0/3 (0.0%) | 0 | [Abrir índice](empty/INDEX.md) |
-| ⚠️ | Ice | 0/1 (0.0%) | 0 | [Abrir índice](ice/INDEX.md) |
-| ⚠️ | Overlays | 0/1 (0.0%) | 0 | [Abrir índice](overlays/INDEX.md) |
+| ✅ | Empty | 3/3 (100.0%) | 3 | [Abrir índice](empty/INDEX.md) |
+| ✅ | Ice | 1/1 (100.0%) | 1 | [Abrir índice](ice/INDEX.md) |
+| ✅ | Overlays | 1/1 (100.0%) | 1 | [Abrir índice](overlays/INDEX.md) |
 
 ## Critério do ✅
 

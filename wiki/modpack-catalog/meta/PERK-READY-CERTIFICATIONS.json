@@ -25101,6 +25101,236 @@
           "reason": "Segunda leitura propria de javap -p -c -constants, descompilacao de apoio e varredura de constantes no artefato SHA-exato confirmou classes, procedimentos e operandos."
         }
       }
+    },
+    "✅-dreamless-spells/empty/drained.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.9",
+      "artifact_sha1": "d51960bfb8af1aafa5d716ef9a48c3135f36b956",
+      "artifact_sha256": "0bba022b47c2a2c1fda896fb3c68e34f23364ef987970e0a29c87eb3b8162f47",
+      "artifact_size_bytes": 443506,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de dreamless_spells:drained no JAR fisico 1.1.9; nao homologa mutacao, config efetiva, Emptied, efeito aceito em servidor, QA fisico, universo integral do provider nem implementacao na main. O cap MAX_TARGETS=5 nao e imposto pelo bytecode auditado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-dreamless-spells/EXACT-1.1.9-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Identidade SHA-exata do JAR 1.1.9 e da raiz empty/drained.md provada em bytecode e metadados."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-dreamless-spells/empty/drained.md",
+          "reason": "Gate EMPTIED_EFFECT, action-bar de falha/sucesso, busca em area, filtros e aplicacao unica de DRAINED_EFFECT documentados com offsets."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-dreamless-spells/EXACT-1.1.9-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "maxLevel 3, cooldown 180, castTime 30, mana 0, poder 5+5/nivel, duration power*40, amplifier level-1, inflate(2.0d) e distanceToSqr<4.0 lidos do bytecode."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-dreamless-spells/EXACT-1.1.9-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "TargetedTargetAreaCastData, raio visual 3.0f, busca 2 blocos, exclusao do caster e filtro friendly-fire documentados; AtomicInteger nunca incrementado."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-dreamless-spells/empty/drained.md",
+          "reason": "manaCostPerLevel 0, baseManaCost 0, castTime 30 e cooldownSeconds 180.0 lidos do construtor; debito efetivo depende do Iron's."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-dreamless-spells/empty/drained.md",
+          "reason": "Efeito, mensagens e filtros pertencem a mesma raiz Dreamless; nenhum capacitor paralelo, custo extra ou segundo pipeline Black Arcana."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-dreamless-spells/EXACT-1.1.9-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Segunda leitura propria com javap -p -c -s no artefato SHA-exato confirmou 90 tokens entre configuracao, formulas, filtros, efectos e registries."
+        }
+      }
+    },
+    "✅-dreamless-spells/empty/dullard.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.9",
+      "artifact_sha1": "d51960bfb8af1aafa5d716ef9a48c3135f36b956",
+      "artifact_sha256": "0bba022b47c2a2c1fda896fb3c68e34f23364ef987970e0a29c87eb3b8162f47",
+      "artifact_size_bytes": 443506,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de dreamless_spells:dullard no JAR fisico 1.1.9; nao homologa mutacao, config efetiva, Emptied, efeito aceito em servidor, QA fisico, universo integral do provider nem implementacao na main. O drift tooltip/settlement e propriedade do bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-dreamless-spells/EXACT-1.1.9-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Identidade SHA-exata do JAR 1.1.9 e da raiz empty/dullard.md provada em bytecode e metadados."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-dreamless-spells/empty/dullard.md",
+          "reason": "Gate EMPTIED_EFFECT e onCast que aplica DULLARD_EFFECT ao alvo de TargetEntityCastData antes de encadear AbstractSpell.onCast."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-dreamless-spells/EXACT-1.1.9-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "maxLevel 3, cooldown 180, castTime 30, mana 0, poder 5+5/nivel, duration (int)(power*0.1d), amplifier 1 fixo e tooltip power*10.0f lidos do bytecode."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-dreamless-spells/EXACT-1.1.9-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Mesmo pre-cast em area de Drained, com magnitude visual 3.0f e resolucao via TargetEntityCastData; sem novo filtro de alvo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-dreamless-spells/empty/dullard.md",
+          "reason": "manaCostPerLevel 0, baseManaCost 0, castTime 30 e cooldownSeconds 180.0 lidos do construtor; debito efetivo depende do Iron's."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-dreamless-spells/empty/dullard.md",
+          "reason": "Efeito e gate pertencem a mesma raiz Dreamless; nenhuma compensacao de Spell Power, custo extra ou segundo pipeline Black Arcana."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-dreamless-spells/EXACT-1.1.9-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Segunda leitura propria com javap -p -c -s no artefato SHA-exato confirmou os operandos de duration, amplifier, tooltip e modificador de SPELL_POWER."
+        }
+      }
+    },
+    "✅-dreamless-spells/empty/mute-doorway-effect.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.9",
+      "artifact_sha1": "d51960bfb8af1aafa5d716ef9a48c3135f36b956",
+      "artifact_sha256": "0bba022b47c2a2c1fda896fb3c68e34f23364ef987970e0a29c87eb3b8162f47",
+      "artifact_size_bytes": 443506,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de dreamless_spells:doorway_effect (MuteSpell) e seu consumidor ServerEvents no JAR fisico 1.1.9; nao homologa mutacao, cancelamento observado em runtime, janela de 0 tick, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-dreamless-spells/EXACT-1.1.9-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Identidade SHA-exata do JAR 1.1.9 e da raiz empty/mute-doorway-effect.md provada em bytecode e metadados."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-dreamless-spells/empty/mute-doorway-effect.md",
+          "reason": "Aplicacao de MUTE_EFFECT e cancelamento de SpellPreCastEvent por ServerPlayer server-side, com action bar e som, comprovados em bytecode com anotacoes ativas."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-dreamless-spells/EXACT-1.1.9-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "maxLevel 5, cooldown 10, castTime 60, mana 0, poder 5+5/nivel, duration (int)(power*0.1d), amplifier 1 fixo, tooltip power*5.0f, cor 15949663 e som 0.5/1.0 lidos do bytecode."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-dreamless-spells/EXACT-1.1.9-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Mesmo gate EMPTIED_EFFECT de area; o consumidor exige ServerPlayer, lado servidor e MUTE_EFFECT, sem prova de bloqueio em mobs."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-dreamless-spells/empty/mute-doorway-effect.md",
+          "reason": "manaCostPerLevel 0, baseManaCost 0, castTime 60 e cooldownSeconds 10.0 lidos do construtor; debito quando cancelado nao foi provado."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-dreamless-spells/empty/mute-doorway-effect.md",
+          "reason": "Status e cancelamento pertencem a mesma raiz Dreamless/Iron's; Black Arcana nao deve cancelar o cast novamente nem duplicar o silencio."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-dreamless-spells/EXACT-1.1.9-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Segunda leitura propria com javap -p -c -s e javap -p -v no artefato SHA-exato confirmou formulas, anotacoes de subscriber, setCanceled, mensagem, cor e som."
+        }
+      }
+    },
+    "✅-dreamless-spells/ice/jadeskin.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.9",
+      "artifact_sha1": "d51960bfb8af1aafa5d716ef9a48c3135f36b956",
+      "artifact_sha256": "0bba022b47c2a2c1fda896fb3c68e34f23364ef987970e0a29c87eb3b8162f47",
+      "artifact_size_bytes": 443506,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de dreamless_spells:jadeskin no JAR fisico 1.1.9; nao homologa mutacao, stacking efetivo, config/loot efetivo, QA fisico, universo integral do provider nem implementacao na main. Escola Ice, nao Empty.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-dreamless-spells/EXACT-1.1.9-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Identidade SHA-exata do JAR 1.1.9 e da raiz ice/jadeskin.md provada em bytecode e metadados."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-dreamless-spells/ice/jadeskin.md",
+          "reason": "onCast aplica JADESKIN_EFFECT ao proprio caster e encadeia AbstractSpell.onCast, sem gate EMPTIED_EFFECT."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-dreamless-spells/EXACT-1.1.9-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "maxLevel 3, cooldown 60, castTime 0, baseManaCost 150, manaCostPerLevel 80, poder 5+5/nivel, duration power*40 e amplifier level-1 lidos do bytecode."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-dreamless-spells/EXACT-1.1.9-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Self-cast por aload_3 no caster; nenhum alvo externo, area ou filtro na cadeia auditada."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-dreamless-spells/ice/jadeskin.md",
+          "reason": "baseManaCost 150 e manaCostPerLevel 80 produzem 150/230/310 no caster neutro; cooldown 60.0 lido do DefaultConfig."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-dreamless-spells/ice/jadeskin.md",
+          "reason": "Efeito e tres modificadores pertencem a mesma raiz Dreamless; nenhum boost paralelo de atributo, custo extra ou segundo pipeline Black Arcana."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-dreamless-spells/EXACT-1.1.9-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Segunda leitura propria com javap -p -c -s no artefato SHA-exato confirmou configuracao, self-target, formula e os tres modificadores literais de DSSEffects."
+        }
+      }
+    },
+    "✅-dreamless-spells/overlays/counterspell-empty-school.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.9",
+      "artifact_sha1": "d51960bfb8af1aafa5d716ef9a48c3135f36b956",
+      "artifact_sha256": "0bba022b47c2a2c1fda896fb3c68e34f23364ef987970e0a29c87eb3b8162f47",
+      "artifact_size_bytes": 443506,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico do overlay CounterspellSpellMixin no JAR fisico 1.1.9; nao e uma quinta spell registrada pelo Dreamless. Nao homologa holder bind, crash, classpath efetivo, reclassificacao em runtime, QA fisico, universo integral do provider nem implementacao na main. Integracao permanece FAIL_CLOSED.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-dreamless-spells/EXACT-1.1.9-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Identidade SHA-exata do JAR 1.1.9 e da raiz overlays/counterspell-empty-school.md provada em bytecode e metadados."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-dreamless-spells/overlays/counterspell-empty-school.md",
+          "reason": "Mixin required com alvo CounterspellSpell e override direto de getSchoolType() para DSSSpells$Schools.EMPTY.get(), sem @Inject."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-dreamless-spells/EXACT-1.1.9-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Apontadores literais dos dois SchoolType Empty: cores 10729215 e 141414, sons DODGE e EVOCATION_CAST, atributos EMPTY_SPELL_POWER/RESIST e DSSDamageTypes.EMPTY_MAGIC."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-dreamless-spells/EXACT-1.1.9-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Alvo estrutural e unico: io.redspace.ironsspellbooks.spells.ender.CounterspellSpell; nenhum novo alvo de cast criado."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-dreamless-spells/overlays/counterspell-empty-school.md",
+          "reason": "Nenhum custo ou cooldown novo; a spell permanece sob autoridade do Iron's."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-dreamless-spells/overlays/counterspell-empty-school.md",
+          "reason": "Duas declaracoes de SchoolType com o mesmo ID conceitual; apenas DSSSchoolRegistry e registrado pelo entrypoint. Black Arcana nao registra terceira school nem remixina Counterspell."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-dreamless-spells/EXACT-1.1.9-BYTECODE-SPELL-CONTRACTS.md",
+          "reason": "Segunda leitura propria com javap -p -c -s, javap -p -v e leitura direta de dreamless.mixins.json/neoforge.mods.toml no artefato SHA-exato confirmou alvo, override, required e divergencia de registro."
+        }
+      }
     }
   },
   "providers": {},
