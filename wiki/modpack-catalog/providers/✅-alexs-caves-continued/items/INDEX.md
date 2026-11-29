@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 59/81.**
+**Fichas catalogadas (somente fichas detectadas): 64/81.**
 
-**Barra das fichas catalogadas:** `██████████████░░░░░░ 72.8%`
+**Barra das fichas catalogadas:** `███████████████░░░░░ 79.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 59/81.**
+**Homologadas para perks (somente fichas detectadas): 64/81.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████░░░░░░ 72.8%`
+**Barra dos contratos técnicos estáticos:** `███████████████░░░░░ 79.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -22,7 +22,7 @@
 |---|---|---|---|---|---|
 | ✅ | Alex Meal | [ficha/alex-meal.md](alex-meal.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Biome Treat | [ficha/biome-treat.md](biome-treat.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Block Of Uranium | [ficha/block-of-uranium.md](block-of-uranium.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Block Of Uranium | [ficha/block-of-uranium.md](block-of-uranium.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Burrowing Arrow | [ficha/burrowing-arrow.md](burrowing-arrow.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Candy Cane Hook | [ficha/candy-cane-hook.md](candy-cane-hook.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cave Book | [ficha/cave-book.md](cave-book.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -59,7 +59,7 @@
 | ✅ | Ink Bomb | [ficha/ink-bomb.md](ink-bomb.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Jelly Bean | [ficha/jelly-bean.md](jelly-bean.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Lanternfish Bucket | [ficha/lanternfish-bucket.md](lanternfish-bucket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Licowitch Radiant Essence | [ficha/licowitch-radiant-essence.md](licowitch-radiant-essence.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Licowitch Radiant Essence | [ficha/licowitch-radiant-essence.md](licowitch-radiant-essence.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Marine Snow | [ficha/marine-snow.md](marine-snow.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Moth Dust | [ficha/moth-dust.md](moth-dust.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Pewen Boat | [ficha/pewen-boat.md](pewen-boat.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -72,10 +72,10 @@
 | ✅ | Purple Soda Bottle | [ficha/purple-soda-bottle.md](purple-soda-bottle.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Quarry Smasher | [ficha/quarry-smasher.md](quarry-smasher.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Radgill Bucket | [ficha/radgill-bucket.md](radgill-bucket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Radiant Essence | [ficha/radiant-essence.md](radiant-essence.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Radrock Uranium Ore | [ficha/radrock-uranium-ore.md](radrock-uranium-ore.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Radiant Essence | [ficha/radiant-essence.md](radiant-essence.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Radrock Uranium Ore | [ficha/radrock-uranium-ore.md](radrock-uranium-ore.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rainbounce Boots | [ficha/rainbounce-boots.md](rainbounce-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Remote Detonator | [ficha/remote-detonator.md](remote-detonator.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Remote Detonator | [ficha/remote-detonator.md](remote-detonator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Resistor Shield | [ficha/resistor-shield.md](resistor-shield.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Sack Of Sating | [ficha/sack-of-sating.md](sack-of-sating.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Sea Pig Bucket | [ficha/sea-pig-bucket.md](sea-pig-bucket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
