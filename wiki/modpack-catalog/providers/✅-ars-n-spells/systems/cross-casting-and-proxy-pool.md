@@ -46,3 +46,24 @@ Black Arcana must preserve the same causal distinction:
 A client-selected wheel entry is not authority for cost, payload, progression or success. Any Black Arcana integration must consume a verified server/provider result and must not introduce a second C2S path that bypasses Ars 'n' Spells carrier/proxy validation.
 
 If no safe 3.3.4 hook exists to correlate proxy and delegated cast identities, integration remains fail-closed rather than risking double processing.
+
+## Contrato técnico estático — certificação 3.4.3 (artefato SHA-exato)
+
+Artefato: `ars_n_spells-3.4.3.jar`, SHA-1 `540b166576e47c5995e52b1389471846eecf881d`, SHA-256 `872c33575f3be24846c5a8f731f0bb79bcbdd39be4a43dce93e32953bb1192c4`. Evidência agregada: [EXACT-BINARY-3.4.3.md](../EXACT-BINARY-3.4.3.md). As seções 3.3.4/3.3.3 acima são histórico superado e não sustentam esta certificação.
+1. **Identidade e proveniência:** raiz semântica `com.otectus.arsnspells.spell.CrossCastingHandler`, com transporte nativo em `spell.irons.ArsCrossProxyRegistry`; provider `ars_n_spells` 3.4.3 SHA-exato. Não é uma família de oito magias: `POOL_SIZE = 8` e os IDs `ars_cross_1..8` são slots de proxy no wheel nativo de Iron's.
+
+2. **Ativação, causalidade e condições:** `CrossCastingHandler.serverHandleCast(ServerPlayer,ItemStack,InteractionHand,Action,UUID[,CastTargetHint])` é o ponto servidor; `onRightClickItem`/`onRightClickBlock` são gatilhos de cliente. `NetworkRequestGuard` aplica `network_request_rate_per_second` default `10` (faixa `1..20`) e `network_request_burst` default `4` (faixa `1..20`), com IDs repetidos ignorados por 60 s. `cross_cast_blacklist` filtra portadores.
+
+3. **Efeitos primários e secundários:** delega o cast ao resolvedor Ars ou ao host Iron's conforme `CrossSpellType`, usando `castArsSpell(...)`/`castIronsSpell(...)`. Efeitos finais pertencem ao host; o proxy apenas transporta o pedido. Não há dano próprio, projétil próprio ou efeito duplicado.
+
+4. **Parâmetros e fórmulas exatos:** `ArsCrossProxyRegistry.POOL_SIZE = 8` (campo `public static final int`, bytecode). `spellId(int)` gera `ars_cross_<n>` no namespace `ars_n_spells`. `cross_cast_cost_multiplier` default `1.25`, faixa `0.5..5.0` (javap 2060–2065), aplicado ao custo antes da dedução pela rota `BridgeManager`. `max_ars_cross_spells_per_irons_spellbook` default `-1`, faixa `-1..64`, limitado a 8 pela callsite `effectiveProxyCeiling`.
+
+5. **Grafo técnico e consumidores:** `CrossCastingHandler` → `CrossModSpell`/`CrossSpellType` → `CastTargetResolver`/`ValidatedCastTarget` → `ArsCastDispatcher` ou `castIronsSpell` → `BridgeManager`/`casting.QuoteService` → host. `onArsSpellCost(SpellCostCalcEvent)` participa do custo; `ArsCrossProxyHiding` oculta scrolls de proxy em criativo.
+
+6. **Autoria, estado e persistência:** o portador carrega `CrossModSpell` em NBT (`encodeArsSpell`/`decodeArsSpell`, `ModDataComponents`); o pedido de rede carrega UUID de correlação. Estado de sessão e sincronização dependem do host e não foram estendidos (`NÃO VERIFICADO`).
+
+7. **Interoperabilidade e design de perks:** pontos observáveis são `serverHandleCast`, `onArsSpellCost`, o `POOL_SIZE` e os limites de rede. Perks devem ler o resultado do host, não re-executar cast nem recontar os 8 proxies como magias. `NO_MUTATION`/fail-closed até boundary real homologado.
+
+8. **Validação e pendências:** `javap -classpath <jar> -p -s -c com.otectus.arsnspells.spell.CrossCastingHandler` e `...spell.irons.ArsCrossProxyRegistry` (`POOL_SIZE = 8` confirmado); `AnsConfig` 3.4.3. Config efetiva, latência e QA multiplayer `NOT_TESTED`.
+
+**Estados separados:** ✅ contrato estático 3.4.3 no JAR exato; ⚠️ config efetiva da instalação `NÃO VERIFICADO`; ⚠️ hook mutador `NOT_VERIFIED` / `NO_MUTATION` / fail-closed; ⚠️ QA físico `NOT_TESTED`; ⛔ implementação/adapter na `main` não reivindicada. Autoauditoria não é revisão independente.

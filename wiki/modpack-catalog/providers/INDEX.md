@@ -6,9 +6,9 @@
 
 **Barra dos providers catalogados:** `░░░░░░░░░░░░░░░░░░░░ 2.4%`
 
-**Fichas catalogadas (somente fichas detectadas): 736/2509.**
+**Fichas catalogadas (somente fichas detectadas): 750/2514.**
 
-**Barra das fichas catalogadas:** `█████░░░░░░░░░░░░░░░ 29.3%`
+**Barra das fichas catalogadas:** `█████░░░░░░░░░░░░░░░ 29.8%`
 
 **Escopo:** pastas atuais de providers; a modlist pode conter outros mods/sistemas ainda não representados. Objetos ausentes do catálogo não são presumidos inexistentes.
 
@@ -18,9 +18,9 @@
 
 **Próximo na fila alfabética:** Alexs Caves Continued.
 
-**Fichas com contrato técnico estático certificado: 486/2509.**
+**Fichas com contrato técnico estático certificado: 500/2514.**
 
-**Barra das fichas estáticas observadas:** `███░░░░░░░░░░░░░░░░░ 19.4%`
+**Barra das fichas estáticas observadas:** `███░░░░░░░░░░░░░░░░░ 19.9%`
 
 **Mods com escopo integral certificado: 0/164.**
 
@@ -53,7 +53,7 @@
 | ⚠️ | Ars Elemental | 40/48 (83.3%) | 40 | ⚠️ | ⚠️ 0/48 verificados | ⚠️ 0/48 testados | [Ver fichas](✅-ars-elemental/INDEX.md) |
 | ⚠️ | Ars Hex | 0/5 (0.0%) | 0 | ⚠️ | ⚠️ 0/5 verificados | ⚠️ 0/5 testados | [Ver fichas](✅-ars-hex/INDEX.md) |
 | ⚠️ | Ars Morph | 0/8 (0.0%) | 0 | ⚠️ | ⚠️ 0/8 verificados | ⚠️ 0/8 testados | [Ver fichas](✅-ars-morph/INDEX.md) |
-| ⚠️ | Ars N Spells | 0/9 (0.0%) | 0 | ⚠️ | ⚠️ 0/9 verificados | ⚠️ 0/9 testados | [Ver fichas](✅-ars-n-spells/INDEX.md) |
+| ⚠️ | Ars N Spells | 14/14 (100.0%) | 14 | ⚠️ | ⚠️ 0/14 verificados | ⚠️ 0/14 testados | [Ver fichas](✅-ars-n-spells/INDEX.md) |
 | ⚠️ | Ars Nouveau | 138/138 (100.0%) | 138 | ⚠️ | ⚠️ 0/138 verificados | ⚠️ 0/138 testados | [Ver fichas](✅-ars-nouveau/INDEX.md) |
 | ⚠️ | Ars Polymorphia | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-ars-polymorphia/INDEX.md) |
 | ⚠️ | Ars Sable | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-ars-sable/INDEX.md) |

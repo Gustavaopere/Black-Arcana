@@ -47,3 +47,24 @@ The successful bound spell is still one Ars spell executed through provider rout
 - **Settlement e attribution:** em sucesso atualiza stack do livro e faz `scrollStack.shrink(1)`, descartando a entidade de scroll apenas se vazia. `credited` usa `recipient()` do `AnsRitual`; conceder advancement `bind_spell` ocorre só quando `credited` é `ServerPlayer`. O pool `ars_cross_*` de oito slots continua limite da native wheel, não permissivo de uma config=64.
 - **Perks:** observar `BindResult.ADDED` via adapter real seria distinto de observar fim do timer de 60 ticks. Não reescrever Iron's spell container, consumir scroll duplicado ou creditar Mastery a qualquer player por proximidade.
 - **Estados separados:** ✅ identidade física 3.3.4, ✅ métodos localizados **na linha 3.3.3**, ⚠️ método exato 3.3.4/config instalada/teste Survival/CI ainda não demonstrados; ⛔ adapter RPG de custo/progressão/perk não implementado. Fonte somente para interoperabilidade, clean-room sem replicar implementação.
+
+## Contrato técnico estático — certificação 3.4.3 (artefato SHA-exato)
+
+Artefato: `ars_n_spells-3.4.3.jar`, SHA-1 `540b166576e47c5995e52b1389471846eecf881d`, SHA-256 `872c33575f3be24846c5a8f731f0bb79bcbdd39be4a43dce93e32953bb1192c4`. Evidência agregada: [EXACT-BINARY-3.4.3.md](../EXACT-BINARY-3.4.3.md). As seções 3.3.4/3.3.3 acima são histórico superado e não sustentam esta certificação.
+1. **Identidade e proveniência:** `ars_n_spells:spellbook_binding`; classe `com.otectus.arsnspells.rituals.SpellbookBindingRitual`; registrada em `RitualRegistryHandler` offsets 44–47, condicionada a `irons_spellbooks`. Tablet por `recipe/apparatus/spellbook_binding.json`: reagent `novice_spell_book`, pedestais tag `irons_spell_books`, `irons_spellbooks:scroll`, `source_gem_block`, `c:logs/archwood`, custo 2500 Source.
+
+2. **Ativação, causalidade e condições:** `AnsRitual` one-shot, 60 ticks, servidor. `onEnd()` primeiro lê `AnsConfig.ALLOW_ARS_SPELLS_IN_IRONS_SPELLBOOKS` (offset 26); se falso, emite `error.disabled` e retorna. Depois usa `AABB.inflate(3.0d)` (offset 60) e `SpellbookBindingInputs.classify()`. Ramos: `empty_range`, `no_scroll`, `multiple_scrolls`, `no_book`, `multiple_books`, `unexpected_items`, `duplicate`, `book_full`, `disabled`.
+
+3. **Efeitos primários e secundários:** acrescenta a magia ao spellbook nativo de Iron's via `IronsSpellbookBinder` com `Caller.RITUAL` (offset 417), tornando-a uma entrada própria na roda nativa. Falhas duplicadas/livro cheio não acrescentam entrada. Nenhum efeito de combate é aplicado neste ritual.
+
+4. **Parâmetros e fórmulas exatos:** `AABB.inflate(3.0d)`; exatamente 1 scroll e 1 livro (`iconst_1`/`if_icmp`). `AnsConfig.MAX_ARS_CROSS_SPELLS_PER_IRONS_SPELLBOOK` lido em offset 397: default `-1` (sem cap declarado), faixa `-1..64`, com limite runtime de 8 slots de proxy (`ArsCrossProxyRegistry.POOL_SIZE = 8`). `allow_ars_spells_in_irons_spellbooks` default `true` (javap 2113–2116 e 2137–2142).
+
+5. **Grafo técnico e consumidores:** `SpellbookBindingRitual.onEnd()` → config gate → `SpellbookBindingInputs.classify()` → `IronsSpellbookBinder` (`Caller.RITUAL`) → `BindResult` switch → `RitualFeedback.error(...)`/`success`. `IronsBookBindingUtil.effectiveProxyCeiling(int)` aplica o teto de 8.
+
+6. **Autoria, estado e persistência:** iniciador via UUID de `AnsRitual`; o estado resultante vive no spellbook nativo (NBT de Iron's) e no pool de proxies. Persistência detalhada e sincronização não foram verificadas (`NÃO VERIFICADO`).
+
+7. **Interoperabilidade e design de perks:** o gate `allow_...` e o teto de proxy são parâmetros legítimos de leitura; qualquer perk futura deve respeitar a autoridade de Iron's sobre o spellbook. Não registrar magia em segundo inventário nem burlar `book_full`/`duplicate`. `NO_MUTATION`/fail-closed.
+
+8. **Validação e pendências:** `javap -classpath <jar> -p -s -c com.otectus.arsnspells.rituals.SpellbookBindingRitual` (offsets e switch de `BindResult` conferidos); `...spell.IronsSpellbookBinder`, `...spell.IronsBookBindingUtil.effectiveProxyCeiling`; `AnsConfig` 3.4.3. Config efetiva e QA em spellbook real `NOT_TESTED`.
+
+**Estados separados:** ✅ contrato estático 3.4.3 no JAR exato; ⚠️ config efetiva da instalação `NÃO VERIFICADO`; ⚠️ hook mutador `NOT_VERIFIED` / `NO_MUTATION` / fail-closed; ⚠️ QA físico `NOT_TESTED`; ⛔ implementação/adapter na `main` não reivindicada. Autoauditoria não é revisão independente.

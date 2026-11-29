@@ -1884,6 +1884,650 @@
         }
       }
     },
+    "✅-ars-n-spells/rituals/mana-infusion.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.4.3",
+      "artifact_sha1": "540b166576e47c5995e52b1389471846eecf881d",
+      "artifact_sha256": "872c33575f3be24846c5a8f731f0bb79bcbdd39be4a43dce93e32953bb1192c4",
+      "artifact_size_bytes": 3761006,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de mana-infusion no JAR fisico 3.4.3 (SHA-1 540b166576e47c5995e52b1389471846eecf881d); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Material 3.3.4 e historico superado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
+          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.3 e raiz semantica de mana-infusion ancoradas no dossie 3.4.3."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/rituals/mana-infusion.md",
+          "reason": "One-shot server-only Source grant to resolved vessel through BridgeManager.addMana; 60-tick AnsRitual lifecycle on SHA-exact 3.4.3 bytecode."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/rituals/mana-infusion.md",
+          "reason": "RITUAL_MANA_INFUSION_AMOUNT default 500.0 in range 1.0..10000.0 read at onEnd offset 32; duration 60 ticks at AnsRitual bytecode."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/rituals/mana-infusion.md",
+          "reason": "Vessel resolved from persisted initiator UUID with proximity fallback; no AOE, damage or target filter beyond the ritual starter."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/rituals/mana-infusion.md",
+          "reason": "1500 Source belongs to the gated enchanting-apparatus recipe; no Source is charged at onEnd; effective installed config NAO VERIFICADO."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/rituals/mana-infusion.md",
+          "reason": "Callsite BridgeManager.getBridge().addMana is the only mana authority; no second pool, no duplicate credit after provider commit."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
+          "reason": "Segunda leitura critica de mana-infusion no bytecode 3.4.3 SHA-exato; constantes relidas sem tabela intermediaria."
+        }
+      }
+    },
+    "✅-ars-n-spells/rituals/mana-well.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.4.3",
+      "artifact_sha1": "540b166576e47c5995e52b1389471846eecf881d",
+      "artifact_sha256": "872c33575f3be24846c5a8f731f0bb79bcbdd39be4a43dce93e32953bb1192c4",
+      "artifact_size_bytes": 3761006,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de mana-well no JAR fisico 3.4.3 (SHA-1 540b166576e47c5995e52b1389471846eecf881d); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Material 3.3.4 e historico superado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
+          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.3 e raiz semantica de mana-well ancoradas no dossie 3.4.3."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/rituals/mana-well.md",
+          "reason": "Continuous server-side regeneration for players inside the altar radius, routed through the active bridge on every tick."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/rituals/mana-well.md",
+          "reason": "MANA_WELL_RANGE default 8 blocks (1..64) and MANA_WELL_REGEN_RATE default 2.0 per tick (0.1..100.0), read at tick offsets 18 and 48."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/rituals/mana-well.md",
+          "reason": "Players inside the inflated radius of the altar receive regen; no single persisted vessel and no cross-dimension targeting claimed."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/rituals/mana-well.md",
+          "reason": "2000 Source belongs to the mod-gated recipe; regeneration cost/conversion stays with the host bridge; effective config NAO VERIFICADO."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/rituals/mana-well.md",
+          "reason": "tick -> BridgeManager -> ManaRegenBridge; no second regeneration tick and no alternate pool created by Black Arcana."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
+          "reason": "Segunda leitura critica de mana-well no bytecode 3.4.3 SHA-exato; constantes relidas sem tabela intermediaria."
+        }
+      }
+    },
+    "✅-ars-n-spells/rituals/spell-transcription.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.4.3",
+      "artifact_sha1": "540b166576e47c5995e52b1389471846eecf881d",
+      "artifact_sha256": "872c33575f3be24846c5a8f731f0bb79bcbdd39be4a43dce93e32953bb1192c4",
+      "artifact_size_bytes": 3761006,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de spell-transcription no JAR fisico 3.4.3 (SHA-1 540b166576e47c5995e52b1389471846eecf881d); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Material 3.3.4 e historico superado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
+          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.3 e raiz semantica de spell-transcription ancoradas no dossie 3.4.3."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/rituals/spell-transcription.md",
+          "reason": "Classifies one source spell and one target carrier, then creates a single cross-mod inscribed carrier when the immutable plan is permitted."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/rituals/spell-transcription.md",
+          "reason": "AABB.inflate(3.0d) search radius; exactly one source and one target enforced by bytecode; blacklist and glyph limits stay at the provider callsite."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/rituals/spell-transcription.md",
+          "reason": "Source/target classification via InscriptionInputs.Operation.TRANSCRIPTION; explicit refusal codes for duplicates, missing items and blacklisted glyphs."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/rituals/spell-transcription.md",
+          "reason": "2000 Source belongs to the mod-gated recipe; InscriptionOutcome governs consumption; no second carrier and no bypass of the blacklist."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/rituals/spell-transcription.md",
+          "reason": "Ritual -> InscriptionInputs -> InscriptionPlanner -> InscriptionOutcome -> RitualFeedback; host owns final carrier NBT."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
+          "reason": "Segunda leitura critica de spell-transcription no bytecode 3.4.3 SHA-exato; constantes relidas sem tabela intermediaria."
+        }
+      }
+    },
+    "✅-ars-n-spells/rituals/spell-uninscription.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.4.3",
+      "artifact_sha1": "540b166576e47c5995e52b1389471846eecf881d",
+      "artifact_sha256": "872c33575f3be24846c5a8f731f0bb79bcbdd39be4a43dce93e32953bb1192c4",
+      "artifact_size_bytes": 3761006,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de spell-uninscription no JAR fisico 3.4.3 (SHA-1 540b166576e47c5995e52b1389471846eecf881d); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Material 3.3.4 e historico superado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
+          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.3 e raiz semantica de spell-uninscription ancoradas no dossie 3.4.3."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/rituals/spell-uninscription.md",
+          "reason": "Removes the cross-mod inscription from one accepted carrier and the matching native proxy slots, then publishes success; only unconditional ritual."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/rituals/spell-uninscription.md",
+          "reason": "AABB.inflate(3.0d); particle constants 0.5/1.2/0.7/0.04/80/24/0.4/0.3 are presentation only; future-format branch refuses newer data."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/rituals/spell-uninscription.md",
+          "reason": "Single inscribed item required; refusal codes empty_range, unexpected_source, unexpected_blank, no_inscribed, multiple_inscribed and future_format."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/rituals/spell-uninscription.md",
+          "reason": "500 Source belongs to the unconditional recipe; no Source charged at onEnd; no refund or second removal after provider commit."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/rituals/spell-uninscription.md",
+          "reason": "Ritual -> InscriptionInputs(UNINSCRIPTION) -> IronsBookBindingUtil/proxy registry -> RitualFeedback; no re-execution of native removal."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
+          "reason": "Segunda leitura critica de spell-uninscription no bytecode 3.4.3 SHA-exato; constantes relidas sem tabela intermediaria."
+        }
+      }
+    },
+    "✅-ars-n-spells/rituals/spellbook-binding.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.4.3",
+      "artifact_sha1": "540b166576e47c5995e52b1389471846eecf881d",
+      "artifact_sha256": "872c33575f3be24846c5a8f731f0bb79bcbdd39be4a43dce93e32953bb1192c4",
+      "artifact_size_bytes": 3761006,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de spellbook-binding no JAR fisico 3.4.3 (SHA-1 540b166576e47c5995e52b1389471846eecf881d); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Material 3.3.4 e historico superado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
+          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.3 e raiz semantica de spellbook-binding ancoradas no dossie 3.4.3."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/rituals/spellbook-binding.md",
+          "reason": "Adds one Ars spell as a native Iron's wheel entry via IronsSpellbookBinder with Caller.RITUAL; duplicate and book_full refuse cleanly."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/rituals/spellbook-binding.md",
+          "reason": "AABB.inflate(3.0d); exactly one scroll and one book; MAX_ARS_CROSS_SPELLS_PER_IRONS_SPELLBOOK default -1 (range -1..64) capped at 8 proxies."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/rituals/spellbook-binding.md",
+          "reason": "Gate ALLOW_ARS_SPELLS_IN_IRONS_SPELLS default true; BindResult switch drives reasonCode/success; blacklist and proxy ceiling respected."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/rituals/spellbook-binding.md",
+          "reason": "2500 Source belongs to the mod-gated recipe; no separate cost at onEnd; effective installed config and real spellbook state NAO VERIFICADO."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/rituals/spellbook-binding.md",
+          "reason": "Ritual -> SpellbookBindingInputs -> IronsSpellbookBinder -> BindResult -> RitualFeedback; Iron's retains authority over its spellbook."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
+          "reason": "Segunda leitura critica de spellbook-binding no bytecode 3.4.3 SHA-exato; constantes relidas sem tabela intermediaria."
+        }
+      }
+    },
+    "✅-ars-n-spells/systems/cast-payment-pipeline.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.4.3",
+      "artifact_sha1": "540b166576e47c5995e52b1389471846eecf881d",
+      "artifact_sha256": "872c33575f3be24846c5a8f731f0bb79bcbdd39be4a43dce93e32953bb1192c4",
+      "artifact_size_bytes": 3761006,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de cast-payment-pipeline no JAR fisico 3.4.3 (SHA-1 540b166576e47c5995e52b1389471846eecf881d); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Material 3.3.4 e historico superado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
+          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.3 e raiz semantica de cast-payment-pipeline ancoradas no dossie 3.4.3."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/cast-payment-pipeline.md",
+          "reason": "Immutable CostQuote, alternative payment legs, single native debit and recovery; refusal closes the session without applying the host effect."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/cast-payment-pipeline.md",
+          "reason": "cross_cast_cost_multiplier default 1.25 (0.5..5.0); dual-cost percentages 0.5/0.5 in separate mode; conversion_policy flat_legacy at bytecode."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/cast-payment-pipeline.md",
+          "reason": "CastingAuthority, RequestAdmission and PaymentOpenFailurePolicy gate the quote; no damage, healing or world effect originates in this root."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/cast-payment-pipeline.md",
+          "reason": "One debit at the final native boundary with native charge suppression; no re-debit, no refund after commit, no re-quote of a settled cast."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/cast-payment-pipeline.md",
+          "reason": "CrossCastingHandler -> QuoteService -> AlternativePayment -> IronsCastLifecycle -> BridgeManager; mixins are integration points, not new authority."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
+          "reason": "Segunda leitura critica de cast-payment-pipeline no bytecode 3.4.3 SHA-exato; constantes relidas sem tabela intermediaria."
+        }
+      }
+    },
+    "✅-ars-n-spells/systems/cross-casting-and-proxy-pool.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.4.3",
+      "artifact_sha1": "540b166576e47c5995e52b1389471846eecf881d",
+      "artifact_sha256": "872c33575f3be24846c5a8f731f0bb79bcbdd39be4a43dce93e32953bb1192c4",
+      "artifact_size_bytes": 3761006,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de cross-casting-and-proxy-pool no JAR fisico 3.4.3 (SHA-1 540b166576e47c5995e52b1389471846eecf881d); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Material 3.3.4 e historico superado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
+          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.3 e raiz semantica de cross-casting-and-proxy-pool ancoradas no dossie 3.4.3."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/cross-casting-and-proxy-pool.md",
+          "reason": "Server cast handler delegates to Ars or Iron's; POOL_SIZE=8 native proxy slots transport requests and are not eight semantic spells."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/cross-casting-and-proxy-pool.md",
+          "reason": "POOL_SIZE=8 and ars_cross_<n> ids at bytecode; cross_cast_cost_multiplier 1.25; network rate 10/s, burst 4; proxy cap 8."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/cross-casting-and-proxy-pool.md",
+          "reason": "NetworkRequestGuard suppresses repeated ids; cross_cast_blacklist filters carriers; CastTargetResolver validates before dispatch."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/cross-casting-and-proxy-pool.md",
+          "reason": "Cost multiplier applies before BridgeManager deduction; no second cast, no duplicate proxy and no independent projectile or damage."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/cross-casting-and-proxy-pool.md",
+          "reason": "CrossCastingHandler -> CrossSpellType -> CastTargetResolver -> host cast -> BridgeManager; ArsCrossProxyHiding is presentation only."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
+          "reason": "Segunda leitura critica de cross-casting-and-proxy-pool no bytecode 3.4.3 SHA-exato; constantes relidas sem tabela intermediaria."
+        }
+      }
+    },
+    "✅-ars-n-spells/systems/glyph-press.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.4.3",
+      "artifact_sha1": "540b166576e47c5995e52b1389471846eecf881d",
+      "artifact_sha256": "872c33575f3be24846c5a8f731f0bb79bcbdd39be4a43dce93e32953bb1192c4",
+      "artifact_size_bytes": 3761006,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de glyph-press no JAR fisico 3.4.3 (SHA-1 540b166576e47c5995e52b1389471846eecf881d); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Material 3.3.4 e historico superado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
+          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.3 e raiz semantica de glyph-press ancoradas no dossie 3.4.3."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/glyph-press.md",
+          "reason": "Station converts an eligible source into an imported glyph, consuming catalyst and buffered Source; disabling config cancels the job without item loss."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/glyph-press.md",
+          "reason": "capacity 4000 (1000..100000), scan interval 20 ticks (5..200), radius 4 chunks (1..8) at AnsConfig 3.4.3 lines 2317..2435."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/glyph-press.md",
+          "reason": "Only loaded chunks within radius are scanned; idle press never scans; jobs carry explicit Phase/State and require sufficient Source."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/glyph-press.md",
+          "reason": "Source gem catalyst from ars_n_spells:glyph_press_catalysts; no parallel conversion and no glyph credited without matching Source consumption."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/glyph-press.md",
+          "reason": "GlyphPressMenu/RequestHandler -> BlockEntity -> GlyphPressJob -> GlyphPressRecipes -> ImportedGlyphCatalog/Registration."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
+          "reason": "Segunda leitura critica de glyph-press no bytecode 3.4.3 SHA-exato; constantes relidas sem tabela intermediaria."
+        }
+      }
+    },
+    "✅-ars-n-spells/systems/imported-glyphs.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.4.3",
+      "artifact_sha1": "540b166576e47c5995e52b1389471846eecf881d",
+      "artifact_sha256": "872c33575f3be24846c5a8f731f0bb79bcbdd39be4a43dce93e32953bb1192c4",
+      "artifact_size_bytes": 3761006,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de imported-glyphs no JAR fisico 3.4.3 (SHA-1 540b166576e47c5995e52b1389471846eecf881d); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Material 3.3.4 e historico superado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
+          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.3 e raiz semantica de imported-glyphs ancoradas no dossie 3.4.3."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/imported-glyphs.md",
+          "reason": "Dynamic runtime registration of Iron's effects as Ars spell parts from manifests plus ledger; collisions are skipped fail-closed."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/imported-glyphs.md",
+          "reason": "SCHEMA_VERSION=2, MAX_SPELLS=2048, MAX_VARIANTS=8192, MAX_MANIFEST_BYTES=2097152, MAX_ADAPTER_VERSION=1000 and ID_ENCODING at bytecode."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/imported-glyphs.md",
+          "reason": "enable_iron_glyphs default true and server-owned; duplicate part/item ids are logged and skipped; dynamic variant count is not a fixed roster."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/imported-glyphs.md",
+          "reason": "max_imported_effects_per_spell 4, max_foreign_emissions_per_cast 16, max_active_glyph_sessions_per_player 8; host remains cost authority."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/imported-glyphs.md",
+          "reason": "Registration -> GlyphRegistry -> ImportedIronEffect -> GlyphRuntime -> GlyphPayments -> IronGlyphBridge(Absent fail-closed) -> Iron's."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
+          "reason": "Segunda leitura critica de imported-glyphs no bytecode 3.4.3 SHA-exato; constantes relidas sem tabela intermediaria."
+        }
+      }
+    },
+    "✅-ars-n-spells/systems/mana-unification.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.4.3",
+      "artifact_sha1": "540b166576e47c5995e52b1389471846eecf881d",
+      "artifact_sha256": "872c33575f3be24846c5a8f731f0bb79bcbdd39be4a43dce93e32953bb1192c4",
+      "artifact_size_bytes": 3761006,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de mana-unification no JAR fisico 3.4.3 (SHA-1 540b166576e47c5995e52b1389471846eecf881d); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Material 3.3.4 e historico superado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
+          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.3 e raiz semantica de mana-unification ancoradas no dossie 3.4.3."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/mana-unification.md",
+          "reason": "Provider-owned bridge routes mana between native pools in five declared modes without creating a third pool."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/mana-unification.md",
+          "reason": "Conversion rates 1.0/1.0 (0.01..10.0), dual-cost percentages 0.5/0.5 (0..1), default_max_mana 100.0 fallback (1..100000)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/mana-unification.md",
+          "reason": "enable_mana_unification default true; hybrid_mana_bar is presentation only; ModeChangeCleanup and AnsFeatureCleanup clear stale routing."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/mana-unification.md",
+          "reason": "Costs and credits route through the active IManaBridge; no combined pool, no second conversion table and no refund after host commit."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/mana-unification.md",
+          "reason": "BridgeManager.Routing -> IManaBridge -> NativeManaAccess/Sync -> hosts; CastLedger consumes the same route for settlement."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
+          "reason": "Segunda leitura critica de mana-unification no bytecode 3.4.3 SHA-exato; constantes relidas sem tabela intermediaria."
+        }
+      }
+    },
+    "✅-ars-n-spells/systems/resonance.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.4.3",
+      "artifact_sha1": "540b166576e47c5995e52b1389471846eecf881d",
+      "artifact_sha256": "872c33575f3be24846c5a8f731f0bb79bcbdd39be4a43dce93e32953bb1192c4",
+      "artifact_size_bytes": 3761006,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de resonance no JAR fisico 3.4.3 (SHA-1 540b166576e47c5995e52b1389471846eecf881d); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Material 3.3.4 e historico superado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
+          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.3 e raiz semantica de resonance ancoradas no dossie 3.4.3."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/resonance.md",
+          "reason": "Full-pool resonance bonus computed by the provider for both families and synced to client; no parallel damage multiplier is claimed."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/resonance.md",
+          "reason": "resonance_strength 1.0 (0..10), threshold 0.95 (0..1, zero opens gate), duration 100 ticks (0..1200), max_damage_multiplier 5.0 (1..100)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/resonance.md",
+          "reason": "computeResonance(Player) uses the effective pool; per-family toggles default true; cache refreshed on the declared 40-tick cadence."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/resonance.md",
+          "reason": "Bonus belongs to the provider power/damage calculation; Black Arcana must not add a second multiplier or confuse it with its own corruption."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/resonance.md",
+          "reason": "ResonanceManager -> mixin host power -> SpellScalingUtil -> host damage; ResonanceSyncPayload is presentation only."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
+          "reason": "Segunda leitura critica de resonance no bytecode 3.4.3 SHA-exato; constantes relidas sem tabela intermediaria."
+        }
+      }
+    },
+    "✅-ars-n-spells/systems/school-progression-equipment.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.4.3",
+      "artifact_sha1": "540b166576e47c5995e52b1389471846eecf881d",
+      "artifact_sha256": "872c33575f3be24846c5a8f731f0bb79bcbdd39be4a43dce93e32953bb1192c4",
+      "artifact_size_bytes": 3761006,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de school-progression-equipment no JAR fisico 3.4.3 (SHA-1 540b166576e47c5995e52b1389471846eecf881d); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Material 3.3.4 e historico superado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
+          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.3 e raiz semantica de school-progression-equipment ancoradas no dossie 3.4.3."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/school-progression-equipment.md",
+          "reason": "AffinityCalculator derives school damage bonus/penalty and EquipmentIntegration adds native equipment contributions; no RPG XP is granted here."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/school-progression-equipment.md",
+          "reason": "progression_bonus_per_cast 0.001, progression_bonus_cap 0.25, spell_power_cap 3.0 at AnsConfig; ars_zero.json sets 5 school overrides."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/school-progression-equipment.md",
+          "reason": "Affinity/progression toggles default true; allow_spell_school_override gates explicit choice; ars_zero control glyphs are generic, not eldritch."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/school-progression-equipment.md",
+          "reason": "Bonuses are read by host damage/power; no second accumulation, no duplicated affinity and no XP injected from another repository."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/school-progression-equipment.md",
+          "reason": "AffinityCalculator <- AffinityData/SchoolMappingLoader; EquipmentIntegration <- events/curios; SpellScalingUtil is the final consumer."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
+          "reason": "Segunda leitura critica de school-progression-equipment no bytecode 3.4.3 SHA-exato; constantes relidas sem tabela intermediaria."
+        }
+      }
+    },
+    "✅-ars-n-spells/systems/spell-loom-and-carriers.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.4.3",
+      "artifact_sha1": "540b166576e47c5995e52b1389471846eecf881d",
+      "artifact_sha256": "872c33575f3be24846c5a8f731f0bb79bcbdd39be4a43dce93e32953bb1192c4",
+      "artifact_size_bytes": 3761006,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de spell-loom-and-carriers no JAR fisico 3.4.3 (SHA-1 540b166576e47c5995e52b1389471846eecf881d); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Material 3.3.4 e historico superado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
+          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.3 e raiz semantica de spell-loom-and-carriers ancoradas no dossie 3.4.3."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/spell-loom-and-carriers.md",
+          "reason": "LoomInscription builds an immutable plan before applying carrier inscription/conversion; rejected plans consume no inputs."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/spell-loom-and-carriers.md",
+          "reason": "plan/planConversion/apply/applySchoolChange signatures at bytecode; InscriptionPlan fields and RoundingRule govern limits; no AOE or damage."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/spell-loom-and-carriers.md",
+          "reason": "allow_spell_school_override gates school change; CarrierPolicy validates carriers; LoomInventoryRevision detects stale client requests."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/spell-loom-and-carriers.md",
+          "reason": "Inputs are consumed only on an accepted plan; no duplicate carrier, no bypass of CarrierPolicy and no second scroll factory result."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/spell-loom-and-carriers.md",
+          "reason": "LoomInscription -> InscriptionPlanner/Plan -> Outcome -> SpellLoomBlockEntity/Menu -> ModDataComponents/IronsScrollFactory."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
+          "reason": "Segunda leitura critica de spell-loom-and-carriers no bytecode 3.4.3 SHA-exato; constantes relidas sem tabela intermediaria."
+        }
+      }
+    },
+    "✅-ars-n-spells/systems/unified-cooldown.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.4.3",
+      "artifact_sha1": "540b166576e47c5995e52b1389471846eecf881d",
+      "artifact_sha256": "872c33575f3be24846c5a8f731f0bb79bcbdd39be4a43dce93e32953bb1192c4",
+      "artifact_size_bytes": 3761006,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de unified-cooldown no JAR fisico 3.4.3 (SHA-1 540b166576e47c5995e52b1389471846eecf881d); nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Material 3.3.4 e historico superado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
+          "reason": "Identidade SHA-exata do JAR ars_n_spells 3.4.3 e raiz semantica de unified-cooldown ancoradas no dossie 3.4.3."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/unified-cooldown.md",
+          "reason": "Unified cross-mod cooldown tracker with apply/query/clear and expiry cleanup; disabled by default at all three config gates."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/unified-cooldown.md",
+          "reason": "enable_cooldown_system false master, enable_unified_cooldowns false, enable_cross_mod_cooldowns false; duration 100 ticks, multiplier 0.5."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/unified-cooldown.md",
+          "reason": "applyCooldown(Player,CooldownCategory,boolean) and getRemainingCooldown operate per player; SpellCategorizer derives category from spell."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/unified-cooldown.md",
+          "reason": "With defaults no cross-mod interference occurs; Black Arcana must not reduce native cooldowns or add a second timer while gates are off."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/systems/unified-cooldown.md",
+          "reason": "SpellCategorizer -> UnifiedCooldownManager -> CooldownTracker -> CooldownData attachment -> CooldownSyncPayload."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-n-spells/EXACT-BINARY-3.4.3.md",
+          "reason": "Segunda leitura critica de unified-cooldown no bytecode 3.4.3 SHA-exato; constantes relidas sem tabela intermediaria."
+        }
+      }
+    },
     "✅-ars-nouveau/glyphs/augments/amplify.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",

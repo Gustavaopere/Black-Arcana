@@ -45,3 +45,24 @@ A transcribed payload remains Ars 'n' Spells/host-owned data. Black Arcana may o
 - **Risco de transactional boundary:** o snippet não mostra rollback geral para exceção inesperada após a criação do output; não presumir garantia universal. A receita original e o runtime **3.3.4** introduziram revisões de payment/cast que devem ser verificados no JAR exato.
 - **Perks:** Nunca emitir segunda inscrição, reabrir stack de 64 ou creditar sucesso por VFX antes de observar resultado estável provider-owned. Dados ANS no carrier não são um novo registro de feitiço.
 - **Estados separados:** ✅ identidade física 3.3.4, ✅ métodos localizados **na linha 3.3.3**, ⚠️ método exato 3.3.4/config instalada/teste Survival/CI ainda não demonstrados; ⛔ adapter RPG de custo/progressão/perk não implementado. Fonte somente para interoperabilidade, clean-room sem replicar implementação.
+
+## Contrato técnico estático — certificação 3.4.3 (artefato SHA-exato)
+
+Artefato: `ars_n_spells-3.4.3.jar`, SHA-1 `540b166576e47c5995e52b1389471846eecf881d`, SHA-256 `872c33575f3be24846c5a8f731f0bb79bcbdd39be4a43dce93e32953bb1192c4`. Evidência agregada: [EXACT-BINARY-3.4.3.md](../EXACT-BINARY-3.4.3.md). As seções 3.3.4/3.3.3 acima são histórico superado e não sustentam esta certificação.
+1. **Identidade e proveniência:** `ars_n_spells:spell_transcription`; classe `com.otectus.arsnspells.rituals.SpellTranscriptionRitual`; registrada em `RitualRegistryHandler` offsets 39–42, condicionada a `irons_spellbooks`. Tablet por `recipe/apparatus/spell_transcription.json`: reagent `ars_nouveau:novice_spell_book`, pedestais tag `ars_n_spells:irons_spell_books`, `c:logs/archwood`, `source_gem_block`, custo 2000 Source.
+
+2. **Ativação, causalidade e condições:** `AnsRitual` one-shot, 60 ticks padrão, somente servidor. `onEnd()` usa `AABB` do altar inflado em `3.0` (offsets 26–41) e classifica itens via `InscriptionInputs.classify(..., Operation.TRANSCRIPTION)`. Ramos explícitos de recusa: `empty_range`, `inscribed_items`, `no_source`, `multiple_sources`, `no_target`, `multiple_targets`, `target_ars_rooted`, `source_parse_failed`, `blacklisted_glyphs`, `refused.unknown`.
+
+3. **Efeitos primários e secundários:** se a classificação e o plano forem aceitos, cria um portador Inscribed/Cross Mod a partir da magia de origem e consome os insumos conforme `InscriptionOutcome`. A recusa gera mensagem ao iniciador e nenhum portador; não há dano, teleporte ou efeito de mundo próprio.
+
+4. **Parâmetros e fórmulas exatos:** raio de busca `AABB.inflate(3.0d)` confirmado em bytecode. Contagens de insumos são validadas como exatamente 1 fonte e 1 alvo (`iconst_1`/`if_icmp`). Número máximo de glyphs e blacklist vêm de tags/config do provider; valores não foram estendidos além da callsite observada. `CrossSpellType.ARS_NOUVEAU` e `IRONS_SPELLBOOKS` selecionam a via de conversão.
+
+5. **Grafo técnico e consumidores:** `SpellTranscriptionRitual.onEnd()` → `InscriptionInputs.classify()` → `InscriptionPlanner`/`InscriptionPlan` → `InscriptionOutcome.of(plan, sourceCount, targetCount)` → `isPermitted()`/`reasonCode()` → `RitualFeedback.error(...)`. O tag `cross_cast_blacklist` participa da admissão de glyphs.
+
+6. **Autoria, estado e persistência:** iniciador persistido por `AnsRitual` via UUID; itens no altar são entidades `ItemEntity` com NBT de magia preservada conforme o plano. Serialização completa de NBT e sincronização de cliente não foram auditadas além do necessário ao contrato (`NÃO VERIFICADO`).
+
+7. **Interoperabilidade e design de perks:** pontos observáveis são `InscriptionOutcome.isPermitted()`, `reasonCode()` e o plano imutável; perks futuras poderiam consultar o plano, não reescrever o resultado. Black Arcana não deve duplicarConsumo de insumos, criar segundo portador ou ignorar blacklist. `NO_MUTATION`/fail-closed.
+
+8. **Validação e pendências:** `javap -classpath <jar> -p -s -c com.otectus.arsnspells.rituals.SpellTranscriptionRitual` (offsets e strings de erro conferidos); `...InscriptionInputs`, `...InscriptionOutcome`, `...contract.InscriptionPlanner`. Dossiê 3.4.3. Config efetiva e QA de altar real `NÃO VERIFICADO`/`NOT_TESTED`.
+
+**Estados separados:** ✅ contrato estático 3.4.3 no JAR exato; ⚠️ config efetiva da instalação `NÃO VERIFICADO`; ⚠️ hook mutador `NOT_VERIFIED` / `NO_MUTATION` / fail-closed; ⚠️ QA físico `NOT_TESTED`; ⛔ implementação/adapter na `main` não reivindicada. Autoauditoria não é revisão independente.
