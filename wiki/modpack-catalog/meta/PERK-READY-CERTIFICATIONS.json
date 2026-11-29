@@ -24319,6 +24319,236 @@
           "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou 17 classes, 17 IDs e defaults."
         }
       }
+    },
+    "✅-born-in-chaos/actions/charm-endurance.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.7.6",
+      "artifact_sha1": "73704f38ac368c03716f9cc8f537470d3b352fa2",
+      "artifact_sha256": "a0271a24db8622434d9573c5e789d451a05c9211173885049284e1911e2499c7",
+      "artifact_size_bytes": 11842184,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de born_in_chaos_v1:charmof_endurance no JAR fisico 1.7.6; nao homologa mutacao, config/loot efetivo, efeito em servidor, QA fisico, universo integral do provider nem implementacao na main. Efeitos bytecode: MobEffects.MOVEMENT_SPEED 1800t amp 2.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-BYTECODE-CHARM-CONTRACTS.md",
+          "reason": "ID born_in_chaos_v1:charmof_endurance, classe CharmofEnduranceItem e procedimento CharmofEnduranceproProcedure provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/charm-endurance.md",
+          "reason": "Cadeia causal use()->execute(), gate, consumo e efeitos documentada, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-BYTECODE-CHARM-CONTRACTS.md",
+          "reason": "Operandos literais de duracao, amplifier, cooldown 1200, saturacao e volume lidos do bytecode."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/charm-endurance.md",
+          "reason": "Gate de Player e Ethereal Spirit documentado; sem alvo de entidade hostil nesta familia."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/charm-endurance.md",
+          "reason": "Consumo de 1 Ethereal Spirit, hurtAndBreak(1) e cooldown 1200 declarados; debito efetivo depende do runtime do provider."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/charm-endurance.md",
+          "reason": "Itens, efeitos e som pertencem a mesma raiz Born in Chaos; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-ARTIFACT-ACTION-AUDIT.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou 5 classes, 5 procedimentos e operandos."
+        }
+      }
+    },
+    "✅-born-in-chaos/actions/charm-fury.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.7.6",
+      "artifact_sha1": "73704f38ac368c03716f9cc8f537470d3b352fa2",
+      "artifact_sha256": "a0271a24db8622434d9573c5e789d451a05c9211173885049284e1911e2499c7",
+      "artifact_size_bytes": 11842184,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de born_in_chaos_v1:charmof_fury no JAR fisico 1.7.6; nao homologa mutacao, config/loot efetivo, efeito em servidor, QA fisico, universo integral do provider nem implementacao na main. Efeitos bytecode: BornInChaosV1ModMobEffects.MEDIUM_RAMPAGE 1800t amp 0; MobEffects.REGENERATION 20t amp 3.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-BYTECODE-CHARM-CONTRACTS.md",
+          "reason": "ID born_in_chaos_v1:charmof_fury, classe CharmofFuryItem e procedimento CharmofFuryproProcedure provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/charm-fury.md",
+          "reason": "Cadeia causal use()->execute(), gate, consumo e efeitos documentada, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-BYTECODE-CHARM-CONTRACTS.md",
+          "reason": "Operandos literais de duracao, amplifier, cooldown 1200, saturacao e volume lidos do bytecode."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/charm-fury.md",
+          "reason": "Gate de Player e Ethereal Spirit documentado; sem alvo de entidade hostil nesta familia."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/charm-fury.md",
+          "reason": "Consumo de 1 Ethereal Spirit, hurtAndBreak(1) e cooldown 1200 declarados; debito efetivo depende do runtime do provider."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/charm-fury.md",
+          "reason": "Itens, efeitos e som pertencem a mesma raiz Born in Chaos; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-ARTIFACT-ACTION-AUDIT.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou 5 classes, 5 procedimentos e operandos."
+        }
+      }
+    },
+    "✅-born-in-chaos/actions/charm-strength.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.7.6",
+      "artifact_sha1": "73704f38ac368c03716f9cc8f537470d3b352fa2",
+      "artifact_sha256": "a0271a24db8622434d9573c5e789d451a05c9211173885049284e1911e2499c7",
+      "artifact_size_bytes": 11842184,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de born_in_chaos_v1:charmof_power no JAR fisico 1.7.6; nao homologa mutacao, config/loot efetivo, efeito em servidor, QA fisico, universo integral do provider nem implementacao na main. Efeitos bytecode: MobEffects.DAMAGE_BOOST 1800t amp 2.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-BYTECODE-CHARM-CONTRACTS.md",
+          "reason": "ID born_in_chaos_v1:charmof_power, classe CharmofPowerItem e procedimento CharmofPowerPriShchielchkiePKMProcedure provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/charm-strength.md",
+          "reason": "Cadeia causal use()->execute(), gate, consumo e efeitos documentada, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-BYTECODE-CHARM-CONTRACTS.md",
+          "reason": "Operandos literais de duracao, amplifier, cooldown 1200, saturacao e volume lidos do bytecode."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/charm-strength.md",
+          "reason": "Gate de Player e Ethereal Spirit documentado; sem alvo de entidade hostil nesta familia."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/charm-strength.md",
+          "reason": "Consumo de 1 Ethereal Spirit, hurtAndBreak(1) e cooldown 1200 declarados; debito efetivo depende do runtime do provider."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/charm-strength.md",
+          "reason": "Itens, efeitos e som pertencem a mesma raiz Born in Chaos; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-ARTIFACT-ACTION-AUDIT.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou 5 classes, 5 procedimentos e operandos."
+        }
+      }
+    },
+    "✅-born-in-chaos/actions/charm-resistance.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.7.6",
+      "artifact_sha1": "73704f38ac368c03716f9cc8f537470d3b352fa2",
+      "artifact_sha256": "a0271a24db8622434d9573c5e789d451a05c9211173885049284e1911e2499c7",
+      "artifact_size_bytes": 11842184,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de born_in_chaos_v1:charmof_resistance no JAR fisico 1.7.6; nao homologa mutacao, config/loot efetivo, efeito em servidor, QA fisico, universo integral do provider nem implementacao na main. Efeitos bytecode: MobEffects.DAMAGE_RESISTANCE 1800t amp 1.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-BYTECODE-CHARM-CONTRACTS.md",
+          "reason": "ID born_in_chaos_v1:charmof_resistance, classe CharmofResistanceItem e procedimento CharmofResistanceproProcedure provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/charm-resistance.md",
+          "reason": "Cadeia causal use()->execute(), gate, consumo e efeitos documentada, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-BYTECODE-CHARM-CONTRACTS.md",
+          "reason": "Operandos literais de duracao, amplifier, cooldown 1200, saturacao e volume lidos do bytecode."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/charm-resistance.md",
+          "reason": "Gate de Player e Ethereal Spirit documentado; sem alvo de entidade hostil nesta familia."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/charm-resistance.md",
+          "reason": "Consumo de 1 Ethereal Spirit, hurtAndBreak(1) e cooldown 1200 declarados; debito efetivo depende do runtime do provider."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/charm-resistance.md",
+          "reason": "Itens, efeitos e som pertencem a mesma raiz Born in Chaos; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-ARTIFACT-ACTION-AUDIT.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou 5 classes, 5 procedimentos e operandos."
+        }
+      }
+    },
+    "✅-born-in-chaos/actions/charm-stealth.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.7.6",
+      "artifact_sha1": "73704f38ac368c03716f9cc8f537470d3b352fa2",
+      "artifact_sha256": "a0271a24db8622434d9573c5e789d451a05c9211173885049284e1911e2499c7",
+      "artifact_size_bytes": 11842184,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de born_in_chaos_v1:charmof_stealth no JAR fisico 1.7.6; nao homologa mutacao, config/loot efetivo, efeito em servidor, QA fisico, universo integral do provider nem implementacao na main. Efeitos bytecode: MobEffects.INVISIBILITY 1800t amp 2.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-BYTECODE-CHARM-CONTRACTS.md",
+          "reason": "ID born_in_chaos_v1:charmof_stealth, classe CharmofStealthItem e procedimento CharmofStealthproProcedure provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/charm-stealth.md",
+          "reason": "Cadeia causal use()->execute(), gate, consumo e efeitos documentada, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-BYTECODE-CHARM-CONTRACTS.md",
+          "reason": "Operandos literais de duracao, amplifier, cooldown 1200, saturacao e volume lidos do bytecode."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/charm-stealth.md",
+          "reason": "Gate de Player e Ethereal Spirit documentado; sem alvo de entidade hostil nesta familia."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/charm-stealth.md",
+          "reason": "Consumo de 1 Ethereal Spirit, hurtAndBreak(1) e cooldown 1200 declarados; debito efetivo depende do runtime do provider."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/actions/charm-stealth.md",
+          "reason": "Itens, efeitos e som pertencem a mesma raiz Born in Chaos; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-born-in-chaos/EXACT-1.7.6-ARTIFACT-ACTION-AUDIT.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou 5 classes, 5 procedimentos e operandos."
+        }
+      }
     }
   },
   "providers": {},
