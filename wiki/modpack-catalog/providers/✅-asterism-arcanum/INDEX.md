@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 0/11.**
+**Fichas catalogadas (somente fichas detectadas): 10/11.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `██████████████████░░ 90.9%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/11.**
+**Homologadas para perks (somente fichas detectadas): 10/11.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `██████████████████░░ 90.9%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -20,23 +20,23 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Astral Echo | [astral/astral-echo.md](astral/astral-echo.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Astral Echo | [astral/astral-echo.md](astral/astral-echo.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Astral Gateway | [astral/astral-gateway.md](astral/astral-gateway.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Brightburst | [astral/brightburst.md](astral/brightburst.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Celestial Tether | [astral/celestial-tether.md](astral/celestial-tether.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Luminous Beam | [astral/luminous-beam.md](astral/luminous-beam.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Piercing Light | [astral/piercing-light.md](astral/piercing-light.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Silvery Barbs | [astral/silvery-barbs.md](astral/silvery-barbs.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Star Swarm | [astral/star-swarm.md](astral/star-swarm.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Starcutter | [astral/starcutter.md](astral/starcutter.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Starfire | [astral/starfire.md](astral/starfire.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Summon Lunar Moth | [astral/summon-lunar-moth.md](astral/summon-lunar-moth.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Brightburst | [astral/brightburst.md](astral/brightburst.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Celestial Tether | [astral/celestial-tether.md](astral/celestial-tether.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Luminous Beam | [astral/luminous-beam.md](astral/luminous-beam.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Piercing Light | [astral/piercing-light.md](astral/piercing-light.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Silvery Barbs | [astral/silvery-barbs.md](astral/silvery-barbs.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Star Swarm | [astral/star-swarm.md](astral/star-swarm.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Starcutter | [astral/starcutter.md](astral/starcutter.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Starfire | [astral/starfire.md](astral/starfire.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Summon Lunar Moth | [astral/summon-lunar-moth.md](astral/summon-lunar-moth.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ⚠️ | Astral | 0/11 (0.0%) | 0 | [Abrir índice](astral/INDEX.md) |
+| ⚠️ | Astral | 10/11 (90.9%) | 10 | [Abrir índice](astral/INDEX.md) |
 
 ## Critério do ✅
 

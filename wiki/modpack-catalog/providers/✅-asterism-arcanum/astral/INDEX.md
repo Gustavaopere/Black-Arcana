@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 0/11.**
+**Fichas catalogadas (somente fichas detectadas): 10/11.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `██████████████████░░ 90.9%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/11.**
+**Homologadas para perks (somente fichas detectadas): 10/11.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `██████████████████░░ 90.9%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -20,17 +20,17 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Astral Echo | [ficha/astral-echo.md](astral-echo.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Astral Echo | [ficha/astral-echo.md](astral-echo.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Astral Gateway | [ficha/astral-gateway.md](astral-gateway.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Brightburst | [ficha/brightburst.md](brightburst.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Celestial Tether | [ficha/celestial-tether.md](celestial-tether.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Luminous Beam | [ficha/luminous-beam.md](luminous-beam.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Piercing Light | [ficha/piercing-light.md](piercing-light.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Silvery Barbs | [ficha/silvery-barbs.md](silvery-barbs.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Star Swarm | [ficha/star-swarm.md](star-swarm.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Starcutter | [ficha/starcutter.md](starcutter.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Starfire | [ficha/starfire.md](starfire.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Summon Lunar Moth | [ficha/summon-lunar-moth.md](summon-lunar-moth.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Brightburst | [ficha/brightburst.md](brightburst.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Celestial Tether | [ficha/celestial-tether.md](celestial-tether.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Luminous Beam | [ficha/luminous-beam.md](luminous-beam.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Piercing Light | [ficha/piercing-light.md](piercing-light.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Silvery Barbs | [ficha/silvery-barbs.md](silvery-barbs.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Star Swarm | [ficha/star-swarm.md](star-swarm.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Starcutter | [ficha/starcutter.md](starcutter.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Starfire | [ficha/starfire.md](starfire.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Summon Lunar Moth | [ficha/summon-lunar-moth.md](summon-lunar-moth.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

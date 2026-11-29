@@ -6,9 +6,9 @@
 
 **Barra dos providers catalogados:** `░░░░░░░░░░░░░░░░░░░░ 2.4%`
 
-**Fichas catalogadas (somente fichas detectadas): 779/2514.**
+**Fichas catalogadas (somente fichas detectadas): 789/2514.**
 
-**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 31.0%`
+**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 31.4%`
 
 **Escopo:** pastas atuais de providers; a modlist pode conter outros mods/sistemas ainda não representados. Objetos ausentes do catálogo não são presumidos inexistentes.
 
@@ -18,9 +18,9 @@
 
 **Próximo na fila alfabética:** Alexs Caves Continued.
 
-**Fichas com contrato técnico estático certificado: 529/2514.**
+**Fichas com contrato técnico estático certificado: 539/2514.**
 
-**Barra das fichas estáticas observadas:** `████░░░░░░░░░░░░░░░░ 21.0%`
+**Barra das fichas estáticas observadas:** `████░░░░░░░░░░░░░░░░ 21.4%`
 
 **Mods com escopo integral certificado: 0/164.**
 
@@ -63,7 +63,7 @@
 | ⚠️ | Ars Zero | 18/18 (100.0%) | 18 | ⚠️ | ⚠️ 0/18 verificados | ⚠️ 0/18 testados | [Ver fichas](✅-ars-zero/INDEX.md) |
 | ⚠️ | Arsdelight | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-arsdelight/INDEX.md) |
 | ⚠️ | Artifacts | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-artifacts/INDEX.md) |
-| ⚠️ | Asterism Arcanum | 0/11 (0.0%) | 0 | ⚠️ | ⚠️ 0/11 verificados | ⚠️ 0/11 testados | [Ver fichas](✅-asterism-arcanum/INDEX.md) |
+| ⚠️ | Asterism Arcanum | 10/11 (90.9%) | 10 | ⚠️ | ⚠️ 0/11 verificados | ⚠️ 0/11 testados | [Ver fichas](✅-asterism-arcanum/INDEX.md) |
 | ⚠️ | Backported Spellbooks | 0/6 (0.0%) | 0 | ⚠️ | ⚠️ 0/6 verificados | ⚠️ 0/6 testados | [Ver fichas](✅-backported-spellbooks/INDEX.md) |
 | ⚠️ | Betterend | 0/48 (0.0%) | 0 | ⚠️ | ⚠️ 0/48 verificados | ⚠️ 0/48 testados | [Ver fichas](✅-betterend/INDEX.md) |
 | ⚠️ | Betternether | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-betternether/INDEX.md) |
