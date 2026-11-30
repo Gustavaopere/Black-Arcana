@@ -71,17 +71,17 @@
     "✅-acolyte/items/demon-horns-1.md": "40a7cbc1838260c97c39a76fe739bdc5c951688a686e8e7b9da18c5c2be0ab10",
     "✅-acolyte/items/demon-horns-2.md": "afb7185eaddf555f69d7bc9ae816efe5da72df74a9d124a9db17f13a4c8a338b",
     "✅-acolyte/items/demon-horns-3.md": "608dd92a3ef4a0bf1bcdba486cca90b9d1331adb66ec418b2c72b70eb6dd0bd6",
-    "✅-acolyte/items/spawn-eggs.md": "d9184fe844a03827615b0acd4216570d117a188dc676414099b0f5463c5642b8",
-    "✅-acolyte/items/warrior-tier1-helmet.md": "7a1a758656e53f65ee1e68ac7f62997b0864e618ab58817a4c7cef99880efec2",
-    "✅-acolyte/items/warrior-tier2-chestplate.md": "7953674a35b5328a387e0d1e1272b5f556411cedb3b0a82e543671952f939bf0",
-    "✅-acolyte/items/warrior-tier2-helmet.md": "02967034980c5b949bf6b5ad455b225cccc5b92469e61b049cc26594e0ff05ba",
-    "✅-acolyte/items/warrior-tier3-chestplate.md": "7f6bcabb1c98941dea06e6f9d5fe5aaf86921167b7cba1b61501939d8f545d5b",
-    "✅-acolyte/items/warrior-tier3-helmet.md": "40c7c2c9490bcf1a54c3d83c448f49dab04305f30fd30af7939a496e73c52dd3",
-    "✅-acolyte/items/wizard-tier1-helmet.md": "377cb1c0ae0a88a15c9ac57b91132c384e3fae313966575ed19fd83e80b4be7b",
-    "✅-acolyte/items/wizard-tier2-chestplate.md": "8a89b549f122a0811dd88ac9bb514e16839585d82c9666e79f670418af74ef33",
-    "✅-acolyte/items/wizard-tier2-helmet.md": "1e7550ce03e54522c99c3dc05d076ce470f5ea81cc38789bd929a9c9a151145d",
-    "✅-acolyte/items/wizard-tier3-chestplate.md": "79f9321f0d84f16e0325a16c929fc5abafa9d724ffa968a412bfc009adf26e3a",
-    "✅-acolyte/items/wizard-tier3-helmet.md": "a3aad98cd38fd5001b90f2164ada30f585d3c0be0db97260578a83339351891b",
+    "✅-acolyte/items/spawn-eggs.md": "79a138647d15abe2dea4dbb6ac1309351daa5db75d1bdba78462fc8941e4a6a9",
+    "✅-acolyte/items/warrior-tier1-helmet.md": "a5809a09366ceb8439f276c27dc6b318e5af9ade7cff2139b568f65c865f3044",
+    "✅-acolyte/items/warrior-tier2-chestplate.md": "232e7dd0c608c1907efbe8cb35e91639df149af7fa6fb8083b8541c8e21d02c9",
+    "✅-acolyte/items/warrior-tier2-helmet.md": "370a08fbce122c2b52f1d3e37fa52ed52b674ebbfb5a97f7635931ab84df30db",
+    "✅-acolyte/items/warrior-tier3-chestplate.md": "44cf6f3ea21ce369cdf9eb24196af7be5eb722d9c639756bac30f85391fe0b51",
+    "✅-acolyte/items/warrior-tier3-helmet.md": "ca055f24a87df0f4f2708bc381ba63d71052e285d89986e538f8240329f0112d",
+    "✅-acolyte/items/wizard-tier1-helmet.md": "07e12d12f85538d6751ad397207f795cbe5b8d1c1c5f5ac33ffc533821a94c6c",
+    "✅-acolyte/items/wizard-tier2-chestplate.md": "d015332c92c39d48b03d6603ea5206de3099989e8e870e152f4f345700b4e805",
+    "✅-acolyte/items/wizard-tier2-helmet.md": "815890a2114a0b10b38cd473ad303b56ce54fa213f95b639f09956f2cbf239f7",
+    "✅-acolyte/items/wizard-tier3-chestplate.md": "4bd0f5cc23d87b614d677799af01b7b3c89a4bf06036a4b2c7f3358b4a09c189",
+    "✅-acolyte/items/wizard-tier3-helmet.md": "cb3be7102fb4565bafaefd9a02d4d57af8f040ff3ac3749c1659de892f18c664",
     "✅-acolyte/profiles/demon-archer.md": "ddc14e5b7834b0cb0db63f67e81318c2ebd26b0989f0a5683d3e92d4ab168195",
     "✅-acolyte/profiles/demon-mage.md": "d58bba67245848f606440719a1d3d756ff401bcd91371e08bc86d5a21f1e8c0d",
     "✅-acolyte/profiles/demon-warrior.md": "9ee5d81bbd3cd6150f02845602d49b5eda33a33e622c656053efb78856ac8618",
@@ -4380,5 +4380,5 @@
       "class_major_version": 65
     }
   ],
-  "evidence_grade_upgrade": "SHA_EXACT_BINARY_BEHAVIOR for config/ + economy/ + encounters/ + entities/ + goals/ + items/ (first 11 cards) (53 cards)"
+  "evidence_grade_upgrade": "SHA_EXACT_BINARY_BEHAVIOR for config/ + economy/ + encounters/ + entities/ + goals/ + items/ (first 11 cards) + items/ (remaining 11 cards) (64 cards)"
 }

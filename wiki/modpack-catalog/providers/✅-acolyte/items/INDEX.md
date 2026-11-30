@@ -14,13 +14,13 @@
 
 **Limite da prova do catálogo:** A prova cobre o artefato publisher; paridade de fonte e identidade do artefato instalado não são inferidas.
 
-**Homologadas para perks (somente fichas detectadas): 11/22.**
+**Homologadas para perks (somente fichas detectadas): 22/22.**
 
-**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░ 50.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
@@ -35,17 +35,17 @@
 | ✅ | Demon Horns 1 | [ficha/demon-horns-1.md](demon-horns-1.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Demon Horns 2 | [ficha/demon-horns-2.md](demon-horns-2.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Demon Horns 3 | [ficha/demon-horns-3.md](demon-horns-3.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Spawn Eggs | [ficha/spawn-eggs.md](spawn-eggs.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Warrior Tier1 Helmet | [ficha/warrior-tier1-helmet.md](warrior-tier1-helmet.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Warrior Tier2 Chestplate | [ficha/warrior-tier2-chestplate.md](warrior-tier2-chestplate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Warrior Tier2 Helmet | [ficha/warrior-tier2-helmet.md](warrior-tier2-helmet.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Warrior Tier3 Chestplate | [ficha/warrior-tier3-chestplate.md](warrior-tier3-chestplate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Warrior Tier3 Helmet | [ficha/warrior-tier3-helmet.md](warrior-tier3-helmet.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Wizard Tier1 Helmet | [ficha/wizard-tier1-helmet.md](wizard-tier1-helmet.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Wizard Tier2 Chestplate | [ficha/wizard-tier2-chestplate.md](wizard-tier2-chestplate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Wizard Tier2 Helmet | [ficha/wizard-tier2-helmet.md](wizard-tier2-helmet.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Wizard Tier3 Chestplate | [ficha/wizard-tier3-chestplate.md](wizard-tier3-chestplate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Wizard Tier3 Helmet | [ficha/wizard-tier3-helmet.md](wizard-tier3-helmet.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Spawn Eggs | [ficha/spawn-eggs.md](spawn-eggs.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Warrior Tier1 Helmet | [ficha/warrior-tier1-helmet.md](warrior-tier1-helmet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Warrior Tier2 Chestplate | [ficha/warrior-tier2-chestplate.md](warrior-tier2-chestplate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Warrior Tier2 Helmet | [ficha/warrior-tier2-helmet.md](warrior-tier2-helmet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Warrior Tier3 Chestplate | [ficha/warrior-tier3-chestplate.md](warrior-tier3-chestplate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Warrior Tier3 Helmet | [ficha/warrior-tier3-helmet.md](warrior-tier3-helmet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wizard Tier1 Helmet | [ficha/wizard-tier1-helmet.md](wizard-tier1-helmet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wizard Tier2 Chestplate | [ficha/wizard-tier2-chestplate.md](wizard-tier2-chestplate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wizard Tier2 Helmet | [ficha/wizard-tier2-helmet.md](wizard-tier2-helmet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wizard Tier3 Chestplate | [ficha/wizard-tier3-chestplate.md](wizard-tier3-chestplate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wizard Tier3 Helmet | [ficha/wizard-tier3-helmet.md](wizard-tier3-helmet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 
