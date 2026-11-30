@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre o artefato publisher; paridade de fonte e identidade do artefato instalado não são inferidas.
 
-**Homologadas para perks (somente fichas detectadas): 42/74.**
+**Homologadas para perks (somente fichas detectadas): 53/74.**
 
-**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 56.8%`
+**Barra dos contratos técnicos estáticos:** `██████████████░░░░░░ 71.6%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -66,17 +66,17 @@
 | ✅ | Stay Order | [goals/stay-order.md](goals/stay-order.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Universal Ranged | [goals/universal-ranged.md](goals/universal-ranged.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Warrior Melee | [goals/warrior-melee.md](goals/warrior-melee.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Archer Tier1 Chestplate | [items/archer-tier1-chestplate.md](items/archer-tier1-chestplate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Archer Tier2 Chestplate | [items/archer-tier2-chestplate.md](items/archer-tier2-chestplate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Archer Tier2 Helmet | [items/archer-tier2-helmet.md](items/archer-tier2-helmet.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Archer Tier3 Chestplate | [items/archer-tier3-chestplate.md](items/archer-tier3-chestplate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Archer Tier3 Helmet | [items/archer-tier3-helmet.md](items/archer-tier3-helmet.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Dark Horn | [items/dark-horn.md](items/dark-horn.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Demon Horn | [items/demon-horn.md](items/demon-horn.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Demon Horns 0 | [items/demon-horns-0.md](items/demon-horns-0.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Demon Horns 1 | [items/demon-horns-1.md](items/demon-horns-1.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Demon Horns 2 | [items/demon-horns-2.md](items/demon-horns-2.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Demon Horns 3 | [items/demon-horns-3.md](items/demon-horns-3.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Archer Tier1 Chestplate | [items/archer-tier1-chestplate.md](items/archer-tier1-chestplate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Archer Tier2 Chestplate | [items/archer-tier2-chestplate.md](items/archer-tier2-chestplate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Archer Tier2 Helmet | [items/archer-tier2-helmet.md](items/archer-tier2-helmet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Archer Tier3 Chestplate | [items/archer-tier3-chestplate.md](items/archer-tier3-chestplate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Archer Tier3 Helmet | [items/archer-tier3-helmet.md](items/archer-tier3-helmet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Dark Horn | [items/dark-horn.md](items/dark-horn.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Demon Horn | [items/demon-horn.md](items/demon-horn.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Demon Horns 0 | [items/demon-horns-0.md](items/demon-horns-0.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Demon Horns 1 | [items/demon-horns-1.md](items/demon-horns-1.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Demon Horns 2 | [items/demon-horns-2.md](items/demon-horns-2.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Demon Horns 3 | [items/demon-horns-3.md](items/demon-horns-3.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Spawn Eggs | [items/spawn-eggs.md](items/spawn-eggs.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Warrior Tier1 Helmet | [items/warrior-tier1-helmet.md](items/warrior-tier1-helmet.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Warrior Tier2 Chestplate | [items/warrior-tier2-chestplate.md](items/warrior-tier2-chestplate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -108,7 +108,7 @@
 | ✅ | Encounters | 12/12 (100.0%) | 12 | [Abrir índice](encounters/INDEX.md) |
 | ✅ | Entities | 10/10 (100.0%) | 10 | [Abrir índice](entities/INDEX.md) |
 | ✅ | Goals | 5/5 (100.0%) | 5 | [Abrir índice](goals/INDEX.md) |
-| ✅ | Items | 22/22 (100.0%) | 0 | [Abrir índice](items/INDEX.md) |
+| ✅ | Items | 22/22 (100.0%) | 11 | [Abrir índice](items/INDEX.md) |
 | ✅ | Profiles | 6/6 (100.0%) | 0 | [Abrir índice](profiles/INDEX.md) |
 | ✅ | Systems | 4/4 (100.0%) | 0 | [Abrir índice](systems/INDEX.md) |
 
