@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre o artefato publisher; paridade de fonte e identidade do artefato instalado não são inferidas.
 
-**Homologadas para perks (somente fichas detectadas): 0/74.**
+**Homologadas para perks (somente fichas detectadas): 15/74.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████░░░░░░░░░░░░░░░░ 20.3%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -24,21 +24,21 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ✅ | Client Server Empty | [config/client-server-empty.md](config/client-server-empty.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Village Tavern Placement | [config/village-tavern-placement.md](config/village-tavern-placement.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Village Tavern Weights | [config/village-tavern-weights.md](config/village-tavern-weights.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Elixir Sell Trade | [economy/elixir-sell-trade.md](economy/elixir-sell-trade.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Focus Sell Trade | [economy/focus-sell-trade.md](economy/focus-sell-trade.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Misc Sell Trade | [economy/misc-sell-trade.md](economy/misc-sell-trade.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Ore Sell Trade | [economy/ore-sell-trade.md](economy/ore-sell-trade.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Potion Sell Trade | [economy/potion-sell-trade.md](economy/potion-sell-trade.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Random Curio Trade | [economy/random-curio-trade.md](economy/random-curio-trade.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Random Ink Sell Trade | [economy/random-ink-sell-trade.md](economy/random-ink-sell-trade.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Random Scroll Trade | [economy/random-scroll-trade.md](economy/random-scroll-trade.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Rune Sell Trade | [economy/rune-sell-trade.md](economy/rune-sell-trade.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Simple Trade | [economy/simple-trade.md](economy/simple-trade.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Upgrade Orb Sell Trade | [economy/upgrade-orb-sell-trade.md](economy/upgrade-orb-sell-trade.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Weapons Sell Trade | [economy/weapons-sell-trade.md](economy/weapons-sell-trade.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Client Server Empty | [config/client-server-empty.md](config/client-server-empty.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Village Tavern Placement | [config/village-tavern-placement.md](config/village-tavern-placement.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Village Tavern Weights | [config/village-tavern-weights.md](config/village-tavern-weights.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Elixir Sell Trade | [economy/elixir-sell-trade.md](economy/elixir-sell-trade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Focus Sell Trade | [economy/focus-sell-trade.md](economy/focus-sell-trade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Misc Sell Trade | [economy/misc-sell-trade.md](economy/misc-sell-trade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ore Sell Trade | [economy/ore-sell-trade.md](economy/ore-sell-trade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Potion Sell Trade | [economy/potion-sell-trade.md](economy/potion-sell-trade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Random Curio Trade | [economy/random-curio-trade.md](economy/random-curio-trade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Random Ink Sell Trade | [economy/random-ink-sell-trade.md](economy/random-ink-sell-trade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Random Scroll Trade | [economy/random-scroll-trade.md](economy/random-scroll-trade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Rune Sell Trade | [economy/rune-sell-trade.md](economy/rune-sell-trade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Simple Trade | [economy/simple-trade.md](economy/simple-trade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Upgrade Orb Sell Trade | [economy/upgrade-orb-sell-trade.md](economy/upgrade-orb-sell-trade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Weapons Sell Trade | [economy/weapons-sell-trade.md](economy/weapons-sell-trade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Castles | [encounters/castles.md](encounters/castles.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Chest Loot | [encounters/chest-loot.md](encounters/chest-loot.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Demon Spawn Markers | [encounters/demon-spawn-markers.md](encounters/demon-spawn-markers.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -103,8 +103,8 @@
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ✅ | Config | 3/3 (100.0%) | 0 | [Abrir índice](config/INDEX.md) |
-| ✅ | Economy | 12/12 (100.0%) | 0 | [Abrir índice](economy/INDEX.md) |
+| ✅ | Config | 3/3 (100.0%) | 3 | [Abrir índice](config/INDEX.md) |
+| ✅ | Economy | 12/12 (100.0%) | 12 | [Abrir índice](economy/INDEX.md) |
 | ✅ | Encounters | 12/12 (100.0%) | 0 | [Abrir índice](encounters/INDEX.md) |
 | ✅ | Entities | 10/10 (100.0%) | 0 | [Abrir índice](entities/INDEX.md) |
 | ✅ | Goals | 5/5 (100.0%) | 0 | [Abrir índice](goals/INDEX.md) |

@@ -27398,6 +27398,696 @@
           "reason": "Segunda leitura propria com javap -p -s -c no artefato SHA-exato e JSON lido do ZIP; runtime e QA pendentes."
         }
       }
+    },
+    "✅-acolyte/config/client-server-empty.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.3",
+      "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+      "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+      "artifact_size_bytes": 621837,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico SHA-exato de acolyte:config:client_server_empty no JAR 1.0.3; sem hook mutador, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "Dois specs registrados e vazios: ModClientConfigs/ModServerConfigs <clinit> PCs 0-19 sem define."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/config/client-server-empty.md",
+          "reason": "AcolyteMod registra COMMON @77-98, SERVER @101-122 e CLIENT @125-146; nenhum valor e lido."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "N/A para defaults, intervalos ou formulas; apenas PCs de construcao e registro verificados."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/config/client-server-empty.md",
+          "reason": "N/A: superficie de registro de spec, sem alvo, area ou duracao de gameplay."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/config/client-server-empty.md",
+          "reason": "N/A: nenhum custo de uso, XP de perk ou Mastery existe neste release."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/config/client-server-empty.md",
+          "reason": "Acolyte detem o registro dos specs; sem consumidor Black Arcana na main."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "Ausencia de define confirmada no JAR SHA-exato; TOML fisico e boot permanecem NOT_TESTED."
+        }
+      }
+    },
+    "✅-acolyte/config/village-tavern-placement.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.3",
+      "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+      "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+      "artifact_size_bytes": 621837,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico SHA-exato de acolyte:config:village_tavern_placement no JAR 1.0.3; sem hook mutador, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "Cinco ConfigValue<String> em ModCommonConfigs; isValidPool @0-29 aceita streets/houses/both/disabled."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/config/village-tavern-placement.md",
+          "reason": "addNewVillageBuilding le as cinco opcoes @44-261; addTavern @7-93 switch e @120-196 ramos."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "Default streets para os cinco biomas; nomes exatos dos cinco fields e PCs de leitura documentados."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/config/village-tavern-placement.md",
+          "reason": "N/A: direciona pools de estruturas, nao alvo de spell ou area de efeito."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/config/village-tavern-placement.md",
+          "reason": "N/A: config de worldgen, sem custo de uso ou XP de perk."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/config/village-tavern-placement.md",
+          "reason": "Acolyte controla pools de vila; host detem magias; sem hook homologado na main."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "Bytecode SHA-exato confirmado; frequencia real e compatibilidade com outros mods NOT_TESTED."
+        }
+      }
+    },
+    "✅-acolyte/config/village-tavern-weights.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.3",
+      "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+      "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+      "artifact_size_bytes": 621837,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico SHA-exato de acolyte:config:village_tavern_weights no JAR 1.0.3; sem hook mutador, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "Dez IntValue em ModCommonConfigs, defineInRange(...III) @91/112,171/192,251/272,331/352,411/432."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/config/village-tavern-weights.md",
+          "reason": "addNewVillageBuilding le dez pesos @61-258 e entrega a addTavern; addBuildingToPool @48-118 insere."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "Intervalo inclusivo 1-100; defaults 3 streets e 12 houses em cada um dos cinco biomas."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/config/village-tavern-weights.md",
+          "reason": "N/A: peso relativo de pool de estruturas, nao probabilidade de alvo ou area de efeito."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/config/village-tavern-weights.md",
+          "reason": "N/A: sem custo de uso, cooldown ou XP de perk nesta superficie."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/config/village-tavern-weights.md",
+          "reason": "Acolyte define pesos de pool; Iron's e vanilla permanecem owners de produtos e registry."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "Bytecode SHA-exato confirmado; frequencia em vilas geradas e reload permanecem NOT_TESTED."
+        }
+      }
+    },
+    "✅-acolyte/economy/elixir-sell-trade.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.3",
+      "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+      "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+      "artifact_size_bytes": 621837,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico SHA-exato de acolyte:economy:elixir_sell_trade no JAR 1.0.3; sem hook mutador, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "ExilirSellTrade (grafia do JAR) <init> @0-11 com ordem de flags confirmada pela LocalVariableTable."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/elixir-sell-trade.md",
+          "reason": "lambda$new$0 @0-217 monta grupos, decide greater/lesser e constroi MerchantOffer."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "3 lesser / 4 greater; U{2,3} e U{3,4} Demon Horn; 3 usos, XP 1, multiplicador 0,05."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/elixir-sell-trade.md",
+          "reason": "N/A: escolha entre 7 elixires, sem alvo, AOE ou duracao propria."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/elixir-sell-trade.md",
+          "reason": "Preco-base em Demon Horn; sem XP de perk, mana ou Mastery."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/elixir-sell-trade.md",
+          "reason": "Iron's detem os elixires; Acolyte seleciona e precifica; merchant vanilla executa."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "Bytecode SHA-exato e caller HornMerchant @85-144 verificados; QA fisico NOT_TESTED."
+        }
+      }
+    },
+    "✅-acolyte/economy/focus-sell-trade.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.3",
+      "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+      "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+      "artifact_size_bytes": 621837,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico SHA-exato de acolyte:economy:focus_sell_trade no JAR 1.0.3; sem hook mutador, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "Assinatura binaria confirma superclass io.redspace.ironsspellbooks.player.AdditionalWanderingTrades$SimpleTrade."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/focus-sell-trade.md",
+          "reason": "lambda$new$0 @0-120 escolhe 1 de 7 referencias e constroi a oferta."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "Pool de 7 (4 host + 3 vanilla), 1/7; U{1,2} Demon Horn, 12 usos, XP 5, 0,05."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/focus-sell-trade.md",
+          "reason": "N/A: fabrica de oferta sem alvo, area ou duracao."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/focus-sell-trade.md",
+          "reason": "Custo-base em Demon Horn e XP de merchant; nenhum custo de perk."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/focus-sell-trade.md",
+          "reason": "Nao trocar o SimpleTrade do host pelo de Acolyte; sem hook homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "Bytecode SHA-exato e chamada @59-84 conferidos; transacao real NOT_TESTED."
+        }
+      }
+    },
+    "✅-acolyte/economy/misc-sell-trade.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.3",
+      "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+      "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+      "artifact_size_bytes": 621837,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico SHA-exato de acolyte:economy:misc_sell_trade no JAR 1.0.3; sem hook mutador, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "MiscSellTrade implementa VillagerTrades$ItemListing; 20 MiscEntry em <clinit> @0-380."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/misc-sell-trade.md",
+          "reason": "Merchant embaralha 20 entradas @10-58 e toma 2 sem reposicao; getOffer isolado e uniforme."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "Quantidades, custos e maxUses das 20 entradas tabelados; XP 5 e multiplicador 0,05."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/misc-sell-trade.md",
+          "reason": "N/A: selecao de entradas de tabela, nao targeting de spell."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/misc-sell-trade.md",
+          "reason": "Cada entrada tem custo fixo em Demon Horn; XP 5 por oferta, sem Mastery."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/misc-sell-trade.md",
+          "reason": "Host detem ARCANE_ESSENCE/HOGSKIN/ARCANE_INGOT; vanilla detem o resto e o merchant."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "Bytecode SHA-exato verificado; taxa 10% e construida no shuffle, nao observada em jogo."
+        }
+      }
+    },
+    "✅-acolyte/economy/ore-sell-trade.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.3",
+      "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+      "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+      "artifact_size_bytes": 621837,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico SHA-exato de acolyte:economy:ore_sell_trade no JAR 1.0.3; sem hook mutador, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "OreSellTrade usa OreEntry(Item,int cost,int maxUses), sem campo count, e moeda Dark Horn."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/ore-sell-trade.md",
+          "reason": "lambda$new$0 @0-120 monta 3 entradas, escolhe 1/3 e construi preco/output."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "3 entradas: netherite 1/3, mithril scrap 1/5, mithril ingot 3/3; XP 10, 0,05."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/ore-sell-trade.md",
+          "reason": "N/A: pool de 3 minerios, sem alvo ou area."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/ore-sell-trade.md",
+          "reason": "Preco em Dark Horn, nao Demon Horn; 1/6 por geracao apos categoria 1/2."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/ore-sell-trade.md",
+          "reason": "Acolyte precifica; MITHRIL pertence ao host; categoria disputa slot com upgrade orb."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "Bytecode SHA-exato e chamada @332-410 verificados; QA fisico NOT_TESTED."
+        }
+      }
+    },
+    "✅-acolyte/economy/potion-sell-trade.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.3",
+      "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+      "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+      "artifact_size_bytes": 621837,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico SHA-exato de acolyte:economy:potion_sell_trade no JAR 1.0.3; sem hook mutador, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "PotionSellTrade.<init>(Potion) @0-10; lambda$new$0 @0-17 filtra BuiltInRegistries.POTION."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/potion-sell-trade.md",
+          "reason": "lambda$new$1 @0-219 resolve poção, cai em AWKWARD fallback e monta DataComponents."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "Custo U{3,4}+2a+d com d=duracao/1200 via idiv @130; 3 usos, XP 1, 0,05."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/potion-sell-trade.md",
+          "reason": "N/A: selecao de registro de poção, sem alvo de spell."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/potion-sell-trade.md",
+          "reason": "Custo-base em Demon Horn; sem mana ou XP de perk."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/potion-sell-trade.md",
+          "reason": "Iron's/vanilla detem poções e efeitos; Acolyte apenas construi a oferta."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "Bytecode SHA-exato com idiv @130 e caller null @85-144 conferidos; QA fisico NOT_TESTED."
+        }
+      }
+    },
+    "✅-acolyte/economy/random-curio-trade.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.3",
+      "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+      "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+      "artifact_size_bytes": 621837,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico SHA-exato de acolyte:economy:random_curio_trade no JAR 1.0.3; sem hook mutador, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "RandomCurioTrade consulta loot irons_spellbooks:magic_items/basic_curios somente no servidor."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/random-curio-trade.md",
+          "reason": "lambda$new$0 @0-128 verifica lado, contexto EMPTY, primeira stack e constroi oferta."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "U{18,23} Demon Horn, 1 uso, XP 15 e multiplicador 0,5 (nao 0,05)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/random-curio-trade.md",
+          "reason": "N/A: pool de loot do host, sem alvo ou area proprios."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/random-curio-trade.md",
+          "reason": "Custo-base em Demon Horn; nenhum custo de perk ou Mastery."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/random-curio-trade.md",
+          "reason": "Host detem loot e componentes; Acolyte repassa primeira stack; sem hook homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "Bytecode SHA-exato verificado; pool efetivo de data packs e QA NOT_TESTED."
+        }
+      }
+    },
+    "✅-acolyte/economy/random-ink-sell-trade.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.3",
+      "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+      "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+      "artifact_size_bytes": 621837,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico SHA-exato de acolyte:economy:random_ink_sell_trade no JAR 1.0.3; sem hook mutador, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "Construtor sem args fixa onlyHigh=false; overload (Z) @0-10 escolhe o grupo de tintas."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/random-ink-sell-trade.md",
+          "reason": "lambda$new$0 @0-154 monta grupos, escolhe 1/2 e le InkItem.getRarity().getValue()."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "Normal 4*rarity+U{1,2} com 3 usos; alto 2+4*rarity+U{1,2} com 2 usos; XP 5, 0,05."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/random-ink-sell-trade.md",
+          "reason": "N/A: pool de duas tintas por grupo, sem alvo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/random-ink-sell-trade.md",
+          "reason": "Custo em Demon Horn calculado a partir da raridade do host."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/random-ink-sell-trade.md",
+          "reason": "Iron's detem InkItem e raridade; Acolyte apenas seleciona e precifica."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "Bytecode SHA-exato verificado; valores concretos de raridade dependem da versao do host."
+        }
+      }
+    },
+    "✅-acolyte/economy/random-scroll-trade.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.3",
+      "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+      "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+      "artifact_size_bytes": 621837,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico SHA-exato de acolyte:economy:random_scroll_trade no JAR 1.0.3; sem hook mutador, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "Implementa VillagerTrades$ItemListing; construtores @0-62 e @0-15 fixam SpellFilter e qualidade."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/random-scroll-trade.md",
+          "reason": "getOffer @0-132 rejeita SpellRegistry.none(), calcula nivel e preenche scroll via ISpellContainer."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "Nivel 1+trunc(M*min) .. 1+trunc((M-1)*max); custo 3*rarity+U{3,4}; 1 uso, XP 5, 0,05."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/random-scroll-trade.md",
+          "reason": "N/A: filtro de spell do host, nao targeting de spell Black Arcana."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/random-scroll-trade.md",
+          "reason": "Custo em Demon Horn; nenhuma mana ou XP de perk cobrada pela factory."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/random-scroll-trade.md",
+          "reason": "Spell/nivel/container do host; merchant usa [0,0.25] e 70% de [0.3,0.8]; sem hook."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "Bytecode SHA-exato com calculo @18-47 e custo @65-85 conferido na segunda leitura."
+        }
+      }
+    },
+    "✅-acolyte/economy/rune-sell-trade.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.3",
+      "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+      "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+      "artifact_size_bytes": 621837,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico SHA-exato de acolyte:economy:rune_sell_trade no JAR 1.0.3; sem hook mutador, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "Assinatura binaria confirma superclass io.redspace.ironsspellbooks.player.AdditionalWanderingTrades$SimpleTrade."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/rune-sell-trade.md",
+          "reason": "lambda$new$0 @0-231 monta 12 referencias, escolhe 1/12 e constroi a oferta."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "12 runas do host, U{7,12} Demon Horn, 3 usos, XP 5, 0,05; categoria 1/4."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/rune-sell-trade.md",
+          "reason": "N/A: pool de runas, sem alvo ou area."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/rune-sell-trade.md",
+          "reason": "Custo-base em Demon Horn; nenhum custo de perk."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/rune-sell-trade.md",
+          "reason": "Iron's detem as runas e o SimpleTrade; Acolyte seleciona e precifica."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "Bytecode SHA-exato e chamada @238-331 conferidos; QA fisico NOT_TESTED."
+        }
+      }
+    },
+    "✅-acolyte/economy/simple-trade.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.3",
+      "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+      "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+      "artifact_size_bytes": 621837,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico SHA-exato de acolyte:economy:simple_trade no JAR 1.0.3; sem hook mutador, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "Classe de agrupamento Sem tabela estatica; SimpleTrade implementa VillagerTrades$ItemListing."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/simple-trade.md",
+          "reason": "getOffer @0-14 aplica BiFunction e pode retornar null; SimpleSell.lambda$new$0 @0-45 constroi oferta."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "Preco max(1,U{min,max}) com Math.max @10; maxTrades usos, XP 0, multiplicador 0,05."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/simple-trade.md",
+          "reason": "N/A: infraestrutura de oferta sem alvo, area ou duracao."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/simple-trade.md",
+          "reason": "Custo em Demon Horn apenas em SimpleSell; sem XP de perk."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/simple-trade.md",
+          "reason": "Dois owners distintos confirmados: host Iron's para focus/rune, Acolyte para os demais."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "Bytecode SHA-exato com Math.max @10 e 0.05f @40 conferidos na segunda leitura."
+        }
+      }
+    },
+    "✅-acolyte/economy/upgrade-orb-sell-trade.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.3",
+      "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+      "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+      "artifact_size_bytes": 621837,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico SHA-exato de acolyte:economy:upgrade_orb_sell_trade no JAR 1.0.3; sem hook mutador, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "Pool de 12 ItemRegistry.UPGRADE_ORB* do host, com moeda Dark Horn."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/upgrade-orb-sell-trade.md",
+          "reason": "lambda$new$0 @0-229 monta 12 referencias, escolhe 1/12 e constroi preco/output."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "U{3,4} Dark Horn, 2 usos, XP 10, 0,05; 1/24 por geracao apos categoria 1/2."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/upgrade-orb-sell-trade.md",
+          "reason": "N/A: pool de orbs, sem alvo ou area."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/upgrade-orb-sell-trade.md",
+          "reason": "Custo em Dark Horn, nao Demon Horn; nenhum custo de perk."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/upgrade-orb-sell-trade.md",
+          "reason": "Host detem as orbs; Acolyte precifica e disputa slot com ore trade."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "Bytecode SHA-exato e chamada @332-410 conferidos; QA fisico NOT_TESTED."
+        }
+      }
+    },
+    "✅-acolyte/economy/weapons-sell-trade.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.3",
+      "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+      "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+      "artifact_size_bytes": 621837,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico SHA-exato de acolyte:economy:weapons_sell_trade no JAR 1.0.3; sem hook mutador, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "Pool de 11 referencias de armas/spellbooks do host, sem encantamento neste metodo."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/weapons-sell-trade.md",
+          "reason": "lambda$new$0 @0-339 monta 11 entradas, escolhe 1/11 @267-288 e constroi oferta @289-339."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "Custos 16/25/23/20/23/18/15/22/15/11/8 Demon Horn; 1 uso, XP 10, 0,05."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/weapons-sell-trade.md",
+          "reason": "N/A: pool de produtos, sem alvo ou area."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/weapons-sell-trade.md",
+          "reason": "Custo em Demon Horn; nenhum custo de perk ou mana."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/economy/weapons-sell-trade.md",
+          "reason": "Spellbooks e staffs permanecem propriedade do host; venda nao concede magia."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md",
+          "reason": "Bytecode SHA-exato e chamada @238-331 conferidos; QA fisico NOT_TESTED."
+        }
+      }
     }
   },
   "providers": {},

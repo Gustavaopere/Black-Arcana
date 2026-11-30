@@ -14,28 +14,28 @@
 
 **Limite da prova do catálogo:** A prova cobre o artefato publisher; paridade de fonte e identidade do artefato instalado não são inferidas.
 
-**Homologadas para perks (somente fichas detectadas): 0/12.**
+**Homologadas para perks (somente fichas detectadas): 12/12.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ✅ | Elixir Sell Trade | [ficha/elixir-sell-trade.md](elixir-sell-trade.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Focus Sell Trade | [ficha/focus-sell-trade.md](focus-sell-trade.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Misc Sell Trade | [ficha/misc-sell-trade.md](misc-sell-trade.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Ore Sell Trade | [ficha/ore-sell-trade.md](ore-sell-trade.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Potion Sell Trade | [ficha/potion-sell-trade.md](potion-sell-trade.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Random Curio Trade | [ficha/random-curio-trade.md](random-curio-trade.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Random Ink Sell Trade | [ficha/random-ink-sell-trade.md](random-ink-sell-trade.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Random Scroll Trade | [ficha/random-scroll-trade.md](random-scroll-trade.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Rune Sell Trade | [ficha/rune-sell-trade.md](rune-sell-trade.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Simple Trade | [ficha/simple-trade.md](simple-trade.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Upgrade Orb Sell Trade | [ficha/upgrade-orb-sell-trade.md](upgrade-orb-sell-trade.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Weapons Sell Trade | [ficha/weapons-sell-trade.md](weapons-sell-trade.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Elixir Sell Trade | [ficha/elixir-sell-trade.md](elixir-sell-trade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Focus Sell Trade | [ficha/focus-sell-trade.md](focus-sell-trade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Misc Sell Trade | [ficha/misc-sell-trade.md](misc-sell-trade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ore Sell Trade | [ficha/ore-sell-trade.md](ore-sell-trade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Potion Sell Trade | [ficha/potion-sell-trade.md](potion-sell-trade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Random Curio Trade | [ficha/random-curio-trade.md](random-curio-trade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Random Ink Sell Trade | [ficha/random-ink-sell-trade.md](random-ink-sell-trade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Random Scroll Trade | [ficha/random-scroll-trade.md](random-scroll-trade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Rune Sell Trade | [ficha/rune-sell-trade.md](rune-sell-trade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Simple Trade | [ficha/simple-trade.md](simple-trade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Upgrade Orb Sell Trade | [ficha/upgrade-orb-sell-trade.md](upgrade-orb-sell-trade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Weapons Sell Trade | [ficha/weapons-sell-trade.md](weapons-sell-trade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

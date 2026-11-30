@@ -14,19 +14,19 @@
 
 **Limite da prova do catálogo:** A prova cobre o artefato publisher; paridade de fonte e identidade do artefato instalado não são inferidas.
 
-**Homologadas para perks (somente fichas detectadas): 0/3.**
+**Homologadas para perks (somente fichas detectadas): 3/3.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ✅ | Client Server Empty | [ficha/client-server-empty.md](client-server-empty.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Village Tavern Placement | [ficha/village-tavern-placement.md](village-tavern-placement.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Village Tavern Weights | [ficha/village-tavern-weights.md](village-tavern-weights.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Client Server Empty | [ficha/client-server-empty.md](client-server-empty.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Village Tavern Placement | [ficha/village-tavern-placement.md](village-tavern-placement.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Village Tavern Weights | [ficha/village-tavern-weights.md](village-tavern-weights.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

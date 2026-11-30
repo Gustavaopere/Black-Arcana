@@ -1,33 +1,79 @@
 # RandomInkSellTrade — tintas em dois grupos
 
-**Release auditada:** Acolyte 1.0.3, publisher file `8098233`; SHA-256 `73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256`.
-**Estado:** contrato binário documentado; mutação `NOT_VERIFIED`; pack físico `NOT_TESTED`; igualdade do hash instalado não comprovada; certificações **0**.
+Status: `CATÁLOGO TÉCNICO ESTÁTICO CONCLUÍDO (SHA_EXACT_BINARY_BEHAVIOR) / HOOK MUTADOR NÃO VERIFICADO / QA FÍSICO NÃO TESTADO`
 
-Fonte: [contratos e proveniência](../BINARY-CONTRACTS-1.0.3.md) e [manifesto](../ARTIFACT-CATALOG-MANIFEST-1.0.3.json). PC é offset de método do publisher. Conflito publisher ARR / TOML MIT aberto; somente fatos de interoperabilidade, sem código, disassembly ou assets reproduzidos.
+- Provider: **Acolyte** (`acolyte`)
+- Versão: `1.0.3` (Minecraft 1.21.1 / NeoForge / Java 21)
+- JAR exato: `acolyte-1.0.3.jar`, 621837 bytes, SHA-1 `ad0abc821f3f8a6573ac19a50970fc1bc46b4275`, SHA-256 `73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256`
+- Proveniência: mesmo SHA-1/SHA-256 do publisher; comparação com o JAR físico autorizado em [dossiê §1](../EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md) (evidência suplementar; gate de escopo publisher permanece `installed_artifact_identity=NOT_VERIFIED`)
+- Classes: ...$RandomInkSellTrade; ...HornMerchantEntity
+- Contrato: **STATIC_TECHNICAL_CATALOG_ONLY**
 
-## Contrato e probabilidades
+## 1. Identidade e proveniência
 
-No construtor sem argumentos, `onlyHighRarity=false`. O overload booleano escolhe dois grupos; cada item no grupo tem peso igual **1/2**:
+Construtor sem argumentos fixa `onlyHighRarity=false`; o overload `(boolean)` escolhe o grupo @0–10. As referências de tinta pertencem ao Iron's.
 
 | Grupo | Referências exatas do host | Custo-base em Demon Horns | Usos | XP | Multiplicador |
 |---|---|---|---:|---:|---:|
 | normal (`false`) | `INK_UNCOMMON`, `INK_RARE` | `4 × InkItem.getRarity().getValue() + U{1,2}` | 3 | 5 | 0,05 |
 | alto (`true`) | `INK_EPIC`, `INK_LEGENDARY` | `2 + 4 × rarityValue + U{1,2}` | 2 | 5 | 0,05 |
 
-Entrega uma tinta escolhida. Os valores numéricos de raridade são do host e não devem ser convertidos em uma tabela fixa sem verificar essa versão de Iron's.
+Artefato publisher `acolyte-1.0.3.jar`, CurseForge file `8098233` / Modrinth `r0BSsxdc`; [dossiê SHA-exato](../EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md) e [contratos e proveniência](../BINARY-CONTRACTS-1.0.3.md). Publisher ARR vs. TOML MIT: conflito registrado, sem inferir licença de redistribuição.
 
-O merchant adiciona sempre um candidato normal. O grupo alto disputa um slot uniforme entre **4** categorias (curio, arma, rune, high ink): chance de categoria **1/4**, depois **1/2** por tinta. Normal e alto são fábricas separadas, sem cooldown nem conversão de uma tinta na outra.
+## 2. Ativação, causalidade e condições
 
-## Evidência reproduzível
+`lambda$new$0` @0–72 monta os dois grupos e escolhe por `nextInt(2)` (1/2 por tinta dentro do grupo). `HornMerchantEntity.updateTrades` @145–170 sempre adiciona um candidato normal e @238–331 coloca o grupo alto no quarteto curio/arma/rune/high-ink; categoria 1/4, depois 1/2 por tinta.
 
-- `RandomInkSellTrade.<init>()` PC 0–5; overload `(boolean)` PC 0–10.
-- `lambda$new$0` PC 0–72: grupos e seleção; 73–113: custo/usos; 115–154: output, XP e multiplicador.
-- `HornMerchantEntity.updateTrades` PC 145–170 e 238–331: consumidores.
+## 3. Efeitos primários e secundários
 
-## Boundary, persistência e testes
+Entrega uma tinta escolhida, sem converter uma na outra. Normal e alto são fábricas separadas, sem cooldown compartilhado. Os valores numéricos de raridade vêm do `InkItem` do host nesta versão do Iron's e **não** devem ser transformados em tabela fixa sem verificar essa versão.
+
+O efeito final do produto pertence ao Iron's/vanilla; esta superfície apenas constrói a configuração ou a `MerchantOffer`.
+
+## 4. Parâmetros e fórmulas exatas
+
+Fórmulas: normal `4×rarity + U{1,2}`, 3 usos; alto `2 + 4×rarity + U{1,2}`, 2 usos; XP 5, multiplicador 0,05. `InkItem.getRarity().getValue()` é lido no bytecode; os valores concretos de raridade pertencem ao host. N/A para AOE, duração e mana.
+
+Todos os valores acima são **construídos** no bytecode; não são preço efetivo de menu, frequência observada em jogo nem cooldown.
+
+## 5. Grafo técnico e consumidores
+
+`RandomInkSellTrade.<init>()` @0–5 e `(Z)` @0–10; `lambda$new$0` @0–72 (grupos e seleção), @73–113 (custo/usos), @115–154 (output/XP/multiplicador). `HornMerchantEntity.updateTrades` @145–170 e @238–331. Extende o `SimpleTrade` de Acolyte. Cadeia para no merchant; sem consumidor Black Arcana na `main`.
+
+Cadeia: superfície Acolyte → consumidor do host/vanilla. Sem consumidor Black Arcana na `main`.
+
+## 6. Autoria, estado e persistência
 
 A fábrica cria ofertas, não aplica o efeito do produto nem registra uma magia. Iron's permanece proprietário de suas magias/itens/loot; Acolyte possui a política de seleção e preço. O débito, a entrega de stack e a UI passam ao merchant vanilla. Não há hook mutador homologado, API estável prometida ou autorização técnica para duplicar rewards/consumo. Nomes/assinaturas são alvos candidatos de observação `NOT_VERIFIED`.
 
-Os preços aqui são custos-base construídos, sem prometer o preço efetivo do menu após regras externas. Limite de usos é o `maxUses` da oferta; não é cooldown. Nenhuma fábrica implementa timer de refresh/restock ou persistência própria. Ver [Horn Merchant](../entities/horn-merchant.md) para geração, esgotamento, XP e save. Não supor reposição diária.
+Os preços são custos-base construídos, sem prometer o preço efetivo do menu após regras externas. Limite de usos é o `maxUses` da oferta; não é cooldown. Nenhuma fábrica implementa timer de refresh/restock ou persistência própria. Ver [Horn Merchant](../entities/horn-merchant.md) para geração, esgotamento, XP e save. Não supor reposição diária.
 
-`NOT_TESTED`: hash do instalado, boot dedicado, geração com registros efetivos, pool vazio, esgotamento, débito/entrega/XP uma única vez, preço efetivo, relog/reload, dois jogadores e proteção. A análise binária não certifica o runtime montado.
+## 7. Interoperabilidade e design de perks
+
+Raridade e tintas são do host; Acolyte controla apenas seleção e preço. Não tratar `rarityValue` como atributo de perk nem homologar hook. `mutating_hook=NOT_VERIFIED`, `runtime_dispatch=NOT_VERIFIED`, `mutation=NO_MUTATION`. `provider_universe_closed=false`.
+
+Pontos observáveis são classes, descritores, PCs e constantes documentados — não são hooks homologados.
+
+## 8. Validação e pendências
+
+`NOT_TESTED`: boot, geração com registros efetivos, pool vazio, esgotamento, débito/entrega/XP uma única vez, preço efetivo, relog/reload, dois jogadores e proteção. Igualdade publisher↔instalado comprovada por SHA-1/SHA-256 idênticos no JAR físico auditado.
+
+Evidência: bytecode SHA-exato, fórmulas e constantes confirmadas; [dossiê](../EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md) §4.
+
+Auditoria SHA-exata (2026-11-30): segunda leitura própria de PCs e constantes com `javap -p -s -c -constants` no JAR `ad0abc821f3f8a6573ac19a50970fc1bc46b4275`. Sem QA físico, hook homologado ou implementação na main.
+
+## Certificação técnica estática — PERK-READY
+
+**Conclusão: ✅ CONTRATO TÉCNICO ESTÁTICO CONCLUÍDO; ⛔ HOOK MUTADOR NÃO VERIFICADO; ⚠️ QA FÍSICO NÃO TESTADO.** O ✅ cobre somente os sete eixos abaixo.
+
+| Eixo exigido | Contrato verificado | Evidência / limite |
+|---|---|---|
+| Identidade | Classe(s), método(s), opções TOML e IDs provados no JAR SHA-exato. | [dossiê](../EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md) §1–4 |
+| Comportamento | Seleção, oferta/config e consumidor verificados no bytecode, sem efeito de produto aplicado. | Esta ficha, seções 2–3 |
+| Parâmetros e escala | Constantes, intervalos, fórmulas e PCs listados na seção 4 e no dossiê. | Esta ficha, seção 4; [dossiê](../EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md) §3–4 |
+| Alvo, área, duração | N/A — superfície de config/fábrica sem alvo, AOE ou duração próprios. | Esta ficha, seções 2–4 |
+| Custos e aprendizagem | Custo-base em Demon/Dark Horn, usos e XP construídos; sem XP de perk ou Mastery. | Esta ficha, seção 4 |
+| Integração e autoridade | Acolyte (seleção/preço/config) vs. host (produtos) vs. vanilla (merchant); sem hook homologado. | Esta ficha, seções 5–7 |
+| Grau de validação | Bytecode e ZIP SHA-exatos; runtime, config efetiva e QA pendentes. | [dossiê](../EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md) §5 |
+
+`evidence_grade=SHA_EXACT_BINARY_BEHAVIOR`; `claim_scope=STATIC_TECHNICAL_CATALOG_ONLY`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `perk_certification=NOT_CERTIFIED`; `runtime_dispatch=NOT_VERIFIED`; `mutation=NO_MUTATION`; `provider_universe_closed=false`.
