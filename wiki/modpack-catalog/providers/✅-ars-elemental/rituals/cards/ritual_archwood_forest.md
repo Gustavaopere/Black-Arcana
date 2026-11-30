@@ -1,60 +1,62 @@
-# Ars Elemental 0.7.10.1 — `ars_elemental:ritual_archwood_forest`
+# Ars Elemental 0.7.11.3 — `ars_elemental:ritual_archwood_forest`
 
-**✅ Prova binária exata (2026-10-13):** `ars_elemental:ritual_archwood_forest` está inscrito por `ArsNouveauRegistry.registerRituals → RitualRegistry.registerRitual` no JAR físico/publicador 0.7.10.1 (SHA-1 `a1e4021177aae0e16c1f7c6487a82f0b68bbade3`), [Java 21 #38403443682](https://github.com/Gustavaopere/Black-Arcana/actions/runs/38403443682). `COUNTED_EXACT` para ID estático, **+0** novas raízes; `COUNTED_SOURCE_PINNED` abaixo descreve o checkpoint histórico de defaults. Custos Source e comportamento de runtime/Survival ⚠️. [Dossiê](../../EXACT-BINARY-GLYPHS-RITUALS-0.7.10.1.md).
+Status: `✅ CONTRATO TÉCNICO ESTÁTICO CONCLUÍDO (SHA_EXACT_BINARY_BEHAVIOR) / ⛔ HOOK MUTADOR NÃO VERIFICADO / ⚠️ QA FÍSICO NÃO TESTADO`
 
+- Provider: **Ars Elemental** (`ars_elemental`)
+- Versão: `0.7.11.3` (Minecraft 1.21.1 / NeoForge / Java 21)
+- JAR exato: `ars_elemental-1.21.1-0.7.11.3.jar`, 2.383.221 bytes, SHA-1 `7757f06e39eb976172e813ff4899411636b4943b`, SHA-256 `f2cae385ccf7f84b321537dad00c41d8c4a461b66ec240fa9c1b72c18f1adc7d`
+- Proveniência: modlist física `minecraftinstance.json` → `addonID=561470`, `installedFile.id=9716535`; [dossiê SHA-exato](../../EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md) §1–2
+- Classe: `alexthw.ars_elemental.common.rituals.forest.ArchwoodForestRitual extends ConjureBiomeRitual` (host Ars Nouveau 5.13.5, SHA-256 `f2cf7ea99cf4cb3db1aa4e02c9ef3cdcaff6ee65eb992f7b560e99741c0b904`)
+- Contrato: **STATIC_TECHNICAL_CATALOG_ONLY**
 
-Estado: **✅ `COUNTED_SOURCE_PINNED` — ritual individualizado** · **⚠️ config/QA Survival pendentes**.
+## 1. Identidade e proveniência
 
-## Identidade do source
+Ritual de conjuração de ilha/bioma. `ID = "ritual_archwood_forest"` é atribuído em `<clinit>()` PCs 0–5; `getRegistryName()` chama `ArsElemental.prefix(ID)` (PCs 0–6), produzindo `ars_elemental:ritual_archwood_forest`. `ArsNouveauRegistry.registerRituals()` PCs 60–67 instancia a classe e chama `registerRitual(...)` incondicionalmente. `getLangName()` = `Conjure Island: Archwood Forest`. O texto de `getLangDescription()` é descrição do provider; a interpretação técnica segue o bytecode citado abaixo.
 
-- **Registry ID:** `ars_elemental:ritual_archwood_forest`, registrado em Ars `RitualRegistry` pelo `ArsNouveauRegistry.registerRituals()`.
-- **Posição editorial:** 7/8, sem relevância para registro/execução.
-- Provider: `ars_elemental`; JAR físico `ars_elemental-1.21.1-0.7.10.1.jar`, SHA-1 `a1e4021177aae0e16c1f7c6487a82f0b68bbade3`.
-- Source pin `Alexthw46/Ars-Elemental@fe9d37e947c5fffd4f89a6ae4dd87ae52489b30d` e Ars Nouveau API base `baileyholl/Ars-Nouveau@112920ff774831f204031da75b4c4e73d3765157`. **A equivalência byte-a-byte entre o source pin e o JAR físico não está provada.**
-- Classificação: `COUNTED_SOURCE_PINNED`, **já incluído na contribuição de 47 objetos** (39 partes de spell e oito rituais); **+0 novas identidades** com esta ficha.
-- Config efetiva, receitas implantadas, custos modificados e resultados de gameplay em Survival: **⚠️ NÃO VERIFICADOS**. `MethodCarianPhalanx` está excluído (dev-only); `Nullify Defense` tem receita de aprendizado desativada por source default `frame_skip_recipe=false`.
+## 2. Ativação, causalidade e condições
 
+O construtor (PCs 0–11) chama `ConjureBiomeRitual.<init>(BiomeRegistry.ARCHWOOD_FOREST)`. `onStart(Player)` (PCs 0–60) primeiro delega ao host e depois percorre `getConsumedItems()`: converte cada `Item` em `BlockItem.getBlock()`, filtra `instanceof ArchfruitPod`, pega o primeiro e aplica o bioma do variant correspondente. Se nenhum pod elegível existe, o bioma permanece o default `ARCHWOOD_FOREST`. O host executa a geração em `ServerLevel` (guarda `isClientSide` no `onStart` herdado) e exige Source próximo a cada `blocksBeforeSourceNeeded=5` blocos colocados, chamando `setNeedsSource(true)`.
 
-## Contrato e defaults auditados
+## 3. Efeitos primários e secundários
 
-Extends exact Ars Nouveau 5.13.1 `ConjureBiomeRitual`.
+Primário: conversão da área circular ao bioma escolhido, com colocação de blocos via `stateForPos`. Secundário: seleção temática do bioma por Archfruit consumido. `stateForPos(BlockPos)` (PCs 0–53) devolve `GRASS_BLOCK.defaultBlockState()` quando `pos.getY() == getPos().getY() - 1`, caso contrário `DIRT.defaultBlockState()`. A geração de blocos e a troca de bioma são operações do host/vanilla; o ritual fornece o biome key e o estado de bloco. `setNeedsSource(true)` é sinalizador de necessidade de Source, não um efeito aplicado diretamente.
 
-Provider-specific behavior:
+## 4. Parâmetros e fórmulas exatas
 
-- base biome target is Ars Nouveau Archwood Forest;
-- grass is placed at `ritualY - 1`, dirt at the other generated layers;
-- at most one consumed Archfruit Pod changes the target biome:
-  - Bombegrante -> Blazing Forest;
-  - Frostaya -> Cascading Forest;
-  - Mendosteen -> Flourishing Forest;
-  - Bastion -> Vexing Caves;
-  - Flashing Pod -> Flashing Forest;
-- non-default selected biome is persisted in ritual NBT.
+- `radius = 7` (host `ConjureBiomeRitual` PCs 4–7); cada Source gem soma `ItemStack.getCount()` ao raio (host `onStart` PCs 16–68).
+- `blocksBeforeSourceNeeded = 5` (host PCs 10–12); `ManhattenTracker(getPos().below(3), radius, 2, radius)` (host PCs 71–89).
+- `getSourceCost() = 50` (host PCs 0–2), **herdado**: a classe não declara override.
+- Mapeamento de pods: `ArchwoodVariantsRegistry.getByPod(block.asItem())` → `variant.biome().get()`; fallback `ARCHWOOD_FOREST` se variant ou supplier nulo (`lambda$onStart$2` PCs 0–46). Cinco variantes registradas em `init()`: Blazing/Bombegrante, Cascading/Frostaya, Vexing/Bastion, Flourishing/Mendosteen, Flashing/Flashing Pod.
+- Constantes acima são declaradas no bytecode; nenhuma config de raio/custo foi lida em runtime.
 
-Inherited exact behavior:
+## 5. Grafo técnico e consumidores
 
-- base radius: 7;
-- each consumed Ars Source Gem adds its stack count to the radius;
-- tracker is initialized around `getPos().below(3)` with the resolved radius;
-- each successful placement also calls Ars `RitualUtil.changeBiome` for that position;
-- `blocksBeforeSourceNeeded = 5`;
-- after five successful block placements the ritual marks itself as needing Source;
-- `getSourceCost()` returns 50;
-- tracker and radius are persisted by the base ritual.
+Produtor: `registerRituals` → `ArchwoodForestRitual.<init>` → `onStart` → stream de itens consumidos → `ArchwoodVariantsRegistry.getByPod` → campo `biome`. Consumidor: `ConjureBiomeRitual` → `ManhattenTracker` → `setState`/geração de blocos → `setNeedsSource`. `canConsumeItem` (PCs 0–86) aceita Source gems via `super` **ou** um `ArchfruitPod` ainda não consumido (`anyMatch` do lambda 3). Nenhum consumidor Black Arcana existe na `main`.
 
-This means the source contract is **50 Ars Source per five successful placement steps**, not a Black Arcana cost and not a one-time 50-Source total inferred from the tablet description.
+## 6. Autoria, estado e persistência
 
-## Causalidade, segurança e QA
+Autor Alexthw; hosting e autoridade de geração em Ars Nouveau. `write` (PCs 0–32) persiste `putString("biome", ...)` somente quando o bioma difere de `ARCHWOOD_FOREST`; `read` (PCs 0–34) reconstrói `ResourceKey` via `ResourceLocation.parse`. Não há owner/caster próprio além do `Player` passado ao `onStart`; sincronização/reload pertencem ao host. `N/A` para NBT de dano ou inventário próprio, com justificativa: o único estado gravado é a chave `biome`.
 
-Os campos acima reproduzem os contratos factuais da auditoria do source e do Ars 5.13.1 quando herdados. Não constituem medição no pack físico. Recursos Source, alteração de blocos/biomas, entidades, scheduler, persistência e cleanup permanecem provider-owned. Black Arcana não cobra Source duas vezes nem reexecuta rituais; efeitos destrutivos próprios passam por `WorldEffectPolicy`. Sem hook real, integração **⛔ fail-closed**.
+## 7. Interoperabilidade e design de perks
 
-**Fontes:** [rituais](../../RITUALS.md) · [registries](../../REGISTRIES.md) · [acquisition](../../ACQUISITION.md). Clean-room factual, sem código/JSON/assets upstream.
+Pontos observáveis: o `radius` herdado e sua soma por Source gem, o `blocksBeforeSourceNeeded`, o `ManhattenTracker(getPos().below(3), ...)`, o fallback de bioma, o filtro `ArchfruitPod` e a chave NBT `biome`. Um perk não deve duplicar geração de blocos nem cobrar Source fora do contrato do host. Não há API, evento ou boundary mutador verificado; `NO_MUTATION`/fail-closed. Potencial conceitual de alterar raio/bioma **não** equivale a hook homologado.
 
-## Engenharia de perks — contrato causal do ritual 0.7.10.1
+## 8. Validação e pendências
 
-- **Source checkpoint exato:** [`ArchwoodForestRitual.java`](https://github.com/Alexthw46/Ars-Elemental/blob/fe9d37e947c5fffd4f89a6ae4dd87ae52489b30d/src/main/java/alexthw/ars_elemental/common/rituals/forest/ArchwoodForestRitual.java). Pin de versionamento, **não** prova binária de equivalência da implementação ao JAR.
-- **Executor herdado:** [Ars Nouveau ConjureBiomeRitual/FeaturePlacementRitual](https://github.com/baileyholl/Ars-Nouveau/tree/112920ff774831f204031da75b4c4e73d3765157/src/main/java/com/hollingsworth/arsnouveau/api/ritual) no host 5.13.1.
-- **Herança confirmada:** estende `ConjureBiomeRitual` do Ars 5.13.1: raio base 7 somado à quantidade Source Gem-tag; `ManhattenTracker(brazier.below(3),radius,2,radius)`, no máximo um bloco colocado com sucesso por tick, `RitualUtil.changeBiome` em cada colocação, `getSourceCost=50`, `setNeedsSource(true)` a cada 5 placements.
-- **Terreno/bioma:** GRASS_BLOCK na layer Y−1, DIRT nas demais; default biome ARCHWOOD_FOREST. Um Archfruit Pod consumido pode apontar BLazing/Bombegrante, Cascading/Frostaya, Flourishing/Mendosteen, Vexing/Bastion ou Flashing/Flashing Pod. `canConsumeItem` limita um Archfruit Pod e aceita Source Gems conforme super.
-- **Persistência:** grava `biome` especial na NBT via `ResourceKey` e pai guarda tracker/radius; source não comprova proteção de claim por cada `setBlock`. **Perks:** nunca repetir worldgen, Source ou bioma.
-- **Estado:** ✅ ID física do JAR e assinatura do source pinned; ⚠️ equivalência implementation-JAR, config deploy, helpers/host, protection e Survival pendentes; ⛔ adapter de perks RPG e mutabilidade externa não comprovados. Sem dupla Source/cast/concessão de Mastery.
+Comandos reproduzíveis e PCs no [dossiê](../../EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md) §1–3.7: `javap -classpath $jar -p -s -c -constants alexthw.ars_elemental.common.rituals.forest.ArchwoodForestRitual` e o mesmo para `ConjureBiomeRitual` no JAR do host. Segunda leitura própria confirmou os PCs citados. `NÃO VERIFICADO`: conteúdo efetivo de `SOURCE_GEM_TAG`, geração real de bioma, compatibilidade de features de outros mods, C2S. `NOT_TESTED`: boot, Survival, QA física. Sem hook homologado, implementação na main ou homologação de perk.
+
+## Certificação técnica estática — PERK-READY
+
+**Conclusão: ✅ CONTRATO TÉCNICO ESTÁTICO CONCLUÍDO; ⛔ HOOK MUTADOR NÃO VERIFICADO; ⚠️ QA FÍSICO NÃO TESTADO.** O ✅ cobre somente os sete eixos abaixo.
+
+| Eixo exigido | Contrato verificado | Evidência / limite |
+|---|---|---|
+| Identidade | ID `ars_elemental:ritual_archwood_forest`, classe e registro incondicional no JAR SHA-exato. | [dossiê](../../EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md) §2 |
+| Comportamento | `onStart` herdado + seleção de bioma por pod; geração de blocos via host. | Esta ficha, seções 2–3 |
+| Parâmetros e escala | Raio 7, Source gems por `getCount`, 5 blocos por Source, `below(3)`, custo 50 herdado. | Esta ficha, seção 4 |
+| Alvo, área, duração | Área circular raio 7 configurável por gems; N/A para duração própria (ritual de geração). | Esta ficha, seção 4 |
+| Custos e aprendizagem | `getSourceCost=50` herdado; Source exigido durante geração; sem XP/Mastery. | Esta ficha, seções 2 e 4 |
+| Integração e autoridade | Ars Elemental/Ars Nouveau detêm geração e Source; sem hook homologado. | Esta ficha, seções 5–7 |
+| Grau de validação | Bytecode e ZIP SHA-exatos; runtime, datapack e QA pendentes. | [dossiê](../../EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md) §5 |
+
+`evidence_grade=SHA_EXACT_BINARY_BEHAVIOR`; `claim_scope=STATIC_TECHNICAL_CATALOG_ONLY`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `perk_certification=NOT_CERTIFIED`; `runtime_dispatch=NOT_VERIFIED`; `mutation=NO_MUTATION`; `provider_universe_closed=false`.

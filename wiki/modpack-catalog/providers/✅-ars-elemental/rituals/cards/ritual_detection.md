@@ -1,37 +1,63 @@
-# Ars Elemental 0.7.10.1 — `ars_elemental:ritual_detection`
+# Ars Elemental 0.7.11.3 — `ars_elemental:ritual_detection`
 
-**✅ Prova binária exata (2026-10-13):** `ars_elemental:ritual_detection` está inscrito por `ArsNouveauRegistry.registerRituals → RitualRegistry.registerRitual` no JAR físico/publicador 0.7.10.1 (SHA-1 `a1e4021177aae0e16c1f7c6487a82f0b68bbade3`), [Java 21 #38403443682](https://github.com/Gustavaopere/Black-Arcana/actions/runs/38403443682). `COUNTED_EXACT` para ID estático, **+0** novas raízes; `COUNTED_SOURCE_PINNED` abaixo descreve o checkpoint histórico de defaults. Custos Source e comportamento de runtime/Survival ⚠️. [Dossiê](../../EXACT-BINARY-GLYPHS-RITUALS-0.7.10.1.md).
+Status: `✅ CONTRATO TÉCNICO ESTÁTICO CONCLUÍDO (SHA_EXACT_BINARY_BEHAVIOR) / ⛔ HOOK MUTADOR NÃO VERIFICADO / ⚠️ QA FÍSICO NÃO TESTADO`
 
+- Provider: **Ars Elemental** (`ars_elemental`)
+- Versão: `0.7.11.3` (Minecraft 1.21.1 / NeoForge / Java 21)
+- JAR exato: `ars_elemental-1.21.1-0.7.11.3.jar`, 2.383.221 bytes, SHA-1 `7757f06e39eb976172e813ff4899411636b4943b`, SHA-256 `f2cae385ccf7f84b321537dad00c41d8c4a461b66ec240fa9c1b72c18f1adc7d`
+- Proveniência: modlist física `minecraftinstance.json` → `addonID=561470`, `installedFile.id=9716535`; [dossiê SHA-exato](../../EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md) §1–2
+- Classe: `alexthw.ars_elemental.common.rituals.DetectionRitual extends AbstractRitual`
+- Contrato: **STATIC_TECHNICAL_CATALOG_ONLY**
 
-Estado: **✅ `COUNTED_SOURCE_PINNED` — ritual individualizado** · **⚠️ config/QA Survival pendentes**.
+## 1. Identidade e proveniência
 
-## Identidade do source
+Ritual de detecção/revelação de monstros. `ID = "ritual_detection"` em `<clinit>()` PCs 0–5; `getRegistryName()` → `ArsElemental.prefix(ID)` (PCs 0–6), isto é, `ars_elemental:ritual_detection`. `ArsNouveauRegistry.registerRituals()` PCs 20–27 registra a classe incondicionalmente. `getName()` e `getLangName()` retornam `Detection`. A descrição oficial cita raio 128 e 10 minutos; o bytecode confirma ambos (seção 4).
 
-- **Registry ID:** `ars_elemental:ritual_detection`, registrado em Ars `RitualRegistry` pelo `ArsNouveauRegistry.registerRituals()`.
-- **Posição editorial:** 2/8, sem relevância para registro/execução.
-- Provider: `ars_elemental`; JAR físico `ars_elemental-1.21.1-0.7.10.1.jar`, SHA-1 `a1e4021177aae0e16c1f7c6487a82f0b68bbade3`.
-- Source pin `Alexthw46/Ars-Elemental@fe9d37e947c5fffd4f89a6ae4dd87ae52489b30d` e Ars Nouveau API base `baileyholl/Ars-Nouveau@112920ff774831f204031da75b4c4e73d3765157`. **A equivalência byte-a-byte entre o source pin e o JAR físico não está provada.**
-- Classificação: `COUNTED_SOURCE_PINNED`, **já incluído na contribuição de 47 objetos** (39 partes de spell e oito rituais); **+0 novas identidades** com esta ficha.
-- Config efetiva, receitas implantadas, custos modificados e resultados de gameplay em Survival: **⚠️ NÃO VERIFICADOS**. `MethodCarianPhalanx` está excluído (dev-only); `Nullify Defense` tem receita de aprendizado desativada por source default `frame_skip_recipe=false`.
+## 2. Ativação, causalidade e condições
 
+`tick()` (PCs 0–172) começa com guarda `getWorld() != null` (@0–7). Antes de qualquer gate de progresso, chama `ParticleUtil.spawnFallingSkyEffect(...)` (PCs 8–30): partículas ocorrem em todo tick, inclusive quando a condição de progresso falha. O avanço exige `gameTime % 20L == 0` (@40–46) e `!Level.isClientSide()` (@49–55) para `incrementProgress()` (@59–60). O efeito final exige `Level instanceof ServerLevel` (@68–72) e `getProgress() >= 15` (@80–86); ao terminar, `setFinished()` (@168–169).
 
-## Contrato e defaults auditados
+## 3. Efeitos primários e secundários
 
-- Name: Detection.
-- Progress increments once per 20 ticks server-side.
-- At progress >= 15, all `Monster` entities in radius 128 receive Glowing for 12000 ticks and the ritual finishes.
-- Explicit Source cost: 250.
+Primário: aplicação de `GLOWING` a monstros. `ServerLevel.getEntitiesOfClass(Monster.class, new AABB(tile.getBlockPos()).inflate(128.0d))` (PCs 89–112); para cada `LivingEntity`, `addEffect(new MobEffectInstance(MobEffects.GLOWING, 12000, 0, false, false))` (PCs 143–161). O construtor tem descritor `(Lnet/minecraft/core/Holder;IIZZ)V`: duração 12000 ticks, amplificador 0, `ambient=false`, `visible=false`. Resultado de `addEffect` é descartado (`pop` @164), portanto a ficha registra **tentativa de aplicação**, não aceitação garantida. Secundário: partículas de queda no brazier, independentes do progresso.
 
-## Causalidade, segurança e QA
+## 4. Parâmetros e fórmulas exatas
 
-Os campos acima reproduzem os contratos factuais da auditoria do source e do Ars 5.13.1 quando herdados. Não constituem medição no pack físico. Recursos Source, alteração de blocos/biomas, entidades, scheduler, persistência e cleanup permanecem provider-owned. Black Arcana não cobra Source duas vezes nem reexecuta rituais; efeitos destrutivos próprios passam por `WorldEffectPolicy`. Sem hook real, integração **⛔ fail-closed**.
+- Progresso: +1 a cada 20 ticks (`ldc2_w #53 // long 20l` @40–43) no servidor; gatilho de efeito em `progress >= 15` (`bipush 15` @84).
+- Raio: `AABB.inflate(128.0d)` (`ldc2_w #79` @106), centrado em `tile.getBlockPos()`, não no jogador.
+- Duração do glowing: `sipush 12000` @149 (12000 ticks = 10 min a 20 TPS), amplificador 0, dois flags booleanos `false` @156–157.
+- `getSourceCost() = 250` (`sipush 250`, PCs 0–3).
+- `getCenterColor()` (PCs 0–49): RGB `(100 + rand.nextInt(155), 50 + rand.nextInt(200), rand.nextInt(250))`.
+- Sem `write`/`read` override: `N/A` para persistência própria, justificativa: o progresso é gerenciado pelo host.
 
-**Fontes:** [rituais](../../RITUALS.md) · [registries](../../REGISTRIES.md) · [acquisition](../../ACQUISITION.md). Clean-room factual, sem código/JSON/assets upstream.
+## 5. Grafo técnico e consumidores
 
-## Engenharia de perks — contrato causal do ritual 0.7.10.1
+Produtor: `registerRituals` → `DetectionRitual.tick` → `incrementProgress` → `ServerLevel.getEntitiesOfClass(Monster)` → `LivingEntity.addEffect(GLOWING)` → `setFinished`. São dois ramos temporais distintos: partículas por tick e progresso a cada 20 ticks. Consumidor final do `GLOWING` é o sistema de efeitos do Minecraft; nenhum consumidor Black Arcana na `main`.
 
-- **Source checkpoint exato:** [`DetectionRitual.java`](https://github.com/Alexthw46/Ars-Elemental/blob/fe9d37e947c5fffd4f89a6ae4dd87ae52489b30d/src/main/java/alexthw/ars_elemental/common/rituals/DetectionRitual.java). Pin de versionamento, **não** prova binária de equivalência da implementação ao JAR.
-- **Cronologia:** em servidor, `incrementProgress()` quando `gameTime%20==0`; assim que `progress>=15`, busca `Monster` em AABB `inflate(128)` do brazier, aplica `MobEffects.GLOWING` por `12000` ticks (600 segundos), amplifier 0 e flags false/false, e finaliza.
-- **Custo e alvo:** `getSourceCost=250`, sem prova de débito efetivo da instância. Não há permissão para deduzir alcance esférico exato ou visibilidade de entidades fora de chunks carregados; `getEntitiesOfClass` usa mundo presente, não scan global.
-- **Perks:** observação de glowing não pode recompensar cada Monster como cast, e não prova detecção em chunks descarregados.
-- **Estado:** ✅ ID física do JAR e assinatura do source pinned; ⚠️ equivalência implementation-JAR, config deploy, helpers/host, protection e Survival pendentes; ⛔ adapter de perks RPG e mutabilidade externa não comprovados. Sem dupla Source/cast/concessão de Mastery.
+## 6. Autoria, estado e persistência
+
+Autor Alexthw; execução server-authoritative para o efeito, com partículas client-side via `ParticleUtil`. `getProgress()`/`setFinished()` pertencem ao `AbstractRitual`/host. Não há owner/caster, NBT próprio ou sincronização adicional declarada nesta classe. `N/A` para reload/dimensão, com justificativa: sem leitura/escrita de estado na classe.
+
+## 7. Interoperabilidade e design de perks
+
+Pontos observáveis: a cadência de 20 ticks, o limiar 15 de progresso, o raio 128 centrado no brazier, a duração 12000, o filtro `Monster`, a ausência de verificação do retorno de `addEffect` e o custo 250. Um perk não deve recontar monstros nem reaplicar glowing fora da cadência observada. Não há API/evento mutador verificado; `NO_MUTATION`/fail-closed. Potencial conceitual de estender raio/duração não é hook homologado.
+
+## 8. Validação e pendências
+
+Comandos e PCs no [dossiê](../../EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md) §1–3.2: `javap -classpath $jar -p -s -c -constants alexthw.ars_elemental.common.rituals.DetectionRitual`. Segunda leitura corrigiu a assinatura do construtor de `MobEffectInstance` para `(Holder;IIZZ)V` — dois flags booleanos, não três. `NÃO VERIFICADO`: aceitação real de `addEffect`, comportamento de partículas em cliente dedicado, config efetiva. `NOT_TESTED`: boot, Survival, QA física. Sem hook homologado, implementação na main ou homologação de perk.
+
+## Certificação técnica estática — PERK-READY
+
+**Conclusão: ✅ CONTRATO TÉCNICO ESTÁTICO CONCLUÍDO; ⛔ HOOK MUTADOR NÃO VERIFICADO; ⚠️ QA FÍSICO NÃO TESTADO.** O ✅ cobre somente os sete eixos abaixo.
+
+| Eixo exigido | Contrato verificado | Evidência / limite |
+|---|---|---|
+| Identidade | ID `ars_elemental:ritual_detection`, classe e registro incondicional no JAR SHA-exato. | [dossiê](../../EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md) §2 |
+| Comportamento | Partículas por tick; progresso 20 ticks; glowing em monstros ao atingir 15. | Esta ficha, seções 2–3 |
+| Parâmetros e escala | Raio 128, duração 12000, amplificador 0, custo 250. | Esta ficha, seção 4 |
+| Alvo, área, duração | `Monster` em AABB centrada no brazier; glowing por 12000 ticks. | Esta ficha, seções 3–4 |
+| Custos e aprendizagem | `getSourceCost=250`; sem XP/Mastery. | Esta ficha, seção 4 |
+| Integração e autoridade | Ars Elemental detém progresso e efeito; sem hook homologado. | Esta ficha, seções 5–7 |
+| Grau de validação | Bytecode e ZIP SHA-exatos; runtime e QA pendentes. | [dossiê](../../EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md) §5 |
+
+`evidence_grade=SHA_EXACT_BINARY_BEHAVIOR`; `claim_scope=STATIC_TECHNICAL_CATALOG_ONLY`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `perk_certification=NOT_CERTIFIED`; `runtime_dispatch=NOT_VERIFIED`; `mutation=NO_MUTATION`; `provider_universe_closed=false`.

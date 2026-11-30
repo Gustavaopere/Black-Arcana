@@ -1,39 +1,64 @@
-# Ars Elemental 0.7.10.1 — `ars_elemental:ritual_repulsion`
+# Ars Elemental 0.7.11.3 — `ars_elemental:ritual_repulsion`
 
-**✅ Prova binária exata (2026-10-13):** `ars_elemental:ritual_repulsion` está inscrito por `ArsNouveauRegistry.registerRituals → RitualRegistry.registerRitual` no JAR físico/publicador 0.7.10.1 (SHA-1 `a1e4021177aae0e16c1f7c6487a82f0b68bbade3`), [Java 21 #38403443682](https://github.com/Gustavaopere/Black-Arcana/actions/runs/38403443682). `COUNTED_EXACT` para ID estático, **+0** novas raízes; `COUNTED_SOURCE_PINNED` abaixo descreve o checkpoint histórico de defaults. Custos Source e comportamento de runtime/Survival ⚠️. [Dossiê](../../EXACT-BINARY-GLYPHS-RITUALS-0.7.10.1.md).
+Status: `✅ CONTRATO TÉCNICO ESTÁTICO CONCLUÍDO (SHA_EXACT_BINARY_BEHAVIOR) / ⛔ HOOK MUTADOR NÃO VERIFICADO / ⚠️ QA FÍSICO NÃO TESTADO`
 
+- Provider: **Ars Elemental** (`ars_elemental`)
+- Versão: `0.7.11.3` (Minecraft 1.21.1 / NeoForge / Java 21)
+- JAR exato: `ars_elemental-1.21.1-0.7.11.3.jar`, 2.383.221 bytes, SHA-1 `7757f06e39eb976172e813ff4899411636b4943b`, SHA-256 `f2cae385ccf7f84b321537dad00c41d8c4a461b66ec240fa9c1b72c18f1adc7d`
+- Proveniência: modlist física `minecraftinstance.json` → `addonID=561470`, `installedFile.id=9716535`; [dossiê SHA-exato](../../EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md) §1–2
+- Classe: `alexthw.ars_elemental.common.rituals.RepulsionRitual extends AbstractRitual`
+- Contrato: **STATIC_TECHNICAL_CATALOG_ONLY**
 
-Estado: **✅ `COUNTED_SOURCE_PINNED` — ritual individualizado** · **⚠️ config/QA Survival pendentes**.
+## 1. Identidade e proveniência
 
-## Identidade do source
+Ritual de repulsão de criaturas. `ID = "ritual_repulsion"` em `<clinit>()` PCs 0–5; `getRegistryName()` → `ArsElemental.prefix(ID)` (PCs 0–6), isto é, `ars_elemental:ritual_repulsion`. `ArsNouveauRegistry.registerRituals()` PCs 30–37 registra a classe incondicionalmente. `getName()`/`getLangName()` = `Repulsion`. A descrição oficial cita raio 15, augment com osso para "apenas mortos-vivos" e exclusão de players/bosses; o bytecode confirma parcialmente esse contrato (seção 4).
 
-- **Registry ID:** `ars_elemental:ritual_repulsion`, registrado em Ars `RitualRegistry` pelo `ArsNouveauRegistry.registerRituals()`.
-- **Posição editorial:** 4/8, sem relevância para registro/execução.
-- Provider: `ars_elemental`; JAR físico `ars_elemental-1.21.1-0.7.10.1.jar`, SHA-1 `a1e4021177aae0e16c1f7c6487a82f0b68bbade3`.
-- Source pin `Alexthw46/Ars-Elemental@fe9d37e947c5fffd4f89a6ae4dd87ae52489b30d` e Ars Nouveau API base `baileyholl/Ars-Nouveau@112920ff774831f204031da75b4c4e73d3765157`. **A equivalência byte-a-byte entre o source pin e o JAR físico não está provada.**
-- Classificação: `COUNTED_SOURCE_PINNED`, **já incluído na contribuição de 47 objetos** (39 partes de spell e oito rituais); **+0 novas identidades** com esta ficha.
-- Config efetiva, receitas implantadas, custos modificados e resultados de gameplay em Survival: **⚠️ NÃO VERIFICADOS**. `MethodCarianPhalanx` está excluído (dev-only); `Nullify Defense` tem receita de aprendizado desativada por source default `frame_skip_recipe=false`.
+## 2. Ativação, causalidade e condições
 
+`tick()` (PCs 0–197) calcula `boolean hasBone = didConsumeItem(Items.BONE)` (PCs 0–7) antes de qualquer gate. Depois exige `Level instanceof ServerLevel` (@13–17), `gameTime % getBackoff() == 0` (@25–37) e `tile != null` (@40–44). `getBackoff() = 20 + backoff` (PCs 0–7), com `backoff=0` no construtor; período base 20 ticks e 80 ticks em ociosidade. O predicado de seleção é escolhido conforme `hasBone` (PCs 70–87).
 
-## Contrato e defaults auditados
+## 3. Efeitos primários e secundários
 
-- Radius: 15.
-- Default target set excludes players and boss-tagged entity types.
-- Consuming Bone changes the predicate to undead-only.
-- Applies provider `REPEL` for 200 ticks, carrying the ritual position.
-- Persists its backoff field.
-- Explicit Source cost: 10.
+Primário: aplicação de `PosCarryMEI(ModPotions.REPEL, 200, 0, true, true, getPos())` a cada entidade elegível (PCs 129–151), via `LivingEntity.addEffect(...)` (@151). O construtor `(Holder;IIZZBlockPos)` carrega: potion `REPEL`, duração 200 ticks, amplificador 0, `ambient=true`, `visible=true` e a posição do ritual. **Tentativa de efeito**: o retorno de `addEffect` é gravado em `accepted` (@154) e, se `true`, dispara `setNeedsSource(true)` (@156–163); a aceitação real pelo MobEffect não é verificada aqui. Secundário: reajuste de backoff ao fim do ciclo (seção 4). Consumidor do efeito: `RepelEffect.applyEffectTick` exige `PosCarryMEI`, itera `getAllOrigins()` e aplica `repel(entity, origin)` quando `distance < 15`, com vetor `(entity - origin).normalize().scale(0.5)` e `hurtMarked=true`; `shouldApplyEffectTickThisTick` retorna `true`.
 
-## Causalidade, segurança e QA
+## 4. Parâmetros e fórmulas exatas
 
-Os campos acima reproduzem os contratos factuais da auditoria do source e do Ars 5.13.1 quando herdados. Não constituem medição no pack físico. Recursos Source, alteração de blocos/biomas, entidades, scheduler, persistência e cleanup permanecem provider-owned. Black Arcana não cobra Source duas vezes nem reexecuta rituais; efeitos destrutivos próprios passam por `WorldEffectPolicy`. Sem hook real, integração **⛔ fail-closed**.
+- `getBackoff() = 20 + backoff` (`bipush 20` @132). Raio `AABB.inflate(15.0d)` (`ldc2_w #58` @67).
+- **Com osso:** `lambda$tick$0(LivingEntity)` (PCs 0–10) = `entity.getType().is(EntityTypeTags.UNDEAD)` — sem guarda explícita de `Player` ou `Tags.EntityTypes.BOSSES`. Divergência documentada em relação à descrição "won't work on player and bosses"; o bytecode é a autoridade.
+- **Sem osso:** `lambda$tick$1(LivingEntity)` (PCs 0–25) = `!(entity instanceof Player) && !entity.getType().is(Tags.EntityTypes.BOSSES)`.
+- `canConsumeItem` aceita `Items.BONE` por igualdade de `Item` (`if_acmpne`, PCs 0–15).
+- **Detalhe de implementação:** `accepted` é sobrescrito a cada iteração (`istore 4` @154), não acumulado com OR. `setNeedsSource` é chamado por aceitação individual; o backoff final usa apenas o **último** valor.
+- Backoff final: `setBackoff(60)` se lista vazia **e** último `accepted == false` (PCs 169–186), senão `setBackoff(0)` (@192–194).
+- Persistência: `write`/`read` de `"backoff"` (PCs 6–16 em ambos). `getSourceCost() = 10` (`bipush 10`, PCs 0–2).
 
-**Fontes:** [rituais](../../RITUALS.md) · [registries](../../REGISTRIES.md) · [acquisition](../../ACQUISITION.md). Clean-room factual, sem código/JSON/assets upstream.
+## 5. Grafo técnico e consumidores
 
-## Engenharia de perks — contrato causal do ritual 0.7.10.1
+Produtor: `registerRituals` → `RepulsionRitual.tick` → `PosCarryMEI(REPEL, ...)` → `LivingEntity.addEffect` → `setNeedsSource`/`setBackoff`. Cadeia do efeito: `ModPotions.REPEL` → `RepelEffect.applyEffectTick` → `getAllOrigins()` → `repel(entity, origin)` → `setDeltaMovement`/`hurtMarked`. Tags consumidas: `EntityTypeTags.UNDEAD` e `Tags.EntityTypes.BOSSES`. Nenhum consumidor Black Arcana na `main`.
 
-- **Source checkpoint exato:** [`RepulsionRitual.java`](https://github.com/Alexthw46/Ars-Elemental/blob/fe9d37e947c5fffd4f89a6ae4dd87ae52489b30d/src/main/java/alexthw/ars_elemental/common/rituals/RepulsionRitual.java). Pin de versionamento, **não** prova binária de equivalência da implementação ao JAR.
-- **Backoff:** `getBackoff()=20+backoff` e `backoff` vira 60 quando nenhuma entidade encontrada e nenhum sucesso (ciclo passa 20→80 ticks); caso contrário volta a 0. NBT salva `backoff`.
-- **Admissão:** busca `LivingEntity` em AABB `inflate(15)`. Sem `Items.BONE`, filtra não-Player e não `Tags.EntityTypes.BOSSES`. Com Bone, usa **apenas** `EntityTypeTags.UNDEAD`; esse branch não reaplica explicitamente o filtro de bosses, logo boss-undead condicional não pode ser descartado por suposição.
-- **Aplicação:** `entity.addEffect(new PosCarryMEI(ModPotions.REPEL,200,0,true,true,getPos()))`; se `addEffect` retorna true chama `setNeedsSource(true)` e marca flag. Source cost declarado 10; `getPos` é centro usado pela potion. Não duplicar aplicação do movimento por RPG.
-- **Estado:** ✅ ID física do JAR e assinatura do source pinned; ⚠️ equivalência implementation-JAR, config deploy, helpers/host, protection e Survival pendentes; ⛔ adapter de perks RPG e mutabilidade externa não comprovados. Sem dupla Source/cast/concessão de Mastery.
+## 6. Autoria, estado e persistência
+
+Autor Alexthw; execução server-authoritative. `backoff` é o único campo do ritual e é persistido em NBT (`"backoff"`). A posição é carregada dentro do `PosCarryMEI` e usada pelo efeito como origem da repulsão; não há owner/caster persistido. `N/A` para sincronização própria, com justificativa: o efeito viaja como `MobEffectInstance` pelo sistema vanilla. `NÃO VERIFICADO` para o corpo de `PosCarryMEI` e de `RepelEffect.repel` além dos callsites citados.
+
+## 7. Interoperabilidade e design de perks
+
+Pontos observáveis: o augment de osso e seu predicado divergente, os filtros UNDEAD/BOSSES, o raio 15, a tupla `(REPEL, 200, 0, true, true, pos)`, a sobrescrita de `accepted`, o reajuste de backoff e a chave NBT. Um perk não deve duplicar o efeito nem presumir proteção de players no ramo com osso. Não há API/evento mutador verificado; `NO_MUTATION`/fail-closed. Candidatos a intervenção são pontos observáveis, não hooks homologados.
+
+## 8. Validação e pendências
+
+Comandos e PCs no [dossiê](../../EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md) §1–3.4: `javap -classpath $jar -p -s -c -constants alexthw.ars_elemental.common.rituals.RepulsionRitual` e `...mob_effects.RepelEffect`. Segunda leitura confirmou a ausência de guarda de Player/Boss no predicado com osso e a sobrescrita da variável `accepted`. `NÃO VERIFICADO`: conteúdo das tags, corpo de `PosCarryMEI`, aceitação real de `addEffect`, config efetiva. `NOT_TESTED`: boot, Survival, QA física. Sem hook homologado, implementação na main ou homologação de perk.
+
+## Certificação técnica estática — PERK-READY
+
+**Conclusão: ✅ CONTRATO TÉCNICO ESTÁTICO CONCLUÍDO; ⛔ HOOK MUTADOR NÃO VERIFICADO; ⚠️ QA FÍSICO NÃO TESTADO.** O ✅ cobre somente os sete eixos abaixo.
+
+| Eixo exigido | Contrato verificado | Evidência / limite |
+|---|---|---|
+| Identidade | ID `ars_elemental:ritual_repulsion`, classe e registro incondicional no JAR SHA-exato. | [dossiê](../../EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md) §2 |
+| Comportamento | Dois predicados por augment; aplicação de `PosCarryMEI(REPEL,...)`; consumo de `accepted`. | Esta ficha, seções 2–3 |
+| Parâmetros e escala | Raio 15, base 20/80 ticks, potion 200 ticks/amp 0, backoff 60 em ociosidade. | Esta ficha, seção 4 |
+| Alvo, área, duração | `LivingEntity` filtrada por UNDEAD ou não-Player/não-BOSS; efeito 200 ticks. | Esta ficha, seções 3–4 |
+| Custos e aprendizagem | `getSourceCost=10` e `setNeedsSource` por aceitação; sem XP/Mastery. | Esta ficha, seções 3–4 |
+| Integração e autoridade | Ars Elemental detém efeito e Source; sem hook homologado. | Esta ficha, seções 5–7 |
+| Grau de validação | Bytecode e ZIP SHA-exatos; tags, efeito e QA pendentes. | [dossiê](../../EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md) §5 |
+
+`evidence_grade=SHA_EXACT_BINARY_BEHAVIOR`; `claim_scope=STATIC_TECHNICAL_CATALOG_ONLY`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `perk_certification=NOT_CERTIFIED`; `runtime_dispatch=NOT_VERIFIED`; `mutation=NO_MUTATION`; `provider_universe_closed=false`.

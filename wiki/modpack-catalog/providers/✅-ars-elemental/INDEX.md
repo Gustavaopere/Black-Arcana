@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 40/48.**
+**Fichas catalogadas (somente fichas detectadas): 48/48.**
 
-**Barra das fichas catalogadas:** `████████████████░░░░ 83.3%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 40/48.**
+**Homologadas para perks (somente fichas detectadas): 48/48.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 83.3%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -60,21 +60,21 @@
 | ✅ | Undead | [glyphs/undead.md](glyphs/undead.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Water Jet | [glyphs/water-jet.md](glyphs/water-jet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Watery Grave | [glyphs/watery-grave.md](glyphs/watery-grave.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ritual Archwood Forest | [rituals/cards/ritual_archwood_forest.md](rituals/cards/ritual_archwood_forest.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ritual Archwood Forestation | [rituals/cards/ritual_archwood_forestation.md](rituals/cards/ritual_archwood_forestation.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ritual Attraction | [rituals/cards/ritual_attraction.md](rituals/cards/ritual_attraction.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ritual Detection | [rituals/cards/ritual_detection.md](rituals/cards/ritual_detection.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ritual Pollination | [rituals/cards/ritual_pollination.md](rituals/cards/ritual_pollination.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ritual Repulsion | [rituals/cards/ritual_repulsion.md](rituals/cards/ritual_repulsion.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ritual Squirrels | [rituals/cards/ritual_squirrels.md](rituals/cards/ritual_squirrels.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ritual Tesla Coil | [rituals/cards/ritual_tesla_coil.md](rituals/cards/ritual_tesla_coil.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ritual Archwood Forest | [rituals/cards/ritual_archwood_forest.md](rituals/cards/ritual_archwood_forest.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ritual Archwood Forestation | [rituals/cards/ritual_archwood_forestation.md](rituals/cards/ritual_archwood_forestation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ritual Attraction | [rituals/cards/ritual_attraction.md](rituals/cards/ritual_attraction.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ritual Detection | [rituals/cards/ritual_detection.md](rituals/cards/ritual_detection.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ritual Pollination | [rituals/cards/ritual_pollination.md](rituals/cards/ritual_pollination.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ritual Repulsion | [rituals/cards/ritual_repulsion.md](rituals/cards/ritual_repulsion.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ritual Squirrels | [rituals/cards/ritual_squirrels.md](rituals/cards/ritual_squirrels.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ritual Tesla Coil | [rituals/cards/ritual_tesla_coil.md](rituals/cards/ritual_tesla_coil.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
 | ✅ | Glyphs | 40/40 (100.0%) | 40 | [Abrir índice](glyphs/INDEX.md) |
-| ⚠️ | Rituals | 0/8 (0.0%) | 0 | [Abrir índice](rituals/INDEX.md) |
+| ✅ | Rituals | 8/8 (100.0%) | 8 | [Abrir índice](rituals/INDEX.md) |
 
 ## Critério do ✅
 
