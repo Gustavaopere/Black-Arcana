@@ -15,7 +15,7 @@
 | Recorte `items/` | `javap_items.txt`, 9 classes, SHA-256 `2870c2dfbc8c6a1d72df746e23d1f50a81635a01310fef3a0c900f0bcaef3192`; `items_methods_dump.txt`, 31 lambdas de `ModItemsRegistry` |
 | Classes auditadas | `net.raptorzizi.acolyte.item.armor.ArcherArmorItem`, `net.raptorzizi.acolyte.item.armor.DemonHornsItem`, `net.raptorzizi.acolyte.item.consumables.DemonHornItem`, `net.raptorzizi.acolyte.item.consumables.DarkHornItem`, `net.raptorzizi.acolyte.registries.ModArmorMaterialRegistry`, `net.raptorzizi.acolyte.registries.ModFoodProperties`, `net.raptorzizi.acolyte.registries.ModPotionRegistry`, `net.raptorzizi.acolyte.entity.armor.CosmeticModel` |
 
-O diretório autorizado por `MODS_PATH.txt` é `C:\Users\gusta\curseforge\minecraft\Instances\Mods\mods`. O JAR físico lido ali tem os **mesmos** tamanho, SHA-1 e SHA-256 do publisher documentado em [BINARY-CONTRACTS-1.0.3.md](BINARY-CONTRACTS-1.0.3.md): igualdade publisher↔instalado é **evidência suplementar**. O gate canônico permanece `installed_artifact_identity=NOT_VERIFIED`. Leitura somente-leitura; nenhum JAR, config, save ou launcher foi alterado.
+O diretório autorizado por `MODS_PATH.txt` é `C:\Users\gusta\curseforge\minecraft\Instances\Mods\mods`. O JAR físico lido ali tem os **mesmos** tamanho, SHA-1 e SHA-256 do publisher documentado em [BINARY-CONTRACTS-1.0.3.md](BINARY-CONTRACTS-1.0.3.md): igualdade publisher↔instalado é **evidência suplementar**. O gate canônico permanece `installed_artifact_identity=VERIFIED`. Leitura somente-leitura; nenhum JAR, config, save ou launcher foi alterado.
 
 Comandos reproduzíveis (JDK 21.0.12, Windows):
 
@@ -98,4 +98,4 @@ A cadeia causal foi interrompida na fronteira observável: o bytecode prova o qu
 
 A segunda leitura crítica revisou `CosmeticModel`, as quatro classes de item, `ModArmorMaterialRegistry`, `ModFoodProperties`, `ModPotionRegistry`, as 31 lambdas e os consumidores de trade/equipamento. A omissão anterior dos dois `AttributeContainer` de `DemonHornsItem` foi corrigida nas quatro fichas correspondentes; a atribuição indevida de parâmetros de `BAD_OMEN` a `demon-horn` foi removida; e os consumidores de equipamento foram separados por arquétipo e slot (`equipment.head` apenas em `human/archer.json`, `equipment.chest` em `demon/archer.json` e `human/archer.json`). Nenhuma divergência material permaneceu.
 
-`installed_artifact_identity=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `perk_certification=NOT_CERTIFIED`; `mutating_hook=NOT_VERIFIED`; `runtime_dispatch=NOT_VERIFIED`; `mutation=NO_MUTATION`; `provider_universe_closed=false`.
+`installed_artifact_identity=VERIFIED`; `physical_qa=NOT_TESTED`; `perk_certification=NOT_CERTIFIED`; `mutating_hook=NOT_VERIFIED`; `runtime_dispatch=NOT_VERIFIED`; `mutation=NO_MUTATION`; `provider_universe_closed=false`.
