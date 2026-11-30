@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre o artefato publisher; paridade de fonte e identidade do artefato instalado não são inferidas.
 
-**Homologadas para perks (somente fichas detectadas): 37/74.**
+**Homologadas para perks (somente fichas detectadas): 42/74.**
 
-**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░ 50.0%`
+**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 56.8%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -61,11 +61,11 @@
 | ✅ | Human Mage | [entities/human-mage.md](entities/human-mage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Human Warrior | [entities/human-warrior.md](entities/human-warrior.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Lieutenant | [entities/lieutenant.md](entities/lieutenant.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Fly Combat Helper | [goals/fly-combat-helper.md](goals/fly-combat-helper.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Single Use Spell | [goals/single-use-spell.md](goals/single-use-spell.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Stay Order | [goals/stay-order.md](goals/stay-order.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Universal Ranged | [goals/universal-ranged.md](goals/universal-ranged.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Warrior Melee | [goals/warrior-melee.md](goals/warrior-melee.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Fly Combat Helper | [goals/fly-combat-helper.md](goals/fly-combat-helper.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Single Use Spell | [goals/single-use-spell.md](goals/single-use-spell.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Stay Order | [goals/stay-order.md](goals/stay-order.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Universal Ranged | [goals/universal-ranged.md](goals/universal-ranged.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Warrior Melee | [goals/warrior-melee.md](goals/warrior-melee.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Archer Tier1 Chestplate | [items/archer-tier1-chestplate.md](items/archer-tier1-chestplate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Archer Tier2 Chestplate | [items/archer-tier2-chestplate.md](items/archer-tier2-chestplate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Archer Tier2 Helmet | [items/archer-tier2-helmet.md](items/archer-tier2-helmet.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -107,7 +107,7 @@
 | ✅ | Economy | 12/12 (100.0%) | 12 | [Abrir índice](economy/INDEX.md) |
 | ✅ | Encounters | 12/12 (100.0%) | 12 | [Abrir índice](encounters/INDEX.md) |
 | ✅ | Entities | 10/10 (100.0%) | 10 | [Abrir índice](entities/INDEX.md) |
-| ✅ | Goals | 5/5 (100.0%) | 0 | [Abrir índice](goals/INDEX.md) |
+| ✅ | Goals | 5/5 (100.0%) | 5 | [Abrir índice](goals/INDEX.md) |
 | ✅ | Items | 22/22 (100.0%) | 0 | [Abrir índice](items/INDEX.md) |
 | ✅ | Profiles | 6/6 (100.0%) | 0 | [Abrir índice](profiles/INDEX.md) |
 | ✅ | Systems | 4/4 (100.0%) | 0 | [Abrir índice](systems/INDEX.md) |
