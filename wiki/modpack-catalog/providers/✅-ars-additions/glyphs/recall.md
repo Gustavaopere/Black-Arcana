@@ -50,3 +50,23 @@ Source checkpoint: `Jarva/Ars-Additions@91f102a90dc058cf40e4eac5a67a881e48b856b4
 - **Exact failure gates:** `cast` returns `CastResolveType.FAILURE` if no Reliquary, if caster world is not `ServerLevel`, or if `reliquary.get(MARK_DATA)` is null. Otherwise returns `mark.cast(context,reliquary,serverLevel,caster,resolver)`; that **downstream** implementation owns target lookup, durability debit and actual resolution.
 - **Spell grammar:** `addDefaultInvalidCombos` adds `EffectMark.INSTANCE.getRegistryName()`; default mana 50 and no augments. **Perks:** do not substitute a Black Arcana target lookup, or treat `SUCCESS` and actual hit/damage as equivalent. Config defaults Reliquary player/entity/location 1000/250/50 are separate from spell mana and require downstream proof.
 - **Estado:** ✅ classe versionada e entrada source-audited; ⚠️ diferença host Ars 5.13.1 versus build baseline 5.11.2, config instalada, helpers/callback, runtime e Survival ainda não aprovados; ⛔ nenhuma perk RPG/adaptador Black Arcana foi implementado ou testado. Não duplicar mana, Source, inventário ou resolução do provider.
+
+## Certificação técnica estática — PERK-READY
+
+**Conclusão: ✅ CATÁLOGO TÉCNICO ESTÁTICO (`PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY`, 21.3.0); ⛔ HOOK MUTADOR NÃO VERIFICADO; ⚠️ QA FÍSICO NÃO TESTADO.** O ✅ cobre somente os sete campos abaixo; não homologa mutação, config efetiva, execução real, universo integral do provider nem implementação na main.
+
+- Artefato exato: `ars_additions-1.21.1-21.3.0.jar`, SHA-1 `ce2440b606acb20b79a42bf7c6c24d163c93241f` (1458261 bytes); host `ars_nouveau-1.21.1-5.13.1.jar`, SHA-1 `02782d071ee5fab3b5c4b8ced67b7e1748277dfd`.
+- Source fixado: `Jarva/Ars-Additions@91f102a90dc058cf40e4eac5a67a881e48b856b4`.
+- Identidade binária: [5 raízes mágicas exatas](../HOST-GLYPH-IDS-EXACT-5.13.1.md) e [chamadas de registro no JAR](../BINARY-REGISTRATION-21.3.0.md).
+
+| Eixo exigido | Contrato verificado | Evidência / limite |
+|---|---|---|
+| Identidade | `ars_additions:glyph_recall` (`MethodRecall`), tier III; ID derivado pelo prefixo verificado do host. | [HOST-GLYPH-IDS-EXACT-5.13.1](../HOST-GLYPH-IDS-EXACT-5.13.1.md) |
+| Comportamento | Obtém Reliquary, exige `ServerLevel`, lê `MARK_DATA` e delega a resolução remota ao `MarkData`; falha explícita nos três gates. | esta ficha |
+| Parâmetros e escala | Mana 50, sem augments, combinação inválida com Mark; custos Reliquary 1000/250/50 são defaults de source do downstream. | esta ficha |
+| Alvo, área, duração | Target lookup, débito de durabilidade e resolução pertencem ao `MarkData` downstream; esta classe não os executa. | esta ficha |
+| Custos e aprendizagem | Mana-padrão 50; débito de durabilidade é do downstream. Config instalada e valores efetivos NÃO VERIFICADOS. | esta ficha |
+| Integração e autoridade | Resolver remoto é provider-owned; não substituir por lookup RPG/Black Arcana nem tratar SUCCESS como hit confirmado; fail-closed. | [PERK-ENGINEERING-MATRIX-21.3.0](../PERK-ENGINEERING-MATRIX-21.3.0.md) |
+| Grau de validação | Source imutável + identidade compilada no artefato SHA-exato; comportamento downstream, compatibilidade de host e QA pendentes. | [BINARY-REGISTRATION-21.3.0](../BINARY-REGISTRATION-21.3.0.md) |
+
+`mutating_hook = NOT_VERIFIED`; `physical_qa = NOT_TESTED`; `mutation = NO_MUTATION` (fail-closed).

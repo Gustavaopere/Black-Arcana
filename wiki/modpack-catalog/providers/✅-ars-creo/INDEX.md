@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 0/6.**
+**Fichas catalogadas (somente fichas detectadas): 7/7.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/6.**
+**Homologadas para perks (somente fichas detectadas): 7/7.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -20,18 +20,19 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Display Sources | [systems/display-sources.md](systems/display-sources.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Moving Portals | [systems/moving-portals.md](systems/moving-portals.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Moving Rituals | [systems/moving-rituals.md](systems/moving-rituals.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Moving Spell Turrets | [systems/moving-spell-turrets.md](systems/moving-spell-turrets.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Potion Jar Fluid Bridge | [systems/potion-jar-fluid-bridge.md](systems/potion-jar-fluid-bridge.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Starbuncle Wheel | [systems/starbuncle-wheel.md](systems/starbuncle-wheel.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Contraption Source Provider | [systems/contraption-source-provider.md](systems/contraption-source-provider.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Display Sources | [systems/display-sources.md](systems/display-sources.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Moving Portals | [systems/moving-portals.md](systems/moving-portals.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Moving Rituals | [systems/moving-rituals.md](systems/moving-rituals.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Moving Spell Turrets | [systems/moving-spell-turrets.md](systems/moving-spell-turrets.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Potion Jar Fluid Bridge | [systems/potion-jar-fluid-bridge.md](systems/potion-jar-fluid-bridge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Starbuncle Wheel | [systems/starbuncle-wheel.md](systems/starbuncle-wheel.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ⚠️ | Systems | 0/6 (0.0%) | 0 | [Abrir índice](systems/INDEX.md) |
+| ✅ | Systems | 7/7 (100.0%) | 7 | [Abrir índice](systems/INDEX.md) |
 
 ## Critério do ✅
 

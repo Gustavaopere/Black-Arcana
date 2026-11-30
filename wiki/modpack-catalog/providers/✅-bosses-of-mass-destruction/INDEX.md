@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 0/5.**
+**Fichas catalogadas (somente fichas detectadas): 5/5.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/5.**
+**Homologadas para perks (somente fichas detectadas): 5/5.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -20,17 +20,17 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Brimstone Structure Restoration | [actions/brimstone-structure-restoration.md](actions/brimstone-structure-restoration.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Charged Ender Pearl Teleport | [actions/charged-ender-pearl-teleport.md](actions/charged-ender-pearl-teleport.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Earthdive Wall Teleport | [actions/earthdive-wall-teleport.md](actions/earthdive-wall-teleport.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Night Lich Summoning | [actions/night-lich-summoning.md](actions/night-lich-summoning.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Obsidilith Summoning | [actions/obsidilith-summoning.md](actions/obsidilith-summoning.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Brimstone Structure Restoration | [actions/brimstone-structure-restoration.md](actions/brimstone-structure-restoration.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Charged Ender Pearl Teleport | [actions/charged-ender-pearl-teleport.md](actions/charged-ender-pearl-teleport.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Earthdive Wall Teleport | [actions/earthdive-wall-teleport.md](actions/earthdive-wall-teleport.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Night Lich Summoning | [actions/night-lich-summoning.md](actions/night-lich-summoning.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Obsidilith Summoning | [actions/obsidilith-summoning.md](actions/obsidilith-summoning.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ⚠️ | Actions | 0/5 (0.0%) | 0 | [Abrir índice](actions/INDEX.md) |
+| ✅ | Actions | 5/5 (100.0%) | 5 | [Abrir índice](actions/INDEX.md) |
 
 ## Critério do ✅
 

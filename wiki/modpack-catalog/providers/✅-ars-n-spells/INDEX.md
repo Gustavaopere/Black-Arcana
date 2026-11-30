@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 0/9.**
+**Fichas catalogadas (somente fichas detectadas): 14/14.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/9.**
+**Homologadas para perks (somente fichas detectadas): 14/14.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -20,23 +20,28 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Mana Infusion | [rituals/mana-infusion.md](rituals/mana-infusion.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Mana Well | [rituals/mana-well.md](rituals/mana-well.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Spell Transcription | [rituals/spell-transcription.md](rituals/spell-transcription.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Spell Uninscription | [rituals/spell-uninscription.md](rituals/spell-uninscription.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Spellbook Binding | [rituals/spellbook-binding.md](rituals/spellbook-binding.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Cross Casting And Proxy Pool | [systems/cross-casting-and-proxy-pool.md](systems/cross-casting-and-proxy-pool.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Mana Unification | [systems/mana-unification.md](systems/mana-unification.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | School Progression Equipment | [systems/school-progression-equipment.md](systems/school-progression-equipment.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Spell Loom And Carriers | [systems/spell-loom-and-carriers.md](systems/spell-loom-and-carriers.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mana Infusion | [rituals/mana-infusion.md](rituals/mana-infusion.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mana Well | [rituals/mana-well.md](rituals/mana-well.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Spell Transcription | [rituals/spell-transcription.md](rituals/spell-transcription.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Spell Uninscription | [rituals/spell-uninscription.md](rituals/spell-uninscription.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Spellbook Binding | [rituals/spellbook-binding.md](rituals/spellbook-binding.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Cast Payment Pipeline | [systems/cast-payment-pipeline.md](systems/cast-payment-pipeline.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Cross Casting And Proxy Pool | [systems/cross-casting-and-proxy-pool.md](systems/cross-casting-and-proxy-pool.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Glyph Press | [systems/glyph-press.md](systems/glyph-press.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Imported Glyphs | [systems/imported-glyphs.md](systems/imported-glyphs.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mana Unification | [systems/mana-unification.md](systems/mana-unification.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Resonance | [systems/resonance.md](systems/resonance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | School Progression Equipment | [systems/school-progression-equipment.md](systems/school-progression-equipment.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Spell Loom And Carriers | [systems/spell-loom-and-carriers.md](systems/spell-loom-and-carriers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Unified Cooldown | [systems/unified-cooldown.md](systems/unified-cooldown.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
 | ⚠️ | Audits | 0/0 | 0 | [Abrir índice](audits/INDEX.md) |
-| ⚠️ | Rituals | 0/5 (0.0%) | 0 | [Abrir índice](rituals/INDEX.md) |
-| ⚠️ | Systems | 0/4 (0.0%) | 0 | [Abrir índice](systems/INDEX.md) |
+| ✅ | Rituals | 5/5 (100.0%) | 5 | [Abrir índice](rituals/INDEX.md) |
+| ✅ | Systems | 9/9 (100.0%) | 9 | [Abrir índice](systems/INDEX.md) |
 
 ## Critério do ✅
 

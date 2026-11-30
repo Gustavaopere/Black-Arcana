@@ -1,5 +1,7 @@
 # Overlay: Counterspell -> Empty school
 
+**Status do registro:** ✅ contrato técnico estático certificado em [bytecode SHA-exato](../EXACT-1.1.9-BYTECODE-SPELL-CONTRACTS.md); ⛔ integração/QA do overlay permanece `FAIL_CLOSED`. Esta não é uma quinta spell registrada pelo Dreamless.
+
 ## Escopo
 
 Dreamless 1.1.9 inclui `CounterspellSpellMixin`, ativado por `src/main/resources/dreamless.mixins.json`.
@@ -75,4 +77,15 @@ A [auditoria do JAR físico dreamless_spells-1.1.9.jar](../EXACT-1.1.9-SPELL-CAS
 
 No JAR exato, `CounterspellSpellMixin.getSchoolType` referencia `DSSSpells$Schools.EMPTY`. `DSSSpells$Schools` declara seu próprio `SCHOOLS` (`DeferredRegister<SchoolType>`) e `EMPTY` (`Supplier<SchoolType>`), enquanto `DSSSchoolRegistry` declara separadamente `DSS_SCHOOLS` e `EMPTY`, com `register` referenciando `DeferredRegister.register`. A divergência de holder/registrador é **estruturalmente comprovada**; não se comprovaram crash, holder unbound ou caminho de startup executado. A integração permanece bloqueada até observar o `getSchoolType` real.
 
-**Status:** `EXACT_BINARY_METHOD_REFERENCES` (estático) · `SOURCE_ALIGNED_NUMBERS_NOT_BINARY_PROVEN` · `physical_qa=NOT_TESTED` · `mutating_hook=NOT_VERIFIED`. Nenhum registro novo, certificação de perk, custo adicional ou segundo pipeline Black Arcana. **⛔ Integração Counterspell fail-closed.**
+**Status histórico (27/10/2026):** `EXACT_BINARY_METHOD_REFERENCES` (estático) · `SOURCE_ALIGNED_NUMBERS_NOT_BINARY_PROVEN` · `physical_qa=NOT_TESTED` · `mutating_hook=NOT_VERIFIED`. Registro mantido apenas como histórico do probe de ABI; superado pela leitura de bytecode abaixo.
+
+## Certificação de contrato técnico estático — 29/11/2026
+
+Fonte: [dossiê de bytecode 1.1.9](../EXACT-1.1.9-BYTECODE-SPELL-CONTRACTS.md), lido do JAR `dreamless_spells-1.1.9.jar` (443.506 bytes; SHA-1 `d51960bfb8af1aafa5d716ef9a48c3135f36b956`; SHA-256 `0bba022b47c2a2c1fda896fb3c68e34f23364ef987970e0a29c87eb3b8162f47`).
+
+- **Ativação comprovada:** `dreamless.mixins.json` é lido diretamente do JAR com `required=true`, `compatibilityLevel=JAVA_21`, `mixins=["CounterspellSpellMixin"]` e `injectors.defaultRequire=1`; `META-INF/neoforge.mods.toml` declara `config="dreamless.mixins.json"`.
+- **Alvo e override comprovados:** `javap -p -v` mostra `@org.spongepowered.asm.mixin.Mixin(value=[class Lio/redspace/ironsspellbooks/spells/ender/CounterspellSpell;])`. `getSchoolType()` retorna `DSSSpells$Schools.EMPTY.get()` (offsets 0–11), sem `@Inject`: é substituição direta do método alvo.
+- **Divergência estrutural comprovada:** `DSSSpells$Schools` cria `SCHOOLS` e `EMPTY` com cor `10729215`, `ALObjects$Sounds.DODGE`, `EMPTY_SPELL_POWER`, `EMPTY_SPELL_RESIST` e `DSSDamageTypes.EMPTY_MAGIC` (offsets 0–57), sem chamada a `SCHOOLS.register(...)`. `DSSSchoolRegistry` cria separadamente `DSS_SCHOOLS`, o mesmo resource id conceitual `dreamless_spells:empty`, cor `141414`, `SoundRegistry.EVOCATION_CAST` e os mesmos atributos/damage type (offsets 0–63); seu `register(IEventBus)` chama `DeferredRegister.register` e é chamado pelo entrypoint (offset 80).
+- **Fronteira estrita:** holder unbound, crash, classpath efetivo, ordem de inicialização e retorno real de `getSchoolType()` em servidor não são provados. Não se afirma que Counterspell foi reclassificado com sucesso. Nenhuma terceira school, mixin adicional ou alteração de custo/cooldown foi criada.
+
+**Status final:** ✅ `COMPLETE_PERK_READY` somente para o contrato estático observável; ⛔ integração permanece `FAIL_CLOSED`. `evidence_grade=SHA_EXACT_BINARY_BEHAVIOR`, `claim_scope=STATIC_TECHNICAL_CATALOG_ONLY`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `perk_certification=NOT_CERTIFIED`, `runtime_dispatch=NOT_VERIFIED`, `mutation=NO_MUTATION`, `provider_universe_closed=false`.

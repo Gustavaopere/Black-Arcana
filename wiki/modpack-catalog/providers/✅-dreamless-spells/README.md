@@ -2,6 +2,8 @@
 
 **Adendo binário 2026-10-12: ✅ 4/4 spells `COUNTED_EXACT` para identidade estática de registro.** [Prova física]( EXACT-BINARY-SPELLS-1.1.9.md ) e [run #38302406303](https://github.com/Gustavaopere/Black-Arcana/actions/runs/38302406303): JAR oficial 7905334 corresponde ao SHA-1 do pack `d51960bfb8af1aafa5d716ef9a48c3135f36b956` e registra `jadeskin`, `drained`, `dullard`, `doorway_effect` uma vez cada. Na campanha 39: **4/39 exatos / 35/39 pendentes**; +0 novas identidades; mínimos **1851/1849** inalterados. Source pin abaixo conserva seu escopo histórico. ⚠️ `Emptied`, Counterspell, Empty Rune, configuração, casting e Survival não validados.
 
+**Atualização 29/11/2026: ✅ 5/5 fichas observadas com contrato técnico estático certificado** — quatro spells e o overlay Counterspell, todos no JAR SHA-exato `d51960bfb8af1aafa5d716ef9a48c3135f36b956`; [dossiê de bytecode](EXACT-1.1.9-BYTECODE-SPELL-CONTRACTS.md). **+0 novas identidades**, `provider_universe_closed=false`. Isso não homologa hook mutador, QA física, config efetiva, Empty Rune, reclassificação real de Counterspell nem universo integral do provider.
+
 ## Estado canônico
 
 - mod id: `dreamless_spells`
@@ -12,7 +14,7 @@
 - release CurseForge: 2026-04-10
 - source oficial: `stikbug/Neoforge-Dreamless-Spells-N-Spellbooks`
 - source pin release-aligned: `71f7befa81f618d07bfa023c5c82d32fdb10077a`
-- estado: **RELEASE-ALIGNED SOURCE 1.1.9 / REGISTRY 4/4 / CATÁLOGO 4/4 COMPLETO / EMPTY PROGRESSION + COUNTERSPELL MIXIN QA-BLOCKED**
+- estado: **RELEASE-ALIGNED SOURCE 1.1.9 / REGISTRY 4/4 / CONTRATOS ESTÁTICOS 5/5 OBSERVADOS / EMPTY PROGRESSION + COUNTERSPELL MIXIN QA-BLOCKED / UNIVERSO DO PROVIDER NÃO FECHADO**
 
 O SHA acima é o último commit oficial do dia da release 1.1.9 e contém apenas um rename interno posterior ao commit de receitas da mesma data. Ele é tratado como `release-aligned`, não como prova criptográfica de que o JAR do CurseForge foi compilado exatamente desse commit.
 
@@ -89,4 +91,4 @@ As divergências de 1.1.9 estão detalhadas em `TECHNICAL-AUDIT.md`.
 
 A [nova auditoria do JAR físico](EXACT-1.1.9-SPELL-CAST-AND-COUNTERSPELL-ABI-20261027.md) confirmou as assinaturas e referências de chamadas de **quatro spells**, o cancelamento potencial do `SpellPreCastEvent` no `ServerEvents` e a **separação exata** entre `DSSSpells$Schools.EMPTY` (referenciado pelo mixin Counterspell) e `DSSSchoolRegistry.EMPTY` (registrador distinto). Evidência: [GitHub Actions #40499150605](https://github.com/Gustavaopere/Black-Arcana/actions/runs/40499150605), SHA-1 físico `d51960bfb8af1aafa5d716ef9a48c3135f36b956`.
 
-**Limites:** o probe verifica apenas ABI/símbolos, sem reconstruir fórmula, branch executado ou teste de cast. Os números e problemas levantados no código release-aligned continuam condicionados à paridade exata ou QA. **⚠️ 0/5 fichas certificadas para perks**; nenhuma atualização de registry, contagem semântica, Java ou Stage.
+**Limites históricos do probe ABI (27/10/2026):** o probe verificou apenas ABI/símbolos, sem reconstruir fórmula, branch executado ou teste de cast. Naquele marco havia **0/5 fichas certificadas para perks**. Esse número foi superado em 29/11/2026 pelo [dossiê de bytecode](EXACT-1.1.9-BYTECODE-SPELL-CONTRACTS.md): **5/5 contratos estáticos observados certificados**, sem QA física, hook mutador homologado, registry/contagem semântica alterada, Java ou Stage.

@@ -33,3 +33,23 @@ Os quatro glifos compatíveis e desativados por padrão (`AOE II`, `AOE III`, `A
 **Fonte canônica:** [matriz das 12 capacidades](../GLYPH-CATALOG.md) · [proveniência da release 2.0.2](../EVIDENCE-AND-PROVENANCE.md) · [sistemas e equipamentos](../SYSTEMS-AND-EQUIPMENT.md).
 
 **Clean-room:** apenas nome e semântica factual resumidos do catálogo já auditado, sem copiar implementação, código, assets ou textos protegidos.
+
+---
+
+## Contrato vigente 2.0.2 (`SHA_EXACT_BINARY_BEHAVIOR`)
+
+1. **Identidade e proveniência:** efeito (AbstractEffect) de supressão de gravidade; ID `ars_zero:zero_gravity_effect`; classe `com.github.ars_zero.common.glyph.ZeroGravityEffect`; litais `zero_gravity_effect` (1) e `Remove Gravity` (6); `INSTANCE` no init estático (7). Artefato `ars_zero-1.21.1-2.0.2.jar` (6.774.561 bytes; SHA-1 `ac9b6e6f7a2bd403ee7cdc16023509fde7c4e1d0`; SHA-256 `4682b08eb150672666d82370baa8c64a9e543989b5af6f5c164834e02fcf741c`). Comandos reproduzíveis: `Get-FileHash -Algorithm SHA1 -LiteralPath <jar>`, `Get-FileHash -Algorithm SHA256 -LiteralPath <jar>`, `jar tf <jar>` e `javap -classpath <jar> -p -s -c com.github.ars_zero.common.glyph.ZeroGravityEffect`. Todos os valores abaixo vêm do bytecode local SHA-exato; o texto anterior permanece como checkpoint histórico/source-pinned, sem equivalência byte-a-byte presumida. Offset é do `javap -c` do JAR instalado.
+
+2. **Ativação, causalidade e condições:** `onResolveEntity` retorna no cliente (1), calcula duração (11), obtém a entidade (17) e aplica o efeito apenas no servidor implícito do ramo; `onResolveBlock` registra `RemoveGravityEffect: Block hit ignored` via `Logger.debug` (3/5) e não altera blocos.
+
+3. **Efeitos primários e secundários:** chama `GravitySuppression.apply` (22); para alvos vivos (`instanceof LivingEntity` 33/41, `isAlive` 48) adiciona `MobEffectInstance` (56/60) via `LivingEntity.addEffect` (72). `getDuration()` = `round((durationMultiplier > 0 ? durationMultiplier : 1) * 1200)` (`dconst_0` 6, `dconst_1` 11, `1200.0d` 13, `Math.round` 18).
+
+4. **Parâmetros e fórmulas exatos:** `getDefaultManaCost()` 0–2 = `bipush 35`; `defaultTier()` = TWO; `getSchools()` = MANIPULATION; `getCompatibleAugments()` = ExtendTime (0), DurationDown (3). Nenhum limite de augment é declarado.
+
+5. **Grafo técnico e consumidores:** `ModGlyphs.registerGlyphs()` → `GlyphRegistry.registerSpell` → `ZeroGravityEffect.onResolveEntity` → `GravitySuppression.apply` + `LivingEntity.addEffect`. Nenhum consumidor Black Arcana é criado.
+
+6. **Autoria, estado e persistência:** autor `com.github.ars_zero`; `INSTANCE` estático. `N/A` para NBT: o efeito é um `MobEffectInstance` na entidade.
+
+7. **Interoperabilidade e design de perks:** observáveis são duração, ExtendTime/DurationDown e o efeito de status. Um perk não deve somar gravidade zero duplicada nem criar movimento próprio; fail-closed.
+
+8. **Validação e pendências:** `javap -classpath <jar> -p -s -c com.github.ars_zero.common.glyph.ZeroGravityEffect` e dossiê `../EXACT-BINARY-GLYPHS-2.0.2.md`. Corpo de `GravitySuppression`, MobEffect correspondente, duração efetiva e QA físico: `NÃO VERIFICADO`. Config efetiva, manifests instalados, recipes implantadas, entidades executoras, claims/protection, networking, custo debitado, multiplayer e QA físico: `NÃO VERIFICADO`. `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `perk_certification=NOT_CERTIFIED`, `runtime_dispatch=NOT_VERIFIED`, `mutation=NO_MUTATION`, `provider_universe_closed=false`.

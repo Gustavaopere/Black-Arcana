@@ -4,17 +4,17 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 181/184.**
+**Fichas catalogadas (somente fichas detectadas): 184/184.**
 
-**Barra das fichas catalogadas:** `███████████████████░ 98.4%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
 **Fila alfabética:** 🟡 próximo provider a concluir. Não presumir 100% a partir de inventário agregado.
 
-**Homologadas para perks (somente fichas detectadas): 181/184.**
+**Homologadas para perks (somente fichas detectadas): 184/184.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████████░ 98.4%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -175,8 +175,8 @@
 | ✅ | Serene Salad | [items/serene-salad.md](items/serene-salad.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sharpened Candy Cane | [items/sharpened-candy-cane.md](items/sharpened-candy-cane.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Slam | [items/slam.md](items/slam.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Spelunkie | [items/spelunkie.md](items/spelunkie.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Submarine | [items/submarine.md](items/submarine.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Spelunkie | [items/spelunkie.md](items/spelunkie.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Submarine | [items/submarine.md](items/submarine.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sweetberry Ice Cream Scoop | [items/sweetberry-ice-cream-scoop.md](items/sweetberry-ice-cream-scoop.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sweetish Fish Blue Bucket | [items/sweetish-fish-blue-bucket.md](items/sweetish-fish-blue-bucket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sweetish Fish Green Bucket | [items/sweetish-fish-green-bucket.md](items/sweetish-fish-green-bucket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -191,7 +191,7 @@
 | ✅ | Uranium Shard | [items/uranium-shard.md](items/uranium-shard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Uranium | [items/uranium.md](items/uranium.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Vanilla Ice Cream Scoop | [items/vanilla-ice-cream-scoop.md](items/vanilla-ice-cream-scoop.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Waste Drum | [items/waste-drum.md](items/waste-drum.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Waste Drum | [items/waste-drum.md](items/waste-drum.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Anvil Combination | [systems/anvil-combination.md](systems/anvil-combination.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Armor Material | [systems/armor-material.md](systems/armor-material.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cave Info Item | [systems/cave-info-item.md](systems/cave-info-item.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -218,7 +218,7 @@
 | ✅ | Effects | 8/8 (100.0%) | 8 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Enchantments | 51/51 (100.0%) | 51 | [Abrir índice](enchantments/INDEX.md) |
 | ✅ | Equipment | 9/9 (100.0%) | 9 | [Abrir índice](equipment/INDEX.md) |
-| ⚠️ | Items | 78/81 (96.3%) | 78 | [Abrir índice](items/INDEX.md) |
+| ✅ | Items | 81/81 (100.0%) | 81 | [Abrir índice](items/INDEX.md) |
 | ✅ | Systems | 16/16 (100.0%) | 16 | [Abrir índice](systems/INDEX.md) |
 
 ## Critério do ✅

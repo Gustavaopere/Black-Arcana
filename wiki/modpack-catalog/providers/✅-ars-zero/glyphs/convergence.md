@@ -33,3 +33,23 @@ Os quatro glifos compatíveis e desativados por padrão (`AOE II`, `AOE III`, `A
 **Fonte canônica:** [matriz das 12 capacidades](../GLYPH-CATALOG.md) · [proveniência da release 2.0.2](../EVIDENCE-AND-PROVENANCE.md) · [sistemas e equipamentos](../SYSTEMS-AND-EQUIPMENT.md).
 
 **Clean-room:** apenas nome e semântica factual resumidos do catálogo já auditado, sem copiar implementação, código, assets ou textos protegidos.
+
+---
+
+## Contrato vigente 2.0.2 (`SHA_EXACT_BINARY_BEHAVIOR`)
+
+1. **Identidade e proveniência:** efeito (AbstractEffect) de convergência com ISubsequentEffectProvider; ID `ars_zero:effect_convergence`; classe `com.github.ars_zero.common.glyph.convergence.EffectConvergence`; litais `effect_convergence` (1) e `Convergence` (6); `INSTANCE` (7) e `ResourceLocation[]` estático (11/32) no init. Artefato `ars_zero-1.21.1-2.0.2.jar` (6.774.561 bytes; SHA-1 `ac9b6e6f7a2bd403ee7cdc16023509fde7c4e1d0`; SHA-256 `4682b08eb150672666d82370baa8c64a9e543989b5af6f5c164834e02fcf741c`). Comandos reproduzíveis: `Get-FileHash -Algorithm SHA1 -LiteralPath <jar>`, `Get-FileHash -Algorithm SHA256 -LiteralPath <jar>`, `jar tf <jar>` e `javap -classpath <jar> -p -s -c com.github.ars_zero.common.glyph.convergence.EffectConvergence`. Todos os valores abaixo vêm do bytecode local SHA-exato; o texto anterior permanece como checkpoint histórico/source-pinned, sem equivalência byte-a-byte presumida. Offset é do `javap -c` do JAR instalado.
+
+2. **Ativação, causalidade e condições:** `onResolve` exige servidor (1), usa `safelyGetHitPos` (26) e testa efeitos seguintes com `hasEffect(EffectExplosion)` (34/36) e `hasEffect(EffectConjureWater)` (63/65); cria `EntityHitResult`/`BlockHitResult` (88/119) e chama `ChargerHelper.handlePlayerCharger` (112) para carregadores.
+
+3. **Efeitos primários e secundários:** `ExplosionConvergenceHelper.handleExplosionConvergence` (54) e `WaterConvergenceHelper.handleWaterConvergence` (81) implementam as convergências descritas (mega-explosão e área inundada). `consumeFirstConjureWaterEffect` clona o contexto (1), percorre os próximos efeitos (6–25) e consome o primeiro `EffectConjureWater` (34). `updateTemporalContext` lê a tag `ars_zero:turret_pos` (16/49) como long (51), converte em `BlockPos.of` (58), obtém o `BlockEntity` (67) e deriva um `IMultiPhaseCaster` (74/82). `triggerResolveEffects` instala `ConvergenceTimeline` (18/25) e `createStaticEmitter` (34).
+
+4. **Parâmetros e fórmulas exatos:** `getDefaultManaCost()` 0–3 = `sipush 200`; `defaultTier()` = THREE; `getSchools()` = MANIPULATION; `getCompatibleAugments()` = `augmentSetOf` com array de tamanho 0 (`iconst_0` 1), portanto vazio. Nenhum limite de augment é declarado.
+
+5. **Grafo técnico e consumidores:** `ModGlyphs.registerGlyphs()` → `GlyphRegistry.registerSpell` → `EffectConvergence.onResolve` → `ExplosionConvergenceHelper`/`WaterConvergenceHelper`/`ChargerHelper`; `getSubsequentEffectGlyphs()` e `consumeEffect` ligam Explosion e Conjure Water; a tag `ars_zero:turret_pos` liga turrets ao contexto multi-fase.
+
+6. **Autoria, estado e persistência:** autor `com.github.ars_zero`; `INSTANCE` e array estático de ResourceLocations. `N/A` para NBT do glyph: a tag `ars_zero:turret_pos` pertence ao turret, não ao glyph.
+
+7. **Interoperabilidade e design de perks:** observáveis são os dois efeitos convergíveis, o custo 200 e o vínculo com turrets. Um perk não deve disparar explosão ou água fora do contexto consumido; fail-closed.
+
+8. **Validação e pendências:** `javap -classpath <jar> -p -s -c com.github.ars_zero.common.glyph.convergence.EffectConvergence` e dossiê `../EXACT-BINARY-GLYPHS-2.0.2.md`. Corpo dos helpers de convergência, tags efetivas, custo debitado, claims e QA físico: `NÃO VERIFICADO`. Config efetiva, manifests instalados, recipes implantadas, entidades executoras, claims/protection, networking, custo debitado, multiplayer e QA físico: `NÃO VERIFICADO`. `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `perk_certification=NOT_CERTIFIED`, `runtime_dispatch=NOT_VERIFIED`, `mutation=NO_MUTATION`, `provider_universe_closed=false`.

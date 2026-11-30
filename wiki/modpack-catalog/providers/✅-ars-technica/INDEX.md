@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 0/11.**
+**Fichas catalogadas (somente fichas detectadas): 11/11.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/11.**
+**Homologadas para perks (somente fichas detectadas): 11/11.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -20,23 +20,23 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Apply | [glyphs/apply.md](glyphs/apply.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Carve | [glyphs/carve.md](glyphs/carve.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Fuse | [glyphs/fuse.md](glyphs/fuse.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Insert | [glyphs/insert.md](glyphs/insert.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Obliterate | [glyphs/obliterate.md](glyphs/obliterate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Pack | [glyphs/pack.md](glyphs/pack.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Polish | [glyphs/polish.md](glyphs/polish.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Press | [glyphs/press.md](glyphs/press.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Superheat | [glyphs/superheat.md](glyphs/superheat.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Telefeast | [glyphs/telefeast.md](glyphs/telefeast.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Whirl | [glyphs/whirl.md](glyphs/whirl.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Apply | [glyphs/apply.md](glyphs/apply.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Carve | [glyphs/carve.md](glyphs/carve.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Fuse | [glyphs/fuse.md](glyphs/fuse.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Insert | [glyphs/insert.md](glyphs/insert.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Obliterate | [glyphs/obliterate.md](glyphs/obliterate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Pack | [glyphs/pack.md](glyphs/pack.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Polish | [glyphs/polish.md](glyphs/polish.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Press | [glyphs/press.md](glyphs/press.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Superheat | [glyphs/superheat.md](glyphs/superheat.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Telefeast | [glyphs/telefeast.md](glyphs/telefeast.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Whirl | [glyphs/whirl.md](glyphs/whirl.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ⚠️ | Glyphs | 0/11 (0.0%) | 0 | [Abrir índice](glyphs/INDEX.md) |
+| ✅ | Glyphs | 11/11 (100.0%) | 11 | [Abrir índice](glyphs/INDEX.md) |
 
 ## Critério do ✅
 

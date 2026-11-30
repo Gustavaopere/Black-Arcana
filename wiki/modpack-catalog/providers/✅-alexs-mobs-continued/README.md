@@ -1,6 +1,6 @@
 # Alex's Mobs Continued — 2.1.13
 
-Status: `⚠️ HISTORICAL PUBLISHER SCOPE DOCUMENTED / SIBLING MAIN MODLIST ENTRY RECONFIRMED AT 2.1.13 / PHYSICAL RUNTIME QA NOT TESTED / 3 SUPERNATURAL ROOTS IN OBSERVED ARTIFACT / 1 OF 3 STATIC CONTRACTS CERTIFIED / NO_MUTATION`
+Status: `⚠️ HISTORICAL PUBLISHER SCOPE DOCUMENTED / SIBLING MAIN MODLIST ENTRY RECONFIRMED AT 2.1.13 / PHYSICAL ARTIFACT DIVERGENCE 2.3.0 REGISTERED / PHYSICAL RUNTIME QA NOT TESTED / 3 SUPERNATURAL ROOTS IN OBSERVED ARTIFACT / 3 OF 3 STATIC CONTRACTS CERTIFIED IN OBSERVED SCOPE / PROVIDER UNIVERSE NOT CLOSED / NO_MUTATION`
 
 ## Identidade registrada na modlist atual do sibling
 
@@ -18,9 +18,9 @@ Alex's Mobs Continued is cross-domain for the magic catalog: the sibling classif
 
 ## Provência atual e contrato estático (17/11/2026)
 
-A [modlist do sibling @55d8baa](https://github.com/Gustavaopere/neoforge-rpg-skilltree/blob/55d8baa166cc3660f529f912d7a735623ab40a32/PROJECT-INSTRUCTIONS/modlist/Mobs/%E2%9C%85-alexs-mobs-continued%20v2.1.13.md) foi localizada e reconsultada: `PROJECT-INSTRUCTIONS/modlist/Mobs/✅-alexs-mobs-continued v2.1.13.md`, JAR `alexsmobs-2.1.13-neoforge+1.21.1.jar`, posição #21, mod ID `alexsmobs`, runtime 2.1.13 e SHA-1 `50ddafdf3d12b33331e4eecb4ab514ae451baadd`. Isso reconfirma o **estado documentado da modlist atual no GitHub**; não é inspeção presencial do diretório de mods ou teste físico do pack. A versão upstream 2.3.0 está documentada como lançada, porém **não instalada**.
+A [modlist do sibling @55d8baa](https://github.com/Gustavaopere/neoforge-rpg-skilltree/blob/55d8baa166cc3660f529f912d7a735623ab40a32/PROJECT-INSTRUCTIONS/modlist/Mobs/%E2%9C%85-alexs-mobs-continued%20v2.1.13.md) foi localizada e reconsultada: `PROJECT-INSTRUCTIONS/modlist/Mobs/✅-alexs-mobs-continued v2.1.13.md`, JAR `alexsmobs-2.1.13-neoforge+1.21.1.jar`, posição #21, mod ID `alexsmobs`, runtime 2.1.13 e SHA-1 `50ddafdf3d12b33331e4eecb4ab514ae451baadd`. Isso reconfirma o **estado documentado da modlist atual no GitHub**; não é inspeção presencial do diretório de mods ou teste físico do pack. A versão upstream 2.3.0 foi documentada como lançada e, na auditoria física de 2026-11-29, foi **encontrada instalada** no diretório autorizado; a divergência em relação à modlist 2.1.13 está registrada abaixo.
 
-O índice individual [INDEX.md](INDEX.md) registra **1/3 contratos técnicos estáticos certificados** no recorte semântico observado. A [ficha Dimensional Carver](actions/dimensional-carver-passage.md) tem prova estática da ativação, do portal e da fila de teleporte. A disponibilidade normal ainda depende do Void Worm; o universo integral do mod e as configurações físicas atuais não estão homologados. A auditoria adicional [TransmutationData/NBT/display](../../../../docs/qa/alexsmobs-213-transmutation-data-handoff.md) certifica somente referências estáticas e seus limites, **não** valida perks, hooks ou QA física. `NO_MUTATION` até prova de boundary real.
+O índice individual [INDEX.md](INDEX.md) registra **3/3 contratos técnicos estáticos certificados** no recorte semântico observado; o universo integral do provider continua em aberto. A [ficha Dimensional Carver](actions/dimensional-carver-passage.md) tem prova estática da ativação, do portal e da fila de teleporte. A disponibilidade normal ainda depende do Void Worm; o universo integral do mod e as configurações físicas atuais não estão homologados. A auditoria adicional [TransmutationData/NBT/display](../../../../docs/qa/alexsmobs-213-transmutation-data-handoff.md) certifica somente referências estáticas e seus limites, **não** valida perks, hooks ou QA física. `NO_MUTATION` até prova de boundary real.
 
 ## Exact publisher-artifact closure
 
@@ -120,18 +120,22 @@ Catalog closure does not assert assembled-pack runtime PASS. Later QA still incl
 
 ## Result
 
-**⚠️ Observed publisher semantic inventory documented; no current-pack or full-static-contract closure claim.**
+**⚠️ Observed publisher semantic inventory documented; no current-pack runtime claim and no provider-wide static closure claim.**
 
-Alex's Mobs 2.1.13 publisher semantic inventory: **3 supernatural roots = 1 strict artifact-scoped + 2 config/reachability-conditional**. The current sibling modlist records 2.1.13, but deployed config, static certification (0/3) and physical QA remain separately unverified.
+Alex's Mobs 2.1.13 publisher semantic inventory: **3 supernatural roots = 1 strict artifact-scoped + 2 config/reachability-conditional**. The current sibling modlist records 2.1.13; all three observed cards now have bounded static contracts (3/3), while deployed config, provider-universe closure and physical QA remain separately unverified.
 
 Strict semantic delta: **+1**.
 
 ## Source drift / gate de integração (2026-10-29)
 
-O fonte público atualmente acessível em `Codx-org/AlexsMobsContinued@e0dda181b999b3df09c4a4f7fd41e55f1b621ed8` declara `mod.version=2.2.3`, não `2.1.13`. A auditoria bytecode do **artefato 2.1.13 hash-matched** permanece válida para identidades, mas parâmetros da revisão posterior **não** são fonte de autoridade para a versão instalada. Veja [nota de proveniência](PUBLIC-SOURCE-VERSION-DRIFT-2026-10-29.md).
+O fonte público atualmente acessível em `Codx-org/AlexsMobsContinued@e0dda181b999b3df09c4a4f7fd41e55f1b621ed8` declara `mod.version=2.2.3`, não `2.1.13`. A auditoria bytecode do **artefato 2.1.13 hash-matched** permanece válida para identidades, mas parâmetros da revisão posterior **não** são fonte de autoridade para o artefato 2.1.13 certificado. Veja [nota de proveniência](PUBLIC-SOURCE-VERSION-DRIFT-2026-10-29.md).
 
 O [grafo de alcance e contratos de aceitação](EXACT-ARTIFACT-PERK-QA-GATES-2.1.13.md) separa três roots, aquisição e condições de uso; o [manifesto JSON](SEMANTIC-REACHABILITY-GATES-2.1.13.json) registra explicitamente **1 `COUNTED_EXACT` + 2 `CONDITIONAL`**, sem promover 2 gates de Void Worm nem habilitar perks mutadoras ou QA física. A fila alfabética não é alterada nesta tranche.
 
 ## Complemento de parâmetros do bytecode 2.1.13 (2026-10-31)
 
-O [mapa de operandos e decisões SHA-exatas](EXACT-CONTROL-OPERANDS-2.1.13.md) documenta os controles observáveis das três fichas individuais: 1,5 bloco de ray trace inicial, cooldowns 40/200 ticks e lifespan inicial 1200 do Carver; `Y < -60` e 25–39 segmentos do Void Worm; clamp 0..2 e fórmula de stack/custo XP da transmutação. O documento delimita cuidadosamente as condições de disparo, sem transportar números da versão-fonte 2.2.3 ou declarar hooks e QA físicos. **Os índices e contadores de certificação permanecem inalterados.**
+O [mapa de operandos e decisões SHA-exatas](EXACT-CONTROL-OPERANDS-2.1.13.md) documenta os controles observáveis das três fichas individuais: 1,5 bloco de ray trace inicial, cooldowns 40/200 ticks e lifespan inicial 1200 do Carver; `Y < -60` e 25–39 segmentos do Void Worm; clamp 0..2 e fórmula de stack/custo XP da transmutação. O documento delimita cuidadosamente as condições de disparo, sem transportar números da versão-fonte 2.2.3 ou declarar hooks e QA físicos. **Os índices e contadores de certificação permaneciam inalterados àquela data.**
+
+## Divergência de artefato físico (2026-11-29)
+
+A instalação local autorizada contém `alexsmobs-2.3.0-neoforge-1.21.1.jar` (SHA-1 `334e83466ebbe1f9261cbe0a313066142c283472`, SHA-256 `6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898`), enquanto a modlist do sibling registra 2.1.13. A divergência foi registrada em [ARTIFACT-VERSION-DIVERGENCE-2.3.0.md](ARTIFACT-VERSION-DIVERGENCE-2.3.0.md) com hashes, metadados e continuidade de offsets nos pontos auditados. As certificações permanecem ancoradas no artefato 2.1.13; valores de release do 2.3.0 não foram transportados para as fichas, nenhuma raiz adicional foi contada e o universo do provider não foi fechado.

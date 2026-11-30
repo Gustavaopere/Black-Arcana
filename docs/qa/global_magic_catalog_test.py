@@ -1137,7 +1137,7 @@ class GlobalMagicCatalogTest(unittest.TestCase):
         self.assertEqual(39, len(names))
         self.assertEqual(39, len(set(names)))
         glyph_pages = sorted(catalog_card_markdowns((provider / "glyphs")))
-        self.assertEqual(39, len(glyph_pages))
+        self.assertEqual(40, len(glyph_pages))  # 39 checkpoints 0.7.10.1 + 1 identidade nova 0.7.11.3
         for ordinal, name in enumerate(names, 1):
             slug = re.sub(r"(^-|-$)", "", re.sub(r"[^a-z0-9]+", "-", name.lower()))
             page = provider / "glyphs" / (slug + ".md")

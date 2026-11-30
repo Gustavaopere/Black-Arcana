@@ -33,3 +33,23 @@ Os quatro glifos compatíveis e desativados por padrão (`AOE II`, `AOE III`, `A
 **Fonte canônica:** [matriz das 12 capacidades](../GLYPH-CATALOG.md) · [proveniência da release 2.0.2](../EVIDENCE-AND-PROVENANCE.md) · [sistemas e equipamentos](../SYSTEMS-AND-EQUIPMENT.md).
 
 **Clean-room:** apenas nome e semântica factual resumidos do catálogo já auditado, sem copiar implementação, código, assets ou textos protegidos.
+
+---
+
+## Contrato vigente 2.0.2 (`SHA_EXACT_BINARY_BEHAVIOR`)
+
+1. **Identidade e proveniência:** efeito (AbstractEffect); ID `ars_zero:conjure_arcane_shield_effect`; classe `com.github.ars_zero.common.glyph.ConjureArcaneShieldEffect`; litais `conjure_arcane_shield_effect` (1) e `Conjure Arcane Shield` (6); `INSTANCE` no init estático (7). Artefato `ars_zero-1.21.1-2.0.2.jar` (6.774.561 bytes; SHA-1 `ac9b6e6f7a2bd403ee7cdc16023509fde7c4e1d0`; SHA-256 `4682b08eb150672666d82370baa8c64a9e543989b5af6f5c164834e02fcf741c`). Comandos reproduzíveis: `Get-FileHash -Algorithm SHA1 -LiteralPath <jar>`, `Get-FileHash -Algorithm SHA256 -LiteralPath <jar>`, `jar tf <jar>` e `javap -classpath <jar> -p -s -c com.github.ars_zero.common.glyph.ConjureArcaneShieldEffect`. Todos os valores abaixo vêm do bytecode local SHA-exato; o texto anterior permanece como checkpoint histórico/source-pinned, sem equivalência byte-a-byte presumida. Offset é do `javap -c` do JAR instalado.
+
+2. **Ativação, causalidade e condições:** `onResolveEntity` exige `ServerLevel` (1/4), usa o centro da AABB da entidade (17/20) e chama `createShields` (33); `onResolveBlock` também exige `ServerLevel` (1/8), usa `BlockHitResult.getLocation` (17) e chama `createShields` (23).
+
+3. **Efeitos primários e secundários:** `createShields` combina contagem de Split limitada a 3 (`iconst_3` 8), `getAoeMultiplier` (16), `getDurationMultiplier` (33), duração base `1200.0d` (49) com `Math.round` (55), `Math.max` (59), `getAmpMultiplier` (68), segundo `Math.max` (71) e fator `0.5f` (75). `enforceNearbyShieldCap` usa `AABB.inflate(256.0d)` (7/10), `getEntitiesOfClass` (19), ordenação por comparador (52–60) e `ArcaneShieldEntity.discard` (97) para limitar barreiras próximas.
+
+4. **Parâmetros e fórmulas exatos:** `getDefaultManaCost()` 0–2 = `bipush 50`; `defaultTier()` = TWO; `getSchools()` = MANIPULATION; `getCompatibleAugments()` = Amplify (0), ExtendTime (3), Split (6), AOE (9). `addDefaultAugmentLimits()` declara Split=3 (`iconst_3` 7) e AOE=1 (`iconst_1` 24). A descrição do livro atribui reflexividade a AOE e durabilidade a Amplify; os números acima são literais de bytecode, não config medida.
+
+5. **Grafo técnico e consumidores:** `ModGlyphs.registerGlyphs()` → `GlyphRegistry.registerSpell` → `ConjureArcaneShieldEffect.onResolve*` → `createShields` → `ArcaneShieldEntity` e `enforceNearbyShieldCap`. Nenhum consumidor Black Arcana é criado.
+
+6. **Autoria, estado e persistência:** autor `com.github.ars_zero`; `INSTANCE` estático. `N/A` para NBT: raio, durabilidade e contagem vivem na entidade de barreira.
+
+7. **Interoperabilidade e design de perks:** observáveis são AOE, Split, Amplify, ExtendTime e o cap de 256 blocos. Um perk não deve duplicar barreiras nem ignorar o cap do provider; fail-closed sem hook mutador demonstrado.
+
+8. **Validação e pendências:** `javap -classpath <jar> -p -s -c com.github.ars_zero.common.glyph.ConjureArcaneShieldEffect` e dossiê `../EXACT-BINARY-GLYPHS-2.0.2.md`. Corpo de `ArcaneShieldEntity`, comportamento reflexivo, claims/protection e QA físico: `NÃO VERIFICADO`. Config efetiva, manifests instalados, recipes implantadas, entidades executoras, claims/protection, networking, custo debitado, multiplayer e QA físico: `NÃO VERIFICADO`. `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `perk_certification=NOT_CERTIFIED`, `runtime_dispatch=NOT_VERIFIED`, `mutation=NO_MUTATION`, `provider_universe_closed=false`.
