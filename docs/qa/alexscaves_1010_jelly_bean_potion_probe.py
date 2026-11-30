@@ -108,6 +108,23 @@ POTION_PINS = {
 POTION_CODE_PINS = {
     (ROOT,"registerBrewingRecipes"):"d8ebce1d1a630e56bb95b07fc7f4a825410c037f7c826840cd1077cc3fe5e354",
 }
+# Narrow downstream follow-up: three vanilla holders, settlement and Strong Hunger producers.
+# Candidate method names are not claims about the binary; unresolved ones are emitted.
+ME = M+"world/effect/MobEffects"
+PE = M+"world/entity/player/Player"
+PI = M+"world/item/PotionItem"
+VANILLA_SELECT = {
+    ME:{"<clinit>"},
+    M+"world/effect/MobEffectUtil":{"hasDigSpeed","getDigSpeedAmplification"},
+    M+"world/effect/HungerMobEffect":{"applyEffectTick","shouldApplyEffectTickThisTick"},
+    L:{"isCurrentlyGlowing","updateGlowingStatus"},
+    M+"world/entity/Entity":{"isCurrentlyGlowing","setGlowingTag","setSharedFlag","getSharedFlag"},
+    PE:{"getDestroySpeed","causeFoodExhaustion"},
+    M+"world/food/FoodData":{"addExhaustion"},
+    M+"world/effect/MobEffect":{"addAttributeModifier","getAttributeModifiers","createAttributeModifiers"},
+    PI:{"finishUsingItem"},
+}
+VANILLA_FIELDS = {"GLOWING","DIG_SPEED","HUNGER"}
 MEMBER_KINDS={"field_reference","method_reference","interface_method_reference"}
 OPS={"getstatic","putstatic","getfield","putfield","invokestatic","invokevirtual","invokespecial","invokeinterface","ldc","ldc_w","new","checkcast","instanceof"}
 
@@ -154,12 +171,67 @@ def consumers(mod,jar,javap,paths):
     return {"scope":"EXACT_TYPED_AND_STRING_CANDIDATES_WITH_LOCAL_SITES_NOT_DYNAMIC_DISPATCH",
             "class_entries_scanned":len(paths),"owners":out}
 
+def strong_hunger_consumers(mod, jar, javap, paths):
+    # Typed exact field references only; do not infer reflective/dynamic consumers.
+    owners=[]
+    for path in paths:
+        rd=ClassReader(mod.read(path))
+        refs=[x for x in rd.typed_refs(ER)
+              if x.get("kind")=="field_reference" and x.get("name")=="STRONG_HUNGER_POTION"]
+        if not refs:
+            continue
+        require(len(owners)<40,"Strong Hunger typed owner budget")
+        indices={x["index"] for x in refs}
+        decls={(d["name"],d["descriptor"]):d for d in rd.methods}
+        sites=[]
+        for key,body in sorted(disassemble(jar,javap,rd.name).items()):
+            for at,(op,arg,sym) in sorted(body.items()):
+                match=re.match(r"#(\d+)(?:\s|,|$)",arg)
+                if op not in {"getstatic","putstatic","getfield","putfield"} or not match or int(match[1]) not in indices:
+                    continue
+                require(key in decls and len(sites)<100,"Strong Hunger site budget")
+                sites.append({"name":key[0],"descriptor":key[1],"code_sha256":decls[key]["code_sha256"],
+                              "offset":at,"opcode":op,"symbol":sym})
+        owners.append({"owner":rd.name,"class_sha256":digest(rd.raw),"typed_references":refs,"sites":sites})
+    return {"scope":"EXACT_TYPED_FIELD_REFERENCES_NOT_REFLECTION","class_entries_scanned":len(paths),"owners":owners}
+
+def vanilla_registration_windows(rd, body, decl):
+    # Retain only three relevant registration spans between consecutive field writes.
+    writes=[]
+    for at,(op,arg,sym) in sorted(body.items()):
+        if op!="putstatic":
+            continue
+        match=re.match(r"#(\d+)(?:\s|,|$)",arg)
+        if not match:
+            continue
+        ref=rd.resolve(int(match[1]))
+        if isinstance(ref,(list,tuple)) and len(ref)==3 and ref[1]==ME:
+            writes.append((at,ref[2][1]))
+    windows=[]
+    for i,(end,field) in enumerate(writes):
+        if field not in VANILLA_FIELDS:
+            continue
+        lo=writes[i-1][0]+3 if i else 0
+        window=[]
+        for at,(op,arg,sym) in sorted(body.items()):
+            if lo<=at<=end:
+                match=re.match(r"#(\d+)(?:\s|,|$)",arg)
+                window.append({"offset":at,"opcode":op,"operand":arg,"symbol":sym,
+                               "constant":rd.resolve(int(match[1])) if match else None})
+        require(len(window)<=200,"vanilla registration window budget")
+        windows.append({"field":field,"start":lo,"end":end,"instructions":window})
+    require({x["field"] for x in windows}==VANILLA_FIELDS,"three vanilla registry fields")
+    return {"name":decl["name"],"descriptor":decl["descriptor"],"code_sha256":decl["code_sha256"],
+            "coverage":"FIELD_REGISTRATION_WINDOWS_ONLY","windows":windows}
+
 def inspect(a):
     potion_mode = a.potion_registry_only
-    selection = POTION_SELECT if potion_mode else SELECT
-    required = POTION_REQUIRED if potion_mode else REQUIRED
-    pins = POTION_PINS if potion_mode else PINS
-    code_pins = POTION_CODE_PINS if potion_mode else CODE_PINS
+    vanilla_mode = a.potion_vanilla_boundaries
+    require(not (potion_mode and vanilla_mode),"exclusive scope")
+    selection = VANILLA_SELECT if vanilla_mode else POTION_SELECT if potion_mode else SELECT
+    required = {ME:{"<clinit>"}} if vanilla_mode else POTION_REQUIRED if potion_mode else REQUIRED
+    pins = {L:PINS[L]} if vanilla_mode else POTION_PINS if potion_mode else PINS
+    code_pins = {} if vanilla_mode else POTION_CODE_PINS if potion_mode else CODE_PINS
     verify_artifact(a.publisher)
     verify_universal(a.universal,"universal")
     require(not a.output.exists(),"write-once report")
@@ -176,11 +248,12 @@ def inspect(a):
         roster=[(name,z,set(z.namelist())) for name,z in archives]
         paths=sorted(p for p in mod.namelist() if p.endswith(".class"))
         require(len(paths)==1555 and digest(("\n".join(paths)+"\n").encode())=="2296d31ecc7fabb375922b8ad23c7a25c3e969bdfd80d5e1aa602034ae5d62ed","publisher roster")
-        cs=({"scope":"NOT_REPEATED_IN_REGISTRY_PAYLOAD_DISCOVERY"} if potion_mode
+        cs=(strong_hunger_consumers(mod,a.publisher,a.javap,paths) if vanilla_mode else
+            {"scope":"NOT_REPEATED_IN_REGISTRY_PAYLOAD_DISCOVERY"} if potion_mode
             else consumers(mod,a.publisher,a.javap,paths))
         cp=":".join(map(str,(a.server,a.universal,a.srg,a.publisher)))
         classes={}
-        owners = set(selection) if potion_mode else {J}|set(selection)
+        owners = set(selection) if potion_mode or vanilla_mode else {J}|set(selection)
         for owner in sorted(owners):
             found=[(name,z) for name,z,entries in roster if owner+".class" in entries]
             if not found:
@@ -195,7 +268,8 @@ def inspect(a):
             if owner==J:
                 require(rd.parent==M+"world/item/PotionItem" and len(rd.methods)==9,"JellyBeanItem roster")
             decls=[d for d in rd.methods if owner==J or d["name"] in selection.get(owner,set())
-                   or (potion_mode and owner==ER and d["descriptor"]==POTION_DESC)]
+                   or (potion_mode and owner==ER and d["descriptor"]==POTION_DESC)
+                   or (vanilla_mode and owner==PI and d["name"].startswith("lambda$finishUsingItem$"))]
             if potion_mode and owner==ER:
                 require(sum(d["descriptor"]==POTION_DESC for d in decls)>=6,
                         "known potion factory lower bound")
@@ -213,22 +287,39 @@ def inspect(a):
                     continue
                 require(key in parsed and bool(parsed[key]),"body absent "+owner+str(key))
                 print("PROJECTING",owner,*key,flush=True)
-                methods.append({"executable":True,**projection(rd,key,parsed[key],d)})
+                if vanilla_mode and owner==ME and d["name"]=="<clinit>":
+                    methods.append({"executable":True,**vanilla_registration_windows(rd,parsed[key],d)})
+                else:
+                    methods.append({"executable":True,**projection(rd,key,parsed[key],d)})
             if owner==J:
                 require({(d["name"],d["descriptor"]) for d in decls if "code_sha256" in d}=={k for k,v in parsed.items() if v},"complete JellyBeanItem body roster")
             classes[owner]={"present":True,"source":source,"class_sha256":sha,"parent":rd.parent,
                             "interfaces":rd.interfaces,"declarations":rd.methods,"fields":rd.fields,"methods":methods}
-            if potion_mode:
+            if potion_mode or vanilla_mode:
                 classes[owner]["bootstrap_methods"]=rd.attributes.get("bootstrap_methods",[])
                 classes[owner]["unresolved_selectors"]=sorted(selection[owner]-{d["name"] for d in rd.methods})
         resources={}
-        candidates=([] if potion_mode else sorted(p for p in mod.namelist() if p.endswith(".json") and ("jelly_bean" in p.rsplit("/",1)[-1] or "jellybean" in p.rsplit("/",1)[-1])))
+        candidates=([] if potion_mode or vanilla_mode else sorted(p for p in mod.namelist() if p.endswith(".json") and ("jelly_bean" in p.rsplit("/",1)[-1] or "jellybean" in p.rsplit("/",1)[-1])))
+        if vanilla_mode:
+            # Raw substring is discovery only; check decoded exact string/key.
+            def exact(obj):
+                if isinstance(obj,dict):
+                    return "alexscaves:strong_hunger" in obj or any(exact(v) for v in obj.values())
+                if isinstance(obj,list):
+                    return any(exact(v) for v in obj)
+                return obj=="alexscaves:strong_hunger"
+            for path in sorted(p for p in mod.namelist() if p.startswith("data/") and p.endswith(".json")):
+                raw=mod.read(path)
+                if b"alexscaves:strong_hunger" in raw and exact(json.loads(raw)):
+                    require(len(resources)<40,"Strong Hunger resource budget")
+                    resources[path]={"sha256":digest(raw),"bytes":len(raw),"exact_id":"alexscaves:strong_hunger"}
         require(len(candidates)<=40,"resource budget")
         for path in candidates:
             raw=mod.read(path)
             require(len(raw)<=100000,"resource byte budget")
             resources[path]={"sha256":digest(raw),"bytes":len(raw),"data":json.loads(raw)}
-    scope="POTION_REGISTRY_BREWING_DISCOVERY_ONLY" if potion_mode else "JELLY_BEAN_POTION_DISCOVERY_ONLY"
+    scope=("POTION_VANILLA_DOWNSTREAM_DISCOVERY_ONLY" if vanilla_mode else
+           "POTION_REGISTRY_BREWING_DISCOVERY_ONLY" if potion_mode else "JELLY_BEAN_POTION_DISCOVERY_ONLY")
     report={"schema_version":1,"scope":scope,"artifact":artifact,"classes":classes,
             "publisher_consumers":cs,"resources":resources,"limits":LIMITS}
     data=canonical(report).encode()
@@ -239,7 +330,7 @@ def inspect(a):
     print("REPORT_SHA256",digest(data),"BYTES",len(data),"OWNERS",len(classes))
     for owner,row in classes.items():
         print("OWNER",owner,row.get("source"),row.get("class_sha256"),"METHODS",len(row.get("methods",[])))
-        if potion_mode:
+        if potion_mode or vanilla_mode:
             print("REGISTRY_METADATA",json.dumps({"owner":owner,**{k:row[k] for k in
                   ("parent","fields","declarations","bootstrap_methods","unresolved_selectors") if k in row}},sort_keys=True))
         for method in row.get("methods",[]):
@@ -258,6 +349,7 @@ def self_test():
     require(all(o in POTION_SELECT and n in POTION_SELECT[o] for o,n in POTION_CODE_PINS),"potion Code pin scope")
     require(all(names<=POTION_SELECT[o] for o,names in POTION_REQUIRED.items()),"potion required scope")
     require(J not in POTION_SELECT and len(POTION_SELECT)<=12,"bounded distinct registry scope")
+    require(ME in VANILLA_SELECT and len(VANILLA_SELECT)<=10 and len(VANILLA_FIELDS)==3,"vanilla scope")
     print("PASS: discovery scope and policy")
 
 if __name__=="__main__":
@@ -267,6 +359,7 @@ if __name__=="__main__":
     p.add_argument("--javap",default="javap")
     p.add_argument("--self-test",action="store_true")
     p.add_argument("--potion-registry-only",action="store_true")
+    p.add_argument("--potion-vanilla-boundaries",action="store_true")
     a=p.parse_args()
     if a.self_test:
         self_test()
