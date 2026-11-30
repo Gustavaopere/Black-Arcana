@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 17/29.**
+**Fichas catalogadas (somente fichas detectadas): 28/29.**
 
-**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 58.6%`
+**Barra das fichas catalogadas:** `███████████████████░ 96.6%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 17/29.**
+**Homologadas para perks (somente fichas detectadas): 28/29.**
 
-**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 58.6%`
+**Barra dos contratos técnicos estáticos:** `███████████████████░ 96.6%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -29,17 +29,17 @@
 | ✅ | Ectotherm Frostlord Action | [actions/ectotherm-frostlord-action.md](actions/ectotherm-frostlord-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ectotherm Ink Splash Action | [actions/ectotherm-ink-splash-action.md](actions/ectotherm-ink-splash-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gravebound Crit Action | [actions/gravebound-crit-action.md](actions/gravebound-crit-action.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gravebound Devour Soul Action | [actions/gravebound-devour-soul-action.md](actions/gravebound-devour-soul-action.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gravebound End Mist Form Action | [actions/gravebound-end-mist-form-action.md](actions/gravebound-end-mist-form-action.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gravebound Ghost Walk Action | [actions/gravebound-ghost-walk-action.md](actions/gravebound-ghost-walk-action.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gravebound Lingering Devour | [actions/gravebound-lingering-devour.md](actions/gravebound-lingering-devour.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gravebound Mist Form Action | [actions/gravebound-mist-form-action.md](actions/gravebound-mist-form-action.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gravebound Phylactery Soul Transfer Action | [actions/gravebound-phylactery-soul-transfer-action.md](actions/gravebound-phylactery-soul-transfer-action.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gravebound Phylactery Teleport Action | [actions/gravebound-phylactery-teleport-action.md](actions/gravebound-phylactery-teleport-action.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gravebound Possession Action | [actions/gravebound-possession-action.md](actions/gravebound-possession-action.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gravebound Possession Swap Action | [actions/gravebound-possession-swap-action.md](actions/gravebound-possession-swap-action.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gravebound Soul Claiming | [actions/gravebound-soul-claiming.md](actions/gravebound-soul-claiming.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gravebound Soul Infusion Action | [actions/gravebound-soul-infusion-action.md](actions/gravebound-soul-infusion-action.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gravebound Devour Soul Action | [actions/gravebound-devour-soul-action.md](actions/gravebound-devour-soul-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gravebound End Mist Form Action | [actions/gravebound-end-mist-form-action.md](actions/gravebound-end-mist-form-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gravebound Ghost Walk Action | [actions/gravebound-ghost-walk-action.md](actions/gravebound-ghost-walk-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gravebound Lingering Devour | [actions/gravebound-lingering-devour.md](actions/gravebound-lingering-devour.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gravebound Mist Form Action | [actions/gravebound-mist-form-action.md](actions/gravebound-mist-form-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gravebound Phylactery Soul Transfer Action | [actions/gravebound-phylactery-soul-transfer-action.md](actions/gravebound-phylactery-soul-transfer-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gravebound Phylactery Teleport Action | [actions/gravebound-phylactery-teleport-action.md](actions/gravebound-phylactery-teleport-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gravebound Possession Action | [actions/gravebound-possession-action.md](actions/gravebound-possession-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gravebound Possession Swap Action | [actions/gravebound-possession-swap-action.md](actions/gravebound-possession-swap-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gravebound Soul Claiming | [actions/gravebound-soul-claiming.md](actions/gravebound-soul-claiming.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gravebound Soul Infusion Action | [actions/gravebound-soul-infusion-action.md](actions/gravebound-soul-infusion-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Noble Celerity Action | [actions/noble-celerity-action.md](actions/noble-celerity-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Noble Flank Action | [actions/noble-flank-action.md](actions/noble-flank-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Noble Invisibility Action | [actions/noble-invisibility-action.md](actions/noble-invisibility-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -54,7 +54,7 @@
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ⚠️ | Actions | 17/29 (58.6%) | 17 | [Abrir índice](actions/INDEX.md) |
+| ⚠️ | Actions | 28/29 (96.6%) | 28 | [Abrir índice](actions/INDEX.md) |
 
 ## Critério do ✅
 
