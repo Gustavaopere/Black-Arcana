@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 17/36.**
+**Fichas catalogadas (somente fichas detectadas): 25/36.**
 
-**Barra das fichas catalogadas:** `█████████░░░░░░░░░░░ 47.2%`
+**Barra das fichas catalogadas:** `█████████████░░░░░░░ 69.4%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 17/36.**
+**Homologadas para perks (somente fichas detectadas): 25/36.**
 
-**Barra dos contratos técnicos estáticos:** `█████████░░░░░░░░░░░ 47.2%`
+**Barra dos contratos técnicos estáticos:** `█████████████░░░░░░░ 69.4%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -32,17 +32,17 @@
 | ✅ | Snowstride | [charms/snowstride.md](charms/snowstride.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Unyielding Magic | [charms/unyielding-magic.md](charms/unyielding-magic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Voids Salvation | [charms/voids-salvation.md](charms/voids-salvation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Marked | [effects/marked.md](effects/marked.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Marked | [effects/marked.md](effects/marked.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mark | [glyphs/mark.md](glyphs/mark.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Recall | [glyphs/recall.md](glyphs/recall.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Retaliate | [glyphs/retaliate.md](glyphs/retaliate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Codex Entries | [items/codex-entries.md](items/codex-entries.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Exploration Warp Scroll | [items/exploration-warp-scroll.md](items/exploration-warp-scroll.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Imbued Spell Parchment | [items/imbued-spell-parchment.md](items/imbued-spell-parchment.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Nexus Warp Scroll | [items/nexus-warp-scroll.md](items/nexus-warp-scroll.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Unstable Reliquary | [items/unstable-reliquary.md](items/unstable-reliquary.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Wayfinder | [items/wayfinder.md](items/wayfinder.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Reach | [perks/reach.md](perks/reach.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Codex Entries | [items/codex-entries.md](items/codex-entries.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Exploration Warp Scroll | [items/exploration-warp-scroll.md](items/exploration-warp-scroll.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Imbued Spell Parchment | [items/imbued-spell-parchment.md](items/imbued-spell-parchment.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Nexus Warp Scroll | [items/nexus-warp-scroll.md](items/nexus-warp-scroll.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Unstable Reliquary | [items/unstable-reliquary.md](items/unstable-reliquary.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wayfinder | [items/wayfinder.md](items/wayfinder.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Reach | [perks/reach.md](perks/reach.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Arcane Permanence | [rituals/arcane-permanence.md](rituals/arcane-permanence.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Locate Structure | [rituals/locate-structure.md](rituals/locate-structure.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Advanced Dominion Wand | [systems/advanced-dominion-wand.md](systems/advanced-dominion-wand.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -62,10 +62,10 @@
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
 | ✅ | Charms | 12/12 (100.0%) | 12 | [Abrir índice](charms/INDEX.md) |
-| ⚠️ | Effects | 0/1 (0.0%) | 0 | [Abrir índice](effects/INDEX.md) |
+| ✅ | Effects | 1/1 (100.0%) | 1 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Glyphs | 3/3 (100.0%) | 3 | [Abrir índice](glyphs/INDEX.md) |
-| ⚠️ | Items | 0/6 (0.0%) | 0 | [Abrir índice](items/INDEX.md) |
-| ⚠️ | Perks | 0/1 (0.0%) | 0 | [Abrir índice](perks/INDEX.md) |
+| ✅ | Items | 6/6 (100.0%) | 6 | [Abrir índice](items/INDEX.md) |
+| ✅ | Perks | 1/1 (100.0%) | 1 | [Abrir índice](perks/INDEX.md) |
 | ✅ | Rituals | 2/2 (100.0%) | 2 | [Abrir índice](rituals/INDEX.md) |
 | ⚠️ | Systems | 0/11 (0.0%) | 0 | [Abrir índice](systems/INDEX.md) |
 

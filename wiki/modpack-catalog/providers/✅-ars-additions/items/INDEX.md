@@ -2,30 +2,30 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 0/6.**
+**Fichas catalogadas (somente fichas detectadas): 6/6.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/6.**
+**Homologadas para perks (somente fichas detectadas): 6/6.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Codex Entries | [ficha/codex-entries.md](codex-entries.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Exploration Warp Scroll | [ficha/exploration-warp-scroll.md](exploration-warp-scroll.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Imbued Spell Parchment | [ficha/imbued-spell-parchment.md](imbued-spell-parchment.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Nexus Warp Scroll | [ficha/nexus-warp-scroll.md](nexus-warp-scroll.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Unstable Reliquary | [ficha/unstable-reliquary.md](unstable-reliquary.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Wayfinder | [ficha/wayfinder.md](wayfinder.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Codex Entries | [ficha/codex-entries.md](codex-entries.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Exploration Warp Scroll | [ficha/exploration-warp-scroll.md](exploration-warp-scroll.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Imbued Spell Parchment | [ficha/imbued-spell-parchment.md](imbued-spell-parchment.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Nexus Warp Scroll | [ficha/nexus-warp-scroll.md](nexus-warp-scroll.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Unstable Reliquary | [ficha/unstable-reliquary.md](unstable-reliquary.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wayfinder | [ficha/wayfinder.md](wayfinder.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 
