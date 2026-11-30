@@ -1,42 +1,69 @@
-# Enchanting Wixie automation
+# Enchanting Wixie — `ars_additions:enchanting_wixie_cauldron`
 
-Status: `SOURCE-PINNED 21.3.0 / MIXIN+BLOCK SEMANTICS AUDITED / RUNTIME+PACK QA PENDING`
+Status: `CATÁLOGO TÉCNICO ESTÁTICO CONCLUÍDO (SHA_EXACT_BINARY_BEHAVIOR) / HOOK MUTADOR NÃO VERIFICADO / QA FÍSICO NÃO TESTADO`
 
-Exact source pin: `Jarva/Ars-Additions@91f102a90dc058cf40e4eac5a67a881e48b856b4`.
+- Provider: **Ars Additions** (`ars_additions`)
+- Versão: `21.3.0` (Minecraft 1.21.1 / NeoForge / Java 21)
+- JAR exato: `ars_additions-1.21.1-21.3.0.jar`, 1458261 bytes, SHA-1 `ce2440b606acb20b79a42bf7c6c24d163c93241f`
+- Classes: `...mixin.wixie.WixieCharmMixin`, `...common.recipe.wixie.EnchantingApparatusRecipeWrapper`, `...mixin.wixie.CraftingManagerMixin`, `...mixin.wixie.WixieCauldronMixin`, `...common.util.IWixieOutputStorage`, `...common.block.tile.EnchantingWixieCauldronTile`
+- Suporte: Ars Nouveau `WixieCauldronTile`, `FilterableItemHandler`/`FilterSet`, `InventoryManager`, `InvUtil.filtersOnTile`, `NearbyPlayerCache`, `Capabilities.ItemHandler.BLOCK`
+- Fonte histórica preservada: `Jarva/Ars-Additions@91f102a90dc058cf40e4eac5a67a881e48b856b4`
+- Contrato: **STATIC_TECHNICAL_CATALOG_ONLY**
 
-Registry block: `ars_additions:enchanting_wixie_cauldron`.
+## 1. Identidade e proveniência
 
-## Creation
+`ars_additions:enchanting_wixie_cauldron` é um bloco obtido por transformação de um `EnchantingApparatusBlock` do Ars Nouveau. Não é uma identidade única isolada: o bloco, a tile `EnchantingWixieCauldronTile`, o wrapper de recipe e os mixins são facetas do mesmo subsistema. Evidência: [dossiê](../EXACT-21.3.0-SYSTEMS-REMAINING-BYTECODE-CONTRACTS.md) §4; dumps `javap-com.github.jarva.arsadditions.mixin.wixie.WixieCharmMixin.txt`, `...CraftingManagerMixin.txt`, `...WixieCauldronMixin.txt`, `javap-com.github.jarva.arsadditions.common.recipe.wixie.EnchantingApparatusRecipeWrapper.txt`, `javap-com.github.jarva.arsadditions.common.util.IWixieOutputStorage.txt`.
 
-Ars Additions injects into Ars Nouveau `WixieCharm.useOnBlock`. When a server player uses a Wixie Charm on an Ars `EnchantingApparatusBlock`, the provider replaces that block with the Enchanting Wixie Cauldron and triggers the addon advancement.
+## 2. Ativação, causalidade e condições
 
-This is a provider block transformation, not a standalone crafting recipe.
+- `WixieCharmMixin.useOnBlock` (offsets 13-48): exige `player instanceof ServerPlayer` (senão `return`); se `level.getBlockState(pos).getBlock()` é `EnchantingApparatusBlock`, troca por `AddonBlockRegistry.WIXIE_ENCHANTING` (`EnchantingWixieCauldron.defaultBlockState()` via `setBlockAndUpdate`), chama `CallbackInfoReturnable.setReturnValue(SUCCESS)` e dispara `Triggers.WIXIE_ENCHANTING_APPARATUS`. É transformação de bloco do provedor, não recipe de crafting.
+- `EnchantingWixieCauldronTile` estende `WixieCauldronTile` e troca a busca de recipe por `EnchantingApparatusRecipeWrapper`: `findMatchingRecipe` varre o recipe manager por `EnchantingApparatusRecipe` com o output pedido; para `EnchantmentRecipe`, compara `getLevel(holder)` com `enchantLevel` (offsets 135-221). `getItemsNeeded` acrescenta o reagent para recipes comuns e usa `MultiRecipeWrapper.getItemsNeeded` como fallback (offsets 392-407).
+- `CraftingManagerMixin.onCompleteCraft` só atua se a tile é `IWixieOutputStorage` e a entidade é `ItemEntity`. Sem storage, sem item ou sem capability no alvo, chama a operação original (`Operation.call`).
 
-## Recipe automation
+## 3. Efeitos primários e secundários
 
-`EnchantingWixieCauldronTile` extends Ars `WixieCauldronTile` and replaces its recipe lookup with `EnchantingApparatusRecipeWrapper`.
+Assentamento observável: ao completar craft, o output é inserido no contêiner vinculado, não solto no mundo. Com handler presente, `new InventoryManager(List.of(new FilterableItemHandler(handler, InvUtil.filtersOnTile(tile)))).insertStack(stack)`: se sobra (`!isEmpty()`), o remainder volta para o `ItemEntity`; se inseriu tudo, `spawnFlyingItem` é chamado somente em `ServerLevel` (offsets 174-271). Se o handler desaparece, `setOutputStorage(null)` limpa o alvo e o fluxo normal de item é restaurado (offsets 122-159). O flying item é apresentação; a inserção é o assentamento. Não há mana/Source/XP próprios além do ciclo Ars base.
 
-The wrapper scans the server recipe manager for Ars `EnchantingApparatusRecipe` entries matching the requested output item. For `EnchantmentRecipe` it validates the current enchantment level on the input; for ordinary apparatus recipes it also adds the apparatus reagent to the Wixie ingredient list.
+## 4. Parâmetros e fórmulas exatas
 
-The resulting craft continues through Ars Wixie/CraftingManager infrastructure; Ars remains authority for the base automation lifecycle and inventory/source behavior not overridden by this addon.
+- Transformação: exige `ServerPlayer` + bloco `EnchantingApparatusBlock`; resultado `SUCCESS`; advancement `WIXIE_ENCHANTING_APPARATUS`.
+- `EnchantmentRecipe`: nível atual no input deve ser **igual** a `enchantLevel` (`if_icmpeq`, offsets 210-221).
+- Inserção: `FilterableItemHandler(handler, InvUtil.filtersOnTile(tile))` + `InventoryManager(List.of(handler)).insertStack(stack)`; remainder reposto no ItemEntity.
+- `spawnFlyingItem` (offsets 0-10): `NearbyPlayerCache.isPlayerNearby(pos, serverLevel, 64)` — visual apenas com jogador a **64 blocos**; `EntityFlyingItem` em `pos.above()`.
+- Storage persistido: campo `ars_additions$finishedStorage: BlockPos`, NBT `FinishedStorage` via `NbtUtils.writeBlockPos/readBlockPos`; alvo precisa expor `Capabilities.ItemHandler.BLOCK`.
+- Exposição: `IWandable` + `IWixieOutputStorage` injetados na tile base; configurável pelo Dominion Wand normal/Advanced.
+- N/A para AOE, duração, tier e custo Source próprio no uso.
 
-## Explicit output storage
+## 5. Grafo técnico e consumidores
 
-Ars Additions injects `IWandable` + `IWixieOutputStorage` behavior into the base Wixie Cauldron tile.
+`WixieCharm.useOnBlock` (mixin) → troca de bloco → `EnchantingWixieCauldronTile` → `EnchantingApparatusRecipeWrapper` (recipe manager Ars) → `CraftingManager` → `CraftingManagerMixin.onCompleteCraft` → `IWixieOutputStorage.getOutputStorage` → `Level.getCapability(ItemHandler.BLOCK)` → `FilterableItemHandler` → `InventoryManager.insertStack` → `ItemEntity`/`spawnFlyingItem`. A cadeia para no capability do contêiner e no visual; o ciclo base de crafting/filtros permanece com Ars Nouveau.
 
-A connected block position with an item-handler capability may be persisted as `FinishedStorage` in block-entity NBT. On craft completion:
+## 6. Autoria, estado e persistência
 
-- the addon attempts insertion into that target using an Ars `FilterableItemHandler` and the Wixie's current filters;
-- if the handler disappears, the stored output target is cleared and normal item-output behavior resumes;
-- if insertion is partial, the remainder follows normal dropped-item output;
-- if insertion succeeds completely, a flying-item visual is spawned only when a player is within 64 blocks of the destination.
+Owner é o jogador que transformou o bloco e quem configura o alvo via Wand. Estado: `ars_additions$finishedStorage: BlockPos` persistido em NBT do block entity sob a chave `FinishedStorage`; o filtro vem de `InvUtil.filtersOnTile(tile)` (provedor). Não há ledger paralelo, cooldown próprio, contador independente nem hook homologado. A remoção do capability é tratada como invalidação do alvo, não como erro.
 
-The flying item is presentation; inventory insertion is the gameplay settlement.
+## 7. Interoperabilidade e design de perks
 
-## Advanced Dominion interaction
+Pontos observáveis: bloco transformado, `FinishedStorage`, `IWandable`/`IWixieOutputStorage`, inserção com filtro, remainder e o visual condicionado a 64 blocos. Um perk não deve duplicar inserção de item, consumir ingredientes/source uma segunda vez, nem inferir crédito de produção mágica a partir da entidade visual. `mutating_hook=NOT_VERIFIED`; `mutation=NO_MUTATION` (fail-closed); `runtime_dispatch=NOT_VERIFIED`.
 
-Because the mixin exposes `IWandable`, the normal/Advanced Dominion Wand can configure the output target through provider connection callbacks. The target must expose an item-handler capability before it is stored.
+## 8. Validação e pendências
 
-## Black Arcana boundary
+Segunda leitura confirmou: `WixieCharmMixin` com `ServerPlayer` + `EnchantingApparatusBlock` + `SUCCESS` + trigger; `EnchantingApparatusRecipeWrapper` com `EnchantmentRecipe` e comparação de nível; `CraftingManagerMixin.onCompleteCraft` com as três saídas antecipadas, `setOutputStorage(null)`, `FilterableItemHandler`/`InventoryManager`, remainder e `spawnFlyingItem` com raio 64; `WixieCauldronMixin` com `FinishedStorage` e capability. Não verificados: aceitação em jogo da inserção, teor dos filtros, manifesto de mixins além do necessário e QA físico. `provider_universe_closed=false`; o recorte observado `systems/` fecha em 11/11 neste lote, sem fechar o universo do provider.
 
-Do not treat Wixie recipe completion, flying-item visuals or output insertion as Black Arcana spell execution. Black Arcana must not duplicate item insertion, consume ingredients/source a second time, or infer magical production credit from the visual entity.
+Auditoria SHA-exata (2026-11-29): [dossiê](../EXACT-21.3.0-SYSTEMS-REMAINING-BYTECODE-CONTRACTS.md) §4, `javap -p -s -c -constants` no JAR SHA-1 `ce2440b606acb20b79a42bf7c6c24d163c93241f`. Sem QA físico, hook homologado ou implementação na main.
+
+## Certificação técnica estática — PERK-READY
+
+**Conclusão: ✅ CONTRATO TÉCNICO ESTÁTICO CONCLUÍDO; ⛔ HOOK MUTADOR NÃO VERIFICADO; ⚠️ QA FÍSICO NÃO TESTADO.** O ✅ cobre somente os sete eixos abaixo.
+
+| Eixo exigido | Contrato verificado | Evidência / limite |
+|---|---|---|
+| Identidade | `enchanting_wixie_cauldron` com tile, wrapper e mixins no JAR SHA-exato. | [dossiê](../EXACT-21.3.0-SYSTEMS-REMAINING-BYTECODE-CONTRACTS.md) §4; dumps `Wixie*` |
+| Comportamento | Transformação por Wixie Charm; inserção no storage com filtro; remainder. | [dossiê](../EXACT-21.3.0-SYSTEMS-REMAINING-BYTECODE-CONTRACTS.md) §4 |
+| Parâmetros e escala | Nível igual ao `enchantLevel`; visual a 64 blocos; NBT `FinishedStorage`. | [dossiê](../EXACT-21.3.0-SYSTEMS-REMAINING-BYTECODE-CONTRACTS.md) §4 |
+| Alvo, área, duração | Alvo com `ItemHandler.BLOCK`; 64 blocos só para visual; N/A para duração. | Esta ficha, seções 2-4 |
+| Custos e aprendizagem | Sem Source/XP próprios no uso; ciclo Ars permanece autoridade. | Esta ficha, seção 4 |
+| Integração e autoridade | Capability e filtro do provedor; sem ledger paralelo nem hook homologado. | Esta ficha, seções 5-7 |
+| Grau de validação | Bytecode SHA-exato; runtime, filtros e QA pendentes. | [dossiê](../EXACT-21.3.0-SYSTEMS-REMAINING-BYTECODE-CONTRACTS.md) §1, §4 |
+
+`evidence_grade=SHA_EXACT_BINARY_BEHAVIOR`; `claim_scope=STATIC_TECHNICAL_CATALOG_ONLY`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `perk_certification=NOT_CERTIFIED`; `runtime_dispatch=NOT_VERIFIED`; `mutation=NO_MUTATION`; `provider_universe_closed=false`.

@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 3/11.**
+**Fichas catalogadas (somente fichas detectadas): 6/11.**
 
-**Barra das fichas catalogadas:** `█████░░░░░░░░░░░░░░░ 27.3%`
+**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 54.5%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 3/11.**
+**Homologadas para perks (somente fichas detectadas): 6/11.**
 
-**Barra dos contratos técnicos estáticos:** `█████░░░░░░░░░░░░░░░ 27.3%`
+**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░ 54.5%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -20,9 +20,9 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Advanced Dominion Wand | [ficha/advanced-dominion-wand.md](advanced-dominion-wand.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Bulk Scribing | [ficha/bulk-scribing.md](bulk-scribing.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Enchanting Wixie | [ficha/enchanting-wixie.md](enchanting-wixie.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Advanced Dominion Wand | [ficha/advanced-dominion-wand.md](advanced-dominion-wand.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Bulk Scribing | [ficha/bulk-scribing.md](bulk-scribing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Enchanting Wixie | [ficha/enchanting-wixie.md](enchanting-wixie.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ender Source | [ficha/ender-source.md](ender-source.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Handy Haversack | [ficha/handy-haversack.md](handy-haversack.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Local Weather Infrastructure | [ficha/local-weather-infrastructure.md](local-weather-infrastructure.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
