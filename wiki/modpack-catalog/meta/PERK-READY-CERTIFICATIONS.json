@@ -26987,6 +26987,141 @@
           "reason": "Segunda leitura propria com javap -p -s -c -constants no artefato SHA-exato e JSONs do ZIP; runtime e QA pendentes."
         }
       }
+    },
+    "✅-alexs-caves-continued/items/spelunkie.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c32e9f2e95bffae0e7c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Food recovery and Gammaroach feed state.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/spelunkie.md",
+          "reason": "Exact item registry/factory, publisher identity and resources."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/spelunkie.md",
+          "reason": "Conditional setHealth before finish, independent Gammaroach feed and state consumers."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/spelunkie.md",
+          "reason": "N2, m0.1, ceil(n×1.5+1), clamp, FED and persistence predicate."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/spelunkie.md",
+          "reason": "Consumer self and exact Gammaroach; irradiated non-Raycat target predicate, no own projectile/AOE."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/spelunkie.md",
+          "reason": "Inherited consumption, feed shrink1 unless instabuild, distinct branches."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/spelunkie.md",
+          "reason": "No heal event guarantee or tame; FED not serialized, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/spelunkie.md",
+          "reason": "Run 46268422717/job 141363571587 success; two identical 1487704-byte reports SHA 60576ec5ff93f236f94787dc97d0d186df32edbccba84c2a85407cb4cfe4d741; historical seals reproduced. Final CI mandatory."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/items/submarine.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c32e9f2e95bffae0e7c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Submarine item placement and native vehicle contract.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/submarine.md",
+          "reason": "Exact item registry and submarine entity factory and class identity."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/submarine.md",
+          "reason": "Placement, movement, passenger oxygen, controls, repair, oxidation and damage."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/submarine.md",
+          "reason": "3.5×3.3, 48000/72000 ticks, fluid height formula, movement and damage parameters."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/submarine.md",
+          "reason": "POV hit and collision gates; one normal direct passenger, mount event."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/submarine.md",
+          "reason": "Stack1 placement, creative guard, repair copper, waxing and axe wear."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/submarine.md",
+          "reason": "Native vehicle state and save/load asymmetry; no packet authorization claim or owner."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/submarine.md",
+          "reason": "Run 46268422717/job 141363571587 success; two identical 1487704-byte reports SHA 60576ec5ff93f236f94787dc97d0d186df32edbccba84c2a85407cb4cfe4d741; historical seals reproduced. Final CI mandatory."
+        }
+      }
+    },
+    "✅-alexs-caves-continued/items/waste-drum.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.10",
+      "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+      "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c32e9f2e95bffae0e7c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Waste Drum item/block and causal consumers.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/waste-drum.md",
+          "reason": "Exact block/item factory, publisher resources, barrel projectile registry."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/waste-drum.md",
+          "reason": "Radiation/explosion, placement, furnace, Brainiac drink/throw and Tremorzilla tame; tags eligibility."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/waste-drum.md",
+          "reason": "Damage/trajectory, counters20/35, acid2, furnace100/1000, buffs400, attempts≥4 and random1/3."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/waste-drum.md",
+          "reason": "AABB and Brainiac exclusion, live target/LOS, CHEW player attribution, no projectile owner."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/waste-drum.md",
+          "reason": "Item placement/consumption, furnace barrel, Brainiac HAS_BARREL, tame interaction."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/waste-drum.md",
+          "reason": "World writes and returned success ignored, no NBT of thrown states, tags separate, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/items/waste-drum.md",
+          "reason": "Run 46268422717/job 141363571587 success; two identical 1487704-byte reports SHA 60576ec5ff93f236f94787dc97d0d186df32edbccba84c2a85407cb4cfe4d741; historical seals reproduced. Final CI mandatory."
+        }
+      }
     }
   },
   "providers": {},

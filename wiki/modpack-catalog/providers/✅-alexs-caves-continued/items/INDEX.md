@@ -2,21 +2,21 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 78/81.**
+**Fichas catalogadas (somente fichas detectadas): 81/81.**
 
-**Barra das fichas catalogadas:** `███████████████████░ 96.3%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 78/81.**
+**Homologadas para perks (somente fichas detectadas): 81/81.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████████░ 96.3%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
@@ -84,8 +84,8 @@
 | ✅ | Serene Salad | [ficha/serene-salad.md](serene-salad.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sharpened Candy Cane | [ficha/sharpened-candy-cane.md](sharpened-candy-cane.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Slam | [ficha/slam.md](slam.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Spelunkie | [ficha/spelunkie.md](spelunkie.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Submarine | [ficha/submarine.md](submarine.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Spelunkie | [ficha/spelunkie.md](spelunkie.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Submarine | [ficha/submarine.md](submarine.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sweetberry Ice Cream Scoop | [ficha/sweetberry-ice-cream-scoop.md](sweetberry-ice-cream-scoop.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sweetish Fish Blue Bucket | [ficha/sweetish-fish-blue-bucket.md](sweetish-fish-blue-bucket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sweetish Fish Green Bucket | [ficha/sweetish-fish-green-bucket.md](sweetish-fish-green-bucket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -100,7 +100,7 @@
 | ✅ | Uranium Shard | [ficha/uranium-shard.md](uranium-shard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Uranium | [ficha/uranium.md](uranium.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Vanilla Ice Cream Scoop | [ficha/vanilla-ice-cream-scoop.md](vanilla-ice-cream-scoop.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Waste Drum | [ficha/waste-drum.md](waste-drum.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Waste Drum | [ficha/waste-drum.md](waste-drum.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 
