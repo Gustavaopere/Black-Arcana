@@ -14,26 +14,26 @@
 
 **Limite da prova do catálogo:** A prova cobre o artefato publisher; paridade de fonte e identidade do artefato instalado não são inferidas.
 
-**Homologadas para perks (somente fichas detectadas): 0/10.**
+**Homologadas para perks (somente fichas detectadas): 10/10.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ✅ | Demon Archer | [ficha/demon-archer.md](demon-archer.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Demon Family | [ficha/demon-family.md](demon-family.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Demon Mage | [ficha/demon-mage.md](demon-mage.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Demon Warrior | [ficha/demon-warrior.md](demon-warrior.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Horn Merchant | [ficha/horn-merchant.md](horn-merchant.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Human Archer | [ficha/human-archer.md](human-archer.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Human Family | [ficha/human-family.md](human-family.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Human Mage | [ficha/human-mage.md](human-mage.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Human Warrior | [ficha/human-warrior.md](human-warrior.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Lieutenant | [ficha/lieutenant.md](lieutenant.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Demon Archer | [ficha/demon-archer.md](demon-archer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Demon Family | [ficha/demon-family.md](demon-family.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Demon Mage | [ficha/demon-mage.md](demon-mage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Demon Warrior | [ficha/demon-warrior.md](demon-warrior.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Horn Merchant | [ficha/horn-merchant.md](horn-merchant.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Human Archer | [ficha/human-archer.md](human-archer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Human Family | [ficha/human-family.md](human-family.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Human Mage | [ficha/human-mage.md](human-mage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Human Warrior | [ficha/human-warrior.md](human-warrior.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Lieutenant | [ficha/lieutenant.md](lieutenant.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 
