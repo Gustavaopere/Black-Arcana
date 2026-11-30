@@ -26114,6 +26114,374 @@
         }
       }
     },
+    "✅-ars-additions/effects/marked.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "21.3.0",
+      "artifact_sha1": "ce2440b606acb20b79a42bf7c6c24d163c93241f",
+      "artifact_sha256": "e634a3f0c39cd38007608cce1974a7c9bbad7d8202bfb6c75f17c2901f362c9b",
+      "artifact_size_bytes": 1458261,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico de ars_additions:marked (MobEffect HARMFUL, cor 2039587) e do glyph EffectMark no JAR 21.3.0 SHA-exato; duracao = ServerConfig.reliquary_effect_duration * 20 ticks (default 300s, faixa 0-900), custo 25, tier THREE. Nao homologa mutacao, aceitacao de addEffect em servidor, QA fisico, config efetiva, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-CORE8-BYTECODE-CONTRACTS.md",
+          "reason": "AddonEffectNames.MARKED e MARKED_EFFECT registrados em MOB_EFFECT; glyph EffectMark com ID prefixado, provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/effects/marked.md",
+          "reason": "onResolveEntity aplica MobEffectInstance e grava EntityMarkData; onResolveBlock grava LocationMarkData; Recall delega a MarkData.cast com falhas explicitas."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-CORE8-BYTECODE-CONTRACTS.md",
+          "reason": "bipush 25, tier THREE, sipush 300/0/900 e imul por 20 lidos do bytecode; duracao depende de config, nao de argumento de spell."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/effects/marked.md",
+          "reason": "Alvo unico por UUID/GlobalPos; somente Player recebe o efeito; AOE inexistente e guarda de dimensao documentadas."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-CORE8-BYTECODE-CONTRACTS.md",
+          "reason": "Custo de mana do glyph (25) separado da durability da reliquary (1000/250/50) e do custo de Recall (50)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/effects/marked.md",
+          "reason": "Estado em MARK_DATA da reliquary; sem ledger paralelo, handle global de entidade ou hook mutador homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-CORE8-BYTECODE-CONTRACTS.md",
+          "reason": "Segunda leitura propria com javap -p -s -c no artefato SHA-exato; runtime, config efetiva e QA fisico pendentes."
+        }
+      }
+    },
+    "✅-ars-additions/perks/reach.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "21.3.0",
+      "artifact_sha1": "ce2440b606acb20b79a42bf7c6c24d163c93241f",
+      "artifact_sha256": "e634a3f0c39cd38007608cce1974a7c9bbad7d8202bfb6c75f17c2901f362c9b",
+      "artifact_size_bytes": 1458261,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico de ars_additions:thread_reach (ReachPerk) no JAR 21.3.0 SHA-exato: dois AttributeModifier ADD_VALUE em BLOCK/ENTITY_INTERACTION_RANGE com valor igual ao slotValue; chamador do sistema de perk nao verificado neste JAR. Nao homologa mutacao, aplicacao em runtime, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-CORE8-BYTECODE-CONTRACTS.md",
+          "reason": "ArsAdditions.prefix('thread_reach'), getLangName() = Reach e classe ReachPerk provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/perks/reach.md",
+          "reason": "Dois withModifierAdded com Operation.ADD_VALUE e valor iload_3 convertido por i2d, sem condicoes proprias."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-CORE8-BYTECODE-CONTRACTS.md",
+          "reason": "Delta = +slotValue por nivel, sem clamping no bytecode; descricao declara +1 por nivel; N/A para area e duracao."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/perks/reach.md",
+          "reason": "Alvo e o portador do item via componente ItemAttributeModifiers; sem AOE ou duracao proprios."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/perks/reach.md",
+          "reason": "N/A: modificador de atributo sem custo Source, XP ou Mastery; nenhuma transacao associada."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/perks/reach.md",
+          "reason": "Provider-owned; chamador Ars Nouveau NAO VERIFICADO neste JAR; nenhum hook homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-CORE8-BYTECODE-CONTRACTS.md",
+          "reason": "Segunda leitura propria confirmou iload_3/i2d, ADD_VALUE e os dois atributos no artefato SHA-exato; runtime pendente."
+        }
+      }
+    },
+    "✅-ars-additions/items/codex-entries.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "21.3.0",
+      "artifact_sha1": "ce2440b606acb20b79a42bf7c6c24d163c93241f",
+      "artifact_sha256": "e634a3f0c39cd38007608cce1974a7c9bbad7d8202bfb6c75f17c2901f362c9b",
+      "artifact_size_bytes": 1458261,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico dos tres IDs codex_entry/lost_codex_entry/ancient_codex_entry no JAR 21.3.0 SHA-exato: tiers ONE/TWO/THREE, XP vanilla de fallback 55/160/480, uso server-only, cinco filtros de glifo com tier reaplicado em use e unlock via IPlayerCap. Nao homologa mutacao, config efetiva de glifos, universo de aquisicao, QA fisico nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-CORE8-BYTECODE-CONTRACTS.md",
+          "reason": "Tres classes com tiers e XP proprios, Rarity.UNCOMMON e stacksTo(1), provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/items/codex-entries.md",
+          "reason": "use server-only, getPossibleGlyphs com cinco filtros, isValidGlyph reaplicado, unlockGlyph, syncPlayerCap e consumo unico nos dois ramos."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-CORE8-BYTECODE-CONTRACTS.md",
+          "reason": "bipush 55, sipush 160 e sipush 480; comparacao getConfigTier()==getTier(); set_count uniform 1.0-4.0 nos chests."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/items/codex-entries.md",
+          "reason": "Jogador como alvo, uso instantaneo e pontual; N/A para AOE e duracao."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/items/codex-entries.md",
+          "reason": "XP vanilla de fallback, nao Mastery/RPG; nenhum custo Source; capability e autoridade do aprendizado."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/items/codex-entries.md",
+          "reason": "Authoridade via IPlayerCap do Ars Nouveau; sem ledger paralelo de glifos ou hook homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-CORE8-BYTECODE-CONTRACTS.md",
+          "reason": "Segunda leitura propria com javap e leitura read-only dos JSONs do ZIP; config e aquisicao de Lost/Ancient pendentes."
+        }
+      }
+    },
+    "✅-ars-additions/items/exploration-warp-scroll.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "21.3.0",
+      "artifact_sha1": "ce2440b606acb20b79a42bf7c6c24d163c93241f",
+      "artifact_sha256": "e634a3f0c39cd38007608cce1974a7c9bbad7d8202bfb6c75f17c2901f362c9b",
+      "artifact_size_bytes": 1458261,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico de ars_additions:exploration_warp_scroll e do loot function ars_additions:exploration_scroll no JAR 21.3.0 SHA-exato. Divergencia documentada: JSON serializa tag/search_radius 100, mas o codec declara structure e locateFromStack usa 50/true hardcoded; cache 5 itens/5 min e locator.threads=1. Nao homologa mutacao, chunks gerados, teleporte em jogo, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-CORE8-BYTECODE-CONTRACTS.md",
+          "reason": "Unico loot function do JAR registrado como EXPLORATION_SCROLL_TYPE; item EPIC stacksTo(1) e recurso ruined_portal.json."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/items/exploration-warp-scroll.md",
+          "reason": "run/saveData gravam ExplorationScrollData; lookup assincrono, resolucao pendente e portal em ruins documentados com offsets."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-CORE8-BYTECODE-CONTRACTS.md",
+          "reason": "50/true hardcoded em locateFromStack, 100 no JSON, cache maximumSize(5)/expireAfterWrite(5 min), threads 1 com worldRestart."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/items/exploration-warp-scroll.md",
+          "reason": "Destino por tag/estrutura e GlobalPos; N/A para AOE; destino final resolvido pelo dado de warp."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-CORE8-BYTECODE-CONTRACTS.md",
+          "reason": "Consumo condicional de 1 item no settlement aceito; sem XP ou Mastery; custo de busca nao e cobrado como Source."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/items/exploration-warp-scroll.md",
+          "reason": "Cadeia ate TeleportUtil e advancements do provider; sem espelho de cache ou teleporte, nenhum hook homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-CORE8-BYTECODE-CONTRACTS.md",
+          "reason": "Segunda leitura propria confirmou literais, divergencia tag/structure e JSONs; runtime e QA fisico pendentes."
+        }
+      }
+    },
+    "✅-ars-additions/items/imbued-spell-parchment.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "21.3.0",
+      "artifact_sha1": "ce2440b606acb20b79a42bf7c6c24d163c93241f",
+      "artifact_sha256": "e634a3f0c39cd38007608cce1974a7c9bbad7d8202bfb6c75f17c2901f362c9b",
+      "artifact_size_bytes": 1458261,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico de ars_additions:imbued_spell_parchment no JAR 21.3.0 SHA-exato: duracao de uso ceil(custo/100)*10 ticks, imbuimento custo*10 Source com fallback 10000, evento calcSpellCost grava currentCost=0 e mixin de loot observado. Nao homologa mutacao, registro de listener/mixin em jogo, runtime multiplayer, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-CORE8-BYTECODE-CONTRACTS.md",
+          "reason": "Classe estende SpellParchment e instala componente SPELL_CASTER; ID e receita imbue_scroll no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/items/imbued-spell-parchment.md",
+          "reason": "startUsingItem, castSpell no ultimo tick, consumo condicional e currentCost=0 via @SubscribeEvent."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-CORE8-BYTECODE-CONTRACTS.md",
+          "reason": "-Math.floorDiv(-cost,100)*10, cost*10 Source, fallback sipush 10000 e custo de cast zero, todos com offsets."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/items/imbued-spell-parchment.md",
+          "reason": "Cast da spell armazenada; N/A para AOE propria; duracao de uso distinguida da duracao da spell."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-CORE8-BYTECODE-CONTRACTS.md",
+          "reason": "Source pago no imbuimento, separado do custo de cast zerado pelo evento; sem XP ou Mastery."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/items/imbued-spell-parchment.md",
+          "reason": "Ars-owned; nenhuma apropriacao de cast/custo pelo Black Arcana; @Inject observado, nao homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-CORE8-BYTECODE-CONTRACTS.md",
+          "reason": "Segunda leitura propria confirmou literais e anotacoes @SubscribeEvent/@EventBusSubscriber/@Inject(RETURN); runtime pendente."
+        }
+      }
+    },
+    "✅-ars-additions/items/unstable-reliquary.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "21.3.0",
+      "artifact_sha1": "ce2440b606acb20b79a42bf7c6c24d163c93241f",
+      "artifact_sha256": "e634a3f0c39cd38007608cce1974a7c9bbad7d8202bfb6c75f17c2901f362c9b",
+      "artifact_size_bytes": 1458261,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico de ars_additions:unstable_reliquary no JAR 21.3.0 SHA-exato: stacksTo(1), durability 1000, nao encantavel, quatro estados de MARK_DATA e custos 1000/250/50 com duracao configuravel 0-900s. Nao homologa mutacao, hurtAndBreak em jogo, Tile Caster em multiplayer, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-CORE8-BYTECODE-CONTRACTS.md",
+          "reason": "StacksTo(1), durability(1000), isEnchantable false e quatro MarkData provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/items/unstable-reliquary.md",
+          "reason": "Marcar, quebrar marca em inventoryTick e Recall com resolucao de entidade/localizacao e falha cross-dimension."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-CORE8-BYTECODE-CONTRACTS.md",
+          "reason": "1000 durability, effect_duration 300 em 0-900, custos 1000/250/50 em 0-1000 e mana 50 do Recall."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/items/unstable-reliquary.md",
+          "reason": "Alvo unico por MARK_DATA; sem AOE; getEntity(uuid) e guarda de dimensao documentadas."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-CORE8-BYTECODE-CONTRACTS.md",
+          "reason": "Durability da reliquary distinta da mana do glyph; sem XP ou Mastery."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/items/unstable-reliquary.md",
+          "reason": "Sem UUID global, ledger paralelo ou persistencia externa; nenhum hook mutador homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-CORE8-BYTECODE-CONTRACTS.md",
+          "reason": "Segunda leitura propria confirmou literais, defineInRange, getEntity(uuid) e hurtAndBreak; config e runtime pendentes."
+        }
+      }
+    },
+    "✅-ars-additions/items/wayfinder.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "21.3.0",
+      "artifact_sha1": "ce2440b606acb20b79a42bf7c6c24d163c93241f",
+      "artifact_sha256": "e634a3f0c39cd38007608cce1974a7c9bbad7d8202bfb6c75f17c2901f362c9b",
+      "artifact_size_bytes": 1458261,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico de ars_additions:wayfinder no JAR 21.3.0 SHA-exato: stacksTo(1), componentes WAYFINDER_DATA e LODESTONE_TRACKER, tooltip de distancia Manhattan somente na mesma dimensao e craft gag com ouro/amestista. Nao homologa mutacao, proxy em jogo, conteudo de text() em runtime, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-CORE8-BYTECODE-CONTRACTS.md",
+          "reason": "Item stacksTo(1) com dois componentes e JSON recipe/wayfinder.json provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/items/wayfinder.md",
+          "reason": "appendHoverText condicional, getDescriptionId bound_wayfinder e distManhattan na mesma dimensao, com offsets."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-CORE8-BYTECODE-CONTRACTS.md",
+          "reason": "Guarda GlobalPos.dimension()==player.level().dimension(), chaves tooltip.ars_additions.wayfinder.distance e padrao gag."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/items/wayfinder.md",
+          "reason": "GlobalPos nos componentes; N/A para AOE/duracao; outra dimensao resulta em ausencia de distancia."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/items/wayfinder.md",
+          "reason": "N/A: item informativo, craft sem Source e sem XP ou Mastery."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/items/wayfinder.md",
+          "reason": "Produtor e o ritual Locate Structure; sem ledger de adivinhacao nem hook homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-CORE8-BYTECODE-CONTRACTS.md",
+          "reason": "Segunda leitura propria confirmou distManhattan, guarda de dimensao e receita; proxy/text() em jogo pendentes."
+        }
+      }
+    },
+    "✅-ars-additions/items/nexus-warp-scroll.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "21.3.0",
+      "artifact_sha1": "ce2440b606acb20b79a42bf7c6c24d163c93241f",
+      "artifact_sha256": "e634a3f0c39cd38007608cce1974a7c9bbad7d8202bfb6c75f17c2901f362c9b",
+      "artifact_size_bytes": 1458261,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico de ars_additions:nexus_warp_scroll no JAR 21.3.0 SHA-exato: estende StableWarpScroll, UNCOMMON stacksTo(1), binding server-only em Warp Nexus via setScrollData com retorno PASS e onEntityItemUpdate desativado. Receita comum NAO VERIFICADA. Nao homologa mutacao, teleporte em jogo, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-CORE8-BYTECODE-CONTRACTS.md",
+          "reason": "Subclasse de StableWarpScroll com Rarity.UNCOMMON e stacksTo(1), provada no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/items/nexus-warp-scroll.md",
+          "reason": "useOn exige ServerLevel e WARP_NEXUS, chama setScrollData e retorna PASS; onEntityItemUpdate retorna false."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-CORE8-BYTECODE-CONTRACTS.md",
+          "reason": "Optional.of(pos), dimensao em string, Vec2.ZERO, booleano true; sem raio de busca neste item."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/items/nexus-warp-scroll.md",
+          "reason": "Bloco Warp Nexus como alvo; N/A para AOE e duracao no binding."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/items/nexus-warp-scroll.md",
+          "reason": "N/A: binding sem custo Source ou XP no bytecode; sem Mastery."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/items/nexus-warp-scroll.md",
+          "reason": "Destino Ars-owned via WARP_SCROLL; sem ledger paralelo, segunda transacao ou hook homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-CORE8-BYTECODE-CONTRACTS.md",
+          "reason": "Segunda leitura propria confirmou guardas, setScrollData, PASS e false; receita comum e runtime pendentes."
+        }
+      }
+    },
     "✅-alexs-caves-continued/items/spelunkie.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
