@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre o artefato publisher; paridade de fonte e identidade do artefato instalado não são inferidas.
 
-**Homologadas para perks (somente fichas detectadas): 15/74.**
+**Homologadas para perks (somente fichas detectadas): 27/74.**
 
-**Barra dos contratos técnicos estáticos:** `████░░░░░░░░░░░░░░░░ 20.3%`
+**Barra dos contratos técnicos estáticos:** `███████░░░░░░░░░░░░░ 36.5%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -39,18 +39,18 @@
 | ✅ | Simple Trade | [economy/simple-trade.md](economy/simple-trade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Upgrade Orb Sell Trade | [economy/upgrade-orb-sell-trade.md](economy/upgrade-orb-sell-trade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Weapons Sell Trade | [economy/weapons-sell-trade.md](economy/weapons-sell-trade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Castles | [encounters/castles.md](encounters/castles.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Chest Loot | [encounters/chest-loot.md](encounters/chest-loot.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Demon Spawn Markers | [encounters/demon-spawn-markers.md](encounters/demon-spawn-markers.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Demon Spawning | [encounters/demon-spawning.md](encounters/demon-spawning.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Demon Template Pools | [encounters/demon-template-pools.md](encounters/demon-template-pools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Horn Merchant Spawning | [encounters/horn-merchant-spawning.md](encounters/horn-merchant-spawning.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Human Spawning | [encounters/human-spawning.md](encounters/human-spawning.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Lieutenant Castle | [encounters/lieutenant-castle.md](encounters/lieutenant-castle.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Tavern Spawn Markers | [encounters/tavern-spawn-markers.md](encounters/tavern-spawn-markers.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Towers | [encounters/towers.md](encounters/towers.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Village Taverns | [encounters/village-taverns.md](encounters/village-taverns.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Watchtowers | [encounters/watchtowers.md](encounters/watchtowers.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Castles | [encounters/castles.md](encounters/castles.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Chest Loot | [encounters/chest-loot.md](encounters/chest-loot.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Demon Spawn Markers | [encounters/demon-spawn-markers.md](encounters/demon-spawn-markers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Demon Spawning | [encounters/demon-spawning.md](encounters/demon-spawning.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Demon Template Pools | [encounters/demon-template-pools.md](encounters/demon-template-pools.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Horn Merchant Spawning | [encounters/horn-merchant-spawning.md](encounters/horn-merchant-spawning.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Human Spawning | [encounters/human-spawning.md](encounters/human-spawning.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Lieutenant Castle | [encounters/lieutenant-castle.md](encounters/lieutenant-castle.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Tavern Spawn Markers | [encounters/tavern-spawn-markers.md](encounters/tavern-spawn-markers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Towers | [encounters/towers.md](encounters/towers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Village Taverns | [encounters/village-taverns.md](encounters/village-taverns.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Watchtowers | [encounters/watchtowers.md](encounters/watchtowers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Demon Archer | [entities/demon-archer.md](entities/demon-archer.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Demon Family | [entities/demon-family.md](entities/demon-family.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Demon Mage | [entities/demon-mage.md](entities/demon-mage.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -105,7 +105,7 @@
 |---|---|---:|---:|---|
 | ✅ | Config | 3/3 (100.0%) | 3 | [Abrir índice](config/INDEX.md) |
 | ✅ | Economy | 12/12 (100.0%) | 12 | [Abrir índice](economy/INDEX.md) |
-| ✅ | Encounters | 12/12 (100.0%) | 0 | [Abrir índice](encounters/INDEX.md) |
+| ✅ | Encounters | 12/12 (100.0%) | 12 | [Abrir índice](encounters/INDEX.md) |
 | ✅ | Entities | 10/10 (100.0%) | 0 | [Abrir índice](entities/INDEX.md) |
 | ✅ | Goals | 5/5 (100.0%) | 0 | [Abrir índice](goals/INDEX.md) |
 | ✅ | Items | 22/22 (100.0%) | 0 | [Abrir índice](items/INDEX.md) |

@@ -14,28 +14,28 @@
 
 **Limite da prova do catálogo:** A prova cobre o artefato publisher; paridade de fonte e identidade do artefato instalado não são inferidas.
 
-**Homologadas para perks (somente fichas detectadas): 0/12.**
+**Homologadas para perks (somente fichas detectadas): 12/12.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ✅ | Castles | [ficha/castles.md](castles.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Chest Loot | [ficha/chest-loot.md](chest-loot.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Demon Spawn Markers | [ficha/demon-spawn-markers.md](demon-spawn-markers.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Demon Spawning | [ficha/demon-spawning.md](demon-spawning.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Demon Template Pools | [ficha/demon-template-pools.md](demon-template-pools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Horn Merchant Spawning | [ficha/horn-merchant-spawning.md](horn-merchant-spawning.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Human Spawning | [ficha/human-spawning.md](human-spawning.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Lieutenant Castle | [ficha/lieutenant-castle.md](lieutenant-castle.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Tavern Spawn Markers | [ficha/tavern-spawn-markers.md](tavern-spawn-markers.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Towers | [ficha/towers.md](towers.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Village Taverns | [ficha/village-taverns.md](village-taverns.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Watchtowers | [ficha/watchtowers.md](watchtowers.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Castles | [ficha/castles.md](castles.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Chest Loot | [ficha/chest-loot.md](chest-loot.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Demon Spawn Markers | [ficha/demon-spawn-markers.md](demon-spawn-markers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Demon Spawning | [ficha/demon-spawning.md](demon-spawning.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Demon Template Pools | [ficha/demon-template-pools.md](demon-template-pools.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Horn Merchant Spawning | [ficha/horn-merchant-spawning.md](horn-merchant-spawning.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Human Spawning | [ficha/human-spawning.md](human-spawning.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Lieutenant Castle | [ficha/lieutenant-castle.md](lieutenant-castle.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Tavern Spawn Markers | [ficha/tavern-spawn-markers.md](tavern-spawn-markers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Towers | [ficha/towers.md](towers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Village Taverns | [ficha/village-taverns.md](village-taverns.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Watchtowers | [ficha/watchtowers.md](watchtowers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 
