@@ -74,6 +74,40 @@ REQUIRED={
 LIMITS={"static_contract":"NOT_CERTIFIED","mutation":"NO_MUTATION","mutating_hook":"NOT_VERIFIED",
         "physical_qa":"NOT_TESTED","runtime_loaded_bytes":"NOT_OBSERVED",
         "provider_universe_closed":False,"semantic_magic_roots_delta":0}
+# Separate registry payload / acquisition discovery; selectors are not ABI claims.
+# Reuses the already pinned publisher and engine distributions, without changing
+# the historical Jelly Bean report or asserting the potion denominator.
+BREW = P+"potion/ProperBrewingRecipe"
+ROOT = "com/github/alexmodguy/alexscaves/AlexsCaves"
+POTION_DESC = "()Lnet/minecraft/world/item/alchemy/Potion;"
+POTION_SELECT = {
+    ER:{"<clinit>","registerBrewing","createPotion"},
+    BREW:{"<init>","isInput"},
+    ROOT:{"<init>","registerBrewingRecipes"},
+    C:{"effect","vanillaPotion","sameItemSameData","potionHolder","potionStack"},
+    N+"event/brewing/RegisterBrewingRecipesEvent":{"<init>","getBuilder","getBrewingRecipeRegistry","addRecipe"},
+    N+"common/brewing/BrewingRecipe":{"<init>","isInput","isIngredient","getOutput"},
+    N+"common/brewing/BrewingRecipeRegistry":{"<init>","getOutput","hasOutput","isValidIngredient","isValidInput","addRecipe"},
+    M+"world/item/alchemy/Potion":{"<init>","getEffects"},
+    M+"world/item/alchemy/PotionBrewing":{"mix","hasMix","isIngredient"},
+    M+"world/level/block/entity/BrewingStandBlockEntity":{"serverTick","isBrewable","doBrew"},
+}
+POTION_REQUIRED = {
+    ER:{"<clinit>","registerBrewing","createPotion"},
+    BREW:{"<init>","isInput"},
+    ROOT:{"registerBrewingRecipes"},
+    C:{"effect","vanillaPotion","sameItemSameData","potionStack"},
+    M+"world/item/alchemy/Potion":{"<init>","getEffects"},
+}
+POTION_PINS = {
+    ER:PINS[ER],
+    C:PINS[C],
+    BREW:"e10fb81be98d1089bd41166840bb7e87e226931b514f85b5d0d09f38b8682420",
+    ROOT:"4f4dce8345d5161b2aa9f22aa5b859bcfc4611219a82480bd2856558442e0abe",
+}
+POTION_CODE_PINS = {
+    (ROOT,"registerBrewingRecipes"):"d8ebce1d1a630e56bb95b07fc7f4a825410c037f7c826840cd1077cc3fe5e354",
+}
 MEMBER_KINDS={"field_reference","method_reference","interface_method_reference"}
 OPS={"getstatic","putstatic","getfield","putfield","invokestatic","invokevirtual","invokespecial","invokeinterface","ldc","ldc_w","new","checkcast","instanceof"}
 
@@ -121,6 +155,11 @@ def consumers(mod,jar,javap,paths):
             "class_entries_scanned":len(paths),"owners":out}
 
 def inspect(a):
+    potion_mode = a.potion_registry_only
+    selection = POTION_SELECT if potion_mode else SELECT
+    required = POTION_REQUIRED if potion_mode else REQUIRED
+    pins = POTION_PINS if potion_mode else PINS
+    code_pins = POTION_CODE_PINS if potion_mode else CODE_PINS
     verify_artifact(a.publisher)
     verify_universal(a.universal,"universal")
     require(not a.output.exists(),"write-once report")
@@ -137,26 +176,32 @@ def inspect(a):
         roster=[(name,z,set(z.namelist())) for name,z in archives]
         paths=sorted(p for p in mod.namelist() if p.endswith(".class"))
         require(len(paths)==1555 and digest(("\n".join(paths)+"\n").encode())=="2296d31ecc7fabb375922b8ad23c7a25c3e969bdfd80d5e1aa602034ae5d62ed","publisher roster")
-        cs=consumers(mod,a.publisher,a.javap,paths)
+        cs=({"scope":"NOT_REPEATED_IN_REGISTRY_PAYLOAD_DISCOVERY"} if potion_mode
+            else consumers(mod,a.publisher,a.javap,paths))
         cp=":".join(map(str,(a.server,a.universal,a.srg,a.publisher)))
         classes={}
-        for owner in sorted({J}|set(SELECT)):
+        owners = set(selection) if potion_mode else {J}|set(selection)
+        for owner in sorted(owners):
             found=[(name,z) for name,z,entries in roster if owner+".class" in entries]
             if not found:
-                require(owner not in REQUIRED,"required owner absent "+owner)
+                require(owner not in required,"required owner absent "+owner)
                 classes[owner]={"present":False}
                 continue
             source,z=found[0]
             raw=z.read(owner+".class")
             rd=ClassReader(raw)
             sha=digest(raw)
-            require(rd.name==owner and rd.major==65 and (owner not in PINS or sha==PINS[owner]),"class identity "+owner)
+            require(rd.name==owner and rd.major==65 and (owner not in pins or sha==pins[owner]),"class identity "+owner)
             if owner==J:
                 require(rd.parent==M+"world/item/PotionItem" and len(rd.methods)==9,"JellyBeanItem roster")
-            decls=[d for d in rd.methods if owner==J or d["name"] in SELECT.get(owner,set())]
-            require(REQUIRED.get(owner,set())<={d["name"] for d in decls},"required declaration "+owner)
+            decls=[d for d in rd.methods if owner==J or d["name"] in selection.get(owner,set())
+                   or (potion_mode and owner==ER and d["descriptor"]==POTION_DESC)]
+            if potion_mode and owner==ER:
+                require(sum(d["descriptor"]==POTION_DESC for d in decls)>=6,
+                        "known potion factory lower bound")
+            require(required.get(owner,set())<={d["name"] for d in decls},"required declaration "+owner)
             require(len(decls)<=100,"method budget")
-            for (o,name),expected in CODE_PINS.items():
+            for (o,name),expected in code_pins.items():
                 if o==owner:
                     require(any(d["name"]==name and d.get("code_sha256")==expected for d in decls),"Code pin "+owner+"."+name)
             parsed=disassemble(cp,a.javap,owner)
@@ -173,14 +218,18 @@ def inspect(a):
                 require({(d["name"],d["descriptor"]) for d in decls if "code_sha256" in d}=={k for k,v in parsed.items() if v},"complete JellyBeanItem body roster")
             classes[owner]={"present":True,"source":source,"class_sha256":sha,"parent":rd.parent,
                             "interfaces":rd.interfaces,"declarations":rd.methods,"fields":rd.fields,"methods":methods}
+            if potion_mode:
+                classes[owner]["bootstrap_methods"]=rd.attributes.get("bootstrap_methods",[])
+                classes[owner]["unresolved_selectors"]=sorted(selection[owner]-{d["name"] for d in rd.methods})
         resources={}
-        candidates=sorted(p for p in mod.namelist() if p.endswith(".json") and ("jelly_bean" in p.rsplit("/",1)[-1] or "jellybean" in p.rsplit("/",1)[-1]))
+        candidates=([] if potion_mode else sorted(p for p in mod.namelist() if p.endswith(".json") and ("jelly_bean" in p.rsplit("/",1)[-1] or "jellybean" in p.rsplit("/",1)[-1])))
         require(len(candidates)<=40,"resource budget")
         for path in candidates:
             raw=mod.read(path)
             require(len(raw)<=100000,"resource byte budget")
             resources[path]={"sha256":digest(raw),"bytes":len(raw),"data":json.loads(raw)}
-    report={"schema_version":1,"scope":"JELLY_BEAN_POTION_DISCOVERY_ONLY","artifact":artifact,"classes":classes,
+    scope="POTION_REGISTRY_BREWING_DISCOVERY_ONLY" if potion_mode else "JELLY_BEAN_POTION_DISCOVERY_ONLY"
+    report={"schema_version":1,"scope":scope,"artifact":artifact,"classes":classes,
             "publisher_consumers":cs,"resources":resources,"limits":LIMITS}
     data=canonical(report).encode()
     require(len(data)<=10000000,"report budget")
@@ -190,6 +239,9 @@ def inspect(a):
     print("REPORT_SHA256",digest(data),"BYTES",len(data),"OWNERS",len(classes))
     for owner,row in classes.items():
         print("OWNER",owner,row.get("source"),row.get("class_sha256"),"METHODS",len(row.get("methods",[])))
+        if potion_mode:
+            print("REGISTRY_METADATA",json.dumps({"owner":owner,**{k:row[k] for k in
+                  ("parent","fields","declarations","bootstrap_methods","unresolved_selectors") if k in row}},sort_keys=True))
         for method in row.get("methods",[]):
             print("SEMANTIC",json.dumps({"owner":owner,**method},sort_keys=True))
     print("PUBLISHER_CONSUMERS",json.dumps(cs,sort_keys=True))
@@ -202,6 +254,10 @@ def self_test():
     require(REQUIRED[C]>={"contentsOf","potionStack"},"component boundaries")
     require(REQUIRED[L]>={"addEffect","completeUsingItem"},"settlement boundaries")
     require(LIMITS["mutation"]=="NO_MUTATION" and LIMITS["static_contract"]=="NOT_CERTIFIED","policy")
+    require(set(POTION_PINS)<=set(POTION_SELECT),"potion pins scoped")
+    require(all(o in POTION_SELECT and n in POTION_SELECT[o] for o,n in POTION_CODE_PINS),"potion Code pin scope")
+    require(all(names<=POTION_SELECT[o] for o,names in POTION_REQUIRED.items()),"potion required scope")
+    require(J not in POTION_SELECT and len(POTION_SELECT)<=12,"bounded distinct registry scope")
     print("PASS: discovery scope and policy")
 
 if __name__=="__main__":
@@ -210,6 +266,7 @@ if __name__=="__main__":
         p.add_argument("--"+name,type=Path)
     p.add_argument("--javap",default="javap")
     p.add_argument("--self-test",action="store_true")
+    p.add_argument("--potion-registry-only",action="store_true")
     a=p.parse_args()
     if a.self_test:
         self_test()
