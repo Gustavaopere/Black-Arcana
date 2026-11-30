@@ -29008,6 +29008,512 @@
           "reason": "Get-FileHash, jar tf e javap -p -s -c -constants reproduzem hashes, PCs e callsites citados no dossie."
         }
       }
+    },
+    "✅-bloodlines/actions/gravebound-devour-soul-action.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.0.9",
+      "artifact_sha1": "b14ff359c7530c0e40ca289cc023bd1c19a070af",
+      "artifact_sha256": "bfe0554df759a68d4603e23f05838adf812e8368a2e78d2ffa9b5645a761b1fc",
+      "artifact_size_bytes": 849399,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de bloodlines:gravebound_devour_soul_action (GraveboundDevourSoulAction) no JAR fisico 3.0.9; nao homologa mutacao, config efetiva, debito de Souls, rank/skill carregado, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-GRAVEBOUND-ACTIONS-BYTECODE-CONTRACTS.md",
+          "reason": "ID bloodlines:gravebound_devour_soul_action e classe GraveboundDevourSoulAction provados no DeferredRegister BloodlineActions do JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-devour-soul-action.md",
+          "reason": "Cadeia causal de activate/onUpdate e efeitos locais documentada na ficha, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-GRAVEBOUND-ACTIONS-BYTECODE-CONTRACTS.md",
+          "reason": "Defaults declarados lidos de HunterBloodlinesConfig/CommonConfig <clinit> com operandos e chaves de config."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-devour-soul-action.md",
+          "reason": "Gate de alvo/estado documentado; onde nao aplicavel, registrado como N/A com justificativa na ficha."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-devour-soul-action.md",
+          "reason": "Custo em Souls e cooldown declarados; debito efetivo pertence ao IActionHandler do Vampirism e permanece NAO VERIFICADO."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-devour-soul-action.md",
+          "reason": "Actions, efeitos e VFX pertencem a mesma raiz Vampirism/Bloodlines; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-BINARY-PLAYER-ACTIONS-3.0.9.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou 12 classes, 12 IDs e defaults."
+        }
+      }
+    },
+    "✅-bloodlines/actions/gravebound-soul-infusion-action.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.0.9",
+      "artifact_sha1": "b14ff359c7530c0e40ca289cc023bd1c19a070af",
+      "artifact_sha256": "bfe0554df759a68d4603e23f05838adf812e8368a2e78d2ffa9b5645a761b1fc",
+      "artifact_size_bytes": 849399,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de bloodlines:gravebound_soul_infusion_action (GraveboundSoulInfusionAction) no JAR fisico 3.0.9; nao homologa mutacao, config efetiva, debito de Souls, rank/skill carregado, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-GRAVEBOUND-ACTIONS-BYTECODE-CONTRACTS.md",
+          "reason": "ID bloodlines:gravebound_soul_infusion_action e classe GraveboundSoulInfusionAction provados no DeferredRegister BloodlineActions do JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-soul-infusion-action.md",
+          "reason": "Cadeia causal de activate/onUpdate e efeitos locais documentada na ficha, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-GRAVEBOUND-ACTIONS-BYTECODE-CONTRACTS.md",
+          "reason": "Defaults declarados lidos de HunterBloodlinesConfig/CommonConfig <clinit> com operandos e chaves de config."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-soul-infusion-action.md",
+          "reason": "Gate de alvo/estado documentado; onde nao aplicavel, registrado como N/A com justificativa na ficha."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-soul-infusion-action.md",
+          "reason": "Custo em Souls e cooldown declarados; debito efetivo pertence ao IActionHandler do Vampirism e permanece NAO VERIFICADO."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-soul-infusion-action.md",
+          "reason": "Actions, efeitos e VFX pertencem a mesma raiz Vampirism/Bloodlines; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-BINARY-PLAYER-ACTIONS-3.0.9.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou 12 classes, 12 IDs e defaults."
+        }
+      }
+    },
+    "✅-bloodlines/actions/gravebound-lingering-devour.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.0.9",
+      "artifact_sha1": "b14ff359c7530c0e40ca289cc023bd1c19a070af",
+      "artifact_sha256": "bfe0554df759a68d4603e23f05838adf812e8368a2e78d2ffa9b5645a761b1fc",
+      "artifact_size_bytes": 849399,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de bloodlines:gravebound_lingering_devour (GraveboundLingeringDevourAction) no JAR fisico 3.0.9; nao homologa mutacao, config efetiva, debito de Souls, rank/skill carregado, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-GRAVEBOUND-ACTIONS-BYTECODE-CONTRACTS.md",
+          "reason": "ID bloodlines:gravebound_lingering_devour e classe GraveboundLingeringDevourAction provados no DeferredRegister BloodlineActions do JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-lingering-devour.md",
+          "reason": "Cadeia causal de activate/onUpdate e efeitos locais documentada na ficha, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-GRAVEBOUND-ACTIONS-BYTECODE-CONTRACTS.md",
+          "reason": "Defaults declarados lidos de HunterBloodlinesConfig/CommonConfig <clinit> com operandos e chaves de config."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-lingering-devour.md",
+          "reason": "Gate de alvo/estado documentado; onde nao aplicavel, registrado como N/A com justificativa na ficha."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-lingering-devour.md",
+          "reason": "Custo em Souls e cooldown declarados; debito efetivo pertence ao IActionHandler do Vampirism e permanece NAO VERIFICADO."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-lingering-devour.md",
+          "reason": "Actions, efeitos e VFX pertencem a mesma raiz Vampirism/Bloodlines; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-BINARY-PLAYER-ACTIONS-3.0.9.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou 12 classes, 12 IDs e defaults."
+        }
+      }
+    },
+    "✅-bloodlines/actions/gravebound-soul-claiming.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.0.9",
+      "artifact_sha1": "b14ff359c7530c0e40ca289cc023bd1c19a070af",
+      "artifact_sha256": "bfe0554df759a68d4603e23f05838adf812e8368a2e78d2ffa9b5645a761b1fc",
+      "artifact_size_bytes": 849399,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de bloodlines:gravebound_soul_claiming (GraveboundSoulClaimingAction) no JAR fisico 3.0.9; nao homologa mutacao, config efetiva, debito de Souls, rank/skill carregado, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-GRAVEBOUND-ACTIONS-BYTECODE-CONTRACTS.md",
+          "reason": "ID bloodlines:gravebound_soul_claiming e classe GraveboundSoulClaimingAction provados no DeferredRegister BloodlineActions do JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-soul-claiming.md",
+          "reason": "Cadeia causal de activate/onUpdate e efeitos locais documentada na ficha, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-GRAVEBOUND-ACTIONS-BYTECODE-CONTRACTS.md",
+          "reason": "Defaults declarados lidos de HunterBloodlinesConfig/CommonConfig <clinit> com operandos e chaves de config."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-soul-claiming.md",
+          "reason": "Gate de alvo/estado documentado; onde nao aplicavel, registrado como N/A com justificativa na ficha."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-soul-claiming.md",
+          "reason": "Custo em Souls e cooldown declarados; debito efetivo pertence ao IActionHandler do Vampirism e permanece NAO VERIFICADO."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-soul-claiming.md",
+          "reason": "Actions, efeitos e VFX pertencem a mesma raiz Vampirism/Bloodlines; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-BINARY-PLAYER-ACTIONS-3.0.9.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou 12 classes, 12 IDs e defaults."
+        }
+      }
+    },
+    "✅-bloodlines/actions/gravebound-mist-form-action.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.0.9",
+      "artifact_sha1": "b14ff359c7530c0e40ca289cc023bd1c19a070af",
+      "artifact_sha256": "bfe0554df759a68d4603e23f05838adf812e8368a2e78d2ffa9b5645a761b1fc",
+      "artifact_size_bytes": 849399,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de bloodlines:gravebound_mist_form_action (GraveboundMistFormAction) no JAR fisico 3.0.9; nao homologa mutacao, config efetiva, debito de Souls, rank/skill carregado, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-GRAVEBOUND-ACTIONS-BYTECODE-CONTRACTS.md",
+          "reason": "ID bloodlines:gravebound_mist_form_action e classe GraveboundMistFormAction provados no DeferredRegister BloodlineActions do JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-mist-form-action.md",
+          "reason": "Cadeia causal de activate/onUpdate e efeitos locais documentada na ficha, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-GRAVEBOUND-ACTIONS-BYTECODE-CONTRACTS.md",
+          "reason": "Defaults declarados lidos de HunterBloodlinesConfig/CommonConfig <clinit> com operandos e chaves de config."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-mist-form-action.md",
+          "reason": "Gate de alvo/estado documentado; onde nao aplicavel, registrado como N/A com justificativa na ficha."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-mist-form-action.md",
+          "reason": "Custo em Souls e cooldown declarados; debito efetivo pertence ao IActionHandler do Vampirism e permanece NAO VERIFICADO."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-mist-form-action.md",
+          "reason": "Actions, efeitos e VFX pertencem a mesma raiz Vampirism/Bloodlines; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-BINARY-PLAYER-ACTIONS-3.0.9.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou 12 classes, 12 IDs e defaults."
+        }
+      }
+    },
+    "✅-bloodlines/actions/gravebound-end-mist-form-action.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.0.9",
+      "artifact_sha1": "b14ff359c7530c0e40ca289cc023bd1c19a070af",
+      "artifact_sha256": "bfe0554df759a68d4603e23f05838adf812e8368a2e78d2ffa9b5645a761b1fc",
+      "artifact_size_bytes": 849399,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de bloodlines:gravebound_end_mist_form_action (GraveboundForceEndMistFormAction) no JAR fisico 3.0.9; nao homologa mutacao, config efetiva, debito de Souls, rank/skill carregado, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-GRAVEBOUND-ACTIONS-BYTECODE-CONTRACTS.md",
+          "reason": "ID bloodlines:gravebound_end_mist_form_action e classe GraveboundForceEndMistFormAction provados no DeferredRegister BloodlineActions do JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-end-mist-form-action.md",
+          "reason": "Cadeia causal de activate/onUpdate e efeitos locais documentada na ficha, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-GRAVEBOUND-ACTIONS-BYTECODE-CONTRACTS.md",
+          "reason": "Defaults declarados lidos de HunterBloodlinesConfig/CommonConfig <clinit> com operandos e chaves de config."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-end-mist-form-action.md",
+          "reason": "Gate de alvo/estado documentado; onde nao aplicavel, registrado como N/A com justificativa na ficha."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-end-mist-form-action.md",
+          "reason": "Custo em Souls e cooldown declarados; debito efetivo pertence ao IActionHandler do Vampirism e permanece NAO VERIFICADO."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-end-mist-form-action.md",
+          "reason": "Actions, efeitos e VFX pertencem a mesma raiz Vampirism/Bloodlines; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-BINARY-PLAYER-ACTIONS-3.0.9.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou 12 classes, 12 IDs e defaults."
+        }
+      }
+    },
+    "✅-bloodlines/actions/gravebound-phylactery-teleport-action.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.0.9",
+      "artifact_sha1": "b14ff359c7530c0e40ca289cc023bd1c19a070af",
+      "artifact_sha256": "bfe0554df759a68d4603e23f05838adf812e8368a2e78d2ffa9b5645a761b1fc",
+      "artifact_size_bytes": 849399,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de bloodlines:gravebound_phylactery_teleport_action (GraveboundPhylacteryTeleportAction) no JAR fisico 3.0.9; nao homologa mutacao, config efetiva, debito de Souls, rank/skill carregado, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-GRAVEBOUND-ACTIONS-BYTECODE-CONTRACTS.md",
+          "reason": "ID bloodlines:gravebound_phylactery_teleport_action e classe GraveboundPhylacteryTeleportAction provados no DeferredRegister BloodlineActions do JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-phylactery-teleport-action.md",
+          "reason": "Cadeia causal de activate/onUpdate e efeitos locais documentada na ficha, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-GRAVEBOUND-ACTIONS-BYTECODE-CONTRACTS.md",
+          "reason": "Defaults declarados lidos de HunterBloodlinesConfig/CommonConfig <clinit> com operandos e chaves de config."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-phylactery-teleport-action.md",
+          "reason": "Gate de alvo/estado documentado; onde nao aplicavel, registrado como N/A com justificativa na ficha."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-phylactery-teleport-action.md",
+          "reason": "Custo em Souls e cooldown declarados; debito efetivo pertence ao IActionHandler do Vampirism e permanece NAO VERIFICADO."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-phylactery-teleport-action.md",
+          "reason": "Actions, efeitos e VFX pertencem a mesma raiz Vampirism/Bloodlines; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-BINARY-PLAYER-ACTIONS-3.0.9.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou 12 classes, 12 IDs e defaults."
+        }
+      }
+    },
+    "✅-bloodlines/actions/gravebound-ghost-walk-action.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.0.9",
+      "artifact_sha1": "b14ff359c7530c0e40ca289cc023bd1c19a070af",
+      "artifact_sha256": "bfe0554df759a68d4603e23f05838adf812e8368a2e78d2ffa9b5645a761b1fc",
+      "artifact_size_bytes": 849399,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de bloodlines:gravebound_ghost_walk_action (GraveboundGhostWalkAction) no JAR fisico 3.0.9; nao homologa mutacao, config efetiva, debito de Souls, rank/skill carregado, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-GRAVEBOUND-ACTIONS-BYTECODE-CONTRACTS.md",
+          "reason": "ID bloodlines:gravebound_ghost_walk_action e classe GraveboundGhostWalkAction provados no DeferredRegister BloodlineActions do JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-ghost-walk-action.md",
+          "reason": "Cadeia causal de activate/onUpdate e efeitos locais documentada na ficha, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-GRAVEBOUND-ACTIONS-BYTECODE-CONTRACTS.md",
+          "reason": "Defaults declarados lidos de HunterBloodlinesConfig/CommonConfig <clinit> com operandos e chaves de config."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-ghost-walk-action.md",
+          "reason": "Gate de alvo/estado documentado; onde nao aplicavel, registrado como N/A com justificativa na ficha."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-ghost-walk-action.md",
+          "reason": "Custo em Souls e cooldown declarados; debito efetivo pertence ao IActionHandler do Vampirism e permanece NAO VERIFICADO."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-ghost-walk-action.md",
+          "reason": "Actions, efeitos e VFX pertencem a mesma raiz Vampirism/Bloodlines; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-BINARY-PLAYER-ACTIONS-3.0.9.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou 12 classes, 12 IDs e defaults."
+        }
+      }
+    },
+    "✅-bloodlines/actions/gravebound-phylactery-soul-transfer-action.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.0.9",
+      "artifact_sha1": "b14ff359c7530c0e40ca289cc023bd1c19a070af",
+      "artifact_sha256": "bfe0554df759a68d4603e23f05838adf812e8368a2e78d2ffa9b5645a761b1fc",
+      "artifact_size_bytes": 849399,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de bloodlines:gravebound_phylactery_soul_transfer_action (GraveboundSoulTransferPhylacteryAction) no JAR fisico 3.0.9; nao homologa mutacao, config efetiva, debito de Souls, rank/skill carregado, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-GRAVEBOUND-ACTIONS-BYTECODE-CONTRACTS.md",
+          "reason": "ID bloodlines:gravebound_phylactery_soul_transfer_action e classe GraveboundSoulTransferPhylacteryAction provados no DeferredRegister BloodlineActions do JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-phylactery-soul-transfer-action.md",
+          "reason": "Cadeia causal de activate/onUpdate e efeitos locais documentada na ficha, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-GRAVEBOUND-ACTIONS-BYTECODE-CONTRACTS.md",
+          "reason": "Defaults declarados lidos de HunterBloodlinesConfig/CommonConfig <clinit> com operandos e chaves de config."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-phylactery-soul-transfer-action.md",
+          "reason": "Gate de alvo/estado documentado; onde nao aplicavel, registrado como N/A com justificativa na ficha."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-phylactery-soul-transfer-action.md",
+          "reason": "Custo em Souls e cooldown declarados; debito efetivo pertence ao IActionHandler do Vampirism e permanece NAO VERIFICADO."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-phylactery-soul-transfer-action.md",
+          "reason": "Actions, efeitos e VFX pertencem a mesma raiz Vampirism/Bloodlines; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-BINARY-PLAYER-ACTIONS-3.0.9.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou 12 classes, 12 IDs e defaults."
+        }
+      }
+    },
+    "✅-bloodlines/actions/gravebound-possession-action.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.0.9",
+      "artifact_sha1": "b14ff359c7530c0e40ca289cc023bd1c19a070af",
+      "artifact_sha256": "bfe0554df759a68d4603e23f05838adf812e8368a2e78d2ffa9b5645a761b1fc",
+      "artifact_size_bytes": 849399,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de bloodlines:gravebound_possession_action (GraveboundPossessionAction) no JAR fisico 3.0.9; nao homologa mutacao, config efetiva, debito de Souls, rank/skill carregado, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-GRAVEBOUND-ACTIONS-BYTECODE-CONTRACTS.md",
+          "reason": "ID bloodlines:gravebound_possession_action e classe GraveboundPossessionAction provados no DeferredRegister BloodlineActions do JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-possession-action.md",
+          "reason": "Cadeia causal de activate/onUpdate e efeitos locais documentada na ficha, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-GRAVEBOUND-ACTIONS-BYTECODE-CONTRACTS.md",
+          "reason": "Defaults declarados lidos de HunterBloodlinesConfig/CommonConfig <clinit> com operandos e chaves de config."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-possession-action.md",
+          "reason": "Gate de alvo/estado documentado; onde nao aplicavel, registrado como N/A com justificativa na ficha."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-possession-action.md",
+          "reason": "Custo em Souls e cooldown declarados; debito efetivo pertence ao IActionHandler do Vampirism e permanece NAO VERIFICADO."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-possession-action.md",
+          "reason": "Actions, efeitos e VFX pertencem a mesma raiz Vampirism/Bloodlines; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-BINARY-PLAYER-ACTIONS-3.0.9.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou 12 classes, 12 IDs e defaults."
+        }
+      }
+    },
+    "✅-bloodlines/actions/gravebound-possession-swap-action.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.0.9",
+      "artifact_sha1": "b14ff359c7530c0e40ca289cc023bd1c19a070af",
+      "artifact_sha256": "bfe0554df759a68d4603e23f05838adf812e8368a2e78d2ffa9b5645a761b1fc",
+      "artifact_size_bytes": 849399,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico de bloodlines:gravebound_possession_swap_action (GraveboundPossessionSwapAction) no JAR fisico 3.0.9; nao homologa mutacao, config efetiva, debito de Souls, rank/skill carregado, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-GRAVEBOUND-ACTIONS-BYTECODE-CONTRACTS.md",
+          "reason": "ID bloodlines:gravebound_possession_swap_action e classe GraveboundPossessionSwapAction provados no DeferredRegister BloodlineActions do JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-possession-swap-action.md",
+          "reason": "Cadeia causal de activate/onUpdate e efeitos locais documentada na ficha, sem prometer resultado em servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-3.0.9-GRAVEBOUND-ACTIONS-BYTECODE-CONTRACTS.md",
+          "reason": "Defaults declarados lidos de HunterBloodlinesConfig/CommonConfig <clinit> com operandos e chaves de config."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-possession-swap-action.md",
+          "reason": "Gate de alvo/estado documentado; onde nao aplicavel, registrado como N/A com justificativa na ficha."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-possession-swap-action.md",
+          "reason": "Custo em Souls e cooldown declarados; debito efetivo pertence ao IActionHandler do Vampirism e permanece NAO VERIFICADO."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/actions/gravebound-possession-swap-action.md",
+          "reason": "Actions, efeitos e VFX pertencem a mesma raiz Vampirism/Bloodlines; nenhum cast ou custo extra criado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-bloodlines/EXACT-BINARY-PLAYER-ACTIONS-3.0.9.md",
+          "reason": "Segunda leitura propria de javap -p -c -constants no artefato SHA-exato confirmou 12 classes, 12 IDs e defaults."
+        }
+      }
     }
   },
   "providers": {},
