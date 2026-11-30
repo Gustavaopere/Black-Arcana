@@ -26482,6 +26482,512 @@
         }
       }
     },
+    "✅-ars-additions/systems/xp-jar.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "21.3.0",
+      "artifact_sha1": "ce2440b606acb20b79a42bf7c6c24d163c93241f",
+      "artifact_sha256": "e634a3f0c39cd38007608cce1974a7c9bbad7d8202bfb6c75f17c2901f362c9b",
+      "artifact_size_bytes": 1458261,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico de ars_additions:xp_jar no JAR 21.3.0 SHA-exato: override de VoidJar.preConsume, XP vanilla = (amount+remainder)/2 com carry %2 em XP_JAR_REMAINDER; receitas apparatus/shapeless no ZIP. Nao homologa mana, Progressao RPG,mutacao,QA fisico,universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-SYSTEMS-PERSISTENCE-BYTECODE-CONTRACTS.md",
+          "reason": "Classe(s) e registro do item/bloco/ledger provados no JAR SHA-exato; receitas lidas do ZIP."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/xp-jar.md",
+          "reason": "preConsume substitui o ganho de mana da pai por Player.giveExperiencePoints, com leitura/escrita de XP_JAR_REMAINDER e offsets conferidos."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-SYSTEMS-PERSISTENCE-BYTECODE-CONTRACTS.md",
+          "reason": "Soma amount+remainder, divisao inteira por 2 (idiv) e modulo 2 (irem); receitas com glass_bottle, allow_scroll, furnace, cobblestone, coals e lapis."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/xp-jar.md",
+          "reason": "Jogador que consome o jar; N/A para AOE, duracao e tier; sem mudanca de dimensao relevante."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/xp-jar.md",
+          "reason": "Sem Source, XP de spell, Mastery ou custo de uso; sourceCost 0 na aquisicao e recipe shapeless de limpeza."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/xp-jar.md",
+          "reason": "Consumidor e XP vanilla; componente no stack; sem ledger paralelo nem hook homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-SYSTEMS-PERSISTENCE-BYTECODE-CONTRACTS.md",
+          "reason": "Segunda leitura propria com javap -p -s -c no artefato SHA-exato e JSONs do ZIP; runtime e QA pendentes."
+        }
+      }
+    },
+    "✅-ars-additions/systems/ender-source.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "21.3.0",
+      "artifact_sha1": "ce2440b606acb20b79a42bf7c6c24d163c93241f",
+      "artifact_sha256": "e634a3f0c39cd38007608cce1974a7c9bbad7d8202bfb6c75f17c2901f362c9b",
+      "artifact_size_bytes": 1458261,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico de ars_additions:ender_source_jar no JAR 21.3.0 SHA-exato: owner por UUID no placement, SavedData ender_source_data com mapa UUID->Integer, periods 20 ticks (tile) e 10 ticks (item) e guarda de aceitacao sem owner. Nao homologa config efetiva, acceptance em jogo, mutacao, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-SYSTEMS-PERSISTENCE-BYTECODE-CONTRACTS.md",
+          "reason": "Classe(s) e registro do item/bloco/ledger provados no JAR SHA-exato; receitas lidas do ZIP."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/ender-source.md",
+          "reason": "setPlacedBy grava owner; tile.tick sincroniza pool e registra posicao; canAcceptSource recusa sem owner; item atualiza BLOCK_FILL_CONTENTS."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-SYSTEMS-PERSISTENCE-BYTECODE-CONTRACTS.md",
+          "reason": "Id ender_source_data, chave NBT owner_uuid, default 0, getGameTime()%20 no tile e %10 no item, SourceJarSync.addPosition/updateSourceLevel."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/ender-source.md",
+          "reason": "Pool por UUID do owner; N/A para AOE, tier e duracao; getSource() do tile retorna valor local do SourceJarTile."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/ender-source.md",
+          "reason": "sourceCost 0 na aquisicao com source_jar, 4 ender pearls e 4 popped chorus fruits; sem XP, Mastery ou custo de uso."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/ender-source.md",
+          "reason": "SavedData do provedor mais SourceJarSync; sem ledger Black Arcana, sem hook homologado e sem conversao de recurso."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-SYSTEMS-PERSISTENCE-BYTECODE-CONTRACTS.md",
+          "reason": "Segunda leitura propria com javap -p -s -c no artefato SHA-exato e JSON do ZIP; aceitacao em runtime e QA pendentes."
+        }
+      }
+    },
+    "✅-ars-additions/systems/handy-haversack.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "21.3.0",
+      "artifact_sha1": "ce2440b606acb20b79a42bf7c6c24d163c93241f",
+      "artifact_sha256": "e634a3f0c39cd38007608cce1974a7c9bbad7d8202bfb6c75f17c2901f362c9b",
+      "artifact_size_bytes": 1458261,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico de ars_additions:handy_haversack no JAR 21.3.0 SHA-exato: binding por shift+BlockEntity+ItemHandler, HaversackData com GlobalPos/side/active/items/loaded, getItemHandler fail-closed em quatro guardas, insercao via InventoryManager e tick de 10 ticks sem force-load. Nao homologa aceitacao da insercao, filtros em runtime, mutacao, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-SYSTEMS-PERSISTENCE-BYTECODE-CONTRACTS.md",
+          "reason": "Classe(s) e registro do item/bloco/ledger provados no JAR SHA-exato; receitas lidas do ZIP."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/handy-haversack.md",
+          "reason": "useOn exige shift e capacidade no servidor; getItemHandler retorna null se servidor/dimensao/chunk/capacidade falharem; transportItem usa InventoryManager."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-SYSTEMS-PERSISTENCE-BYTECODE-CONTRACTS.md",
+          "reason": "active=true, side=clickedFace, quatro guardas fail-closed, insertStack(stack.copy()), loaded comparado com isLoaded a cada 10 ticks."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/handy-haversack.md",
+          "reason": "GlobalPos mais face do bloco vinculado; N/A para AOE e duracao; sem force-load da dimensao ou posicao."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/handy-haversack.md",
+          "reason": "N/A: sem Source, XP, Mastery ou custo de uso; receitas crafting_shaped sgs/mem/mmm e shapeless."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/handy-haversack.md",
+          "reason": "Provedor e dono do binding, filtro e resultado da insercao; sem ledger paralelo nem hook homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-SYSTEMS-PERSISTENCE-BYTECODE-CONTRACTS.md",
+          "reason": "Segunda leitura propria com javap -p -s -c no artefato SHA-exato e JSONs do ZIP; runtime e QA pendentes."
+        }
+      }
+    },
+    "✅-ars-additions/systems/advanced-dominion-wand.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "21.3.0",
+      "artifact_sha1": "ce2440b606acb20b79a42bf7c6c24d163c93241f",
+      "artifact_sha256": "e634a3f0c39cd38007608cce1974a7c9bbad7d8202bfb6c75f17c2901f362c9b",
+      "artifact_size_bytes": 1458261,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico de ars_additions:advanced_dominion_wand no JAR 21.3.0 SHA-exato: binding por shift no componente ADVANCED_DOMINION_DATA, FIRST/SINGLE por default, callbacks IWandable, multi-target revalidado no servidor com 1000 candidatos e 128 blocos. Nao homologa aceitacao dos callbacks, mutacao, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-SYSTEMS-AUTOMATION-BYTECODE-CONTRACTS.md",
+          "reason": "Classe(s), recipe type e registro provados no JAR SHA-exato; receitas/loot lidas do ZIP."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/advanced-dominion-wand.md",
+          "reason": "useOn/interactLivingEntity gravam origem com shift; SINGLE chama attemptConnection e MULTI envia pacote revalidado; inventoryTick a cada 5 ticks desenha preview/highlight."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-SYSTEMS-AUTOMATION-BYTECODE-CONTRACTS.md",
+          "reason": "stacksTo(1); 3 slots de radial; FIRST/SINGLE default; clear preserva enums; <=1000 candidatos; distanceToSqr<=16384.0d (128 blocos); raio 16 no preview; ParticleColor(100,200,255)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/advanced-dominion-wand.md",
+          "reason": "BlockPos ou entityId + ResourceKey<Level> no componente; Direction=null nos callbacks; N/A para AOE e duracao proprias."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/advanced-dominion-wand.md",
+          "reason": "sourceCost 0 na aquisicao por apparatus com dominion_wand, amethyst_block e 2 gold_ingot; sem XP/Mastery ou custo de uso na classe."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/advanced-dominion-wand.md",
+          "reason": "Callbacks IWandable do provedor e destroyRespectsClaim no servidor; sem ledger paralelo nem hook homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-SYSTEMS-AUTOMATION-BYTECODE-CONTRACTS.md",
+          "reason": "Segunda leitura propria com javap -p -s -c no artefato SHA-exato e JSONs do ZIP; runtime e QA pendentes."
+        }
+      }
+    },
+    "✅-ars-additions/systems/enchanting-wixie.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "21.3.0",
+      "artifact_sha1": "ce2440b606acb20b79a42bf7c6c24d163c93241f",
+      "artifact_sha256": "e634a3f0c39cd38007608cce1974a7c9bbad7d8202bfb6c75f17c2901f362c9b",
+      "artifact_size_bytes": 1458261,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico de ars_additions:enchanting_wixie_cauldron no JAR 21.3.0 SHA-exato: charm troca apparatus por tile propria, wrapper replica receitas, storage de saida persistido em NBT e insercao por FilterableItemHandler/InventoryManager com visual a 64 blocos. Nao homologa aplicacao dos mixins, config efetiva, mutacao, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-SYSTEMS-AUTOMATION-BYTECODE-CONTRACTS.md",
+          "reason": "Classe(s), recipe type e registro provados no JAR SHA-exato; receitas/loot lidas do ZIP."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/enchanting-wixie.md",
+          "reason": "WixieCharmMixin exige ServerPlayer e apparatus; getRecipesForStack delega ao wrapper; CraftingManagerMixin insere saida no storage ou devolve o remainder ao fluxo original."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-SYSTEMS-AUTOMATION-BYTECODE-CONTRACTS.md",
+          "reason": "enchantLevel no wrapper; chave NBT FinishedStorage; isPlayerNearby(storagePos, serverLevel, 64); jitter ParticleUtil.inRange(-0.25,0.25); mixins required=true/defaultRequire=1."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/enchanting-wixie.md",
+          "reason": "BlockPos do storage no tile; face do callback ignorada; N/A para AOE e duracao proprias."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/enchanting-wixie.md",
+          "reason": "N/A nesta classe; ciclo e Source da Wixie pertencem a Ars Nouveau; loot devolve enchanting_apparatus."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/enchanting-wixie.md",
+          "reason": "Filtros, InventoryManager e lifecycle de craft do provedor; sem ledger paralelo nem hook homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-SYSTEMS-AUTOMATION-BYTECODE-CONTRACTS.md",
+          "reason": "Segunda leitura propria com javap -p -s -c no artefato SHA-exato, mixins.json e JSON do ZIP; runtime e QA pendentes."
+        }
+      }
+    },
+    "✅-ars-additions/systems/bulk-scribing.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "21.3.0",
+      "artifact_sha1": "ce2440b606acb20b79a42bf7c6c24d163c93241f",
+      "artifact_sha256": "e634a3f0c39cd38007608cce1974a7c9bbad7d8202bfb6c75f17c2901f362c9b",
+      "artifact_size_bytes": 1458261,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico de ars_additions:bulk_scribing no JAR 21.3.0 SHA-exato: recipe de imbuement com exatamente um pedestal scriber, Spell.getCost() com fallback 1000 no bytecode e transferencia via IScribeable.onScribe com ANFakePlayer. Nao homologa aceitacao de onScribe, consumo real de Source, mutacao, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-SYSTEMS-AUTOMATION-BYTECODE-CONTRACTS.md",
+          "reason": "Classe(s), recipe type e registro provados no JAR SHA-exato; receitas/loot lidas do ZIP."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/bulk-scribing.md",
+          "reason": "matches exige 1 pedestal, caster com spell nao vazia e destino IScribeable ou com spell distinta; assemble converte BLANK_PARCHMENT e chama onScribe descartando o booleano."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-SYSTEMS-AUTOMATION-BYTECODE-CONTRACTS.md",
+          "reason": "1 pedestal; SpellBook/SpellParchment/ManipulationEssence; Spell.getCost() ou sipush 1000; MAIN_HAND; canCraftInDimensions=false; getResultItem=EMPTY."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/bulk-scribing.md",
+          "reason": "Item central do ImbuementTile como destino; N/A para AOE, alcance e duracao."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/bulk-scribing.md",
+          "reason": "Source = custo da spell do scriber; fallback 1000 inalcancavel por matches; sem XP/Mastery nesta classe."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/bulk-scribing.md",
+          "reason": "IScribeable e ANFakePlayer do provedor; sem copia de NBT, ledger paralelo ou hook homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-SYSTEMS-AUTOMATION-BYTECODE-CONTRACTS.md",
+          "reason": "Segunda leitura propria com javap -p -s -c no artefato SHA-exato e JSON do ZIP; runtime e QA pendentes."
+        }
+      }
+    },
+    "✅-ars-additions/systems/local-weather-infrastructure.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "21.3.0",
+      "artifact_sha1": "ce2440b606acb20b79a42bf7c6c24d163c93241f",
+      "artifact_sha256": "e634a3f0c39cd38007608cce1974a7c9bbad7d8202bfb6c75f17c2901f362c9b",
+      "artifact_size_bytes": 1458261,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico de ars_additions:local_weather_status no JAR 21.3.0 SHA-exato: attachment de chunk, enum de 5 valores e payload; contrato concluido e dormante em producao.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-SYSTEMS-AUTOMATION-BYTECODE-CONTRACTS.md",
+          "reason": "Contrato estatico de ars_additions:local_weather_status no JAR 21.3.0 SHA-exato: attachment de chunk, enum de 5 valores e payload; contrato concluido e dormante em producao."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/local-weather-infrastructure.md",
+          "reason": "setWeatherStatus(ChunkWatchEvent.Watch) grava NONE quando FMLEnvironment.production; sem mixin de weather no manifesto."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-SYSTEMS-AUTOMATION-BYTECODE-CONTRACTS.md",
+          "reason": "Enum NONE/CLEAR/RAIN/SNOW/THUNDER; default NONE; N/A para raio, custo e duracao."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/local-weather-infrastructure.md",
+          "reason": "Attachment de chunk; sem sistema ativo; N/A para AOE."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/local-weather-infrastructure.md",
+          "reason": "N/A: nenhum custo, XP ou spell ativo em producao."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/local-weather-infrastructure.md",
+          "reason": "Fronteira e o attachment/payload; sem hook homologado; nao certifica controle de clima."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-SYSTEMS-AUTOMATION-BYTECODE-CONTRACTS.md",
+          "reason": "Segunda leitura propria com javap -p -s -c -constants no artefato SHA-exato e JSONs do ZIP; runtime e QA pendentes."
+        }
+      }
+    },
+    "✅-ars-additions/systems/memory-crystal.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "21.3.0",
+      "artifact_sha1": "ce2440b606acb20b79a42bf7c6c24d163c93241f",
+      "artifact_sha256": "e634a3f0c39cd38007608cce1974a7c9bbad7d8202bfb6c75f17c2901f362c9b",
+      "artifact_size_bytes": 1458261,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico de ars_additions:memory_crystal no JAR 21.3.0 SHA-exato: MemoryCrystalData, handlers e packet; sem recipe de aquisicao no ZIP.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-SYSTEMS-AUTOMATION-BYTECODE-CONTRACTS.md",
+          "reason": "Contrato estatico de ars_additions:memory_crystal no JAR 21.3.0 SHA-exato: MemoryCrystalData, handlers e packet; sem recipe de aquisicao no ZIP."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/memory-crystal.md",
+          "reason": "Shift-interacao salva/carrega via MemoryHandler; acao validada no servidor; UI radial dirige selecao."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-SYSTEMS-AUTOMATION-BYTECODE-CONTRACTS.md",
+          "reason": "MAX_SLOTS=10, normalizeSlots com Math.min e padding EMPTY, clampSelectedSlot; cinco handlers e register publico."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/memory-crystal.md",
+          "reason": "Bloco/entidade suportada por handler; N/A para AOE e duracao."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/memory-crystal.md",
+          "reason": "Sem Source, XP ou custo de uso; aquisicao UNPROVEN."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/memory-crystal.md",
+          "reason": "Handler registrado e autoridade; sem ledger paralelo nem hook homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-SYSTEMS-AUTOMATION-BYTECODE-CONTRACTS.md",
+          "reason": "Segunda leitura propria com javap -p -s -c -constants no artefato SHA-exato e JSONs do ZIP; runtime e QA pendentes."
+        }
+      }
+    },
+    "✅-ars-additions/systems/spellweave.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "21.3.0",
+      "artifact_sha1": "ce2440b606acb20b79a42bf7c6c24d163c93241f",
+      "artifact_sha256": "e634a3f0c39cd38007608cce1974a7c9bbad7d8202bfb6c75f17c2901f362c9b",
+      "artifact_size_bytes": 1458261,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico de ars_additions:spellweave no JAR 21.3.0 SHA-exato: enchantment datapack e ponte para ARMOR_PERKS; tres recipes no ZIP.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-SYSTEMS-AUTOMATION-BYTECODE-CONTRACTS.md",
+          "reason": "Contrato estatico de ars_additions:spellweave no JAR 21.3.0 SHA-exato: enchantment datapack e ponte para ARMOR_PERKS; tres recipes no ZIP."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/spellweave.md",
+          "reason": "EnchantmentMixin guarda isSupportedItem; AlterationTableMixin grava OVERRIDE_PERKS=true e ARMOR_PERKS tier=level-1; PerkRegistryMixin fornece layout."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-SYSTEMS-AUTOMATION-BYTECODE-CONTRACTS.md",
+          "reason": "weight 30, max_level 3, anvil_cost 2, slots armor; custos 10k/20k/30k Source."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/spellweave.md",
+          "reason": "Armor elegivel; N/A para AOE e duracao."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/spellweave.md",
+          "reason": "Custo de aquisicao 10k/20k/30k Source; sem XP ou custo de uso."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/spellweave.md",
+          "reason": "ARMOR_PERKS/PerkSlot do provedor; sem hook homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-SYSTEMS-AUTOMATION-BYTECODE-CONTRACTS.md",
+          "reason": "Segunda leitura propria com javap -p -s -c -constants no artefato SHA-exato e JSONs do ZIP; runtime e QA pendentes."
+        }
+      }
+    },
+    "✅-ars-additions/systems/structure-locator.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "21.3.0",
+      "artifact_sha1": "ce2440b606acb20b79a42bf7c6c24d163c93241f",
+      "artifact_sha256": "e634a3f0c39cd38007608cce1974a7c9bbad7d8202bfb6c75f17c2901f362c9b",
+      "artifact_size_bytes": 1458261,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico de ars_additions:locate_structure no JAR 21.3.0 SHA-exato: 15 recipes e ritual com locate assincrono.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-SYSTEMS-AUTOMATION-BYTECODE-CONTRACTS.md",
+          "reason": "Contrato estatico de ars_additions:locate_structure no JAR 21.3.0 SHA-exato: 15 recipes e ritual com locate assincrono."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/structure-locator.md",
+          "reason": "RitualLocateStructure usa matcher dedicado; LocateUtil.locateCenter via AsyncLocator.locate.then com MinecraftServer.submit; Wayfinder ou devolucao em falha."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-SYSTEMS-AUTOMATION-BYTECODE-CONTRACTS.md",
+          "reason": "Defaults de LocateStructureRecipe$Serializer.CODEC: radius 50 e skip_known_structures true (nao ExplorationScrollData); threads 1..2147483647."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/structure-locator.md",
+          "reason": "Estrutura por chave/tag com raio 50; N/A para duracao."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/structure-locator.md",
+          "reason": "Augmentos consumidos; sem mana ou XP proprios."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/structure-locator.md",
+          "reason": "Wayfinder e locate do provedor; sem hook homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-SYSTEMS-AUTOMATION-BYTECODE-CONTRACTS.md",
+          "reason": "Segunda leitura propria com javap -p -s -c -constants no artefato SHA-exato e JSONs do ZIP; runtime e QA pendentes."
+        }
+      }
+    },
+    "✅-ars-additions/systems/warp-and-nexus.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "21.3.0",
+      "artifact_sha1": "ce2440b606acb20b79a42bf7c6c24d163c93241f",
+      "artifact_sha256": "e634a3f0c39cd38007608cce1974a7c9bbad7d8202bfb6c75f17c2901f362c9b",
+      "artifact_size_bytes": 1458261,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico de tres ids (warp_index, stabilized_warp_index, warp_nexus) no JAR 21.3.0 SHA-exato; Nexus sem recipe no ZIP.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-SYSTEMS-AUTOMATION-BYTECODE-CONTRACTS.md",
+          "reason": "Contrato estatico de tres ids (warp_index, stabilized_warp_index, warp_nexus) no JAR 21.3.0 SHA-exato; Nexus sem recipe no ZIP."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/warp-and-nexus.md",
+          "reason": "WarpIndex falha fechado; StabilizedWarpIndex.canActivate retorna true; TeleportNexusPacket valida servidor, le 9 slots e cobra Source antes de TeleportUtil.teleport."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-SYSTEMS-AUTOMATION-BYTECODE-CONTRACTS.md",
+          "reason": "ItemStackHandler(9); alcance por BLOCK_INTERACTION_RANGE; SourceUtil.takeSourceMultiple(...,5,1000) no packet; pedestal enchanters_eye."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/warp-and-nexus.md",
+          "reason": "Lectern vinculado ou block state do Nexus; N/A para AOE e duracao."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/warp-and-nexus.md",
+          "reason": "1000 Source opcional no Nexus; sourceCost 0 nas receitas; sem XP; Nexus UNPROVEN."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/warp-and-nexus.md",
+          "reason": "Provedor e dono do teleporte e do custo; sem hook homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/EXACT-21.3.0-SYSTEMS-AUTOMATION-BYTECODE-CONTRACTS.md",
+          "reason": "Segunda leitura propria com javap -p -s -c -constants no artefato SHA-exato e JSONs do ZIP; runtime e QA pendentes."
+        }
+      }
+    },
     "✅-alexs-caves-continued/items/spelunkie.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
