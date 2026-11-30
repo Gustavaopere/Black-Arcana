@@ -1,50 +1,87 @@
-# Human Archer — entity contract (1.0.3)
+# Human Archer — Acolyte 1.0.3
 
-Identity: `acolyte:human_archer`; implementation `net.raptorzizi.acolyte.entity.mobs.wizards.human.HumanArcherEntity`. This is one registered entity type. [Shared human behavior](human-family.md) owns alliances, profile lifecycle, cast-animation callbacks, persistence and common client rendering. [Packaged human/archer profiles](../profiles/human-archer.md) own weighted loadouts and effective stat overrides.
+Status: `CATÁLOGO TÉCNICO ESTÁTICO CONCLUÍDO (SHA_EXACT_BINARY_BEHAVIOR) / HOOK MUTADOR NÃO VERIFICADO / QA FÍSICO NÃO TESTADO`
 
-## Evidence and status
+- Provider: **Acolyte** (`acolyte`)
+- Versão: `1.0.3` (Minecraft 1.21.1 / NeoForge / Java 21)
+- JAR exato: `acolyte-1.0.3.jar`, 621837 bytes, SHA-1 `ad0abc821f3f8a6573ac19a50970fc1bc46b4275`, SHA-256 `73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256`
+- Proveniência: mesmo SHA-1/SHA-256 do publisher; comparação com o JAR físico registrada em [dossiê §1](../EXACT-1.0.3-ENTITIES-BYTECODE-CONTRACTS.md) (evidência suplementar; gate canônico `installed_artifact_identity=NOT_VERIFIED`)
+- Classes/recursos: `HumanArcherEntity`, `ModEntityRegistry`, `UniversalRangedGoal`, `ProjectileUtil.getMobArrow`
+- Contrato: **STATIC_TECHNICAL_CATALOG_ONLY**
 
-Source: exact publisher `acolyte-1.0.3.jar`, CurseForge file `8098233`, 621,837 bytes; SHA-1 `ad0abc821f3f8a6573ac19a50970fc1bc46b4275`, SHA-256 `73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256`. Installed JAR equality is unproved. Method descriptors and PCs below identify the local `javap -p -c -s -constants` evidence described in [binary contracts](../BINARY-CONTRACTS-1.0.3.md); entry coverage is in the [artifact manifest](../ARTIFACT-CATALOG-MANIFEST-1.0.3.json). Publisher-only factual interoperability summary; no implementation or assets reproduced. Embedded MIT / publisher All Rights Reserved conflict remains recorded at the provider boundary.
+## 1. Identidade e proveniência
 
-`mutating_hook: NOT_VERIFIED`; `physical: NOT_TESTED`; certified perk boundaries: **0**. Documentation changes no runtime. Referenced spells remain Iron's-owned; **+0 Acolyte semantic spells**.
+ID de registro **`acolyte:human_archer`**, classe `net.raptorzizi.acolyte.entity.mobs.wizards.human.HumanArcherEntity`, um tipo de entidade. `getArchetypeName()Ljava/lang/String;`, PCs 0–2, devolve `human/archer`. O comportamento compartilhado de alianças, perfil, callbacks de cast e persistência vive em [human-family](human-family.md); os loadouts ponderados vivem em [profiles/human-archer](../profiles/human-archer.md). Não há `AbstractSpell` próprio nem novo ID semântico de magia: **+0 spells Acolyte**. Publisher: CurseForge `1534642 / 8098233`, Modrinth `S1u5j9dB / r0BSsxdc`; conflito ARR/MIT registrado sem inferir licença de redistribuição. Nenhum código, disassembly ou asset é reproduzido aqui.
 
-## Attributes and identity
+## 2. Ativação, causalidade e condições
 
-`HumanArcherEntity.getArchetypeName()Ljava/lang/String;`, PCs 0–2, returns `human/archer`. `prepareAttributes()Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder;`, PCs 0–37, starts with living attributes and explicitly sets ATTACK_DAMAGE=0, MAX_HEALTH=40, FOLLOW_RANGE=32, MOVEMENT_SPEED=0.25. These are registration baselines; profile stat application and equipment can change effective attributes. Zero base attack damage does not mean zero final weapon or spell damage.
+`registerArchetypeGoals()V`: perfil selecionado nulo retorna nos PCs 0–7. Com `barrageSpell` não nulo (8–62), `SpellBarrageGoal` do Iron's entra com prioridade 1, níveis 1/1, intervalo `[barrageAttackInterval,barrageAttackInterval+20]` e contagem de projéteis do perfil; descritor `(Lio/redspace/ironsspellbooks/api/entity/IMagicEntity;Lio/redspace/ironsspellbooks/api/spells/AbstractSpell;IIIII)V`. PCs 65–112 instalam o [SingleUseSpellGoal](../goals/single-use-spell.md) na prioridade 2 quando o perfil tem spell, construtor `(Lio/redspace/ironsspellbooks/api/entity/IMagicEntity;Lio/redspace/ironsspellbooks/api/spells/AbstractSpell;IIII)V`, níveis 1/1, delay `[singleUseSpellDelay,singleUseSpellDelay+20]`. PCs 115–140 instalam o [UniversalRangedGoal](../goals/universal-ranged.md) na prioridade 3 com velocidade 1, `attackInterval` do perfil e argumento de navegação 15; construtor `(Lnet/minecraft/world/entity/PathfinderMob;DIF)V`. O valor 15 limita movimento, não cada disparo.
 
-`ModEntityRegistry.lambda$static$5()Lnet/minecraft/world/entity/EntityType;`, PCs 0–36, registers MONSTER category, dimensions 0.6×1.8 and client tracking range 64. Tracking range is not spell range. `shouldDespawnInPeaceful()Z`, PCs 0–1, returns true. Spawn/distribution resources do not create extra biome entity IDs.
+`performRangedAttack(Lnet/minecraft/world/entity/LivingEntity;F)V` PCs 0–40 cria stack ARROW comum e delega a `ProjectileUtil.getMobArrow` com o float do callback e stack de arma nula; assume perfil selecionado não nulo e não consome flechas de inventário localmente. PCs 41–138 miram de x/z do atirador ao alvo, em `getY(0.3333)` relativo à flecha, com compensação vertical `min(distânciaHorizontal×0,2,alturaAlvo×0,6)`. PCs 139–171 adicionam a flecha ao mundo (resultado booleano ignorado) e tocam ARROW_SHOOT com volume 1 e pitch `1/(randomFloat×0,4+0,8)`. Sem raycast local, checagem de bloco/proteção ou callback de acerto bem-sucedido neste método; alvo vem da família/goal e colisão/dano final da vanilla.
 
-## Combat composition
+`tick()V` PCs 0–117 chama tick da família e decrementa no servidor o timer de apresentação; a zero limpa release e para uso de item. Timer positivo na entrada ignora o ramo dependente de alvo naquele tick; só com timer não positivo um alvo não nulo define charge=true, e alvo ausente limpa charge/release. `defineSynchedData(...)`, PCs 0–29, inicia ambos os booleanos em false; sem persistência NBT local para esses campos.
 
-All PCs in this section are `HumanArcherEntity.registerArchetypeGoals()V`. A null selected profile returns at PCs 0–7. If `barrageSpell` is non-null (8–62), priority-1 Iron's `SpellBarrageGoal` receives the spell, integer arguments 1/1, interval `[barrageAttackInterval,barrageAttackInterval+20]` and profile projectile count. Its constructor descriptor is `(Lio/redspace/ironsspellbooks/api/entity/IMagicEntity;Lio/redspace/ironsspellbooks/api/spells/AbstractSpell;IIIII)V`. The supplied 1/1 cast-level bounds and configured count belong to this composition; projectile effects are host-owned.
+## 3. Efeitos primários e secundários
 
-PCs 65–112 install [SingleUseSpellGoal](../goals/single-use-spell.md) at priority 2 when the profile has a spell. Constructor `(Lio/redspace/ironsspellbooks/api/entity/IMagicEntity;Lio/redspace/ironsspellbooks/api/spells/AbstractSpell;IIII)V` receives level bounds 1/1 and delay bounds `[singleUseSpellDelay,singleUseSpellDelay+20]`. This is a local goal, separate from the mage's host wizard single-use policy.
+A flecha recebe **dano base** `selectedProfile.getStatOverride("attack_damage",6)/2` (PCs 26–37): entrada de dano, não dano final após velocidade, armadura, encantamentos ou eventos. Velocidade `2.0f` e inaccuracy `3−profile.tier` sem clamp local (tiers 1/2/3 → 2/1/0). Os efeitos de spell do barrage e do single-use pertencem ao Iron's; esta classe apenas compõe goals e fornece operandos. Um pedido de cast não é efeito aceito. Não há cura, status, teleporte, summon, AOE ou modificação de bloco local.
 
-PCs 115–140 install [UniversalRangedGoal](../goals/universal-ranged.md) at priority 3 with speed 1, profile `attackInterval` and navigation range argument 15. Constructor is `(Lnet/minecraft/world/entity/PathfinderMob;DIF)V`. The 15-block value gates movement, not every shot; the goal card specifies charge, visibility and release behavior.
+Apresentação: `bowPredicate(Lsoftware/bernie/geckolib/animation/AnimationState;)Lsoftware/bernie/geckolib/animation/PlayState;`, PCs 0–83, prioriza release com ANIMATION_INSTANT_CAST do host, senão charge com BOW_CHARGE_ANIMATION, senão STOP. `registerControllers(...)`, PCs 0–14, acrescenta `bow_controller` aos controllers herdados; construtor `(Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/level/Level;)V`, PCs 11–29, usa transição 2. `canFireProjectileWeapon(Lnet/minecraft/world/item/ProjectileWeaponItem;)Z`, PCs 0–19, aceita BowItem e CrossbowItem embora o callback construa flecha comum. Sound getters locais: EVOKER_AMBIENT / EVOKER_HURT / EVOKER_DEATH (PCs 0–3 cada).
 
-## Arrow projection and animation
+## 4. Parâmetros e fórmulas exatas
 
-`performRangedAttack(Lnet/minecraft/world/entity/LivingEntity;F)V`, PCs 0–40, creates an ordinary ARROW stack and delegates arrow construction to `ProjectileUtil.getMobArrow`, passing the callback's float and null weapon-stack argument. It sets arrow **base damage** to `selectedProfile.getStatOverride("attack_damage",6)/2`; this is not final damage after speed, armor, enchantments or damage events. The method assumes a non-null selected profile and consumes no inventory arrows locally.
-
-PCs 41–138 aim from shooter x/z toward target x/z, at target `getY(0.3333)` relative to arrow y, adding vertical compensation `min(horizontalDistance×0.2,targetHeight×0.6)`. Arrow `shoot(DDDFF)V` receives speed 2 and inaccuracy `3−profile.tier`, with no local clamp (shipped tiers 1/2/3 supply 2/1/0). PCs 139–171 add the arrow to the world (the boolean result is ignored) and play ARROW_SHOOT, volume 1 and pitch `1/(randomFloat×0.4+0.8)`. No local raycast, block/protection check or successful-hit callback appears in this projection method; targeting policy comes from the family/goal and final collision/damage from vanilla.
-
-PCs 174–205 set synced release=true, charge=false and `attackAnimationTick=15`. `tick()V`, PCs 0–117, calls family tick, then server-side decrements that timer; at zero it clears release and stops item use. A timer positive at entry bypasses the target-dependent charge branch for that tick, even if a target disappears. Only when the timer is nonpositive at entry does a non-null target set charge=true; absent target then clears charge/release and stops item use. `defineSynchedData(Lnet/minecraft/network/syncher/SynchedEntityData$Builder;)V`, PCs 0–29, initializes both booleans false. These booleans and timer have no role-local NBT persistence method.
-
-`bowPredicate(Lsoftware/bernie/geckolib/animation/AnimationState;)Lsoftware/bernie/geckolib/animation/PlayState;`, PCs 0–83, prioritizes release using host ANIMATION_INSTANT_CAST, otherwise charge using BOW_CHARGE_ANIMATION, otherwise STOP. `registerControllers(Lsoftware/bernie/geckolib/animation/AnimatableManager$ControllerRegistrar;)V`, PCs 0–14, adds `bow_controller` then inherited controllers; constructor `(Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/level/Level;)V`, PCs 11–29, uses transition length 2. `canFireProjectileWeapon(Lnet/minecraft/world/item/ProjectileWeaponItem;)Z`, PCs 0–19, accepts BowItem and CrossbowItem, although the callback above still constructs an ordinary arrow.
-
-The local ambient/hurt/death getters use EVOKER_AMBIENT / EVOKER_HURT / EVOKER_DEATH (`getAmbientSound()Lnet/minecraft/sounds/SoundEvent;`, `getHurtSound(Lnet/minecraft/world/damagesource/DamageSource;)Lnet/minecraft/sounds/SoundEvent;`, `getDeathSound()Lnet/minecraft/sounds/SoundEvent;`, PCs 0–3 each).
-
-## Integration axes and validation
-
-| Axis | Boundary / limitation |
+| Parâmetro | Valor verificado e limite |
 |---|---|
-| Projection / delivery | Arrow construction/spawn callback above; actual entity addition is not verified at runtime. |
-| Effects | Spell effects remain Iron's-owned; arrow collision/effects use vanilla projectile behavior. |
-| Mana / costs | No local mana debit in this role. Temporary recruitment uses the [emerald contract](../systems/recruitment-contract.md). |
-| Cooldown / duration | Local role delay operands are explicit above; host spell cooldown and cast duration delegated. The 15-tick timer is bow presentation. |
-| Damage / healing | Arrow base-damage input is local; final damage/healing delegated. |
-| Targeting / teams | Family target goals/alliance filter plus goal-specific range/visibility; follow/tracking ranges are distinct. |
-| Rituals | N/A: no ritual registration, ritual object or ritual callback. |
-| Progression / perks | No verified Black Arcana/RPG Skill Tree mutator or successful-effect observer. |
+| Atributos registrados | `prepareAttributes()...Builder;`, PCs 0–37: ATTACK_DAMAGE=0, MAX_HEALTH=40, FOLLOW_RANGE=32, MOVEMENT_SPEED=0.25. Baseline. |
+| Entidade | `ModEntityRegistry.lambda$static$5()Lnet/minecraft/world/entity/EntityType;`, PCs 0–36: MONSTER, 0,6×1,8, tracking range 64. `shouldDespawnInPeaceful()Z` retorna true. |
+| Barrage | prioridade 1; níveis 1/1; `[barrageAttackInterval,barrageAttackInterval+20]`; contagem do perfil. |
+| Single-use | prioridade 2; níveis 1/1; `[singleUseSpellDelay,singleUseSpellDelay+20]`. |
+| Ranged | prioridade 3; velocidade 1; `attackInterval`; argumento 15 limita navegação, não disparo. |
+| Mira | PCs 41–138: `getY(0.3333)`; compensação `min(horizontal×0,2,altura×0,6)`. |
+| `shoot(DDDFF)V` | velocidade `2.0f`; inaccuracy `3−profile.tier` (tiers 1/2/3 → 2/1/0), sem clamp local. A fórmula `14−4×Difficulty.getId()` pertence ao Demon Archer, não a este role. |
+| Apresentação | timer 15 ticks; ARROW_SHOOT volume 1, pitch `1/(random×0,4+0,8)`; `bow_controller` transição 2. |
 
-Physical QA must cover profile reload, host cast ordering, projectile/melee damage events, friendly fire, multiplayer ownership, protection and animation compatibility. Static call-site evidence does not certify those runtime interactions.
+Todos os valores são construídos no bytecode; não são frequência observada, garantia de acerto ou dano final.
+
+## 5. Grafo técnico e consumidores
+
+Cadeia: perfil de `human/archer` → `registerArchetypeGoals` → `SpellBarrageGoal` / `SingleUseSpellGoal` / `UniversalRangedGoal` → `performRangedAttack` → `ProjectileUtil.getMobArrow` → `Arrow.shoot(DDDFF)V` → `level.addFreshEntity` → colisão/dano vanilla. `defineSynchedData` sincroniza release/charge. Consumidores finais de spell são Iron's; o consumidor de dano é vanilla. Sem consumidor Black Arcana na `main`.
+
+## 6. Autoria, estado e persistência
+
+Acolyte detém composição de goals, operandos de projétil e timings de apresentação; Iron's detém spells e animação base; vanilla detém flecha, colisão e dano. Booleanos `release`/`charge` e timer são estado de entidade sem writer de NBT local neste role. A base em [human-family](human-family.md) grava `SkinVariant`, `BiomeFolder`, `OrderedToStay`, state de raiva e `ArchetypeProfile`, reconstruindo selectors no load; o contrato de recrutamento em [recruitment-contract](../systems/recruitment-contract.md) é separado. Não há caster jogador neste role.
+
+## 7. Interoperabilidade e design de perks
+
+| Eixo | Limite observável |
+|---|---|
+| Efeitos | Spell effects Iron's-owned; colisão de flecha e dano final vanilla. |
+| Mana / custos | Nenhum débito de mana local; recrutamento temporário usa o [contrato de esmeralda](../systems/recruitment-contract.md). |
+| Cooldown / duração | Intervalos de role explícitos; 15 ticks são apresentação; cooldown/cast duration do host delegados. |
+| Dano / cura | Entrada de dano base da flecha é local; liquidação delegada. |
+| Alvo / equipes | Family target goals/filtro de aliança; follow range 32 e tracking 64 são grandezas distintas. |
+| Ritual | N/A: nenhum registro, objeto ou callback de ritual. |
+| Perks | Nenhum mutador Black Arcana/RPG Skill Tree verificado; pontos observáveis não são hooks homologados. |
+
+`mutating_hook=NOT_VERIFIED`, `runtime_dispatch=NOT_VERIFIED`, `mutation=NO_MUTATION`, `provider_universe_closed=false`.
+
+## 8. Validação e pendências
+
+Recursos citados nesta ficha e presentes no JAR SHA-exato: as texturas `assets/acolyte/textures/entity/generic_skin/{desert,jungle,plains,savanna,snowy,swamp,taiga}/human{0,1,2}.png`, com hashes no [dossiê §6](../EXACT-1.0.3-ENTITIES-BYTECODE-CONTRACTS.md). A auditoria reexecutou `javap -p -s -c -constants`, 59 checagens SHA-exatas em 10 fichas, 51 recursos e 4 tabelas de loot, todos presentes, 0 falhas.
+
+`NOT_TESTED`: hash instalado, boot dedicado, reload de perfil, ordem de cast do host, dano/colisão da flecha, friendly fire, multiplayer, proteção, animações e QA físico. A segunda leitura crítica confirmou `3−ArchetypeProfile.tier` nesta classe e a divergência do Demon Archer (`14−4×Difficulty.getId()`), sem outras divergências.
+
+## Certificação técnica estática — PERK-READY
+
+**Conclusão: ✅ CONTRATO TÉCNICO ESTÁTICO CONCLUÍDO; ⛔ HOOK MUTADOR NÃO VERIFICADO; ⚠️ QA FÍSICO NÃO TESTADO.** O ✅ cobre somente os sete eixos abaixo.
+
+| Eixo exigido | Contrato verificado | Evidência / limite |
+|---|---|---|
+| Identidade | ID, classe e arquétipo no JAR SHA-exato; um tipo registrado. | [dossiê](../EXACT-1.0.3-ENTITIES-BYTECODE-CONTRACTS.md) §2–3 |
+| Comportamento | Goals, guards, timer e projeção lidos em bytecode; host resolve o efeito. | Esta ficha, seções 2–3 |
+| Parâmetros e escala | Atributos, prioridades, mira, velocidade, inaccuracy `3−tier` em §4. | Esta ficha, §4; [dossiê](../EXACT-1.0.3-ENTITIES-BYTECODE-CONTRACTS.md) §3 |
+| Alvo, área, duração | Sem AOE própria; alvo do goal e 15 ticks de apresentação; tracking 64 ≠ alcance. | Esta ficha, seções 2–4 |
+| Custos e aprendizagem | Recrutamento temporário via esmeralda; nenhum custo de mana/Mastery. | Esta ficha, §7 |
+| Integração e autoridade | Acolyte (AI/projeção) → Iron's (spells) → vanilla (flecha/dano). | Esta ficha, seções 5–7 |
+| Grau de validação | Bytecode e assets SHA-exatos; runtime e QA físico pendentes. | [dossiê](../EXACT-1.0.3-ENTITIES-BYTECODE-CONTRACTS.md) §5–6 |
+
+`evidence_grade=SHA_EXACT_BINARY_BEHAVIOR`; `claim_scope=STATIC_TECHNICAL_CATALOG_ONLY`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `perk_certification=NOT_CERTIFIED`; `runtime_dispatch=NOT_VERIFIED`; `mutation=NO_MUTATION`; `provider_universe_closed=false`.
