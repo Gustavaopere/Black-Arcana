@@ -30710,6 +30710,512 @@
      "reason": "Bytecode SHA-exato e verificador RED/GREEN; QA físico NOT_TESTED."
     }
    }
+  },
+  "✅-acolyte/items/spawn-eggs.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.0.3",
+   "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+   "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+   "artifact_size_bytes": 621837,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato estático SHA-exato de acolyte:items:spawn-eggs no JAR 1.0.3 (DeferredSpawnEggItem / ModItemsRegistry$1/$2); 10 IDs, cores e stacksTo(64); useOn com BlockPos.relative, spawnRandom, getPlayer().isCreative e shrink(1); sem hook mutador, QA físico, universo integral nem implementação na main.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-REMAINING-BYTECODE-CONTRACTS.md",
+     "reason": "ID, classe, supplier de registro, cores/roster e consumidores no dump SHA-exato."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/spawn-eggs.md",
+     "reason": "Construtor/renderer ou useOn/spawnRandom lidos em bytecode."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-REMAINING-BYTECODE-CONTRACTS.md",
+     "reason": "Slots, hidden(1), COMMON, material cosmetic, cores, stacksTo(64), nextInt(3) e STRUCTURE com PCs pinados."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/spawn-eggs.md",
+     "reason": "Equipamento passivo ou bloco adjacente à face clicada; sem raio, filtro ou AOE nesta classe."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/spawn-eggs.md",
+     "reason": "N/A nas armaduras; shrink(1) nos 2 itens custom fora do criativo; sem mana/XP local."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/spawn-eggs.md",
+     "reason": "Acolyte → Iron's/NeoForge/vanilla → host; sem adapter ou hook homologado."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-REMAINING-BYTECODE-CONTRACTS.md",
+     "reason": "Bytecode SHA-exato e verificador RED/GREEN; QA físico NOT_TESTED."
+    }
+   }
+  },
+  "✅-acolyte/items/warrior-tier1-helmet.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.0.3",
+   "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+   "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+   "artifact_size_bytes": 621837,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato estático SHA-exato de acolyte:items:warrior-tier1-helmet no JAR 1.0.3 (WarriorArmorItem); slot e família visual; array de atributos vazio; WARRIOR_TIER roster; sem hook mutador, QA físico, universo integral nem implementação na main.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-REMAINING-BYTECODE-CONTRACTS.md",
+     "reason": "ID, classe, supplier de registro, cores/roster e consumidores no dump SHA-exato."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/warrior-tier1-helmet.md",
+     "reason": "Construtor/renderer ou useOn/spawnRandom lidos em bytecode."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-REMAINING-BYTECODE-CONTRACTS.md",
+     "reason": "Slots, hidden(1), COMMON, material cosmetic, cores, stacksTo(64), nextInt(3) e STRUCTURE com PCs pinados."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/warrior-tier1-helmet.md",
+     "reason": "Equipamento passivo ou bloco adjacente à face clicada; sem raio, filtro ou AOE nesta classe."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/warrior-tier1-helmet.md",
+     "reason": "N/A nas armaduras; shrink(1) nos 2 itens custom fora do criativo; sem mana/XP local."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/warrior-tier1-helmet.md",
+     "reason": "Acolyte → Iron's/NeoForge/vanilla → host; sem adapter ou hook homologado."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-REMAINING-BYTECODE-CONTRACTS.md",
+     "reason": "Bytecode SHA-exato e verificador RED/GREEN; QA físico NOT_TESTED."
+    }
+   }
+  },
+  "✅-acolyte/items/warrior-tier2-chestplate.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.0.3",
+   "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+   "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+   "artifact_size_bytes": 621837,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato estático SHA-exato de acolyte:items:warrior-tier2-chestplate no JAR 1.0.3 (WarriorArmorItem); slot e família visual; array de atributos vazio; WARRIOR_TIER roster; sem hook mutador, QA físico, universo integral nem implementação na main.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-REMAINING-BYTECODE-CONTRACTS.md",
+     "reason": "ID, classe, supplier de registro, cores/roster e consumidores no dump SHA-exato."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/warrior-tier2-chestplate.md",
+     "reason": "Construtor/renderer ou useOn/spawnRandom lidos em bytecode."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-REMAINING-BYTECODE-CONTRACTS.md",
+     "reason": "Slots, hidden(1), COMMON, material cosmetic, cores, stacksTo(64), nextInt(3) e STRUCTURE com PCs pinados."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/warrior-tier2-chestplate.md",
+     "reason": "Equipamento passivo ou bloco adjacente à face clicada; sem raio, filtro ou AOE nesta classe."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/warrior-tier2-chestplate.md",
+     "reason": "N/A nas armaduras; shrink(1) nos 2 itens custom fora do criativo; sem mana/XP local."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/warrior-tier2-chestplate.md",
+     "reason": "Acolyte → Iron's/NeoForge/vanilla → host; sem adapter ou hook homologado."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-REMAINING-BYTECODE-CONTRACTS.md",
+     "reason": "Bytecode SHA-exato e verificador RED/GREEN; QA físico NOT_TESTED."
+    }
+   }
+  },
+  "✅-acolyte/items/warrior-tier2-helmet.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.0.3",
+   "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+   "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+   "artifact_size_bytes": 621837,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato estático SHA-exato de acolyte:items:warrior-tier2-helmet no JAR 1.0.3 (WarriorArmorItem); slot e família visual; array de atributos vazio; WARRIOR_TIER roster; sem hook mutador, QA físico, universo integral nem implementação na main.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-REMAINING-BYTECODE-CONTRACTS.md",
+     "reason": "ID, classe, supplier de registro, cores/roster e consumidores no dump SHA-exato."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/warrior-tier2-helmet.md",
+     "reason": "Construtor/renderer ou useOn/spawnRandom lidos em bytecode."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-REMAINING-BYTECODE-CONTRACTS.md",
+     "reason": "Slots, hidden(1), COMMON, material cosmetic, cores, stacksTo(64), nextInt(3) e STRUCTURE com PCs pinados."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/warrior-tier2-helmet.md",
+     "reason": "Equipamento passivo ou bloco adjacente à face clicada; sem raio, filtro ou AOE nesta classe."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/warrior-tier2-helmet.md",
+     "reason": "N/A nas armaduras; shrink(1) nos 2 itens custom fora do criativo; sem mana/XP local."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/warrior-tier2-helmet.md",
+     "reason": "Acolyte → Iron's/NeoForge/vanilla → host; sem adapter ou hook homologado."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-REMAINING-BYTECODE-CONTRACTS.md",
+     "reason": "Bytecode SHA-exato e verificador RED/GREEN; QA físico NOT_TESTED."
+    }
+   }
+  },
+  "✅-acolyte/items/warrior-tier3-chestplate.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.0.3",
+   "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+   "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+   "artifact_size_bytes": 621837,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato estático SHA-exato de acolyte:items:warrior-tier3-chestplate no JAR 1.0.3 (WarriorArmorItem); slot e família visual; array de atributos vazio; WARRIOR_TIER roster; sem hook mutador, QA físico, universo integral nem implementação na main.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-REMAINING-BYTECODE-CONTRACTS.md",
+     "reason": "ID, classe, supplier de registro, cores/roster e consumidores no dump SHA-exato."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/warrior-tier3-chestplate.md",
+     "reason": "Construtor/renderer ou useOn/spawnRandom lidos em bytecode."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-REMAINING-BYTECODE-CONTRACTS.md",
+     "reason": "Slots, hidden(1), COMMON, material cosmetic, cores, stacksTo(64), nextInt(3) e STRUCTURE com PCs pinados."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/warrior-tier3-chestplate.md",
+     "reason": "Equipamento passivo ou bloco adjacente à face clicada; sem raio, filtro ou AOE nesta classe."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/warrior-tier3-chestplate.md",
+     "reason": "N/A nas armaduras; shrink(1) nos 2 itens custom fora do criativo; sem mana/XP local."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/warrior-tier3-chestplate.md",
+     "reason": "Acolyte → Iron's/NeoForge/vanilla → host; sem adapter ou hook homologado."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-REMAINING-BYTECODE-CONTRACTS.md",
+     "reason": "Bytecode SHA-exato e verificador RED/GREEN; QA físico NOT_TESTED."
+    }
+   }
+  },
+  "✅-acolyte/items/warrior-tier3-helmet.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.0.3",
+   "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+   "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+   "artifact_size_bytes": 621837,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato estático SHA-exato de acolyte:items:warrior-tier3-helmet no JAR 1.0.3 (WarriorArmorItem); slot e família visual; array de atributos vazio; WARRIOR_TIER roster; sem hook mutador, QA físico, universo integral nem implementação na main.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-REMAINING-BYTECODE-CONTRACTS.md",
+     "reason": "ID, classe, supplier de registro, cores/roster e consumidores no dump SHA-exato."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/warrior-tier3-helmet.md",
+     "reason": "Construtor/renderer ou useOn/spawnRandom lidos em bytecode."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-REMAINING-BYTECODE-CONTRACTS.md",
+     "reason": "Slots, hidden(1), COMMON, material cosmetic, cores, stacksTo(64), nextInt(3) e STRUCTURE com PCs pinados."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/warrior-tier3-helmet.md",
+     "reason": "Equipamento passivo ou bloco adjacente à face clicada; sem raio, filtro ou AOE nesta classe."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/warrior-tier3-helmet.md",
+     "reason": "N/A nas armaduras; shrink(1) nos 2 itens custom fora do criativo; sem mana/XP local."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/warrior-tier3-helmet.md",
+     "reason": "Acolyte → Iron's/NeoForge/vanilla → host; sem adapter ou hook homologado."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-REMAINING-BYTECODE-CONTRACTS.md",
+     "reason": "Bytecode SHA-exato e verificador RED/GREEN; QA físico NOT_TESTED."
+    }
+   }
+  },
+  "✅-acolyte/items/wizard-tier1-helmet.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.0.3",
+   "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+   "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+   "artifact_size_bytes": 621837,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato estático SHA-exato de acolyte:items:wizard-tier1-helmet no JAR 1.0.3 (WizardArmorItem); slot e família visual; array de atributos vazio; WIZARD_TIER roster; sem hook mutador, QA físico, universo integral nem implementação na main.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-REMAINING-BYTECODE-CONTRACTS.md",
+     "reason": "ID, classe, supplier de registro, cores/roster e consumidores no dump SHA-exato."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/wizard-tier1-helmet.md",
+     "reason": "Construtor/renderer ou useOn/spawnRandom lidos em bytecode."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-REMAINING-BYTECODE-CONTRACTS.md",
+     "reason": "Slots, hidden(1), COMMON, material cosmetic, cores, stacksTo(64), nextInt(3) e STRUCTURE com PCs pinados."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/wizard-tier1-helmet.md",
+     "reason": "Equipamento passivo ou bloco adjacente à face clicada; sem raio, filtro ou AOE nesta classe."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/wizard-tier1-helmet.md",
+     "reason": "N/A nas armaduras; shrink(1) nos 2 itens custom fora do criativo; sem mana/XP local."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/wizard-tier1-helmet.md",
+     "reason": "Acolyte → Iron's/NeoForge/vanilla → host; sem adapter ou hook homologado."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-REMAINING-BYTECODE-CONTRACTS.md",
+     "reason": "Bytecode SHA-exato e verificador RED/GREEN; QA físico NOT_TESTED."
+    }
+   }
+  },
+  "✅-acolyte/items/wizard-tier2-chestplate.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.0.3",
+   "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+   "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+   "artifact_size_bytes": 621837,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato estático SHA-exato de acolyte:items:wizard-tier2-chestplate no JAR 1.0.3 (WizardArmorItem); slot e família visual; array de atributos vazio; WIZARD_TIER roster; sem hook mutador, QA físico, universo integral nem implementação na main.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-REMAINING-BYTECODE-CONTRACTS.md",
+     "reason": "ID, classe, supplier de registro, cores/roster e consumidores no dump SHA-exato."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/wizard-tier2-chestplate.md",
+     "reason": "Construtor/renderer ou useOn/spawnRandom lidos em bytecode."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-REMAINING-BYTECODE-CONTRACTS.md",
+     "reason": "Slots, hidden(1), COMMON, material cosmetic, cores, stacksTo(64), nextInt(3) e STRUCTURE com PCs pinados."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/wizard-tier2-chestplate.md",
+     "reason": "Equipamento passivo ou bloco adjacente à face clicada; sem raio, filtro ou AOE nesta classe."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/wizard-tier2-chestplate.md",
+     "reason": "N/A nas armaduras; shrink(1) nos 2 itens custom fora do criativo; sem mana/XP local."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/wizard-tier2-chestplate.md",
+     "reason": "Acolyte → Iron's/NeoForge/vanilla → host; sem adapter ou hook homologado."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-REMAINING-BYTECODE-CONTRACTS.md",
+     "reason": "Bytecode SHA-exato e verificador RED/GREEN; QA físico NOT_TESTED."
+    }
+   }
+  },
+  "✅-acolyte/items/wizard-tier2-helmet.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.0.3",
+   "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+   "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+   "artifact_size_bytes": 621837,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato estático SHA-exato de acolyte:items:wizard-tier2-helmet no JAR 1.0.3 (WizardArmorItem); slot e família visual; array de atributos vazio; WIZARD_TIER roster; sem hook mutador, QA físico, universo integral nem implementação na main.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-REMAINING-BYTECODE-CONTRACTS.md",
+     "reason": "ID, classe, supplier de registro, cores/roster e consumidores no dump SHA-exato."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/wizard-tier2-helmet.md",
+     "reason": "Construtor/renderer ou useOn/spawnRandom lidos em bytecode."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-REMAINING-BYTECODE-CONTRACTS.md",
+     "reason": "Slots, hidden(1), COMMON, material cosmetic, cores, stacksTo(64), nextInt(3) e STRUCTURE com PCs pinados."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/wizard-tier2-helmet.md",
+     "reason": "Equipamento passivo ou bloco adjacente à face clicada; sem raio, filtro ou AOE nesta classe."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/wizard-tier2-helmet.md",
+     "reason": "N/A nas armaduras; shrink(1) nos 2 itens custom fora do criativo; sem mana/XP local."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/wizard-tier2-helmet.md",
+     "reason": "Acolyte → Iron's/NeoForge/vanilla → host; sem adapter ou hook homologado."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-REMAINING-BYTECODE-CONTRACTS.md",
+     "reason": "Bytecode SHA-exato e verificador RED/GREEN; QA físico NOT_TESTED."
+    }
+   }
+  },
+  "✅-acolyte/items/wizard-tier3-chestplate.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.0.3",
+   "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+   "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+   "artifact_size_bytes": 621837,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato estático SHA-exato de acolyte:items:wizard-tier3-chestplate no JAR 1.0.3 (WizardArmorItem); slot e família visual; array de atributos vazio; WIZARD_TIER roster; sem hook mutador, QA físico, universo integral nem implementação na main.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-REMAINING-BYTECODE-CONTRACTS.md",
+     "reason": "ID, classe, supplier de registro, cores/roster e consumidores no dump SHA-exato."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/wizard-tier3-chestplate.md",
+     "reason": "Construtor/renderer ou useOn/spawnRandom lidos em bytecode."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-REMAINING-BYTECODE-CONTRACTS.md",
+     "reason": "Slots, hidden(1), COMMON, material cosmetic, cores, stacksTo(64), nextInt(3) e STRUCTURE com PCs pinados."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/wizard-tier3-chestplate.md",
+     "reason": "Equipamento passivo ou bloco adjacente à face clicada; sem raio, filtro ou AOE nesta classe."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/wizard-tier3-chestplate.md",
+     "reason": "N/A nas armaduras; shrink(1) nos 2 itens custom fora do criativo; sem mana/XP local."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/wizard-tier3-chestplate.md",
+     "reason": "Acolyte → Iron's/NeoForge/vanilla → host; sem adapter ou hook homologado."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-REMAINING-BYTECODE-CONTRACTS.md",
+     "reason": "Bytecode SHA-exato e verificador RED/GREEN; QA físico NOT_TESTED."
+    }
+   }
+  },
+  "✅-acolyte/items/wizard-tier3-helmet.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.0.3",
+   "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+   "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+   "artifact_size_bytes": 621837,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato estático SHA-exato de acolyte:items:wizard-tier3-helmet no JAR 1.0.3 (WizardArmorItem); slot e família visual; array de atributos vazio; WIZARD_TIER roster; sem hook mutador, QA físico, universo integral nem implementação na main.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-REMAINING-BYTECODE-CONTRACTS.md",
+     "reason": "ID, classe, supplier de registro, cores/roster e consumidores no dump SHA-exato."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/wizard-tier3-helmet.md",
+     "reason": "Construtor/renderer ou useOn/spawnRandom lidos em bytecode."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-REMAINING-BYTECODE-CONTRACTS.md",
+     "reason": "Slots, hidden(1), COMMON, material cosmetic, cores, stacksTo(64), nextInt(3) e STRUCTURE com PCs pinados."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/wizard-tier3-helmet.md",
+     "reason": "Equipamento passivo ou bloco adjacente à face clicada; sem raio, filtro ou AOE nesta classe."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/wizard-tier3-helmet.md",
+     "reason": "N/A nas armaduras; shrink(1) nos 2 itens custom fora do criativo; sem mana/XP local."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/wizard-tier3-helmet.md",
+     "reason": "Acolyte → Iron's/NeoForge/vanilla → host; sem adapter ou hook homologado."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-REMAINING-BYTECODE-CONTRACTS.md",
+     "reason": "Bytecode SHA-exato e verificador RED/GREEN; QA físico NOT_TESTED."
+    }
+   }
   }
  },
  "providers": {},

@@ -50,7 +50,7 @@ Descobertas como validações locais ausentes no payload, armor/follow range dis
 
 ## Gates pendentes
 
-- **Certificação técnica individual para perks: 53/74 (recortes `config/` + `economy/`, `encounters/`, `entities/`, `goals/` e `items/` — 11 primeiras fichas).** As 53 entradas de `PERK-READY-CERTIFICATIONS.json` usam `evidence_grade=SHA_EXACT_BINARY_BEHAVIOR` e `claim_scope=STATIC_TECHNICAL_CATALOG_ONLY`; as 21 restantes e o universo integral permanecem pendentes (`provider_universe_closed=false`). Nenhuma Stage é promovida.
+- **Certificação técnica individual para perks: 64/74 (recortes `config/` + `economy/`, `encounters/`, `entities/`, `goals/` e `items/` — 22 fichas).** As 64 entradas de `PERK-READY-CERTIFICATIONS.json` usam `evidence_grade=SHA_EXACT_BINARY_BEHAVIOR` e `claim_scope=STATIC_TECHNICAL_CATALOG_ONLY`; as 10 restantes e o universo integral permanecem pendentes (`provider_universe_closed=false`). Nenhuma Stage é promovida.
 - **Identidade instalada e host:** gate publisher permanece `installed_artifact_identity=NOT_VERIFIED`; a comparação de hash é evidência suplementar, não promoção de escopo. Permanece pendente o teste de NeoForge/Iron's/Curios e dos demais consumidores do pack. Referências de API não provam compatibilidade.
 - **Hooks e autoridade:** nenhum mutador de range/alvo/tipo de dano/tempo/hitbox/custo foi homologado; assinatura, campo ou descriptor existente não é um hook seguro.
 - **QA física:** boot cliente/dedicado, dano/casting, ownership, distância/LOS, morte/clone, persistência, reload, economia/loot, proteções e multiplayer continuam pendentes.
