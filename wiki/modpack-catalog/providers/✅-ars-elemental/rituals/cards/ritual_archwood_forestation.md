@@ -1,55 +1,62 @@
-# Ars Elemental 0.7.10.1 — `ars_elemental:ritual_archwood_forestation`
+# Ars Elemental 0.7.11.3 — `ars_elemental:ritual_archwood_forestation`
 
-**✅ Prova binária exata (2026-10-13):** `ars_elemental:ritual_archwood_forestation` está inscrito por `ArsNouveauRegistry.registerRituals → RitualRegistry.registerRitual` no JAR físico/publicador 0.7.10.1 (SHA-1 `a1e4021177aae0e16c1f7c6487a82f0b68bbade3`), [Java 21 #38403443682](https://github.com/Gustavaopere/Black-Arcana/actions/runs/38403443682). `COUNTED_EXACT` para ID estático, **+0** novas raízes; `COUNTED_SOURCE_PINNED` abaixo descreve o checkpoint histórico de defaults. Custos Source e comportamento de runtime/Survival ⚠️. [Dossiê](../../EXACT-BINARY-GLYPHS-RITUALS-0.7.10.1.md).
+Status: `✅ CONTRATO TÉCNICO ESTÁTICO CONCLUÍDO (SHA_EXACT_BINARY_BEHAVIOR) / ⛔ HOOK MUTADOR NÃO VERIFICADO / ⚠️ QA FÍSICO NÃO TESTADO`
 
+- Provider: **Ars Elemental** (`ars_elemental`)
+- Versão: `0.7.11.3` (Minecraft 1.21.1 / NeoForge / Java 21)
+- JAR exato: `ars_elemental-1.21.1-0.7.11.3.jar`, 2.383.221 bytes, SHA-1 `7757f06e39eb976172e813ff4899411636b4943b`, SHA-256 `f2cae385ccf7f84b321537dad00c41d8c4a461b66ec240fa9c1b72c18f1adc7d`
+- Proveniência: modlist física `minecraftinstance.json` → `addonID=561470`, `installedFile.id=9716535`; [inventário RITUALS.md](../../RITUALS.md); [dossiê SHA-exato](../../EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md) §1–2
+- Classe: `alexthw.ars_elemental.common.rituals.forest.ArchwoodForestationRitual extends FeaturePlacementRitual` (host Ars Nouveau 5.13.5, SHA-256 `f2cf7ea99cf4cb3db1aa4e02c9ef3cdcaff6ee65eb992f7b560e99741c0b904`)
+- Contrato: **STATIC_TECHNICAL_CATALOG_ONLY**
 
-Estado: **✅ `COUNTED_SOURCE_PINNED` — ritual individualizado** · **⚠️ config/QA Survival pendentes**.
+## 1. Identidade e proveniência
 
-## Identidade do source
+Ritual de plantio/floresta. `ID = "ritual_archwood_forestation"` é campo `public static final` (dump, linha 3); `getRegistryName()` usa `ldc` direto (PCs 0–5) e `ArsElemental.prefix(...)`, produzindo `ars_elemental:ritual_archwood_forestation`. `ArsNouveauRegistry.registerRituals()` PCs 70–77 registra a classe incondicionalmente. `getLangName()` = `Forestation - Archwood`. A descrição em `getLangDescription()` ("7x7 circular", "source gem aumenta raio", "sapling temático") é interpretação editorial; os parâmetros executados estão na seção 4.
 
-- **Registry ID:** `ars_elemental:ritual_archwood_forestation`, registrado em Ars `RitualRegistry` pelo `ArsNouveauRegistry.registerRituals()`.
-- **Posição editorial:** 8/8, sem relevância para registro/execução.
-- Provider: `ars_elemental`; JAR físico `ars_elemental-1.21.1-0.7.10.1.jar`, SHA-1 `a1e4021177aae0e16c1f7c6487a82f0b68bbade3`.
-- Source pin `Alexthw46/Ars-Elemental@fe9d37e947c5fffd4f89a6ae4dd87ae52489b30d` e Ars Nouveau API base `baileyholl/Ars-Nouveau@112920ff774831f204031da75b4c4e73d3765157`. **A equivalência byte-a-byte entre o source pin e o JAR físico não está provada.**
-- Classificação: `COUNTED_SOURCE_PINNED`, **já incluído na contribuição de 47 objetos** (39 partes de spell e oito rituais); **+0 novas identidades** com esta ficha.
-- Config efetiva, receitas implantadas, custos modificados e resultados de gameplay em Survival: **⚠️ NÃO VERIFICADOS**. `MethodCarianPhalanx` está excluído (dev-only); `Nullify Defense` tem receita de aprendizado desativada por source default `frame_skip_recipe=false`.
+## 2. Ativação, causalidade e condições
 
+O construtor chama `FeaturePlacementRitual.<init>()` (PCs 0–14). No host, `onStart(Player)` soma `ItemStack.getCount()` de cada Source gem consumida a `checkRadius` (PCs 5–60) e chama `setup()`, que dispara `addFeatures(...)` e `getTargetPositions()`. A seleção de sapling ocorre via `canConsumeItem(ItemStack)`: se `ArchwoodVariantsRegistry.get(stack.getItem())` encontra um variant, o campo `selectedSapling` é gravado e o item é aceito; caso contrário o campo é zerado e a decisão é delegada ao host (SOURCE_GEM_TAG). Assim, um item não-sapling consumido depois de um sapling **apaga** a seleção.
 
-## Contrato e defaults auditados
+## 3. Efeitos primários e secundários
 
-Extends exact Ars Nouveau 5.13.1 `FeaturePlacementRitual`.
+`addFeatures(List)` (PCs 0–281) sempre registra `BonemealFeature(6.0d, 0.4d)` (PCs 0–26) e `PlaceableLightFeature(4.0d, 0.1d)` (PCs 261–280). Com sapling selecionado, são adicionados `treeFeature`, `plantFeature` e `podFeature` daquele variant (PCs 28–89). Sem sapling, todos os saplings de `ArchwoodVariantsRegistry.getAll()` têm seus `defaultBlockState()` coletados (PCs 92–153) e, se a lista não é vazia, entra `RandomTreeFeature(list, 8.0d, 0.8d)` (PCs 156–185); em seguida `plantFeature` e `podFeature` de todos os variants (PCs 186–258). O resultado é tentativa de placement de blocos pelo host, não efeito aplicado por esta ficha.
 
-Provider-specific behavior:
+## 4. Parâmetros e fórmulas exatas
 
-- always adds a Bonemeal feature;
-- a consumed specific Archwood sapling selects Blazing, Cascading, Vexing, Flourishing or Flashing feature families;
-- selected families place their corresponding tree, thematic resource/plant and Archfruit Pod;
-- without a specific variant it draws from all five Archwood tree families and all five pod families;
-- adds provider `PlaceableLightFeature` after the variant features.
+- `checkRadius = 7` no host (PCs 15–18); cada Source gem acrescenta `getCount()` ao raio (PCs 34–54).
+- `BonemealFeature(6.0, 0.4)`, `PlaceableLightFeature(4.0, 0.1)`, `RandomTreeFeature(List<BlockState>, 8.0, 0.8)` — constantes declaradas nos PCs citados.
+- **`getSourceCost()` não é sobrescrito** nesta classe nem em `FeaturePlacementRitual`; `AbstractRitual.getSourceCost()` retorna `0` (PCs 0–1). Custo Source direto do ritual = 0; o custo de execução das features pertence ao host.
+- `selectedSapling` é um campo `Item` (sem `transient` no bytecode); não há override de `write`/`read`, então **não persiste** em reload. `FeaturePlacementRitual.read/write` persistem `checkRadius` e índices de feature, não o sapling.
+- Cinco variants possíveis (mesma tabela do ritual de bioma): Blazing, Cascading, Vexing, Flourishing, Flashing. `ArchwoodVariantsRegistry.register` rejeita sapling duplicado com `IllegalArgumentException`.
 
-Inherited exact behavior:
+## 5. Grafo técnico e consumidores
 
-- base `checkRadius`: 7;
-- each consumed Ars Source Gem increases `checkRadius` by its stack count;
-- target positions are generated within the radius, shuffled, and processed feature-by-feature;
-- the tick loop returns after one successful feature placement, or advances until the ritual finishes;
-- `featureIndex`, `positionIndex` and `checkRadius` are persisted;
-- the base class does not override `getSourceCost()`; exact `AbstractRitual.getSourceCost()` therefore supplies **0**.
+Produtor: `registerRituals` → `ArchwoodForestationRitual` → `canConsumeItem` (grava `selectedSapling`) → host `onStart`/`setup` → `addFeatures` → `BonemealFeature`, `RandomTreeFeature` ou features do variant, `PlaceableLightFeature` → `getTargetPositions`. Consumidores auxiliares: `PlaceableLightFeature(double,double)` usa `BlockRegistry.LIGHT_BLOCK.get()` com `Objects.requireNonNull`; `ArchpodFeature` implementa `IPlaceableFeature` com `distance`, `chance` e `cocoaStates`. Ambos são componentes, não raízes independentes. Nenhum consumidor Black Arcana na `main`.
 
-The Source Gems here are radius augment inputs. The inherited source path does not establish an ongoing positive Source pull for this ritual at this pin.
+## 6. Autoria, estado e persistência
 
-## Causalidade, segurança e QA
+Autor Alexthw; placement e sincronização pertencem ao host Ars Nouveau. Estado em memória: `selectedSapling`, `checkRadius`, listas de features e posições-alvo. Persistência confirmada apenas para os campos do host; `NÃO VERIFICADO` para reconstrução de `selectedSapling` após reload (o bytecode não a restaura). `N/A` para dano/NBT próprio, com justificativa: o ritual apenas agrega features de placement.
 
-Os campos acima reproduzem os contratos factuais da auditoria do source e do Ars 5.13.1 quando herdados. Não constituem medição no pack físico. Recursos Source, alteração de blocos/biomas, entidades, scheduler, persistência e cleanup permanecem provider-owned. Black Arcana não cobra Source duas vezes nem reexecuta rituais; efeitos destrutivos próprios passam por `WorldEffectPolicy`. Sem hook real, integração **⛔ fail-closed**.
+## 7. Interoperabilidade e design de perks
 
-**Fontes:** [rituais](../../RITUALS.md) · [registries](../../REGISTRIES.md) · [acquisition](../../ACQUISITION.md). Clean-room factual, sem código/JSON/assets upstream.
+Pontos observáveis: as três tuplas `(distância, chance)` das features, o `RandomTreeFeature` com todos os saplings, o gate de `selectedSapling`, o custo direto 0 herdado e a não-persistência do sapling. Um perk não deve reimplementar placement nem assumir que a seleção sobrevive a reload. Sem API/evento mutador verificado: `NO_MUTATION`/fail-closed. Hipótese de ajuste de raio ou features é apenas candidata observável, não hook homologado.
 
-## Engenharia de perks — contrato causal do ritual 0.7.10.1
+## 8. Validação e pendências
 
-- **Source checkpoint exato:** [`ArchwoodForestationRitual.java`](https://github.com/Alexthw46/Ars-Elemental/blob/fe9d37e947c5fffd4f89a6ae4dd87ae52489b30d/src/main/java/alexthw/ars_elemental/common/rituals/forest/ArchwoodForestationRitual.java). Pin de versionamento, **não** prova binária de equivalência da implementação ao JAR.
-- **Executor herdado:** [Ars Nouveau ConjureBiomeRitual/FeaturePlacementRitual](https://github.com/baileyholl/Ars-Nouveau/tree/112920ff774831f204031da75b4c4e73d3765157/src/main/java/com/hollingsworth/arsnouveau/api/ritual) no host 5.13.1.
-- **Executor confirmado:** estende `FeaturePlacementRitual` Ars 5.13.1: Source Gem incrementa checkRadius a partir de 7; alvos embaralhados em raio, avanço por posições, retorna após um `onPlace` bem-sucedido, persiste `featureIndex`, `positionIndex` e `checkRadius` no pai.
-- **Seleção/outputs:** `addFeatures` sempre inclui `BonemealFeature(6,0.4)` e `PlaceableLightFeature(4,0.1)`; `biomeType` 0..4 seleciona Blazing, Cascading, Vexing, Flourishing ou Flashing tree (RandomTreeFeature distance8/chance0.8), planta tema e Archpod; default -1 mistura cinco tipos de árvore e diferentes Archpods.
-- **Mutação em admissão:** `canConsumeItem(stack)` modifica `biomeType` quando recebe sapling selecionável; também o redefine para -1 em stack não-seletor e só chama super/retorna o resultado no final. Isto é detalhe operacional a verificar em reload/ordem de consumo: não interpretar verificação como função pura.
-- **QA/perks:** `biomeType` não é serializado neste trecho pelo addon (pai só index/radius). Persistência exata da variante após reload não está demonstrada; não alterar Source ou plano de feature por perk.
-- **Estado:** ✅ ID física do JAR e assinatura do source pinned; ⚠️ equivalência implementation-JAR, config deploy, helpers/host, protection e Survival pendentes; ⛔ adapter de perks RPG e mutabilidade externa não comprovados. Sem dupla Source/cast/concessão de Mastery.
+Comandos e PCs no [dossiê](../../EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md) §1–3.8: `javap -classpath $jar -p -s -c -constants alexthw.ars_elemental.common.rituals.forest.ArchwoodForestationRitual` e o mesmo para `FeaturePlacementRitual`/`AbstractRitual` no host. Segunda leitura confirmou a ausência de `getSourceCost` e de `write/read` na classe. `NÃO VERIFICADO`: corpo das features do host, vagens de bioma efetivas, tags, resultado real de placement. `NOT_TESTED`: boot, Survival, QA física. Sem hook homologado, implementação na main ou homologação de perk.
+
+## Certificação técnica estática — PERK-READY
+
+**Conclusão: ✅ CONTRATO TÉCNICO ESTÁTICO CONCLUÍDO; ⛔ HOOK MUTADOR NÃO VERIFICADO; ⚠️ QA FÍSICO NÃO TESTADO.** O ✅ cobre somente os sete eixos abaixo.
+
+| Eixo exigido | Contrato verificado | Evidência / limite |
+|---|---|---|
+| Identidade | ID `ars_elemental:ritual_archwood_forestation`, classe e registro incondicional no JAR SHA-exato. | [dossiê](../../EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md) §2 |
+| Comportamento | Agregação de features com/sem sapling; seleção via `canConsumeItem`. | Esta ficha, seções 2–3 |
+| Parâmetros e escala | `(6.0,0.4)`, `(4.0,0.1)`, `(8.0,0.8)`, raio 7 + gems. | Esta ficha, seção 4 |
+| Alvo, área, duração | Área circular configurável; N/A para duração própria (sem timer no override). | Esta ficha, seções 3–4 |
+| Custos e aprendizagem | Custo Source direto 0 herdado; features consumem recursos do host; sem XP/Mastery. | Esta ficha, seção 4 |
+| Integração e autoridade | Ars Nouveau detém placement; sem hook homologado; sapling não persiste. | Esta ficha, seções 5–7 |
+| Grau de validação | Bytecode e ZIP SHA-exatos; runtime, features e QA pendentes. | [dossiê](../../EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md) §5 |
+
+`evidence_grade=SHA_EXACT_BINARY_BEHAVIOR`; `claim_scope=STATIC_TECHNICAL_CATALOG_ONLY`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `perk_certification=NOT_CERTIFIED`; `runtime_dispatch=NOT_VERIFIED`; `mutation=NO_MUTATION`; `provider_universe_closed=false`.
