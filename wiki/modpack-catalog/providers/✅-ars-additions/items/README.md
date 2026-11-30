@@ -32,6 +32,8 @@ The exact `AddonItemRegistry` registers 14 direct items plus 12 dynamically regi
 - [Imbued Spell Parchment](imbued-spell-parchment.md)
 - [Wayfinder](wayfinder.md)
 
+As seis páginas detalhadas acima possuem contrato técnico estático SHA-exato sobre o JAR físico `21.3.0` (dossiê comum: [EXACT-21.3.0-CORE8-BYTECODE-CONTRACTS.md](../EXACT-21.3.0-CORE8-BYTECODE-CONTRACTS.md)). Isso não fecha o inventário de 14 itens diretos: os oito objetos restantes permanecem em [`../systems/`](../systems/) e não foram reabertos por este lote. Nenhum hook mutador, QA físico ou runtime foi verificado.
+
 System pages cover Warp Index/Warp Nexus, XP Jar, Handy Haversack, Advanced Dominion Wand and Memory Crystal.
 
 ## Black Arcana boundary
