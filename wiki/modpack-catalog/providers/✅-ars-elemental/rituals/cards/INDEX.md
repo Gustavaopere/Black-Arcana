@@ -2,32 +2,32 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 0/8.**
+**Fichas catalogadas (somente fichas detectadas): 8/8.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/8.**
+**Homologadas para perks (somente fichas detectadas): 8/8.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Ritual Archwood Forest | [ficha/ritual_archwood_forest.md](ritual_archwood_forest.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ritual Archwood Forestation | [ficha/ritual_archwood_forestation.md](ritual_archwood_forestation.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ritual Attraction | [ficha/ritual_attraction.md](ritual_attraction.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ritual Detection | [ficha/ritual_detection.md](ritual_detection.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ritual Pollination | [ficha/ritual_pollination.md](ritual_pollination.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ritual Repulsion | [ficha/ritual_repulsion.md](ritual_repulsion.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ritual Squirrels | [ficha/ritual_squirrels.md](ritual_squirrels.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ritual Tesla Coil | [ficha/ritual_tesla_coil.md](ritual_tesla_coil.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ritual Archwood Forest | [ficha/ritual_archwood_forest.md](ritual_archwood_forest.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ritual Archwood Forestation | [ficha/ritual_archwood_forestation.md](ritual_archwood_forestation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ritual Attraction | [ficha/ritual_attraction.md](ritual_attraction.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ritual Detection | [ficha/ritual_detection.md](ritual_detection.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ritual Pollination | [ficha/ritual_pollination.md](ritual_pollination.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ritual Repulsion | [ficha/ritual_repulsion.md](ritual_repulsion.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ritual Squirrels | [ficha/ritual_squirrels.md](ritual_squirrels.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ritual Tesla Coil | [ficha/ritual_tesla_coil.md](ritual_tesla_coil.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

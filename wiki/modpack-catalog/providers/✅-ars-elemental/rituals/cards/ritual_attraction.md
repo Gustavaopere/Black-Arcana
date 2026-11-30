@@ -1,38 +1,62 @@
-# Ars Elemental 0.7.10.1 — `ars_elemental:ritual_attraction`
+# Ars Elemental 0.7.11.3 — `ars_elemental:ritual_attraction`
 
-**✅ Prova binária exata (2026-10-13):** `ars_elemental:ritual_attraction` está inscrito por `ArsNouveauRegistry.registerRituals → RitualRegistry.registerRitual` no JAR físico/publicador 0.7.10.1 (SHA-1 `a1e4021177aae0e16c1f7c6487a82f0b68bbade3`), [Java 21 #38403443682](https://github.com/Gustavaopere/Black-Arcana/actions/runs/38403443682). `COUNTED_EXACT` para ID estático, **+0** novas raízes; `COUNTED_SOURCE_PINNED` abaixo descreve o checkpoint histórico de defaults. Custos Source e comportamento de runtime/Survival ⚠️. [Dossiê](../../EXACT-BINARY-GLYPHS-RITUALS-0.7.10.1.md).
+Status: `✅ CONTRATO TÉCNICO ESTÁTICO CONCLUÍDO (SHA_EXACT_BINARY_BEHAVIOR) / ⛔ HOOK MUTADOR NÃO VERIFICADO / ⚠️ QA FÍSICO NÃO TESTADO`
 
+- Provider: **Ars Elemental** (`ars_elemental`)
+- Versão: `0.7.11.3` (Minecraft 1.21.1 / NeoForge / Java 21)
+- JAR exato: `ars_elemental-1.21.1-0.7.11.3.jar`, 2.383.221 bytes, SHA-1 `7757f06e39eb976172e813ff4899411636b4943b`, SHA-256 `f2cae385ccf7f84b321537dad00c41d8c4a461b66ec240fa9c1b72c18f1adc7d`
+- Proveniência: modlist física `minecraftinstance.json` → `addonID=561470`, `installedFile.id=9716535`; [inventário RITUALS.md](../../RITUALS.md); [dossiê SHA-exato](../../EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md) §1–2
+- Classe: `alexthw.ars_elemental.common.rituals.AttractionRitual extends AbstractRitual`
+- Contrato: **STATIC_TECHNICAL_CATALOG_ONLY**
 
-Estado: **✅ `COUNTED_SOURCE_PINNED` — ritual individualizado** · **⚠️ config/QA Survival pendentes**.
+## 1. Identidade e proveniência
 
-## Identidade do source
+Ritual de atração de entidades. `ID = "ritual_attraction"` em `<clinit>()` PCs 0–5; `getRegistryName()` → `ArsElemental.prefix(ID)` (PCs 0–6), isto é, `ars_elemental:ritual_attraction`. `ArsNouveauRegistry.registerRituals()` PCs 40–47 registra a classe incondicionalmente. `getLangName()` = `Attraction`. A descrição oficial cita raio 8, Earth Essence para augment e exclusão de players/bosses; o bytecode confirma raio e augment, e filtra por tag (seção 4).
 
-- **Registry ID:** `ars_elemental:ritual_attraction`, registrado em Ars `RitualRegistry` pelo `ArsNouveauRegistry.registerRituals()`.
-- **Posição editorial:** 1/8, sem relevância para registro/execução.
-- Provider: `ars_elemental`; JAR físico `ars_elemental-1.21.1-0.7.10.1.jar`, SHA-1 `a1e4021177aae0e16c1f7c6487a82f0b68bbade3`.
-- Source pin `Alexthw46/Ars-Elemental@fe9d37e947c5fffd4f89a6ae4dd87ae52489b30d` e Ars Nouveau API base `baileyholl/Ars-Nouveau@112920ff774831f204031da75b4c4e73d3765157`. **A equivalência byte-a-byte entre o source pin e o JAR físico não está provada.**
-- Classificação: `COUNTED_SOURCE_PINNED`, **já incluído na contribuição de 47 objetos** (39 partes de spell e oito rituais); **+0 novas identidades** com esta ficha.
-- Config efetiva, receitas implantadas, custos modificados e resultados de gameplay em Survival: **⚠️ NÃO VERIFICADOS**. `MethodCarianPhalanx` está excluído (dev-only); `Nullify Defense` tem receita de aprendizado desativada por source default `frame_skip_recipe=false`.
+## 2. Ativação, causalidade e condições
 
+`tick()` (PCs 0–135) exige três gates: `Level instanceof ServerLevel` (@5–9), `gameTime % 10L == 0` (@17–27) e `tile != null` (@30–34). Só então executa `getEntitiesOfClass(Entity.class, AABB(tile.getBlockPos()).inflate((double)getRadius()), filter)` (PCs 37–70). Não há guarda `isClientSide` explícita: o `instanceof ServerLevel` já restringe ao servidor. Cada iteração do loop de entidades (PCs 78–209) reavalia as condições internas descritas na seção 3.
 
-## Contrato e defaults auditados
+## 3. Efeitos primários e secundários
 
-- Name: Attraction.
-- Base radius: 8 blocks.
-- Each consumed Earth Essence increases `getRadius()` by one through consumed-item count.
-- Every 10 game ticks, pulls entities in the AABB except types in `ars_elemental:attraction_ritual_blacklist`.
-- Explicit Source cost: 10.
+Primário: alteração de `deltaMovement` das entidades elegíveis. Para cada entidade não nula (@98) com `getPos() != null` (@103–107) e distância `>= 1.0` ao brazier (PCs 110–168), aplica `setDeltaMovement((getDeltaMovement() + (pos - entityPos).normalize()).scale(0.30000001192092896d))` (PCs 174–195) e marca `hurtMarked = true` (@198–201). Entidades a menos de 1 bloco são ignoradas (`goto 78` @171). Secundário: `setNeedsSource(true)` em @204–206, alcançado após cada entidade com distância ≥ 1 e também pelos desvios `ifnull` @98/@107 (entidade ou pos nula). Não é cobrança por entidade; é sinalização de que o ciclo precisa de Source. Nenhum dano é aplicado por esta classe.
 
-## Causalidade, segurança e QA
+## 4. Parâmetros e fórmulas exatas
 
-Os campos acima reproduzem os contratos factuais da auditoria do source e do Ars 5.13.1 quando herdados. Não constituem medição no pack físico. Recursos Source, alteração de blocos/biomas, entidades, scheduler, persistência e cleanup permanecem provider-owned. Black Arcana não cobra Source duas vezes nem reexecuta rituais; efeitos destrutivos próprios passam por `WorldEffectPolicy`. Sem hook real, integração **⛔ fail-closed**.
+- `getRadius() = 8 + itemConsumedCount(this::canConsumeItem)` (PCs 0–13): `bipush 8` @0, `invokedynamic #11` @4, `itemConsumedCount` @9, `iadd` @12. Cada Earth Essence soma **1** ao raio.
+- `canConsumeItem` (PCs 0–10): `stack.is(ItemsRegistry.EARTH_ESSENCE.asItem())`.
+- Filtro `lambda$tick$0(Entity)` (PCs 0–18): `!entity.getType().is(ModRegistry.ATTRACT_BLACKLIST)`. A tag é a condição executada; a descrição menciona players/bosses, mas o conteúdo efetivo da tag em datapack não foi verificado.
+- Fator de movimento: `0.30000001192092896d` (`ldc2_w #121` @189), aplicado após `normalize()` e soma ao delta atual.
+- `getSourceCost() = 10` (`bipush 10`, PCs 0–2). Sem `write`/`read` override: `N/A` para persistência própria, justificativa: nenhum estado além dos herdados.
 
-**Fontes:** [rituais](../../RITUALS.md) · [registries](../../REGISTRIES.md) · [acquisition](../../ACQUISITION.md). Clean-room factual, sem código/JSON/assets upstream.
+## 5. Grafo técnico e consumidores
 
-## Engenharia de perks — contrato causal do ritual 0.7.10.1
+Produtor: `registerRituals` → `AttractionRitual` → `tick` → `ServerLevel.getEntitiesOfClass` → `Entity.setDeltaMovement`/`hurtMarked` → `setNeedsSource`. Parâmetro do augment: `itemConsumedCount` + `canConsumeItem` (EARTH_ESSENCE). Filtro: `ModRegistry.ATTRACT_BLACKLIST` (TagKey de `EntityType`). Consumidor final do movimento é o próprio motor de entidade do Minecraft; nenhum consumidor Black Arcana existe na `main`.
 
-- **Source checkpoint exato:** [`AttractionRitual.java`](https://github.com/Alexthw46/Ars-Elemental/blob/fe9d37e947c5fffd4f89a6ae4dd87ae52489b30d/src/main/java/alexthw/ars_elemental/common/rituals/AttractionRitual.java). Pin de versionamento, **não** prova binária de equivalência da implementação ao JAR.
-- **Geometria/cadência:** `getRadius()` = `8+itemConsumedCount(this::canConsumeItem)` e AABB em `tile.getBlockPos()` expandida pelo mesmo valor. `tick` server-side roda a cada `getGameTime()%10==0` e filtra entidade com `!entity.getType().is(ModRegistry.ATTRACT_BLACKLIST)`; o filtro exato por tag é mais forte que presumir apenas `player/boss` da descrição.
-- **Movimento:** se `distance(entity,ritualPos)>=1`, modifica `deltaMovement` para `(deltaMovement + normalize(ritualPos-entityPos))*0.3f` e `hurtMarked=true`. O `setNeedsSource(true)` está dentro do loop após a condição da entidade, portanto depende de haver entidades elegíveis; cost declarado `getSourceCost=10` não significa 10 por entidade.
-- **Perks:** se um bônus ampliar raio, crescera o volume de scan por ciclo e número de entidades; nenhum setter externo de `getRadius`/Source foi verificado. A energia e a movimentação pertencem ao Ars Elemental.
-- **Estado:** ✅ ID física do JAR e assinatura do source pinned; ⚠️ equivalência implementation-JAR, config deploy, helpers/host, protection e Survival pendentes; ⛔ adapter de perks RPG e mutabilidade externa não comprovados. Sem dupla Source/cast/concessão de Mastery.
+## 6. Autoria, estado e persistência
+
+Autor Alexthw; execução server-authoritative. A atribuição do movimento é feita diretamente na entidade, sem caster/target persistido, sem NBT próprio e sem sincronização adicional declarada. `hurtMarked=true` força o envio de movimento pelo motor vanilla; isso é efeito observável do bytecode, não QA de rede. `N/A` para reload/dimensão próprios, com justificativa: a classe não grava nem lê estado.
+
+## 7. Interoperabilidade e design de perks
+
+Pontos observáveis: o raio `8 + n` e o `canConsumeItem` de Earth Essence, a tag de blacklist, a cadência de 10 ticks, o fator `0.30000001192092896`, o gate de distância ≥ 1 e o custo 10. Um perk que ampliasse o raio aumentaria o volume de scan por ciclo e o número de entidades afetadas. Não foi verificado setter externo de raio, de blacklist ou de custo; `NO_MUTATION`/fail-closed. Potencial conceitual não é hook homologado.
+
+## 8. Validação e pendências
+
+Comandos e PCs no [dossiê](../../EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md) §1–3.1, incluindo `javap -v` para a resolução de `InvokeDynamic #0=canConsumeItem` e `#1=lambda$tick$0`. Segunda leitura confirmou a posição exata de `setNeedsSource` (@204–206) e o fator de escala. `NÃO VERIFICADO`: conteúdo da tag `ATTRACT_BLACKLIST`, comportamento de `hurtMarked` em rede, config efetiva. `NOT_TESTED`: boot, Survival, QA física. Sem hook homologado, implementação na main ou homologação de perk.
+
+## Certificação técnica estática — PERK-READY
+
+**Conclusão: ✅ CONTRATO TÉCNICO ESTÁTICO CONCLUÍDO; ⛔ HOOK MUTADOR NÃO VERIFICADO; ⚠️ QA FÍSICO NÃO TESTADO.** O ✅ cobre somente os sete eixos abaixo.
+
+| Eixo exigido | Contrato verificado | Evidência / limite |
+|---|---|---|
+| Identidade | ID `ars_elemental:ritual_attraction`, classe e registro incondicional no JAR SHA-exato. | [dossiê](../../EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md) §2 |
+| Comportamento | Tick em ServerLevel a cada 10 ticks; atração por vetor normalizado; blacklist por tag. | Esta ficha, seções 2–3 |
+| Parâmetros e escala | Raio 8 + Earth Essence, fator 0.30000001192092896, distância ≥ 1. | Esta ficha, seção 4 |
+| Alvo, área, duração | AABB inflada pelo raio; N/A para duração própria (tick contínuo). | Esta ficha, seções 2–4 |
+| Custos e aprendizagem | `getSourceCost=10` e `setNeedsSource` por ciclo; sem XP/Mastery. | Esta ficha, seções 3–4 |
+| Integração e autoridade | Ars Elemental detém movimento e Source; sem hook homologado. | Esta ficha, seções 5–7 |
+| Grau de validação | Bytecode e ZIP SHA-exatos; runtime, tag e QA pendentes. | [dossiê](../../EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md) §5 |
+
+`evidence_grade=SHA_EXACT_BINARY_BEHAVIOR`; `claim_scope=STATIC_TECHNICAL_CATALOG_ONLY`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `perk_certification=NOT_CERTIFIED`; `runtime_dispatch=NOT_VERIFIED`; `mutation=NO_MUTATION`; `provider_universe_closed=false`.

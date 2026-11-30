@@ -28641,6 +28641,374 @@
         }
       }
     },
+    "✅-ars-elemental/rituals/cards/ritual_archwood_forest.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.11.3",
+      "artifact_sha1": "7757f06e39eb976172e813ff4899411636b4943b",
+      "artifact_sha256": "f2cae385ccf7f84b321537dad00c41d8c4a461b66ec240fa9c1b72c18f1adc7d",
+      "artifact_size_bytes": 2383221,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico do ritual de bioma Archwood Forest 0.7.11.3: selecao por pod, geometria herdada e persistencia da chave biome provadas no JAR fisico. Nao homologa hook mutador, config efetiva, QA fisico ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "ID ritual_archwood_forest, classe e registro incondicional em registerRituals provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "onStart herdado do host seleciona o bioma do primeiro ArchfruitPod consumido; geracao de blocos e bioma via ConjureBiomeRitual."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "Raio 7 mais getCount de Source gems, 5 blocos por Source, tracker abaixo(3), custo 50 herdado, estado grass/dirt por altura."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "Area circular centrada no brazier; acesso somente a ArchfruitPod via BlockItem.getBlock e ArchwoodVariantsRegistry.getByPod."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "getSourceCost=50 e setNeedsSource a cada bloco limiar; heranca auditada no host SHA-exato, sem custo proprio adicional."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "Authority do provider e ausencia de hook mutador verificadas; NO_MUTATION e fail-closed documentados no dossie."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "Get-FileHash, jar tf e javap -p -s -c -constants reproduzem hashes, PCs e callsites citados no dossie."
+        }
+      }
+    },
+    "✅-ars-elemental/rituals/cards/ritual_archwood_forestation.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.11.3",
+      "artifact_sha1": "7757f06e39eb976172e813ff4899411636b4943b",
+      "artifact_sha256": "f2cae385ccf7f84b321537dad00c41d8c4a461b66ec240fa9c1b72c18f1adc7d",
+      "artifact_size_bytes": 2383221,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico do ritual de forestation Archwood 0.7.11.3: agregacao de features, selecao de sapling e custo direto zero provados no JAR fisico. Nao homologa hook mutador, config efetiva, QA fisico ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "ID ritual_archwood_forestation, classe e registro incondicional em registerRituals provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "addFeatures agrega BonemealFeature e PlaceableLightFeature sempre; com sapling usa features do variant, sem sapling usa RandomTreeFeature."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "Tuplas (6.0,0.4), (4.0,0.1), (8.0,0.8), raio 7 mais gems, custo Source direto 0 herdado e selectedSapling nao persistido."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "Saplings de ArchwoodVariantsRegistry.getAll como BlockState; selecao por canConsumeItem e delegacao ao tag SOURCE_GEM_TAG do host."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "Ausencia de override de getSourceCost nesta classe e no host FeaturePlacementRitual; AbstractRitual retorna 0."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "Authority do provider e ausencia de hook mutador verificadas; NO_MUTATION e fail-closed documentados no dossie."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "Get-FileHash, jar tf e javap -p -s -c -constants reproduzem hashes, PCs e callsites citados no dossie."
+        }
+      }
+    },
+    "✅-ars-elemental/rituals/cards/ritual_attraction.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.11.3",
+      "artifact_sha1": "7757f06e39eb976172e813ff4899411636b4943b",
+      "artifact_sha256": "f2cae385ccf7f84b321537dad00c41d8c4a461b66ec240fa9c1b72c18f1adc7d",
+      "artifact_size_bytes": 2383221,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico do ritual de atracao 0.7.11.3: formula do vetor, raio por essence, cadencia, blacklist e custo provados no JAR fisico. Nao homologa hook mutador, config efetiva, QA fisico ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "ID ritual_attraction, classe e registro incondicional em registerRituals provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "Tick em ServerLevel a cada 10 ticks aplica vetor normalizado somado ao deltaMovement e marca hurtMarked; blacklist por tag de EntityType."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "Raio 8 mais uma unidade por Earth Essence, fator 0.30000001192092896, gate de distancia minima 1 e custo 10."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "Entity em AABB inflada pelo raio, filtrada por !getType().is(ATTRACT_BLACKLIST); conteudo efetivo da tag nao verificado."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "getSourceCost=10 e setNeedsSource por ciclo de tick, inclusive nos desvios de entidade ou posicao nula."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "Authority do provider e ausencia de hook mutador verificadas; NO_MUTATION e fail-closed documentados no dossie."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "Get-FileHash, jar tf e javap -p -s -c -constants reproduzem hashes, PCs e callsites citados no dossie."
+        }
+      }
+    },
+    "✅-ars-elemental/rituals/cards/ritual_detection.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.11.3",
+      "artifact_sha1": "7757f06e39eb976172e813ff4899411636b4943b",
+      "artifact_sha256": "f2cae385ccf7f84b321537dad00c41d8c4a461b66ec240fa9c1b72c18f1adc7d",
+      "artifact_size_bytes": 2383221,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico do ritual de deteccao 0.7.11.3: cadencia, limiar, AABB, duracao e assinatura real do efeito provados no JAR fisico. Nao homologa hook mutador, config efetiva, QA fisico ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "ID ritual_detection, classe e registro incondicional em registerRituals provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "Particulas sao geradas antes dos gates; a cada 20 ticks no servidor incrementa progresso e ao atingir 15 aplica GLOWING e finaliza."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "Raio 128 centrado no brazier, duracao 12000 ticks, amplificador 0, construtor MobEffectInstance(Holder;IIZZ)V e custo 250."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "Somente Monster em AABB centrada em tile.getBlockPos(); retorno de addEffect descartado, logo aplicacao e tentativa."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "getSourceCost=250 com progresso gerenciado pelo host; nenhum custo por monstro ou XP/Mastery demonstrado."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "Authority do provider e ausencia de hook mutador verificadas; NO_MUTATION e fail-closed documentados no dossie."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "Get-FileHash, jar tf e javap -p -s -c -constants reproduzem hashes, PCs e callsites citados no dossie."
+        }
+      }
+    },
+    "✅-ars-elemental/rituals/cards/ritual_pollination.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.11.3",
+      "artifact_sha1": "7757f06e39eb976172e813ff4899411636b4943b",
+      "artifact_sha256": "f2cae385ccf7f84b321537dad00c41d8c4a461b66ec240fa9c1b72c18f1adc7d",
+      "artifact_size_bytes": 2383221,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico do ritual de polinizacao 0.7.11.3: cadencia, contador do goal, flag de nectar, backoff e persistencia provados no JAR fisico. Nao homologa hook mutador, config efetiva, QA fisico ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "ID ritual_pollination, classe e registro incondicional em registerRituals provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "Tick por getBackoff incrementa successfulPollinatingTicks de abelhas polinizando e liga setNeedsSource quando ha abelha sem nectar."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "Raio 15, periodo 60 mais backoff, incremento 100 no goal, backoff final 100 em ociosidade e 0 quando ativo, custo 10."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "Bee em AABB centrada no brazier com BeePollinateGoal.isPollinating(); colmeias e producao de mel nao sao acessadas."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "getSourceCost=10 e setNeedsSource por abelha elegivel; backoff e unico campo persistido em NBT."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "Authority do provider e ausencia de hook mutador verificadas; NO_MUTATION e fail-closed documentados no dossie."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "Get-FileHash, jar tf e javap -p -s -c -constants reproduzem hashes, PCs e callsites citados no dossie."
+        }
+      }
+    },
+    "✅-ars-elemental/rituals/cards/ritual_repulsion.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.11.3",
+      "artifact_sha1": "7757f06e39eb976172e813ff4899411636b4943b",
+      "artifact_sha256": "f2cae385ccf7f84b321537dad00c41d8c4a461b66ec240fa9c1b72c18f1adc7d",
+      "artifact_size_bytes": 2383221,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico do ritual de repulsao 0.7.11.3: dois predicados, tupla do efeito, cadeia do RepelEffect e sobrescrita de accepted provados no JAR fisico. Nao homologa hook mutador, config efetiva, QA fisico ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "ID ritual_repulsion, classe e registro incondicional em registerRituals provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "Tick escolhe predicado por osso consumido, aplica PosCarryMEI de REPEL e reajusta backoff; RepelEffect aplica repulsao a partir da origem carregada."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "Raio 15, periodo 20 mais backoff, efeito 200 ticks/amp 0/ambient true/visible true, backoff 60 em ociosidade e custo 10."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "Com osso filtra apenas EntityTypeTags.UNDEAD, sem guarda de Player ou Boss; sem osso exclui Player e Tags.EntityTypes.BOSSES."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "getSourceCost=10 e setNeedsSource por aceitação individual; variavel accepted e sobrescrita e so o ultimo valor define o backoff."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "Authority do provider e ausencia de hook mutador verificadas; NO_MUTATION e fail-closed documentados no dossie."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "Get-FileHash, jar tf e javap -p -s -c -constants reproduzem hashes, PCs e callsites citados no dossie."
+        }
+      }
+    },
+    "✅-ars-elemental/rituals/cards/ritual_squirrels.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.11.3",
+      "artifact_sha1": "7757f06e39eb976172e813ff4899411636b4943b",
+      "artifact_sha256": "f2cae385ccf7f84b321537dad00c41d8c4a461b66ec240fa9c1b72c18f1adc7d",
+      "artifact_size_bytes": 2383221,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico do ritual Fast Squirrels 0.7.11.3: multiplicador, config declarada, par de efeitos e custo provados no JAR fisico. Nao homologa hook mutador, config efetiva, QA fisico ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "ID ritual_squirrels, classe e registro incondicional em registerRituals provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "Tick periodico aplica MOVEMENT_SPEED e JUMP em Starbuncles da area; gold block dobra o raio e a cadencia vem de config declarada."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "Raio 15 ou 30, squirrelRefreshRate default 600 com minimo 1, efeitos 2400 ticks com amplificadores 1 e 0, custo 150."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "Starbuncle em AABB inflada por 15*multiplier; gold block aceito somente com getConsumedItems().isEmpty()."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "getSourceCost=150 e setNeedsSource uma vez por iteracao do loop, inclusive no desvio de elemento nulo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "Authority do provider e ausencia de hook mutador verificadas; NO_MUTATION e fail-closed documentados no dossie."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "Get-FileHash, jar tf e javap -p -s -c -constants reproduzem hashes, PCs e callsites citados no dossie."
+        }
+      }
+    },
+    "✅-ars-elemental/rituals/cards/ritual_tesla_coil.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "0.7.11.3",
+      "artifact_sha1": "7757f06e39eb976172e813ff4899411636b4943b",
+      "artifact_sha256": "f2cae385ccf7f84b321537dad00c41d8c4a461b66ec240fa9c1b72c18f1adc7d",
+      "artifact_size_bytes": 2383221,
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico do ritual Tesla Coil 0.7.11.3: geometria, cadencia, predicados, causa nula, custo e fronteira de dano do host provados no JAR fisico. Nao homologa hook mutador, config efetiva, QA fisico ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "ID ritual_tesla_coil, classe e registro incondicional em registerRituals provados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "Tick a cada 100 ticks cria LightningEntity por entidade elegivel, posiciona em entity.position(), define causa nula e registra no ServerLevel."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "Cubo 11x7x11 via inflate(5,3,5), cadencia 100 ticks, custo 500; nenhum parametro de dano configurado pelo ritual."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "LivingEntity com Air Essence usa predicado sempre true, incluindo players; sem Air Essence exclui Player e nao filtra bosses."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "getSourceCost=500 e setNeedsSource por entidade; retorno de addFreshEntity e descartado."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "Authority do provider e ausencia de hook mutador verificadas; NO_MUTATION e fail-closed documentados no dossie."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-elemental/EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md",
+          "reason": "Get-FileHash, jar tf e javap -p -s -c -constants reproduzem hashes, PCs e callsites citados no dossie."
+        }
+      }
+    },
     "✅-acolyte/entities/demon-archer.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
