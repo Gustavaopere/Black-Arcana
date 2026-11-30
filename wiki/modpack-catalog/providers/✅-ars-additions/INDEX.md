@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 28/36.**
+**Fichas catalogadas (somente fichas detectadas): 36/36.**
 
-**Barra das fichas catalogadas:** `███████████████░░░░░ 77.8%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 28/36.**
+**Homologadas para perks (somente fichas detectadas): 36/36.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████░░░░░ 77.8%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -45,16 +45,16 @@
 | ✅ | Reach | [perks/reach.md](perks/reach.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Arcane Permanence | [rituals/arcane-permanence.md](rituals/arcane-permanence.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Locate Structure | [rituals/locate-structure.md](rituals/locate-structure.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Advanced Dominion Wand | [systems/advanced-dominion-wand.md](systems/advanced-dominion-wand.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Bulk Scribing | [systems/bulk-scribing.md](systems/bulk-scribing.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Enchanting Wixie | [systems/enchanting-wixie.md](systems/enchanting-wixie.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Advanced Dominion Wand | [systems/advanced-dominion-wand.md](systems/advanced-dominion-wand.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Bulk Scribing | [systems/bulk-scribing.md](systems/bulk-scribing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Enchanting Wixie | [systems/enchanting-wixie.md](systems/enchanting-wixie.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ender Source | [systems/ender-source.md](systems/ender-source.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Handy Haversack | [systems/handy-haversack.md](systems/handy-haversack.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Local Weather Infrastructure | [systems/local-weather-infrastructure.md](systems/local-weather-infrastructure.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Memory Crystal | [systems/memory-crystal.md](systems/memory-crystal.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Spellweave | [systems/spellweave.md](systems/spellweave.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Structure Locator | [systems/structure-locator.md](systems/structure-locator.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Warp And Nexus | [systems/warp-and-nexus.md](systems/warp-and-nexus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Local Weather Infrastructure | [systems/local-weather-infrastructure.md](systems/local-weather-infrastructure.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Memory Crystal | [systems/memory-crystal.md](systems/memory-crystal.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Spellweave | [systems/spellweave.md](systems/spellweave.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Structure Locator | [systems/structure-locator.md](systems/structure-locator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Warp And Nexus | [systems/warp-and-nexus.md](systems/warp-and-nexus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Xp Jar | [systems/xp-jar.md](systems/xp-jar.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
@@ -67,7 +67,7 @@
 | ✅ | Items | 6/6 (100.0%) | 6 | [Abrir índice](items/INDEX.md) |
 | ✅ | Perks | 1/1 (100.0%) | 1 | [Abrir índice](perks/INDEX.md) |
 | ✅ | Rituals | 2/2 (100.0%) | 2 | [Abrir índice](rituals/INDEX.md) |
-| ⚠️ | Systems | 3/11 (27.3%) | 3 | [Abrir índice](systems/INDEX.md) |
+| ✅ | Systems | 11/11 (100.0%) | 11 | [Abrir índice](systems/INDEX.md) |
 
 ## Critério do ✅
 
