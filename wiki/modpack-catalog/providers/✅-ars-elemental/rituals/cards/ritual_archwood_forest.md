@@ -5,7 +5,7 @@ Status: `✅ CONTRATO TÉCNICO ESTÁTICO CONCLUÍDO (SHA_EXACT_BINARY_BEHAVIOR) 
 - Provider: **Ars Elemental** (`ars_elemental`)
 - Versão: `0.7.11.3` (Minecraft 1.21.1 / NeoForge / Java 21)
 - JAR exato: `ars_elemental-1.21.1-0.7.11.3.jar`, 2.383.221 bytes, SHA-1 `7757f06e39eb976172e813ff4899411636b4943b`, SHA-256 `f2cae385ccf7f84b321537dad00c41d8c4a461b66ec240fa9c1b72c18f1adc7d`
-- Proveniência: modlist física `minecraftinstance.json` → `addonID=561470`, `installedFile.id=9716535`; [dossiê SHA-exato](../../EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md) §1–2
+- Proveniência: modlist física `minecraftinstance.json` → `addonID=561470`, `installedFile.id=9716535`; [inventário RITUALS.md](../../RITUALS.md); [dossiê SHA-exato](../../EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md) §1–2
 - Classe: `alexthw.ars_elemental.common.rituals.forest.ArchwoodForestRitual extends ConjureBiomeRitual` (host Ars Nouveau 5.13.5, SHA-256 `f2cf7ea99cf4cb3db1aa4e02c9ef3cdcaff6ee65eb992f7b560e99741c0b904`)
 - Contrato: **STATIC_TECHNICAL_CATALOG_ONLY**
 
