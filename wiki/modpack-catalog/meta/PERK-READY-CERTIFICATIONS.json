@@ -27122,6 +27122,282 @@
           "reason": "Run 46268422717/job 141363571587 success; two identical 1487704-byte reports SHA 60576ec5ff93f236f94787dc97d0d186df32edbccba84c2a85407cb4cfe4d741; historical seals reproduced. Final CI mandatory."
         }
       }
+    },
+    "✅-ars-controle/systems/warping-spell-prism.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.21.1-1.6.16",
+      "artifact_sha1": "795567371450debec83fe634fd0114c295f7da5a",
+      "artifact_sha256": "595990B532B7E8CF23A5897C39EDCDD9ADD52F208BE9517FF7304E3B35361441",
+      "artifact_size_bytes": 313828,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico de ars_controle:warping_spell_prism no JAR 1.6.16 SHA-exato: tile com alvo block_target/entity_target, guarda de other-player, redireciona o mesmo resolver via changeSpellLevel, formula sqrt(D2-1024^2)*0.03125+Cdim, divergencia de custo (ramo entidade retorna antes da cobranca; ramo bloco paga), ticket warping_spell_prism nivel 3 e superficie CC condicional. Nao homologa aceitacao em jogo, mutacao, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/EXACT-1.6.16-SYSTEMS-BYTECODE-CONTRACTS.md",
+          "reason": "Classe(s), attachment/componente, mixins e registro provados no JAR SHA-exato; receitas/JSONs lidos do ZIP."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/systems/warping-spell-prism.md",
+          "reason": "onHit redireciona o mesmo projetil/resolver; ramo entidade resolve efeito e retorna @562 antes da cobranca; ramo bloco chega a getSourceRequired @609 e takeSourceMultipleWithParticles @619-626."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/EXACT-1.6.16-SYSTEMS-BYTECODE-CONTRACTS.md",
+          "reason": "sqrt(D2-1024^2)*0.03125 + Cdim(2000 entre dimensoes); max_cost=-1 convertido em MAX_INT; load_time=600; raio de ticket 3; permite other-player=false por default."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/systems/warping-spell-prism.md",
+          "reason": "block_target (GlobalPos) ou entity_target (UUID); N/A para AOE e duracao proprias."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/systems/warping-spell-prism.md",
+          "reason": "sourceCost 0 na aquisicao por apparatus com spell_prism; cobranca Source apenas no ramo bloco; sem XP/Mastery."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/systems/warping-spell-prism.md",
+          "reason": "Ars detem resolver/Source/projetil; guarda de other-player; ticket do provider nao e herdado; sem hook homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/EXACT-1.6.16-SYSTEMS-BYTECODE-CONTRACTS.md",
+          "reason": "Segunda leitura propria com javap -p -s -c no artefato SHA-exato e JSONs do ZIP; runtime e QA pendentes."
+        }
+      }
+    },
+    "✅-ars-controle/systems/warp-scroll-holder.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.21.1-1.6.16",
+      "artifact_sha1": "795567371450debec83fe634fd0114c295f7da5a",
+      "artifact_sha256": "595990B532B7E8CF23A5897C39EDCDD9ADD52F208BE9517FF7304E3B35361441",
+      "artifact_size_bytes": 313828,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico de ars_controle:scroll_holder no JAR 1.6.16 SHA-exato: holder single-slot que aceita WARP_SCROLL, guarda ENABLE_WARP_PORTALS, monta PortalBlock do Ars em moldura limitada 2-22 e cobra 1000 Source na formacao. Nao homologa QA fisico, mutacao, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/EXACT-1.6.16-SYSTEMS-BYTECODE-CONTRACTS.md",
+          "reason": "Classe(s), attachment/componente, mixins e registro provados no JAR SHA-exato; receitas/JSONs lidos do ZIP."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/systems/warp-scroll-holder.md",
+          "reason": "update() monta PortalBlock com estado AXIS; guarda ENABLE_WARP_PORTALS @68; betweenClosed @825/1065; remove scroll limpa o interior."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/EXACT-1.6.16-SYSTEMS-BYTECODE-CONTRACTS.md",
+          "reason": "moldura 2-22 blocos e 22 passos; SCROLL_HOLDER_SOURCE_COST=1000 com limite [0,MAX_INT]; takeSourceMultipleWithParticles @1164."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/systems/warp-scroll-holder.md",
+          "reason": "interior entre corner points da moldura; N/A para AOE e duracao proprias."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/systems/warp-scroll-holder.md",
+          "reason": "crafting shaped de sourcestone_slab sem sourceCost; carga de formacao 1000; sem XP/Mastery."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/systems/warp-scroll-holder.md",
+          "reason": "Ars detem Warp Scroll e PortalBlock/PortalTile; sem hook homologado; presenca de portal nao autoriza teleporte Black Arcana."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/EXACT-1.6.16-SYSTEMS-BYTECODE-CONTRACTS.md",
+          "reason": "Segunda leitura propria com javap -p -s -c no artefato SHA-exato e JSON lido do ZIP; runtime e QA pendentes."
+        }
+      }
+    },
+    "✅-ars-controle/systems/scryers-linkage.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.21.1-1.6.16",
+      "artifact_sha1": "795567371450debec83fe634fd0114c295f7da5a",
+      "artifact_sha256": "595990B532B7E8CF23A5897C39EDCDD9ADD52F208BE9517FF7304E3B35361441",
+      "artifact_size_bytes": 313828,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico de ars_controle:scryers_linkage no JAR 1.6.16 SHA-exato: referencia remota via block_target (GlobalPos) com delegacao generica de BlockCapability por BlockCapabilityCache, blacklist de classes, tratamento de StackOverflowError fail-closed e projecao de redstone. load_time=600 declarado sem ticket de chunks. Nao homologa force-load, mutacao, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/EXACT-1.6.16-SYSTEMS-BYTECODE-CONTRACTS.md",
+          "reason": "Classe(s), attachment/componente, mixins e registro provados no JAR SHA-exato; receitas/JSONs lidos do ZIP."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/systems/scryers-linkage.md",
+          "reason": "getCapability delega ao bloco remoto via cache; recursao (StackOverflowError @192) remove alvo e nao devolve capability; ticker invalida em mudanca de identidade."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/EXACT-1.6.16-SYSTEMS-BYTECODE-CONTRACTS.md",
+          "reason": "blacklist LecternInvWrapper e IInWorldGridNodeHost; BlockCapability.getAll() menos blacklist; load_time=600 declarado sem addRegionTicket."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/systems/scryers-linkage.md",
+          "reason": "bloco remoto por GlobalPos; N/A para AOE e duracao proprias."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/systems/scryers-linkage.md",
+          "reason": "sourceCost 0 na aquisicao por apparatus com scryers_crystal; sem custo de uso, XP ou Mastery."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/systems/scryers-linkage.md",
+          "reason": "capability pertence ao provider remoto; sem hook homologado; force-load nao provado; GlobalPos nao e autorizacao Black Arcana."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/EXACT-1.6.16-SYSTEMS-BYTECODE-CONTRACTS.md",
+          "reason": "Segunda leitura propria com javap -p -s -c no artefato SHA-exato; runtime, config efetiva e QA pendentes."
+        }
+      }
+    },
+    "✅-ars-controle/systems/temporal-stability-sensor.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.21.1-1.6.16",
+      "artifact_sha1": "795567371450debec83fe634fd0114c295f7da5a",
+      "artifact_sha256": "595990B532B7E8CF23A5897C39EDCDD9ADD52F208BE9517FF7304E3B35361441",
+      "artifact_size_bytes": 313828,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico de ars_controle:temporal_stability_sensor no JAR 1.6.16 SHA-exato: bloco sem BlockEntityType cujo sinal analogico e round(avgTickTimeNanos*15/50/NANOSECONDS_PER_MILLISECOND), reagendado a cada 10 ticks com prioridade EXTREMELY_HIGH. Observador de performance, nao magia temporal. Nao homologa mutacao, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/EXACT-1.6.16-SYSTEMS-BYTECODE-CONTRACTS.md",
+          "reason": "Classe(s), attachment/componente, mixins e registro provados no JAR SHA-exato; receitas/JSONs lidos do ZIP."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/systems/temporal-stability-sensor.md",
+          "reason": "getAnalogOutputSignal le getAverageTickTimeNanos e produz round(avgMs*15/50); retorna 0 fora de servidor; tick reagenda."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/EXACT-1.6.16-SYSTEMS-BYTECODE-CONTRACTS.md",
+          "reason": "15.0d, 50.0d, NANOSECONDS_PER_MILLISECOND, Math.round; sem clamp; scheduleTick(10, EXTREMELY_HIGH)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/systems/temporal-stability-sensor.md",
+          "reason": "N/A - sensor de servidor sem alvo, area ou duracao propria."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/systems/temporal-stability-sensor.md",
+          "reason": "sourceCost 0 na aquisicao por apparatus com clock; sem custo de uso, XP ou Mastery."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/systems/temporal-stability-sensor.md",
+          "reason": "apenas sinal de redstone; nenhuma autoridade de dominio temporal; sem hook homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/EXACT-1.6.16-SYSTEMS-BYTECODE-CONTRACTS.md",
+          "reason": "Segunda leitura propria com javap -p -s -c no artefato SHA-exato e JSON lido do ZIP; runtime e QA pendentes."
+        }
+      }
+    },
+    "✅-ars-controle/systems/portable-brazier-relay.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.21.1-1.6.16",
+      "artifact_sha1": "795567371450debec83fe634fd0114c295f7da5a",
+      "artifact_sha256": "595990B532B7E8CF23A5897C39EDCDD9ADD52F208BE9517FF7304E3B35361441",
+      "artifact_size_bytes": 313828,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico de ars_controle:portable_brazier_relay no JAR 1.6.16 SHA-exato: item que recontextualiza o mesmo ritual Ars via mixins (supressao de duplo tick, getWorld/getPos do jogador), com filtro fail-closed, isLoaded sem ticket (no force-load) e cache de descoberta 60 ticks. Nao homologa mutacao, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/EXACT-1.6.16-SYSTEMS-BYTECODE-CONTRACTS.md",
+          "reason": "Classe(s), attachment/componente, mixins e registro provados no JAR SHA-exato; receitas/JSONs lidos do ZIP."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/systems/portable-brazier-relay.md",
+          "reason": "RitualBrazierTileMixin.tryTick suprime tick normal; inventoryTick invoca AbstractRitualInvoker.invokeTick() @391; mesmo objeto de ritual."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/EXACT-1.6.16-SYSTEMS-BYTECODE-CONTRACTS.md",
+          "reason": "cache LAST_UPDATE+60 ticks; canRelay rejeita ConjureBiome/Structure/FeaturePlacement, sem mapeamento e tag RITUAL_BLACKLIST; isLoaded @86-93 sem ticket."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/systems/portable-brazier-relay.md",
+          "reason": "GlobalPos/UUID do brazier associado; N/A para AOE e duracao proprias."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/systems/portable-brazier-relay.md",
+          "reason": "sourceCost 0 na aquisicao por apparatus com brazier_relay; sem custo extra, XP ou Mastery no item."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/systems/portable-brazier-relay.md",
+          "reason": "Ars detem ritual/Source/efeito; sem hook homologado; sem force-load; substituicao de contexto nao altera WorldEffectPolicy Black Arcana."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/EXACT-1.6.16-SYSTEMS-BYTECODE-CONTRACTS.md",
+          "reason": "Segunda leitura propria com javap -p -s -c no artefato SHA-exato e JSON lido do ZIP; runtime e QA pendentes."
+        }
+      }
+    },
+    "✅-ars-controle/systems/remote.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.21.1-1.6.16",
+      "artifact_sha1": "795567371450debec83fe634fd0114c295f7da5a",
+      "artifact_sha256": "595990B532B7E8CF23A5897C39EDCDD9ADD52F208BE9517FF7304E3B35361441",
+      "artifact_size_bytes": 313828,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico de ars_controle:remote no JAR 1.6.16 SHA-exato: item de configuracao persistente com RemoteData (block/entity/lockedFirst/multiple/firstCorner/name), tres packets client-server revalidados na main-hand do servidor, callback wandable e selecao multipla via betweenClosed sem limite auditavel. Nao homologa mutacao, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/EXACT-1.6.16-SYSTEMS-BYTECODE-CONTRACTS.md",
+          "reason": "Classe(s), attachment/componente, mixins e registro provados no JAR SHA-exato; receitas/JSONs lidos do ZIP."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/systems/remote.md",
+          "reason": "useOn/interactLivingEntity gravam alvo e chamam callbacks; tres packets revalidam getMainHandItem no servidor; highlight a cada 5 ticks."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/EXACT-1.6.16-SYSTEMS-BYTECODE-CONTRACTS.md",
+          "reason": "empty() lockedFirst=true, multiple=false; betweenClosed @381/667/982/1268 sem limite de volume; HighlightAreaPacket(...,10); update do highlight via getGameTime()%5."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/systems/remote.md",
+          "reason": "GlobalPos/UUID; entre esquinas via betweenClosed; N/A para duracao."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/systems/remote.md",
+          "reason": "sourceCost 0 na aquisicao por apparatus com dominion_wand; sem custo de uso, XP ou Mastery."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/systems/remote.md",
+          "reason": "autoridade nos packets servidor-side; callbacks do provedor; sem hook homologado; selecao multipla nao e uma Area Black Arcana."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-controle/EXACT-1.6.16-SYSTEMS-BYTECODE-CONTRACTS.md",
+          "reason": "Segunda leitura propria com javap -p -s -c no artefato SHA-exato e JSON lido do ZIP; runtime e QA pendentes."
+        }
+      }
     }
   },
   "providers": {},
