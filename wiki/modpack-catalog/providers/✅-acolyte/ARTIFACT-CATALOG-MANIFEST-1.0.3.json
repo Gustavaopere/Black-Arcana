@@ -82,16 +82,16 @@
     "✅-acolyte/items/wizard-tier2-helmet.md": "815890a2114a0b10b38cd473ad303b56ce54fa213f95b639f09956f2cbf239f7",
     "✅-acolyte/items/wizard-tier3-chestplate.md": "4bd0f5cc23d87b614d677799af01b7b3c89a4bf06036a4b2c7f3358b4a09c189",
     "✅-acolyte/items/wizard-tier3-helmet.md": "cb3be7102fb4565bafaefd9a02d4d57af8f040ff3ac3749c1659de892f18c664",
-    "✅-acolyte/profiles/demon-archer.md": "ddc14e5b7834b0cb0db63f67e81318c2ebd26b0989f0a5683d3e92d4ab168195",
-    "✅-acolyte/profiles/demon-mage.md": "d58bba67245848f606440719a1d3d756ff401bcd91371e08bc86d5a21f1e8c0d",
-    "✅-acolyte/profiles/demon-warrior.md": "9ee5d81bbd3cd6150f02845602d49b5eda33a33e622c656053efb78856ac8618",
-    "✅-acolyte/profiles/human-archer.md": "2e2c760d5fcae07afc10ad0846e3a0fe6d101ced0a94851596b92ddf3c740ddb",
-    "✅-acolyte/profiles/human-mage.md": "e9ce65f045d09a744dc435738a3e1ff341ec9ec107dd9ecd3f708e241190d033",
-    "✅-acolyte/profiles/human-warrior.md": "27adbe5ff862ecd5a95d7723c9d651b44349148f76f89446c4116dbd5f6d52c2",
-    "✅-acolyte/systems/archetype-loadout-pipeline.md": "818bc20a458b95fb3e2dd52c191929feaf99842bc774a9740f8363cc05932024",
-    "✅-acolyte/systems/gamerules.md": "df8cb0d6a316a96212d244e868bfc23fce126ec0e63de0c341ec7aed3c2f84ca",
-    "✅-acolyte/systems/recruit-confirmation-protocol.md": "081620f20d004dda3bf0bd3e1830a372354e5cea10203daf40aa827efa54c378",
-    "✅-acolyte/systems/recruitment-contract.md": "c76302efd57ad4c44ed858998f65165a74120f7b86c9166325dc35fa2415b72a"
+    "✅-acolyte/profiles/demon-archer.md": "2c110baa30549c516322bf0b2c46ab5d1c09306dc89e2b68ad7921d6f2ea16b2",
+    "✅-acolyte/profiles/demon-mage.md": "b1bff4b8e694c9a6e81800674fa2696f0a610f0fbeb54a07d2d7f7c1abdc2513",
+    "✅-acolyte/profiles/demon-warrior.md": "3ac3655efbb3275592632bc3228d27db86be921e29f6d7acfa7b9ea068e30b77",
+    "✅-acolyte/profiles/human-archer.md": "457cc1f00af3dec90aa2c753f3acfef0351b36bfc891297498392b7fd36c0957",
+    "✅-acolyte/profiles/human-mage.md": "e8f54a1ff38a38438fd78438a2103ea81293ccd9469d89490f40d331ea5575d1",
+    "✅-acolyte/profiles/human-warrior.md": "44e6111069ba1fb7f3652f3fc7206a570042baefdfb00c5dd218c26d04dc5e82",
+    "✅-acolyte/systems/archetype-loadout-pipeline.md": "7e09be41a49fb87a63665d2976e12960281e26b53b6389fecacd76e2fb7ed2de",
+    "✅-acolyte/systems/gamerules.md": "a9d51af279580559ac16777f47c5ca476d706976cacffc716223cf014dcef9e9",
+    "✅-acolyte/systems/recruit-confirmation-protocol.md": "49d2c296e479c01f1802e18f86a5bb834db956f1b65f42de87b6e73ebb993b0f",
+    "✅-acolyte/systems/recruitment-contract.md": "feeabf69500d77ae7946eca7aa316a842cd657d44e8ddafce888b73ac79f6230"
   },
   "catalog_objects": {
     "CARD:config/client-server-empty": "✅-acolyte/config/client-server-empty.md",
@@ -4380,5 +4380,5 @@
       "class_major_version": 65
     }
   ],
-  "evidence_grade_upgrade": "SHA_EXACT_BINARY_BEHAVIOR for config/ + economy/ + encounters/ + entities/ + goals/ + items/ (first 11 cards) + items/ (remaining 11 cards) (64 cards)"
+  "evidence_grade_upgrade": "SHA_EXACT_BINARY_BEHAVIOR for config/ + economy/ + encounters/ + entities/ + goals/ + items/ (first 11 cards) + items/ (remaining 11 cards) + profiles/ (6 cards) + systems/ (4 cards) (74 cards)"
 }

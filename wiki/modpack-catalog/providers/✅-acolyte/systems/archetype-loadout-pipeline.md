@@ -1,10 +1,37 @@
-# Archetype loadout pipeline
+# `systems/archetype-loadout-pipeline` — pipeline de loadout de arquétipos — Acolyte 1.0.3
 
-Status: `BINARY_VERIFIED` for publisher Acolyte 1.0.3; installed-JAR hash equality and assembled-pack behavior are `NOT_VERIFIED`, physical QA is `NOT_TESTED`. This is provider configuration/selection support, with **0 Acolyte-owned spells**. Artifact identity and legal/provenance limits are in [BINARY-CONTRACTS-1.0.3.md](../BINARY-CONTRACTS-1.0.3.md) and [ARTIFACT-CATALOG-MANIFEST-1.0.3.json](../ARTIFACT-CATALOG-MANIFEST-1.0.3.json).
+Status: `CATÁLOGO TÉCNICO ESTÁTICO CONCLUÍDO (SHA_EXACT_BINARY_BEHAVIOR) / HOOK MUTADOR NÃO VERIFICADO / QA FÍSICO NÃO TESTADO`
 
-`ArchetypeLoader`, `ArchetypeProfile` and `ArchetypeUtils` turn datapack resources into the six wizard-family loadouts. The exact release has six entity-selected resource keys and **50 entries** in their combined pools:
+- Provider: **Acolyte** (`acolyte`)
+- Versão: `1.0.3` (Minecraft 1.21.1 / NeoForge / Java 21)
+- JAR exato: `acolyte-1.0.3.jar`, 621837 bytes, SHA-1 `ad0abc821f3f8a6573ac19a50970fc1bc46b4275`, SHA-256 `73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256`
+- Proveniência: mesmos tamanho, SHA-1 e SHA-256 do publisher (`1534642 / 8098233`); a leitura do JAR físico autorizado é evidência suplementar em [EXACT-1.0.3-PROFILES-SYSTEMS-BYTECODE-CONTRACTS](../EXACT-1.0.3-PROFILES-SYSTEMS-BYTECODE-CONTRACTS.md) §1. Gate canônico: `installed_artifact_identity=NOT_VERIFIED`.
+- Classe: `ArchetypeLoader`, `ArchetypeProfile`, `ArchetypeUtils`
+- Contrato: **STATIC_TECHNICAL_CATALOG_ONLY**
 
-| Entity-selected key | Entries | Weight total | Complete resource facts |
+Fonte: [dossiê SHA-exato](../EXACT-1.0.3-PROFILES-SYSTEMS-BYTECODE-CONTRACTS.md), [contratos binários](../BINARY-CONTRACTS-1.0.3.md) e [manifesto](../ARTIFACT-CATALOG-MANIFEST-1.0.3.json). Cada PC é um localizador no dump `javap -p -c -s -constants` do JAR pinado (SHA-256 `e34118d84cb58941c77906ba274c7b2b8a06ca2031c8e9a6d18c895beae420df`); nenhum corpo de método, disassembly ou asset é reproduzido. O conflito publisher ARR / TOML MIT segue sem inferência de licença.
+
+## 1. Identidade e proveniência
+
+Esta é uma superfície de configuração/seleção do provider, com **0 spells próprios**.
+
+O reload listener descobre recursos `.json` sob `archetype`. Um recurso em `data/<namespace>/archetype/human/mage.json` contribui para a chave `human/mage`: o loader remove o prefixo de diretório e o sufixo `.json` e não inclui o namespace do recurso na chave. Ele lê cada array `profiles` top-level e acrescenta as entradas à lista da chave. Exceções por recurso são registradas em log; o recurso falhado não contribui sua lista parcial. Aplicar um reload substitui o mapa do loader.
+
+| Evidência | Método / descriptor | PC e fato observado |
+|---|---|---|
+| S1 | `ArchetypeLoader.<clinit>()V` | PCs 0–23: chave `archetype` bootstrap. |
+| S2 | `ArchetypeLoader.prepare(ResourceManager,ProfilerFiller)` + `lambda$prepare$2` | PCs 0–39 / 0–189: descoberta e parse por recurso. |
+| S3 | `ArchetypeLoader.apply(Map,ResourceManager,ProfilerFiller)` | PCs 0–41: substituição do mapa. |
+| S4 | `ArchetypeLoader.getProfileById(String,String)` | PCs 0–44: primeira ID correspondente. |
+| S5 | `ArchetypeLoader.rollProfile` / `#rollWeighted` | PCs 0–21 / 0–94 / 0–106: filtro e draw. |
+| S6 | `ArchetypeProfile.fromJson(JsonObject)` | PCs 0–917: defaults e slots. |
+| S7 | `ArchetypeUtils.applyProfileStats` / `applySlot` / `getTextureLocation` | PCs 0–92 / 0–32 / 0–79. |
+
+## 2. Ativação, causalidade e condições
+
+A exata release tem seis chaves selecionadas por entidade e **50 entradas** nos pools combinados:
+
+| Chave selecionada pela entidade | Entradas | Peso total | Fatos completos do resource |
 |---|---:|---:|---|
 | `demon/archer` | 7 | 76 | [Demon Archer](../profiles/demon-archer.md) |
 | `demon/mage` | 11 | 76 | [Demon Mage](../profiles/demon-mage.md) |
@@ -13,81 +40,87 @@ Status: `BINARY_VERIFIED` for publisher Acolyte 1.0.3; installed-JAR hash equali
 | `human/mage` | 11 | 76 | [Human Mage](../profiles/human-mage.md) |
 | `human/warrior` | 7 | 76 | [Human Warrior](../profiles/human-warrior.md) |
 
-## Resource loading and selection
+Um `id` de entrada é opcional. Após o load, uma entrada sem ID recebe `<key>:<zero-based-index>`; os seis arquivos live do publisher não têm IDs explícitos. Por exemplo, a primeira entrada de Human Mage é `human/mage:0`. `getProfileById(String,String)` devolve a primeira correspondência ou null. IDs gerados dependem da ordem da lista e das contribuições de datapack; não são `ResourceLocation` de registry.
 
-The reload listener discovers `.json` resources under `archetype`. A resource at `data/<namespace>/archetype/human/mage.json` contributes to key `human/mage`: the loader strips the directory prefix and `.json` suffix and does not include the resource namespace in that key. It reads each top-level `profiles` array and appends the parsed entries to that key's list. Per-resource exceptions are logged; the failed resource does not contribute its partially parsed list. Applying a reload replaces the loader's map.
+`rollProfile(String,Random)` pondera todas as entradas da chave. A sobrecarga com biome primeiro mantém cada entrada cujo `matchesBiome` é true e depois pondera essa lista candidata. Entradas irrestritas casam com qualquer biome e permanecem elegíveis junto às restritas. Se a lista correspondente estiver vazia, o código tenta entradas com lista de bioma nula. Listas vazias devolvem null. Um draw ponderado usa `Random.nextInt(sum(weights))` e a primeira soma acumulada acima do draw; pesos e soma não recebem clamp de positividade neste código.
 
-An entry's `id` is optional. After loading, an entry with no ID receives `<key>:<zero-based-index>`; the publisher's six live files have no explicit IDs. For example, their first Human Mage entry is `human/mage:0`. `getProfileById(String,String)` returns the first matching ID or null. Generated IDs depend on list order and datapack contributions; they are not registry `ResourceLocation` identities.
+`biomes` aceita IDs exatos de biome e valores `#namespace:tag`; o matching é OR entre entradas. Um array ausente ou vazio se torna irrestrito. **Todos os seis arquivos live do publisher omitem `biomes`**, de modo que cada pool live é idêntico em todos os biomas. Não há pools de spell especiais escondidos nas sete pastas de textura.
 
-`rollProfile(String,Random)` weights all entries for the requested key. Its biome-aware overload first retains every entry whose `matchesBiome` result is true, then weights that candidate list. Unrestricted entries match any biome and remain eligible alongside restricted matches. If the matching list is empty, it tries entries with a null biome list. Empty candidate lists return null. A weighted draw uses `Random.nextInt(sum(weights))` and the first cumulative weight above the draw; weights and the sum receive no positivity clamp in this code.
+`data/acolyte/archetype/exemple.json` é um resource de schema/exemplo com comentários incluído no pacote. Sua chave derivada é `exemple`; nenhuma das seis subclasses de entidade devolve essa chave. A descoberta pelo loader genérico não estabelece uma sétima entidade, uma sétima família ativa ou um pool de spawn adicional. Seus campos ilustrativos são documentados abaixo como suporte do parser, sem entrar nas 50 entradas live ou em seus pesos.
 
-`biomes` accepts exact biome IDs and `#namespace:tag` values; matching is an OR across entries. An absent or empty array becomes unrestricted. **All six publisher live files omit `biomes`**, so each live pool is identical across biomes. No special biome spell pools are hidden in the seven texture folders.
+## 3. Efeitos primários e secundários
 
-`data/acolyte/archetype/exemple.json` is a packaged, comment-bearing schema/example resource. Its derived key is `exemple`; none of the six entity subclasses returns that key. Discovery by the generic loader does not establish a seventh registered entity, a seventh active family, or an additional live spawn pool. Its illustrative fields are documented below as parser support, not added to the 50 live entries or their weights.
+O perfil não tem alvo de ataque, custo de mana/emerald, cast, duração de efeito, dano, radius, projétil ou movimento próprios: **N/A**. Ele fornece stats, equipamento e goal inputs ao host. A conversão nominal é 20 ticks por segundo; a taxa do servidor determina o tempo decorrido. Conversão de quality para level no mage, range/custo/dano/cooldown de spell e resolução de cast/projétil pertencem a Iron's. Barrage/single-use nestas seis subclasses fornecem limites de level **1–1**. Reach, agendamento melee/ranged e política de alvo pertencem às fichas de entidade/goal; preço e duração de contrato pertencem a [recruitment-contract](recruitment-contract.md).
 
-## Profile schema and defaults
+## 4. Parâmetros e fórmulas exatas
 
-These are input-field facts, not redistributed JSON or implementation code.
+Estes são fatos de campos de entrada, não JSON redistribuído ou código de implementação:
 
-| Input field | Parsed meaning / default |
+| Campo de entrada | Significado parseado / default |
 |---|---|
-| `weight`, `tier` | Integers; each defaults to 1. Neither is clamped here. |
-| `id` | Nullable string; generated by the loader when absent. |
-| `name` | Nullable literal custom entity name. |
-| `skin` | Nullable resource location; a value without `:` uses namespace `acolyte`. |
-| `biomes` | Optional string array; absent/empty becomes null/unrestricted. |
-| `equipment` | Optional object containing `mainhand`, `offhand`, `head`, `chest`, `legs`, `feet`. Missing fields, empty strings, `minecraft:air` and item lookup returning air become null. |
-| `stats.xp_reward` | Integer XP reward, default 15. |
-| `stats.attack_interval` | Integer goal timing input, default 30 ticks. |
-| `stats.barrage_attack_interval` | Integer barrage timing input, default 80 ticks. |
-| `stats.barrage_projectile_count` | Integer passed as the barrage count, default 1. It is a host-goal input, not proof of the eventual spell's projectile count. |
-| `stats.single_use_spell_delay` | Integer first-single-use delay input, default 30 ticks. |
-| `stats.spells_quality` | Float main-mage-goal quality input, default 0.3. It is not a fixed spell level and is not used by warrior/archer barrage calls. |
-| Other `stats` keys | Numeric entries retained as a double-valued override map. The shared attribute applicator recognizes only `max_health`, `attack_damage`, `movement_speed`, `follow_range`, `armor`, `attack_knockback`; unsupported keys do not alter attributes there. |
-| `spells.barrage_spell`, `spells.single_use_spell` | Optional Iron's spell ID strings; absent fields become null. |
-| `spells.attack_spells`, `defense_spells`, `mobility_spells`, `utility_spells` | Optional Iron's spell ID arrays; absence becomes an empty list. Null spell resolutions are omitted from arrays. |
+| `weight`, `tier` | Inteiros; cada um default 1. Sem clamp aqui. |
+| `id` | String anulável; gerada pelo loader quando ausente. |
+| `name` | Nome literal custom anulável da entidade. |
+| `skin` | Resource location anulável; valor sem `:` usa namespace `acolyte`. |
+| `biomes` | Array opcional de strings; ausente/vazio se torna null/irrestrito. |
+| `equipment` | Objeto opcional com `mainhand`, `offhand`, `head`, `chest`, `legs`, `feet`. Campos ausentes, strings vazias, `minecraft:air` e lookup que retorna ar se tornam null. |
+| `stats.xp_reward` | XP inteiro, default 15. |
+| `stats.attack_interval` | Input inteiro de timing de goal, default 30 ticks. |
+| `stats.barrage_attack_interval` | Input inteiro de timing de barrage, default 80 ticks. |
+| `stats.barrage_projectile_count` | Inteiro passado como contagem de barrage, default 1; input de goal, não prova da contagem final de projéteis. |
+| `stats.single_use_spell_delay` | Input inteiro de primeiro atraso, default 30 ticks. |
+| `stats.spells_quality` | Float de quality do goal de mage, default 0.3; não é level fixo e não é usado por chamadas de barrage de warrior/archer. |
+| Outras chaves `stats` | Entradas numéricas retidas como mapa de override double. O aplicador de atributos reconhece apenas `max_health`, `attack_damage`, `movement_speed`, `follow_range`, `armor`, `attack_knockback`; chaves não suportadas não alteram atributos ali. |
+| `spells.barrage_spell`, `spells.single_use_spell` | IDs opcionais de spells Iron's; campos ausentes se tornam null. |
+| `spells.attack_spells`, `defense_spells`, `mobility_spells`, `utility_spells` | Arrays opcionais de IDs Iron's; ausência se torna lista vazia. Membros null são omitidos. |
 
-If the `spells` object is absent, the parser also supports those spell fields at the profile's top level. Item IDs resolve through Minecraft's item registry; spell IDs resolve through Iron's `SpellRegistry.getSpell(ResourceLocation)`. No Acolyte spell registry or spell identity is created, and this parser does not independently prove that a referenced host spell can cast in the installed host set.
+Se o objeto `spells` estiver ausente, o parser também aceita esses campos no topo do perfil. IDs de item resolvem pelo registry de itens de Minecraft; IDs de spell resolvem por `SpellRegistry.getSpell(ResourceLocation)`. Nenhum registry de spell Acolyte é criado e este parser não prova independentemente que um spell de host referenciado pode conjurar no conjunto instalado.
 
-## Entity application and persistence
+O mapeamento de textura lê o **texto do caminho do biome**, independente de namespace ou tags. Regras em ordem: contém `taiga`→`taiga`; `desert`→`desert`; `jungle`→`jungle`; `savanna`→`savanna`; `snowy` ou `frozen`→`snowy`; `swamp`→`swamp`; `badlands`→`desert`; outro caminho ou biome ausente→`plains`.
 
-Both Human and Demon `finalizeSpawn` methods perform the same main stages: capture six base attribute values; choose a skin variant from 0–2; roll a profile using the entity's archetype key and spawn biome; apply profile stats and XP reward; synchronize custom skin; rebuild goal and target selectors; populate equipment; apply or clear literal custom name; resolve and synchronize the biome texture folder; then call the host spawn finalizer.
+Cada pasta empacota `human0.png`–`human2.png` e `demon0.png`–`demon2.png` em `assets/acolyte/textures/entity/generic_skin/<folder>/`. Skin custom tem precedência sobre a localização gerada. O estado padrão de textura é plains/variante 0; as fichas de família registram suas constantes reais de fallback. Estes são fatos de caminho de asset; nenhum dado de textura é copiado aqui.
 
-`ArchetypeUtils` captures/resets max health, attack damage, movement speed, follow range, armor and attack knockback. Recognized overrides set **base** attribute values. When `max_health` is overridden, application also sets current health to the resulting maximum. The override's armor is consequently a base attribute contribution, not a promise of total armor after worn items or other modifiers.
+## 5. Grafo técnico e consumidores
 
-Human equipment population applies head, chest, legs and feet (a null clears the slot), and applies mainhand only when the current mainhand stack is empty. Demon equipment population substitutes a random item from `acolyte:demon_horns_0` through `_3` when profile head is null; the other behavior is the same. Although `offhand` is parsed, neither shared population method applies it. `ArchetypeUtils.applySlot` sets a non-null item as a new stack and sets that slot's drop chance to 0; its null branch clears the stack.
+Cadeia: `ArchetypeLoader.onAddReloadListeners` → `prepare` → parser → `apply` → mapa por chave → `HumanEntity/DemonEntity.finalizeSpawn` → `ArchetypeUtils.applyProfileStats/applySlot` → goals da role → Iron's/vanilla. Consumidores: as seis fichas de perfil e as fichas de entidade; o recurso `exemple.json` é apenas suporte de schema, sem consumidor de entidade.
 
-Both families save `SkinVariant`, `BiomeFolder` and `ArchetypeProfile`; Humans additionally save recruitment/stay/anger state under their respective contracts. On load, a saved profile ID is resolved against the loader's current map, then profile stats and custom skin are applied and goal selectors are rebuilt. These read methods do not reroll a missing profile, call the spawn equipment-population method, or reassign XP reward. Their base-attribute capture call occurs in spawn finalization, not in these read methods. A reload replaces the loader map; it does not traverse existing entities to replace their retained `selectedProfile` objects. Effective behavior after reload/restart remains a runtime verification item.
+## 6. Autoria, estado e persistência
 
-## Biome texture variants
+Acolyte detém descoberta, parsing, IDs gerados, sorteio, aplicação de atributos/equipamento, sincronização de skin e NBT de perfil; Minecraft detém atributos e registry de itens; Iron's detém spell registry e resolução de cast. Human e Demon `finalizeSpawn` compartilham as etapas principais: capturar seis atributos-base; escolher variante 0–2; sortear perfil pela chave e biome; aplicar stats/XP; sincronizar skin; reconstruir goals/targets; popular equipamento; aplicar ou limpar nome literal; resolver e sincronizar pasta de textura; chamar o finalizador de spawn do host. `ArchetypeUtils` captura/reseta os seis atributos e aplica overrides como valores-base; quando `max_health` é sobrescrito, a saúde atual também é ajustada ao novo máximo.
 
-The mapping reads the **biome path text**, independent of namespace or biome tags. It uses the first matching rule in this order:
+Ambas as famílias salvam `SkinVariant`, `BiomeFolder` e `ArchetypeProfile`; Humans também salvam estado de recrutamento/estadia/raiva. Na leitura, um ID salvo é resolvido no mapa atual do loader, então stats e skin são aplicados e os selectors são reconstruídos. Esses métodos não resortean um perfil ausente, não chamam a população de equipamento de spawn e não reatribuem XP; a captura de atributos-base ocorre na finalização de spawn, não nesses métodos. Um reload substitui o mapa, mas não percorre entidades existentes para trocar seus objetos `selectedProfile` retidos; comportamento efetivo após reload/restart segue `NOT_TESTED`.
 
-| Biome path condition | Folder |
+## 7. Interoperabilidade e design de perks
+
+| Eixo | Contrato observado e limite de integração |
 |---|---|
-| contains `taiga` | `taiga` |
-| contains `desert` | `desert` |
-| contains `jungle` | `jungle` |
-| contains `savanna` | `savanna` |
-| contains `snowy` or `frozen` | `snowy` |
-| contains `swamp` | `swamp` |
-| contains `badlands` | `desert` |
-| other path, or missing biome key | `plains` |
+| Identidade / progressão / gates | IDs de perfil são ordinals por chave/ordem, não registry identities; não criar identify duplicada. |
+| Targeting / proteção | N/A no loader; política de alvo pertence às fichas de entidade/goal. |
+| Dano / cura / atributos | Overrides são valores-base; armor/ataque não prometem dano final ou armadura total. |
+| Custos / casting / mana | N/A no pipeline; custo de recrutamento atual pertence ao contrato de recrutamento. |
+| Delay / cooldown / recast | Intervalos são inputs de goal; não são cooldown de spell. Reload substitui o mapa, sem reroll garantido. |
+| Movimento / animação | N/A; movimento/animação pertencem às fichas de entidade e GeckoLib/host. |
+| Persistência / multiplayer | NBT documentado; reload/restart, servidor dedicado e multiplayer `NOT_TESTED`. |
+| Eventos / Mastery / exatamente uma liquidação | Nenhum evento local ou liquidação de perk homologado; não premiar Mastery por load/reload. |
 
-Each folder packages `human0.png`–`human2.png` and `demon0.png`–`demon2.png` at `assets/acolyte/textures/entity/generic_skin/<folder>/`. Custom skin, when present, takes precedence over the generated texture location. Default texture state is plains/variant 0; the family cards record their actual fallback texture constants. These are asset-path facts only; no texture data is copied here.
+## 8. Validação e pendências
 
-## Technical boundaries
+Resolvido no dump SHA-exato: S1–S7; a segunda leitura crítica confirmou `prepare` PC 39, parser `lambda$prepare$2` PC 189, `apply` PC 41, `getProfileById` PC 44, `rollProfile` PCs 21/94, `rollWeighted` PC 106, `fromJson` PC 917, `matchesBiome` PC 114, `applyProfileStats` PC 92, `applySlot` PC 32 e `getTextureLocation` PC 79. Os sete JSONs foram lidos do JAR pinado; `exemple.json` é schema com comentários, não pool live. Nenhum hook mutador homologado.
 
-Profile selection has no attack target, mana/emerald cost, cast duration, effect duration, damage, attack radius, projectile entity or motion of its own: **N/A**. It supplies stats, equipment and host goal inputs. Nominal conversion is 20 game ticks per second; server tick rate determines elapsed wall time. Main mage quality-to-level conversion, spell range/cost/damage/cooldown and cast/projectile resolution are delegated to Iron's. Barrage and single-use calls in these six role subclasses supply level bounds **1–1**. Entity reach, melee/ranged scheduling and target policy belong to the linked role cards; Human hiring cost and duration belong to [recruitment](recruitment-contract.md).
+`NOT_TESTED`: reload ao vivo, persistência em restart, equipamento-drop, spawn em bioma, cast de host, servidor dedicado, multiplayer e integração com progressão/perks.
 
-## Binary evidence
+## Certificação técnica estática — PERK-READY
 
-Class prefix: `net.raptorzizi.acolyte.entity.mobs.wizards.archetype.`
+**Conclusão: ✅ CONTRATO TÉCNICO ESTÁTICO CONCLUÍDO; ⛔ HOOK MUTADOR NÃO VERIFICADO; ⚠️ QA FÍSICO NÃO TESTADO.** O ✅ cobre somente os sete eixos abaixo.
 
-- `ArchetypeLoader#prepare(ResourceManager,ProfilerFiller)` PCs 0–39; resource parser `lambda$prepare$2` PCs 0–189; `#apply(Map,ResourceManager,ProfilerFiller)` PCs 0–41; generated-ID lambda PCs 0–54 (string-concat bootstrap recipe establishes the `:` separator).
-- `#getProfileById(String,String)` PCs 0–44; both `#rollProfile` overloads PCs 0–21 / 0–94; `#rollWeighted(List,Random)` PCs 0–106; `#onAddReloadListeners` PCs 0–7.
-- `ArchetypeProfile#fromJson(JsonObject)` PCs 0–917; item parser PCs 0–66; spell-list parser PCs 0–75; single-spell parser PCs 0–7; `#matchesBiome` PCs 0–114.
-- `ArchetypeUtils#captureBaseAttributes` PCs 0–77; `#resetAttr` PCs 0–36; `#applyProfileStats` PCs 0–92 and attribute lambda PCs 0–263; `#applySlot` PCs 0–32; `#syncProfileToClient` PCs 0–33; `#getTextureLocation` PCs 0–79 (bootstrap establishes generated path).
-- `HumanEntity` and `DemonEntity`: `#finalizeSpawn` PCs 0–203; `#populateDefaultEquipmentSlots` PCs 0–91 / 0–146; `#addAdditionalSaveData` PCs 0–88 / 0–67; `#readAdditionalSaveData` PCs 0–147 / 0–112. `ModUtils#resolveBiomeFolder` PCs 0–135.
+| Eixo exigido | Contrato verificado | Evidência / limite |
+|---|---|---|
+| Identidade | Seis chaves, 50 entradas, IDs ordinals e recurso `exemple` delimitado. | §1; dossiê §2–4 |
+| Comportamento | Prepare/apply, matching, roll ponderado e aplicação lidos em bytecode. | Esta ficha, §§2–3 |
+| Parâmetros e escala | Defaults 1/1/15/30/80/1/30/0.3; seis pools de peso 76; ordem de bioma. | Esta ficha, §4; dossiê §4 |
+| Alvo, área, duração | N/A no pipeline; intervalos são entradas de goal, não duração de efeito. | Esta ficha, §3 |
+| Custos e aprendizagem | N/A no pipeline; preço/duração pertencem ao contrato de recrutamento. | Esta ficha, §3 e §7 |
+| Integração e autoridade | Acolyte loader/profile/utils → entidade → Iron's/vanilla; sem adapter homologado. | Esta ficha, §§5–6 |
+| Grau de validação | Bytecode SHA-exato e JSONs do JAR; reload real e QA físico pendentes. | Dossiê §3–4 |
 
-No live resource reload, profile persistence, equipment rendering/drop, biome spawn, host cast, multiplayer or progression/perk test was performed. The publisher facts do not certify installed-pack balance or integration.
+`mutating_hook=NOT_VERIFIED`, `runtime_dispatch=NOT_VERIFIED`, `mutation=NO_MUTATION`, `provider_universe_closed=false`, `perk_certification=NOT_CERTIFIED`, `installed_artifact_identity=NOT_VERIFIED`, `physical_qa=NOT_TESTED`.

@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre o artefato publisher; paridade de fonte e identidade do artefato instalado não são inferidas.
 
-**Homologadas para perks (somente fichas detectadas): 64/74.**
+**Homologadas para perks (somente fichas detectadas): 74/74.**
 
-**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 86.5%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -88,16 +88,16 @@
 | ✅ | Wizard Tier2 Helmet | [items/wizard-tier2-helmet.md](items/wizard-tier2-helmet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Wizard Tier3 Chestplate | [items/wizard-tier3-chestplate.md](items/wizard-tier3-chestplate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Wizard Tier3 Helmet | [items/wizard-tier3-helmet.md](items/wizard-tier3-helmet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Demon Archer | [profiles/demon-archer.md](profiles/demon-archer.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Demon Mage | [profiles/demon-mage.md](profiles/demon-mage.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Demon Warrior | [profiles/demon-warrior.md](profiles/demon-warrior.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Human Archer | [profiles/human-archer.md](profiles/human-archer.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Human Mage | [profiles/human-mage.md](profiles/human-mage.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Human Warrior | [profiles/human-warrior.md](profiles/human-warrior.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Archetype Loadout Pipeline | [systems/archetype-loadout-pipeline.md](systems/archetype-loadout-pipeline.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Gamerules | [systems/gamerules.md](systems/gamerules.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Recruit Confirmation Protocol | [systems/recruit-confirmation-protocol.md](systems/recruit-confirmation-protocol.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Recruitment Contract | [systems/recruitment-contract.md](systems/recruitment-contract.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Demon Archer | [profiles/demon-archer.md](profiles/demon-archer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Demon Mage | [profiles/demon-mage.md](profiles/demon-mage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Demon Warrior | [profiles/demon-warrior.md](profiles/demon-warrior.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Human Archer | [profiles/human-archer.md](profiles/human-archer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Human Mage | [profiles/human-mage.md](profiles/human-mage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Human Warrior | [profiles/human-warrior.md](profiles/human-warrior.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Archetype Loadout Pipeline | [systems/archetype-loadout-pipeline.md](systems/archetype-loadout-pipeline.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gamerules | [systems/gamerules.md](systems/gamerules.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Recruit Confirmation Protocol | [systems/recruit-confirmation-protocol.md](systems/recruit-confirmation-protocol.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Recruitment Contract | [systems/recruitment-contract.md](systems/recruitment-contract.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
@@ -109,8 +109,8 @@
 | ✅ | Entities | 10/10 (100.0%) | 10 | [Abrir índice](entities/INDEX.md) |
 | ✅ | Goals | 5/5 (100.0%) | 5 | [Abrir índice](goals/INDEX.md) |
 | ✅ | Items | 22/22 (100.0%) | 22 | [Abrir índice](items/INDEX.md) |
-| ✅ | Profiles | 6/6 (100.0%) | 0 | [Abrir índice](profiles/INDEX.md) |
-| ✅ | Systems | 4/4 (100.0%) | 0 | [Abrir índice](systems/INDEX.md) |
+| ✅ | Profiles | 6/6 (100.0%) | 6 | [Abrir índice](profiles/INDEX.md) |
+| ✅ | Systems | 4/4 (100.0%) | 4 | [Abrir índice](systems/INDEX.md) |
 
 ## Critério do ✅
 
