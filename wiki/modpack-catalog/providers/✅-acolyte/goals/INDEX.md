@@ -14,21 +14,21 @@
 
 **Limite da prova do catálogo:** A prova cobre o artefato publisher; paridade de fonte e identidade do artefato instalado não são inferidas.
 
-**Homologadas para perks (somente fichas detectadas): 0/5.**
+**Homologadas para perks (somente fichas detectadas): 5/5.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ✅ | Fly Combat Helper | [ficha/fly-combat-helper.md](fly-combat-helper.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Single Use Spell | [ficha/single-use-spell.md](single-use-spell.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Stay Order | [ficha/stay-order.md](stay-order.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Universal Ranged | [ficha/universal-ranged.md](universal-ranged.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Warrior Melee | [ficha/warrior-melee.md](warrior-melee.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Fly Combat Helper | [ficha/fly-combat-helper.md](fly-combat-helper.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Single Use Spell | [ficha/single-use-spell.md](single-use-spell.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Stay Order | [ficha/stay-order.md](stay-order.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Universal Ranged | [ficha/universal-ranged.md](universal-ranged.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Warrior Melee | [ficha/warrior-melee.md](warrior-melee.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

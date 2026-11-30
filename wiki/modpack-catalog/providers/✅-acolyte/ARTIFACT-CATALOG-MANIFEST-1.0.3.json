@@ -55,11 +55,11 @@
     "✅-acolyte/entities/human-mage.md": "cb1cf3490f7a52f7fe88d074433234d7419f94daa5e2e5fe7c031fb6702a343d",
     "✅-acolyte/entities/human-warrior.md": "844f82f736daa8c4d5686f82cd1246dd3306c7e491fb77f6b2b63d7c6d77a44b",
     "✅-acolyte/entities/lieutenant.md": "313c4a7b0ba968844ff6cb8f7b34355f02c2d2a7e37e0a3f28c22ae7dd322055",
-    "✅-acolyte/goals/fly-combat-helper.md": "af6f9a0483d4e88a315bfdcd30e0214fd56bc1245fda0c8edf38461ff5599e85",
-    "✅-acolyte/goals/single-use-spell.md": "ed390c572f2a6538391adcd9a5b538e8c716fbd664335e276c2ae38319f34d3c",
-    "✅-acolyte/goals/stay-order.md": "ef18e41c3b7aefd7deff8d90885b8c7869fa2f5337828062ec7f04f1d4610503",
-    "✅-acolyte/goals/universal-ranged.md": "b1552103857f09db5b0dcaa1cceb8470aab1aa7e091cb223c226e198bf5fe37d",
-    "✅-acolyte/goals/warrior-melee.md": "320f792eed4563a2523cc10b33939799b657530173cfb12780ad165913bb1a8a",
+    "✅-acolyte/goals/fly-combat-helper.md": "ca4c329e4ed28e73c2cbbfbe5267ea579e5e5ee7a5f99590c0abcbb84f3ce95a",
+    "✅-acolyte/goals/single-use-spell.md": "50fd712c22cccc5cfb400fdfd42b20b1fbc486b5398d06f9020b24fccd306e86",
+    "✅-acolyte/goals/stay-order.md": "fc342443b4d4a65500c6c2917534551aa3d43c0115a6484e8a8fe4fd40876ced",
+    "✅-acolyte/goals/universal-ranged.md": "334203d9652cfd95d09ec40ef3503efb28b601938b3577f9cb5ff07110ed4b0e",
+    "✅-acolyte/goals/warrior-melee.md": "d8951db795566cedee3434af64b6e36c33dd11495c91ce17d65a346dc279d71c",
     "✅-acolyte/items/archer-tier1-chestplate.md": "5eff9cbb07bfa7345974aba062f482d3f5050a3d6ecb77d797972aef79755bd5",
     "✅-acolyte/items/archer-tier2-chestplate.md": "2830e0be1a013e20fe6843fdb29f95846744bc2f4c1f85e4cdb283c4593890e1",
     "✅-acolyte/items/archer-tier2-helmet.md": "f616138b48d4240a4fd4605108566cb7f6c6db13f887478b79e614445fef7b49",
@@ -4380,5 +4380,5 @@
       "class_major_version": 65
     }
   ],
-  "evidence_grade_upgrade": "SHA_EXACT_BINARY_BEHAVIOR for config/ + economy/ + encounters/ (27 cards)"
+  "evidence_grade_upgrade": "SHA_EXACT_BINARY_BEHAVIOR for config/ + economy/ + encounters/ + entities/ + goals/ (42 cards)"
 }

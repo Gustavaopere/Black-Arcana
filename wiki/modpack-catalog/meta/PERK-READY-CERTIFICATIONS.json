@@ -29468,6 +29468,236 @@
           "reason": "Bytecode, JSON e assets SHA-exatos; 59 checagens, 51 recursos, 0 falhas; dano/animação/summon e QA físico NOT_TESTED."
         }
       }
+    },
+    "✅-acolyte/goals/fly-combat-helper.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.3",
+      "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+      "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+      "artifact_size_bytes": 621837,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico SHA-exato de acolyte:goals:fly_combat_helper no JAR 1.0.3; classe latente sem caller, sem hook mutador, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-GOALS-BYTECODE-CONTRACTS.md",
+          "reason": "Classe auxiliar sem registry e sem caller Acolyte no dump SHA-exato de 93 classes; contrato latente, nao voo ativo."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/goals/fly-combat-helper.md",
+          "reason": "Dois ramos de tick, renovacao 40+nextInt(80), enviesamento, aproximacao e orientacao lidos em bytecode."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-GOALS-BYTECODE-CONTRACTS.md",
+          "reason": "0,3/0,15/0,3, 0,4/0,2, 0,8*radius, 0,02/0,01, clamps 0,25/±0,15, 0,85/0,1, correcao 2/12 e olhar 30/30; speedModifier armazenado sem leitura getfield."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/goals/fly-combat-helper.md",
+          "reason": "Target do caller ausente; radius e enviesamento de movimento, nao AOE/alcance; sem filtro LOS/equipe/claim."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/goals/fly-combat-helper.md",
+          "reason": "N/A: nenhum custo de mana/XP, cast ou dano local; +0 magias Acolyte."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/goals/fly-combat-helper.md",
+          "reason": "Helper (sem caller) → NeutralWizard → fisica vanilla; nenhum consumidor Black Arcana na main."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-GOALS-BYTECODE-CONTRACTS.md",
+          "reason": "27 checagens bytecode, 0 falhas, 0 leituras getfield de speedModifier; segunda leitura PCs 488-669; caller/hash instalado/QA fisico NOT_TESTED."
+        }
+      }
+    },
+    "✅-acolyte/goals/single-use-spell.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.3",
+      "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+      "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+      "artifact_size_bytes": 621837,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico SHA-exato de acolyte:goals:single_use_spell no JAR 1.0.3; sem hook mutador, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-GOALS-BYTECODE-CONTRACTS.md",
+          "reason": "Goal sem registry; +0 magias proprias; quatro callers confirmados no dump SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/goals/single-use-spell.md",
+          "reason": "canUse com flag de single use, delay decrescente so em avaliacoes elegiveis, start marca flag antes de initiateCastSpell e continuacao pontual."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-GOALS-BYTECODE-CONTRACTS.md",
+          "reason": "Nivel/delay nextIntBetweenInclusive, raio fixo 20/400, prioridade 2, olhar 45/45 nos quatro callers."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/goals/single-use-spell.md",
+          "reason": "Target vivo do host; raio 20 e elegibilidade de IA, nao alcance da spell; sem AOE ou filtro local."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/goals/single-use-spell.md",
+          "reason": "N/A: mana/custo/cooldown da spell delegados ao Iron's; sem custo XP/perk local."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/goals/single-use-spell.md",
+          "reason": "Perfil → goal (prioridade 2) → IMagicEntity.initiateCastSpell → Iron's → dano/efeito do host."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-GOALS-BYTECODE-CONTRACTS.md",
+          "reason": "27 checagens bytecode, 0 falhas; segunda leitura confirmou 20/400, delay inclusivo e iconst_0; cast real e QA fisico NOT_TESTED."
+        }
+      }
+    },
+    "✅-acolyte/goals/stay-order.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.3",
+      "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+      "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+      "artifact_size_bytes": 621837,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico SHA-exato de acolyte:goals:generic_stay_order no JAR 1.0.3; sem hook mutador, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-GOALS-BYTECODE-CONTRACTS.md",
+          "reason": "Goal sem registry, prioridade 2 no Human, +0 magias; classe no dump SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/goals/stay-order.md",
+          "reason": "Entrada completa, continuacao reduzida, start para navegacao e stop vazio lidos em bytecode."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-GOALS-BYTECODE-CONTRACTS.md",
+          "reason": "Flags MOVE/JUMP, excecao de ameaca ao dono <144 blocos² somente na entrada, prioridade 2 via registerGoals."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/goals/stay-order.md",
+          "reason": "Sem alvo de spell; proximidade e criterio de dono, nao AOE; sem dano/cura/custo local."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/goals/stay-order.md",
+          "reason": "N/A: ordem e booleano OrderedToStay persistido pelo contrato de recrutacao, sem mana/XP/Mastery."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/goals/stay-order.md",
+          "reason": "PacketConfirmRecruit → flag → goal → NBT de Human → navegacao vanilla."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-GOALS-BYTECODE-CONTRACTS.md",
+          "reason": "27 checagens bytecode, 0 falhas; ordem ao vivo, ameaca, multiplayer e QA fisico NOT_TESTED."
+        }
+      }
+    },
+    "✅-acolyte/goals/universal-ranged.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.3",
+      "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+      "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+      "artifact_size_bytes": 621837,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico SHA-exato de acolyte:goals:universal_ranged no JAR 1.0.3; sem hook mutador, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-GOALS-BYTECODE-CONTRACTS.md",
+          "reason": "Goal sem registry; +0 magias proprias; dois callers archer no dump SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/goals/universal-ranged.md",
+          "reason": "Elegibilidade de arma, integrador de LOS saturado, navegacao, carga e performRangedAttack lidos em bytecode."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-GOALS-BYTECODE-CONTRACTS.md",
+          "reason": "Cooldown -1, flags MOVE/LOOK, speed 1,0, raio 15,0, seeTime -60..60, mesmo intervalo para carga e espera."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/goals/universal-ranged.md",
+          "reason": "Target/LOS do mob; raio 15 regula perseguição, nao disparo; sem AOE propria."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/goals/universal-ranged.md",
+          "reason": "N/A: munição/durabilidade e mana delegados ao mob; nenhum custo de XP/perk local."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/goals/universal-ranged.md",
+          "reason": "Perfil → goal (prioridade 3) → RangedAttackMob.performRangedAttack → projétil/dano vanilla."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-GOALS-BYTECODE-CONTRACTS.md",
+          "reason": "27 checagens bytecode, 0 falhas; segunda leitura confirmou seeTime -60..60 e raio so na perseguiçao; cadencia/dano reais NOT_TESTED."
+        }
+      }
+    },
+    "✅-acolyte/goals/warrior-melee.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.3",
+      "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+      "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+      "artifact_size_bytes": 621837,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico SHA-exato de acolyte:goals:warrior_melee no JAR 1.0.3; sem hook mutador, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-GOALS-BYTECODE-CONTRACTS.md",
+          "reason": "Goal sem registry, +0 magias, superclass Iron's GenericAnimatedWarlockAttackGoal; dois callers warrior."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/goals/warrior-melee.md",
+          "reason": "Selecao de moveset por instanceof AxeItem, doMovement com meleeRange² e doSpellAction vazio lidos em bytecode; demais pontos herdados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-GOALS-BYTECODE-CONTRACTS.md",
+          "reason": "a=A/2, b=a+10, combo 0,3, speed 1,0/1,3, meleeRange² e sete AttackAnimationData (SWORD 8/[6],10/[8],10/[8],20/[16]; AXE 20/[16],10/[8],38/[13,33])."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/goals/warrior-melee.md",
+          "reason": "Target herdado; alcance do host via meleeRange², sem valor local fixo; sem AOE propria."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/goals/warrior-melee.md",
+          "reason": "N/A: mana/custo/cooldown no host; nenhum custo de XP/perk local."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/goals/warrior-melee.md",
+          "reason": "Perfil → goal (prioridade 3) → superclass Iron's → dano/animaçao do host → vanilla."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-GOALS-BYTECODE-CONTRACTS.md",
+          "reason": "27 checagens bytecode, 0 falhas; segunda leitura confirmou todos os overrides e as sete animaçoes; dano/animaçao reais e QA fisico NOT_TESTED."
+        }
+      }
     }
   },
   "providers": {},
