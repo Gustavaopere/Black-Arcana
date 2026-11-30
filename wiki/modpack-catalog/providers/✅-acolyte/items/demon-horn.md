@@ -1,35 +1,100 @@
-# Demon Horn — consumível e moeda
+# `demon_horn` — consumível e moeda — Acolyte 1.0.3
 
-**Release auditada:** Acolyte 1.0.3, publisher file `8098233`; SHA-256 `73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256`.
-**Estado:** documentação de contrato binário; mutação `NOT_VERIFIED`; pack físico `NOT_TESTED`; igualdade do hash instalado não comprovada; certificações **0**.
+Status: `CATÁLOGO TÉCNICO ESTÁTICO CONCLUÍDO (SHA_EXACT_BINARY_BEHAVIOR) / HOOK MUTADOR NÃO VERIFICADO / QA FÍSICO NÃO TESTADO`
 
-Fonte: [contratos e proveniência](../BINARY-CONTRACTS-1.0.3.md) e [manifesto](../ARTIFACT-CATALOG-MANIFEST-1.0.3.json). Referências PC indicam offsets de método no publisher, não código reproduzido. O conflito publisher ARR / metadado TOML MIT permanece aberto; só fatos de interoperabilidade são retidos.
+- Provider: **Acolyte** (`acolyte`)
+- Versão: `1.0.3` (Minecraft 1.21.1 / NeoForge / Java 21)
+- JAR exato: `acolyte-1.0.3.jar`, 621837 bytes, SHA-1 `ad0abc821f3f8a6573ac19a50970fc1bc46b4275`, SHA-256 `73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256`
+- Proveniência: mesmos tamanho, SHA-1 e SHA-256 do publisher (`1534642 / 8098233`); a leitura do JAR físico autorizado é evidência suplementar em [EXACT-1.0.3-ITEMS-BYTECODE-CONTRACTS](../EXACT-1.0.3-ITEMS-BYTECODE-CONTRACTS.md) §1. Gate canônico: `installed_artifact_identity=NOT_VERIFIED`.
+- Classe: `net.raptorzizi.acolyte.item.consumables.DemonHornItem`
+- Contrato: **STATIC_TECHNICAL_CATALOG_ONLY**
 
-## Identidade e contrato
+Fonte: [dossiê SHA-exato](../EXACT-1.0.3-ITEMS-BYTECODE-CONTRACTS.md), [contratos binários](../BINARY-CONTRACTS-1.0.3.md) e [manifesto](../ARTIFACT-CATALOG-MANIFEST-1.0.3.json). Cada PC é um localizador no dump `javap -p -c -s -constants` do JAR pinado; nenhum corpo de método, disassembly ou asset é reproduzido. O conflito publisher ARR / TOML MIT segue sem inferência de licença.
 
-- Registry: `acolyte:demon_horn`; classe `net.raptorzizi.acolyte.item.consumables.DemonHornItem`; superclass `Item`.
-- Propriedades de comida: nutrição **3**, saturationModifier **0**, `alwaysEdible`; o item associa a respectiva `ModFoodProperties`.
-- `use(Level, Player, InteractionHand)` inicia o uso da mão selecionada e retorna `consume` da stack dessa mão; animação **EAT**, duração **24 ticks** (1,2 s a 20 TPS). Alvo: o próprio consumidor `LivingEntity`; sem aquisição de alvo externo, projétil, raio ou owner local.
-- Ao terminar, os efeitos customizados só são aplicados quando `Level.isClientSide=false`. Cria uma instância padrão de `MobEffectRegistry.INSTANT_MANA` do host, sem passar duração/amplificador explicitamente. Se o efeito for instantâneo, o consumidor é origem direta, origem indireta e alvo com fator 1; caso contrário chama `addEffect`. A quantidade restaurada depende da implementação/configuração de Iron's, não de uma fórmula de Acolyte.
-- A devolução/consumo de stack e a parte alimentar passam a `Item.finishUsingItem`; não há `shrink` nem cooldown explícito nesses métodos locais. Nenhum dado persistente local de item/owner é escrito.
+## 1. Identidade e proveniência
 
-## Aquisição e economia
+- Registry exato: `acolyte:demon_horn`; classe `net.raptorzizi.acolyte.item.consumables.DemonHornItem`, superclass `net.minecraft.world.item.Item`. Não registra nova magia, poção ou identidade de perk (`+0` spells standalone sob Acolyte).
+- Tradução `item.acolyte.demon_horn` em `assets/acolyte/lang/en_us.json`; a descrição funcional aqui é interpretação técnica própria.
 
-Entrada de brewing: `Potions.AWKWARD` + este item aponta para `PotionRegistry.INSTANT_MANA_TWO` de Iron's. O output é uma poção do host, sem novo registro de magia/poção Acolyte.
+| Evidência | Método / descriptor | PC e fato observado |
+|---|---|---|
+| S1 | `ModItemsRegistry.<clinit>()V` | PC 8–21: `String demon_horn`, `DeferredRegister$Items.register` e `InvokeDynamic #0` |
+| S2 | `ModItemsRegistry.lambda$static$0();` | PC 0–20: `new DemonHornItem`, `Item$Properties.food(ModFoodProperties.DEMON_HORN)` |
+| S3 | `ModFoodProperties.<clinit>()V` | PC 0–21: nutrition `3`, saturationModifier `0`, `alwaysEdible` |
+| S4 | `DemonHornItem.getUseAnimation`/`getUseDuration` | PC 0–3 / 0–2: `UseAnim.EAT`, `bipush 24` |
+| S5 | `DemonHornItem.use(Level,Player,InteractionHand)` | PC 0–13: `Player.startUsingItem`, `InteractionResultHolder.consume` da stack da mão |
+| S6 | DemonHornItem.finishUsingItem | PC 0–80: guarda `!Level.isClientSide`, `INSTANT_MANA` pelo construtor de um argumento, delega a `Item.finishUsingItem` |
+| S7 | `ModPotionRegistry.addRecipes(RegisterBrewingRecipesEvent)` | PC 0–19: Awkward + item → INSTANT_MANA_TWO |
 
-Moeda principal das ofertas do Horn Merchant; duas unidades servem ao crafting de `acolyte:demon_horns_0`. Os loots de Demon Archer/Mage/Warrior contêm uma entrada deste item em pool compartilhado com scroll; não garantir drop por morte. Ver [Horn Merchant](../entities/horn-merchant.md).
+## 2. Ativação, causalidade e condições
 
-`ModPotionRegistry.addRecipes(RegisterBrewingRecipesEvent)` é consumidor **ativo**: o método tem `@SubscribeEvent` e a classe `@EventBusSubscriber(modid="acolyte")` no binário. Não é apenas um holder sem uso. Não registra uma nova identidade de poção.
+`use` chama `Player.startUsingItem(hand)` e devolve `InteractionResultHolder.consume(getItemInHand(hand))` (PC 0–13). A animação é `UseAnim.EAT` e a duração é **24 ticks** (1,2 s a 20 TPS). Alvo: o próprio consumidor (`LivingEntity` recebido em `finishUsingItem`); não há aquisição de alvo externo, projétil, raio, owner local ou verificação de.permission nesta classe.
 
-## Evidência reproduzível
+Os efeitos customizados só são aplicados quando `Level.isClientSide=false` (PC 0–4 do `finishUsingItem`; no cliente a classe vai direto à delegação final). uma instância de `MobEffectRegistry.INSTANT_MANA` pelo construtor de um argumento (`<init>(Holder)`, PC 11–17): sem duração ou amplificador passados localmente; a quantidade pertence ao Iron's. Para efeito instantâneo, o consumidor é origem direta, origem indireta e alvo, com fator `dconst_1` (1); caso contrário a classe chama `LivingEntity.addEffect`.
 
-- `ModItemsRegistry.<clinit>` PC 8–21, `lambda$static$0` PC 0–20: identidade e associação de comida.
-- `ModFoodProperties.<clinit>` PC 0–21: propriedades alimentares.
-- `DemonHornItem.getUseAnimation` PC 0–3; `getUseDuration` PC 0–2; `use` PC 0–13; `finishUsingItem` PC 0–80: trigger, lado, targeting e delegação.
-- `ModPotionRegistry.addRecipes` PC 0–19; anotações de classe/método verificadas com `javap -v -p`.
+A devolução/consumo da stack e a parte alimentar são de `Item.finishUsingItem` (PC 73–80). Não há `shrink` local, cooldown explícito, custo de mana ou escrita de dado persistente nestes métodos.
 
-## Boundary de integração e validação
+## 3. Efeitos primários e secundários
 
-Acolyte possui o item e sua política local; Iron's possui atributos, efeitos, recipientes e magias do host; Minecraft/NeoForge possui inventário, equipamento e liquidação vanilla. Não há hook mutador homologado. Nomes de métodos/registries são candidatos de observação, sem garantia de API estável. Perks não devem alterar mana, repetir consumo, aplicar atributos em outro slot ou liquidar recompensas por esta ficha.
+uma instância de `MobEffectRegistry.INSTANT_MANA` pelo construtor de um argumento (`<init>(Holder)`, PC 11–17): sem duração ou amplificador passados localmente; a quantidade pertence ao Iron's. A quantidade de mana restaurada pelo `INSTANT_MANA` pertence ao Iron's e não é convertida em valor fixo por Acolyte. `applyInstantenousEffect`/`addEffect` são uma **tentativa** de aplicação no servidor lógico; aceitação, imunidade e resultado final pertencem ao host e permanecem `physical_qa=NOT_TESTED`.
 
-`NOT_TESTED`: conferir o hash instalado, uso/equipamento no servidor dedicado, criativo/sobrevivência, troca de slot, relog, morte e multiplayer; confirmar uma única aplicação e um único consumo no pack real. Ausência de cooldown explícito na classe não certifica ausência de cooldown herdado/do host.
+Não há dano, cura direta, status de movimento, projétil, AOE, teleporte, summon ou alteração de bloco nesta classe. O `BAD_OMEN` de `dark-horn` é um efeito vanilla aplicado ao próprio consumidor; `demon-horn` não aplica `BAD_OMEN`.
+
+## 4. Parâmetros e fórmulas exatas
+
+| Parâmetro | Valor verificado e limite |
+|---|---|
+| Comida | nutrition `3`, saturationModifier `0`, `alwaysEdible` (`ModFoodProperties.<clinit>`) |
+| Animação / duração de uso | `UseAnim.EAT`, `24` ticks (constante `bipush 24`) |
+| Lado | efeitos somente se `Level.isClientSide == false` |
+| Efeito mana | `INSTANT_MANA` pelo construtor de um argumento |
+| Fator instantâneo | `dconst_1` (1) com consumidor como source/target |
+| Efeito adicional | Nenhum efeito adicional nesta classe |
+| Brewing | `Potions.AWKWARD` + `DEMON_HORN` → `PotionRegistry.INSTANT_MANA_TWO` via `Builder.addMix` |
+
+`ModPotionRegistry.addRecipes` tem `@SubscribeEvent` e a classe `@EventBusSubscriber(modid="acolyte")` no binário: é consumidor **ativo**, não holder sem uso. Nenhuma poção ou magia nova é registrada por Acolyte nesse caminho. Não presumir comportamento de componentes extras sem testar a versão NeoForge instalada.
+
+## 5. Grafo técnico e consumidores
+
+Cadeia: `ModItemsRegistry.<clinit>` → `lambda$static$0` → `DemonHornItem` → `use`/`finishUsingItem` → efeitos do host → `Item.finishUsingItem` (consumo/alimentação). Consumidores do item no dump SHA-exato: `ModPotionRegistry`, `AdditionalWanderingHornTrades` (ofertas de comércio) e `ModCreativeModeTabs`; loot tables declarativas: `demon_archer.json`, `demon_mage.json` e `demon_warrior.json` em `data/acolyte/loot_table/entities/`. Loot é entrada de pool, não garantia de drop. A ficha [Horn Merchant](../entities/horn-merchant.md) documenta o comerciante. Não há consumidor Black Arcana na `main`.
+
+## 6. Autoria, estado e persistência
+
+Acolyte detém o item, a comida, o gatilho de uso e a escolha de efeitos; Iron's detém `INSTANT_MANA`/`INSTANT_MANA_TWO` e sua fórmula; Minecraft/NeoForge detêm brewing, efeitos e liquidação de stack. owner/caster/target é o próprio `LivingEntity` que completa o uso. Sem NBT, packet, serializer, sincronização própria, owner externo ou divergência save/memória nestes métodos. A aplicação em servidor lógico não demonstra replicação visual em clientes.
+
+## 7. Interoperabilidade e design de perks
+
+| Eixo | Contrato observado e limite de integração |
+|---|---|
+| Identidade / progressão / gates | Consumível e moeda; brewing aponta para poção do host, sem nova identidade Acolyte. Não criar identify duplicada. |
+| Targeting / proteção | Alvo é o próprio consumidor; sem alvo externo, raio ou veto nesta classe. Imunidade pertence ao host. |
+| Dano / cura / atributos | Sem dano; `INSTANT_MANA` pelo construtor de um argumento. Não criar multiplicador ou segundo proc ao observar o efeito. |
+| Custos / casting / mana | Uma stack consumida por `Item.finishUsingItem`; sem mana/XP local; brewing consome a entrada 1:1. |
+| Delay / cooldown / recast | Duração de uso de 24 ticks; sem cooldown explícito nestes métodos. Cooldown do host não foi alterado. |
+| Movimento / animação | `UseAnim.EAT`; sem movimento próprio. Compatibilidade Epic Fight **NÃO TESTADA**. |
+| Persistência / multiplayer | Sem NBT/packet próprios; aplicação apenas no lado lógico. Sincronização/relog **NÃO TESTADOS**. |
+| Eventos / Mastery / exatamente uma liquidação | Um `finishUsingItem` por uso concluído; sem evento de conclusão local. Não premiar Mastery por usar. |
+
+`mutating_hook=NOT_VERIFIED`, `runtime_dispatch=NOT_VERIFIED`, `mutation=NO_MUTATION`, `provider_universe_closed=false`.
+
+## 8. Validação e pendências
+
+Resolvido no dump SHA-exato: S1–S7 e as checagens do [dossiê](../EXACT-1.0.3-ITEMS-BYTECODE-CONTRACTS.md) §3. A segunda leitura crítica confirmou o guarda `isClientSide`, o construtor de `MobEffectInstance`, o ramo `isInstantenous`, o fator `dconst_1` e os parâmetros do construtor de `MobEffectInstance` e de brewing. Nenhum hook mutador foi homologado.
+
+`NOT_TESTED`: conferir o hash instalado, uso em servidor dedicado, criativo/sobrevivência, multiplayer, efeito real do `INSTANT_MANA` no Iron's instalado, imunidade/aceitação de efeitos, brewing na versão NeoForge do pack e uma única liquidação de stack por uso.
+
+## Certificação técnica estática — PERK-READY
+
+**Conclusão: ✅ CONTRATO TÉCNICO ESTÁTICO CONCLUÍDO; ⛔ HOOK MUTADOR NÃO VERIFICADO; ⚠️ QA FÍSICO NÃO TESTADO.** O ✅ cobre somente os sete eixos abaixo.
+
+| Eixo exigido | Contrato verificado | Evidência / limite |
+|---|---|---|
+| Identidade | ID, classe, food properties e consumidores no dump SHA-exato. | §1; [dossiê](../EXACT-1.0.3-ITEMS-BYTECODE-CONTRACTS.md) §2–3 |
+| Comportamento | `use`, animação, duração, guarda de lado e efeitos lidos em bytecode. | Esta ficha, §§2–3 |
+| Parâmetros e escala | nutrition 3, 24 ticks, amplificador/fator e brewing. | Esta ficha, §4; [dossiê](../EXACT-1.0.3-ITEMS-BYTECODE-CONTRACTS.md) §3 |
+| Alvo, área, duração | Consumidor como alvo; sem área; uso de 24 ticks; sem `BAD_OMEN` nesta classe. | Esta ficha, §§2–4 |
+| Custos e aprendizagem | Uma stack por uso; sem mana/XP/perk local; brewing 1:1. | Esta ficha, §7 |
+| Integração e autoridade | Acolyte (item/efeito) → Iron's (`INSTANT_MANA`) → vanilla (efeitos/consumo). | Esta ficha, §§5–7 |
+| Grau de validação | Bytecode SHA-exato; efeito real, brewing e QA físico pendentes. | [dossiê](../EXACT-1.0.3-ITEMS-BYTECODE-CONTRACTS.md) §3–4 |
+
+`evidence_grade=SHA_EXACT_BINARY_BEHAVIOR`; `claim_scope=STATIC_TECHNICAL_CATALOG_ONLY`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `perk_certification=NOT_CERTIFIED`; `runtime_dispatch=NOT_VERIFIED`; `mutation=NO_MUTATION`; `provider_universe_closed=false`.

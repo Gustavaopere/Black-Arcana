@@ -30204,6 +30204,512 @@
      "reason": "27 checagens bytecode, 0 falhas; segunda leitura confirmou todos os overrides e as sete animaçoes; dano/animaçao reais e QA fisico NOT_TESTED."
     }
    }
+  },
+  "✅-acolyte/items/archer-tier1-chestplate.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.0.3",
+   "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+   "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+   "artifact_size_bytes": 621837,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato estático SHA-exato de acolyte:items:archer-tier1-chestplate no JAR 1.0.3 (ArcherArmorItem); slot e família visual; array de atributos vazio; sem hook mutador, QA físico, universo integral nem implementação na main.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-BYTECODE-CONTRACTS.md",
+     "reason": "ID, classe, supplier de registro e consumidores no dump SHA-exato."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/archer-tier1-chestplate.md",
+     "reason": "Construtor/renderer ou use/finishUsingItem lidos em bytecode."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Slots, hidden(1), COMMON, material cosmetic, comida, atributos e efeitos com PCs pinados."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/archer-tier1-chestplate.md",
+     "reason": "Equipamento passivo ou consumidor como alvo; sem alvo externo, raio ou AOE nesta classe."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/archer-tier1-chestplate.md",
+     "reason": "N/A ou uma stack por uso; mana/custo final pertence ao host."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/archer-tier1-chestplate.md",
+     "reason": "Acolyte → Iron's/vanilla → host; sem adapter ou hook homologado."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Bytecode SHA-exato e verificador RED/GREEN; QA físico NOT_TESTED."
+    }
+   }
+  },
+  "✅-acolyte/items/archer-tier2-chestplate.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.0.3",
+   "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+   "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+   "artifact_size_bytes": 621837,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato estático SHA-exato de acolyte:items:archer-tier2-chestplate no JAR 1.0.3 (ArcherArmorItem); slot e família visual; array de atributos vazio; sem hook mutador, QA físico, universo integral nem implementação na main.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-BYTECODE-CONTRACTS.md",
+     "reason": "ID, classe, supplier de registro e consumidores no dump SHA-exato."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/archer-tier2-chestplate.md",
+     "reason": "Construtor/renderer ou use/finishUsingItem lidos em bytecode."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Slots, hidden(1), COMMON, material cosmetic, comida, atributos e efeitos com PCs pinados."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/archer-tier2-chestplate.md",
+     "reason": "Equipamento passivo ou consumidor como alvo; sem alvo externo, raio ou AOE nesta classe."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/archer-tier2-chestplate.md",
+     "reason": "N/A ou uma stack por uso; mana/custo final pertence ao host."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/archer-tier2-chestplate.md",
+     "reason": "Acolyte → Iron's/vanilla → host; sem adapter ou hook homologado."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Bytecode SHA-exato e verificador RED/GREEN; QA físico NOT_TESTED."
+    }
+   }
+  },
+  "✅-acolyte/items/archer-tier2-helmet.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.0.3",
+   "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+   "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+   "artifact_size_bytes": 621837,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato estático SHA-exato de acolyte:items:archer-tier2-helmet no JAR 1.0.3 (ArcherArmorItem); slot e família visual; array de atributos vazio; sem hook mutador, QA físico, universo integral nem implementação na main.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-BYTECODE-CONTRACTS.md",
+     "reason": "ID, classe, supplier de registro e consumidores no dump SHA-exato."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/archer-tier2-helmet.md",
+     "reason": "Construtor/renderer ou use/finishUsingItem lidos em bytecode."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Slots, hidden(1), COMMON, material cosmetic, comida, atributos e efeitos com PCs pinados."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/archer-tier2-helmet.md",
+     "reason": "Equipamento passivo ou consumidor como alvo; sem alvo externo, raio ou AOE nesta classe."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/archer-tier2-helmet.md",
+     "reason": "N/A ou uma stack por uso; mana/custo final pertence ao host."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/archer-tier2-helmet.md",
+     "reason": "Acolyte → Iron's/vanilla → host; sem adapter ou hook homologado."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Bytecode SHA-exato e verificador RED/GREEN; QA físico NOT_TESTED."
+    }
+   }
+  },
+  "✅-acolyte/items/archer-tier3-chestplate.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.0.3",
+   "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+   "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+   "artifact_size_bytes": 621837,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato estático SHA-exato de acolyte:items:archer-tier3-chestplate no JAR 1.0.3 (ArcherArmorItem); slot e família visual; array de atributos vazio; sem hook mutador, QA físico, universo integral nem implementação na main.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-BYTECODE-CONTRACTS.md",
+     "reason": "ID, classe, supplier de registro e consumidores no dump SHA-exato."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/archer-tier3-chestplate.md",
+     "reason": "Construtor/renderer ou use/finishUsingItem lidos em bytecode."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Slots, hidden(1), COMMON, material cosmetic, comida, atributos e efeitos com PCs pinados."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/archer-tier3-chestplate.md",
+     "reason": "Equipamento passivo ou consumidor como alvo; sem alvo externo, raio ou AOE nesta classe."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/archer-tier3-chestplate.md",
+     "reason": "N/A ou uma stack por uso; mana/custo final pertence ao host."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/archer-tier3-chestplate.md",
+     "reason": "Acolyte → Iron's/vanilla → host; sem adapter ou hook homologado."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Bytecode SHA-exato e verificador RED/GREEN; QA físico NOT_TESTED."
+    }
+   }
+  },
+  "✅-acolyte/items/archer-tier3-helmet.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.0.3",
+   "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+   "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+   "artifact_size_bytes": 621837,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato estático SHA-exato de acolyte:items:archer-tier3-helmet no JAR 1.0.3 (ArcherArmorItem); slot e família visual; array de atributos vazio; sem hook mutador, QA físico, universo integral nem implementação na main.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-BYTECODE-CONTRACTS.md",
+     "reason": "ID, classe, supplier de registro e consumidores no dump SHA-exato."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/archer-tier3-helmet.md",
+     "reason": "Construtor/renderer ou use/finishUsingItem lidos em bytecode."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Slots, hidden(1), COMMON, material cosmetic, comida, atributos e efeitos com PCs pinados."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/archer-tier3-helmet.md",
+     "reason": "Equipamento passivo ou consumidor como alvo; sem alvo externo, raio ou AOE nesta classe."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/archer-tier3-helmet.md",
+     "reason": "N/A ou uma stack por uso; mana/custo final pertence ao host."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/archer-tier3-helmet.md",
+     "reason": "Acolyte → Iron's/vanilla → host; sem adapter ou hook homologado."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Bytecode SHA-exato e verificador RED/GREEN; QA físico NOT_TESTED."
+    }
+   }
+  },
+  "✅-acolyte/items/dark-horn.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.0.3",
+   "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+   "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+   "artifact_size_bytes": 621837,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato estático SHA-exato de acolyte:items:dark-horn no JAR 1.0.3 (consumível); guarda !isClientSide, 24 ticks, INSTANT_MANA e brewing/economia; sem hook mutador, QA físico, universo integral nem implementação na main.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-BYTECODE-CONTRACTS.md",
+     "reason": "ID, classe, supplier de registro e consumidores no dump SHA-exato."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/dark-horn.md",
+     "reason": "Construtor/renderer ou use/finishUsingItem lidos em bytecode."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Slots, hidden(1), COMMON, material cosmetic, comida, atributos e efeitos com PCs pinados."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/dark-horn.md",
+     "reason": "Equipamento passivo ou consumidor como alvo; sem alvo externo, raio ou AOE nesta classe."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/dark-horn.md",
+     "reason": "N/A ou uma stack por uso; mana/custo final pertence ao host."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/dark-horn.md",
+     "reason": "Acolyte → Iron's/vanilla → host; sem adapter ou hook homologado."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Bytecode SHA-exato e verificador RED/GREEN; QA físico NOT_TESTED."
+    }
+   }
+  },
+  "✅-acolyte/items/demon-horn.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.0.3",
+   "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+   "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+   "artifact_size_bytes": 621837,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato estático SHA-exato de acolyte:items:demon-horn no JAR 1.0.3 (consumível); guarda !isClientSide, 24 ticks, INSTANT_MANA e brewing/economia; sem hook mutador, QA físico, universo integral nem implementação na main.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-BYTECODE-CONTRACTS.md",
+     "reason": "ID, classe, supplier de registro e consumidores no dump SHA-exato."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/demon-horn.md",
+     "reason": "Construtor/renderer ou use/finishUsingItem lidos em bytecode."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Slots, hidden(1), COMMON, material cosmetic, comida, atributos e efeitos com PCs pinados."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/demon-horn.md",
+     "reason": "Equipamento passivo ou consumidor como alvo; sem alvo externo, raio ou AOE nesta classe."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/demon-horn.md",
+     "reason": "N/A ou uma stack por uso; mana/custo final pertence ao host."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/demon-horn.md",
+     "reason": "Acolyte → Iron's/vanilla → host; sem adapter ou hook homologado."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Bytecode SHA-exato e verificador RED/GREEN; QA físico NOT_TESTED."
+    }
+   }
+  },
+  "✅-acolyte/items/demon-horns-0.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.0.3",
+   "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+   "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+   "artifact_size_bytes": 621837,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato estático SHA-exato de acolyte:items:demon-horns-0 no JAR 1.0.3 (DemonHornsItem); MAX_MANA 125 ADD_VALUE e MANA_REGEN 0.35 ADD_MULTIPLIED_BASE entregues ao host; sem hook mutador, QA físico, universo integral nem implementação na main.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-BYTECODE-CONTRACTS.md",
+     "reason": "ID, classe, supplier de registro e consumidores no dump SHA-exato."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/demon-horns-0.md",
+     "reason": "Construtor/renderer ou use/finishUsingItem lidos em bytecode."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Slots, hidden(1), COMMON, material cosmetic, comida, atributos e efeitos com PCs pinados."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/demon-horns-0.md",
+     "reason": "Equipamento passivo ou consumidor como alvo; sem alvo externo, raio ou AOE nesta classe."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/demon-horns-0.md",
+     "reason": "N/A ou uma stack por uso; mana/custo final pertence ao host."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/demon-horns-0.md",
+     "reason": "Acolyte → Iron's/vanilla → host; sem adapter ou hook homologado."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Bytecode SHA-exato e verificador RED/GREEN; QA físico NOT_TESTED."
+    }
+   }
+  },
+  "✅-acolyte/items/demon-horns-1.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.0.3",
+   "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+   "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+   "artifact_size_bytes": 621837,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato estático SHA-exato de acolyte:items:demon-horns-1 no JAR 1.0.3 (DemonHornsItem); MAX_MANA 125 ADD_VALUE e MANA_REGEN 0.35 ADD_MULTIPLIED_BASE entregues ao host; sem hook mutador, QA físico, universo integral nem implementação na main.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-BYTECODE-CONTRACTS.md",
+     "reason": "ID, classe, supplier de registro e consumidores no dump SHA-exato."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/demon-horns-1.md",
+     "reason": "Construtor/renderer ou use/finishUsingItem lidos em bytecode."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Slots, hidden(1), COMMON, material cosmetic, comida, atributos e efeitos com PCs pinados."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/demon-horns-1.md",
+     "reason": "Equipamento passivo ou consumidor como alvo; sem alvo externo, raio ou AOE nesta classe."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/demon-horns-1.md",
+     "reason": "N/A ou uma stack por uso; mana/custo final pertence ao host."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/demon-horns-1.md",
+     "reason": "Acolyte → Iron's/vanilla → host; sem adapter ou hook homologado."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Bytecode SHA-exato e verificador RED/GREEN; QA físico NOT_TESTED."
+    }
+   }
+  },
+  "✅-acolyte/items/demon-horns-2.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.0.3",
+   "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+   "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+   "artifact_size_bytes": 621837,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato estático SHA-exato de acolyte:items:demon-horns-2 no JAR 1.0.3 (DemonHornsItem); MAX_MANA 125 ADD_VALUE e MANA_REGEN 0.35 ADD_MULTIPLIED_BASE entregues ao host; sem hook mutador, QA físico, universo integral nem implementação na main.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-BYTECODE-CONTRACTS.md",
+     "reason": "ID, classe, supplier de registro e consumidores no dump SHA-exato."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/demon-horns-2.md",
+     "reason": "Construtor/renderer ou use/finishUsingItem lidos em bytecode."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Slots, hidden(1), COMMON, material cosmetic, comida, atributos e efeitos com PCs pinados."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/demon-horns-2.md",
+     "reason": "Equipamento passivo ou consumidor como alvo; sem alvo externo, raio ou AOE nesta classe."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/demon-horns-2.md",
+     "reason": "N/A ou uma stack por uso; mana/custo final pertence ao host."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/demon-horns-2.md",
+     "reason": "Acolyte → Iron's/vanilla → host; sem adapter ou hook homologado."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Bytecode SHA-exato e verificador RED/GREEN; QA físico NOT_TESTED."
+    }
+   }
+  },
+  "✅-acolyte/items/demon-horns-3.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.0.3",
+   "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+   "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+   "artifact_size_bytes": 621837,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato estático SHA-exato de acolyte:items:demon-horns-3 no JAR 1.0.3 (DemonHornsItem); MAX_MANA 125 ADD_VALUE e MANA_REGEN 0.35 ADD_MULTIPLIED_BASE entregues ao host; sem hook mutador, QA físico, universo integral nem implementação na main.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-BYTECODE-CONTRACTS.md",
+     "reason": "ID, classe, supplier de registro e consumidores no dump SHA-exato."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/demon-horns-3.md",
+     "reason": "Construtor/renderer ou use/finishUsingItem lidos em bytecode."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Slots, hidden(1), COMMON, material cosmetic, comida, atributos e efeitos com PCs pinados."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/demon-horns-3.md",
+     "reason": "Equipamento passivo ou consumidor como alvo; sem alvo externo, raio ou AOE nesta classe."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/demon-horns-3.md",
+     "reason": "N/A ou uma stack por uso; mana/custo final pertence ao host."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/items/demon-horns-3.md",
+     "reason": "Acolyte → Iron's/vanilla → host; sem adapter ou hook homologado."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ITEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Bytecode SHA-exato e verificador RED/GREEN; QA físico NOT_TESTED."
+    }
+   }
   }
  },
  "providers": {},

@@ -60,17 +60,17 @@
     "✅-acolyte/goals/stay-order.md": "fc342443b4d4a65500c6c2917534551aa3d43c0115a6484e8a8fe4fd40876ced",
     "✅-acolyte/goals/universal-ranged.md": "334203d9652cfd95d09ec40ef3503efb28b601938b3577f9cb5ff07110ed4b0e",
     "✅-acolyte/goals/warrior-melee.md": "d8951db795566cedee3434af64b6e36c33dd11495c91ce17d65a346dc279d71c",
-    "✅-acolyte/items/archer-tier1-chestplate.md": "5eff9cbb07bfa7345974aba062f482d3f5050a3d6ecb77d797972aef79755bd5",
-    "✅-acolyte/items/archer-tier2-chestplate.md": "2830e0be1a013e20fe6843fdb29f95846744bc2f4c1f85e4cdb283c4593890e1",
-    "✅-acolyte/items/archer-tier2-helmet.md": "f616138b48d4240a4fd4605108566cb7f6c6db13f887478b79e614445fef7b49",
-    "✅-acolyte/items/archer-tier3-chestplate.md": "2393b067374bff93bdd97f1d5c0d198ea24e7f779db762da99f43e6a4ee04586",
-    "✅-acolyte/items/archer-tier3-helmet.md": "6c5e92dc54325f49214f80900af124a826e8a0bba9a3c944d0caaf67fdd55824",
-    "✅-acolyte/items/dark-horn.md": "f33d960a67207390c5156e0f3184bfb81dba5bdbd4c123be5ebaeb17d1756ab0",
-    "✅-acolyte/items/demon-horn.md": "588d0954a1f5596d9c3f879d1215222ea3dce51550a622a4c9fac636586d6f2a",
-    "✅-acolyte/items/demon-horns-0.md": "03f4d9724dac1bebec1bd0b4f5cb29908b27554c2e08a96435d797d45d64eb60",
-    "✅-acolyte/items/demon-horns-1.md": "e03b396a4fe1883d52bf5ea77e543e0b36daaf1dcbe5983f2f6d579440a2661a",
-    "✅-acolyte/items/demon-horns-2.md": "db4be97eb41b0493bebe4175ac498d300dd1170dee3af8b7cf3eff05acf5d3b0",
-    "✅-acolyte/items/demon-horns-3.md": "2bc938277729b5810ff20f2d53e1f448d785d0b1ce3602957e015499e02bf180",
+    "✅-acolyte/items/archer-tier1-chestplate.md": "248700d8d337c61a4da3fc8bdcb60185c218767fc40183548030ae7e8ab9e6fd",
+    "✅-acolyte/items/archer-tier2-chestplate.md": "f5f6462c3865763b1655913db24f26577a4936c335723f74b09ca2109a92bbb8",
+    "✅-acolyte/items/archer-tier2-helmet.md": "3fe506d85e11fc32991fcaa9d096f9f4c5c9113a3b7367cf8466ea7b36fa056f",
+    "✅-acolyte/items/archer-tier3-chestplate.md": "ab4092b81186976255aa27edf9b946b59804792039982e5b0c32613d407e4370",
+    "✅-acolyte/items/archer-tier3-helmet.md": "2477ab1406176b1ac005bcbd06510a8214a2c7507bb37cc2b133fd80b8f27824",
+    "✅-acolyte/items/dark-horn.md": "ed8e8fd5b943b8ed59e9351fbcfedea6e777843c51de42d84d73912edd0eb4f0",
+    "✅-acolyte/items/demon-horn.md": "660ac6a741fb359d2cea99cd9f2f5070208cbd18c27b3f2fe301efcca1e18d19",
+    "✅-acolyte/items/demon-horns-0.md": "3879cc5de1f8240c865efbfe8b18345143c8ac76771e61d0820c8fae4cef0543",
+    "✅-acolyte/items/demon-horns-1.md": "c58e8749aee4d0c7475c1bd2afa023a9ff46098f8d442006623ae93fada51fb5",
+    "✅-acolyte/items/demon-horns-2.md": "f4441d1bf2568fd85aaf0713b663d33a768f5c8ee881d0d8c23f1d60cecbe055",
+    "✅-acolyte/items/demon-horns-3.md": "9d235dc4571d06628c9cabccf8a41bcf815be433306bfdc77bb70edb78ca8556",
     "✅-acolyte/items/spawn-eggs.md": "d9184fe844a03827615b0acd4216570d117a188dc676414099b0f5463c5642b8",
     "✅-acolyte/items/warrior-tier1-helmet.md": "7a1a758656e53f65ee1e68ac7f62997b0864e618ab58817a4c7cef99880efec2",
     "✅-acolyte/items/warrior-tier2-chestplate.md": "7953674a35b5328a387e0d1e1272b5f556411cedb3b0a82e543671952f939bf0",
@@ -4380,5 +4380,5 @@
       "class_major_version": 65
     }
   ],
-  "evidence_grade_upgrade": "SHA_EXACT_BINARY_BEHAVIOR for config/ + economy/ + encounters/ + entities/ + goals/ (42 cards)"
+  "evidence_grade_upgrade": "SHA_EXACT_BINARY_BEHAVIOR for config/ + economy/ + encounters/ + entities/ + goals/ + items/ (first 11 cards) (53 cards)"
 }

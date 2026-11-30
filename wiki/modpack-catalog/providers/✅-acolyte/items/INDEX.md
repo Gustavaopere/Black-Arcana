@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre o artefato publisher; paridade de fonte e identidade do artefato instalado não são inferidas.
 
-**Homologadas para perks (somente fichas detectadas): 0/22.**
+**Homologadas para perks (somente fichas detectadas): 11/22.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░ 50.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -24,17 +24,17 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ✅ | Archer Tier1 Chestplate | [ficha/archer-tier1-chestplate.md](archer-tier1-chestplate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Archer Tier2 Chestplate | [ficha/archer-tier2-chestplate.md](archer-tier2-chestplate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Archer Tier2 Helmet | [ficha/archer-tier2-helmet.md](archer-tier2-helmet.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Archer Tier3 Chestplate | [ficha/archer-tier3-chestplate.md](archer-tier3-chestplate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Archer Tier3 Helmet | [ficha/archer-tier3-helmet.md](archer-tier3-helmet.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Dark Horn | [ficha/dark-horn.md](dark-horn.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Demon Horn | [ficha/demon-horn.md](demon-horn.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Demon Horns 0 | [ficha/demon-horns-0.md](demon-horns-0.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Demon Horns 1 | [ficha/demon-horns-1.md](demon-horns-1.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Demon Horns 2 | [ficha/demon-horns-2.md](demon-horns-2.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Demon Horns 3 | [ficha/demon-horns-3.md](demon-horns-3.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Archer Tier1 Chestplate | [ficha/archer-tier1-chestplate.md](archer-tier1-chestplate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Archer Tier2 Chestplate | [ficha/archer-tier2-chestplate.md](archer-tier2-chestplate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Archer Tier2 Helmet | [ficha/archer-tier2-helmet.md](archer-tier2-helmet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Archer Tier3 Chestplate | [ficha/archer-tier3-chestplate.md](archer-tier3-chestplate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Archer Tier3 Helmet | [ficha/archer-tier3-helmet.md](archer-tier3-helmet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Dark Horn | [ficha/dark-horn.md](dark-horn.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Demon Horn | [ficha/demon-horn.md](demon-horn.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Demon Horns 0 | [ficha/demon-horns-0.md](demon-horns-0.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Demon Horns 1 | [ficha/demon-horns-1.md](demon-horns-1.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Demon Horns 2 | [ficha/demon-horns-2.md](demon-horns-2.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Demon Horns 3 | [ficha/demon-horns-3.md](demon-horns-3.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Spawn Eggs | [ficha/spawn-eggs.md](spawn-eggs.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Warrior Tier1 Helmet | [ficha/warrior-tier1-helmet.md](warrior-tier1-helmet.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Warrior Tier2 Chestplate | [ficha/warrior-tier2-chestplate.md](warrior-tier2-chestplate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
