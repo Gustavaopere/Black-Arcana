@@ -1,67 +1,86 @@
-# Horn Merchant — entidade e política de economia
+# Horn Merchant — Acolyte 1.0.3
 
-**Release auditada:** Acolyte 1.0.3, publisher file `8098233`; SHA-256 `73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256`.
-**Estado:** contrato binário documentado; mutação `NOT_VERIFIED`; pack físico `NOT_TESTED`; igualdade do hash instalado não comprovada; certificações **0**.
+Status: `CATÁLOGO TÉCNICO ESTÁTICO CONCLUÍDO (SHA_EXACT_BINARY_BEHAVIOR) / HOOK MUTADOR NÃO VERIFICADO / QA FÍSICO NÃO TESTADO`
 
-Fonte: [contratos e proveniência](../BINARY-CONTRACTS-1.0.3.md) e [manifesto](../ARTIFACT-CATALOG-MANIFEST-1.0.3.json). PC é offset de método do publisher. Conflito publisher ARR / TOML MIT aberto; somente fatos de interoperabilidade, sem código, disassembly ou assets reproduzidos.
+- Provider: **Acolyte** (`acolyte`)
+- Versão: `1.0.3` (Minecraft 1.21.1 / NeoForge / Java 21)
+- JAR exato: `acolyte-1.0.3.jar`, 621837 bytes, SHA-1 `ad0abc821f3f8a6573ac19a50970fc1bc46b4275`, SHA-256 `73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256`
+- Proveniência: mesmo SHA-1/SHA-256 do publisher; comparação com o JAR físico registrada em [dossiê §1](../EXACT-1.0.3-ENTITIES-BYTECODE-CONTRACTS.md) (evidência suplementar; gate canônico `installed_artifact_identity=NOT_VERIFIED`)
+- Classes/recursos: `HornMerchantEntity`, `HornMerchantSpawner`, `ModGameRules`, `ModCommonSetup`, `HornMerchantModel`/`Renderer`, `assets/acolyte/geo/entity/horn_merchant.geo.json`
+- Contrato: **STATIC_TECHNICAL_CATALOG_ONLY**
 
-## Identidade, atributos e AI
+## 1. Identidade e proveniência
 
-Registry **`acolyte:horn_merchant`**, `HornMerchantEntity extends AbstractVillager implements GeoEntity`; categoria **CREATURE**, dimensão **0,6 × 1,95**, tracking range configurado **64**. Atributos: vida máxima **20**, movement speed **0,5**, follow range **48**. Não é `IMagicEntity`, não registra spell nem objetivo de cast.
+Registry **`acolyte:horn_merchant`**, `HornMerchantEntity extends AbstractVillager implements GeoEntity`; categoria CREATURE, dimensão 0,6 × 1,95, tracking range configurado 64. `ModEntityRegistry.<clinit>` PCs 107–120 e `lambda$static$6` PCs 0–36 provam ID/tipo/dimensões/tracking. Não é `IMagicEntity`, não registra spell nem objetivo de cast: **+0 spells Acolyte**. Publisher: CurseForge `1534642 / 8098233`, Modrinth `S1u5j9dB / r0BSsxdc`; conflito ARR/MIT registrado sem inferir licença de redistribuição. Nenhum código, disassembly ou asset é reproduzido aqui.
 
-Goals: prioridade 0 Float; prioridade 1 TradeWithPlayer, LookAtTradingPlayer, Panic(speed0,5) e AvoidEntity; prioridade 3 WaterAvoidingRandomStroll(speed0,35); prioridade 4 LookAtPlayer(8); prioridade 5 RandomLookAround. Evita Zombie/Vindicator/Vex a distância8, Evoker/Illusioner12, Pillager15, Zoglin10; speeds de fuga0,5/0,5. Não há alvo de ataque/provider spell pool local. A regra global em `ModCommonSetup.onLivingChangeTarget` impede AbstractVillager de tomar HumanEntity como alvo; não é imunidade universal a dano.
+## 2. Ativação, causalidade e condições
 
-## Geração de ofertas e pesos
+`prepareAttributes` PCs 0–30: vida máxima 20, movement speed 0,5, follow range 48. `registerGoals` PCs 0–304: Float prioridade 0; TradeWithPlayer, LookAtTradingPlayer, Panic (speed 0,5) e AvoidEntity prioridade 1 — evita Zombie/Vindicator/Vex à distância 8, Evoker/Illusioner 12, Pillager 15, Zoglin 10, com speeds de fuga 0,5/0,5; WaterAvoidingRandomStroll speed 0,35 prioridade 3; LookAtPlayer alcance 8 prioridade 4; RandomLookAround prioridade 5. Não há alvo de ataque nem provider de spell pool local. A regra global `ModCommonSetup.onLivingChangeTarget` PCs 0–35 impede AbstractVillager de tomar HumanEntity como alvo; não é imunidade universal a dano.
 
-`updateTrades()` acrescenta ofertas à lista recebida de `getOffers()`, sem limpá-la no início. O ciclo normal de inicialização é herdado de AbstractVillager; chamá-lo manualmente pode acrescentar mais ofertas e não constitui refresh idempotente.
+`mobInteract(Player,Hand)` PCs 0–53 abre negociação somente no servidor, vivo, sem trading player atual e não-baby; define o jogador, abre UI com nível 1 e retorna SUCCESS; caso contrário PASS. Não há vínculo owner/recruit, pagamento de entrada ou cooldown local de interação.
 
-| Etapa | Quantidade / escolha | Ficha de custo/produto |
+Spawn ativo: `ModCommonSetup.onLevelTick(LevelTickEvent.Post)` PCs 0–53 chama um spawner estático somente em ServerLevel OVERWORLD — primeiro cria `HornMerchantSpawner`, depois `tick(level,true,true)`; o tick não usa os dois booleanos recebidos. `tickDelay` inicial 24000 chamadas; a cada vencimento reinicia para 24000 + `nextInt(12000)`, logo 24000–35999 ticks. Exige gamerule `allowHornMerchantSpawning` (`ALLOW_HORN_MERCHANT_SPAWNING`, default registrado true, categoria SPAWNING; `ModGameRules.<clinit>` PCs 30–42): no sorteio `nextInt(100)` aceita 0…15 inclusive, chance **16%**. Sem jogador aleatório retorna 0. Um único candidato por tentativa: offsets X e Z independentes de magnitude 24…39 com sinal por boolean, altura `MOTION_BLOCKING_NO_LEAVES`, dentro do world border e em ar; sem retry nem busca radial (distância horizontal aproximada 33,94…55,15 blocos). Spawn via `EntityType.spawn(..., EVENT)`; se criado, `setDespawnDelay(48000)` e retorna 1.
+
+## 3. Efeitos primários e secundários
+
+A superfície é econômica e de spawn, não mágica. `updateTrades()` PCs 0–421 acrescenta ofertas à lista recebida de `getOffers()`, sem limpá-la no início; o ciclo de inicialização é herdado de AbstractVillager e chamá-lo manualmente pode acrescentar ofertas, não sendo refresh idempotente. São **8 ou 9 solicitações de oferta**, antes de remover nulls — não 8/9 produtos garantidos. Scroll pode retornar null via `SpellRegistry.none`, curio por loot vazio/lado cliente; as fábricas selecionadas não são repetidas para preencher vaga perdida. O filtro final é `Objects.isNull` (bootstrap #1). Os quatro shuffles usam `Collections.shuffle(List)` **sem RandomSource**: a geração inteira não é reprodutível apenas pela seed da entidade; escolhas internas e scroll chance usam `entity.random`. Produtos de scroll/curio/ink/foco/poção são Iron's-owned; preço e persistência efetivos no host montado permanecem `NOT_TESTED`.
+
+`notifyTrade(MerchantOffer)` PCs 0–46 incrementa usos, ajusta `ambientSoundTime` e chama `rewardTradeXp` (override local vazio). Se há trading player, chama `ExperienceOrb.award` na posição do jogador com **`offer.getXp()`**; os XP das fichas de fábrica são entregues por esse caminho, sem segunda recompensa. `getVillagerXp()` retorna 0 e `showProgressBar()` false: sem level-up de villager. `notifyTradeUpdated` é vazio; `getBreedOffspring` retorna null. Não há override/provider de timer de restock/refresh nesta classe nem nas fábricas; não supor renovação diária, recarga ao reabrir UI ou reposição ao esgotar.
+
+## 4. Parâmetros e fórmulas exatas
+
+| Parâmetro | Valor verificado e limite |
+|---|---|
+| Atributos | `prepareAttributes` PCs 0–30: MAX_HEALTH 20, MOVEMENT_SPEED 0,5, FOLLOW_RANGE 48. |
+| Ofertas | 2 materiais comuns de 20 (shuffle sem reposição); 1 foco de 7 uniformes; 1 poção/elixir de 2 (elixir false/false); 1 tinta uncommon/rare; 1 scroll quality [0;0,25]; 70% de 1 scroll adicional quality [0,3;0,8]; 1 de curio/arma/runa/tinta alta (1/4); 1 Dark Horn de minério/upgrade orb (1/2). |
+| Limpeza | filtro `Objects.isNull` (bootstrap #1); `Collections.shuffle(List)` sem RandomSource em quatro listas. |
+| Interação | `mobInteract` PCs 0–53; `notifyTrade` PCs 0–46; XP via `offer.getXp()`; sem level-up. |
+| Spawn | `tickDelay` 24000 → 24000–35999; gamerule default true; chance 16% (`nextInt(100)` 0…15); offsets 24…39 por eixo; `setDespawnDelay(48000)`; um candidato por tentativa. |
+| Despawn | merchant inicia `despawnDelay=0`; `aiStep` PCs 0–18 só decrementa no servidor quando positivo e descarta ao atingir 0, sem pausa por trading player; `maybeDespawn` PCs 0–25. `addAdditionalSaveData` PCs 0–16 / `readAdditionalSaveData` PCs 0–28 gravam/restauram inteiro `DespawnDelay`. Spawn por ovo/comando não passa pelo setter do spawner. |
+| Apresentação | model/texture/animation `assets/acolyte/geo/entity/horn_merchant.geo.json`, `assets/acolyte/textures/entity/horn_merchant.png`, `assets/acolyte/animations/horn_merchant.animation.json`; controller movement transição 5 alterna idle/walk; rotação de cabeça interpolada no modelo. Não estabelece fase de combate nem evento de cast. |
+
+Todos os valores são construídos no bytecode ou gravados nos recursos; não são preço efetivo, garantia de spawn ou frequência observada em jogo.
+
+## 5. Grafo técnico e consumidores
+
+Cadeia: `ModCommonSetup.onLevelTick` → `HornMerchantSpawner.tick` → `spawnMerchantNearPlayer` → `EntityType.spawn(EVENT)` → `setDespawnDelay(48000)` → `aiStep`/`maybeDespawn`. Cadeia econômica: `updateTrades` → fábricas de [economy](../economy/INDEX.md) → `notifyTrade` → `ExperienceOrb.award(offer.getXp())`. Consumidor de UI/inventário é vanilla/NeoForge; produtos são Iron's. Sem consumidor Black Arcana na `main`; `ModUtils` contém spawn rules/biome/animation helpers, **nenhum helper de preço/trade/restock**, não sendo intermediário obrigatório desta economia.
+
+## 6. Autoria, estado e persistência
+
+Acolyte detém entidade, AI, geração/preço e despawn; Minecraft/NeoForge detém merchant/inventário/loot-context; Iron's detém os produtos e todas as magias. A lista de ofertas/save do merchant é delegada à superclass. O timer do spawner não tem save próprio no provider; a regra de vida do merchant (`DespawnDelay`) acompanha a entidade salva. Não há owner UUID, timestamp de refresh de trade nem savedata própria local.
+
+## 7. Interoperabilidade e design de perks
+
+| Eixo | Limite observável |
+|---|---|
+| Efeitos | Superfície econômica/de spawn; produtos de spell pertencem ao Iron's. |
+| Mana / custos | Preços e xp vêm das fábricas de economy; nenhum débito de mana local. |
+| Cooldown / duração | 24000–35999 ticks de spawn e 48000 ticks de despawn são do spawner/entidade; sem restock. |
+| Dano / cura | Sem combate próprio; `onLivingChangeTarget` só impede alvo HumanEntity, não imunidade a dano. |
+| Alvo / equipes | AI de villager; nenhum target de ataque local. |
+| Ritual | N/A: nenhum registro, altar, custo ou callback de ritual. |
+| Perks | Assinaturas (`updateTrades`, `notifyTrade`, spawner) são candidatos de observação `NOT_VERIFIED`, não hooks homologados. |
+
+`mutating_hook=NOT_VERIFIED`, `runtime_dispatch=NOT_VERIFIED`, `mutation=NO_MUTATION`, `provider_universe_closed=false`.
+
+## 8. Validação e pendências
+
+Recursos citados nesta ficha e presentes no JAR SHA-exato: `assets/acolyte/geo/entity/horn_merchant.geo.json`, `assets/acolyte/textures/entity/horn_merchant.png` e `assets/acolyte/animations/horn_merchant.animation.json`, com hashes no [dossiê §6](../EXACT-1.0.3-ENTITIES-BYTECODE-CONTRACTS.md). Evidência reproduzível: `prepareAttributes` PC 0–30; `registerGoals` 0–304; `updateTrades` 0–421 e bootstrap #1 → `Objects.isNull`; `mobInteract` 0–53; `notifyTrade` 0–46; `rewardTradeXp`/`notifyTradeUpdated` PC 0; `getVillagerXp`/`showProgressBar` 0–1; `getBreedOffspring` 0–1; `setDespawnDelay` 0–5; `aiStep` 0–18; `maybeDespawn` 0–25; save/load 0–16/0–28; `HornMerchantSpawner.<init>` 0–11, `tick` 0–74, `spawnMerchantNearPlayer` 0–165; model três métodos de resource 0–5 e `setCustomAnimations` 0–90; renderer `<init>` 0–12. Auditoria: 59 checagens SHA-exatas, 51 recursos, 0 falhas.
+
+`NOT_TESTED`: hash instalado, boot dedicado, gamerule efetiva, RNG/pool de host e datapacks, geração sem produto, débito/entrega/XP exatamente uma vez, usos/repouso/reabertura, save/reload, descarte durante trade, dimension travel, dois jogadores e proteção. Relog não certifica restock nem nova posse.
+
+## Certificação técnica estática — PERK-READY
+
+**Conclusão: ✅ CONTRATO TÉCNICO ESTÁTICO CONCLUÍDO; ⛔ HOOK MUTADOR NÃO VERIFICADO; ⚠️ QA FÍSICO NÃO TESTADO.** O ✅ cobre somente os sete eixos abaixo.
+
+| Eixo exigido | Contrato verificado | Evidência / limite |
 |---|---|---|
-| materiais comuns | 2 entradas distintas de 20, shuffle sem reposição | [MiscSellTrade](../economy/misc-sell-trade.md) |
-| foco | 1 candidato de 7 opções uniformes | [FocusSellTrade](../economy/focus-sell-trade.md) |
-| poção/elixir | 1 categoria de 2, uniforme; elixir recebe false/false | [PotionSellTrade](../economy/potion-sell-trade.md), [ExilirSellTrade](../economy/elixir-sell-trade.md) |
-| tinta normal | 1 candidato, uncommon/rare | [RandomInkSellTrade](../economy/random-ink-sell-trade.md) |
-| scroll baixo | 1 candidato, quality [0;0,25] | [RandomScrollTrade](../economy/random-scroll-trade.md) |
-| scroll adicional | 70% de pedir 1 candidato, quality [0,3;0,8] | [RandomScrollTrade](../economy/random-scroll-trade.md) |
-| categoria intermediária | 1 de curio/arma/runa/tinta alta, 1/4 cada | [Curio](../economy/random-curio-trade.md), [Armas](../economy/weapons-sell-trade.md), [Runas](../economy/rune-sell-trade.md), [Tinta](../economy/random-ink-sell-trade.md) |
-| Dark Horn | 1 de minério/upgrade orb, 1/2 cada | [OreSellTrade](../economy/ore-sell-trade.md), [UpgradeOrbSellTrade](../economy/upgrade-orb-sell-trade.md) |
+| Identidade | ID, classe, tipo e assets no JAR SHA-exato; não é `IMagicEntity`. | [dossiê](../EXACT-1.0.3-ENTITIES-BYTECODE-CONTRACTS.md) §2–3 |
+| Comportamento | Goals, ofertas, interação, spawn e despawn lidos em bytecode; sem cast. | Esta ficha, seções 2–3 |
+| Parâmetros e escala | Atributos, pesos de oferta, 16%, 24–39, 24000–35999, 48000 em §4. | Esta ficha, §4; [dossiê](../EXACT-1.0.3-ENTITIES-BYTECODE-CONTRACTS.md) §3 |
+| Alvo, área, duração | Sem spell/alvo de ataque; timers de spawn/despawn não são cooldown de magia. | Esta ficha, seções 2–4 |
+| Custos e aprendizagem | Preços/XP das fábricas de economy; nenhuma moeda de mana/Mastery. | Esta ficha, §3 e §7 |
+| Integração e autoridade | Acolyte (entidade/economia) → vanilla/NeoForge (UI/inventário) → Iron's (produtos). | Esta ficha, seções 5–7 |
+| Grau de validação | Bytecode e assets SHA-exatos; runtime, restock e QA físico pendentes. | [dossiê](../EXACT-1.0.3-ENTITIES-BYTECODE-CONTRACTS.md) §5–6 |
 
-São **8 ou 9 solicitações de oferta**, antes de remoção de nulls; não 8/9 produtos garantidos. Scroll pode retornar null por `SpellRegistry.none`, curio por loot vazio/lado cliente; as fábricas selecionadas não são repetidas para preencher vaga perdida. O filtro de limpeza final é `Objects.isNull` (bootstrap #1). Os quatro shuffles de listas usam **`Collections.shuffle(List)` sem RandomSource passado**: a geração inteira não é reprodutível apenas pela seed do RNG da entidade. Escolhas internas e scroll chance usam `entity.random`.
-
-Não existe override/provider timer de restock ou refresh de ofertas nesta classe nem nas fábricas. Usos são aumentados em `notifyTrade`; não supor renovação diária, recarga ao reabrir UI, ou reposição ao esgotar. A lista de ofertas/save do merchant é delegada à superclass; valores efetivos de preço e persistência no host montado continuam `NOT_TESTED`.
-
-## Interação, liquidação e XP
-
-`mobInteract(Player,Hand)` abre negociação somente no **servidor**, vivo, sem trading player atual e não-baby; define o jogador e abre UI com nível1, retorna SUCCESS. Caso contrário PASS. Não há vínculo de owner/recruit, pagamento de entrada ou cooldown local de interação.
-
-`notifyTrade(MerchantOffer)` incrementa usos, ajusta ambientSoundTime e chama `rewardTradeXp`, cujo override local é vazio. Se há trading player, chama `ExperienceOrb.award` na posição do jogador com **`offer.getXp()`**. Portanto os valores XP das fichas de fábrica são entregues por esse caminho; não adicionar uma segunda recompensa de XP por observer. `getVillagerXp()` retorna0 e `showProgressBar()` false: não há level-up de villager. `notifyTradeUpdated` é vazio; `getBreedOffspring` retorna null.
-
-## Spawn, tempo de vida e save
-
-Consumidor ativo: `ModCommonSetup.onLevelTick(LevelTickEvent.Post)` chama um **spawner estático** somente em ServerLevel **OVERWORLD**; primeiro cria `HornMerchantSpawner`, depois `tick(level,true,true)`. O próprio tick não usa os dois booleanos recebidos.
-
-- `tickDelay` inicial **24000** chamadas; a cada vencimento, é reiniciado para **24000 + nextInt(12000)**, portanto **24000–35999** ticks, antes das demais checagens.
-- Exige gamerule `allowHornMerchantSpawning` (`ALLOW_HORN_MERCHANT_SPAWNING`, default registrado **true**, categoria SPAWNING); no sorteio `nextInt(100)`, aceita **0…15 inclusive**: chance **16%**, não15%. Sem jogador aleatório retorna0.
-- Um único candidato por tentativa: offsets X e Z independentes de magnitude **24…39**, cada sinal escolhido por boolean; altura `MOTION_BLOCKING_NO_LEAVES`. Posição deve estar dentro do world border e ser ar. Não faz retry, nem procura radial; a distância horizontal é aproximadamente33,94…55,15 blocos, pois ambos os eixos têm esse afastamento.
-- Spawn via `EntityType.spawn(..., EVENT)`; se criado, `setDespawnDelay(48000)` e retorna1. O timer do spawner não tem save próprio no provider; a regra de vida do merchant é separada.
-- Merchant inicia `despawnDelay=0`; no `aiStep` servidor, só decrementa quando positivo e descarta ao atingir0. Não pausa por trading player. Spawn por ovo/comando não passa automaticamente pelo setter do spawner.
-- `addAdditionalSaveData` delega à superclass e grava inteiro **`DespawnDelay`**; leitura delega e restaura quando a tag numérica existir. O delay acompanha entidade salva; não há owner UUID/provider trade refresh timestamp local.
-
-## Apresentação e observabilidade
-
-`HornMerchantRenderer` usa `HornMerchantModel`; model/texture/animation são `acolyte:geo/entity/horn_merchant.geo.json`, `textures/entity/horn_merchant.png`, `animations/horn_merchant.animation.json`. Controller movement de transição5 alterna idle/walk; a rotação da cabeça é interpolada no modelo. Isso não estabelece uma fase de combate ou evento de cast. Sons são os de villager ambient/hurt/death/yes/no; assets não são copiados.
-
-## Evidência reproduzível
-
-- `ModEntityRegistry.<clinit>` PC 107–120 e `lambda$static$6` PC 0–36: ID/type/dimensões/tracking.
-- `HornMerchantEntity.prepareAttributes` PC 0–30; `registerGoals` PC 0–304; `updateTrades` PC 0–421 e bootstrap #1 → `Objects.isNull`.
-- `mobInteract` PC 0–53; `notifyTrade` PC 0–46; `rewardTradeXp`/`notifyTradeUpdated` PC0; `getVillagerXp`/`showProgressBar` PC0–1; `getBreedOffspring` PC0–1.
-- `setDespawnDelay` PC0–5; `aiStep` PC0–18; `maybeDespawn` PC0–25; `addAdditionalSaveData` PC0–16; `readAdditionalSaveData` PC0–28.
-- `HornMerchantSpawner.<init>` PC0–11; `tick` PC0–74; `spawnMerchantNearPlayer` PC0–165.
-- `ModGameRules.<clinit>` PC30–42: ID/default da regra; `ModCommonSetup.onLevelTick` PC0–53; `onLivingChangeTarget` PC0–35. `HornMerchantModel` três métodos de resource PC0–5, `setCustomAnimations` PC0–90; renderer `<init>` PC0–12.
-
-## Boundary de integração e validação
-
-Acolyte possui entidade, AI, geração/preço e despawn; Minecraft/NeoForge possui merchant/inventário/loot-context; Iron's possui os produtos e todas as magias. Não há hook seguro documentado para mudar ofertas, reconstituir stacks ou repetir `notifyTrade`. Essas assinaturas são candidatos de observação `NOT_VERIFIED`, sem certificação de mutação. `ModUtils` contém spawn rules/biome/animation helpers, **nenhum helper de preço/trade/restock**; não é intermediário obrigatório desta economia.
-
-`NOT_TESTED`: conferir hash instalado, boot dedicado, gamerule efetiva, RNG/pool de host e data packs, geração sem produto, débito/entrega/XP exatamente uma vez, usos/repouso/reabertura, save/reload, descarte durante trade, dimension travel, dois jogadores e proteção. Relog não certifica restock nem nova posse. Nenhum destes gates foi executado no pack físico.
+`evidence_grade=SHA_EXACT_BINARY_BEHAVIOR`; `claim_scope=STATIC_TECHNICAL_CATALOG_ONLY`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `perk_certification=NOT_CERTIFIED`; `runtime_dispatch=NOT_VERIFIED`; `mutation=NO_MUTATION`; `provider_universe_closed=false`.

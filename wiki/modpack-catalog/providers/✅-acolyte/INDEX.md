@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre o artefato publisher; paridade de fonte e identidade do artefato instalado não são inferidas.
 
-**Homologadas para perks (somente fichas detectadas): 27/74.**
+**Homologadas para perks (somente fichas detectadas): 37/74.**
 
-**Barra dos contratos técnicos estáticos:** `███████░░░░░░░░░░░░░ 36.5%`
+**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░ 50.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -51,16 +51,16 @@
 | ✅ | Towers | [encounters/towers.md](encounters/towers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Village Taverns | [encounters/village-taverns.md](encounters/village-taverns.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Watchtowers | [encounters/watchtowers.md](encounters/watchtowers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Demon Archer | [entities/demon-archer.md](entities/demon-archer.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Demon Family | [entities/demon-family.md](entities/demon-family.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Demon Mage | [entities/demon-mage.md](entities/demon-mage.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Demon Warrior | [entities/demon-warrior.md](entities/demon-warrior.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Horn Merchant | [entities/horn-merchant.md](entities/horn-merchant.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Human Archer | [entities/human-archer.md](entities/human-archer.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Human Family | [entities/human-family.md](entities/human-family.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Human Mage | [entities/human-mage.md](entities/human-mage.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Human Warrior | [entities/human-warrior.md](entities/human-warrior.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Lieutenant | [entities/lieutenant.md](entities/lieutenant.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Demon Archer | [entities/demon-archer.md](entities/demon-archer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Demon Family | [entities/demon-family.md](entities/demon-family.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Demon Mage | [entities/demon-mage.md](entities/demon-mage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Demon Warrior | [entities/demon-warrior.md](entities/demon-warrior.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Horn Merchant | [entities/horn-merchant.md](entities/horn-merchant.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Human Archer | [entities/human-archer.md](entities/human-archer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Human Family | [entities/human-family.md](entities/human-family.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Human Mage | [entities/human-mage.md](entities/human-mage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Human Warrior | [entities/human-warrior.md](entities/human-warrior.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Lieutenant | [entities/lieutenant.md](entities/lieutenant.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Fly Combat Helper | [goals/fly-combat-helper.md](goals/fly-combat-helper.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Single Use Spell | [goals/single-use-spell.md](goals/single-use-spell.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Stay Order | [goals/stay-order.md](goals/stay-order.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -106,7 +106,7 @@
 | ✅ | Config | 3/3 (100.0%) | 3 | [Abrir índice](config/INDEX.md) |
 | ✅ | Economy | 12/12 (100.0%) | 12 | [Abrir índice](economy/INDEX.md) |
 | ✅ | Encounters | 12/12 (100.0%) | 12 | [Abrir índice](encounters/INDEX.md) |
-| ✅ | Entities | 10/10 (100.0%) | 0 | [Abrir índice](entities/INDEX.md) |
+| ✅ | Entities | 10/10 (100.0%) | 10 | [Abrir índice](entities/INDEX.md) |
 | ✅ | Goals | 5/5 (100.0%) | 0 | [Abrir índice](goals/INDEX.md) |
 | ✅ | Items | 22/22 (100.0%) | 0 | [Abrir índice](items/INDEX.md) |
 | ✅ | Profiles | 6/6 (100.0%) | 0 | [Abrir índice](profiles/INDEX.md) |
