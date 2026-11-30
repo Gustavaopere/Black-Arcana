@@ -6,9 +6,9 @@
 
 **Barra dos providers catalogados:** `░░░░░░░░░░░░░░░░░░░░ 2.4%`
 
-**Fichas catalogadas (somente fichas detectadas): 873/2514.**
+**Fichas catalogadas (somente fichas detectadas): 904/2526.**
 
-**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 34.7%`
+**Barra das fichas catalogadas:** `███████░░░░░░░░░░░░░ 35.8%`
 
 **Escopo:** pastas atuais de providers; a modlist pode conter outros mods/sistemas ainda não representados. Objetos ausentes do catálogo não são presumidos inexistentes.
 
@@ -18,9 +18,9 @@
 
 **Próximo na fila alfabética:** Alexs Caves Continued.
 
-**Fichas com contrato técnico estático certificado: 623/2514.**
+**Fichas com contrato técnico estático certificado: 718/2526.**
 
-**Barra das fichas estáticas observadas:** `████░░░░░░░░░░░░░░░░ 24.8%`
+**Barra das fichas estáticas observadas:** `█████░░░░░░░░░░░░░░░ 28.4%`
 
 **Mods com escopo integral certificado: 0/164.**
 
@@ -32,9 +32,9 @@
 |---|---|---:|---:|---|---|---|---|
 | ✅ | A Good Place — ✅ escopo semântico encerrado (0 ações mágicas) | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-a-good-place/INDEX.md) |
 | ✅ | Aces Spell Utils — ✅ catálogo da versão-fonte documentado | 118/118 (100.0%) | 0 | ⚠️ | ⚠️ 0/118 verificados | ⚠️ 0/118 testados | [Ver fichas](✅-aces-spell-utils/INDEX.md) |
-| ✅ | Acolyte — ✅ catálogo do artefato publisher documentado | 74/74 (100.0%) | 0 | ⚠️ | ⚠️ 0/74 verificados | ⚠️ 0/74 testados | [Ver fichas](✅-acolyte/INDEX.md) |
+| ✅ | Acolyte — ✅ catálogo do artefato publisher documentado | 74/74 (100.0%) | 64 | ⚠️ | ⚠️ 0/74 verificados | ⚠️ 0/74 testados | [Ver fichas](✅-acolyte/INDEX.md) |
 | ✅ | Aeromancy Additions — ✅ catálogo da versão-fonte documentado | 58/58 (100.0%) | 0 | ⚠️ | ⚠️ 0/58 verificados | ⚠️ 0/58 testados | [Ver fichas](✅-aeromancy-additions/INDEX.md) |
-| ⚠️ | Alexs Caves Continued — 🟡 próximo na fila | 184/184 (100.0%) | 184 | ⚠️ | ⚠️ 0/184 verificados | ⚠️ 0/184 testados | [Ver fichas](✅-alexs-caves-continued/INDEX.md) |
+| ⚠️ | Alexs Caves Continued — 🟡 próximo na fila | 190/196 (96.9%) | 190 | ⚠️ | ⚠️ 0/196 verificados | ⚠️ 0/196 testados | [Ver fichas](✅-alexs-caves-continued/INDEX.md) |
 | ⚠️ | Alexs Mobs Continued | 3/3 (100.0%) | 3 | ⚠️ | ⚠️ 0/3 verificados | ⚠️ 0/3 testados | [Ver fichas](✅-alexs-mobs-continued/INDEX.md) |
 | ⚠️ | Alshanex Familiars | 2/18 (11.1%) | 2 | ⚠️ | ⚠️ 0/18 verificados | ⚠️ 0/18 testados | [Ver fichas](✅-alshanex-familiars/INDEX.md) |
 | ⚠️ | Apokinetics | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-apokinetics/INDEX.md) |
@@ -47,10 +47,10 @@
 | ⚠️ | Apothic Spawners | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-apothic-spawners/INDEX.md) |
 | ⚠️ | Apprentice Codex | 94/94 (100.0%) | 94 | ⚠️ | ⚠️ 0/94 verificados | ⚠️ 0/94 testados | [Ver fichas](✅-apprentice-codex/INDEX.md) |
 | ⚠️ | Ars Additions | 36/36 (100.0%) | 36 | ⚠️ | ⚠️ 0/36 verificados | ⚠️ 0/36 testados | [Ver fichas](✅-ars-additions/INDEX.md) |
-| ⚠️ | Ars Controle | 9/15 (60.0%) | 9 | ⚠️ | ⚠️ 0/15 verificados | ⚠️ 0/15 testados | [Ver fichas](✅-ars-controle/INDEX.md) |
+| ⚠️ | Ars Controle | 15/15 (100.0%) | 15 | ⚠️ | ⚠️ 0/15 verificados | ⚠️ 0/15 testados | [Ver fichas](✅-ars-controle/INDEX.md) |
 | ⚠️ | Ars Creo | 7/7 (100.0%) | 7 | ⚠️ | ⚠️ 0/7 verificados | ⚠️ 0/7 testados | [Ver fichas](✅-ars-creo/INDEX.md) |
 | ⚠️ | Ars Elemancy | 7/7 (100.0%) | 7 | ⚠️ | ⚠️ 0/7 verificados | ⚠️ 0/7 testados | [Ver fichas](✅-ars-elemancy/INDEX.md) |
-| ⚠️ | Ars Elemental | 40/48 (83.3%) | 40 | ⚠️ | ⚠️ 0/48 verificados | ⚠️ 0/48 testados | [Ver fichas](✅-ars-elemental/INDEX.md) |
+| ⚠️ | Ars Elemental | 48/48 (100.0%) | 48 | ⚠️ | ⚠️ 0/48 verificados | ⚠️ 0/48 testados | [Ver fichas](✅-ars-elemental/INDEX.md) |
 | ⚠️ | Ars Hex | 0/5 (0.0%) | 0 | ⚠️ | ⚠️ 0/5 verificados | ⚠️ 0/5 testados | [Ver fichas](✅-ars-hex/INDEX.md) |
 | ⚠️ | Ars Morph | 0/8 (0.0%) | 0 | ⚠️ | ⚠️ 0/8 verificados | ⚠️ 0/8 testados | [Ver fichas](✅-ars-morph/INDEX.md) |
 | ⚠️ | Ars N Spells | 14/14 (100.0%) | 14 | ⚠️ | ⚠️ 0/14 verificados | ⚠️ 0/14 testados | [Ver fichas](✅-ars-n-spells/INDEX.md) |
@@ -67,7 +67,7 @@
 | ⚠️ | Backported Spellbooks | 6/6 (100.0%) | 6 | ⚠️ | ⚠️ 0/6 verificados | ⚠️ 0/6 testados | [Ver fichas](✅-backported-spellbooks/INDEX.md) |
 | ⚠️ | Betterend | 0/48 (0.0%) | 0 | ⚠️ | ⚠️ 0/48 verificados | ⚠️ 0/48 testados | [Ver fichas](✅-betterend/INDEX.md) |
 | ⚠️ | Betternether | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-betternether/INDEX.md) |
-| ⚠️ | Bloodlines | 17/29 (58.6%) | 17 | ⚠️ | ⚠️ 0/29 verificados | ⚠️ 0/29 testados | [Ver fichas](✅-bloodlines/INDEX.md) |
+| ⚠️ | Bloodlines | 28/29 (96.6%) | 28 | ⚠️ | ⚠️ 0/29 verificados | ⚠️ 0/29 testados | [Ver fichas](✅-bloodlines/INDEX.md) |
 | ⚠️ | Born In Chaos | 17/17 (100.0%) | 17 | ⚠️ | ⚠️ 0/17 verificados | ⚠️ 0/17 testados | [Ver fichas](✅-born-in-chaos/INDEX.md) |
 | ⚠️ | Bosses Of Mass Destruction | 5/5 (100.0%) | 5 | ⚠️ | ⚠️ 0/5 verificados | ⚠️ 0/5 testados | [Ver fichas](✅-bosses-of-mass-destruction/INDEX.md) |
 | ⚠️ | Bosses Rise | 0/8 (0.0%) | 0 | ⚠️ | ⚠️ 0/8 verificados | ⚠️ 0/8 testados | [Ver fichas](✅-bosses-rise/INDEX.md) |

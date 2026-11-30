@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 17/29.**
+**Fichas catalogadas (somente fichas detectadas): 28/29.**
 
-**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 58.6%`
+**Barra das fichas catalogadas:** `███████████████████░ 96.6%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 17/29.**
+**Homologadas para perks (somente fichas detectadas): 28/29.**
 
-**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 58.6%`
+**Barra dos contratos técnicos estáticos:** `███████████████████░ 96.6%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -29,17 +29,17 @@
 | ✅ | Ectotherm Frostlord Action | [ficha/ectotherm-frostlord-action.md](ectotherm-frostlord-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ectotherm Ink Splash Action | [ficha/ectotherm-ink-splash-action.md](ectotherm-ink-splash-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gravebound Crit Action | [ficha/gravebound-crit-action.md](gravebound-crit-action.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gravebound Devour Soul Action | [ficha/gravebound-devour-soul-action.md](gravebound-devour-soul-action.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gravebound End Mist Form Action | [ficha/gravebound-end-mist-form-action.md](gravebound-end-mist-form-action.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gravebound Ghost Walk Action | [ficha/gravebound-ghost-walk-action.md](gravebound-ghost-walk-action.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gravebound Lingering Devour | [ficha/gravebound-lingering-devour.md](gravebound-lingering-devour.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gravebound Mist Form Action | [ficha/gravebound-mist-form-action.md](gravebound-mist-form-action.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gravebound Phylactery Soul Transfer Action | [ficha/gravebound-phylactery-soul-transfer-action.md](gravebound-phylactery-soul-transfer-action.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gravebound Phylactery Teleport Action | [ficha/gravebound-phylactery-teleport-action.md](gravebound-phylactery-teleport-action.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gravebound Possession Action | [ficha/gravebound-possession-action.md](gravebound-possession-action.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gravebound Possession Swap Action | [ficha/gravebound-possession-swap-action.md](gravebound-possession-swap-action.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gravebound Soul Claiming | [ficha/gravebound-soul-claiming.md](gravebound-soul-claiming.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gravebound Soul Infusion Action | [ficha/gravebound-soul-infusion-action.md](gravebound-soul-infusion-action.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gravebound Devour Soul Action | [ficha/gravebound-devour-soul-action.md](gravebound-devour-soul-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gravebound End Mist Form Action | [ficha/gravebound-end-mist-form-action.md](gravebound-end-mist-form-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gravebound Ghost Walk Action | [ficha/gravebound-ghost-walk-action.md](gravebound-ghost-walk-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gravebound Lingering Devour | [ficha/gravebound-lingering-devour.md](gravebound-lingering-devour.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gravebound Mist Form Action | [ficha/gravebound-mist-form-action.md](gravebound-mist-form-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gravebound Phylactery Soul Transfer Action | [ficha/gravebound-phylactery-soul-transfer-action.md](gravebound-phylactery-soul-transfer-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gravebound Phylactery Teleport Action | [ficha/gravebound-phylactery-teleport-action.md](gravebound-phylactery-teleport-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gravebound Possession Action | [ficha/gravebound-possession-action.md](gravebound-possession-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gravebound Possession Swap Action | [ficha/gravebound-possession-swap-action.md](gravebound-possession-swap-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gravebound Soul Claiming | [ficha/gravebound-soul-claiming.md](gravebound-soul-claiming.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gravebound Soul Infusion Action | [ficha/gravebound-soul-infusion-action.md](gravebound-soul-infusion-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Noble Celerity Action | [ficha/noble-celerity-action.md](noble-celerity-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Noble Flank Action | [ficha/noble-flank-action.md](noble-flank-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Noble Invisibility Action | [ficha/noble-invisibility-action.md](noble-invisibility-action.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

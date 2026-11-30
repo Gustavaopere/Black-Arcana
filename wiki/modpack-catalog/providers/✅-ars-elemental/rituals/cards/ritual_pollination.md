@@ -1,37 +1,63 @@
-# Ars Elemental 0.7.10.1 — `ars_elemental:ritual_pollination`
+# Ars Elemental 0.7.11.3 — `ars_elemental:ritual_pollination`
 
-**✅ Prova binária exata (2026-10-13):** `ars_elemental:ritual_pollination` está inscrito por `ArsNouveauRegistry.registerRituals → RitualRegistry.registerRitual` no JAR físico/publicador 0.7.10.1 (SHA-1 `a1e4021177aae0e16c1f7c6487a82f0b68bbade3`), [Java 21 #38403443682](https://github.com/Gustavaopere/Black-Arcana/actions/runs/38403443682). `COUNTED_EXACT` para ID estático, **+0** novas raízes; `COUNTED_SOURCE_PINNED` abaixo descreve o checkpoint histórico de defaults. Custos Source e comportamento de runtime/Survival ⚠️. [Dossiê](../../EXACT-BINARY-GLYPHS-RITUALS-0.7.10.1.md).
+Status: `✅ CONTRATO TÉCNICO ESTÁTICO CONCLUÍDO (SHA_EXACT_BINARY_BEHAVIOR) / ⛔ HOOK MUTADOR NÃO VERIFICADO / ⚠️ QA FÍSICO NÃO TESTADO`
 
+- Provider: **Ars Elemental** (`ars_elemental`)
+- Versão: `0.7.11.3` (Minecraft 1.21.1 / NeoForge / Java 21)
+- JAR exato: `ars_elemental-1.21.1-0.7.11.3.jar`, 2.383.221 bytes, SHA-1 `7757f06e39eb976172e813ff4899411636b4943b`, SHA-256 `f2cae385ccf7f84b321537dad00c41d8c4a461b66ec240fa9c1b72c18f1adc7d`
+- Proveniência: modlist física `minecraftinstance.json` → `addonID=561470`, `installedFile.id=9716535`; [inventário RITUALS.md](../../RITUALS.md); [dossiê SHA-exato](../../EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md) §1–2
+- Classe: `alexthw.ars_elemental.common.rituals.PollinationRitual extends AbstractRitual`
+- Contrato: **STATIC_TECHNICAL_CATALOG_ONLY**
 
-Estado: **✅ `COUNTED_SOURCE_PINNED` — ritual individualizado** · **⚠️ config/QA Survival pendentes**.
+## 1. Identidade e proveniência
 
-## Identidade do source
+Ritual de aceleração de polinização. `ID = "ritual_pollination"` em `<clinit>()` PCs 0–5; `getRegistryName()` → `ArsElemental.prefix(ID)` (PCs 0–6), isto é, `ars_elemental:ritual_pollination`. `ArsNouveauRegistry.registerRituals()` PCs 50–57 registra a classe incondicionalmente. `getLangName()` = `Pollination`. A descrição oficial fala em acelerar coleta de néctar de abelhas errantes e não acelerar mel em colmeias; o bytecode acessa somente `Bee` e seu `BeePollinateGoal`.
 
-- **Registry ID:** `ars_elemental:ritual_pollination`, registrado em Ars `RitualRegistry` pelo `ArsNouveauRegistry.registerRituals()`.
-- **Posição editorial:** 3/8, sem relevância para registro/execução.
-- Provider: `ars_elemental`; JAR físico `ars_elemental-1.21.1-0.7.10.1.jar`, SHA-1 `a1e4021177aae0e16c1f7c6487a82f0b68bbade3`.
-- Source pin `Alexthw46/Ars-Elemental@fe9d37e947c5fffd4f89a6ae4dd87ae52489b30d` e Ars Nouveau API base `baileyholl/Ars-Nouveau@112920ff774831f204031da75b4c4e73d3765157`. **A equivalência byte-a-byte entre o source pin e o JAR físico não está provada.**
-- Classificação: `COUNTED_SOURCE_PINNED`, **já incluído na contribuição de 47 objetos** (39 partes de spell e oito rituais); **+0 novas identidades** com esta ficha.
-- Config efetiva, receitas implantadas, custos modificados e resultados de gameplay em Survival: **⚠️ NÃO VERIFICADOS**. `MethodCarianPhalanx` está excluído (dev-only); `Nullify Defense` tem receita de aprendizado desativada por source default `frame_skip_recipe=false`.
+## 2. Ativação, causalidade e condições
 
+`tick()` (PCs 0–186) exige `Level instanceof ServerLevel` (@5–9), `gameTime % (long)getBackoff() == 0` (@17–29) e `tile != null` (@32–36). `getBackoff() = 60 + backoff` (PCs 0–7), com `backoff=0` no construtor (@4–6); período inicial 60 ticks e 160 ticks em ociosidade. Busca `ServerLevel.getEntitiesOfClass(Bee.class, new AABB(tile.getBlockPos()).inflate(15.0d))` (PCs 39–65). Para cada abelha, só processa se `beePollinateGoal.isPollinating() == true` (@103–111).
 
-## Contrato e defaults auditados
+## 3. Efeitos primários e secundários
 
-- Accelerates nearby Bee pollination progress in radius 15.
-- Adds 100 to `successfulPollinatingTicks` when a bee is actively pollinating.
-- Uses a persisted backoff field to reduce work when no bees are relevant.
-- Explicit Source cost: 10.
+Primário: incremento do contador interno da abelha — `beePollinateGoal.successfulPollinatingTicks += 100` (PCs 132–144). Não há setter de velocidade nem acesso a colmeias. Secundário: `setNeedsSource(true)` por abelha polinizando cuja flag local seja `true` (PCs 147–153). A flag é acumulada com `!bee.hasNectar()` (PCs 114–131): se qualquer abelha elegível está sem néctar, o sinalizador de Source é ligado. Ao fim do loop, o backoff é reajustado (seção 4). Nenhum dano, cura ou movimento é aplicado por esta classe.
 
-## Causalidade, segurança e QA
+## 4. Parâmetros e fórmulas exatas
 
-Os campos acima reproduzem os contratos factuais da auditoria do source e do Ars 5.13.1 quando herdados. Não constituem medição no pack físico. Recursos Source, alteração de blocos/biomas, entidades, scheduler, persistência e cleanup permanecem provider-owned. Black Arcana não cobra Source duas vezes nem reexecuta rituais; efeitos destrutivos próprios passam por `WorldEffectPolicy`. Sem hook real, integração **⛔ fail-closed**.
+- `getBackoff() = 60 + backoff` (`bipush 60` @124, `iadd` @127).
+- Raio: `AABB.inflate(15.0d)` (`ldc2_w #48` @63).
+- Incremento: `successfulPollinatingTicks += 100` (`bipush 100` @141).
+- Backoff final: `setBackoff(100)` se `bees.isEmpty() && flag == false` (PCs 159–175), senão `setBackoff(0)` (PCs 181–183). Resultado: 160 ticks em ociosidade, 60 ticks quando há abelhas ativas ou néctar pendente.
+- Persistência: `write` → `CompoundTag.putInt("backoff", backoff)` (PCs 6–16); `read` → `backoff = getInt("backoff")` (PCs 6–16).
+- `getSourceCost() = 10` (`bipush 10`, PCs 0–2). Valores são constantes declaradas, não config medida.
 
-**Fontes:** [rituais](../../RITUALS.md) · [registries](../../REGISTRIES.md) · [acquisition](../../ACQUISITION.md). Clean-room factual, sem código/JSON/assets upstream.
+## 5. Grafo técnico e consumidores
 
-## Engenharia de perks — contrato causal do ritual 0.7.10.1
+Produtor: `registerRituals` → `PollinationRitual.tick` → `getEntitiesOfClass(Bee)` → `BeePollinateGoal.successfulPollinatingTicks` → `setNeedsSource`/`setBackoff`. Estado persistido em NBT sob a chave `backoff`. Consumidor final do contador é o `BeePollinateGoal` da abelha (host/vanilla), não inspecionado além do campo; nenhum consumidor Black Arcana na `main`.
 
-- **Source checkpoint exato:** [`PollinationRitual.java`](https://github.com/Alexthw46/Ars-Elemental/blob/fe9d37e947c5fffd4f89a6ae4dd87ae52489b30d/src/main/java/alexthw/ars_elemental/common/rituals/PollinationRitual.java). Pin de versionamento, **não** prova binária de equivalência da implementação ao JAR.
-- **Clock/backoff:** `getBackoff()` retorna `60+backoff`; valor inicial 0, quando não há abelhas e não houve trabalho `setBackoff(100)` (ciclo passa de 60 para 160 game ticks); senão volta a 0. Campo `backoff` é serializado em NBT.
-- **Targets:** procura `Bee` em AABB `inflate(15)`, e para cada abelha com `bee.beePollinateGoal.isPollinating()`, aumenta `successfulPollinatingTicks += 100`. Variável `flag` acumula `!bee.hasNectar()` por OR; apenas quando `flag` é true marca `setNeedsSource(true)`. Isto acelera *pollination* da abelha, **não** o estado de mel do hive.
-- **Source:** custo declarado 10, sem afirmar cobrança por abelha; acesso aos campos do objetivo da abelha é provider-native, não API garantida para adapter RPG.
-- **Estado:** ✅ ID física do JAR e assinatura do source pinned; ⚠️ equivalência implementation-JAR, config deploy, helpers/host, protection e Survival pendentes; ⛔ adapter de perks RPG e mutabilidade externa não comprovados. Sem dupla Source/cast/concessão de Mastery.
+## 6. Autoria, estado e persistência
+
+Autor Alexthw; execução server-authoritative. `backoff` é o único campo próprio e sobrevive a reload via NBT (`"backoff"`). `beePollinateGoal.successfulPollinatingTicks` é estado da entidade, não do ritual, e não é gravado por esta classe. `N/A` para owner/caster alvo persistido, com justificativa: o ritual afeta abelhas na área sem vínculo de caster; `NÃO VERIFICADO` para comportamento de `BeePollinateGoal` em detalhe.
+
+## 7. Interoperabilidade e design de perks
+
+Pontos observáveis: a fórmula `60 + backoff`, o raio 15, o incremento de 100 ticks no goal, a flag de néctar, o reajuste de backoff e a chave NBT. Um perk não deve acelerar polinização fora desse campo nem duplicar o sinalizador de Source. Não há API/evento mutador verificado; `NO_MUTATION`/fail-closed. Candidatos a intervenção são apenas pontos observáveis, não hooks homologados.
+
+## 8. Validação e pendências
+
+Comandos e PCs no [dossiê](../../EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md) §1–3.3: `javap -classpath $jar -p -s -c -constants alexthw.ars_elemental.common.rituals.PollinationRitual`. Segunda leitura confirmou a acumulação da flag local e o `setNeedsSource` dentro do loop. `NÃO VERIFICADO`: semântica completa de `BeePollinateGoal`, produção de mel em colmeias, configs efetivas. `NOT_TESTED`: boot, Survival, QA física. Sem hook homologado, implementação na main ou homologação de perk.
+
+## Certificação técnica estática — PERK-READY
+
+**Conclusão: ✅ CONTRATO TÉCNICO ESTÁTICO CONCLUÍDO; ⛔ HOOK MUTADOR NÃO VERIFICADO; ⚠️ QA FÍSICO NÃO TESTADO.** O ✅ cobre somente os sete eixos abaixo.
+
+| Eixo exigido | Contrato verificado | Evidência / limite |
+|---|---|---|
+| Identidade | ID `ars_elemental:ritual_pollination`, classe e registro incondicional no JAR SHA-exato. | [dossiê](../../EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md) §2 |
+| Comportamento | Tick por backoff; incremento de 100 em abelhas polinizando; flag de néctar. | Esta ficha, seções 2–3 |
+| Parâmetros e escala | Raio 15, base 60, backoff 100 em ociosidade, incremento 100. | Esta ficha, seção 4 |
+| Alvo, área, duração | `Bee` em AABB raio 15; duração N/A (contador do goal, não buff). | Esta ficha, seções 2–4 |
+| Custos e aprendizagem | `getSourceCost=10` e `setNeedsSource` por abelha elegível; sem XP/Mastery. | Esta ficha, seções 3–4 |
+| Integração e autoridade | Ars Elemental/Minecraft detêm o goal da abelha; sem hook homologado. | Esta ficha, seções 5–7 |
+| Grau de validação | Bytecode e ZIP SHA-exatos; runtime, goal e QA pendentes. | [dossiê](../../EXACT-0.7.11.3-RITUALS-BYTECODE-CONTRACTS.md) §5 |
+
+`evidence_grade=SHA_EXACT_BINARY_BEHAVIOR`; `claim_scope=STATIC_TECHNICAL_CATALOG_ONLY`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `perk_certification=NOT_CERTIFIED`; `runtime_dispatch=NOT_VERIFIED`; `mutation=NO_MUTATION`; `provider_universe_closed=false`.

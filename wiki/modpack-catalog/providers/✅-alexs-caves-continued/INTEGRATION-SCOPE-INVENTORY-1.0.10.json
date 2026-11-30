@@ -705,6 +705,48 @@
         "items/waste-drum.md"
       ],
       "current_evidence": "EXACT-FOOD-STATUS-SETTLEMENT-21.1.250.md"
+    },
+    "potion_payloads": {
+      "identified_objects": 12,
+      "documented_static_contracts": 6,
+      "partial_dossiers": 6,
+      "registry_roster_verified": true,
+      "provider_universe_closed": false,
+      "evidence": "EXACT-POTION-REGISTRY-BREWING-1.0.10.md",
+      "cards": [
+        "potions/deepsight.md",
+        "potions/glowing.md",
+        "potions/haste.md",
+        "potions/long-deepsight.md",
+        "potions/long-glowing.md",
+        "potions/long-haste.md",
+        "potions/long-magnetizing.md",
+        "potions/long-sugar-rush.md",
+        "potions/magnetizing.md",
+        "potions/strong-haste.md",
+        "potions/strong-hunger.md",
+        "potions/sugar-rush.md"
+      ],
+      "certified_cards": [
+        "potions/deepsight.md",
+        "potions/long-deepsight.md",
+        "potions/long-magnetizing.md",
+        "potions/long-sugar-rush.md",
+        "potions/magnetizing.md",
+        "potions/sugar-rush.md"
+      ],
+      "partial_cards": [
+        "potions/glowing.md",
+        "potions/haste.md",
+        "potions/long-glowing.md",
+        "potions/long-haste.md",
+        "potions/strong-haste.md",
+        "potions/strong-hunger.md"
+      ],
+      "recipe_count": 11,
+      "semantic_magic_roots_added": 0,
+      "report_sha256": "6f7a33defaa06d459f16bb04883d0564ae7b360f9b0d6d78f1391484a5f885cf",
+      "scope_note": "Independent POTION IDs; no duplicate effect or semantic root. Six vanilla downstream contracts pending."
     }
   },
   "next_alphabetical_uncovered_scope": "server/item/GalenaGauntletItem",

@@ -4,17 +4,17 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 184/184.**
+**Fichas catalogadas (somente fichas detectadas): 190/196.**
 
-**Barra das fichas catalogadas:** `████████████████████ 100.0%`
+**Barra das fichas catalogadas:** `███████████████████░ 96.9%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
 **Fila alfabética:** 🟡 próximo provider a concluir. Não presumir 100% a partir de inventário agregado.
 
-**Homologadas para perks (somente fichas detectadas): 184/184.**
+**Homologadas para perks (somente fichas detectadas): 190/196.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
+**Barra dos contratos técnicos estáticos:** `███████████████████░ 96.9%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -192,6 +192,18 @@
 | ✅ | Uranium | [items/uranium.md](items/uranium.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Vanilla Ice Cream Scoop | [items/vanilla-ice-cream-scoop.md](items/vanilla-ice-cream-scoop.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Waste Drum | [items/waste-drum.md](items/waste-drum.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Deepsight | [potions/deepsight.md](potions/deepsight.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Glowing | [potions/glowing.md](potions/glowing.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Haste | [potions/haste.md](potions/haste.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Long Deepsight | [potions/long-deepsight.md](potions/long-deepsight.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Long Glowing | [potions/long-glowing.md](potions/long-glowing.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Long Haste | [potions/long-haste.md](potions/long-haste.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Long Magnetizing | [potions/long-magnetizing.md](potions/long-magnetizing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Long Sugar Rush | [potions/long-sugar-rush.md](potions/long-sugar-rush.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Magnetizing | [potions/magnetizing.md](potions/magnetizing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Strong Haste | [potions/strong-haste.md](potions/strong-haste.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Strong Hunger | [potions/strong-hunger.md](potions/strong-hunger.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sugar Rush | [potions/sugar-rush.md](potions/sugar-rush.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Anvil Combination | [systems/anvil-combination.md](systems/anvil-combination.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Armor Material | [systems/armor-material.md](systems/armor-material.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cave Info Item | [systems/cave-info-item.md](systems/cave-info-item.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -219,6 +231,7 @@
 | ✅ | Enchantments | 51/51 (100.0%) | 51 | [Abrir índice](enchantments/INDEX.md) |
 | ✅ | Equipment | 9/9 (100.0%) | 9 | [Abrir índice](equipment/INDEX.md) |
 | ✅ | Items | 81/81 (100.0%) | 81 | [Abrir índice](items/INDEX.md) |
+| ⚠️ | Potions | 6/12 (50.0%) | 6 | [Abrir índice](potions/INDEX.md) |
 | ✅ | Systems | 16/16 (100.0%) | 16 | [Abrir índice](systems/INDEX.md) |
 
 ## Critério do ✅

@@ -44,15 +44,15 @@ Modelos/renderers/assets efetivamente associados a entidades e equipamentos são
 
 O [auditor reproduzível](../../../../docs/qa/acolyte_103_artifact_catalog_audit.py) verifica o hash/tamanho pinado do JAR e a correspondência exata dos caminhos, bytes e hashes dos arquivos com o manifesto, incluindo contagem de classes e diretórios. A consistência dos índices verifica as fichas/hashes/referências e o prefixo alfabético. Esses checks não executam NPCs, casting, trades ou recrutamento.
 
-A identidade física documentada permanece release-bounded: não existe hash independente do JAR instalado no material consultado. Também não foi identificada fonte oficial vinculada pelos publishers. [Proveniência completa](BINARY-CONTRACTS-1.0.3.md).
+A identidade do artefato permanece **release-bounded** perante o gate canônico: `installed_artifact_identity=NOT_VERIFIED` no manifesto e nesta prova de fechamento, sem promover a identidade instalada no escopo publisher. Como evidência suplementar, [EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md](EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md) §1, [EXACT-1.0.3-ENCOUNTERS-RESOURCE-BYTECODE-CONTRACTS.md](EXACT-1.0.3-ENCOUNTERS-RESOURCE-BYTECODE-CONTRACTS.md) §1 e [EXACT-1.0.3-ENTITIES-BYTECODE-CONTRACTS.md](EXACT-1.0.3-ENTITIES-BYTECODE-CONTRACTS.md) §1 registram a comparação SHA-1/SHA-256 do JAR físico autorizado e os contratos estáticos lidos diretamente dele. Ainda não foi identificada fonte oficial vinculada pelos publishers. [Proveniência completa](BINARY-CONTRACTS-1.0.3.md).
 
 Descobertas como validações locais ausentes no payload, armor/follow range distintos por papel, composição de RNG de ofertas, consumo de item e referências a recursos ausentes estão delimitadas no binário/dados publicados. Não são bugs/exploits reproduzidos no modpack nem autorização para contornar políticas de proteção.
 
 ## Gates pendentes
 
-- **Certificação técnica individual para perks: 0/74.** Nenhuma entrada de `PERK-READY-CERTIFICATIONS.json` ou Stage é promovida.
-- **Identidade instalada e host:** confrontar o JAR real e testar NeoForge/Iron's/Curios e os outros consumidores do pack. Referências de API não provam compatibilidade.
+- **Certificação técnica individual para perks: 64/74 (recortes `config/` + `economy/`, `encounters/`, `entities/`, `goals/` e `items/` — 22 fichas).** As 64 entradas de `PERK-READY-CERTIFICATIONS.json` usam `evidence_grade=SHA_EXACT_BINARY_BEHAVIOR` e `claim_scope=STATIC_TECHNICAL_CATALOG_ONLY`; as 10 restantes e o universo integral permanecem pendentes (`provider_universe_closed=false`). Nenhuma Stage é promovida.
+- **Identidade instalada e host:** gate publisher permanece `installed_artifact_identity=NOT_VERIFIED`; a comparação de hash é evidência suplementar, não promoção de escopo. Permanece pendente o teste de NeoForge/Iron's/Curios e dos demais consumidores do pack. Referências de API não provam compatibilidade.
 - **Hooks e autoridade:** nenhum mutador de range/alvo/tipo de dano/tempo/hitbox/custo foi homologado; assinatura, campo ou descriptor existente não é um hook seguro.
 - **QA física:** boot cliente/dedicado, dano/casting, ownership, distância/LOS, morte/clone, persistência, reload, economia/loot, proteções e multiplayer continuam pendentes.
 
-O índice pode encerrar esta **documentação do artefato publisher** e apontar **Aeromancy Additions** como próximo na ordem alfabética. Isso não homologa Acolyte integralmente para perks nem muda o runtime de Black Arcana, Enshrouded ou RPG Skill Tree.
+O índice pode encerrar esta **documentação do artefato publisher**. **Aeromancy Additions** é o próximo na ordem alfabética, mas permanece bloqueado por ausência de JAR físico no diretório autorizado; a fila deve seguir ao próximo elegível após registro da pendência. Isso não homologa Acolyte integralmente para perks nem muda o runtime de Black Arcana, Enshrouded ou RPG Skill Tree.

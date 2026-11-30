@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 9/15.**
+**Fichas catalogadas (somente fichas detectadas): 15/15.**
 
-**Barra das fichas catalogadas:** `████████████░░░░░░░░ 60.0%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 9/15.**
+**Homologadas para perks (somente fichas detectadas): 15/15.**
 
-**Barra dos contratos técnicos estáticos:** `████████████░░░░░░░░ 60.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -29,19 +29,19 @@
 | ✅ | Filter Xnor | [glyphs/filter-xnor.md](glyphs/filter-xnor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Filter Xor | [glyphs/filter-xor.md](glyphs/filter-xor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Precise Delay | [glyphs/precise-delay.md](glyphs/precise-delay.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Portable Brazier Relay | [systems/portable-brazier-relay.md](systems/portable-brazier-relay.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Remote | [systems/remote.md](systems/remote.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Scryers Linkage | [systems/scryers-linkage.md](systems/scryers-linkage.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Temporal Stability Sensor | [systems/temporal-stability-sensor.md](systems/temporal-stability-sensor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Warp Scroll Holder | [systems/warp-scroll-holder.md](systems/warp-scroll-holder.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Warping Spell Prism | [systems/warping-spell-prism.md](systems/warping-spell-prism.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Portable Brazier Relay | [systems/portable-brazier-relay.md](systems/portable-brazier-relay.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Remote | [systems/remote.md](systems/remote.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Scryers Linkage | [systems/scryers-linkage.md](systems/scryers-linkage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Temporal Stability Sensor | [systems/temporal-stability-sensor.md](systems/temporal-stability-sensor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Warp Scroll Holder | [systems/warp-scroll-holder.md](systems/warp-scroll-holder.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Warping Spell Prism | [systems/warping-spell-prism.md](systems/warping-spell-prism.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
 | ✅ | Glyphs | 9/9 (100.0%) | 9 | [Abrir índice](glyphs/INDEX.md) |
-| ⚠️ | Systems | 0/6 (0.0%) | 0 | [Abrir índice](systems/INDEX.md) |
+| ✅ | Systems | 6/6 (100.0%) | 6 | [Abrir índice](systems/INDEX.md) |
 
 ## Critério do ✅
 
