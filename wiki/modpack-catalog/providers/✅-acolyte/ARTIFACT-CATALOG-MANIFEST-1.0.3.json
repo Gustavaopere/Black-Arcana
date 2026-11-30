@@ -33,18 +33,18 @@
     "✅-acolyte/economy/simple-trade.md": "a5cee26a069cf29cecada7bbe8e2be34a6c6e6ea9bc16947ec32cab9b43dc110",
     "✅-acolyte/economy/upgrade-orb-sell-trade.md": "14ed62a86d99e4e6720c13ba3b647dab410be41b007a3bbde3eaef321e5a22d6",
     "✅-acolyte/economy/weapons-sell-trade.md": "07a063ade8140c9efdd69fb989d89c311df67e82933004d5a1ebf568d544a3ac",
-    "✅-acolyte/encounters/castles.md": "c12e06144a6480832be01bdd359ef785077bcbbc9cc5cabc54d92fbf2c44698a",
-    "✅-acolyte/encounters/chest-loot.md": "4b77cbdfe99d7e8eb94d98c9af5d18cc2fd39377db67f049f80f834f922b822c",
-    "✅-acolyte/encounters/demon-spawn-markers.md": "662d49b468e7798634d7bb42993afae1bae582bf8e18322d358a47cd699bb37a",
-    "✅-acolyte/encounters/demon-spawning.md": "3f81f05febfa60186558ba044a97528c5bf08ff7efb4bb63c1c6dd2c6a413224",
-    "✅-acolyte/encounters/demon-template-pools.md": "5ee698b67f1b78ac66d0f88d9258af500f1dd5ef020fdf91110f845bfdba370c",
-    "✅-acolyte/encounters/horn-merchant-spawning.md": "87e76c5a98a8b8695ab1b65e29675ceea53bda7a2ee9e673c05283f5cc735fb8",
-    "✅-acolyte/encounters/human-spawning.md": "aeeeefa08729dd9f57279b5ef15c65252848d5c7af5d857b257b7a6505120d34",
-    "✅-acolyte/encounters/lieutenant-castle.md": "8ed228dc8cd9148959da3167ba8dc938d9760e7fb6deaccb505447a4ad141938",
-    "✅-acolyte/encounters/tavern-spawn-markers.md": "63f98898e55e90294bb7f4fe263044ffb54706b6bcb5b071814468ca9875086f",
-    "✅-acolyte/encounters/towers.md": "60bfe8da7f99f6fcba0916a4e399681a69a6ffb7197ac15d9bcb4d7897778666",
-    "✅-acolyte/encounters/village-taverns.md": "31a071fe46933cc444d2a60177b0e6f84651c03a14ab36e33a132385b834874d",
-    "✅-acolyte/encounters/watchtowers.md": "7d06345d1f23039ccea21027e6607b90383406fecb0b38a22edfccce29e63791",
+    "✅-acolyte/encounters/castles.md": "23cfa39ba598568997bc56dd3fbc972ecb84ca325939375a15c363bf174ed885",
+    "✅-acolyte/encounters/chest-loot.md": "db566d7bc60133d1b272d9a58f5a434ae91c53149e01b3506d7b6e7c81ce928c",
+    "✅-acolyte/encounters/demon-spawn-markers.md": "73a0949b3d035fd158887e31b77bd2e97f6646e9f6561a0e57d9023fc7dde7ba",
+    "✅-acolyte/encounters/demon-spawning.md": "5794ce7a55b7598d4cf50aa5aa0f4414be0b1da2ae8f56edd63ada4d2def030e",
+    "✅-acolyte/encounters/demon-template-pools.md": "eb5872f9c1092a37bc98c9be29b0330bf1747e7d77bfb19b37a45f82783df683",
+    "✅-acolyte/encounters/horn-merchant-spawning.md": "2fdfa52ec48f9b45ee048de786341da16bfab66c3c53a176bc90c50079e7d6ef",
+    "✅-acolyte/encounters/human-spawning.md": "828ec5655847349a09e2c2c77d4e2f567c0565c3a124c0daf6f52d230df025a7",
+    "✅-acolyte/encounters/lieutenant-castle.md": "453b764b05783ba2e10638eec3a74c1010de411d71f14d47dae75bfeef5ddc4b",
+    "✅-acolyte/encounters/tavern-spawn-markers.md": "e122f795d60e07a204a8202ca766044b28efa87f8a635ed457771bab0f1a056f",
+    "✅-acolyte/encounters/towers.md": "7ae9946d450e21c17277fc072a3dcd65ecb9d93a470c88a9230d84e17d7951e5",
+    "✅-acolyte/encounters/village-taverns.md": "61c1203cfbca4dd6db8530a01c953746487fabfcb8912bb336e0bee33a44a009",
+    "✅-acolyte/encounters/watchtowers.md": "f68a33c6ce20a7d90b2701d2b9fded3a0a86e1904f6f59b6e12921417b06055a",
     "✅-acolyte/entities/demon-archer.md": "901aa1656b39a15ea9f4fdb2aadc306bf88608669a21bd07a2df6e39f57993ab",
     "✅-acolyte/entities/demon-family.md": "8172e44ee1331d2276b9e562e971f3f08b22810a6e5aedb40daa125088668143",
     "✅-acolyte/entities/demon-mage.md": "5ab9898bcc539fe89e6fb5fce236cb535cb4deb8eca740361f4f50874f19adf6",
@@ -4380,5 +4380,5 @@
       "class_major_version": 65
     }
   ],
-  "evidence_grade_upgrade": "SHA_EXACT_BINARY_BEHAVIOR for config/ + economy/ (15 cards)"
+  "evidence_grade_upgrade": "SHA_EXACT_BINARY_BEHAVIOR for config/ + economy/ + encounters/ (27 cards)"
 }

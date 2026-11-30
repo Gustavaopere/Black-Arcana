@@ -28088,6 +28088,558 @@
           "reason": "Bytecode SHA-exato e chamada @238-331 conferidos; QA fisico NOT_TESTED."
         }
       }
+    },
+    "✅-acolyte/encounters/castles.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.3",
+      "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+      "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+      "artifact_size_bytes": 621837,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico SHA-exato de acolyte:encounters:castles no JAR 1.0.3; sem hook mutador, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ENCOUNTERS-RESOURCE-BYTECODE-CONTRACTS.md",
+          "reason": "Tres variantes castle_0/1/2, structure_set, tag has_castle e tres NBTs confirmados por caminho/hash no JAR 1.0.3."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/castles.md",
+          "reason": "Jigsaw de surface_structures resolve start pools e templates; marcadores exigem gamerule allowDemonStructureSpawning."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ENCOUNTERS-RESOURCE-BYTECODE-CONTRACTS.md",
+          "reason": "random_spread 85/50, salt 947261038, max 80 blocos, jigsaw size 1 e start height 0 projetada em WORLD_SURFACE_WG."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/castles.md",
+          "reason": "N/A para spell: selecao de bioma por tag #acolyte:has_castle, sem alvo, AOE ou duracao de conjuracao."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/castles.md",
+          "reason": "N/A: nenhum mana, XP de perk, item de consumo ou cooldown e cobrado para gerar a estrutura."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/castles.md",
+          "reason": "Acolyte fornece pools/templates; jigsaw do host consome e Iron's resolve loot; nenhum hook mutador homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ENCOUNTERS-RESOURCE-BYTECODE-CONTRACTS.md",
+          "reason": "NBTs e JSON lidos do JAR SHA-exato, 90 recursos no dossie; geracao em jogo e datapacks permanecem NOT_TESTED."
+        }
+      }
+    },
+    "✅-acolyte/encounters/chest-loot.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.3",
+      "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+      "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+      "artifact_size_bytes": 621837,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico SHA-exato de acolyte:encounters:chest_loot no JAR 1.0.3; sem hook mutador, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ENCOUNTERS-RESOURCE-BYTECODE-CONTRACTS.md",
+          "reason": "Quinze loot tables de container em data/acolyte/loot_table/chests, com hashes no dossie; nao sao spells proprias."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/chest-loot.md",
+          "reason": "Nenhum metodo Acolyte aplica as tabelas no conjunto observado; o sistema de loot de containers vanilla/NeoForge e o consumidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ENCOUNTERS-RESOURCE-BYTECODE-CONTRACTS.md",
+          "reason": "Rolagens, chances de pool, pesos e intervalos das 15 tabelas lidos dos JSON; quality e intervalo do randomizador, nao nivel fixo."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/chest-loot.md",
+          "reason": "N/A para spell: alvo e o container aberto pelo sistema vanilla; nao ha AOE, alvo de conjuracao ou duracao propria."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/chest-loot.md",
+          "reason": "N/A: nao ha custo de mana, XP ou Mastery; os insumos magicos aparecem como itens do host nas pools."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/chest-loot.md",
+          "reason": "Acolyte precifica as pools, Iron's detem scroll/essencia/tintas e vanilla resolve o container; sem hook homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ENCOUNTERS-RESOURCE-BYTECODE-CONTRACTS.md",
+          "reason": "Tabelas SHA-exatas e referencias irons_spellbooks:randomize_spell verificadas; loot real e QA fisico NOT_TESTED."
+        }
+      }
+    },
+    "✅-acolyte/encounters/demon-spawn-markers.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.3",
+      "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+      "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+      "artifact_size_bytes": 621837,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico SHA-exato de acolyte:encounters:demon_spawn_markers no JAR 1.0.3; sem hook mutador, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ENCOUNTERS-RESOURCE-BYTECODE-CONTRACTS.md",
+          "reason": "Nove blocos/BlockItems e o BE acolyte:demon_spawn_marker_be registrados em ModBlocksRegistry/ModBlockEntityRegistry."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/demon-spawn-markers.md",
+          "reason": "getTicker retorna nulo no cliente; tick so atua no servidor com allowDemonStructureSpawning e spawnCount pendente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ENCOUNTERS-RESOURCE-BYTECODE-CONTRACTS.md",
+          "reason": "spawnCount inicial 1, hasSpawned=false, carga com Math.max(1,...), offsets X/Z -1..1 e ate 3 blocos acima."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/demon-spawn-markers.md",
+          "reason": "N/A para spell: escolha de posicao de spawn por bloco de marcador, sem alvo, AOE ou duracao de conjuracao."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/demon-spawn-markers.md",
+          "reason": "N/A: nenhum custo de mana/XP/Mastery; contagem e estado gravados no block entity, nao consumo de perk."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/demon-spawn-markers.md",
+          "reason": "Template NBT -> BE -> DemonSpawner -> servidor; Acolyte controla o agendamento e nao homologa hook mutador."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ENCOUNTERS-RESOURCE-BYTECODE-CONTRACTS.md",
+          "reason": "Bytecode javap @0-251/@0-105 e NBTs do JAR SHA-exato; execucao em jogo e crash-atomicidade NOT_TESTED."
+        }
+      }
+    },
+    "✅-acolyte/encounters/demon-spawning.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.3",
+      "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+      "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+      "artifact_size_bytes": 621837,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico SHA-exato de acolyte:encounters:demon_spawning no JAR 1.0.3; sem hook mutador, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ENCOUNTERS-RESOURCE-BYTECODE-CONTRACTS.md",
+          "reason": "Tres biome_modifier demon_*_spawns, DemonSpawner, checkDemonSpawnRules e spawnPlacements confirmados no JAR."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/demon-spawning.md",
+          "reason": "Predicado natural exige gamerule, biome fora NO_DEFAULT_MONSTERS, nao PEACEFUL, escuridao e Monster.checkMobSpawnRules."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ENCOUNTERS-RESOURCE-BYTECODE-CONTRACTS.md",
+          "reason": "Pesos naturais 10/14/14 em grupos 1/1; helper DemonSpawner.spawnRandom escolhe 1/1/1 com MobSpawnType.STRUCTURE."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/demon-spawning.md",
+          "reason": "N/A para spell: spawn natural depende de biome/heightmap; nao ha alvo, AOE ou duracao de spell."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/demon-spawning.md",
+          "reason": "N/A: nenhum custo de mana, XP ou item; a selecao e RNG de spawn natural/helper."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/demon-spawning.md",
+          "reason": "Biome modifier e spawn placement da NeoForge alimentam entidades host/arquetipos Iron's; sem hook homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ENCOUNTERS-RESOURCE-BYTECODE-CONTRACTS.md",
+          "reason": "JSON e bytecode SHA-exatos, BootstrapMethods #0/#1 conferidos; distribuicao em jogo e QA fisico NOT_TESTED."
+        }
+      }
+    },
+    "✅-acolyte/encounters/demon-template-pools.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.3",
+      "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+      "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+      "artifact_size_bytes": 621837,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico SHA-exato de acolyte:encounters:demon_template_pools no JAR 1.0.3; sem hook mutador, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ENCOUNTERS-RESOURCE-BYTECODE-CONTRACTS.md",
+          "reason": "Quatro pools auxiliares demon_archer/mage/warrior/random em data/acolyte/worldgen/template_pool, com hashes no dossie."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/demon-template-pools.md",
+          "reason": "Nao ha metodo mutador Acolyte ou spawn direto; o consumidor previsto e o sistema de template pools/jigsaw do host."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ENCOUNTERS-RESOURCE-BYTECODE-CONTRACTS.md",
+          "reason": "Cada pool usa single_pool_element peso 1, rigid, processadores empty e fallback empty; demon_random tem tres entradas 1/1/1."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/demon-template-pools.md",
+          "reason": "N/A para spell: pool de templates nao possui alvo, area ou duracao; alcance jigsaw nao demonstrado."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/demon-template-pools.md",
+          "reason": "N/A: nenhum custo de mana, XP ou Mastery nesta superficie de recurso."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/demon-template-pools.md",
+          "reason": "Recurso Acolyte -> jigsaw host -> elemento; os tres NBTs watchtower/demon_* ausentes mantem reachability NOT_VERIFIED."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ENCOUNTERS-RESOURCE-BYTECODE-CONTRACTS.md",
+          "reason": "Ausencia dos tres NBTs provada pelo inventario SHA-exato de 28 NBTs; alcance efetivo e datapacks NOT_TESTED."
+        }
+      }
+    },
+    "✅-acolyte/encounters/horn-merchant-spawning.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.3",
+      "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+      "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+      "artifact_size_bytes": 621837,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico SHA-exato de acolyte:encounters:horn_merchant_spawning no JAR 1.0.3; sem hook mutador, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ENCOUNTERS-RESOURCE-BYTECODE-CONTRACTS.md",
+          "reason": "Scheduler CustomSpawner de acolyte:horn_merchant em HornMerchantSpawner, com tick e spawnMerchantNearPlayer verificados."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/horn-merchant-spawning.md",
+          "reason": "ModCommonSetup.onLevelTick opera somente no Overworld de servidor; tick reagenda apos teste e chama spawnMerchantNearPlayer."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ENCOUNTERS-RESOURCE-BYTECODE-CONTRACTS.md",
+          "reason": "Delay inicial 24000, reagendamento 24000-35999, gate nextInt(100)<=15 (16/100), offsets 24-39 e despawn 48000 ticks."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/horn-merchant-spawning.md",
+          "reason": "N/A para spell: escolha de jogador aleatorio e posicao por heightmap/world border, sem alvo ou AOE de conjuracao."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/horn-merchant-spawning.md",
+          "reason": "N/A: nenhum custo de mana, XP ou Mastery; o encontro e agendado por tick."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/horn-merchant-spawning.md",
+          "reason": "LevelTickEvent.Post -> spawner -> HornMerchantEntity -> tabelas de trade; sem hook mutador homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ENCOUNTERS-RESOURCE-BYTECODE-CONTRACTS.md",
+          "reason": "PCs @0-74/@0-165/@0-53 lidos no JAR SHA-exato; spawn real, multiplayer e persistencia do timer NOT_TESTED."
+        }
+      }
+    },
+    "✅-acolyte/encounters/human-spawning.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.3",
+      "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+      "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+      "artifact_size_bytes": 621837,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico SHA-exato de acolyte:encounters:human_spawning no JAR 1.0.3; sem hook mutador, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ENCOUNTERS-RESOURCE-BYTECODE-CONTRACTS.md",
+          "reason": "Tres biome_modifier human_*_spawns, HumanSpawner, checkHumanSpawnRules e spawnPlacements confirmados no JAR."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/human-spawning.md",
+          "reason": "Predicado natural exige gamerule, biome fora NO_DEFAULT_MONSTERS, nao PEACEFUL, Mob.checkMobSpawnRules e AABB 300 sem HumanEntity."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ENCOUNTERS-RESOURCE-BYTECODE-CONTRACTS.md",
+          "reason": "Pesos naturais 1/1/1 em grupos 1/1; exclusao por AABB inflado 300, nao raio esferico; helper escolhe 1/1/1."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/human-spawning.md",
+          "reason": "N/A para spell: spawn natural filtrado por biome e proximidade de HumanEntity; sem alvo, AOE ou duracao de spell."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/human-spawning.md",
+          "reason": "N/A: nenhum custo de mana, XP ou Mastery; a exclusao e condicao de spawn, nao cobranca."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/human-spawning.md",
+          "reason": "Biome modifier e spawn placement NeoForge -> HumanEntity/arquetipos Iron's; tavern marker usa o mesmo helper sem hook homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ENCOUNTERS-RESOURCE-BYTECODE-CONTRACTS.md",
+          "reason": "JSON e bytecode SHA-exatos, BootstrapMethods #0/#1 conferidos; distribuicao em jogo e QA fisico NOT_TESTED."
+        }
+      }
+    },
+    "✅-acolyte/encounters/lieutenant-castle.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.3",
+      "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+      "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+      "artifact_size_bytes": 621837,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico SHA-exato de acolyte:encounters:lieutenant_castle no JAR 1.0.3; sem hook mutador, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ENCOUNTERS-RESOURCE-BYTECODE-CONTRACTS.md",
+          "reason": "Estrutura lieutenant_castle e cinco superficies verificadas, inclusive a grafia real lieutnant_castle no NBT."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/lieutenant-castle.md",
+          "reason": "Jigsaw de surface_structures resolve o start pool; nao ha gerador Java Acolyte especifico nem veto demonstrado pelo marcador."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ENCOUNTERS-RESOURCE-BYTECODE-CONTRACTS.md",
+          "reason": "concentric_rings distance 64, spread 40, count 10, salt 612748391, max 80 blocos e jigsaw size 1."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/lieutenant-castle.md",
+          "reason": "N/A para spell: bioma filtrado por #acolyte:has_lieutenant_castle; sem alvo, area ou duracao de conjuracao."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/lieutenant-castle.md",
+          "reason": "N/A: nenhum custo de mana, XP ou Mastery para gerar a estrutura ou spawnar os marcadores."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/lieutenant-castle.md",
+          "reason": "Template NBT -> marcadores/Lieutenant -> loot; Acolyte controla o encontro e Iron's/vanilla detem os produtos."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ENCOUNTERS-RESOURCE-BYTECODE-CONTRACTS.md",
+          "reason": "Caminhos, set/tag e marcadores lidos do JAR SHA-exato; loot do boss e spawn real permanecem NOT_TESTED."
+        }
+      }
+    },
+    "✅-acolyte/encounters/tavern-spawn-markers.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.3",
+      "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+      "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+      "artifact_size_bytes": 621837,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico SHA-exato de acolyte:encounters:tavern_spawn_markers no JAR 1.0.3; sem hook mutador, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ENCOUNTERS-RESOURCE-BYTECODE-CONTRACTS.md",
+          "reason": "Cinco blocos/BlockItems tavern_spawn_marker e o BE acolyte:tavern_spawn_marker_be, sem loot table propria no archive."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/tavern-spawn-markers.md",
+          "reason": "Ticker so no servidor, fase 100 ticks por posicao, exige allowHumanStructureSpawning e segue quando nextFloat()<=0.4."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ENCOUNTERS-RESOURCE-BYTECODE-CONTRACTS.md",
+          "reason": "Cap de 4 apenas para HumanMageEntity em AABB 50; 20 tentativas, offsets X/Z -5..4 e Y +3..-3."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/tavern-spawn-markers.md",
+          "reason": "N/A para spell: procura de posicao valida no template de taverna; sem alvo, AOE ou duracao de spell."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/tavern-spawn-markers.md",
+          "reason": "N/A: nenhum custo de mana, XP ou Mastery; contagem de magos e condicao, nao recursos consumidos."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/tavern-spawn-markers.md",
+          "reason": "Marcador -> findValidSpawnPos -> HumanSpawner.spawnRandom -> oportunidade de recrutamento; sem hook homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ENCOUNTERS-RESOURCE-BYTECODE-CONTRACTS.md",
+          "reason": "Bytecode @0-145/@0-201 e NBTs SHA-exatos; cap com warriors/archers e multiplayer permanecem NOT_TESTED."
+        }
+      }
+    },
+    "✅-acolyte/encounters/towers.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.3",
+      "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+      "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+      "artifact_size_bytes": 621837,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico SHA-exato de acolyte:encounters:towers no JAR 1.0.3; sem hook mutador, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ENCOUNTERS-RESOURCE-BYTECODE-CONTRACTS.md",
+          "reason": "Duas variantes tower_0/1, structure_set/tower.json e tag has_tower confirmados no JAR SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/towers.md",
+          "reason": "Jigsaw de surface_structures consome os pools; marcadores NBT agem sob a gamerule de spawn estrutural."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ENCOUNTERS-RESOURCE-BYTECODE-CONTRACTS.md",
+          "reason": "random_spread spacing 60, separation 35, salt 183650294, max 16 blocos e contagens de marcador 2/1/1 por torre."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/towers.md",
+          "reason": "N/A para spell: bioma filtrado por #acolyte:has_tower; sem alvo, AOE ou duracao de conjuracao."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/towers.md",
+          "reason": "N/A: nenhum custo de mana, XP ou Mastery para gerar a torre ou seus spawns."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/towers.md",
+          "reason": "Set/tag/pool -> jigsaw -> NBT -> DemonSpawner -> loot; Acolyte nao homologa hook no consumidor."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ENCOUNTERS-RESOURCE-BYTECODE-CONTRACTS.md",
+          "reason": "JSON/NBT e bytecode SHA-exatos, 90 recursos no dossie; geracao real e loot em jogo NOT_TESTED."
+        }
+      }
+    },
+    "✅-acolyte/encounters/village-taverns.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.3",
+      "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+      "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+      "artifact_size_bytes": 621837,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico SHA-exato de acolyte:encounters:village_taverns no JAR 1.0.3; sem hook mutador, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ENCOUNTERS-RESOURCE-BYTECODE-CONTRACTS.md",
+          "reason": "Cinco pools acolyte:village/<bioma>/tavern, 15 NBTs de rua/corpo/casa e ModVillageAddition verificados no JAR."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/village-taverns.md",
+          "reason": "ServerStartingEvent chama addTavern em streets/houses/both; disabled nao adiciona e pool ausente e ignorado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ENCOUNTERS-RESOURCE-BYTECODE-CONTRACTS.md",
+          "reason": "addNewVillageBuilding @0-264, chamadas @85/129/173/217/261, addBuildingToPool @0-118 e config default streets com pesos 3/12."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/village-taverns.md",
+          "reason": "N/A para spell: destino sao pools vanilla de vila por bioma; sem alvo, AOE ou duracao de conjuracao."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/village-taverns.md",
+          "reason": "N/A: nenhum custo de mana, XP ou Mastery; a configuracao escolhe apenas o destino da injecao."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/village-taverns.md",
+          "reason": "TOML -> ModCommonConfigs -> ModVillageAddition -> pools vanilla -> marcadores; AT declarado mas aplicacao efetiva NOT_VERIFIED."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ENCOUNTERS-RESOURCE-BYTECODE-CONTRACTS.md",
+          "reason": "Evento, BootstrapMethods #0/#1 e 15 caminhos conferidos no JAR SHA-exato; pack montado e QA fisico NOT_TESTED."
+        }
+      }
+    },
+    "✅-acolyte/encounters/watchtowers.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.3",
+      "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+      "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+      "artifact_size_bytes": 621837,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estatico SHA-exato de acolyte:encounters:watchtowers no JAR 1.0.3; sem hook mutador, QA fisico, universo integral nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ENCOUNTERS-RESOURCE-BYTECODE-CONTRACTS.md",
+          "reason": "Sete IDs watchtower/<material>, cada um com structure, template_pool, NBT, structure_set e tag verificados."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/watchtowers.md",
+          "reason": "Jigsaw consome cada pool; NBT registra um marcador demoniaco com hasSpawned=false sob a gamerule allowDemonStructureSpawning."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ENCOUNTERS-RESOURCE-BYTECODE-CONTRACTS.md",
+          "reason": "random_spread spacing 70/separation 40, salts por material e max 16 blocos; marcador spawnCount=2 e hasSpawned=false."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/watchtowers.md",
+          "reason": "N/A para spell: bioma por tag has_<material>_watchtower; sem alvo, AOE ou duracao de spell."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/watchtowers.md",
+          "reason": "N/A: nenhum custo de mana, XP ou Mastery; a tentativa de spawn depende do marcador."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/encounters/watchtowers.md",
+          "reason": "Set/tag/pool -> jigsaw -> marcador -> DemonSpawner -> tabela de loot; sem hook mutador homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-ENCOUNTERS-RESOURCE-BYTECODE-CONTRACTS.md",
+          "reason": "Sete salts, spacing/separation e trios de caminhos lidos do JAR SHA-exato; spawn real e loot NOT_TESTED."
+        }
+      }
     }
   },
   "providers": {},
