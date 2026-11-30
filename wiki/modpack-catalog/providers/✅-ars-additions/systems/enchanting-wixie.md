@@ -12,7 +12,7 @@ Status: `CATÁLOGO TÉCNICO ESTÁTICO CONCLUÍDO (SHA_EXACT_BINARY_BEHAVIOR) / H
 
 ## 1. Identidade e proveniência
 
-`ars_additions:enchanting_wixie_cauldron` é um bloco obtido por transformação de um `EnchantingApparatusBlock` do Ars Nouveau. Não é uma identidade única isolada: o bloco, a tile `EnchantingWixieCauldronTile`, o wrapper de recipe e os mixins são facetas do mesmo subsistema. Evidência: [dossiê](../EXACT-21.3.0-SYSTEMS-REMAINING-BYTECODE-CONTRACTS.md) §4; dumps `javap-com.github.jarva.arsadditions.mixin.wixie.WixieCharmMixin.txt`, `...CraftingManagerMixin.txt`, `...WixieCauldronMixin.txt`, `javap-com.github.jarva.arsadditions.common.recipe.wixie.EnchantingApparatusRecipeWrapper.txt`, `javap-com.github.jarva.arsadditions.common.util.IWixieOutputStorage.txt`.
+`ars_additions:enchanting_wixie_cauldron` é um bloco obtido por transformação de um `EnchantingApparatusBlock` do Ars Nouveau. Não é uma identidade única isolada: o bloco, a tile `EnchantingWixieCauldronTile`, o wrapper de recipe e os mixins são facetas do mesmo subsistema. Evidência: [dossiê](../EXACT-21.3.0-SYSTEMS-AUTOMATION-BYTECODE-CONTRACTS.md) §4; dumps `javap-com.github.jarva.arsadditions.mixin.wixie.WixieCharmMixin.txt`, `...CraftingManagerMixin.txt`, `...WixieCauldronMixin.txt`, `javap-com.github.jarva.arsadditions.common.recipe.wixie.EnchantingApparatusRecipeWrapper.txt`, `javap-com.github.jarva.arsadditions.common.util.IWixieOutputStorage.txt`.
 
 ## 2. Ativação, causalidade e condições
 
@@ -50,7 +50,7 @@ Pontos observáveis: bloco transformado, `FinishedStorage`, `IWandable`/`IWixieO
 
 Segunda leitura confirmou: `WixieCharmMixin` com `ServerPlayer` + `EnchantingApparatusBlock` + `SUCCESS` + trigger; `EnchantingApparatusRecipeWrapper` com `EnchantmentRecipe` e comparação de nível; `CraftingManagerMixin.onCompleteCraft` com as três saídas antecipadas, `setOutputStorage(null)`, `FilterableItemHandler`/`InventoryManager`, remainder e `spawnFlyingItem` com raio 64; `WixieCauldronMixin` com `FinishedStorage` e capability. Não verificados: aceitação em jogo da inserção, teor dos filtros, manifesto de mixins além do necessário e QA físico. `provider_universe_closed=false`; o recorte observado `systems/` fecha em 11/11 neste lote, sem fechar o universo do provider.
 
-Auditoria SHA-exata (2026-11-29): [dossiê](../EXACT-21.3.0-SYSTEMS-REMAINING-BYTECODE-CONTRACTS.md) §4, `javap -p -s -c -constants` no JAR SHA-1 `ce2440b606acb20b79a42bf7c6c24d163c93241f`. Sem QA físico, hook homologado ou implementação na main.
+Auditoria SHA-exata (2026-11-29): [dossiê](../EXACT-21.3.0-SYSTEMS-AUTOMATION-BYTECODE-CONTRACTS.md) §4, `javap -p -s -c -constants` no JAR SHA-1 `ce2440b606acb20b79a42bf7c6c24d163c93241f`. Sem QA físico, hook homologado ou implementação na main.
 
 ## Certificação técnica estática — PERK-READY
 
@@ -58,12 +58,12 @@ Auditoria SHA-exata (2026-11-29): [dossiê](../EXACT-21.3.0-SYSTEMS-REMAINING-BY
 
 | Eixo exigido | Contrato verificado | Evidência / limite |
 |---|---|---|
-| Identidade | `enchanting_wixie_cauldron` com tile, wrapper e mixins no JAR SHA-exato. | [dossiê](../EXACT-21.3.0-SYSTEMS-REMAINING-BYTECODE-CONTRACTS.md) §4; dumps `Wixie*` |
-| Comportamento | Transformação por Wixie Charm; inserção no storage com filtro; remainder. | [dossiê](../EXACT-21.3.0-SYSTEMS-REMAINING-BYTECODE-CONTRACTS.md) §4 |
-| Parâmetros e escala | Nível igual ao `enchantLevel`; visual a 64 blocos; NBT `FinishedStorage`. | [dossiê](../EXACT-21.3.0-SYSTEMS-REMAINING-BYTECODE-CONTRACTS.md) §4 |
+| Identidade | `enchanting_wixie_cauldron` com tile, wrapper e mixins no JAR SHA-exato. | [dossiê](../EXACT-21.3.0-SYSTEMS-AUTOMATION-BYTECODE-CONTRACTS.md) §4; dumps `Wixie*` |
+| Comportamento | Transformação por Wixie Charm; inserção no storage com filtro; remainder. | [dossiê](../EXACT-21.3.0-SYSTEMS-AUTOMATION-BYTECODE-CONTRACTS.md) §4 |
+| Parâmetros e escala | Nível igual ao `enchantLevel`; visual a 64 blocos; NBT `FinishedStorage`. | [dossiê](../EXACT-21.3.0-SYSTEMS-AUTOMATION-BYTECODE-CONTRACTS.md) §4 |
 | Alvo, área, duração | Alvo com `ItemHandler.BLOCK`; 64 blocos só para visual; N/A para duração. | Esta ficha, seções 2-4 |
 | Custos e aprendizagem | Sem Source/XP próprios no uso; ciclo Ars permanece autoridade. | Esta ficha, seção 4 |
 | Integração e autoridade | Capability e filtro do provedor; sem ledger paralelo nem hook homologado. | Esta ficha, seções 5-7 |
-| Grau de validação | Bytecode SHA-exato; runtime, filtros e QA pendentes. | [dossiê](../EXACT-21.3.0-SYSTEMS-REMAINING-BYTECODE-CONTRACTS.md) §1, §4 |
+| Grau de validação | Bytecode SHA-exato; runtime, filtros e QA pendentes. | [dossiê](../EXACT-21.3.0-SYSTEMS-AUTOMATION-BYTECODE-CONTRACTS.md) §1, §4 |
 
 `evidence_grade=SHA_EXACT_BINARY_BEHAVIOR`; `claim_scope=STATIC_TECHNICAL_CATALOG_ONLY`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `perk_certification=NOT_CERTIFIED`; `runtime_dispatch=NOT_VERIFIED`; `mutation=NO_MUTATION`; `provider_universe_closed=false`.

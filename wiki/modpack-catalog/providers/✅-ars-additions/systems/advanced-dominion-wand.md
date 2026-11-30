@@ -12,7 +12,7 @@ Status: `CATÁLOGO TÉCNICO ESTÁTICO CONCLUÍDO (SHA_EXACT_BINARY_BEHAVIOR) / H
 
 ## 1. Identidade e proveniência
 
-`ars_additions:advanced_dominion_wand` é uma variação do Dominion Wand do Ars Nouveau com conexão multi-alvo. `AdvancedDominionData` guarda origem (posição de bloco ou id de entidade), dimensão, ordem de link (`LinkOrder`) e quantidade (`LinkCount`), preservando qual ponta é considerada primeira/segunda nos callbacks do provedor. É uma identidade única; `MultiTargetUtil` e os packets são descoberta/validação, não objetos independentes. Evidência: [dossiê](../EXACT-21.3.0-SYSTEMS-REMAINING-BYTECODE-CONTRACTS.md) §2; dumps `javap-com.github.jarva.arsadditions.setup.networking.PacketMultiTargetConnection.txt`, `...AdvancedDominionData.txt`, `...MultiTargetUtil.txt`; JSON `recipe/apparatus/advanced_dominion_wand.json`.
+`ars_additions:advanced_dominion_wand` é uma variação do Dominion Wand do Ars Nouveau com conexão multi-alvo. `AdvancedDominionData` guarda origem (posição de bloco ou id de entidade), dimensão, ordem de link (`LinkOrder`) e quantidade (`LinkCount`), preservando qual ponta é considerada primeira/segunda nos callbacks do provedor. É uma identidade única; `MultiTargetUtil` e os packets são descoberta/validação, não objetos independentes. Evidência: [dossiê](../EXACT-21.3.0-SYSTEMS-AUTOMATION-BYTECODE-CONTRACTS.md) §2; dumps `javap-com.github.jarva.arsadditions.setup.networking.PacketMultiTargetConnection.txt`, `...AdvancedDominionData.txt`, `...MultiTargetUtil.txt`; JSON `recipe/apparatus/advanced_dominion_wand.json`.
 
 ## 2. Ativação, causalidade e condições
 
@@ -56,7 +56,7 @@ Pontos observáveis: presença do item, binding, `LinkOrder`/`LinkCount`, os lim
 
 Segunda leitura confirmou: `sipush 1000`, `instanceof AdvancedDominionWand`, `getLevel` da dimensão de origem, `16384.0d` em bloco e entidade, `destroyRespectsClaim` em ambos, `IWandable` no `BlockEntity`/entidade e os callbacks por `LinkOrder`. Receita e shapeless lidas do ZIP com SHA-1 `ce2440b6`. Não verificados: aceitação em jogo dos callbacks, config efetiva, conteúdo de `MultiTargetUtil` além do necessário ao contrato e QA físico. `provider_universe_closed=false`; o recorte observado `systems/` fecha em 11/11 neste lote, sem fechar o universo do provider.
 
-Auditoria SHA-exata (2026-11-29): [dossiê](../EXACT-21.3.0-SYSTEMS-REMAINING-BYTECODE-CONTRACTS.md) §2, `javap -p -s -c -constants` no JAR SHA-1 `ce2440b606acb20b79a42bf7c6c24d163c93241f` e leitura read-only dos JSONs. Sem QA físico, hook homologado ou implementação na main.
+Auditoria SHA-exata (2026-11-29): [dossiê](../EXACT-21.3.0-SYSTEMS-AUTOMATION-BYTECODE-CONTRACTS.md) §2, `javap -p -s -c -constants` no JAR SHA-1 `ce2440b606acb20b79a42bf7c6c24d163c93241f` e leitura read-only dos JSONs. Sem QA físico, hook homologado ou implementação na main.
 
 ## Certificação técnica estática — PERK-READY
 
@@ -64,12 +64,12 @@ Auditoria SHA-exata (2026-11-29): [dossiê](../EXACT-21.3.0-SYSTEMS-REMAINING-BY
 
 | Eixo exigido | Contrato verificado | Evidência / limite |
 |---|---|---|
-| Identidade | `advanced_dominion_wand`, `AdvancedDominionData` e packets no JAR SHA-exato. | [dossiê](../EXACT-21.3.0-SYSTEMS-REMAINING-BYTECODE-CONTRACTS.md) §2; dump `PacketMultiTargetConnection` |
-| Comportamento | Revalidação servidor-side; callbacks `IWandable` só após guardas. | [dossiê](../EXACT-21.3.0-SYSTEMS-REMAINING-BYTECODE-CONTRACTS.md) §2 |
-| Parâmetros e escala | 1000 candidatos; 128 blocos (`16384.0d`); claim; dimensão existente. | [dossiê](../EXACT-21.3.0-SYSTEMS-REMAINING-BYTECODE-CONTRACTS.md) §2 |
+| Identidade | `advanced_dominion_wand`, `AdvancedDominionData` e packets no JAR SHA-exato. | [dossiê](../EXACT-21.3.0-SYSTEMS-AUTOMATION-BYTECODE-CONTRACTS.md) §2; dump `PacketMultiTargetConnection` |
+| Comportamento | Revalidação servidor-side; callbacks `IWandable` só após guardas. | [dossiê](../EXACT-21.3.0-SYSTEMS-AUTOMATION-BYTECODE-CONTRACTS.md) §2 |
+| Parâmetros e escala | 1000 candidatos; 128 blocos (`16384.0d`); claim; dimensão existente. | [dossiê](../EXACT-21.3.0-SYSTEMS-AUTOMATION-BYTECODE-CONTRACTS.md) §2 |
 | Alvo, área, duração | Alvos `IWandable`; raio 128 blocos; N/A para AOE e duração. | Esta ficha, seções 2-4 |
 | Custos e aprendizagem | `sourceCost: 0` na aquisição; sem custo de uso, XP ou Mastery. | Esta ficha, seção 4 |
 | Integração e autoridade | Packet é autoridade; cliente só intenção; sem hook homologado. | Esta ficha, seções 5-7 |
-| Grau de validação | Bytecode/JSON SHA-exatos; runtime e QA pendentes. | [dossiê](../EXACT-21.3.0-SYSTEMS-REMAINING-BYTECODE-CONTRACTS.md) §1, §2 |
+| Grau de validação | Bytecode/JSON SHA-exatos; runtime e QA pendentes. | [dossiê](../EXACT-21.3.0-SYSTEMS-AUTOMATION-BYTECODE-CONTRACTS.md) §1, §2 |
 
 `evidence_grade=SHA_EXACT_BINARY_BEHAVIOR`; `claim_scope=STATIC_TECHNICAL_CATALOG_ONLY`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `perk_certification=NOT_CERTIFIED`; `runtime_dispatch=NOT_VERIFIED`; `mutation=NO_MUTATION`; `provider_universe_closed=false`.

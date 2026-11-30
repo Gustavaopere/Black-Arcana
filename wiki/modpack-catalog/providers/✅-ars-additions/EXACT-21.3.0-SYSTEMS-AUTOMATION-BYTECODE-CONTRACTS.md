@@ -1,10 +1,10 @@
-# Ars Additions 21.3.0 — dossiê bytecode SHA-exato: subsistema de automação (Advanced Dominion Wand, Enchanting Wixie, Bulk Scribing)
+# Ars Additions 21.3.0 — dossiê bytecode SHA-exato: sistemas restantes (oito objetos de `systems/`)
 
 - Contrato: **STATIC_TECHNICAL_CATALOG_ONLY** (somente contrato técnico estático).
 - Artefato: `ars_additions-1.21.1-21.3.0.jar`, 1.458.261 bytes, SHA-1 `ce2440b606acb20b79a42bf7c6c24d163c93241f`, SHA-256 `e634a3f0c39cd38007608cce1974a7c9bbad7d8202bfb6c75f17c2901f362c9b`. Hash confirmado novamente com `hashlib` sobre o arquivo físico autorizado em `MODS_PATH.txt`.
 - Minecraft 1.21.1 / NeoForge / Java 21 (`javap -version` → `21.0.12`). Fonte histórica preservada: `Jarva/Ars-Additions@91f102a90dc058cf40e4eac5a67a881e48b856b4` (**não** é a autoridade desta auditoria).
-- Escopo: três objetos de `systems/` (`advanced-dominion-wand.md`, `enchanting-wixie.md`, `bulk-scribing.md`). Os demais objetos `systems/` permanecem fora deste dossiê.
-- Estado: ✅ contrato estático concluído para os três objetos; ⛔ hook mutador `NOT_VERIFIED`; ⚠️ QA físico `NOT_TESTED`; `mutation=NO_MUTATION`; `provider_universe_closed=false`.
+- Escopo: os oito objetos restantes de `systems/` — Advanced Dominion Wand, Bulk Scribing, Enchanting Wixie, Local Weather Infrastructure, Memory Crystal, Spellweave, Structure Locator e Warp Index/Stabilized/Nexus. Com os três objetos do [dossiê de persistência](EXACT-21.3.0-SYSTEMS-PERSISTENCE-BYTECODE-CONTRACTS.md), fecha o recorte observado de 11/11 fichas `systems/`.
+- Estado: ✅ contrato estático concluído para os oito objetos; ⛔ hook mutador `NOT_VERIFIED`; ⚠️ QA físico `NOT_TESTED`; `mutation=NO_MUTATION`; `provider_universe_closed=false`.
 
 ## 1. Método e reprodução
 
@@ -169,6 +169,63 @@ Classe: `com.github.jarva.arsadditions.common.recipe.imbuement.BulkScribingRecip
 - `getCraftingStartedText`, `getCraftingText` e `getCraftingProgressText` apenas montam Components (`chat.ars_additions.imbued_spell_parchment.scribing_started`, `tooltip.ars_additions.imbued_spell_parchment.scribing`, `.scribing_progress` com estilo `ChatFormatting.GOLD`). `getCraftingStartedText` e o fallback de `getCraftingText` **chamam `assemble` apenas para obter `getHoverName()`**; isso é montagem de texto, não um segundo assentamento de craft nesta classe.
 - Limite: nenhuma cópia manual de NBT de spell, nenhum `Source` gasto por esta classe além do `getSourceCost` devolvido ao chamador, nenhum XP/Mastery, nenhum hook de mutação homologado. Aceitação de `onScribe`, consumo efetivo de Source pelo `ImbuementTile` da Ars e QA físico: **NÃO VERIFICADOS**.
 
-## 5. Fronteira de integração (comum aos três objetos)
+## 5. Local Weather Infrastructure — `ars_additions:local_weather_status` (dormante)
 
-Nada neste dossiê homologa hook mutador, runtime dispatch, QA físico, config efetiva, universo integral do provider ou implementação na main. Em particular: (a) o preview cliente do Wand e a lista do pacote são intenção, não autoridade; (b) claim checks e `IWandable` são do provedor/Ars; (c) filtros, `InventoryManager` e `ANFakePlayer` são do provedor/Ars; (d) `onScribe` e `onFinishedConnection*` são callbacks cuja aceitação em execução não foi observada. `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `perk_certification=NOT_CERTIFIED`; `runtime_dispatch=NOT_VERIFIED`; `mutation=NO_MUTATION`; `claim_scope=STATIC_TECHNICAL_CATALOG_ONLY`; `provider_universe_closed=false`. Autoauditoria é segunda leitura crítica própria, não revisão independente.
+Classes: `...common.data.WeatherStatus`, `...setup.registry.AddonAttachmentRegistry.LOCAL_WEATHER`, `...setup.networking.SendLocalWeatherStatus`.
+
+- `WeatherStatus` é enum com `NONE`, `CLEAR`, `RAIN`, `SNOW`, `THUNDER` (5 valores) e `StringRepresentable`/`BY_ID`.
+- `setWeatherStatus(ChunkWatchEvent.Watch)` (offsets 5-21): lê `FMLEnvironment.production`; se `true`, grava `LOCAL_WEATHER = NONE` no chunk. Em produção, o estado é forçado para `NONE`.
+- `getRainLevel`/`getPrecipitation` leem o estado do attachment, mas o manifesto `ars_additions.mixins.json` do JAR não contém mixin de weather e a implementação `mixin/weather/WeatherMixins.java` está comentada na fonte histórica.
+
+Conclusão: plumbing de attachment/payload registrado, **dormante no caminho de produção 21.3.0**; não é contrato de controle de clima por chunk. Se ativar em versão futura, reabrir auditoria SHA-exata.
+
+## 6. Memory Crystal — `ars_additions:memory_crystal`
+
+Classes: `...common.item.MemoryCrystal`, `...common.item.data.MemoryCrystalData` (+ `MemorySlot`), `...common.memory.MemoryHandlerRegistry`, `...setup.networking.PacketMemoryCrystalAction`, `...setup.registry.AddonAttachmentRegistry`.
+
+- `MemoryCrystalData.MAX_SLOTS = 10` (`public static final int`, `iconst`→`bipush 10`). `normalizeSlots` cria `ArrayList(10)`, copia `Math.min(size, 10)` entradas e completa com `MemorySlot.EMPTY` até 10; `clampSelectedSlot` devolve 0 para índice < 0 e limita o superior a 10. `Codec`/`StreamCodec` estáticos; dado é persistent + network.
+- `MemoryHandlerRegistry.register` é público; os cinco handlers instalados na passada estática são Turret, Starbuncle, Rune, Spell Sensor e Item Detector (dumps `javap-...handlers/*.txt` e `MemoryHandlerRegistry.txt`). Cada payload carrega um `HandlerID`; ids desconhecidos não são coagidos silenciosamente.
+- `PacketMemoryCrystalAction` valida a ação no servidor; `handler id`, `slot` e tipo de ação são campos do payload. Shift-interação salva/carrega estado via handler registrado; seleção/lock via UI radial.
+
+Aquisição: **sem recipe** `memory_crystal` no ZIP 21.3.0 (somente assets/loot tables) — acquisition permanece `UNPROVEN`, não inventada. Limite: transferência de configuração do provedor; não desserializar NBT alheio como spell Black Arcana.
+
+## 7. Spellweave — `ars_additions:spellweave`
+
+Classes: `...mixin.spellweave.EnchantmentMixin`, `...mixin.spellweave.AlterationTableMixin`, `...mixin.spellweave.PerkRegistryMixin`; recursos `data/ars_additions/enchantment/spellweave.json` e `recipe/apparatus/spellweave_1/2/3.json`.
+
+- Enchantment JSON: `weight: 30`, `max_level: 3`, `anvil_cost: 2`, `slots: ["armor"]`, `supported_items: "#minecraft:enchantable/armor"`, `min_cost base 3 / per_level 1`, `max_cost base 4 / per_level 2`.
+- `EnchantmentMixin` adiciona guarda `isSupportedItem`: rejeita armor com `ARMOR_PERKS` nativo e itens na tag `spellweave_incompatible`.
+- `AlterationTableMixin`: verifica armor; recusa sobrescrever `ARMOR_PERKS` nativo salvo se `OVERRIDE_PERKS` já marcado (offsets 48-76); lê nível de Spellweave e limita ao range de `PerkSlot.PERK_SLOTS` (offsets 76-102); grava `OVERRIDE_PERKS = true` (`iconst_1`, offsets 203-213) e atualiza `ARMOR_PERKS` com `setTier(level - 1)` (`isub iconst_1`, offsets 214-232). Se incompatível, remove Spellweave em vez de deixar override inválido.
+- `PerkRegistryMixin` fornece o layout de override a partir dos `PerkSlot` registrados.
+- Aquisição (`recipe/apparatus/spellweave_1/2/3.json`): **10.000 / 20.000 / 30.000 Source**, respectivamente; insumos lidos do ZIP (Blank Thread + Magebloom Fiber×4 + Source Gem Block + Diamond Block + Lapis×2; Blaze Rod-tag×2 + Diamond×2 + Lapis + Source Gem Block; Ender Pearl-tag×2 + Chorus Fruit + Wilden Tribute + Diamond×3 + Lapis).
+
+Limite: ponte Ars Additions → Ars Nouveau perk; não reinterpretar níveis como RPG perk points nem duplicar Threads/modificadores.
+
+## 8. Structure Locator — `ars_additions:locate_structure`
+
+Classes: `...common.recipe.LocateStructureRecipe` (+ `Serializer`), `...common.ritual.RitualLocateStructure`, `...server.util.LocateUtil`/`AsyncLocator`, `...setup.config.ServerConfig`.
+
+- `Recipe.matches/assemble` do vanilla retornam `false`/vazio; `RitualLocateStructure` consulta o registry do provedor e usa o matcher dedicado de itens.
+- **15/15** recipes `data/ars_additions/recipe/locate_structure/*.json` no ZIP (o 16º arquivo em `/recipe/` é `ritual/ritual_locate_structure.json`, não uma recipe de localização).
+- Defaults lidos de `LocateStructureRecipe$Serializer.CODEC` (`lambda$static$0`): `radius` = `optionalFieldOf("radius", 50)` (`bipush 50`, offsets 47-53); `skip_known_structures` = `optionalFieldOf("skip_known_structures", true)` (`iconst_1`, offsets 54-60). **Não** vêm de `ExplorationScrollData`.
+- `LocateUtil.locateCenter` → `AsyncLocator.locate(...).then(...)`; resultado postado via `MinecraftServer.submit`. Pool: `ServerConfig.lambda$new$11` (`locating_threads`) com default **1**, mínimo 1, máximo **2147483647**, `worldRestart` (offsets 296-324).
+- Sucesso emite Wayfinder com `wayfinder_data` e `LODESTONE_TRACKER` (`GlobalPos`); falha devolve augmentos/tablet como item entities.
+
+Limite: posição encontrada não autoriza teleporte/force-load Black Arcana; QA de performance do locate real permanece pendente.
+
+## 9. Warp Index / Stabilized / Warp Nexus
+
+Classes: `...common.item.curios.WarpIndex`, `...common.item.curios.StabilizedWarpIndex`, `...common.block.WarpNexus`, `...common.block.tile.WarpNexusTile`, `...setup.networking.TeleportNexusPacket`, `...setup.registry.AddonAttachmentRegistry`.
+
+- `WarpIndex.activateTerminal`: lê `WarpBindData.fromItemStack`, falha se `Optional.isEmpty()`; `canActivate` base exige `WarpBindData.isIn(level.dimension())` — **mesma dimensão** (`lambda$canActivate$1`, offsets 314-321); `activateTerminal` exige `level.isLoaded(pos)` (offsets 154-161, mensagem `out_of_range`) e bloco ainda esperado.
+- `StabilizedWarpIndex.canActivate` é `iconst_1; ireturn` (offsets 10-14) — remove a checagem de dimensão, **sem** remover `isLoaded`/bloco válido de `activateTerminal`.
+- Receitas no ZIP: `recipe/apparatus/warp_index.json` — reagent `ars_nouveau:mundane_belt`, pedestais `ars_nouveau:enchanters_eye`, `ars_nouveau:scryers_crystal`, `ars_nouveau:starbuncle_charm`, `ars_nouveau:bookwyrm_charm`, `sourceCost: 0`. `recipe/apparatus/stabilized_warp_index.json` — reagent `ars_additions:warp_index`, pedestais `minecraft:netherite_ingot`, `minecraft:nether_star`, `minecraft:ender_chest`, `sourceCost: 0`. **Correção:** o pedestal é `enchanters_eye`, não "Scry Caster".
+- `AddonAttachmentRegistry.lambda$static$2` cria `new ItemStackHandler(9)` (`bipush 9`, offsets 61-67) = `WARP_NEXUS_INVENTORY`, attachment de **9 slots** do jogador.
+- `TeleportNexusPacket.lambda$handleData$0` valida em `enqueueWork`: (1) `instanceof ServerPlayer` senão `return` (offsets 0-22); (2) `WarpNexusTile.getWarpNexus(level, pos).orElse(null) != null` (offsets 23-48); (3) `blockPosition().distToCenterSqr(pos center) <= BLOCK_INTERACTION_RANGE^2` (`Math.pow`, offsets 49-97); (4) `index >= 0 && index < handler.getSlots()` (offsets 98-129); (5) lê `WARP_SCROLL` do slot; (6) se `WarpNexus.REQUIRES_SOURCE` for `true`, `SourceUtil.takeSourceMultiple(pos, serverLevel, 5, 1000)` (`iconst_5`, `sipush 1000`, offsets 182-197) e teleporta só se não-nulo, senão mensagem `nomana`; se `false`, teleporta direto. **Correção:** o custo de Source está no packet, não em `WarpNexusTile`.
+- Sem recipe de `warp_nexus` no ZIP (somente assets/loot table) — aquisição `UNPROVEN`.
+
+Limite: teleporte é assentamento do provedor, validado no servidor; não repetir custo/cooldown nem force-load.
+
+## 10. Fronteira de integração (comum aos oito objetos)
+
+Nada neste dossiê homologa hook mutador, runtime dispatch, QA físico, config efetiva, universo integral do provider ou implementação na main. `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `perk_certification=NOT_CERTIFIED`; `runtime_dispatch=NOT_VERIFIED`; `mutation=NO_MUTATION`; `claim_scope=STATIC_TECHNICAL_CATALOG_ONLY`; `provider_universe_closed=false`. Autoauditoria é segunda leitura crítica própria, não revisão independente.
