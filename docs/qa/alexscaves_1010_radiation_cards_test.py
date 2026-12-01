@@ -2,6 +2,7 @@
 """Radiation damage-type static-only profile: source families remain independent."""
 import copy
 import hashlib
+import sys
 import unittest
 from pathlib import Path
 import alexscaves_1010_action_contract_audit as audit
@@ -21,7 +22,11 @@ class RadiationScopeTest(unittest.TestCase):
     def setUpClass(cls):
         cls.damage = audit.load_manifest(RADIATION)
         cls.effects = audit.load_manifest(EFFECTS)
-        cls.ledger = audit.load_manifest(LEDGER)
+        # The global growing ledger is not a bounded per-profile manifest.
+        # Use its canonical strict reader; retain the local manifest size guard.
+        sys.path.insert(0, str(ROOT / 'scripts/catalog'))
+        import check_perk_ready_indexes as canonical
+        cls.ledger = canonical.read_ledger(LEDGER)
 
     def test_one_literal_card_and_separate_effect_certification(self):
         self.assertEqual(set(self.damage["cards"]), {CARD})
