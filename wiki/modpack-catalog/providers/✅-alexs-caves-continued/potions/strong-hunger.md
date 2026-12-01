@@ -31,3 +31,7 @@ ID e parâmetros nominais distinguem variante do efeito compartilhado. Candidato
 ### Evidência complementar — 30/11/2026
 
 [Run 46451900094/job 141964372407](https://github.com/Gustavaopere/Black-Arcana/actions/runs/46451900094/job/141964372407), HEAD `4c2550cbb612311d8e22ec7968fece2eb27d83e7`, modo `--potion-vanilla-boundaries`, relatório `vanilla-boundaries.json` SHA-256 `0bdc53a89ed63270fd75db044b47bbeabdc54d4fc61c0a3bf4e5c76151dfc28b`. [Âncoras e limites](../EXACT-POTION-REGISTRY-BREWING-1.0.10.md). `PotionItem.lambda$finishUsingItem$0(Player,LivingEntity,MobEffectInstance)V` (Code SHA-256 `49c8f642f8d0a7fb72d49200bf94900c9db78f5f5c9ddbab426cb87f2c1bf435`) distingue efeito instantâneo @12–38; não instantâneo solicita `LivingEntity.addEffect(MobEffectInstance)Z` @46 e descarta o retorno @49. Solicitação não comprova aceitação. NO_MUTATION; QA física não executada.
+
+### Limite da próxima coleta
+
+A declaração de `FoodData.tick(Lnet/minecraft/world/entity/player/Player;)V` foi recuperada na coleta 46451900094, Code SHA-256 `5bd9b901ca6c65b1db68c6f8f6fbc135da9f15ac200bdf6b2758a2d4727b9021`, sem projeção do corpo naquele relatório. Inspeção complementar restrita a esse consumidor, ao produtor `LicowitchEntity.hungerPotion()` e aos seus callsites tipados diretos; candidatos de entrega não constituem prova de entrega. Sem promover certificado antes da evidência.

@@ -121,6 +121,17 @@ jobs:
             --javap "$JAVA_HOME/bin/javap" --potion-vanilla-boundaries \
             --output build/jelly-bean-potion/vanilla-boundaries.json
           sha256sum build/jelly-bean-potion/vanilla-boundaries.json
+      - name: Project residual Haste and Strong Hunger causal consumers
+        run: |
+          python3 docs/qa/alexscaves_1010_jelly_bean_potion_probe.py \
+            --installer build/jelly-bean-potion/installer.jar \
+            --server build/jelly-bean-potion/libraries/net/neoforged/neoforge/21.1.250/neoforge-21.1.250-server.jar \
+            --srg build/jelly-bean-potion/libraries/net/minecraft/server/1.21.1-20240808.144430/server-1.21.1-20240808.144430-srg.jar \
+            --universal build/jelly-bean-potion/universal.jar \
+            --publisher build/jelly-bean-potion/publisher.jar \
+            --javap "$JAVA_HOME/bin/javap" --potion-final-consumers \
+            --output build/jelly-bean-potion/final-consumers.json
+          sha256sum build/jelly-bean-potion/final-consumers.json
       - name: Archive bounded discovery report
         if: always()
         uses: actions/upload-artifact@v7
@@ -130,5 +141,6 @@ jobs:
             build/jelly-bean-potion/report.json
             build/jelly-bean-potion/registry.json
             build/jelly-bean-potion/vanilla-boundaries.json
+            build/jelly-bean-potion/final-consumers.json
           if-no-files-found: warn
           retention-days: 14
