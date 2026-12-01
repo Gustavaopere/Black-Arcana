@@ -32538,6 +32538,50 @@
      "reason": "Run 46728082884/job 142931540289, final-consumers.json SHA-256 3b691eb67adc7f3db1ba748c6058021f8670c54320d4c386c35ff69976d29b04; registro/brewing run 46346260774; escopo estático."
     }
    }
+  },
+  "✅-alexs-caves-continued/potions/strong-hunger.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.0.10",
+   "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+   "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+   "artifact_size_bytes": 75279314,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "POTION payload, native Licowitch producer/launch, splash duration/filter/source and Hunger/FoodData settlement demonstrated; no player acquisition or transformed runtime asserted.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/potions/strong-hunger.md",
+     "reason": "Registry POTION alexscaves:strong_hunger; STRONG_HUNGER_POTION supplier, factory/registry SHA-exact."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/potions/strong-hunger.md",
+     "reason": "LicowitchAttackGoal selection and launch; ThrownPotion splash and HungerMobEffect tick, FoodData exhaustion/saturation/food settlement."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/potions/strong-hunger.md",
+     "reason": "1800 ticks amplifier 4; 0.005F×(A+1) exhaustion/tick; splash factor 1 or 1−distance/4, int(1800×factor+0.5), finite duration <=20 rejected; shoot 0.75F/8F; native selection cooldown 100 ticks."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/potions/strong-hunger.md",
+     "reason": "Native target distance<10 and no HUNGER at selection; splash LivingEntity AABB inflate(4,2,4), isAffectedByPotions and distance²<16; effectSource owner or projectile."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/potions/strong-hunger.md",
+     "reason": "No recipe in native registerBrewing; cached splash stack, no explicit stack debit in potionAttack; no player acquisition proven."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/potions/strong-hunger.md",
+     "reason": "POTION payload separate from effect and native attack; duration, amplifier, producer and splash consumers mapped; no duplicate effect, cost or Mastery; NO_MUTATION."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-POTION-REGISTRY-BREWING-1.0.10.md",
+     "reason": "Run 46738286785/job 142968094092 final-consumers.json SHA-256 a03b06df24e8f4a8d196349b5e963eb809024a429da8de1b4d52bc725e5a47cd; prior runs 46728082884, 46451900094 and 46346260774."
+    }
+   }
   }
  },
  "providers": {},

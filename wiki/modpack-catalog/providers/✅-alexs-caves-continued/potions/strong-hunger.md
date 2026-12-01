@@ -1,6 +1,6 @@
 # Strong Hunger — payload de poção
 
-**Estado:** ⚠️ PARCIAL — payload, exaustão, produtor e entrega nativa comprovados; detalhes da factory splash e duração efetiva pendentes. NO_MUTATION, mutating_hook=NOT_VERIFIED, physical_qa=NOT_TESTED. Não é cast nem novo MobEffect. Nome funcional derivado do ID.
+**Estado:** ✅ contrato técnico estático concluído — payload, produtor, entrega splash, duração, atribuição e liquidação alimentar comprovados. NO_MUTATION, mutating_hook=NOT_VERIFIED, physical_qa=NOT_TESTED. Não é cast nem novo MobEffect. Nome funcional derivado do ID.
 
 ## Identidade e proveniência
 
@@ -20,13 +20,13 @@ Nenhuma receita em registerBrewing; produtor nativo localizado. `LicowitchEntity
 
 ## Targeting, ownership e persistência
 
-Payload não adquire alvo, range, AOE, projétil, owner, tipo de dano ou agendamento próprios. Aplicador usa ItemStack/PotionContents. PotionItem usa 32 ticks e solicita forEachEffect no servidor, consume(1) e tratamento de frasco; não inferir parâmetros de splash/lingering/flecha, soma de instâncias, duração efetiva ou owner. Estado da instância e lifecycle pertencem à engine/aplicador/efeito. Save/reload físico, listeners externos e config efetiva não observados. [Jelly Bean](../items/jelly-bean.md) usa componentes, não comprova obtenção desta variante.
+Payload não adquire alvo, range, AOE, projétil, owner, tipo de dano ou agendamento próprios. Aplicador usa ItemStack/PotionContents. PotionItem usa 32 ticks e solicita forEachEffect no servidor, consume(1) e tratamento de frasco; a entrega splash nativa está comprovada abaixo; não inferir parâmetros de lingering/flecha, soma de instâncias ou duração após reaplicação. Estado da instância e lifecycle pertencem à engine/aplicador/efeito. Save/reload físico, listeners externos e config efetiva não observados. [Jelly Bean](../items/jelly-bean.md) usa componentes, não comprova obtenção desta variante.
 
 ## Interoperabilidade e validação
 
-ID e parâmetros nominais distinguem variante do efeito compartilhado. Candidatos documentais: duração, amplifier, aquisição; não mutar registry global, reaplicar efeito/custo ou creditar Mastery por factory. Comprovar consumidor vanilla pertinente antes de promover o contrato; sem coeficientes presumidos. Fail-closed.
+ID e parâmetros nominais distinguem variante do efeito compartilhado. Candidatos documentais: duração, amplifier, aquisição; não mutar registry global, reaplicar efeito/custo ou creditar Mastery por factory. Consumidores relevantes comprovados; candidatos documentais adicionais: seleção da Licowitch, velocidade/inaccuracy, filtro splash, atenuação da duração e intensidade da exaustão. Não assumir um hook mutador seguro. Fail-closed.
 
-[Run 46346260774/job 141609142583](https://github.com/Gustavaopere/Black-Arcana/actions/runs/46346260774/job/141609142583), HEAD `f8f8aceba4e9f2b4f1195b4ff91b4ec95a9c6d53`, dois relatórios idênticos SHA-256 `6f7a33defaa06d459f16bb04883d0564ae7b360f9b0d6d78f1391484a5f885cf`, 504.457 bytes. Checkpoint inicial parcial; pendências atualizadas abaixo. Não certificado.
+[Run 46346260774/job 141609142583](https://github.com/Gustavaopere/Black-Arcana/actions/runs/46346260774/job/141609142583), HEAD `f8f8aceba4e9f2b4f1195b4ff91b4ec95a9c6d53`, dois relatórios idênticos SHA-256 `6f7a33defaa06d459f16bb04883d0564ae7b360f9b0d6d78f1391484a5f885cf`, 504.457 bytes. Checkpoint inicial parcial, superado pelas coletas abaixo.
 
 ### Evidência complementar — 30/11/2026
 
@@ -46,4 +46,12 @@ A declaração de `FoodData.tick(Lnet/minecraft/world/entity/player/Player;)V` f
 
 `ThrownPotion.onHit(HitResult)V` @6–12 rejeita cliente, lê POTION_CONTENTS @17–28, distingue water, lingering e splash @36–100; descarta @166. `applySplash(Iterable,Entity)V` @1–25 consulta LivingEntity na AABB do projétil expandida (4,2,4), filtra isAffectedByPotions @79 e distância²<16 @91–102. Fator 1 para entidade diretamente atingida; demais 1−sqrt(distância²)/4 @108–127. Para não instantâneos, vincula lambda$applySplash$1(DI)I @217, chama mapDuration @222, preserva amplifier/ambient/visible @237–250; descarta instâncias finitas com duração<=20 ticks (endsWithin @259; corpo já comprovado em run 46451900094); solicita addEffect(instance,effectSource) @271 e descarta retorno. O corpo do lambda de arredondamento, mapDuration e createSplashPotion não foram projetados na coleta residual; não presumir duração efetiva exata nem item produzido apenas pelo nome. Owner/effectSource e gravidade/dimensões genéricas do projétil permanecem fronteiras da engine, não parâmetros do payload. Sem QA física.
 
-Pendente somente a comprovação material de createSplashPotion e do arredondamento/mapDuration da duração do splash, além da delimitação da atribuição effectSource. Não declarar 90s universais após impacto. `NO_MUTATION`, contrato parcial.
+Pendências desse checkpoint resolvidas na coleta final abaixo. Não declarar 90s universais após impacto.
+
+### Fechamento técnico — 01/12/2026
+
+[Run 46738286785/job 142968094092](https://github.com/Gustavaopere/Black-Arcana/actions/runs/46738286785/job/142968094092), HEAD `bc537d1ee5e3c289bece537699713e5ef6f5d227`, `final-consumers.json` SHA-256 `a03b06df24e8f4a8d196349b5e963eb809024a429da8de1b4d52bc725e5a47cd`, 542.228 bytes, 11 owners. [Artefato 15535778983](https://github.com/Gustavaopere/Black-Arcana/actions/runs/46738286785/artifacts/15535778983), ZIP SHA-256 `699ca7eb792363f8b785abc99d7652d328302704bfed0f6ee80a96fb1945d12a`. Job concluído com sucesso.
+
+`ACEffectRegistry.createSplashPotion(Potion)ItemStack` lê `Items.SPLASH_POTION` @0 e delega `ACCompat.potionStack(Item,Potion)ItemStack` @4; o helper já comprovado no registro usa `potionHolder` e `PotionContents.createItemStack`. Assim a produção nativa é uma splash potion com o payload `alexscaves:strong_hunger`, não uma poção comum nem lingering. `MobEffectInstance.mapDuration(Int2IntFunction)I` @1–31 preserva duração infinita ou zero e aplica a função @19 às demais. `ThrownPotion.lambda$applySplash$1(DI)I` @0–9 calcula `(int)(fator × duração + 0.5D)` (truncamento JVM após soma). Para duração nominal 1800 e fator não negativo, equivale ao arredondamento para inteiro mais próximo com meio para cima. Fator 1 no hit direto elegível; demais `1−d/4`, d=distância euclidiana do projétil, com d²<16 e filtro/AABB já documentados. Exemplos nominais (antes de aceitação/reaplicação): hit direto 1800 ticks, d=1 → 1350, d=2 → 900, d=3 → 450. Instância finita com duração ≤20 não é solicitada a addEffect. Amplifier permanece 4; distância reduz duração, não intensidade por tick. `Projectile.getEffectSource()Entity` @1–11 retorna `MoreObjects.firstNonNull(getOwner(),this)`; addEffect recebe essa fonte @271. A atribuição resolve para o owner quando presente, senão projétil; não presumir crédito de dano de starvation/Mastery. Em Hunger V, exaustão nominal solicitada é ≈0,025 por tick elegível; 1800 ticks sem interrupção corresponderiam a ≈45 unidades solicitadas, não perda garantida de foodLevel. `FoodData` limita e liquida exaustão como documentado acima. Não presumir duração após reaplicação, aceitação por eventos, transformação do runtime ou QA física.
+
+Contrato estático concluído no escopo do payload e entrega nativa. Sem receita própria identificada, sem prova de aquisição pelo jogador, sem QA física ou homologação de runtime/hook. `NO_MUTATION`.

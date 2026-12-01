@@ -2,21 +2,21 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 11/12.**
+**Fichas catalogadas (somente fichas detectadas): 12/12.**
 
-**Barra das fichas catalogadas:** `██████████████████░░ 91.7%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 11/12.**
+**Homologadas para perks (somente fichas detectadas): 12/12.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████████░░ 91.7%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
@@ -30,7 +30,7 @@
 | ✅ | Long Sugar Rush | [ficha/long-sugar-rush.md](long-sugar-rush.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magnetizing | [ficha/magnetizing.md](magnetizing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Strong Haste | [ficha/strong-haste.md](strong-haste.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Strong Hunger | [ficha/strong-hunger.md](strong-hunger.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Strong Hunger | [ficha/strong-hunger.md](strong-hunger.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sugar Rush | [ficha/sugar-rush.md](sugar-rush.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅

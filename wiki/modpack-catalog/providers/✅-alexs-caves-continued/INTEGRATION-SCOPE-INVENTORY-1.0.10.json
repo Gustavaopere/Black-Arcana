@@ -708,8 +708,8 @@
     },
     "potion_payloads": {
       "identified_objects": 12,
-      "documented_static_contracts": 11,
-      "partial_dossiers": 1,
+      "documented_static_contracts": 12,
+      "partial_dossiers": 0,
       "registry_roster_verified": true,
       "provider_universe_closed": false,
       "evidence": "EXACT-POTION-REGISTRY-BREWING-1.0.10.md",
@@ -738,17 +738,18 @@
         "potions/long-sugar-rush.md",
         "potions/magnetizing.md",
         "potions/strong-haste.md",
+        "potions/strong-hunger.md",
         "potions/sugar-rush.md"
       ],
-      "partial_cards": [
-        "potions/strong-hunger.md"
-      ],
+      "partial_cards": [],
       "recipe_count": 11,
       "semantic_magic_roots_added": 0,
       "report_sha256": "6f7a33defaa06d459f16bb04883d0564ae7b360f9b0d6d78f1391484a5f885cf",
-      "scope_note": "Independent POTION IDs; no duplicate effect or semantic root. Eleven static payloads certified, Strong Hunger partial (splash factory/duration/effectSource).",
+      "scope_note": "Exactly 12 independent POTION IDs in the pinned artifact; all 12 static payload contracts certified; 11 native recipes. No duplicate effects or semantic roots; whole provider OPEN.",
       "vanilla_report_sha256": "0bdc53a89ed63270fd75db044b47bbeabdc54d4fc61c0a3bf4e5c76151dfc28b",
-      "final_consumers_report_sha256": "3b691eb67adc7f3db1ba748c6058021f8670c54320d4c386c35ff69976d29b04"
+      "final_consumers_report_sha256": "3b691eb67adc7f3db1ba748c6058021f8670c54320d4c386c35ff69976d29b04",
+      "publisher_registry_static_catalog_complete": true,
+      "closure_report_sha256": "a03b06df24e8f4a8d196349b5e963eb809024a429da8de1b4d52bc725e5a47cd"
     }
   },
   "next_alphabetical_uncovered_scope": "server/item/GalenaGauntletItem",

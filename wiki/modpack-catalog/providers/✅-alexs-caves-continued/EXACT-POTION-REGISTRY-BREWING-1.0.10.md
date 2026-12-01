@@ -1,6 +1,6 @@
 # Alex's Caves Continued 1.0.10 — poções: registro e brewing
 
-**Estado:** 12 identidades e payloads comprovados; onze contratos individuais estáticos completos, um parcial. Provider OPEN, NO_MUTATION, mutating_hook=NOT_VERIFIED, physical_qa=NOT_TESTED. Nenhuma nova raiz semântica.
+**Estado:** 12 identidades e payloads comprovados; doze contratos individuais estáticos completos, nenhum parcial. Provider OPEN, NO_MUTATION, mutating_hook=NOT_VERIFIED, physical_qa=NOT_TESTED. Nenhuma nova raiz semântica.
 
 ## Autoridade e reprodução
 
@@ -45,7 +45,7 @@ AlexsCaves.registerBrewingRecipes(Lnet/neoforged/neoforge/event/brewing/Register
 | STRONG_SWIFTNESS | SWEET_TOOTH | SUGAR_RUSH_POTION | @391/406/421 → @430 |
 | SUGAR_RUSH_POTION | REDSTONE | LONG_SUGAR_RUSH_POTION | @440/452/459 → @468 |
 
-Strong Hunger não aparece em registerBrewing. Ausência de receita nesta rota não prova inacessibilidade, outros produtores/recursos pendentes.
+Strong Hunger não aparece em registerBrewing. A rota nativa de produção pela Licowitch foi comprovada nas coletas abaixo; não prova aquisição pelo jogador.
 
 ProperBrewingRecipe SHA-256 e10fb81be98d1089bd41166840bb7e87e226931b514f85b5d0d09f38b8682420. Construtor (ItemStack,Ingredient,ItemStack)V @8–22 passa Ingredient.of(item), ingrediente e saída para BrewingRecipe; salva template. isInput(ItemStack)Z @1/5/9/12–20 rejeita null e exige ACCompat.sameItemSameData, que delega ItemStack.isSameItemSameComponents @2. BrewingRecipe.getOutput(ItemStack,ItemStack)ItemStack @2/10/17/20/26 exige isInput e isIngredient (Ingredient.test); cópia de saída ou EMPTY. BrewingRecipeRegistry.getOutput @1–26 exige entrada não vazia count 1, ingrediente não vazio; @31–85 primeira saída não vazia. PotionBrewing.mix @10–26 consulta registry antes do fallback vanilla; hasMix @1–13 consulta hasOutput.
 
@@ -124,3 +124,18 @@ O relatório anterior 46451900094 comprova declarações, mas não corpos de `Pl
 | ThrownPotion.applySplash(Iterable,Entity)V | `07668d6d70f1c89abc33f35a729b63b341bc0e7907856652a000d78dd7102342` |
 
 11/12 payloads, 195/196 fichas observadas; +3 certificados, +0 IDs e raízes. Strong Hunger permanece parcial por lacuna específica de entrega/duração; próximo recorte: projeção dirigida das funções relevantes, sem reabrir os onze payloads certificados. Provider OPEN, NO_MUTATION, NOT_VERIFIED, NOT_TESTED.
+
+## Fechamento Strong Hunger — 01/12/2026
+
+[Run 46738286785/job 142968094092](https://github.com/Gustavaopere/Black-Arcana/actions/runs/46738286785/job/142968094092), HEAD `bc537d1ee5e3c289bece537699713e5ef6f5d227`, `final-consumers.json` SHA-256 `a03b06df24e8f4a8d196349b5e963eb809024a429da8de1b4d52bc725e5a47cd`, 542.228 bytes, 11 owners. [Artefato 15535778983](https://github.com/Gustavaopere/Black-Arcana/actions/runs/46738286785/artifacts/15535778983), ZIP SHA-256 `699ca7eb792363f8b785abc99d7652d328302704bfed0f6ee80a96fb1945d12a`. Job concluído com sucesso.
+
+`ACEffectRegistry.createSplashPotion(Potion)ItemStack` lê `Items.SPLASH_POTION` @0 e delega `ACCompat.potionStack(Item,Potion)ItemStack` @4; o helper já comprovado no registro usa `potionHolder` e `PotionContents.createItemStack`. Assim a produção nativa é uma splash potion com o payload `alexscaves:strong_hunger`, não uma poção comum nem lingering. `MobEffectInstance.mapDuration(Int2IntFunction)I` @1–31 preserva duração infinita ou zero e aplica a função @19 às demais. `ThrownPotion.lambda$applySplash$1(DI)I` @0–9 calcula `(int)(fator × duração + 0.5D)` (truncamento JVM após soma). Para duração nominal 1800 e fator não negativo, equivale ao arredondamento para inteiro mais próximo com meio para cima. Fator 1 no hit direto elegível; demais `1−d/4`, d=distância euclidiana do projétil, com d²<16 e filtro/AABB já documentados. Exemplos nominais (antes de aceitação/reaplicação): hit direto 1800 ticks, d=1 → 1350, d=2 → 900, d=3 → 450. Instância finita com duração ≤20 não é solicitada a addEffect. Amplifier permanece 4; distância reduz duração, não intensidade por tick. `Projectile.getEffectSource()Entity` @1–11 retorna `MoreObjects.firstNonNull(getOwner(),this)`; addEffect recebe essa fonte @271. A atribuição resolve para o owner quando presente, senão projétil; não presumir crédito de dano de starvation/Mastery. Em Hunger V, exaustão nominal solicitada é ≈0,025 por tick elegível; 1800 ticks sem interrupção corresponderiam a ≈45 unidades solicitadas, não perda garantida de foodLevel. `FoodData` limita e liquida exaustão como documentado acima. Não presumir duração após reaplicação, aceitação por eventos, transformação do runtime ou QA física.
+
+| Método | Code SHA-256 |
+|---|---|
+| ACEffectRegistry.createSplashPotion(Potion)ItemStack | `d35c7eb51a8af4fbf183535c74c6e9c9bc1c7f36a4765ac83d188db665da4c7b` |
+| MobEffectInstance.mapDuration(Int2IntFunction)I | `390c7dbad2ec90facdf75722149dd72f8df8134f1ac7aba619dc801842710ae3` |
+| ThrownPotion.lambda$applySplash$1(DI)I | `b61d322e41a3acbee90769b643f23f92d8f8adfcc7228ce2f1a67442effff078` |
+| Projectile.getEffectSource()Entity | `8fc40c8fcfd660d491f8a3084ca7e4ff6b33a5e92e6f0f3c52fd4630fcb91499` |
+
+Fechamento da família POTION: 12/12 IDs estáticos certificados, 11 receitas nativas, 196/196 fichas observadas do provider. +1 certificado, +0 IDs, +0 raízes semânticas. Sem reabrir onze fichas já certificadas. Provider OPEN: demais famílias/disposições relevantes ainda exigem inventário e fechamento; `NO_MUTATION`, `NOT_VERIFIED`, `NOT_TESTED`.
