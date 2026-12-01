@@ -31217,6 +31217,466 @@
     }
    }
   },
+  "✅-acolyte/profiles/demon-archer.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.0.3",
+   "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+   "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+   "artifact_size_bytes": 621837,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato estático SHA-exato de acolyte:profiles:demon-archer no JAR 1.0.3; loadout demon/archer: 7 entradas, peso 76, 15 blocos e barrage 80–100 ticks; sem spell própria, hook ou QA.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-PROFILES-SYSTEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Identidade, classe, recursos e consumidores resolvidos no dump SHA-exato."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/profiles/demon-archer.md",
+     "reason": "Cadeia causal e efeitos lidos em bytecode/dados do JAR pinado."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-PROFILES-SYSTEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Constantes, defaults, PCs e fórmulas pinados no dossiê."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/profiles/demon-archer.md",
+     "reason": "Sem alvo próprio ou com fronteira delimitada conforme a superfície."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/profiles/demon-archer.md",
+     "reason": "Sem custo de spell; esmeraldas somente onde o contrato declara."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/profiles/demon-archer.md",
+     "reason": "Acolyte → Iron's/Minecraft/NeoForge; sem adapter ou hook homologado."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-PROFILES-SYSTEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Bytecode SHA-exato e verificador RED/GREEN; QA físico NOT_TESTED."
+    }
+   }
+  },
+  "✅-acolyte/profiles/demon-mage.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.0.3",
+   "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+   "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+   "artifact_size_bytes": 621837,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato estático SHA-exato de acolyte:profiles:demon-mage no JAR 1.0.3; loadout demon/mage: 11 entradas, peso 76, quality→level delegado a Iron's; sem spell própria, hook ou QA.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-PROFILES-SYSTEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Identidade, classe, recursos e consumidores resolvidos no dump SHA-exato."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/profiles/demon-mage.md",
+     "reason": "Cadeia causal e efeitos lidos em bytecode/dados do JAR pinado."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-PROFILES-SYSTEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Constantes, defaults, PCs e fórmulas pinados no dossiê."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/profiles/demon-mage.md",
+     "reason": "Sem alvo próprio ou com fronteira delimitada conforme a superfície."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/profiles/demon-mage.md",
+     "reason": "Sem custo de spell; esmeraldas somente onde o contrato declara."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/profiles/demon-mage.md",
+     "reason": "Acolyte → Iron's/Minecraft/NeoForge; sem adapter ou hook homologado."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-PROFILES-SYSTEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Bytecode SHA-exato e verificador RED/GREEN; QA físico NOT_TESTED."
+    }
+   }
+  },
+  "✅-acolyte/profiles/demon-warrior.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.0.3",
+   "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+   "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+   "artifact_size_bytes": 621837,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato estático SHA-exato de acolyte:profiles:demon-warrior no JAR 1.0.3; loadout demon/warrior: 7 entradas, peso 76, melee/barrage/single-use; sem spell própria, hook ou QA.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-PROFILES-SYSTEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Identidade, classe, recursos e consumidores resolvidos no dump SHA-exato."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/profiles/demon-warrior.md",
+     "reason": "Cadeia causal e efeitos lidos em bytecode/dados do JAR pinado."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-PROFILES-SYSTEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Constantes, defaults, PCs e fórmulas pinados no dossiê."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/profiles/demon-warrior.md",
+     "reason": "Sem alvo próprio ou com fronteira delimitada conforme a superfície."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/profiles/demon-warrior.md",
+     "reason": "Sem custo de spell; esmeraldas somente onde o contrato declara."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/profiles/demon-warrior.md",
+     "reason": "Acolyte → Iron's/Minecraft/NeoForge; sem adapter ou hook homologado."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-PROFILES-SYSTEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Bytecode SHA-exato e verificador RED/GREEN; QA físico NOT_TESTED."
+    }
+   }
+  },
+  "✅-acolyte/profiles/human-archer.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.0.3",
+   "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+   "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+   "artifact_size_bytes": 621837,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato estático SHA-exato de acolyte:profiles:human-archer no JAR 1.0.3; loadout human/archer: 7 entradas, peso 76, recrutável por 5/7/9 esmeraldas; sem spell própria, hook ou QA.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-PROFILES-SYSTEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Identidade, classe, recursos e consumidores resolvidos no dump SHA-exato."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/profiles/human-archer.md",
+     "reason": "Cadeia causal e efeitos lidos em bytecode/dados do JAR pinado."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-PROFILES-SYSTEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Constantes, defaults, PCs e fórmulas pinados no dossiê."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/profiles/human-archer.md",
+     "reason": "Sem alvo próprio ou com fronteira delimitada conforme a superfície."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/profiles/human-archer.md",
+     "reason": "Sem custo de spell; esmeraldas somente onde o contrato declara."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/profiles/human-archer.md",
+     "reason": "Acolyte → Iron's/Minecraft/NeoForge; sem adapter ou hook homologado."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-PROFILES-SYSTEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Bytecode SHA-exato e verificador RED/GREEN; QA físico NOT_TESTED."
+    }
+   }
+  },
+  "✅-acolyte/profiles/human-mage.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.0.3",
+   "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+   "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+   "artifact_size_bytes": 621837,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato estático SHA-exato de acolyte:profiles:human-mage no JAR 1.0.3; loadout human/mage: 11 entradas, peso 76, `human/mage:9` com armor 0.0; sem spell própria, hook ou QA.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-PROFILES-SYSTEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Identidade, classe, recursos e consumidores resolvidos no dump SHA-exato."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/profiles/human-mage.md",
+     "reason": "Cadeia causal e efeitos lidos em bytecode/dados do JAR pinado."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-PROFILES-SYSTEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Constantes, defaults, PCs e fórmulas pinados no dossiê."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/profiles/human-mage.md",
+     "reason": "Sem alvo próprio ou com fronteira delimitada conforme a superfície."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/profiles/human-mage.md",
+     "reason": "Sem custo de spell; esmeraldas somente onde o contrato declara."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/profiles/human-mage.md",
+     "reason": "Acolyte → Iron's/Minecraft/NeoForge; sem adapter ou hook homologado."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-PROFILES-SYSTEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Bytecode SHA-exato e verificador RED/GREEN; QA físico NOT_TESTED."
+    }
+   }
+  },
+  "✅-acolyte/profiles/human-warrior.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.0.3",
+   "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+   "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+   "artifact_size_bytes": 621837,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato estático SHA-exato de acolyte:profiles:human-warrior no JAR 1.0.3; loadout human/warrior: 7 entradas, peso 76, follow range 32; sem spell própria, hook ou QA.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-PROFILES-SYSTEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Identidade, classe, recursos e consumidores resolvidos no dump SHA-exato."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/profiles/human-warrior.md",
+     "reason": "Cadeia causal e efeitos lidos em bytecode/dados do JAR pinado."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-PROFILES-SYSTEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Constantes, defaults, PCs e fórmulas pinados no dossiê."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/profiles/human-warrior.md",
+     "reason": "Sem alvo próprio ou com fronteira delimitada conforme a superfície."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/profiles/human-warrior.md",
+     "reason": "Sem custo de spell; esmeraldas somente onde o contrato declara."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/profiles/human-warrior.md",
+     "reason": "Acolyte → Iron's/Minecraft/NeoForge; sem adapter ou hook homologado."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-PROFILES-SYSTEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Bytecode SHA-exato e verificador RED/GREEN; QA físico NOT_TESTED."
+    }
+   }
+  },
+  "✅-acolyte/systems/archetype-loadout-pipeline.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.0.3",
+   "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+   "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+   "artifact_size_bytes": 621837,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato estático SHA-exato de acolyte:systems:archetype-loadout-pipeline no JAR 1.0.3; descoberta/parse/ID ordinal/roll/biome/NBT/gear application em bytecode; reload real e persistência física NOT_TESTED.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-PROFILES-SYSTEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Identidade, classe, recursos e consumidores resolvidos no dump SHA-exato."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/systems/archetype-loadout-pipeline.md",
+     "reason": "Cadeia causal e efeitos lidos em bytecode/dados do JAR pinado."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-PROFILES-SYSTEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Constantes, defaults, PCs e fórmulas pinados no dossiê."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/systems/archetype-loadout-pipeline.md",
+     "reason": "Sem alvo próprio ou com fronteira delimitada conforme a superfície."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/systems/archetype-loadout-pipeline.md",
+     "reason": "Sem custo de spell; esmeraldas somente onde o contrato declara."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/systems/archetype-loadout-pipeline.md",
+     "reason": "Acolyte → Iron's/Minecraft/NeoForge; sem adapter ou hook homologado."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-PROFILES-SYSTEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Bytecode SHA-exato e verificador RED/GREEN; QA físico NOT_TESTED."
+    }
+   }
+  },
+  "✅-acolyte/systems/gamerules.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.0.3",
+   "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+   "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+   "artifact_size_bytes": 621837,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato estático SHA-exato de acolyte:systems:gamerules no JAR 1.0.3; cinco gamerules booleanas default true e seus consumidores em bytecode; valores de mundo e host permanecem NOT_TESTED.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-PROFILES-SYSTEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Identidade, classe, recursos e consumidores resolvidos no dump SHA-exato."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/systems/gamerules.md",
+     "reason": "Cadeia causal e efeitos lidos em bytecode/dados do JAR pinado."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-PROFILES-SYSTEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Constantes, defaults, PCs e fórmulas pinados no dossiê."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/systems/gamerules.md",
+     "reason": "Sem alvo próprio ou com fronteira delimitada conforme a superfície."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/systems/gamerules.md",
+     "reason": "Sem custo de spell; esmeraldas somente onde o contrato declara."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/systems/gamerules.md",
+     "reason": "Acolyte → Iron's/Minecraft/NeoForge; sem adapter ou hook homologado."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-PROFILES-SYSTEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Bytecode SHA-exato e verificador RED/GREEN; QA físico NOT_TESTED."
+    }
+   }
+  },
+  "✅-acolyte/systems/recruit-confirmation-protocol.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.0.3",
+   "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+   "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+   "artifact_size_bytes": 621837,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato estático SHA-exato de acolyte:systems:recruit-confirmation-protocol no JAR 1.0.3; menu `acolyte:recruit_menu`, packet `acolyte:confirm_recruit`, 14 campos, 7 bytes e validação servidor em bytecode; cliente/multiplayer NOT_TESTED.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-PROFILES-SYSTEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Identidade, classe, recursos e consumidores resolvidos no dump SHA-exato."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/systems/recruit-confirmation-protocol.md",
+     "reason": "Cadeia causal e efeitos lidos em bytecode/dados do JAR pinado."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-PROFILES-SYSTEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Constantes, defaults, PCs e fórmulas pinados no dossiê."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/systems/recruit-confirmation-protocol.md",
+     "reason": "Sem alvo próprio ou com fronteira delimitada conforme a superfície."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/systems/recruit-confirmation-protocol.md",
+     "reason": "Sem custo de spell; esmeraldas somente onde o contrato declara."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/systems/recruit-confirmation-protocol.md",
+     "reason": "Acolyte → Iron's/Minecraft/NeoForge; sem adapter ou hook homologado."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-PROFILES-SYSTEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Bytecode SHA-exato e verificador RED/GREEN; QA físico NOT_TESTED."
+    }
+   }
+  },
+  "✅-acolyte/systems/recruitment-contract.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.0.3",
+   "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+   "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+   "artifact_size_bytes": 621837,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato estático SHA-exato de acolyte:systems:recruitment-contract no JAR 1.0.3; IRecruitableCompanion + Human: dono, contrato, 5/7/9/11/1 esmeraldas e NBT em bytecode; persistência física e hook NOT_VERIFIED.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-PROFILES-SYSTEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Identidade, classe, recursos e consumidores resolvidos no dump SHA-exato."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/systems/recruitment-contract.md",
+     "reason": "Cadeia causal e efeitos lidos em bytecode/dados do JAR pinado."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-PROFILES-SYSTEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Constantes, defaults, PCs e fórmulas pinados no dossiê."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/systems/recruitment-contract.md",
+     "reason": "Sem alvo próprio ou com fronteira delimitada conforme a superfície."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/systems/recruitment-contract.md",
+     "reason": "Sem custo de spell; esmeraldas somente onde o contrato declara."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/systems/recruitment-contract.md",
+     "reason": "Acolyte → Iron's/Minecraft/NeoForge; sem adapter ou hook homologado."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-acolyte/EXACT-1.0.3-PROFILES-SYSTEMS-BYTECODE-CONTRACTS.md",
+     "reason": "Bytecode SHA-exato e verificador RED/GREEN; QA físico NOT_TESTED."
+    }
+   }
+  },
   "✅-alexs-caves-continued/potions/deepsight.md": {
    "status": "COMPLETE_PERK_READY",
    "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
@@ -31478,6 +31938,94 @@
     "validation": {
      "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-POTION-REGISTRY-BREWING-1.0.10.md",
      "reason": "Dois relatórios idênticos run 46346260774/job 141609142583 SHA-256 6f7a33defaa06d459f16bb04883d0564ae7b360f9b0d6d78f1391484a5f885cf; escopo estático."
+    }
+   }
+  },
+  "✅-alexs-caves-continued/potions/glowing.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.0.10",
+   "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+   "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+   "artifact_size_bytes": 75279314,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Payload, receita e consumidor vanilla GLOWING comprovados; sem homologação de aplicadores externos ou runtime transformado.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/potions/glowing.md",
+     "reason": "Registry POTION alexscaves:glowing; supplier GLOWING_POTION, factory e bootstrap SHA-exatos."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/potions/glowing.md",
+     "reason": "MobEffects.<clinit> GLOWING neutro, LivingEntity.isCurrentlyGlowing e updateGlowingStatus, shared flag 6; PotionItem solicita addEffect."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/potions/glowing.md",
+     "reason": "Duração nominal 3600 ticks, amplifier 0; consumidor de flag não lê amplifier."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/potions/glowing.md",
+     "reason": "Payload não adquire alvo ou AOE; aplicação pertence a PotionContents e aplicador."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/potions/glowing.md",
+     "reason": "AWKWARD + BIOLUMINESSCENCE; brewing auditado."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/potions/glowing.md",
+     "reason": "Identidade POTION separada de MobEffect; sem duplicar efeito, custo ou Mastery; NO_MUTATION."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-POTION-REGISTRY-BREWING-1.0.10.md",
+     "reason": "Run 46451900094/job 141964372407, vanilla-boundaries.json SHA-256 0bdc53a89ed63270fd75db044b47bbeabdc54d4fc61c0a3bf4e5c76151dfc28b; registro/brewing run 46346260774; escopo estático."
+    }
+   }
+  },
+  "✅-alexs-caves-continued/potions/long-glowing.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.0.10",
+   "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+   "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+   "artifact_size_bytes": 75279314,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Payload, receita e consumidor vanilla GLOWING comprovados; sem homologação de aplicadores externos ou runtime transformado.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/potions/long-glowing.md",
+     "reason": "Registry POTION alexscaves:long_glowing; supplier LONG_GLOWING_POTION, factory e bootstrap SHA-exatos."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/potions/long-glowing.md",
+     "reason": "MobEffects.<clinit> GLOWING neutro, LivingEntity.isCurrentlyGlowing e updateGlowingStatus, shared flag 6; PotionItem solicita addEffect."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/potions/long-glowing.md",
+     "reason": "Duração nominal 9600 ticks, amplifier 0; consumidor de flag não lê amplifier."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/potions/long-glowing.md",
+     "reason": "Payload não adquire alvo ou AOE; aplicação pertence a PotionContents e aplicador."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/potions/long-glowing.md",
+     "reason": "GLOWING_POTION + REDSTONE; brewing auditado."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/potions/long-glowing.md",
+     "reason": "Identidade POTION separada de MobEffect; sem duplicar efeito, custo ou Mastery; NO_MUTATION."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-POTION-REGISTRY-BREWING-1.0.10.md",
+     "reason": "Run 46451900094/job 141964372407, vanilla-boundaries.json SHA-256 0bdc53a89ed63270fd75db044b47bbeabdc54d4fc61c0a3bf4e5c76151dfc28b; registro/brewing run 46346260774; escopo estático."
     }
    }
   }

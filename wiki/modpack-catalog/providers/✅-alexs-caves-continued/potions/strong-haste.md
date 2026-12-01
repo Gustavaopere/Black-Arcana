@@ -1,6 +1,6 @@
 # Strong Haste — payload de poção
 
-**Estado:** ⚠️ PARCIAL — payload comprovado, consumidores vanilla pendentes. NO_MUTATION, mutating_hook=NOT_VERIFIED, physical_qa=NOT_TESTED. Não é cast nem novo MobEffect. Nome funcional derivado do ID.
+**Estado:** ⚠️ PARCIAL — payload, registro e utilitários comprovados; fórmula final de mineração/atributo pendente. NO_MUTATION, mutating_hook=NOT_VERIFIED, physical_qa=NOT_TESTED. Não é cast nem novo MobEffect. Nome funcional derivado do ID.
 
 ## Identidade e proveniência
 
@@ -12,7 +12,7 @@ com/github/alexmodguy/alexscaves/server/potion/ACEffectRegistry.<clinit>()V @282
 
 Factory cria uma MobEffectInstance do holder `MobEffects.DIG_SPEED` @16, duração **1800 ticks (90 s a 20 TPS)** @19, amplifier **1** (nível 2). Sobrecarga (Holder,int,int) amplifier explícito @22. Constrói Potion(String,MobEffectInstance[]) sem executar efeito.
 
-Holder vanilla comprovado; coeficientes e consumidores downstream DIG_SPEED da engine exata ainda NÃO VERIFICADOS neste recorte. Nenhum dano, cura, movimento ou atributo adicional implementado pela factory.
+`MobEffects.<clinit>()V` @74–108 registra haste como benéfico, modificador `effect.haste` de ATTACK_SPEED, base double `0.10000000149011612`, `ADD_MULTIPLIED_TOTAL` @88–102. `MobEffectUtil.hasDigSpeed(LivingEntity)Z` retorna DIG_SPEED ou CONDUIT_POWER @1–25; `getDigSpeedAmplification(LivingEntity)I` usa máximo dos amplifiers @48, inicializando ausentes com zero. `Player.getDestroySpeed(BlockState)F` delega getDigSpeed @3. Pendente: fórmula do delegate de mineração e escala final do modificador de atributo.
 
 ## Aquisição, condições e custo
 
@@ -26,4 +26,8 @@ Payload não adquire alvo, range, AOE, projétil, owner, tipo de dano ou agendam
 
 ID e parâmetros nominais distinguem variante do efeito compartilhado. Candidatos documentais: duração, amplifier, aquisição; não mutar registry global, reaplicar efeito/custo ou creditar Mastery por factory. Comprovar consumidor vanilla pertinente antes de promover o contrato; sem coeficientes presumidos. Fail-closed.
 
-[Run 46346260774/job 141609142583](https://github.com/Gustavaopere/Black-Arcana/actions/runs/46346260774/job/141609142583), HEAD `f8f8aceba4e9f2b4f1195b4ff91b4ec95a9c6d53`, dois relatórios idênticos SHA-256 `6f7a33defaa06d459f16bb04883d0564ae7b360f9b0d6d78f1391484a5f885cf`, 504.457 bytes. Pendente: efeito vanilla downstream. Não certificado.
+[Run 46346260774/job 141609142583](https://github.com/Gustavaopere/Black-Arcana/actions/runs/46346260774/job/141609142583), HEAD `f8f8aceba4e9f2b4f1195b4ff91b4ec95a9c6d53`, dois relatórios idênticos SHA-256 `6f7a33defaa06d459f16bb04883d0564ae7b360f9b0d6d78f1391484a5f885cf`, 504.457 bytes. Pendente: delegate getDigSpeed e escala de atributo. Não certificado.
+
+### Evidência complementar — 30/11/2026
+
+[Run 46451900094/job 141964372407](https://github.com/Gustavaopere/Black-Arcana/actions/runs/46451900094/job/141964372407), HEAD `4c2550cbb612311d8e22ec7968fece2eb27d83e7`, modo `--potion-vanilla-boundaries`, relatório `vanilla-boundaries.json` SHA-256 `0bdc53a89ed63270fd75db044b47bbeabdc54d4fc61c0a3bf4e5c76151dfc28b`. [Âncoras e limites](../EXACT-POTION-REGISTRY-BREWING-1.0.10.md). `PotionItem.lambda$finishUsingItem$0(Player,LivingEntity,MobEffectInstance)V` (Code SHA-256 `49c8f642f8d0a7fb72d49200bf94900c9db78f5f5c9ddbab426cb87f2c1bf435`) distingue efeito instantâneo @12–38; não instantâneo solicita `LivingEntity.addEffect(MobEffectInstance)Z` @46 e descarta o retorno @49. Solicitação não comprova aceitação. NO_MUTATION; QA física não executada.

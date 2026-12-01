@@ -73,6 +73,6 @@ Modelos legados com nomes `archer_helmet`, `black_wizard_*` e `*_quiver`, mais `
 
 Os projetos oficiais consultados indicam **All Rights Reserved**, enquanto `META-INF/neoforge.mods.toml` no JAR declara **MIT**. O conflito de metadados permanece registrado, sem inferir uma permissão de redistribuição. Este catálogo publica fatos de interoperabilidade e não importa código ou assets.
 
-O escopo é `CATALOG_PUBLISHER_ARTIFACT_SCOPE_ONLY`: documentação factual do publisher exato. `installed_artifact_identity=NOT_VERIFIED`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`. A [prova de fechamento](ARTIFACT-CATALOG-CLOSURE-1.0.3.md) e o [índice](INDEX.md) separam essa conclusão de certificação para perks. Nenhuma Stage, perk, adapter ou runtime foi promovido.
+O escopo é `CATALOG_PUBLISHER_ARTIFACT_SCOPE_ONLY`: documentação factual do publisher exato. `installed_artifact_identity=NOT_VERIFIED`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`. Comparação física exata de hash confirmada como evidência suplementar. A [prova de fechamento](ARTIFACT-CATALOG-CLOSURE-1.0.3.md) e o [índice](INDEX.md) separam essa conclusão de certificação para perks. Nenhuma Stage, perk, adapter ou runtime foi promovido.
 
 Iron's mantém autoridade sobre spells/casting/mana; Acolyte mantém NPCs, economia, recrutamento e encontros; RPG Skill Tree mantém progressão por contrato; Black Arcana mantém seu runtime e `WorldEffectPolicy`.

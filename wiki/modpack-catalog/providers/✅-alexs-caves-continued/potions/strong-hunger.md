@@ -12,11 +12,11 @@ com/github/alexmodguy/alexscaves/server/potion/ACEffectRegistry.<clinit>()V @298
 
 Factory cria uma MobEffectInstance do holder `MobEffects.HUNGER` @16, duração **1800 ticks (90 s a 20 TPS)** @19, amplifier **4** (nível 5). Sobrecarga (Holder,int,int) amplifier explícito @22. Constrói Potion(String,MobEffectInstance[]) sem executar efeito.
 
-Holder vanilla comprovado; coeficientes e consumidores downstream HUNGER da engine exata ainda NÃO VERIFICADOS neste recorte. Nenhum dano, cura, movimento ou atributo adicional implementado pela factory.
+`MobEffects.<clinit>()V` @426–445 registra HungerMobEffect nocivo. `shouldApplyEffectTickThisTick(II)Z` retorna true; `applyEffectTick(LivingEntity,int)Z` verifica Player @1–4, solicita `causeFoodExhaustion(F)V` @20 com `0.005F × (amplifier+1)` @13–19; amplifier 4 ≈ 0,025 unidade de exaustão por tick elegível. `Player.causeFoodExhaustion(F)V` rejeita invulnerabilidade @4–7 e cliente @14–17, chama FoodData.addExhaustion @25; `FoodData.addExhaustion(F)V` grava min(exhaustionLevel + quantidade,40F) @2–12. Não é perda direta de foodLevel. Conversão em saturação/fome ainda pendente.
 
 ## Aquisição, condições e custo
 
-Nenhuma receita em registerBrewing; obtenção alternativa NÃO VERIFICADA. ProperBrewingRecipe.isInput(ItemStack)Z exige não nulo e ItemStack.isSameItemSameComponents; ingrediente via Ingredient.test; registry exige entrada count=1 não vazia e ingrediente não vazio. Custo e condição de receita específica NÃO VERIFICADOS; regras gerais não provam aquisição deste ID. [Descritores e âncoras](../EXACT-POTION-REGISTRY-BREWING-1.0.10.md). Mana, cargas, cooldown próprio, durabilidade, spell power: N/A na factory.
+Nenhuma receita em registerBrewing; produtor nativo localizado. `LicowitchEntity.hungerPotion()Lnet/minecraft/world/item/ItemStack;` lê STRONG_HUNGER_POTION @6, Code SHA-256 `09071125f7f27f09dcf47d4760d89b94a2b0bc019facaaa8782f18ae087ffdd0`. Censo tipado de 1.555 classes encontra esse owner e ACEffectRegistry.<clinit> @311; `RESOURCES {}` no filtro delimitado. Não prova aquisição pelo jogador, entrega, chance ou ausência de referências externas/reflexivas. ProperBrewingRecipe.isInput(ItemStack)Z exige não nulo e ItemStack.isSameItemSameComponents; ingrediente via Ingredient.test; registry exige entrada count=1 não vazia e ingrediente não vazio. Custo e condição de receita específica NÃO VERIFICADOS; regras gerais não provam aquisição deste ID. [Descritores e âncoras](../EXACT-POTION-REGISTRY-BREWING-1.0.10.md). Mana, cargas, cooldown próprio, durabilidade, spell power: N/A na factory.
 
 ## Targeting, ownership e persistência
 
@@ -26,4 +26,8 @@ Payload não adquire alvo, range, AOE, projétil, owner, tipo de dano ou agendam
 
 ID e parâmetros nominais distinguem variante do efeito compartilhado. Candidatos documentais: duração, amplifier, aquisição; não mutar registry global, reaplicar efeito/custo ou creditar Mastery por factory. Comprovar consumidor vanilla pertinente antes de promover o contrato; sem coeficientes presumidos. Fail-closed.
 
-[Run 46346260774/job 141609142583](https://github.com/Gustavaopere/Black-Arcana/actions/runs/46346260774/job/141609142583), HEAD `f8f8aceba4e9f2b4f1195b4ff91b4ec95a9c6d53`, dois relatórios idênticos SHA-256 `6f7a33defaa06d459f16bb04883d0564ae7b360f9b0d6d78f1391484a5f885cf`, 504.457 bytes. Pendente: efeito vanilla downstream e produtores/recursos Strong Hunger. Não certificado.
+[Run 46346260774/job 141609142583](https://github.com/Gustavaopere/Black-Arcana/actions/runs/46346260774/job/141609142583), HEAD `f8f8aceba4e9f2b4f1195b4ff91b4ec95a9c6d53`, dois relatórios idênticos SHA-256 `6f7a33defaa06d459f16bb04883d0564ae7b360f9b0d6d78f1391484a5f885cf`, 504.457 bytes. Pendente: corpo/callsites relevantes de Licowitch, entrega e liquidação alimentar. Não certificado.
+
+### Evidência complementar — 30/11/2026
+
+[Run 46451900094/job 141964372407](https://github.com/Gustavaopere/Black-Arcana/actions/runs/46451900094/job/141964372407), HEAD `4c2550cbb612311d8e22ec7968fece2eb27d83e7`, modo `--potion-vanilla-boundaries`, relatório `vanilla-boundaries.json` SHA-256 `0bdc53a89ed63270fd75db044b47bbeabdc54d4fc61c0a3bf4e5c76151dfc28b`. [Âncoras e limites](../EXACT-POTION-REGISTRY-BREWING-1.0.10.md). `PotionItem.lambda$finishUsingItem$0(Player,LivingEntity,MobEffectInstance)V` (Code SHA-256 `49c8f642f8d0a7fb72d49200bf94900c9db78f5f5c9ddbab426cb87f2c1bf435`) distingue efeito instantâneo @12–38; não instantâneo solicita `LivingEntity.addEffect(MobEffectInstance)Z` @46 e descarta o retorno @49. Solicitação não comprova aceitação. NO_MUTATION; QA física não executada.
