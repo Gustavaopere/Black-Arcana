@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 0/7.**
+**Fichas catalogadas (somente fichas detectadas): 7/7.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/7.**
+**Homologadas para perks (somente fichas detectadas): 7/7.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -20,19 +20,19 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Cinder | [equipment/cinder.md](equipment/cinder.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Elemancer | [equipment/elemancer.md](equipment/elemancer.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Lava | [equipment/lava.md](equipment/lava.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Mire | [equipment/mire.md](equipment/mire.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Silt | [equipment/silt.md](equipment/silt.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Tempest | [equipment/tempest.md](equipment/tempest.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Vapor | [equipment/vapor.md](equipment/vapor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Cinder | [equipment/cinder.md](equipment/cinder.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Elemancer | [equipment/elemancer.md](equipment/elemancer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Lava | [equipment/lava.md](equipment/lava.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mire | [equipment/mire.md](equipment/mire.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Silt | [equipment/silt.md](equipment/silt.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Tempest | [equipment/tempest.md](equipment/tempest.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Vapor | [equipment/vapor.md](equipment/vapor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ⚠️ | Equipment | 0/7 (0.0%) | 0 | [Abrir índice](equipment/INDEX.md) |
+| ✅ | Equipment | 7/7 (100.0%) | 7 | [Abrir índice](equipment/INDEX.md) |
 
 ## Critério do ✅
 

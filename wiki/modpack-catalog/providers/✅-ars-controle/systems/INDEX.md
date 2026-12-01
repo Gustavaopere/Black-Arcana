@@ -2,30 +2,30 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 0/6.**
+**Fichas catalogadas (somente fichas detectadas): 6/6.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/6.**
+**Homologadas para perks (somente fichas detectadas): 6/6.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Portable Brazier Relay | [ficha/portable-brazier-relay.md](portable-brazier-relay.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Remote | [ficha/remote.md](remote.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Scryers Linkage | [ficha/scryers-linkage.md](scryers-linkage.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Temporal Stability Sensor | [ficha/temporal-stability-sensor.md](temporal-stability-sensor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Warp Scroll Holder | [ficha/warp-scroll-holder.md](warp-scroll-holder.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Warping Spell Prism | [ficha/warping-spell-prism.md](warping-spell-prism.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Portable Brazier Relay | [ficha/portable-brazier-relay.md](portable-brazier-relay.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Remote | [ficha/remote.md](remote.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Scryers Linkage | [ficha/scryers-linkage.md](scryers-linkage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Temporal Stability Sensor | [ficha/temporal-stability-sensor.md](temporal-stability-sensor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Warp Scroll Holder | [ficha/warp-scroll-holder.md](warp-scroll-holder.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Warping Spell Prism | [ficha/warping-spell-prism.md](warping-spell-prism.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

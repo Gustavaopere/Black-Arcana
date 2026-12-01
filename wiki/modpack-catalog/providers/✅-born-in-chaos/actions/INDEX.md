@@ -2,41 +2,41 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 0/17.**
+**Fichas catalogadas (somente fichas detectadas): 17/17.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/17.**
+**Homologadas para perks (somente fichas detectadas): 17/17.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Bone Heart Bone Barrier | [ficha/bone-heart-bone-barrier.md](bone-heart-bone-barrier.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Bonescaller Staff Controlled Summon | [ficha/bonescaller-staff-controlled-summon.md](bonescaller-staff-controlled-summon.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Charm Endurance | [ficha/charm-endurance.md](charm-endurance.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Charm Fury | [ficha/charm-fury.md](charm-fury.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Charm Resistance | [ficha/charm-resistance.md](charm-resistance.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Charm Stealth | [ficha/charm-stealth.md](charm-stealth.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Charm Strength | [ficha/charm-strength.md](charm-strength.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Dark Atrium Dark Ward | [ficha/dark-atrium-dark-ward.md](dark-atrium-dark-ward.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Dark Ritual Dagger Sacrifice | [ficha/dark-ritual-dagger-sacrifice.md](dark-ritual-dagger-sacrifice.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ethereal Spirit Pumpkin Spirit | [ficha/ethereal-spirit-pumpkin-spirit.md](ethereal-spirit-pumpkin-spirit.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Fel Lamp Summon Felsteed | [ficha/fel-lamp-summon-felsteed.md](fel-lamp-summon-felsteed.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Icy Splash | [ficha/icy-splash.md](icy-splash.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Lord Pumpkinheads Lamp Summon | [ficha/lord-pumpkinheads-lamp-summon.md](lord-pumpkinheads-lamp-summon.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Pumpkin Staff Arcane Shot | [ficha/pumpkin-staff-arcane-shot.md](pumpkin-staff-arcane-shot.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Staff Magic Arrows | [ficha/staff-magic-arrows.md](staff-magic-arrows.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Stormcallers Horn Snow Storm | [ficha/stormcallers-horn-snow-storm.md](stormcallers-horn-snow-storm.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Transmuting Elixir | [ficha/transmuting-elixir.md](transmuting-elixir.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Bone Heart Bone Barrier | [ficha/bone-heart-bone-barrier.md](bone-heart-bone-barrier.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Bonescaller Staff Controlled Summon | [ficha/bonescaller-staff-controlled-summon.md](bonescaller-staff-controlled-summon.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Charm Endurance | [ficha/charm-endurance.md](charm-endurance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Charm Fury | [ficha/charm-fury.md](charm-fury.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Charm Resistance | [ficha/charm-resistance.md](charm-resistance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Charm Stealth | [ficha/charm-stealth.md](charm-stealth.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Charm Strength | [ficha/charm-strength.md](charm-strength.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Dark Atrium Dark Ward | [ficha/dark-atrium-dark-ward.md](dark-atrium-dark-ward.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Dark Ritual Dagger Sacrifice | [ficha/dark-ritual-dagger-sacrifice.md](dark-ritual-dagger-sacrifice.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ethereal Spirit Pumpkin Spirit | [ficha/ethereal-spirit-pumpkin-spirit.md](ethereal-spirit-pumpkin-spirit.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Fel Lamp Summon Felsteed | [ficha/fel-lamp-summon-felsteed.md](fel-lamp-summon-felsteed.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Icy Splash | [ficha/icy-splash.md](icy-splash.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Lord Pumpkinheads Lamp Summon | [ficha/lord-pumpkinheads-lamp-summon.md](lord-pumpkinheads-lamp-summon.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Pumpkin Staff Arcane Shot | [ficha/pumpkin-staff-arcane-shot.md](pumpkin-staff-arcane-shot.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Staff Magic Arrows | [ficha/staff-magic-arrows.md](staff-magic-arrows.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Stormcallers Horn Snow Storm | [ficha/stormcallers-horn-snow-storm.md](stormcallers-horn-snow-storm.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Transmuting Elixir | [ficha/transmuting-elixir.md](transmuting-elixir.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

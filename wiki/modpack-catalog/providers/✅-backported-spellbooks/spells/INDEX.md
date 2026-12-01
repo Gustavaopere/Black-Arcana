@@ -2,30 +2,30 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 0/6.**
+**Fichas catalogadas (somente fichas detectadas): 6/6.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/6.**
+**Homologadas para perks (somente fichas detectadas): 6/6.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Pale Thorn | [ficha/pale-thorn.md](pale-thorn.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Resin Spray | [ficha/resin-spray.md](resin-spray.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Slime Aspect | [ficha/slime-aspect.md](slime-aspect.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Sulfur Bomb | [ficha/sulfur-bomb.md](sulfur-bomb.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Sulfur Clouds | [ficha/sulfur-clouds.md](sulfur-clouds.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Sulfur Release | [ficha/sulfur-release.md](sulfur-release.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Pale Thorn | [ficha/pale-thorn.md](pale-thorn.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Resin Spray | [ficha/resin-spray.md](resin-spray.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Slime Aspect | [ficha/slime-aspect.md](slime-aspect.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sulfur Bomb | [ficha/sulfur-bomb.md](sulfur-bomb.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sulfur Clouds | [ficha/sulfur-clouds.md](sulfur-clouds.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sulfur Release | [ficha/sulfur-release.md](sulfur-release.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

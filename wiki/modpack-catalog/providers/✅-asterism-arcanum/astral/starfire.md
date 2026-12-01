@@ -72,3 +72,9 @@ Obtenção source: [loot Astromancer][loot] sorteia scroll Astral, quality0.25..
 [projectile-speed]: https://github.com/BirdieVibes/Asterism-Arcanum/blob/f1738c7813a85d31a6da10e6c9f2dbce18d2b583/src/main/java/com/birdie/asterismarcanum/entity/spells/starfire/StarfireProjectile.java#L114-L121
 [entity-registry]: https://github.com/BirdieVibes/Asterism-Arcanum/blob/f1738c7813a85d31a6da10e6c9f2dbce18d2b583/src/main/java/com/birdie/asterismarcanum/registries/ASAREntityRegistry.java#L32-L37
 [render]: https://github.com/BirdieVibes/Asterism-Arcanum/blob/f1738c7813a85d31a6da10e6c9f2dbce18d2b583/src/main/java/com/birdie/asterismarcanum/entity/spells/starfire/StarfireRenderer.java#L31-L45
+
+## Auditoria bytecode SHA-exata (28/11/2026)
+
+Artefato `asterismarcanum-1.21.1-0.1.0.jar`, 987245 bytes, SHA-1 `4a25ba80116168ddcc812f71467c0598127e774a`, SHA-256 `191422cf3096a79e158d3262b52ea98fb1abc745847d4eb356548a5a5f58eebc`. Comando reproduzível: `javap -classpath '<JAR>' -p -c -constants com.birdie.asterismarcanum.spells.StarfireSpell`. Valores **declarados** confirmados no bytecode de `asterismarcanum:starfire` (`StarfireSpell`): rarity `COMMON`, nível máximo `10`, cooldown `0.3d`, mana base/por nível `6 / 2`, power base/por nível `7 / 2`, cast time `0` ticks e CastType `INSTANT`. Todas as classes declaram namespace `asterismarcanum`, o próprio ID e `DefaultConfig.setSchoolResource(ASARSchoolRegistry.ASTRAL_RESOURCE)` no `<init>`; isso não prova config implantada ou custo debitado. [Dossiê SHA-exato compartilhado](../EXACT-0.1.0-BYTECODE-SPELL-CONTRACTS.md).
+
+Limites inalterados: `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `mutation=NO_MUTATION`, `provider_universe_closed=false`. Nenhum hook, adapter, runtime ou QA físico foi homologado.

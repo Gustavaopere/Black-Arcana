@@ -2,33 +2,33 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 0/9.**
+**Fichas catalogadas (somente fichas detectadas): 9/9.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/9.**
+**Homologadas para perks (somente fichas detectadas): 9/9.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Filter Above | [ficha/filter-above.md](filter-above.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Filter Below | [ficha/filter-below.md](filter-below.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Filter Level | [ficha/filter-level.md](filter-level.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Filter Not | [ficha/filter-not.md](filter-not.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Filter Or | [ficha/filter-or.md](filter-or.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Filter Random | [ficha/filter-random.md](filter-random.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Filter Xnor | [ficha/filter-xnor.md](filter-xnor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Filter Xor | [ficha/filter-xor.md](filter-xor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Precise Delay | [ficha/precise-delay.md](precise-delay.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Filter Above | [ficha/filter-above.md](filter-above.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Filter Below | [ficha/filter-below.md](filter-below.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Filter Level | [ficha/filter-level.md](filter-level.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Filter Not | [ficha/filter-not.md](filter-not.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Filter Or | [ficha/filter-or.md](filter-or.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Filter Random | [ficha/filter-random.md](filter-random.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Filter Xnor | [ficha/filter-xnor.md](filter-xnor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Filter Xor | [ficha/filter-xor.md](filter-xor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Precise Delay | [ficha/precise-delay.md](precise-delay.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

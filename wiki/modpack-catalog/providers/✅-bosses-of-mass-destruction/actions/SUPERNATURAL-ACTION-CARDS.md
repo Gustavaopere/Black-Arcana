@@ -1,6 +1,8 @@
 # Bosses of Mass Destruction 1.3.3 — supernatural action cards
 
-Status: `5/5 ROOTS MATERIALIZED / 3 COUNTED_EXACT + 2 CONDITIONAL`
+Status: `5/5 ROOTS MATERIALIZED / 5 STATIC CONTRACTS L2 CERTIFIED / 3 COUNTED_EXACT + 2 CONDITIONAL`
+
+Static technical contracts (level 2, SHA-1 `446ff63afb858ad49149d24b72541739de83d38d`): [`EXACT-1.3.3-BYTECODE-ACTION-CONTRACTS.md`](../EXACT-1.3.3-BYTECODE-ACTION-CONTRACTS.md). Operand literals, gates, costs and offsets live there; each card below carries a `## Auditoria SHA-exata (2026-11-29)` section. The four `StructureRepair` implementations are consumers of the single Brimstone Nectar root, not four new identities. Static-only, `NO_MUTATION`; no mutating hook, server-accepted effect or physical QA is asserted.
 
 Individual files:
 

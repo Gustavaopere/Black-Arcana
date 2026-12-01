@@ -1,6 +1,6 @@
 # Remote Detonator — controle remoto vinculado a bloco
 
-**Status:** ⚠️ **PARCIAL** (`STATIC_DISCOVERY_ONLY`); `static_contract=NOT_CERTIFIED`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `NO_MUTATION`, **⛔ world safety/tickets bloqueados**. Não contar como novo cast ou raiz mágica individual.
+**Contrato estático:** ✅ `CERTIFIED_STATIC_7_AXES / STATIC_TECHNICAL_CATALOG_ONLY` (candidato à CI e merge). `mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED; perk_certification=NOT_CERTIFIED; NO_MUTATION; WORLD_SAFETY_BLOCKED`. Não é novo cast ou raiz mágica individual. Estados NOT_CERTIFIED nos checkpoints históricos abaixo descrevem etapas anteriores, não a decisão estática final.
 
 ## Identidade, descrição e proveniência
 
@@ -146,3 +146,19 @@ Releitura direta das linhas SEMANTIC no [run 45643306586/job 139307458721](https
 - A transformação efetiva de componentes/registry, a validação transitiva de ResourceLocation/DFU, SectionPos e efeitos de terceiros permanecem fronteiras externas. Nenhum aumento de alcance, abertura de chunks, manipulação de tags, compensação, alteração de mundo ou Mastery deve ser implementado por este recorte.
 
 `STATIC_DISCOVERY_ONLY / WORLD_SAFETY_BLOCKED / NO_MUTATION / NOT_CERTIFIED / NOT_TESTED`.
+
+## Fechamento estático delimitado — 29/11/2026
+
+Reutilização das provas SHA-exatas acima, sem novo dump nem execução do jogo. O [run selado 45643306586/job 139307458721](https://github.com/Gustavaopere/Black-Arcana/actions/runs/45643306586/job/139307458721) foi relido: dois REPORT_SHA256 idênticos, 346.498 bytes, `71b02a8b441053971148bc7168f40976784a4a93940186e83d27c4a666bbce86`; conclusão success. [Projeção de source/state](https://github.com/Gustavaopere/Black-Arcana/actions/runs/45447662838) e [paridade distribuída](https://github.com/Gustavaopere/Black-Arcana/actions/runs/45465724666) também concluíram success. Aplicam-se somente ao publisher 1.0.10 e aos corpos de engine distribuída 21.1.248 comprovadamente idênticos em 21.1.250; não há evidência de transformação efetiva.
+
+| Eixo | Contrato individual e limite |
+|---|---|
+| identity | Registry e factory $75, owner de 11 métodos, stack nominal 1, publisher SHA-exato e recursos de recipe/tag/advancement. |
+| behavior | useOn vincula o bloco elegível; use resolve a dimensão, solicita tickets antes de testar o bloco, invoca o callback de ignição e solicita AIR no Level original; tick invalida vínculo; não há transação de detonação. TNT e Nuclear Bomb têm consumidores distintos já documentados. |
+| parameters | Janela de 3×3 chunks solicitados, distância quadrada >1000 somente para advancement, verificação de inventário com fase módulo 20; sem limite remoto próprio, TTL, mana ou cooldown nativo. Danos, geometrias e timers das explosões pertencem aos consumidores downstream e não a uma segunda habilidade do item. |
+| targeting | Bind pelo bloco clicado e tag declarativa TNT/Nuclear Bomb; GlobalPos posterior, lookup de ServerLevel, falhas de posição/dimensão e estado visual OR documentados. Sem seleção de criatura, projétil ou AOE própria. Não transferir autorização do clique ao destino remoto. |
+| costs | Bind pode separar uma unidade com cópia de componentes e add/drop; use não pede shrink/durabilidade. Limpeza de BombPos/BombDimension e manutenção de BombTracked não confirmam ignição. Receita declara 1 fissile core, 3 polymer plates e 1 membro do tag redstone storage; count ausente no recurso não é contagem física observada. |
+| integration | CUSTOM_DATA, X/Y/Z, codec e lookup; UUID do solicitante nos tickets, identidade de owner distinta na explosão; no caller direto de unforce do item no censo. WORLD_SAFETY_BLOCKED, NO_MUTATION; não duplicar callbacks, chunk requests, world-write, dano, custo, advancement ou Mastery. |
+| validation | Evidências de instruções normalizadas e Code hashes identificadas separadamente, relatório de dimensão selado, paridade da distribuição oficial, manifesto de recursos e referências downstream acima. CI consolidada do candidato obrigatória. |
+
+**Decisão de escopo:** a ausência de observação de cleanup real, listeners/claims, tags/config efetivas, autorização, sync/reload e efeitos aceitos é fronteira de integração/QA, não razão para repetir a prova dos caminhos nativos já documentados. Não prometer liberação de tickets, aceitação de detonação ou segurança de world-write. A entrada malformada é um risco estático, não uma reprodução de crash. Nenhuma mutação autorizada, provider OPEN e zero novas raízes; `STATIC_TECHNICAL_CATALOG_ONLY / WORLD_SAFETY_BLOCKED / NO_MUTATION / fail-closed / NOT_TESTED`.

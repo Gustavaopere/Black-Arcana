@@ -2,28 +2,33 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 0/4.**
+**Fichas catalogadas (somente fichas detectadas): 9/9.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/4.**
+**Homologadas para perks (somente fichas detectadas): 9/9.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Cross Casting And Proxy Pool | [ficha/cross-casting-and-proxy-pool.md](cross-casting-and-proxy-pool.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Mana Unification | [ficha/mana-unification.md](mana-unification.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | School Progression Equipment | [ficha/school-progression-equipment.md](school-progression-equipment.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Spell Loom And Carriers | [ficha/spell-loom-and-carriers.md](spell-loom-and-carriers.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Cast Payment Pipeline | [ficha/cast-payment-pipeline.md](cast-payment-pipeline.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Cross Casting And Proxy Pool | [ficha/cross-casting-and-proxy-pool.md](cross-casting-and-proxy-pool.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Glyph Press | [ficha/glyph-press.md](glyph-press.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Imported Glyphs | [ficha/imported-glyphs.md](imported-glyphs.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mana Unification | [ficha/mana-unification.md](mana-unification.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Resonance | [ficha/resonance.md](resonance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | School Progression Equipment | [ficha/school-progression-equipment.md](school-progression-equipment.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Spell Loom And Carriers | [ficha/spell-loom-and-carriers.md](spell-loom-and-carriers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Unified Cooldown | [ficha/unified-cooldown.md](unified-cooldown.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

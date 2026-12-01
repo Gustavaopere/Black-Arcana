@@ -34,7 +34,7 @@
       "mutating_hook": "NOT_VERIFIED",
       "evidence": "✅-acolyte/ARTIFACT-CATALOG-CLOSURE-1.0.3.md",
       "catalog_manifest": "✅-acolyte/ARTIFACT-CATALOG-MANIFEST-1.0.3.json",
-      "note": "74 editorial contracts mapped to all359regularZIPmembers/93classes;110directoriesretained. Publisher-only documentation;0ownspells. Installedbyteequality,mutatorsandphysicalQAunverified."
+      "note": "74 editorial contracts mapped to all359regularZIPmembers/93classes;110directoriesretained. Publisher-only documentation;0ownspells. MODS_PATH JAR hash/size exact match verified as supplementary evidence; installed_artifact_identity gate remains NOT_VERIFIED; mutators and physical QA unverified."
     },
     {
       "provider": "✅-aeromancy-additions",

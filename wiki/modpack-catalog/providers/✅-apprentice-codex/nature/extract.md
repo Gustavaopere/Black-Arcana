@@ -1,82 +1,109 @@
 # Extract
 
-- **Provider:** Apprentice's Codex
-- **Registry ID:** `apprenticecodex:extract`
-- **School:** Nature
-- **Levels:** 1
-- **Minimum rarity:** Rare
-- **Cast type:** Long
-- **Cooldown:** 0.5 s
-- **Crafting:** disabled
-- **Looting:** disabled
-- **Resource:** Iron's mana
-- **Source pin:** `hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e`
+**Estado do contrato:** ✅ `COMPLETE_PERK_READY` — `STATIC_TECHNICAL_CATALOG_ONLY` · `SHA_EXACT_BINARY_BEHAVIOR` · `mutating_hook=NOT_VERIFIED` · `mutation=NO_MUTATION` · `physical_qa=NOT_TESTED` · `perk_certification=NOT_CERTIFIED`.
 
-## Exact source coefficients
+> O ✅ cobre exclusivamente a documentação estática SHA-exata deste objeto. Não homologa hook mutador, execução no pack, configuração efetiva, universo integral do provider nem QA físico.
 
-- `baseSpellPower = 100`
-- `spellPowerPerLevel = 100`
-- `baseManaCost = 30`
-- `manaCostPerLevel = 90`
-- `castTime = 10 ticks / 0.5 s`
+## 1. Identidade e proveniência
 
-Potion amplification is derived from spell power:
+| Campo | Valor verificado |
+|---|---|
+| Provider | Apprentice's Codex |
+| Mod ID | `apprenticecodex` |
+| Registry ID | `apprenticecodex:extract` |
+| Host | Iron's Spells 'n Spellbooks (`AbstractSpell`) |
+| Interfaces | N/A — não declara interface adicional; o projétil e o cast data pertencem à raiz |
+| Escola | `SchoolRegistry.NATURE_RESOURCE` (Nature) |
+| Raridade mínima declarada | `RARE` |
+| Níveis declarados | 1 (`setMaxLevel(1)`) |
+| Tipo de cast | `LONG` |
+| Cooldown declarado | `0.5 s` |
+| Recurso | Mana do Iron's (`baseSpellPower=100`, `spellPowerPerLevel=100`, `baseManaCost=30`, `manaCostPerLevel=90`, `castTime=10`) |
+| JAR exato | `apprentice_codex-1.0.1.1-mc1.21.1.jar` |
+| SHA-256 do JAR | `9C5244E75DBCA95BDAF48A85F0C189F8456149D1220BAD5FF339A86BCE04AC86` |
+| SHA-1 do JAR | `A3F9C73EBD77D15B7E77AE14F4D0F695FEC3B7CF` |
+| Ambiente | Minecraft 1.21.1 · NeoForge · Java 21 |
+| Classe de implementação | `jp.aquafactory.apprenticecodex.spell.extract.Extract` |
+| Auxiliares da mesma raiz | `Extract$ExtractCastData`, `Extract$FlaskResolution`, `ExtractPotionProjectileEntity`, `EntityRegistry.EXTRACT_POTION_PROJECTILE`, `AlchemistsFlask`, `AbstractPotionFlaskItem` |
+| Evidência compartilhada | [`EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md`](../EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md) |
 
-- power `<= 100` → amplification bonus `0`;
-- otherwise: `floor((spellPower - 100) / 100)`.
+As versões 0.9.7.1 e 1.0.1 permanecem como histórico; nenhum valor foi reaproveitado sem confirmação no artefato físico 1.0.1.1. Os coeficientes abaixo são valores declarados/constantes lidos no JAR 1.0.1.1; mana, cooldown, spell power, nível, raridade e escola efetivos são produzidos por `AbstractSpell`/`SpellConfigManager`, atributos, Curios e eventos do host e permanecem **NÃO VERIFICADOS**. Chaves de `DamageMultiplierKey` têm default declarado `1.0` e faixa `[0.1,10.0]` em `DamageMultiplierServerConfig`; o valor instalado não foi lido. `ApprenticeCodexServerConfig.savedAbsoluteTickClampMaxTicks=6000` é config separada do servidor, não duração desta magia. Nenhum ID numérico de registry foi inferido.
 
-## Admission and flask authority
+## 2. Localizadores para o Codex
 
-Extract is not a generic potion-creation spell. It requires an **Apprentice's Codex Alchemist's Flask** held in either hand with at least one extractable stored dose.
+| Elemento | Localizador |
+|---|---|
+| Registro | `SpellRegistry.reg("extract", Extract::new)` |
+| Config | `RARE`, nível 1, cooldown `0.5`, `NATURE_RESOURCE`, `LONG`, `allowCrafting=false`, `allowLooting=false` |
+| Coeficientes | <init>: `100/100/30/90/10` |
+| Gate | frasco `AlchemistsFlask` com uma dose extraível na mão principal ou secundária |
+| Amplify | `max(0, floor((power-100)/100))` |
+| Projétil | `shootFromRotation(caster, xRot, yRot, -20.0F, 0.5F, 1.0F)` |
 
-Before casting, the provider:
+Bytecode: `javap -classpath <JAR 1.0.1.1> -p -s -c`: `scratch/nature12_evidence/javap1011_nature12.txt` (142 classes, 3.126.814 bytes, EXIT=0, SHA-256 `BF1979643C026938E8CFDA7024D93631AAFA49B95BD08F850174E636BB99AAE9`). Decompilação de apoio: `scratch/nature12_sources.txt` (84 fontes Vineflower 1.12.0, 780.048 bytes, SHA-256 `E4CE3A61EEFA6B0278E496826A29D01F8F7B9C12969225FCFF2584BD77021EC9`) e `scratch/nature12_extract.txt` (3.547 linhas, 178.162 bytes, SHA-256 `19685AA5A128C22204DCCCC49BAAB6F6B77771E494110603498C15E0C1D1A251`). Os IDs textuais foram confirmados como `reg(...)` em `SpellRegistry.java` do artefato 1.0.1.1; números de registry não foram inferidos. Constantes e fórmulas decisivas foram confrontadas com o bytecode; em divergência, o bytecode prevalece.
 
-1. searches main hand and off hand for `AlchemistsFlask`;
-2. requires `AbstractPotionFlaskItem.canExtractOneDose(...)`;
-3. snapshots the selected hand and the exact stored item into cast data;
-4. rejects casts with no flask or no extractable dose.
+## 3. Casting / execução
 
-At execution, it re-resolves that flask and only accepts the original stored item when `ItemStack.isSameItemSameComponents(...)` still matches. If the held state changed incompatibly, the cast does not invent a replacement potion.
+1. `checkPreCastConditions` procura nas duas mãos um `AlchemistsFlask` com dose válida e copia mão/item para `ExtractCastData`.
+2. `onServerPreCast` valida novamente o frasco e envia mensagem quando o tipo de poção armazenada exige splash forçado.
+3. `onCast` cria a poção via `AbstractPotionFlaskItem.createExtractedPotionForThrow(flask, storedItem, amplify)` e instancia `ExtractPotionProjectileEntity`.
+4. A dose só é consumida se `serverLevel.addFreshEntity(projectile)` aceitar o projétil.
 
-## Effect settlement
+## 4. Targeting / geometria
 
-On the server, the provider creates the extracted potion through its own flask API, spawns an `ExtractPotionProjectileEntity`, and consumes the resolved flask dose **only if the projectile was successfully added to the level**.
+| Propriedade | Valor e consumidor |
+|---|---|
+| Alvo | projétil de poção; não há raycast de entidade na raiz |
+| Filtro | `canExtractOneDose` e `isSameItemSameComponents` revalidam o frasco no cast |
+| Área | depende da poção gerada; a raiz não declara raio próprio |
+| Dano / tipo de dano | `N/A` na raiz — o efeito pertence à poção/projétil |
+| Tempo | `castTime=10`; `CastType.LONG`; cooldown declarado `0.5 s` |
+| Persistência | `ExtractCastData` serializa `hand` e `storedItem`; projétil em memória |
 
-This ordering is an important transactional property: failed projectile creation does not spend a dose as though the effect had succeeded.
+## 5. Resultado
 
-If the stored vanilla potion type is mismatched for its normal use, provider logic can force the extracted thrown form and explicitly warns the player before completion.
+- Ocupa o nicho de converter uma dose de frasco alquímico em poção arremessável.
+- Sem criatura, cura direta ou área permanente na raiz (`N/A` com justificativa: transformação de item e projétil).
+- O consumo da dose é condicionado à aceitação do projétil pelo mundo.
 
-## Authority / deduplication
+## 6. Scaling e caps
 
-The Alchemist's Flask owns stored-dose identity and dose consumption. Iron's owns the spell cast/mana lifecycle. Apprentice's Codex owns conversion into the thrown potion projectile.
+| Parâmetro | Fôrmula literal | Unidade / ownership |
+|---|---|---|
+| Spell power | `100 + 100*(level-1)` declarado; efetivo **NÃO VERIFICADO** | declarado no JAR 1.0.1.1; consumo verificado, efetivo **NÃO VERIFICADO** |
+| Amplify | `max(0, floor((power-100)/100))` passado para `createExtractedPotionForThrow` | declarado no JAR 1.0.1.1; consumo verificado, efetivo **NÃO VERIFICADO** |
+| Mana | `30 + 90*(level-1)` declarado; efetivo **NÃO VERIFICADO** | declarado no JAR 1.0.1.1; consumo verificado, efetivo **NÃO VERIFICADO** |
+| Cooldown / cast time | `0.5 s` e `10` ticks declarados; efetivos **NÃO VERIFICADOS** | declarado no JAR 1.0.1.1; consumo verificado, efetivo **NÃO VERIFICADO** |
+| Projétil | velocidade escalar `0.5`, inaccuracy `1.0`, pitch adicional `-20.0°` | declarado no JAR 1.0.1.1; consumo verificado, efetivo **NÃO VERIFICADO** |
 
-Black Arcana must not:
+## 7. Possibilidades de perks
 
-- maintain a second flask-dose ledger;
-- consume the dose again after observing the cast;
-- duplicate the potion projectile/effects;
-- expose Extract as a generic free potion source detached from the provider flask.
+- **A - atributo nativo:** parâmetros respondem a `getSpellPower`, nível e config declarados pelo host; valores efetivos dependem do ambiente instalado.
+- **B - callback verificado:** os métodos citados são call sites internos da raiz/auxiliares, não hook externo de mutação homologado.
+- **C - adapter condicionado:** qualquer mudança de dano, geometria, custo ou agendamento exigiria substituir a raiz/auxiliares com risco de duplicar efeitos. **CONDICIONADO**.
+- **D - sem hook demonstrado:** nenhuma API segura de mutação por perk foi demonstrada neste recorte. **NO_MUTATION** / fail-closed.
 
-For progression, one Extract cast is one causal action. Potion splash targets are downstream results, not separate casts.
+- `mutating_hook = NOT_VERIFIED`; `mutation = NO_MUTATION` (fail-closed).
 
-## Confidence
+## 8. Causalidade
 
-`SOURCE-PINNED FLASK ADMISSION + CAST SNAPSHOT + PROJECTILE/DOSE SETTLEMENT / FULL MODPACK POTION-COMPAT RUNTIME QA PENDING`
+`pré-cast resolve frasco preenchido → cast data fixa mão/item → cast cria poção amplificada → projétil aceito → dose consumida`.
 
-## Localizadores para Codex — source exato
+## 9. Concepção de nova magia
 
-- **Registry + identidade:** `apprenticecodex:extract` → `SpellRegistry.reg("extract", Extract::new)` no source 0.9.7.1.
-- **Classe Java verificável:** [`jp.aquafactory.apprenticecodex.spell.extract.Extract`](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/extract/Extract.java) (`hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e`).
-- **Leitura para perks:** consultar os coeficientes, fórmulas, condições de alvo e relações causa→efeito já registrados nesta ficha; rastrear métodos da classe e classes auxiliares antes de afirmar que qualquer área, alvo, número de entidades ou duração é modificável externamente.
-- **Contrato:** host Iron's controla casting e mana; Apprentice's Codex controla o efeito; RPG Skill Tree controla perks/Mastery/gates; Black Arcana só integra via boundary real, sem segunda liquidação de custo/efeito. Sem hook comprovado para a mutação: **⚠️ condicionado/fail-closed**.
-- **Pendências:** classificar hooks com signature e validar entidades/efeitos secundários, QA no JAR físico e Survival. O link é prova de localização estática, não de interoperabilidade implementada.
+Assinatura ocupada: extração de dose de frasco em projétil de poção com amplify por poder e consumo condicionado ao spawn. Nenhuma implementação foi realizada.
 
-## Engenharia causal aprofundada — utilidades, persistência e recursos (2026-10-14)
+## 10. Verificação e pendências
 
-**Registry:** `apprenticecodex:extract`. **Proveniência source:** `hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e` (versão declarada 0.9.7.1); classes e helpers: [Extract.java](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/extract/Extract.java); [ExtractPotionProjectileEntity.java](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/extract/ExtractPotionProjectileEntity.java).
+- ✅ identidade/hash, `RARE/1/0.5`, `NATURE_RESOURCE`, `LONG`, `100/100/30/90/10`, gate do frasco, amplify `max(0,floor((power-100)/100))`, `shootFromRotation(...,-20.0,0.5,1.0)` e consumo condicionado confirmados no artefato 1.0.1.1.
+- ✅ registry ID textual confirmado em `SpellRegistry.java`; IDs numéricos não inferidos.
+- ⚠️ multiplicador instalado, mana/cooldown/poder/nível/raridade efetivos e comportamento em execução permanecem `NÃO VERIFICADOS`.
+- ⚠️ `physical_qa=NOT_TESTED`: sem Survival, cast real, PvP, servidor dedicado ou reload.
+- ⚠️ Universo integral do provider não encerrado; o recorte SHA-exato cobre apenas as doze raízes Nature com ficha neste lote. Homologação integral permanece `NOT_CERTIFIED`.
 
-**Cadeia causal no código-fonte:** Extract.checkPreCastConditions exige Alchemist's Flask com dose disponível, armazena hand e cópia de storedItem em ExtractCastData; onServerPreCast sinaliza o item. Extract.onCast reobtém o frasco e compõe potionStack via createExtractedPotionForThrow; cria ExtractPotionProjectileEntity (subclasse ThrownPotion) e só chama consumeResolvedDose após serverLevel.addFreshEntity retornar sucesso. A entidade onAntiMagic descarta no servidor; hit é regido pela ThrownPotion base, sem segundo cast na extração/efeito.
+## Localizadores para Codex - resumo operacional
 
-**QA prioritário pendente:** Troca do frasco durante preparação, inventário e dose com mods de Curios, falha spawn/dedup, tipos splash incompatíveis, anti-magic e compatibilidade das poções modded.
+Assinatura ocupada: extração de dose de frasco em projétil de poção com amplify por poder e consumo condicionado ao spawn. Nenhuma implementação foi realizada.
 
-**Governança:** o host Iron's controla cast/mana/recast; o addon controla o estado/efeito/custo especializado verificado. Um pulso, dano periódico, bloco, item gerado, job tick, cast visual ou cast derivado não é uma identidade semântica nova nem gatilho de Mastery/XP automático. Black Arcana não reprocessa recursos, eventos, mutação do mundo ou callback dos providers. ⚠️ Source-level não comprova bytecode idêntico/config efetiva/teste físico. ⛔ Nenhum contrato de RPG Skill Tree perks/Mastery homologado: fail-closed.
+- Artefato exato: `apprentice_codex-1.0.1.1-mc1.21.1.jar`, SHA-256 `9C5244E75DBCA95BDAF48A85F0C189F8456149D1220BAD5FF339A86BCE04AC86`.
+- Consultar [`EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md`](../EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md).

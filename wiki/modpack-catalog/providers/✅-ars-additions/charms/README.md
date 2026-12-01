@@ -1,8 +1,8 @@
 # Ars Additions 21.3.0 — Charms
 
-Status: `12/12 SOURCE-PINNED / ACQUISITION+RECHARGE AUDITED / RUNTIME STACKING QA PENDING`
+Status: `12/12 CONTRATO TÉCNICO ESTÁTICO SHA-EXATO CONCLUÍDO / HOOK MUTADOR NÃO VERIFICADO / QA FÍSICO NÃO TESTADO`
 
-Exact source checkpoint: `Jarva/Ars-Additions@91f102a90dc058cf40e4eac5a67a881e48b856b4`.
+Artefato exato: `ars_additions-1.21.1-21.3.0.jar`, 1458261 bytes, SHA-1 `ce2440b606acb20b79a42bf7c6c24d163c93241f`, SHA-256 `e634a3f0c39cd38007608cce1974a7c9bbad7d8202bfb6c75f17c2901f362c9b`. Fonte histórica de referência: `Jarva/Ars-Additions@91f102a90dc058cf40e4eac5a67a881e48b856b4`; os valores abaixo vêm do bytecode e dos JSONs do JAR, não dessa fonte. Contratos completos, offsets e comandos reproduzíveis: [dossiê SHA-exato](../EXACT-21.3.0-CHARM-BYTECODE-CONTRACTS.md).
 
 `CharmRegistry.CharmType` defines exactly 12 charms. Each item is created with its full configured charge count in `CHARM_DATA`.
 
@@ -19,7 +19,7 @@ Therefore a charm does not need to be treated as a Curios-only equipped effect. 
 
 ## Acquisition
 
-Every charm is generated as an Ars Enchanting Apparatus recipe with `minecraft:glass_bottle` as reagent and the charm-specific pedestal ingredients listed on its page. The datagen does not explicitly set a Source cost for these charm-crafting recipes; this catalog does not invent one.
+Every charm is generated as an Ars Enchanting Apparatus recipe with `minecraft:glass_bottle` as reagent and the charm-specific pedestal ingredients listed on its page. All 12 serialized recipes explicitly set `sourceCost: 0` and `keepNbtOfReagent: false`; no creation Source cost is invented.
 
 ## Recharging
 
@@ -27,9 +27,11 @@ Every charm is generated as an Ars Enchanting Apparatus recipe with `minecraft:g
 
 Recharge Source cost is:
 
-`missing charges × costPerCharge`
+`stack.getDamageValue() × costPerCharge`
 
-The table below lists source-default charge capacity and recharge cost from the exact enum.
+The serialized codec key is `costPerDamage` with default `10`; it is the same internal field as `costPerCharge` (the two names must not be treated as different quantities). `ender_mask_charm` and `night_vision_charm` omit the key and therefore use the default `10`, matching their enum values. The 12 apparatus recipes explicitly serialize `sourceCost: 0`.
+
+The table below lists the charge capacity and full-recharge cost from the exact enum bytecode. These are static defaults, not a measured player balance.
 
 | Registry item | Display name | Charges | Source / missing charge | Full recharge from empty |
 |---|---|---:|---:|---:|

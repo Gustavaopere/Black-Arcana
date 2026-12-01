@@ -49,3 +49,24 @@ Black Arcana's own Corruption, Strain and Arcane Danger remain separate channels
 ## Current 3.3.4 payment boundary
 
 The exact 3.3.4 publisher release states that native cast payment ownership is consolidated at the final host cast lifecycle, with replaced native debit suppressed, final cost listeners running once, shared effect/channel/scroll/cooldown lifecycle, and measured debit/refund recovery. Black Arcana must therefore treat provider payment settlement as authoritative and must not re-debit Ars/Iron's resources for the same routed cast. Exact internal hook signatures remain fail-closed.
+
+## Contrato técnico estático — certificação 3.4.3 (artefato SHA-exato)
+
+Artefato: `ars_n_spells-3.4.3.jar`, SHA-1 `540b166576e47c5995e52b1389471846eecf881d`, SHA-256 `872c33575f3be24846c5a8f731f0bb79bcbdd39be4a43dce93e32953bb1192c4`. Evidência agregada: [EXACT-BINARY-3.4.3.md](../EXACT-BINARY-3.4.3.md). As seções 3.3.4/3.3.3 acima são histórico superado e não sustentam esta certificação.
+1. **Identidade e proveniência:** raiz `com.otectus.arsnspells.bridge.BridgeManager` com `config.ManaUnificationMode`; provider `ars_n_spells` 3.4.3 SHA-exato. A unificação é do provider, não do Black Arcana.
+
+2. **Ativação, causalidade e condições:** `enable_mana_unification` default `true` (javap 943–946). Modos declarados: `iss_primary`, `ars_primary`, `hybrid`, `separate`, `disabled`. `BridgeManager.Routing` publica uma snapshot única de rota; `ModeChangeCleanup` e `AnsFeatureCleanup` limpam estado ao trocar de modo. `hybrid_mana_bar` default `irons` (`ars` alternativo) afeta apenas apresentação.
+
+3. **Efeitos primários e secundários:** roteia custos e créditos de mana entre os pools nativos conforme o modo, incluindo conversão e splitting em `separate`. Efeitos finais de mana pertencem aos hosts; o bridge não cria terceiro pool.
+
+4. **Parâmetros e fórmulas exatos:** `conversion_rate_ars_to_iron` e `conversion_rate_iron_to_ars` default `1.0`, faixa `0.01..10.0` (javap 1005–1019). `dual_cost_ars_percentage` e `dual_cost_iss_percentage` default `0.5`, faixa `0..1` (javap 1048–1062). `default_max_mana` default `100.0`, faixa `1..100000`, usado apenas como fallback quando o nativo não informa valor (javap 1079–1084).
+
+5. **Grafo técnico e consumidores:** `BridgeManager.getBridge()` → `IManaBridge` (`ArsNativeBridge`, `IronsBridge`, `ManaRegenBridge`) → `NativeManaAccess`/`NativeManaSync` → pools nativos. `ManaTrace` registra débitos; `SharedPoolCeiling` limita pools compartilhados; `casting.CastLedger` consome a mesma rota para assentamento de custo.
+
+6. **Autoria, estado e persistência:** rota é server-owned e publicada como snapshot; mudanças de modo acionam limpeza. Sincronização de barra e estado de cliente são apresentação; persistência de config efetiva não foi verificada (`NÃO VERIFICADO`).
+
+7. **Interoperabilidade e design de perks:** taxas e percentuais são parâmetros de leitura legítimos. Black Arcana não deve criar pool combinado, segunda tabela de conversão, segundo débito em `separate` ou refund após commit do provider. `NO_MUTATION`/fail-closed.
+
+8. **Validação e pendências:** `javap -classpath <jar> -p -s -c -constants com.otectus.arsnspells.bridge.BridgeManager`; `AnsConfig` 3.4.3 linhas citadas; dossiê 3.4.3. Config efetiva da instalação e medição de mana em cliente real `NOT_TESTED`.
+
+**Estados separados:** ✅ contrato estático 3.4.3 no JAR exato; ⚠️ config efetiva da instalação `NÃO VERIFICADO`; ⚠️ hook mutador `NOT_VERIFIED` / `NO_MUTATION` / fail-closed; ⚠️ QA físico `NOT_TESTED`; ⛔ implementação/adapter na `main` não reivindicada. Autoauditoria não é revisão independente.

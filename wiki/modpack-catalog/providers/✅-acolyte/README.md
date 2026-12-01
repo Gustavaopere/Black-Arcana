@@ -8,7 +8,7 @@ O artefato publisher `acolyte-1.0.3.jar`, CurseForge projeto/file `1534642 / 809
 
 O catálogo de interoperabilidade examina **359 arquivos dentro de 469 entradas ZIP**, incluindo **93 classes (66 externas e 27 internas)**. Referências de código identificam classes, métodos/descriptors e offsets PC do binário. Não foi identificada fonte oficial vinculada pelos publishers; não se presume uma revisão Git.
 
-O índice físico sibling conserva o filename/runtime instalado `1.0.3`, mas não fornece hash independente da cópia local. **Igualdade publisher↔instalado não comprovada.** A declaração embarcada MIT conflita com ARR dos projetos oficiais. [Proveniência, reprodução e limites](BINARY-CONTRACTS-1.0.3.md).
+O JAR físico lido no diretório autorizado por `MODS_PATH.txt` tem **os mesmos** tamanho, SHA-1 e SHA-256 do publisher; a comparação exata está registrada como evidência suplementar nos dossiês de [`config/` + `economy/`](EXACT-1.0.3-CONFIG-ECONOMY-BYTECODE-CONTRACTS.md) §1, [`encounters/`](EXACT-1.0.3-ENCOUNTERS-RESOURCE-BYTECODE-CONTRACTS.md) §1 e [`entities/`](EXACT-1.0.3-ENTITIES-BYTECODE-CONTRACTS.md) §1. O gate canônico de escopo publisher permanece `installed_artifact_identity=NOT_VERIFIED` por desenho. A comparação física exata de hash foi confirmada como evidência suplementar, sem promover a identidade instalada. A declaração embarcada MIT conflita com ARR dos projetos oficiais; não se infere permissão de redistribuição. [Proveniência, reprodução e limites](BINARY-CONTRACTS-1.0.3.md).
 
 ## Conteúdo útil para perks e sistemas
 
@@ -29,7 +29,7 @@ As [31 referências explícitas a spells Iron's](EXACT-1.0.3-HOST-SPELL-REFERENC
 
 O [manifesto](ARTIFACT-CATALOG-MANIFEST-1.0.3.json) associa todos os arquivos do artefato a fichas ou a suporte justificado e fixa os hashes das fichas. A [prova de fechamento](ARTIFACT-CATALOG-CLOSURE-1.0.3.md) estabelece o escopo publisher; o [índice](INDEX.md) distingue essa barra de documentação da certificação de perks.
 
-`CATALOG_PUBLISHER_ARTIFACT_SCOPE_ONLY`: **`installed_artifact_identity=NOT_VERIFIED`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`.** O ledger de certificações não é promovido. Valores de atributo ou limiares de IA não equivalem a dano final, range/cooldown do spell ou hook seguro de perk.
+`CATALOG_PUBLISHER_ARTIFACT_SCOPE_ONLY`: **`installed_artifact_identity=NOT_VERIFIED`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`.** Os recortes `config/` + `economy/`, `encounters/`, `entities/`, `goals/` e `items/` (22 fichas), `profiles/` (6) e `systems/` (4) promoveram **74/74 fichas observadas** a `COMPLETE_PERK_READY` com `evidence_grade=SHA_EXACT_BINARY_BEHAVIOR`; o recorte 74/74 é o escopo observado, não o universo integral (`provider_universe_closed=false`). Valores de atributo ou limiares de IA não equivalem a dano final, range/cooldown do spell ou hook seguro de perk.
 
 Permanecem pendentes host Iron's 3.16.3/NeoForge físico, configurações efetivas, boot e comportamento representativo, cliente/multiplayer, autorização do recrutamento, persistência, loot/trades, proteção de mundo e processamento exatamente uma vez. Os testes CI de Black Arcana não substituem QA física de Acolyte.
 

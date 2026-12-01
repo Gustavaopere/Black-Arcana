@@ -1,79 +1,120 @@
 # Sense Evil
 
-- **Provider:** Apprentice's Codex
-- **Mod ID:** `apprenticecodex`
-- **Installed JAR:** `apprentice_codex-0.9.7.1+mc1.21.1.jar`
-- **Registry ID:** `apprenticecodex:sense_evil`
-- **Iron's school:** Holy
-- **Levels:** 1–3
-- **Minimum rarity:** Epic
-- **Cast type:** Instant
-- **Cooldown:** 10 s
-- **Resource:** Iron's mana
-- **Source pin:** `hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e`
+**Estado do contrato:** ✅ `COMPLETE_PERK_READY` — `STATIC_TECHNICAL_CATALOG_ONLY` · `SHA_EXACT_BINARY_BEHAVIOR` · `mutating_hook=NOT_VERIFIED` · `mutation=NO_MUTATION` · `physical_qa=NOT_TESTED` · `perk_certification=NOT_CERTIFIED`.
 
-## Exact source coefficients
+> O ✅ cobre exclusivamente a documentação estática SHA-exata deste objeto. Não homologa hook mutador, execução no pack, configuração efetiva, universo integral do provider nem QA físico.
 
-- `baseSpellPower = 100`
-- `spellPowerPerLevel = 50`
-- `baseManaCost = 70`
-- `manaCostPerLevel = 25`
-- `castTime = 0`
+## 1. Identidade e proveniência
 
-Detection range:
+| Campo | Valor verificado |
+|---|---|
+| Provider | Apprentice's Codex |
+| Mod ID | `apprenticecodex` |
+| Registry ID | `apprenticecodex:sense_evil` |
+| Host | Iron's Spells 'n Spellbooks (`AbstractSpell`) |
+| Interfaces | N/A — a raiz não declara interface adicional; o pacote de destaque é consumido pelo cliente |
+| Escola | `SchoolRegistry.HOLY_RESOURCE` (Holy) |
+| Raridade mínima declarada | `EPIC` |
+| Níveis declarados | 3 (`setMaxLevel(3)`) |
+| Tipo de cast | `INSTANT` |
+| Cooldown declarado | `10.0 s` |
+| Recurso | Mana do Iron's (`baseManaCost=70`, `manaCostPerLevel=25`) |
+| JAR exato | `apprentice_codex-1.0.1.1-mc1.21.1.jar` |
+| SHA-256 do JAR | `9C5244E75DBCA95BDAF48A85F0C189F8456149D1220BAD5FF339A86BCE04AC86` |
+| SHA-1 do JAR | `A3F9C73EBD77D15B7E77AE14F4D0F695FEC3B7CF` |
+| Ambiente | Minecraft 1.21.1 · NeoForge · Java 21 (JDK 21.0.12 na inspeção) |
+| Classe de implementação | `jp.aquafactory.apprenticecodex.spell.senseevil.SenseEvil` |
+| Auxiliares da mesma raiz | `SenseEvilHighlightManager`, `SenseEvilHighlightVariant`, `SenseEvilHighlightsPacket`, `SenseEvilHighlightRenderEvent`, `UndeadTools`, `SoundRegistry.SENSE_EVIL`, recurso `data/apprenticecodex/sense_evil_highlights/strong.json` |
+| Evidência compartilhada | [`EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md`](../EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md) |
 
-`16 + 16 * spellPower / 100` blocks.
+As versões 0.9.7.1 e 1.0.1 permanecem como histórico; nenhum valor foi reaproveitado sem confirmação no artefato físico 1.0.1.1. Coeficientes/defaults lidos no JAR não são os valores efetivos instalados: mana, cooldown, spell power, nível, raridade e multiplicadores do host permanecem `NÃO VERIFICADOS`. Para chaves de `DamageMultiplierKey`, o `DamageMultiplierServerConfig` declara default `1.0` e faixa `[0.1,10.0]`; o valor efetivo da configuração instalada não foi verificado.
 
-The scan volume is a cube centered on the caster bounding-box center, with half-extent equal to calculated range plus half caster height.
+## 2. Localizadores para o Codex
 
-## Exact detection behavior
+| Elemento | Localizador |
+|---|---|
+| Registro | `SpellRegistry.reg("sense_evil", SenseEvil::new)` |
+| Config | `EPIC`, nível 3, cooldown `10.0`, `HOLY_RESOURCE`, `CastType.INSTANT` |
+| Construtor | `baseSpellPower=100`, `spellPowerPerLevel=50`, `baseManaCost=70`, `manaCostPerLevel=25`, `castTime=0` |
+| Alcance | `getRange = 16.0 + 16.0*power/100` |
+| Caixa | centro da AABB do conjurador; meia-extensão `range + ysize*0.5` |
+| Entidades | `getEntitiesOfClass(LivingEntity, box, alive && != caster)`; aceita `configuredVariant != null` ou `UndeadTools.isUndead(type)` |
+| Escala | `clamp(width*1.2, 0.85, 1.35)`; spawners usam `1.1` |
+| Variantes | enum `NORMAL` e `STRONG`; `max()` preserva a maior; `byNetworkId` usa ordinal |
+| Recarga | `SenseEvilHighlightManager` lê `sense_evil_highlights/*.json` e grava `entityVariants` por ID de `ENTITY_TYPE` |
 
-On a ServerPlayer cast, the provider takes a snapshot and sends only the resulting highlight records to that player.
+Bytecode principal: scratch/holy5_evidence/javap1011_holy5.txt (`javap -classpath <JAR> -p -s -c`, 85 classes, 1.956.829 bytes, EXIT=0, SHA-256 `054398E7450EC63C0B7F8B6CCA6973F0A55658D758A227FEE2B9B7B85963C7EB`). Decompilação de apoio: scratch/holy5_sources.txt (55 fontes Vineflower 1.12.0, 480.288 bytes, EXIT=0, SHA-256 `53C0F1D93895026DB5F938107D7B29E56F3A254902C8272BC932DD6001A985FE`; ferramenta SHA-256 `1DFCFE974395734FA467CE620661C7623D05BA83670DE0529B1FBD63FF548B9D`). Constantes e fórmulas decisivas foram confrontadas com o bytecode; em divergência, o bytecode prevalece.
 
-Entity candidates:
+## 3. Casting / execução
 
-- living and alive;
-- not the caster;
-- either configured by the provider's highlight manager or recognized by `UndeadTools.isUndead(...)`.
+1. `onCast` exige servidor, `ServerLevel` e `ServerPlayer`; nada é enviado quando `highlights` está vazio.
+2. `collectHighlights` monta a caixa cúbica e executa duas varreduras: entidades vivas e block entities de spawner em chunks carregados (`getChunkNow`).
+3. Para cada entidade, `SenseEvilHighlightManager.getConfiguredVariant(type)` substitui a detecção padrão de morto-vivo; a escala é limitada a `[0.85,1.35]`.
+4. Para spawners, o NBT de `SpawnData` e de cada entrada de `SpawnPotentials` é convertido em `EntityType`; variantes múltiplas são reduzidas por `max()`.
+5. `Networks.sendToPlayer(serverPlayer, new SenseEvilHighlightsPacket(highlights))` entrega a lista ao cliente; `SenseEvilHighlightRenderEvent` é o consumidor visual.
+6. O feitiço não produz dano, cura, status ou mudança de mundo; a única consequência observável é o destaque temporário no cliente.
 
-Spawner candidates:
+## 4. Targeting / geometria
 
-- only `SpawnerBlockEntity` instances in the detection box;
-- their current `SpawnData` and weighted `SpawnPotentials` are inspected for configured/undead entity types;
-- configured variants take precedence over generic undead classification.
+| Propriedade | Valor e consumidor |
+|---|---|
+| Formato da área | Cubo alinhado ao eixo, centrado na AABB do conjurador |
+| Meia-extensão | `range + casterBoundingBox.getYsize()*0.5` |
+| Filtro de entidade | viva, diferente do conjurador, e (variante configurada ou `UndeadTools.isUndead`) |
+| Escala de entidade | `clamp(width*1.2, 0.85, 1.35)` |
+| Chunks de spawner | de `blockToSectionCoord(floor(min/maxX/Z))`, somente `getChunkNow()!=null` |
+| Centro do spawner | `Vec3.atCenterOf(blockPos)` e `detectionBox.contains(center)` |
+| Dados condicionais | `SpawnData` e `SpawnPotentials` com chaves `entity`/`data`; `EntityType.by(tag)` inválido é ignorado |
+| Dano / status | N/A — justificativa: somente coleta e envio de pacote de destaque |
 
-## Bounded performance contract
+## 5. Resultado
 
-Spawner scanning iterates the chunk coordinates overlapping the detection box but calls `getChunkNow(...)`. **Unloaded chunks are skipped and never synchronously loaded by the spell.** Within loaded chunks it examines the existing block-entity map.
+O alcance exibido na UI é `16 + 16*power/100`; a caixa é maior porque soma metade da altura do AABB do conjurador.
+A escala do destaque não é a largura bruta: `width*1.2` é limitada inferior e superiormente.
+`SenseEvilHighlightVariant.max` usa a ordem do enum, portanto `STRONG` prevalece sobre `NORMAL` quando spawners têm múltiplas entradas.
+A presença de `strong.json` no JAR é conteúdo condicional; a configuração de data pack instalada não foi verificada.
 
-This is a useful design reference for Black Arcana Divination: bounded, cast-triggered snapshots are acceptable; global/per-tick world scans are not.
+## 6. Scaling e caps
 
-## What it does
+| Parâmetro | Fórmula literal | Unidade / ownership |
+|---|---|---|
+- Pontos observáveis: fórmula de alcance, meia-extensão da caixa, limites de escala, lista de IDs por data pack e ordem das variantes.
+- O `SenseEvilHighlightsPacket` é consumidor de apresentação; não é um hook mutador nem autoridade sobre o dano.
+- Sem dano, cura, invocação persistente ou debuff (`N/A` com justificativa: fluxo de varredura e pacote).
+- Nenhum ID numérico de registry foi inferido; `byNetworkId` usa ordinal do enum apenas no lado do cliente.
 
-Provider guide semantics: detects nearby unholy beings, highlights them even without line of sight, and can identify devices/spawners that create such entities.
+## 7. Possibilidades de perks
 
-## Authority/deduplication
+| Spell power | `100 + 50*(level-1)` declarado; efetivo `NÃO VERIFICADO` |
+| Mana | `70 + 25*(level-1)` declarado; efetivo `NÃO VERIFICADO` |
+| Cooldown | `10.0` s declarado; efetivo `NÃO VERIFICADO` |
+| Cast time | `0` ticks, coerente com `INSTANT` |
+| Alcance | `16 + 16*power/100` |
+| Escala da marca | `clamp(width*1.2, 0.85, 1.35)`; spawner `1.1` |
+| Variantes | `NORMAL`, `STRONG`; `max()` por ordinal |
 
-This is a direct Divination overlap. Black Arcana must not run a second nearby-undead/spawner scan after observing Sense Evil. Any progression observer should use the original provider cast rather than count each highlighted target as a separate magical action.
+- `mutating_hook = NOT_VERIFIED`; `mutation = NO_MUTATION` (fail-closed).
 
-## Confidence
+## 8. Causalidade
 
-`SOURCE-PINNED SPELL + ENTITY/SPAWNER SNAPSHOT / CLIENT HIGHLIGHT RENDER + DATAPACK VARIANT CONTENT QA PENDING`
+1. `SpellRegistry` registra `sense_evil`; o `DefaultConfig` fixa epic, nível 3 e cast instantâneo.
+2. `SenseEvilHighlightManager` carrega listas de IDs por variante via reload listener de recursos.
+3. `onCast` coleta entidades e spawners dentro da caixa e converte cada alvo em `TargetData`.
+4. `Networks.sendToPlayer` entrega a lista somente quando não vazia.
+5. `SenseEvilHighlightRenderEvent` consome o pacote no cliente; nenhum efeito de jogo é aplicado no servidor.
+6. Marcações, variantes e pacote pertencem à mesma raiz semântica, sem contagem dupla.
 
-## Localizadores para Codex — source exato
+## 9. Concepção de nova magia
 
-- **Registry + identidade:** `apprenticecodex:sense_evil` → `SpellRegistry.reg("sense_evil", SenseEvil::new)` no source 0.9.7.1.
-- **Classe Java verificável:** [`jp.aquafactory.apprenticecodex.spell.senseevil.SenseEvil`](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/senseevil/SenseEvil.java) (`hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e`).
-- **Leitura para perks:** consultar os coeficientes, fórmulas, condições de alvo e relações causa→efeito já registrados nesta ficha; rastrear métodos da classe e classes auxiliares antes de afirmar que qualquer área, alvo, número de entidades ou duração é modificável externamente.
-- **Contrato:** host Iron's controla casting e mana; Apprentice's Codex controla o efeito; RPG Skill Tree controla perks/Mastery/gates; Black Arcana só integra via boundary real, sem segunda liquidação de custo/efeito. Sem hook comprovado para a mutação: **⚠️ condicionado/fail-closed**.
-- **Pendências:** classificar hooks com signature e validar entidades/efeitos secundários, QA no JAR físico e Survival. O link é prova de localização estática, não de interoperabilidade implementada.
+Detecção instantânea de mortos-vivos e spawners com destaque visual por cliente. A ficha fixa geometria, filtros, escala e variantes, e deixa explícito que o data pack é conteúdo condicional. Nenhuma manipulação de alvos ou hooks de dano é homologada.
 
-## Engenharia causal aprofundada — ofensiva/movimento/sensoriamento (2026-10-14)
+## 10. Verificação e pendências
 
-**Source:** [`senseevil/SenseEvil.java`](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/senseevil/SenseEvil.java) · [`senseevil/SenseEvilHighlightManager.java`](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/senseevil/SenseEvilHighlightManager.java).
+Bytecode SHA-exato confirma `sense_evil`, `100/50/70/25/0`, `16.0`, `1.2`, `0.85`, `1.35`, `1.1`, `0.5` e as chaves `SpawnData`/`SpawnPotentials`/`entity`/`data`. O JAR contém `data/apprenticecodex/sense_evil_highlights/strong.json`; a lista instalada não foi verificada. Fontes de apoio documentam enum, reload listener e pacote. Config efetiva, QA físico, hook mutador e universo integral permanecem `NÃO VERIFICADOS`.
 
-- **Snapshot server → cliente:** `SenseEvil.onCast` coleta e envia `SenseEvilHighlightsPacket` apenas para `ServerPlayer`. `collectUndeadEntities` exige entidade viva distinta do caster e aceita tipo configurado pelo `SenseEvilHighlightManager` ou classificação `UndeadTools`.
-- **Sem geração de chunks:** `collectUndeadSpawners` usa `level.getChunkSource().getChunkNow`; percorre apenas block entities em chunks já carregados e interpreta `SpawnData`/`SpawnPotentials`, com teste final de inclusão no cubo. Não se vê limite explícito de quantidade de highlights no coletor analisado.
-- **QA:** alta densidade de spawners/mobs, gasto de NBT, tamanho de packet e visibilidade no cliente; highlight não é informação/efeito originado pelo runtime BA.
+## Localizadores para Codex — resumo operacional
 
-🟡 Source-level causal; ⚠️ bytecode do JAR, config e QA modpack/Survival não certificados; ⛔ RPG perks/Mastery sem adapter homologado. Iron's e Apprentice's mantêm mana/casting/efeitos; Black Arcana não duplica runtime.
+Detecção instantânea de mortos-vivos e spawners com destaque visual por cliente. A ficha fixa geometria, filtros, escala e variantes, e deixa explícito que o data pack é conteúdo condicional. Nenhuma manipulação de alvos ou hooks de dano é homologada.
+
+- Artefato exato: `apprentice_codex-1.0.1.1-mc1.21.1.jar`, SHA-256 `9C5244E75DBCA95BDAF48A85F0C189F8456149D1220BAD5FF339A86BCE04AC86`.
+- Consultar [`EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md`](../EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md).

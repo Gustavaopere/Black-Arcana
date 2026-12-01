@@ -1,105 +1,121 @@
 # Inscribe Ice
 
-- **Provider:** Apprentice's Codex
-- **Mod ID:** `apprenticecodex`
-- **Installed JAR:** `apprentice_codex-0.9.7.1+mc1.21.1.jar`
-- **Registry ID:** `apprenticecodex:inscribe_ice`
-- **Iron's school:** Ice
-- **Levels:** 1–5
-- **Minimum rarity:** Uncommon
-- **Cast type:** Instant
-- **Cooldown:** 2 s
-- **Resource:** Iron's mana
-- **Source pin:** `hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e`
+**Estado do contrato:** ✅ `COMPLETE_PERK_READY` — `STATIC_TECHNICAL_CATALOG_ONLY` · `SHA_EXACT_BINARY_BEHAVIOR` · `mutating_hook=NOT_VERIFIED` · `mutation=NO_MUTATION` · `physical_qa=NOT_TESTED` · `perk_certification=NOT_CERTIFIED`.
 
-## Exact source coefficients
+> O ✅ cobre exclusivamente a documentação estática SHA-exata deste objeto. Não homologa hook mutador, execução no pack, configuração efetiva, universo integral do provider nem QA físico.
 
-- `baseSpellPower = 100`
-- `spellPowerPerLevel = 30`
-- `baseManaCost = 30`
-- `manaCostPerLevel = 15`
-- `castTime = 0`
+## 1. Identidade e proveniência
 
-Iron's owns the effective per-level spell-power/mana settlement. The provider's raw formulas are:
+| Campo | Valor verificado |
+|---|---|
+| Provider | Apprentice's Codex |
+| Mod ID | `apprenticecodex` |
+| Registry ID | `apprenticecodex:inscribe_ice` |
+| Host | Iron's Spells 'n Spellbooks (`AbstractSpell`) |
+| Interfaces | N/A — não declara interface adicional; `FixedLaunchGeometry`, jobs, dagger e burst pertencem à raiz |
+| Escola | `SchoolRegistry.ICE_RESOURCE` (Ice) |
+| Raridade mínima declarada | `UNCOMMON` |
+| Níveis declarados | 1–5 (`setMaxLevel(5)`) |
+| Tipo de cast | `INSTANT` |
+| Cooldown declarado | `2.0 s` |
+| Recurso | Mana do Iron's (`baseManaCost=30`, `manaCostPerLevel=15`) |
+| JAR exato | `apprentice_codex-1.0.1.1-mc1.21.1.jar` |
+| SHA-256 do JAR | `9C5244E75DBCA95BDAF48A85F0C189F8456149D1220BAD5FF339A86BCE04AC86` |
+| SHA-1 do JAR | `A3F9C73EBD77D15B7E77AE14F4D0F695FEC3B7CF` |
+| Ambiente | Minecraft 1.21.1 · NeoForge · Java 21 (JDK 21.0.12 na inspeção) |
+| Classe de implementação | `jp.aquafactory.apprenticecodex.spell.inscribeice.InscribeIce` |
+| Auxiliares da mesma raiz | `InscribeIce$FixedLaunchGeometry`, `InscribeIceDaggerThrowJob`, `InscribeIceDaggerThrowJobManager`, `InscribeIceDaggerEntity`, `InscribeIceBurst`, `effect.NotchedFrozenEffect`, `EffectRegistry.NOTCHED_FROZEN`, `DamageTypes.INSCRIBE_ICE`, `DamageTypes.INSCRIBE_ICE_BURST` |
+| Evidência compartilhada | [`EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md`](../EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md) |
 
-- dagger hit damage: `1 + 2 * spellPower / 100`, then `DamageMultiplierKey.INSCRIBE_ICE`;
-- burst damage: `12 * spellPower / 100`, then the same server multiplier;
-- projectile count: `round(3 * spellPower / 100)`, forced to the next odd number when even;
-- fan arc: `clamp(60 + (projectileCount - 3) * 10, 60, 120)` degrees.
+As versões 0.9.7.1 e 1.0.1 permanecem como histórico; nenhum valor foi reaproveitado sem confirmação no artefato físico 1.0.1.1. Coeficientes/defaults lidos no JAR não são os valores efetivos instalados: mana, cooldown, spell power, nível, raridade e multiplicadores do host permanecem `NÃO VERIFICADOS`. Para chaves de `DamageMultiplierKey`, o `DamageMultiplierServerConfig` declara default `1.0` e faixa `[0.1,10.0]`; o valor efetivo da configuração instalada não foi verificado.
 
-The user's configured damage multiplier remains runtime/config QA.
+## 2. Localizadores para o Codex
 
-## Projectile lifecycle
+| Elemento | Localizador |
+|---|---|
+| Registro | `SpellRegistry.reg("inscribe_ice", InscribeIce::new)` |
+| Config | `UNCOMMON`, nível 5, cooldown `2.0`, `ICE_RESOURCE`, `CastType.INSTANT` |
+| Coeficientes | <init>: `baseSpellPower=100`, `spellPowerPerLevel=30`, `baseManaCost=30`, `manaCostPerLevel=15`, `castTime=0` |
+| Dagger | `(1 + 2*power/100) * INSCRIBE_ICE`, consumida por `InscribeIceDaggerEntity` |
+| Burst | `12*power/100 * INSCRIBE_ICE` com `DamageTypes.INSCRIBE_ICE_BURST` |
+| Contagem | `round(3*power/100)`, forçada a ímpar |
+| Arco | `clamp(60 + (count-3)*10, 60, 120)` graus |
+| Disparo | buckets `1/2/3` em `createReleaseBuckets`; `MAX_RELEASE_TICKS=3` declarado sem leitura demonstrada; jitter de posição `0.12/0.12/0.05` e de velocidade `0.08` |
+| Projétil | `SPEED=1.68`, `LIFE_TICKS=100`, graça de colisão `4` ticks, `AntiMagicSusceptible` |
+| Burst/chain | AABB `±2.5`, `CHAIN_DAMAGE_MULTIPLIER=0.5`, `NotchedFrozen` `300` ticks / amp máx. `1`, `Player` excluído em candidatos secundários |
 
-Exact dagger entity behavior:
+Bytecode: scratch/ice3_evidence/javap1011_ice3.txt (`javap -classpath <JAR> -p -s -c`, 32 classes, 734.130 bytes, EXIT=0, SHA-256 `E0D702021ECD09375BF4B6A47008BC92DECE3EDB7B88F6C4C5A8381AF025D9AD`, SHA-1 `8BACC9A01FD090D3215AD818EAB27E59C6C28849`). Decompilação de apoio: scratch/ice3_sources.txt (fontes Vineflower 1.12.0 das três raízes e auxiliares, 3.664 linhas, 172.733 bytes, EXIT=0, SHA-256 `CEC63CE934C8CC34A7F4B2DC9EBB5C5B2DB852A0C8FC53D37A5CADD9168E55A1`, SHA-1 `985C4A7AB623459EB6193DA11352DA09615AD9CA`). Os IDs textuais foram confirmados como `reg(...)` em `SpellRegistry.java` do artefato 1.0.1.1; números de registry não foram inferidos e permanecem `NÃO VERIFICADOS`. Constantes e fórmulas decisivas foram confrontadas com o bytecode; em divergência, o bytecode prevalece.
 
-- projectile speed: **1.68 blocks/tick**;
-- maximum life: **100 ticks / 5 s**;
-- initial block-collision grace: **4 ticks**;
-- no gravity;
-- valid combat-target filtering is provider-owned;
-- projectile is anti-magic susceptible and discards on anti-magic;
-- successful dagger damage applies/advances `Notched Frozen`.
+## 3. Casting / execução
 
-## Notched Frozen and third-hit burst
+1. `onCast` congela a geometria em `InscribeIce$FixedLaunchGeometry` porque o contexto remoto de owner só vive dentro do cast.
+2. Cria `InscribeIceDaggerThrowJob` e executa um tick imediato; os remanescentes são submetidos a `InscribeIceDaggerThrowJobManager`.
+3. `releaseBucket` distribui os disparos por até `3` ticks, aplicando jitter de posição e velocidade antes de spawnar `InscribeIceDaggerEntity`.
+4. A dagger ignora colisão de bloco nos primeiros `4` ticks, usa `SPEED=1.68`, vive `100` ticks, resolve entidades multiparte e filtra alvos com `CombatTools.isValidCombatTarget`.
+5. No impacto, aplica `(1+2*power/100)*INSCRIBE_ICE` com `DamageTypes.INSCRIBE_ICE` e avança `EffectRegistry.NOTCHED_FROZEN`. A primeira aplicação dá amp `0`, a segunda amp `1` e a terceira dispara o burst.
+6. `InscribeIceBurst.burst` remove a marca na origem, cria AABB `±2.5`, liquida `12*power/100*INSCRIBE_ICE` via `DamageTypes.INSCRIBE_ICE_BURST` com `NO_KNOCKBACK` e deduplica IDs.
+7. `burstChain` só encadeia após dano bem-sucedido em alvo ainda marcado; players são excluídos e o dano encadeado é `0.5` do burst original.
+8. O job completa ao esgotar os buckets, quando o caster deixa de ser válido ou quando `gameTime > creationGameTime + 3`; o manager remove jobs completos no tick de level. A dagger implementa `AntiMagicSusceptible`.
 
-Exact `NotchedFrozenEffect` values:
+## 4. Targeting / geometria
 
-- duration: **300 ticks / 15 s**;
-- maximum stack amplifier: **1**.
+| Propriedade | Valor e consumidor |
+|---|---|
+| Alvo | entidades válidas atingidas pelas daggers; depois portadores de `NotchedFrozen` no AABB do burst |
+| Filtro | `CombatTools.resolutePartEntity`/`isValidCombatTarget`; `Player` excluído em candidatos de burst secundário |
+| Área | leque de `60–120` graus; burst AABB `±2.5` (5×5×5) |
+| Dano / tipo de dano | dagger `INSCRIBE_ICE`; burst `INSCRIBE_ICE_BURST`; `NO_KNOCKBACK` |
+| Tempo | dagger vida `100` ticks; marca `300` ticks; burst imediato no terceiro processo |
+| Persistência | mob effect no alvo; job em memória por level, sem estado salvo próprio do job |
 
-Therefore the first successful dagger hit applies amplifier 0, the second advances to amplifier 1, and the next successful application triggers the burst. This matches the provider guide's "third successful inscription" description.
+## 5. Resultado
 
-While active, the effect extends existing frozen ticks by 2 each effect tick; the effect itself is provider-owned and is not a Black Arcana Corruption/Strain channel.
+- Ocupa o nicho de leque de daggers, marca acumulativa, burst no terceiro acerto e propagação limitada.
+- Cada dagger e cada burst encadeado são efeitos-filho do mesmo cast; não geram novo custo, XP ou Mastery.
+- `NotchedFrozenEffect` é provider-owned e não é canal de Corruption/Strain do Black Arcana.
+- Sem invocação persistente, cura ou área permanente (`N/A` com justificativa: fluxo de projétil + efeito + burst).
 
-## Burst and chain propagation
+## 6. Scaling e caps
 
-Exact burst implementation:
+| Parâmetro | Fórmula literal | Unidade / ownership |
+|---|---|---|
+| Spell power | `100 + 30*(level-1)` declarado; efetivo **NÃO VERIFICADO** |
+| Dagger damage | `(1 + 2*power/100) * INSCRIBE_ICE`; default `1.0`, faixa `[0.1,10.0]`; instalado **NÃO VERIFICADO** |
+| Burst damage | `12*power/100 * INSCRIBE_ICE`; tipo `INSCRIBE_ICE_BURST`; instalado **NÃO VERIFICADO** |
+| Projéteis | `round(3*power/100)` forçado a ímpar; arco `clamp(60+(count-3)*10,60,120)` |
+| Chain | `0.5 * burstDamage`, com dedupe por ID e exclusão de `Player` |
+| Mana | `30 + 15*(level-1)` declarado; efetivo **NÃO VERIFICADO** |
+| Cooldown | `2.0` s declarado; efetivo **NÃO VERIFICADO** |
+| Cast time | `0` ticks, coerente com `CastType.INSTANT` |
 
-- blast half-extent: **2.5 blocks** (5×5×5 AABB);
-- direct burst uses the spell's full burst damage;
-- chain propagation starts at **50%** of the original burst damage;
-- chained bursts continue using that chain damage value;
-- a processed-entity set prevents the same entity from recursively bursting twice within one chain;
-- burst removes `Notched Frozen` from the origin;
-- nearby valid living targets carrying `Notched Frozen` can chain-burst after receiving damage;
-- players are explicitly excluded from secondary burst candidates by this burst helper;
-- no knockback is applied by the burst damage settlement.
+## 7. Possibilidades de perks
 
-This causality is one provider-owned chain. Black Arcana must not treat each chained detonation as a new independent proc source or generate additional offensive proc chains from it.
+- **A — atributo nativo:** dano, contagem e arco respondem a `getSpellPower`; valores reais dependem do host/config.
+- **B — callback verificado:** `releaseBucket`, `onHitEntity`, `burst` e `burstChain` são call sites internos, não hook mutador externo seguro.
+- **C — adapter condicionado:** alterar contagem, arco ou propagação exigiria substituir raiz/job/burst com risco de duplicar dano. **CONDICIONADO**.
+- **D — sem hook demonstrado:** nenhuma API segura para transformar o leque em AOE ou mudar a cadeia por perk. **NO_MUTATION** / fail-closed.
 
-## What it does
+- `mutating_hook = NOT_VERIFIED`; `mutation = NO_MUTATION` (fail-closed).
 
-The provider guide describes a fan of ice daggers that inscribe ice magic into damaged mobs. On the third successful inscription the mark bursts for heavy damage, and that burst can trigger nearby inscriptions in turn.
+## 8. Causalidade
 
-## Acquisition
+`onCast congela geometria → job divide disparos em 3 ticks → dagger aplica marca → terceira aplicação chama burst → burstChain propaga 50% com dedupe`.
 
-Registered through Iron's spell registry. Exact 0.9.7.1 scroll/loot/recipe availability remains in the provider-wide acquisition audit.
+## 9. Concepção de nova magia
 
-## Deduplication
+Assinatura ocupada: marcador de três acertos com burst em cadeia limitada. Nenhuma implementação foi realizada.
 
-Occupies the **multi-projectile Ice mark → third-hit burst → bounded chain propagation** niche. Black Arcana should not reproduce the same stack/burst identity under a new name or particle set.
+## 10. Verificação e pendências
 
-## Confidence
+- ✅ identidade/hash, `UNCOMMON/5/2.0`, `ICE_RESOURCE`, `INSTANT`, `100/30/30/15/0`, fórmulas de dagger/burst/count/arco, jitter, `SPEED`, `LIFE_TICKS`, graça `4`, AABB `±2.5`, `0.5`, `NotchedFrozen` `300/1`, exclusão de `Player` e `NO_KNOCKBACK` confirmados no artefato 1.0.1.1.
+- ✅ `AntiMagicSusceptible` confirmado em `InscribeIceDaggerEntity`; registry ID textual `inscribe_ice` confirmado.
+- ⚠️ multiplicador instalado, mana/cooldown/poder efetivos e colisão real em execução permanecem `NÃO VERIFICADOS`.
+- ⚠️ `physical_qa=NOT_TESTED`: sem Survival, disparo real, cadeia real ou PvP.
+- ⚠️ Universo integral do provider não encerrado; homologação integral permanece `NOT_CERTIFIED`.
 
-`SOURCE-PINNED SPELL + PROJECTILE + EFFECT + BURST CHAIN / PACK CONFIG MULTIPLIER + FULL RUNTIME QA PENDING`
+## Localizadores para Codex — resumo operacional
 
-## Localizadores para Codex — source exato
+Assinatura ocupada: marcador de três acertos com burst em cadeia limitada. Nenhuma implementação foi realizada.
 
-- **Registry + identidade:** `apprenticecodex:inscribe_ice` → `SpellRegistry.reg("inscribe_ice", InscribeIce::new)` no source 0.9.7.1.
-- **Classe Java verificável:** [`jp.aquafactory.apprenticecodex.spell.inscribeice.InscribeIce`](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/inscribeice/InscribeIce.java) (`hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e`).
-- **Leitura para perks:** consultar os coeficientes, fórmulas, condições de alvo e relações causa→efeito já registrados nesta ficha; rastrear métodos da classe e classes auxiliares antes de afirmar que qualquer área, alvo, número de entidades ou duração é modificável externamente.
-- **Contrato:** host Iron's controla casting e mana; Apprentice's Codex controla o efeito; RPG Skill Tree controla perks/Mastery/gates; Black Arcana só integra via boundary real, sem segunda liquidação de custo/efeito. Sem hook comprovado para a mutação: **⚠️ condicionado/fail-closed**.
-- **Pendências:** classificar hooks com signature e validar entidades/efeitos secundários, QA no JAR físico e Survival. O link é prova de localização estática, não de interoperabilidade implementada.
-
-## Engenharia causal aprofundada — mundo, channel e defesa (2026-10-14)
-
-**ID causal:** `apprenticecodex:inscribe_ice` — uma magia Iron's-native; ticks/jobs/entidades/impactos são efeitos-filhos, nunca um novo cast.
-
-**Source pin:** [InscribeIce.java](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/inscribeice/InscribeIce.java); [InscribeIceDaggerThrowJob.java](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/inscribeice/InscribeIceDaggerThrowJob.java); [InscribeIceDaggerThrowJobManager.java](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/inscribeice/InscribeIceDaggerThrowJobManager.java); [InscribeIceBurst.java](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/inscribeice/InscribeIceBurst.java).
-
-**Cadeia verificada em source:** InscribeIce.onCast cria o job, faz tick imediato e submete remanescentes; a geometria de RemoteOwnerCastContext é congelada porque o contexto só vive dentro de onCast. InscribeIceDaggerThrowJob.tick/releaseBucket separa os disparos por tick; encerra após conclusão, caster inválido ou deadline. Manager.onLevelTick retira jobs terminados. InscribeIceBurst.burst/burstChain remove marca NOTCHED_FROZEN na origem, deduplica IDs processados e só encadeia após dano aplicado a alvo marcado.
-
-**QA prioritário (não executado):** Concorrência de jobs por nível, cadeia recursiva, caster inválido, targets multipart, PvP e tiros remote.
-
-**Boundary:** mana/casting Iron's e efeitos Apprentice's; nenhuma segunda liquidação/XP/Mastery por Black Arcana; contrato RPG sem hook comprovado: ⛔ fail-closed. ⚠️ Sem prova de bytecode do JAR instalado, config nem QA físico.
+- Artefato exato: `apprentice_codex-1.0.1.1-mc1.21.1.jar`, SHA-256 `9C5244E75DBCA95BDAF48A85F0C189F8456149D1220BAD5FF339A86BCE04AC86`.
+- Consultar [`EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md`](../EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md).

@@ -1,14 +1,17 @@
 # Ars Elemental
 
-**✅ Checkpoint binário 2026-10-13:** [47 IDs exatos / 39 glifos de produção + 8 rituais](EXACT-BINARY-GLYPHS-RITUALS-0.7.10.1.md), [Java 21 #38403443682](https://github.com/Gustavaopere/Black-Arcana/actions/runs/38403443682), SHA-1 publisher/físico `a1e4021177aae0e16c1f7c6487a82f0b68bbade3`, **2260550 bytes**. `MethodCarianPhalanx` somente sob `!isProduction()`. `COUNTED_EXACT` exclusivamente para registro estático, **15/39** campanha, **24/39** pendentes; **+0** novos, mínimos **1857/1855**. ID dos 27 glifos não-filtro agora comprovado no JAR. Config real e Survival ⚠️. Os textos source-pinned abaixo são checkpoints históricos e continuam úteis para defaults, não para afirmar registro atual.
+**✅ Checkpoint binário vigente 0.7.11.3 (2026-11-29):** [12 filtros + Carian Phalanx — 13 contratos estáticos SHA-exatos](EXACT-STATIC-CONTRACTS-0.7.11.3.md), JAR `ars_elemental-1.21.1-0.7.11.3.jar`, SHA-1 `7757f06e39eb976172e813ff4899411636b4943b`, SHA-256 `f2cae385ccf7f84b321537dad00c41d8c4a461b66ec240fa9c1b72c18f1adc7d`, **2.383.221 bytes**. `registerGlyphs()` registra **40** partes: 22 Effects, 3 Methods, 2 Propagators, 12 filtros e `EffectNullify`. `MethodCarianPhalanx` passou a ser registrado **incondicionalmente** (offsets 144–147), com **+1 identidade** verificável no denominador do recorte de glifos (39 → 40). Os 12 filtros já estavam contados; sua revalidação altera a base probatória, não o denominador. Nenhum valor de `0.7.10.1` foi transportado sem revalidação. `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `NO_MUTATION`.
+
+**Checkpoint histórico 0.7.10.1 (superado pelo artefato vigente):** [47 IDs exatos / 39 glifos de produção + 8 rituais](EXACT-BINARY-GLYPHS-RITUALS-0.7.10.1.md), [Java 21 #38403443682](https://github.com/Gustavaopere/Black-Arcana/actions/runs/38403443682), SHA-1 publisher/físico `a1e4021177aae0e16c1f7c6487a82f0b68bbade3`, **2260550 bytes**. `MethodCarianPhalanx` somente sob `!isProduction()`. `COUNTED_EXACT` exclusivamente para registro estático, **15/39** campanha, **24/39** pendentes; **+0** novos, mínimos **1857/1855**. ID dos 27 glifos não-filtro agora comprovado no JAR. Config real e Survival ⚠️. Os textos source-pinned abaixo são checkpoints históricos e continuam úteis para defaults, não para afirmar registro atual.
 
 
-Status: `47/47 PHYSICAL REGISTRY IDENTITIES COUNTED_EXACT / 39 PRODUCTION GLYPHS + 8 RITUALS / INSTALLED CONFIG + RUNTIME QA PENDING`
+Status: `13/48 FICHAS DETECTADAS COM CONTRATO ESTÁTICO SHA-EXATO / RECORTES 12/40 GLYPHS + CARIAN / 8 RITUAIS PENDENTES DE REVALIDAÇÃO / INSTALLED CONFIG + RUNTIME QA PENDING`
 
-- Current JAR: `ars_elemental-1.21.1-0.7.10.1.jar`
-- Physical SHA-1: `a1e4021177aae0e16c1f7c6487a82f0b68bbade3`
+- Current JAR: `ars_elemental-1.21.1-0.7.11.3.jar`
+- Physical SHA-1: `7757f06e39eb976172e813ff4899411636b4943b`
+- Physical SHA-256: `f2cae385ccf7f84b321537dad00c41d8c4a461b66ec240fa9c1b72c18f1adc7d`
 - Mod id: `ars_elemental`
-- Runtime version: `0.7.10.1`
+- Runtime version: `0.7.11.3`
 - Source checkpoint: `Alexthw46/Ars-Elemental@fe9d37e947c5fffd4f89a6ae4dd87ae52489b30d`
 - Ars Nouveau 5.13.1 API checkpoint: `baileyholl/Ars-Nouveau@112920ff774831f204031da75b4c4e73d3765157`
 - Provider class: `ARS NOUVEAU ADDON / GLYPH + RITUAL + FAMILIAR + PERK + GEAR + WORLD SYSTEM PROVIDER`
@@ -34,7 +37,7 @@ The production/source audit closes:
 - Ars Source-capable advanced relays plus elemental machines, foci, bangles, caster tomes and spell infrastructure;
 - provider worldgen and Ars-core mutation boundaries.
 
-`MethodCarianPhalanx` exists in source but is only registered under `!isProduction()`. It is not part of the production JAR glyph surface.
+`MethodCarianPhalanx` existed only under `!isProduction()` no checkpoint histórico `0.7.10.1`. No JAR vigente `0.7.11.3` o registro é incondicional; veja [dossiê 0.7.11.3](EXACT-STATIC-CONTRACTS-0.7.11.3.md) e a ficha [Carian Phalanx](glyphs/carian-phalanx.md). O texto anterior permanece como afirmação histórica superada, não como contrato do artefato atual.
 
 See:
 
@@ -47,7 +50,14 @@ See:
 - [MIXIN-BOUNDARIES.md](MIXIN-BOUNDARIES.md)
 - [REGISTRIES.md](REGISTRIES.md)
 
-## Fichas individuais do inventário — 47/47
+## Contratos estáticos do artefato vigente — 13/48 fichas detectadas (recorte observado)
+
+- **✅ 12/40 filtros de categoria:** [dossiê 0.7.11.3](EXACT-STATIC-CONTRACTS-0.7.11.3.md), fichas `glyphs/{aquatic,not-aquatic,fiery,not-fiery,aerial,not-aerial,insect,not-insect,undead,not-undead,summon,not-summon}.md`.
+- **✅ 1 nova identidade:** [glyphs/carian-phalanx.md](glyphs/carian-phalanx.md), `ars_elemental:glyph_carian_phalanx`, registro incondicional em `0.7.11.3`; denominador do recorte de glifos 39 → 40.
+- **⚠️ 35 fichas restantes:** 27 glifos não-filtro e 8 rituais mantêm evidência histórica de `0.7.10.1`; não são promovidas por equivalência presumida.
+- **Índices canônicos:** [INDEX.md](INDEX.md) · [glyphs/INDEX.md](glyphs/INDEX.md).
+
+## Checkpoint histórico de fichas do inventário — 47/47 (0.7.10.1, superado)
 
 - **✅ 39/39 partes de spell:** [GLYPH-CARDS-0.7.10.1.md](GLYPH-CARDS-0.7.10.1.md), com fichas em `glyphs/`. Somente os 12 filtros têm IDs literais comprovados na matriz; não deduzir os 27 demais pelo nome.
 - **✅ 8/8 rituais:** [RITUAL-CARDS-0.7.10.1.md](RITUAL-CARDS-0.7.10.1.md), fichas em `rituals/cards/`, com IDs source-pinned e semântica herdada.

@@ -2,35 +2,38 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 0/11.**
+**Fichas catalogadas (somente fichas detectadas): 14/14.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/11.**
+**Homologadas para perks (somente fichas detectadas): 14/14.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Divine Possession | [ficha/divine-possession.md](divine-possession.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Force Field | [ficha/force-field.md](force-field.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Illuminate Stellar | [ficha/illuminate-stellar.md](illuminate-stellar.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Mage Light | [ficha/mage-light.md](mage-light.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Mana Charge | [ficha/mana-charge.md](mana-charge.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Mana Mending | [ficha/mana-mending.md](mana-mending.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Mystic Shield | [ficha/mystic-shield.md](mystic-shield.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Phalanx Charge | [ficha/phalanx-charge.md](phalanx-charge.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Sense Evil | [ficha/sense-evil.md](sense-evil.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Unite Luna | [ficha/unite-luna.md](unite-luna.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Wizardlamp | [ficha/wizardlamp.md](wizardlamp.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Divine Possession | [ficha/divine-possession.md](divine-possession.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Force Field | [ficha/force-field.md](force-field.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Idol Reconstruction | [ficha/idol-reconstruction.md](idol-reconstruction.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Illuminate Stellar | [ficha/illuminate-stellar.md](illuminate-stellar.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Lock On Ray | [ficha/lock-on-ray.md](lock-on-ray.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mage Light | [ficha/mage-light.md](mage-light.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mana Charge | [ficha/mana-charge.md](mana-charge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mana Mending | [ficha/mana-mending.md](mana-mending.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mystic Shield | [ficha/mystic-shield.md](mystic-shield.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Phalanx Charge | [ficha/phalanx-charge.md](phalanx-charge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sacred Arrow | [ficha/sacred-arrow.md](sacred-arrow.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sense Evil | [ficha/sense-evil.md](sense-evil.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Unite Luna | [ficha/unite-luna.md](unite-luna.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wizardlamp | [ficha/wizardlamp.md](wizardlamp.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

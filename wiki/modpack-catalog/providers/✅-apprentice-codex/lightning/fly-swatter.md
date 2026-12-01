@@ -1,85 +1,114 @@
 # Fly Swatter
 
-- **Provider:** Apprentice's Codex
-- **Mod ID:** `apprenticecodex`
-- **Installed JAR:** `apprentice_codex-0.9.7.1+mc1.21.1.jar`
-- **Registry ID:** `apprenticecodex:fly_swatter`
-- **Iron's school:** Lightning
-- **Levels:** 1–3
-- **Minimum rarity:** Epic
-- **Cast type:** Continuous lock-on
-- **Cooldown:** 12 s
-- **Resource:** Iron's mana
-- **Source pin:** `hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e`
+**Estado do contrato:** ✅ `COMPLETE_PERK_READY` — `STATIC_TECHNICAL_CATALOG_ONLY` · `SHA_EXACT_BINARY_BEHAVIOR` · `mutating_hook=NOT_VERIFIED` · `mutation=NO_MUTATION` · `physical_qa=NOT_TESTED` · `perk_certification=NOT_CERTIFIED`.
 
-## Exact source coefficients
+> O ✅ cobre exclusivamente a documentação estática SHA-exata deste objeto. Não homologa hook mutador, execução no pack, configuração efetiva, universo integral do provider nem QA físico.
 
-- `baseSpellPower = 100`
-- `spellPowerPerLevel = 50`
-- `baseManaCost = 10`
-- `manaCostPerLevel = 5`
-- `castTime = 300 ticks / 15 s`
-- lock-on/search range: **128 blocks**
-- fixed explosion radius seeded into launcher: **3 blocks**
+## 1. Identidade e proveniência
 
-Raw missile damage:
+| Campo | Valor verificado |
+|---|---|
+| Provider | Apprentice's Codex |
+| Mod ID | `apprenticecodex` |
+| Registry ID | `apprenticecodex:fly_swatter` |
+| Host | Iron's Spells 'n Spellbooks (`AbstractSummonWeaponSpell`) |
+| Interfaces | N/A — usa `PendingSummonCastData`; `PendingLock`/`LockOnRayCastData`, launcher e projétil pertencem à raiz |
+| Escola | `SchoolRegistry.LIGHTNING_RESOURCE` (Lightning) |
+| Raridade mínima declarada | `EPIC` |
+| Níveis declarados | 1–3 (`setMaxLevel(3)`) |
+| Tipo de cast | `LONG` |
+| Cooldown declarado | `12.0 s` |
+| Recurso | Mana do Iron's (`baseManaCost=70`, `manaCostPerLevel=20`) |
+| JAR exato | `apprentice_codex-1.0.1.1-mc1.21.1.jar` |
+| SHA-256 do JAR | `9C5244E75DBCA95BDAF48A85F0C189F8456149D1220BAD5FF339A86BCE04AC86` |
+| SHA-1 do JAR | `A3F9C73EBD77D15B7E77AE14F4D0F695FEC3B7CF` |
+| Ambiente | Minecraft 1.21.1 · NeoForge · Java 21 |
+| Classe de implementação | `jp.aquafactory.apprenticecodex.spell.flyswatter.FlySwatter` |
+| Auxiliares da mesma raiz | `FlySwatterLauncherEntity`, `FlySwatterProjectileEntity`, `FlySwatterTrajectory`, `EntityRegistry.FLY_SWATTER_LAUNCHER`, `SyncTargetingDataPacket`, `DamageTypes.FLY_SWATTER` |
+| Evidência compartilhada | [`EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md`](../EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md) |
 
-`3 + 2 * spellPower / 100`
+As versões 0.9.7.1 e 1.0.1 permanecem como histórico; nenhum valor foi reaproveitado sem confirmação no artefato físico 1.0.1.1. Coeficientes/defaults lidos no JAR não são os valores efetivos instalados: mana, cooldown, spell power, nível, raridade e multiplicadores do host permanecem `NÃO VERIFICADOS`. Para chaves de `DamageMultiplierKey`, o `DamageMultiplierServerConfig` declara default `1.0` e faixa `[0.1,10.0]`; o valor efetivo da configuração instalada não foi verificado. `ApprenticeCodexServerConfig.savedAbsoluteTickClampMaxTicks=6000` (faixa `[0, Integer.MAX_VALUE]`) é um limite de config do servidor, não duração desta magia.
 
-then multiplied by `DamageMultiplierKey.FLY_SWATTER`.
+## 2. Localizadores para o Codex
 
-Maximum locked targets:
+| Elemento | Localizador |
+|---|---|
+| Registro | `SpellRegistry.reg("fly_swatter", FlySwatter::new)` |
+| Config | `EPIC`, nível 3, cooldown `12.0`, `LIGHTNING_RESOURCE`, `CastType.LONG` |
+| Coeficientes | <init>: `baseSpellPower=100`, `spellPowerPerLevel=50`, `baseManaCost=70`, `manaCostPerLevel=20`, `castTime=30` |
+| Dano | `3.0 * power/100 * DamageMultiplierServerConfig.damageMultiplier(FLY_SWATTER)` |
+| Trava | `getActivateCount()=clamp(level+3,1,8)`; `getDurationTick()=120`; `findLookCombatTarget(caster,128.0,1.0)` |
+| Lançador | `setRadius(3.0)`, `setDamage(...)`, `addLockOnTarget(target)` |
+| Sincronização | `SyncTargetingDataPacket` enviado ao jogador no pre-cast quando `pending.target.resolve(server)` é `LivingEntity` |
+| Recast | botas usam `applyBootsRecastCastTime(this,10,5,caster)`; timeout/`USED_ALL_RECASTS` chama `startFiring` e retorna `RELEASE_WEAPON`; demais resultados retornam `DISCARD_WEAPON` |
 
-`min(8, round(2 * spellPower / 100))`
+Bytecode: `javap -classpath <JAR 1.0.1.1> -p -s -c`: `scratch/lightning10_evidence/javap1011_lightning10.txt` (dez raízes, 1.602.909 bytes, EXIT=0, SHA-256 `AB14457E4EBA0F2ED2F00A30F24E6D7C127580991E5F639499815BFC006C0056`) e `scratch/lightning10_evidence/javap1011_common.txt` (classes comuns, 156.665 bytes, EXIT=0, SHA-256 `A73D7501E979FBAB5B546024A086CE01EA682444DFCE3FD384B8A67AFB449FC3`). Decompilação de apoio: `scratch/lightning10_sources.txt` (Vineflower 1.12.0, 47 fontes, 405.336 bytes, SHA-256 `FEDE931C022B69B372AAC7AD3CDA07190D8B8DCDB3A69E116A0C416301DF592B`) e `scratch/lightning10_extract.txt` (1.974 linhas, 161.244 bytes, SHA-256 `2C3E1B290801A7B52D0522FE30D601CA3CF9C171E0EC7DA1DE0B6566963FEED1`). O ID textual `fly_swatter` foi confirmado como `reg(...)` em `SpellRegistry.java` do artefato 1.0.1.1; números de registry não foram inferidos e permanecem `NÃO VERIFICADOS`. `DamageTypes.java` registra a chave de dano desta raiz. Constantes e fórmulas decisivas foram confrontadas com o bytecode; em divergência, o bytecode prevalece.
 
-Lock-on time per target:
+## 3. Casting / execução
 
-`max(10, 40 - round(10 * spellPower / 100))` ticks.
+1. `onPreRecastWithWeapon` exige um alvo válido em `128` blocos e grava `LockOnRayCastData` no `PendingLock`; sem alvo, envia erro e retorna `false`.
+2. `onServerPreCast` resolve o alvo no servidor e envia `SyncTargetingDataPacket` ao jogador.
+3. `onCastNoWeapon` cria o lançador com raio `3.0` e dano calculado; `onCastWithWeapon` reaplica dano e adiciona o alvo travado.
+4. `isSummonWeaponValid` exige que a arma não tenha sido liberada; `onPreRecastNoWeapon` retorna `false`.
+5. Ao timeout ou esgotamento dos recasts, o lançador inicia o disparo e a arma é liberada; outros desfechos descartam a arma sem disparar.
 
-## Lock-on lifecycle
+## 4. Targeting / geometria
 
-During continuous casting the provider keeps `FlySwatterCastData` containing:
+| Propriedade | Valor e consumidor |
+|---|---|
+| Alvo | `LivingEntity` resolvida pela trava de olho até `128` blocos |
+| Filtro | `CombatTools.findLookCombatTarget(caster,128.0,1.0)`; alvo nulo rejeita o recast |
+| Área | raio `3.0` no lançador; trajetória guiada pela entidade |
+| Dano / tipo de dano | `3.0*power/100*FLY_SWATTER`; `DamageTypes.FLY_SWATTER` |
+| Tempo | `1–8` ativações, `120` ticks declarados, `castTime=30` |
+| Persistência | alvo travado em `PendingLock` durante o cast; sincronização por pacote dedicado |
 
-- current candidate entity id;
-- current lock-on progress ticks;
-- a serialized list of confirmed entity ids.
+## 5. Resultado
 
-Holding the same valid entity in the caster raycast advances its lock timer. Looking away or losing the target resets current lock progress. Once the threshold is reached the entity id is appended to the confirmed lock list, up to the calculated maximum.
+- Ocupa o nicho de lançador com trava de alvo e sequência limitada de mísseis guiados.
+- Cada disparo é efeito-filho do mesmo cast; sem custo por recast demonstrado na raiz.
+- Sem cura ou área permanente (`N/A` com justificativa: fluxo de trava + projétil).
 
-On cast completion, **only the confirmed list** is copied into the launcher; if it is non-empty the launcher begins firing. The launcher then owns homing/explosion execution.
+## 6. Scaling e caps
 
-## What it does
+| Parâmetro | Fórmula literal | Unidade / ownership |
+|---|---|---|
+| Spell power | `100 + 50*(level-1)` declarado; efetivo **NÃO VERIFICADO** |
+| Dano | `3.0*power/100*FLY_SWATTER`; default `1.0`, faixa `[0.1,10.0]`; instalado **NÃO VERIFICADO** |
+| Trava | `clamp(level+3,1,8)` ativações; `120` ticks; alcance de trava `128` |
+| Área | raio `3.0` no lançador |
+| Mana | `70 + 20*(level-1)` declarado; efetivo **NÃO VERIFICADO** |
+| Cooldown | `12.0` s declarado; efetivo **NÃO VERIFICADO** |
+| Cast time | `30` ticks; recast com botas usa `applyBootsRecastCastTime(...,10,5,...)` |
 
-Provider guide semantics: summons a magical launcher, locks onto targets in line of sight, then sends homing attacks toward them.
+## 7. Possibilidades de perks
 
-A lock-on list is one cast outcome, not one independent cast per target/missile. Future progression bridges must not multiply mastery/procs by confirmed target count.
+- **A — atributo nativo:** parâmetros respondem a `getSpellPower` e ao nível declarados pelo host; valores reais dependem de host/config.
+- **B — callback verificado:** os métodos listados são call sites internos da raiz/entidade, não hook externo de mutação homologado.
+- **C — adapter condicionado:** alterar dano, contagem ou geometria exigiria substituir raiz/entidade com risco de duplicar disparos ou dano. **CONDICIONADO**.
+- **D — sem hook demonstrado:** nenhuma API segura de mutação por perk foi demonstrada neste recorte. **NO_MUTATION** / fail-closed.
 
-## Acquisition
+- `mutating_hook = NOT_VERIFIED`; `mutation = NO_MUTATION` (fail-closed).
 
-Registered through Iron's spell registry. Exact 0.9.7.1 scroll/loot availability remains in the provider-wide acquisition audit.
+## 8. Causalidade
 
-## Deduplication
+`pré-recast trava alvo em 128 blocos → SyncTargetingDataPacket → cria lançador raio 3 → até 8 ativações → timeout/USED_ALL_RECASTS inicia disparo e libera; demais ramos descartam`.
 
-Occupies the **continuous multi-lock → homing explosive volley** niche. Black Arcana should not add an equivalent target-painted missile launcher under Chaos/Lightning semantics without a materially different contract.
+## 9. Concepção de nova magia
 
-## Confidence
+Assinatura ocupada: lançador com trava explícita, sequência limitada e sincronização dedicada. Nenhuma implementação foi realizada.
 
-`SOURCE-PINNED SPELL + SERIALIZED LOCK DATA / MISSILE HOMING ENTITY DETAILS + PACK CONFIG MULTIPLIER QA PENDING`
+## 10. Verificação e pendências
 
-## Localizadores para Codex — source exato
+- ✅ identidade/hash, `EPIC/3/12.0`, `LIGHTNING_RESOURCE`, `LONG`, `100/50/70/20/30`, dano `3.0*power/100*FLY_SWATTER`, `clamp(level+3,1,8)`, `120` ticks, trava `128/1.0`, raio `3.0`, `SyncTargetingDataPacket` e os quatro desfechos de recast confirmados no artefato 1.0.1.1.
+- ✅ registry ID textual confirmado em `SpellRegistry.java`; IDs numéricos não inferidos.
+- ⚠️ multiplicador instalado, mana/cooldown/poder/nível/raridade efetivos e comportamento em execução permanecem `NÃO VERIFICADOS`.
+- ⚠️ `physical_qa=NOT_TESTED`: sem Survival, cast real, PvP, servidor dedicado ou reload.
+- ⚠️ Universo integral do provider não encerrado; `lightning_arrow` existe no mesmo JAR sem ficha neste lote. Homologação integral permanece `NOT_CERTIFIED`.
 
-- **Registry + identidade:** `apprenticecodex:fly_swatter` → `SpellRegistry.reg("fly_swatter", FlySwatter::new)` no source 0.9.7.1.
-- **Classe Java verificável:** [`jp.aquafactory.apprenticecodex.spell.flyswatter.FlySwatter`](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/flyswatter/FlySwatter.java) (`hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e`).
-- **Leitura para perks:** consultar os coeficientes, fórmulas, condições de alvo e relações causa→efeito já registrados nesta ficha; rastrear métodos da classe e classes auxiliares antes de afirmar que qualquer área, alvo, número de entidades ou duração é modificável externamente.
-- **Contrato:** host Iron's controla casting e mana; Apprentice's Codex controla o efeito; RPG Skill Tree controla perks/Mastery/gates; Black Arcana só integra via boundary real, sem segunda liquidação de custo/efeito. Sem hook comprovado para a mutação: **⚠️ condicionado/fail-closed**.
-- **Pendências:** classificar hooks com signature e validar entidades/efeitos secundários, QA no JAR físico e Survival. O link é prova de localização estática, não de interoperabilidade implementada.
+## Localizadores para Codex — resumo operacional
 
-## Engenharia causal aprofundada — armas conjuradas e efeitos derivados (2026-10-14)
+Assinatura ocupada: lançador com trava explícita, sequência limitada e sincronização dedicada. Nenhuma implementação foi realizada.
 
-**Registry ID:** `apprenticecodex:fly_swatter`. **Source fixado:** `hexqua/apprentice_codex@305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e` (versão declarada 0.9.7.1). Classe e helpers: [FlySwatter.java](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/flyswatter/FlySwatter.java); [FlySwatterLauncherEntity.java](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/flyswatter/FlySwatterLauncherEntity.java); [FlySwatterProjectileEntity.java](https://github.com/hexqua/apprentice_codex/blob/305ea6aef7bb9642a9d1fc2b9042f3dfb2ce5b2e/src/main/java/jp/aquafactory/apprenticecodex/spell/flyswatter/FlySwatterProjectileEntity.java).
-
-**Cadeia causal verificada no source:** FlySwatter.onCastTickWithWeapon atualiza damage e lock-on por entity ID no AdditionalCastData com relógio de alvo contínuo. onCastCompleteWithWeapon transfere lockOnEntityIdList para a launcher e chama startFiring quando lista não vazia, sem checagem explícita de cancelled nesse método; isto merece QA, não inferência de bug físico. FlySwatterLauncherEntity.tickOnServer emite um projétil por target a cada FIRE_INTERVAL_TICK=5 e descarta quando liberado. FlySwatterProjectileEntity.onHitEntity aplica dano direto e onImpact exclui o directHitTarget do dano de explosão; colisão com bloco aplica área, anti-magic fizzle descarta sem efeito de explosão.
-
-**QA direcionado (pendente):** Lock-on stale IDs, cancelamento no final, área/LOS de splash, custo de múltiplos foguetes, ownership e anti-magic.
-
-**Authority/boundary:** o cast, mana, recast e cooldown base permanecem no Iron's; armas, projetos e efeitos são do Apprentice's Codex. Uma rajada, hit, hitbox, tracer, loot extra ou counterspell derivado **não é novo cast** e não autoriza recompensa/XP/Mastery independente. Black Arcana não replica custos, damage, loot, hit ou efeitos externos. Integração com RPG Skill Tree ⛔ fail-closed até receipt/callback server-side unívoco e homologado. ⚠️ Esta inspeção source-level não comprova o corpo dos métodos no JAR compilado, configs ativas ou QA físico de modpack.
+- Artefato exato: `apprentice_codex-1.0.1.1-mc1.21.1.jar`, SHA-256 `9C5244E75DBCA95BDAF48A85F0C189F8456149D1220BAD5FF339A86BCE04AC86`.
+- Consultar [`EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md`](../EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md).

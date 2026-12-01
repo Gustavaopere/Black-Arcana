@@ -63,3 +63,9 @@ Cast, UUID da montaria, vítima/passenger, source e fase de incoming event preci
 [loot]: https://github.com/BirdieVibes/Asterism-Arcanum/blob/f1738c7813a85d31a6da10e6c9f2dbce18d2b583/src/main/resources/data/asterismarcanum/loot_table/entities/astromancer.json#L1
 [host-cast]: https://github.com/iron431/irons-spells-n-spellbooks/blob/e4056af90302d37eb1739f5ff05020b020e6e252/src/main/java/io/redspace/ironsspellbooks/api/spells/AbstractSpell.java#L160-L325
 [friendly]: https://github.com/iron431/irons-spells-n-spellbooks/blob/e4056af90302d37eb1739f5ff05020b020e6e252/src/main/java/io/redspace/ironsspellbooks/damage/DamageSources.java#L134-L163
+
+## Auditoria bytecode SHA-exata (28/11/2026)
+
+Artefato `asterismarcanum-1.21.1-0.1.0.jar`, 987245 bytes, SHA-1 `4a25ba80116168ddcc812f71467c0598127e774a`, SHA-256 `191422cf3096a79e158d3262b52ea98fb1abc745847d4eb356548a5a5f58eebc`. Comando reproduzível: `javap -classpath '<JAR>' -p -c -constants com.birdie.asterismarcanum.spells.CelestialTetherSpell`. Valores **declarados** confirmados no bytecode de `asterismarcanum:celestial_tether` (`CelestialTetherSpell`): rarity `UNCOMMON`, nível máximo `8`, cooldown `30.0d`, mana base/por nível `30 / 15`, power base/por nível `5 / 1`, cast time `0` ticks e CastType `INSTANT`. Todas as classes declaram namespace `asterismarcanum`, o próprio ID e `DefaultConfig.setSchoolResource(ASARSchoolRegistry.ASTRAL_RESOURCE)` no `<init>`; isso não prova config implantada ou custo debitado. [Dossiê SHA-exato compartilhado](../EXACT-0.1.0-BYTECODE-SPELL-CONTRACTS.md).
+
+Limites inalterados: `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `mutation=NO_MUTATION`, `provider_universe_closed=false`. Nenhum hook, adapter, runtime ou QA físico foi homologado.

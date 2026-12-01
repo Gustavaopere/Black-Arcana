@@ -66,3 +66,24 @@ Black Arcana may consume a verified provider result where a real adapter exists,
 - convert provider affinity/progression automatically into Black Arcana Corruption, Strain, Arcane Danger or RPG Mastery.
 
 If an exact 3.3.4 school/progression/equipment hook is required and has not been verified, the integration fails closed.
+
+## Contrato técnico estático — certificação 3.4.3 (artefato SHA-exato)
+
+Artefato: `ars_n_spells-3.4.3.jar`, SHA-1 `540b166576e47c5995e52b1389471846eecf881d`, SHA-256 `872c33575f3be24846c5a8f731f0bb79bcbdd39be4a43dce93e32953bb1192c4`. Evidência agregada: [EXACT-BINARY-3.4.3.md](../EXACT-BINARY-3.4.3.md). As seções 3.3.4/3.3.3 acima são histórico superado e não sustentam esta certificação.
+1. **Identidade e proveniência:** raiz `com.otectus.arsnspells.affinity.AffinityCalculator` e `com.otectus.arsnspells.equipment.EquipmentIntegration`; provider `ars_n_spells` 3.4.3 SHA-exato. Inclui `progression.SpellSchool`, `data.AffinityData`, `data.ProgressionData` e `ans_glyph_schools/ars_zero.json`.
+
+2. **Ativação, causalidade e condições:** `enable_affinity_system` default `true` (javap 971–974); `enable_progression_system` default `true` (javap 964–967); `enable_cross_mod_progression` e `enable_cross_mod_combat_stats` são lidos pelo `AnsConfig`. `allow_spell_school_override` controla escolha explícita de escola. `AffinityDecayHandler` aplica decaimento se habilitado.
+
+3. **Efeitos primários e secundários:** `AffinityCalculator.getDamageBonus(String,int)` e `getPenalty(String,int)` produzem bônus/penalidade por escola e nível; `EquipmentIntegration` agrega atributos e contribuições de poção de equipamento; `CrossModSpell` transporta a escola escolhida. Não concede XP do RPG Skill Tree diretamente — isso seria autoridade de outro repositório.
+
+4. **Parâmetros e fórmulas exatos:** `progression_bonus_per_cast` default `0.001`, faixa `0.0..0.1` (bytecode `defineInRange`, offsets 1202–1215); `progression_bonus_cap` default `0.25`, faixa `0.0..2.0` (offsets 1246–1259); `spell_power_cap` default `3.0`, faixa `1.0..10.0` (offsets 1756–1769); `enable_irons_power_for_ars_damage` e `enable_ars_damage_for_irons_damage` são toggles lidos no `AnsConfig`. O datapack `ars_zero.json` fixa 5 mapeamentos de escola (1 `eldritch`, 4 `generic`).
+
+5. **Grafo técnico e consumidores:** `AffinityCalculator` ← `data.AffinityData`/`SchoolMappingLoader` ← `events.AffinityHandler`/`IronsAffinityHandler`; `EquipmentIntegration` ← `events.EquipmentHandler` e `compat.curios.IronsCurioDiscountHandler`; `util.SpellScalingUtil` consolida poder. Consumidor final é o cálculo de dano/power do host.
+
+6. **Autoria, estado e persistência:** afinidade e progressão são dados de jogador em attachments (`AttachmentTypes`); `AffinitySyncOnLoginHandler` e `SchoolMappingSyncHandler` sincronizam ao login/reload. NBT detalhado e persistência entre dimensões não foram verificados (`NÃO VERIFICADO`).
+
+7. **Interoperabilidade e design de perks:** escola/nível/bônus são parâmetros de leitura; futuras perks do RPG Skill Tree devem consultar boundary real, não duplicar acúmulo de afinidade nem conceder XP na raiz do runtime mágico. `NO_MUTATION`/fail-closed.
+
+8. **Validação e pendências:** `javap -classpath <jar> -p -s -c com.otectus.arsnspells.affinity.AffinityCalculator` (`getDamageBonus`, `getPenalty` confirmados); `...equipment.EquipmentIntegration`; leitura direta do JSON `ans_glyph_schools/ars_zero.json`; `AnsConfig` 3.4.3. Valores efetivos em jogo e QA `NOT_TESTED`.
+
+**Estados separados:** ✅ contrato estático 3.4.3 no JAR exato; ⚠️ config efetiva da instalação `NÃO VERIFICADO`; ⚠️ hook mutador `NOT_VERIFIED` / `NO_MUTATION` / fail-closed; ⚠️ QA físico `NOT_TESTED`; ⛔ implementação/adapter na `main` não reivindicada. Autoauditoria não é revisão independente.

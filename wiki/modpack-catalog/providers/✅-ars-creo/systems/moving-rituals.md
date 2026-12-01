@@ -30,3 +30,14 @@ Ritual identity/effects remain Ars-owned. Black Arcana must not duplicate them o
 **Âncoras verificáveis:** [RitualBehavior.java](https://github.com/baileyholl/Ars-Creo/blob/6a99d36fab441653478fc49de8f28164f0894eb2/src/main/java/com/hollingsworth/ars_creo/contraption/RitualBehavior.java#L28-L54) · [RitualBehavior.java](https://github.com/baileyholl/Ars-Creo/blob/6a99d36fab441653478fc49de8f28164f0894eb2/src/main/java/com/hollingsworth/ars_creo/contraption/RitualBehavior.java#L86-L137) · [RitualBehavior.java](https://github.com/baileyholl/Ars-Creo/blob/6a99d36fab441653478fc49de8f28164f0894eb2/src/main/java/com/hollingsworth/ars_creo/contraption/RitualBehavior.java#L163-L197) · [RitualInteraction.java](https://github.com/baileyholl/Ars-Creo/blob/6a99d36fab441653478fc49de8f28164f0894eb2/src/main/java/com/hollingsworth/ars_creo/contraption/RitualInteraction.java#L9-L38).
 
 **Aceitação pendente:** Por ritual Ars real: start antes de mover, interruption/unload, items stack de 1/N, Source insuficiente, mock brazier incompatível, side/client, onEnd exatamente uma vez, serialize/deserialize e claims/WorldEffectPolicy. O RPG Skill Tree não controla o runtime Ars/Create. **0 adapters homologados, +0 IDs de magia.**
+
+## Certificação técnica estática — 29/11/2026
+
+**Estado:** ✅ contrato técnico estático concluído para o recorte desta família; ⚠️ compatibilidade parcial e runtime/QA físico pendente.
+
+- **Grau:** `PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY`.
+- **Artefato:** `ars_creo-1.21.1-5.4.0.jar`, mod ID `ars_creo`, v5.4.0, SHA-1 `22a6afd4fbe76354acc9c1ba076c89a94d120d94`; source `baileyholl/Ars-Creo@6a99d36fab441653478fc49de8f28164f0894eb2`.
+- **Evidência reproduzível:** [EXACT-BINARY-SYSTEMS-5.4.0.md](../EXACT-BINARY-SYSTEMS-5.4.0.md) registra classes, métodos, offsets `javap` e comandos; a cadeia causal permanece ancorada na [matriz](../PERK-CAUSAL-ENGINEERING-MATRIX-5.4.0.md) e na [auditoria](../TECHNICAL-AUDIT.md).
+- **Ledger:** entrada `✅-ars-creo/systems/moving-rituals.md` em [PERK-READY-CERTIFICATIONS.json](../../../meta/PERK-READY-CERTIFICATIONS.json).
+- **Limites:** `mutating_hook=NOT_VERIFIED`, `mutation=NO_MUTATION`, `physical_qa=NOT_TESTED`, `perk_certification=NOT_CERTIFIED`; config efetiva, hosts Ars 5.13.1/Create 6.0.10 e Survival não testados. Universo integral do provider não fechado: +0 glyphs/IDs mágicos próprios.
+- **Limite material específico:** suporte é de bridge, não compatibilidade universal: a tile é mockada, `RitualInteraction` não habilita interação custom no corpo auditado e `onEnd`/`tryTick` não possuem guard geral `!isClientSide` no método. Não derivar ritual, consumo de item ou progressão do Black Arcana a partir dessa ponte.

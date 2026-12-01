@@ -36,3 +36,46 @@ Não adicionar ao denominador blocos/máquinas de Create, armaduras, data compon
 **Authority:** Ars Nouveau conserva mana, Source, spell context e glyph grammar; Create conserva processamento e cinética; Ars Technica possui apenas a ponte concreta dessas interfaces e seus efeitos; Black Arcana mantém seu próprio cast, hazards e WorldEffectPolicy. Fallback não verificado e duplo debit/proc ficam fail-closed.
 
 **Clean-room:** provas baseadas em hashes, classe/ID e rotas de registro observáveis; não houve importação de código, bytecode ou assets de terceiros.
+
+---
+
+## Contratos estáticos locais 2.7.6 — bytecode SHA-exato (29/11/2026)
+
+Esta seção materializa a auditoria anterior em evidência local reproduzível, sem reabrir `#781` nem recontar identidades. **+0 novas identidades**; as 11 fichas abaixo passam a certificado `SHA_EXACT_BINARY_BEHAVIOR` no manifesto [PERK-READY-CERTIFICATIONS.json](../../meta/PERK-READY-CERTIFICATIONS.json).
+
+### Artefato e comandos
+
+- Caminho autorizado: `C:\Users\gusta\curseforge\minecraft\Instances\Mods\mods\ars_technica-1.21.1-2.7.6.jar`; 3.691.171 bytes; SHA-1 `adb2641d538375f6eff6a22f0196bb330ab0b171`; SHA-256 `64b70f39f8c8ca38262c69e2b84a6494a8a11c8ef7e570d8136b1818d5d3159d`.
+- `Get-FileHash -Algorithm SHA1 -LiteralPath <jar>` e `Get-FileHash -Algorithm SHA256 -LiteralPath <jar>` confirmam os hashes acima; `jar tf <jar>` inventaria as classes e recursos sem extrair para a instalação.
+- `javap -classpath <jar> -p -s -c com.zeroregard.ars_technica.glyphs.<Classe>` para cada uma das 11 classes; `javap -classpath <ars_nouveau-1.21.1-5.13.5.jar> -p -s -c com.hollingsworth.arsnouveau.api.spell.AbstractSpellPart` para o tier herdado de Insert.
+- Dumps e scripts auxiliares ficam apenas em `scratch/ars-technica-276-evidence/` (`jar-tf.txt`, `javap/`, `javap-host/`, `summary.txt`, `metadata.txt`, `methods.txt`, `contract.txt`, `behavior.txt`, `summarize.py`, `metadata.py`, `methods.py`, `extract_contract.py`, `behavior.py`, `append_contracts.py`); nenhum JAR, cache ou decompilação integral é versionado.
+
+### Prova de identidade e registro
+
+- Os inicializadores estáticos das 11 classes contêm os literais `glyph_carve`, `glyph_pack`, `glyph_polish`, `glyph_obliterate`, `glyph_press`, `glyph_superheat`, `glyph_fuse`, `glyph_whirl`, `glyph_insert`, `glyph_telefeast`, `glyph_apply` via `ArsTechnica.prefix`, todos com mod ID `ars_technica`.
+- `com.zeroregard.ars_technica.registry.GlyphRegistry.registerGlyphs()` encaminha os 11 `INSTANCE`s a `GlyphRegistry.registerSpell`, sem desvio condicional no método.
+- O JAR não contém `data/ars_nouveau` com JSON de glyph; contém `assets/ars_technica/lang/en_us.json`, `zh_cn.json`, recipes/models de glyphs e `META-INF/neoforge.mods.toml`. Nenhum desses recursos altera os IDs registry-exatos acima.
+
+### Contratos por classe (valores de bytecode, não source)
+
+| ID | Classe | Tier | Mana | Escola(s) | Augments compatíveis | Limites declarados |
+|---|---|---|---|---|---|---|
+| `glyph_carve` | `EffectCarve` | ONE | 10 | Manipulation | Amplify, AOE, Dampen | Amplify=1, Dampen=1 |
+| `glyph_pack` | `EffectPack` | ONE | 10 | Manipulation | Amplify, AOE, Dampen | Amplify=1, Dampen=1 |
+| `glyph_polish` | `EffectPolish` | TWO | 120 | Manipulation | AOE | nenhum |
+| `glyph_obliterate` | `EffectObliterate` | THREE | 100 | Manipulation | Sensitive, Amplify, Fortune | Fortune=4 |
+| `glyph_press` | `EffectPress` | TWO | 100 | Manipulation | AOE, Extract, Sensitive, Superheat | nenhum |
+| `glyph_superheat` | `AugmentSuperheat` | THREE | 150 | Elemental/Fire | nenhum | nenhum |
+| `glyph_fuse` | `EffectFuse` | ONE | 75 | Manipulation | AOE, Superheat | nenhum |
+| `glyph_whirl` | `EffectWhirl` | TWO | 40 | Manipulation, Elemental/Air | AOE, ExtendTime | nenhum |
+| `glyph_insert` | `EffectInsert` | herdado (ONE no host 5.13.5) | 15 | Manipulation | AOE, Split | nenhum |
+| `glyph_telefeast` | `EffectTelefeast` | TWO | 10 | Manipulation | Sensitive, Pierce | nenhum |
+| `glyph_apply` | `EffectApply` | ONE | 80 | Manipulation | AOE, Pierce | nenhum |
+
+`EffectInsert` não declara `defaultTier()`; o valor ONE é verificado no `AbstractSpellPart` do Ars Nouveau 5.13.5 instalado, não no host de compilação 5.11.0. `AugmentSuperheat` declara `getCompatibleAugments()` vazio e escola `ELEMENTAL_FIRE`. Fórmulas e consumidores (AABB `2.0+aoe`, `DEFAULT_SPEED 2.0f`×`2.5f`, grid `clamp(amp+2,1,3)`, `Fortune=4`, `drain(250)`/`hurt(...,50.0f)`, raio `1.5+0.33*aoe`, duração `360+round(40*durationMult)`, `getSuppliedHeatForCompact` com `SUPERHEATED/HEATED/NONE`, `setCanceled(true)` com contexto filho) estão nas seções `Contrato vigente 2.7.6` de cada ficha, com descritores e offsets.
+
+### Segunda leitura e limites
+
+- Releitura crítica própria comparou `contract.txt`, `metadata.txt`, `methods.txt` e `behavior.txt` com as 11 fichas: não há divergência material entre os valores source-pinned históricos e o bytecode para tier/mana/escola/augments/limites. As fórmulas numéricas permanecem separadas de config efetiva.
+- Nenhum valor de `NOT_VERIFIED`/`NOT_TESTED` foi promovido. Config instalada, manifests, recipes implantadas, entidades executoras, claims/protection, networking, performance e QA físico permanecem `NÃO VERIFICADO`. Universo integral do provider não fechado.
+- Autoridade: Ars Nouveau conserva mana, Source, gramática e contexto; Create conserva processamento; Ars Technica é a ponte concreta; Black Arcana mantém `NO_MUTATION`/fail-closed. Nenhum hook, adapter, runtime ou perk é homologado por esta auditoria.

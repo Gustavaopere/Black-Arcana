@@ -1,6 +1,6 @@
 # Mute / Doorway Effect
 
-**Status do registro:** ✅ `COUNTED_EXACT` para ID estático no JAR físico — [evidência](../EXACT-BINARY-SPELLS-1.1.9.md) ([run #38302406303](https://github.com/Gustavaopere/Black-Arcana/actions/runs/38302406303)). As fórmulas, efeitos, gate, custos e duração abaixo continuam source-pinned, sem QA física de execução/Survival.
+**Status do registro:** ✅ `COUNTED_EXACT` para ID estático no JAR físico — [evidência](../EXACT-BINARY-SPELLS-1.1.9.md) ([run #38302406303](https://github.com/Gustavaopere/Black-Arcana/actions/runs/38302406303)). Contrato técnico estático de nível 2 certificado em [bytecode SHA-exato](../EXACT-1.1.9-BYTECODE-SPELL-CONTRACTS.md); QA física de execução/Survival permanece `NOT_TESTED`.
 
 - ID runtime: `dreamless_spells:doorway_effect`
 - classe: `MuteSpell`
@@ -101,4 +101,16 @@ A [auditoria do JAR físico dreamless_spells-1.1.9.jar](../EXACT-1.1.9-SPELL-CAS
 
 O classfile `MuteSpell` confirma `onCast` referenciando `getDuration`, `getAmplifier`, `DSSEffects.MUTE_EFFECT` e `LivingEntity.addEffect`; `checkPreCastConditions` referencia `DSSEffects.EMPTIED_EFFECT`. O método binário `ServerEvents.onPlayerCastEvent` referencia `DSSEffects.MUTE_EFFECT` e `SpellPreCastEvent.setCanceled`. Isso **não** demonstra que todo cast seja cancelado ou que o cast já negado tenha sido cobrado; condição de player, duração, ordem e feedback aguardam teste.
 
-**Status:** `EXACT_BINARY_METHOD_REFERENCES` (estático) · `SOURCE_ALIGNED_NUMBERS_NOT_BINARY_PROVEN` · `physical_qa=NOT_TESTED` · `mutating_hook=NOT_VERIFIED`. Nenhum registro novo, certificação de perk, custo adicional ou segundo pipeline Black Arcana. O provider permanece autoridade do efeito, e Iron's da transação de casting.
+**Status histórico (27/10/2026):** `EXACT_BINARY_METHOD_REFERENCES` (estático) · `SOURCE_ALIGNED_NUMBERS_NOT_BINARY_PROVEN` · `physical_qa=NOT_TESTED` · `mutating_hook=NOT_VERIFIED`. Registro mantido apenas como histórico do probe de ABI; superado pela leitura de bytecode abaixo.
+
+## Certificação de contrato técnico estático — 29/11/2026
+
+Fonte: [dossiê de bytecode 1.1.9](../EXACT-1.1.9-BYTECODE-SPELL-CONTRACTS.md), lido do JAR `dreamless_spells-1.1.9.jar` (443.506 bytes; SHA-1 `d51960bfb8af1aafa5d716ef9a48c3135f36b956`; SHA-256 `0bba022b47c2a2c1fda896fb3c68e34f23364ef987970e0a29c87eb3b8162f47`) com `javap -classpath $jar -p -c -s net.Iceforkkk.DreamlessAditions.spells.empty.MuteSpell` e `javap -classpath $jar -p -v net.Iceforkkk.DreamlessAditions.events.ServerEvents`.
+
+- **Configuração comprovada:** `ResourceLocation("dreamless_spells","doorway_effect")` (offsets 4–12), `LEGENDARY`, escola `DSSSchoolRegistry.EMPTY_RESOURCE`, `maxLevel=5`, `cooldownSeconds=10.0`, `manaCostPerLevel=0`, `baseSpellPower=5`, `spellPowerPerLevel=5`, `castTime=60`, `baseManaCost=0` (15–74).
+- **Gate comprovado:** o mesmo de Drained/Dullard — `DSSEffects.EMPTIED_EFFECT`, magnitude visual `3.0f` e `TargetedTargetAreaCastData` (offsets 0–184).
+- **Settlement comprovado:** `onCast` aplica `MUTE_EFFECT` via `getDuration`/`getAmplifier` e encadeia `AbstractSpell.onCast` (offsets 100–136). `getDuration = (int)(power * 0.1d)`, `getAmplifier = 1` fixo e tooltip `power * 5.0f`; o drift 0/1/1/2/2 ticks vs. 1,25–6,25 s é literal do bytecode.
+- **Consumidor ativo comprovado:** `ServerEvents` carrega `@EventBusSubscriber` na classe e `@SubscribeEvent` no método (`javap -v`). `onPlayerCastEvent` lê entidade/spell, exige `ServerPlayer`, `!level.isClientSide()` e `hasEffect(MUTE_EFFECT)`, chama `setCanceled(true)` (offsets 0–51), envia action bar `display.dreamless_spells.doorway_effect_spell_forgotten` com cor `15949663` e toca `FIRE_EXTINGUISH` em `PLAYERS` `0.5/1.0` (54–137). O `getDuration` lido no offset 62 é armazenado, mas não altera o cancelamento.
+- **Fronteira:** cancelamento em runtime, janela de 0 tick, mobs casters, custo já debitado quando cancelado, config efetiva e QA física permanecem `NOT_VERIFIED`/`NOT_TESTED`. `MuteEfftect` é HARMFUL, cor `3755355` e não declara modifiers; nenhum hook mutador homologado.
+
+**Status final:** ✅ `COMPLETE_PERK_READY` somente como contrato técnico estático; `evidence_grade=SHA_EXACT_BINARY_BEHAVIOR`, `claim_scope=STATIC_TECHNICAL_CATALOG_ONLY`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `perk_certification=NOT_CERTIFIED`, `runtime_dispatch=NOT_VERIFIED`, `mutation=NO_MUTATION`, `provider_universe_closed=false`.

@@ -10,6 +10,8 @@ on:
       - 'docs/qa/alexscaves_1010_destroyed_item_engine_reference.py'
       - 'docs/qa/alexscaves_1010_armor_material_audit.py'
       - 'docs/qa/alexscaves_1010_enchantable_item_probe.py'
+      - 'docs/qa/alexscaves_1010_four_items_downstream_250_probe.py'
+      - 'docs/qa/alexscaves_1010_primordial_soup_probe.py'
       - 'wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-FOOD-STATUS-SETTLEMENT-21.1.250.*'
   workflow_dispatch:
 permissions:
@@ -84,11 +86,48 @@ jobs:
         run: |
           test "$(wc -c < build/food-status-settlement-250/report.json)" -eq 647857
           echo 'ac206f62678acd71876df7df3321eb16ee51832a15325515bf23db71bc566464  build/food-status-settlement-250/report.json' | sha256sum -c -
+      - name: Project remaining causal boundaries on pinned artifacts
+        shell: bash
+        run: |
+          set -euo pipefail
+          for out in remaining remaining-replay; do
+            python3 docs/qa/alexscaves_1010_food_status_settlement_250_probe.py \
+              --installer build/food-status-settlement-250/installer.jar \
+              --server build/food-status-settlement-250/libraries/net/neoforged/neoforge/21.1.250/neoforge-21.1.250-server.jar \
+              --srg build/food-status-settlement-250/libraries/net/minecraft/server/1.21.1-20240808.144430/server-1.21.1-20240808.144430-srg.jar \
+              --universal build/food-status-settlement-250/universal.jar \
+              --publisher build/food-status-settlement-250/publisher.jar \
+              --javap "$JAVA_HOME/bin/javap" --remaining-only \
+              --output "build/food-status-settlement-250/$out.json"
+          done
+          cmp build/food-status-settlement-250/remaining.json build/food-status-settlement-250/remaining-replay.json
+          test "$(wc -c < build/food-status-settlement-250/remaining.json)" -eq 1842358
+          echo '42f123241f2552d1cdbcbebdb56bd61e603c4263cea1863a671bb4665c93d5e5  build/food-status-settlement-250/remaining.json' | sha256sum -c -
+      - name: Project final three partial item boundaries
+        shell: bash
+        run: |
+          set -euo pipefail
+          for out in final-three final-three-replay; do
+            python3 docs/qa/alexscaves_1010_food_status_settlement_250_probe.py \
+              --installer build/food-status-settlement-250/installer.jar \
+              --server build/food-status-settlement-250/libraries/net/neoforged/neoforge/21.1.250/neoforge-21.1.250-server.jar \
+              --srg build/food-status-settlement-250/libraries/net/minecraft/server/1.21.1-20240808.144430/server-1.21.1-20240808.144430-srg.jar \
+              --universal build/food-status-settlement-250/universal.jar \
+              --publisher build/food-status-settlement-250/publisher.jar \
+              --javap "$JAVA_HOME/bin/javap" --final-only \
+              --output "build/food-status-settlement-250/$out.json"
+          done
+          cmp build/food-status-settlement-250/final-three.json build/food-status-settlement-250/final-three-replay.json
+          test "$(wc -c < build/food-status-settlement-250/final-three.json)" -eq 1487704
+          echo '60576ec5ff93f236f94787dc97d0d186df32edbccba84c2a85407cb4cfe4d741  build/food-status-settlement-250/final-three.json' | sha256sum -c -
       - name: Archive bounded discovery report
         if: always()
         uses: actions/upload-artifact@v7
         with:
           name: food-status-settlement-250
-          path: build/food-status-settlement-250/report.json
+          path: |
+            build/food-status-settlement-250/report.json
+            build/food-status-settlement-250/remaining.json
+            build/food-status-settlement-250/final-three.json
           if-no-files-found: warn
           retention-days: 14

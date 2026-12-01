@@ -33,3 +33,23 @@ Os quatro glifos compatíveis e desativados por padrão (`AOE II`, `AOE III`, `A
 **Fonte canônica:** [matriz das 12 capacidades](../GLYPH-CATALOG.md) · [proveniência da release 2.0.2](../EVIDENCE-AND-PROVENANCE.md) · [sistemas e equipamentos](../SYSTEMS-AND-EQUIPMENT.md).
 
 **Clean-room:** apenas nome e semântica factual resumidos do catálogo já auditado, sem copiar implementação, código, assets ou textos protegidos.
+
+---
+
+## Contrato vigente 2.0.2 (`SHA_EXACT_BINARY_BEHAVIOR`)
+
+1. **Identidade e proveniência:** efeito (AbstractEffect) de praga líquida; ID `ars_zero:effect_conjure_blight`; classe `com.github.ars_zero.common.glyph.EffectConjureBlight`; construtor privado com litais `effect_conjure_blight` (1) e `Conjure Blight` (6) via `ArsZero.prefix` (3); `INSTANCE` não é `static final` nesta classe. Artefato `ars_zero-1.21.1-2.0.2.jar` (6.774.561 bytes; SHA-1 `ac9b6e6f7a2bd403ee7cdc16023509fde7c4e1d0`; SHA-256 `4682b08eb150672666d82370baa8c64a9e543989b5af6f5c164834e02fcf741c`). Comandos reproduzíveis: `Get-FileHash -Algorithm SHA1 -LiteralPath <jar>`, `Get-FileHash -Algorithm SHA256 -LiteralPath <jar>`, `jar tf <jar>` e `javap -classpath <jar> -p -s -c com.github.ars_zero.common.glyph.EffectConjureBlight`. Todos os valores abaixo vêm do bytecode local SHA-exato; o texto anterior permanece como checkpoint histórico/source-pinned, sem equivalência byte-a-byte presumida. Offset é do `javap -c` do JAR instalado.
+
+2. **Ativação, causalidade e condições:** `onResolveEntity` exige `ServerLevel` (1/4), obtém a entidade (18), usa `SpellStats.isSensitive` (25) para escolher a origem (blockPosition 41 / Direction 44) e chama `placeBlight` (47). `onResolveBlock` exige `ServerLevel` (1/8), lê `getAoeMultiplier` (19), `getBlockPos` (26), `getBuffCount(AugmentPierce)` (37), `SpellUtil.calcAOEBlocks` (40), itera os blocos (47–66) e usa `getDirection` (87) antes de `placeBlight` (90).
+
+3. **Efeitos primários e secundários:** `placeBlight` verifica jogador (3), `BlockUtil.destroyRespectsClaim` (9), `ServerLevel.isInWorldBounds` (19), `getBlockState` (29/70), cria `LiquidBlockContainer` (43/51), consulta `canPlaceLiquid` (82) e resolve o fluido via `DeferredHolder` (73/76/97). O efeito é a colocação de líquido de praga; o julgamento de claims aparece no bytecode, mas a config/política efetiva não foi testada.
+
+4. **Parâmetros e fórmulas exatos:** `getDefaultManaCost()` 0–2 = `bipush 100`; `defaultTier()` = THREE; `getSchools()` = NECROMANCY; `getCompatibleAugments()` = AOE (7), Pierce (13), Sensitive (19); `addDefaultAugmentLimits()` chama o pai (2) e declara Sensitive=1 (12).
+
+5. **Grafo técnico e consumidores:** `ModGlyphs.registerGlyphs()` → `GlyphRegistry.registerSpell` → `EffectConjureBlight.onResolve*` → `placeBlight` → `BlockUtil.destroyRespectsClaim`/`LiquidBlockContainer.canPlaceLiquid`/`DeferredHolder` de fluido. Também é um dos sete efeitos seguintes de `ConjureVoxelEffect`.
+
+6. **Autoria, estado e persistência:** autor `com.github.ars_zero`; campo `INSTANCE` (não `final` no bytecode). `N/A` para NBT: o estado do líquido pertence ao bloco/mundo.
+
+7. **Interoperabilidade e design de perks:** observáveis são AOE/Pierce/Sensitive, a escolha NECROMANCY e os gates de claim. Um perk não deve despejar praga ignorando `WorldEffectPolicy`/claims; fail-closed.
+
+8. **Validação e pendências:** `javap -classpath <jar> -p -s -c com.github.ars_zero.common.glyph.EffectConjureBlight` e dossiê `../EXACT-BINARY-GLYPHS-2.0.2.md`. Identidade do fluido, comportamento de `LiquidBlockContainer`, config de praga e QA físico: `NÃO VERIFICADO`. Config efetiva, manifests instalados, recipes implantadas, entidades executoras, claims/protection, networking, custo debitado, multiplayer e QA físico: `NÃO VERIFICADO`. `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `perk_certification=NOT_CERTIFIED`, `runtime_dispatch=NOT_VERIFIED`, `mutation=NO_MUTATION`, `provider_universe_closed=false`.

@@ -54,7 +54,7 @@ Estado: `SHA_EXACT_BINARY_OPERANDS / THREE_EXISTING_ROOTS / STATIC_ONLY / NO_MUT
 ## Contabilidade e próximos gates
 
 - Denominador semântico preservado: **3 ações**, **1 `COUNTED_EXACT` + 2 `CONDITIONAL`**.
-- Certificações estáticas individuais no índice: **0/3**, sem promoção automática por esta inspeção parcial de operandos; ainda faltam fechamento dos fluxos relevantes e validação do padrão de certificação.
+- Certificações estáticas individuais **à data desta inspeção**: **0/3**, sem promoção automática por esta inspeção parcial de operandos; ainda faltavam fechamento dos fluxos relevantes e validação do padrão de certificação. Em 2026-11-29, as três fichas do recorte observado passaram a ter contrato estático certificado no artefato 2.1.13 e o índice registra **3/3**; os limites de nível 3 desta seção e o universo integral do provider permanecem em aberto.
 - Hooks mutadores: **0 verificados**; QA físico: **0 testados**.
 - O próximo ponto **do índice alfabético global** continua Alex's Caves Continued, tratado por um fluxo independente. Este aprofundamento não desloca o cursor nem modifica os percentuais globais.
 
