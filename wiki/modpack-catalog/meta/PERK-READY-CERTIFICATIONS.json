@@ -31677,6 +31677,384 @@
     }
    }
   },
+  "✅-alshanex-familiars/rituals/frostling-shard.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "4.0.3",
+   "artifact_sha1": "e5051c2385a426d05bf203ba8081a23d891f6686",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-REMAINING-RITUALS.md",
+     "reason": "SHA-exact publisher 4.0.3 recipe, registered item and verified bootstrap binding."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/frostling-shard.md",
+     "reason": "Server matches exact ingredients, settles the central result and clears consumable inputs; Automator transport is separate."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/frostling-shard.md",
+     "reason": "Cardinal positions at two blocks, 100 valid increments, particle cadence of ten, and 20 active ticks per transfer."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/frostling-shard.md",
+     "reason": "The ritual targets the altar inventories and requests the visual minecraft:snowflake; no craft damage or projectile."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/frostling-shard.md",
+     "reason": "One central alshanex_familiars:pet_soul and 4 peripheral items consumed; No separate mana, XP or player cooldown in the craft."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/frostling-shard.md",
+     "reason": "FamiliarsLib consumes one shard and delegates spawn to FrostlingShard; the insertion result is discarded. Hook and Mastery attribution remain unverified."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-REMAINING-RITUALS.md",
+     "reason": "Replays both pinned JARs, Archmage and Druid seals, full ritual roster, specific recipe, and bounded output consumer methods."
+    }
+   }
+  },
+  "✅-alshanex-familiars/rituals/hunter-shard.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "4.0.3",
+   "artifact_sha1": "e5051c2385a426d05bf203ba8081a23d891f6686",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-REMAINING-RITUALS.md",
+     "reason": "SHA-exact publisher 4.0.3 recipe, registered item and verified bootstrap binding."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/hunter-shard.md",
+     "reason": "Server matches exact ingredients, settles the central result and clears consumable inputs; Automator transport is separate."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/hunter-shard.md",
+     "reason": "Cardinal positions at two blocks, 100 valid increments, particle cadence of ten, and 20 active ticks per transfer."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/hunter-shard.md",
+     "reason": "The ritual targets the altar inventories and requests the visual minecraft:crit; no craft damage or projectile."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/hunter-shard.md",
+     "reason": "One central alshanex_familiars:pet_soul and 4 peripheral items consumed; No separate mana, XP or player cooldown in the craft."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/hunter-shard.md",
+     "reason": "FamiliarsLib consumes one shard and delegates spawn to HunterShard; the insertion result is discarded. Hook and Mastery attribution remain unverified."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-REMAINING-RITUALS.md",
+     "reason": "Replays both pinned JARs, Archmage and Druid seals, full ritual roster, specific recipe, and bounded output consumer methods."
+    }
+   }
+  },
+  "✅-alshanex-familiars/rituals/lightning-mage-shard.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "4.0.3",
+   "artifact_sha1": "e5051c2385a426d05bf203ba8081a23d891f6686",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-REMAINING-RITUALS.md",
+     "reason": "SHA-exact publisher 4.0.3 recipe, registered item and verified bootstrap binding."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/lightning-mage-shard.md",
+     "reason": "Server matches exact ingredients, settles the central result and clears consumable inputs; Automator transport is separate."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/lightning-mage-shard.md",
+     "reason": "Cardinal positions at two blocks, 100 valid increments, particle cadence of ten, and 20 active ticks per transfer."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/lightning-mage-shard.md",
+     "reason": "The ritual targets the altar inventories and requests the visual irons_spellbooks:electricity; no craft damage or projectile."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/lightning-mage-shard.md",
+     "reason": "One central alshanex_familiars:pet_soul and 4 peripheral items consumed; No separate mana, XP or player cooldown in the craft."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/lightning-mage-shard.md",
+     "reason": "FamiliarsLib consumes one shard and delegates spawn to MageShard; the insertion result is discarded. Hook and Mastery attribution remain unverified."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-REMAINING-RITUALS.md",
+     "reason": "Replays both pinned JARs, Archmage and Druid seals, full ritual roster, specific recipe, and bounded output consumer methods."
+    }
+   }
+  },
+  "✅-alshanex-familiars/rituals/magic-power-tier-2.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "4.0.3",
+   "artifact_sha1": "e5051c2385a426d05bf203ba8081a23d891f6686",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-REMAINING-RITUALS.md",
+     "reason": "SHA-exact publisher 4.0.3 recipe, registered item and verified bootstrap binding."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-power-tier-2.md",
+     "reason": "Server matches exact ingredients, settles the central result and clears consumable inputs; Automator transport is separate."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-power-tier-2.md",
+     "reason": "Cardinal positions at two blocks, 100 valid increments, particle cadence of ten, and 20 active ticks per transfer."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-power-tier-2.md",
+     "reason": "The ritual targets the altar inventories and requests the visual irons_spellbooks:cleanse; no craft damage or projectile."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-power-tier-2.md",
+     "reason": "One central alshanex_familiars:magic_power_tier_1 and 4 peripheral items consumed; No separate mana, XP or player cooldown in the craft."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-power-tier-2.md",
+     "reason": "FamiliarsLib 1.7.1 applies SPELL_POWER tier 2 after crafting, with native cap, ownership and attribute gates. Hook and Mastery attribution remain unverified."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-REMAINING-RITUALS.md",
+     "reason": "Replays both pinned JARs, Archmage and Druid seals, full ritual roster, specific recipe, and bounded output consumer methods."
+    }
+   }
+  },
+  "✅-alshanex-familiars/rituals/magic-power-tier-3.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "4.0.3",
+   "artifact_sha1": "e5051c2385a426d05bf203ba8081a23d891f6686",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-REMAINING-RITUALS.md",
+     "reason": "SHA-exact publisher 4.0.3 recipe, registered item and verified bootstrap binding."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-power-tier-3.md",
+     "reason": "Server matches exact ingredients, settles the central result and clears consumable inputs; Automator transport is separate."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-power-tier-3.md",
+     "reason": "Cardinal positions at two blocks, 100 valid increments, particle cadence of ten, and 20 active ticks per transfer."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-power-tier-3.md",
+     "reason": "The ritual targets the altar inventories and requests the visual irons_spellbooks:cleanse; no craft damage or projectile."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-power-tier-3.md",
+     "reason": "One central alshanex_familiars:magic_power_tier_2 and 3 peripheral items consumed; irons_spellbooks:divine_soulshard required and retained. No separate mana, XP or player cooldown in the craft."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-power-tier-3.md",
+     "reason": "FamiliarsLib 1.7.1 applies SPELL_POWER tier 3 after crafting, with native cap, ownership and attribute gates. Hook and Mastery attribution remain unverified."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-REMAINING-RITUALS.md",
+     "reason": "Replays both pinned JARs, Archmage and Druid seals, full ritual roster, specific recipe, and bounded output consumer methods."
+    }
+   }
+  },
+  "✅-alshanex-familiars/rituals/magic-resist-tier-2.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "4.0.3",
+   "artifact_sha1": "e5051c2385a426d05bf203ba8081a23d891f6686",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-REMAINING-RITUALS.md",
+     "reason": "SHA-exact publisher 4.0.3 recipe, registered item and verified bootstrap binding."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-resist-tier-2.md",
+     "reason": "Server matches exact ingredients, settles the central result and clears consumable inputs; Automator transport is separate."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-resist-tier-2.md",
+     "reason": "Cardinal positions at two blocks, 100 valid increments, particle cadence of ten, and 20 active ticks per transfer."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-resist-tier-2.md",
+     "reason": "The ritual targets the altar inventories and requests the visual irons_spellbooks:unstable_ender; no craft damage or projectile."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-resist-tier-2.md",
+     "reason": "One central alshanex_familiars:magic_resist_tier_1 and 4 peripheral items consumed; No separate mana, XP or player cooldown in the craft."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-resist-tier-2.md",
+     "reason": "FamiliarsLib 1.7.1 applies SPELL_RESIST tier 2 after crafting, with native cap, ownership and attribute gates. Hook and Mastery attribution remain unverified."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-REMAINING-RITUALS.md",
+     "reason": "Replays both pinned JARs, Archmage and Druid seals, full ritual roster, specific recipe, and bounded output consumer methods."
+    }
+   }
+  },
+  "✅-alshanex-familiars/rituals/magic-resist-tier-3.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "4.0.3",
+   "artifact_sha1": "e5051c2385a426d05bf203ba8081a23d891f6686",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-REMAINING-RITUALS.md",
+     "reason": "SHA-exact publisher 4.0.3 recipe, registered item and verified bootstrap binding."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-resist-tier-3.md",
+     "reason": "Server matches exact ingredients, settles the central result and clears consumable inputs; Automator transport is separate."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-resist-tier-3.md",
+     "reason": "Cardinal positions at two blocks, 100 valid increments, particle cadence of ten, and 20 active ticks per transfer."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-resist-tier-3.md",
+     "reason": "The ritual targets the altar inventories and requests the visual irons_spellbooks:unstable_ender; no craft damage or projectile."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-resist-tier-3.md",
+     "reason": "One central alshanex_familiars:magic_resist_tier_2 and 3 peripheral items consumed; irons_spellbooks:divine_soulshard required and retained. No separate mana, XP or player cooldown in the craft."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-resist-tier-3.md",
+     "reason": "FamiliarsLib 1.7.1 applies SPELL_RESIST tier 3 after crafting, with native cap, ownership and attribute gates. Hook and Mastery attribution remain unverified."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-REMAINING-RITUALS.md",
+     "reason": "Replays both pinned JARs, Archmage and Druid seals, full ritual roster, specific recipe, and bounded output consumer methods."
+    }
+   }
+  },
+  "✅-alshanex-familiars/rituals/summoner-shard.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "4.0.3",
+   "artifact_sha1": "e5051c2385a426d05bf203ba8081a23d891f6686",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-REMAINING-RITUALS.md",
+     "reason": "SHA-exact publisher 4.0.3 recipe, registered item and verified bootstrap binding."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/summoner-shard.md",
+     "reason": "Server matches exact ingredients, settles the central result and clears consumable inputs; Automator transport is separate."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/summoner-shard.md",
+     "reason": "Cardinal positions at two blocks, 100 valid increments, particle cadence of ten, and 20 active ticks per transfer."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/summoner-shard.md",
+     "reason": "The ritual targets the altar inventories and requests the visual minecraft:sculk_charge_pop; no craft damage or projectile."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/summoner-shard.md",
+     "reason": "One central alshanex_familiars:pet_soul and 4 peripheral items consumed; No separate mana, XP or player cooldown in the craft."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/summoner-shard.md",
+     "reason": "FamiliarsLib consumes one shard and delegates spawn to SummonerShard; the insertion result is discarded. Hook and Mastery attribution remain unverified."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-REMAINING-RITUALS.md",
+     "reason": "Replays both pinned JARs, Archmage and Druid seals, full ritual roster, specific recipe, and bounded output consumer methods."
+    }
+   }
+  },
+  "✅-alshanex-familiars/rituals/truth-mirror.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "4.0.3",
+   "artifact_sha1": "e5051c2385a426d05bf203ba8081a23d891f6686",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-REMAINING-RITUALS.md",
+     "reason": "SHA-exact publisher 4.0.3 recipe, registered item and verified bootstrap binding."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/truth-mirror.md",
+     "reason": "Server matches exact ingredients, settles the central result and clears consumable inputs; Automator transport is separate."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/truth-mirror.md",
+     "reason": "Cardinal positions at two blocks, 100 valid increments, particle cadence of ten, and 20 active ticks per transfer."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/truth-mirror.md",
+     "reason": "The ritual targets the altar inventories and requests the visual minecraft:enchanted_hit; no craft damage or projectile."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/truth-mirror.md",
+     "reason": "One central irons_spellbooks:visibility_ring and 4 peripheral items consumed; No separate mana, XP or player cooldown in the craft."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/truth-mirror.md",
+     "reason": "TruthMirror checks familiar type, logical side, impostor status and resolved summoner before the applicable reveal branch. Hook and Mastery attribution remain unverified."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-REMAINING-RITUALS.md",
+     "reason": "Replays both pinned JARs, Archmage and Druid seals, full ritual roster, specific recipe, and bounded output consumer methods."
+    }
+   }
+  },
   "✅-alexs-caves-continued/potions/deepsight.md": {
    "status": "COMPLETE_PERK_READY",
    "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
@@ -32026,6 +32404,138 @@
     "validation": {
      "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-POTION-REGISTRY-BREWING-1.0.10.md",
      "reason": "Run 46451900094/job 141964372407, vanilla-boundaries.json SHA-256 0bdc53a89ed63270fd75db044b47bbeabdc54d4fc61c0a3bf4e5c76151dfc28b; registro/brewing run 46346260774; escopo estático."
+    }
+   }
+  },
+  "✅-alexs-caves-continued/potions/haste.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.0.10",
+   "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+   "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+   "artifact_size_bytes": 75279314,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Payload, receita, consumidores de mineração Player/MagneticWeaponEntity e escala vanilla ATTACK_SPEED comprovados; sem homologação de aplicadores externos ou runtime transformado.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/potions/haste.md",
+     "reason": "Registry POTION alexscaves:haste; supplier HASTE_POTION, factory e bootstrap SHA-exatos."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/potions/haste.md",
+     "reason": "DIG_SPEED benéfico; Player.getDigSpeed e MagneticWeaponEntity.getDigSpeed; MobEffect.AttributeTemplate.create e AttributeInstance.calculateValue."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/potions/haste.md",
+     "reason": "Duração nominal 3600 ticks, amplifier 0; mineração 1+0.2F×(A efetivo+1); ATTACK_SPEED ADD_MULTIPLIED_TOTAL base 0.10000000149011612×(amplifier+1)."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/potions/haste.md",
+     "reason": "Payload não adquire alvo ou AOE; aplicação pertence a PotionContents e aplicador."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/potions/haste.md",
+     "reason": "AWKWARD + CORRODENT_TEETH; brewing auditado."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/potions/haste.md",
+     "reason": "Identidade POTION separada de MobEffect; sem duplicar efeito, custo ou Mastery; NO_MUTATION."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-POTION-REGISTRY-BREWING-1.0.10.md",
+     "reason": "Run 46728082884/job 142931540289, final-consumers.json SHA-256 3b691eb67adc7f3db1ba748c6058021f8670c54320d4c386c35ff69976d29b04; registro/brewing run 46346260774; escopo estático."
+    }
+   }
+  },
+  "✅-alexs-caves-continued/potions/long-haste.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.0.10",
+   "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+   "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+   "artifact_size_bytes": 75279314,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Payload, receita, consumidores de mineração Player/MagneticWeaponEntity e escala vanilla ATTACK_SPEED comprovados; sem homologação de aplicadores externos ou runtime transformado.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/potions/long-haste.md",
+     "reason": "Registry POTION alexscaves:long_haste; supplier LONG_HASTE_POTION, factory e bootstrap SHA-exatos."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/potions/long-haste.md",
+     "reason": "DIG_SPEED benéfico; Player.getDigSpeed e MagneticWeaponEntity.getDigSpeed; MobEffect.AttributeTemplate.create e AttributeInstance.calculateValue."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/potions/long-haste.md",
+     "reason": "Duração nominal 9600 ticks, amplifier 0; mineração 1+0.2F×(A efetivo+1); ATTACK_SPEED ADD_MULTIPLIED_TOTAL base 0.10000000149011612×(amplifier+1)."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/potions/long-haste.md",
+     "reason": "Payload não adquire alvo ou AOE; aplicação pertence a PotionContents e aplicador."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/potions/long-haste.md",
+     "reason": "HASTE_POTION + REDSTONE; brewing auditado."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/potions/long-haste.md",
+     "reason": "Identidade POTION separada de MobEffect; sem duplicar efeito, custo ou Mastery; NO_MUTATION."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-POTION-REGISTRY-BREWING-1.0.10.md",
+     "reason": "Run 46728082884/job 142931540289, final-consumers.json SHA-256 3b691eb67adc7f3db1ba748c6058021f8670c54320d4c386c35ff69976d29b04; registro/brewing run 46346260774; escopo estático."
+    }
+   }
+  },
+  "✅-alexs-caves-continued/potions/strong-haste.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.0.10",
+   "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
+   "artifact_sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
+   "artifact_size_bytes": 75279314,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Payload, receita, consumidores de mineração Player/MagneticWeaponEntity e escala vanilla ATTACK_SPEED comprovados; sem homologação de aplicadores externos ou runtime transformado.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/potions/strong-haste.md",
+     "reason": "Registry POTION alexscaves:strong_haste; supplier STRONG_HASTE_POTION, factory e bootstrap SHA-exatos."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/potions/strong-haste.md",
+     "reason": "DIG_SPEED benéfico; Player.getDigSpeed e MagneticWeaponEntity.getDigSpeed; MobEffect.AttributeTemplate.create e AttributeInstance.calculateValue."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/potions/strong-haste.md",
+     "reason": "Duração nominal 1800 ticks, amplifier 1; mineração 1+0.2F×(A efetivo+1); ATTACK_SPEED ADD_MULTIPLIED_TOTAL base 0.10000000149011612×(amplifier+1)."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/potions/strong-haste.md",
+     "reason": "Payload não adquire alvo ou AOE; aplicação pertence a PotionContents e aplicador."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/potions/strong-haste.md",
+     "reason": "HASTE_POTION + GLOWSTONE_DUST; brewing auditado."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/potions/strong-haste.md",
+     "reason": "Identidade POTION separada de MobEffect; sem duplicar efeito, custo ou Mastery; NO_MUTATION."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-POTION-REGISTRY-BREWING-1.0.10.md",
+     "reason": "Run 46728082884/job 142931540289, final-consumers.json SHA-256 3b691eb67adc7f3db1ba748c6058021f8670c54320d4c386c35ff69976d29b04; registro/brewing run 46346260774; escopo estático."
     }
    }
   }

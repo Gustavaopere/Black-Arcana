@@ -4,17 +4,17 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 192/196.**
+**Fichas catalogadas (somente fichas detectadas): 195/196.**
 
-**Barra das fichas catalogadas:** `███████████████████░ 98.0%`
+**Barra das fichas catalogadas:** `███████████████████░ 99.5%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
 **Fila alfabética:** 🟡 próximo provider a concluir. Não presumir 100% a partir de inventário agregado.
 
-**Homologadas para perks (somente fichas detectadas): 192/196.**
+**Homologadas para perks (somente fichas detectadas): 195/196.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████████░ 98.0%`
+**Barra dos contratos técnicos estáticos:** `███████████████████░ 99.5%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -194,14 +194,14 @@
 | ✅ | Waste Drum | [items/waste-drum.md](items/waste-drum.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Deepsight | [potions/deepsight.md](potions/deepsight.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Glowing | [potions/glowing.md](potions/glowing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Haste | [potions/haste.md](potions/haste.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Haste | [potions/haste.md](potions/haste.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Long Deepsight | [potions/long-deepsight.md](potions/long-deepsight.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Long Glowing | [potions/long-glowing.md](potions/long-glowing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Long Haste | [potions/long-haste.md](potions/long-haste.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Long Haste | [potions/long-haste.md](potions/long-haste.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Long Magnetizing | [potions/long-magnetizing.md](potions/long-magnetizing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Long Sugar Rush | [potions/long-sugar-rush.md](potions/long-sugar-rush.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magnetizing | [potions/magnetizing.md](potions/magnetizing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Strong Haste | [potions/strong-haste.md](potions/strong-haste.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Strong Haste | [potions/strong-haste.md](potions/strong-haste.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Strong Hunger | [potions/strong-hunger.md](potions/strong-hunger.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sugar Rush | [potions/sugar-rush.md](potions/sugar-rush.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Anvil Combination | [systems/anvil-combination.md](systems/anvil-combination.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

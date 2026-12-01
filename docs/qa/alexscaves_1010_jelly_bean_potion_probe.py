@@ -131,23 +131,27 @@ FD = M+"world/food/FoodData"
 MO = M+"world/effect/MobEffect"
 AT = MO+"$AttributeTemplate"
 FINAL_SELECT = {
+    ER:{"createSplashPotion"},
     PE:{"getDigSpeed"},
     FD:{"tick"},
     MO:{"createModifiers","addAttributeModifiers","lambda$createModifiers$3"},
     AT:{"create","createModifier"},
     M+"world/entity/ai/attributes/AttributeInstance":{"calculateValue"},
-    M+"world/effect/MobEffectInstance":{"tick","applyEffect"},
+    M+"world/effect/MobEffectInstance":{"tick","applyEffect","mapDuration","endsWithin"},
     LIC:{"hungerPotion"},
-    M+"world/entity/projectile/ThrownPotion":{"onHit","applySplash","makeAreaOfEffectCloud"},
+    M+"world/entity/projectile/ThrownPotion":{"onHit","applySplash","makeAreaOfEffectCloud","lambda$applySplash$1","getEffectSource"},
+    M+"world/entity/projectile/Projectile":{"getEffectSource"},
 }
-FINAL_REQUIRED = {PE:{"getDigSpeed"},FD:{"tick"},MO:{"createModifiers","addAttributeModifiers"},LIC:{"hungerPotion"}}
+FINAL_REQUIRED = {ER:{"createSplashPotion"},M+"world/entity/projectile/ThrownPotion":{"lambda$applySplash$1"},PE:{"getDigSpeed"},FD:{"tick"},MO:{"createModifiers","addAttributeModifiers"},LIC:{"hungerPotion"}}
 FINAL_PINS = {
+    ER:PINS[ER],
     PE:"277a886c7267e82baa4378282e3c892f16338c0a6a779f1cf361a0af7d7b09fd",
     FD:"40f96f8f4f7f4194542370145cedb9908d4dc1630ee363b04503ee9153aff65c",
     MO:"d9378f0c0b3e34dc81dfc9bc82f8c97743e052bca900ec5c332d075a76e2ee8e",
     LIC:"1494f33375c1a97ecd9681b2990f77a7723a3c238ea3ad240b69bf1da7516123",
 }
 FINAL_CODE_PINS = {
+    (M+"world/entity/projectile/ThrownPotion","lambda$applySplash$1"):"b61d322e41a3acbee90769b643f23f92d8f8adfcc7228ce2f1a67442effff078",
     (PE,"getDigSpeed"):"1241a431083b23bd462bd1619a36a364d794721973bcf2acfc43f294056b1ba6",
     (FD,"tick"):"5bd9b901ca6c65b1db68c6f8f6fbc135da9f15ac200bdf6b2758a2d4727b9021",
     (MO,"createModifiers"):"de04765e95fc1487b9a58b4b89d00e038fa0cf3bad7fce31444ddbc156972fe0",
@@ -415,7 +419,7 @@ def self_test():
     require(all(names<=POTION_SELECT[o] for o,names in POTION_REQUIRED.items()),"potion required scope")
     require(J not in POTION_SELECT and len(POTION_SELECT)<=12,"bounded distinct registry scope")
     require(ME in VANILLA_SELECT and len(VANILLA_SELECT)<=10 and len(VANILLA_FIELDS)==3,"vanilla scope")
-    require(len(FINAL_SELECT)<=8 and set(FINAL_PINS)<=set(FINAL_SELECT),"residual scope and pins")
+    require(len(FINAL_SELECT)<=10 and set(FINAL_PINS)<=set(FINAL_SELECT),"residual scope and pins")
     require(all(names<=FINAL_SELECT[o] for o,names in FINAL_REQUIRED.items()),"residual required scope")
     require(all(o in FINAL_SELECT and n in FINAL_SELECT[o] for o,n in FINAL_CODE_PINS),"residual Code pins")
     print("PASS: discovery scope and policy")

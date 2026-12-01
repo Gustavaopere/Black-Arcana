@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 8/12.**
+**Fichas catalogadas (somente fichas detectadas): 11/12.**
 
-**Barra das fichas catalogadas:** `█████████████░░░░░░░ 66.7%`
+**Barra das fichas catalogadas:** `██████████████████░░ 91.7%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 8/12.**
+**Homologadas para perks (somente fichas detectadas): 11/12.**
 
-**Barra dos contratos técnicos estáticos:** `█████████████░░░░░░░ 66.7%`
+**Barra dos contratos técnicos estáticos:** `██████████████████░░ 91.7%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -22,14 +22,14 @@
 |---|---|---|---|---|---|
 | ✅ | Deepsight | [ficha/deepsight.md](deepsight.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Glowing | [ficha/glowing.md](glowing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Haste | [ficha/haste.md](haste.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Haste | [ficha/haste.md](haste.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Long Deepsight | [ficha/long-deepsight.md](long-deepsight.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Long Glowing | [ficha/long-glowing.md](long-glowing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Long Haste | [ficha/long-haste.md](long-haste.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Long Haste | [ficha/long-haste.md](long-haste.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Long Magnetizing | [ficha/long-magnetizing.md](long-magnetizing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Long Sugar Rush | [ficha/long-sugar-rush.md](long-sugar-rush.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magnetizing | [ficha/magnetizing.md](magnetizing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Strong Haste | [ficha/strong-haste.md](strong-haste.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Strong Haste | [ficha/strong-haste.md](strong-haste.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Strong Hunger | [ficha/strong-hunger.md](strong-hunger.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sugar Rush | [ficha/sugar-rush.md](sugar-rush.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 

@@ -1,6 +1,6 @@
 # Long Haste — payload de poção
 
-**Estado:** ⚠️ PARCIAL — payload, registro e utilitários comprovados; fórmula final de mineração/atributo pendente. NO_MUTATION, mutating_hook=NOT_VERIFIED, physical_qa=NOT_TESTED. Não é cast nem novo MobEffect. Nome funcional derivado do ID.
+**Estado:** ✅ contrato técnico estático concluído — payload, receita e consumidores de mineração/atributo comprovados. NO_MUTATION, mutating_hook=NOT_VERIFIED, physical_qa=NOT_TESTED. Não é cast nem novo MobEffect. Nome funcional derivado do ID.
 
 ## Identidade e proveniência
 
@@ -12,7 +12,7 @@ com/github/alexmodguy/alexscaves/server/potion/ACEffectRegistry.<clinit>()V @266
 
 Factory cria uma MobEffectInstance do holder `MobEffects.DIG_SPEED` @16, duração **9600 ticks (480 s a 20 TPS)** @19, amplifier **0** (nível 1). Sobrecarga (Holder,int) passa 0 @3/4 na engine. Constrói Potion(String,MobEffectInstance[]) sem executar efeito.
 
-`MobEffects.<clinit>()V` @74–108 registra haste como benéfico, modificador `effect.haste` de ATTACK_SPEED, base double `0.10000000149011612`, `ADD_MULTIPLIED_TOTAL` @88–102. `MobEffectUtil.hasDigSpeed(LivingEntity)Z` retorna DIG_SPEED ou CONDUIT_POWER @1–25; `getDigSpeedAmplification(LivingEntity)I` usa máximo dos amplifiers @48, inicializando ausentes com zero. `Player.getDestroySpeed(BlockState)F` delega getDigSpeed @3. Pendente: fórmula do delegate de mineração e escala final do modificador de atributo.
+`MobEffects.<clinit>()V` @74–108 registra haste como benéfico, modificador `effect.haste` de ATTACK_SPEED, base double `0.10000000149011612`, `ADD_MULTIPLIED_TOTAL` @88–102. `MobEffectUtil.hasDigSpeed(LivingEntity)Z` retorna DIG_SPEED ou CONDUIT_POWER @1–25; `getDigSpeedAmplification(LivingEntity)I` usa máximo dos amplifiers @48, inicializando ausentes com zero. `Player.getDestroySpeed(BlockState)F` delega getDigSpeed @3. Fórmulas e consumidores comprovados na coleta residual abaixo.
 
 ## Aquisição, condições e custo
 
@@ -24,9 +24,9 @@ Payload não adquire alvo, range, AOE, projétil, owner, tipo de dano ou agendam
 
 ## Interoperabilidade e validação
 
-ID e parâmetros nominais distinguem variante do efeito compartilhado. Candidatos documentais: duração, amplifier, aquisição; não mutar registry global, reaplicar efeito/custo ou creditar Mastery por factory. Comprovar consumidor vanilla pertinente antes de promover o contrato; sem coeficientes presumidos. Fail-closed.
+ID e parâmetros nominais distinguem variante do efeito compartilhado. Candidatos documentais: duração, amplifier, aquisição; não mutar registry global, reaplicar efeito/custo ou creditar Mastery por factory. Consumidores vanilla comprovados; não presumir resultado final de eventos externos. Fail-closed.
 
-[Run 46346260774/job 141609142583](https://github.com/Gustavaopere/Black-Arcana/actions/runs/46346260774/job/141609142583), HEAD `f8f8aceba4e9f2b4f1195b4ff91b4ec95a9c6d53`, dois relatórios idênticos SHA-256 `6f7a33defaa06d459f16bb04883d0564ae7b360f9b0d6d78f1391484a5f885cf`, 504.457 bytes. Pendente: delegate getDigSpeed e escala de atributo. Não certificado.
+[Run 46346260774/job 141609142583](https://github.com/Gustavaopere/Black-Arcana/actions/runs/46346260774/job/141609142583), HEAD `f8f8aceba4e9f2b4f1195b4ff91b4ec95a9c6d53`, dois relatórios idênticos SHA-256 `6f7a33defaa06d459f16bb04883d0564ae7b360f9b0d6d78f1391484a5f885cf`, 504.457 bytes. Checkpoint inicial parcial, superado pela coleta residual abaixo.
 
 ### Evidência complementar — 30/11/2026
 
@@ -34,4 +34,12 @@ ID e parâmetros nominais distinguem variante do efeito compartilhado. Candidato
 
 ### Consumidor adicional do provider
 
-Consumidor nativo adicional comprovado no mesmo JAR: `MagneticWeaponEntity.getDigSpeed(Player,BlockState,BlockPos)` consulta `MobEffectUtil.hasDigSpeed` @32–36 e `getDigSpeedAmplification` @39–55, multiplicando a velocidade intermediária por `1 + 0.2F × (amplifier efetivo + 1)`. Com Haste I isolado, fator nominal 1,2; com Haste II isolado, 1,4. Conduit Power mais forte pode prevalecer. Depois há DIG_SLOWDOWN, condições da entidade-armamento (água/chão) e `EventHooks.getBreakSpeed` @178–190, portanto não é garantia de velocidade final nem fórmula já provada do Player. [Prova já certificada](../EXACT-GALENA-GAUNTLET-DAMAGE-DIGSPEED-1.0.10.md), §5. Não reabrir o contrato Galena; reutilização estritamente limitada a este consumidor. O delegate geral do jogador e a escala de atributo continuam pendentes.
+Consumidor nativo adicional comprovado no mesmo JAR: `MagneticWeaponEntity.getDigSpeed(Player,BlockState,BlockPos)` consulta `MobEffectUtil.hasDigSpeed` @32–36 e `getDigSpeedAmplification` @39–55, multiplicando a velocidade intermediária por `1 + 0.2F × (amplifier efetivo + 1)`. Com Haste I isolado, fator nominal 1,2; com Haste II isolado, 1,4. Conduit Power mais forte pode prevalecer. Depois há DIG_SLOWDOWN, condições da entidade-armamento (água/chão) e `EventHooks.getBreakSpeed` @178–190, portanto não é garantia de velocidade final nem substituto da prova do Player. [Prova já certificada](../EXACT-GALENA-GAUNTLET-DAMAGE-DIGSPEED-1.0.10.md), §5. Não reabrir o contrato Galena; reutilização estritamente limitada a este consumidor. O delegate geral do jogador e a escala de atributo foram comprovados na coleta residual abaixo.
+
+### Fechamento técnico — 01/12/2026
+
+`Player.getDigSpeed(BlockState,BlockPos)F` (overlay NeoForge) parte de `Inventory.getDestroySpeed` @5; se S>1, soma `MINING_EFFICIENCY` @17–24. Com `MobEffectUtil.hasDigSpeed` @27 verdadeiro, aplica S×[1+0.2F×(A+1)] @34–47, A=max dos amplifiers DIG_SPEED e CONDUIT_POWER (ausentes zero). Depois DIG_SLOWDOWN @50–117 (fatores literais 0.3F, 0.09F, 0.0027F, 0.00081F; não atribuir amplifiers específicos sem a tabela de salto); `BLOCK_BREAK_SPEED` @121–128; se olhos em água, `SUBMERGED_MINING_SPEED` @131–152; se fora do chão, divisão por 5 @155–165; retorno `EventHooks.getBreakSpeed(Player,BlockState,float,BlockPos)F` @171. Assim o fator da poção não é a velocidade efetiva garantida nem o tempo de quebra.
+
+`MobEffect.AttributeTemplate.create(I)AttributeModifier` @1–38 usa curve quando não nula; ramo sem curve @47–63 calcula amount×(amplifier+1) @51–58. Para a sobrecarga de registro de Haste (base double `0.10000000149011612`), o modificador nominal é esse valor multiplicado pelo amplifier+1, operação `ADD_MULTIPLIED_TOTAL`, ID `effect.haste`. `MobEffect.addAttributeModifiers(AttributeMap,int)V` @46–91 ignora instância ausente, remove modifier pelo ID @71 e adiciona o novo @88–91; `createModifiers`/lambda @4–7 cria o mesmo modifier para o BiConsumer. `AttributeInstance.calculateValue()D` calcula aditivos @44, multiplicadores da base @94–95, e multiplica sequencialmente por (1+amount) para ADD_MULTIPLIED_TOTAL @143–144; sanitizeValue @162. Fator de ataque isolado aproximadamente 1,1 para Haste I e 1,2 para Haste II, sujeito a outros modificadores e limites. Não é bônus de dano por ataque.
+
+Neste payload amplifier 0: mineração intermediária 1,2× (se A=0), ATTACK_SPEED isolado ≈1,1×. [Run 46728082884/job 142931540289](https://github.com/Gustavaopere/Black-Arcana/actions/runs/46728082884/job/142931540289), HEAD `1b4350aa378dc7dda748f3858e50567e3f29e72a`, `final-consumers.json` SHA-256 `3b691eb67adc7f3db1ba748c6058021f8670c54320d4c386c35ff69976d29b04`, 482.119 bytes, 9 owners; [artefato 15533421265](https://github.com/Gustavaopere/Black-Arcana/actions/runs/46728082884/artifacts/15533421265), ZIP SHA-256 `e63bf1d7b5142dc0a088924b79ce0c172543ff91bf6dcd5a27d8cca66968dd8f`. Job, sintaxe e self-test aprovados nesse HEAD. [Hashes e âncoras](../EXACT-POTION-REGISTRY-BREWING-1.0.10.md). Contrato estático de payload concluído; não homologa runtime transformado, entrega externa, mutadores ou QA física.
