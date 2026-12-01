@@ -93,4 +93,4 @@ A cadeia causal foi interrompida na fronteira observável: o bytecode prova o qu
 
 A segunda leitura crítica revisou as duas classes de armadura, as 31 lambdas, `CosmeticModel`, os dois `useOn`, os dois `spawnRandom`, os arquétipos e o `en_us.json`. A escolha inicial da sobrecarga bridge de `getAnimationResource` (8 PCs) foi corrigida para a implementação `ExtendedArmorItem` (7 PCs); a exigência indevida de chave de idioma para as armaduras foi substituída pelo registro explícito da ausência. Nenhuma divergência material permaneceu.
 
-`installed_artifact_identity=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `perk_certification=NOT_CERTIFIED`; `mutating_hook=NOT_VERIFIED`; `runtime_dispatch=NOT_VERIFIED`; `mutation=NO_MUTATION`; `provider_universe_closed=false`.
+`installed_artifact_identity=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `perk_certification=NOT_CERTIFIED`; `mutating_hook=NOT_VERIFIED`; `runtime_dispatch=NOT_VERIFIED`; `mutation=NO_MUTATION`; `provider_universe_closed=false`. Comparação física de hash exata: confirmada (evidência suplementar).
