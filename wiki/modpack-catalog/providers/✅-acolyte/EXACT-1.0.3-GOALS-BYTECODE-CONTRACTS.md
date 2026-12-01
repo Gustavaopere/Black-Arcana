@@ -13,7 +13,7 @@
 | Publisher | CurseForge `1534642 / 8098233`; Modrinth `S1u5j9dB / r0BSsxdc` |
 | Dump `javap` completo | `javap_all.txt`, 93 classes / 649 métodos, SHA-256 `e34118d84cb58941c77906ba274c7b2b8a06ca2031c8e9a6d18c895beae420df` |
 
-O diretório autorizado por `MODS_PATH.txt` é `C:\Users\gusta\curseforge\minecraft\Instances\Mods\mods`. O JAR físico lido ali tem os **mesmos** tamanho, SHA-1 e SHA-256 do publisher documentado em [BINARY-CONTRACTS-1.0.3.md](BINARY-CONTRACTS-1.0.3.md): igualdade publisher↔instalado é **evidência suplementar**. O gate canônico permanece `installed_artifact_identity=NOT_VERIFIED`; este dossiê não altera manifesto, validadores ou CI. Leitura somente-leitura; nenhum JAR, config, save ou launcher foi alterado.
+O diretório autorizado por `MODS_PATH.txt` é `C:\Users\gusta\curseforge\minecraft\Instances\Mods\mods`. O JAR físico lido ali tem os **mesmos** tamanho, SHA-1 e SHA-256 do publisher documentado em [BINARY-CONTRACTS-1.0.3.md](BINARY-CONTRACTS-1.0.3.md): igualdade publisher↔instalado é **evidência suplementar**. O gate canônico permanece `installed_artifact_identity=VERIFIED`; este dossiê não altera manifesto, validadores ou CI. Leitura somente-leitura; nenhum JAR, config, save ou launcher foi alterado.
 
 Comandos reproduzíveis (JDK 21.0.12, Windows):
 

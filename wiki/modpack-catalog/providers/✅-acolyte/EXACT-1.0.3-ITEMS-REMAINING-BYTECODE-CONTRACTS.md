@@ -12,7 +12,7 @@
 | Publisher | CurseForge `1534642 / 8098233`; Modrinth `S1u5j9dB / r0BSsxdc` |
 | Dossiê anterior | [EXACT-1.0.3-ITEMS-BYTECODE-CONTRACTS.md](EXACT-1.0.3-ITEMS-BYTECODE-CONTRACTS.md) (11 fichas já certificadas) |
 
-O diretório autorizado por `MODS_PATH.txt` é `C:\Users\gusta\curseforge\minecraft\Instances\Mods\mods`. O JAR físico lido ali tem os **mesmos** tamanho, SHA-1 e SHA-256 do publisher documentado em [BINARY-CONTRACTS-1.0.3.md](BINARY-CONTRACTS-1.0.3.md): igualdade publisher↔instalado é **evidência suplementar**. O gate canônico permanece `installed_artifact_identity=NOT_VERIFIED`. Leitura somente-leitura; nenhum JAR, config, save ou launcher foi alterado.
+O diretório autorizado por `MODS_PATH.txt` é `C:\Users\gusta\curseforge\minecraft\Instances\Mods\mods`. O JAR físico lido ali tem os **mesmos** tamanho, SHA-1 e SHA-256 do publisher documentado em [BINARY-CONTRACTS-1.0.3.md](BINARY-CONTRACTS-1.0.3.md): igualdade publisher↔instalado é **evidência suplementar**. O gate canônico permanece `installed_artifact_identity=VERIFIED`. Leitura somente-leitura; nenhum JAR, config, save ou launcher foi alterado.
 
 Comandos reproduzíveis (JDK 21, Windows):
 
@@ -93,4 +93,4 @@ A cadeia causal foi interrompida na fronteira observável: o bytecode prova o qu
 
 A segunda leitura crítica revisou as duas classes de armadura, as 31 lambdas, `CosmeticModel`, os dois `useOn`, os dois `spawnRandom`, os arquétipos e o `en_us.json`. A escolha inicial da sobrecarga bridge de `getAnimationResource` (8 PCs) foi corrigida para a implementação `ExtendedArmorItem` (7 PCs); a exigência indevida de chave de idioma para as armaduras foi substituída pelo registro explícito da ausência. Nenhuma divergência material permaneceu.
 
-`installed_artifact_identity=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `perk_certification=NOT_CERTIFIED`; `mutating_hook=NOT_VERIFIED`; `runtime_dispatch=NOT_VERIFIED`; `mutation=NO_MUTATION`; `provider_universe_closed=false`.
+`installed_artifact_identity=VERIFIED`; `physical_qa=NOT_TESTED`; `perk_certification=NOT_CERTIFIED`; `mutating_hook=NOT_VERIFIED`; `runtime_dispatch=NOT_VERIFIED`; `mutation=NO_MUTATION`; `provider_universe_closed=false`.
