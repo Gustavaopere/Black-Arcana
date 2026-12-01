@@ -12,7 +12,7 @@
 | TOML embarcado | `modId="acolyte"`, `version="1.0.3"`, NeoForge `[21.1.205,)`, Minecraft `[1.21,1.21.1]` |
 | Publisher | CurseForge `1534642 / 8098233`; Modrinth `S1u5j9dB / r0BSsxdc` |
 
-O diretório autorizado por `MODS_PATH.txt` é `C:\Users\gusta\curseforge\minecraft\Instances\Mods\mods`. O JAR físico lido ali tem os **mesmos** tamanho, SHA-1 e SHA-256 do publisher documentado em [BINARY-CONTRACTS-1.0.3.md](BINARY-CONTRACTS-1.0.3.md): a igualdade publisher↔instalado está provada por hash exato como **evidência suplementar**. O gate canônico de prova de fechamento permanece `installed_artifact_identity=VERIFIED` por desenho — este dossiê não altera o manifesto nem o escopo `CATALOG_PUBLISHER_ARTIFACT_SCOPE_ONLY`, e não modifica validadores ou CI. A leitura é somente-leitura; nenhum JAR, config, save ou launcher foi alterado.
+O diretório autorizado por `MODS_PATH.txt` é `C:\Users\gusta\curseforge\minecraft\Instances\Mods\mods`. O JAR físico lido ali tem os **mesmos** tamanho, SHA-1 e SHA-256 do publisher documentado em [BINARY-CONTRACTS-1.0.3.md](BINARY-CONTRACTS-1.0.3.md): a igualdade publisher↔instalado está provada por hash exato como **evidência suplementar**. O gate canônico de prova de fechamento permanece `installed_artifact_identity=NOT_VERIFIED` por desenho — este dossiê não altera o manifesto nem o escopo `CATALOG_PUBLISHER_ARTIFACT_SCOPE_ONLY`, e não modifica validadores ou CI. A leitura é somente-leitura; nenhum JAR, config, save ou launcher foi alterado.
 
 Comandos reproduzíveis (JDK 21.0.12, Windows):
 

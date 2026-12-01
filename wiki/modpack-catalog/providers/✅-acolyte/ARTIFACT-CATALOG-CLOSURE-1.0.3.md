@@ -6,7 +6,7 @@ version=1.0.3
 artifact_sha1=ad0abc821f3f8a6573ac19a50970fc1bc46b4275
 artifact_sha256=73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256
 artifact_size_bytes=621837
-installed_artifact_identity=VERIFIED
+installed_artifact_identity=NOT_VERIFIED
 physical_qa=NOT_TESTED
 mutating_hook=NOT_VERIFIED
 ```
@@ -51,7 +51,7 @@ Descobertas como validações locais ausentes no payload, armor/follow range dis
 ## Gates pendentes
 
 - **Certificação técnica individual para perks: 74/74 (recortes `config/` + `economy/`, `encounters/`, `entities/`, `goals/`, `items/`, `profiles/` e `systems/` — fichas observadas do escopo).** As 74 entradas de `PERK-READY-CERTIFICATIONS.json` usam `evidence_grade=SHA_EXACT_BINARY_BEHAVIOR` e `claim_scope=STATIC_TECHNICAL_CATALOG_ONLY`; as 74 fichas observadas estão certificadas; o universo integral permanece pendente (`provider_universe_closed=false`). Nenhuma Stage é promovida.
-- **Identidade instalada e host:** gate publisher permanece `installed_artifact_identity=VERIFIED`; a comparação de hash é evidência suplementar, não promoção de escopo. Permanece pendente o teste de NeoForge/Iron's/Curios e dos demais consumidores do pack. Referências de API não provam compatibilidade.
+- **Identidade instalada e host:** gate publisher permanece `installed_artifact_identity=NOT_VERIFIED`; a comparação física exata (SHA-1/SHA-256/tamanho) foi confirmada no diretório autorizado por `MODS_PATH.txt` como evidência suplementar, não promoção de escopo. Permanece pendente o teste de NeoForge/Iron's/Curios e dos demais consumidores do pack. Referências de API não provam compatibilidade.
 - **Hooks e autoridade:** nenhum mutador de range/alvo/tipo de dano/tempo/hitbox/custo foi homologado; assinatura, campo ou descriptor existente não é um hook seguro.
 - **QA física:** boot cliente/dedicado, dano/casting, ownership, distância/LOS, morte/clone, persistência, reload, economia/loot, proteções e multiplayer continuam pendentes.
 

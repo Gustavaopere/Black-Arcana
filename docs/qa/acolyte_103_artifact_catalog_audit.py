@@ -17,7 +17,7 @@ PINNED_IDENTITY = (
     621837,
 )
 LIMITS = {"claim_scope": "CATALOG_PUBLISHER_ARTIFACT_SCOPE_ONLY",
-          "installed_artifact_identity": "VERIFIED",
+          "installed_artifact_identity": "NOT_VERIFIED",
           "physical_qa": "NOT_TESTED", "mutating_hook": "NOT_VERIFIED"}
 
 
