@@ -1,10 +1,14 @@
 # Vine Lasso
 
-**⚠️ Contrato técnico estático parcial — 02/12/2026.** Tipo: ação independente de item para combate/mobilidade. Ação de lançamento de laço para captura/restrição, com consumidor de entidade ainda em análise. A métrica histórica de magias estritas excluía este objeto; sua ficha não cria novo spell/cast.
+**✅ Contrato técnico estático certificado — publisher 2.3.0 — 02/12/2026.** Tipo: ação independente de item para combate/mobilidade. Ação de lançamento de laço para captura/restrição, com consumidor de entidade ainda em análise. A métrica histórica de magias estritas excluía este objeto; sua ficha não cria novo spell/cast.
 
 ## Identidade e proveniência
 
-Provider Alex's Mobs Continued (mod ID `alexsmobs`), Minecraft 1.21.1 / NeoForge / Java 21. JAR publisher 2.3.0, `alexsmobs-2.3.0-neoforge-1.21.1.jar`, 27476475 bytes, SHA-1 `334e83466ebbe1f9261cbe0a313066142c283472`, SHA-256 `6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898`: coincide com o fingerprint de instalação registrado no dossiê; modlist publicada ainda 2.1.13. Classe `com.github.alexthe666.alexsmobs.item.ItemVineLasso`, SHA-256 `6990ae77f89e61c69525092dfae38d178b5fd26abe356f3ed1133c435ec76332`. Classfile idêntico ao publisher 2.1.13, sem inferir equivalência transitiva. Recurso de receita `data/alexsmobs/recipe/vine_lasso.json`, SHA-256 `446d58ca5098992f3c47c792e21c1df993ddd48a9c01fd83884de8d34dbecf66`, igual entre JARs. Identidade do registry ID de item e ingredientes: NÃO VERIFICADOS pelo recorte atual; caminho de receita não é prova do registro.
+Provider Alex's Mobs Continued (mod ID `alexsmobs`), Minecraft 1.21.1 / NeoForge / Java 21. JAR publisher 2.3.0, `alexsmobs-2.3.0-neoforge-1.21.1.jar`, 27476475 bytes, SHA-1 `334e83466ebbe1f9261cbe0a313066142c283472`, SHA-256 `6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898`: coincide com o fingerprint de instalação registrado no dossiê; modlist publicada ainda 2.1.13. Classe `com.github.alexthe666.alexsmobs.item.ItemVineLasso`, SHA-256 `6990ae77f89e61c69525092dfae38d178b5fd26abe356f3ed1133c435ec76332`. Classfile idêntico ao publisher 2.1.13, sem inferir equivalência transitiva. Recurso de receita `data/alexsmobs/recipe/vine_lasso.json`, SHA-256 `446d58ca5098992f3c47c792e21c1df993ddd48a9c01fd83884de8d34dbecf66`, igual entre JARs. Registry ID confirmado: `alexsmobs:vine_lasso`; aquisição/receita comprovada nos lotes abaixo.
+
+## Histórico de evidências por lote (lacunas intermediárias superadas pelo fechamento)
+
+> As observações de pendência abaixo documentam o estado de cada coleta. O status vigente e a disposição final são definidos na última seção; não interpretar uma lacuna anterior como pendência atual.
 
 ## Ativação, efeitos, parâmetros e custos
 
@@ -24,11 +28,11 @@ Black Arcana não deve duplicar a execução nativa. RPG Skill Tree pode futuram
 
 ## Validação e pendência individual
 
-[Relatório diferencial e proveniência](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md) · [inventário histórico](../INTERACTION-DISPOSITION-2.1.13.md) · [CI e artefato](https://github.com/Gustavaopere/Black-Arcana/actions/runs/46913743654). Projeções de métodos obtidas no JAR SHA-exato e relatório ZIP/JSON verificado localmente. Não constitui certificação nível 2.
+[Relatório diferencial e proveniência](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md) · [inventário histórico](../INTERACTION-DISPOSITION-2.1.13.md) · [CI e artefato](https://github.com/Gustavaopere/Black-Arcana/actions/runs/46913743654). Projeções de métodos obtidas no JAR SHA-exato e relatório ZIP/JSON verificado localmente. A coleta inicial isolada não constituía certificação nível 2.
 
 Fechar EntityVineLasso, getPowerForTime, comportamento de inventoryTick, persistência/recuperação, targeting, custo/registro.
 
-`static_technical_contract=PARTIAL`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `perk_certification=NOT_CERTIFIED`; `provider_universe_closed=false`.
+`static_technical_contract=COMPLETE`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `perk_certification=NOT_CERTIFIED`; `provider_universe_closed=false`.
 
 ## Evidência causal complementar — publisher 2.3.0, 02/12/2026
 
@@ -36,7 +40,7 @@ AMItemRegistry.<clinit> @2122–2133; lambda$static$106 @11–15 stacksTo(1). Re
 EntityVineLasso SHA-256 551d37712a7a1a41e23be316e73f63a345210b3d8cd0f532db40c9625a7d42f6. onEntityHit(EntityHitResult)V Code SHA-256 16b9a529adc1d648f84a62fa3d6b3cfc1cc537e9f7336098916e19a768b9af21: owner LivingEntity e target LivingEntity distinto, sem hasLassoData → remove(DISCARDED) e VineLassoUtil.lassoTo(owner,target) @1–64; sem hurt. onHitBlock servidor removeAndAddToInventory, tick também recupera; NBT Owner/LeftOwner.
 VineLassoUtil SHA-256 c05a5451b46f9b5560a34ad348dd709b10a34cee823c3bbf88ad2b3fcee2faa9; lassoTo usa Citadel tag LassoOwnerAlexsMobs, LassoOwnerIDAlexsMobs, LassoRemovedAlexsMobs, LassoSentPacketAlexsMobs; grava e envia PropertiesMessage servidor. tickLasso Code SHA-256 08aa6eb2588b9e1f55c7505aeac43d8986bdc57ba53ea03818f86a3f710986a7: vínculo resolvido, Mob com distância>3 moveTo(owner,1.0), senão stop; distância>10 adiciona tração ao LivingEntity laçado, diferenças de posição/copySign/coeficiente 0.4, eixo Y tratamento específico para Player. Não é teleporte/paralisia. Pendências: fórmula integral de puxão, removeAndAddToInventory, soltura, ligação/side em onLivingUpdate e geometria registrada.
 
-Esta seção complementa as lacunas anteriores; preserva o estado parcial da 2.3.0. [Proveniência e reprodução](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md). NO_MUTATION; mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED.
+Esta seção registra uma etapa histórica da investigação; o fechamento vigente está no final da ficha. [Proveniência e reprodução](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md). NO_MUTATION; mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED.
 
 ### Tração, autoria e devolução — evidência reutilizada
 
@@ -49,3 +53,10 @@ EntityVineLasso.removeAndAddToInventory()V (f154197cfb5a9eb62be7923da62fb553fdbb
 AMEntityRegistry.lambda$static$79, Code SHA-256 373454a5bde16b396f3d9c2d21c4273e0251cfa64d613e22ef4c73b8741079d0, bootstrap #115 liga EntityVineLasso, alexsmobs:vine_lasso MISC sized(0.85f,0.2f), fireImmune. tick Code SHA-256 0484e2e4ab9588f34cf7324050aa2b4963a0e5301e53d63001ffa8aa5a6e3c9f @58–80 owner resolvido e distanceTo>15.0 solicita removeAndAddToInventory; limiar discreto de recuperação, não alcance máximo geométrico garantido. @83–122 noneMatch da AABB, !isInWater e !isInLava também recuperam. @162–191 drag 0.9900000095367432 e ΔY−0.019999999552965164 se gravidade habilitada. AMCompat.spawnAtLocation(Entity,ItemStack)ItemEntity Code SHA-256 00e30c59ccc5cf3936f3a5e627a5c7e8974551ea2b07c8a49991bf989244ad3d delega Entity.spawnAtLocation(stack) @2. Pendência: handles e consumidor de soltura do vínculo.
 
 [Proveniência e reprodução](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md).
+
+## ✅ Fechamento estático nível 2 — 02/12/2026
+
+Os MethodHandles do tick foram resolvidos no artefato final: #0 REF_invokeVirtual canHitEntity(Entity)Z; #1 REF_invokeVirtual BlockBehaviour$BlockStateBase.isAir()Z; #2 REF_invokeStatic lambda$checkLeftOwner$0(Entity)Z (não spectator e pickable). Antes de leftOwner, checkLeftOwner consulta AABB expandTowards(deltaMovement).inflate(1), retorna false se entidade elegível tem mesmo root vehicle que o owner; sem owner ou sem correspondência retorna true. Tick atualiza leftOwner quando falso. O predicado de colisão exclui spectator, morto, não pickable e, até leftOwner, passageiro do mesmo veículo. noneMatch(isAir) significa **nenhum estado de ar** na AABB, não "colisão com qualquer bloco". EntityVineLasso.tick @26–31 liga #0 e @94–99 liga #1; @104–122 recupera se noneMatch e !water && !lava. Construtor (Level,LivingEntity)V @18 grava shooter e @38 posiciona em ownerX,eyeY+0.15000000596046448,ownerZ; flag de mão calculada na releaseUsingImpl não é passada a esse construtor. shoot(DDDFF)V normaliza direção, soma gaussianas ×0.007499999832361937×dispersão e escala por velocidade; p e recuperação >15 já documentados. inventoryTickImpl Code SHA-256 400dc6f8cdd28f02b0c519827c190c1f4de9d5dc3722a9afd4acba73c8cb4428 atualiza tag Swinging conforme identidade do stack em uso e isUsingItem; não cria outro cast ou custo.
+VineLassoUtil.lassoTo(owner,target) @5–32, owner null grava UUID aleatório, ID=-1, Removed=true; owner presente @35–78 só escreve vínculo se ID ausente ou -1. @81–117 grava SentPacket=true, Citadel tag e mensagem servidor. ServerEvents.interactWithEntity(Player,ItemStack,Level,Entity,Runnable)V @0–77: alvo LivingEntity, jogador NÃO agachado e hasLassoData; servidor solicita drop de um Vine Lasso no alvo @60, lassoTo(null,target) @67 e Runnable.run @72, sem checar igualdade de owner nesse ramo. onEntityDrops(LivingDropsEvent)V @4–80: hasLassoData, limpa via lassoTo(null,target) e adiciona ItemEntity de um laço à coleção de drops. Não há timer próprio de soltura comprovado: estado condicionado ao vínculo, interações e lifecycle do host, não duração fixa. Não duplicar devolução ou tração em perks. Relações efetivas de autorização, entrega de drops e QA física permanecem separadas.
+
+Sete campos comprovados no escopo causal da ação: identidade, comportamento, parâmetros, targeting, custos, integração observável e validação. Mana/escola/nível de spell e escalonamento próprio não aplicáveis à ação nativa de item; não presumir modificadores externos. Config implantada, aceitação física de efeitos, mutadores e implementação de perks continuam fora desta certificação. Evidências: [dossiê e artefato SHA-exato](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md), [ledger](../../../meta/PERK-READY-CERTIFICATIONS.json). `STATIC_TECHNICAL_CATALOG_ONLY`; `SHA_EXACT_BINARY_BEHAVIOR`; `NO_MUTATION`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `perk_certification=NOT_CERTIFIED` (runtime), `provider_universe_closed=false`.

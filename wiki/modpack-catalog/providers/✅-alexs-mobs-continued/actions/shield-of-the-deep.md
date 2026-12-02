@@ -41,3 +41,9 @@ Esta seção complementa as lacunas anteriores; preserva o estado parcial da 2.3
 AMCompat.shieldProperties(Item.Properties)Item.Properties, Code SHA-256 f99858239d4e38fd12a7d76d1d7ffce3bd311a43bc78a96befa18329790f7b28, retorna o argumento (aload_0/areturn). Nenhuma propriedade defensiva adicional criada nesse método. Uso BLOCK e DEFAULT_SHIELD_ACTIONS são comprovados; não inferir mitigação/ângulo/espinhos. Pendência: consumidores que referenciam SHIELD_OF_THE_DEEP e fronteira defensiva do host.
 
 [Proveniência e reprodução](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md).
+
+### Efeito defensivo próprio localizado
+
+ServerEvents.onLivingAttack(LivingIncomingDamageEvent)V @0–70 exige useItem não vazio, source não nulo com getEntity não nulo, item exato SHIELD_OF_THE_DEEP e source.getEntity instanceof LivingEntity. Não exige bloqueio aceito/ângulo nesta entrada. @73–139: atacante a distância<=4 e sem efeito EXSANGUINATION recebe pedido de MobEffectInstance(AMEffectRegistry.EXSANGUINATION,60 ticks,amplifier 2); descarta resultado e marca flag. @140–179: se defensor isInWaterOrBubble, setAirSupply(min(maxAirSupply,airSupply+150)) e marca flag; @180–203, se qualquer ramo marcou flag, solicita 1 desgaste ao escudo na mão de uso, uma vez por evento. Não cancela ou reduz explicitamente dano no método. Ambas as condições coexistem sem desgaste duplo. Não presumir que EXSANGUINATION seja um valor de dano sem inspecionar consumidor do efeito. Mantida parcial até fechar efeito EXSANGUINATION e fronteira defensiva material do host, não QA de integração.
+
+[Proveniência e reprodução](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md).
