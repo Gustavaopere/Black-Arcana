@@ -25,8 +25,12 @@ jobs:
       - name: Fetch publisher artifacts
         run: |
           mkdir -p build/alexsmobs-differential
-          curl --fail --silent --show-error --location --retry 2 --max-time 180 'https://edge.forgecdn.net/files/8856/498/alexsmobs-2.1.13-neoforge%2B1.21.1.jar' -o build/alexsmobs-differential/old.jar
-          curl --fail --silent --show-error --location --retry 2 --max-time 180 'https://cdn.modrinth.com/data/kYIaHHfw/versions/W1GpuQLg/alexsmobs-2.3.0-neoforge-1.21.1.jar' -o build/alexsmobs-differential/new.jar
+          echo 'Fetch 2.1.13 via previously validated Curse Maven coordinate'
+          curl --fail --silent --show-error --location --retry 2 --max-time 180 'https://cursemaven.com/curse/maven/alexs-mobs-continued-1635121/8856498/alexs-mobs-continued-1635121-8856498.jar' -o build/alexsmobs-differential/old.jar
+          echo 'eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8  build/alexsmobs-differential/old.jar' | sha256sum -c -
+          echo 'Fetch 2.3.0 via published Modrinth version coordinate W1GpuQLg'
+          curl --fail --silent --show-error --location --retry 2 --max-time 180 'https://api.modrinth.com/maven/maven/modrinth/kYIaHHfw/W1GpuQLg/kYIaHHfw-W1GpuQLg.jar' -o build/alexsmobs-differential/new.jar
+          echo '6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898  build/alexsmobs-differential/new.jar' | sha256sum -c -
       - name: Verify exact hashes and compare scoped roots and combat candidates
         run: python3 docs/qa/alexsmobs_230_differential.py --old build/alexsmobs-differential/old.jar --new build/alexsmobs-differential/new.jar --javap "$JAVA_HOME/bin/javap" --output build/alexsmobs-differential/report.json
       - uses: actions/upload-artifact@v7
