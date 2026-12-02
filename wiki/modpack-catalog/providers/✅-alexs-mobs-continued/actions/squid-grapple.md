@@ -29,3 +29,11 @@ Black Arcana não deve duplicar a execução nativa. RPG Skill Tree pode futuram
 Fechar getPowerForTime, EntitySquidGrapple, SquidGrappleUtil e estados de ligação/tração/custo.
 
 `static_technical_contract=PARTIAL`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `perk_certification=NOT_CERTIFIED`; `provider_universe_closed=false`.
+
+## Evidência causal complementar — publisher 2.3.0, 02/12/2026
+
+AMItemRegistry.<clinit> @2276–2287; lambda$static$117 @11–23 durabilidade 450. Receita: 3 lost_tentacle, 3 copper_ingot, 1 crossbow → 1. releaseUsingImpl retorna se isFallFlying; servidor cria gancho, t=duração−remaining, shoot(view,3p,1) @165–172, desgaste 1 e onFireHook(owner,UUID) @203–223. getPowerForTime(I)F Code SHA-256 7f270963a28cea2629fe89328356104abf60345659a8f918c76b91c2e8422466: f=t/20.0f; p=min(1,(f²+3f)/4), sem clamp inferior próprio.
+EntitySquidGrapple SHA-256 16410f6c6fec39e93ddd6ae8931a41fd45d94a46f6e84856c9b9c5941354db41. onImpact @6–55 ancora bloco somente servidor se sem stuck position, zera velocidade, grava posição/facing. tick Code SHA-256 cb2651ec2bbe76fd5a92fde5fe2d5f46f83ac2bc08fdca00b4ba3fd00228a6ba: dono ausente/morto → descarte servidor; agachar marca retirada; retirada limpa âncora, aproxima do olho−0.2Y se distância>1.2000000476837158 e ticksWithdrawing<200, velocidade 1.2 e drag 0.99, senão descarta. Voo drag 0.99 e gravidade −0.10000000149011612 se habilitada; âncora centro+0.55×normal. Tração @788–956 com owner e distância>2: c=1 para não-LivingEntity, senão 1−min(1,0.3330000042915344×sqrt(xxa²+yya²+zza²)); Δv_owner=0.2c×normalize(hookPos−(ownerX,ownerY+eyeHeight/2,ownerZ)); zera fallDistance se !onGround. Bloco air marca retirada. Sem dano/teleporte nessa cadeia.
+SquidGrappleUtil SHA-256 18cf9c16b1478552aa785fd011f59674c5a1dbb6e1ee27efd4c043aa02b0ff99 usa quatro chaves SquidGrappleHook1..4AlexsMobs em Citadel; onFireHook seleciona índice, gancho anterior vivo marca withdrawing, grava novo UUID. NBT OwnerUUID. Pendências: política exata de slot cheio, defaults dos campos synced e dimensão registrada.
+
+Esta seção complementa as lacunas anteriores; preserva o estado parcial da 2.3.0. [Proveniência e reprodução](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md). NO_MUTATION; mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED.

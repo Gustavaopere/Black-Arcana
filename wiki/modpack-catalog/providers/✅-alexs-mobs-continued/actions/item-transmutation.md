@@ -156,3 +156,9 @@ A ficha possui **✅ contrato técnico estático certificado** no artefato 2.1.1
 ## Certificação consolidada (2026-11-29)
 
 O contrato técnico estático da raiz está certificado no artefato publisher 2.1.13 registrado na modlist (`SHA_EXACT_BINARY_BEHAVIOR`): identidade da mesa e do menu, intenção C2S, guards de jogador/menu, cálculo de `ratio`, quantidade e débito de XP, ordem de efeitos e reroll diferido. As incógnitas restantes — replay, atomicidade, sessão/mesa, config efetiva e execução física — são pendências de nível 3 e não integram o contrato estático. `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `perk_certification=NOT_CERTIFIED`, `NO_MUTATION`; a instalação física 2.3.0 está registrada em [ARTIFACT-VERSION-DIVERGENCE-2.3.0.md](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md), sem transporte de valores. Ver também o certificado no [ledger canônico](../../../meta/PERK-READY-CERTIFICATIONS.json).
+
+## Evidência causal complementar — publisher 2.3.0, 02/12/2026
+
+Revalidação diferencial 2.3.0: Menu, Tile, Block, TransmutationData, mensagem/handler byte-idênticos. CommonConfig.<init>(CodxSettings$Builder)V @1081–1105 blacklist default ["minecraft:beacon"]; @1110–1122 limitTransmutingToLootTables=false; @1127–1139 transmutingTableExplodes=true (AMConfig.<clinit> @1265–1266 inicializa false antes de bake); @1144–1162 transmutingExperienceCost usa AMConfig.transmutingExperienceCost inicializado @1269–1270=3 níveis, limites passados 0..100000. AMConfig.bake @4647–4662 lê configurado e escreve runtime. Receita/pools common/uncommon/rare inalterados. Defaults não são config implantada. Pendência: slots e registro de menu/bloco/rede não incluídos na comparação; certificado histórico preservado.
+
+Esta seção complementa as lacunas anteriores; preserva o estado parcial da 2.3.0. [Proveniência e reprodução](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md). NO_MUTATION; mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED.

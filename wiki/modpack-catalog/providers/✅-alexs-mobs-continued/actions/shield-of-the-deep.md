@@ -29,3 +29,9 @@ Black Arcana não deve duplicar a execução nativa. RPG Skill Tree pode futuram
 Localizar consumers de shield/guard e atributos, propriedades de registro e tag de reparo; verificar reação a ataques e custo efetivo.
 
 `static_technical_contract=PARTIAL`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `perk_certification=NOT_CERTIFIED`; `provider_universe_closed=false`.
+
+## Evidência causal complementar — publisher 2.3.0, 02/12/2026
+
+AMItemRegistry.<clinit> @1968–1979; lambda$static$95 @11–29 durabilidade **400**, UNCOMMON e repairableWith("shield_of_the_deep"). Receita: 3 serrated_shark_tooth, 3 prismarine_bricks, 1 heart_of_the_sea, 2 shark_tooth → 1. ItemShieldOfTheDeep estende Item, não ShieldItem; construtor delega AMCompat.shieldProperties(Properties). canPerformAction(ItemStack,ItemAbility)Z Code SHA-256 7dbd3f0ce4394da0b6a2ab52a2312b7fcf4ac814fddd479b73b337382aa5e7ba retorna DEFAULT_SHIELD_ACTIONS.contains(ability). getUseAnimation=BLOCK, duração 72000 ticks; use inicia uso e retorna consume. isValidRepairItem aceita SERRATED_SHARK_TOOTH ou super.isValidRepairItem. Sem custo de mana/cooldown próprio nessa entrada. Pendência material: shieldProperties e consumidor efetivo de bloqueio host, mitigação/ângulo/desgaste/efeito reativo não inferidos da animação.
+
+Esta seção complementa as lacunas anteriores; preserva o estado parcial da 2.3.0. [Proveniência e reprodução](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md). NO_MUTATION; mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED.

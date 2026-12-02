@@ -29,3 +29,10 @@ Black Arcana não deve duplicar a execução nativa. RPG Skill Tree pode futuram
 Fechar os dois construtores, targeting, tick/impacto e possíveis efeitos de movimento; demonstrar custo, registry e aquisição.
 
 `static_technical_contract=PARTIAL`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `perk_certification=NOT_CERTIFIED`; `provider_universe_closed=false`.
+
+## Evidência causal complementar — publisher 2.3.0, 02/12/2026
+
+AMItemRegistry.<clinit> @1758–1769; lambda$static$80 usa Properties sem durabilidade própria declarada. Receita: 1 capsid, 2 end_stone, 2 itens c:nuggets/iron → 3 foguetes. use @1–4 exige isFallFlying, senão pass @71; servidor tenta spawn e solicita shrink(1) se !instabuild. useOn cria em clickLocation+0.15×normal da face e shrink(1) se !isCreative; ambos descartam retorno de addFreshEntity. Sem cooldown próprio nessas entradas.
+EntityEnderiophageRocket SHA-256 a17603b43451607c97479f7cdb95c2eb1f227abc66ee53bd2b76e622460483ef estende FireworkRocketEntity. Construtor (Level,DDD,ItemStack)V, Code SHA-256 2593b82d9b9bca3de8485f870d73f147a564a5f279e14ee5b04ab373ea23b298: @30–58 copia stack não vazio com tag para DATA_ID_FIREWORKS_ITEM; @61–91 v=(0.001×Gaussian,0.05,0.001×Gaussian); @94–109 lifetime=18+nextInt(14), 18–31 ticks declarados. Outro construtor setOwner @14; modo ligado ao voador escreve DATA_ATTACHED_TO_TARGET com ID do LivingEntity @19–33. tick()V Code SHA-256 313c9a485c996a07b0f751809286146b356202393a6598164f65dc9ac1588ed6: super FireworkRocketEntity.tick @1, incrementa phageAge, partículas END_ROD cliente. Propulsão, explosão/dano, persistência e término efetivo delegados ao host; verificar contrato herdado exato Minecraft/NeoForge 1.21.1 e registro antes da certificação.
+
+Esta seção complementa as lacunas anteriores; preserva o estado parcial da 2.3.0. [Proveniência e reprodução](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md). NO_MUTATION; mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED.

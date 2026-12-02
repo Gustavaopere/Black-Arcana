@@ -29,3 +29,10 @@ Black Arcana não deve duplicar a execução nativa. RPG Skill Tree pode futuram
 Inspecionar EntitySandShot e findAmmo, limites da munição, parâmetros exatos de cooldown/durabilidade e registry.
 
 `static_technical_contract=PARTIAL`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `perk_certification=NOT_CERTIFIED`; `provider_universe_closed=false`.
+
+## Evidência causal complementar — publisher 2.3.0, 02/12/2026
+
+AMItemRegistry.<clinit> @1408–1419; lambda$static$55 @11–17 durabilidade 220. Receita: 3 itens minecraft:sand, 5 leather, 1 guster_eye → 1. findAmmo percorre inventário, lambda$static$0 usa ItemTags.SAND. Criativo retorna EMPTY e use cria stack temporário Items.SAND. use @33–45 exige servidor e munição não vazia; shoot(view,1.2f,11.0f) @192–196, 1 tentativa de spawn @209 (resultado descartado), cooldown **2 ticks** @218–219, shrink(1) @224–225 e desgaste 1 @230–236. ITEM_USED @239–247 também ocorre fora do ramo de disparo.
+EntitySandShot SHA-256 9bf13306f598dec90a048e94da41f2672671202c642f92d5809d4537d04e1245. onEntityHit(EntityHitResult)V Code SHA-256 e0e7988a84e8c7dc356f791c5b70838bbbefcf12cea0f65f7664d02b161723e5: owner LivingEntity → solicita **2.5** de dano mobProjectile @28–31; owner Player e alvo LivingEntity → BLINDNESS **100 ticks**, amplifier 0, ambient=true, visible=false @63–74, independente de hurt aceito. Sem AOE nessa entrada. canHitEntity exclui spectator, morto, não pickable e antes de leftOwner passageiro do mesmo veículo; owner UUID/ID, NBT Owner/LeftOwner. tick @214–239 ProjectileUtil/onImpact; @247–291 descarte em ramo de bloco ou água/bolhas; @332–377 drag 0.9900000095367432 e ΔY−0.029999999329447746 incondicional, seguido de mesma contribuição adicional se !isNoGravity. Não reduzir a uma única gravidade −0.03. Pendências: factory/hitbox, bootstrap do predicado e lançamento por mão.
+
+Esta seção complementa as lacunas anteriores; preserva o estado parcial da 2.3.0. [Proveniência e reprodução](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md). NO_MUTATION; mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED.

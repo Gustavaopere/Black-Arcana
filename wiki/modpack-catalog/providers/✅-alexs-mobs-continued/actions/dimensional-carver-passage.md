@@ -98,3 +98,9 @@ Todos os casos abaixo são **propostos; `physical_qa=NOT_TESTED`**. Instrumentar
 | AMC-D08: aquisição | Config efetiva do Void Worm e receitas/loot/tag após reload | Classificar alcançabilidade atual sem alterar a identidade estática; registrar overrides e manter CONDITIONAL enquanto faltar prova. |
 
 O **catálogo estático individual** fica fechado no recorte publisher 2.1.13 declarado na prova suplementar, com `STATIC_TECHNICAL_CATALOG_ONLY`/`SHA_EXACT_BINARY_BEHAVIOR`. Mutador, proteção de mundo e QA física permanecem eixos separados: `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, perk executável `NOT_CERTIFIED`. O provider integral continua aberto e a ação continua `CONDITIONAL`; nenhuma ampliação do denominador semântico decorre deste certificado. Alex's Mobs mantém item/portais/durabilidade/targets/fila; Black Arcana mantém sua progressão e WorldEffectPolicy, sem segundo spawn, teleporte, custo ou recompensa para o mesmo evento.
+
+## Evidência causal complementar — publisher 2.3.0, 02/12/2026
+
+Revalidação diferencial 2.3.0: AMCompat.swing(LivingEntity,InteractionHand)V, Code SHA-256 6843d7d9d89d158f95c012a77d341a70dae6cc8d31e1bf7552e6a1111a50a8b9, delega LivingEntity.swing @2, retorna @5. Mudança @5 em onUseTick não introduz segundo efeito. Registro item AMItemRegistry.<clinit> @1912–1923, lambda$static$91 durabilidade 20/EPIC. EntityVoidPortal/AMTeleportQueue byte-idênticos; projeção ServerEvents.onLevelTick igual, receita/loot/tag relevantes preservados. Pendência: factory de VOID_PORTAL e deltas de Code não resolvidos em onPortalOpen/releaseUsing. Certificado histórico preservado; não reancorado.
+
+Esta seção complementa as lacunas anteriores; preserva o estado parcial da 2.3.0. [Proveniência e reprodução](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md). NO_MUTATION; mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED.

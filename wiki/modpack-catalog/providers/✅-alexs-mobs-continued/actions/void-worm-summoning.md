@@ -77,3 +77,9 @@ Source: `../EXACT-2.1.13-ARTIFACT-AUDIT.md`.
 ## Certificação consolidada (2026-11-29)
 
 O contrato técnico estático da raiz está certificado no artefato publisher 2.1.13: gatilho por item dropado, `voidWormSummonable`, dimensão em `voidWormSpawnDimensions`, `Y < -60`, liveness do item, consumo da entidade-item, configuração do boss (`25 + Random.nextInt(15)` segmentos, `setXRot(-90.0f)`, `updatePostSummon=true`, `setBaseMaxHealth`), advancement ao owner e spawn no lado servidor. A elegibilidade implantada continua `NÃO VERIFICADA`, portanto a raiz permanece `CONDITIONAL` com contribuição estrita **+0**. Replay, idempotência, AI/pós-spawn, config vigente e QA física são pendências de nível 3. `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `perk_certification=NOT_CERTIFIED`, `NO_MUTATION`. Ver o [ledger canônico](../../../meta/PERK-READY-CERTIFICATIONS.json).
+
+## Evidência causal complementar — publisher 2.3.0, 02/12/2026
+
+Revalidação diferencial 2.3.0: ItemMysteriousWorm e EntityVoidWorm byte-idênticos; AMCompat.kill projeção idêntica. AMItemRegistry.<clinit> @1870–1881 e lambda$static$88 raridade RARE. CommonConfig.<init>(CodxSettings$Builder)V @848–872 lista default ["minecraft:the_end"]; @898–916 voidWormMaxHealth default 160.0, limites passados 0..1000000; @921–933 voidWormSummonable default true. AMConfig.<clinit> @1116–1117 summonable=true; @1140–1143 maxHealth=160.0. Capsid recipe e loot relevantes inalterados. Não inferir config implantada nem spawn aceito. Pendência: factory VOID_WORM e bake dos campos específicos; certificado histórico preservado.
+
+Esta seção complementa as lacunas anteriores; preserva o estado parcial da 2.3.0. [Proveniência e reprodução](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md). NO_MUTATION; mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED.

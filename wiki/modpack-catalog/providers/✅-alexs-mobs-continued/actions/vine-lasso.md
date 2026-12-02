@@ -29,3 +29,11 @@ Black Arcana não deve duplicar a execução nativa. RPG Skill Tree pode futuram
 Fechar EntityVineLasso, getPowerForTime, comportamento de inventoryTick, persistência/recuperação, targeting, custo/registro.
 
 `static_technical_contract=PARTIAL`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `perk_certification=NOT_CERTIFIED`; `provider_universe_closed=false`.
+
+## Evidência causal complementar — publisher 2.3.0, 02/12/2026
+
+AMItemRegistry.<clinit> @2122–2133; lambda$static$106 @11–15 stacksTo(1). Receita: 4 vine, 2 shed_snake_skin, 1 lead → 1. releaseUsingImpl servidor, f=(duração−remaining)/20.0f, p=min(1,(f²+2f)/3), shoot(view,p,1) @100–104, tenta spawn e shrink(1) @122–123 sem gate criativo observado. Sem cooldown/mana próprios.
+EntityVineLasso SHA-256 551d37712a7a1a41e23be316e73f63a345210b3d8cd0f532db40c9625a7d42f6. onEntityHit(EntityHitResult)V Code SHA-256 16b9a529adc1d648f84a62fa3d6b3cfc1cc537e9f7336098916e19a768b9af21: owner LivingEntity e target LivingEntity distinto, sem hasLassoData → remove(DISCARDED) e VineLassoUtil.lassoTo(owner,target) @1–64; sem hurt. onHitBlock servidor removeAndAddToInventory, tick também recupera; NBT Owner/LeftOwner.
+VineLassoUtil SHA-256 c05a5451b46f9b5560a34ad348dd709b10a34cee823c3bbf88ad2b3fcee2faa9; lassoTo usa Citadel tag LassoOwnerAlexsMobs, LassoOwnerIDAlexsMobs, LassoRemovedAlexsMobs, LassoSentPacketAlexsMobs; grava e envia PropertiesMessage servidor. tickLasso Code SHA-256 08aa6eb2588b9e1f55c7505aeac43d8986bdc57ba53ea03818f86a3f710986a7: vínculo resolvido, Mob com distância>3 moveTo(owner,1.0), senão stop; distância>10 adiciona tração ao LivingEntity laçado, diferenças de posição/copySign/coeficiente 0.4, eixo Y tratamento específico para Player. Não é teleporte/paralisia. Pendências: fórmula integral de puxão, removeAndAddToInventory, soltura, ligação/side em onLivingUpdate e geometria registrada.
+
+Esta seção complementa as lacunas anteriores; preserva o estado parcial da 2.3.0. [Proveniência e reprodução](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md). NO_MUTATION; mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED.

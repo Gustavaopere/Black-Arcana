@@ -29,3 +29,10 @@ Black Arcana não deve duplicar a execução nativa. RPG Skill Tree pode futuram
 Fechar AMCompat.drop, isUsable/findAmmo, EntityFart (tick/impacto/efeitos), custo/registro e durabilidade; não transportar sem revalidação.
 
 `static_technical_contract=PARTIAL`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `perk_certification=NOT_CERTIFIED`; `provider_universe_closed=false`.
+
+## Evidência causal complementar — publisher 2.3.0, 02/12/2026
+
+AMItemRegistry.<clinit> @2668–2679; lambda$static$145 @11–15 durabilidade **5**. Receita: 2 stink_bottle, 3 itens c:ingots/iron, 1 hopper → 1. isUsable exige damageValue<maxDamage−1; findAmmo criativo cria stack STINK_BOTTLE, demais percorrem inventário. use inicia uso, se indisponível consome 1 frasco, tenta devolver GLASS_BOTTLE, se addItem falha AMCompat.drop @72, zera dano. Helper drop Code SHA-256 b7c07afb62c85eb617137c990c69a1c99ff9c7e28eddb14f611958483917a5ad apenas delega Player.drop(stack,boolean), confirma equivalência da chamada alterada. releaseUsingImpl exige Player, usable, t≥10 ticks; f=t/20.0f, p=min(1,(f²+2f)/3); shoot(view,0.2+0.4p,10.0f) @178–191, spawn servidor e desgaste 1. Sem cooldown próprio.
+EntityFart SHA-256 fff72706d654d535dd80cc1adbf4836e32fc99018a9a0389bcbaa598595379f2. onEntityHit(EntityHitResult)V Code SHA-256 10295a719d13f257c6ce1b3ae560a5449e8c231e7ca5466067a25d976201b15c: alvo LivingEntity recebe CONFUSION **300 ticks**, amplifier 0 @17–35; sem hurt direto. @97–218 consulta Mob em AABB do alvo inflada 15 blocos, não esfera; exclui mesma entidade/ID/UUID, alianças em ambos sentidos; alvo IHurtableMultipart pula mobs. Elegíveis recebem setLastHurtByMob(alvo) e setTarget(alvo); não é CONFUSION em toda AOE nem garantia de ataque. tick @16–36 impactos, drag 0.949999988079071d, descarte tickCount>30 e colisão em bloco; sem gravidade aplicada nesse tick. Pendências: dimensão registrada, bootstrap do predicado, lado/owner/leftOwner no efeito.
+
+Esta seção complementa as lacunas anteriores; preserva o estado parcial da 2.3.0. [Proveniência e reprodução](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md). NO_MUTATION; mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED.
