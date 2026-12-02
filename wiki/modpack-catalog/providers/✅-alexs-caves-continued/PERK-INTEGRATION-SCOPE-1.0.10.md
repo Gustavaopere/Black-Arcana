@@ -273,3 +273,15 @@ Reuso dos manifestos SHA-exatos da main, sem nova execução local do JAR (DNS d
 **Correção de CI:** `exact_action_static_contracts` falhou por `stale card seal: effects/darkness-incarnate.md` ([job 143138439435](https://github.com/Gustavaopere/Black-Arcana/actions/runs/46786709081/job/143138439435)). Selo anterior verificado contra conteúdo da main; delta único de grafia, atualizar somente hash da ficha sem alterar âncoras, classes, recursos ou gates. `verify` falhou antes da build por resolução de `com.google.code.gson:gson:2.10.1` ([job 143138439676](https://github.com/Gustavaopere/Black-Arcana/actions/runs/46786708904/job/143138439676)). Não alterar dependências ou gates; CI do novo HEAD obrigatória.
 
 **Próximo passo:** obter prova dos campos amber/atlatitan e restantes, preferindo transcrições/replays existentes e inspeção local do mesmo JAR. Se necessário, um censo tipado de Fieldref e consumidores materiais, sem auditoria integral. NO_MUTATION/fail-closed; QA física NOT_TESTED.
+
+### Reconciliação transitiva dos selos de documentação
+
+No HEAD `6ce2612364296606ae36b6a0e7487f43807589b1`, o gate de ações/efeitos `exact_action_static_contracts` registrou `success`; os jobs [Darkness 143141871407](https://github.com/Gustavaopere/Black-Arcana/actions/jobs/143141871407) e [Bottle/Fertilizer 143141870737](https://github.com/Gustavaopere/Black-Arcana/actions/jobs/143141870737) rejeitaram igualdade do relatório com selo. Ambos os auditores recalculam referências documentais; ambos os selos apontavam ao hash antigo do manifesto de efeitos. Diving Armor, por sua vez, fixa o selo Darkness. Foram verificados hashes dos textos originais e atualizadas apenas as referências e os digests de selo nos três dossiês correspondentes. **Nenhuma âncora, dado de classe, recurso, critério, certificado ou auditor foi modificado nesta reconciliação.**
+
+| Selo derivado | SHA-256 anterior | SHA-256 atualizado |
+|---|---|---|
+| [EXACT-DARKNESS-ITEMS-CATALOG-1.0.10.json](EXACT-DARKNESS-ITEMS-CATALOG-1.0.10.json) | `3c4214f54fef7198463b6efa91b181d57a899c3c031ff1c5dd6bf1d44f520f9e` | `2a3fc3ee561dd8c3dac5028c855043be7f703eae499fdcb1ed1ca29ea36e20c3` |
+| [EXACT-BOTTLE-FERTILIZER-CATALOG-1.0.10.json](EXACT-BOTTLE-FERTILIZER-CATALOG-1.0.10.json) | `12d22107063c6e0d56c8c63e3a2f038cf652e22a74efa590291c5741f2688508` | `a8891178bdc4add871e5c35f909e6dbcc2a21355e4fb33c5b63f6d7a4ac1a8e5` |
+| [EXACT-DIVING-ARMOR-CATALOG-1.0.10.json](EXACT-DIVING-ARMOR-CATALOG-1.0.10.json) | `aa7c9dd45752291a507b3b210e59d1a94a934b63496c65c85573761d8f7d51f8` | `19adc8521906bd679ee6c2787fab8101b7a00c1121ba12981d948cda1fbb785f` |
+
+Manifesto de efeitos: `4aa87c312a4c35d5ab6aa126bd8c47f08e842b7f5e1844ad359b6a220443626b` → `b8be092cfbfeac9fe67ada29ab9d99bcd5f1f563fdc32d34e82c376b9eeb9d46`. A verificação local compara somente hashes e delta JSON; replay binário/CI do novo HEAD é obrigatório. CI geral anterior neste HEAD: `success`. Sem novo objeto, sem novo certificado, sem reabertura do universo. O PR permanece único.
