@@ -1,6 +1,6 @@
 # End Mayhem
 
-**✅ Contrato técnico estático** · Alshanex’s Familiars 4.0.3 · `STATIC_TECHNICAL_CATALOG_ONLY` · `SHA_EXACT_BINARY_BEHAVIOR`
+**✅ Contrato técnico estático** · Alshanex’s Familiars 5.1 · baseline histórica 4.0.3 · `STATIC_TECHNICAL_CATALOG_ONLY` · `SHA_EXACT_BINARY_BEHAVIOR`
 
 O cast solicita um efeito no próprio conjurador. Durante sua duração, o efeito procura entidades próximas e solicita um portal visual e um projétil para cada posição selecionada da lista. Há sete variantes de projétil no sorteio. Dano, colisão, área e deslocamento seguem os consumidores específicos e o host Iron’s. [Prova e reprodução](../EXACT-4.0.3-END-MAYHEM.md)
 
@@ -12,7 +12,13 @@ O cast solicita um efeito no próprio conjurador. Durante sua duração, o efeit
 | Tipo e progressão | LONG · escola Ender · raridade mínima RARE · nível máximo declarado 8 |
 | Contagem semântica | `COUNTED_EXACT` · uma magia do provider |
 
-## Sete eixos do contrato
+## Revalidação no publisher 5.1
+
+O contrato estático foi revalidado para Alshanex 5.1, Iron’s Spells 3.16.4 e FamiliarsLib 2.1. Das 33 classes do recorte histórico, 31 têm os mesmos bytes, incluindo o spell, o efeito, as duas registries e as sete variantes de projétil. Nos dois classfiles alterados, `DragonWarriorPetEntity` e `AbstractSpellCastingPet`, a comparação confirma os métodos do goal e os helpers de qualidade, dono e aliança usados neste recorte. As definições de dano `ender_magic` e `fire_field` e as tags auditadas preservam os mesmos bytes. [Evidência 5.1 e reprodução](../EXACT-5.1-END-MAYHEM.md)
+
+O Dragon Warrior mantém o atraso pedido de 2.000 a 2.400 ticks e a conversão dos intervalos de qualidade padrão para nível pedido 0. Na 5.1, `getCompendiumSpells` também inclui `MAYHEM` na lista consultada por `FamiliarCompendium.spellsOf`. A apresentação usa o mesmo ID listado nesta ficha. A cadeia de atributos, o ciclo de vida do pet e a execução efetiva pela IA seguem pendentes de validação em jogo.
+
+## Sete eixos do contrato histórico revalidado
 
 | Eixo | Contrato documentado |
 |---|---|
