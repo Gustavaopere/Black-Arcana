@@ -7,6 +7,7 @@ transitive behavior certificate. No third-party code is executed or committed.
 import argparse
 import hashlib
 import json
+import re
 from pathlib import Path
 from zipfile import ZipFile
 from alexscaves_1010_armor_material_audit import ClassReader, canonical, digest, require
@@ -120,10 +121,116 @@ def compare(old, new):
                             b["selected"].get(k, {}).get("instruction_sha256")]}
     return out
 
+# Consumer pass: one finite set of effect-bearing classes already identified
+# in the first report's class roster. Renderers and unrelated AI are excluded.
+CONSUMERS = (
+    "EntityMosquitoSpit", "EntityEnderiophageRocket", "EntityHemolymph",
+    "EntitySandShot", "EntitySquidGrapple", "EntityFart", "EntityTendonSegment",
+    "EntityVineLasso", "SquidGrappleUtil", "TendonWhipUtil", "VineLassoUtil",
+)
+EXTRA_ITEM = {"<init>", "<clinit>", "findAmmo", "isUsable", "lambda$static$0",
+              "getPowerForTime", "canPerformAction", "isValidRepairItem",
+              "launchTendonsAt", "onLeftClick", "isActive", "isCharged",
+              "getMaxDamage", "isItemInUse", "inventoryTickImpl"}
+CONFIG_PATTERN = re.compile(r"(?i)(voidWormSummonable|voidWormSpawnDimensions|voidWormMaxHealth|transmuting|transmutationBlacklist|limitTransmutingToLootTables)")
+EFFECT_METHOD = re.compile(r"(?i)(^<init>$|^<clinit>$|tick|hit|hurt|damage|shoot|owner|target|life|discard|remove|save|load|readAdditional|addAdditional|attach|hook|retract|return|grapple|tendon|lasso|launch|pull|push|ride|set|get|can|is|create|spawn|effect|collid|impact)")
+def consumer_pass(jar, javap, output):
+    identity = fingerprint(jar, "2.3.0")
+    with ZipFile(jar) as z:
+        names = z.namelist()
+        require(len(names) == len(set(names)) == PINS["2.3.0"][4], "ZIP roster drift")
+        paths = sorted(n for n in names if n.endswith(".class"))
+        require(len(paths) == PINS["2.3.0"][3], "class roster drift")
+        targets = set(CANDIDATES) | set(CONSUMERS) | {
+            "AMDamageTypes", "AMItemRegistry", "AMEntityRegistry", "AMCompat",
+            "AMConfig", "CommonConfig", "ServerEvents", "ItemShatteredDimensionalCarver"
+        }
+        records = {}
+        for name in sorted(targets):
+            matches = [p for p in paths if p.startswith(PREFIX) and p.rsplit("/", 1)[-1] == name+".class"]
+            require(len(matches)==1, "missing/ambiguous consumer: "+name)
+            raw = z.read(matches[0])
+            reader = ClassReader(raw)
+            require(reader.name+".class" == matches[0], "class identity mismatch")
+            bodies = disassemble(jar, javap, reader.name)
+            record = {"path":matches[0], "class_sha256":digest(raw),
+                      "superclass":reader.parent, "interfaces":reader.interfaces,
+                      "fields":reader.fields, "methods":{}}
+            # Registry factories whose resolved body references an audited class,
+            # plus exact registration windows and bootstrap handles for those factories.
+            factory_ids = set()
+            if name in {"AMItemRegistry", "AMEntityRegistry"}:
+                wanted = set(CANDIDATES) | set(CONSUMERS) | {"ItemDimensionalCarver", "EntityVoidPortal", "EntityVoidWorm", "ItemMysteriousWorm"}
+                for key, body in bodies.items():
+                    if key[0].startswith("lambda$") and any(any("/"+v in row[2] for v in wanted) for row in body.values()):
+                        factory_ids.add(key[0])
+                boot = reader.attributes.get("bootstrap_methods", [])
+                selected_boot = {i for i, value in enumerate(boot) if any(v in json.dumps(value) for v in factory_ids)}
+                record["selected_bootstraps"] = {str(i):boot[i] for i in sorted(selected_boot)}
+            for key, body in sorted(bodies.items()):
+                method = key[0]
+                if not body:
+                    continue
+                if name in CANDIDATES:
+                    keep = method in ACTIVATION | EXTRA_ITEM
+                elif name in CONSUMERS:
+                    keep = bool(EFFECT_METHOD.search(method)) and not re.search(r"(?i)(render|texture|particle|sound|animation|model|tooltip)",method)
+                elif name == "AMCompat":
+                    keep = method in ROOTS["AMCompat"] | {"swing","drop","swingingArm"}
+                elif name == "ServerEvents":
+                    keep = method in {"onLevelTick","onUseItem","onUseItemAir","interactWithEntity"} or any(
+                        any("/"+v in row[2] for v in ("TendonWhipUtil","VineLassoUtil","SquidGrappleUtil","ItemTendonWhip","ItemShieldOfTheDeep")) for row in body.values())
+                elif name in {"AMConfig","CommonConfig"}:
+                    keep = method in {"<init>","<clinit>","bake","refresh"} and any(CONFIG_PATTERN.search(row[2]) for row in body.values())
+                elif name in {"AMItemRegistry","AMEntityRegistry"}:
+                    keep = method in factory_ids or method == "<clinit>"
+                elif name == "ItemShatteredDimensionalCarver":
+                    keep = method in {"onPortalOpen","<init>"}
+                else:
+                    keep = True
+                if not keep:
+                    continue
+                projected = summarize(reader,key,body)
+                ins = projected.pop("instructions")
+                if name in {"AMConfig","CommonConfig"}:
+                    indices = {i for j,row in enumerate(ins) if CONFIG_PATTERN.search(row["symbol"])
+                               for i in range(max(0,j-18),min(len(ins),j+8))}
+                    ins = [ins[i] for i in sorted(indices)]
+                elif name in {"AMItemRegistry","AMEntityRegistry"} and method=="<clinit>":
+                    indices = {i for j,row in enumerate(ins) if (row["opcode"]=="invokedynamic" and
+                               any(row["symbol"].startswith("InvokeDynamic #"+str(k)+":") for k in selected_boot))
+                               for i in range(max(0,j-4),min(len(ins),j+8))}
+                    ins = [ins[i] for i in sorted(indices)]
+                projected["rows"] = ins
+                projected["retained_rows"] = len(ins)
+                record["methods"][method+key[1]] = projected
+            require(record["methods"], "no relevant method selected: "+name)
+            records[name] = record
+        resources = {}
+        for p in sorted(names):
+            if p.startswith("data/alexsmobs/") and not p.endswith("/") and (
+                any(re.search(r"(?i)(blood_sprayer|enderiophage_rocket|hemolymph_blaster|pocket_sand|shield_of_the_deep|squid_grapple|stink_ray|tendon_whip|vine_lasso|dimensional_carver|void_worm|transmutation_table|mysterious_worm)",p) for _ in [0])
+                or "/damage_type/" in p):
+                if p.endswith(".json"):
+                    raw=z.read(p)
+                    resources[p]={"sha256":digest(raw),"data":json.loads(raw)}
+    report={"artifact":identity,"scope":"STATIC_CAUSAL_CONSUMER_DISCOVERY_ONLY",
+            "records":records,"resources":resources,"mutation":"NO_MUTATION",
+            "physical_qa":"NOT_TESTED","mutating_hook":"NOT_VERIFIED","universe_closed":False}
+    blob=canonical(report).encode("utf8")
+    require(len(blob)<12_000_000,"consumer report exceeds bound")
+    with output.open("xb") as f:
+        f.write(blob)
+    for name, obj in records.items():
+        print("CONSUMER",name,obj["class_sha256"],len(obj["methods"]),
+              sum(v["retained_rows"] for v in obj["methods"].values()))
+    print("CONSUMER_REPORT_BYTES",len(blob),"CONSUMER_REPORT_SHA256",digest(blob))
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     for name in ("old", "new", "javap", "output"):
         p.add_argument("--" + name, required=True, type=Path)
+    p.add_argument("--consumer-output", type=Path)
     args = p.parse_args()
     require(not args.output.exists(), "output must be new")
     old, new = snapshot(args.old, "2.1.13", args.javap), snapshot(args.new, "2.3.0", args.javap)
@@ -148,6 +255,8 @@ def main():
     for k in ("added_class_paths", "removed_class_paths", "added_data_paths", "removed_data_paths", "changed_data_paths"):
         print(k.upper(), json.dumps(report[k]))
     print("REPORT_BYTES", len(blob), "REPORT_SHA256", digest(blob))
+    if args.consumer_output:
+        consumer_pass(args.new, args.javap, args.consumer_output)
 
 if __name__ == "__main__":
     main()
