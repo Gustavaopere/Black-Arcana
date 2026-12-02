@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 11/18.**
+**Fichas catalogadas (somente fichas detectadas): 12/18.**
 
-**Barra das fichas catalogadas:** `████████████░░░░░░░░ 61.1%`
+**Barra das fichas catalogadas:** `█████████████░░░░░░░ 66.7%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 11/18.**
+**Homologadas para perks (somente fichas detectadas): 12/18.**
 
-**Barra dos contratos técnicos estáticos:** `████████████░░░░░░░░ 61.1%`
+**Barra dos contratos técnicos estáticos:** `█████████████░░░░░░░ 66.7%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -31,7 +31,7 @@
 | ✅ | Magic Resist Tier 3 | [rituals/magic-resist-tier-3.md](rituals/magic-resist-tier-3.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Summoner Shard | [rituals/summoner-shard.md](rituals/summoner-shard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Truth Mirror | [rituals/truth-mirror.md](rituals/truth-mirror.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | End Mayhem | [spells/end-mayhem.md](spells/end-mayhem.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | End Mayhem | [spells/end-mayhem.md](spells/end-mayhem.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Fire Fist | [spells/fire-fist.md](spells/fire-fist.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Ice Age | [spells/ice-age.md](spells/ice-age.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Ice Chamber | [spells/ice-chamber.md](spells/ice-chamber.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -44,7 +44,7 @@
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
 | ✅ | Rituals | 11/11 (100.0%) | 11 | [Abrir índice](rituals/INDEX.md) |
-| ⚠️ | Spells | 0/7 (0.0%) | 0 | [Abrir índice](spells/INDEX.md) |
+| ⚠️ | Spells | 1/7 (14.3%) | 1 | [Abrir índice](spells/INDEX.md) |
 
 ## Critério do ✅
 

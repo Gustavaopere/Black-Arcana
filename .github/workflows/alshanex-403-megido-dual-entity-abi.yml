@@ -1,4 +1,4 @@
-name: Exact Alshanex 4.0.3 + Iron's 3.16.3 Megido entity ABI
+name: Exact Alshanex 4.0.3 projectile contracts
 on:
   pull_request:
     branches: [main]
@@ -6,6 +6,10 @@ on:
       - '.github/workflows/alshanex-403-megido-dual-entity-abi.yml'
       - 'docs/qa/alshanex_403_megido_entity_dual_provider.py'
       - 'docs/qa/alshanex_403_megido_entity_dual_provider_test.py'
+      - 'docs/qa/alshanex_403_end_mayhem.py'
+      - 'docs/qa/alshanex_403_archmage_ritual_contract.py'
+      - 'docs/qa/alexscaves_1010_action_contract_audit.py'
+      - 'docs/qa/alexscaves_1010_armor_material_audit.py'
       - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/**'
   push:
     branches: [main]
@@ -13,6 +17,10 @@ on:
       - '.github/workflows/alshanex-403-megido-dual-entity-abi.yml'
       - 'docs/qa/alshanex_403_megido_entity_dual_provider.py'
       - 'docs/qa/alshanex_403_megido_entity_dual_provider_test.py'
+      - 'docs/qa/alshanex_403_end_mayhem.py'
+      - 'docs/qa/alshanex_403_archmage_ritual_contract.py'
+      - 'docs/qa/alexscaves_1010_action_contract_audit.py'
+      - 'docs/qa/alexscaves_1010_armor_material_audit.py'
       - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/**'
   workflow_dispatch:
 permissions:
@@ -50,6 +58,18 @@ jobs:
             --alshanex build/megido-dual/alshanex.jar \
             --irons build/megido-dual/irons.jar \
             --output build/megido-dual/evidence.json
+      - name: Replay the End Mayhem cast and projectile contract
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --location --retry 3 --retry-all-errors \
+            --connect-timeout 20 --max-time 120 \
+            'https://cursemaven.com/curse/maven/familiarslib-1316458/8059464/familiarslib-1316458-8059464.jar' \
+            --output build/megido-dual/familiarslib.jar
+          python3 docs/qa/alshanex_403_end_mayhem.py \
+            --alshanex build/megido-dual/alshanex.jar \
+            --irons build/megido-dual/irons.jar \
+            --familiarslib build/megido-dual/familiarslib.jar --verify
       - name: Upload evidence metadata only, never third-party archives
         if: always()
         uses: actions/upload-artifact@v7

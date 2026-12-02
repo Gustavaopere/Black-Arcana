@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 0/7.**
+**Fichas catalogadas (somente fichas detectadas): 1/7.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `██░░░░░░░░░░░░░░░░░░ 14.3%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/7.**
+**Homologadas para perks (somente fichas detectadas): 1/7.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `██░░░░░░░░░░░░░░░░░░ 14.3%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -20,7 +20,7 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | End Mayhem | [ficha/end-mayhem.md](end-mayhem.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | End Mayhem | [ficha/end-mayhem.md](end-mayhem.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Fire Fist | [ficha/fire-fist.md](fire-fist.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Ice Age | [ficha/ice-age.md](ice-age.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Ice Chamber | [ficha/ice-chamber.md](ice-chamber.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
