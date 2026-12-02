@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 0/58.**
+**Homologadas para perks (somente fichas detectadas): 10/58.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `███░░░░░░░░░░░░░░░░░ 17.2%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -63,16 +63,16 @@
 | ✅ | Sync Entity Data | [payloads/sync-entity-data.md](payloads/sync-entity-data.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sync Magic Data | [payloads/sync-magic-data.md](payloads/sync-magic-data.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Wind | [schools/wind.md](schools/wind.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Airblast | [spells/airblast.md](spells/airblast.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Airstep | [spells/airstep.md](spells/airstep.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Asphyxiate | [spells/asphyxiate.md](spells/asphyxiate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Dash | [spells/dash.md](spells/dash.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Feather Fall | [spells/feather-fall.md](spells/feather-fall.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Flush | [spells/flush.md](spells/flush.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Updraft | [spells/updraft.md](spells/updraft.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Wind Blade | [spells/wind-blade.md](spells/wind-blade.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Wind Charge | [spells/wind-charge.md](spells/wind-charge.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Wind Shield | [spells/wind-shield.md](spells/wind-shield.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Airblast | [spells/airblast.md](spells/airblast.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Airstep | [spells/airstep.md](spells/airstep.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Asphyxiate | [spells/asphyxiate.md](spells/asphyxiate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Dash | [spells/dash.md](spells/dash.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Feather Fall | [spells/feather-fall.md](spells/feather-fall.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Flush | [spells/flush.md](spells/flush.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Updraft | [spells/updraft.md](spells/updraft.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wind Blade | [spells/wind-blade.md](spells/wind-blade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wind Charge | [spells/wind-charge.md](spells/wind-charge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wind Shield | [spells/wind-shield.md](spells/wind-shield.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Aeromancy Spell Data | [systems/aeromancy-spell-data.md](systems/aeromancy-spell-data.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Airstep Counter Bar | [systems/airstep-counter-bar.md](systems/airstep-counter-bar.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Breathless Overlay | [systems/breathless-overlay.md](systems/breathless-overlay.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -96,7 +96,7 @@
 | ✅ | Mixins | 2/2 (100.0%) | 0 | [Abrir índice](mixins/INDEX.md) |
 | ✅ | Payloads | 4/4 (100.0%) | 0 | [Abrir índice](payloads/INDEX.md) |
 | ✅ | Schools | 1/1 (100.0%) | 0 | [Abrir índice](schools/INDEX.md) |
-| ✅ | Spells | 10/10 (100.0%) | 0 | [Abrir índice](spells/INDEX.md) |
+| ✅ | Spells | 10/10 (100.0%) | 10 | [Abrir índice](spells/INDEX.md) |
 | ✅ | Systems | 9/9 (100.0%) | 0 | [Abrir índice](systems/INDEX.md) |
 
 ## Critério do ✅
