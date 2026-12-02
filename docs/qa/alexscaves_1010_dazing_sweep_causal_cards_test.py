@@ -2,6 +2,7 @@
 """Dazing Sweep SHA-exact static certificate/card/index cross-checks."""
 import json
 import unittest
+from hashlib import sha256
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -30,9 +31,9 @@ class DazingSweepCertificateTests(unittest.TestCase):
     def test_native_roster_and_report_integrity(self):
         s = self.seal
         self.assertEqual(s["full_report_sha256"],
-            "482459c63770efb81317f4e50000b66053c0c70cc372284e5da15def6324cf4e")
-        self.assertEqual(s["parent_manifest_sha256"],
-            "4aa87c312a4c35d5ab6aa126bd8c47f08e842b7f5e1844ad359b6a220443626b")
+            "01666740f600c51238d8d2ff850353d88ab21213fbc2eb2246286a3461c72929")
+        parent = P / "EXACT-EFFECT-CONTRACTS-1.0.10.json"
+        self.assertEqual(s["parent_manifest_sha256"], sha256(parent.read_bytes()).hexdigest())
         self.assertEqual(s["artifact"]["sha256"],
             "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c")
         self.assertEqual(s["artifact"]["size_bytes"], 75279314)

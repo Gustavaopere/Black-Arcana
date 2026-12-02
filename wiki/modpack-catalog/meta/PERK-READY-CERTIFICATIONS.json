@@ -11286,7 +11286,7 @@
    "artifact_sha1": "6960b299a39a039ac8a5eb9b07be4ad0e3e0a570",
    "mutating_hook": "NOT_VERIFIED",
    "physical_qa": "NOT_TESTED",
-   "scope_note": "Dazing Sweep is a conditional native Primitive Club secondary splash, not a cast/projectile. Exact installed 1.0.10 JAR, JSON/tag, 68 prior effect classfile hashes and 5 relevant JVM methods have been reconciled. 363 instructions, 29 direct branches and one native table switch (five cases + default) validated; SHA256 full report 482459c63770efb81317f4e50000b66053c0c70cc372284e5da15def6324cf4e. Primary gate RNG 0.8 and accepted primary STUNNED; levels I/II choose AABB total side f=L+1.2 (2.2,3.2) with separate distance filter. Per eligible secondary, provider requests mobAttack 1.0F, drops hurt boolean then attempts Stunned for 80-159 ticks, with packet visual notification only if addEffect accepted. Shared Stunned tick belongs to effect, not independent Dazing Sweep root. No numerical candidate budget or verified mutation seam. External engine, PvP, physical status, client sync and Mastery unverified; NO_MUTATION.",
+   "scope_note": "Dazing Sweep is a conditional native Primitive Club secondary splash, not a cast/projectile. Exact installed 1.0.10 JAR, JSON/tag, 68 prior effect classfile hashes and 5 relevant JVM methods have been reconciled. 363 instructions, 29 direct branches and one native table switch (five cases + default) validated; SHA256 full report 01666740f600c51238d8d2ff850353d88ab21213fbc2eb2246286a3461c72929. Primary gate RNG 0.8 and accepted primary STUNNED; levels I/II choose AABB total side f=L+1.2 (2.2,3.2) with separate distance filter. Per eligible secondary, provider requests mobAttack 1.0F, drops hurt boolean then attempts Stunned for 80-159 ticks, with packet visual notification only if addEffect accepted. Shared Stunned tick belongs to effect, not independent Dazing Sweep root. No numerical candidate budget or verified mutation seam. External engine, PvP, physical status, client sync and Mastery unverified; NO_MUTATION.",
    "evidence": {
     "identity": {
      "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/enchantments/dazing-sweep.md",
@@ -11314,7 +11314,7 @@
     },
     "validation": {
      "path": "wiki/modpack-catalog/providers/✅-alexs-caves-continued/enchantments/dazing-sweep.md",
-     "reason": "EXACT-DAZING-SWEEP-CAUSAL-1.0.10.json SHA-exact: previous effects manifest SHA256 4aa87c312a4c35d5ab6aa126bd8c47f08e842b7f5e1844ad359b6a220443626b and full report SHA256 482459c63770efb81317f4e50000b66053c0c70cc372284e5da15def6324cf4e, 2 direct token owners, 5 native consumers, 363 instructions, 29 direct branches, tableswitch 6 destinations, negative/arithmetic test suite, GitHub Actions. No physical QA or mutation."
+     "reason": "EXACT-DAZING-SWEEP-CAUSAL-1.0.10.json SHA-exact: previous effects manifest SHA256 b8be092cfbfeac9fe67ada29ab9d99bcd5f1f563fdc32d34e82c376b9eeb9d46 and full report SHA256 01666740f600c51238d8d2ff850353d88ab21213fbc2eb2246286a3461c72929, 2 direct token owners, 5 native consumers, 363 instructions, 29 direct branches, tableswitch 6 destinations, negative/arithmetic test suite, GitHub Actions. No physical QA or mutation."
     }
    }
   },

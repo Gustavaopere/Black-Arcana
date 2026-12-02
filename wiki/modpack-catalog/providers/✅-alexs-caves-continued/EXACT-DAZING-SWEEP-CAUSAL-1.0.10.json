@@ -6,8 +6,8 @@
     "sha256": "36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c",
     "size_bytes": 75279314
   },
-  "parent_manifest_sha256": "4aa87c312a4c35d5ab6aa126bd8c47f08e842b7f5e1844ad359b6a220443626b",
-  "full_report_sha256": "482459c63770efb81317f4e50000b66053c0c70cc372284e5da15def6324cf4e",
+  "parent_manifest_sha256": "b8be092cfbfeac9fe67ada29ab9d99bcd5f1f563fdc32d34e82c376b9eeb9d46",
+  "full_report_sha256": "01666740f600c51238d8d2ff850353d88ab21213fbc2eb2246286a3461c72929",
   "resource_sha256": "c86a7aceb5dfec02083dabc93ab51dc5253fbeb616c013a5f33f343656c26318",
   "tag_sha256": "71829c384be93b8cef1e090b6afafa621dcd4eeb520c7a66ab0e6524e8a6ae43",
   "native_DAZING_SWEEP_class_tokens": [
