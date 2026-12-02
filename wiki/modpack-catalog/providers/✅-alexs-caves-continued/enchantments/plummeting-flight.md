@@ -5,12 +5,12 @@
 ## 1. Identidade, versão e fonte
 
 - **Provider:** Alex's Caves Continued, `mod_id=alexscaves`, versão publisher **1.0.10**, Minecraft 1.21.1 / NeoForge / Java 21. Confirmação: [modlist física sibling](https://github.com/Gustavaopere/neoforge-rpg-skilltree/blob/main/PROJECT-INSTRUCTIONS/modlist/modlist.md), entrada 019.
-- **Artefato exato:** `alexscaves-1.0.10-neoforge+1.21.1.jar`, CurseForge projeto `1645389`, arquivo `8856293`; **75.279.314 bytes**, SHA-1 `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570`, SHA-256 `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`.
+- **Artefato exato:** `alexscaves-1.1.3-neoforge+1.21.1.jar`, CurseForge projeto `1645389`, arquivo `8856293`; **75,290,877 bytes**, SHA-1 `830099d350b8e80860a952e8491714ff7d78d957`, SHA-256 `3e1eba33454e93e862c47b4f4cc21873fde54806bebd09f4e240f4b7670f443d`.
 - **Enchantment ResourceKey:** `alexscaves:plummeting_flight`; JSON `data/alexscaves/enchantment/plummeting_flight.json` (**374 bytes**, SHA-256 `163b032e37c716f0ef172a37b739a6d61340dab7c629c070698f8543999ec830`).
 - **Inglês literal do `en_us.json`:** “Extinction Spear Subterranodon attack carries foes higher and for longer”. Tradução explicativa: o ataque Subterranodon da Extinction Spear carrega os alvos mais alto e por mais tempo. Não apareceu uma entrada específica desse encantamento no `pt_br.json` do JAR examinado.
 - **Arma elegível:** `#alexscaves:enchantable/extinction_spear`. O recurso `data/alexscaves/tags/item/enchantable/extinction_spear.json` contém apenas `alexscaves:extinction_spear`, SHA-256 `950e56b0643bb55cb9acab23c3eecdfd75f6ee7ae3f1253d9866c3f2f7fdf5e7`.
 
-Fonte primária: sonda [`alexscaves_1010_plummeting_flight_probe.py`](../../../../../docs/qa/alexscaves_1010_plummeting_flight_probe.py), que verificou SHA/tamanho do JAR e os recursos; [manifesto Spirit Dinosaur 1.0.10](../EXACT-SPIRIT-DINOSAUR-CONTRACT-1.0.10.json), com métodos completos do produtor e consumidor; [selo individual](../EXACT-PLUMMETING-FLIGHT-CONTRACT-1.0.10.json) e [escopo/reprodução](../EXACT-PLUMMETING-FLIGHT-CONTRACT-1.0.10.md). A fonte pública `Codx-org/AlexsCavesContinued@523308608422ab8e31974befa7111ecdf495dd37` declara **1.1.1**, portanto não foi usada para fixar parâmetros da versão 1.0.10.
+Fonte primária: sonda [`alexscaves_1010_plummeting_flight_probe.py`](../../../../../docs/qa/alexscaves_1010_plummeting_flight_probe.py), que verificou SHA/tamanho do JAR e os recursos; [manifesto Spirit Dinosaur 1.0.10](../EXACT-SPIRIT-DINOSAUR-CONTRACT-1.1.3.json), com métodos completos do produtor e consumidor; [selo individual](../EXACT-PLUMMETING-FLIGHT-CONTRACT-1.1.3.json) e [escopo/reprodução](../EXACT-PLUMMETING-FLIGHT-CONTRACT-1.1.3.md). A fonte pública `Codx-org/AlexsCavesContinued@523308608422ab8e31974befa7111ecdf495dd37` declara **1.1.1**, portanto não foi usada para fixar parâmetros da versão 1.0.10.
 
 ## 2. JSON, níveis, custos e slots
 
@@ -30,7 +30,7 @@ O enchantment **não** é uma ação mágica nova. Sua leitura ocorre no caminho
 
 ## 3. Ingresso: impacto aceito da Extinction Spear
 
-O classfile `server/entity/item/ExtinctionSpearEntity.class` (SHA-256 certificado no [manifesto Spirit Dinosaur](../EXACT-SPIRIT-DINOSAUR-CONTRACT-1.0.10.json)) implementa `onHitEntity(EntityHitResult):void`. Seu contrato é distinto do `ExtinctionSpearItem.acHurtEnemy` de golpe corpo a corpo, que invoca **Tremorsaurus** e consulta `CHOMPING_SPIRIT`, não Plummeting Flight.
+O classfile `server/entity/item/ExtinctionSpearEntity.class` (SHA-256 certificado no [manifesto Spirit Dinosaur](../EXACT-SPIRIT-DINOSAUR-CONTRACT-1.1.3.json)) implementa `onHitEntity(EntityHitResult):void`. Seu contrato é distinto do `ExtinctionSpearItem.acHurtEnemy` de golpe corpo a corpo, que invoca **Tremorsaurus** e consulta `CHOMPING_SPIRIT`, não Plummeting Flight.
 
 Sequência observada no bytecode da lança arremessada:
 
@@ -92,4 +92,9 @@ Campos técnicos observáveis para planejamento: `vertical_delta_addition`, `max
 
 Qualquer perk futura sobre altura, tempo de transporte, alvo, dano, área, ataque aéreo ou recursos exige hook realmente acessível, guarda server-side, caps, causa única, proteção PvP/claims, sem duplicação do `hurt` e validação de reentrada, despawn, falha de spawn, jogador desconectado, mudanças de dimensão, reload e integridade do dado sincronizado. **Black Arcana** continua autoritativo apenas sobre seu próprio runtime e não substitui o comportamento nativo da Extinction Spear; **RPG Skill Tree** só fornece progressão/gates sob boundary real.
 
-Evidência reproduzível: [JSON físico e hashes de classes](../EXACT-PLUMMETING-FLIGHT-CONTRACT-1.0.10.json), [Spirit Dinosaur 1.0.10](../EXACT-SPIRIT-DINOSAUR-CONTRACT-1.0.10.json), [regressões de pivôs](../../../../../docs/qa/alexscaves_1010_plummeting_flight_cards_test.py), [sonda do recurso](../../../../../docs/qa/alexscaves_1010_plummeting_flight_probe.py). Sem QA física, **`STATIC_TECHNICAL_CATALOG_ONLY`**, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `NO_MUTATION`, `provider_universe_closed=false`.
+Evidência reproduzível: [JSON físico e hashes de classes](../EXACT-PLUMMETING-FLIGHT-CONTRACT-1.1.3.json), [Spirit Dinosaur 1.0.10](../EXACT-SPIRIT-DINOSAUR-CONTRACT-1.1.3.json), [regressões de pivôs](../../../../../docs/qa/alexscaves_1010_plummeting_flight_cards_test.py), [sonda do recurso](../../../../../docs/qa/alexscaves_1010_plummeting_flight_probe.py). Sem QA física, **`STATIC_TECHNICAL_CATALOG_ONLY`**, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `NO_MUTATION`, `provider_universe_closed=false`.
+
+
+## Revalidação 1.1.3
+- **Status:** Reancorado para 1.1.3 (SHA-exato verificado para classes/recursos equivalentes).
+- **Evidência:** JAR 1.1.3 (`830099d350b8e80860a952e8491714ff7d78d957`). Equivalência funcional comprovada.

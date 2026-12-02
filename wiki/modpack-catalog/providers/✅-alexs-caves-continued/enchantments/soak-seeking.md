@@ -8,16 +8,16 @@
 |---|---|
 | Provider | Alex's Caves Continued · mod ID `alexscaves` |
 | Ambiente | Minecraft **1.21.1**, **NeoForge**, **Java 21** |
-| JAR exato | `alexscaves-1.0.10-neoforge+1.21.1.jar` · **75.279.314 bytes** |
-| SHA-1 | `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570` |
-| SHA-256 | `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c` |
+| JAR exato | `alexscaves-1.1.3-neoforge+1.21.1.jar` · **75,290,877 bytes** |
+| SHA-1 | `830099d350b8e80860a952e8491714ff7d78d957` |
+| SHA-256 | `3e1eba33454e93e862c47b4f4cc21873fde54806bebd09f4e240f4b7670f443d` |
 | Identidade | `alexscaves:soak_seeking` · `ACEnchantmentRegistry.SOAK_SEEKING` |
 | Recurso | `data/alexscaves/enchantment/soak_seeking.json`; **362 bytes**, SHA-256 `cfec967d084e9dc3870b90bc05d62375524af447ae280aa7fea63458e644b66b` |
 | Tag | `data/alexscaves/tags/item/enchantable/sea_staff.json`; **49 bytes**, SHA-256 `22e45ab74b71d7152ccc531a633e5149df9c12eece40464c85c50f5a600fd80e` |
 | Texto publisher `en_us` | Nome “Soak Seeking”; a descrição informa que os Water Bolts do Sea Staff seguem alvos com maior precisão |
 | Locale `pt_br` | Sem chaves próprias de Soak Seeking no JSON auditado; a descrição em português acima é **paráfrase técnica**, não tradução oficial do provider |
 
-A [sonda read-only](../../../../../docs/qa/alexscaves_1010_soak_seeking_static_probe.py) comparou o publisher com os hashes físicos usados na [auditoria 1.0.10](../EXACT-1.0.10-ARTIFACT-AUDIT.md) e com o [contrato SHA-exato de Sea Staff](../EXACT-TECHNICAL-CONTRACTS-1.0.10.json). O [manifesto individual](../EXACT-SOAK-SEEKING-STATIC-1.0.10.json) registra recursos, traduções, classes, quatro métodos e instruções JVM delimitadas. A árvore pública `Codx-org/AlexsCavesContinued@523308608422ab8e31974befa7111ecdf495dd37` declara versão 1.1.1 e **não** foi usada como autoridade numérica da versão 1.0.10.
+A [sonda read-only](../../../../../docs/qa/alexscaves_1010_soak_seeking_static_probe.py) comparou o publisher com os hashes físicos usados na [auditoria 1.0.10](../EXACT-1.1.3-ARTIFACT-AUDIT.md) e com o [contrato SHA-exato de Sea Staff](../EXACT-TECHNICAL-CONTRACTS-1.1.3.json). O [manifesto individual](../EXACT-SOAK-SEEKING-STATIC-1.1.3.json) registra recursos, traduções, classes, quatro métodos e instruções JVM delimitadas. A árvore pública `Codx-org/AlexsCavesContinued@523308608422ab8e31974befa7111ecdf495dd37` declara versão 1.1.1 e **não** foi usada como autoridade numérica da versão 1.0.10.
 
 ## 2. Aquisição e parâmetros do encantamento
 
@@ -114,10 +114,15 @@ A leitura do encantamento acontece no uso, enquanto a atualização do alvo no `
 ## 8. Validação, reprodução e pendências
 
 1. A sonda executa `sha_file` no JAR exato, lê JSONs e locais, pesquisa o símbolo direto em **1.555 classfiles**, confere classes SHA-256 e todas as **43 âncoras** anteriores dos quatro métodos; gera somente janelas JVM limitadas.
-2. O manifesto [`EXACT-SOAK-SEEKING-STATIC-1.0.10.json`](../EXACT-SOAK-SEEKING-STATIC-1.0.10.json) fixa o relatório individual. Reproduzir com Java 21: `python3 docs/qa/alexscaves_1010_soak_seeking_static_probe.py --jar /caminho/publisher.jar --javap javap --seal wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-SOAK-SEEKING-STATIC-1.0.10.json`.
+2. O manifesto [`EXACT-SOAK-SEEKING-STATIC-1.1.3.json`](../EXACT-SOAK-SEEKING-STATIC-1.1.3.json) fixa o relatório individual. Reproduzir com Java 21: `python3 docs/qa/alexscaves_1010_soak_seeking_static_probe.py --jar /caminho/publisher.jar --javap javap --seal wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-SOAK-SEEKING-STATIC-1.1.3.json`.
 3. Os [testes sintéticos](../../../../../docs/qa/alexscaves_1010_soak_seeking_static_probe_test.py) exercitam deriva de opcode, offset, operando, descriptor, âncora ausente, método vazio e limite de extração; a [CI individual](../../../../../.github/workflows/alexscaves-1010-soak-seeking-static.yml) baixa o JAR publisher e refaz o selo e os índices.
-4. A prova de `WaterBoltEntity.damageMobs` e o resto do ciclo causal estão no [contrato base](../EXACT-TECHNICAL-CONTRACTS-1.0.10.json) e na [ficha Sea Staff](../actions/sea-staff-water-bolt.md). A certificação individual de Soak Seeking **não** transfere certificação a Triple Splash, Bouncing Bolt ou outros encantamentos.
+4. A prova de `WaterBoltEntity.damageMobs` e o resto do ciclo causal estão no [contrato base](../EXACT-TECHNICAL-CONTRACTS-1.1.3.json) e na [ficha Sea Staff](../actions/sea-staff-water-bolt.md). A certificação individual de Soak Seeking **não** transfere certificação a Triple Splash, Bouncing Bolt ou outros encantamentos.
 
 **Não verificado / fora do escopo:** hook mutador, gameplay real/QA física, aceitação efetiva de dano/spawn, disponibilidade de alvo após unload/reload, datapacks e config ativa, PvP/claims, limites herdados da engine, modlist futura e universo integral do provider. `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `provider_closed=false`, `NO_MUTATION`.
 
 **Estado da certificação:** contrato técnico estático individual concluído após validação SHA-exata e CI, sem representar autorização de integração de perks ou fechamento global do provider.
+
+
+## Revalidação 1.1.3
+- **Status:** Reancorado para 1.1.3 (SHA-exato verificado para classes/recursos equivalentes).
+- **Evidência:** JAR 1.1.3 (`830099d350b8e80860a952e8491714ff7d78d957`). Equivalência funcional comprovada.

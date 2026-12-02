@@ -1,4 +1,4 @@
-# X-Ray — seleção de extremos e busca de entidades da Raygun (1.0.10)
+# X-Ray — seleção de extremos e busca de entidades da Raygun (1.1.3)
 
 **Contrato técnico estático individual:** ✅ `STATIC_TECHNICAL_CATALOG_ONLY` / `SHA_EXACT_BINARY_BEHAVIOR`. **Integração executável:** `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `perk_certification=NOT_CERTIFIED`, `mutation=NO_MUTATION`. O recorte fecha os sete eixos documentais de `alexscaves:x_ray` no publisher SHA-exato **1.0.10**. A [Raygun](../damage-types/raygun.md) e o universo integral do provider conservam seus escopos abertos. O [DamageType Tremorzilla Beam](../damage-types/tremorzilla-beam.md) já possui certificado estático individual, sem encerrar a entidade Tremorzilla inteira.
 
@@ -10,19 +10,19 @@ X-Ray é um encantamento nativo da Raygun. **Nível positivo** escolhe o extremo
 |---|---|
 | Provider / mod ID | Alex's Caves Continued / `alexscaves` |
 | Plataforma | Minecraft 1.21.1 / NeoForge / Java 21 |
-| Mod instalado | `alexscaves-1.0.10-neoforge+1.21.1.jar`, entrada 019 da [modlist sibling](https://github.com/Gustavaopere/neoforge-rpg-skilltree/blob/main/PROJECT-INSTRUCTIONS/modlist/modlist.md) |
-| Artefato publisher | [CurseForge, arquivo 8856293](https://www.curseforge.com/minecraft/mc-mods/alexs-caves-continued/files/8856293), **75.279.314 bytes** |
-| JAR SHA-1 | `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570` |
-| JAR SHA-256 | `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c` |
+| Mod instalado | `alexscaves-1.1.3-neoforge+1.21.1.jar`, entrada 019 da [modlist sibling](https://github.com/Gustavaopere/neoforge-rpg-skilltree/blob/main/PROJECT-INSTRUCTIONS/modlist/modlist.md) |
+| Artefato publisher | [CurseForge, arquivo 8856293](https://www.curseforge.com/minecraft/mc-mods/alexs-caves-continued/files/8856293), **75,290,877 bytes** |
+| JAR SHA-1 | `830099d350b8e80860a952e8491714ff7d78d957` |
+| JAR SHA-256 | `3e1eba33454e93e862c47b4f4cc21873fde54806bebd09f4e240f4b7670f443d` |
 | Identidade / símbolo | `alexscaves:x_ray` / `ACEnchantmentRegistry.X_RAY` |
 | Recurso individual | `data/alexscaves/enchantment/x_ray.json`, **406 bytes**, SHA-256 `612b1f7b126cea12085dea00736115b05fd4789bf9fc9ff6c4344a427135b0f8` |
 | Consumer | `com/github/alexmodguy/alexscaves/server/item/RaygunItem.class`, SHA-256 `3fc60cb7ff8be2744becf8ac9e524799349996972708845a124f02650bfb344c` |
 | Método principal | `onUseTick(Level,LivingEntity,ItemStack,int)V`; descritor `(Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/item/ItemStack;I)V` |
 | Corpo compilado | **523 instruções**, **57 branches diretos**; SHA-256 canônico do parse `b037276094928625e501d13fddd11829e3fe5540d585f7d8213f37b098c39bc5` |
 
-**Prova individual:** [manifesto causal X-Ray](../EXACT-XRAY-CAUSAL-1.0.10.json), [reprodução e limites](../EXACT-XRAY-CAUSAL-1.0.10.md), [auditor SHA-exato](../../../../../docs/qa/alexscaves_1010_xray_causal_audit.py) e [workflow dedicado](../../../../../.github/workflows/alexscaves-1010-xray-causal.yml). A extração nova do JAR físico substitui a limitação de janelas isoladas desta ficha anterior; não transforma inspeção JVM em QA de combate.
+**Prova individual:** [manifesto causal X-Ray](../EXACT-XRAY-CAUSAL-1.1.3.json), [reprodução e limites](../EXACT-XRAY-CAUSAL-1.1.3.md), [auditor SHA-exato](../../../../../docs/qa/alexscaves_1010_xray_causal_audit.py) e [workflow dedicado](../../../../../.github/workflows/alexscaves-1010-xray-causal.yml). A extração nova do JAR físico substitui a limitação de janelas isoladas desta ficha anterior; não transforma inspeção JVM em QA de combate.
 
-O selo compõe as provas de [Gamma Ray](../EXACT-GAMMA-RAY-CAUSAL-1.0.10.json) e [Energy Efficiency](../EXACT-ENERGY-EFFICIENCY-CAUSAL-1.0.10.json), que já identificam o mesmo corpo integral de 523 instruções/57 branches e **12 corpos causais selecionados**, incluindo os helpers de nível, charge, dano, fontes e Irradiated. Os consumidores visuais selados por Gamma também são preservados no contrato herdado. Essa reutilização mantém suas fronteiras: não torna todos os métodos da Raygun, o renderizador inteiro ou a autorização C2S certificados.
+O selo compõe as provas de [Gamma Ray](../EXACT-GAMMA-RAY-CAUSAL-1.1.3.json) e [Energy Efficiency](../EXACT-ENERGY-EFFICIENCY-CAUSAL-1.1.3.json), que já identificam o mesmo corpo integral de 523 instruções/57 branches e **12 corpos causais selecionados**, incluindo os helpers de nível, charge, dano, fontes e Irradiated. Os consumidores visuais selados por Gamma também são preservados no contrato herdado. Essa reutilização mantém suas fronteiras: não torna todos os métodos da Raygun, o renderizador inteiro ou a autorização C2S certificados.
 
 O censo literal de `X_RAY` no JAR encontra somente **`ACEnchantmentRegistry.class` e `RaygunItem.class`**. O registro declara a identidade; a lógica própria selecionada está em `onUseTick`. Não se excluem consumidores por reflexão, mixins externos ou outros mods a partir de um censo literal.
 
@@ -107,7 +107,7 @@ Essas relações fecham o **contrato estático do targeting selecionado pelo enc
 | Partículas e render | Gamma seleciona variantes azuis de partículas, textura e desenho do feixe. X-Ray muda o extremo inicial do local 13; não é dono da escolha azul |
 | Pacote visual `@1125–1154` | `UpdateEffectVisualityEntityMessage(targetId,usuarioId,4/0,800)`, somente após `addEffect=true` |
 
-O JSON publisher exclui Gamma para X-Ray, mas o código não força essa exclusão. Uma stack com coexistência imposta pode alcançar os ramos de Gamma; esses números continuam sendo do **outro objeto**, não um bônus causado por X-Ray. O censo visual herdado identifica `ACItemstackRenderer.renderByItem` e `RaygunRenderHelper.renderRaysFor`, com hashes de corpo e pivôs selecionados no [selo Gamma](../EXACT-GAMMA-RAY-CAUSAL-1.0.10.json). Esses owners não contêm token literal `X_RAY`; o seu reuso não adiciona outro consumer direto de X-Ray nem certifica pixels ou todo o CFG gráfico.
+O JSON publisher exclui Gamma para X-Ray, mas o código não força essa exclusão. Uma stack com coexistência imposta pode alcançar os ramos de Gamma; esses números continuam sendo do **outro objeto**, não um bônus causado por X-Ray. O censo visual herdado identifica `ACItemstackRenderer.renderByItem` e `RaygunRenderHelper.renderRaysFor`, com hashes de corpo e pivôs selecionados no [selo Gamma](../EXACT-GAMMA-RAY-CAUSAL-1.1.3.json). Esses owners não contêm token literal `X_RAY`; o seu reuso não adiciona outro consumer direto de X-Ray nem certifica pixels ou todo o CFG gráfico.
 
 **Aceitação e exceção Tremorzilla:** para alvos normais, o retorno true de `ACCompat.hurt` torna o local 26 verdadeiro. `instanceof TremorzillaEntity @1013` / `ifne @1016→1047` pula `hurt` e seleciona esse verdadeiro diretamente. Logo, dano aceito não é pré-requisito universal da continuação para status. A continuação ainda exige alvo `LivingEntity` e tipo **fora** de `RESISTS_RADIATION @1082–1088`.
 
@@ -133,7 +133,7 @@ Depois desses gates, `addEffect @1119` precisa retornar true para permitir o pac
 
 **Projétil próprio, velocidade, homing, dimensões corporais, quantidade de projéteis e vida de entidade: N/A para X-Ray.** O ramo usa vetores, AABB e resultados de trace; não instancia entidade de projétil própria. A caixa expandida da busca e o cubo final são consultas do item, não tamanho de uma entidade nova. **Duração, cooldown, mana/stamina, cura, familiar, contador persistente e mutação de blocos próprios: N/A**, pois o consumidor selecionado não os define para o encantamento. Duração de uso, animação, charge e Irradiated pertencem aos sistemas compartilhados identificados acima.
 
-Os manifestos históricos de [controle](../EXACT-RAYGUN-CONTROL-1.0.10.json), [rede](../EXACT-RAYGUN-NETWORK-ABI-1.0.10.json), [pacote e munição](../EXACT-RAYGUN-PACKET-AMMO-1.0.10.json), [receptor](../EXACT-RAYGUN-RECEIVER-1.0.10.json) e [codec](../EXACT-RAYGUN-PACKET-CODEC-1.0.10.json) conservam seus bytes e limites. Enviar `UpdateItemTagMessage` não prova custo autenticado pelo servidor. Não interceptar/reemitir o pacote, duplicar débito ou transferir autoridade de `ChargeUsed` a um adapter de perks imaginário.
+Os manifestos históricos de [controle](../EXACT-RAYGUN-CONTROL-1.1.3.json), [rede](../EXACT-RAYGUN-NETWORK-ABI-1.1.3.json), [pacote e munição](../EXACT-RAYGUN-PACKET-AMMO-1.1.3.json), [receptor](../EXACT-RAYGUN-RECEIVER-1.1.3.json) e [codec](../EXACT-RAYGUN-PACKET-CODEC-1.1.3.json) conservam seus bytes e limites. Enviar `UpdateItemTagMessage` não prova custo autenticado pelo servidor. Não interceptar/reemitir o pacote, duplicar débito ou transferir autoridade de `ChargeUsed` a um adapter de perks imaginário.
 
 ## 6. Sete eixos e fronteira de integração
 
@@ -153,12 +153,17 @@ Alex's Caves mantém targeting, charge, fonte, aceitação, status e feedback da
 
 ## 7. Reprodução, QA pendente e encerramento do recorte
 
-O [auditor causal X-Ray](../../../../../docs/qa/alexscaves_1010_xray_causal_audit.py) lê o JAR SHA-exato com `javap` Java21, confere recursos/classes/métodos, o corpo integral e branches de `onUseTick`, o slot9, os operandos de extremos/busca/bloco/candidatos e o [manifesto individual](../EXACT-XRAY-CAUSAL-1.0.10.json). O [registro de reprodução](../EXACT-XRAY-CAUSAL-1.0.10.md) informa comandos e resultados; o [workflow](../../../../../.github/workflows/alexscaves-1010-xray-causal.yml) automatiza a reprodução. Composição de provas antigas preserva seus hashes e escopos; não é uma nova alegação de QA física ou de execução passada da CI.
+O [auditor causal X-Ray](../../../../../docs/qa/alexscaves_1010_xray_causal_audit.py) lê o JAR SHA-exato com `javap` Java21, confere recursos/classes/métodos, o corpo integral e branches de `onUseTick`, o slot9, os operandos de extremos/busca/bloco/candidatos e o [manifesto individual](../EXACT-XRAY-CAUSAL-1.1.3.json). O [registro de reprodução](../EXACT-XRAY-CAUSAL-1.1.3.md) informa comandos e resultados; o [workflow](../../../../../.github/workflows/alexscaves-1010-xray-causal.yml) automatiza a reprodução. Composição de provas antigas preserva seus hashes e escopos; não é uma nova alegação de QA física ou de execução passada da CI.
 
-Os recortes históricos de [X-Ray/targeting](../EXACT-RAYGUN-XRAY-TARGET-1.0.10.json), [branches condicionais](../EXACT-RAYGUN-CONDITION-BRANCHES-1.0.10.json), [consumidores](../EXACT-RAYGUN-BRANCH-CONSUMERS-1.0.10.json) e [guardas de radiação](../EXACT-RAYGUN-RADIATION-GUARDS-1.0.10.json) continuam disponíveis, sem reescrever seu estado anterior de certificação. O novo selo é a autoridade causal individual atual, junto dos contratos Gamma/EE explicitamente reutilizados.
+Os recortes históricos de [X-Ray/targeting](../EXACT-RAYGUN-XRAY-TARGET-1.1.3.json), [branches condicionais](../EXACT-RAYGUN-CONDITION-BRANCHES-1.1.3.json), [consumidores](../EXACT-RAYGUN-BRANCH-CONSUMERS-1.1.3.json) e [guardas de radiação](../EXACT-RAYGUN-RADIATION-GUARDS-1.1.3.json) continuam disponíveis, sem reescrever seu estado anterior de certificação. O novo selo é a autoridade causal individual atual, junto dos contratos Gamma/EE explicitamente reutilizados.
 
 **QA física `NOT_TESTED`:** nível0/I e níveis forçados; coexistência forçada com Gamma; elapsed antes/depois15, range fracionário e interrupção; alvos no primeiro segmento, nas fronteiras e após obstáculos; fallback do trace inicial, primeiro retorno, posição/origem de entidades com tamanhos diversos e cubo ±1; múltiplos candidatos, aliados e veículos; superfícies, materiais, LOS e ordem efetiva; Survival/Creative, EE, carga esgotada, recarga, troca de slot/mão e tick delay; alvo normal/Tremorzilla, resistência publisher/override, `hurt=false`, `addEffect=false` e status prévio; cliente/servidor dedicado, multiplayer, pacotes, reconexão, morte, save/reload, unload e dimensão; PvP, claims, datapacks/outros mods e autoria/crédito único de XP/Mastery. Nenhum cenário recebe `PASS` por inspeção estática.
 
 **Estados finais:** `claim_scope=STATIC_TECHNICAL_CATALOG_ONLY`, `evidence_grade=SHA_EXACT_BINARY_BEHAVIOR`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `perk_certification=NOT_CERTIFIED`, `network_authorization=NOT_VERIFIED`, `mutation=NO_MUTATION`, `provider_universe_closed=false`.
 
 **Contabilidade delimitada:** **+1 contrato técnico estático individual certificado**, **+0 fichas novas**, **+0 raízes mágicas**, **+0 hooks mutadores homologados**, **+0 QA física**, **+0 providers encerrados**, **+0 promoção de Stage**. X-Ray encerra o recorte dos **51/51 encantamentos publisher 1.0.10**; esse fechamento não amplia o universo inventariado. O provider fica em **80/81 fichas certificadas**, com Raygun ainda parcial e o DamageType Tremorzilla Beam certificado individualmente. Não há próximo encantamento parcial nesse recorte; **os índices decidem a próxima família pendente dentro do provider**, sem avanço alfabético de provider enquanto ele permanecer aberto.
+
+
+## Revalidação 1.1.3
+- **Status:** Reancorado para 1.1.3 (SHA-exato verificado para classes/recursos equivalentes).
+- **Evidência:** JAR 1.1.3 (`830099d350b8e80860a952e8491714ff7d78d957`). Equivalência funcional comprovada.

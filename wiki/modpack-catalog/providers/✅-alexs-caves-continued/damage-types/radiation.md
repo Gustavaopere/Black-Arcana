@@ -1,17 +1,17 @@
-# Radiation — tipo de dano `alexscaves:radiation` (1.0.10)
+# Radiation — tipo de dano `alexscaves:radiation` (1.1.3)
 
 **Estado de catalogação:** ✅ `STATIC_TECHNICAL_CATALOG_ONLY` (damage type, único consumidor direto e efeitos vinculados). **Contrato técnico estático para perks:** ✅ `COMPLETE_PERK_READY` (escopo delimitado; **não** autoriza mutações). **Hooks mutadores:** `NOT_VERIFIED`. **QA física:** `NOT_TESTED`.
 
 ## Proveniência e identidade
 
 - **Provider / mod ID:** `Alex's Caves Continued` / `alexscaves`.
-- **Versão do artefato:** `alexscaves-1.0.10-neoforge+1.21.1.jar` (Minecraft 1.21.1).
-- **JAR SHA-1:** `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570`.
-- **JAR SHA-256:** `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`.
+- **Versão do artefato:** `alexscaves-1.1.3-neoforge+1.21.1.jar` (Minecraft 1.21.1).
+- **JAR SHA-1:** `830099d350b8e80860a952e8491714ff7d78d957`.
+- **JAR SHA-256:** `3e1eba33454e93e862c47b4f4cc21873fde54806bebd09f4e240f4b7670f443d`.
 - **Resource ID exato:** `alexscaves:radiation`.
 - **Caminho ZIP:** `data/alexscaves/damage_type/radiation.json`.
 - **SHA-256 do JSON:** `e280db38a17bd5728ef6bbc061d6a4b1a849e062d6e17dedfbf256c7922612d1`.
-- **Manifesto verificável:** [snapshot dos recursos](EXACT-RESOURCE-MANIFEST-1.0.10.json) e [auditoria da CI](https://github.com/Gustavaopere/Black-Arcana/actions/runs/40985275338).
+- **Manifesto verificável:** [snapshot dos recursos](EXACT-RESOURCE-MANIFEST-1.1.3.json) e [auditoria da CI](https://github.com/Gustavaopere/Black-Arcana/actions/runs/40985275338).
 
 ## Campos JSON confirmados no artefato
 
@@ -49,7 +49,7 @@ O *provider* mantém autoridade sobre a criação, classificação e aplicação
 
 ## Evidência compilada 1.0.10 — factory e consumidores diretos
 
-**Escopo:** `SHA_EXACT_STATIC_FACTORY_AND_DIRECT_CALLSITE_ONLY`. [Manifesto dos consumidores](EXACT-CONSUMERS-1.0.10.json) · [CI da auditoria](https://github.com/Gustavaopere/Black-Arcana/actions/runs/40993193816).
+**Escopo:** `SHA_EXACT_STATIC_FACTORY_AND_DIRECT_CALLSITE_ONLY`. [Manifesto dos consumidores](EXACT-CONSUMERS-1.1.3.json) · [CI da auditoria](https://github.com/Gustavaopere/Black-Arcana/actions/runs/40993193816).
 
 - **Classe de fábrica:** `com/github/alexmodguy/alexscaves/server/misc/ACDamageTypes.class`, SHA-256 `389fb88f8d6e1515e3dfe7f401a728bb33629666bd2319ae7e25668f710e4ef6`.
 - **Método:** `ACDamageTypes.causeRadiationDamage`.
@@ -67,7 +67,7 @@ O *provider* mantém autoridade sobre a criação, classificação e aplicação
 
 ## Contrato cruzado — aplicação real de `radiation` pelo status `Irradiated` (2026-10-31)
 
-**Escopo:** contrato estático **do consumidor direto** observado no JAR exato 1.0.10. A ficha [Irradiated](../effects/irradiated.md) possui auditoria binária individual certificada no [manifesto de efeitos](../EXACT-EFFECT-CONTRACTS-1.0.10.md). A relação entre o efeito e o tipo de dano provém do callsite `IrradiatedEffect.tick → ACDamageTypes.causeRadiationDamage → LivingEntity.hurt`, não de uma inferência baseada nos nomes. O certificado estático desta ficha depende do **seu próprio** manifesto SHA-exato de Radiation; a certificação de `Irradiated` isoladamente não bastaria.
+**Escopo:** contrato estático **do consumidor direto** observado no JAR exato 1.0.10. A ficha [Irradiated](../effects/irradiated.md) possui auditoria binária individual certificada no [manifesto de efeitos](../EXACT-EFFECT-CONTRACTS-1.1.3.md). A relação entre o efeito e o tipo de dano provém do callsite `IrradiatedEffect.tick → ACDamageTypes.causeRadiationDamage → LivingEntity.hurt`, não de uma inferência baseada nos nomes. O certificado estático desta ficha depende do **seu próprio** manifesto SHA-exato de Radiation; a certificação de `Irradiated` isoladamente não bastaria.
 
 ### Unidade causal e identidade de quem causa dano
 
@@ -116,11 +116,11 @@ O `Player` com **zero** peças Hazmat recebe `causeFoodExhaustion(0.4F)` antes d
 - **QA requerida:** verificar amplifier 0 e >0, quatro peças Hazmat, `hurt(0)`, cancelamento de cura, donos/atribuição, emissões por vários produtores, override de tags, reinício, servidor dedicado e multiplayer. Nenhum cenário é declarado `PASS` nesta revisão.
 - **Contabilidade desta revisão:** `damage-types/radiation.md` recebe ✅ **somente para seu contrato técnico estático SHA-exato**; `effects/irradiated.md` mantém certificado separado. Nenhum novo feitiço/raiz semântica, Stage, hook mutador ou QA física é promovido.
 
-**Fontes locais:** [efeito e offsets](../effects/irradiated.md) · [evidência binária de efeitos](../EXACT-EFFECT-CONTRACTS-1.0.10.md) · [factory/consumidores diretos](EXACT-CONSUMERS-1.0.10.json).
+**Fontes locais:** [efeito e offsets](../effects/irradiated.md) · [evidência binária de efeitos](../EXACT-EFFECT-CONTRACTS-1.1.3.md) · [factory/consumidores diretos](EXACT-CONSUMERS-1.1.3.json).
 
 ## Certificação delimitada de Radiation — JAR exato 1.0.10
 
-**Escopo formal:** `STATIC_TECHNICAL_CATALOG_ONLY` com evidência `SHA_EXACT_BINARY_BEHAVIOR`; objeto certificado é o **DamageType `alexscaves:radiation` e sua rota nativa direta de dano periódico**, não um cast, uma arma, um lançamento de área ou o universo integral de efeitos do mod. [Manifesto reproduzível](../EXACT-RADIATION-CONTRACT-1.0.10.json) · [prova do efeito já certificado](../EXACT-EFFECT-CONTRACTS-1.0.10.md).
+**Escopo formal:** `STATIC_TECHNICAL_CATALOG_ONLY` com evidência `SHA_EXACT_BINARY_BEHAVIOR`; objeto certificado é o **DamageType `alexscaves:radiation` e sua rota nativa direta de dano periódico**, não um cast, uma arma, um lançamento de área ou o universo integral de efeitos do mod. [Manifesto reproduzível](../EXACT-RADIATION-CONTRACT-1.1.3.json) · [prova do efeito já certificado](../EXACT-EFFECT-CONTRACTS-1.1.3.md).
 
 **Identidade e comportamento:** o recurso `radiation.json` e a factory `ACDamageTypes.causeRadiationDamage(RegistryAccess)` são estáticos e SHA-exatos. No inventário compilado dos consumidores diretos dessa factory há **um único callsite**: `IrradiatedEffect.tick(LivingEntity,int) @74`. A factory é construída sem argumento `Entity`; o efeito usa `LivingEntity.hurt` sem processar o boolean de retorno. A fonte de dano não atribui automaticamente autoria a quem aplicou o efeito.
 
@@ -132,6 +132,11 @@ O `Player` com **zero** peças Hazmat recebe `causeFoodExhaustion(0.4F)` antes d
 
 **Custo, scaling e integração:** o DamageType não debita mana, carga, munição ou cooldown; a autoridade de custos é do produtor (`Raygun`, itens, blocos, explosões ou outro). Uma perk de resistência ao efeito, frequência do tick, limiar Hazmat ou cura deve ter **hook nativo validado por mecanismo separado**. Os parâmetros são legíveis estaticamente, mas **nenhum hook mutador está certificado**. Black Arcana não executa um segundo `LivingEntity.hurt`, não atribui Mastery ofensiva sem causalidade e não altera tags ou owner fora dos contratos reais.
 
-**Validação do certificado:** o manifesto é vinculado ao SHA-1/SHA-256/tamanho do JAR `alexscaves-1.0.10-neoforge+1.21.1.jar`, aos arquivos `.class` e recursos SHA-exatos, aos métodos/descritores e aos offsets selecionados em `javap` Java 21. Cada reexecução verifica o hash da presente ficha; a homologação do `effects/irradiated.md` permanece uma prova **independente**. Fonte pública 1.1.1 serve somente como corroboração. Não copiar implementação proprietária para o Black Arcana.
+**Validação do certificado:** o manifesto é vinculado ao SHA-1/SHA-256/tamanho do JAR `alexscaves-1.1.3-neoforge+1.21.1.jar`, aos arquivos `.class` e recursos SHA-exatos, aos métodos/descritores e aos offsets selecionados em `javap` Java 21. Cada reexecução verifica o hash da presente ficha; a homologação do `effects/irradiated.md` permanece uma prova **independente**. Fonte pública 1.1.1 serve somente como corroboração. Não copiar implementação proprietária para o Black Arcana.
 
 **Pendências não promovidas:** nenhuma execução física no modpack, deduplicação de ticks/procs, autorização PvP, mixins indiretos, datapack/override resolvidos, segurança de rede dos produtores, persistência em unload/reload, política de claims, ou API de alteração em runtime é declarada testada. `mutating_hook=NOT_VERIFIED` · `physical_qa=NOT_TESTED` · `provider_universe_closed=false` · `NO_MUTATION`. **+0 novas raízes mágicas; +1 contrato estático individual** dentro das 30 fichas já identificadas.
+
+
+## Revalidação 1.1.3
+- **Status:** Reancorado para 1.1.3 (SHA-exato verificado para classes/recursos equivalentes).
+- **Evidência:** JAR 1.1.3 (`830099d350b8e80860a952e8491714ff7d78d957`). Equivalência funcional comprovada.

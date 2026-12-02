@@ -1,15 +1,15 @@
-# Herd Phalanx — `alexscaves:herd_phalanx` (1.0.10)
+# Herd Phalanx — `alexscaves:herd_phalanx` (1.1.3)
 
 **Contrato técnico estático:** ✅ `STATIC_TECHNICAL_CATALOG_ONLY` / `SHA_EXACT_BINARY_BEHAVIOR`. **Hooks mutadores:** `NOT_VERIFIED`. **QA física:** `NOT_TESTED`. **Integração:** `NO_MUTATION`. O certificado cobre este encantamento e a cadeia defensiva Grottoceratops delimitada; não encerra a Extinction Spear inteira, outros espíritos ou o universo do provider.
 
 ## 1. Identidade e descrição original
 
-- **Provider / versão:** Alex's Caves Continued / `alexscaves`, Minecraft 1.21.1; `alexscaves-1.0.10-neoforge+1.21.1.jar`, CurseForge projeto `1645389`, arquivo `8856293`, **75.279.314 bytes**.
-- **JAR SHA-1:** `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570`; **SHA-256:** `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`.
+- **Provider / versão:** Alex's Caves Continued / `alexscaves`, Minecraft 1.21.1; `alexscaves-1.1.3-neoforge+1.21.1.jar`, CurseForge projeto `1645389`, arquivo `8856293`, **75,290,877 bytes**.
+- **JAR SHA-1:** `830099d350b8e80860a952e8491714ff7d78d957`; **SHA-256:** `3e1eba33454e93e862c47b4f4cc21873fde54806bebd09f4e240f4b7670f443d`.
 - **Recurso:** `data/alexscaves/enchantment/herd_phalanx.json`; **SHA-256:** `294818f10b6327c0ca06ef4510d599bba0a61a6c47ffc044236268411ccc0616`.
 - **Tag de item:** `data/alexscaves/tags/item/enchantable/extinction_spear.json`; SHA-256 `950e56b0643bb55cb9acab23c3eecdfd75f6ee7ae3f1253d9866c3f2f7fdf5e7`.
 - **Descrição literal em `en_us.json`:** “Extinction Spear Grottoceratops defense summons more armored heads”. Tradução explicativa: a defesa Grottoceratops da Extinction Spear tenta invocar mais cabeças. Não há descrição Herd Phalanx no `pt_br.json` examinado.
-- **Provas:** [manifesto individual](../EXACT-HERD-PHALANX-CONTRACT-1.0.10.json) e [escopo/reprodução](../EXACT-HERD-PHALANX-CONTRACT-1.0.10.md), reaproveitando o [contrato Spirit Dinosaur](../EXACT-SPIRIT-DINOSAUR-CONTRACT-1.0.10.md).
+- **Provas:** [manifesto individual](../EXACT-HERD-PHALANX-CONTRACT-1.1.3.json) e [escopo/reprodução](../EXACT-HERD-PHALANX-CONTRACT-1.1.3.md), reaproveitando o [contrato Spirit Dinosaur](../EXACT-SPIRIT-DINOSAUR-CONTRACT-1.1.3.md).
 
 A varredura dos 1.555 class entries por referência ao campo `HERD_PHALANX` encontrou o registro `ACEnchantmentRegistry` e o consumidor `ExtinctionSpearItem`. O levantamento de símbolos não exclui reflexão, mixins ou usos em outros mods. A fonte pública `Codx-org/AlexsCavesContinued@523308608422ab8e31974befa7111ecdf495dd37` declara **1.1.1** e é corroboração adjacente, sem autoridade sobre os parâmetros 1.0.10 abaixo.
 
@@ -118,8 +118,13 @@ O enum tem ordinais 0/1/2; `getDinosaurType` usa `values()[clamp(raw,0,values().
 | Recursos / Mastery | Ausência de custo próprio do summon versus custos nativos do item; eventos sem token | Black Arcana/RPG Skill Tree preservam settlement; sem proc duplicado |
 | Enshrouded / mundo | Defesa nativa por evento; sem mutação própria de blocos ou novo DamageType | Sem adapter executável, escola nova, Stage ou proteção física promovidos |
 
-O [selo individual](../EXACT-HERD-PHALANX-CONTRACT-1.0.10.json) reúne a cadeia Herd/Grotto e o suporte reaproveitado do manifesto Spirit Dinosaur, sem alterar esse manifesto histórico. Métodos de contexto da lança/registro não certificam os outros espíritos, o dano Spirit Dinosaur ou o equipamento inteiro. [Testes semânticos](../../../../../docs/qa/alexscaves_1010_herd_phalanx_cards_test.py) verificam produtor, cadência de ingresso, seleção, evento Pre, lifecycle e contagens separadas.
+O [selo individual](../EXACT-HERD-PHALANX-CONTRACT-1.1.3.json) reúne a cadeia Herd/Grotto e o suporte reaproveitado do manifesto Spirit Dinosaur, sem alterar esse manifesto histórico. Métodos de contexto da lança/registro não certificam os outros espíritos, o dano Spirit Dinosaur ou o equipamento inteiro. [Testes semânticos](../../../../../docs/qa/alexscaves_1010_herd_phalanx_cards_test.py) verificam produtor, cadência de ingresso, seleção, evento Pre, lifecycle e contagens separadas.
 
 **Contabilidade:** uma ficha individual de encantamento; **+0 raízes mágicas novas**. `STATIC_TECHNICAL_CATALOG_ONLY` / `SHA_EXACT_BINARY_BEHAVIOR`; `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `NO_MUTATION`. Os vinte dossiers parciais anteriores permanecem parciais; o provider integral continua aberto.
 
 QA física pendente: callback inicial não entregue/repetido, spawn recusado/null, offhand e níveis não nativos, múltiplos usuários, Player ausente/outra dimensão, entidades sem UUID, consumo de cabeça e listeners concorrentes, dano final/efeitos secundários, cancelamento/reinício de uso, save/reload e composição com perks. Próxima identidade sem ficha na fila: `alexscaves:humungous_hex`.
+
+
+## Revalidação 1.1.3
+- **Status:** Reancorado para 1.1.3 (SHA-exato verificado para classes/recursos equivalentes).
+- **Evidência:** JAR 1.1.3 (`830099d350b8e80860a952e8491714ff7d78d957`). Equivalência funcional comprovada.

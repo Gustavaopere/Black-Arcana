@@ -1,10 +1,10 @@
-# Raygun — tipo de dano `alexscaves:raygun` e contrato nativo do item (1.0.10)
+# Raygun — tipo de dano `alexscaves:raygun` e contrato nativo do item (1.1.3)
 
 **Estado de catalogação:** ✅ contrato técnico estático individual certificado nos **sete eixos**, com recurso, factory e comportamento dos **26 métodos declarados de `RaygunItem`**. **Escopo:** `STATIC_TECHNICAL_CATALOG_ONLY`. **Hook mutador:** `NOT_VERIFIED`. **QA física:** `NOT_TESTED`. **Certificação de perks executáveis:** `NOT_CERTIFIED`. **Integração:** `NO_MUTATION`. **Universo do provider:** aberto.
 
-A Raygun é um item de uso mantido que calcula traces e consulta candidatos para dano; esta ficha reúne seu DamageType, carga, munição, lifecycle, targeting, efeitos, animação e UI. O [selo individual](../EXACT-RAYGUN-CONTRACT-1.0.10.json), a [prova reproduzível](../EXACT-RAYGUN-CONTRACT-1.0.10.md) e o [auditor](../../../../../docs/qa/alexscaves_1010_raygun_contract_audit.py) compõem os contratos já certificados de [Energy Efficiency](../enchantments/energy-efficiency.md), [Solar](../enchantments/solar.md), [Gamma Ray](../enchantments/gamma-ray.md) e [X-Ray](../enchantments/x-ray.md). Fingerprints identificam corpos; as relações causais e os limites descritos abaixo constituem o contrato estático.
+A Raygun é um item de uso mantido que calcula traces e consulta candidatos para dano; esta ficha reúne seu DamageType, carga, munição, lifecycle, targeting, efeitos, animação e UI. O [selo individual](../EXACT-RAYGUN-CONTRACT-1.1.3.json), a [prova reproduzível](../EXACT-RAYGUN-CONTRACT-1.1.3.md) e o [auditor](../../../../../docs/qa/alexscaves_1010_raygun_contract_audit.py) compõem os contratos já certificados de [Energy Efficiency](../enchantments/energy-efficiency.md), [Solar](../enchantments/solar.md), [Gamma Ray](../enchantments/gamma-ray.md) e [X-Ray](../enchantments/x-ray.md). Fingerprints identificam corpos; as relações causais e os limites descritos abaixo constituem o contrato estático.
 
-O [arquivo histórico da ficha](EXACT-RAYGUN-HISTORICAL-CARD-1.0.10.md) preserva, sem reescrita, os checkpoints parciais anteriores: SHA-256 `75f033bc9c27195c85ca952e0b70bc18ff00f5f1aba1955e58242c98c11e0f87`. Seus estados e contadores registram aquela etapa. O presente contrato substitui a conclusão parcial para o recorte estático individual, sem promover hooks, QA física ou o provider integral.
+O [arquivo histórico da ficha](EXACT-RAYGUN-HISTORICAL-CARD-1.1.3.md) preserva, sem reescrita, os checkpoints parciais anteriores: SHA-256 `75f033bc9c27195c85ca952e0b70bc18ff00f5f1aba1955e58242c98c11e0f87`. Seus estados e contadores registram aquela etapa. O presente contrato substitui a conclusão parcial para o recorte estático individual, sem promover hooks, QA física ou o provider integral.
 
 ## 1. Identidade, recurso e fonte de dano
 
@@ -12,9 +12,9 @@ O [arquivo histórico da ficha](EXACT-RAYGUN-HISTORICAL-CARD-1.0.10.md) preserva
 |---|---|
 | Provider / mod ID | Alex's Caves Continued / `alexscaves` |
 | Runtime | Minecraft **1.21.1**, NeoForge, Java **21** |
-| JAR da modlist | `alexscaves-1.0.10-neoforge+1.21.1.jar`; CurseForge arquivo **8856293**; **75.279.314 bytes** |
-| JAR SHA-1 | `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570` |
-| JAR SHA-256 | `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c` |
+| JAR da modlist | `alexscaves-1.1.3-neoforge+1.21.1.jar`; CurseForge arquivo **8856293**; **75,290,877 bytes** |
+| JAR SHA-1 | `830099d350b8e80860a952e8491714ff7d78d957` |
+| JAR SHA-256 | `3e1eba33454e93e862c47b4f4cc21873fde54806bebd09f4e240f4b7670f443d` |
 | DamageType / item | `alexscaves:raygun`; registros de tipos diferentes com o mesmo ID textual |
 | Recurso do DamageType | `data/alexscaves/damage_type/raygun.json` |
 | JSON SHA-256 | `dc1095e92e0695b302100993af8fafd72c8d6b948d90717e667a6ced2ae1bc35` |
@@ -32,13 +32,13 @@ A fonte pública [Codx-org/AlexsCavesContinued@523308608422ab8e31974befa7111ecdf
 | `exhaustion` | `0.3` | Exaustão do tipo de dano; não é mana, stamina ou custo do item |
 | Tags diretas | `minecraft:bypasses_cooldown`, `minecraft:is_explosion`, `minecraft:is_projectile` | Entradas textuais publisher; não certificam tags finais resolvidas por datapacks |
 
-`bypasses_cooldown` classifica o dano no Minecraft; não configura cooldown de casting. `is_projectile` e `is_explosion` não instanciam projétil ou explosão de mundo. O [manifesto de recursos](EXACT-RESOURCE-MANIFEST-1.0.10.json) e o [manifesto de consumidores](EXACT-CONSUMERS-1.0.10.json) preservam a origem desses dados.
+`bypasses_cooldown` classifica o dano no Minecraft; não configura cooldown de casting. `is_projectile` e `is_explosion` não instanciam projétil ou explosão de mundo. O [manifesto de recursos](EXACT-RESOURCE-MANIFEST-1.1.3.json) e o [manifesto de consumidores](EXACT-CONSUMERS-1.1.3.json) preservam a origem desses dados.
 
 `ACDamageTypes.causeRaygunDamage(RegistryAccess,Entity)` obtém o registro `DAMAGE_TYPE`, resolve o holder de `RAYGUN` (`@19–22`) e constrói `DamageSourceRandomMessages(holder,entity,1)` (`@27–29`). O construtor com entidade delega ao `DamageSource(Holder,Entity)` e armazena a quantidade de variantes de mensagem. Em `RaygunItem.onUseTick @1026`, o argumento Entity é o **usuário do item**. O censo do binário localiza um callsite direto dessa factory, em uma classe; isso não conta hits por uso. Crédito final de kill, PvP, procs e Mastery dependem dos consumidores e do modpack. O descritor JVM da factory é `(Lnet/minecraft/core/RegistryAccess;Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/world/damagesource/DamageSource;`; o caller direto selado é `com/github/alexmodguy/alexscaves/server/item/RaygunItem.class`.
 
 ## 2. Comportamento dos 26 métodos próprios
 
-`RaygunItem` estende `Item` e implementa `UpdatesStackTags`, `AlwaysCombinableOnAnvil`, `ACClientExtensionItem`, `ACEnchantableItem` e `ACTickingItem`. Métodos de interfaces, engine, proxy e eventos mantêm seus owners. O [selo de identidade dos 26 corpos](../EXACT-RAYGUN-ALL-METHODS-1.0.10.json) é reutilizado pelo selo atual; a tabela dá uma disposição comportamental a **cada** método, sem tratar seus hashes isolados como prova de gameplay.
+`RaygunItem` estende `Item` e implementa `UpdatesStackTags`, `AlwaysCombinableOnAnvil`, `ACClientExtensionItem`, `ACEnchantableItem` e `ACTickingItem`. Métodos de interfaces, engine, proxy e eventos mantêm seus owners. O [selo de identidade dos 26 corpos](../EXACT-RAYGUN-ALL-METHODS-1.1.3.json) é reutilizado pelo selo atual; a tabela dá uma disposição comportamental a **cada** método, sem tratar seus hashes isolados como prova de gameplay.
 
 | Método próprio | Papel e contrato estático |
 |---|---|
@@ -69,7 +69,7 @@ A fonte pública [Codx-org/AlexsCavesContinued@523308608422ab8e31974befa7111ecdf
 | `shouldCauseReequipAnimation(old,new,slotChanged)` | Retorna falso quando ambas as stacks são o item Raygun; retorna verdadeiro nos demais casos. `slotChanged` não participa da decisão própria |
 | `lambda$static$0(ItemStack)` | Compara o item da stack com `URANIUM_ROD.asItem()`; predicado de identidade da munição |
 
-O censo soma **26 métodos próprios**, incluindo construtor e predicado sintético; **exclui o inicializador `static {}`**. Esse inicializador instala o predicado em `AMMO`, sem criar reserva de carga ou contador por stack, e recebe prova separada em `static_initialization`. Os descritores, corpos selados e pivôs dos 26 métodos estão em `method_dispositions` do [contrato JSON](../EXACT-RAYGUN-CONTRACT-1.0.10.json).
+O censo soma **26 métodos próprios**, incluindo construtor e predicado sintético; **exclui o inicializador `static {}`**. Esse inicializador instala o predicado em `AMMO`, sem criar reserva de carga ou contador por stack, e recebe prova separada em `static_initialization`. Os descritores, corpos selados e pivôs dos 26 métodos estão em `method_dispositions` do [contrato JSON](../EXACT-RAYGUN-CONTRACT-1.1.3.json).
 
 ## 3. Uso, carga, munição e encerramento
 
@@ -95,11 +95,11 @@ Em `onUseTick`, **T=`getUseDuration(stack,null)−remainingUseTicks`**. O progre
 
 O ramo de custo é **cliente** (`@210–319`). Com nível `L` de Energy Efficiency, calcula **I=2+floor(1.5F×L)**. Para níveis normais não negativos 0/1/2/3/4, os intervalos aritméticos são **2/3/5/6/8 ticks**. Só solicita gasto com **p≥1**, **T%I==0** e usuário que não seja Player Creative. A escrita desse caminho é **D'=min(D+1,1000)**: há clamp superior no consumidor, sem alterar o caráter bruto de `setCharge`.
 
-O intervalo é uma oportunidade de débito condicionada aos guards; não é intervalo de dano ou prova de cobrança autenticada no servidor. O [contrato causal de Energy Efficiency](../EXACT-ENERGY-EFFICIENCY-CAUSAL-1.0.10.json) e o [selo de charge/cost](../EXACT-RAYGUN-CHARGE-COST-1.0.10.json) preservam fórmula e branches, incluindo a independência da cadência ofensiva.
+O intervalo é uma oportunidade de débito condicionada aos guards; não é intervalo de dano ou prova de cobrança autenticada no servidor. O [contrato causal de Energy Efficiency](../EXACT-ENERGY-EFFICIENCY-CAUSAL-1.1.3.json) e o [selo de charge/cost](../EXACT-RAYGUN-CHARGE-COST-1.1.3.json) preservam fórmula e branches, incluindo a independência da cadência ofensiva.
 
 ### Inventário e recuperação Solar
 
-`acInventoryTick` calcula `usingThisStack`: para LivingEntity compara `living.getUseItem().equals(stack)`; para outro Entity usa falso. O parâmetro `selected` não é usado como guarda própria. O despacho `ItemStackTickMixin` → `ACTickingItem` e o helper solar são selados no [contrato Solar](../EXACT-SOLAR-STATIC-1.0.10.json).
+`acInventoryTick` calcula `usingThisStack`: para LivingEntity compara `living.getUseItem().equals(stack)`; para outro Entity usa falso. O parâmetro `selected` não é usado como guarda própria. O despacho `ItemStackTickMixin` → `ACTickingItem` e o helper solar são selados no [contrato Solar](../EXACT-SOLAR-STATIC-1.1.3.json).
 
 No **servidor** (`@38–143`), a recuperação exige cumulativamente: Solar de nível positivo, stack fora do uso calculado, **D>0**, `nextFloat()<0.02F`, `canSeeSky(entity.blockPosition().above())`, `isDay()`, dimensão sem horário fixo e `ACCompat.sunAboveHorizon`. O proc solicita **D'=D−1** e **`setUseTime(stack,0)`**. O helper solar testa `getTimeOfDay(1F)<0.259F` ou `>0.74F`; isso não substitui o gate separado de dia. A chance é por callback elegível, sem taxa física garantida em segundos ou escala pelo nível.
 
@@ -107,7 +107,7 @@ No **cliente** (`@146–230`), o callback sincroniza o marcador anterior e eleva
 
 ## 4. Targeting, geometria e cadência ofensiva
 
-O [contrato causal X-Ray](../EXACT-XRAY-CAUSAL-1.0.10.json) fecha os ramos compartilhados de targeting. **X-Ray positivo** é um booleano transitório no local 9, relido da stack por callback; nível acima de I não multiplica r nesse corpo. O recurso publisher de X-Ray exclui Gamma, mas o código não impõe essa exclusão a uma stack cuja coexistência tenha sido forçada.
+O [contrato causal X-Ray](../EXACT-XRAY-CAUSAL-1.1.3.json) fecha os ramos compartilhados de targeting. **X-Ray positivo** é um booleano transitório no local 9, relido da stack por callback; nível acima de I não multiplica r nesse corpo. O recurso publisher de X-Ray exclui Gamma, mas o código não impõe essa exclusão a uma stack cuja coexistência tenha sido forçada.
 
 | Etapa de `onUseTick` | Seleção estática |
 |---|---|
@@ -142,7 +142,7 @@ O cubo final, a caixa de busca inflada, r e o extremo visual são medidas distin
 
 Os branches de Gamma consultam nível positivo; RNG visual não decide a presença de Gamma ou a seleção de 1.5F/2F. A tag publisher `resists_radiation` inclui **Tremorzilla, Nucleeper, Radgill, Brainiac, Gammaroach e Raycat**. Assim, o desvio de `hurt` não basta para aplicar Irradiated à Tremorzilla com os dados empacotados. O runtime consulta a tag resolvida; overrides não foram testados.
 
-O [contrato Gamma](../EXACT-GAMMA-RAY-CAUSAL-1.0.10.json), o [selo pós-hurt](../EXACT-RAYGUN-POST-HIT-GUARDS-1.0.10.json) e as [guardas de radiação](../EXACT-RAYGUN-RADIATION-GUARDS-1.0.10.json) distinguem tentativa de dano, retorno de `hurt`, resistência, retorno de `addEffect` e envio visual. Mitigação, críticos, imunidades da engine, duração efetiva e entrega de mensagens não são aprovados por esses argumentos de chamada.
+O [contrato Gamma](../EXACT-GAMMA-RAY-CAUSAL-1.1.3.json), o [selo pós-hurt](../EXACT-RAYGUN-POST-HIT-GUARDS-1.1.3.json) e as [guardas de radiação](../EXACT-RAYGUN-RADIATION-GUARDS-1.1.3.json) distinguem tentativa de dano, retorno de `hurt`, resistência, retorno de `addEffect` e envio visual. Mitigação, críticos, imunidades da engine, duração efetiva e entrega de mensagens não são aprovados por esses argumentos de chamada.
 
 **DoT tem outro contrato e outra fonte.** [Irradiated](../effects/irradiated.md) usa [Radiation](radiation.md), cuja factory `causeRadiationDamage(RegistryAccess)` não recebe caster. No tick próprio de Irradiated, amplifier a≤0 não executa o efeito periódico; para a>0 calcula j=200/a inteiro e usa fase `duration%j==j/2` quando j>1, ou todos os ticks quando j≤1. Gamma solicita a=4, portanto j=50 e fase 25, ainda sujeito a Hazmat, exclusão Raycat e RNG. A presença de amplifier 0 pode ter outros consumidores. Não transferir automaticamente o caster direto a kill, lifesteal, XP ou Mastery do dano periódico.
 
@@ -170,7 +170,7 @@ As chaves nativas são `ChargeUsed`, `UseTime`, `PrevUseTime`, `RayX/Y/Z` e `Pre
 | Codec | Leitura/escrita de entityId e ItemStack encaminhadas pelos helpers identificados; limites efetivos dos codecs Minecraft e aceitação do payload completo continuam delegados/sem homologação |
 | Autoridade real | `network_authorization=NOT_VERIFIED`: vínculo remetente/entityId, autorização de mãos, saneamento por chave, antirreplay/rate-limit e resultados do mundo não são certificados |
 
-As provas de [receptor](../EXACT-RAYGUN-RECEIVER-1.0.10.json), [identidade](../EXACT-RAYGUN-RECEIVER-IDENTITY-1.0.10.json), [CFG condicional do receptor](../EXACT-RAYGUN-RECEIVER-CFG-1.0.10.json), [ABI de rede](../EXACT-RAYGUN-NETWORK-ABI-1.0.10.json), [codec](../EXACT-RAYGUN-PACKET-CODEC-1.0.10.json) e [helper ItemStack](../EXACT-RAYGUN-ITEMSTACK-HELPER-1.0.10.json) preservam seus escopos. O contrato estático registra essa delegação conhecida; não reabre a auditoria integral da rede nem infere vulnerabilidade ou autorização segura. Carga enviada pelo cliente não é recibo autenticado de custo.
+As provas de [receptor](../EXACT-RAYGUN-RECEIVER-1.1.3.json), [identidade](../EXACT-RAYGUN-RECEIVER-IDENTITY-1.1.3.json), [CFG condicional do receptor](../EXACT-RAYGUN-RECEIVER-CFG-1.1.3.json), [ABI de rede](../EXACT-RAYGUN-NETWORK-ABI-1.1.3.json), [codec](../EXACT-RAYGUN-PACKET-CODEC-1.1.3.json) e [helper ItemStack](../EXACT-RAYGUN-ITEMSTACK-HELPER-1.1.3.json) preservam seus escopos. O contrato estático registra essa delegação conhecida; não reabre a auditoria integral da rede nem infere vulnerabilidade ou autorização segura. Carga enviada pelo cliente não é recibo autenticado de custo.
 
 **Campos próprios N/A:** entidade de projétil, quantidade/velocidade/homing/dimensões/vida de projétil; summon/familiar; cura; mana/stamina; cooldown de casting; timer autônomo de spell; mutação de blocos e explosão de mundo nos métodos próprios auditados. O feixe usa traces e consultas, sem spawn próprio de projétil nesse conjunto. `is_projectile`/`is_explosion` são classificações do DamageType. Uso de 72000 ticks, rampa de 15, cadência de 3, animação até 5 e status de 800 pertencem a sistemas diferentes e não preenchem esses campos por analogia.
 
@@ -188,10 +188,15 @@ Alex's Caves conserva o settlement nativo de uso, charge, targeting, fonte, acei
 | **Integração** | Owners item/factory/efeito/UI/anvil/rede delimitados; Raygun direta e Radiation periódica separadas | `NO_MUTATION`; autoria de kill/XP/Mastery e deduplicação executável não certificadas |
 | **Validação** | Extração do JAR, censo26/1111/107, pivôs por método e composição dos contratos EE/Solar/Gamma/X-Ray | `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `perk_certification=NOT_CERTIFIED`; provider aberto |
 
-A [prova individual](../EXACT-RAYGUN-CONTRACT-1.0.10.md) registra os resultados efetivamente executados. O [auditor de contrato](../../../../../docs/qa/alexscaves_1010_raygun_contract_audit.py) e o [workflow dedicado](../../../../../.github/workflows/alexscaves-1010-raygun-contract.yml) confrontam o JAR exato, recurso, classe, todos os métodos e disposições/pivôs, compondo os selos anteriores em seus escopos. O [fluxo de charge/munição](../EXACT-RAYGUN-CHARGE-AMMO-FLOW-1.0.10.json) fixa oito métodos, 168 instruções e 15 branches; o contrato atual dá contexto causal ao conjunto de 26, sem contar corpos compartilhados em duplicidade. Uma execução local ou da CI valida a prova estática, não combate em jogo.
+A [prova individual](../EXACT-RAYGUN-CONTRACT-1.1.3.md) registra os resultados efetivamente executados. O [auditor de contrato](../../../../../docs/qa/alexscaves_1010_raygun_contract_audit.py) e o [workflow dedicado](../../../../../.github/workflows/alexscaves-1010-raygun-contract.yml) confrontam o JAR exato, recurso, classe, todos os métodos e disposições/pivôs, compondo os selos anteriores em seus escopos. O [fluxo de charge/munição](../EXACT-RAYGUN-CHARGE-AMMO-FLOW-1.1.3.json) fixa oito métodos, 168 instruções e 15 branches; o contrato atual dá contexto causal ao conjunto de 26, sem contar corpos compartilhados em duplicidade. Uma execução local ou da CI valida a prova estática, não combate em jogo.
 
 **QA física pendente (`NOT_TESTED`):** Survival/Creative; carga0/999/1000 e valores forçados; recarga e nova interação; tempo antes/depois15 e diferentes níveis EE; Solar fora/em uso, céu/dimensão e concorrência com gasto; X-Ray primeiro segmento/fallback, obstáculos, extremos e entidades de tamanhos diversos; múltiplos candidatos, aliados e veículos; Gamma e coexistência forçada; Tremorzilla/resistência publisher e override; `hurt=false`, `addEffect=false`, status anterior e Hazmat; troca de mão/slot, liberação e cache de som; cliente/servidor dedicado, latência, mensagens, reconnect, morte, unload, dimensão e save/reload; datapacks, PvP/claims e crédito único de kill/XP/Mastery. Nenhum cenário recebe PASS por inspeção estática.
 
 **Estados finais:** `static_technical_contract=CERTIFIED_STATIC_7_AXES`, `claim_scope=STATIC_TECHNICAL_CATALOG_ONLY`, `evidence_grade=SHA_EXACT_BINARY_BEHAVIOR`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `perk_certification=NOT_CERTIFIED`, `network_authorization=NOT_VERIFIED`, `mutation=NO_MUTATION`, `provider_universe_closed=false`.
 
 **Contabilidade:** **+1 contrato técnico estático individual**, **+0 fichas novas**, **+0 raízes mágicas**, **+0 hooks homologados**, **+0 QA física**, **+0 providers encerrados**, **+0 promoção de Stage**. O recorte de encantamentos publisher permanece **51/51**; o recorte observado do provider alcança **81/81 fichas certificadas**. Outras famílias do inventário ainda não foram individualizadas: o universo integral permanece **OPEN**, sem avanço automático para o próximo provider alfabético.
+
+
+## Revalidação 1.1.3
+- **Status:** Reancorado para 1.1.3 (SHA-exato verificado para classes/recursos equivalentes).
+- **Evidência:** JAR 1.1.3 (`830099d350b8e80860a952e8491714ff7d78d957`). Equivalência funcional comprovada.

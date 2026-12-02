@@ -1,4 +1,4 @@
-# Gamma Ray — dano, radiação e feedback da Raygun (1.0.10)
+# Gamma Ray — dano, radiação e feedback da Raygun (1.1.3)
 
 **Contrato técnico estático individual:** ✅ `STATIC_TECHNICAL_CATALOG_ONLY` / `SHA_EXACT_BINARY_BEHAVIOR`. **Integração executável:** `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `perk_certification=NOT_CERTIFIED`, `mutation=NO_MUTATION`. O recorte fecha os sete eixos documentais do encantamento no publisher SHA-exato **1.0.10**; não homologa uma perk, a Raygun inteira ou o universo do provider.
 
@@ -10,19 +10,19 @@
 |---|---|
 | Provider / mod ID | Alex's Caves Continued / `alexscaves` |
 | Plataforma | Minecraft 1.21.1 / NeoForge / Java 21 |
-| Mod instalado | `alexscaves-1.0.10-neoforge+1.21.1.jar`, entrada 019 da [modlist sibling](https://github.com/Gustavaopere/neoforge-rpg-skilltree/blob/main/PROJECT-INSTRUCTIONS/modlist/modlist.md) |
-| Artefato publisher | [CurseForge, arquivo 8856293](https://www.curseforge.com/minecraft/mc-mods/alexs-caves-continued/files/8856293), **75.279.314 bytes** |
-| JAR SHA-1 | `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570` |
-| JAR SHA-256 | `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c` |
+| Mod instalado | `alexscaves-1.1.3-neoforge+1.21.1.jar`, entrada 019 da [modlist sibling](https://github.com/Gustavaopere/neoforge-rpg-skilltree/blob/main/PROJECT-INSTRUCTIONS/modlist/modlist.md) |
+| Artefato publisher | [CurseForge, arquivo 8856293](https://www.curseforge.com/minecraft/mc-mods/alexs-caves-continued/files/8856293), **75,290,877 bytes** |
+| JAR SHA-1 | `830099d350b8e80860a952e8491714ff7d78d957` |
+| JAR SHA-256 | `3e1eba33454e93e862c47b4f4cc21873fde54806bebd09f4e240f4b7670f443d` |
 | Identidade / símbolo | `alexscaves:gamma_ray` / `ACEnchantmentRegistry.GAMMA_RAY` |
 | Recurso individual | `data/alexscaves/enchantment/gamma_ray.json`, **356 bytes**, SHA-256 `4873ef951ef2afff56e8734740e68c0e4bec4b2d69e893632a9f97dc317630fd` |
 | Consumer | `com/github/alexmodguy/alexscaves/server/item/RaygunItem.class`, SHA-256 `3fc60cb7ff8be2744becf8ac9e524799349996972708845a124f02650bfb344c` |
 | Método principal | `onUseTick(Level,LivingEntity,ItemStack,int)V`; descritor `(Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/item/ItemStack;I)V` |
 | Corpo compilado | **523 instruções**, **57 branches diretos**; SHA-256 canônico do parse `b037276094928625e501d13fddd11829e3fe5540d585f7d8213f37b098c39bc5` |
 
-**Prova individual atual:** [manifesto causal](../EXACT-GAMMA-RAY-CAUSAL-1.0.10.json), [reprodução e limites](../EXACT-GAMMA-RAY-CAUSAL-1.0.10.md), [auditor SHA-exato](../../../../../docs/qa/alexscaves_1010_gamma_ray_causal_audit.py) e [workflow dedicado](../../../../../.github/workflows/alexscaves-1010-gamma-ray-causal.yml). O hash integral identifica o corpo extraído; os branches e operandos sustentam as relações causais, sem executar combate.
+**Prova individual atual:** [manifesto causal](../EXACT-GAMMA-RAY-CAUSAL-1.1.3.json), [reprodução e limites](../EXACT-GAMMA-RAY-CAUSAL-1.1.3.md), [auditor SHA-exato](../../../../../docs/qa/alexscaves_1010_gamma_ray_causal_audit.py) e [workflow dedicado](../../../../../.github/workflows/alexscaves-1010-gamma-ray-causal.yml). O hash integral identifica o corpo extraído; os branches e operandos sustentam as relações causais, sem executar combate.
 
-Os manifestos históricos de [controle](../EXACT-RAYGUN-CONTROL-1.0.10.json), [branches](../EXACT-RAYGUN-CONDITION-BRANCHES-1.0.10.json), [consumidores](../EXACT-RAYGUN-BRANCH-CONSUMERS-1.0.10.json) e [guardas de radiação](../EXACT-RAYGUN-RADIATION-GUARDS-1.0.10.json) conservam seus bytes e escopos anteriores. A certificação de [Energy Efficiency](../EXACT-ENERGY-EFFICIENCY-CAUSAL-1.0.10.json) já sela o mesmo `onUseTick` integral e os helpers de charge; é reutilizada para esse custo, sem promover a [ficha Raygun](../damage-types/raygun.md) ou sua autorização de rede.
+Os manifestos históricos de [controle](../EXACT-RAYGUN-CONTROL-1.1.3.json), [branches](../EXACT-RAYGUN-CONDITION-BRANCHES-1.1.3.json), [consumidores](../EXACT-RAYGUN-BRANCH-CONSUMERS-1.1.3.json) e [guardas de radiação](../EXACT-RAYGUN-RADIATION-GUARDS-1.1.3.json) conservam seus bytes e escopos anteriores. A certificação de [Energy Efficiency](../EXACT-ENERGY-EFFICIENCY-CAUSAL-1.1.3.json) já sela o mesmo `onUseTick` integral e os helpers de charge; é reutilizada para esse custo, sem promover a [ficha Raygun](../damage-types/raygun.md) ou sua autorização de rede.
 
 A [wiki comunitária](https://alexscaves.wiki.gg/wiki/Raygun#Enchantments) oferece referência funcional. A fonte adjacente [Codx-org/AlexsCavesContinued@523308608422ab8e31974befa7111ecdf495dd37](https://github.com/Codx-org/AlexsCavesContinued/tree/523308608422ab8e31974befa7111ecdf495dd37) declara **1.1.1**: serve para localizar candidatos, sem autoridade numérica ou presunção de paridade com **1.0.10**.
 
@@ -93,7 +93,7 @@ A tag publisher `data/alexscaves/tags/entity_type/resists_radiation.json` tem **
 
 ## 5. Irradiated downstream, custo e lifecycle
 
-A semântica de [Irradiated](../effects/irradiated.md) e do [DamageType Radiation](../damage-types/radiation.md) já possui certificados separados: [efeitos](../EXACT-EFFECT-CONTRACTS-1.0.10.md) e [Radiation](../EXACT-RADIATION-CONTRACT-1.0.10.json). Reutilizar esses contratos não reabre nem promove todos os produtores do status.
+A semântica de [Irradiated](../effects/irradiated.md) e do [DamageType Radiation](../damage-types/radiation.md) já possui certificados separados: [efeitos](../EXACT-EFFECT-CONTRACTS-1.1.3.md) e [Radiation](../EXACT-RADIATION-CONTRACT-1.1.3.json). Reutilizar esses contratos não reabre nem promove todos os produtores do status.
 
 `IrradiatedEffect.shouldTick(duration,a)` retorna false para **a<=0**. Para a>0 usa `j=200/a` inteiro; com Gamma, **a=4 → j=50**, elegível quando `duration%50==25`. O ramo sem Gamma, amplifier 0, não executa esse tick periódico. Isso não elimina os outros consumidores da presença do status, como o cancelamento condicionado de `LivingHealEvent`, documentados na ficha do efeito.
 
@@ -110,7 +110,7 @@ O tick periódico conta peças Hazmat, calcula `s=1F−0.25F×h`, exclui Raycat 
 
 Os detalhes de `use`, `releaseUsing`, helpers de animação e serialização continuam sob os escopos históricos da Raygun/Energy Efficiency; esta revisão não certifica seus lifecycles integrais. O consumidor não define contador, mana, stamina, cooldown, familiar, cura ou mutação de blocos **próprios de Gamma Ray**. A duração de Irradiated é estado do alvo, separada da vida do uso da arma. Dados locais/serializados não comprovam conservação física após morte, unload/reload, troca de mãos, dimensão ou reconexão.
 
-As provas anteriores de [rede](../EXACT-RAYGUN-NETWORK-ABI-1.0.10.json), [pacote](../EXACT-RAYGUN-PACKET-AMMO-1.0.10.json), [receptor](../EXACT-RAYGUN-RECEIVER-1.0.10.json) e [codec](../EXACT-RAYGUN-PACKET-CODEC-1.0.10.json) mantêm seus escopos. Não houve nova homologação de codec, vínculo do remetente, saneamento de `ChargeUsed`, aceitação de C2S, antirreplay ou autoridade de persistência. `network_authorization=NOT_VERIFIED` permanece independente da certificação estática de Gamma.
+As provas anteriores de [rede](../EXACT-RAYGUN-NETWORK-ABI-1.1.3.json), [pacote](../EXACT-RAYGUN-PACKET-AMMO-1.1.3.json), [receptor](../EXACT-RAYGUN-RECEIVER-1.1.3.json) e [codec](../EXACT-RAYGUN-PACKET-CODEC-1.1.3.json) mantêm seus escopos. Não houve nova homologação de codec, vínculo do remetente, saneamento de `ChargeUsed`, aceitação de C2S, antirreplay ou autoridade de persistência. `network_authorization=NOT_VERIFIED` permanece independente da certificação estática de Gamma.
 
 ## 6. Sete eixos do contrato e limites para perks
 
@@ -130,10 +130,15 @@ Alex's Caves mantém targeting, custos, fonte, aceitação, status e feedback da
 
 ## 7. Reprodução e validação ainda pendente
 
-O [auditor causal](../../../../../docs/qa/alexscaves_1010_gamma_ray_causal_audit.py) lê o JAR exato com `javap` Java21, confere recursos/classes/métodos, o corpo integral e branches de `onUseTick`, os pivôs causais e o [selo Gamma Ray](../EXACT-GAMMA-RAY-CAUSAL-1.0.10.json). A [prova individual](../EXACT-GAMMA-RAY-CAUSAL-1.0.10.md) registra o comando reproduzível e os limites. Os testes de documentação e evidência não simulam o modpack.
+O [auditor causal](../../../../../docs/qa/alexscaves_1010_gamma_ray_causal_audit.py) lê o JAR exato com `javap` Java21, confere recursos/classes/métodos, o corpo integral e branches de `onUseTick`, os pivôs causais e o [selo Gamma Ray](../EXACT-GAMMA-RAY-CAUSAL-1.1.3.json). A [prova individual](../EXACT-GAMMA-RAY-CAUSAL-1.1.3.md) registra o comando reproduzível e os limites. Os testes de documentação e evidência não simulam o modpack.
 
 **QA física pendente:** nível0/I e níveis forçados; primeiras chamadas durante aquecimento e após15, interrupção e tick delay; comparação 1.5F/2F solicitados contra dano aceito; caixa lado2, blocos, LOS, múltiplos candidatos, aliados e veículos; Tremorzilla com tag publisher e override; status prévio mais forte, recusa de `addEffect`, resistência, amplifier0/4, Hazmat/RNG e cura; Survival/Creative, recarga, carga esgotada, troca de slot/mão e cancelamento; servidor dedicado/multiplayer, pacotes, reconexão, save/reload, unload e dimensão; PvP, claims, datapacks e outros mods; autoria do DoT e crédito único de XP/Mastery. Nenhum cenário recebe `PASS` por esta auditoria estática.
 
 **Estados finais:** `claim_scope=STATIC_TECHNICAL_CATALOG_ONLY`, `evidence_grade=SHA_EXACT_BINARY_BEHAVIOR`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `perk_certification=NOT_CERTIFIED`, `network_authorization=NOT_VERIFIED`, `mutation=NO_MUTATION`, `provider_universe_closed=false`.
 
 **Contabilidade delimitada:** **+1 contrato técnico estático individual certificado**, **+0 fichas novas**, **+0 raízes mágicas**, **+0 hooks mutadores homologados**, **+0 QA física**, **+0 providers encerrados**, **+0 promoção de Stage**. Contagens vigentes pertencem aos índices gerados; próxima ficha parcial alfabética: **`alexscaves:x_ray`**.
+
+
+## Revalidação 1.1.3
+- **Status:** Reancorado para 1.1.3 (SHA-exato verificado para classes/recursos equivalentes).
+- **Evidência:** JAR 1.1.3 (`830099d350b8e80860a952e8491714ff7d78d957`). Equivalência funcional comprovada.

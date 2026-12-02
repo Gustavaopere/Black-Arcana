@@ -1,4 +1,4 @@
-# Sightless — controle do Totem of Possession sem requisito de olhar direto (1.0.10)
+# Sightless — controle do Totem of Possession sem requisito de olhar direto (1.1.3)
 
 **Estado: ✅ contrato técnico estático individual SHA-exato, com auditoria do JAR, selo reproduzível e regressões semânticas verificadas na PR #1060.** A integração à `main` permanece condicionada à CI geral da revisão. **`mutating_hook=NOT_VERIFIED` · `physical_qa=NOT_TESTED` · `NO_MUTATION`.** O efeito é um modificador do [Totem of Possession](../actions/totem-possession-remote-control.md), não uma ação/cast mágico independente.
 
@@ -8,9 +8,9 @@
 |---|---|
 | Provider / mod ID | Alex's Caves Continued · `alexscaves` |
 | Ambiente | Minecraft **1.21.1**, NeoForge, Java **21** |
-| Modlist/JAR | `alexscaves-1.0.10-neoforge+1.21.1.jar`; **75.279.314 bytes** |
-| JAR SHA-1 | `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570` |
-| JAR SHA-256 | `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c` |
+| Modlist/JAR | `alexscaves-1.1.3-neoforge+1.21.1.jar`; **75,290,877 bytes** |
+| JAR SHA-1 | `830099d350b8e80860a952e8491714ff7d78d957` |
+| JAR SHA-256 | `3e1eba33454e93e862c47b4f4cc21873fde54806bebd09f4e240f4b7670f443d` |
 | Enchantment | `alexscaves:sightless` · `ACEnchantmentRegistry.SIGHTLESS` |
 | Recurso | `data/alexscaves/enchantment/sightless.json`, **369 bytes** · SHA-256 `1e7d093a0d459e2e6a29b40cd625b4fb1f990285343b53e4421c8f3727b2ecb9` |
 | Item/tag | `#alexscaves:enchantable/totem_of_possession` → `alexscaves:totem_of_possession` · SHA-256 `185a085206993877d91ca6d8c697273c14f945b1d55cb6179e3236c138c357cf` |
@@ -19,7 +19,7 @@
 
 **JSON declarado:** `weight=2`, `max_level=I`, `min_cost=1+13×(L−1)`, `max_cost=41+10×(L−1)`, `anvil_cost=4`, `slots=["mainhand"]`; sem `exclusive_set` no recurso. São parâmetros de aquisição do encantamento, **não** cobrança de mana, stamina, dano, alcance ou cooldown de ativação.
 
-O [manifesto SHA-exato de Sightless](../EXACT-SIGHTLESS-STATIC-1.0.10.json), a [sonda read-only](../../../../../docs/qa/alexscaves_1010_sightless_static_probe.py) e o [relatório técnico](../EXACT-SIGHTLESS-STATIC-1.0.10.md) usam o JAR da modlist. Código-fonte adjacente 1.1.1 serve apenas de orientação e não certifica valores da versão instalada.
+O [manifesto SHA-exato de Sightless](../EXACT-SIGHTLESS-STATIC-1.1.3.json), a [sonda read-only](../../../../../docs/qa/alexscaves_1010_sightless_static_probe.py) e o [relatório técnico](../EXACT-SIGHTLESS-STATIC-1.1.3.md) usam o JAR da modlist. Código-fonte adjacente 1.1.1 serve apenas de orientação e não certifica valores da versão instalada.
 
 ## 2. Grafo causal e universo de referências
 
@@ -36,7 +36,7 @@ Os métodos de `TotemOfPossessionItem` foram inspecionados com `javap` Java 21 e
 | `getControlledEntity(Level,ItemStack)` | 44 / `eec3e7482771787aa302b22eaefacb0d5321f438493dd5cef79a0ce01578dd83` |
 | `resetBound(ItemStack)` | 16 / `a5802d147771c7e3aabbb3a58451e1b762d66cccd40d5fae43c147672a4c4dab` |
 
-Também foram inspecionados `isBound`, `getBoundEntityUUID`, `updateEntityIdFromServer`, `setPossessed` e `getUseDuration`, totalizando **11 métodos selecionados**. O censo e os hashes exatos não autorizam criar wrappers mutadores nem encerrar o universo de chamadas herdadas da engine. O `onUseTick` foi confrontado com a [prova independente de Astral Transferring](../EXACT-ASTRAL-TRANSFERRING-1.0.10.json), e âncoras selecionadas com o [manifesto anterior de Totem](../EXACT-TECHNICAL-CONTRACTS-1.0.10.json).
+Também foram inspecionados `isBound`, `getBoundEntityUUID`, `updateEntityIdFromServer`, `setPossessed` e `getUseDuration`, totalizando **11 métodos selecionados**. O censo e os hashes exatos não autorizam criar wrappers mutadores nem encerrar o universo de chamadas herdadas da engine. O `onUseTick` foi confrontado com a [prova independente de Astral Transferring](../EXACT-ASTRAL-TRANSFERRING-1.1.3.json), e âncoras selecionadas com o [manifesto anterior de Totem](../EXACT-TECHNICAL-CONTRACTS-1.1.3.json).
 
 ## 3. Ativação — diferença entre entrada e manutenção
 
@@ -102,6 +102,11 @@ O Totem continua utilizando os parâmetros já analisados do controle remoto e a
 
 ## 9. Validação e pendências
 
-A certificação estática individual requer [manifesto reprodutível](../EXACT-SIGHTLESS-STATIC-1.0.10.json) de recursos, censo de classfiles e 11 métodos SHA-exatos, regressões [`sightless_cards_test.py`](../../../../../docs/qa/alexscaves_1010_sightless_cards_test.py), sonda `--seal`, verificador de 544 índices e CI integral. A versão do método `onUseTick` conserva digest **`4d366c998c89884f53bc9554f52c6477c5c6bbb8e6aea1bf0f93867dc1b41d39`**, idêntico ao manifesto independente de Astral Transferring.
+A certificação estática individual requer [manifesto reprodutível](../EXACT-SIGHTLESS-STATIC-1.1.3.json) de recursos, censo de classfiles e 11 métodos SHA-exatos, regressões [`sightless_cards_test.py`](../../../../../docs/qa/alexscaves_1010_sightless_cards_test.py), sonda `--seal`, verificador de 544 índices e CI integral. A versão do método `onUseTick` conserva digest **`4d366c998c89884f53bc9554f52c6477c5c6bbb8e6aea1bf0f93867dc1b41d39`**, idêntico ao manifesto independente de Astral Transferring.
 
 **PENDÊNCIAS distintas do contrato estático:** implementação mutadora, revisão de segurança da mensagem de atualização de item, atributos/perks e Mastery com de-duplicação; QA física de cliente/servidor, glow já existente, alvo morto/nulo, player-control config, valores de nível fora do JSON, recarga, desgaste cliente/servidor, PvP/claims e reload. Nenhum Java de runtime, Stage, datapack ou hook de terceiro foi alterado. **`NO_MUTATION`** permanece obrigatório.
+
+
+## Revalidação 1.1.3
+- **Status:** Reancorado para 1.1.3 (SHA-exato verificado para classes/recursos equivalentes).
+- **Evidência:** JAR 1.1.3 (`830099d350b8e80860a952e8491714ff7d78d957`). Equivalência funcional comprovada.

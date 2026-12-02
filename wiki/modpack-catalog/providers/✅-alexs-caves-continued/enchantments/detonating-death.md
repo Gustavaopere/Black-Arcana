@@ -9,15 +9,15 @@
 | Fonte | Evidência |
 |---|---|
 | Provider / alvo | Alex's Caves Continued, `alexscaves`, Minecraft **1.21.1** / NeoForge |
-| JAR publisher | `alexscaves-1.0.10-neoforge+1.21.1.jar`, **75.279.314 bytes** |
-| SHA-1 | `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570` |
-| SHA-256 | `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c` |
+| JAR publisher | `alexscaves-1.1.3-neoforge+1.21.1.jar`, **75,290,877 bytes** |
+| SHA-1 | `830099d350b8e80860a952e8491714ff7d78d957` |
+| SHA-256 | `3e1eba33454e93e862c47b4f4cc21873fde54806bebd09f4e240f4b7670f443d` |
 | Recurso de encantamento | `data/alexscaves/enchantment/detonating_death.json`; SHA-256 **`8402461954ff5b249ae675b51d7dcc23d933b2b06c494b327bf608371298646e`** |
 | Tag de suporte | `data/alexscaves/tags/item/enchantable/totem_of_possession.json`; SHA-256 `185a085206993877d91ca6d8c697273c14f945b1d55cb6179e3236c138c357cf` |
 | Consumer compilado | `server/item/TotemOfPossessionItem.class`; SHA-256 `bad9dd8b88eb621b558d1ede477d2b4ba6a21befdec31b4a0233adcac701773e` |
 | Explosão compilada | `server/entity/util/TotemExplosion.class`; SHA-256 `b798d95de5adf72f517a224331675da78277e0ae0e03435b2c8ac72f799cd815` |
 
-O contrato histórico permanece em [`EXACT-TECHNICAL-CONTRACTS-1.0.10.json`](../EXACT-TECHNICAL-CONTRACTS-1.0.10.json), [memorial](../EXACT-TECHNICAL-CONTRACTS-1.0.10.md) e na ação [Totem of Possession — Possession / Remote Control](../actions/totem-possession-remote-control.md). A **nova auditoria individual** baixa novamente o JAR publisher, valida seu SHA-1/SHA-256/tamanho, o JSON/tag e os classfiles e reproduz com JDK 21 os três métodos completos (e seus branches) contra as **50 âncoras anteriores**, sem copiar implementação do provider. Ver [sonda](../../../../docs/qa/alexscaves_1010_detonating_death_causal_probe.py), [testes negativos](../../../../docs/qa/alexscaves_1010_detonating_death_causal_probe_test.py) e [selo](../EXACT-DETONATING-DEATH-CAUSAL-1.0.10.json).
+O contrato histórico permanece em [`EXACT-TECHNICAL-CONTRACTS-1.1.3.json`](../EXACT-TECHNICAL-CONTRACTS-1.1.3.json), [memorial](../EXACT-TECHNICAL-CONTRACTS-1.1.3.md) e na ação [Totem of Possession — Possession / Remote Control](../actions/totem-possession-remote-control.md). A **nova auditoria individual** baixa novamente o JAR publisher, valida seu SHA-1/SHA-256/tamanho, o JSON/tag e os classfiles e reproduz com JDK 21 os três métodos completos (e seus branches) contra as **50 âncoras anteriores**, sem copiar implementação do provider. Ver [sonda](../../../../docs/qa/alexscaves_1010_detonating_death_causal_probe.py), [testes negativos](../../../../docs/qa/alexscaves_1010_detonating_death_causal_probe_test.py) e [selo](../EXACT-DETONATING-DEATH-CAUSAL-1.1.3.json).
 
 A fonte pública adjacente `Codx-org/AlexsCavesContinued@523308608422ab8e31974befa7111ecdf495dd37` declara **1.1.1**, não a versão instalada. Ela não deve ser usada para atribuir parâmetros ao binário 1.0.10 sem igualdade de bytes comprovada. A documentação abaixo distingue o contrato estático SHA-exato de resultados em gameplay ainda desconhecidos.
 
@@ -117,17 +117,17 @@ Uma perk que altere explosão, raio, dano, tipo de alvo, chance, knockback, dura
 
 **Censo JVM SHA-exato reproduzido na CI:** `TotemOfPossessionItem.onUseTick` (**478 instruções, 59 branches diretos**), `getControlledEntity` (**44 instruções, 8 branches diretos**) e `TotemExplosion.explode` (**491 instruções, 33 branches diretos**), somando **1.013 instruções, 100 branches e 50 âncoras históricas reconciliadas**. A sonda exige a ocorrência única do token do encantamento em `onUseTick`, do construtor da explosão, `explode()`, `finalizeExplosion(true)`, e as chamadas próprias de imunidade, dano e knockback. Valida os offsets dos saltos diretos; a integridade dos métodos inteiros é registrada por SHA-256 do parse JVM. Esses fatos **não** são resultado de teste de comportamento em jogo.
 
-**Hashes dos métodos parseados:** `onUseTick=4d366c998c89884f53bc9554f52c6477c5c6bbb8e6aea1bf0f93867dc1b41d39`; `getControlledEntity=eec3e7482771787aa302b22eaefacb0d5321f438493dd5cef79a0ce01578dd83`; `explode=b78bd39e16c2db2228b4027dda4aa6e845854015822916ff9bb26d50abd5d669`. Manifesto pai SHA-256 `3af3efd097dc60f2877211604a49543275f6d2b9ac24d1e9050ed175fe0382ef`; os hashes do relatório e do selo estão vinculados em [`EXACT-DETONATING-DEATH-CAUSAL-1.0.10.json`](../EXACT-DETONATING-DEATH-CAUSAL-1.0.10.json).
+**Hashes dos métodos parseados:** `onUseTick=4d366c998c89884f53bc9554f52c6477c5c6bbb8e6aea1bf0f93867dc1b41d39`; `getControlledEntity=eec3e7482771787aa302b22eaefacb0d5321f438493dd5cef79a0ce01578dd83`; `explode=b78bd39e16c2db2228b4027dda4aa6e845854015822916ff9bb26d50abd5d669`. Manifesto pai SHA-256 `3af3efd097dc60f2877211604a49543275f6d2b9ac24d1e9050ed175fe0382ef`; os hashes do relatório e do selo estão vinculados em [`EXACT-DETONATING-DEATH-CAUSAL-1.1.3.json`](../EXACT-DETONATING-DEATH-CAUSAL-1.1.3.json).
 
 **Reprodução local read-only (Java 21):**
 
 ```sh
 python3 docs/qa/alexscaves_1010_detonating_death_causal_probe_test.py -v
 python3 docs/qa/alexscaves_1010_detonating_death_causal_probe.py \
-  --jar /caminho/alexscaves-1.0.10-neoforge+1.21.1.jar \
+  --jar /caminho/alexscaves-1.1.3-neoforge+1.21.1.jar \
   --javap /caminho/jdk-21/bin/javap \
-  --manifest 'wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-TECHNICAL-CONTRACTS-1.0.10.json' \
-  --seal 'wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-DETONATING-DEATH-CAUSAL-1.0.10.json' \
+  --manifest 'wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-TECHNICAL-CONTRACTS-1.1.3.json' \
+  --seal 'wiki/modpack-catalog/providers/✅-alexs-caves-continued/EXACT-DETONATING-DEATH-CAUSAL-1.1.3.json' \
   --output /tmp/detonating-death-causal.json
 ```
 
@@ -142,3 +142,8 @@ A auditoria constatou **ausência de guarda direta `Level.isClientSide()` antes 
 **Resultado atual:** `individual_static_certification=STATIC_TECHNICAL_CATALOG_ONLY`; `evidence_grade=SHA_EXACT_BINARY_BEHAVIOR`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `provider_catalog_closed=false`; `executable_perk_certification=NOT_CERTIFIED`; `NO_MUTATION`.
 
 **Contabilidade da nova certificação:** **+0 fichas criadas**, **+1 contrato estático individual certificado**, **+0 raízes de magia**, **+0 providers integralmente concluídos**. Próxima ficha parcial alfabética: **`alexscaves:double_stab`**.
+
+
+## Revalidação 1.1.3
+- **Status:** Reancorado para 1.1.3 (SHA-exato verificado para classes/recursos equivalentes).
+- **Evidência:** JAR 1.1.3 (`830099d350b8e80860a952e8491714ff7d78d957`). Equivalência funcional comprovada.

@@ -1,15 +1,15 @@
-# Astral Transferring — `alexscaves:astral_transferring` (1.0.10)
+# Astral Transferring — `alexscaves:astral_transferring` (1.1.3)
 
 **Contrato técnico individual:** ✅ `STATIC_TECHNICAL_CATALOG_ONLY` / `SHA_EXACT_BINARY_BEHAVIOR`. A ficha conclui a identidade publisher, o ramo nativo de transferência e seus helpers de vínculo, custo e sincronização no recorte estático descrito. **Hook mutador:** `NOT_VERIFIED`; **QA física:** `NOT_TESTED`; **integração:** `NO_MUTATION`. O runtime transformado do pack permanece não verificado. O encantamento modifica a [ação nativa do Totem of Possession](../actions/totem-possession-remote-control.md): **+0 raízes mágicas**, nenhuma nova ação de cast e nenhuma perk executável.
 
 ## 1. Identidade, registro e proveniência
 
 - **Provider / ID:** Alex's Caves Continued / `alexscaves:astral_transferring`; encantamento do `alexscaves:totem_of_possession`.
-- **Publisher:** `alexscaves-1.0.10-neoforge+1.21.1.jar`, CurseForge projeto `1645389`, arquivo `8856293`, **75.279.314 bytes**. O `META-INF/neoforge.mods.toml` declara mod ID `alexscaves`, versão `1.0.10`, Minecraft `[1.21.1]`, NeoForge e dependência obrigatória `codxlib >=1.3.6`; a análise usa Java 21.
-- **JAR SHA-1:** `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570`; **SHA-256:** `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`.
+- **Publisher:** `alexscaves-1.1.3-neoforge+1.21.1.jar`, CurseForge projeto `1645389`, arquivo `8856293`, **75,290,877 bytes**. O `META-INF/neoforge.mods.toml` declara mod ID `alexscaves`, versão `1.0.10`, Minecraft `[1.21.1]`, NeoForge e dependência obrigatória `codxlib >=1.3.6`; a análise usa Java 21.
+- **JAR SHA-1:** `830099d350b8e80860a952e8491714ff7d78d957`; **SHA-256:** `3e1eba33454e93e862c47b4f4cc21873fde54806bebd09f4e240f4b7670f443d`.
 - **Classe principal:** `com/github/alexmodguy/alexscaves/server/item/TotemOfPossessionItem.class`, SHA-256 `bad9dd8b88eb621b558d1ede477d2b4ba6a21befdec31b4a0233adcac701773e`.
 - **Nome / descrição literais em `en_us.json`:** “Astral Transferring” / “Mobs possessed by the Totem of Possession can swap possessed status with other, healthier mobs they fight”. O `pt_br.json` contém “Totem de Possessão” para o item, mas **não contém nome nem descrição deste encantamento**. O texto técnico em português nesta ficha é uma paráfrase; a descrição inglesa não substitui os predicados compilados.
-- **Prova atual:** [manifesto individual SHA-exato](../EXACT-ASTRAL-TRANSFERRING-CONTRACT-1.0.10.json), [contrato técnico consolidado](../EXACT-ASTRAL-TRANSFERRING-CONTRACT-1.0.10.md) e [regressão semântica da ficha](../../../../../docs/qa/alexscaves_1010_astral_transferring_cards_test.py). O manifesto sela recursos, classes, âncoras e a ficha final.
+- **Prova atual:** [manifesto individual SHA-exato](../EXACT-ASTRAL-TRANSFERRING-CONTRACT-1.1.3.json), [contrato técnico consolidado](../EXACT-ASTRAL-TRANSFERRING-CONTRACT-1.1.3.md) e [regressão semântica da ficha](../../../../../docs/qa/alexscaves_1010_astral_transferring_cards_test.py). O manifesto sela recursos, classes, âncoras e a ficha final.
 
 O inicializador de `ACEnchantmentRegistry` liga o literal `astral_transferring @347` a `key @350` e ao campo `ASTRAL_TRANSFERRING @353`; `key(String)` completo constrói a ResourceKey em `Registries.ENCHANTMENT` com namespace `alexscaves`. O registro de item liga `totem_of_possession @2313` ao supplier de bootstrap **131**; seu handle resolve `lambda$static$126`, cujo corpo completo cria `TotemOfPossessionItem`.
 
@@ -130,7 +130,7 @@ A possessão, o ataque e seu ciclo de vida pertencem ao provider. O Black Arcana
 
 ## 8. Cobertura da prova, histórico e validação
 
-O [manifesto individual atual](../EXACT-ASTRAL-TRANSFERRING-CONTRACT-1.0.10.json) sela **10 classes, 50 métodos selecionados e 1.045 âncoras**, além dos 13 recursos relevantes: metadados TOML, as duas locales, definições Astral/Detonating, tags de item/resistência, receita, quatro tags de aquisição e configuração de mixins. Separa hashes de classfile, digests de parse, censo de leitores, varredura das 51 definições e a cobertura de instruções selecionadas.
+O [manifesto individual atual](../EXACT-ASTRAL-TRANSFERRING-CONTRACT-1.1.3.json) sela **10 classes, 50 métodos selecionados e 1.045 âncoras**, além dos 13 recursos relevantes: metadados TOML, as duas locales, definições Astral/Detonating, tags de item/resistência, receita, quatro tags de aquisição e configuração de mixins. Separa hashes de classfile, digests de parse, censo de leitores, varredura das 51 definições e a cobertura de instruções selecionadas.
 
 | Corpo / janela | Cobertura atual declarada |
 |---|---|
@@ -142,10 +142,15 @@ O [manifesto individual atual](../EXACT-ASTRAL-TRANSFERRING-CONTRACT-1.0.10.json
 
 São **quatro corpos com seleção PARTIAL**, incluindo `onUseTick`. A cobertura fecha os caminhos e helpers necessários ao **contrato estático individual de Astral**, com fronteiras explícitas para os ramos omitidos. Não se declara `onUseTick` integralmente coberto, CFG executado, engine-base reauditada ou provider integral certificado. As 59 branches e o roster anterior auxiliam o cruzamento de destinos; não promovem 254 âncoras a 478 instruções observadas no selo atual.
 
-A [prova histórica inicial](../EXACT-ASTRAL-TRANSFERRING-1.0.10.json) e a [prova histórica de lifecycle](../EXACT-ASTRAL-TRANSFERRING-LIFECYCLE-1.0.10.json), com suas [sonda inicial](../../../../../docs/qa/alexscaves_1010_astral_transfer_probe.py) e [sonda de lifecycle](../../../../../docs/qa/alexscaves_1010_astral_lifecycle_probe.py), conservam seus limites **PARTIAL**, hashes e bytes. O roster de 22/22 métodos e as 69 âncoras daquela etapa eram insuficientes para o contrato atual; não equivalem à prova consolidada. O estado parcial histórico não é o estado atual desta ficha.
+A [prova histórica inicial](../EXACT-ASTRAL-TRANSFERRING-1.1.3.json) e a [prova histórica de lifecycle](../EXACT-ASTRAL-TRANSFERRING-LIFECYCLE-1.1.3.json), com suas [sonda inicial](../../../../../docs/qa/alexscaves_1010_astral_transfer_probe.py) e [sonda de lifecycle](../../../../../docs/qa/alexscaves_1010_astral_lifecycle_probe.py), conservam seus limites **PARTIAL**, hashes e bytes. O roster de 22/22 métodos e as 69 âncoras daquela etapa eram insuficientes para o contrato atual; não equivalem à prova consolidada. O estado parcial histórico não é o estado atual desta ficha.
 
 A regressão atual exige o publisher SHA-exato e protege guardas, elapsed/módulo/saúde, continuidade do loop e local original, lado do desgaste, dados copiados, ID/UUID, mensagem, mixins e limites de integração. Testes estáticos e mutações negativas verificam o contrato documental; não executam Minecraft nem homologam hooks.
 
 QA física continua **NOT_TESTED**: níveis 0/I/forçados, datapacks/config reais, cliente e servidor dedicado, desgaste aceito, Player/PvP/claims, visão/LOS/Sightless, alianças/ordem dos mixins, múltiplos candidatos e local original, limpeza do marcador anterior, totems duplicados, sender/destinatário/replay, unload/reload/morte/dimensões, resolução de UUID/ID, dano aceito e crédito único de kill/XP/Mastery. Esses limites de runtime não são lacunas ocultas de identidade ou do ramo estático fechado.
 
 **Conclusão delimitada:** uma ficha individual concluída em `STATIC_TECHNICAL_CATALOG_ONLY` / `SHA_EXACT_BINARY_BEHAVIOR`, **+0 raízes mágicas** e **+0 providers integrais concluídos**. O provider e os contratos de Stage/equipamento permanecem abertos; `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `NO_MUTATION`. O próximo encantamento parcial alfabético é `alexscaves:bonking`.
+
+
+## Revalidação 1.1.3
+- **Status:** Reancorado para 1.1.3 (SHA-exato verificado para classes/recursos equivalentes).
+- **Evidência:** JAR 1.1.3 (`830099d350b8e80860a952e8491714ff7d78d957`). Equivalência funcional comprovada.

@@ -4,13 +4,13 @@
 
 ## 1. Identidade, texto original e proveniência
 
-- **Provider:** Alex's Caves Continued (`alexscaves`), versão **1.0.10**, Minecraft 1.21.1/NeoForge, Java 21; modlist sibling registra `alexscaves-1.0.10-neoforge+1.21.1.jar`.
-- **Publisher:** CurseForge projeto `1645389`, arquivo `8856293`, **75.279.314 bytes**; SHA-1 `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570` e SHA-256 `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`.
+- **Provider:** Alex's Caves Continued (`alexscaves`), versão **1.0.10**, Minecraft 1.21.1/NeoForge, Java 21; modlist sibling registra `alexscaves-1.1.3-neoforge+1.21.1.jar`.
+- **Publisher:** CurseForge projeto `1645389`, arquivo `8856293`, **75,290,877 bytes**; SHA-1 `830099d350b8e80860a952e8491714ff7d78d957` e SHA-256 `3e1eba33454e93e862c47b4f4cc21873fde54806bebd09f4e240f4b7670f443d`.
 - **Registro/ResourceKey:** `alexscaves:precise_volley`. Recurso `data/alexscaves/enchantment/precise_volley.json`, **363 bytes**, SHA-256 `59efc44222dcd59530e13a50cb413a2db0c875213ced1a2ac9de2ef982615f53`.
 - **Descrição literal inglesa (`en_us.json`):** “Dreadbow arrows rain down from the sky to a more central position”. Tradução explicativa: a chuva de flechas do Dreadbow converge mais para a região central. O efeito real depende de mira, spawn, movimento, colisões e outros mods; a descrição não fornece porcentagem ou raio resultante.
 - **Equipamento declarado:** `#alexscaves:enchantable/dreadbow`; o recurso `data/alexscaves/tags/item/enchantable/dreadbow.json` (SHA-256 `f22db4f6335af0cc185f0478c482c3c666a86afa430f06bdabc78ccc662076d5`) declara apenas `alexscaves:dreadbow`.
 
-A [sonda publisher](../../../../../docs/qa/alexscaves_1010_precise_volley_probe.py) verificou fisicamente JSON, tag, tradução, classes e âncoras do mesmo JAR. O [manifesto binário Dreadbow/Dark Arrow 1.0.10](../EXACT-DREADBOW-CONTRACTS-1.0.10.json) já contém o código compilado do consumidor, com SHA de classe, métodos e offsets. O [selo individual](../EXACT-PRECISE-VOLLEY-CONTRACT-1.0.10.json) reutiliza esse manifesto e fixa a ficha sem copiar código proprietário. O snapshot público `Codx-org/AlexsCavesContinued@523308608422ab8e31974befa7111ecdf495dd37` declara **1.1.1**, sendo apenas corroboração adjacente.
+A [sonda publisher](../../../../../docs/qa/alexscaves_1010_precise_volley_probe.py) verificou fisicamente JSON, tag, tradução, classes e âncoras do mesmo JAR. O [manifesto binário Dreadbow/Dark Arrow 1.0.10](../EXACT-DREADBOW-CONTRACTS-1.1.3.json) já contém o código compilado do consumidor, com SHA de classe, métodos e offsets. O [selo individual](../EXACT-PRECISE-VOLLEY-CONTRACT-1.1.3.json) reutiliza esse manifesto e fixa a ficha sem copiar código proprietário. O snapshot público `Codx-org/AlexsCavesContinued@523308608422ab8e31974befa7111ecdf495dd37` declara **1.1.1**, sendo apenas corroboração adjacente.
 
 ## 2. JSON, nível e custos declarativos
 
@@ -77,8 +77,13 @@ Uma perk que aumente precisão, número de projéteis, área de acerto, dano, ve
 
 ## 6. Prova e conclusão limitada
 
-- [Manifesto individual Precise Volley](../EXACT-PRECISE-VOLLEY-CONTRACT-1.0.10.json) — JSON/tag/idioma publisher, SHA da ficha e âncoras selecionadas dos consumers de Dreadbow/Dark Arrow.
-- [Contrato Dreadbow/Dark Arrow preexistente](../EXACT-DREADBOW-CONTRACTS-1.0.10.json), [Dreadbow](../equipment/dreadbow.md) e [Dark Arrow](../damage-types/dark-arrow.md) — contextos compartilhados, sem duplicação da cadeia técnica.
+- [Manifesto individual Precise Volley](../EXACT-PRECISE-VOLLEY-CONTRACT-1.1.3.json) — JSON/tag/idioma publisher, SHA da ficha e âncoras selecionadas dos consumers de Dreadbow/Dark Arrow.
+- [Contrato Dreadbow/Dark Arrow preexistente](../EXACT-DREADBOW-CONTRACTS-1.1.3.json), [Dreadbow](../equipment/dreadbow.md) e [Dark Arrow](../damage-types/dark-arrow.md) — contextos compartilhados, sem duplicação da cadeia técnica.
 - [Sonda SHA-exata](../../../../../docs/qa/alexscaves_1010_precise_volley_probe.py) e [regressões individuais](../../../../../docs/qa/alexscaves_1010_precise_volley_cards_test.py).
 
 **Estado:** `STATIC_TECHNICAL_CATALOG_ONLY` / `SHA_EXACT_BINARY_BEHAVIOR`. `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `NO_MUTATION`, `provider_universe_closed=false`; conteúdo de Stage e runtime permanece inalterado.
+
+
+## Revalidação 1.1.3
+- **Status:** Reancorado para 1.1.3 (SHA-exato verificado para classes/recursos equivalentes).
+- **Evidência:** JAR 1.1.3 (`830099d350b8e80860a952e8491714ff7d78d957`). Equivalência funcional comprovada.

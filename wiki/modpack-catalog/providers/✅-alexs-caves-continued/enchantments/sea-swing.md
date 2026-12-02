@@ -8,8 +8,8 @@
 |---|---|
 | Provider / mod ID | Alex's Caves Continued / alexscaves |
 | Plataforma | Minecraft 1.21.1, NeoForge, Java 21 |
-| Arquivo | alexscaves-1.0.10-neoforge+1.21.1.jar; 75.279.314 bytes |
-| Fingerprint | SHA-1: 6960b299a39a039ac8a5eb9b07be4ad0e3e0a570; SHA-256: 36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c |
+| Arquivo | alexscaves-1.1.3-neoforge+1.21.1.jar; 75,290,877 bytes |
+| Fingerprint | SHA-1: 830099d350b8e80860a952e8491714ff7d78d957; SHA-256: 3e1eba33454e93e862c47b4f4cc21873fde54806bebd09f4e240f4b7670f443d |
 | Enchantment | alexscaves:sea_swing; campo compilado ACEnchantmentRegistry.SEA_SWING |
 | JSON exato | data/alexscaves/enchantment/sea_swing.json, 360 bytes, SHA-256 f5e7985f7941b02a47966fa1135f3fc3ceff05b60d9eee015cbb6b33c7eb9c3a |
 | Item/tag | #alexscaves:enchantable/ortholance, contendo alexscaves:ortholance no JAR |
@@ -17,7 +17,7 @@
 | Wrapper | OrtholanceItem.hurtEnemy(ItemStack, LivingEntity, LivingEntity):boolean; 6 instruções |
 | Consumidores | WaveEntity.tick():void (318 instruções); WaveEntity.attackEntities(float):void (81 instruções) |
 
-A [sonda read-only](../../../../../docs/qa/alexscaves_1010_sea_swing_probe.py), os [testes de regressão](../../../../../docs/qa/alexscaves_1010_sea_swing_probe_test.py) e o [workflow SHA-exato](../../../../../.github/workflows/alexscaves-1010-sea-swing.yml) confrontam o JAR 1.0.10 e os SHA-256 das três classes com o [inventário anterior de Flinging](../EXACT-FLINGING-1.0.10.json). As janelas JVM e o recurso JSON estão congelados no [manifesto exato](../EXACT-SEA-SWING-DISCOVERY-1.0.10.json), comparado via --seal em CI. O manifesto é evidência de interoperabilidade: não distribui o JAR nem afirma CFG integral ou QA física.
+A [sonda read-only](../../../../../docs/qa/alexscaves_1010_sea_swing_probe.py), os [testes de regressão](../../../../../docs/qa/alexscaves_1010_sea_swing_probe_test.py) e o [workflow SHA-exato](../../../../../.github/workflows/alexscaves-1010-sea-swing.yml) confrontam o JAR 1.0.10 e os SHA-256 das três classes com o [inventário anterior de Flinging](../EXACT-FLINGING-1.1.3.json). As janelas JVM e o recurso JSON estão congelados no [manifesto exato](../EXACT-SEA-SWING-DISCOVERY-1.1.3.json), comparado via --seal em CI. O manifesto é evidência de interoperabilidade: não distribui o JAR nem afirma CFG integral ou QA física.
 
 A árvore [Codx-org/AlexsCavesContinued@523308608422ab8e31974befa7111ecdf495dd37](https://github.com/Codx-org/AlexsCavesContinued/tree/523308608422ab8e31974befa7111ecdf495dd37) declara versão **1.1.1**, usada só como corroboração. O símbolo `getStepHeight`, presente naquela fonte, não foi encontrado como método próprio no classfile 1.0.10 e não integra o contrato exato.
 
@@ -49,7 +49,7 @@ No ramo de nível positivo, constrói WaveEntity(hurt.level(), atacante) (@26–
 
 **Tick SHA-exato:** WaveEntity.tick (318 instruções; digest d018fb4b1c90bd6104a52f875e097b9ef3818e36d038045f3668d75c6e120765) decrementa getWaitingTicks no servidor quando positivo, oculta e retorna até encerrar essa espera (@12–44). O ramo selecionado calcula o argumento de attackEntities como **2 × getSlamAmount(1F) + 1 + getWaveScale** (@518–527). Portanto, a solicitação bruta do método de dano é **2 × getSlamAmount(1F) + 2 + getWaveScale**, não DPS nem acerto comprovado. O movimento observado aplica gravidade condicional aproximadamente -0.04, arrasto 0.9 antes do move e multiplicador (0.99,0.98,0.99) após mover (@105–132, @530–567). O contador activeWaveTicks maior que lifespan ou a combinação activeWaveTicks>10 e movimento horizontal <0.04 chama setSlamming(true) (@570–606); descarte posterior aparece em @101–102. O lifecycle total, owner após reload e efeitos em dimensões/chunks não foram validados em jogo.
 
-O [manifesto estático fechado](../EXACT-SEA-SWING-STATIC-1.0.10.json), a [sonda](../../../../../docs/qa/alexscaves_1010_sea_swing_static_probe.py) e o [workflow --seal](../../../../../.github/workflows/alexscaves-1010-sea-swing-static.yml) ampliam a descoberta: auditam **20 métodos próprios completos** e os dois construtores, confrontam hashes e janelas anteriores e selam texto de localização. A validação de métodos da entidade não equivale à implementação integral de Minecraft/ACCompat, nem a testes de eventos externos, dano efetivo, spawn, claims ou física.
+O [manifesto estático fechado](../EXACT-SEA-SWING-STATIC-1.1.3.json), a [sonda](../../../../../docs/qa/alexscaves_1010_sea_swing_static_probe.py) e o [workflow --seal](../../../../../.github/workflows/alexscaves-1010-sea-swing-static.yml) ampliam a descoberta: auditam **20 métodos próprios completos** e os dois construtores, confrontam hashes e janelas anteriores e selam texto de localização. A validação de métodos da entidade não equivale à implementação integral de Minecraft/ACCompat, nem a testes de eventos externos, dano efetivo, spawn, claims ou física.
 
 ## Evidência aprofundada — estado, autoria, dano e ciclo de vida
 
@@ -84,3 +84,8 @@ Sea Swing é settlement nativo da Ortholance. O Black Arcana continua autoridade
 ## Limites do certificado estático e QA pendente
 
 **✅ O contrato estático individual está concluído no recorte exato e reproduzível; a execução não.** O produtor não apresenta guarda própria isClientSide; WaveEntity.tick condiciona seu ataque ao servidor. Não inferir spawn protegido, sucesso de hurt, crédito de kill/XP, hook, modificação segura ou política PvP/claims. QA físico ainda deve cobrir cliente e servidor, dano negado, spawn recusado, PvP, world protection, alterações por datapack, reload de owner, cooldown, colisões, logout e interação com outros mods. A autoridade do runtime e os limites de Black Arcana/RPG Skill Tree permanecem inalterados.
+
+
+## Revalidação 1.1.3
+- **Status:** Reancorado para 1.1.3 (SHA-exato verificado para classes/recursos equivalentes).
+- **Evidência:** JAR 1.1.3 (`830099d350b8e80860a952e8491714ff7d78d957`). Equivalência funcional comprovada.

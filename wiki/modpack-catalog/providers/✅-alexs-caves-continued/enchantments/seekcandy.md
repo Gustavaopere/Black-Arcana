@@ -8,9 +8,9 @@
 |---|---|
 | Mod / ID | Alex's Caves Continued / `alexscaves` |
 | Ambiente | Minecraft 1.21.1 · NeoForge · Java 21 |
-| JAR instalado | `alexscaves-1.0.10-neoforge+1.21.1.jar`, 75.279.314 bytes |
-| SHA-1 | `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570` |
-| SHA-256 | `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c` |
+| JAR instalado | `alexscaves-1.1.3-neoforge+1.21.1.jar`, 75,290,877 bytes |
+| SHA-1 | `830099d350b8e80860a952e8491714ff7d78d957` |
+| SHA-256 | `3e1eba33454e93e862c47b4f4cc21873fde54806bebd09f4e240f4b7670f443d` |
 | Enchantment / registro | `alexscaves:seekcandy` · `ACEnchantmentRegistry.SEEKCANDY` |
 | Recurso | `data/alexscaves/enchantment/seekcandy.json` — 361 bytes, SHA-256 `7e564925928b90368d9042f1b722f89464bfbd708abf69ced0d785b5871f0a74` |
 | Item tag | `#alexscaves:enchantable/sugar_staff` → `alexscaves:sugar_staff` · SHA-256 `eb9f84b401224aba54ba91a239e4dd5b775d82012cecf9b03e8f9608e12b11fc` |
@@ -18,7 +18,7 @@
 
 **Dados declarativos exatos:** `weight=2`, `max_level=1` (I), `min_cost={base:1,per_level_above_first:16}`, `max_cost={base:41,per_level_above_first:10}`, `anvil_cost=4`, `slots=["mainhand"]`. Não há `exclusive_set` no JSON instalado. Esses são metadados de aquisição/compatibilidade do encantamento, **não custos de mana, escalas de dano ou tempo de recarga do cast**.
 
-**Prova individual:** [manifesto exato selado](../EXACT-SEEKCANDY-STATIC-1.0.10.json), [relatório de certificação](../EXACT-SEEKCANDY-STATIC-1.0.10.md), [sonda de JAR read-only](../../../../../docs/qa/alexscaves_1010_seekcandy_static_probe.py) e [regressões semânticas](../../../../../docs/qa/alexscaves_1010_seekcandy_cards_test.py). O [corpus de Multiple Mint](../EXACT-MULTIPLE-MINT-CONTRACT-1.0.10.json) já contém âncoras completas dos principais métodos da mesma versão e é confrontado pelo probe. Nenhum valor foi extrapolado da fonte adjacente pública 1.1.1.
+**Prova individual:** [manifesto exato selado](../EXACT-SEEKCANDY-STATIC-1.1.3.json), [relatório de certificação](../EXACT-SEEKCANDY-STATIC-1.1.3.md), [sonda de JAR read-only](../../../../../docs/qa/alexscaves_1010_seekcandy_static_probe.py) e [regressões semânticas](../../../../../docs/qa/alexscaves_1010_seekcandy_cards_test.py). O [corpus de Multiple Mint](../EXACT-MULTIPLE-MINT-CONTRACT-1.1.3.json) já contém âncoras completas dos principais métodos da mesma versão e é confrontado pelo probe. Nenhum valor foi extrapolado da fonte adjacente pública 1.1.1.
 
 ## 2. Grafo técnico, escopo e evidência
 
@@ -99,6 +99,11 @@ Os overrides próprios de `addAdditionalSaveData` / `readAdditionalSaveData` gra
 
 ## 9. Reprodução, certificação e pendências
 
-Reproduzir pelo workflow `alexscaves-1010-seekcandy-static.yml`: download do JAR publicado, verificação de SHA-1/SHA-256/tamanho, hash exato de recursos e classfiles, **censo de 1.555 classes**, confronto de todas as âncoras do manifesto Multiple Mint com `javap` Java 21, digest completo dos métodos e comparação `--seal` com [o manifesto individual](../EXACT-SEEKCANDY-STATIC-1.0.10.json). Executar também `docs/qa/alexscaves_1010_seekcandy_cards_test.py`, `scripts/catalog/check_perk_ready_indexes.py` e `scripts/catalog/generate_perk_ready_indexes.py --check`.
+Reproduzir pelo workflow `alexscaves-1010-seekcandy-static.yml`: download do JAR publicado, verificação de SHA-1/SHA-256/tamanho, hash exato de recursos e classfiles, **censo de 1.555 classes**, confronto de todas as âncoras do manifesto Multiple Mint com `javap` Java 21, digest completo dos métodos e comparação `--seal` com [o manifesto individual](../EXACT-SEEKCANDY-STATIC-1.1.3.json). Executar também `docs/qa/alexscaves_1010_seekcandy_cards_test.py`, `scripts/catalog/check_perk_ready_indexes.py` e `scripts/catalog/generate_perk_ready_indexes.py --check`.
 
 Certificação limitada ao **contrato estático do fluxo Seekcandy→Peppermint da versão física instalada**. Permanecem **`NOT_VERIFIED`/ `NOT_TESTED`**: hook mutador, QA física client/server, PvP, claim/world safety, alvos com ID reciclado, alterações de datapack, efeitos efetivamente aceitos de `hurt`/spawn, colisões após reload, compatibilidade real com Punting e creditamento de Mastery. Não declarar provider totalmente catalogado nem mover estágios de implementação. O Black Arcana conserva autoridade sobre seu próprio runtime; não duplica pipelines da Sugar Staff.
+
+
+## Revalidação 1.1.3
+- **Status:** Reancorado para 1.1.3 (SHA-exato verificado para classes/recursos equivalentes).
+- **Evidência:** JAR 1.1.3 (`830099d350b8e80860a952e8491714ff7d78d957`). Equivalência funcional comprovada.

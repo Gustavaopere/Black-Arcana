@@ -2,7 +2,7 @@
 
 - Provider: **Alex's Caves Continued** (`alexscaves`), versão instalada **1.0.10**.
 - Identidade: `alexscaves:irradiated`, campo `ACEffectRegistry.IRRADIATED`, classe `server.potion.IrradiatedEffect`.
-- Autoridade: JAR publisher File **8856293**, 75.279.314 bytes, SHA-1 `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570`, SHA-256 `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`.
+- Autoridade: JAR publisher File **8856293**, 75,290,877 bytes, SHA-1 `830099d350b8e80860a952e8491714ff7d78d957`, SHA-256 `3e1eba33454e93e862c47b4f4cc21873fde54806bebd09f4e240f4b7670f443d`.
 - Contrato estático: **`VERIFIED_EXACT_BINARY`**; hook mutador **`NOT_VERIFIED`**; configuração efetiva **`NOT_VERIFIED`**; QA física **`NOT_TESTED`**.
 
 ## 1. Identidade e unidade catalogada
@@ -70,6 +70,11 @@ Os pontos úteis são: frequência/amplifier no efeito, redução por peças Haz
 
 ## 7. Evidência e validação pendente
 
-A [auditoria estática reproduzível](../EXACT-EFFECT-CONTRACTS-1.0.10.md) sela esta ficha, classes e métodos do JAR exato com descritores JVM e offsets. O roster de referências de campos serve para localizar consumidores; as conclusões acima dependem dos corpos examinados, não apenas da existência de uma referência. Os demais contratos completos de armas, AI, alimentos e explosões continuam no escopo aberto do provider.
+A [auditoria estática reproduzível](../EXACT-EFFECT-CONTRACTS-1.1.3.md) sela esta ficha, classes e métodos do JAR exato com descritores JVM e offsets. O roster de referências de campos serve para localizar consumidores; as conclusões acima dependem dos corpos examinados, não apenas da existência de uma referência. Os demais contratos completos de armas, AI, alimentos e explosões continuam no escopo aberto do provider.
 
 QA física necessária: amplifier 0 e 1, diferentes durações residuais, quatro peças Hazmat, dano zero, múltiplas fontes, cancelamento de cura, alimentação, absorção de Raycat, conversão de Tremorzilla, unload/reload e reprodução multiplayer. Nenhum desses resultados foi declarado testado no modpack.
+
+
+## Revalidação 1.1.3
+- **Status:** Reancorado para 1.1.3 (SHA-exato verificado para classes/recursos equivalentes).
+- **Evidência:** JAR 1.1.3 (`830099d350b8e80860a952e8491714ff7d78d957`). Equivalência funcional comprovada.

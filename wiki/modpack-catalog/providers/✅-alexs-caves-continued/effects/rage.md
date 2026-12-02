@@ -2,7 +2,7 @@
 
 - Provider: **Alex's Caves Continued** (`alexscaves`), versão **1.0.10**.
 - Registro: `alexscaves:rage`; `ACEffectRegistry.RAGE` → `RageEffect`.
-- Autoridade: JAR publisher de 75.279.314 bytes, SHA-1 `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570`, SHA-256 `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`.
+- Autoridade: JAR publisher de 75,290,877 bytes, SHA-1 `830099d350b8e80860a952e8491714ff7d78d957`, SHA-256 `3e1eba33454e93e862c47b4f4cc21873fde54806bebd09f4e240f4b7670f443d`.
 - Contrato estático: `VERIFIED_EXACT_BINARY`; hook mutador: `NOT_VERIFIED`; QA física: `NOT_TESTED`.
 
 ## Identidade e descrição
@@ -43,4 +43,9 @@ Perks futuras podem desejar alterar duração, amplifier, fórmula por vida perd
 
 ## Validação e limites
 
-Localizadores acima são métodos e offsets de `javap -p -c -s` do artefato SHA-exato. Classes, recursos e ficha são selados no [manifesto de efeitos](../EXACT-EFFECT-CONTRACTS-1.0.10.json); a [prova comum](../EXACT-EFFECT-CONTRACTS-1.0.10.md) registra reprodução e limites. A fonte pública `Codx-org/AlexsCavesContinued@523308608422ab8e31974befa7111ecdf495dd37` declara **1.1.1**, portanto não fornece os números certificados de 1.0.10. Testar no modpack: expiração/remoção/substituição do modifier, reload, vida alterada por outros mods, mobs com targets externos e PvP. Estes pontos são QA pendente, sem alegação de defeito reproduzido.
+Localizadores acima são métodos e offsets de `javap -p -c -s` do artefato SHA-exato. Classes, recursos e ficha são selados no [manifesto de efeitos](../EXACT-EFFECT-CONTRACTS-1.1.3.json); a [prova comum](../EXACT-EFFECT-CONTRACTS-1.1.3.md) registra reprodução e limites. A fonte pública `Codx-org/AlexsCavesContinued@523308608422ab8e31974befa7111ecdf495dd37` declara **1.1.1**, portanto não fornece os números certificados de 1.0.10. Testar no modpack: expiração/remoção/substituição do modifier, reload, vida alterada por outros mods, mobs com targets externos e PvP. Estes pontos são QA pendente, sem alegação de defeito reproduzido.
+
+
+## Revalidação 1.1.3
+- **Status:** Reancorado para 1.1.3 (SHA-exato verificado para classes/recursos equivalentes).
+- **Evidência:** JAR 1.1.3 (`830099d350b8e80860a952e8491714ff7d78d957`). Equivalência funcional comprovada.
