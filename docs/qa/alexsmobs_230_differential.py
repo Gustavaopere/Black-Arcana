@@ -143,7 +143,8 @@ def consumer_pass(jar, javap, output):
         require(len(paths) == PINS["2.3.0"][3], "class roster drift")
         targets = set(CANDIDATES) | set(CONSUMERS) | {
             "AMDamageTypes", "AMItemRegistry", "AMEntityRegistry", "AMCompat",
-            "AMConfig", "CommonConfig", "ServerEvents", "ItemShatteredDimensionalCarver"
+            "AMConfig", "CommonConfig", "ServerEvents", "ItemShatteredDimensionalCarver",
+            "EntityCrimsonMosquito", "MenuTransmutationTable$1", "MenuTransmutationTable$2", "AMMenuRegistry", "AMBlockRegistry", "AlexsMobs"
         }
         records = {}
         for name in sorted(targets):
@@ -165,7 +166,22 @@ def consumer_pass(jar, javap, output):
                     if key[0].startswith("lambda$") and any(any("/"+v in row[2] for v in wanted) for row in body.values()):
                         factory_ids.add(key[0])
                 boot = reader.attributes.get("bootstrap_methods", [])
-                selected_boot = {i for i, value in enumerate(boot) if any(v in json.dumps(value) for v in factory_ids)}
+                # Entity constructor method handles are nested bootstraps, not
+                # necessarily explicit new/invokespecial in a registry factory.
+                if name == "AMEntityRegistry":
+                    owners = {PREFIX + "entity/" + v for v in wanted if v.startswith("Entity")}
+                    ctor_boot = {i for i, value in enumerate(boot)
+                                 if any('"' + owner + '"' in json.dumps(value) for owner in owners)}
+                    for key, body in bodies.items():
+                        if key[0].startswith("lambda$") and any(
+                            row[0] == "invokedynamic" and any(row[2].startswith("InvokeDynamic #" + str(i) + ":") for i in ctor_boot)
+                            for row in body.values()):
+                            factory_ids.add(key[0])
+                    require(factory_ids, "entity registry constructor factories not located")
+                selected_boot = {i for i, value in enumerate(boot)
+                                 if any('"' + v + '"' in json.dumps(value) for v in factory_ids)}
+                if name == "AMEntityRegistry":
+                    record["constructor_bootstraps"] = {str(i):boot[i] for i in sorted(ctor_boot)}
                 record["selected_bootstraps"] = {str(i):boot[i] for i in sorted(selected_boot)}
             for key, body in sorted(bodies.items()):
                 method = key[0]
@@ -174,9 +190,9 @@ def consumer_pass(jar, javap, output):
                 if name in CANDIDATES:
                     keep = method in ACTIVATION | EXTRA_ITEM
                 elif name in CONSUMERS:
-                    keep = bool(EFFECT_METHOD.search(method)) and not re.search(r"(?i)(render|texture|particle|sound|animation|model|tooltip)",method)
+                    keep = (method == "defineSynchedData" or bool(EFFECT_METHOD.search(method))) and not re.search(r"(?i)(render|texture|particle|sound|animation|model|tooltip)",method)
                 elif name == "AMCompat":
-                    keep = method in ROOTS["AMCompat"] | {"swing","drop","swingingArm"}
+                    keep = method in ROOTS["AMCompat"] | {"swing","drop","swingingArm","shieldProperties","getDamageBonus","hurt","enchantDamageEffects","attackDamageOf","spawnAtLocation"}
                 elif name == "ServerEvents":
                     keep = method in {"onLevelTick","onUseItem","onUseItemAir","interactWithEntity"} or any(
                         any("/"+v in row[2] for v in ("TendonWhipUtil","VineLassoUtil","SquidGrappleUtil","ItemTendonWhip","ItemShieldOfTheDeep")) for row in body.values())
@@ -184,6 +200,12 @@ def consumer_pass(jar, javap, output):
                     keep = method in {"<init>","<clinit>","bake","refresh"} and any(CONFIG_PATTERN.search(row[2]) for row in body.values())
                 elif name in {"AMItemRegistry","AMEntityRegistry"}:
                     keep = method in factory_ids or method == "<clinit>"
+                elif name == "EntityCrimsonMosquito":
+                    keep = method in {"getBloodLevel","setBloodLevel","defineSynchedData"}
+                elif name in {"MenuTransmutationTable$1", "MenuTransmutationTable$2"}:
+                    keep = True
+                elif name in {"AMMenuRegistry", "AMBlockRegistry", "AlexsMobs"}:
+                    keep = method in {"<clinit>", "setup"}
                 elif name == "ItemShatteredDimensionalCarver":
                     keep = method in {"onPortalOpen","<init>"}
                 else:
@@ -200,6 +222,10 @@ def consumer_pass(jar, javap, output):
                     indices = {i for j,row in enumerate(ins) if (row["opcode"]=="invokedynamic" and
                                any(row["symbol"].startswith("InvokeDynamic #"+str(k)+":") for k in selected_boot))
                                for i in range(max(0,j-4),min(len(ins),j+8))}
+                    ins = [ins[i] for i in sorted(indices)]
+                elif name in {"AMMenuRegistry", "AMBlockRegistry", "AlexsMobs"}:
+                    indices = {i for j,row in enumerate(ins) if re.search(r"(?i)transmut",row["symbol"])
+                               for i in range(max(0,j-8),min(len(ins),j+12))}
                     ins = [ins[i] for i in sorted(indices)]
                 projected["rows"] = ins
                 projected["retained_rows"] = len(ins)

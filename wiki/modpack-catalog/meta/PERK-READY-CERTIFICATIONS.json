@@ -32587,8 +32587,8 @@
    "status": "COMPLETE_PERK_READY",
    "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
    "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-   "version": "4.0.3",
-   "artifact_sha1": "e5051c2385a426d05bf203ba8081a23d891f6686",
+   "version": "5.1",
+   "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
    "mutating_hook": "NOT_VERIFIED",
    "physical_qa": "NOT_TESTED",
    "perk_certification": "NOT_CERTIFIED",
@@ -32596,8 +32596,8 @@
    "provider_universe_closed": false,
    "evidence": {
     "identity": {
-     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-END-MAYHEM.md",
-     "reason": "Exact Alshanex 4.0.3 SHA-1/SHA-256/size, registry and effect binding; exact Iron’s 3.16.3 and FamiliarsLib 1.7.1."
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-END-MAYHEM.md",
+     "reason": "Exact publisher Alshanex 5.1, Iron’s 3.16.4 and FamiliarsLib 2.1. Same spell and effect registry bindings. Installed bytes remain unverified."
     },
     "behavior": {
      "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/spells/end-mayhem.md",
@@ -32608,20 +32608,20 @@
      "reason": "Level, power and mana formulas, timing, amplitude and target limits, stored damage, projectile dimensions and speed, Egg area and Chorus displacement."
     },
     "targeting": {
-     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-END-MAYHEM.md",
-     "reason": "Recipient is the caster, allies and distance filter the periodic query, initial target and actual victim have distinct paths, damage sources depend on the variant."
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-END-MAYHEM.md",
+     "reason": "The typed JVM bootstrap binds the periodic predicate to the carrier. Friendly-fire orientation, strict squared-distance filter, returned list order and target cap are preserved."
     },
     "costs": {
      "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/spells/end-mayhem.md",
      "reason": "Mana and cooldown via Iron’s configured host, pre-cast and cast events, LONG time and separate Dragon Warrior goal delay."
     },
     "integration": {
-     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-END-MAYHEM.md",
-     "reason": "Native host owns launch and acceptance, including original source, cooldown, combat events, teleport requests and Mastery boundaries."
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-END-MAYHEM.md",
+     "reason": "The scoped Dragon Warrior goal and eight FamiliarsLib methods preserve their typed instructions. The new compendium reader lists the same spell ID. Host settlement and Mastery still require QA."
     },
     "validation": {
-     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-END-MAYHEM.md",
-     "reason": "Reproducible three-JAR SHA-exact audit of classfile digests, declarations and selected bytecode anchors. Physical QA is pending."
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-END-MAYHEM.md",
+     "reason": "Six pinned publisher archives, 31 identical classfiles and ten unchanged scoped methods in the two altered classes. The 4.0.3 evidence remains archived in EXACT-4.0.3-END-MAYHEM.json. Physical QA is pending."
     }
    }
   },
