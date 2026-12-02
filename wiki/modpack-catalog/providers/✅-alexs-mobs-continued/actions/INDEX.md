@@ -2,26 +2,35 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
+**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 3/3.**
+**Fichas catalogadas (somente fichas detectadas): 3/12.**
 
-**Barra das fichas catalogadas:** `████████████████████ 100.0%`
+**Barra das fichas catalogadas:** `█████░░░░░░░░░░░░░░░ 25.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 3/3.**
+**Homologadas para perks (somente fichas detectadas): 3/12.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
+**Barra dos contratos técnicos estáticos:** `█████░░░░░░░░░░░░░░░ 25.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
+**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
+| ⚠️ | Blood Sprayer | [ficha/blood-sprayer.md](blood-sprayer.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dimensional Carver Passage | [ficha/dimensional-carver-passage.md](dimensional-carver-passage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Enderiophage Rocket | [ficha/enderiophage-rocket.md](enderiophage-rocket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Hemolymph Blaster | [ficha/hemolymph-blaster.md](hemolymph-blaster.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Item Transmutation | [ficha/item-transmutation.md](item-transmutation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Pocket Sand | [ficha/pocket-sand.md](pocket-sand.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Shield Of The Deep | [ficha/shield-of-the-deep.md](shield-of-the-deep.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Squid Grapple | [ficha/squid-grapple.md](squid-grapple.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Stink Ray | [ficha/stink-ray.md](stink-ray.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Tendon Whip | [ficha/tendon-whip.md](tendon-whip.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Vine Lasso | [ficha/vine-lasso.md](vine-lasso.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Void Worm Summoning | [ficha/void-worm-summoning.md](void-worm-summoning.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅

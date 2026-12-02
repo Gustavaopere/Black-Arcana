@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 3/3.**
+**Fichas catalogadas (somente fichas detectadas): 3/12.**
 
-**Barra das fichas catalogadas:** `████████████████████ 100.0%`
+**Barra das fichas catalogadas:** `█████░░░░░░░░░░░░░░░ 25.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 3/3.**
+**Homologadas para perks (somente fichas detectadas): 3/12.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
+**Barra dos contratos técnicos estáticos:** `█████░░░░░░░░░░░░░░░ 25.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -20,15 +20,24 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
+| ⚠️ | Blood Sprayer | [actions/blood-sprayer.md](actions/blood-sprayer.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dimensional Carver Passage | [actions/dimensional-carver-passage.md](actions/dimensional-carver-passage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Enderiophage Rocket | [actions/enderiophage-rocket.md](actions/enderiophage-rocket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Hemolymph Blaster | [actions/hemolymph-blaster.md](actions/hemolymph-blaster.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Item Transmutation | [actions/item-transmutation.md](actions/item-transmutation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Pocket Sand | [actions/pocket-sand.md](actions/pocket-sand.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Shield Of The Deep | [actions/shield-of-the-deep.md](actions/shield-of-the-deep.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Squid Grapple | [actions/squid-grapple.md](actions/squid-grapple.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Stink Ray | [actions/stink-ray.md](actions/stink-ray.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Tendon Whip | [actions/tendon-whip.md](actions/tendon-whip.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Vine Lasso | [actions/vine-lasso.md](actions/vine-lasso.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Void Worm Summoning | [actions/void-worm-summoning.md](actions/void-worm-summoning.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ✅ | Actions | 3/3 (100.0%) | 3 | [Abrir índice](actions/INDEX.md) |
+| ⚠️ | Actions | 3/12 (25.0%) | 3 | [Abrir índice](actions/INDEX.md) |
 
 ## Critério do ✅
 
