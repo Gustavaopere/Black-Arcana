@@ -33,7 +33,7 @@ The exact JAR contains one `DeferredRegister<AbstractSpell>` surface in `PetSpel
 | `MAYHEM` | `EndMayhemSpell` | `alshanex_familiars:end_mayhem` | [End Mayhem](spells/end-mayhem.md) |
 | `FAMILIAR_SWAP` | `SwitcherooSpell` | `alshanex_familiars:switcheroo` | [Switcheroo](spells/switcheroo.md) |
 
-This closes the **current identity inventory**, not every numerical mechanic. Mana, cooldown, level scaling, damage formula, exact targeting details and acquisition remain provider-owned and are `NÃO VERIFICADO` in the individual pages unless supported by separate current evidence.
+The current identity inventory contains seven spells. End Mayhem has an individual static contract with exact host settings, target selection, seven projectile variants, and Dragon Warrior dispatch. [End Mayhem audit](EXACT-4.0.3-END-MAYHEM.md) Mana, cooldown, level scaling, damage formula, exact targeting details and acquisition remain provider-owned and are `NÃO VERIFICADO` in the individual pages unless supported by separate current evidence.
 
 ## Exact packaged ritual inventory — 11
 

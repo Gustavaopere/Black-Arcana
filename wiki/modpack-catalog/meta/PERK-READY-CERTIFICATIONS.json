@@ -32582,6 +32582,48 @@
      "reason": "Run 46738286785/job 142968094092 final-consumers.json SHA-256 a03b06df24e8f4a8d196349b5e963eb809024a429da8de1b4d52bc725e5a47cd; prior runs 46728082884, 46451900094 and 46346260774."
     }
    }
+  },
+  "✅-alshanex-familiars/spells/end-mayhem.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "4.0.3",
+   "artifact_sha1": "e5051c2385a426d05bf203ba8081a23d891f6686",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-END-MAYHEM.md",
+     "reason": "Exact Alshanex 4.0.3 SHA-1/SHA-256/size, registry and effect binding; exact Iron’s 3.16.3 and FamiliarsLib 1.7.1."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/spells/end-mayhem.md",
+     "reason": "Self effect application with 30 tick cadence, weighted selection of seven projectile classes, portal and variant-specific settlement."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/spells/end-mayhem.md",
+     "reason": "Level, power and mana formulas, timing, amplitude and target limits, stored damage, projectile dimensions and speed, Egg area and Chorus displacement."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-END-MAYHEM.md",
+     "reason": "Recipient is the caster, allies and distance filter the periodic query, initial target and actual victim have distinct paths, damage sources depend on the variant."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/spells/end-mayhem.md",
+     "reason": "Mana and cooldown via Iron’s configured host, pre-cast and cast events, LONG time and separate Dragon Warrior goal delay."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-END-MAYHEM.md",
+     "reason": "Native host owns launch and acceptance, including original source, cooldown, combat events, teleport requests and Mastery boundaries."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-END-MAYHEM.md",
+     "reason": "Reproducible three-JAR SHA-exact audit of classfile digests, declarations and selected bytecode anchors. Physical QA is pending."
+    }
+   }
   }
  },
  "providers": {},
