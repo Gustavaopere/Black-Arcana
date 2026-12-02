@@ -1,10 +1,22 @@
-# Alshanex's Familiars 4.0.3 — exact artifact catalog
+# Alshanex's Familiars 4.0.3 — exact artifact catalog (baseline histórica)
+
+> **Gate de versão vigente — 01/12/2026.** Este dossiê e as fichas de 4.0.3 são evidência histórica SHA-exata, não prova do stack atualmente declarado. A [modlist do RPG Skill Tree, commit `79e0af048234188e026ccd88a82bcbbc71cf0a5e`](https://github.com/Gustavaopere/neoforge-rpg-skilltree/blob/79e0af048234188e026ccd88a82bcbbc71cf0a5e/PROJECT-INSTRUCTIONS/modlist/modlist.md) registra a atualização declarada pelo usuário em 22/11/2026. A cópia local nova e seus hashes não foram inspecionados.
+>
+> | Artefato | Baseline auditada | Versão declarada vigente / distribuição oficial |
+> |---|---|---|
+> | Alshanex | 4.0.3, CF 8675568, SHA-1 `e5051c2385a426d05bf203ba8081a23d891f6686` | [5.1, CF 9681347](https://www.curseforge.com/minecraft/mc-mods/alshanexs-familiars/files/9681347) — `alshanex_familiars-1.21.1_v5.1.jar` |
+> | Iron's Spells | 3.16.3, CF 8680204, SHA-1 `017fd8140c477f9ae602cf95594f1c23bef1d6e3` | [3.16.4, CF 9702219](https://www.curseforge.com/minecraft/mc-mods/irons-spells-n-spellbooks/files/9702219) — `irons_spellbooks-1.21.1-3.16.4.jar` |
+> | FamiliarsLib | distribuição 1.7.1, metadata 1.21.1-1.7 | [2.1, CF 9681334](https://www.curseforge.com/minecraft/mc-mods/familiarslib/files/9681334) — `familiarslib-1.21.1-2.1.jar` |
+>
+> **Estado:** 12/18 contratos estáticos no recorte histórico 4.0.3 (11 rituais e End Mayhem, após #1314); universo 5.1 e cobertura estática vigente **NÃO VERIFICADOS**. Não transferir automaticamente os 18 IDs/12 certificados, nem invalidar os certificados históricos. Os números do [índice](INDEX.md) ainda são recorte de fichas observadas e não um denominador para 5.1. Os dossiês da modlist registram mudanças de armazenamento/limites de familiars e alterações de UI/configuração; isso justifica reconciliação causal, mas não comprova alteração de cada magia.
+>
+> **Próximo passo:** obter os três JARs de distribuição exatos e hashes locais correspondentes (ou snapshot físico atualizado); inventariar registries, receitas, ações e consumidores relevantes em 5.1, reconciliar IDs adicionados/removidos/migrados com o recorte 4.0.3 e comparar somente classes/recursos causalmente relevantes antes de reaproveitar evidência. Fire Fist é a primeira ficha de spell não certificada no recorte histórico; não investir em fechar 4.0.3 como se fosse vigente. Se faltar identidade física, manter a prova publisher distinta. `NO_MUTATION`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`. Nenhum novo objeto ou certificado é contado por este gate.
 
 ## Status
 
 `EXACT PHYSICAL 4.0.3 / EXACT PUBLISHER FILE 8675568 / EXACT JAR HASH-MATCHED / 7/7 PROVIDER SPELL REGISTRATIONS / 11/11 PACKAGED RITUAL_RECIPE IDENTITIES / SOUND OWNERSHIP MIGRATED TO TUNES / 18 COUNTED SEMANTIC MAGICS / RUNTIME QA + ADAPTER SEAM PENDING`
 
-## Installed authority
+## Installed authority — snapshot histórico 4.0.3
 
 - provider: **Alshanex's Familiars**
 - mod id: `alshanex_familiars`
