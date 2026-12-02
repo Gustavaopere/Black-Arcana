@@ -162,3 +162,9 @@ O contrato técnico estático da raiz está certificado no artefato publisher 2.
 Revalidação diferencial 2.3.0: Menu, Tile, Block, TransmutationData, mensagem/handler byte-idênticos. CommonConfig.<init>(CodxSettings$Builder)V @1081–1105 blacklist default ["minecraft:beacon"]; @1110–1122 limitTransmutingToLootTables=false; @1127–1139 transmutingTableExplodes=true (AMConfig.<clinit> @1265–1266 inicializa false antes de bake); @1144–1162 transmutingExperienceCost usa AMConfig.transmutingExperienceCost inicializado @1269–1270=3 níveis, limites passados 0..100000. AMConfig.bake @4647–4662 lê configurado e escreve runtime. Receita/pools common/uncommon/rare inalterados. Defaults não são config implantada. Pendência: slots e registro de menu/bloco/rede não incluídos na comparação; certificado histórico preservado.
 
 Esta seção complementa as lacunas anteriores; preserva o estado parcial da 2.3.0. [Proveniência e reprodução](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md). NO_MUTATION; mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED.
+
+### Registro e consumidores — evidência complementar 02/12/2026
+
+MenuTransmutationTable$1 SHA-256 35b9da506676bc1281c5f59e6d5607b7d958ac1ce61638fe1de59a4409f232bb: setChanged chama slotsChanged antes de super.setChanged. MenuTransmutationTable$2 SHA-256 3676627e617f0cb61a551f7064c7c127a86f254fe35a0acdb5aced7bc7315af7: mayPlace @0–45 exige maxStackSize>1 e ID ausente da blacklist ou ID null. AMMenuRegistry.<clinit> @0–24 registra menu alexsmobs:transmutation_table; AMBlockRegistry.<clinit> @321–349 bloco/item EPIC e fireResistant; AlexsMobs.setup @354–393 registra MessageUpdateTransmutablesToDisplay e MessageTransmuteFromMenu. Pendência: handles dos callbacks de menu/bloco/mensagens; não exigir QA de replay.
+
+[Proveniência e reprodução](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md).

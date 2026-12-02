@@ -13625,45 +13625,45 @@
    "status": "COMPLETE_PERK_READY",
    "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
    "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-   "version": "2.1.13",
-   "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
-   "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
-   "artifact_size_bytes": 27452738,
+   "version": "2.3.0",
+   "artifact_sha1": "334e83466ebbe1f9261cbe0a313066142c283472",
+   "artifact_sha256": "6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898",
+   "artifact_size_bytes": 27476475,
    "mutating_hook": "NOT_VERIFIED",
    "physical_qa": "NOT_TESTED",
    "perk_certification": "NOT_CERTIFIED",
    "runtime_dispatch": "NOT_VERIFIED",
    "mutation": "NO_MUTATION",
    "provider_universe_closed": false,
-   "scope_note": "Contrato estatico SHA-exato da raiz Void Worm Summoning no publisher 2.1.13; estado semantico CONDITIONAL e contribuicao estrita +0 preservados por gates de config/dimensao/profundidade nao capturados no pack.",
+   "scope_note": "Contrato estatico da raiz Void Worm Summoning revalidado em publisher 2.3.0 coincidente com fingerprint local anterior. Certificado historico 2.1.13 preservado na ficha e selos originais; modlist publicada ainda 2.1.13. CONDITIONAL e +0 estrito; config implantada, hooks e QA nao inferidos.",
    "evidence": {
     "identity": {
-     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/EXACT-2.1.13-ARTIFACT-AUDIT.md",
-     "reason": "Publisher 2.1.13 SHA-exato e owner Mysterious Worm/Void Worm delimitados como uma raiz condicional unica."
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
+     "reason": "Hashes dos dois JARs, ItemMysteriousWorm/EntityVoidWorm byte-identicos e factory VOID_WORM confirmada por bootstrap."
     },
     "behavior": {
-     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/EXACT-CONTROL-OPERANDS-2.1.13.md",
-     "reason": "Gates de summon, consumo do item, inicializacao do boss, advancement e spawn no servidor documentados com offsets."
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/void-worm-summoning.md",
+     "reason": "Gates de config/dimensao/profundidade/liveness, kill, configuracao do boss, advancement do owner e spawn server."
     },
     "parameters": {
-     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/EXACT-CONTROL-OPERANDS-2.1.13.md",
-     "reason": "Y menor que -60, 25 a 39 segmentos, setXRot -90.0f, updatePostSummon e max health configurado pelo provider."
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/void-worm-summoning.md",
+     "reason": "Y menor que -60, 25 a 39 segmentos, rotacao -90, maxHealth default 160, bake de configuracao e factory sized 3.4x3.0."
     },
     "targeting": {
-     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/EXACT-ARTIFACT-PERK-QA-GATES-2.1.13.md",
-     "reason": "Gates de configuracao, dimensao e profundidade determinam onde o item pode invocar o boss; owner via UUID do item."
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/void-worm-summoning.md",
+     "reason": "Dimensao default minecraft:the_end e profundidade; lista implantada desconhecida, sem alvo de ataque nesta raiz."
     },
     "costs": {
-     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/EXACT-ARTIFACT-PERK-QA-GATES-2.1.13.md",
-     "reason": "Aquiscao via Capsid e loot do provider documentada; consumo da entidade-item e nenhuma cobranca duplicada homologada."
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/void-worm-summoning.md",
+     "reason": "Consumo da entidade-item, receita Capsid e recursos de aquisicao preservados; sem custo duplicado."
     },
     "integration": {
-     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/EXACT-ARTIFACT-PERK-QA-GATES-2.1.13.md",
-     "reason": "Summon, portal e capsid permanecem sob autoridade do provider; nenhum hook mutador validado."
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/void-worm-summoning.md",
+     "reason": "Authority do summon nativo, pontos de config e spawn observados; NO_MUTATION e hooks nao verificados."
     },
     "validation": {
      "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
-     "reason": "Bytecode 2.1.13 selado e continuidade dos offsets de summon verificada no JAR fisico 2.3.0 sem transportar defaults."
+     "reason": "Projecao do gatilho identica, helpers kill/create preservados, factories/bootstrap e bake 2.3.0 do artifact 15667595818 com hashes verificados."
     }
    }
   },

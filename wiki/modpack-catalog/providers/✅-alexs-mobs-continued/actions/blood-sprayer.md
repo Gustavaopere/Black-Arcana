@@ -40,3 +40,9 @@ Esta seção complementa as lacunas anteriores; preserva o estado parcial da 2.3
 ### Autoria e lançamento — evidência reutilizada
 
 EntityMosquitoSpit.shoot(DDDFF)V, Code SHA-256 2345046679ee42cbe0fcac767d7f11e85f24504bbfe2ce33b00859b3f163024a: @11 normaliza direção, @18–64 soma três gaussianas independentes vezes 0.007499999832361937 × dispersão e @71 multiplica por velocidade. canHitEntity(Entity)Z, Code SHA-256 261bbfb0eed7ddb7e93aa0ab6fdbe15af0ad08a183e8973b82c3cd75325fe5be, rejeita spectator, !alive, !pickable; antes de leftOwner rejeita passageiro do mesmo veículo do owner. setShooter @6–17 grava UUID e ID de rede; save/load NBT Owner e LeftOwner. onImpact(HitResult)V separa ENTITY @17 e BLOCK @35. AMCompat.hurtAndBreak converte mão para EquipmentSlot.MAINHAND/OFFHAND e delega a ItemStack.hurtAndBreak; nenhuma cobrança adicional nativa no helper. Pendência: dimensões registradas, clamp do sangue do mosquito e vínculo do predicado em tick.
+
+### Registro e consumidores — evidência complementar 02/12/2026
+
+AMEntityRegistry.lambda$static$12, Code SHA-256 584596c63d0a08831a1a848206c01890d9f2ac64878e2e791721e88749c63ab6, bootstrap #182 liga construtor EntityMosquitoSpit; mosquito_spit MISC, sized(0.5f,0.5f), fireImmune. EntityCrimsonMosquito.defineSynchedData @42–49 inicializa BLOOD_LEVEL=0; setBloodLevel(I)V Code SHA-256 7043e7bae2717f1b95a8a7ff77b484fe08da55a253b4b1528474d920ea99d23a escreve inteiro diretamente @11, sem clamp nesse setter. Incremento no impacto independe de hurt aceito; não inferir limite global da fisiologia do mob. Pendência: handles dos predicados do tick (colisão e noneMatch de bloco).
+
+[Proveniência e reprodução](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md).

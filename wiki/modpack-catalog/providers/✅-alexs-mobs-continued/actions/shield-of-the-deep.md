@@ -35,3 +35,9 @@ Localizar consumers de shield/guard e atributos, propriedades de registro e tag 
 AMItemRegistry.<clinit> @1968–1979; lambda$static$95 @11–29 durabilidade **400**, UNCOMMON e repairableWith("shield_of_the_deep"). Receita: 3 serrated_shark_tooth, 3 prismarine_bricks, 1 heart_of_the_sea, 2 shark_tooth → 1. ItemShieldOfTheDeep estende Item, não ShieldItem; construtor delega AMCompat.shieldProperties(Properties). canPerformAction(ItemStack,ItemAbility)Z Code SHA-256 7dbd3f0ce4394da0b6a2ab52a2312b7fcf4ac814fddd479b73b337382aa5e7ba retorna DEFAULT_SHIELD_ACTIONS.contains(ability). getUseAnimation=BLOCK, duração 72000 ticks; use inicia uso e retorna consume. isValidRepairItem aceita SERRATED_SHARK_TOOTH ou super.isValidRepairItem. Sem custo de mana/cooldown próprio nessa entrada. Pendência material: shieldProperties e consumidor efetivo de bloqueio host, mitigação/ângulo/desgaste/efeito reativo não inferidos da animação.
 
 Esta seção complementa as lacunas anteriores; preserva o estado parcial da 2.3.0. [Proveniência e reprodução](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md). NO_MUTATION; mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED.
+
+### Registro e consumidores — evidência complementar 02/12/2026
+
+AMCompat.shieldProperties(Item.Properties)Item.Properties, Code SHA-256 f99858239d4e38fd12a7d76d1d7ffce3bd311a43bc78a96befa18329790f7b28, retorna o argumento (aload_0/areturn). Nenhuma propriedade defensiva adicional criada nesse método. Uso BLOCK e DEFAULT_SHIELD_ACTIONS são comprovados; não inferir mitigação/ângulo/espinhos. Pendência: consumidores que referenciam SHIELD_OF_THE_DEEP e fronteira defensiva do host.
+
+[Proveniência e reprodução](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md).

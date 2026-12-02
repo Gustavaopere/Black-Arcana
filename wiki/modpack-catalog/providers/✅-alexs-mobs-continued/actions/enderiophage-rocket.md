@@ -36,3 +36,9 @@ AMItemRegistry.<clinit> @1758–1769; lambda$static$80 usa Properties sem durabi
 EntityEnderiophageRocket SHA-256 a17603b43451607c97479f7cdb95c2eb1f227abc66ee53bd2b76e622460483ef estende FireworkRocketEntity. Construtor (Level,DDD,ItemStack)V, Code SHA-256 2593b82d9b9bca3de8485f870d73f147a564a5f279e14ee5b04ab373ea23b298: @30–58 copia stack não vazio com tag para DATA_ID_FIREWORKS_ITEM; @61–91 v=(0.001×Gaussian,0.05,0.001×Gaussian); @94–109 lifetime=18+nextInt(14), 18–31 ticks declarados. Outro construtor setOwner @14; modo ligado ao voador escreve DATA_ATTACHED_TO_TARGET com ID do LivingEntity @19–33. tick()V Code SHA-256 313c9a485c996a07b0f751809286146b356202393a6598164f65dc9ac1588ed6: super FireworkRocketEntity.tick @1, incrementa phageAge, partículas END_ROD cliente. Propulsão, explosão/dano, persistência e término efetivo delegados ao host; verificar contrato herdado exato Minecraft/NeoForge 1.21.1 e registro antes da certificação.
 
 Esta seção complementa as lacunas anteriores; preserva o estado parcial da 2.3.0. [Proveniência e reprodução](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md). NO_MUTATION; mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED.
+
+### Registro e consumidores — evidência complementar 02/12/2026
+
+AMEntityRegistry.lambda$static$59, Code SHA-256 08d9c6dd73da81368625285653600c358f7229f11bef9f99920a5b4d56197871, bootstrap #135 liga construtor EntityEnderiophageRocket, ID alexsmobs:enderiophage_rocket, MISC, sized(0.5f,0.5f), fireImmune. Pendência: parâmetros de propulsão e efeitos herdados de FireworkRocketEntity relevantes ao contrato, não duplicar física do host.
+
+[Proveniência e reprodução](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md).

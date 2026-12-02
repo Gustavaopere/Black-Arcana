@@ -190,16 +190,16 @@ def consumer_pass(jar, javap, output):
                 if name in CANDIDATES:
                     keep = method in ACTIVATION | EXTRA_ITEM
                 elif name in CONSUMERS:
-                    keep = (method == "defineSynchedData" or bool(EFFECT_METHOD.search(method))) and not re.search(r"(?i)(render|texture|particle|sound|animation|model|tooltip)",method)
+                    keep = (method in {"defineSynchedData","onJoinWorld","hasLineOfSight","sync"} or bool(EFFECT_METHOD.search(method))) and not re.search(r"(?i)(render|texture|particle|sound|animation|model|tooltip)",method)
                 elif name == "AMCompat":
-                    keep = method in ROOTS["AMCompat"] | {"swing","drop","swingingArm","shieldProperties","getDamageBonus","hurt","enchantDamageEffects","attackDamageOf","spawnAtLocation"}
+                    keep = method in ROOTS["AMCompat"] | {"swing","drop","swingingArm","shieldProperties","getDamageBonus","hurt","enchantDamageEffects","attackDamageOf","spawnAtLocation","consume","repairableWith","attributeModifier","lambda$attackDamageOf$0","getInt","getUUID","putUUID"}
                 elif name == "ServerEvents":
-                    keep = method in {"onLevelTick","onUseItem","onUseItemAir","interactWithEntity"} or any(
+                    keep = method in {"onLevelTick","onUseItem","onUseItemAir","interactWithEntity"} or any("SHIELD_OF_THE_DEEP" in row[2] or "LassoRemovedAlexsMobs" in row[2] for row in body.values()) or any(
                         any("/"+v in row[2] for v in ("TendonWhipUtil","VineLassoUtil","SquidGrappleUtil","ItemTendonWhip","ItemShieldOfTheDeep")) for row in body.values())
                 elif name in {"AMConfig","CommonConfig"}:
                     keep = method in {"<init>","<clinit>","bake","refresh"} and any(CONFIG_PATTERN.search(row[2]) for row in body.values())
                 elif name in {"AMItemRegistry","AMEntityRegistry"}:
-                    keep = method in factory_ids or method == "<clinit>"
+                    keep = method in factory_ids or method in {"<clinit>","regItem","registerEntity"}
                 elif name == "EntityCrimsonMosquito":
                     keep = method in {"getBloodLevel","setBloodLevel","defineSynchedData"}
                 elif name in {"MenuTransmutationTable$1", "MenuTransmutationTable$2"}:
@@ -230,6 +230,16 @@ def consumer_pass(jar, javap, output):
                 projected["rows"] = ins
                 projected["retained_rows"] = len(ins)
                 record["methods"][method+key[1]] = projected
+            # Resolve dynamic bindings in the bounded retained method rows.
+            used = {int(match.group(1))
+                    for method_data in record["methods"].values()
+                    for row in method_data["rows"]
+                    if (match := re.match(r"InvokeDynamic #(\d+):", row["symbol"]))}
+            boots = reader.attributes.get("bootstrap_methods", [])
+            require(all(i < len(boots) for i in used), "invalid bootstrap index")
+            record["retained_bootstraps"] = {str(i):boots[i] for i in sorted(used)}
+            record["declared_methods"] = [{"name":x["name"], "descriptor":x["descriptor"],
+                                           "code_sha256":x.get("code_sha256")} for x in reader.methods]
             require(record["methods"], "no relevant method selected: "+name)
             records[name] = record
         resources = {}

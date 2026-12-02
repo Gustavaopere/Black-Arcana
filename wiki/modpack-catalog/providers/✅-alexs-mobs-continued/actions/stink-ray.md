@@ -36,3 +36,9 @@ AMItemRegistry.<clinit> @2668–2679; lambda$static$145 @11–15 durabilidade **
 EntityFart SHA-256 fff72706d654d535dd80cc1adbf4836e32fc99018a9a0389bcbaa598595379f2. onEntityHit(EntityHitResult)V Code SHA-256 10295a719d13f257c6ce1b3ae560a5449e8c231e7ca5466067a25d976201b15c: alvo LivingEntity recebe CONFUSION **300 ticks**, amplifier 0 @17–35; sem hurt direto. @97–218 consulta Mob em AABB do alvo inflada 15 blocos, não esfera; exclui mesma entidade/ID/UUID, alianças em ambos sentidos; alvo IHurtableMultipart pula mobs. Elegíveis recebem setLastHurtByMob(alvo) e setTarget(alvo); não é CONFUSION em toda AOE nem garantia de ataque. tick @16–36 impactos, drag 0.949999988079071d, descarte tickCount>30 e colisão em bloco; sem gravidade aplicada nesse tick. Pendências: dimensão registrada, bootstrap do predicado, lado/owner/leftOwner no efeito.
 
 Esta seção complementa as lacunas anteriores; preserva o estado parcial da 2.3.0. [Proveniência e reprodução](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md). NO_MUTATION; mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED.
+
+### Registro e consumidores — evidência complementar 02/12/2026
+
+AMEntityRegistry.lambda$static$111, Code SHA-256 4d0f11ccc691dcde828dc7008eb3757a578fb4945edfe177f9908583783bf98f, bootstrap #83 liga EntityFart, alexsmobs:fart MISC sized(0.7f,0.3f), fireImmune. setShooter @6–17 grava UUID/ID; getShooter resolve UUID em ServerLevel, senão ID não zero ou null; NBT Owner/LeftOwner. canHitEntity rejeita spectator, !alive, !pickable, e antes de leftOwner passageiro do mesmo veículo do owner. tick não chama checkLeftOwner nem altera leftOwner; onEntityHit não exige owner ou gate de lado local. Não transportar atualização de outros projéteis. Pendência: associação do handle #0 e default/caminhos de leftOwner.
+
+[Proveniência e reprodução](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md).

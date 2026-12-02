@@ -104,3 +104,9 @@ O **catálogo estático individual** fica fechado no recorte publisher 2.1.13 de
 Revalidação diferencial 2.3.0: AMCompat.swing(LivingEntity,InteractionHand)V, Code SHA-256 6843d7d9d89d158f95c012a77d341a70dae6cc8d31e1bf7552e6a1111a50a8b9, delega LivingEntity.swing @2, retorna @5. Mudança @5 em onUseTick não introduz segundo efeito. Registro item AMItemRegistry.<clinit> @1912–1923, lambda$static$91 durabilidade 20/EPIC. EntityVoidPortal/AMTeleportQueue byte-idênticos; projeção ServerEvents.onLevelTick igual, receita/loot/tag relevantes preservados. Pendência: factory de VOID_PORTAL e deltas de Code não resolvidos em onPortalOpen/releaseUsing. Certificado histórico preservado; não reancorado.
 
 Esta seção complementa as lacunas anteriores; preserva o estado parcial da 2.3.0. [Proveniência e reprodução](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md). NO_MUTATION; mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED.
+
+### Registro e consumidores — evidência complementar 02/12/2026
+
+AMEntityRegistry.lambda$static$66, Code SHA-256 e4dc3fa4c403864bea1591f1ad79ca9e20ca36dffef4cbf1ec92eb1252708d96, bootstrap #128 liga EntityVoidPortal, alexsmobs:void_portal MISC sized(0.5f,0.5f), fireImmune. Dimensão declarada não substitui AABB dinâmica de travessia do contrato histórico. Restam deltas de corpo normalizado em onPortalOpen/releaseUsing; preservar certificado histórico.
+
+[Proveniência e reprodução](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md).

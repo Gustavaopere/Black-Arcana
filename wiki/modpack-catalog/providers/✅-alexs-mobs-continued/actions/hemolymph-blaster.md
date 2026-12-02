@@ -36,3 +36,9 @@ AMItemRegistry.<clinit> @1450–1461; lambda$static$58 @11–17 durabilidade 150
 EntityHemolymph SHA-256 dd0db40a0f0e9e3d379205f7ff520b5c727b4ec9f21498091d8ad0f7d8d3c662. onEntityHit(EntityHitResult)V Code SHA-256 83f0a57362b25b6962a716ba5d5dd7401ff26191e1d137c7ae1bc74aac9c7a88 @1–34: owner LivingEntity → solicita **7.0** de dano mobProjectile(this,owner), resultado descartado. Sem efeito secundário/AOE próprio nesse método. canHitEntity rejeita spectator, morto, não pickable, e antes de leftOwner passageiro do mesmo veículo do owner; setShooter grava UUID e entity ID, NBT Owner/LeftOwner. shoot(DDDFF)V normaliza direção, soma gaussianas independentes × 0.007499999832361937 × dispersão, multiplica por velocidade. tick @255–284 drag 0.9900000095367432, ΔY−0.019999999552965164 se gravidade habilitada. Impacto bloco remove no servidor; descarta em água/bolhas e ramo de bloco. Sem duração fixa provada. Pendências: tamanho/hitbox registrado e predicado de colisão de bloco.
 
 Esta seção complementa as lacunas anteriores; preserva o estado parcial da 2.3.0. [Proveniência e reprodução](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md). NO_MUTATION; mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED.
+
+### Registro e consumidores — evidência complementar 02/12/2026
+
+AMEntityRegistry.lambda$static$45, Code SHA-256 d9d7f877a1f9e818c62aa99af06c7fb0ee4e52913822eb6019b9a0ecbb1d700e, bootstrap #149 liga EntityHemolymph; alexsmobs:hemolymph MISC sized(0.5f,0.5f), fireImmune. tick @138–143 passa Predicate #0 ao ProjectileUtil; @213–218 usa Predicate #1 em Stream.noneMatch de estados da AABB. Se noneMatch verdadeiro, remove @230; também remove em água/bolhas. Pendência: resolver handles dos predicados.
+
+[Proveniência e reprodução](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md).
