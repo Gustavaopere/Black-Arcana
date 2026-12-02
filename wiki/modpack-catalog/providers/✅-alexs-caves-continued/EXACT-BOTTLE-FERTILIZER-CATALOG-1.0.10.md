@@ -1,6 +1,6 @@
 # Purple Soda Bottle e Fertilizer — contratos do publisher 1.0.10
 
-A análise usa o JAR **8856293** com 75.279.314 bytes, SHA-1 `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570` e SHA-256 `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`. O [selo](EXACT-BOTTLE-FERTILIZER-CATALOG-1.0.10.json) fixa as referências tipadas das 1.555 classes, os corpos selecionados, os bindings, o perfil de comida, os recursos e as referências do engine. SHA-256 do selo `12d22107063c6e0d56c8c63e3a2f038cf652e22a74efa590291c5741f2688508`.
+A análise usa o JAR **8856293** com 75.279.314 bytes, SHA-1 `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570` e SHA-256 `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`. O [selo](EXACT-BOTTLE-FERTILIZER-CATALOG-1.0.10.json) fixa as referências tipadas das 1.555 classes, os corpos selecionados, os bindings, o perfil de comida, os recursos e as referências do engine. SHA-256 do selo `a8891178bdc4add871e5c35f909e6dbcc2a21355e4fb33c5b63f6d7a4ac1a8e5`.
 
 ## Garrafa de refrigerante
 

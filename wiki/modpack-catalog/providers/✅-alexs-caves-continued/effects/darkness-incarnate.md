@@ -14,7 +14,7 @@ O estado habilita voo no jogador servidor, acelera sua velocidade de voo, zera a
 
 | Produtor exato | Regra estática e limite |
 |---|---|
-| `DarknessArmorItem.onKeyPacket(Entity,ItemStack,int)` | Passando `canChargeUp(entity,false)`, zera `CloakCharge` e aplica o efeito com duração `darknessCloakFlyTime`, amplifier `0`, não ambient, sem partículas/ícone. Default declarado **200 ticks**; intervalo **20..2147483647**. Carga declarada **1000 ticks**, mesmo intervalo. Não interpretar esses defaults como configuração instalada. |
+| `DarknessArmorItem.onKeyPacket(Entity,ItemStack,int)` | Passando `canChargeUp(entity,false)`, zera `CloakCharge` e aplica o efeito com duração `darknessCloakFlightTime`, amplifier `0`, não ambient, sem partículas/ícone. Default declarado **200 ticks**; intervalo **20..2147483647**. Carga declarada **1000 ticks**, mesmo intervalo. Não interpretar esses defaults como configuração instalada. |
 | `DarkenedAppleItem.finishUsingItem(ItemStack,Level,LivingEntity)` | Exige efeito já presente e `ACCompat.food(stack,entity) != null`; cria nova instância com **duração atual +600 ticks** e mesmo amplifier, usa `forceAddEffect(instance,null)` e dispara advancement, depois delega ao `Item.finishUsingItem`. Não concede o estado a uma entidade sem efeito. Não trata a duração infinita separadamente nesse método. |
 | Comida / aquisição da maçã | `ACFoods.<clinit>()V @536–554` declara nutrição `4`, saturação `0.35F`, `alwaysEat`; não adiciona Darkness Incarnate por probabilidade de comida. A receita ` D /DPD/ D ` usa uma maçã e quatro `alexscaves:pure_darkness`. |
 
