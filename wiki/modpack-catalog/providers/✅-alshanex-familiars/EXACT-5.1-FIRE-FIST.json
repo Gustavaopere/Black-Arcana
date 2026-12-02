@@ -1,0 +1,1939 @@
+{
+  "artifact_identity": "EXACT_PUBLISHER_ONLY",
+  "artifact_version": "5.1",
+  "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+  "familiarslib_2_1": {
+    "classes": {
+      "net/alshanex/familiarslib/entity/AbstractSpellCastingPet": {
+        "class_sha256": "cd6e50db1ec21d2f519336d89a644ddefefa2c45eb5f0386c02b9f7a44eebc57",
+        "methods": [
+          {
+            "access": 4,
+            "anchors": [
+              {
+                "fact": "float 0.1f",
+                "offset": 5
+              },
+              {
+                "fact": "float 0.3f",
+                "offset": 11
+              }
+            ],
+            "code_sha256": "a8b77fe97c2ffe8dacad003c0fd00f14cff3e82524e9dd589f2b2dc123cff196",
+            "code_size": 16,
+            "descriptor": "()[F",
+            "exception_handlers": [],
+            "instruction_count": 11,
+            "max_locals": 1,
+            "max_stack": 4,
+            "name": "getOriginalQualityValues"
+          },
+          {
+            "access": 4,
+            "anchors": [
+              {
+                "fact": "float 0.4f",
+                "offset": 5
+              },
+              {
+                "fact": "float 0.6f",
+                "offset": 11
+              }
+            ],
+            "code_sha256": "fee30d5c407f798b936a431c884b100d3618f64d55f4c94701f95cb183438a79",
+            "code_size": 16,
+            "descriptor": "()[F",
+            "exception_handlers": [],
+            "instruction_count": 11,
+            "max_locals": 1,
+            "max_stack": 4,
+            "name": "getTrinketQualityValues"
+          },
+          {
+            "access": 4,
+            "code_sha256": "8b2c1ea74507d1fff3d4fe4be964bfb79917dfbdcd509d4cca7a61ad03530cf8",
+            "code_size": 32,
+            "descriptor": "(I)V",
+            "exception_handlers": [],
+            "instruction_count": 20,
+            "max_locals": 3,
+            "max_stack": 5,
+            "name": "initializeAttackGoal"
+          },
+          {
+            "access": 2,
+            "code_sha256": "31772ae7f420611c029e13ad65627d1a160b83e91b3d9abf1e32be91aa85ab45",
+            "code_size": 86,
+            "descriptor": "(Z)V",
+            "exception_handlers": [],
+            "instruction_count": 50,
+            "max_locals": 3,
+            "max_stack": 5,
+            "name": "updateGoalSafely"
+          }
+        ],
+        "superclass": "io/redspace/ironsspellbooks/entity/mobs/abstract_spell_casting_mob/AbstractSpellCastingMob"
+      }
+    },
+    "publisher_artifact": {
+      "bytes": 817995,
+      "sha1": "01bc16e87f101c609e00c62d232470eb6eea1443",
+      "sha256": "473ea6eafbdaa70b56c323667d055d6960cea3336deadf15df8d47e71d6ae10d"
+    },
+    "resource_sha256": {}
+  },
+  "installed_artifact_identity": "NOT_VERIFIED",
+  "irons_3_16_4": {
+    "classes": {
+      "io/redspace/ironsspellbooks/api/registry/SchoolRegistry": {
+        "class_sha256": "b77fbb6799dc3bcad7ba563c85f6fc41f5ee1155eca588e4ec1adcf703e3639f",
+        "methods": [
+          {
+            "access": 8,
+            "anchors": [
+              {
+                "fact": "ISSDamageTypes.FIRE_MAGIC:",
+                "offset": 142
+              }
+            ],
+            "code_sha256": "c4150e97d885ffb50a6a22053912af8dfd40d46aac67cc5b4e62180e3b712a93",
+            "code_size": 517,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 186,
+            "max_locals": 0,
+            "max_stack": 11,
+            "name": "<clinit>"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "io/redspace/ironsspellbooks/api/spells/AbstractSpell": {
+        "class_sha256": "c3bd39ac7811cc6ad92608466ffb590ce8f8f4ea5d27dd67c10b15e771933b83",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "1c545263aeb6acdc39a83876fec8657c470d93cd41f3c617abf1e097beb5224c",
+            "code_size": 11,
+            "descriptor": "()Lio/redspace/ironsspellbooks/api/spells/SchoolType;",
+            "exception_handlers": [],
+            "instruction_count": 5,
+            "max_locals": 1,
+            "max_stack": 2,
+            "name": "getSchoolType"
+          },
+          {
+            "access": 1,
+            "code_sha256": "e9e344930b7205b20c1f43ee10f419bd992947841ebfc28e6075c52593e00f9e",
+            "code_size": 30,
+            "descriptor": "(I)I",
+            "exception_handlers": [],
+            "instruction_count": 18,
+            "max_locals": 2,
+            "max_stack": 4,
+            "name": "getManaCost"
+          },
+          {
+            "access": 1,
+            "code_sha256": "c8ef93bce7f359ec129be7e59f1e5fac9a9398bebfe279a9a98d399d950762b3",
+            "code_size": 19,
+            "descriptor": "()I",
+            "exception_handlers": [],
+            "instruction_count": 9,
+            "max_locals": 1,
+            "max_stack": 4,
+            "name": "getSpellCooldown"
+          },
+          {
+            "access": 1,
+            "code_sha256": "e425224766226e6a9c4087a2aa8626363dc8c2757f043457b852695089bb4e53",
+            "code_size": 80,
+            "descriptor": "(ILnet/minecraft/world/entity/Entity;)F",
+            "exception_handlers": [],
+            "instruction_count": 46,
+            "max_locals": 9,
+            "max_stack": 4,
+            "name": "getSpellPower"
+          },
+          {
+            "access": 1,
+            "code_sha256": "7db3a94cae2ae340129375e37e5d9a3b9491f6399d61ae220692f97ce92402eb",
+            "code_size": 55,
+            "descriptor": "(ILnet/minecraft/world/entity/LivingEntity;)I",
+            "exception_handlers": [],
+            "instruction_count": 29,
+            "max_locals": 5,
+            "max_stack": 4,
+            "name": "getEffectiveCastTime"
+          },
+          {
+            "access": 1,
+            "code_sha256": "90a8e160779cfa1803a4a49ff8b3b41b1e423ac73142480fe2756c48c4e83c6d",
+            "code_size": 249,
+            "descriptor": "(Lnet/minecraft/world/item/ItemStack;ILnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/player/Player;Lio/redspace/ironsspellbooks/api/spells/CastSource;ZLjava/lang/String;)Z",
+            "exception_handlers": [],
+            "instruction_count": 117,
+            "max_locals": 12,
+            "max_stack": 8,
+            "name": "attemptInitiateCast"
+          },
+          {
+            "access": 1,
+            "code_sha256": "c0ef487677135b85703416cb8160c4b89a57f546e3db5bbd6d1e148c4d7025bd",
+            "code_size": 258,
+            "descriptor": "(Lnet/minecraft/world/level/Level;ILnet/minecraft/server/level/ServerPlayer;Lio/redspace/ironsspellbooks/api/spells/CastSource;Z)V",
+            "exception_handlers": [],
+            "instruction_count": 115,
+            "max_locals": 11,
+            "max_stack": 8,
+            "name": "castSpell"
+          },
+          {
+            "access": 1,
+            "code_sha256": "af7985d1b53c03c10f69855c42c2335e42f76245c493a1d972ecd7825ca52133",
+            "code_size": 374,
+            "descriptor": "(ILio/redspace/ironsspellbooks/api/spells/CastSource;Lio/redspace/ironsspellbooks/api/magic/MagicData;Lnet/minecraft/world/entity/player/Player;)Lio/redspace/ironsspellbooks/api/spells/CastResult;",
+            "exception_handlers": [],
+            "instruction_count": 163,
+            "max_locals": 9,
+            "max_stack": 9,
+            "name": "canBeCastedBy"
+          },
+          {
+            "access": 17,
+            "code_sha256": "b286bb625d7992b37b3fc2b4397b8d1527ffe9acedbfd7355344823e5cc6f7e3",
+            "code_size": 7,
+            "descriptor": "(Lnet/minecraft/world/entity/Entity;)Lio/redspace/ironsspellbooks/damage/SpellDamageSource;",
+            "exception_handlers": [],
+            "instruction_count": 5,
+            "max_locals": 2,
+            "max_stack": 3,
+            "name": "getDamageSource"
+          },
+          {
+            "access": 1,
+            "code_sha256": "1dcaf1d50bf2562f27c6f0e3a9a09a8fae246bce2392290f10d37bd44d469b03",
+            "code_size": 7,
+            "descriptor": "(Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/entity/Entity;)Lio/redspace/ironsspellbooks/damage/SpellDamageSource;",
+            "exception_handlers": [],
+            "instruction_count": 5,
+            "max_locals": 3,
+            "max_stack": 3,
+            "name": "getDamageSource"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "io/redspace/ironsspellbooks/api/spells/SpellData": {
+        "class_sha256": "6a80c1c32adec79a183e865b2c1eebce40decee4b364b9a5d0befaa773d17845",
+        "methods": [
+          {
+            "access": 2,
+            "code_sha256": "4e2c65ff646a537e4b7e39ed20f1811df18e1149623fe734206ae82f84836952",
+            "code_size": 14,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 7,
+            "max_locals": 1,
+            "max_stack": 3,
+            "name": "<init>"
+          },
+          {
+            "access": 1,
+            "code_sha256": "6e3e014d2a985270b47929fc2e4f5db83ebf06086c7e6e085a54cd7d30883b12",
+            "code_size": 26,
+            "descriptor": "(Lio/redspace/ironsspellbooks/api/spells/AbstractSpell;IZ)V",
+            "exception_handlers": [],
+            "instruction_count": 14,
+            "max_locals": 4,
+            "max_stack": 2,
+            "name": "<init>"
+          },
+          {
+            "access": 1,
+            "code_sha256": "4d9a418085216547f121a78b8f0db6950e3837faba1fc7b6d43ce5b5e6ebd493",
+            "code_size": 8,
+            "descriptor": "(Lio/redspace/ironsspellbooks/api/spells/AbstractSpell;I)V",
+            "exception_handlers": [],
+            "instruction_count": 6,
+            "max_locals": 3,
+            "max_stack": 4,
+            "name": "<init>"
+          },
+          {
+            "access": 1,
+            "code_sha256": "1690cda0de213c6490da2f7feea84dd351df86b109f479a2516d9a1ecf7ae00b",
+            "code_size": 11,
+            "descriptor": "(Lnet/minecraft/resources/ResourceLocation;IZ)V",
+            "exception_handlers": [],
+            "instruction_count": 7,
+            "max_locals": 4,
+            "max_stack": 4,
+            "name": "<init>"
+          },
+          {
+            "access": 1,
+            "code_sha256": "1010793b1c478cd9dba76622de9b5fa2602360d8c920264824d19123a73a9a0b",
+            "code_size": 5,
+            "descriptor": "()I",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "getLevel"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "io/redspace/ironsspellbooks/damage/SpellDamageSource": {
+        "class_sha256": "5eeabf63b5848ab507bfbf8af9f811ac94e93bc020db240d54e67e22f929566a",
+        "methods": [
+          {
+            "access": 4,
+            "code_sha256": "866416d6bf36ce926a977cc320dc015ab2e59a5e49c43962492faf68e00405f8",
+            "code_size": 31,
+            "descriptor": "(Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/phys/Vec3;Lio/redspace/ironsspellbooks/api/spells/AbstractSpell;)V",
+            "exception_handlers": [],
+            "instruction_count": 17,
+            "max_locals": 5,
+            "max_stack": 5,
+            "name": "<init>"
+          },
+          {
+            "access": 9,
+            "code_sha256": "ccc616691571cf8ee8213cee7b826bf39a2b7b5f57d5df2ef88e457307d1f0eb",
+            "code_size": 7,
+            "descriptor": "(Lnet/minecraft/world/entity/Entity;Lio/redspace/ironsspellbooks/api/spells/AbstractSpell;)Lio/redspace/ironsspellbooks/damage/SpellDamageSource;",
+            "exception_handlers": [],
+            "instruction_count": 5,
+            "max_locals": 2,
+            "max_stack": 3,
+            "name": "source"
+          },
+          {
+            "access": 9,
+            "code_sha256": "dfef8b8f911380bcdd53e24aa786a9c22fdaf33670f8964c5607e3238749897a",
+            "code_size": 12,
+            "descriptor": "(Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/entity/Entity;Lio/redspace/ironsspellbooks/api/spells/AbstractSpell;)Lio/redspace/ironsspellbooks/damage/SpellDamageSource;",
+            "exception_handlers": [],
+            "instruction_count": 8,
+            "max_locals": 3,
+            "max_stack": 6,
+            "name": "source"
+          }
+        ],
+        "superclass": "net/minecraft/world/damagesource/DamageSource"
+      },
+      "io/redspace/ironsspellbooks/entity/mobs/abstract_spell_casting_mob/AbstractSpellCastingMob": {
+        "class_sha256": "10c24d677e7064fdf550c1d663d68199f19b9e47374ac68fbb26cabdff9246bf",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "eac096bcc123d9eaa423ae893dbada6ed35801a2e676ca1d1fde42c8a19a7be2",
+            "code_size": 277,
+            "descriptor": "(Lio/redspace/ironsspellbooks/api/spells/AbstractSpell;I)V",
+            "exception_handlers": [],
+            "instruction_count": 122,
+            "max_locals": 3,
+            "max_stack": 6,
+            "name": "initiateCastSpell"
+          }
+        ],
+        "superclass": "net/minecraft/world/entity/PathfinderMob"
+      },
+      "io/redspace/ironsspellbooks/entity/mobs/goals/WizardAttackGoal": {
+        "class_sha256": "991b895e51214c5a23279d7cd8a8496f34d5598906274f2b90ab77d7ee3f60d2",
+        "methods": [
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "RandomSource.nextIntBetweenInclusive:",
+                "offset": 11
+              },
+              {
+                "fact": "singleUseDelay:",
+                "offset": 16
+              },
+              {
+                "fact": "RandomSource.nextIntBetweenInclusive:",
+                "offset": 27
+              },
+              {
+                "fact": "singleUseLevel:",
+                "offset": 32
+              }
+            ],
+            "code_sha256": "5aa274ae060f655914ba791626034aa05dac9266ae30a956774832d7da85d2c5",
+            "code_size": 37,
+            "descriptor": "(Lio/redspace/ironsspellbooks/api/spells/AbstractSpell;IIII)Lio/redspace/ironsspellbooks/entity/mobs/goals/WizardAttackGoal;",
+            "exception_handlers": [],
+            "instruction_count": 17,
+            "max_locals": 6,
+            "max_stack": 4,
+            "name": "setSingleUseSpell"
+          },
+          {
+            "access": 1,
+            "code_sha256": "28abea09c94e421a800a9af7f37c1e0bda7f97d4053e130ccbb280feb0babafc",
+            "code_size": 143,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 74,
+            "max_locals": 3,
+            "max_stack": 7,
+            "name": "tick"
+          },
+          {
+            "access": 4,
+            "code_sha256": "4ff485ad32ae8dd74488b30fc99dde279d9a950f6e06aaaf23f1fc5849bc2003",
+            "code_size": 137,
+            "descriptor": "(D)V",
+            "exception_handlers": [],
+            "instruction_count": 60,
+            "max_locals": 4,
+            "max_stack": 4,
+            "name": "handleAttackLogic"
+          },
+          {
+            "access": 4,
+            "code_sha256": "9b083d295c66fa1ae9fe254391d437fe6b374f3af6bb799af064002613a705aa",
+            "code_size": 167,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 79,
+            "max_locals": 3,
+            "max_stack": 4,
+            "name": "doSpellAction"
+          }
+        ],
+        "superclass": "net/minecraft/world/entity/ai/goal/Goal"
+      },
+      "io/redspace/ironsspellbooks/entity/spells/AbstractMagicProjectile": {
+        "class_sha256": "1ae17ba33c225140036f38fc62080c20aaeda97cff5ab804351a878c18fe396b",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "5d6acb15f2765a457426ca375d7ad139c67554fdb3a04d56b0f1b59b9ed3996b",
+            "code_size": 14,
+            "descriptor": "(Lnet/minecraft/world/phys/Vec3;)V",
+            "exception_handlers": [],
+            "instruction_count": 8,
+            "max_locals": 2,
+            "max_stack": 4,
+            "name": "shoot"
+          },
+          {
+            "access": 4,
+            "code_sha256": "7d9cb9f5e68af3e670691966db3e1838c148d50853e74524bd8476f857bdbaa7",
+            "code_size": 44,
+            "descriptor": "(Lnet/minecraft/world/entity/Entity;)Z",
+            "exception_handlers": [],
+            "instruction_count": 24,
+            "max_locals": 3,
+            "max_stack": 2,
+            "name": "canHitEntity"
+          },
+          {
+            "access": 1,
+            "code_sha256": "55246967f8571b67d7509eb0b0a16232ab5f6e5ac31c7d328766124fdd83d13c",
+            "code_size": 45,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 21,
+            "max_locals": 3,
+            "max_stack": 3,
+            "name": "checkDespawn"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "sipush 300",
+                "offset": 24
+              },
+              {
+                "fact": "discard:",
+                "offset": 31
+              }
+            ],
+            "code_sha256": "0ba0a70d8e483cbe68329012762812cc33bdf8da4b7ae5abd8641bcb394cee2c",
+            "code_size": 78,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 38,
+            "max_locals": 1,
+            "max_stack": 2,
+            "name": "tick"
+          },
+          {
+            "access": 1,
+            "code_sha256": "a3bd740aee2411a16afc6537da37694556fab6e2ac145a3ef81490025bbd9ef1",
+            "code_size": 187,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 81,
+            "max_locals": 8,
+            "max_stack": 8,
+            "name": "handleHitDetection"
+          },
+          {
+            "access": 4,
+            "code_sha256": "81a24a219cd3e88d01922bea1288a5ffffd63e99a15a2737eb51c863f86de18b",
+            "code_size": 176,
+            "descriptor": "(Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;)Ljava/util/List;",
+            "exception_handlers": [],
+            "instruction_count": 70,
+            "max_locals": 10,
+            "max_stack": 4,
+            "name": "raycastForEntitiesAlongPath"
+          },
+          {
+            "access": 1,
+            "code_sha256": "95ef737cd8a13db65e3eb3c18e8816a5179dcbdf341309522ab00e95d5aae6d2",
+            "code_size": 2,
+            "descriptor": "()Z",
+            "exception_handlers": [],
+            "instruction_count": 2,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "collidesWithBlocks"
+          },
+          {
+            "access": 1,
+            "code_sha256": "ec02277a7766873c68709771de9e61c9fec9eb1edbcbb7c258475a24efe64eee",
+            "code_size": 26,
+            "descriptor": "()Z",
+            "exception_handlers": [],
+            "instruction_count": 12,
+            "max_locals": 1,
+            "max_stack": 2,
+            "name": "shouldBeSaved"
+          },
+          {
+            "access": 1,
+            "code_sha256": "d05ac7b2cf043cdab3183f3889de67d13aa3530462fe872951569d83938336a7",
+            "code_size": 21,
+            "descriptor": "(Lio/redspace/ironsspellbooks/api/magic/MagicData;)V",
+            "exception_handlers": [],
+            "instruction_count": 11,
+            "max_locals": 2,
+            "max_stack": 7,
+            "name": "onAntiMagic"
+          },
+          {
+            "access": 1,
+            "code_sha256": "5508189a65579b8e3eb575d991be67b307749cbc0206763e3d36048840b2ed43",
+            "code_size": 6,
+            "descriptor": "(F)V",
+            "exception_handlers": [],
+            "instruction_count": 4,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "setDamage"
+          },
+          {
+            "access": 1,
+            "code_sha256": "b7d4fe620eff06c6942923cfc54a8e72f6a387e9469810ba17ff4ee6d90646f8",
+            "code_size": 5,
+            "descriptor": "()F",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "getDamage"
+          },
+          {
+            "access": 1,
+            "code_sha256": "29a34759d61c2f4de66b20c003c6a4c6026b64a035d10fa82694726d7de7a6d6",
+            "code_size": 5,
+            "descriptor": "()F",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "getExplosionRadius"
+          },
+          {
+            "access": 1,
+            "code_sha256": "eec8a00b70a504f975d740095779c344fb5d439c5f2180299f8bae4a75879fa9",
+            "code_size": 6,
+            "descriptor": "(F)V",
+            "exception_handlers": [],
+            "instruction_count": 4,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "setExplosionRadius"
+          },
+          {
+            "access": 1,
+            "code_sha256": "c02d33aa27f3260e3b24a1ea128816e7ebc158c6a2049ccf4a8e8e4991147411",
+            "code_size": 6,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 4,
+            "max_locals": 1,
+            "max_stack": 2,
+            "name": "setInfinitePiercing"
+          }
+        ],
+        "superclass": "net/minecraft/world/entity/projectile/Projectile"
+      }
+    },
+    "publisher_artifact": {
+      "bytes": 13900016,
+      "sha1": "6a3758ab1861176cebe5fb0b3b536a0b3f678213",
+      "sha256": "c4db1ace9dc8b7440e53186c1f481d967af23a936abbcca372f6317cd354f9fd"
+    },
+    "resource_sha256": {
+      "data/irons_spellbooks/damage_type/fire_magic.json": "1e3d00b1096dd44ea8efddc4b46ee62737de95e7d707efe9b90e38485b2f7e32"
+    }
+  },
+  "matched_historical_4_0_3_classes": {
+    "entity/misc/HikenEntity": "318c94629a5520cb48157065b0c5ab97e08ca2e9878cb6bde40652c32074d143",
+    "spells/HikenSpell": "9cf3d3dbc642cd4428858dfe931e012088b4bf93acdf3048ad967c6e52f8b168"
+  },
+  "mutating_hook": "NOT_VERIFIED",
+  "mutation": "NO_MUTATION",
+  "perk_certification": "NOT_CERTIFIED",
+  "physical_qa": "NOT_TESTED",
+  "provider_classes": {
+    "entity/ScorcherPetEntity": {
+      "class_sha256": "f74ee504a9e943f570edb552f17a63c7cacc7d62d90938b134f92e49abb9000f",
+      "methods": [
+        {
+          "access": 4,
+          "anchors": [
+            {
+              "fact": "initializeAttackGoal:",
+              "offset": 6
+            }
+          ],
+          "code_sha256": "e2e2deda40768ef68510c46310ee3d68db0f9d96af36cb1da0f87e93460a5353",
+          "code_size": 10,
+          "descriptor": "()V",
+          "exception_handlers": [],
+          "instruction_count": 6,
+          "max_locals": 1,
+          "max_stack": 2,
+          "name": "registerGoals"
+        },
+        {
+          "access": 4,
+          "anchors": [
+            {
+              "fact": "PetSpellRegistry.HIKEN:",
+              "offset": 56
+            },
+            {
+              "fact": "sipush 400",
+              "offset": 67
+            },
+            {
+              "fact": "sipush 500",
+              "offset": 70
+            },
+            {
+              "fact": "f2i",
+              "offset": 74
+            },
+            {
+              "fact": "f2i",
+              "offset": 76
+            },
+            {
+              "fact": "WizardAttackGoal.setSingleUseSpell:",
+              "offset": 77
+            }
+          ],
+          "code_sha256": "9020784a041b8e5085f1d88dafa0e2238212bb77adf1f4fa8777e1779b5b958a",
+          "code_size": 90,
+          "descriptor": "(FF)Lio/redspace/ironsspellbooks/entity/mobs/goals/WizardAttackGoal;",
+          "exception_handlers": [],
+          "instruction_count": 40,
+          "max_locals": 7,
+          "max_stack": 7,
+          "name": "createAttackGoal"
+        },
+        {
+          "access": 1,
+          "anchors": [
+            {
+              "fact": "PetSpellRegistry.HIKEN:",
+              "offset": 77
+            }
+          ],
+          "code_sha256": "7f713b66aa8165e31c2e321231006e243766c59201e1f3603a92bb88db27d3d7",
+          "code_size": 118,
+          "descriptor": "()Ljava/util/List;",
+          "exception_handlers": [],
+          "instruction_count": 45,
+          "max_locals": 6,
+          "max_stack": 2,
+          "name": "getCompendiumSpells"
+        }
+      ],
+      "superclass": "net/alshanex/familiarslib/entity/AbstractTerrestrianSpellCastingPet"
+    },
+    "entity/misc/HikenEntity": {
+      "class_sha256": "318c94629a5520cb48157065b0c5ab97e08ca2e9878cb6bde40652c32074d143",
+      "methods": [
+        {
+          "access": 1,
+          "code_sha256": "b11ac5d4f045e6750c98d2746a83d353a0fe8be2ef2bc2eb75e9ff39184a4d54",
+          "code_size": 12,
+          "descriptor": "(Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/level/Level;)V",
+          "exception_handlers": [],
+          "instruction_count": 8,
+          "max_locals": 3,
+          "max_stack": 3,
+          "name": "<init>"
+        },
+        {
+          "access": 1,
+          "code_sha256": "e8b84d55c36b49d52819ca687fc6189bcf69e8c7331aef3415973983124b02a3",
+          "code_size": 20,
+          "descriptor": "(Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/LivingEntity;)V",
+          "exception_handlers": [],
+          "instruction_count": 10,
+          "max_locals": 3,
+          "max_stack": 3,
+          "name": "<init>"
+        },
+        {
+          "access": 1,
+          "code_sha256": "149488d869cbef080602a371ab0d39d97af103fb726aaeb02ccd36c06f494e5d",
+          "code_size": 1,
+          "descriptor": "(DDD)V",
+          "exception_handlers": [],
+          "instruction_count": 1,
+          "max_locals": 7,
+          "max_stack": 0,
+          "name": "impactParticles"
+        },
+        {
+          "access": 1,
+          "anchors": [
+            {
+              "fact": "float 1.15f",
+              "offset": 0
+            }
+          ],
+          "code_sha256": "3da9e9c0b6bbd3f2ab425e45d03542979cca2276520605f64afdac7d980ff7bc",
+          "code_size": 3,
+          "descriptor": "()F",
+          "exception_handlers": [],
+          "instruction_count": 2,
+          "max_locals": 1,
+          "max_stack": 1,
+          "name": "getSpeed"
+        },
+        {
+          "access": 1,
+          "code_sha256": "451879bb3f8123b5809e94c85d24234d87a6ca43174a52cd82911f39da0987dc",
+          "code_size": 16,
+          "descriptor": "()Ljava/util/Optional;",
+          "exception_handlers": [],
+          "instruction_count": 6,
+          "max_locals": 1,
+          "max_stack": 1,
+          "name": "getImpactSound"
+        },
+        {
+          "access": 4,
+          "anchors": [
+            {
+              "fact": "Level.isClientSide:",
+              "offset": 4
+            },
+            {
+              "fact": "ServerConfigs.SPELL_GREIFING:",
+              "offset": 36
+            },
+            {
+              "fact": "AbstractSpell.getDamageSource:",
+              "offset": 76
+            },
+            {
+              "fact": "fdiv",
+              "offset": 97
+            },
+            {
+              "fact": "Explosion$BlockInteraction.DESTROY:",
+              "offset": 99
+            },
+            {
+              "fact": "ExplosionEvent$Start.isCanceled:",
+              "offset": 138
+            },
+            {
+              "fact": "Explosion.explode:",
+              "offset": 145
+            },
+            {
+              "fact": "Explosion.finalizeExplosion:",
+              "offset": 150
+            },
+            {
+              "fact": "ifnull 357",
+              "offset": 157
+            },
+            {
+              "fact": "AABB.inflate:",
+              "offset": 173
+            },
+            {
+              "fact": "LivingEntity.hurt:",
+              "offset": 261
+            },
+            {
+              "fact": "pop",
+              "offset": 264
+            },
+            {
+              "fact": "sipush 200",
+              "offset": 303
+            },
+            {
+              "fact": "LivingEntity.setRemainingFireTicks:",
+              "offset": 306
+            },
+            {
+              "fact": "getExplosionRadius:",
+              "offset": 344
+            },
+            {
+              "fact": "discard:",
+              "offset": 403
+            },
+            {
+              "fact": "AABB.inflate:",
+              "offset": 432
+            },
+            {
+              "fact": "Entity.isAlliedTo:",
+              "offset": 481
+            },
+            {
+              "fact": "LivingEntity.hurt:",
+              "offset": 520
+            },
+            {
+              "fact": "pop",
+              "offset": 523
+            },
+            {
+              "fact": "sipush 200",
+              "offset": 562
+            },
+            {
+              "fact": "LivingEntity.setRemainingFireTicks:",
+              "offset": 565
+            }
+          ],
+          "code_sha256": "597521c59ee9b8ad29c6c3f61e1c7632f68184b4da3d9105d2f5187f88ee22a9",
+          "code_size": 572,
+          "descriptor": "(Lnet/minecraft/world/phys/HitResult;)V",
+          "exception_handlers": [],
+          "instruction_count": 242,
+          "max_locals": 6,
+          "max_stack": 18,
+          "name": "onHit"
+        },
+        {
+          "access": 1,
+          "code_sha256": "f799f7686b87ee6ef19a2c509f2d761a74e39c3e345fecef466b48d5b33d6ec4",
+          "code_size": 193,
+          "descriptor": "()V",
+          "exception_handlers": [],
+          "instruction_count": 98,
+          "max_locals": 18,
+          "max_stack": 16,
+          "name": "trailParticles"
+        },
+        {
+          "access": 1,
+          "anchors": [
+            {
+              "fact": "AbstractMagicProjectile.tick:",
+              "offset": 1
+            },
+            {
+              "fact": "createParticleSphere:",
+              "offset": 5
+            }
+          ],
+          "code_sha256": "51a85bc3a0a6e0b5239c77cbe74c5d5993c8968052cd0938c187e5fc9be03fb5",
+          "code_size": 9,
+          "descriptor": "()V",
+          "exception_handlers": [],
+          "instruction_count": 5,
+          "max_locals": 1,
+          "max_stack": 1,
+          "name": "tick"
+        },
+        {
+          "access": 2,
+          "code_sha256": "a98ba8ece03d81bcaf714b68173736c7a87a58646b6e980be1d1faa04fa45ed0",
+          "code_size": 167,
+          "descriptor": "()V",
+          "exception_handlers": [],
+          "instruction_count": 81,
+          "max_locals": 17,
+          "max_stack": 14,
+          "name": "createParticleSphere"
+        }
+      ],
+      "superclass": "io/redspace/ironsspellbooks/entity/spells/AbstractMagicProjectile"
+    },
+    "registry/EntityRegistry": {
+      "class_sha256": "a557f37a1cab4b5f0393a42764b8eb378f2b3f80063e424f46a7a539b4c54372",
+      "methods": [
+        {
+          "access": 4106,
+          "anchors": [
+            {
+              "fact": "fconst_2",
+              "offset": 11
+            },
+            {
+              "fact": "fconst_2",
+              "offset": 12
+            },
+            {
+              "fact": "EntityType$Builder.sized:",
+              "offset": 13
+            },
+            {
+              "fact": "iconst_4",
+              "offset": 16
+            },
+            {
+              "fact": "EntityType$Builder.clientTrackingRange:",
+              "offset": 17
+            }
+          ],
+          "code_sha256": "da100f27ea41d8cf247432e44654be5cc942f7df5d1b5eb5f0ab946a82bc126b",
+          "code_size": 34,
+          "descriptor": "()Lnet/minecraft/world/entity/EntityType;",
+          "exception_handlers": [],
+          "instruction_count": 14,
+          "max_locals": 0,
+          "max_stack": 3,
+          "name": "lambda$static$24"
+        },
+        {
+          "access": 8,
+          "anchors": [
+            {
+              "fact": "String hiken",
+              "offset": 411
+            },
+            {
+              "fact": "InvokeDynamic #50:get:",
+              "offset": 413
+            },
+            {
+              "fact": "Field HIKEN_ENTITY:",
+              "offset": 421
+            }
+          ],
+          "code_sha256": "c15ffc8df41bdfb8f12ef20d1225563cb5857f2b3132e6043437339a1123e1a3",
+          "code_size": 441,
+          "descriptor": "()V",
+          "exception_handlers": [],
+          "instruction_count": 140,
+          "max_locals": 0,
+          "max_stack": 3,
+          "name": "<clinit>"
+        }
+      ],
+      "superclass": "java/lang/Object"
+    },
+    "registry/PetSpellRegistry": {
+      "class_sha256": "d68a919383da297a1bc0e08dd25004de2b54ec3be78e851a4100e1d6d6071c34",
+      "methods": [
+        {
+          "access": 10,
+          "anchors": [
+            {
+              "fact": "AbstractSpell.getSpellName:",
+              "offset": 4
+            },
+            {
+              "fact": "DeferredRegister.register:",
+              "offset": 13
+            }
+          ],
+          "code_sha256": "4afa668673242aae32b3cefa6f0541ddbfb6cf950cad9cdc66db0990b4115316",
+          "code_size": 17,
+          "descriptor": "(Lio/redspace/ironsspellbooks/api/spells/AbstractSpell;)Ljava/util/function/Supplier;",
+          "exception_handlers": [],
+          "instruction_count": 7,
+          "max_locals": 1,
+          "max_stack": 3,
+          "name": "registerSpell"
+        },
+        {
+          "access": 8,
+          "anchors": [
+            {
+              "fact": "class net/alshanex/alshanex_familiars/spells/HikenSpell",
+              "offset": 63
+            },
+            {
+              "fact": "registerSpell:",
+              "offset": 70
+            },
+            {
+              "fact": "Field HIKEN:",
+              "offset": 73
+            }
+          ],
+          "code_sha256": "61f83094f16a0bbf3c3309ec483a9c4087cdec25d83f5610abaf4c6018f6b031",
+          "code_size": 103,
+          "descriptor": "()V",
+          "exception_handlers": [],
+          "instruction_count": 40,
+          "max_locals": 0,
+          "max_stack": 2,
+          "name": "<clinit>"
+        }
+      ],
+      "superclass": "java/lang/Object"
+    },
+    "spells/HikenSpell": {
+      "class_sha256": "9cf3d3dbc642cd4428858dfe931e012088b4bf93acdf3048ad967c6e52f8b168",
+      "methods": [
+        {
+          "access": 1,
+          "anchors": [
+            {
+              "fact": "getDamage:",
+              "offset": 11
+            },
+            {
+              "fact": "float 3.0f",
+              "offset": 14
+            }
+          ],
+          "code_sha256": "7c86f169baba088bf6ac95e39834f8b4338dcdffee98512e3ec7893289f4aec7",
+          "code_size": 30,
+          "descriptor": "(ILnet/minecraft/world/entity/LivingEntity;)Ljava/util/List;",
+          "exception_handlers": [],
+          "instruction_count": 18,
+          "max_locals": 3,
+          "max_stack": 7,
+          "name": "getUniqueInfo"
+        },
+        {
+          "access": 1,
+          "anchors": [
+            {
+              "fact": "String fire_fist",
+              "offset": 11
+            },
+            {
+              "fact": "SpellRarity.RARE:",
+              "offset": 27
+            },
+            {
+              "fact": "SchoolRegistry.FIRE_RESOURCE:",
+              "offset": 33
+            },
+            {
+              "fact": "iconst_5",
+              "offset": 39
+            },
+            {
+              "fact": "double 20.0d",
+              "offset": 43
+            },
+            {
+              "fact": "bipush 15",
+              "offset": 56
+            },
+            {
+              "fact": "iconst_1",
+              "offset": 62
+            },
+            {
+              "fact": "iconst_1",
+              "offset": 67
+            },
+            {
+              "fact": "bipush 10",
+              "offset": 72
+            },
+            {
+              "fact": "bipush 60",
+              "offset": 78
+            }
+          ],
+          "code_sha256": "a76e4d04535ca7b12393a66c20b277a50d03445dba0b7919d102d297239b62de",
+          "code_size": 84,
+          "descriptor": "()V",
+          "exception_handlers": [],
+          "instruction_count": 39,
+          "max_locals": 1,
+          "max_stack": 5,
+          "name": "<init>"
+        },
+        {
+          "access": 1,
+          "anchors": [
+            {
+              "fact": "CastType.LONG:",
+              "offset": 0
+            }
+          ],
+          "code_sha256": "9c66e25738ebbe0816b7a4748494b2139c0b387ed8f100df4ac92dc481d43b29",
+          "code_size": 4,
+          "descriptor": "()Lio/redspace/ironsspellbooks/api/spells/CastType;",
+          "exception_handlers": [],
+          "instruction_count": 2,
+          "max_locals": 1,
+          "max_stack": 1,
+          "name": "getCastType"
+        },
+        {
+          "access": 1,
+          "anchors": [
+            {
+              "fact": "iconst_0",
+              "offset": 0
+            }
+          ],
+          "code_sha256": "42ca1f85243342bd41983ab86f2235408fa46ded7466d4525196f66b9dbb5f3e",
+          "code_size": 2,
+          "descriptor": "()Z",
+          "exception_handlers": [],
+          "instruction_count": 2,
+          "max_locals": 1,
+          "max_stack": 1,
+          "name": "allowCrafting"
+        },
+        {
+          "access": 1,
+          "anchors": [
+            {
+              "fact": "iconst_0",
+              "offset": 0
+            }
+          ],
+          "code_sha256": "42ca1f85243342bd41983ab86f2235408fa46ded7466d4525196f66b9dbb5f3e",
+          "code_size": 2,
+          "descriptor": "()Z",
+          "exception_handlers": [],
+          "instruction_count": 2,
+          "max_locals": 1,
+          "max_stack": 1,
+          "name": "allowLooting"
+        },
+        {
+          "access": 1,
+          "code_sha256": "7cf182889bde09a644f2d62c08371e9546147306b754ee308a5f0d925ca9e0cb",
+          "code_size": 13,
+          "descriptor": "()Ljava/util/Optional;",
+          "exception_handlers": [],
+          "instruction_count": 5,
+          "max_locals": 1,
+          "max_stack": 1,
+          "name": "getCastStartSound"
+        },
+        {
+          "access": 1,
+          "code_sha256": "5f02aa87bfcd29683de7da185ba8a20bef226043cf1c6e19ebe9c3762acf4a5f",
+          "code_size": 7,
+          "descriptor": "()Ljava/util/Optional;",
+          "exception_handlers": [],
+          "instruction_count": 3,
+          "max_locals": 1,
+          "max_stack": 1,
+          "name": "getCastFinishSound"
+        },
+        {
+          "access": 1,
+          "anchors": [
+            {
+              "fact": "iconst_3",
+              "offset": 17
+            },
+            {
+              "fact": "Vec3.normalize:",
+              "offset": 39
+            },
+            {
+              "fact": "float 3.0f",
+              "offset": 73
+            },
+            {
+              "fact": "HikenEntity.setDamage:",
+              "offset": 76
+            },
+            {
+              "fact": "HikenEntity.setExplosionRadius:",
+              "offset": 88
+            },
+            {
+              "fact": "HikenEntity.shoot:",
+              "offset": 142
+            },
+            {
+              "fact": "HikenEntity.setInfinitePiercing:",
+              "offset": 147
+            },
+            {
+              "fact": "Level.addFreshEntity:",
+              "offset": 153
+            },
+            {
+              "fact": "pop",
+              "offset": 156
+            },
+            {
+              "fact": "AbstractSpell.onCast:",
+              "offset": 171
+            }
+          ],
+          "code_sha256": "4e9ff52af8f6f282e51f409e8fcb759fe62521fec4f6802ce17dd2df74b3d0c8",
+          "code_size": 175,
+          "descriptor": "(Lnet/minecraft/world/level/Level;ILnet/minecraft/world/entity/LivingEntity;Lio/redspace/ironsspellbooks/api/spells/CastSource;Lio/redspace/ironsspellbooks/api/magic/MagicData;)V",
+          "exception_handlers": [],
+          "instruction_count": 89,
+          "max_locals": 14,
+          "max_stack": 8,
+          "name": "onCast"
+        },
+        {
+          "access": 1,
+          "anchors": [
+            {
+              "fact": "float 5.0f",
+              "offset": 0
+            },
+            {
+              "fact": "getSpellPower:",
+              "offset": 7
+            }
+          ],
+          "code_sha256": "cad2897ec5f2b3ffa0ab69639f439004882443e6faf35a0ea33747a1d0c1ec2c",
+          "code_size": 13,
+          "descriptor": "(ILnet/minecraft/world/entity/LivingEntity;)F",
+          "exception_handlers": [],
+          "instruction_count": 9,
+          "max_locals": 3,
+          "max_stack": 5,
+          "name": "getDamage"
+        },
+        {
+          "access": 1,
+          "anchors": [
+            {
+              "fact": "iconst_2",
+              "offset": 0
+            },
+            {
+              "fact": "getSpellPower:",
+              "offset": 4
+            },
+            {
+              "fact": "f2i",
+              "offset": 7
+            }
+          ],
+          "code_sha256": "e25aa0949330323f9625c1e12fe0d63f45bfba6cac20ca99bb16af0310f4f470",
+          "code_size": 10,
+          "descriptor": "(ILnet/minecraft/world/entity/LivingEntity;)I",
+          "exception_handlers": [],
+          "instruction_count": 8,
+          "max_locals": 3,
+          "max_stack": 4,
+          "name": "getRadius"
+        },
+        {
+          "access": 1,
+          "code_sha256": "d2fd0c7e791bd606c397ac10e89af1894e48d3751fe8af2e5075c98be255e72c",
+          "code_size": 4,
+          "descriptor": "()Lio/redspace/ironsspellbooks/api/util/AnimationHolder;",
+          "exception_handlers": [],
+          "instruction_count": 2,
+          "max_locals": 1,
+          "max_stack": 1,
+          "name": "getCastStartAnimation"
+        },
+        {
+          "access": 1,
+          "code_sha256": "9eb486393b958c362f33bcc01048231766fdb8645f100757ce13cea3d3fd2a62",
+          "code_size": 4,
+          "descriptor": "()Lio/redspace/ironsspellbooks/api/util/AnimationHolder;",
+          "exception_handlers": [],
+          "instruction_count": 2,
+          "max_locals": 1,
+          "max_stack": 1,
+          "name": "getCastFinishAnimation"
+        }
+      ],
+      "superclass": "io/redspace/ironsspellbooks/api/spells/AbstractSpell"
+    }
+  },
+  "provider_universe_closed": false,
+  "publisher_artifact": {
+    "bytes": 27068800,
+    "sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+    "sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2"
+  },
+  "publisher_roster": {
+    "new_ritual_paths": [
+      "dragon_warrior_shard",
+      "duplicate_identity_vessel",
+      "familiar_egg",
+      "identity_vessel",
+      "necromancer_shard",
+      "scorcher_shard",
+      "scroll_reroll_station",
+      "sculpture_workstation"
+    ],
+    "own_spell_ids": {
+      "alshanex_familiars:end_mayhem": {
+        "class": "net/alshanex/alshanex_familiars/spells/EndMayhemSpell",
+        "class_sha256": "6bdad87a359dfbef1a99f34a4203e5e7d9fd47fdb99dd068d80edca938f1d66c"
+      },
+      "alshanex_familiars:fire_fist": {
+        "class": "net/alshanex/alshanex_familiars/spells/HikenSpell",
+        "class_sha256": "9cf3d3dbc642cd4428858dfe931e012088b4bf93acdf3048ad967c6e52f8b168"
+      },
+      "alshanex_familiars:ice_age": {
+        "class": "net/alshanex/alshanex_familiars/spells/IceAgeSpell",
+        "class_sha256": "a6ce65d95055cc68c2e9fac624a38a824210ced0e1ec6908e9b68828f56f9d27"
+      },
+      "alshanex_familiars:ice_chamber": {
+        "class": "net/alshanex/alshanex_familiars/spells/IceChamberSpell",
+        "class_sha256": "6014852cf493babefffaad89c09e40cd5e22595cfb5526bcc3c1f1e96000d6af"
+      },
+      "alshanex_familiars:megido": {
+        "class": "net/alshanex/alshanex_familiars/spells/MegidoSpell",
+        "class_sha256": "40784d8d7b9fd646a6e5e3cd37cca1fb8e01bd73ac142ace3157d726c8b50728"
+      },
+      "alshanex_familiars:summon_shadows": {
+        "class": "net/alshanex/alshanex_familiars/spells/ShadowSummonSpell",
+        "class_sha256": "68019338c7133c39a0ea31d4e41f042d11bbc98938c2bafdf65f3df5d89f1b64"
+      },
+      "alshanex_familiars:switcheroo": {
+        "class": "net/alshanex/alshanex_familiars/spells/SwitcherooSpell",
+        "class_sha256": "a00fece1fea9b4d629a8068abbfe833417e06ebf57d845986d690458f422f686"
+      }
+    },
+    "typed_ritual_recipes": {
+      "archmage_shard": {
+        "central_item": "minecraft:sniffer_egg",
+        "familiar_type_declared": "alshanex_familiars:archmage_pet",
+        "particle": "minecraft:end_rod",
+        "path": "data/alshanex_familiars/recipe/ritual_recipes/archmage_shard.json",
+        "peripheral_inputs": [
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "irons_spellbooks:legendary_ink"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "alshanex_familiars:pet_soul"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "irons_spellbooks:arcane_rune"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "irons_spellbooks:magic_cloth"
+          }
+        ],
+        "resource_sha256": "735a4e94b0da08e49a8938d50c269ac98bc4397aacbec25e470cfbfe6a76d61d",
+        "result_count_declared": null,
+        "result_item": "familiarslib:familiar_egg",
+        "type": "alshanex_familiars:ritual_recipe"
+      },
+      "dragon_warrior_shard": {
+        "central_item": "minecraft:sniffer_egg",
+        "familiar_type_declared": "alshanex_familiars:dragon_warrior_pet",
+        "particle": "irons_spellbooks:unstable_ender",
+        "path": "data/alshanex_familiars/recipe/ritual_recipes/dragon_warrior_shard.json",
+        "peripheral_inputs": [
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "irons_spellbooks:dragonskin"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "alshanex_familiars:pet_soul"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "irons_spellbooks:ender_rune"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "minecraft:dragon_breath"
+          }
+        ],
+        "resource_sha256": "462013ce9ba67ef5dccea4c18bc2885c96bcd685cf4145f86de644e15af39d37",
+        "result_count_declared": null,
+        "result_item": "familiarslib:familiar_egg",
+        "type": "alshanex_familiars:ritual_recipe"
+      },
+      "druid_shard": {
+        "central_item": "minecraft:sniffer_egg",
+        "familiar_type_declared": "alshanex_familiars:druid_pet",
+        "particle": "minecraft:composter",
+        "path": "data/alshanex_familiars/recipe/ritual_recipes/druid_shard.json",
+        "peripheral_inputs": [
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "irons_spellbooks:greater_oakskin_elixir"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "alshanex_familiars:pet_soul"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "irons_spellbooks:nature_rune"
+          },
+          {
+            "consume": false,
+            "count": 1,
+            "ingredient": "minecraft:spore_blossom"
+          }
+        ],
+        "resource_sha256": "80058b3484ed6ee7938046f2649d28c89b556baf5325e046c06c21462b2f7481",
+        "result_count_declared": null,
+        "result_item": "familiarslib:familiar_egg",
+        "type": "alshanex_familiars:ritual_recipe"
+      },
+      "duplicate_identity_vessel": {
+        "central_item": "familiarslib:identity_vessel",
+        "familiar_type_declared": null,
+        "particle": "minecraft:enchant",
+        "path": "data/alshanex_familiars/recipe/ritual_recipes/duplicate_identity_vessel.json",
+        "peripheral_inputs": [
+          {
+            "consume": false,
+            "count": 1,
+            "ingredient": "familiarslib:identity_vessel"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "irons_spellbooks:timeless_slurry"
+          },
+          {
+            "consume": false,
+            "count": 1,
+            "ingredient": "irons_spellbooks:arcane_rune"
+          },
+          {
+            "consume": false,
+            "count": 1,
+            "ingredient": "minecraft:sculk_catalyst"
+          }
+        ],
+        "resource_sha256": "e291d948f0009ca1c06631341016c44592fe329d12c03a75819718f67ece746b",
+        "result_count_declared": 1,
+        "result_item": "familiarslib:identity_vessel",
+        "type": "alshanex_familiars:ritual_recipe"
+      },
+      "familiar_egg": {
+        "central_item": "minecraft:sniffer_egg",
+        "familiar_type_declared": null,
+        "particle": "minecraft:end_rod",
+        "path": "data/alshanex_familiars/recipe/ritual_recipes/familiar_egg.json",
+        "peripheral_inputs": [
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "alshanex_familiars:pet_soul"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "irons_spellbooks:timeless_slurry"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "irons_spellbooks:arcane_essence"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "minecraft:friend_pottery_sherd"
+          }
+        ],
+        "resource_sha256": "2fcfa6f6f5b69e55c70e12888bc904d2e3faa72fa116b98621c2ad3cd7cf5380",
+        "result_count_declared": null,
+        "result_item": "familiarslib:familiar_egg",
+        "type": "alshanex_familiars:ritual_recipe"
+      },
+      "frostling_shard": {
+        "central_item": "minecraft:sniffer_egg",
+        "familiar_type_declared": "alshanex_familiars:frostling_pet",
+        "particle": "minecraft:snowflake",
+        "path": "data/alshanex_familiars/recipe/ritual_recipes/frostling_shard.json",
+        "peripheral_inputs": [
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "minecraft:blue_ice"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "alshanex_familiars:pet_soul"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "irons_spellbooks:ice_rune"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "irons_spellbooks:frozen_bone"
+          }
+        ],
+        "resource_sha256": "d9d4482c72ad50cb3508fff901d3dbdb95172026cfb70ff1e61b89b5fe69de8a",
+        "result_count_declared": null,
+        "result_item": "familiarslib:familiar_egg",
+        "type": "alshanex_familiars:ritual_recipe"
+      },
+      "hunter_shard": {
+        "central_item": "minecraft:sniffer_egg",
+        "familiar_type_declared": "alshanex_familiars:hunter_pet",
+        "particle": "minecraft:crit",
+        "path": "data/alshanex_familiars/recipe/ritual_recipes/hunter_shard.json",
+        "peripheral_inputs": [
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "irons_spellbooks:hogskin"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "alshanex_familiars:pet_soul"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "minecraft:crossbow"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "minecraft:rabbit_foot"
+          }
+        ],
+        "resource_sha256": "2a83b281e0644926839f077215616feb113791030713bba99ad24c762d60bd5d",
+        "result_count_declared": null,
+        "result_item": "familiarslib:familiar_egg",
+        "type": "alshanex_familiars:ritual_recipe"
+      },
+      "identity_vessel": {
+        "central_item": "alshanex_familiars:pet_soul",
+        "familiar_type_declared": null,
+        "particle": "minecraft:enchant",
+        "path": "data/alshanex_familiars/recipe/ritual_recipes/identity_vessel.json",
+        "peripheral_inputs": [
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "irons_spellbooks:timeless_slurry"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "irons_spellbooks:shriving_stone"
+          },
+          {
+            "consume": false,
+            "count": 1,
+            "ingredient": "irons_spellbooks:arcane_rune"
+          },
+          {
+            "consume": false,
+            "count": 1,
+            "ingredient": "minecraft:brewer_pottery_sherd"
+          }
+        ],
+        "resource_sha256": "21f6ef5f2ec2a58bfda2c7e1fffbc61547add8fb5e9eb5e7cfb67d48b6fc062e",
+        "result_count_declared": null,
+        "result_item": "familiarslib:identity_vessel",
+        "type": "alshanex_familiars:ritual_recipe"
+      },
+      "lightning_mage_shard": {
+        "central_item": "minecraft:sniffer_egg",
+        "familiar_type_declared": "alshanex_familiars:mage_pet",
+        "particle": "irons_spellbooks:electricity",
+        "path": "data/alshanex_familiars/recipe/ritual_recipes/lightning_mage_shard.json",
+        "peripheral_inputs": [
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "irons_spellbooks:lightning_bottle"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "alshanex_familiars:pet_soul"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "irons_spellbooks:lightning_rune"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "minecraft:lightning_rod"
+          }
+        ],
+        "resource_sha256": "a06a8ee5b5bf7a99d0c90b41b14adc6e27902aed43619e75f613ab744304cce0",
+        "result_count_declared": null,
+        "result_item": "familiarslib:familiar_egg",
+        "type": "alshanex_familiars:ritual_recipe"
+      },
+      "magic_power_tier_2": {
+        "central_item": "alshanex_familiars:magic_power_tier_1",
+        "familiar_type_declared": null,
+        "particle": "irons_spellbooks:cleanse",
+        "path": "data/alshanex_familiars/recipe/ritual_recipes/magic_power_tier_2.json",
+        "peripheral_inputs": [
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "minecraft:ghast_tear"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "irons_spellbooks:cinder_essence"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "minecraft:blaze_rod"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "irons_spellbooks:hogskin"
+          }
+        ],
+        "resource_sha256": "328b2a4879e22a6b7a66393a3958e5937ddc617a539a8fe8cf740addc5c67d26",
+        "result_count_declared": null,
+        "result_item": "alshanex_familiars:magic_power_tier_2",
+        "type": "alshanex_familiars:ritual_recipe"
+      },
+      "magic_power_tier_3": {
+        "central_item": "alshanex_familiars:magic_power_tier_2",
+        "familiar_type_declared": null,
+        "particle": "irons_spellbooks:cleanse",
+        "path": "data/alshanex_familiars/recipe/ritual_recipes/magic_power_tier_3.json",
+        "peripheral_inputs": [
+          {
+            "consume": false,
+            "count": 1,
+            "ingredient": "irons_spellbooks:divine_soulshard"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "minecraft:end_crystal"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "minecraft:end_rod"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "irons_spellbooks:dragonskin"
+          }
+        ],
+        "resource_sha256": "673bc997e74167cb874959a7ab7f73ea2773a31dd4b4c6e6fbf4b742344561b1",
+        "result_count_declared": null,
+        "result_item": "alshanex_familiars:magic_power_tier_3",
+        "type": "alshanex_familiars:ritual_recipe"
+      },
+      "magic_resist_tier_2": {
+        "central_item": "alshanex_familiars:magic_resist_tier_1",
+        "familiar_type_declared": null,
+        "particle": "irons_spellbooks:unstable_ender",
+        "path": "data/alshanex_familiars/recipe/ritual_recipes/magic_resist_tier_2.json",
+        "peripheral_inputs": [
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "minecraft:ghast_tear"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "irons_spellbooks:cinder_essence"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "minecraft:warped_fungus"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "irons_spellbooks:hogskin"
+          }
+        ],
+        "resource_sha256": "cb6635b9812bfc828d52e474917ce55dd74b0fd28161a5c93e77be8a8daf2d04",
+        "result_count_declared": null,
+        "result_item": "alshanex_familiars:magic_resist_tier_2",
+        "type": "alshanex_familiars:ritual_recipe"
+      },
+      "magic_resist_tier_3": {
+        "central_item": "alshanex_familiars:magic_resist_tier_2",
+        "familiar_type_declared": null,
+        "particle": "irons_spellbooks:unstable_ender",
+        "path": "data/alshanex_familiars/recipe/ritual_recipes/magic_resist_tier_3.json",
+        "peripheral_inputs": [
+          {
+            "consume": false,
+            "count": 1,
+            "ingredient": "irons_spellbooks:divine_soulshard"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "minecraft:popped_chorus_fruit"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "minecraft:crying_obsidian"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "irons_spellbooks:dragonskin"
+          }
+        ],
+        "resource_sha256": "b526e59f225d56a4737745854eda875ce97c6acdf146fec7411b25dc5e09e465",
+        "result_count_declared": null,
+        "result_item": "alshanex_familiars:magic_resist_tier_3",
+        "type": "alshanex_familiars:ritual_recipe"
+      },
+      "necromancer_shard": {
+        "central_item": "minecraft:sniffer_egg",
+        "familiar_type_declared": "alshanex_familiars:necromancer_pet",
+        "particle": "irons_spellbooks:blood",
+        "path": "data/alshanex_familiars/recipe/ritual_recipes/necromancer_shard.json",
+        "peripheral_inputs": [
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "irons_spellbooks:blood_vial"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "alshanex_familiars:pet_soul"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "irons_spellbooks:blood_rune"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "minecraft:wither_skeleton_skull"
+          }
+        ],
+        "resource_sha256": "17bdf224069c34b2715f98dbe28b829575da8938621ce40b76e3dae643809595",
+        "result_count_declared": null,
+        "result_item": "familiarslib:familiar_egg",
+        "type": "alshanex_familiars:ritual_recipe"
+      },
+      "scorcher_shard": {
+        "central_item": "minecraft:sniffer_egg",
+        "familiar_type_declared": "alshanex_familiars:scorcher_pet",
+        "particle": "irons_spellbooks:embers",
+        "path": "data/alshanex_familiars/recipe/ritual_recipes/scorcher_shard.json",
+        "peripheral_inputs": [
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "irons_spellbooks:cinder_essence"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "alshanex_familiars:pet_soul"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "irons_spellbooks:fire_rune"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "minecraft:blaze_powder"
+          }
+        ],
+        "resource_sha256": "1815c39336455e05f4ce85c055bcee8d058a4263cd2a4e163cc3cbf2533cd78d",
+        "result_count_declared": null,
+        "result_item": "familiarslib:familiar_egg",
+        "type": "alshanex_familiars:ritual_recipe"
+      },
+      "scroll_reroll_station": {
+        "central_item": "irons_spellbooks:pedestal",
+        "familiar_type_declared": null,
+        "particle": "minecraft:wax_on",
+        "path": "data/alshanex_familiars/recipe/ritual_recipes/scroll_reroll_station.json",
+        "peripheral_inputs": [
+          {
+            "consume": false,
+            "count": 1,
+            "ingredient": "irons_spellbooks:netherite_spell_book"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "irons_spellbooks:eldritch_manuscript"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "irons_spellbooks:arcane_rune"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "irons_spellbooks:evocation_rune"
+          }
+        ],
+        "resource_sha256": "d80a84950b17008136f14a2c164cdb3f38aa34a85f1aeb61a6eb4b13f2a50078",
+        "result_count_declared": null,
+        "result_item": "alshanex_familiars:scroll_reroll_station",
+        "type": "alshanex_familiars:ritual_recipe"
+      },
+      "sculpture_workstation": {
+        "central_item": "minecraft:lectern",
+        "familiar_type_declared": null,
+        "particle": "minecraft:wax_on",
+        "path": "data/alshanex_familiars/recipe/ritual_recipes/sculpture_workstation.json",
+        "peripheral_inputs": [
+          {
+            "consume": false,
+            "count": 1,
+            "ingredient": "irons_spellbooks:druidic_spell_book"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "irons_spellbooks:nature_rune"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "irons_spellbooks:arcane_rune"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "irons_spellbooks:evocation_rune"
+          }
+        ],
+        "resource_sha256": "c66936d01be79b4ace091de61e2864064b4f619284477c50e58be75fb218721e",
+        "result_count_declared": null,
+        "result_item": "alshanex_familiars:sculpture_station",
+        "type": "alshanex_familiars:ritual_recipe"
+      },
+      "summoner_shard": {
+        "central_item": "minecraft:sniffer_egg",
+        "familiar_type_declared": "alshanex_familiars:summoner_pet",
+        "particle": "minecraft:sculk_charge_pop",
+        "path": "data/alshanex_familiars/recipe/ritual_recipes/summoner_shard.json",
+        "peripheral_inputs": [
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "irons_spellbooks:ruined_book"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "alshanex_familiars:pet_soul"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "irons_spellbooks:eldritch_manuscript"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "minecraft:sculk_catalyst"
+          }
+        ],
+        "resource_sha256": "09b2f0fdcfabd4e41f0c8e564d78622b3c949d7036db7a85f16aee82b87dcb5b",
+        "result_count_declared": null,
+        "result_item": "familiarslib:familiar_egg",
+        "type": "alshanex_familiars:ritual_recipe"
+      },
+      "truth_mirror": {
+        "central_item": "irons_spellbooks:visibility_ring",
+        "familiar_type_declared": null,
+        "particle": "minecraft:enchanted_hit",
+        "path": "data/alshanex_familiars/recipe/ritual_recipes/truth_mirror.json",
+        "peripheral_inputs": [
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "minecraft:gold_ingot"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "irons_spellbooks:mithril_ingot"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "irons_spellbooks:shriving_stone"
+          },
+          {
+            "consume": true,
+            "count": 1,
+            "ingredient": "irons_spellbooks:divine_pearl"
+          }
+        ],
+        "resource_sha256": "b5c16686aa5b853955eb832be74fa5ae0beb2f3801f7742f6b31ee3ef9a7acff",
+        "result_count_declared": null,
+        "result_item": "alshanex_familiars:truth_mirror",
+        "type": "alshanex_familiars:ritual_recipe"
+      }
+    }
+  },
+  "schema_version": 1
+}
