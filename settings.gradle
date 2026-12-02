@@ -1,5 +1,13 @@
 pluginManagement {
     repositories {
+        // Resolve the ModDev Gson dependency from the other Maven Central endpoint.
+        maven {
+            url = uri('https://repo1.maven.org/maven2')
+            content {
+                includeVersion('com.google.code.gson', 'gson', '2.10.1')
+                includeVersion('com.google.code.gson', 'gson-parent', '2.10.1')
+            }
+        }
         gradlePluginPortal()
         mavenCentral()
     }
