@@ -14,26 +14,26 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 0/10.**
+**Homologadas para perks (somente fichas detectadas): 10/10.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ✅ | Airblast | [ficha/airblast.md](airblast.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Airstep | [ficha/airstep.md](airstep.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Asphyxiate | [ficha/asphyxiate.md](asphyxiate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Dash | [ficha/dash.md](dash.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Feather Fall | [ficha/feather-fall.md](feather-fall.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Flush | [ficha/flush.md](flush.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Updraft | [ficha/updraft.md](updraft.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Wind Blade | [ficha/wind-blade.md](wind-blade.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Wind Charge | [ficha/wind-charge.md](wind-charge.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Wind Shield | [ficha/wind-shield.md](wind-shield.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Airblast | [ficha/airblast.md](airblast.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Airstep | [ficha/airstep.md](airstep.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Asphyxiate | [ficha/asphyxiate.md](asphyxiate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Dash | [ficha/dash.md](dash.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Feather Fall | [ficha/feather-fall.md](feather-fall.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Flush | [ficha/flush.md](flush.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Updraft | [ficha/updraft.md](updraft.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wind Blade | [ficha/wind-blade.md](wind-blade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wind Charge | [ficha/wind-charge.md](wind-charge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wind Shield | [ficha/wind-shield.md](wind-shield.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 
