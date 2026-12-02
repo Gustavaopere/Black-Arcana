@@ -32624,6 +32624,466 @@
      "reason": "Reproducible three-JAR SHA-exact audit of classfile digests, declarations and selected bytecode anchors. Physical QA is pending."
     }
    }
+  },
+  "✅-aeromancy-additions/spells/airblast.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.2.8",
+   "artifact_sha1": "dee32c9fa84a9b3796e39846608f8f77591ea56f",
+   "artifact_sha256": "b2dad354467a2cf1a92519ba68c8e2c32807a976d7b235132d625b7f0f90eea8",
+   "artifact_size_bytes": 753884,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato tecnico estatico de Airblast no JAR fisico 1.2.8; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/EXACT-1.2.8-SPELLS-BYTECODE-CONTRACTS.md",
+     "reason": "Identidade SHA-exata e construtores de Airblast ancorados no dossier bytecode de Aeromancy Additions 1.2.8."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/spells/airblast.md",
+     "reason": "Comportamento de cast, recast e projétil/efeito de Airblast verificado no bytecode."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/spells/airblast.md",
+     "reason": "Coeficientes exatos de power, nível, raio, duração e dano de Airblast extraídos do bytecode."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/spells/airblast.md",
+     "reason": "Seleção de alvos, AABB inflate, raycast e filtros de imunidade de Airblast verificados."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/spells/airblast.md",
+     "reason": "Mana base/per-level, cooldown e cast time governados pelo Iron's SpellRegistry."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/EXACT-1.2.8-SPELLS-BYTECODE-CONTRACTS.md",
+     "reason": "Registro no AASpells e vínculos de eventos de Airblast documentados no dossiê estático."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/EXACT-1.2.8-SPELLS-BYTECODE-CONTRACTS.md",
+     "reason": "Verificação exata por verify_spells.py com 102 asserts confirmados no bytecode do JAR publisher 1.2.8."
+    }
+   }
+  },
+  "✅-aeromancy-additions/spells/airstep.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.2.8",
+   "artifact_sha1": "dee32c9fa84a9b3796e39846608f8f77591ea56f",
+   "artifact_sha256": "b2dad354467a2cf1a92519ba68c8e2c32807a976d7b235132d625b7f0f90eea8",
+   "artifact_size_bytes": 753884,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato tecnico estatico de Airstep no JAR fisico 1.2.8; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/EXACT-1.2.8-SPELLS-BYTECODE-CONTRACTS.md",
+     "reason": "Identidade SHA-exata e construtores de Airstep ancorados no dossier bytecode de Aeromancy Additions 1.2.8."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/spells/airstep.md",
+     "reason": "Comportamento de cast, recast e projétil/efeito de Airstep verificado no bytecode."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/spells/airstep.md",
+     "reason": "Coeficientes exatos de power, nível, raio, duração e dano de Airstep extraídos do bytecode."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/spells/airstep.md",
+     "reason": "Seleção de alvos, AABB inflate, raycast e filtros de imunidade de Airstep verificados."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/spells/airstep.md",
+     "reason": "Mana base/per-level, cooldown e cast time governados pelo Iron's SpellRegistry."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/EXACT-1.2.8-SPELLS-BYTECODE-CONTRACTS.md",
+     "reason": "Registro no AASpells e vínculos de eventos de Airstep documentados no dossiê estático."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/EXACT-1.2.8-SPELLS-BYTECODE-CONTRACTS.md",
+     "reason": "Verificação exata por verify_spells.py com 102 asserts confirmados no bytecode do JAR publisher 1.2.8."
+    }
+   }
+  },
+  "✅-aeromancy-additions/spells/asphyxiate.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.2.8",
+   "artifact_sha1": "dee32c9fa84a9b3796e39846608f8f77591ea56f",
+   "artifact_sha256": "b2dad354467a2cf1a92519ba68c8e2c32807a976d7b235132d625b7f0f90eea8",
+   "artifact_size_bytes": 753884,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato tecnico estatico de Asphyxiate no JAR fisico 1.2.8; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/EXACT-1.2.8-SPELLS-BYTECODE-CONTRACTS.md",
+     "reason": "Identidade SHA-exata e construtores de Asphyxiate ancorados no dossier bytecode de Aeromancy Additions 1.2.8."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/spells/asphyxiate.md",
+     "reason": "Comportamento de cast, recast e projétil/efeito de Asphyxiate verificado no bytecode."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/spells/asphyxiate.md",
+     "reason": "Coeficientes exatos de power, nível, raio, duração e dano de Asphyxiate extraídos do bytecode."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/spells/asphyxiate.md",
+     "reason": "Seleção de alvos, AABB inflate, raycast e filtros de imunidade de Asphyxiate verificados."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/spells/asphyxiate.md",
+     "reason": "Mana base/per-level, cooldown e cast time governados pelo Iron's SpellRegistry."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/EXACT-1.2.8-SPELLS-BYTECODE-CONTRACTS.md",
+     "reason": "Registro no AASpells e vínculos de eventos de Asphyxiate documentados no dossiê estático."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/EXACT-1.2.8-SPELLS-BYTECODE-CONTRACTS.md",
+     "reason": "Verificação exata por verify_spells.py com 102 asserts confirmados no bytecode do JAR publisher 1.2.8."
+    }
+   }
+  },
+  "✅-aeromancy-additions/spells/dash.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.2.8",
+   "artifact_sha1": "dee32c9fa84a9b3796e39846608f8f77591ea56f",
+   "artifact_sha256": "b2dad354467a2cf1a92519ba68c8e2c32807a976d7b235132d625b7f0f90eea8",
+   "artifact_size_bytes": 753884,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato tecnico estatico de Dash no JAR fisico 1.2.8; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/EXACT-1.2.8-SPELLS-BYTECODE-CONTRACTS.md",
+     "reason": "Identidade SHA-exata e construtores de Dash ancorados no dossier bytecode de Aeromancy Additions 1.2.8."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/spells/dash.md",
+     "reason": "Comportamento de cast, recast e projétil/efeito de Dash verificado no bytecode."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/spells/dash.md",
+     "reason": "Coeficientes exatos de power, nível, raio, duração e dano de Dash extraídos do bytecode."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/spells/dash.md",
+     "reason": "Seleção de alvos, AABB inflate, raycast e filtros de imunidade de Dash verificados."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/spells/dash.md",
+     "reason": "Mana base/per-level, cooldown e cast time governados pelo Iron's SpellRegistry."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/EXACT-1.2.8-SPELLS-BYTECODE-CONTRACTS.md",
+     "reason": "Registro no AASpells e vínculos de eventos de Dash documentados no dossiê estático."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/EXACT-1.2.8-SPELLS-BYTECODE-CONTRACTS.md",
+     "reason": "Verificação exata por verify_spells.py com 102 asserts confirmados no bytecode do JAR publisher 1.2.8."
+    }
+   }
+  },
+  "✅-aeromancy-additions/spells/feather-fall.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.2.8",
+   "artifact_sha1": "dee32c9fa84a9b3796e39846608f8f77591ea56f",
+   "artifact_sha256": "b2dad354467a2cf1a92519ba68c8e2c32807a976d7b235132d625b7f0f90eea8",
+   "artifact_size_bytes": 753884,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato tecnico estatico de Feather Fall no JAR fisico 1.2.8; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/EXACT-1.2.8-SPELLS-BYTECODE-CONTRACTS.md",
+     "reason": "Identidade SHA-exata e construtores de Feather Fall ancorados no dossier bytecode de Aeromancy Additions 1.2.8."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/spells/feather-fall.md",
+     "reason": "Comportamento de cast, recast e projétil/efeito de Feather Fall verificado no bytecode."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/spells/feather-fall.md",
+     "reason": "Coeficientes exatos de power, nível, raio, duração e dano de Feather Fall extraídos do bytecode."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/spells/feather-fall.md",
+     "reason": "Seleção de alvos, AABB inflate, raycast e filtros de imunidade de Feather Fall verificados."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/spells/feather-fall.md",
+     "reason": "Mana base/per-level, cooldown e cast time governados pelo Iron's SpellRegistry."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/EXACT-1.2.8-SPELLS-BYTECODE-CONTRACTS.md",
+     "reason": "Registro no AASpells e vínculos de eventos de Feather Fall documentados no dossiê estático."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/EXACT-1.2.8-SPELLS-BYTECODE-CONTRACTS.md",
+     "reason": "Verificação exata por verify_spells.py com 102 asserts confirmados no bytecode do JAR publisher 1.2.8."
+    }
+   }
+  },
+  "✅-aeromancy-additions/spells/flush.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.2.8",
+   "artifact_sha1": "dee32c9fa84a9b3796e39846608f8f77591ea56f",
+   "artifact_sha256": "b2dad354467a2cf1a92519ba68c8e2c32807a976d7b235132d625b7f0f90eea8",
+   "artifact_size_bytes": 753884,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato tecnico estatico de Flush no JAR fisico 1.2.8; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/EXACT-1.2.8-SPELLS-BYTECODE-CONTRACTS.md",
+     "reason": "Identidade SHA-exata e construtores de Flush ancorados no dossier bytecode de Aeromancy Additions 1.2.8."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/spells/flush.md",
+     "reason": "Comportamento de cast, recast e projétil/efeito de Flush verificado no bytecode."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/spells/flush.md",
+     "reason": "Coeficientes exatos de power, nível, raio, duração e dano de Flush extraídos do bytecode."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/spells/flush.md",
+     "reason": "Seleção de alvos, AABB inflate, raycast e filtros de imunidade de Flush verificados."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/spells/flush.md",
+     "reason": "Mana base/per-level, cooldown e cast time governados pelo Iron's SpellRegistry."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/EXACT-1.2.8-SPELLS-BYTECODE-CONTRACTS.md",
+     "reason": "Registro no AASpells e vínculos de eventos de Flush documentados no dossiê estático."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/EXACT-1.2.8-SPELLS-BYTECODE-CONTRACTS.md",
+     "reason": "Verificação exata por verify_spells.py com 102 asserts confirmados no bytecode do JAR publisher 1.2.8."
+    }
+   }
+  },
+  "✅-aeromancy-additions/spells/updraft.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.2.8",
+   "artifact_sha1": "dee32c9fa84a9b3796e39846608f8f77591ea56f",
+   "artifact_sha256": "b2dad354467a2cf1a92519ba68c8e2c32807a976d7b235132d625b7f0f90eea8",
+   "artifact_size_bytes": 753884,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato tecnico estatico de Updraft no JAR fisico 1.2.8; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/EXACT-1.2.8-SPELLS-BYTECODE-CONTRACTS.md",
+     "reason": "Identidade SHA-exata e construtores de Updraft ancorados no dossier bytecode de Aeromancy Additions 1.2.8."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/spells/updraft.md",
+     "reason": "Comportamento de cast, recast e projétil/efeito de Updraft verificado no bytecode."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/spells/updraft.md",
+     "reason": "Coeficientes exatos de power, nível, raio, duração e dano de Updraft extraídos do bytecode."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/spells/updraft.md",
+     "reason": "Seleção de alvos, AABB inflate, raycast e filtros de imunidade de Updraft verificados."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/spells/updraft.md",
+     "reason": "Mana base/per-level, cooldown e cast time governados pelo Iron's SpellRegistry."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/EXACT-1.2.8-SPELLS-BYTECODE-CONTRACTS.md",
+     "reason": "Registro no AASpells e vínculos de eventos de Updraft documentados no dossiê estático."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/EXACT-1.2.8-SPELLS-BYTECODE-CONTRACTS.md",
+     "reason": "Verificação exata por verify_spells.py com 102 asserts confirmados no bytecode do JAR publisher 1.2.8."
+    }
+   }
+  },
+  "✅-aeromancy-additions/spells/wind-blade.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.2.8",
+   "artifact_sha1": "dee32c9fa84a9b3796e39846608f8f77591ea56f",
+   "artifact_sha256": "b2dad354467a2cf1a92519ba68c8e2c32807a976d7b235132d625b7f0f90eea8",
+   "artifact_size_bytes": 753884,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato tecnico estatico de Wind Blade no JAR fisico 1.2.8; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/EXACT-1.2.8-SPELLS-BYTECODE-CONTRACTS.md",
+     "reason": "Identidade SHA-exata e construtores de Wind Blade ancorados no dossier bytecode de Aeromancy Additions 1.2.8."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/spells/wind-blade.md",
+     "reason": "Comportamento de cast, recast e projétil/efeito de Wind Blade verificado no bytecode."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/spells/wind-blade.md",
+     "reason": "Coeficientes exatos de power, nível, raio, duração e dano de Wind Blade extraídos do bytecode."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/spells/wind-blade.md",
+     "reason": "Seleção de alvos, AABB inflate, raycast e filtros de imunidade de Wind Blade verificados."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/spells/wind-blade.md",
+     "reason": "Mana base/per-level, cooldown e cast time governados pelo Iron's SpellRegistry."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/EXACT-1.2.8-SPELLS-BYTECODE-CONTRACTS.md",
+     "reason": "Registro no AASpells e vínculos de eventos de Wind Blade documentados no dossiê estático."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/EXACT-1.2.8-SPELLS-BYTECODE-CONTRACTS.md",
+     "reason": "Verificação exata por verify_spells.py com 102 asserts confirmados no bytecode do JAR publisher 1.2.8."
+    }
+   }
+  },
+  "✅-aeromancy-additions/spells/wind-charge.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.2.8",
+   "artifact_sha1": "dee32c9fa84a9b3796e39846608f8f77591ea56f",
+   "artifact_sha256": "b2dad354467a2cf1a92519ba68c8e2c32807a976d7b235132d625b7f0f90eea8",
+   "artifact_size_bytes": 753884,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato tecnico estatico de Wind Charge no JAR fisico 1.2.8; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/EXACT-1.2.8-SPELLS-BYTECODE-CONTRACTS.md",
+     "reason": "Identidade SHA-exata e construtores de Wind Charge ancorados no dossier bytecode de Aeromancy Additions 1.2.8."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/spells/wind-charge.md",
+     "reason": "Comportamento de cast, recast e projétil/efeito de Wind Charge verificado no bytecode."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/spells/wind-charge.md",
+     "reason": "Coeficientes exatos de power, nível, raio, duração e dano de Wind Charge extraídos do bytecode."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/spells/wind-charge.md",
+     "reason": "Seleção de alvos, AABB inflate, raycast e filtros de imunidade de Wind Charge verificados."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/spells/wind-charge.md",
+     "reason": "Mana base/per-level, cooldown e cast time governados pelo Iron's SpellRegistry."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/EXACT-1.2.8-SPELLS-BYTECODE-CONTRACTS.md",
+     "reason": "Registro no AASpells e vínculos de eventos de Wind Charge documentados no dossiê estático."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/EXACT-1.2.8-SPELLS-BYTECODE-CONTRACTS.md",
+     "reason": "Verificação exata por verify_spells.py com 102 asserts confirmados no bytecode do JAR publisher 1.2.8."
+    }
+   }
+  },
+  "✅-aeromancy-additions/spells/wind-shield.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "1.2.8",
+   "artifact_sha1": "dee32c9fa84a9b3796e39846608f8f77591ea56f",
+   "artifact_sha256": "b2dad354467a2cf1a92519ba68c8e2c32807a976d7b235132d625b7f0f90eea8",
+   "artifact_size_bytes": 753884,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato tecnico estatico de Wind Shield no JAR fisico 1.2.8; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/EXACT-1.2.8-SPELLS-BYTECODE-CONTRACTS.md",
+     "reason": "Identidade SHA-exata e construtores de Wind Shield ancorados no dossier bytecode de Aeromancy Additions 1.2.8."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/spells/wind-shield.md",
+     "reason": "Comportamento de cast, recast e projétil/efeito de Wind Shield verificado no bytecode."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/spells/wind-shield.md",
+     "reason": "Coeficientes exatos de power, nível, raio, duração e dano de Wind Shield extraídos do bytecode."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/spells/wind-shield.md",
+     "reason": "Seleção de alvos, AABB inflate, raycast e filtros de imunidade de Wind Shield verificados."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/spells/wind-shield.md",
+     "reason": "Mana base/per-level, cooldown e cast time governados pelo Iron's SpellRegistry."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/EXACT-1.2.8-SPELLS-BYTECODE-CONTRACTS.md",
+     "reason": "Registro no AASpells e vínculos de eventos de Wind Shield documentados no dossiê estático."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/EXACT-1.2.8-SPELLS-BYTECODE-CONTRACTS.md",
+     "reason": "Verificação exata por verify_spells.py com 102 asserts confirmados no bytecode do JAR publisher 1.2.8."
+    }
+   }
   }
  },
  "providers": {},
