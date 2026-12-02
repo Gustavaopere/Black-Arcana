@@ -2654,6 +2654,28 @@
           },
           {
             "access": 4,
+            "anchors": [
+              {
+                "fact": "canHitEntity:",
+                "offset": 93
+              },
+              {
+                "fact": "LivingEntity.distanceToSqr:",
+                "offset": 112
+              },
+              {
+                "fact": "ifge 138",
+                "offset": 118
+              },
+              {
+                "fact": "canHitTargetForGroundContext:",
+                "offset": 124
+              },
+              {
+                "fact": "applyEffect:",
+                "offset": 133
+              }
+            ],
             "code_sha256": "324056272427a627eb6491bf17d16b271361bbf36722074ad0002eff39e45d2f",
             "code_size": 176,
             "descriptor": "()V",
@@ -2665,6 +2687,12 @@
           },
           {
             "access": 4,
+            "anchors": [
+              {
+                "fact": "LivingEntity.onGround:",
+                "offset": 1
+              }
+            ],
             "code_sha256": "c1200e398d28cd6b287051cc17f29be9c27854db165eee3e2506ba9c31492997",
             "code_size": 29,
             "descriptor": "(Lnet/minecraft/world/entity/LivingEntity;)Z",

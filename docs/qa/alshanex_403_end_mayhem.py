@@ -137,7 +137,10 @@ IRON_METHODS = {
     },
     PROJECTILE + 'AoeEntity': {
         '<init>': [], 'getReapplicationDelay': [], 'getDurationOnUse': [], 'tick': [],
-        'checkHits': [], 'canHitEntity': [], 'canHitTargetForGroundContext': [], 'getRadius': [], 'getDimensions': [],
+        'checkHits': [(93, 'canHitEntity:'), (112, 'LivingEntity.distanceToSqr:'),
+                      (118, 'ifge 138'), (124, 'canHitTargetForGroundContext:'), (133, 'applyEffect:')],
+        'canHitEntity': [], 'canHitTargetForGroundContext': [(1, 'LivingEntity.onGround:')],
+        'getRadius': [], 'getDimensions': [],
     },
     PROJECTILE + 'magic_arrow/MagicArrowProjectile': {
         '<init>': [], 'getSpeed': [(0, 'float 2.7f')], 'onHitEntity': [(45, 'DamageSources.applyDamage:')],
