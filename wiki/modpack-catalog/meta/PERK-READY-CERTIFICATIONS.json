@@ -32624,10 +32624,58 @@
      "reason": "Reproducible three-JAR SHA-exact audit of classfile digests, declarations and selected bytecode anchors. Physical QA is pending."
     }
    }
+  },
+  "✅-alshanex-familiars/spells/fire-fist.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "5.1",
+   "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+   "installed_artifact_identity": "NOT_VERIFIED",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-FIRE-FIST.md",
+     "reason": "SHA-exact publisher 5.1, bound 3.16.4 and 2.1 dependencies, and native spell and entity registry bindings. Installed bytes remain unverified."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/spells/fire-fist.md",
+     "reason": "Three parallel projectile requests, separate entity and block collision queries, optional explosion and Scorcher route."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/spells/fire-fist.md",
+     "reason": "Power, damage and radius formulas, stored third-damage value, registered size, speed, lifetime and 200 fire ticks."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-FIRE-FIST.md",
+     "reason": "Aim-line direction and actual hit branches use fixed bounding-box inflation, owner checks and native fire damage source."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/spells/fire-fist.md",
+     "reason": "Base mana and scaling, cast timing, cooldown and Iron’s event and source settlement."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-FIRE-FIST.md",
+     "reason": "Native ownership, event boundaries, separate explosion and manual requests, and Mastery attribution limits."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-FIRE-FIST.md",
+     "reason": "Three pinned publisher JARs, class hashes, scoped bytecode anchors and exact registry/ritual roster replay."
+    }
+   }
   }
  },
  "providers": {},
  "known_rosters": {
+  "✅-alshanex-familiars": {
+   "scope": "registros de magia e receitas do publisher 5.1",
+   "total": 26,
+   "source": "PUBLISHER-5.1-INVENTORY.md"
+  },
   "✅-winds-spellbooks": {
    "scope": "spells registrados no JAR 1.0.5",
    "total": 7,
