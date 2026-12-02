@@ -85,3 +85,12 @@ sem criar novas identidades semânticas.
   save/restart permanecem pendências de integração/QA de nível 3.
 - Universo integral do provider não foi fechado; nenhuma alteração de
   denominador semântico decorre deste documento.
+
+
+## Retomada diferencial — 02/12/2026
+
+A modlist publicada mantém #021 em 2.1.13; a evidência de instalação 2.3.0 acima é preservada, não relida localmente nesta sessão. A [release 2.3.0 NeoForge 1.21.1 no Modrinth](https://modrinth.com/project/kYIaHHfw/version/W1GpuQLg) fornece a coordenada `maven.modrinth:kYIaHHfw:W1GpuQLg`; confirma mudanças de spawn, comportamento de mobs aquáticos e domesticação, e a correção de cópia de equipamento do Mimicube. Changelog não comprova equivalência dos contratos das três ações. O terminal não resolve api.modrinth.com; uma única coleta CI é necessária para confrontar os dois artefatos pelos hashes/tamanhos registrados.
+
+Recorte: três raízes existentes (Dimensional Carver, Item Transmutation, Void Worm Summoning), seus consumidores materiais e nove candidatos de combate/mobilidade antes excluídos da métrica estritamente mágica: Blood Sprayer, Enderiophage Rocket, Hemolymph Blaster, Pocket Sand, Shield of the Deep, Squid Grapple, Stink Ray, Tendon Whip, Vine Lasso. O [inventário histórico](INTERACTION-DISPOSITION-2.1.13.md) comprova a origem desta seleção, não o fechamento do universo 2.3.0. A seleção de candidatos não cria nove novos casts nem certificações.
+
+[Coleta diferencial read-only](../../../../docs/qa/alexsmobs_230_differential.py) reutiliza ClassReader/javap já auditados, fixa identidade dos dois ZIPs, compara roster de classes/recursos, fingerprints e projeções de métodos relevantes. Igualdade de classfile isolado ou de Code SHA não prova equivalência transitiva (constant pool, recursos, config e consumidores podem divergir); os deltas orientam a análise causal, sem promoção automática. [Workflow](../../../../.github/workflows/alexsmobs-230-differential.yml). Resultado CI e interpretação ainda pendentes. Preservar 3/3 contratos estáticos históricos, sem alterar denominador nem ledger até haver prova individual. `NO_MUTATION`, `NOT_VERIFIED`, `NOT_TESTED`.

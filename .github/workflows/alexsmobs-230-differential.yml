@@ -1,0 +1,37 @@
+name: Alex's Mobs exact 2.1.13 to 2.3.0 differential catalog evidence
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'docs/qa/alexsmobs_230_differential.py'
+      - '.github/workflows/alexsmobs-230-differential.yml'
+      - 'docs/qa/alexscaves_1010_armor_material_audit.py'
+      - 'docs/qa/alexscaves_1010_enchantable_item_probe.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact_alexsmobs_differential:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Compile read-only probe
+        run: python3 -m py_compile docs/qa/alexsmobs_230_differential.py
+      - name: Fetch publisher artifacts
+        run: |
+          mkdir -p build/alexsmobs-differential
+          curl --fail --silent --show-error --location --retry 2 --max-time 180 'https://edge.forgecdn.net/files/8856/498/alexsmobs-2.1.13-neoforge%2B1.21.1.jar' -o build/alexsmobs-differential/old.jar
+          curl --fail --silent --show-error --location --retry 2 --max-time 180 'https://cdn.modrinth.com/data/kYIaHHfw/versions/W1GpuQLg/alexsmobs-2.3.0-neoforge-1.21.1.jar' -o build/alexsmobs-differential/new.jar
+      - name: Verify exact hashes and compare scoped roots and combat candidates
+        run: python3 docs/qa/alexsmobs_230_differential.py --old build/alexsmobs-differential/old.jar --new build/alexsmobs-differential/new.jar --javap "$JAVA_HOME/bin/javap" --output build/alexsmobs-differential/report.json
+      - uses: actions/upload-artifact@v7
+        with:
+          name: alexsmobs-230-differential-catalog-evidence
+          path: build/alexsmobs-differential/report.json
+          if-no-files-found: error
+          retention-days: 14
