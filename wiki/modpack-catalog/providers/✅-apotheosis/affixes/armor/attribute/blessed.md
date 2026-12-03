@@ -1,6 +1,6 @@
 # Blessed
 
-**⚠️ Parcial — produtor, parâmetros e filtros comprovados em fonte; consumidor final pendente** · Apotheosis 8.8.0
+**✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 Aumenta vida máxima; não concede cura instantânea.
 
@@ -29,9 +29,12 @@ Aumenta vida máxima; não concede cura instantânea.
 
 Afixo passivo do item. LootRule.AffixLootRule.execute seleciona pool compatível ponderado e guarda nível em `apotheosis:affixes`; raridade em `apotheosis:rarity`. AffixHelper.getAffixesImpl rejeita stack vazia, raridade/afixo não ligados e categoria/raridade incompatível. AdventureEvents.affixModifiers(StackAttributeModifiersEvent) entrega stack ao pipeline de gemas e afixos; AffixInstance.addModifiers delega a AttributeAffix.addModifiers, ModifierInst.build cria AttributeModifier e envia ao grupo de slot. Alvo é portador do equipamento elegível. ID incorpora afixo/grupo de slot; host rejeita duplicata atributo+ID. Sem mana, carga, custo de ativação, alvo externo, projétil, AOE, duração ou cooldown de cast próprios. Aquisição/reforja/augment pertence ao sistema de loot/workstations. Nível/raridade persistem na stack; não há owner de dano independente criado pelo afixo. Dados efetivos podem mudar com reload/datapack.
 
-## Lacuna funcional material
-Limites e ajuste da vida corrente quando o equipamento muda. O produtor está comprovado em fonte; falta o consumidor downstream necessário para fechar nível 2. Distinguir efeito direto do modificador de dano, cura ou movimento resultante. Não inferir fórmula final pelo nome do atributo.
+## Consumidor final — contrato estático em fonte
+
+[EntityAttributes](https://github.com/Soumeh/1.21.1-Deobfuscated/blob/414d16968de22d168f6b636a9e8d1f80401161d7/minecraft/src/net/minecraft/entity/attribute/EntityAttributes.java#L66-L68) registra GENERIC_MAX_HEALTH (Mojang Attributes.MAX_HEALTH) com default 20, faixa [1,1024], sincronizável. [LivingEntity](https://github.com/Soumeh/1.21.1-Deobfuscated/blob/414d16968de22d168f6b636a9e8d1f80401161d7/minecraft/src/net/minecraft/entity/LivingEntity.java#L1121-L1165) lê o atributo em getMaxHealth(): float (L1817–1819), e setHealth(float): void limita a vida corrente a [0,vida máxima]. refreshDirtyAttributes(): void / Yarn updateAttributes percorre os atributos pendentes, onAttributeUpdated(Holder<Attribute>): void / Yarn updateAttribute reduz a vida corrente se excede o novo máximo. O tick também chama essa atualização (L2563). Elevar o máximo não executa heal nem preenche automaticamente a diferença. Exemplo, sem outros modificadores: vida máxima 20, vida corrente 12, magnitude +8 → máximo 28 e vida corrente continua 12; remover o bônus com vida 25 reduz a vida a 20 quando atualizado. A cura efetiva continua sob a autoridade do host; [patch LivingEntity NeoForge](https://github.com/neoforged/NeoForge/blob/d8d64b44bb46323d44520fe27feda0a9a08c1c82/patches/net/minecraft/world/entity/LivingEntity.java.patch#L152-L160) encaminha heal pelo evento e retorna para quantidade ≤0. Não tratar o aumento do teto como cura ou absorção. Perks podem compor o atributo com identidade própria, sem duplicar a atualização de vida.
+
+Consumidores vanilla analisados em espelho de descompilação Yarn 1.21.1 fixado por commit e confrontados com mappings 1.21.1, documentação Mojang e patches oficiais NeoForge 21.1.248; não é fonte publicada pela Mojang nem prova de equivalência ao JAR físico. Ver dossiê compartilhado.
 
 ## Validação
 
-[Contrato compartilhado](../../../ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md) contém revisões, localizadores e algoritmo reproduzível. `PARTIAL_SOURCE_CONSUMER_PENDING`; `NO_MUTATION`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`. Não implica configuração efetiva, paridade binária ou autorização de integração.
+[Contrato compartilhado](../../../ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md) contém revisões, localizadores e algoritmo reproduzível. `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`; `NO_MUTATION`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`. Não implica configuração efetiva, paridade binária ou autorização de integração.

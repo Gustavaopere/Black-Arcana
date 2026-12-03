@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 9/16.**
+**Fichas catalogadas (somente fichas detectadas): 16/16.**
 
-**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 56.2%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 9/16.**
+**Homologadas para perks (somente fichas detectadas): 16/16.**
 
-**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 56.2%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -24,26 +24,26 @@
 |---|---|---|---|---|---|
 | ✅ | Adamantine | [affixes/armor/attribute/adamantine.md](affixes/armor/attribute/adamantine.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Aquatic | [affixes/armor/attribute/aquatic.md](affixes/armor/attribute/aquatic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Blessed | [affixes/armor/attribute/blessed.md](affixes/armor/attribute/blessed.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Elastic | [affixes/armor/attribute/elastic.md](affixes/armor/attribute/elastic.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Fireproof | [affixes/armor/attribute/fireproof.md](affixes/armor/attribute/fireproof.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Fortunate | [affixes/armor/attribute/fortunate.md](affixes/armor/attribute/fortunate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gravitational | [affixes/armor/attribute/gravitational.md](affixes/armor/attribute/gravitational.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Blessed | [affixes/armor/attribute/blessed.md](affixes/armor/attribute/blessed.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Elastic | [affixes/armor/attribute/elastic.md](affixes/armor/attribute/elastic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Fireproof | [affixes/armor/attribute/fireproof.md](affixes/armor/attribute/fireproof.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Fortunate | [affixes/armor/attribute/fortunate.md](affixes/armor/attribute/fortunate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gravitational | [affixes/armor/attribute/gravitational.md](affixes/armor/attribute/gravitational.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ironforged | [affixes/armor/attribute/ironforged.md](affixes/armor/attribute/ironforged.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Oxygenated | [affixes/armor/attribute/oxygenated.md](affixes/armor/attribute/oxygenated.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Oxygenated | [affixes/armor/attribute/oxygenated.md](affixes/armor/attribute/oxygenated.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Spiritual | [affixes/armor/attribute/spiritual.md](affixes/armor/attribute/spiritual.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Stalwart | [affixes/armor/attribute/stalwart.md](affixes/armor/attribute/stalwart.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Steel Touched | [affixes/armor/attribute/steel-touched.md](affixes/armor/attribute/steel-touched.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Timekeeping | [affixes/armor/attribute/timekeeping.md](affixes/armor/attribute/timekeeping.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Unbound | [affixes/armor/attribute/unbound.md](affixes/armor/attribute/unbound.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Windswept | [affixes/armor/attribute/windswept.md](affixes/armor/attribute/windswept.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Windswept | [affixes/armor/attribute/windswept.md](affixes/armor/attribute/windswept.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Winged | [affixes/armor/attribute/winged.md](affixes/armor/attribute/winged.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ⚠️ | Affixes | 9/16 (56.2%) | 9 | [Abrir índice](affixes/INDEX.md) |
+| ✅ | Affixes | 16/16 (100.0%) | 16 | [Abrir índice](affixes/INDEX.md) |
 
 ## Critério do ✅
 
