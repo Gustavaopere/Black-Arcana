@@ -36536,6 +36536,49 @@
      "reason": "Reproducible three-JAR verification of class, resource, method and typed bootstrap evidence, including shared Ice Age and Ice Chamber consumers."
     }
    }
+  },
+  "✅-alshanex-familiars/spells/summon-shadows.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "5.1",
+   "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+   "installed_artifact_identity": "NOT_VERIFIED",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-SUMMON-SHADOWS.md",
+     "reason": "Exact publisher pins, registered ShadowSummonSpell and summoned_shadow, typed native factory and local display name."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/spells/summon-shadows.md",
+     "reason": "Initial formation, separate shadow expiry and one follow-up cast, native removal and persistence branches."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/spells/summon-shadows.md",
+     "reason": "Cast time, mana, cooldown, one placement attempt per level, formula for formation, lifespan and native melee attributes."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-SUMMON-SHADOWS.md",
+     "reason": "Owner goals, retaliation predicate, melee Blood damage attribution and inbound damage filtering."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/spells/summon-shadows.md",
+     "reason": "Initial player settlement, one recast without the initial debit, station eligibility and separate NPC cast flow."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/spells/summon-shadows.md",
+     "reason": "Separates cast, individual melee damage attempts and removal for Mastery and future perks, with mutation pending."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-SUMMON-SHADOWS.md",
+     "reason": "Reproducible three-archive verification of classes, resources, typed JVM paths and the shared station evidence."
+    }
+   }
   }
  },
  "providers": {},
