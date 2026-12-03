@@ -1,0 +1,64 @@
+name: Alshanex 5.1 Ice Chamber exact audit
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/alshanex-51-ice-chamber.yml'
+      - 'docs/qa/alshanex_51_ice_chamber.py'
+      - 'docs/qa/alshanex_51_end_mayhem.py'
+      - 'docs/qa/alshanex_51_fire_fist.py'
+      - 'docs/qa/alshanex_403_end_mayhem.py'
+      - 'docs/qa/alshanex_403_archmage_ritual_contract.py'
+      - 'docs/qa/alshanex_403_exact_ritual_spell_abi.py'
+      - 'docs/qa/alexscaves_1010_action_contract_audit.py'
+      - 'docs/qa/alexscaves_1010_armor_material_audit.py'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-ICE-CHAMBER.*'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-ICE-AGE.json'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/spells/ice-chamber.md'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/alshanex-51-ice-chamber.yml'
+      - 'docs/qa/alshanex_51_ice_chamber.py'
+      - 'docs/qa/alshanex_51_end_mayhem.py'
+      - 'docs/qa/alshanex_51_fire_fist.py'
+      - 'docs/qa/alshanex_403_end_mayhem.py'
+      - 'docs/qa/alshanex_403_archmage_ritual_contract.py'
+      - 'docs/qa/alshanex_403_exact_ritual_spell_abi.py'
+      - 'docs/qa/alexscaves_1010_action_contract_audit.py'
+      - 'docs/qa/alexscaves_1010_armor_material_audit.py'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-ICE-CHAMBER.*'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-ICE-AGE.json'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/spells/ice-chamber.md'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact_ice_chamber_51:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Download pinned publishers and replay Ice Chamber
+        shell: bash
+        run: |
+          set -euo pipefail
+          directory=build/alshanex-ice-chamber
+          mkdir -p "$directory"
+          download() {
+            local project="$1" file="$2" destination="$3"
+            curl --fail --silent --show-error --location --retry 3 --retry-all-errors \
+              --connect-timeout 20 --max-time 180 \
+              "https://cursemaven.com/curse/maven/$project/$file/$project-$file.jar" \
+              --output "$directory/$destination.jar"
+          }
+          download alshanexs-familiars-1171602 9681347 alshanex
+          download irons-spells-n-spellbooks-855414 9702219 irons
+          download familiarslib-1316458 9681334 familiarslib
+          python3 docs/qa/alshanex_51_ice_chamber.py \
+            --alshanex "$directory/alshanex.jar" --irons "$directory/irons.jar" \
+            --familiarslib "$directory/familiarslib.jar" --verify
