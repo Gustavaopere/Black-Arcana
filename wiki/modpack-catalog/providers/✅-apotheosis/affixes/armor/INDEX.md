@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 16/16.**
+**Fichas catalogadas (somente fichas detectadas): 22/22.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 16/16.**
+**Homologadas para perks (somente fichas detectadas): 22/22.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -36,12 +36,19 @@
 | ✅ | Unbound | [attribute/unbound.md](attribute/unbound.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Windswept | [attribute/windswept.md](attribute/windswept.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Winged | [attribute/winged.md](attribute/winged.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Blast Forged | [dmg_reduction/blast-forged.md](dmg_reduction/blast-forged.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Blockading | [dmg_reduction/blockading.md](dmg_reduction/blockading.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Deflective | [dmg_reduction/deflective.md](dmg_reduction/deflective.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Feathery | [dmg_reduction/feathery.md](dmg_reduction/feathery.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Grounded | [dmg_reduction/grounded.md](dmg_reduction/grounded.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Runed | [dmg_reduction/runed.md](dmg_reduction/runed.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
 | ✅ | Attribute | 16/16 (100.0%) | 16 | [Abrir índice](attribute/INDEX.md) |
+| ✅ | Dmg Reduction | 6/6 (100.0%) | 6 | [Abrir índice](dmg_reduction/INDEX.md) |
 
 ## Critério do ✅
 

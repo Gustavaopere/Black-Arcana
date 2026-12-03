@@ -4,19 +4,19 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 16/16.**
+**Fichas catalogadas (somente fichas detectadas): 22/22.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 16/16.**
+**Homologadas para perks (somente fichas detectadas): 22/22.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Registro específico confirmado:** afixos de atributo de armadura stock na fonte 8.8.0 (recorte, não universo integral): 16 ([fonte](ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md)). Outros sistemas/objetos podem existir.
+**Registro específico confirmado:** afixos stock de atributos e redução de dano de armadura na fonte 8.8.0 (16+6; recorte, não universo integral): 22 ([fonte](ARMOR-DAMAGE-REDUCTION-AFFIXES-8.8.0.md)). Outros sistemas/objetos podem existir.
 
 **Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; universo integral ainda depende de validação.
 
@@ -38,12 +38,18 @@
 | ✅ | Unbound | [affixes/armor/attribute/unbound.md](affixes/armor/attribute/unbound.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Windswept | [affixes/armor/attribute/windswept.md](affixes/armor/attribute/windswept.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Winged | [affixes/armor/attribute/winged.md](affixes/armor/attribute/winged.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Blast Forged | [affixes/armor/dmg_reduction/blast-forged.md](affixes/armor/dmg_reduction/blast-forged.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Blockading | [affixes/armor/dmg_reduction/blockading.md](affixes/armor/dmg_reduction/blockading.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Deflective | [affixes/armor/dmg_reduction/deflective.md](affixes/armor/dmg_reduction/deflective.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Feathery | [affixes/armor/dmg_reduction/feathery.md](affixes/armor/dmg_reduction/feathery.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Grounded | [affixes/armor/dmg_reduction/grounded.md](affixes/armor/dmg_reduction/grounded.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Runed | [affixes/armor/dmg_reduction/runed.md](affixes/armor/dmg_reduction/runed.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ✅ | Affixes | 16/16 (100.0%) | 16 | [Abrir índice](affixes/INDEX.md) |
+| ✅ | Affixes | 22/22 (100.0%) | 22 | [Abrir índice](affixes/INDEX.md) |
 
 ## Critério do ✅
 
