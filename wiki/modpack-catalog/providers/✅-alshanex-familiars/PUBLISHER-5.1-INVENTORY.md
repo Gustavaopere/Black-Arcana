@@ -1,6 +1,6 @@
 # Inventário publisher 5.1 de Alshanex’s Familiars
 
-**26 identidades neste recorte** · **7 magias próprias e 19 receitas tipadas** · **2/26 contratos estáticos na 5.1, End Mayhem e Fire Fist**
+**26 identidades neste recorte** · **7 magias próprias e 19 receitas tipadas** · **3/26 contratos estáticos na 5.1, End Mayhem, Fire Fist e Ice Age**
 
 O recorte usa o JAR publisher 1171602/9681347, SHA-1 `063a3422929d55ff2d96f5a3b4822ef3d933ac8e`, na versão declarada pela modlist. A cópia instalada segue com identidade física pendente. O escopo global do provider continua em aberto. [Auditoria e hashes](EXACT-5.1-FIRE-FIST.md) · [Índice geral do mod](INDEX.md)
 
@@ -48,9 +48,9 @@ A 5.1 também contém recursos de shrinking, brewing, smithing e crafting. IA, c
 
 | Contratos estáticos do recorte | Fichas | Progresso |
 |---|---:|---|
-| Publisher 5.1 | 2/26 | `██░░░░░░░░░░░░░░░░░░ 7,7%` |
+| Publisher 5.1 | 3/26 | `██░░░░░░░░░░░░░░░░░░ 11,5%` |
 | Histórico 4.0.3 | 12/18 | `█████████████░░░░░░░ 66,7%` |
 
-- **Publisher 5.1.** End Mayhem e Fire Fist têm contrato estático no stack 5.1. As outras cinco magias e as 19 receitas aguardam certificação nessa versão. As oito fichas novas documentam identidade e insumos declarados. [Auditoria de End Mayhem](EXACT-5.1-END-MAYHEM.md) · [Auditoria de Fire Fist](EXACT-5.1-FIRE-FIST.md)
+- **Publisher 5.1.** End Mayhem, Fire Fist e Ice Age têm contrato estático no stack 5.1. As outras quatro magias e as 19 receitas aguardam certificação nessa versão. As oito fichas novas documentam identidade e insumos declarados. [Auditoria de End Mayhem](EXACT-5.1-END-MAYHEM.md) · [Auditoria de Fire Fist](EXACT-5.1-FIRE-FIST.md) · [Auditoria de Ice Age](EXACT-5.1-ICE-AGE.md)
 - **4.0.3 histórica.** 12/18, incluindo 11 rituais e End Mayhem. As evidências históricas preservam suas versões e hashes. O índice agregado conta cada ficha uma vez, mesmo com auditoria nas duas versões.
-- **Hooks mutadores e QA física.** Pendentes nos dois recortes. [Selo de End Mayhem](EXACT-5.1-END-MAYHEM.json) · [Selo de Fire Fist](EXACT-5.1-FIRE-FIST.json)
+- **Hooks mutadores e QA física.** Pendentes nos dois recortes. [Selo de End Mayhem](EXACT-5.1-END-MAYHEM.json) · [Selo de Fire Fist](EXACT-5.1-FIRE-FIST.json) · [Selo de Ice Age](EXACT-5.1-ICE-AGE.json)

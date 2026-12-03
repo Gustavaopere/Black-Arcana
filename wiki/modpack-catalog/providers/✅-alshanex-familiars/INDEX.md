@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 13/26.**
+**Fichas catalogadas (somente fichas detectadas): 14/26.**
 
-**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 50.0%`
+**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 53.8%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 13/26.**
+**Homologadas para perks (somente fichas detectadas): 14/26.**
 
-**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░ 50.0%`
+**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░ 53.8%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -43,7 +43,7 @@
 | ✅ | Truth Mirror | [rituals/truth-mirror.md](rituals/truth-mirror.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | End Mayhem | [spells/end-mayhem.md](spells/end-mayhem.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Fire Fist | [spells/fire-fist.md](spells/fire-fist.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ice Age | [spells/ice-age.md](spells/ice-age.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ice Age | [spells/ice-age.md](spells/ice-age.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Ice Chamber | [spells/ice-chamber.md](spells/ice-chamber.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Megido | [spells/megido.md](spells/megido.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Summon Shadows | [spells/summon-shadows.md](spells/summon-shadows.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -54,7 +54,7 @@
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
 | ⚠️ | Rituals | 11/19 (57.9%) | 11 | [Abrir índice](rituals/INDEX.md) |
-| ⚠️ | Spells | 2/7 (28.6%) | 2 | [Abrir índice](spells/INDEX.md) |
+| ⚠️ | Spells | 3/7 (42.9%) | 3 | [Abrir índice](spells/INDEX.md) |
 
 ## Critério do ✅
 
