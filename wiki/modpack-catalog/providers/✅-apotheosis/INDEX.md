@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 94/94.**
+**Fichas catalogadas (somente fichas detectadas): 107/107.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 94/94.**
+**Homologadas para perks (somente fichas detectadas): 107/107.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -116,12 +116,26 @@
 | ✅ | Psychic | [affixes/shield/psychic.md](affixes/shield/psychic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Retreating | [affixes/shield/retreating.md](affixes/shield/retreating.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Shredding | [affixes/weapon/attribute/shredding.md](affixes/weapon/attribute/shredding.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ballast | [gems/core/ballast.md](gems/core/ballast.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Brawlers | [gems/core/brawlers.md](gems/core/brawlers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Breach | [gems/core/breach.md](gems/core/breach.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Combatant | [gems/core/combatant.md](gems/core/combatant.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Guardian | [gems/core/guardian.md](gems/core/guardian.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Lightning | [gems/core/lightning.md](gems/core/lightning.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Lunar | [gems/core/lunar.md](gems/core/lunar.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Samurai | [gems/core/samurai.md](gems/core/samurai.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Slipstream | [gems/core/slipstream.md](gems/core/slipstream.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Solar | [gems/core/solar.md](gems/core/solar.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Splendor | [gems/core/splendor.md](gems/core/splendor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Tyrannical | [gems/core/tyrannical.md](gems/core/tyrannical.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Warlord | [gems/core/warlord.md](gems/core/warlord.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
 | ✅ | Affixes | 94/94 (100.0%) | 94 | [Abrir índice](affixes/INDEX.md) |
+| ✅ | Gems | 13/13 (100.0%) | 13 | [Abrir índice](gems/INDEX.md) |
 
 ## Critério do ✅
 
