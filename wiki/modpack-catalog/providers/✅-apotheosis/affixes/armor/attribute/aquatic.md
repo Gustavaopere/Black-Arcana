@@ -1,6 +1,6 @@
 # Aquatic
 
-**⚠️ Parcial — produtor, parâmetros e filtros comprovados em fonte; consumidor final pendente** · Apotheosis 8.8.0
+**✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 Aumenta velocidade de nado por atributo.
 
@@ -29,9 +29,10 @@ Aumenta velocidade de nado por atributo.
 
 Afixo passivo do item. LootRule.AffixLootRule.execute seleciona pool compatível ponderado e guarda nível em `apotheosis:affixes`; raridade em `apotheosis:rarity`. AffixHelper.getAffixesImpl rejeita stack vazia, raridade/afixo não ligados e categoria/raridade incompatível. AdventureEvents.affixModifiers(StackAttributeModifiersEvent) entrega stack ao pipeline de gemas e afixos; AffixInstance.addModifiers delega a AttributeAffix.addModifiers, ModifierInst.build cria AttributeModifier e envia ao grupo de slot. Alvo é portador do equipamento elegível. ID incorpora afixo/grupo de slot; host rejeita duplicata atributo+ID. Sem mana, carga, custo de ativação, alvo externo, projétil, AOE, duração ou cooldown de cast próprios. Aquisição/reforja/augment pertence ao sistema de loot/workstations. Nível/raridade persistem na stack; não há owner de dano independente criado pelo afixo. Dados efetivos podem mudar com reload/datapack.
 
-## Lacuna funcional material
-Consumidor exato de movimento aquático, condições e limites. O produtor está comprovado em fonte; falta o consumidor downstream necessário para fechar nível 2. Distinguir efeito direto do modificador de dano, cura ou movimento resultante. Não inferir fórmula final pelo nome do atributo.
+## Consumidor final — contrato estático em fonte
+
+[NeoForgeMod.SWIM_SPEED](https://github.com/neoforged/NeoForge/blob/d8d64b44bb46323d44520fe27feda0a9a08c1c82/src/main/java/net/neoforged/neoforge/common/NeoForgeMod.java) é PercentageAttribute sincronizável, base 1, intervalo [0,1024]. [LivingEntity.java.patch](https://github.com/neoforged/NeoForge/blob/d8d64b44bb46323d44520fe27feda0a9a08c1c82/patches/net/minecraft/world/entity/LivingEntity.java.patch) adiciona o atributo ao builder de LivingEntity e multiplica o fator f5 de moveRelative em travel por SWIM_SPEED antes de mover com deltaMovement. A rota requer água, ou fluido não-lava com fallback padrão de moveInFluid; entidade afetada por fluidos e incapaz de ficar em pé sobre o fluido. Em fluidos custom que tratam moveInFluid, não se presume essa multiplicação. f5 começa em 0,02F na rota demonstrada; outros parâmetros de movimento/atrito permanecem. [ILivingEntityExtension.jumpInFluid(FluidType): void e sinkInFluid(FluidType): void](https://github.com/neoforged/NeoForge/blob/d8d64b44bb46323d44520fe27feda0a9a08c1c82/src/main/java/net/neoforged/neoforge/common/extensions/ILivingEntityExtension.java) ajustam delta Y em ±0,04F multiplicado pelo atributo apenas quando o tipo é WATER_TYPE, caso contrário fator 1. O método deprecated jumpInLiquid(TagKey<Fluid>) também multiplica a subida, sem esse teste de tipo no corpo mostrado. O afixo ADD_MULTIPLIED_TOTAL, isolado e base 1, fornece fator 1+m (m da tabela); não é multiplicador universal da velocidade terminal nem atribuição de velocidade a projétil. Perks devem distinguir aceleração relativa e velocidade final, não duplicar o multiplicador do host.
 
 ## Validação
 
-[Contrato compartilhado](../../../ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md) contém revisões, localizadores e algoritmo reproduzível. `PARTIAL_SOURCE_CONSUMER_PENDING`; `NO_MUTATION`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`. Não implica configuração efetiva, paridade binária ou autorização de integração.
+[Contrato compartilhado](../../../ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md) contém revisões, localizadores e algoritmo reproduzível. `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`; `NO_MUTATION`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`. Não implica configuração efetiva, paridade binária ou autorização de integração.

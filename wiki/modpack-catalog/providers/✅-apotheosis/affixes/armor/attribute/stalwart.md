@@ -1,6 +1,6 @@
 # Stalwart
 
-**⚠️ Parcial — produtor, parâmetros e filtros comprovados em fonte; consumidor final pendente** · Apotheosis 8.8.0
+**✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 Aumenta resistência a knockback; não implica imunidade à movimentação forçada.
 
@@ -29,9 +29,10 @@ Aumenta resistência a knockback; não implica imunidade à movimentação forç
 
 Afixo passivo do item. LootRule.AffixLootRule.execute seleciona pool compatível ponderado e guarda nível em `apotheosis:affixes`; raridade em `apotheosis:rarity`. AffixHelper.getAffixesImpl rejeita stack vazia, raridade/afixo não ligados e categoria/raridade incompatível. AdventureEvents.affixModifiers(StackAttributeModifiersEvent) entrega stack ao pipeline de gemas e afixos; AffixInstance.addModifiers delega a AttributeAffix.addModifiers, ModifierInst.build cria AttributeModifier e envia ao grupo de slot. Alvo é portador do equipamento elegível. ID incorpora afixo/grupo de slot; host rejeita duplicata atributo+ID. Sem mana, carga, custo de ativação, alvo externo, projétil, AOE, duração ou cooldown de cast próprios. Aquisição/reforja/augment pertence ao sistema de loot/workstations. Nível/raridade persistem na stack; não há owner de dano independente criado pelo afixo. Dados efetivos podem mudar com reload/datapack.
 
-## Lacuna funcional material
-Consumidor de knockback e limites do host. O produtor está comprovado em fonte; falta o consumidor downstream necessário para fechar nível 2. Distinguir efeito direto do modificador de dano, cura ou movimento resultante. Não inferir fórmula final pelo nome do atributo.
+## Consumidor final — contrato estático em fonte
+
+[LivingEntity.knockback(double,double,double): void, patch NeoForge](https://github.com/neoforged/NeoForge/blob/d8d64b44bb46323d44520fe27feda0a9a08c1c82/patches/net/minecraft/world/entity/LivingEntity.java.patch) chama CommonHooks.onLivingKnockBack antes de calcular resistência. Cancelamento encerra a chamada; o evento pode alterar strength e ratios X/Z. Após o evento, força efetiva = força recebida do evento × (1−atributo KNOCKBACK_RESISTANCE). O ramo de impulso só é alcançado se a força efetiva não for ≤0. Exemplo isolado: resistência efetiva 0,35 e força do evento 1 → 0,65; resistência 1 elimina força positiva nessa rota. O afixo soma pontos ao atributo, não aplica força por si próprio; clamp e outros modificadores são do host. Não generalizar para explosão (atributo distinto), teleporte, setDeltaMovement arbitrário ou eventos externos; não duplicar a redução em perk. O escopo do afixo é o redutor escalar do knockback, não a implementação completa de movimentação.
 
 ## Validação
 
-[Contrato compartilhado](../../../ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md) contém revisões, localizadores e algoritmo reproduzível. `PARTIAL_SOURCE_CONSUMER_PENDING`; `NO_MUTATION`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`. Não implica configuração efetiva, paridade binária ou autorização de integração.
+[Contrato compartilhado](../../../ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md) contém revisões, localizadores e algoritmo reproduzível. `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`; `NO_MUTATION`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`. Não implica configuração efetiva, paridade binária ou autorização de integração.

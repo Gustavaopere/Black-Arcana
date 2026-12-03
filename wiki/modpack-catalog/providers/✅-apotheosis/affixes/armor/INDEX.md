@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 3/16.**
+**Fichas catalogadas (somente fichas detectadas): 9/16.**
 
-**Barra das fichas catalogadas:** `███░░░░░░░░░░░░░░░░░ 18.8%`
+**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 56.2%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 3/16.**
+**Homologadas para perks (somente fichas detectadas): 9/16.**
 
-**Barra dos contratos técnicos estáticos:** `███░░░░░░░░░░░░░░░░░ 18.8%`
+**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 56.2%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -20,20 +20,20 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Adamantine | [attribute/adamantine.md](attribute/adamantine.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Aquatic | [attribute/aquatic.md](attribute/aquatic.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Adamantine | [attribute/adamantine.md](attribute/adamantine.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Aquatic | [attribute/aquatic.md](attribute/aquatic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Blessed | [attribute/blessed.md](attribute/blessed.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Elastic | [attribute/elastic.md](attribute/elastic.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Fireproof | [attribute/fireproof.md](attribute/fireproof.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Fortunate | [attribute/fortunate.md](attribute/fortunate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gravitational | [attribute/gravitational.md](attribute/gravitational.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ironforged | [attribute/ironforged.md](attribute/ironforged.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ironforged | [attribute/ironforged.md](attribute/ironforged.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Oxygenated | [attribute/oxygenated.md](attribute/oxygenated.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Spiritual | [attribute/spiritual.md](attribute/spiritual.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Stalwart | [attribute/stalwart.md](attribute/stalwart.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Steel Touched | [attribute/steel-touched.md](attribute/steel-touched.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Stalwart | [attribute/stalwart.md](attribute/stalwart.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Steel Touched | [attribute/steel-touched.md](attribute/steel-touched.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Timekeeping | [attribute/timekeeping.md](attribute/timekeeping.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Unbound | [attribute/unbound.md](attribute/unbound.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Unbound | [attribute/unbound.md](attribute/unbound.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Windswept | [attribute/windswept.md](attribute/windswept.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Winged | [attribute/winged.md](attribute/winged.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
@@ -41,7 +41,7 @@
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ⚠️ | Attribute | 3/16 (18.8%) | 3 | [Abrir índice](attribute/INDEX.md) |
+| ⚠️ | Attribute | 9/16 (56.2%) | 9 | [Abrir índice](attribute/INDEX.md) |
 
 ## Critério do ✅
 
