@@ -35425,6 +35425,49 @@
      "reason": "Fonte pinada, blobs JSON, callsites e reprodução; sem paridade física."
     }
    }
+  },
+  "✅-alshanex-familiars/spells/ice-chamber.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "5.1",
+   "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+   "installed_artifact_identity": "NOT_VERIFIED",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-ICE-CHAMBER.md",
+     "reason": "Exact publisher Alshanex 5.1, Iron’s 3.16.4 and FamiliarsLib 2.1. IceChamberSpell registry ID and shared resources."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/spells/ice-chamber.md",
+     "reason": "LONG cast requests a single raycast with separate entity, block and miss branches, plus visual ray and particles."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/spells/ice-chamber.md",
+     "reason": "Mana, cooldown, levels, base cast time, fixed 30-block reach, 0.15 candidate inflation, damage and freeze formulas and fixed radius 3."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-ICE-CHAMBER.md",
+     "reason": "Descriptor-specific raycast, typed pickability and distance bootstraps, collider clip, impact-specific center and statue whitelist."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/spells/ice-chamber.md",
+     "reason": "Pinned cast inputs and native host settlement, rarity-constrained station reroll candidate and normal Frostling attack route."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/spells/ice-chamber.md",
+     "reason": "Audited damage attempt, post-hit freeze, statue and terrain requests and native fragment attribution boundaries."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-ICE-CHAMBER.md",
+     "reason": "CI replay verifies three publisher identities, methods and resource hashes, and revalidates the shared Ice Age scope on the same bytes. Physical QA is pending."
+    }
+   }
   }
  },
  "providers": {},
