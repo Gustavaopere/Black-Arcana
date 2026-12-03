@@ -1,0 +1,56 @@
+# Inventário publisher 5.1 de Alshanex’s Familiars
+
+**26 identidades neste recorte** · **7 magias próprias e 19 receitas tipadas** · **3/26 contratos estáticos na 5.1, End Mayhem, Fire Fist e Ice Age**
+
+O recorte usa o JAR publisher 1171602/9681347, SHA-1 `063a3422929d55ff2d96f5a3b4822ef3d933ac8e`, na versão declarada pela modlist. A cópia instalada segue com identidade física pendente. O escopo global do provider continua em aberto. [Auditoria e hashes](EXACT-5.1-FIRE-FIST.md) · [Índice geral do mod](INDEX.md)
+
+O registry inicializa sete classes de magia e mantém o conjunto de IDs observado na 4.0.3. As sete classes e o registry têm os mesmos bytes nessa comparação. O status das fichas depende também dos consumidores. A execução pelo familiar usa a identidade da magia que ele invoca.
+
+- [`alshanex_familiars:end_mayhem`](spells/end-mayhem.md)
+- [`alshanex_familiars:fire_fist`](spells/fire-fist.md)
+- [`alshanex_familiars:ice_age`](spells/ice-age.md)
+- [`alshanex_familiars:ice_chamber`](spells/ice-chamber.md)
+- [`alshanex_familiars:megido`](spells/megido.md)
+- [`alshanex_familiars:summon_shadows`](spells/summon-shadows.md)
+- [`alshanex_familiars:switcheroo`](spells/switcheroo.md)
+
+## Receitas declaradas
+
+Há 19 recursos JSON do tipo `alshanex_familiars:ritual_recipe`. As 11 receitas da 4.0.3 preservam seus caminhos e oito caminhos foram adicionados. Seis receitas antigas com nome `*_shard` agora usam ovo de Sniffer no centro, movem Familiar Soul para a posição listada como segundo periférico no recurso e entregam um ovo de familiar tipado. Os quatro aprimoramentos e Truth Mirror preservam o JSON. O pipeline 5.1 ainda exige validação de components, duração e settlement.
+
+| Receita em `alshanex_familiars:ritual_recipes/` | Central | Saída declarada e tipo do familiar quando presente | Comparação com 4.0.3 |
+|---|---|---|---|
+| [`archmage_shard`](rituals/archmage-shard.md) | `minecraft:sniffer_egg` | `familiarslib:familiar_egg` · `alshanex_familiars:archmage_pet` | Centro, um periférico e saída alterados |
+| [`dragon_warrior_shard`](rituals/dragon-warrior-shard.md) | `minecraft:sniffer_egg` | `familiarslib:familiar_egg` · `alshanex_familiars:dragon_warrior_pet` | Novo |
+| [`druid_shard`](rituals/druid-shard.md) | `minecraft:sniffer_egg` | `familiarslib:familiar_egg` · `alshanex_familiars:druid_pet` | Centro, um periférico e saída alterados |
+| [`duplicate_identity_vessel`](rituals/duplicate-identity-vessel.md) | `familiarslib:identity_vessel` | `familiarslib:identity_vessel` | Novo |
+| [`familiar_egg`](rituals/familiar-egg.md) | `minecraft:sniffer_egg` | `familiarslib:familiar_egg` | Novo |
+| [`frostling_shard`](rituals/frostling-shard.md) | `minecraft:sniffer_egg` | `familiarslib:familiar_egg` · `alshanex_familiars:frostling_pet` | Centro, um periférico e saída alterados |
+| [`hunter_shard`](rituals/hunter-shard.md) | `minecraft:sniffer_egg` | `familiarslib:familiar_egg` · `alshanex_familiars:hunter_pet` | Centro, um periférico e saída alterados |
+| [`identity_vessel`](rituals/identity-vessel.md) | `alshanex_familiars:pet_soul` | `familiarslib:identity_vessel` | Novo |
+| [`lightning_mage_shard`](rituals/lightning-mage-shard.md) | `minecraft:sniffer_egg` | `familiarslib:familiar_egg` · `alshanex_familiars:mage_pet` | Centro, um periférico e saída alterados |
+| [`magic_power_tier_2`](rituals/magic-power-tier-2.md) | `alshanex_familiars:magic_power_tier_1` | `alshanex_familiars:magic_power_tier_2` | Mesmo JSON |
+| [`magic_power_tier_3`](rituals/magic-power-tier-3.md) | `alshanex_familiars:magic_power_tier_2` | `alshanex_familiars:magic_power_tier_3` | Mesmo JSON |
+| [`magic_resist_tier_2`](rituals/magic-resist-tier-2.md) | `alshanex_familiars:magic_resist_tier_1` | `alshanex_familiars:magic_resist_tier_2` | Mesmo JSON |
+| [`magic_resist_tier_3`](rituals/magic-resist-tier-3.md) | `alshanex_familiars:magic_resist_tier_2` | `alshanex_familiars:magic_resist_tier_3` | Mesmo JSON |
+| [`necromancer_shard`](rituals/necromancer-shard.md) | `minecraft:sniffer_egg` | `familiarslib:familiar_egg` · `alshanex_familiars:necromancer_pet` | Novo |
+| [`scorcher_shard`](rituals/scorcher-shard.md) | `minecraft:sniffer_egg` | `familiarslib:familiar_egg` · `alshanex_familiars:scorcher_pet` | Novo |
+| [`scroll_reroll_station`](rituals/scroll-reroll-station.md) | `irons_spellbooks:pedestal` | `alshanex_familiars:scroll_reroll_station` | Novo |
+| [`sculpture_workstation`](rituals/sculpture-workstation.md) | `minecraft:lectern` | `alshanex_familiars:sculpture_station` | Novo |
+| [`summoner_shard`](rituals/summoner-shard.md) | `minecraft:sniffer_egg` | `familiarslib:familiar_egg` · `alshanex_familiars:summoner_pet` | Centro, um periférico e saída alterados |
+| [`truth_mirror`](rituals/truth-mirror.md) | `irons_spellbooks:visibility_ring` | `alshanex_familiars:truth_mirror` | Mesmo JSON |
+
+`duplicate_identity_vessel` e `identity_vessel` são dois IDs de receita com o mesmo ID da saída. As receitas tipadas de ovo também compartilham um item de saída. O recorte de 26 usa IDs de registro e de receita, com a classificação semântica das novas famílias ainda em revisão.
+
+A 5.1 também contém recursos de shrinking, brewing, smithing e crafting. IA, compêndio, armazenamento e passivas de familiares exigem inventário próprio antes de qualquer fechamento integral.
+
+## Progresso por versão
+
+| Contratos estáticos do recorte | Fichas | Progresso |
+|---|---:|---|
+| Publisher 5.1 | 3/26 | `██░░░░░░░░░░░░░░░░░░ 11,5%` |
+| Histórico 4.0.3 | 12/18 | `█████████████░░░░░░░ 66,7%` |
+
+- **Publisher 5.1.** End Mayhem, Fire Fist e Ice Age têm contrato estático no stack 5.1. As outras quatro magias e as 19 receitas aguardam certificação nessa versão. As oito fichas novas documentam identidade e insumos declarados. [Auditoria de End Mayhem](EXACT-5.1-END-MAYHEM.md) · [Auditoria de Fire Fist](EXACT-5.1-FIRE-FIST.md) · [Auditoria de Ice Age](EXACT-5.1-ICE-AGE.md)
+- **4.0.3 histórica.** 12/18, incluindo 11 rituais e End Mayhem. As evidências históricas preservam suas versões e hashes. O índice agregado conta cada ficha uma vez, mesmo com auditoria nas duas versões.
+- **Hooks mutadores e QA física.** Pendentes nos dois recortes. [Selo de End Mayhem](EXACT-5.1-END-MAYHEM.json) · [Selo de Fire Fist](EXACT-5.1-FIRE-FIST.json) · [Selo de Ice Age](EXACT-5.1-ICE-AGE.json)

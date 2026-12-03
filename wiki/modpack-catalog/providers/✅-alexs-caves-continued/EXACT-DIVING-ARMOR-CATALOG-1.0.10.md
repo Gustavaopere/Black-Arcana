@@ -1,6 +1,6 @@
 # Armadura de Mergulho — contratos individuais do Alex's Caves Continued 1.0.10
 
-A prova usa o JAR publisher **8856293**, 75.279.314 bytes, SHA-1 `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570` e SHA-256 `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`. O [selo reproduzível](EXACT-DIVING-ARMOR-CATALOG-1.0.10.json) registra os quatro bindings, sete corpos da classe de armadura, consumidores, recursos e referências fixadas. SHA-256 do selo `aa7c9dd45752291a507b3b210e59d1a94a934b63496c65c85573761d8f7d51f8`.
+A prova usa o JAR publisher **8856293**, 75.279.314 bytes, SHA-1 `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570` e SHA-256 `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`. O [selo reproduzível](EXACT-DIVING-ARMOR-CATALOG-1.0.10.json) registra os quatro bindings, sete corpos da classe de armadura, consumidores, recursos e referências fixadas. SHA-256 do selo `19adc8521906bd679ee6c2787fab8101b7a00c1121ba12981d948cda1fbb785f`.
 
 ## Identidade, valores e condições de ativação
 

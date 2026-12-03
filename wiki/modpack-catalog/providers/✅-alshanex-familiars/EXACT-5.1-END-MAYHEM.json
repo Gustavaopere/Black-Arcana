@@ -1,0 +1,299 @@
+{
+  "alshanex": {
+    "compared_classes": {
+      "net/alshanex/alshanex_familiars/entity/DragonWarriorPetEntity": {
+        "added_interfaces": [],
+        "current_class_sha256": "0caee62f1146c91db9519150cbfc700c4d9d1072c9c85df92b5d8b1b52404c97",
+        "methods": [
+          {
+            "descriptor": "(FF)Lio/redspace/ironsspellbooks/entity/mobs/goals/WizardAttackGoal;",
+            "instruction_count": 94,
+            "name": "createAttackGoal",
+            "normalized_sha256": "591beba192f6ca20ba05088336e540e7bbe6afc1bc8b7178460bd36f10a028bd"
+          },
+          {
+            "descriptor": "()V",
+            "instruction_count": 18,
+            "name": "registerGoals",
+            "normalized_sha256": "a0d67091f0bceba867375ea3383017a056c89077cddec71f3e88ed9d4c541cad"
+          }
+        ],
+        "prior_class_sha256": "8eafef356c9728702eaea1670cc093330d0563abbd08944c14dfdddb136d282f"
+      }
+    },
+    "compendium_producer": {
+      "class_sha256": "0caee62f1146c91db9519150cbfc700c4d9d1072c9c85df92b5d8b1b52404c97",
+      "methods": [
+        {
+          "access": 1,
+          "anchors": [
+            {
+              "fact": "PetSpellRegistry.MAYHEM:",
+              "offset": 96
+            },
+            {
+              "fact": "Supplier.get:",
+              "offset": 99
+            },
+            {
+              "fact": "List.add:",
+              "offset": 107
+            },
+            {
+              "fact": "Stream.distinct:",
+              "offset": 120
+            }
+          ],
+          "code_sha256": "baa6c0d4c4b90b287855bc635c9af6aa9cc6146b1eddc57086355bcc51f9fc25",
+          "code_size": 137,
+          "descriptor": "()Ljava/util/List;",
+          "exception_handlers": [],
+          "instruction_count": 51,
+          "max_locals": 6,
+          "max_stack": 2,
+          "name": "getCompendiumSpells"
+        }
+      ],
+      "superclass": "net/alshanex/familiarslib/entity/AbstractFlyingMeleeSpellCastingPet"
+    },
+    "identical_classes": {
+      "net/alshanex/alshanex_familiars/effects/EndMayhemEffect": "c1640e4e372e573fd28df706606b3c736658e76fb0f9e675bcf835518816e3c4",
+      "net/alshanex/alshanex_familiars/entity/misc/ChorusFlowerEntity": "0f032021accaedaadc5f9697d975f8ddd0fbd2122234c5c5db9872245db1dca5",
+      "net/alshanex/alshanex_familiars/entity/misc/DragonCircleEntity": "9f9f152435a6ce6eeb3d777fb972da22178a08f1fbf865ff610504ad1e53b785",
+      "net/alshanex/alshanex_familiars/entity/misc/DragonEggEntity": "03460947ab0c1ddfc7ac2424849e0bbbc9528a5528aeeeb7bb41a105ab9b4472",
+      "net/alshanex/alshanex_familiars/entity/misc/EndStoneEntity": "ccdf13c9126a399d8d1af8bba0d5f495a30129d9bf8be950b28a091730054db0",
+      "net/alshanex/alshanex_familiars/entity/misc/PurpurBricksEntity": "61e14c80ca6ec54ee83670bf782ad7ecf31ba76f0c86e338681041eacba151aa",
+      "net/alshanex/alshanex_familiars/entity/misc/PurpurPilarEntity": "81174af05be7187e7f87cf3447d60a573536be6a5647077d145f5a54e705d0ab",
+      "net/alshanex/alshanex_familiars/entity/misc/VisualPortalEntity": "815b96a320e7418283777cf7e7311f211a2667ef2b8df0040745b840cd6ba505",
+      "net/alshanex/alshanex_familiars/registry/EffectRegistry": "a78053c3e63c173b89532eed78d7e012a2a24446743ca3077d496b1a68694bab",
+      "net/alshanex/alshanex_familiars/registry/EntityRegistry": "a557f37a1cab4b5f0393a42764b8eb378f2b3f80063e424f46a7a539b4c54372",
+      "net/alshanex/alshanex_familiars/registry/PetSpellRegistry": "d68a919383da297a1bc0e08dd25004de2b54ec3be78e851a4100e1d6d6071c34",
+      "net/alshanex/alshanex_familiars/spells/EndMayhemSpell": "6bdad87a359dfbef1a99f34a4203e5e7d9fd47fdb99dd068d80edca938f1d66c",
+      "net/alshanex/alshanex_familiars/util/FrozenUtils": "161c3aa82d809cde61b514869129c1ad2142292f2e94efec5e485bad867f7d32"
+    },
+    "identical_resources": {
+      "data/alshanex_familiars/tags/irons_spellbooks/spells/dragon_warrior/attack.json": "a04d83befc35ca8b0b3d4914a3df3cff5a512e1e6d9aff3afe7d356a27f9a753",
+      "data/alshanex_familiars/tags/irons_spellbooks/spells/dragon_warrior/defense.json": "ad169471c64e0bf1c0de8e49abd2353fc63b13cf8a98658efa802b07ef281c91",
+      "data/alshanex_familiars/tags/irons_spellbooks/spells/dragon_warrior/movement.json": "7ec26c438f0879023701a72d12f77c46c230c1a365321b46290b00634f6ebd83",
+      "data/alshanex_familiars/tags/irons_spellbooks/spells/dragon_warrior/support.json": "ad169471c64e0bf1c0de8e49abd2353fc63b13cf8a98658efa802b07ef281c91"
+    },
+    "previous_artifact": {
+      "bytes": 21848062,
+      "sha1": "e5051c2385a426d05bf203ba8081a23d891f6686",
+      "sha256": "ed006afb15a68bee9685ddac45c0f8bfc2a16e3a8a05004c6e1a3373f5f9a284"
+    },
+    "publisher_artifact": {
+      "bytes": 27068800,
+      "sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2"
+    },
+    "selection_predicate": {
+      "bootstrap_index": 0,
+      "offset": 28,
+      "signature": [
+        12,
+        "test",
+        "(Lnet/minecraft/world/entity/LivingEntity;)Ljava/util/function/Predicate;"
+      ],
+      "target": {
+        "reference": [
+          10,
+          "net/alshanex/alshanex_familiars/effects/EndMayhemEffect",
+          [
+            12,
+            "lambda$applyEffectTick$0",
+            "(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/LivingEntity;)Z"
+          ]
+        ],
+        "reference_kind": 6
+      }
+    },
+    "typed_mayhem_reference_owners": [
+      "net/alshanex/alshanex_familiars/effects/EndMayhemEffect",
+      "net/alshanex/alshanex_familiars/entity/DragonWarriorPetEntity",
+      "net/alshanex/alshanex_familiars/entity/misc/ChorusFlowerEntity",
+      "net/alshanex/alshanex_familiars/entity/misc/DragonEggEntity",
+      "net/alshanex/alshanex_familiars/entity/misc/EndStoneEntity",
+      "net/alshanex/alshanex_familiars/entity/misc/PurpurBricksEntity",
+      "net/alshanex/alshanex_familiars/entity/misc/PurpurPilarEntity",
+      "net/alshanex/alshanex_familiars/registry/EffectRegistry",
+      "net/alshanex/alshanex_familiars/registry/PetSpellRegistry",
+      "net/alshanex/alshanex_familiars/spells/EndMayhemSpell"
+    ]
+  },
+  "alshanex_version": "5.1",
+  "artifact_identity": "EXACT_PUBLISHER_ONLY",
+  "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+  "familiarslib": {
+    "compared_classes": {
+      "net/alshanex/familiarslib/entity/AbstractSpellCastingPet": {
+        "added_interfaces": [
+          "net/alshanex/familiarslib/render/LayerColorHolder"
+        ],
+        "current_class_sha256": "cd6e50db1ec21d2f519336d89a644ddefefa2c45eb5f0386c02b9f7a44eebc57",
+        "methods": [
+          {
+            "descriptor": "()[F",
+            "instruction_count": 11,
+            "name": "getOriginalQualityValues",
+            "normalized_sha256": "0c4b0d9f54ebf4d3767fa96ecc329df7c4fc48976d6b40f749293ab42e4ae4d6"
+          },
+          {
+            "descriptor": "()Lnet/minecraft/world/entity/LivingEntity;",
+            "instruction_count": 8,
+            "name": "getSummoner",
+            "normalized_sha256": "9da374d53b852c553bcc5da4420b7416986265e6a7631625be1efa492930e1d2"
+          },
+          {
+            "descriptor": "()[F",
+            "instruction_count": 11,
+            "name": "getTrinketQualityValues",
+            "normalized_sha256": "b79097369fd379b870be6fac4a3357117b81d3d628536cee5cc88ef6495ea378"
+          },
+          {
+            "descriptor": "(I)V",
+            "instruction_count": 20,
+            "name": "initializeAttackGoal",
+            "normalized_sha256": "578d0e1d2c1e0d6de50aa5d1e76a128422e7ffda44ee17419ab4c66e049f2f99"
+          },
+          {
+            "descriptor": "(Lnet/minecraft/world/entity/Entity;)Z",
+            "instruction_count": 108,
+            "name": "isAlliedHelper",
+            "normalized_sha256": "f362e2d3705e3796d84eec2648e90900d0c48074509e6248a9fb758419910c0a"
+          },
+          {
+            "descriptor": "(Lnet/minecraft/world/entity/Entity;)Z",
+            "instruction_count": 12,
+            "name": "isAlliedTo",
+            "normalized_sha256": "2e6f22e55775b699daca33dba8a28895741876dafb26bece0bf942dfb4b690db"
+          },
+          {
+            "descriptor": "()V",
+            "instruction_count": 33,
+            "name": "updateAttackGoal",
+            "normalized_sha256": "a40a085affbd1dd046c7c20bf651788a394abb2625499c92c93cf3ba84040c1a"
+          },
+          {
+            "descriptor": "(Z)V",
+            "instruction_count": 50,
+            "name": "updateGoalSafely",
+            "normalized_sha256": "caaea5f8caff89b093430edfd1013a1c5d4e7001c003734e2707255134ecb385"
+          }
+        ],
+        "prior_class_sha256": "26238122e4cbf4f9345925e1bc07b330cf74f91187308056f377a3da2da522a0"
+      }
+    },
+    "compendium_reader": {
+      "class_sha256": "e1b51e89e2545162e18799937e8e040651cfaca002bc586034ec76506d4d4086",
+      "methods": [
+        {
+          "access": 10,
+          "anchors": [
+            {
+              "fact": "AbstractSpellCastingPet.getCompendiumSpells:",
+              "offset": 9
+            },
+            {
+              "fact": "ifnull 59",
+              "offset": 38
+            },
+            {
+              "fact": "SpellRegistry.none:",
+              "offset": 42
+            },
+            {
+              "fact": "AbstractSpell.getSpellResource:",
+              "offset": 50
+            },
+            {
+              "fact": "Set.add:",
+              "offset": 53
+            }
+          ],
+          "code_sha256": "91026fee145f228deae4bf8ba3159ce41ffbf68d0481ef9590498446eab3fd15",
+          "code_size": 96,
+          "descriptor": "(Lnet/alshanex/familiarslib/entity/AbstractSpellCastingPet;)Ljava/util/List;",
+          "exception_handlers": [
+            {
+              "catch": "java/lang/Exception",
+              "end": 66,
+              "start": 0,
+              "target": 67
+            }
+          ],
+          "instruction_count": 40,
+          "max_locals": 4,
+          "max_stack": 4,
+          "name": "spellsOf"
+        }
+      ],
+      "superclass": "java/lang/Object"
+    },
+    "identical_classes": {
+      "net/alshanex/familiarslib/entity/AbstractFlyingMeleeSpellCastingPet": "7de68c39fd73af1ce5c98c7cea0df809dd4d2edbf6849ad63f12f4ccb45fc078"
+    },
+    "identical_resources": {},
+    "previous_artifact": {
+      "bytes": 341186,
+      "sha1": "7fa3f3116e35c12456425ae195924ced33fcc2eb",
+      "sha256": "bf53bc48bb220c268b2db3619c68d75dba15e140bbd2d3799dd85b9299a0e5a9"
+    },
+    "publisher_artifact": {
+      "bytes": 817995,
+      "sha1": "01bc16e87f101c609e00c62d232470eb6eea1443",
+      "sha256": "473ea6eafbdaa70b56c323667d055d6960cea3336deadf15df8d47e71d6ae10d"
+    },
+    "typed_mayhem_reference_owners": []
+  },
+  "familiarslib_version": "2.1",
+  "historical_seal_sha256": "bff14f6a648ee5bff0cfedade49769fdf4ac65c6429ae0d5b7aac33a2789b623",
+  "installed_artifact_identity": "NOT_VERIFIED",
+  "irons": {
+    "compared_classes": {},
+    "identical_classes": {
+      "io/redspace/ironsspellbooks/api/registry/SchoolRegistry": "b77fbb6799dc3bcad7ba563c85f6fc41f5ee1155eca588e4ec1adcf703e3639f",
+      "io/redspace/ironsspellbooks/api/spells/AbstractSpell": "c3bd39ac7811cc6ad92608466ffb590ce8f8f4ea5d27dd67c10b15e771933b83",
+      "io/redspace/ironsspellbooks/api/spells/SchoolType": "60af3a6bb109f402ac38a2f5c56f5d7c5850fbfbc1bb1561d9b40a850063b12f",
+      "io/redspace/ironsspellbooks/api/spells/SpellData": "6a80c1c32adec79a183e865b2c1eebce40decee4b364b9a5d0befaa773d17845",
+      "io/redspace/ironsspellbooks/damage/DamageSources": "0720cd059d4631cbcd2b3058c7f89356a64c67a35e498814f30e7c59d1ccd0b9",
+      "io/redspace/ironsspellbooks/damage/SpellDamageSource": "5eeabf63b5848ab507bfbf8af9f811ac94e93bc020db240d54e67e22f929566a",
+      "io/redspace/ironsspellbooks/effect/MagicMobEffect": "9b01bfb99ba726a267b27218c3fb6b9e8b7c893c229b91153a7c8cfe6645ca87",
+      "io/redspace/ironsspellbooks/entity/mobs/abstract_spell_casting_mob/AbstractSpellCastingMob": "10c24d677e7064fdf550c1d663d68199f19b9e47374ac68fbb26cabdff9246bf",
+      "io/redspace/ironsspellbooks/entity/mobs/goals/WarlockAttackGoal": "79cb35a2e1181042b46440cae7062b0fef6c14095c5a9ab2a36202d42ff47bf1",
+      "io/redspace/ironsspellbooks/entity/mobs/goals/WizardAttackGoal": "991b895e51214c5a23279d7cd8a8496f34d5598906274f2b90ab77d7ee3f60d2",
+      "io/redspace/ironsspellbooks/entity/spells/AbstractMagicProjectile": "1ae17ba33c225140036f38fc62080c20aaeda97cff5ab804351a878c18fe396b",
+      "io/redspace/ironsspellbooks/entity/spells/AoeEntity": "3092093a7f5ae5463600d0f727f246e8890e256447f7d023abf2e688eee77f22",
+      "io/redspace/ironsspellbooks/entity/spells/magic_arrow/MagicArrowProjectile": "67f27c2d272319b87e5859a7f5897acd9fa4b2c206b05621a5cc152c0d488961",
+      "io/redspace/ironsspellbooks/entity/spells/magic_missile/MagicMissileProjectile": "925efaae2cb8a21bb9c49d5d6dea849ae4c441b655a5f635094bd12f14b9afbc",
+      "io/redspace/ironsspellbooks/registries/EntityRegistry": "e4eb2cfdc7efa8ceab221813efa360d08d313d0a198a4d9954e5603248becfe7",
+      "io/redspace/ironsspellbooks/spells/ender/MagicArrowSpell": "4ba8ee9a1fd51aedb008bffc3beda354bbc2b49755bb4e4548dafb9e118c2e64",
+      "io/redspace/ironsspellbooks/spells/ender/MagicMissileSpell": "0b42026ebbc93f121fbd493075684747724152754d8e9fa2e118ad66407ff654"
+    },
+    "identical_resources": {
+      "data/irons_spellbooks/damage_type/ender_magic.json": "c4e990252e43de23fe0e3aed28e1e78fceafd10a8a4f5a6b57b4d4d08a4450cf",
+      "data/irons_spellbooks/damage_type/fire_field.json": "e85a3cd7420e5ba0a06e8291631a48a54da3aed104314fc04f8a8c73d5b484a7",
+      "data/irons_spellbooks/tags/damage_type/ender_magic.json": "c237189c87db0c04fab62674d070f8889fee4bbcb42b70011187e22ef4f100b6",
+      "data/neoforge/tags/damage_type/is_magic.json": "ed84376da6c76a3369feb0fddc837eb36b45d4dc0bd83c1c1258d16d7e12d542"
+    },
+    "previous_artifact": {
+      "bytes": 13890046,
+      "sha1": "017fd8140c477f9ae602cf95594f1c23bef1d6e3",
+      "sha256": "13d644474ddba4f8478b4ce68294687fd509c994b3f344a224142b102dbe6f73"
+    },
+    "publisher_artifact": {
+      "bytes": 13900016,
+      "sha1": "6a3758ab1861176cebe5fb0b3b536a0b3f678213",
+      "sha256": "c4db1ace9dc8b7440e53186c1f481d967af23a936abbcca372f6317cd354f9fd"
+    },
+    "typed_mayhem_reference_owners": []
+  },
+  "irons_version": "3.16.4",
+  "mutating_hook": "NOT_VERIFIED",
+  "mutation": "NO_MUTATION",
+  "perk_certification": "NOT_CERTIFIED",
+  "physical_qa": "NOT_TESTED",
+  "provider_universe_closed": false,
+  "schema_version": 1,
+  "spell_id": "alshanex_familiars:end_mayhem"
+}

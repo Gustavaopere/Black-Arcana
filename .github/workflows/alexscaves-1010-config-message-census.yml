@@ -1,0 +1,40 @@
+name: Alex's Caves 1.0.10 pending config and message consumer evidence
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'docs/qa/alexscaves_1010_config_message_census.py'
+      - '.github/workflows/alexscaves-1010-config-message-census.yml'
+      - 'docs/qa/alexscaves_1010_armor_material_audit.py'
+      - 'docs/qa/alexscaves_1010_action_contract_audit.py'
+      - 'wiki/modpack-catalog/providers/✅-alexs-caves-continued/INTEGRATION-SCOPE-INVENTORY-1.0.10.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact_pending_config_message_discovery:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Compile and verify field reference selection
+        run: |
+          python3 -m py_compile docs/qa/alexscaves_1010_config_message_census.py
+          python3 docs/qa/alexscaves_1010_config_message_census.py --self-test
+      - name: Fetch exact publisher artifact
+        run: |
+          mkdir -p build/alexscaves-config-message
+          curl --fail --silent --show-error --location --retry 3 --max-time 180 'https://edge.forgecdn.net/files/8856/293/alexscaves-1.0.10-neoforge%2B1.21.1.jar' --output build/alexscaves-config-message/publisher.jar
+      - name: Collect typed references and selected causal anchors
+        run: |
+          python3 docs/qa/alexscaves_1010_config_message_census.py --jar build/alexscaves-config-message/publisher.jar --javap "$JAVA_HOME/bin/javap" --output build/alexscaves-config-message/report.json
+      - uses: actions/upload-artifact@v7
+        with:
+          name: alexscaves-1010-pending-config-message-evidence
+          path: build/alexscaves-config-message/report.json
+          if-no-files-found: error
+          retention-days: 14
