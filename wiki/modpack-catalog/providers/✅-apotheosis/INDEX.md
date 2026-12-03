@@ -4,19 +4,19 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 27/27.**
+**Fichas catalogadas (somente fichas detectadas): 39/40.**
 
-**Barra das fichas catalogadas:** `████████████████████ 100.0%`
+**Barra das fichas catalogadas:** `███████████████████░ 97.5%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 27/27.**
+**Homologadas para perks (somente fichas detectadas): 39/40.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
+**Barra dos contratos técnicos estáticos:** `███████████████████░ 97.5%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Registro específico confirmado:** afixos stock de armadura na fonte 8.8.0 (16 atributos + 6 redução + 5 efeitos; recorte, não universo integral): 27 ([fonte](ARMOR-MOB-EFFECT-AFFIXES-8.8.0.md)). Outros sistemas/objetos podem existir.
+**Registro específico confirmado:** afixos stock na fonte 8.8.0 (94 JSONs; recorte, não universo integral): 94 ([fonte](BREAKER-AFFIXES-8.8.0.md)). Outros sistemas/objetos podem existir.
 
 **Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; universo integral ainda depende de validação.
 
@@ -49,12 +49,25 @@
 | ✅ | Bursting | [affixes/armor/mob_effect/bursting.md](affixes/armor/mob_effect/bursting.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Nimble | [affixes/armor/mob_effect/nimble.md](affixes/armor/mob_effect/nimble.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Revitalizing | [affixes/armor/mob_effect/revitalizing.md](affixes/armor/mob_effect/revitalizing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Enlightened | [affixes/breaker/ability/enlightened.md](affixes/breaker/ability/enlightened.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sandforming | [affixes/breaker/ability/sandforming.md](affixes/breaker/ability/sandforming.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Stoneforming | [affixes/breaker/ability/stoneforming.md](affixes/breaker/ability/stoneforming.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Supermassive | [affixes/breaker/ability/supermassive.md](affixes/breaker/ability/supermassive.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Destructive | [affixes/breaker/attribute/destructive.md](affixes/breaker/attribute/destructive.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Experienced | [affixes/breaker/attribute/experienced.md](affixes/breaker/attribute/experienced.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Lengthy | [affixes/breaker/attribute/lengthy.md](affixes/breaker/attribute/lengthy.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Submerged | [affixes/breaker/attribute/submerged.md](affixes/breaker/attribute/submerged.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Omnetic | [affixes/breaker/effect/omnetic.md](affixes/breaker/effect/omnetic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Radial | [affixes/breaker/effect/radial.md](affixes/breaker/effect/radial.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Prosperous | [affixes/breaker/enchantment/prosperous.md](affixes/breaker/enchantment/prosperous.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Spelunkers | [affixes/breaker/mob_effect/spelunkers.md](affixes/breaker/mob_effect/spelunkers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Swift | [affixes/breaker/mob_effect/swift.md](affixes/breaker/mob_effect/swift.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ✅ | Affixes | 27/27 (100.0%) | 27 | [Abrir índice](affixes/INDEX.md) |
+| ⚠️ | Affixes | 39/40 (97.5%) | 39 | [Abrir índice](affixes/INDEX.md) |
 
 ## Critério do ✅
 
