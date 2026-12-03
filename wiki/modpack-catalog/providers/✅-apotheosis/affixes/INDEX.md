@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 16/16.**
+**Fichas catalogadas (somente fichas detectadas): 27/27.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 16/16.**
+**Homologadas para perks (somente fichas detectadas): 27/27.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -36,12 +36,23 @@
 | ✅ | Unbound | [armor/attribute/unbound.md](armor/attribute/unbound.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Windswept | [armor/attribute/windswept.md](armor/attribute/windswept.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Winged | [armor/attribute/winged.md](armor/attribute/winged.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Blast Forged | [armor/dmg_reduction/blast-forged.md](armor/dmg_reduction/blast-forged.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Blockading | [armor/dmg_reduction/blockading.md](armor/dmg_reduction/blockading.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Deflective | [armor/dmg_reduction/deflective.md](armor/dmg_reduction/deflective.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Feathery | [armor/dmg_reduction/feathery.md](armor/dmg_reduction/feathery.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Grounded | [armor/dmg_reduction/grounded.md](armor/dmg_reduction/grounded.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Runed | [armor/dmg_reduction/runed.md](armor/dmg_reduction/runed.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Blinding | [armor/mob_effect/blinding.md](armor/mob_effect/blinding.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Bolstering | [armor/mob_effect/bolstering.md](armor/mob_effect/bolstering.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Bursting | [armor/mob_effect/bursting.md](armor/mob_effect/bursting.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Nimble | [armor/mob_effect/nimble.md](armor/mob_effect/nimble.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Revitalizing | [armor/mob_effect/revitalizing.md](armor/mob_effect/revitalizing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ✅ | Armor | 16/16 (100.0%) | 16 | [Abrir índice](armor/INDEX.md) |
+| ✅ | Armor | 27/27 (100.0%) | 27 | [Abrir índice](armor/INDEX.md) |
 
 ## Critério do ✅
 

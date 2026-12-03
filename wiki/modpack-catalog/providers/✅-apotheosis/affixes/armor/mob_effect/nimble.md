@@ -1,0 +1,25 @@
+# Nimble
+
+**✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
+
+Speed no portador. [StatusEffects.java](https://github.com/Soumeh/1.21.1-Deobfuscated/blob/414d16968de22d168f6b636a9e8d1f80401161d7/minecraft/src/net/minecraft/entity/effect/StatusEffects.java) registra minecraft:effect.speed, MOVEMENT_SPEED, ADD_MULTIPLIED_TOTAL 0,2F×(A+1); A=0/1/2 → +20/40/60%; L=2 pode gerar A=4 (+100%). [StatusEffect.java](https://github.com/Soumeh/1.21.1-Deobfuscated/blob/414d16968de22d168f6b636a9e8d1f80401161d7/minecraft/src/net/minecraft/entity/effect/StatusEffect.java) substitui modificador pelo ID e remove ao expirar. Consumidores [Windswept](../attribute/windswept.md) e [Aquatic](../attribute/aquatic.md): não equiparar bônus a velocidade fixa em blocos/s ou a velocidade de voo/projéteis.
+
+## Identidade e parâmetros
+
+Provider apotheosis; registry dinâmico apotheosis:affix; ID `apotheosis:armor/mob_effect/nimble`; codec apotheosis:mob_effect; basic_effect; efeito `minecraft:speed`; target `hurt_self`. JAR Apotheosis-1.21.1-8.8.0.jar, SHA-1 histórico `1e4837fcaf24fe73dba1082656736d872690b303` (não relido); Minecraft 1.21.1 / NeoForge 21.1.250 / Java 21. [nimble.json](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/generated/resources/data/apotheosis/affixes/armor/mob_effect/nimble.json) blob `82995d06db6577d690b0c515b45d230115667b9b`. Categorias `apotheosis:leggings`, `apotheosis:boots`. Peso 25, qualidade 0,1; seleção relativa ao pool; exclusividade vazia, checada bilateralmente. Raridade sem entrada inelegível. Duração e CD em ticks (20 TPS nominal), amplificador A zero-based. L normal [0,1), persistido [0,2]; StepFunction não limita L a 1. Valores D/A calculados com float32 e truncamento, não execução Java/JAR.
+
+| Raridade | Duração | Amplificador | CD base | L=0 D/A | L=0,5 | L=1 | L=2 |
+|---|---|---|---:|---|---|---|---|
+| common | — | — | — | — | — | — | — |
+| uncommon | 100–300 (passo 20) | 0 | 800 | 100/0 | 200/0 | 300/0 | 500/0 |
+| rare | 200–400 (passo 20) | 0 | 800 | 200/0 | 300/0 | 400/0 | 600/0 |
+| epic | 200–400 (passo 20) | 0–2 (passo 0.25) | 700 | 200/0 | 300/1 | 400/2 | 600/4 |
+| mythic | 200–400 (passo 20) | 0–2 (passo 0.5) | 600 | 200/0 | 300/1 | 400/2 | 600/4 |
+
+## Cadeia causal
+
+O [EnchantmentHelperMixin.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/mixin/EnchantmentHelperMixin.java) injeta no TAIL de EnchantmentHelper.doPostAttackEffectsWithItemSource(ServerLevel,Entity,DamageSource,ItemStack): void. Primeiro postAttack do atacante, depois getAllSlots da vítima LivingEntity, gemas antes de afixos por stack. AffixInstance.doPostHurt(LivingEntity,DamageSource): void delega a MobEffectAffix.doPostHurt(AffixInstance,LivingEntity,DamageSource): void. Sem teste explícito de dano final ou slot corporal real; categoria e raridade da stack filtradas. Callbacks dependem do helper de pós-ataque (corpo a corpo jogador/mob e flecha demonstrados; sweep secundário tem callsite próprio). Não é listener de qualquer dano ambiental, DOT ou spell. [MobEffectAffix.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/affix/effect/MobEffectAffix.java) applyEffect(LivingEntity,LootRarity,float): void rejeita cliente; consulta AbilityCooldowns.isOnCooldown(target,id,cooldown); se disponível chama addEffect sem source explícito e inicia cooldown não zero mesmo quando addEffect retorna false. stack_on_reapply ausente=false; stacking_limit default 255 não usado. Cooldown por entidade que recebe efeito + ID de afixo, não por item. [AbilityCooldowns.java](https://github.com/Shadows-of-Fire/Apothic-Attributes/blob/686361b2c7b0e76bf4158890bb8a2e42ef805622/src/main/java/dev/shadowsoffire/apothic_attributes/api/AbilityCooldowns.java) usa max(1,round(Cbase×(1−CDR))) para base positiva; timestamp, comparação inclusiva e persistência em [Timekeeping](../attribute/timekeeping.md). CDR lida no alvo na consulta. Duração/amplificador via StepFunction.getInt, truncamento após quantização float. MobEffectInstance clamp A [0,255]; potência maior substitui/oculta anterior, igual estende se duração maior, menor mais longa pode ficar oculta. Efeitos e hiddenEffect persistem em active_effects NBT; NeoForge Applicable pode rejeitar, Added notifica, Expired/Remove podem cancelar remoção. Não somar amplificadores por peça. Sem mana, carga, custo, desgaste, RNG, alcance, AOE, projétil ou cast próprios; estado do item em AFFIXES/RARITY. Alvo do efeito não é owner de cast.
+
+## Integração e validação
+
+Perks devem preservar autoridade do host, tracker, efeito e atributo existentes; duração, amplificador, cooldown e alvo são dimensões separadas. [Dossiê reproduzível](../../../ARMOR-MOB-EFFECT-AFFIXES-8.8.0.md); fonte oficial pinada e espelho vanilla de terceiro declarado 1.21.1, não prova binária/datapack físico. `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`, `NO_MUTATION`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`.
