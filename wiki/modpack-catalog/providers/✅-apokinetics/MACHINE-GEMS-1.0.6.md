@@ -114,3 +114,7 @@ Future Black Arcana design should not treat the following as unexplored magical 
 - machine breaking/contact damage.
 
 This does not prohibit Black Arcana spells with superficially similar outcomes; it requires a real semantic distinction in authority, target, cost and gameplay role.
+
+## Individualização parcial — 02/12/2026
+
+O inventário anterior de 12 tipos de Machine Gem não é alterado. Três superfícies previamente descritas foram individualizadas por relevância direta a atributos, progressão ou dano: [Kinetic Pylon](kinetic-pylon.md), [Rotation](rotation.md) e [Rupture](rupture.md). Os localizadores vêm do log binário histórico da versão 1.0.6, sem nova inspeção de corpos de método. O recorte de fichas observadas passa de 0 para 3; **0/3 certificados**, universo integral não fechado, nenhuma nova identidade de magia. Os outros 11 tipos de Machine Gem permanecem no inventário agregado enquanto a relevância funcional e os consumidores forem triados. A auditoria observou 13 recursos de gemas; ainda não há correspondência demonstrada entre recursos e 12 tipos, portanto o universo não deve ser aumentado por inferência. `NO_MUTATION`.
