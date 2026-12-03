@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 55/55.**
+**Fichas catalogadas (somente fichas detectadas): 65/65.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 55/55.**
+**Homologadas para perks (somente fichas detectadas): 65/65.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -75,6 +75,16 @@
 | ✅ | Piercing | [melee/attribute/piercing.md](melee/attribute/piercing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Vampiric | [melee/attribute/vampiric.md](melee/attribute/vampiric.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Violent | [melee/attribute/violent.md](melee/attribute/violent.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Cleaving | [melee/cleaving.md](melee/cleaving.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Executing | [melee/executing.md](melee/executing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Festive | [melee/festive.md](melee/festive.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Bloodletting | [melee/mob_effect/bloodletting.md](melee/mob_effect/bloodletting.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Caustic | [melee/mob_effect/caustic.md](melee/mob_effect/caustic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Elusive | [melee/mob_effect/elusive.md](melee/mob_effect/elusive.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Omniscient | [melee/mob_effect/omniscient.md](melee/mob_effect/omniscient.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sophisticated | [melee/mob_effect/sophisticated.md](melee/mob_effect/sophisticated.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Weakening | [melee/mob_effect/weakening.md](melee/mob_effect/weakening.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Thunderstruck | [melee/thunderstruck.md](melee/thunderstruck.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
@@ -83,7 +93,7 @@
 | ✅ | Armor | 27/27 (100.0%) | 27 | [Abrir índice](armor/INDEX.md) |
 | ✅ | Breaker | 13/13 (100.0%) | 13 | [Abrir índice](breaker/INDEX.md) |
 | ✅ | Generic | 2/2 (100.0%) | 2 | [Abrir índice](generic/INDEX.md) |
-| ✅ | Melee | 13/13 (100.0%) | 13 | [Abrir índice](melee/INDEX.md) |
+| ✅ | Melee | 23/23 (100.0%) | 23 | [Abrir índice](melee/INDEX.md) |
 
 ## Critério do ✅
 
