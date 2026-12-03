@@ -2,25 +2,25 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 12/13.**
+**Fichas catalogadas (somente fichas detectadas): 13/13.**
 
-**Barra das fichas catalogadas:** `██████████████████░░ 92.3%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 12/13.**
+**Homologadas para perks (somente fichas detectadas): 13/13.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████████░░ 92.3%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Enlightened | [ability/enlightened.md](ability/enlightened.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Enlightened | [ability/enlightened.md](ability/enlightened.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sandforming | [ability/sandforming.md](ability/sandforming.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Stoneforming | [ability/stoneforming.md](ability/stoneforming.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Supermassive | [ability/supermassive.md](ability/supermassive.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -38,7 +38,7 @@
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ⚠️ | Ability | 3/4 (75.0%) | 3 | [Abrir índice](ability/INDEX.md) |
+| ✅ | Ability | 4/4 (100.0%) | 4 | [Abrir índice](ability/INDEX.md) |
 | ✅ | Attribute | 4/4 (100.0%) | 4 | [Abrir índice](attribute/INDEX.md) |
 | ✅ | Effect | 2/2 (100.0%) | 2 | [Abrir índice](effect/INDEX.md) |
 | ✅ | Enchantment | 1/1 (100.0%) | 1 | [Abrir índice](enchantment/INDEX.md) |

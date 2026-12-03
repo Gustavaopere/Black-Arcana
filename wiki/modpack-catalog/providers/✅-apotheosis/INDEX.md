@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 39/40.**
+**Fichas catalogadas (somente fichas detectadas): 40/40.**
 
-**Barra das fichas catalogadas:** `███████████████████░ 97.5%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 39/40.**
+**Homologadas para perks (somente fichas detectadas): 40/40.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████████░ 97.5%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -49,7 +49,7 @@
 | ✅ | Bursting | [affixes/armor/mob_effect/bursting.md](affixes/armor/mob_effect/bursting.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Nimble | [affixes/armor/mob_effect/nimble.md](affixes/armor/mob_effect/nimble.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Revitalizing | [affixes/armor/mob_effect/revitalizing.md](affixes/armor/mob_effect/revitalizing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Enlightened | [affixes/breaker/ability/enlightened.md](affixes/breaker/ability/enlightened.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Enlightened | [affixes/breaker/ability/enlightened.md](affixes/breaker/ability/enlightened.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sandforming | [affixes/breaker/ability/sandforming.md](affixes/breaker/ability/sandforming.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Stoneforming | [affixes/breaker/ability/stoneforming.md](affixes/breaker/ability/stoneforming.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Supermassive | [affixes/breaker/ability/supermassive.md](affixes/breaker/ability/supermassive.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -67,7 +67,7 @@
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ⚠️ | Affixes | 39/40 (97.5%) | 39 | [Abrir índice](affixes/INDEX.md) |
+| ✅ | Affixes | 40/40 (100.0%) | 40 | [Abrir índice](affixes/INDEX.md) |
 
 ## Critério do ✅
 
