@@ -1,0 +1,36 @@
+# Inferno — gema
+
+**⚠️ Contrato técnico parcial — fonte da versão exata; lacuna funcional explicitada** · Apotheosis 8.8.0
+
+## Identidade e proveniência
+
+Gema condicionada ao Apothic Enchanting; solicita Detonation ao atacar com arma, aumenta níveis de Berserker's Fury/Efficiency e modifica fire_damage do portador.
+
+Registry dinâmico gems; ID `apotheosis:the_nether/inferno`; item/codec `apotheosis:gem`. [JSON stock](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/generated/resources/data/apotheosis/gems/the_nether/inferno.json), Git blob SHA-1 `9c16ffc38322c54c19c6e119dd1e7afc4ca13b1c`. Apotheosis-1.21.1-8.8.0.jar, SHA-1 histórico `1e4837fcaf24fe73dba1082656736d872690b303`; versão declarada #030 na [modlist fixada](https://github.com/Gustavaopere/neoforge-rpg-skilltree/blob/d487474675ac20a6fd11491c9e26fc1a031302e0/PROJECT-INSTRUCTIONS/modlist/modlist.md). Minecraft 1.21.1 / NeoForge 21.1.250 / Java 21; Apothic Attributes 2.10.1; Placebo 9.9.2. Sem releitura física do JAR. [Dossiê compartilhado](../../CORE-GEMS-8.8.0.md).
+
+## Ativação, geração, targeting e estado
+
+Pureza mínima `flawed`, unique=true (uma instância válida do mesmo ID por item na inserção, não limite global). Dimensão de geração: `minecraft:the_nether`; pesos explicitamente definidos: ascent: weight 50, quality 2; summit: weight 50, quality 2; pinnacle: weight 50, quality 2. Não são probabilidades absolutas. Condição de carregamento: neoforge:mod_loaded:apothic_enchanting. [Constraints.test(GenContext):boolean](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/tiers/Constraints.java) testa dimensões na geração; [Gem.canApplyTo/isValidIn](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/socket/gem/Gem.java) verifica unique, categoria e pureza na inserção, sem revalidar dimensão no despacho. SocketingRecipe/SocketHelper: slot vazio/inválido, eventos e elegibilidade; consome insumo na receita, helper copia item, componentes gem/purity/sockets/socketed_gems persistentes. Bônus só despacha com instância válida; não é novo cast.
+
+## Parâmetros stock por pureza
+
+| Categoria | Tipo/recurso/operação | Cracked | Chipped | Flawed | Normal | Flawless | Perfect |
+|---|---|---|---|---|---|---|---|
+| apotheosis:melee_weapon, apotheosis:trident | [mob_effect](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/socket/gem/bonus/MobEffectBonus.java) / apothic_attributes:detonation / attack_target | — | — | — | — | duration=80; amplifier=0; cooldown=1200 | duration=80; amplifier=1; cooldown=1200 |
+| apotheosis:chestplate | [enchantment](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/socket/gem/bonus/EnchantmentBonus.java) / apothic_enchanting:berserkers_fury | — | — | 1 | 1 | 2 | 2 |
+| apotheosis:breaker | [enchantment](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/socket/gem/bonus/EnchantmentBonus.java) / minecraft:efficiency | — | — | 1 | 2 | 3 | 4 |
+| apotheosis:helmet | [attribute](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/socket/gem/bonus/AttributeBonus.java) / apothic_attributes:fire_damage / add_multiplied_total | — | — | 0.5 | 0.625 | 0.75 | 0.9 |
+
+— = ausência de valor no mapa, não zero; a pureza da gema é clampada ao mínimo e cada bônus testa suporte específico. Atributos são modificadores, não totais; cooldown/duração em ticks, amplifier zero-based, chances e frações em escala 0–1 quando aplicável. 
+
+## Efeitos e cadeia causal
+
+Condição de carregamento neoforge:mod_loaded apothic_enchanting; modlist atual #035 declara 1.6.2. MobEffectBonus.doPostAttack para ATTACK_TARGET requer LivingEntity e aplica efeito por receptor; CD 1200, stacking false; purezas sem mapa não suportam bônus. EnchantmentBonus modo default SINGLE solicita upgrade(n+v), inclusive se nível inicial zero, sem gravar persistência. AttributeBonus adiciona modificador total no slot do capacete. Dano de fogo não equivale a toda fonte fire tag; consumidores AA no dossiê melee/core.
+
+Referências de despacho: [AdventureEvents](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/AdventureEvents.java) / [SocketedGems](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/socket/SocketedGems.java) / [GemInstance](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/socket/gem/GemInstance.java) / [GemBonus](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/socket/gem/bonus/GemBonus.java) / [AffixHookLootModifier](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/loot/modifiers/AffixHookLootModifier.java). As fórmulas, filtros, slots e custos compartilhados permanecem no dossiê. Custo de mana, cast, projétil novo, AOE, alcance, dano, duração e autoria próprios são N/A quando não descritos pelo ramo aplicável; não presumir mutação de outros providers.
+
+## Integração, validação e limites
+
+Parâmetros observáveis: mapa de pureza/categoria e consumidores indicados; manter autoridade nativa, deduplicação e custos. `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY` / `NO_MUTATION` / `mutating_hook=NOT_VERIFIED` / `physical_qa=NOT_TESTED`. Reprodução: consultar revisão e blob do JSON, conferir mapa e seguir dispatch/consumidor no source fixado. Sem paridade binária, datapack ou configuração instalada confirmada.
+
+**Pendência de nível 2:** Falta a cadeia material de Detonation e Berserker's Fury da versão declarada 1.6.2/AA 2.10.1 e a fórmula de Efficiency no host para a categoria; condição do JSON não prova execução no modpack.

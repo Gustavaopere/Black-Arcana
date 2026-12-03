@@ -1,8 +1,8 @@
-# Apotheosis 8.8.0 — gemas stock Core
+# Apotheosis 8.8.0 — gemas stock Core e dimensionais
 
 Apotheosis-1.21.1-8.8.0.jar, SHA-1 histórico 1e4837fcaf24fe73dba1082656736d872690b303 (modlist #30 22/09/2026); Minecraft 1.21.1 / NeoForge 21.1.250 / Java 21; Apothic Attributes 2.10.1 SHA-1 histórico 6a6b84d09801621df5cc2c8a68f35bd93a6cda0f; Placebo 9.9.2. JAR não relido; paridade binária não comprovada.
 
-Revisões: Apotheosis e825cd9dcb9a6fff5e163659812ff32390e343a6; Apothic Attributes 686361b2c7b0e76bf4158890bb8a2e42ef805622; Placebo d0ca04e61ff805461fbc957e38f3f3741e18cdae; NeoForge 327897179428559b4dd7fd29ef3f9f83aa40452f; espelho host Yarn de terceiro 414d16968de22d168f6b636a9e8d1f80401161d7 (não publicação Mojang). Inventário 23 JSON stock, 13 Core, 10 restantes. Uma ficha por ID, não por pureza, categoria ou callback. Família distinta dos 94 afixos; não encerra universo integral.
+Revisões: Apotheosis e825cd9dcb9a6fff5e163659812ff32390e343a6; Apothic Attributes 686361b2c7b0e76bf4158890bb8a2e42ef805622; Placebo d0ca04e61ff805461fbc957e38f3f3741e18cdae; NeoForge 327897179428559b4dd7fd29ef3f9f83aa40452f; espelho host Yarn de terceiro 414d16968de22d168f6b636a9e8d1f80401161d7 (não publicação Mojang). Inventário 23 JSON stock: 13 Core e 10 dimensionais, todas com ficha; 16 certificados no escopo estático da fonte e 7 parciais. Três JSONs condicionais: Inferno requer Apothic Enchanting; Forest e Queen requerem Twilight Forest. Denominador da família de gemas permanece 23; recorte combinado anteriormente registrado de 94 afixos passa a 117 objetos stock (94 + 23), não universo integral. Uma ficha por ID, não por pureza, categoria ou callback. Família distinta dos 94 afixos; não encerra universo integral.
 
 | ID apotheosis | Git blob SHA-1 | Estado |
 |---|---|---|
@@ -19,16 +19,16 @@ Revisões: Apotheosis e825cd9dcb9a6fff5e163659812ff32390e343a6; Apothic Attribut
 | [core/splendor](gems/core/splendor.md) | df5380aee2702874b3c100a49a5df03ce839d237 | ✅ estático |
 | [core/tyrannical](gems/core/tyrannical.md) | 3b0b4dc6e8863183a1f300d7ff44e82087d7a364 | ✅ estático |
 | [core/warlord](gems/core/warlord.md) | c203dd177f0094459cb62b52118f48598bef47b9 | ✅ estático |
-| overworld/earth | f7974e9defe5f8d90662533a628e95aaf88d3c4a | ❌ pendente |
-| overworld/royalty | c0d78f19c780e41604ecf1c71887eaaeb6d4ae58 | ❌ pendente |
-| overworld/verdant_ruin | 3f064623a048a7e4e8717bc3576eace920f6ebc6 | ❌ pendente |
-| the_end/endersurge | a9693493623b6c2c977af0b40606b0dc04176af1 | ❌ pendente |
-| the_end/mageslayer | d510a9aca5c6c4c3c22a362293e52c2ac0051946 | ❌ pendente |
-| the_nether/blood_lord | 10d6791d977f5573a6a6bfd676f5f72be8113281 | ❌ pendente |
-| the_nether/inferno | 9c16ffc38322c54c19c6e119dd1e7afc4ca13b1c | ❌ pendente |
-| the_nether/molten_breach | f1a6440f4c6191c8ef1e5d9415982e9509683c2b | ❌ pendente |
-| twilight/forest | 2a6e74d0eaf9cecd596eeac12deb80f1a3e1c8db | ❌ pendente |
-| twilight/queen | f646a64d349249760a40b29bd172151950c9afb6 | ❌ pendente |
+| [overworld/earth](gems/overworld/earth.md) | f7974e9defe5f8d90662533a628e95aaf88d3c4a | ⚠️ parcial |
+| [overworld/royalty](gems/overworld/royalty.md) | c0d78f19c780e41604ecf1c71887eaaeb6d4ae58 | ⚠️ parcial |
+| [overworld/verdant_ruin](gems/overworld/verdant_ruin.md) | 3f064623a048a7e4e8717bc3576eace920f6ebc6 | ✅ estático |
+| [the_end/endersurge](gems/the_end/endersurge.md) | a9693493623b6c2c977af0b40606b0dc04176af1 | ✅ estático |
+| [the_end/mageslayer](gems/the_end/mageslayer.md) | d510a9aca5c6c4c3c22a362293e52c2ac0051946 | ✅ estático |
+| [the_nether/blood_lord](gems/the_nether/blood_lord.md) | 10d6791d977f5573a6a6bfd676f5f72be8113281 | ⚠️ parcial |
+| [the_nether/inferno](gems/the_nether/inferno.md) | 9c16ffc38322c54c19c6e119dd1e7afc4ca13b1c | ⚠️ parcial |
+| [the_nether/molten_breach](gems/the_nether/molten_breach.md) | f1a6440f4c6191c8ef1e5d9415982e9509683c2b | ⚠️ parcial |
+| [twilight/forest](gems/twilight/forest.md) | 2a6e74d0eaf9cecd596eeac12deb80f1a3e1c8db | ⚠️ parcial |
+| [twilight/queen](gems/twilight/queen.md) | f646a64d349249760a40b29bd172151950c9afb6 | ⚠️ parcial |
 
 ## Registro, geração e pureza
 
@@ -55,3 +55,33 @@ Revisões: Apotheosis e825cd9dcb9a6fff5e163659812ff32390e343a6; Apothic Attribut
 ## Limites
 
 Reproduzir pelos blobs e revisões, mapas de pureza/categoria e callsites indicados. Sem releitura JAR, configuração física, extras de datapacks, QA ou hook homologado. PINNED_SOURCE_WITH_RELEASE_SHA_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
+## Evidência adicional — gemas dimensionais (03/12/2026)
+
+Modlist atual [RPG Skill Tree](https://github.com/Gustavaopere/neoforge-rpg-skilltree/blob/d487474675ac20a6fd11491c9e26fc1a031302e0/PROJECT-INSTRUCTIONS/modlist/modlist.md), blob 333c985699cd54cf0a7b622ff4d531f144507d73, mantém #030 Apotheosis 8.8.0, #034 Apothic Attributes 2.10.1, #035 Apothic Enchanting 1.6.2 e #444 Placebo 9.9.2. Não foi localizada linha Twilight Forest nesse documento; não inferir instalação física. Os 10 JSONs acima foram recuperados novamente na mesma revisão e seus blob SHA-1 correspondem exatamente ao inventário. Reutilizar o dossiê de [afixos stock](BREAKER-AFFIXES-8.8.0.md) para o recorte de 94.
+
+| Classe fonte pinada | Blob Git SHA-1 | Fronteira |
+|---|---|---|
+| [EnchantmentBonus.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/socket/gem/bonus/EnchantmentBonus.java) | 8db45a8002a6230644446e45869ce0370a49a10f | nível efetivo SINGLE/EXISTING/GLOBAL |
+| [AllStatsBonus.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/socket/gem/bonus/special/AllStatsBonus.java) | 1a394ff19208d9931884c21560bd759c30b8aef5 | lista de atributos e salt |
+| [DropTransformBonus.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/socket/gem/bonus/special/DropTransformBonus.java) | 44ba10978b39fddab237c5a0a83ed1b3f385958d | sorteio por contexto e transformação de loot |
+| [RadialBonus.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/socket/gem/bonus/special/RadialBonus.java) | 83f043cf49660de8622cf9f1631b589d6ef69895 | primeira gema válida e RadialUtil |
+| [OmneticBonus.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/socket/gem/bonus/special/OmneticBonus.java) | 98183ddc0b863b1f3dd325417e7ff41ffe06336f | harvest e speed |
+| [MageSlayerBonus.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/socket/gem/bonus/special/MageSlayerBonus.java) | cb1823c669932ab4280c7069274f6650e42a5bae | cura solicitada e redução mágica |
+| [BloodyArrowBonus.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/socket/gem/bonus/special/BloodyArrowBonus.java) | 7cd0ea841d2753cafb1cf80c65d72ddb888b0f7e | custo solicitado e base damage |
+| [LeechBlockBonus.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/socket/gem/bonus/special/LeechBlockBonus.java) | 83420014fc7d7bc0feabca8d381f2c145d696449 | cura ao bloquear |
+| [FrozenDropsBonus.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/socket/gem/bonus/special/FrozenDropsBonus.java) | df11573184498b9704809f89ac1c8f35b3976ba3 | loot condicionado ao frio acumulado |
+| [MobEffectBonus.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/socket/gem/bonus/MobEffectBonus.java) | 049374557af13d6038419bea75290370a48919c1 | alvo, CD, efeito solicitado |
+| [DamageReductionBonus.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/socket/gem/bonus/DamageReductionBonus.java) | a3a865c1ae1d1d566e75bf0030e0fee11ad9f3f3 | redução e exclusões |
+| [DamageReductionAffix.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/affix/effect/DamageReductionAffix.java) | 081fa407e92f11358f9f2c4fefc11ed289ccb789 | tag de dano mágico |
+| [GemClass.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/socket/gem/GemClass.java) | bb1f95b1a615bb4395f0cbb64b78fed2a104160a | HolderSet de categorias |
+| [Gem.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/socket/gem/Gem.java) | f547648e25f5ee2bdbde09c14fe1b75d774e20cd | unique e pureza |
+| [Constraints.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/tiers/Constraints.java) | 22d0486896e56713f42a827d6bf2fb55a3b87edf | dimensão de geração |
+| [AffixHookLootModifier.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/loot/modifiers/AffixHookLootModifier.java) | 6bcbab229bb438363fed06108063e1fe0eaeff82 | TOOL ou arma do atacante direto |
+| [AdventureEvents.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/AdventureEvents.java) | a932667f501bca3827cf58e25b01936e66f60093 | dispatch e ordem |
+| [AdventureTwilightCompat.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/compat/twilight/AdventureTwilightCompat.java) | 4302a93f64eca0087ad7d55662677efe05fad97b | registro condicional e IA marcada |
+| [TreasureGoblinBonus.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/compat/twilight/TreasureGoblinBonus.java) | 27a8a67f3d7fbf17516d0b5c77b5119fec322e06 | tentativa de summon |
+| [OreMagnetBonus.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/compat/twilight/OreMagnetBonus.java) | e3288bbfce4d16689b9f4b72381d0431e23acf4f | releaseUsing e custo |
+| [FortificationBonus.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/compat/twilight/FortificationBonus.java) | 3a98a364d03555531007ae5336034e8a64b768ce | setShields e CD |
+
+Os objetos parciais têm lacunas individualizadas nas fichas; não elevar por evidência da classe intermediária. Sem novos workflows, hooks ou runtime.

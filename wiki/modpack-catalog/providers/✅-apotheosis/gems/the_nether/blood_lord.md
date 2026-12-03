@@ -1,0 +1,39 @@
+# Blood Lord — gema
+
+**⚠️ Contrato técnico parcial — fonte da versão exata; lacuna funcional explicitada** · Apotheosis 8.8.0
+
+## Identidade e proveniência
+
+Aumenta roubo de vida, dano e cura recebida com custo de vida máxima em capacete; flechas podem consumir vida para ampliar dano-base; escudos podem solicitar cura ao bloquear.
+
+Registry dinâmico gems; ID `apotheosis:the_nether/blood_lord`; item/codec `apotheosis:gem`. [JSON stock](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/generated/resources/data/apotheosis/gems/the_nether/blood_lord.json), Git blob SHA-1 `10d6791d977f5573a6a6bfd676f5f72be8113281`. Apotheosis-1.21.1-8.8.0.jar, SHA-1 histórico `1e4837fcaf24fe73dba1082656736d872690b303`; versão declarada #030 na [modlist fixada](https://github.com/Gustavaopere/neoforge-rpg-skilltree/blob/d487474675ac20a6fd11491c9e26fc1a031302e0/PROJECT-INSTRUCTIONS/modlist/modlist.md). Minecraft 1.21.1 / NeoForge 21.1.250 / Java 21; Apothic Attributes 2.10.1; Placebo 9.9.2. Sem releitura física do JAR. [Dossiê compartilhado](../../CORE-GEMS-8.8.0.md).
+
+## Ativação, geração, targeting e estado
+
+Pureza mínima `flawed`, unique=true (uma instância válida do mesmo ID por item na inserção, não limite global). Dimensão de geração: `minecraft:the_nether`; pesos explicitamente definidos: ascent: weight 50, quality 2; summit: weight 50, quality 2; pinnacle: weight 50, quality 2. Não são probabilidades absolutas. Condição de carregamento: nenhuma no JSON stock. [Constraints.test(GenContext):boolean](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/tiers/Constraints.java) testa dimensões na geração; [Gem.canApplyTo/isValidIn](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/socket/gem/Gem.java) verifica unique, categoria e pureza na inserção, sem revalidar dimensão no despacho. SocketingRecipe/SocketHelper: slot vazio/inválido, eventos e elegibilidade; consome insumo na receita, helper copia item, componentes gem/purity/sockets/socketed_gems persistentes. Bônus só despacha com instância válida; não é novo cast.
+
+## Parâmetros stock por pureza
+
+| Categoria | Tipo/recurso/operação | Cracked | Chipped | Flawed | Normal | Flawless | Perfect |
+|---|---|---|---|---|---|---|---|
+| apotheosis:melee_weapon, apotheosis:trident | [multi_attribute](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/socket/gem/bonus/MultiAttrBonus.java) / apothic_attributes:life_steal / add_value | — | — | 0.1 | 0.125 | 0.15 | 0.15 |
+| apotheosis:melee_weapon, apotheosis:trident | [multi_attribute](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/socket/gem/bonus/MultiAttrBonus.java) / apothic_attributes:life_steal / add_multiplied_total | — | — | 0.05 | 0.1 | 0.2 | 0.3 |
+| apotheosis:helmet | [multi_attribute](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/socket/gem/bonus/MultiAttrBonus.java) / minecraft:generic.attack_damage / add_multiplied_total | — | — | 0.25 | 0.35 | 0.45 | 0.6 |
+| apotheosis:helmet | [multi_attribute](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/socket/gem/bonus/MultiAttrBonus.java) / minecraft:generic.max_health / add_multiplied_total | — | — | -0.3 | -0.4 | -0.5 | -0.65 |
+| apotheosis:chestplate | [attribute](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/socket/gem/bonus/AttributeBonus.java) / apothic_attributes:healing_received / add_multiplied_base | — | — | 0.2 | 0.3 | 0.4 | 0.5 |
+| apotheosis:bow (classe hardcoded) | [bloody_arrow](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/socket/gem/bonus/special/BloodyArrowBonus.java) | — | — | cooldown=450; damage_mult=1.6; health_cost=0.2 | cooldown=450; damage_mult=1.9; health_cost=0.3 | cooldown=450; damage_mult=2.2; health_cost=0.4 | cooldown=450; damage_mult=2.5; health_cost=0.5 |
+| apotheosis:shield (classe hardcoded) | [leech_block](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/socket/gem/bonus/special/LeechBlockBonus.java) | — | — | cooldown=450; heal_factor=0.25 | cooldown=450; heal_factor=0.4 | cooldown=450; heal_factor=0.55 | cooldown=450; heal_factor=0.65 |
+
+— = ausência de valor no mapa, não zero; a pureza da gema é clampada ao mínimo e cada bônus testa suporte específico. Atributos são modificadores, não totais; cooldown/duração em ticks, amplifier zero-based, chances e frações em escala 0–1 quando aplicável. 
+
+## Efeitos e cadeia causal
+
+BloodyArrowBonus tem categoria BOW hardcoded; onProjectileFired(GemInstance,LivingEntity,Projectile):void requer AbstractArrow, sem CD; tenta hurt(user, maxHealth*healthCost) com DamageType apothic_enchanting:corrupted se registrado, senão magic; multiplica baseDamage da flecha por damage_mult e inicia CD mesmo se hurt não aceitar. Sem verificação local de sucesso do débito ou sobrevivência. AdventureEvents.fireProjectile HIGH em EntityJoinLevelEvent exclui apoth.generated, requer owner LivingEntity, escolhe useItem ou mão principal ranged ou offhand; gemas antes de afixos, snapshot posterior. LeechBlockBonus hardcode SHIELD: onShieldBlock(...,float):float se amount>2 e CD livre solicita heal(amount*heal_factor), inicia CD e retorna amount inalterado; listener não testa getBlocked. CD por receptor e ID da gema/slot; demais atributos seguem composição do dossiê. Não é custo transacional.
+
+Referências de despacho: [AdventureEvents](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/AdventureEvents.java) / [SocketedGems](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/socket/SocketedGems.java) / [GemInstance](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/socket/gem/GemInstance.java) / [GemBonus](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/socket/gem/bonus/GemBonus.java) / [AffixHookLootModifier](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/loot/modifiers/AffixHookLootModifier.java). As fórmulas, filtros, slots e custos compartilhados permanecem no dossiê. Custo de mana, cast, projétil novo, AOE, alcance, dano, duração e autoria próprios são N/A quando não descritos pelo ramo aplicável; não presumir mutação de outros providers.
+
+## Integração, validação e limites
+
+Parâmetros observáveis: mapa de pureza/categoria e consumidores indicados; manter autoridade nativa, deduplicação e custos. `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY` / `NO_MUTATION` / `mutating_hook=NOT_VERIFIED` / `physical_qa=NOT_TESTED`. Reprodução: consultar revisão e blob do JSON, conferir mapa e seguir dispatch/consumidor no source fixado. Sem paridade binária, datapack ou configuração instalada confirmada.
+
+**Pendência de nível 2:** Falta comprovar tags e comportamento do DamageType corrupted no Apothic Enchanting 1.6.2 e efeito final da cura/settlement nesses consumidores; não presumir dano de vida inevitável.
