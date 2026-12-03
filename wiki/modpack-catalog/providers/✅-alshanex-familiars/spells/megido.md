@@ -1,68 +1,58 @@
 # Megido
 
-- **Provider:** Alshanex's Familiars
-- **Mod ID:** `alshanex_familiars`
-- **Exact installed JAR:** `alshanex_familiars-1.21.1_v4.0.3.jar`
-- **Exact current spell ID:** `alshanex_familiars:megido`
-- **Registry field:** `PetSpellRegistry.MEGIDO`
-- **Provider class identity:** `MegidoSpell`
-- **Semantic class:** standalone provider spell
-- **Semantic state:** `COUNTED_EXACT`
+**✅ Contrato técnico estático** · Alshanex’s Familiars 5.1 · `STATIC_TECHNICAL_CATALOG_ONLY` · `SHA_EXACT_BINARY_BEHAVIOR`
 
-## Exact-current evidence
+O nome em inglês é **Electric Rain**. O guia do mod descreve uma chuva de raios sobre entidades próximas. `PetSpellRegistry.MEGIDO` registra `MegidoSpell` como `alshanex_familiars:megido`. O cast usa um alvo fixado na preparação, tenta inserir oito orbs do Iron’s e cria uma entidade de cadeia do Alshanex. [Proveniência e auditoria](../EXACT-5.1-MEGIDO.md)
 
-The hash-matched 4.0.3 JAR declares this spell in the provider spell registry. The registry field is assigned through the exact registry initializer, and the corresponding provider class contains the filtered literal ID `megido`. The provider's `en_us` language resources also expose `spell.alshanex_familiars.megido`.
+## Parâmetros e custos
 
-## Mechanics / balance
+| Campo | Contrato estático |
+|---|---|
+| Escola e progressão | Lightning, UNCOMMON, nível máximo declarado 10 |
+| Preparação | `LONG`, 10 ticks de base. O Iron’s calcula a duração efetiva com `CAST_TIME_REDUCTION` e o soft cap. |
+| Mana | `trunc((25 + 7 × (L−1)) × MANA_MULTIPLIER)`. Origem, evento de cast e estado de recast governam o débito. |
+| Cooldown | 20 s declarados, 400 ticks antes do processamento nativo |
+| Dano da cadeia | `D = S`. `getDamage @0–6` devolve `getSpellPower`. No caminho com conjurador, `S` parte de `6 + (L−1)`, com multiplicadores configurado, geral e da escola. |
+| Seleção inicial | 30 blocos, expansão de 0,35 na caixa candidata |
+| Distribuição dos orbs | Raio 10 no plano XZ, altura entre o topo do alvo mais 1 e mais 4 |
+| Salto | `range=15`, distância² estritamente menor que 225 após seleção |
+| Limite da cadeia | `maxConnections=Integer.MAX_VALUE` no campo. O relógio nativo oferece até 11 saltos além da visita inicial. |
 
-Exact 4.0.3 mana cost, cooldown, level range, damage/effect formula, targeting details and acquisition are **NÃO VERIFICADO** here unless separately stated above. Identity closure is not permission to infer numerical mechanics from class names or presentation.
+Com multiplicadores iguais a 1, os níveis 1 e 10 consultam 25 e 88 de mana e pedem 6 e 15 de dano por visita elegível da cadeia. O host governa o dano aceito. [Métodos e constantes](../EXACT-5.1-MEGIDO.md#seleção-inicial-e-geração)
 
-## Authority / deduplication
+## Preparação e alvo persistido para o cast
 
-This spell remains Alshanex-owned and executes through provider/Iron's authority as applicable. Black Arcana must not replay the cast, double-charge mana, duplicate cooldown settlement or treat a similar familiar theme as ownership transfer.
+`checkPreCastConditions @5–9` chama `Utils.preCastTargetHelper`. A seleção sai dos olhos pela direção normalizada da mira, recorta o segmento com `COLLIDER` e `Fluid.NONE` e usa o filtro do Iron’s para candidatos selecionáveis, vivos e fora do modo espectador. O helper trata uma instância de `LivingEntity`, o primeiro passageiro do tipo `LivingEntity` de `PreventDismount` e um pai elegível de `PartEntity`. A aliança é avaliada nos consumidores de dano e de salto.
 
-## Provenance
+`MagicData.setAdditionalCastData @214` guarda o UUID em `TargetEntityCastData`. `onCast @2–35` resolve esse UUID no `ServerLevel` e reutiliza a entidade recuperada. A resolução fica separada da seleção inicial de alcance e visão. O alvo fica no estado transitório de `MagicData`, que o encerramento padrão limpa. Com a entidade indisponível na resolução, o código segue ao callback base do cast. [Overloads do pré-cast e estado](../EXACT-5.1-MEGIDO.json)
 
-Read-only exact-artifact factual inspection only. No upstream implementation or asset is copied/adapted.
+## Geração e cadeia
 
-## ABI declarada no binário exato 4.0.3 — 2026-10-29
+`onCast @38–223` escolhe o ângulo e a distância radial de cada orb. O centro XZ corresponde à posição do alvo com meia largura somada nos dois eixos. O laço chama `setPos` e `setDamage(0)` para cada uma das oito tentativas. Em `@226–273`, o cast também tenta inserir `MegidoEntity` com o conjurador como owner, a entidade selecionada como vítima inicial e `D` armazenado. O retorno de inserção é descartado nas duas rotas.
 
-- Classe: `MegidoSpell`; ID canônico: `alshanex_familiars:megido`.
-- Métodos **declarados**, com parâmetros e retorno verificados por `javap -p -s` após SHA-1 físico: `checkPreCastConditions(Level, int, LivingEntity, MagicData): boolean`; `getDamage(int, LivingEntity): float`; `getRadius(): float`; `getRange(): float`; `getMaxConnections(int, LivingEntity): int`; `onCast(Level, int, LivingEntity, CastSource, MagicData): void`.
-- Observação de integração: raio e alcance são sem parâmetros, enquanto limite de conexões recebe nível/caster; não inferir alvo nem corrente sem fluxo.
-- A classe também declara `getDefaultConfig()` e `getCastType()`, sem que seus valores tenham sido decodificados.
-- Evidência: [check de ABI JAR 4.0.3](https://github.com/Gustavaopere/Black-Arcana/actions/runs/40933045252), artifact `12922838095`. Uma assinatura não constitui API pública mutadora; valores numéricos, hooks e QA do modpack continuam `NOT_VERIFIED` e `NOT_TESTED`. Veja `../EXACT-4.0.3-RITUAL-SCHEMA-SPELL-ABI-20261029.md`.
+| Entidade | Tipo registrado | Tamanho e fonte |
+|---|---|---|
+| `MegidoEntity` | `irons_spellbooks:chain_lightning` | Caixa registrada 1 × 1. A fábrica nativa do tipo cria `ChainLightning`. O cast instancia `MegidoEntity` e a visita usa a fonte de `CHAIN_LIGHTNING_SPELL`. |
+| `BallLightning` | `irons_spellbooks:ball_lightning` | Caixa 1,1 × 1,1. Getter de velocidade nominal 0,6. O cast de Megido usa posicionamento direto. O impacto do orb usa a fonte de `BALL_LIGHTNING_SPELL`. |
 
-## Constantes de getRange/getRadius — JAR exato 4.0.3 (2026-10-29)
+`MegidoEntity.tick` primeiro delega ao projétil base. A cadeia no servidor usa `p=tickCount−1`. Em `p=0` visita a vítima inicial. Os saltos têm uma oportunidade a cada 6 ticks até `p=66` e exigem `hits < maxConnections`. O limite derivado é **12 visitas**, sujeito às condições de execução. Uma visita pode ser a um orb ou a um alvo já visitado.
 
-O [audit binário de constantes literais](../EXACT-4.0.3-MEGIDO-RANGE-RADIUS-LITERALS-20261029.md) validou o publisher JAR 4.0.3 contra SHA-1 `e5051c2385a426d05bf203ba8081a23d891f6686` e comprovou no método **sem parâmetros** `MegidoSpell.getRange():float` um retorno direto de **15.0F**, e em `MegidoSpell.getRadius():float`, **10.0F**. Foi feito pelo [CI run 40935905518](https://github.com/Gustavaopere/Black-Arcana/actions/runs/40935905518), artifact `12925410592`. Ambos têm status `EXACT_DIRECT_FLOAT_LITERAL`.
+A escolha sai do último nó em `lastVictims`. De um orb, procura a instância elegível de `LivingEntity` mais próxima e sorteia outro orb se necessário. De um alvo, prioriza um orb aleatório e usa a instância elegível mais próxima como alternativa. A busca parte da caixa do nó inflada por 15, retira o próprio nó e usa os filtros nativos de owner e aliança no ramo `LivingEntity`. O ramo de orb seleciona pelo tipo. Depois da escolha, a comparação de distância valida o candidato daquele slot. `doHurt` conta todos os nós visitados e solicita dano com `D` para nós fora do tipo `BallLightning`. A fonte direta é a entidade Megido e o causador é o owner. [Filtros, bootstrap e sequência da cadeia](../EXACT-5.1-MEGIDO.md#cadeia-e-entidades)
 
-**Limite:** estes são valores retornados pelos getters exatos, **não** prova de alcance/raio efetivo em todos os estágios de `onCast`. Consumidores, escala de `getMaxConnections`, fórmulas de dano, custo, cooldown e mutabilidade por perk ainda `NOT_VERIFIED`; `physical_qa=NOT_TESTED`, nenhum hook certificado.
+## Impactos próprios dos orbs
 
-## Chamadas diretas aos getters — JAR exato 4.0.3 (29/10/2026)
+`BallLightning.handleHitDetection` processa primeiro o clip de bloco. Em `MISS`, consulta entidades na própria caixa expandida em 0,25. `canHitVictim` permite nova tentativa após pelo menos dez ticks do alvo, usando seu UUID no mapa daquele orb. `onHitEntity` pede supressão de knockback de `LivingEntity`, chama o dano do Iron’s e atualiza o mapa após a tentativa. Na rota de `LivingEntity`, o dano inicial 0 chega ao caminho de `SpellDamageEvent`.
 
-A [auditoria read-only das chamadas](../EXACT-4.0.3-MEGIDO-GETTER-CALLSITES-20261029.md) comprovou no SHA-1 físico `e5051c2385a426d05bf203ba8081a23d891f6686` que **`onCast` chama diretamente `getRange():float` uma vez e `getRadius():float` uma vez**. Na própria classe `MegidoSpell`, `getUniqueInfo` também chama cada getter **uma vez**: total **2 referências diretas** para cada getter. [Run 40938851308](https://github.com/Gustavaopere/Black-Arcana/actions/runs/40938851308), artifact `12925712688`, job `megido_consumer_audit` SUCCESS, seis testes sintéticos aprovados.
+O orb pede descarte ao ultrapassar 100 ticks ou chegar à sexta execução de `onHitBlock`. O callback do host também pode receber um impacto sintético de escudo. A cadeia interpreta visitas e dano separadamente dos timers e impactos de orb. [Offsets de colisão e ciclo de vida](../EXACT-5.1-MEGIDO.md#cadeia-e-entidades)
 
-Os retornos literais **15.0F** e **10.0F** da auditoria anterior têm, portanto, callsites exatos em `onCast`. Isso **não** valida o uso do retorno na geometria ou o valor de AOE/range final: fluxo após chamada, alvos, maxConnections e classes de efeito permanecem `NOT_VERIFIED`; hook mutador `NOT_VERIFIED`, QA física `NOT_TESTED`.
+## Obtenção, Mage e integração
 
-## Primeiro uso do retorno de Megido — auditoria exata 4.0.3 (29/10/2026)
+`allowCrafting` e `allowLooting` retornam falso. O publisher inclui Megido em `station_only_roll`. A rota de reroll considera a magia habilitada e depende de raridade, sorteio e filtros. [Rota de obtenção compartilhada](../EXACT-5.1-ICE-CHAMBER.md#rota-de-obtenção-e-reprodução)
 
-O [auditor de primeiro consumo e chamadas de fórmula](../EXACT-4.0.3-MEGIDO-ONCAST-FIRST-USE-20261029.md) verificou no JAR de SHA-1 `e5051c2385a426d05bf203ba8081a23d891f6686` os quatro caminhos declarados de `onCast`: uma chamada direta a cada `getRange()`, `getRadius()`, `getDamage(int, LivingEntity)` e `getMaxConnections(int, LivingEntity)`. O valor de `getRadius()` é seguido imediatamente por **conversão primitiva de float**; para `getRange()`, a primeira instrução posterior **não comprova o consumidor**. Os retornos literais já conhecidos (15.0F/10.0F) não são prova de geometria final. [Run 40941276448](https://github.com/Gustavaopere/Black-Arcana/actions/runs/40941276448), artifact `12927531288`; sete testes sintéticos passaram.
+`MagePetEntity.createAttackGoal @73–118` configura Lightning Bolt e depois Megido no mesmo slot de uso único de `WizardAttackGoal`. A última configuração usa Megido, sorteia delay de 400 a 500 ticks e converte os limites de qualidade em inteiros. Os intervalos padrão resultam em nível pedido 0 por essa rota. O compêndio mostra as duas magias. A aceitação do pedido e a frequência real do pet exigem teste.
 
-Não inferir fórmula de dano, saltos, área efetiva, alcance, hook mutador ou aprovação de modpack apenas dessas chamadas. `COMPLETE_PERK_READY=0`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`.
+Black Arcana, Enshrouded e RPG Skill Tree podem usar as três medidas de distância e os limites temporais para planejar perks. A atribuição para Mastery precisa distinguir o cast, as visitas da cadeia e os impactos aceitos de cada orb pelo owner nativo. Hooks mutadores, valores efetivamente liquidados, proteção de terreno e a cópia física instalada seguem pendentes. `NO_MUTATION` · `mutating_hook=NOT_VERIFIED` · `physical_qa=NOT_TESTED`. [Selo 5.1](../EXACT-5.1-MEGIDO.json)
 
-## Limite de conexões e método de dano — JAR físico 4.0.3 (29/10/2026)
+## Evidência histórica
 
-A [auditoria exata de dependências numéricas](../EXACT-4.0.3-MEGIDO-DAMAGE-CONNECTIONS-20261029.md) comprovou que `getMaxConnections(int, LivingEntity)` retorna diretamente **`2147483647` (`Integer.MAX_VALUE`)**, sem cálculos de nível/caster dentro desse getter. O método `getDamage(int, LivingEntity)` contém **cinco instruções** e invoca um método com símbolo `getSpellPower`, mas não apresenta aritmética local. **A equivalência `getDamage = getSpellPower` NÃO foi verificada** pelo padrão estrito de delegação.
-
-O valor de conexões **não** prova 2,1 bilhões de saltos nem autoriza ampliar um limite já `Integer.MAX_VALUE`; consumidores, filtros, custos e orçamento do provider permanecem `NOT_VERIFIED`. [GitHub Actions run 40949235333](https://github.com/Gustavaopere/Black-Arcana/actions/runs/40949235333) `SUCCESS`, 11 testes sintéticos. `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED` e nenhuma perk homologada.
-
-## Símbolos de targeting e entidades de onCast — JAR 4.0.3 (29/10/2026)
-
-O [audit exato de fronteiras de efeito](../EXACT-4.0.3-MEGIDO-ONCAST-TARGET-ENTITY-ABI-20261029.md) identificou referências de `MegidoSpell.onCast` a `TargetEntityCastData.getTarget(ServerLevel)` (Iron's), ao construtor de `MegidoEntity(Level, Entity, Entity)` (Alshanex) e ao construtor de `BallLightning(Level, LivingEntity)` (Iron's). Há uma chamada `setDamage(float)` em cada classe de entidade e **2 calls `Level.addFreshEntity(Entity)`**. O método compilado tem 149 instruções, 4 branches e 1 goto: **dois calls não comprovam dois spawns por cast**. [Run 40952180943](https://github.com/Gustavaopere/Black-Arcana/actions/runs/40952180943) SUCCESS, 8 testes sintéticos, artifact `12931243625`. Filtragem/contagem de alvos, consumo de `Integer.MAX_VALUE`, damage final, mutators e QA real permanecem `NOT_VERIFIED`.
-
-## MegidoEntity + BallLightning — ABI exata dos dois providers (29/10/2026)
-
-A [auditoria cruzada dos JARs físicos](../EXACT-4.0.3-MEGIDO-DUAL-ENTITY-LIFECYCLE-20261029.md) verificou **Alshanex 4.0.3** (SHA-1 `e5051c2385a426d05bf203ba8081a23d891f6686`) e **Iron's 3.16.3** (SHA-1 `017fd8140c477f9ae602cf95594f1c23bef1d6e3`). No `MegidoEntity.tick()` existem 1 callsite `getClosestEntity` e 2 callsites `doHurt`; o primeiro método contém 2 referências `Stream.filter`, e `doHurt` referencia `DamageSources.applyDamage`. No `BallLightning`, `canHitEntity` invoca `canHitVictim`, `handleHitDetection` referencia `onHit` duas vezes, `onHitEntity` referencia `getDamage` e `applyDamage`, e `tick()` referencia `discard`. São **callsites estáticos**, não quantidade real de alvos/hits/descartes. [Run 40973406416](https://github.com/Gustavaopere/Black-Arcana/actions/runs/40973406416) SUCCESS, 6 regressões sintéticas, artifact `12941052062`.
-
-**Sem promoção:** `Integer.MAX_VALUE` continua apenas valor do getter; filtros reais, budgets e causalidade são `NOT_VERIFIED`, mutating hook `NOT_VERIFIED`, QA física `NOT_TESTED`.
+As sondas da 4.0.3 registraram a ABI, as constantes e as chamadas usadas para orientar o recorte atual. [ABI](../EXACT-4.0.3-RITUAL-SCHEMA-SPELL-ABI-20261029.md) · [Constantes](../EXACT-4.0.3-MEGIDO-RANGE-RADIUS-LITERALS-20261029.md) · [Callsites](../EXACT-4.0.3-MEGIDO-GETTER-CALLSITES-20261029.md) · [Primeiro consumo](../EXACT-4.0.3-MEGIDO-ONCAST-FIRST-USE-20261029.md) · [Dano e conexões](../EXACT-4.0.3-MEGIDO-DAMAGE-CONNECTIONS-20261029.md) · [Alvo no cast](../EXACT-4.0.3-MEGIDO-ONCAST-TARGET-ENTITY-ABI-20261029.md) · [Ciclo de vida das duas entidades](../EXACT-4.0.3-MEGIDO-DUAL-ENTITY-LIFECYCLE-20261029.md)
