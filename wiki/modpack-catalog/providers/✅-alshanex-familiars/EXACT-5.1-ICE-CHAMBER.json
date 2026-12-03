@@ -1,0 +1,1803 @@
+{
+  "alshanex": {
+    "classes": {
+      "net/alshanex/alshanex_familiars/block/entity/ScrollRerollStationBlockEntity": {
+        "class_sha256": "e109fd61c43cce800474a587e839cadc8499c679eb00037fbfe630a2cfba5a59",
+        "methods": [
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "Level.isClientSide:",
+                "offset": 15
+              },
+              {
+                "fact": "bipush 40",
+                "offset": 278
+              },
+              {
+                "fact": "rerollHeld:",
+                "offset": 284
+              }
+            ],
+            "code_sha256": "73f752e31e1a070f7f01c1ae43bd11151f94e2f5d6776d7708a9ecbf514cf330",
+            "code_size": 318,
+            "descriptor": "(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;)V",
+            "exception_handlers": [],
+            "instruction_count": 136,
+            "max_locals": 5,
+            "max_stack": 4,
+            "name": "tick"
+          },
+          {
+            "access": 2,
+            "anchors": [
+              {
+                "fact": "isInputCandidate:",
+                "offset": 98
+              },
+              {
+                "fact": "iconst_1",
+                "offset": 111
+              },
+              {
+                "fact": "IItemHandler.extractItem:",
+                "offset": 113
+              }
+            ],
+            "code_sha256": "c1fa4482823e4b039133bf9212eb4d9ba3ebbbb9aae2ff1e7739e634bc718f75",
+            "code_size": 201,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 91,
+            "max_locals": 7,
+            "max_stack": 7,
+            "name": "tryFetch"
+          },
+          {
+            "access": 2,
+            "anchors": [
+              {
+                "fact": "ArchmageRerollHelper.reroll:",
+                "offset": 54
+              },
+              {
+                "fact": "playRerollEffects:",
+                "offset": 97
+              },
+              {
+                "fact": "SpellFilter.matches:",
+                "offset": 114
+              },
+              {
+                "fact": "startDelivery:",
+                "offset": 148
+              }
+            ],
+            "code_sha256": "7104c3564cc3675a0fee0b6f02e8e87f6b2f6c1af27c1711fe72504023f35ed5",
+            "code_size": 163,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 83,
+            "max_locals": 5,
+            "max_stack": 3,
+            "name": "rerollHeld"
+          }
+        ],
+        "superclass": "net/minecraft/world/level/block/entity/BlockEntity"
+      },
+      "net/alshanex/alshanex_familiars/entity/FrostlingPetEntity": {
+        "class_sha256": "f9ef78454736cd87dc35723bc527b0d0e3ab174a8de2f700d776b6c28ef2203c",
+        "methods": [
+          {
+            "access": 4,
+            "anchors": [
+              {
+                "fact": "AlshanexFamiliarsTags.FROSTLING_ATTACK_SPELLS:",
+                "offset": 0
+              },
+              {
+                "fact": "HelperMethods.getSpellsFromTag:",
+                "offset": 3
+              },
+              {
+                "fact": "WizardAttackGoal.setSpells:",
+                "offset": 53
+              },
+              {
+                "fact": "fload_1",
+                "offset": 84
+              },
+              {
+                "fact": "WizardAttackGoal.setSpellQuality:",
+                "offset": 86
+              }
+            ],
+            "code_sha256": "3044c8343440f675f2a3549843e6d444204228d58f783607b517193f9893542b",
+            "code_size": 90,
+            "descriptor": "(FF)Lio/redspace/ironsspellbooks/entity/mobs/goals/WizardAttackGoal;",
+            "exception_handlers": [],
+            "instruction_count": 40,
+            "max_locals": 7,
+            "max_stack": 7,
+            "name": "createAttackGoal"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "AlshanexFamiliarsTags.FROSTLING_ATTACK_SPELLS:",
+                "offset": 0
+              },
+              {
+                "fact": "HelperMethods.getSpellsFromTag:",
+                "offset": 3
+              }
+            ],
+            "code_sha256": "3b917195490d69a6dee04ea2af0d896a37e45db6215c35351fe01088000fcf3e",
+            "code_size": 118,
+            "descriptor": "()Ljava/util/List;",
+            "exception_handlers": [],
+            "instruction_count": 45,
+            "max_locals": 6,
+            "max_stack": 2,
+            "name": "getCompendiumSpells"
+          }
+        ],
+        "superclass": "net/alshanex/familiarslib/entity/AbstractTerrestrianSpellCastingPet"
+      },
+      "net/alshanex/alshanex_familiars/registry/PetSpellRegistry": {
+        "class_sha256": "d68a919383da297a1bc0e08dd25004de2b54ec3be78e851a4100e1d6d6071c34",
+        "methods": [
+          {
+            "access": 8,
+            "anchors": [
+              {
+                "fact": "class net/alshanex/alshanex_familiars/spells/IceChamberSpell",
+                "offset": 37
+              },
+              {
+                "fact": "registerSpell:",
+                "offset": 44
+              },
+              {
+                "fact": "Field ICE_CHAMBER:",
+                "offset": 47
+              }
+            ],
+            "code_sha256": "61f83094f16a0bbf3c3309ec483a9c4087cdec25d83f5610abaf4c6018f6b031",
+            "code_size": 103,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 40,
+            "max_locals": 0,
+            "max_stack": 2,
+            "name": "<clinit>"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "net/alshanex/alshanex_familiars/spells/IceChamberSpell": {
+        "class_sha256": "6014852cf493babefffaad89c09e40cd5e22595cfb5526bcc3c1f1e96000d6af",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "efa3a5804c99edb6686d5c27336850305fff390ff0b68af0750341231edfb9d2",
+            "code_size": 72,
+            "descriptor": "(ILnet/minecraft/world/entity/LivingEntity;)Ljava/util/List;",
+            "exception_handlers": [],
+            "instruction_count": 43,
+            "max_locals": 3,
+            "max_stack": 9,
+            "name": "getUniqueInfo"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "String ice_chamber",
+                "offset": 11
+              },
+              {
+                "fact": "SpellRarity.EPIC:",
+                "offset": 27
+              },
+              {
+                "fact": "SchoolRegistry.ICE_RESOURCE:",
+                "offset": 33
+              },
+              {
+                "fact": "iconst_5",
+                "offset": 39
+              },
+              {
+                "fact": "double 15.0d",
+                "offset": 43
+              },
+              {
+                "fact": "bipush 15",
+                "offset": 56
+              },
+              {
+                "fact": "Field manaCostPerLevel:I",
+                "offset": 58
+              },
+              {
+                "fact": "bipush 6",
+                "offset": 62
+              },
+              {
+                "fact": "Field baseSpellPower:I",
+                "offset": 64
+              },
+              {
+                "fact": "iconst_1",
+                "offset": 68
+              },
+              {
+                "fact": "Field spellPowerPerLevel:I",
+                "offset": 69
+              },
+              {
+                "fact": "bipush 10",
+                "offset": 73
+              },
+              {
+                "fact": "Field castTime:I",
+                "offset": 75
+              },
+              {
+                "fact": "bipush 25",
+                "offset": 79
+              },
+              {
+                "fact": "Field baseManaCost:I",
+                "offset": 81
+              }
+            ],
+            "code_sha256": "c8eafd4961995d0999a6fc2b39db3efc93e9159e2eb4a238c93909b0db6cd4c0",
+            "code_size": 85,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 39,
+            "max_locals": 1,
+            "max_stack": 5,
+            "name": "<init>"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "CastType.LONG:",
+                "offset": 0
+              }
+            ],
+            "code_sha256": "3dcfe73f211c9fd348477766f46ad7a3f77c572910c4c36964c2188ecf05a062",
+            "code_size": 4,
+            "descriptor": "()Lio/redspace/ironsspellbooks/api/spells/CastType;",
+            "exception_handlers": [],
+            "instruction_count": 2,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "getCastType"
+          },
+          {
+            "access": 1,
+            "code_sha256": "5145c5ffc5fe542a91648db2a2131b4f4236e4aab74fa075fe55d0fff1f650d0",
+            "code_size": 5,
+            "descriptor": "()Lnet/minecraft/resources/ResourceLocation;",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "getSpellResource"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "iconst_0",
+                "offset": 0
+              }
+            ],
+            "code_sha256": "42ca1f85243342bd41983ab86f2235408fa46ded7466d4525196f66b9dbb5f3e",
+            "code_size": 2,
+            "descriptor": "()Z",
+            "exception_handlers": [],
+            "instruction_count": 2,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "allowCrafting"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "iconst_0",
+                "offset": 0
+              }
+            ],
+            "code_sha256": "42ca1f85243342bd41983ab86f2235408fa46ded7466d4525196f66b9dbb5f3e",
+            "code_size": 2,
+            "descriptor": "()Z",
+            "exception_handlers": [],
+            "instruction_count": 2,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "allowLooting"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "SoundRegistry.RAY_OF_FROST:",
+                "offset": 0
+              }
+            ],
+            "code_sha256": "7ae708cb2c409d0abb6c88c005b7d0329dce54a4447e36bc40e72a7d4b581896",
+            "code_size": 13,
+            "descriptor": "()Ljava/util/Optional;",
+            "exception_handlers": [],
+            "instruction_count": 5,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "getCastFinishSound"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "getRange:",
+                "offset": 4
+              },
+              {
+                "fact": "iconst_1",
+                "offset": 7
+              },
+              {
+                "fact": "float 0.15f",
+                "offset": 8
+              },
+              {
+                "fact": "Utils.raycastForEntity:",
+                "offset": 10
+              },
+              {
+                "fact": "class io/redspace/ironsspellbooks/entity/spells/ray_of_frost/RayOfFrostVisualEntity",
+                "offset": 16
+              },
+              {
+                "fact": "Level.addFreshEntity:",
+                "offset": 34
+              },
+              {
+                "fact": "pop",
+                "offset": 37
+              },
+              {
+                "fact": "float 3.0f",
+                "offset": 38
+              },
+              {
+                "fact": "HitResult$Type.ENTITY:",
+                "offset": 47
+              },
+              {
+                "fact": "EntityHitResult.getEntity:",
+                "offset": 58
+              },
+              {
+                "fact": "getDamage:",
+                "offset": 68
+              },
+              {
+                "fact": "Entity.getTicksRequiredToFreeze:",
+                "offset": 78
+              },
+              {
+                "fact": "getFreezeTime:",
+                "offset": 84
+              },
+              {
+                "fact": "iadd",
+                "offset": 87
+              },
+              {
+                "fact": "SpellDamageSource.setFreezeTicks:",
+                "offset": 88
+              },
+              {
+                "fact": "DamageSources.applyDamage:",
+                "offset": 91
+              },
+              {
+                "fact": "pop",
+                "offset": 94
+              },
+              {
+                "fact": "DamageSources.isFriendlyFireBetween:",
+                "offset": 113
+              },
+              {
+                "fact": "double 0.1d",
+                "offset": 131
+              },
+              {
+                "fact": "iflt 154",
+                "offset": 136
+              },
+              {
+                "fact": "getDamage:",
+                "offset": 147
+              },
+              {
+                "fact": "ifgt 285",
+                "offset": 151
+              },
+              {
+                "fact": "AlshanexFamiliarsTags.FREEZING_WHITELIST:",
+                "offset": 167
+              },
+              {
+                "fact": "FrozenEntity.buildFrozenEntity:",
+                "offset": 179
+              },
+              {
+                "fact": "FrozenEntity.setShatterDamage:",
+                "offset": 232
+              },
+              {
+                "fact": "sipush 200",
+                "offset": 237
+              },
+              {
+                "fact": "FrozenEntity.setDeathTimer:",
+                "offset": 240
+              },
+              {
+                "fact": "LivingEntity.addEffect:",
+                "offset": 261
+              },
+              {
+                "fact": "LivingEntity.kill:",
+                "offset": 267
+              },
+              {
+                "fact": "LivingEntity.remove:",
+                "offset": 275
+              },
+              {
+                "fact": "Level.addFreshEntity:",
+                "offset": 281
+              },
+              {
+                "fact": "pop",
+                "offset": 284
+              },
+              {
+                "fact": "Entity.blockPosition:",
+                "offset": 287
+              },
+              {
+                "fact": "FrozenUtils.freezeSurroundingBlocks:",
+                "offset": 294
+              },
+              {
+                "fact": "HitResult$Type.BLOCK:",
+                "offset": 305
+              },
+              {
+                "fact": "if_acmpne 356",
+                "offset": 308
+              },
+              {
+                "fact": "d2i",
+                "offset": 323
+              },
+              {
+                "fact": "d2i",
+                "offset": 332
+              },
+              {
+                "fact": "d2i",
+                "offset": 341
+              },
+              {
+                "fact": "BlockPos.\"<init>\":(III)V",
+                "offset": 342
+              },
+              {
+                "fact": "FrozenUtils.freezeSurroundingBlocks:",
+                "offset": 353
+              },
+              {
+                "fact": "bipush 50",
+                "offset": 384
+              },
+              {
+                "fact": "MagicManager.spawnParticles:",
+                "offset": 393
+              },
+              {
+                "fact": "AbstractSpell.onCast:",
+                "offset": 404
+              }
+            ],
+            "code_sha256": "6ba168609839409456f5eb02c34103bf9d225ad4c8ffadbe23013c8c07b5522e",
+            "code_size": 408,
+            "descriptor": "(Lnet/minecraft/world/level/Level;ILnet/minecraft/world/entity/LivingEntity;Lio/redspace/ironsspellbooks/api/spells/CastSource;Lio/redspace/ironsspellbooks/api/magic/MagicData;)V",
+            "exception_handlers": [],
+            "instruction_count": 192,
+            "max_locals": 11,
+            "max_stack": 18,
+            "name": "onCast"
+          },
+          {
+            "access": 9,
+            "anchors": [
+              {
+                "fact": "float 30.0f",
+                "offset": 0
+              }
+            ],
+            "code_sha256": "b5657205a8b890e745bb1f74199c5327b6db9e1c03ad2bd29824db5e623f0977",
+            "code_size": 4,
+            "descriptor": "(ILnet/minecraft/world/entity/LivingEntity;)F",
+            "exception_handlers": [],
+            "instruction_count": 2,
+            "max_locals": 2,
+            "max_stack": 1,
+            "name": "getRange"
+          },
+          {
+            "access": 2,
+            "anchors": [
+              {
+                "fact": "getSpellPower:",
+                "offset": 3
+              },
+              {
+                "fact": "float 1.5f",
+                "offset": 6
+              },
+              {
+                "fact": "fmul",
+                "offset": 9
+              }
+            ],
+            "code_sha256": "ceccb2d739afbc72ac9bdeec922eafdc9031d2da39354e06dfcc3da7542d1ba4",
+            "code_size": 11,
+            "descriptor": "(ILnet/minecraft/world/entity/LivingEntity;)F",
+            "exception_handlers": [],
+            "instruction_count": 7,
+            "max_locals": 3,
+            "max_stack": 3,
+            "name": "getDamage"
+          },
+          {
+            "access": 2,
+            "anchors": [
+              {
+                "fact": "getSpellPower:",
+                "offset": 3
+              },
+              {
+                "fact": "float 15.0f",
+                "offset": 6
+              },
+              {
+                "fact": "fmul",
+                "offset": 9
+              },
+              {
+                "fact": "f2i",
+                "offset": 10
+              }
+            ],
+            "code_sha256": "f37d0230fdb5e5beb8fa492105bc74f04f74bb93dee16da2aaa90576cae7d46f",
+            "code_size": 12,
+            "descriptor": "(ILnet/minecraft/world/entity/LivingEntity;)I",
+            "exception_handlers": [],
+            "instruction_count": 8,
+            "max_locals": 3,
+            "max_stack": 3,
+            "name": "getFreezeTime"
+          }
+        ],
+        "superclass": "io/redspace/ironsspellbooks/api/spells/AbstractSpell"
+      },
+      "net/alshanex/alshanex_familiars/util/AlshanexFamiliarsTags": {
+        "class_sha256": "900066a4ec4899eb1a4e07a0808202df42047717968c74e68413c1ec64d35f00",
+        "methods": [
+          {
+            "access": 8,
+            "anchors": [
+              {
+                "fact": "String station_only_roll",
+                "offset": 280
+              },
+              {
+                "fact": "Field STATION_ONLY_ROLL:",
+                "offset": 288
+              },
+              {
+                "fact": "String frostling/attack",
+                "offset": 692
+              },
+              {
+                "fact": "Field FROSTLING_ATTACK_SPELLS:",
+                "offset": 701
+              }
+            ],
+            "code_sha256": "c3831c4050515f6e0acb0af5b9548c67ed8fdbabf9f1c3b9f8a3c64b618c0b43",
+            "code_size": 1027,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 382,
+            "max_locals": 0,
+            "max_stack": 5,
+            "name": "<clinit>"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "net/alshanex/alshanex_familiars/util/reroll/ArchmageRerollHelper": {
+        "class_sha256": "f464e5002bed739381107fc56b9ea6395409eeedeca7b23f1ba64f271bcbd1cb",
+        "methods": [
+          {
+            "access": 9,
+            "anchors": [
+              {
+                "fact": "SpellRegistry.getEnabledSpells:",
+                "offset": 0
+              },
+              {
+                "fact": "Stream.filter:",
+                "offset": 13
+              },
+              {
+                "fact": "Stream.filter:",
+                "offset": 23
+              }
+            ],
+            "code_sha256": "80061dbf554cdf8d70c429be90c6bab34d42984ee33186b58a22cc4e8d34d859",
+            "code_size": 34,
+            "descriptor": "()Ljava/util/List;",
+            "exception_handlers": [],
+            "instruction_count": 8,
+            "max_locals": 0,
+            "max_stack": 2,
+            "name": "creatableSpells"
+          },
+          {
+            "access": 9,
+            "anchors": [
+              {
+                "fact": "AbstractSpell.getMinRarity:",
+                "offset": 1
+              },
+              {
+                "fact": "AbstractSpell.getMaxRarity:",
+                "offset": 12
+              }
+            ],
+            "code_sha256": "d62e146da8f22809f2c86d07168fea19c0971e471b41d8786cc208a2fed80f9c",
+            "code_size": 28,
+            "descriptor": "(Lio/redspace/ironsspellbooks/api/spells/AbstractSpell;Lio/redspace/ironsspellbooks/api/spells/SpellRarity;)Z",
+            "exception_handlers": [],
+            "instruction_count": 14,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "supports"
+          },
+          {
+            "access": 9,
+            "anchors": [
+              {
+                "fact": "SpellRarity.LEGENDARY:",
+                "offset": 7
+              },
+              {
+                "fact": "bipush 100",
+                "offset": 14
+              },
+              {
+                "fact": "RandomSource.nextInt:",
+                "offset": 16
+              },
+              {
+                "fact": "iconst_5",
+                "offset": 21
+              },
+              {
+                "fact": "if_icmpge 76",
+                "offset": 22
+              },
+              {
+                "fact": "creatableSpells:",
+                "offset": 79
+              },
+              {
+                "fact": "RandomSource.nextInt:",
+                "offset": 130
+              },
+              {
+                "fact": "AbstractSpell.getMinLevelForRarity:",
+                "offset": 168
+              },
+              {
+                "fact": "ISpellContainer.createScrollContainer:",
+                "offset": 173
+              }
+            ],
+            "code_sha256": "5eaa87de89b628701e404010493a6f6ec605becaf4f3dbc65c4b90b3c447ddcf",
+            "code_size": 180,
+            "descriptor": "(Lio/redspace/ironsspellbooks/api/spells/SpellRarity;Lnet/minecraft/util/RandomSource;)Lnet/minecraft/world/item/ItemStack;",
+            "exception_handlers": [],
+            "instruction_count": 76,
+            "max_locals": 8,
+            "max_stack": 3,
+            "name": "reroll"
+          },
+          {
+            "access": 4106,
+            "anchors": [
+              {
+                "fact": "supports:",
+                "offset": 2
+              }
+            ],
+            "code_sha256": "937e0b4158a6a2997fb1be6e10d7b986b029edc900bd7b371fdb5aa41a93a3d0",
+            "code_size": 6,
+            "descriptor": "(Lio/redspace/ironsspellbooks/api/spells/SpellRarity;Lio/redspace/ironsspellbooks/api/spells/AbstractSpell;)Z",
+            "exception_handlers": [],
+            "instruction_count": 4,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "lambda$reroll$2"
+          },
+          {
+            "access": 4106,
+            "anchors": [
+              {
+                "fact": "AlshanexFamiliarsTags.STATION_ONLY_ROLL:",
+                "offset": 1
+              },
+              {
+                "fact": "HelperMethods.isSpellInTag:",
+                "offset": 4
+              },
+              {
+                "fact": "ifne 34",
+                "offset": 7
+              },
+              {
+                "fact": "AbstractSpell.allowCrafting:",
+                "offset": 11
+              },
+              {
+                "fact": "AbstractSpell.allowLooting:",
+                "offset": 18
+              },
+              {
+                "fact": "iconst_1",
+                "offset": 34
+              }
+            ],
+            "code_sha256": "8a5e5cf901741197a5aae48b353aaf252904bc7650e0ab9366806f567a07f8ce",
+            "code_size": 40,
+            "descriptor": "(Lio/redspace/ironsspellbooks/api/spells/AbstractSpell;)Z",
+            "exception_handlers": [],
+            "instruction_count": 18,
+            "max_locals": 1,
+            "max_stack": 2,
+            "name": "lambda$creatableSpells$1"
+          },
+          {
+            "access": 4106,
+            "anchors": [
+              {
+                "fact": "SpellRegistry.none:",
+                "offset": 1
+              },
+              {
+                "fact": "if_acmpeq 11",
+                "offset": 4
+              }
+            ],
+            "code_sha256": "d927d6b4fb3661d09608b758caac76a6161cc9eba26abcff5b08d434d8d9dc17",
+            "code_size": 13,
+            "descriptor": "(Lio/redspace/ironsspellbooks/api/spells/AbstractSpell;)Z",
+            "exception_handlers": [],
+            "instruction_count": 7,
+            "max_locals": 1,
+            "max_stack": 2,
+            "name": "lambda$creatableSpells$0"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      }
+    },
+    "publisher_artifact": {
+      "bytes": 27068800,
+      "sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2"
+    },
+    "resource_sha256": {
+      "assets/alshanex_familiars/lang/en_us.json": "c9667d34e8f0e08b1ad9a03532a4fb970fbf200994507a216fe95d446e190586",
+      "data/alshanex_familiars/tags/irons_spellbooks/spells/frostling/attack.json": "191ab6e7e0a58144345e987f123a5551edecb9e9ac718e74ece4168eaddf1547",
+      "data/alshanex_familiars/tags/irons_spellbooks/spells/station_only_roll.json": "ea09ee3ea029b91c3712ee2aa4f8085733775b41bf961239753a9016941544d9"
+    }
+  },
+  "alshanex_version": "5.1",
+  "artifact_identity": "EXACT_PUBLISHER_ONLY",
+  "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+  "documented_acquisition_tags": {
+    "data/alshanex_familiars/tags/irons_spellbooks/spells/frostling/attack.json": {
+      "contains": "alshanex_familiars:ice_chamber",
+      "replace": false,
+      "values": 6
+    },
+    "data/alshanex_familiars/tags/irons_spellbooks/spells/station_only_roll.json": {
+      "contains": "alshanex_familiars:ice_chamber",
+      "replace": false,
+      "values": 7
+    }
+  },
+  "familiarslib": {
+    "classes": {
+      "net/alshanex/familiarslib/util/HelperMethods": {
+        "class_sha256": "5c015cc81dab7310d999c70083ffea3f88e87adca4a8025903b737e1e8f3e94d",
+        "methods": [
+          {
+            "access": 9,
+            "anchors": [
+              {
+                "fact": "SpellRegistry.getEnabledSpells:",
+                "offset": 8
+              },
+              {
+                "fact": "Registry.getHolder:",
+                "offset": 43
+              }
+            ],
+            "code_sha256": "f8714cf310a9554555d31b1c200afbdae4dc7ad98a4c568ff78590e9444c0e01",
+            "code_size": 64,
+            "descriptor": "(Lnet/minecraft/tags/TagKey;)Ljava/util/List;",
+            "exception_handlers": [],
+            "instruction_count": 26,
+            "max_locals": 4,
+            "max_stack": 4,
+            "name": "getSpellsFromTag"
+          },
+          {
+            "access": 9,
+            "anchors": [
+              {
+                "fact": "AbstractSpell.getSpellResource:",
+                "offset": 12
+              },
+              {
+                "fact": "Registry.getHolder:",
+                "offset": 15
+              }
+            ],
+            "code_sha256": "190d6f7a14ee9f14b1e08ca574f59ac1bd06bf57e885bbe7c8e7398eda401948",
+            "code_size": 44,
+            "descriptor": "(Lio/redspace/ironsspellbooks/api/spells/AbstractSpell;Lnet/minecraft/tags/TagKey;)Z",
+            "exception_handlers": [],
+            "instruction_count": 20,
+            "max_locals": 3,
+            "max_stack": 4,
+            "name": "isSpellInTag"
+          },
+          {
+            "access": 4106,
+            "anchors": [
+              {
+                "fact": "Holder$Reference.is:",
+                "offset": 2
+              }
+            ],
+            "code_sha256": "f5c423af3b5310b622457718432c6ad0e830f3385fd7e276dea341d82cb80be4",
+            "code_size": 15,
+            "descriptor": "(Lnet/minecraft/tags/TagKey;Ljava/util/ArrayList;Lio/redspace/ironsspellbooks/api/spells/AbstractSpell;Lnet/minecraft/core/Holder$Reference;)V",
+            "exception_handlers": [],
+            "instruction_count": 9,
+            "max_locals": 4,
+            "max_stack": 2,
+            "name": "lambda$isSpellInTag$1"
+          },
+          {
+            "access": 4106,
+            "anchors": [
+              {
+                "fact": "Holder$Reference.is:",
+                "offset": 2
+              }
+            ],
+            "code_sha256": "f5c423af3b5310b622457718432c6ad0e830f3385fd7e276dea341d82cb80be4",
+            "code_size": 15,
+            "descriptor": "(Lnet/minecraft/tags/TagKey;Ljava/util/ArrayList;Lio/redspace/ironsspellbooks/api/spells/AbstractSpell;Lnet/minecraft/core/Holder$Reference;)V",
+            "exception_handlers": [],
+            "instruction_count": 9,
+            "max_locals": 4,
+            "max_stack": 2,
+            "name": "lambda$getSpellsFromTag$0"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      }
+    },
+    "publisher_artifact": {
+      "bytes": 817995,
+      "sha1": "01bc16e87f101c609e00c62d232470eb6eea1443",
+      "sha256": "473ea6eafbdaa70b56c323667d055d6960cea3336deadf15df8d47e71d6ae10d"
+    },
+    "resource_sha256": {}
+  },
+  "familiarslib_version": "2.1",
+  "host_targeting": {
+    "api/util/RaycastBuilder.<init>@15": {
+      "binding": {
+        "arguments": [
+          "(Ljava/lang/Object;)Z",
+          {
+            "reference": [
+              10,
+              "io/redspace/ironsspellbooks/api/util/Utils",
+              [
+                12,
+                "canHitWithRaycast",
+                "(Lnet/minecraft/world/entity/Entity;)Z"
+              ]
+            ],
+            "reference_kind": 6
+          },
+          "(Lnet/minecraft/world/entity/Entity;)Z"
+        ],
+        "handle": {
+          "reference": [
+            10,
+            "java/lang/invoke/LambdaMetafactory",
+            [
+              12,
+              "metafactory",
+              "(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;"
+            ]
+          ],
+          "reference_kind": 6
+        }
+      },
+      "index": 0,
+      "signature": [
+        12,
+        "test",
+        "()Ljava/util/function/Predicate;"
+      ]
+    },
+    "api/util/RaycastBuilder.performRaycast@202": {
+      "binding": {
+        "arguments": [
+          "(Ljava/lang/Object;)D",
+          {
+            "reference": [
+              10,
+              "io/redspace/ironsspellbooks/api/util/RaycastBuilder",
+              [
+                12,
+                "lambda$performRaycast$0",
+                "(Lnet/minecraft/world/phys/HitResult;)D"
+              ]
+            ],
+            "reference_kind": 5
+          },
+          "(Lnet/minecraft/world/phys/HitResult;)D"
+        ],
+        "handle": {
+          "reference": [
+            10,
+            "java/lang/invoke/LambdaMetafactory",
+            [
+              12,
+              "metafactory",
+              "(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;"
+            ]
+          ],
+          "reference_kind": 6
+        }
+      },
+      "index": 1,
+      "signature": [
+        12,
+        "applyAsDouble",
+        "(Lio/redspace/ironsspellbooks/api/util/RaycastBuilder;)Ljava/util/function/ToDoubleFunction;"
+      ]
+    },
+    "api/util/Utils.raycastForEntity": {
+      "anchors": [
+        [
+          1,
+          "Entity.getEyePosition:"
+        ],
+        [
+          7,
+          "Entity.getLookAngle:"
+        ],
+        [
+          10,
+          "Vec3.normalize:"
+        ],
+        [
+          15,
+          "Vec3.scale:"
+        ],
+        [
+          20,
+          "Vec3.add:"
+        ],
+        [
+          27,
+          "RaycastBuilder.begin:"
+        ],
+        [
+          32,
+          "RaycastBuilder.start:"
+        ],
+        [
+          37,
+          "RaycastBuilder.end:"
+        ],
+        [
+          41,
+          "RaycastBuilder.checkForBlocks:"
+        ],
+        [
+          46,
+          "RaycastBuilder.bbInflation:"
+        ],
+        [
+          49,
+          "RaycastBuilder.build:"
+        ]
+      ],
+      "descriptor": "(Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/Entity;FZF)Lnet/minecraft/world/phys/HitResult;"
+    },
+    "entity/spells/ray_of_frost/RayOfFrostVisualEntity.<init>": {
+      "anchors": [
+        [
+          1,
+          "EntityRegistry.RAY_OF_FROST_VISUAL_ENTITY:"
+        ],
+        [
+          17,
+          "double 0.75d"
+        ],
+        [
+          21,
+          "Vec3.subtract:"
+        ],
+        [
+          24,
+          "setPos:"
+        ],
+        [
+          30,
+          "Vec3.distanceTo:"
+        ],
+        [
+          34,
+          "Field distance:F"
+        ]
+      ],
+      "descriptor": "(Lnet/minecraft/world/level/Level;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/entity/LivingEntity;)V"
+    }
+  },
+  "installed_artifact_identity": "NOT_VERIFIED",
+  "irons": {
+    "classes": {
+      "io/redspace/ironsspellbooks/api/spells/AbstractSpell": {
+        "class_sha256": "c3bd39ac7811cc6ad92608466ffb590ce8f8f4ea5d27dd67c10b15e771933b83",
+        "methods": [
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "getMinRarity:",
+                "offset": 12
+              },
+              {
+                "fact": "getMaxLevel:",
+                "offset": 17
+              },
+              {
+                "fact": "iconst_1",
+                "offset": 39
+              }
+            ],
+            "code_sha256": "7d240fd41227007a1ddfcab72ab384bdf3ff128598b98ba7484ce863b63ad18f",
+            "code_size": 71,
+            "descriptor": "(Lio/redspace/ironsspellbooks/api/spells/SpellRarity;)I",
+            "exception_handlers": [],
+            "instruction_count": 41,
+            "max_locals": 4,
+            "max_stack": 4,
+            "name": "getMinLevelForRarity"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "io/redspace/ironsspellbooks/api/util/RaycastBuilder": {
+        "class_sha256": "d978a228f93587927911eee62047d16a89df105182e8d5b71d1bf2a1e2437cc1",
+        "methods": [
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "InvokeDynamic #0:test:",
+                "offset": 15
+              },
+              {
+                "fact": "Field filter:",
+                "offset": 20
+              }
+            ],
+            "code_sha256": "3060060b536289885482b69a35ae78d1fb6913253b4ffeb3c2ab5a089a2acb99",
+            "code_size": 34,
+            "descriptor": "(Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/Entity;)V",
+            "exception_handlers": [],
+            "instruction_count": 18,
+            "max_locals": 3,
+            "max_stack": 2,
+            "name": "<init>"
+          },
+          {
+            "access": 9,
+            "anchors": [
+              {
+                "fact": "class io/redspace/ironsspellbooks/api/util/RaycastBuilder",
+                "offset": 0
+              }
+            ],
+            "code_sha256": "419e2c8a4234eeb9dea889212765cb898e159a3e6d1d76d8dea7e22bdb50f799",
+            "code_size": 10,
+            "descriptor": "(Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/Entity;)Lio/redspace/ironsspellbooks/api/util/RaycastBuilder;",
+            "exception_handlers": [],
+            "instruction_count": 6,
+            "max_locals": 2,
+            "max_stack": 4,
+            "name": "begin"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "Field start:",
+                "offset": 2
+              }
+            ],
+            "code_sha256": "f8ad58b47b8dca8d15e6d7131f8bb8c187fe4c1c366ea824a55ed673b2ff65b9",
+            "code_size": 7,
+            "descriptor": "(Lnet/minecraft/world/phys/Vec3;)Lio/redspace/ironsspellbooks/api/util/RaycastBuilder;",
+            "exception_handlers": [],
+            "instruction_count": 5,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "start"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "Field end:",
+                "offset": 2
+              }
+            ],
+            "code_sha256": "baa9c5aae6b6bbf5432e43cad4d5159e27fbdb0e4d56868e6eeb8a1df3ffd120",
+            "code_size": 7,
+            "descriptor": "(Lnet/minecraft/world/phys/Vec3;)Lio/redspace/ironsspellbooks/api/util/RaycastBuilder;",
+            "exception_handlers": [],
+            "instruction_count": 5,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "end"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "Field checkForBlocks:Z",
+                "offset": 2
+              }
+            ],
+            "code_sha256": "350cf897d56f63a4e8e8d5036956074d674f60c75e163de0f4f3a1c9f170445b",
+            "code_size": 7,
+            "descriptor": "(Z)Lio/redspace/ironsspellbooks/api/util/RaycastBuilder;",
+            "exception_handlers": [],
+            "instruction_count": 5,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "checkForBlocks"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "Field bbInflation:F",
+                "offset": 2
+              }
+            ],
+            "code_sha256": "a904db6da00f68eff8665c73064ac56cb5bea7f1d9af0a492b0162ffc826c4ef",
+            "code_size": 7,
+            "descriptor": "(F)Lio/redspace/ironsspellbooks/api/util/RaycastBuilder;",
+            "exception_handlers": [],
+            "instruction_count": 5,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "bbInflation"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "performRaycast:",
+                "offset": 1
+              }
+            ],
+            "code_sha256": "72cc5a579329df050ed8db4d1496692d7a162f8cf1396883d7d340777e5693a1",
+            "code_size": 5,
+            "descriptor": "()Lnet/minecraft/world/phys/HitResult;",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "build"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "Field checkForBlocks:Z",
+                "offset": 28
+              },
+              {
+                "fact": "ClipContext$Block.COLLIDER:",
+                "offset": 50
+              },
+              {
+                "fact": "ClipContext$Fluid.NONE:",
+                "offset": 53
+              },
+              {
+                "fact": "Level.clip:",
+                "offset": 63
+              },
+              {
+                "fact": "BlockHitResult.getLocation:",
+                "offset": 68
+              },
+              {
+                "fact": "Entity.getBoundingBox:",
+                "offset": 76
+              },
+              {
+                "fact": "AABB.expandTowards:",
+                "offset": 87
+              },
+              {
+                "fact": "Field originEntity:",
+                "offset": 105
+              },
+              {
+                "fact": "Field filter:",
+                "offset": 110
+              },
+              {
+                "fact": "Level.getEntities:",
+                "offset": 113
+              },
+              {
+                "fact": "Field bbInflation:F",
+                "offset": 157
+              },
+              {
+                "fact": "Utils.checkEntityIntersecting:",
+                "offset": 160
+              },
+              {
+                "fact": "HitResult$Type.MISS:",
+                "offset": 170
+              },
+              {
+                "fact": "InvokeDynamic #1:applyAsDouble:",
+                "offset": 202
+              },
+              {
+                "fact": "Comparator.comparingDouble:",
+                "offset": 207
+              },
+              {
+                "fact": "List.sort:",
+                "offset": 210
+              },
+              {
+                "fact": "iconst_0",
+                "offset": 217
+              },
+              {
+                "fact": "List.get:",
+                "offset": 218
+              },
+              {
+                "fact": "Field checkForBlocks:Z",
+                "offset": 228
+              },
+              {
+                "fact": "aload_1",
+                "offset": 234
+              }
+            ],
+            "code_sha256": "fdca2b944c15acefb416d1ea4a040985e0ddd76823c93ab8f502738a717ec24c",
+            "code_size": 248,
+            "descriptor": "()Lnet/minecraft/world/phys/HitResult;",
+            "exception_handlers": [],
+            "instruction_count": 109,
+            "max_locals": 9,
+            "max_stack": 8,
+            "name": "performRaycast"
+          },
+          {
+            "access": 4098,
+            "anchors": [
+              {
+                "fact": "HitResult.getLocation:",
+                "offset": 1
+              },
+              {
+                "fact": "Vec3.distanceToSqr:",
+                "offset": 8
+              }
+            ],
+            "code_sha256": "6c3acf736fdb2e6c9b55e85b832ef487138a7d41e501c6cd096f136ec493c6c6",
+            "code_size": 12,
+            "descriptor": "(Lnet/minecraft/world/phys/HitResult;)D",
+            "exception_handlers": [],
+            "instruction_count": 6,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "lambda$performRaycast$0"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "io/redspace/ironsspellbooks/api/util/Utils": {
+        "class_sha256": "97aa1735477d9172c2af712a7e8412e34fcd4015c872b4b3f006daa5ad9396e6",
+        "methods": [
+          {
+            "access": 9,
+            "anchors": [
+              {
+                "fact": "Entity.isMultipartEntity:",
+                "offset": 1
+              },
+              {
+                "fact": "Entity.getParts:",
+                "offset": 8
+              },
+              {
+                "fact": "AABB.inflate:",
+                "offset": 51
+              },
+              {
+                "fact": "AABB.clip:",
+                "offset": 56
+              },
+              {
+                "fact": "aload_0",
+                "offset": 77
+              },
+              {
+                "fact": "EntityHitResult.\"<init>\":",
+                "offset": 80
+              },
+              {
+                "fact": "AABB.inflate:",
+                "offset": 99
+              },
+              {
+                "fact": "AABB.clip:",
+                "offset": 104
+              }
+            ],
+            "code_sha256": "fd2bf631cd7f58948c7fedad2b5319d437ef04ad450aebcc4f6067631050a8d4",
+            "code_size": 149,
+            "descriptor": "(Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;F)Lnet/minecraft/world/phys/HitResult;",
+            "exception_handlers": [],
+            "instruction_count": 74,
+            "max_locals": 9,
+            "max_stack": 4,
+            "name": "checkEntityIntersecting"
+          },
+          {
+            "access": 9,
+            "code_sha256": "6ed6933bc4d7409a1095ec249446bf037155fdb929a0568609215708eb6dd7d3",
+            "code_size": 36,
+            "descriptor": "(Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/Entity;FZ)Lnet/minecraft/world/phys/HitResult;",
+            "exception_handlers": [],
+            "instruction_count": 19,
+            "max_locals": 6,
+            "max_stack": 5,
+            "name": "raycastForEntity"
+          },
+          {
+            "access": 9,
+            "code_sha256": "fc9c1130a8c9d2722acb135d34bbd9efa55ed42001bb7db2cb09112ab3d2f88f",
+            "code_size": 53,
+            "descriptor": "(Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/Entity;FZF)Lnet/minecraft/world/phys/HitResult;",
+            "exception_handlers": [],
+            "instruction_count": 25,
+            "max_locals": 7,
+            "max_stack": 3,
+            "name": "raycastForEntity"
+          },
+          {
+            "access": 9,
+            "code_sha256": "1866f441026684a780e4b0ce953f7c35d4ad1bb7a9d572331528e4ddf53f9879",
+            "code_size": 22,
+            "descriptor": "(Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;Z)Lnet/minecraft/world/phys/HitResult;",
+            "exception_handlers": [],
+            "instruction_count": 11,
+            "max_locals": 5,
+            "max_stack": 2,
+            "name": "raycastForEntity"
+          },
+          {
+            "access": 9,
+            "code_sha256": "1f3b05797012ab273d769e555eafe6d34ce20a68a630a12d1c3d702a824dfb65",
+            "code_size": 32,
+            "descriptor": "(Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;ZFLjava/util/function/Predicate;)Lnet/minecraft/world/phys/HitResult;",
+            "exception_handlers": [],
+            "instruction_count": 15,
+            "max_locals": 7,
+            "max_stack": 2,
+            "name": "raycastForEntity"
+          },
+          {
+            "access": 9,
+            "anchors": [
+              {
+                "fact": "Entity.isPickable:",
+                "offset": 1
+              },
+              {
+                "fact": "Entity.isAlive:",
+                "offset": 8
+              },
+              {
+                "fact": "Entity.isSpectator:",
+                "offset": 15
+              }
+            ],
+            "code_sha256": "5f5917e26c737b597c4e35a2018d011784c37cb892dd24fe63da94110786095f",
+            "code_size": 27,
+            "descriptor": "(Lnet/minecraft/world/entity/Entity;)Z",
+            "exception_handlers": [],
+            "instruction_count": 13,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "canHitWithRaycast"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "io/redspace/ironsspellbooks/entity/mobs/goals/WizardAttackGoal": {
+        "class_sha256": "991b895e51214c5a23279d7cd8a8496f34d5598906274f2b90ab77d7ee3f60d2",
+        "methods": [
+          {
+            "access": 4,
+            "anchors": [
+              {
+                "fact": "getNextSpellType:",
+                "offset": 78
+              },
+              {
+                "fact": "AbstractSpell.getMaxLevel:",
+                "offset": 83
+              },
+              {
+                "fact": "Mth.lerp:",
+                "offset": 107
+              },
+              {
+                "fact": "f2i",
+                "offset": 111
+              },
+              {
+                "fact": "Math.max:",
+                "offset": 115
+              },
+              {
+                "fact": "AbstractSpell.shouldAIStopCasting:",
+                "offset": 129
+              },
+              {
+                "fact": "IMagicEntity.initiateCastSpell:",
+                "offset": 141
+              }
+            ],
+            "code_sha256": "9b083d295c66fa1ae9fe254391d437fe6b374f3af6bb799af064002613a705aa",
+            "code_size": 167,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 79,
+            "max_locals": 3,
+            "max_stack": 4,
+            "name": "doSpellAction"
+          }
+        ],
+        "superclass": "net/minecraft/world/entity/ai/goal/Goal"
+      },
+      "io/redspace/ironsspellbooks/entity/spells/ray_of_frost/RayOfFrostVisualEntity": {
+        "class_sha256": "0fe866b31ff7789480b0eeee72434090823fe7fec533454dd79cea7b7fdf3ca9",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "c9756504eb86647f17f7c3673eb5662a089d87ac1c9f04fe03905f8ecfdc73df",
+            "code_size": 7,
+            "descriptor": "(Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/level/Level;)V",
+            "exception_handlers": [],
+            "instruction_count": 5,
+            "max_locals": 3,
+            "max_stack": 3,
+            "name": "<init>"
+          },
+          {
+            "access": 1,
+            "code_sha256": "595cdaf1a8bd5086030619e38cd22d970eb6b3759c63706d59b6c52cd9043ff7",
+            "code_size": 72,
+            "descriptor": "(Lnet/minecraft/world/level/Level;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/entity/LivingEntity;)V",
+            "exception_handlers": [],
+            "instruction_count": 36,
+            "max_locals": 6,
+            "max_stack": 8,
+            "name": "<init>"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "bipush 15",
+                "offset": 11
+              },
+              {
+                "fact": "if_icmple 20",
+                "offset": 13
+              },
+              {
+                "fact": "discard:",
+                "offset": 17
+              }
+            ],
+            "code_sha256": "63d2325a09e3fd30d13dd7e41b2cbfa06a6a11bdebde703b7689991e5f9b0fa7",
+            "code_size": 21,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 12,
+            "max_locals": 1,
+            "max_stack": 3,
+            "name": "tick"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "iconst_0",
+                "offset": 0
+              }
+            ],
+            "code_sha256": "42ca1f85243342bd41983ab86f2235408fa46ded7466d4525196f66b9dbb5f3e",
+            "code_size": 2,
+            "descriptor": "()Z",
+            "exception_handlers": [],
+            "instruction_count": 2,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "shouldBeSaved"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "float 10.0f",
+                "offset": 5
+              },
+              {
+                "fact": "f2i",
+                "offset": 8
+              },
+              {
+                "fact": "writeInt:",
+                "offset": 9
+              }
+            ],
+            "code_sha256": "85eac6b2ffc2a179e5dee71cc5ec58f8dcd24452f506b008e2520c31cbd1e942",
+            "code_size": 14,
+            "descriptor": "(Lnet/minecraft/network/RegistryFriendlyByteBuf;)V",
+            "exception_handlers": [],
+            "instruction_count": 9,
+            "max_locals": 2,
+            "max_stack": 3,
+            "name": "writeSpawnData"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "readInt:",
+                "offset": 2
+              },
+              {
+                "fact": "float 10.0f",
+                "offset": 6
+              },
+              {
+                "fact": "fdiv",
+                "offset": 8
+              }
+            ],
+            "code_sha256": "bd0b66e4b481d0b9df13360bf2aea90f71f95331c85be6ef1a1d89cafaa14e58",
+            "code_size": 13,
+            "descriptor": "(Lnet/minecraft/network/RegistryFriendlyByteBuf;)V",
+            "exception_handlers": [],
+            "instruction_count": 8,
+            "max_locals": 2,
+            "max_stack": 3,
+            "name": "readSpawnData"
+          }
+        ],
+        "superclass": "net/minecraft/world/entity/Entity"
+      },
+      "io/redspace/ironsspellbooks/registries/EntityRegistry": {
+        "class_sha256": "e4eb2cfdc7efa8ceab221813efa360d08d313d0a198a4d9954e5603248becfe7",
+        "methods": [
+          {
+            "access": 4106,
+            "anchors": [
+              {
+                "fact": "InvokeDynamic #33:create:",
+                "offset": 0
+              },
+              {
+                "fact": "fconst_1",
+                "offset": 11
+              },
+              {
+                "fact": "fconst_1",
+                "offset": 12
+              },
+              {
+                "fact": "EntityType$Builder.sized:",
+                "offset": 13
+              },
+              {
+                "fact": "bipush 64",
+                "offset": 16
+              },
+              {
+                "fact": "EntityType$Builder.clientTrackingRange:",
+                "offset": 18
+              }
+            ],
+            "code_sha256": "4fce5802ce1b3eefea3fa5226b959901333fc7fdf17669d4ad48f68dcb7676d2",
+            "code_size": 35,
+            "descriptor": "()Lnet/minecraft/world/entity/EntityType;",
+            "exception_handlers": [],
+            "instruction_count": 14,
+            "max_locals": 0,
+            "max_stack": 3,
+            "name": "lambda$static$62"
+          },
+          {
+            "access": 8,
+            "anchors": [
+              {
+                "fact": "String ray_of_frost",
+                "offset": 1047
+              },
+              {
+                "fact": "InvokeDynamic #158:get:",
+                "offset": 1049
+              },
+              {
+                "fact": "DeferredRegister.register:",
+                "offset": 1054
+              },
+              {
+                "fact": "RAY_OF_FROST_VISUAL_ENTITY:",
+                "offset": 1057
+              }
+            ],
+            "code_sha256": "4c0a3420667007c8c725ff5cd06b16e78e4363d3fd3548ab6afa7bd9eb680111",
+            "code_size": 1589,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 485,
+            "max_locals": 0,
+            "max_stack": 3,
+            "name": "<clinit>"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      }
+    },
+    "publisher_artifact": {
+      "bytes": 13900016,
+      "sha1": "6a3758ab1861176cebe5fb0b3b536a0b3f678213",
+      "sha256": "c4db1ace9dc8b7440e53186c1f481d967af23a936abbcca372f6317cd354f9fd"
+    },
+    "resource_sha256": {}
+  },
+  "irons_version": "3.16.4",
+  "mutating_hook": "NOT_VERIFIED",
+  "mutation": "NO_MUTATION",
+  "perk_certification": "NOT_CERTIFIED",
+  "physical_qa": "NOT_TESTED",
+  "provider_universe_closed": false,
+  "schema_version": 1,
+  "shared_freezing_evidence": {
+    "contracts": {
+      "alshanex": {
+        "class_sha256": {
+          "net/alshanex/alshanex_familiars/block/IceSurfaceBlock": "c306ac3e9ff0b13b3507610c171824413f6c68eaef7f3706a4ae3a6cdc5e8faa",
+          "net/alshanex/alshanex_familiars/entity/misc/FrozenEntity": "42d9067f1f3bcdb406ed81096c1ea3afafe9d99392c1d6bcc2dab7f347dd633b",
+          "net/alshanex/alshanex_familiars/mixin/FrozenLivingEntityMixin": "9eb10d413f30197e07565a5cbda8a7251353bd02e47b22e269daf698a8dbb059",
+          "net/alshanex/alshanex_familiars/registry/BlockRegistry": "533e2e06e36b7227b7e34c27abe7ef0dc790922daafe55cb8c34b23121a5e13f",
+          "net/alshanex/alshanex_familiars/registry/EntityRegistry": "a557f37a1cab4b5f0393a42764b8eb378f2b3f80063e424f46a7a539b4c54372",
+          "net/alshanex/alshanex_familiars/util/AlshanexFamiliarsTags": "900066a4ec4899eb1a4e07a0808202df42047717968c74e68413c1ec64d35f00",
+          "net/alshanex/alshanex_familiars/util/FrozenUtils": "161c3aa82d809cde61b514869129c1ad2142292f2e94efec5e485bad867f7d32"
+        },
+        "resource_sha256": {
+          "alshanex_familiars.mixins.json": "d133984f4f5413364f8ea95b0143f5198c0c17e6522db7c4d2d4fae1abcebfe5",
+          "data/alshanex_familiars/tags/block/block_freeze_blacklist.json": "e230333cd4411f322165e286763e7e1a6d370c7336fcf5c1a9aa3c1309846927",
+          "data/alshanex_familiars/tags/block/freeze_destroyable.json": "0b7571a8e3fea7969dd864d292cb44a667f3cf0a1b96d43d1a5cfa5857aa1395",
+          "data/alshanex_familiars/tags/block/freeze_ignore.json": "0b7571a8e3fea7969dd864d292cb44a667f3cf0a1b96d43d1a5cfa5857aa1395",
+          "data/alshanex_familiars/tags/entity_type/freezeable_entities.json": "28af62a33629809bb420334189b794b01b70f87c39b6bfbea23d74cb54cb64a7",
+          "data/alshanex_familiars/tags/irons_spellbooks/spells/frostling/attack.json": "191ab6e7e0a58144345e987f123a5551edecb9e9ac718e74ece4168eaddf1547",
+          "data/alshanex_familiars/tags/irons_spellbooks/spells/frostling/defense.json": "ada65f9af9d906c3d181ab49d495a5cbd298923fbf1ce0c4b39cee137c4754c7",
+          "data/alshanex_familiars/tags/irons_spellbooks/spells/frostling/movement.json": "0ed3ad37e25ec9dfcbe5d996c0c73a5b3b1439376b4c298bca69785f82a3f7d8",
+          "data/alshanex_familiars/tags/irons_spellbooks/spells/frostling/support.json": "e18858d79191fcceb197c76c9002db65ba6514927f5627f1afab7b043377beb2",
+          "data/minecraft/tags/entity_type/freeze_hurts_extra_types.json": "04178a996619757f5f7f842a5911d6d00d5fca12ba92b232bd1480600448cd4f",
+          "data/minecraft/tags/entity_type/freeze_immune_entity_types.json": "2de72c2089b9df8f64e38dee8edadc8a3a147f6b35aab911bd83057e3f40861e"
+        }
+      },
+      "familiarslib": {
+        "class_sha256": {
+          "net/alshanex/familiarslib/entity/AbstractSpellCastingPet": "cd6e50db1ec21d2f519336d89a644ddefefa2c45eb5f0386c02b9f7a44eebc57"
+        },
+        "resource_sha256": {}
+      },
+      "irons": {
+        "class_sha256": {
+          "io/redspace/ironsspellbooks/api/registry/SchoolRegistry": "b77fbb6799dc3bcad7ba563c85f6fc41f5ee1155eca588e4ec1adcf703e3639f",
+          "io/redspace/ironsspellbooks/api/spells/AbstractSpell": "c3bd39ac7811cc6ad92608466ffb590ce8f8f4ea5d27dd67c10b15e771933b83",
+          "io/redspace/ironsspellbooks/api/spells/SchoolType": "60af3a6bb109f402ac38a2f5c56f5d7c5850fbfbc1bb1561d9b40a850063b12f",
+          "io/redspace/ironsspellbooks/capabilities/magic/MagicManager": "e2d8059c1567df8e9405dfd8b1f4c6e33e8962cfbbb51dd80f7f0967e05e8274",
+          "io/redspace/ironsspellbooks/config/ServerConfigs": "ff401a2990f0a07b00025253fa6e8a5cc11e39abc04e2fd5699b3e3d7ee26290",
+          "io/redspace/ironsspellbooks/damage/DamageSources": "0720cd059d4631cbcd2b3058c7f89356a64c67a35e498814f30e7c59d1ccd0b9",
+          "io/redspace/ironsspellbooks/damage/SpellDamageSource": "5eeabf63b5848ab507bfbf8af9f811ac94e93bc020db240d54e67e22f929566a",
+          "io/redspace/ironsspellbooks/entity/mobs/goals/WizardAttackGoal": "991b895e51214c5a23279d7cd8a8496f34d5598906274f2b90ab77d7ee3f60d2",
+          "io/redspace/ironsspellbooks/entity/spells/AbstractMagicProjectile": "1ae17ba33c225140036f38fc62080c20aaeda97cff5ab804351a878c18fe396b",
+          "io/redspace/ironsspellbooks/entity/spells/icicle/IcicleProjectile": "6b84e82f43c4821f9793d59412e71db29dd58ab4363319de20c25464fdbf1142",
+          "io/redspace/ironsspellbooks/spells/ice/IcicleSpell": "29c15cf160fad5d7e8f9812955436b981247a6c5224d40d690e5a431e67ff9ac"
+        },
+        "resource_sha256": {
+          "data/irons_spellbooks/damage_type/ice_magic.json": "e98515eb4e7da2bc62bfbf70cc7e681fe7924c7785345095c061178207793a42",
+          "data/irons_spellbooks/tags/damage_type/ice_magic.json": "abbb2d0984fa5497a4900379038dca8720f5e0c15cd0c5976f4e245b30eabd78",
+          "data/neoforge/tags/damage_type/is_magic.json": "ed84376da6c76a3369feb0fddc837eb36b45d4dc0bd83c1c1258d16d7e12d542"
+        }
+      }
+    },
+    "source": "EXACT-5.1-ICE-AGE.json"
+  },
+  "spell_id": "alshanex_familiars:ice_chamber"
+}
