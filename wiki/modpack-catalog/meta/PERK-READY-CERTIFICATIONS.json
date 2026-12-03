@@ -35878,6 +35878,621 @@
      "reason": "Dossiê de fontes pinadas; sem paridade binária."
     }
    }
+  },
+  "✅-apotheosis/affixes/ranged/attribute/agile.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+   "version": "8.8.0",
+   "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+   "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "scope_note": "Contrato stock da fonte pinada e dependências; sem paridade binária ou configuração física.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/attribute/agile.md",
+     "reason": "JSON stock, versão, ID e blob Git pinados."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/attribute/agile.md",
+     "reason": "Produtor, dispatch e consumidor individual delimitados."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/attribute/agile.md",
+     "reason": "Definições stock e cálculo StepFunction."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/attribute/agile.md",
+     "reason": "Categoria, alvo, owner e gates nativos."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/attribute/agile.md",
+     "reason": "Custos/cooldown e ausência de recurso próprio."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/attribute/agile.md",
+     "reason": "Authority preservada, NO_MUTATION."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/RANGED-AFFIXES-8.8.0.md",
+     "reason": "Dossiê de fontes pinadas; sem paridade binária."
+    }
+   }
+  },
+  "✅-apotheosis/affixes/ranged/attribute/elven.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+   "version": "8.8.0",
+   "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+   "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "scope_note": "Contrato stock da fonte pinada e dependências; sem paridade binária ou configuração física.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/attribute/elven.md",
+     "reason": "JSON stock, versão, ID e blob Git pinados."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/attribute/elven.md",
+     "reason": "Produtor, dispatch e consumidor individual delimitados."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/attribute/elven.md",
+     "reason": "Definições stock e cálculo StepFunction."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/attribute/elven.md",
+     "reason": "Categoria, alvo, owner e gates nativos."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/attribute/elven.md",
+     "reason": "Custos/cooldown e ausência de recurso próprio."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/attribute/elven.md",
+     "reason": "Authority preservada, NO_MUTATION."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/RANGED-AFFIXES-8.8.0.md",
+     "reason": "Dossiê de fontes pinadas; sem paridade binária."
+    }
+   }
+  },
+  "✅-apotheosis/affixes/ranged/attribute/streamlined.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+   "version": "8.8.0",
+   "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+   "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "scope_note": "Contrato stock da fonte pinada e dependências; sem paridade binária ou configuração física.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/attribute/streamlined.md",
+     "reason": "JSON stock, versão, ID e blob Git pinados."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/attribute/streamlined.md",
+     "reason": "Produtor, dispatch e consumidor individual delimitados."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/attribute/streamlined.md",
+     "reason": "Definições stock e cálculo StepFunction."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/attribute/streamlined.md",
+     "reason": "Categoria, alvo, owner e gates nativos."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/attribute/streamlined.md",
+     "reason": "Custos/cooldown e ausência de recurso próprio."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/attribute/streamlined.md",
+     "reason": "Authority preservada, NO_MUTATION."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/RANGED-AFFIXES-8.8.0.md",
+     "reason": "Dossiê de fontes pinadas; sem paridade binária."
+    }
+   }
+  },
+  "✅-apotheosis/affixes/ranged/attribute/windswept.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+   "version": "8.8.0",
+   "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+   "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "scope_note": "Contrato stock da fonte pinada e dependências; sem paridade binária ou configuração física.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/attribute/windswept.md",
+     "reason": "JSON stock, versão, ID e blob Git pinados."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/attribute/windswept.md",
+     "reason": "Produtor, dispatch e consumidor individual delimitados."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/attribute/windswept.md",
+     "reason": "Definições stock e cálculo StepFunction."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/attribute/windswept.md",
+     "reason": "Categoria, alvo, owner e gates nativos."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/attribute/windswept.md",
+     "reason": "Custos/cooldown e ausência de recurso próprio."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/attribute/windswept.md",
+     "reason": "Authority preservada, NO_MUTATION."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/RANGED-AFFIXES-8.8.0.md",
+     "reason": "Dossiê de fontes pinadas; sem paridade binária."
+    }
+   }
+  },
+  "✅-apotheosis/affixes/ranged/enchantment/prosperous.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+   "version": "8.8.0",
+   "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+   "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "scope_note": "Contrato stock da fonte pinada e dependências; sem paridade binária ou configuração física.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/enchantment/prosperous.md",
+     "reason": "JSON stock, versão, ID e blob Git pinados."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/enchantment/prosperous.md",
+     "reason": "Produtor, dispatch e consumidor individual delimitados."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/enchantment/prosperous.md",
+     "reason": "Definições stock e cálculo StepFunction."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/enchantment/prosperous.md",
+     "reason": "Categoria, alvo, owner e gates nativos."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/enchantment/prosperous.md",
+     "reason": "Custos/cooldown e ausência de recurso próprio."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/enchantment/prosperous.md",
+     "reason": "Authority preservada, NO_MUTATION."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/RANGED-AFFIXES-8.8.0.md",
+     "reason": "Dossiê de fontes pinadas; sem paridade binária."
+    }
+   }
+  },
+  "✅-apotheosis/affixes/ranged/magical.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+   "version": "8.8.0",
+   "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+   "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "scope_note": "Contrato stock da fonte pinada e dependências; sem paridade binária ou configuração física.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/magical.md",
+     "reason": "JSON stock, versão, ID e blob Git pinados."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/magical.md",
+     "reason": "Produtor, dispatch e consumidor individual delimitados."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/magical.md",
+     "reason": "Definições stock e cálculo StepFunction."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/magical.md",
+     "reason": "Categoria, alvo, owner e gates nativos."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/magical.md",
+     "reason": "Custos/cooldown e ausência de recurso próprio."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/magical.md",
+     "reason": "Authority preservada, NO_MUTATION."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/RANGED-AFFIXES-8.8.0.md",
+     "reason": "Dossiê de fontes pinadas; sem paridade binária."
+    }
+   }
+  },
+  "✅-apotheosis/affixes/ranged/mob_effect/acidic.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+   "version": "8.8.0",
+   "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+   "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "scope_note": "Contrato stock da fonte pinada e dependências; sem paridade binária ou configuração física.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/acidic.md",
+     "reason": "JSON stock, versão, ID e blob Git pinados."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/acidic.md",
+     "reason": "Produtor, dispatch e consumidor individual delimitados."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/acidic.md",
+     "reason": "Definições stock e cálculo StepFunction."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/acidic.md",
+     "reason": "Categoria, alvo, owner e gates nativos."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/acidic.md",
+     "reason": "Custos/cooldown e ausência de recurso próprio."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/acidic.md",
+     "reason": "Authority preservada, NO_MUTATION."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/RANGED-AFFIXES-8.8.0.md",
+     "reason": "Dossiê de fontes pinadas; sem paridade binária."
+    }
+   }
+  },
+  "✅-apotheosis/affixes/ranged/mob_effect/blighted.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+   "version": "8.8.0",
+   "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+   "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "scope_note": "Contrato stock da fonte pinada e dependências; sem paridade binária ou configuração física.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/blighted.md",
+     "reason": "JSON stock, versão, ID e blob Git pinados."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/blighted.md",
+     "reason": "Produtor, dispatch e consumidor individual delimitados."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/blighted.md",
+     "reason": "Definições stock e cálculo StepFunction."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/blighted.md",
+     "reason": "Categoria, alvo, owner e gates nativos."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/blighted.md",
+     "reason": "Custos/cooldown e ausência de recurso próprio."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/blighted.md",
+     "reason": "Authority preservada, NO_MUTATION."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/RANGED-AFFIXES-8.8.0.md",
+     "reason": "Dossiê de fontes pinadas; sem paridade binária."
+    }
+   }
+  },
+  "✅-apotheosis/affixes/ranged/mob_effect/deathbound.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+   "version": "8.8.0",
+   "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+   "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "scope_note": "Contrato stock da fonte pinada e dependências; sem paridade binária ou configuração física.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/deathbound.md",
+     "reason": "JSON stock, versão, ID e blob Git pinados."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/deathbound.md",
+     "reason": "Produtor, dispatch e consumidor individual delimitados."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/deathbound.md",
+     "reason": "Definições stock e cálculo StepFunction."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/deathbound.md",
+     "reason": "Categoria, alvo, owner e gates nativos."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/deathbound.md",
+     "reason": "Custos/cooldown e ausência de recurso próprio."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/deathbound.md",
+     "reason": "Authority preservada, NO_MUTATION."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/RANGED-AFFIXES-8.8.0.md",
+     "reason": "Dossiê de fontes pinadas; sem paridade binária."
+    }
+   }
+  },
+  "✅-apotheosis/affixes/ranged/mob_effect/ensnaring.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+   "version": "8.8.0",
+   "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+   "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "scope_note": "Contrato stock da fonte pinada e dependências; sem paridade binária ou configuração física.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/ensnaring.md",
+     "reason": "JSON stock, versão, ID e blob Git pinados."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/ensnaring.md",
+     "reason": "Produtor, dispatch e consumidor individual delimitados."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/ensnaring.md",
+     "reason": "Definições stock e cálculo StepFunction."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/ensnaring.md",
+     "reason": "Categoria, alvo, owner e gates nativos."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/ensnaring.md",
+     "reason": "Custos/cooldown e ausência de recurso próprio."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/ensnaring.md",
+     "reason": "Authority preservada, NO_MUTATION."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/RANGED-AFFIXES-8.8.0.md",
+     "reason": "Dossiê de fontes pinadas; sem paridade binária."
+    }
+   }
+  },
+  "✅-apotheosis/affixes/ranged/mob_effect/fleeting.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+   "version": "8.8.0",
+   "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+   "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "scope_note": "Contrato stock da fonte pinada e dependências; sem paridade binária ou configuração física.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/fleeting.md",
+     "reason": "JSON stock, versão, ID e blob Git pinados."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/fleeting.md",
+     "reason": "Produtor, dispatch e consumidor individual delimitados."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/fleeting.md",
+     "reason": "Definições stock e cálculo StepFunction."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/fleeting.md",
+     "reason": "Categoria, alvo, owner e gates nativos."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/fleeting.md",
+     "reason": "Custos/cooldown e ausência de recurso próprio."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/fleeting.md",
+     "reason": "Authority preservada, NO_MUTATION."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/RANGED-AFFIXES-8.8.0.md",
+     "reason": "Dossiê de fontes pinadas; sem paridade binária."
+    }
+   }
+  },
+  "✅-apotheosis/affixes/ranged/mob_effect/grievous.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+   "version": "8.8.0",
+   "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+   "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "scope_note": "Contrato stock da fonte pinada e dependências; sem paridade binária ou configuração física.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/grievous.md",
+     "reason": "JSON stock, versão, ID e blob Git pinados."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/grievous.md",
+     "reason": "Produtor, dispatch e consumidor individual delimitados."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/grievous.md",
+     "reason": "Definições stock e cálculo StepFunction."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/grievous.md",
+     "reason": "Categoria, alvo, owner e gates nativos."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/grievous.md",
+     "reason": "Custos/cooldown e ausência de recurso próprio."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/grievous.md",
+     "reason": "Authority preservada, NO_MUTATION."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/RANGED-AFFIXES-8.8.0.md",
+     "reason": "Dossiê de fontes pinadas; sem paridade binária."
+    }
+   }
+  },
+  "✅-apotheosis/affixes/ranged/mob_effect/ivy_laced.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+   "version": "8.8.0",
+   "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+   "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "scope_note": "Contrato stock da fonte pinada e dependências; sem paridade binária ou configuração física.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/ivy_laced.md",
+     "reason": "JSON stock, versão, ID e blob Git pinados."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/ivy_laced.md",
+     "reason": "Produtor, dispatch e consumidor individual delimitados."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/ivy_laced.md",
+     "reason": "Definições stock e cálculo StepFunction."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/ivy_laced.md",
+     "reason": "Categoria, alvo, owner e gates nativos."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/ivy_laced.md",
+     "reason": "Custos/cooldown e ausência de recurso próprio."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/ivy_laced.md",
+     "reason": "Authority preservada, NO_MUTATION."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/RANGED-AFFIXES-8.8.0.md",
+     "reason": "Dossiê de fontes pinadas; sem paridade binária."
+    }
+   }
+  },
+  "✅-apotheosis/affixes/ranged/mob_effect/shulkers.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+   "version": "8.8.0",
+   "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+   "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "scope_note": "Contrato stock da fonte pinada e dependências; sem paridade binária ou configuração física.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/shulkers.md",
+     "reason": "JSON stock, versão, ID e blob Git pinados."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/shulkers.md",
+     "reason": "Produtor, dispatch e consumidor individual delimitados."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/shulkers.md",
+     "reason": "Definições stock e cálculo StepFunction."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/shulkers.md",
+     "reason": "Categoria, alvo, owner e gates nativos."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/shulkers.md",
+     "reason": "Custos/cooldown e ausência de recurso próprio."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/shulkers.md",
+     "reason": "Authority preservada, NO_MUTATION."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/RANGED-AFFIXES-8.8.0.md",
+     "reason": "Dossiê de fontes pinadas; sem paridade binária."
+    }
+   }
+  },
+  "✅-apotheosis/affixes/ranged/spectral.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+   "version": "8.8.0",
+   "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+   "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "scope_note": "Contrato stock da fonte pinada e dependências; sem paridade binária ou configuração física.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/spectral.md",
+     "reason": "JSON stock, versão, ID e blob Git pinados."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/spectral.md",
+     "reason": "Produtor, dispatch e consumidor individual delimitados."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/spectral.md",
+     "reason": "Definições stock e cálculo StepFunction."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/spectral.md",
+     "reason": "Categoria, alvo, owner e gates nativos."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/spectral.md",
+     "reason": "Custos/cooldown e ausência de recurso próprio."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/spectral.md",
+     "reason": "Authority preservada, NO_MUTATION."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/RANGED-AFFIXES-8.8.0.md",
+     "reason": "Dossiê de fontes pinadas; sem paridade binária."
+    }
+   }
   }
  },
  "providers": {},

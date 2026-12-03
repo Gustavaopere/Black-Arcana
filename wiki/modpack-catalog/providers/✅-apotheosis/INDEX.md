@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 65/65.**
+**Fichas catalogadas (somente fichas detectadas): 80/80.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 65/65.**
+**Homologadas para perks (somente fichas detectadas): 80/80.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -87,12 +87,27 @@
 | ✅ | Sophisticated | [affixes/melee/mob_effect/sophisticated.md](affixes/melee/mob_effect/sophisticated.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Weakening | [affixes/melee/mob_effect/weakening.md](affixes/melee/mob_effect/weakening.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Thunderstruck | [affixes/melee/thunderstruck.md](affixes/melee/thunderstruck.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Agile | [affixes/ranged/attribute/agile.md](affixes/ranged/attribute/agile.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Elven | [affixes/ranged/attribute/elven.md](affixes/ranged/attribute/elven.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Streamlined | [affixes/ranged/attribute/streamlined.md](affixes/ranged/attribute/streamlined.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Windswept | [affixes/ranged/attribute/windswept.md](affixes/ranged/attribute/windswept.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Prosperous | [affixes/ranged/enchantment/prosperous.md](affixes/ranged/enchantment/prosperous.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Magical | [affixes/ranged/magical.md](affixes/ranged/magical.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Acidic | [affixes/ranged/mob_effect/acidic.md](affixes/ranged/mob_effect/acidic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Blighted | [affixes/ranged/mob_effect/blighted.md](affixes/ranged/mob_effect/blighted.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Deathbound | [affixes/ranged/mob_effect/deathbound.md](affixes/ranged/mob_effect/deathbound.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ensnaring | [affixes/ranged/mob_effect/ensnaring.md](affixes/ranged/mob_effect/ensnaring.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Fleeting | [affixes/ranged/mob_effect/fleeting.md](affixes/ranged/mob_effect/fleeting.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Grievous | [affixes/ranged/mob_effect/grievous.md](affixes/ranged/mob_effect/grievous.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ivy Laced | [affixes/ranged/mob_effect/ivy_laced.md](affixes/ranged/mob_effect/ivy_laced.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Shulkers | [affixes/ranged/mob_effect/shulkers.md](affixes/ranged/mob_effect/shulkers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Spectral | [affixes/ranged/spectral.md](affixes/ranged/spectral.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ✅ | Affixes | 65/65 (100.0%) | 65 | [Abrir índice](affixes/INDEX.md) |
+| ✅ | Affixes | 80/80 (100.0%) | 80 | [Abrir índice](affixes/INDEX.md) |
 
 ## Critério do ✅
 
