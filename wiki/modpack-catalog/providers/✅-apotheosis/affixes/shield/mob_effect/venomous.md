@@ -4,7 +4,7 @@
 
 ## Identidade e proveniência
 
-Registry dinâmico apotheosis:affix; ID apotheosis:shield/mob_effect/venomous; codec apotheosis:mob_effect; tipo basic_effect; categorias apotheosis:shield. Recurso minecraft:poison. Peso 25 qualidade .1; exclusive_set vazio. [venomous.json](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/generated/resources/data/apotheosis/affixes/shield/mob_effect/venomous.json); blob Git SHA-1 `ddd6d99648f187b8dbc128fb4057bac8b9ef3efa`. Apotheosis-1.21.1-8.8.0.jar, modlist física histórica 22/09/2026 #30 SHA-1 1e4837fcaf24fe73dba1082656736d872690b303 (dossiê atual RPG Skill Tree consultado); JAR não relido. Minecraft 1.21.1 / Java 21 / NeoForge 21.1.250; Apothic Attributes 2.10.1 SHA-1 histórico 6a6b84d09801621df5cc2c8a68f35bd93a6cda0f; Placebo 9.9.2. Fonte stock pinada, sem paridade binária/configuração física. [Dossiê](../../../../SHEARS-SHIELD-WEAPON-AFFIXES-8.8.0.md).
+Registry dinâmico apotheosis:affix; ID apotheosis:shield/mob_effect/venomous; codec apotheosis:mob_effect; tipo basic_effect; categorias apotheosis:shield. Recurso minecraft:poison. Peso 25 qualidade .1; exclusive_set vazio. [venomous.json](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/generated/resources/data/apotheosis/affixes/shield/mob_effect/venomous.json); blob Git SHA-1 `ddd6d99648f187b8dbc128fb4057bac8b9ef3efa`. Apotheosis-1.21.1-8.8.0.jar, modlist física histórica 22/09/2026 #30 SHA-1 1e4837fcaf24fe73dba1082656736d872690b303 (dossiê atual RPG Skill Tree consultado); JAR não relido. Minecraft 1.21.1 / Java 21 / NeoForge 21.1.250; Apothic Attributes 2.10.1 SHA-1 histórico 6a6b84d09801621df5cc2c8a68f35bd93a6cda0f; Placebo 9.9.2. Fonte stock pinada, sem paridade binária/configuração física. [Dossiê](../../../SHEARS-SHIELD-WEAPON-AFFIXES-8.8.0.md).
 
 ## Ativação, efeitos e targeting
 
@@ -26,4 +26,4 @@ CD, stacking, merge, persistência e gates conforme dossiê. Sem mana ou consumo
 
 ## Integração e validação
 
-Contrato stock em fonte; parâmetros observáveis para futura perk, sem autorização de mutação. Preservar o pipeline do provider, distinguir efeito solicitado de efetivo. Configuração/datapacks físicos e paridade source/JAR não verificados. PINNED_SOURCE_WITH_RELEASE_SHA_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. [Evidências e limites](../../../../SHEARS-SHIELD-WEAPON-AFFIXES-8.8.0.md).
+Contrato stock em fonte; parâmetros observáveis para futura perk, sem autorização de mutação. Preservar o pipeline do provider, distinguir efeito solicitado de efetivo. Configuração/datapacks físicos e paridade source/JAR não verificados. PINNED_SOURCE_WITH_RELEASE_SHA_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. [Evidências e limites](../../../SHEARS-SHIELD-WEAPON-AFFIXES-8.8.0.md).
