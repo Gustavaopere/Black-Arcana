@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 42/42.**
+**Fichas catalogadas (somente fichas detectadas): 55/55.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 42/42.**
+**Homologadas para perks (somente fichas detectadas): 55/55.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -62,6 +62,19 @@
 | ✅ | Swift | [breaker/mob_effect/swift.md](breaker/mob_effect/swift.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Lucky | [generic/attribute/lucky.md](generic/attribute/lucky.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Telepathic | [generic/telepathic.md](generic/telepathic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Berserking | [melee/attribute/berserking.md](melee/attribute/berserking.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Forceful | [melee/attribute/forceful.md](melee/attribute/forceful.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Giant Slaying | [melee/attribute/giant_slaying.md](melee/attribute/giant_slaying.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Glacial | [melee/attribute/glacial.md](melee/attribute/glacial.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Graceful | [melee/attribute/graceful.md](melee/attribute/graceful.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Infernal | [melee/attribute/infernal.md](melee/attribute/infernal.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Intricate | [melee/attribute/intricate.md](melee/attribute/intricate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Lacerating | [melee/attribute/lacerating.md](melee/attribute/lacerating.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Lengthy | [melee/attribute/lengthy.md](melee/attribute/lengthy.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Murderous | [melee/attribute/murderous.md](melee/attribute/murderous.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Piercing | [melee/attribute/piercing.md](melee/attribute/piercing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Vampiric | [melee/attribute/vampiric.md](melee/attribute/vampiric.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Violent | [melee/attribute/violent.md](melee/attribute/violent.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
@@ -70,6 +83,7 @@
 | ✅ | Armor | 27/27 (100.0%) | 27 | [Abrir índice](armor/INDEX.md) |
 | ✅ | Breaker | 13/13 (100.0%) | 13 | [Abrir índice](breaker/INDEX.md) |
 | ✅ | Generic | 2/2 (100.0%) | 2 | [Abrir índice](generic/INDEX.md) |
+| ✅ | Melee | 13/13 (100.0%) | 13 | [Abrir índice](melee/INDEX.md) |
 
 ## Critério do ✅
 

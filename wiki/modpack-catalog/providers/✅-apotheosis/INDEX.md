@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 42/42.**
+**Fichas catalogadas (somente fichas detectadas): 55/55.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 42/42.**
+**Homologadas para perks (somente fichas detectadas): 55/55.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -64,12 +64,25 @@
 | ✅ | Swift | [affixes/breaker/mob_effect/swift.md](affixes/breaker/mob_effect/swift.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Lucky | [affixes/generic/attribute/lucky.md](affixes/generic/attribute/lucky.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Telepathic | [affixes/generic/telepathic.md](affixes/generic/telepathic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Berserking | [affixes/melee/attribute/berserking.md](affixes/melee/attribute/berserking.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Forceful | [affixes/melee/attribute/forceful.md](affixes/melee/attribute/forceful.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Giant Slaying | [affixes/melee/attribute/giant_slaying.md](affixes/melee/attribute/giant_slaying.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Glacial | [affixes/melee/attribute/glacial.md](affixes/melee/attribute/glacial.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Graceful | [affixes/melee/attribute/graceful.md](affixes/melee/attribute/graceful.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Infernal | [affixes/melee/attribute/infernal.md](affixes/melee/attribute/infernal.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Intricate | [affixes/melee/attribute/intricate.md](affixes/melee/attribute/intricate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Lacerating | [affixes/melee/attribute/lacerating.md](affixes/melee/attribute/lacerating.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Lengthy | [affixes/melee/attribute/lengthy.md](affixes/melee/attribute/lengthy.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Murderous | [affixes/melee/attribute/murderous.md](affixes/melee/attribute/murderous.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Piercing | [affixes/melee/attribute/piercing.md](affixes/melee/attribute/piercing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Vampiric | [affixes/melee/attribute/vampiric.md](affixes/melee/attribute/vampiric.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Violent | [affixes/melee/attribute/violent.md](affixes/melee/attribute/violent.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ✅ | Affixes | 42/42 (100.0%) | 42 | [Abrir índice](affixes/INDEX.md) |
+| ✅ | Affixes | 55/55 (100.0%) | 55 | [Abrir índice](affixes/INDEX.md) |
 
 ## Critério do ✅
 
