@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 27/27.**
+**Fichas catalogadas (somente fichas detectadas): 40/40.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 27/27.**
+**Homologadas para perks (somente fichas detectadas): 40/40.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -47,12 +47,26 @@
 | ✅ | Bursting | [armor/mob_effect/bursting.md](armor/mob_effect/bursting.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Nimble | [armor/mob_effect/nimble.md](armor/mob_effect/nimble.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Revitalizing | [armor/mob_effect/revitalizing.md](armor/mob_effect/revitalizing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Enlightened | [breaker/ability/enlightened.md](breaker/ability/enlightened.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sandforming | [breaker/ability/sandforming.md](breaker/ability/sandforming.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Stoneforming | [breaker/ability/stoneforming.md](breaker/ability/stoneforming.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Supermassive | [breaker/ability/supermassive.md](breaker/ability/supermassive.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Destructive | [breaker/attribute/destructive.md](breaker/attribute/destructive.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Experienced | [breaker/attribute/experienced.md](breaker/attribute/experienced.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Lengthy | [breaker/attribute/lengthy.md](breaker/attribute/lengthy.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Submerged | [breaker/attribute/submerged.md](breaker/attribute/submerged.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Omnetic | [breaker/effect/omnetic.md](breaker/effect/omnetic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Radial | [breaker/effect/radial.md](breaker/effect/radial.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Prosperous | [breaker/enchantment/prosperous.md](breaker/enchantment/prosperous.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Spelunkers | [breaker/mob_effect/spelunkers.md](breaker/mob_effect/spelunkers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Swift | [breaker/mob_effect/swift.md](breaker/mob_effect/swift.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
 | ✅ | Armor | 27/27 (100.0%) | 27 | [Abrir índice](armor/INDEX.md) |
+| ✅ | Breaker | 13/13 (100.0%) | 13 | [Abrir índice](breaker/INDEX.md) |
 
 ## Critério do ✅
 
