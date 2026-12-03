@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 40/40.**
+**Fichas catalogadas (somente fichas detectadas): 42/42.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 40/40.**
+**Homologadas para perks (somente fichas detectadas): 42/42.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -60,6 +60,8 @@
 | ✅ | Prosperous | [breaker/enchantment/prosperous.md](breaker/enchantment/prosperous.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Spelunkers | [breaker/mob_effect/spelunkers.md](breaker/mob_effect/spelunkers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Swift | [breaker/mob_effect/swift.md](breaker/mob_effect/swift.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Lucky | [generic/attribute/lucky.md](generic/attribute/lucky.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Telepathic | [generic/telepathic.md](generic/telepathic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
@@ -67,6 +69,7 @@
 |---|---|---:|---:|---|
 | ✅ | Armor | 27/27 (100.0%) | 27 | [Abrir índice](armor/INDEX.md) |
 | ✅ | Breaker | 13/13 (100.0%) | 13 | [Abrir índice](breaker/INDEX.md) |
+| ✅ | Generic | 2/2 (100.0%) | 2 | [Abrir índice](generic/INDEX.md) |
 
 ## Critério do ✅
 
