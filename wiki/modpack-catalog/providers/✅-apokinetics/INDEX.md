@@ -24,7 +24,6 @@
 | ⚠️ | Rotation | [ficha/rotation.md](rotation.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Rupture | [ficha/rupture.md](rupture.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
-
 ## Critério do ✅
 
 **Catálogo:** fichas cobertas por fechamento validado de fonte/artefato no manifesto alfabético, ou por certificado técnico individual. O ✅ de uma subpasta cobre apenas seu recorte; o provider exige prova de escopo fechado.
