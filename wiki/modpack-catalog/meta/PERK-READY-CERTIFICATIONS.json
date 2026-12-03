@@ -36493,6 +36493,49 @@
      "reason": "Dossiê de fontes pinadas; sem paridade binária."
     }
    }
+  },
+  "✅-alshanex-familiars/spells/megido.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "5.1",
+   "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+   "installed_artifact_identity": "NOT_VERIFIED",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-MEGIDO.md",
+     "reason": "Exact Alshanex 5.1, Iron’s 3.16.4 and FamiliarsLib 2.1. MegidoSpell registry ID and typed native entity factories."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/spells/megido.md",
+     "reason": "Saved target UUID, eight BallLightning insertion attempts, chain clock, alternating candidates and independent orb impact."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/spells/megido.md",
+     "reason": "Mana, cooldown, level, exact power delegation, 30 block pre-cast, distribution radius 10 and jump range 15. Clock allows up to 12 visits."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-MEGIDO.md",
+     "reason": "Typed pre-cast overloads, candidate and distance bootstraps, owner checks and separate direct first visit and orb gates."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/spells/megido.md",
+     "reason": "Pinned native cost and timing fields, conditional station reroll and Mage single-use slot."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/spells/megido.md",
+     "reason": "Preserves native damage and author attribution for cast, chain visits and orb impact. Mutation and gameplay settlement are pending."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-MEGIDO.md",
+     "reason": "Reproducible three-JAR verification of class, resource, method and typed bootstrap evidence, including shared Ice Age and Ice Chamber consumers."
+    }
+   }
   }
  },
  "providers": {},
