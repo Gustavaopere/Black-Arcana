@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 22/22.**
+**Fichas catalogadas (somente fichas detectadas): 27/27.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 22/22.**
+**Homologadas para perks (somente fichas detectadas): 27/27.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -42,6 +42,11 @@
 | ✅ | Feathery | [dmg_reduction/feathery.md](dmg_reduction/feathery.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Grounded | [dmg_reduction/grounded.md](dmg_reduction/grounded.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Runed | [dmg_reduction/runed.md](dmg_reduction/runed.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Blinding | [mob_effect/blinding.md](mob_effect/blinding.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Bolstering | [mob_effect/bolstering.md](mob_effect/bolstering.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Bursting | [mob_effect/bursting.md](mob_effect/bursting.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Nimble | [mob_effect/nimble.md](mob_effect/nimble.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Revitalizing | [mob_effect/revitalizing.md](mob_effect/revitalizing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
@@ -49,6 +54,7 @@
 |---|---|---:|---:|---|
 | ✅ | Attribute | 16/16 (100.0%) | 16 | [Abrir índice](attribute/INDEX.md) |
 | ✅ | Dmg Reduction | 6/6 (100.0%) | 6 | [Abrir índice](dmg_reduction/INDEX.md) |
+| ✅ | Mob Effect | 5/5 (100.0%) | 5 | [Abrir índice](mob_effect/INDEX.md) |
 
 ## Critério do ✅
 

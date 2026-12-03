@@ -4,19 +4,19 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 22/22.**
+**Fichas catalogadas (somente fichas detectadas): 27/27.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 22/22.**
+**Homologadas para perks (somente fichas detectadas): 27/27.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Registro específico confirmado:** afixos stock de atributos e redução de dano de armadura na fonte 8.8.0 (16+6; recorte, não universo integral): 22 ([fonte](ARMOR-DAMAGE-REDUCTION-AFFIXES-8.8.0.md)). Outros sistemas/objetos podem existir.
+**Registro específico confirmado:** afixos stock de armadura na fonte 8.8.0 (16 atributos + 6 redução + 5 efeitos; recorte, não universo integral): 27 ([fonte](ARMOR-MOB-EFFECT-AFFIXES-8.8.0.md)). Outros sistemas/objetos podem existir.
 
 **Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; universo integral ainda depende de validação.
 
@@ -44,12 +44,17 @@
 | ✅ | Feathery | [affixes/armor/dmg_reduction/feathery.md](affixes/armor/dmg_reduction/feathery.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Grounded | [affixes/armor/dmg_reduction/grounded.md](affixes/armor/dmg_reduction/grounded.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Runed | [affixes/armor/dmg_reduction/runed.md](affixes/armor/dmg_reduction/runed.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Blinding | [affixes/armor/mob_effect/blinding.md](affixes/armor/mob_effect/blinding.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Bolstering | [affixes/armor/mob_effect/bolstering.md](affixes/armor/mob_effect/bolstering.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Bursting | [affixes/armor/mob_effect/bursting.md](affixes/armor/mob_effect/bursting.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Nimble | [affixes/armor/mob_effect/nimble.md](affixes/armor/mob_effect/nimble.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Revitalizing | [affixes/armor/mob_effect/revitalizing.md](affixes/armor/mob_effect/revitalizing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ✅ | Affixes | 22/22 (100.0%) | 22 | [Abrir índice](affixes/INDEX.md) |
+| ✅ | Affixes | 27/27 (100.0%) | 27 | [Abrir índice](affixes/INDEX.md) |
 
 ## Critério do ✅
 

@@ -26,7 +26,7 @@
 
 - Physical = [AttributesUtil.isPhysicalDamage](https://github.com/Shadows-of-Fire/Apothic-Attributes/blob/686361b2c7b0e76bf4158890bb8a2e42ef805622/src/main/java/dev/shadowsoffire/apothic_attributes/util/AttributesUtil.java) : `#neoforge:is_physical` e NÃO `#apothic_attributes:is_non_physical`.
 - Magic = `#neoforge:is_magic`; Explosion/Fall/Projectile/Lightning = respectivas DamageTypeTags vanilla; FIRE também existe no enum, mas **nenhum dos seis JSONs deste recorte o usa**. Tags efetivas são reload/datapack-dependent. Apotheosis adiciona psychic a magic e execute a bypasses_enchantments; execute é portanto excluído da redução por afixo mesmo se ganhar outra tag. Não afirmar lista efetiva completa do pack.
-- Fontes stock e hashes: 
+- Fontes stock e hashes:
 
 | Fonte | Blob | Evidência |
 |---|---|---|
@@ -55,4 +55,4 @@
 
 ## Reprodução e limite
 
-Consultar fontes nos commits fixados e comparar blobs via git hash-object. NeoForge fonte 21.1.250 @ `327897179428559b4dd7fd29ef3f9f83aa40452f`: [changelog oficial](https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.250/neoforge-21.1.250-changelog.txt), PR #3461; [comparação 21.1.248→21.1.250](https://github.com/neoforged/NeoForge/compare/d8d64b44bb46323d44520fe27feda0a9a08c1c82...327897179428559b4dd7fd29ef3f9f83aa40452f) comprova apenas dois arquivos alterados (gradle.properties, SoundDefinition.java), zero alterações nas rotas e tags usadas acima. Por isso os blobs previamente lidos em .248 permanecem aplicáveis em .250, sem reauditar fichas. Recalcular as tabelas com StepFunction 9.9.2 (dossiê anterior); verificar predicado e multiplicação em cada JSON. Sem prova física ou paridade do binário. `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`; `NO_MUTATION`, `NOT_VERIFIED`, `NOT_TESTED`. 
+Consultar fontes nos commits fixados e comparar blobs via git hash-object. NeoForge fonte 21.1.250 @ `327897179428559b4dd7fd29ef3f9f83aa40452f`: [changelog oficial](https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.250/neoforge-21.1.250-changelog.txt), PR #3461; [comparação 21.1.248→21.1.250](https://github.com/neoforged/NeoForge/compare/d8d64b44bb46323d44520fe27feda0a9a08c1c82...327897179428559b4dd7fd29ef3f9f83aa40452f) comprova apenas dois arquivos alterados (gradle.properties, SoundDefinition.java), zero alterações nas rotas e tags usadas acima. Por isso os blobs previamente lidos em .248 permanecem aplicáveis em .250, sem reauditar fichas. Recalcular as tabelas com StepFunction 9.9.2 (dossiê anterior); verificar predicado e multiplicação em cada JSON. Sem prova física ou paridade do binário. `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`; `NO_MUTATION`, `NOT_VERIFIED`, `NOT_TESTED`.
