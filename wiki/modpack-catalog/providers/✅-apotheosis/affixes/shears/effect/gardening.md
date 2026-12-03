@@ -12,7 +12,7 @@ Registry dinâmico apotheosis:affix; ID apotheosis:shears/effect/gardening; code
 
 ## Parâmetros e escalonamento
 
-Sem mapa de raridades/nível no codec; alvo selecionável no conjunto de candidatos, independente de L. A geração real depende das regras de loot/raridade. 
+Sem mapa de raridades/nível no codec; alvo selecionável no conjunto de candidatos, independente de L. A geração real depende das regras de loot/raridade.
 Sem mana ou consumo adicional próprio; custos nativos mantidos. Sem AOE própria nem novo cast; alcance nativo salvo gate de distância descrito. Dano, cura, projétil ou summon próprios N/A quando não previstos pelo comportamento acima.
 
 ## Integração e validação

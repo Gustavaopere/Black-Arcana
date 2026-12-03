@@ -19,7 +19,7 @@ Duração ticks; amplificador depende de amount, não L.
 | epic | {"min":200,"max":400,"step":20} | 200 | 300 | 400 | 600 |
 | mythic | {"min":300,"max":600,"step":20} | 300 | 460 | 600 | 900 |
 
-Raridades não listadas inelegíveis. L=2 diagnóstico de domínio persistido, não rolagem normal. 20 ticks = 1 s nominal. 
+Raridades não listadas inelegíveis. L=2 diagnóstico de domínio persistido, não rolagem normal. 20 ticks = 1 s nominal.
 Sem mana ou consumo adicional próprio; custos nativos mantidos. Sem AOE própria nem novo cast; alcance nativo salvo gate de distância descrito. Dano, cura, projétil ou summon próprios N/A quando não previstos pelo comportamento acima.
 
 ## Integração e validação

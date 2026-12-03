@@ -21,7 +21,7 @@ D/A/CD = duração ticks/amplificador zero-based/cooldown base ticks.
 | epic | {"duration":{"min":100,"max":140,"step":20},"amplifier":{"min":0,"max":1,"step":0.125},"cooldown":40} | 100/0/40 | 120/0/40 | 140/1/40 | 180/2/40 |
 | mythic | {"duration":{"min":100,"max":140,"step":20},"amplifier":{"min":0,"max":1,"step":0.25},"cooldown":40} | 100/0/40 | 120/0/40 | 140/1/40 | 180/2/40 |
 
-Raridades não listadas inelegíveis. L=2 diagnóstico de domínio persistido, não rolagem normal. 20 ticks = 1 s nominal. 
+Raridades não listadas inelegíveis. L=2 diagnóstico de domínio persistido, não rolagem normal. 20 ticks = 1 s nominal.
 CD, stacking, merge, persistência e gates conforme dossiê. Sem mana ou consumo adicional próprio; custos nativos mantidos. Sem AOE própria nem novo cast; alcance nativo salvo gate de distância descrito. Dano, cura, projétil ou summon próprios N/A quando não previstos pelo comportamento acima.
 
 ## Integração e validação

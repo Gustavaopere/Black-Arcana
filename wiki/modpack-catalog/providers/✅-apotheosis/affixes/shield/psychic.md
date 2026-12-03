@@ -19,7 +19,7 @@ Multiplicador m do valor de entrada no evento, não dano líquido.
 | epic | {"min":0.5,"max":0.9} | 0.5 | 0.7 | 0.9 | 1.3 |
 | mythic | {"min":0.6,"max":1.2} | 0.6 | 0.9 | 1.2 | 1.8 |
 
-Raridades não listadas inelegíveis. L=2 diagnóstico de domínio persistido, não rolagem normal. 20 ticks = 1 s nominal. 
+Raridades não listadas inelegíveis. L=2 diagnóstico de domínio persistido, não rolagem normal. 20 ticks = 1 s nominal.
 Sem mana ou consumo adicional próprio; custos nativos mantidos. Sem AOE própria nem novo cast; alcance nativo salvo gate de distância descrito. Dano, cura, projétil ou summon próprios N/A quando não previstos pelo comportamento acima.
 
 ## Integração e validação

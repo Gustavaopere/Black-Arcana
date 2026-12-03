@@ -22,7 +22,7 @@ Magnitude m do modificador, não atributo final.
 | epic | {"min":0.15,"max":0.25} | 0.15 | 0.2 | 0.25 | 0.35 |
 | mythic | {"min":0.2,"max":0.3} | 0.2 | 0.25 | 0.3 | 0.4 |
 
-Raridades não listadas inelegíveis. L=2 diagnóstico de domínio persistido, não rolagem normal. 20 ticks = 1 s nominal. 
+Raridades não listadas inelegíveis. L=2 diagnóstico de domínio persistido, não rolagem normal. 20 ticks = 1 s nominal.
 Sem mana ou consumo adicional próprio; custos nativos mantidos. Sem AOE própria nem novo cast; alcance nativo salvo gate de distância descrito. Dano, cura, projétil ou summon próprios N/A quando não previstos pelo comportamento acima.
 
 ## Integração e validação
