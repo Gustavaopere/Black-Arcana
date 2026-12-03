@@ -33127,6 +33127,49 @@
      "reason": "Three pinned publisher JARs, class hashes, scoped bytecode anchors and exact registry/ritual roster replay."
     }
    }
+  },
+  "✅-alshanex-familiars/spells/ice-age.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "5.1",
+   "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+   "installed_artifact_identity": "NOT_VERIFIED",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-ICE-AGE.md",
+     "reason": "Exact publisher Alshanex 5.1, Iron’s 3.16.4 and FamiliarsLib 2.1. IceAgeSpell supplier, native spell ID and typed frozen entity factory."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/spells/ice-age.md",
+     "reason": "Continuous cast requests expanding waves, conditional replacement of a tagged target, eight fragments and separate terrain writes."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/spells/ice-age.md",
+     "reason": "Pinned bytecode for level, duration, power, damage, radius, cooldown, 80 freezeTicks, +160 post-event, 200 statue ticks and native fragment geometry."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-ICE-AGE.md",
+     "reason": "Typed predicate and consumer; AABB and strict distance, directional friendly-fire and line of sight, whitelist for replacement and inclusive terrain disk."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/spells/ice-age.md",
+     "reason": "Mana getter, separate host reserve and event debit, continuous cast time attribute, cooldown and Frostling requested level and delay."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/spells/ice-age.md",
+     "reason": "Native host settles cast and damage. Verified freeze post-event, owner resolution and distinct wave replacement and impact attribution boundaries."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-ICE-AGE.md",
+     "reason": "Automated replay from three pinned publisher JARs seals methods, resources and typed bootstrap targets. Installed identity and gameplay QA are pending."
+    }
+   }
   }
  },
  "providers": {},

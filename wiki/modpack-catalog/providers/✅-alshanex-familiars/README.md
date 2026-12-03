@@ -8,9 +8,9 @@
 > | Iron's Spells | 3.16.3, CF 8680204, SHA-1 `017fd8140c477f9ae602cf95594f1c23bef1d6e3` | [3.16.4, CF 9702219](https://www.curseforge.com/minecraft/mc-mods/irons-spells-n-spellbooks/files/9702219) — `irons_spellbooks-1.21.1-3.16.4.jar` |
 > | FamiliarsLib | distribuição 1.7.1, metadata 1.21.1-1.7 | [2.1, CF 9681334](https://www.curseforge.com/minecraft/mc-mods/familiarslib/files/9681334) — `familiarslib-1.21.1-2.1.jar` |
 >
-> **Estado por versão.** A 4.0.3 mantém 12/18 certificados estáticos históricos. Na 5.1, foram confirmados sete registros de magia e 19 receitas no publisher. Os contratos estáticos de Fire Fist e End Mayhem estão validados no publisher 5.1. A identidade física do perfil instalado segue pendente. [Inventário 5.1 e barras por versão](PUBLISHER-5.1-INVENTORY.md)
+> **Estado por versão.** A 4.0.3 mantém 12/18 certificados estáticos históricos. Na 5.1, foram confirmados sete registros de magia e 19 receitas no publisher. Os contratos estáticos de End Mayhem, Fire Fist e Ice Age estão validados no publisher 5.1. A identidade física do perfil instalado segue pendente. [Inventário 5.1 e barras por versão](PUBLISHER-5.1-INVENTORY.md)
 >
-> **Evidência da 5.1.** A auditoria confere Alshanex 5.1, Iron’s 3.16.4 e FamiliarsLib 2.1 pelos hashes dos arquivos publicados. Seis receitas de shard mudam para ovos tipados. A compatibilidade do altar e dos outros cinco feitiços requer nova prova. `NO_MUTATION`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`. [Fire Fist](EXACT-5.1-FIRE-FIST.md) · [End Mayhem](EXACT-5.1-END-MAYHEM.md)
+> **Evidência da 5.1.** A auditoria confere Alshanex 5.1, Iron’s 3.16.4 e FamiliarsLib 2.1 pelos hashes dos arquivos publicados. Seis receitas de shard mudam para ovos tipados. A compatibilidade do altar e dos outros quatro feitiços requer nova prova. `NO_MUTATION`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`. [Fire Fist](EXACT-5.1-FIRE-FIST.md) · [End Mayhem](EXACT-5.1-END-MAYHEM.md) · [Ice Age](EXACT-5.1-ICE-AGE.md)
 
 ## Status
 
