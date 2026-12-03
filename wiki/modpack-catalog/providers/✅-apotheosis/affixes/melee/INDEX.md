@@ -33,16 +33,16 @@
 | ✅ | Piercing | [attribute/piercing.md](attribute/piercing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Vampiric | [attribute/vampiric.md](attribute/vampiric.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Violent | [attribute/violent.md](attribute/violent.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Cleaving | [cleaving.md](cleaving.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Executing | [executing.md](executing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Festive | [festive.md](festive.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Cleaving | [ficha/cleaving.md](cleaving.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Executing | [ficha/executing.md](executing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Festive | [ficha/festive.md](festive.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Bloodletting | [mob_effect/bloodletting.md](mob_effect/bloodletting.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Caustic | [mob_effect/caustic.md](mob_effect/caustic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Elusive | [mob_effect/elusive.md](mob_effect/elusive.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Omniscient | [mob_effect/omniscient.md](mob_effect/omniscient.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sophisticated | [mob_effect/sophisticated.md](mob_effect/sophisticated.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Weakening | [mob_effect/weakening.md](mob_effect/weakening.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Thunderstruck | [thunderstruck.md](thunderstruck.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Thunderstruck | [ficha/thunderstruck.md](thunderstruck.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
