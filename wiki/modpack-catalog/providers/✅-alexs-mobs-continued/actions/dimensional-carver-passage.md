@@ -1,5 +1,7 @@
 # Dimensional Carver — Void Portal / Dimensional Passage
 
+> **Estado vigente:** contrato revalidado em publisher 2.3.0 na última seção. O dossiê histórico 2.1.13 permanece abaixo, incluindo suas pendências intermediárias superadas.
+
 **Dossiê documental — 21/11/2026.** `technical_perk_dossier: 1`; objeto `ACTION`; identidade `alexsmobs:dimensional_carver`; tipo semântico: travessia dimensional deliberada. **Contrato técnico estático:** ✅ `STATIC_TECHNICAL_CATALOG_ONLY`, grau `SHA_EXACT_BINARY_BEHAVIOR`. **Alcançabilidade `CONDITIONAL`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; perk executável `NOT_CERTIFIED`; `NO_MUTATION`.** A certificação estática individual não altera a contagem semântica estrita nem homologa o provider integral ou um hook.
 
 Provider **Alex's Mobs Continued** (`alexsmobs`), versão **2.1.13**, Minecraft 1.21.1/NeoForge/Java 21. Autoridade desta ficha: publisher [CurseForge projeto 1635121/file 8856498](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs-continued/files/8856498), `alexsmobs-2.1.13-neoforge+1.21.1.jar`, **27.452.738 bytes**, SHA-1 `50ddafdf3d12b33331e4eecb4ab514ae451baadd`, SHA-256 `eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8`. O publisher reconsultado coincide com o fingerprint físico histórico; não houve nova leitura de um perfil de jogo instalado. Metadata declara LGPL-3.0. A fonte pública 2.2.3 e releases posteriores não fornecem os parâmetros deste executável.
@@ -98,3 +100,25 @@ Todos os casos abaixo são **propostos; `physical_qa=NOT_TESTED`**. Instrumentar
 | AMC-D08: aquisição | Config efetiva do Void Worm e receitas/loot/tag após reload | Classificar alcançabilidade atual sem alterar a identidade estática; registrar overrides e manter CONDITIONAL enquanto faltar prova. |
 
 O **catálogo estático individual** fica fechado no recorte publisher 2.1.13 declarado na prova suplementar, com `STATIC_TECHNICAL_CATALOG_ONLY`/`SHA_EXACT_BINARY_BEHAVIOR`. Mutador, proteção de mundo e QA física permanecem eixos separados: `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, perk executável `NOT_CERTIFIED`. O provider integral continua aberto e a ação continua `CONDITIONAL`; nenhuma ampliação do denominador semântico decorre deste certificado. Alex's Mobs mantém item/portais/durabilidade/targets/fila; Black Arcana mantém sua progressão e WorldEffectPolicy, sem segundo spawn, teleporte, custo ou recompensa para o mesmo evento.
+
+## Evidência causal complementar — publisher 2.3.0, 02/12/2026
+
+Revalidação diferencial 2.3.0: AMCompat.swing(LivingEntity,InteractionHand)V, Code SHA-256 6843d7d9d89d158f95c012a77d341a70dae6cc8d31e1bf7552e6a1111a50a8b9, delega LivingEntity.swing @2, retorna @5. Mudança @5 em onUseTick não introduz segundo efeito. Registro item AMItemRegistry.<clinit> @1912–1923, lambda$static$91 durabilidade 20/EPIC. EntityVoidPortal/AMTeleportQueue byte-idênticos; projeção ServerEvents.onLevelTick igual, receita/loot/tag relevantes preservados. Pendência: factory de VOID_PORTAL e deltas de Code não resolvidos em onPortalOpen/releaseUsing. Certificado histórico preservado; não reancorado.
+
+Esta seção complementa as lacunas anteriores; preserva o estado parcial da 2.3.0. [Proveniência e reprodução](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md). NO_MUTATION; mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED.
+
+### Registro e consumidores — evidência complementar 02/12/2026
+
+AMEntityRegistry.lambda$static$66, Code SHA-256 e4dc3fa4c403864bea1591f1ad79ca9e20ca36dffef4cbf1ec92eb1252708d96, bootstrap #128 liga EntityVoidPortal, alexsmobs:void_portal MISC sized(0.5f,0.5f), fireImmune. Dimensão declarada não substitui AABB dinâmica de travessia do contrato histórico. Restam deltas de corpo normalizado em onPortalOpen/releaseUsing; preservar certificado histórico.
+
+[Proveniência e reprodução](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md).
+
+## ✅ Revalidação estática 2.3.0 — fechamento diferencial
+
+Escopo: raiz normal alexsmobs:dimensional_carver e travessia por EntityVoidPortal. JAR publisher 2.3.0, 27476475 bytes, SHA-1 334e83466ebbe1f9261cbe0a313066142c283472, SHA-256 6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898, coincide com fingerprint físico anterior; modlist publicada ainda 2.1.13. Evidências históricas e selos preservados.
+
+ItemDimensionalCarver 2.3.0 SHA-256 04325a97ea046cbc8af7dd6431e6b1f94211ee370b0110a6fad8d650a4373ea6. Comparação das instruções com índices de constant pool resolvidos removidos (todos os outros operandos, offsets, destinos de salto e call kinds preservados): onPortalOpen 44 instruções, projeção SHA-256 f4f0ea1d9c7d96d62c3e6a64b90629d83124a3de92cfcf9dd769615135622178 igual; releaseUsing 7 instruções 7ffa83d2ef3cdecb1e9b9be06aaf73781393d3b619039f2adb504c9ffc62fb7a igual; releaseUsingImpl 23 instruções bbdc58f787097831b9ebbfc5d50d5019a0a16fab064aec89cc92b91dd0193f95 igual. onUseTick 195 instruções: única diferença resolvida é @5 invokevirtual LivingEntity.swing(hand) → invokestatic AMCompat.swing(LivingEntity,hand), cuja delegação direta já está demonstrada. Projeções 6cd29b5fd696664424c8fdbb1052a427e6e4a27a10fa0c060438771ffcfad327 → d46f226b748285f90f11bcb5e0c5b00b5f2522a160c404888246eef205ce3121. Entidade/fila byte-idênticas, item/portal factories, tick consumidor e recursos pertinentes revalidados nas coletas anteriores. Portanto preservam-se as condições e parâmetros históricos do caminho normal, não apenas a identidade dos nomes.
+
+Variante Shattered: a coleta anterior 15666579488 contém ItemShatteredDimensionalCarver SHA-256 094e7c82c82bf937b4fdd05ee480d541a8826394ce917422cd00d43ea3f263bc; onPortalOpen Code SHA-256 60bf1be75017ccade89939854abeba2d343b135345b779ba71f934c1814cedd7: @3 facing, @8 shattered=true, @15 lifespan=2000, @23 dimensão atual; DOWN → minBuildHeight+1, UP → maxBuildHeight−1, horizontal → posição relativa à direção oposta por int(min(distanceToBorder−5,1000000)). Esse caminho de variante não é nova raiz/cast; não extrapolar destruição de blocos para o item normal. QA de política de mundo e intervenção mutadora continuam separadas.
+
+Contrato histórico reancorado em 2.3.0, CONDITIONAL e contribuição semântica estrita preservadas. Configuração instalada e aceitação física de travessia/spawn/custos não inferidas; NO_MUTATION / NOT_VERIFIED / NOT_TESTED. [Proveniência](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md).

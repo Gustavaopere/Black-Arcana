@@ -1,5 +1,7 @@
 # Transmutation Table — Item Transmutation
 
+> **Estado vigente:** contrato revalidado em publisher 2.3.0 na última seção. O dossiê histórico 2.1.13 permanece abaixo, incluindo suas pendências intermediárias superadas.
+
 - Provider: **Alex's Mobs Continued** (`alexsmobs`)
 - Version: `2.1.13`
 - Publisher SHA-1 (modlist atual do sibling registra 2.1.13 no commit `55d8baa`): `50ddafdf3d12b33331e4eecb4ab514ae451baadd`
@@ -156,3 +158,29 @@ A ficha possui **✅ contrato técnico estático certificado** no artefato 2.1.1
 ## Certificação consolidada (2026-11-29)
 
 O contrato técnico estático da raiz está certificado no artefato publisher 2.1.13 registrado na modlist (`SHA_EXACT_BINARY_BEHAVIOR`): identidade da mesa e do menu, intenção C2S, guards de jogador/menu, cálculo de `ratio`, quantidade e débito de XP, ordem de efeitos e reroll diferido. As incógnitas restantes — replay, atomicidade, sessão/mesa, config efetiva e execução física — são pendências de nível 3 e não integram o contrato estático. `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `perk_certification=NOT_CERTIFIED`, `NO_MUTATION`; a instalação física 2.3.0 está registrada em [ARTIFACT-VERSION-DIVERGENCE-2.3.0.md](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md), sem transporte de valores. Ver também o certificado no [ledger canônico](../../../meta/PERK-READY-CERTIFICATIONS.json).
+
+## Evidência causal complementar — publisher 2.3.0, 02/12/2026
+
+Revalidação diferencial 2.3.0: Menu, Tile, Block, TransmutationData, mensagem/handler byte-idênticos. CommonConfig.<init>(CodxSettings$Builder)V @1081–1105 blacklist default ["minecraft:beacon"]; @1110–1122 limitTransmutingToLootTables=false; @1127–1139 transmutingTableExplodes=true (AMConfig.<clinit> @1265–1266 inicializa false antes de bake); @1144–1162 transmutingExperienceCost usa AMConfig.transmutingExperienceCost inicializado @1269–1270=3 níveis, limites passados 0..100000. AMConfig.bake @4647–4662 lê configurado e escreve runtime. Receita/pools common/uncommon/rare inalterados. Defaults não são config implantada. Pendência: slots e registro de menu/bloco/rede não incluídos na comparação; certificado histórico preservado.
+
+Esta seção complementa as lacunas anteriores; preserva o estado parcial da 2.3.0. [Proveniência e reprodução](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md). NO_MUTATION; mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED.
+
+### Registro e consumidores — evidência complementar 02/12/2026
+
+MenuTransmutationTable$1 SHA-256 35b9da506676bc1281c5f59e6d5607b7d958ac1ce61638fe1de59a4409f232bb: setChanged chama slotsChanged antes de super.setChanged. MenuTransmutationTable$2 SHA-256 3676627e617f0cb61a551f7064c7c127a86f254fe35a0acdb5aced7bc7315af7: mayPlace @0–45 exige maxStackSize>1 e ID ausente da blacklist ou ID null. AMMenuRegistry.<clinit> @0–24 registra menu alexsmobs:transmutation_table; AMBlockRegistry.<clinit> @321–349 bloco/item EPIC e fireResistant; AlexsMobs.setup @354–393 registra MessageUpdateTransmutablesToDisplay e MessageTransmuteFromMenu. Pendência: handles dos callbacks de menu/bloco/mensagens; não exigir QA de replay.
+
+[Proveniência e reprodução](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md).
+
+### Callbacks de mensagem vinculados
+
+AlexsMobs.setup(FMLCommonSetupEvent)V @354–393, bootstraps #59/#60/#61 ligam write/read/Handler.handle de MessageUpdateTransmutablesToDisplay, e #62/#63/#64 ligam write/read/MessageTransmuteFromMenu$Handler.handle, respectivamente. Assim o handler C2S já comparado byte a byte tem ligação de registro confirmada na 2.3.0. AMMenuRegistry.<clinit> bootstrap #1 referencia lambda$static$0()MenuType, mas seu corpo e o factory do bloco ainda não foram incluídos; não reancorar certificado histórico automaticamente. Sem auditoria física de replay exigida para contrato estático.
+
+[Proveniência e reprodução](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md).
+
+## ✅ Revalidação estática 2.3.0 — fechamento diferencial
+
+Publisher 2.3.0 SHA-1 334e83466ebbe1f9261cbe0a313066142c283472, SHA-256 6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898, 27476475 bytes, coincide com fingerprint físico anterior; modlist publicada 2.1.13. Ficha/selos históricos preservados.
+
+AMMenuRegistry SHA-256 2823b91a42fb2134f4dcb3fdb144f37c93667c192d729ea14828d9a6131e1a3b e MenuTransmutationTable$1/$2 são byte-idênticos. <clinit> @14–24 registra transmutation_table, bootstrap #1 → lambda$static$0()MenuType (Code SHA-256 307c39f0fb2942c683c82b101e4d781fed22f0bde734b72f6114ffa9bb0d4f67); factory @4 usa bootstrap #0 REF_newInvokeSpecial MenuTransmutationTable.<init>(I,Inventory)V, @9 DEFAULT_FLAGS. AMBlockRegistry 2.3.0 SHA-256 288cb05f1551f65be1c4e15af4c7d0bcd4473c89d36ec21efbee07065e5a0629: sequência @321–349 equivalente à antiga @308–336 (+13 offsets; mesmos símbolos/operandos), bootstrap #19 liga lambda$static$18()Block, Code SHA-256 d0630d9edc0a2d05b2b1a1bba4a683f31c479fdfc5598b9a734b763e298a0891, cria BlockTransmutationTable @0–4. registerBlockAndItem(String,Supplier,Item.Properties,Z)Supplier Code SHA-256 0c458c7e6c690744d239bc0dac45367b928daf488ed0393c0f71ff4e0a1f2806 igual nas versões; bootstrap #0 cria factory lambda$registerBlockAndItem$25, ramo true usa BlockItemAMRender, sem alterar a raiz. AMNeoNetwork classe byte-idêntica f57c8ca31569238bb73574c8c4493a884cfce33c895198c4d80d1f431d6c31b8; register @0–40 associa classe ao índice da lista e guarda write/read/handler, Code SHA-256 9729482d73464855a64bbb0d76a5b834648fdb695d4aed83ce63f35ca421ec33. AlexsMobs.registerMessage delega @4, código igual; setup @354–393 e handles #59–64 da transmutação confirmados. Core menu, tile, bloco, dados e mensagem C2S byte-idênticos, defaults/bake, slots, receita e loot tables já comprovados. A identidade do menu/ação, condições, cálculo de ratio/quantidade, XP, ordem de settlement e reroll do contrato histórico estão revalidados na fronteira estática.
+
+COUNTED_EXACT, sem duplicar ações para menu/mensagem/slots. Config efetiva, aceitação física, replay/atomicidade de integração e mutadores permanecem separados. NO_MUTATION / NOT_VERIFIED / NOT_TESTED. [Proveniência](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md).

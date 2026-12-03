@@ -2,6 +2,374 @@
  "schema_version": 1,
  "definition": "COMPLETE_PERK_READY denotes complete scoped STATIC technical catalog of one object with version, targeting applicability and bounded evidence; it NEVER certifies a mutating hook, live gameplay, installed config or provider-wide 100%.",
  "objects": {
+  "✅-alexs-mobs-continued/actions/blood-sprayer.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "2.3.0",
+   "artifact_sha1": "334e83466ebbe1f9261cbe0a313066142c283472",
+   "artifact_sha256": "6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898",
+   "artifact_size_bytes": 27476475,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato estatico nivel 2 da acao nativa no publisher 2.3.0 coincidente com fingerprint local anterior; modlist publicada 2.1.13. Nao homologa config implantada, mutacao, QA, nem universo integral.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
+     "reason": "Registry de item e entidade, receita e SHA-exato 2.3.0 demonstrados nos tres lotes de coleta."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/blood-sprayer.md",
+     "reason": "Uso continuado, spawn de Mosquito Spit e impacto mobProjectile de 4.0; incremento de sangue de mosquito independente do hurt."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/blood-sprayer.md",
+     "reason": "Durabilidade 100, remainingUseTicks modulo 2, velocidade 1, dispersao 10, cooldown de recarga 20, hitbox 0.5x0.5, drag 0.99 e gravidade -0.06."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/blood-sprayer.md",
+     "reason": "Predicados dinamicos, owner UUID/ID e exclusao de mesmo veiculo antes de leftOwner; nenhum AOE ou raio fixo de hit."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/blood-sprayer.md",
+     "reason": "Desgaste solicitado de 1 por disparo; BLOOD_SAC unitario em recarga, ramo criativo e reset documentados."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/blood-sprayer.md",
+     "reason": "Produtor e consumidor nativos observados; pontos de parametros documentados, sem segundo cast/custo; NO_MUTATION."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
+     "reason": "Artefatos 15642922541, 15667595818 e 15666579488, com digests locais e bootstrap resolvido, conforme dossie."
+    }
+   }
+  },
+  "✅-alexs-mobs-continued/actions/hemolymph-blaster.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "2.3.0",
+   "artifact_sha1": "334e83466ebbe1f9261cbe0a313066142c283472",
+   "artifact_sha256": "6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898",
+   "artifact_size_bytes": 27476475,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato estatico nivel 2 da acao nativa no publisher 2.3.0 coincidente com fingerprint local anterior; modlist publicada 2.1.13. Nao homologa config implantada, mutacao, QA, nem universo integral.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
+     "reason": "Registry de item e entidade, receita e SHA-exato 2.3.0 demonstrados nos tres lotes de coleta."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/hemolymph-blaster.md",
+     "reason": "Uso continuado cria EntityHemolymph; onEntityHit solicita 7.0 mobProjectile com owner LivingEntity."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/hemolymph-blaster.md",
+     "reason": "Durabilidade 150, cadencia 2 ticks, velocidade 1, dispersao 3, cooldown de recarga 20, hitbox 0.5x0.5, drag 0.99 e gravidade -0.02."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/hemolymph-blaster.md",
+     "reason": "Bootstrap do canHitEntity e isAir, owner UUID/ID, filtros e leftOwner antes do impacto; sem AOE."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/hemolymph-blaster.md",
+     "reason": "Desgaste solicitado 1 e recarga unitaria de HEMOLYMPH_SAC com ramo criativo e reset."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/hemolymph-blaster.md",
+     "reason": "Produtor e consumidor nativos observados; pontos de parametros documentados, sem segundo cast/custo; NO_MUTATION."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
+     "reason": "Artefatos 15642922541, 15667595818 e 15666579488, com digests locais e bootstrap resolvido, conforme dossie."
+    }
+   }
+  },
+  "✅-alexs-mobs-continued/actions/pocket-sand.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "2.3.0",
+   "artifact_sha1": "334e83466ebbe1f9261cbe0a313066142c283472",
+   "artifact_sha256": "6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898",
+   "artifact_size_bytes": 27476475,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato estatico nivel 2 da acao nativa no publisher 2.3.0 coincidente com fingerprint local anterior; modlist publicada 2.1.13. Nao homologa config implantada, mutacao, QA, nem universo integral.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
+     "reason": "Registry de item e entidade, receita e SHA-exato 2.3.0 demonstrados nos tres lotes de coleta."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/pocket-sand.md",
+     "reason": "Uso com areia cria EntitySandShot, impacto solicita 2.5 mobProjectile e aplica cegueira individual se owner Player."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/pocket-sand.md",
+     "reason": "Velocidade 1.2, dispersao 11, durabilidade 220, cooldown 2 ticks, cegueira 100 ticks amplifier 0; hitbox 0.95x0.65 e gravidade dupla condicional."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/pocket-sand.md",
+     "reason": "Bootstrap canHitEntity/isAir, owner e leftOwner, origem por mao; variante default 0 nao alterada pelo produtor Pocket Sand."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/pocket-sand.md",
+     "reason": "Areia do tag ItemTags.SAND, stack temporario criativo; shrink 1, desgaste 1 e cooldown apos tentativa de spawn."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/pocket-sand.md",
+     "reason": "Produtor e consumidor nativos observados; pontos de parametros documentados, sem segundo cast/custo; NO_MUTATION."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
+     "reason": "Artefatos 15642922541, 15667595818 e 15666579488, com digests locais e bootstrap resolvido, conforme dossie."
+    }
+   }
+  },
+  "✅-alexs-mobs-continued/actions/squid-grapple.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "2.3.0",
+   "artifact_sha1": "334e83466ebbe1f9261cbe0a313066142c283472",
+   "artifact_sha256": "6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898",
+   "artifact_size_bytes": 27476475,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato estatico nivel 2 da acao nativa no publisher 2.3.0 coincidente com fingerprint local anterior; modlist publicada 2.1.13. Nao homologa config implantada, mutacao, QA, nem universo integral.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
+     "reason": "Registry de item e entidade, receita e SHA-exato 2.3.0 demonstrados nos tres lotes de coleta."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/squid-grapple.md",
+     "reason": "Lanca gancho em bloco, ancora, traciona owner, recupera por retirada e substitui slots de forma circular."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/squid-grapple.md",
+     "reason": "Potencia (f²+3f)/4 limitada acima em 1, velocidade 3p, dispersao 1, durabilidade 450, tracao 0.2c, distancia >2, retirada 200 ticks e 1.2 bloco."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/squid-grapple.md",
+     "reason": "Predicado de entidades sempre falso; colisao bloco, ancora pos/face, owner UUID, quatro slots e estado sincronizado."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/squid-grapple.md",
+     "reason": "Desgaste solicitado 1 por lancamento, sem custo de mana ou cooldown proprio; nao duplicar tracao nativa."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/squid-grapple.md",
+     "reason": "Produtor e consumidor nativos observados; pontos de parametros documentados, sem segundo cast/custo; NO_MUTATION."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
+     "reason": "Artefatos 15642922541, 15667595818 e 15666579488, com digests locais e bootstrap resolvido, conforme dossie."
+    }
+   }
+  },
+  "✅-alexs-mobs-continued/actions/stink-ray.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "2.3.0",
+   "artifact_sha1": "334e83466ebbe1f9261cbe0a313066142c283472",
+   "artifact_sha256": "6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898",
+   "artifact_size_bytes": 27476475,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato estatico nivel 2 da acao nativa no publisher 2.3.0 coincidente com fingerprint local anterior; modlist publicada 2.1.13. Nao homologa config implantada, mutacao, QA, nem universo integral.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
+     "reason": "Registry de item e entidade, receita e SHA-exato 2.3.0 demonstrados nos tres lotes de coleta."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/stink-ray.md",
+     "reason": "Preparacao e disparo de EntityFart; nausea individual e redirecionamento de mobs nao aliados ao alvo."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/stink-ray.md",
+     "reason": "Durabilidade 5, preparo minimo 10 ticks, potencia quadratica, velocidade 0.2+0.4p, dispersao 10, hitbox 0.7x0.3, descarte tickCount>30 e AABB inflada 15."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/stink-ray.md",
+     "reason": "Bootstrap canHitEntity, owner UUID/ID e leftOwner default falso sem atualizacao no tick; filtros de alianca e multipart."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/stink-ray.md",
+     "reason": "Recarga STINK_BOTTLE unitaria, devolucao GLASS_BOTTLE, desgaste 1 e sem cooldown proprio de disparo."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/stink-ray.md",
+     "reason": "Produtor e consumidor nativos observados; pontos de parametros documentados, sem segundo cast/custo; NO_MUTATION."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
+     "reason": "Artefatos 15642922541, 15667595818 e 15666579488, com digests locais e bootstrap resolvido, conforme dossie."
+    }
+   }
+  },
+  "✅-alexs-mobs-continued/actions/vine-lasso.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "2.3.0",
+   "artifact_sha1": "334e83466ebbe1f9261cbe0a313066142c283472",
+   "artifact_sha256": "6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898",
+   "artifact_size_bytes": 27476475,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato estatico nivel 2 da acao nativa no publisher 2.3.0 coincidente com fingerprint local anterior; modlist publicada 2.1.13. Nao homologa config implantada, mutacao, QA, nem universo integral.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
+     "reason": "Registry de item e entidade, receita e SHA-exato 2.3.0 demonstrados nos tres lotes de coleta."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/vine-lasso.md",
+     "reason": "Lanca laco, estabelece vinculo Citadel, traciona alvo, devolve item em falha/soltura/morte."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/vine-lasso.md",
+     "reason": "Potencia (f²+2f)/3, velocidade p, dispersao 1, hitbox 0.85x0.2, recuperacao distancia >15, navegacao >3, tracao >10 quadratica por eixo."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/vine-lasso.md",
+     "reason": "canHitEntity/isAir/checkLeftOwner, owner UUID/ID, alvo LivingEntity distinto sem vinculo; soltura por interacao nao exige owner."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/vine-lasso.md",
+     "reason": "Consome 1 laco apos tentativa de spawn, devolve por inventario/drop ou LivingDropsEvent; sem mana/cooldown proprio."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/vine-lasso.md",
+     "reason": "Produtor e consumidor nativos observados; pontos de parametros documentados, sem segundo cast/custo; NO_MUTATION."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
+     "reason": "Artefatos 15642922541, 15667595818 e 15666579488, com digests locais e bootstrap resolvido, conforme dossie."
+    }
+   }
+  },
+  "✅-alexs-mobs-continued/actions/shield-of-the-deep.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "2.3.0",
+   "artifact_sha1": "334e83466ebbe1f9261cbe0a313066142c283472",
+   "artifact_sha256": "6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898",
+   "artifact_size_bytes": 27476475,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato tecnico estatico nivel 2 no publisher 2.3.0 coincidente com fingerprint local anterior; modlist publicada 2.1.13. Certificados historicos preservados na ficha/selos quando aplicavel. Sem config implantada, mutacao, QA ou universo integral.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
+     "reason": "Registry item/receita e efeito alexsmobs:exsanguination SHA-exatos 2.3.0."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/shield-of-the-deep.md",
+     "reason": "Guarda nativa e callback LivingIncomingDamageEvent; sangramento do atacante e recuperacao de ar."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/shield-of-the-deep.md",
+     "reason": "Durabilidade 400; efeito 60 ticks amplifier 2; dano magic min(a+1,round(lastDuration/20)), tick positivo divisivel por 20; ar +150 limitado."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/shield-of-the-deep.md",
+     "reason": "Atacante LivingEntity <=4 sem efeito; agua/bolhas para ar; sem AOE ou owner do DOT; nao exige bloqueio aceito no callback."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/shield-of-the-deep.md",
+     "reason": "Desgaste adicional unitario se qualquer ramo ativo, mesmo se efeito rejeitado; sem mana/cooldown proprio."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/shield-of-the-deep.md",
+     "reason": "Reacao propria e efeito compartilhado comprovados, guarda host generica delegada; NO_MUTATION."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
+     "reason": "Artifact 15673675883, ZIP e closure.json verificados, evidencia complementar aos tres lotes anteriores; comparacao e callbacks delimitados."
+    }
+   }
+  },
+  "✅-alexs-mobs-continued/actions/tendon-whip.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "2.3.0",
+   "artifact_sha1": "334e83466ebbe1f9261cbe0a313066142c283472",
+   "artifact_sha256": "6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898",
+   "artifact_size_bytes": 27476475,
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "perk_certification": "NOT_CERTIFIED",
+   "runtime_dispatch": "NOT_VERIFIED",
+   "mutation": "NO_MUTATION",
+   "provider_universe_closed": false,
+   "scope_note": "Contrato tecnico estatico nivel 2 no publisher 2.3.0 coincidente com fingerprint local anterior; modlist publicada 2.1.13. Certificados historicos preservados na ficha/selos quando aplicavel. Sem config implantada, mutacao, QA ou universo integral.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
+     "reason": "Registry item/receita/segmento, interface ILeftClick e consumidores SHA-exatos 2.3.0."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/tendon-whip.md",
+     "reason": "Cliques vazios offhand/mainhand e lambda por sender; hurtEnemy/launchTendonsAt/tick e retracao."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/tendon-whip.md",
+     "reason": "Durabilidade 450, charge>0.9, ATTACK_DAMAGE +4, ATTACK_SPEED -3; onJoinWorld recalcula dano e decai max(2,prev-1), ate 5 segmentos."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/tendon-whip.md",
+     "reason": "Busca AABB 12 e 8, LOS e filtros, owner UUID/ID, segment lifecycle e NBT proprio vazio."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/tendon-whip.md",
+     "reason": "Desgaste de 1 no ramo de clique com alvo, gate de carga/segmento; sem mana/cooldown proprio."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/tendon-whip.md",
+     "reason": "Authority nativa do dano e cadeia; NO_MUTATION, scheduling/replay/QA de integracao nao inferidos."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
+     "reason": "Artifact 15673675883, ZIP e closure.json verificados, evidencia complementar aos tres lotes anteriores; comparacao e callbacks delimitados."
+    }
+   }
+  },
   "✅-apprentice-codex/lightning/sky-edge.md": {
    "status": "COMPLETE_PERK_READY",
    "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
@@ -13535,43 +13903,46 @@
   "✅-alexs-mobs-continued/actions/dimensional-carver-passage.md": {
    "status": "COMPLETE_PERK_READY",
    "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
-   "version": "2.1.13",
-   "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
    "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+   "version": "2.3.0",
+   "artifact_sha1": "334e83466ebbe1f9261cbe0a313066142c283472",
+   "artifact_sha256": "6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898",
+   "artifact_size_bytes": 27476475,
    "mutating_hook": "NOT_VERIFIED",
    "physical_qa": "NOT_TESTED",
    "perk_certification": "NOT_CERTIFIED",
    "runtime_dispatch": "NOT_VERIFIED",
    "mutation": "NO_MUTATION",
    "provider_universe_closed": false,
+   "scope_note": "Contrato tecnico estatico nivel 2 no publisher 2.3.0 coincidente com fingerprint local anterior; modlist publicada 2.1.13. Certificados historicos preservados na ficha/selos quando aplicavel. Sem config implantada, mutacao, QA ou universo integral.",
    "evidence": {
     "identity": {
-     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/EXACT-CARVER-EXECUTION-2.1.13.md",
-     "reason": "Exact artifact, Carver factory and portal entity registration; separate Shattered identity."
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
+     "reason": "Raiz normal e portal/teleport queue revalidados; publisher 2.3.0."
     },
     "behavior": {
-     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/EXACT-CARVER-EXECUTION-2.1.13.md",
-     "reason": "Use and channel order, portal creation, lifecycle, sister linking, dimensional and in-level transfer."
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/dimensional-carver-passage.md",
+     "reason": "Uso continuado, portal e travessia conforme cadeia historica; onUseTick muda somente helper swing."
     },
     "parameters": {
-     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/EXACT-CARVER-EXECUTION-2.1.13.md",
-     "reason": "1.5-block clip; use 200 ticks, movement threshold three, cooldowns 40/200, portal life 1200, geometry and destinations."
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/dimensional-carver-passage.md",
+     "reason": "Corpos normalizados de onPortalOpen/releaseUsing/releaseUsingImpl iguais; factory 0.5x0.5, item durabilidade 20, variante documentada."
     },
     "targeting": {
-     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/EXACT-CARVER-EXECUTION-2.1.13.md",
-     "reason": "Explicit volume queries, eligibility filters, positional shifts and queue treatment per entity kind."
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/dimensional-carver-passage.md",
+     "reason": "AABB/destino e filtros historicos preservados no EntityVoidPortal byte-identico; nao confundir dimensao registrada com AABB."
     },
     "costs": {
-     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/EXACT-CARVER-EXECUTION-2.1.13.md",
-     "reason": "Recipe, Void Worm loot prerequisites, durability 20 and one damage requested at completion."
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/dimensional-carver-passage.md",
+     "reason": "Durabilidade e gates de uso nativos; aquisicao condicional, sem custo duplicado."
     },
     "integration": {
-     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/EXACT-CARVER-EXECUTION-2.1.13.md",
-     "reason": "Native queue and world policy boundaries documented, deployment reachability CONDITIONAL, mutating hook unverified."
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/dimensional-carver-passage.md",
+     "reason": "Provider controla portais e fila; NO_MUTATION; QA de mundo separada."
     },
     "validation": {
-     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/EXACT-CARVER-EXECUTION-2.1.13.md",
-     "reason": "Deterministic exact publisher replay of old lifecycle seal and added registry, item, portal, queue and data proof."
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
+     "reason": "Artifact 15673675883, ZIP e closure.json verificados, evidencia complementar aos tres lotes anteriores; comparacao e callbacks delimitados."
     }
    }
   },
@@ -13579,45 +13950,45 @@
    "status": "COMPLETE_PERK_READY",
    "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
    "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-   "version": "2.1.13",
-   "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
-   "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
-   "artifact_size_bytes": 27452738,
+   "version": "2.3.0",
+   "artifact_sha1": "334e83466ebbe1f9261cbe0a313066142c283472",
+   "artifact_sha256": "6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898",
+   "artifact_size_bytes": 27476475,
    "mutating_hook": "NOT_VERIFIED",
    "physical_qa": "NOT_TESTED",
    "perk_certification": "NOT_CERTIFIED",
    "runtime_dispatch": "NOT_VERIFIED",
    "mutation": "NO_MUTATION",
    "provider_universe_closed": false,
-   "scope_note": "Contrato estatico SHA-exato da raiz Item Transmutation no publisher 2.1.13 registrado na modlist. Replay, atomicidade, sessao/mesa, config efetiva e QA fisica permanecem pendencias de nivel 3; divergencia fisica 2.3.0 registrada sem transporte de valores.",
+   "scope_note": "Contrato tecnico estatico nivel 2 no publisher 2.3.0 coincidente com fingerprint local anterior; modlist publicada 2.1.13. Certificados historicos preservados na ficha/selos quando aplicavel. Sem config implantada, mutacao, QA ou universo integral.",
    "evidence": {
     "identity": {
-     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/EXACT-2.1.13-ARTIFACT-AUDIT.md",
-     "reason": "Publisher 2.1.13 SHA-exato, owner table/menu e raiz de transmutacao delimitada no recorte observado."
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
+     "reason": "Menu, bloco e registros de mensagem verificados em publisher 2.3.0."
     },
     "behavior": {
-     "path": "docs/qa/alexsmobs-213-transmutation-settlement-handoff.md",
-     "reason": "Ordem setCount, Slot.set, giveExperienceLevels e postTransmute apos guards, com reroll diferido documentationado."
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/item-transmutation.md",
+     "reason": "Menu/Tile/Block/TransmutationData e handler byte-identicos; slots e callbacks verificados."
     },
     "parameters": {
-     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/EXACT-CONTROL-OPERANDS-2.1.13.md",
-     "reason": "clamp 0..2, ratio de max stack size, floor, max(1,n), XP por nivel e advancement de 1000 itens."
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/item-transmutation.md",
+     "reason": "Ratio/quantidade/XP e reroll historicos; default 3 niveis e limites comprovados."
     },
     "targeting": {
-     "path": "docs/qa/alexsmobs-213-transmutation-c2s-handoff.md",
-     "reason": "Intencao C2S com playerId/choice; guards de ID e tipo de menu antes do settlement sem prova de sessao ou replay."
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/item-transmutation.md",
+     "reason": "Input/menu/jogador e tres possibilidades; filtros de slot/blacklist e config documentados."
     },
     "costs": {
-     "path": "docs/qa/alexsmobs-213-transmutation-data-handoff.md",
-     "reason": "Custo de XP, pesos, amostragem, blacklist e estado persistido sob autoridade do provider; valores implantados nao capturados."
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/item-transmutation.md",
+     "reason": "Debito XP, quantidades e custo do settlement historico preservados; config instalada desconhecida."
     },
     "integration": {
-     "path": "docs/qa/alexsmobs-213-table-block-lifecycle-handoff.md",
-     "reason": "Bloco, menu, slots, stillValid e explosao condicional 3.0f pertencem ao provider; nenhum hook mutador homologado."
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/item-transmutation.md",
+     "reason": "Provider controla mesa e settlement; NO_MUTATION; replay/QA nao homologados."
     },
     "validation": {
      "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
-     "reason": "Auditoria SHA-exata 2.1.13 reutilizada e continuidade de offsets verificada no JAR fisico 2.3.0, sem transporte de valores."
+     "reason": "Artifact 15673675883, ZIP e closure.json verificados, evidencia complementar aos tres lotes anteriores; comparacao e callbacks delimitados."
     }
    }
   },
@@ -13625,45 +13996,45 @@
    "status": "COMPLETE_PERK_READY",
    "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
    "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-   "version": "2.1.13",
-   "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
-   "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
-   "artifact_size_bytes": 27452738,
+   "version": "2.3.0",
+   "artifact_sha1": "334e83466ebbe1f9261cbe0a313066142c283472",
+   "artifact_sha256": "6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898",
+   "artifact_size_bytes": 27476475,
    "mutating_hook": "NOT_VERIFIED",
    "physical_qa": "NOT_TESTED",
    "perk_certification": "NOT_CERTIFIED",
    "runtime_dispatch": "NOT_VERIFIED",
    "mutation": "NO_MUTATION",
    "provider_universe_closed": false,
-   "scope_note": "Contrato estatico SHA-exato da raiz Void Worm Summoning no publisher 2.1.13; estado semantico CONDITIONAL e contribuicao estrita +0 preservados por gates de config/dimensao/profundidade nao capturados no pack.",
+   "scope_note": "Contrato estatico da raiz Void Worm Summoning revalidado em publisher 2.3.0 coincidente com fingerprint local anterior. Certificado historico 2.1.13 preservado na ficha e selos originais; modlist publicada ainda 2.1.13. CONDITIONAL e +0 estrito; config implantada, hooks e QA nao inferidos.",
    "evidence": {
     "identity": {
-     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/EXACT-2.1.13-ARTIFACT-AUDIT.md",
-     "reason": "Publisher 2.1.13 SHA-exato e owner Mysterious Worm/Void Worm delimitados como uma raiz condicional unica."
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
+     "reason": "Hashes dos dois JARs, ItemMysteriousWorm/EntityVoidWorm byte-identicos e factory VOID_WORM confirmada por bootstrap."
     },
     "behavior": {
-     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/EXACT-CONTROL-OPERANDS-2.1.13.md",
-     "reason": "Gates de summon, consumo do item, inicializacao do boss, advancement e spawn no servidor documentados com offsets."
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/void-worm-summoning.md",
+     "reason": "Gates de config/dimensao/profundidade/liveness, kill, configuracao do boss, advancement do owner e spawn server."
     },
     "parameters": {
-     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/EXACT-CONTROL-OPERANDS-2.1.13.md",
-     "reason": "Y menor que -60, 25 a 39 segmentos, setXRot -90.0f, updatePostSummon e max health configurado pelo provider."
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/void-worm-summoning.md",
+     "reason": "Y menor que -60, 25 a 39 segmentos, rotacao -90, maxHealth default 160, bake de configuracao e factory sized 3.4x3.0."
     },
     "targeting": {
-     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/EXACT-ARTIFACT-PERK-QA-GATES-2.1.13.md",
-     "reason": "Gates de configuracao, dimensao e profundidade determinam onde o item pode invocar o boss; owner via UUID do item."
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/void-worm-summoning.md",
+     "reason": "Dimensao default minecraft:the_end e profundidade; lista implantada desconhecida, sem alvo de ataque nesta raiz."
     },
     "costs": {
-     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/EXACT-ARTIFACT-PERK-QA-GATES-2.1.13.md",
-     "reason": "Aquiscao via Capsid e loot do provider documentada; consumo da entidade-item e nenhuma cobranca duplicada homologada."
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/void-worm-summoning.md",
+     "reason": "Consumo da entidade-item, receita Capsid e recursos de aquisicao preservados; sem custo duplicado."
     },
     "integration": {
-     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/EXACT-ARTIFACT-PERK-QA-GATES-2.1.13.md",
-     "reason": "Summon, portal e capsid permanecem sob autoridade do provider; nenhum hook mutador validado."
+     "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/void-worm-summoning.md",
+     "reason": "Authority do summon nativo, pontos de config e spawn observados; NO_MUTATION e hooks nao verificados."
     },
     "validation": {
      "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
-     "reason": "Bytecode 2.1.13 selado e continuidade dos offsets de summon verificada no JAR fisico 2.3.0 sem transportar defaults."
+     "reason": "Projecao do gatilho identica, helpers kill/create preservados, factories/bootstrap e bake 2.3.0 do artifact 15667595818 com hashes verificados."
     }
    }
   },
