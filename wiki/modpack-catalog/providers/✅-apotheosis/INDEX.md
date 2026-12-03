@@ -4,22 +4,46 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 0/0.**
+**Fichas catalogadas (somente fichas detectadas): 16/16.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ — não determinado`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/0.**
+**Homologadas para perks (somente fichas detectadas): 16/16.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ — não determinado`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
+**Registro específico confirmado:** afixos de atributo de armadura stock na fonte 8.8.0 (recorte, não universo integral): 16 ([fonte](ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md)). Outros sistemas/objetos podem existir.
+
 **Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; universo integral ainda depende de validação.
 
-*Nenhuma ficha individual detectada nesta árvore pelas regras conservadoras.* Isso **não significa zero** magias/habilidades: podem existir inventários agregados, JSONs, classes ou registros ainda não desmembrados.
+| Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
+|---|---|---|---|---|---|
+| ✅ | Adamantine | [affixes/armor/attribute/adamantine.md](affixes/armor/attribute/adamantine.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Aquatic | [affixes/armor/attribute/aquatic.md](affixes/armor/attribute/aquatic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Blessed | [affixes/armor/attribute/blessed.md](affixes/armor/attribute/blessed.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Elastic | [affixes/armor/attribute/elastic.md](affixes/armor/attribute/elastic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Fireproof | [affixes/armor/attribute/fireproof.md](affixes/armor/attribute/fireproof.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Fortunate | [affixes/armor/attribute/fortunate.md](affixes/armor/attribute/fortunate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gravitational | [affixes/armor/attribute/gravitational.md](affixes/armor/attribute/gravitational.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ironforged | [affixes/armor/attribute/ironforged.md](affixes/armor/attribute/ironforged.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Oxygenated | [affixes/armor/attribute/oxygenated.md](affixes/armor/attribute/oxygenated.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Spiritual | [affixes/armor/attribute/spiritual.md](affixes/armor/attribute/spiritual.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Stalwart | [affixes/armor/attribute/stalwart.md](affixes/armor/attribute/stalwart.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Steel Touched | [affixes/armor/attribute/steel-touched.md](affixes/armor/attribute/steel-touched.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Timekeeping | [affixes/armor/attribute/timekeeping.md](affixes/armor/attribute/timekeeping.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Unbound | [affixes/armor/attribute/unbound.md](affixes/armor/attribute/unbound.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Windswept | [affixes/armor/attribute/windswept.md](affixes/armor/attribute/windswept.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Winged | [affixes/armor/attribute/winged.md](affixes/armor/attribute/winged.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
+## Subpastas
+
+| Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
+|---|---|---:|---:|---|
+| ✅ | Affixes | 16/16 (100.0%) | 16 | [Abrir índice](affixes/INDEX.md) |
 
 ## Critério do ✅
 

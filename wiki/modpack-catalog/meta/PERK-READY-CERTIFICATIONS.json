@@ -33170,6 +33170,662 @@
      "reason": "Automated replay from three pinned publisher JARs seals methods, resources and typed bootstrap targets. Installed identity and gameplay QA are pending."
     }
    }
+  },
+  "✅-apotheosis/affixes/armor/attribute/spiritual.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+   "version": "8.8.0",
+   "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+   "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "scope_note": "Contrato estático delimitado à fonte da release e consumidor Apothic Attributes; sem equivalência binária ou config física.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/spiritual.md",
+     "reason": "Definição JSON, registry, fonte e versão pinadas com hash físico histórico; sem alegação de paridade binária."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/spiritual.md",
+     "reason": "Cadeia AttributeAffix e consumidor LivingHealEvent inspecionados nas fontes das releases exatas."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/spiritual.md",
+     "reason": "Operação, valores por raridade, StepFunction 9.9.2, extrapolação e limites do consumidor documentados."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/spiritual.md",
+     "reason": "Categoria, slot, portador e alvo do consumidor demonstrados; filtros de raridade e exclusividade."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/spiritual.md",
+     "reason": "Afixo passivo sem custo de cast próprio; aquisição por loot e nível separados de consumo."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md",
+     "reason": "Autoridade do provider e host preservada, identidade de modificador e deduplicação documentadas, NO_MUTATION."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md",
+     "reason": "Fontes oficiais fixadas por revisão e blobs; cálculo reproduzível; hash físico histórico; QA e paridade binária pendentes."
+    }
+   }
+  },
+  "✅-apotheosis/affixes/armor/attribute/timekeeping.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+   "version": "8.8.0",
+   "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+   "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "scope_note": "Contrato estático delimitado à fonte da release e consumidor Apothic Attributes; sem equivalência binária ou config física.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/timekeeping.md",
+     "reason": "Definição JSON, registry, fonte e versão pinadas com hash físico histórico; sem alegação de paridade binária."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/timekeeping.md",
+     "reason": "Cadeia AttributeAffix e consumidor AbilityCooldowns/CooldownTracker inspecionados nas fontes das releases exatas."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/timekeeping.md",
+     "reason": "Operação, valores por raridade, StepFunction 9.9.2, extrapolação e limites do consumidor documentados."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/timekeeping.md",
+     "reason": "Categoria, slot, portador e alvo do consumidor demonstrados; filtros de raridade e exclusividade."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/timekeeping.md",
+     "reason": "Afixo passivo sem custo de cast próprio; aquisição por loot e nível separados de consumo."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md",
+     "reason": "Autoridade do provider e host preservada, identidade de modificador e deduplicação documentadas, NO_MUTATION."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md",
+     "reason": "Fontes oficiais fixadas por revisão e blobs; cálculo reproduzível; hash físico histórico; QA e paridade binária pendentes."
+    }
+   }
+  },
+  "✅-apotheosis/affixes/armor/attribute/winged.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+   "version": "8.8.0",
+   "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+   "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "scope_note": "Contrato estático delimitado à fonte da release e consumidor Apothic Attributes; sem equivalência binária ou config física.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/winged.md",
+     "reason": "Definição JSON, registry, fonte e versão pinadas com hash físico histórico; sem alegação de paridade binária."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/winged.md",
+     "reason": "Cadeia AttributeAffix e consumidor IItemExtensionMixin inspecionados nas fontes das releases exatas."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/winged.md",
+     "reason": "Operação, valores por raridade, StepFunction 9.9.2, extrapolação e limites do consumidor documentados."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/winged.md",
+     "reason": "Categoria, slot, portador e alvo do consumidor demonstrados; filtros de raridade e exclusividade."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/winged.md",
+     "reason": "Afixo passivo sem custo de cast próprio; aquisição por loot e nível separados de consumo."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md",
+     "reason": "Autoridade do provider e host preservada, identidade de modificador e deduplicação documentadas, NO_MUTATION."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md",
+     "reason": "Fontes oficiais fixadas por revisão e blobs; cálculo reproduzível; hash físico histórico; QA e paridade binária pendentes."
+    }
+   }
+  },
+  "✅-apotheosis/affixes/armor/attribute/adamantine.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+   "version": "8.8.0",
+   "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+   "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "scope_note": "Contrato do afixo e consumidor Apothic Attributes CombatRulesMixin, ALCombatRules e ALConfig, limitado a fonte da versão exata. Sem prova binária ou config física.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/adamantine.md",
+     "reason": "JSON, registry e release oficial do afixo; hash físico histórico, sem paridade binária."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/adamantine.md",
+     "reason": "Produtor comum previamente comprovado, agora consumidor Apothic Attributes CombatRulesMixin, ALCombatRules e ALConfig fechado em fontes correspondentes à versão."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/adamantine.md",
+     "reason": "Raridades, operações, StepFunction, escalonamento e fórmula/condição relevante do consumidor documentados; config física não alegada."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/adamantine.md",
+     "reason": "Categoria, grupo de slot, portador e filtros do consumidor demonstrados; sem alvo de cast."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/adamantine.md",
+     "reason": "Modificador passivo sem custo de ativação ou mana; aquisição por loot/workstations separada."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md",
+     "reason": "Autoridade do host preservada; fronteiras de atributo, deduplicação e NO_MUTATION."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md",
+     "reason": "Revisões e blobs fixados, changelog oficial da release NeoForge quando aplicável; paridade binária/QA física não verificadas."
+    }
+   }
+  },
+  "✅-apotheosis/affixes/armor/attribute/aquatic.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+   "version": "8.8.0",
+   "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+   "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "scope_note": "Contrato do afixo e consumidor NeoForge SWIM_SPEED, travel e ILivingEntityExtension, limitado a fonte da versão exata. Sem prova binária ou config física.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/aquatic.md",
+     "reason": "JSON, registry e release oficial do afixo; hash físico histórico, sem paridade binária."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/aquatic.md",
+     "reason": "Produtor comum previamente comprovado, agora consumidor NeoForge SWIM_SPEED, travel e ILivingEntityExtension fechado em fontes correspondentes à versão."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/aquatic.md",
+     "reason": "Raridades, operações, StepFunction, escalonamento e fórmula/condição relevante do consumidor documentados; config física não alegada."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/aquatic.md",
+     "reason": "Categoria, grupo de slot, portador e filtros do consumidor demonstrados; sem alvo de cast."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/aquatic.md",
+     "reason": "Modificador passivo sem custo de ativação ou mana; aquisição por loot/workstations separada."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md",
+     "reason": "Autoridade do host preservada; fronteiras de atributo, deduplicação e NO_MUTATION."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md",
+     "reason": "Revisões e blobs fixados, changelog oficial da release NeoForge quando aplicável; paridade binária/QA física não verificadas."
+    }
+   }
+  },
+  "✅-apotheosis/affixes/armor/attribute/ironforged.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+   "version": "8.8.0",
+   "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+   "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "scope_note": "Contrato do afixo e consumidor Apothic Attributes CombatRulesMixin, ALCombatRules e ALConfig, limitado a fonte da versão exata. Sem prova binária ou config física.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/ironforged.md",
+     "reason": "JSON, registry e release oficial do afixo; hash físico histórico, sem paridade binária."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/ironforged.md",
+     "reason": "Produtor comum previamente comprovado, agora consumidor Apothic Attributes CombatRulesMixin, ALCombatRules e ALConfig fechado em fontes correspondentes à versão."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/ironforged.md",
+     "reason": "Raridades, operações, StepFunction, escalonamento e fórmula/condição relevante do consumidor documentados; config física não alegada."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/ironforged.md",
+     "reason": "Categoria, grupo de slot, portador e filtros do consumidor demonstrados; sem alvo de cast."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/ironforged.md",
+     "reason": "Modificador passivo sem custo de ativação ou mana; aquisição por loot/workstations separada."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md",
+     "reason": "Autoridade do host preservada; fronteiras de atributo, deduplicação e NO_MUTATION."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md",
+     "reason": "Revisões e blobs fixados, changelog oficial da release NeoForge quando aplicável; paridade binária/QA física não verificadas."
+    }
+   }
+  },
+  "✅-apotheosis/affixes/armor/attribute/stalwart.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+   "version": "8.8.0",
+   "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+   "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "scope_note": "Contrato do afixo e consumidor NeoForge LivingEntity.knockback e evento, limitado a fonte da versão exata. Sem prova binária ou config física.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/stalwart.md",
+     "reason": "JSON, registry e release oficial do afixo; hash físico histórico, sem paridade binária."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/stalwart.md",
+     "reason": "Produtor comum previamente comprovado, agora consumidor NeoForge LivingEntity.knockback e evento fechado em fontes correspondentes à versão."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/stalwart.md",
+     "reason": "Raridades, operações, StepFunction, escalonamento e fórmula/condição relevante do consumidor documentados; config física não alegada."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/stalwart.md",
+     "reason": "Categoria, grupo de slot, portador e filtros do consumidor demonstrados; sem alvo de cast."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/stalwart.md",
+     "reason": "Modificador passivo sem custo de ativação ou mana; aquisição por loot/workstations separada."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md",
+     "reason": "Autoridade do host preservada; fronteiras de atributo, deduplicação e NO_MUTATION."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md",
+     "reason": "Revisões e blobs fixados, changelog oficial da release NeoForge quando aplicável; paridade binária/QA física não verificadas."
+    }
+   }
+  },
+  "✅-apotheosis/affixes/armor/attribute/steel-touched.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+   "version": "8.8.0",
+   "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+   "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "scope_note": "Contrato do afixo e consumidor Apothic Attributes CombatRulesMixin, ALCombatRules e ALConfig, limitado a fonte da versão exata. Sem prova binária ou config física.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/steel-touched.md",
+     "reason": "JSON, registry e release oficial do afixo; hash físico histórico, sem paridade binária."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/steel-touched.md",
+     "reason": "Produtor comum previamente comprovado, agora consumidor Apothic Attributes CombatRulesMixin, ALCombatRules e ALConfig fechado em fontes correspondentes à versão."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/steel-touched.md",
+     "reason": "Raridades, operações, StepFunction, escalonamento e fórmula/condição relevante do consumidor documentados; config física não alegada."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/steel-touched.md",
+     "reason": "Categoria, grupo de slot, portador e filtros do consumidor demonstrados; sem alvo de cast."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/steel-touched.md",
+     "reason": "Modificador passivo sem custo de ativação ou mana; aquisição por loot/workstations separada."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md",
+     "reason": "Autoridade do host preservada; fronteiras de atributo, deduplicação e NO_MUTATION."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md",
+     "reason": "Revisões e blobs fixados, changelog oficial da release NeoForge quando aplicável; paridade binária/QA física não verificadas."
+    }
+   }
+  },
+  "✅-apotheosis/affixes/armor/attribute/unbound.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+   "version": "8.8.0",
+   "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+   "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "scope_note": "Contrato do afixo e consumidor NeoForge BooleanAttribute, mayFly, validação e revogação servidor, limitado a fonte da versão exata. Sem prova binária ou config física.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/unbound.md",
+     "reason": "JSON, registry e release oficial do afixo; hash físico histórico, sem paridade binária."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/unbound.md",
+     "reason": "Produtor comum previamente comprovado, agora consumidor NeoForge BooleanAttribute, mayFly, validação e revogação servidor fechado em fontes correspondentes à versão."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/unbound.md",
+     "reason": "Raridades, operações, StepFunction, escalonamento e fórmula/condição relevante do consumidor documentados; config física não alegada."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/unbound.md",
+     "reason": "Categoria, grupo de slot, portador e filtros do consumidor demonstrados; sem alvo de cast."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/unbound.md",
+     "reason": "Modificador passivo sem custo de ativação ou mana; aquisição por loot/workstations separada."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md",
+     "reason": "Autoridade do host preservada; fronteiras de atributo, deduplicação e NO_MUTATION."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md",
+     "reason": "Revisões e blobs fixados, changelog oficial da release NeoForge quando aplicável; paridade binária/QA física não verificadas."
+    }
+   }
+  },
+  "✅-apotheosis/affixes/armor/attribute/blessed.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+   "version": "8.8.0",
+   "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+   "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "scope_note": "Contrato estático do afixo oficial e consumidor MAX_HEALTH, refreshDirtyAttributes/onAttributeUpdated, setHealth; descompilação vanilla de terceiros pinada como 1.21.1, corroborada com mappings e patches oficiais. Sem binário/config física.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/blessed.md",
+     "reason": "JSON oficial, registry, release do afixo e SHA-1 físico histórico; nenhuma equivalência binária alegada."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/blessed.md",
+     "reason": "Produtor oficial já demonstrado; consumidor MAX_HEALTH, refreshDirtyAttributes/onAttributeUpdated, setHealth investigado em descompilação 1.21.1 identificada por commit, mappings e patches oficiais correspondentes."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/blessed.md",
+     "reason": "Raridades, magnitude, StepFunction, composição, limites e fórmula/gates relevantes do consumidor documentados."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/blessed.md",
+     "reason": "Portador, slots e categorias filtrados, condições do consumidor registradas; sem alvo de cast próprio."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/blessed.md",
+     "reason": "Afixo passivo, sem custo de cast/mana/carga; aquisição por loot e workstation separada."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md",
+     "reason": "Fronteira de atributo/host, sem duplicação e NO_MUTATION; efeitos de terceiros/pack não inferidos."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md",
+     "reason": "Dossiê fixa blobs oficiais e espelho terceiro por commit, verifica mappings e patches NeoForge; descompilação não é fonte oficial Mojang nem comprovação do JAR físico."
+    }
+   }
+  },
+  "✅-apotheosis/affixes/armor/attribute/elastic.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+   "version": "8.8.0",
+   "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+   "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "scope_note": "Contrato estático do afixo oficial e consumidor STEP_HEIGHT, maxUpStep, Entity.collide e candidatos de colisão; descompilação vanilla de terceiros pinada como 1.21.1, corroborada com mappings e patches oficiais. Sem binário/config física.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/elastic.md",
+     "reason": "JSON oficial, registry, release do afixo e SHA-1 físico histórico; nenhuma equivalência binária alegada."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/elastic.md",
+     "reason": "Produtor oficial já demonstrado; consumidor STEP_HEIGHT, maxUpStep, Entity.collide e candidatos de colisão investigado em descompilação 1.21.1 identificada por commit, mappings e patches oficiais correspondentes."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/elastic.md",
+     "reason": "Raridades, magnitude, StepFunction, composição, limites e fórmula/gates relevantes do consumidor documentados."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/elastic.md",
+     "reason": "Portador, slots e categorias filtrados, condições do consumidor registradas; sem alvo de cast próprio."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/elastic.md",
+     "reason": "Afixo passivo, sem custo de cast/mana/carga; aquisição por loot e workstation separada."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md",
+     "reason": "Fronteira de atributo/host, sem duplicação e NO_MUTATION; efeitos de terceiros/pack não inferidos."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md",
+     "reason": "Dossiê fixa blobs oficiais e espelho terceiro por commit, verifica mappings e patches NeoForge; descompilação não é fonte oficial Mojang nem comprovação do JAR físico."
+    }
+   }
+  },
+  "✅-apotheosis/affixes/armor/attribute/fireproof.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+   "version": "8.8.0",
+   "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+   "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "scope_note": "Contrato estático do afixo oficial e consumidor BURNING_TIME, igniteForTicks, contador de fogo e ramo de extinção; descompilação vanilla de terceiros pinada como 1.21.1, corroborada com mappings e patches oficiais. Sem binário/config física.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/fireproof.md",
+     "reason": "JSON oficial, registry, release do afixo e SHA-1 físico histórico; nenhuma equivalência binária alegada."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/fireproof.md",
+     "reason": "Produtor oficial já demonstrado; consumidor BURNING_TIME, igniteForTicks, contador de fogo e ramo de extinção investigado em descompilação 1.21.1 identificada por commit, mappings e patches oficiais correspondentes."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/fireproof.md",
+     "reason": "Raridades, magnitude, StepFunction, composição, limites e fórmula/gates relevantes do consumidor documentados."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/fireproof.md",
+     "reason": "Portador, slots e categorias filtrados, condições do consumidor registradas; sem alvo de cast próprio."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/fireproof.md",
+     "reason": "Afixo passivo, sem custo de cast/mana/carga; aquisição por loot e workstation separada."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md",
+     "reason": "Fronteira de atributo/host, sem duplicação e NO_MUTATION; efeitos de terceiros/pack não inferidos."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md",
+     "reason": "Dossiê fixa blobs oficiais e espelho terceiro por commit, verifica mappings e patches NeoForge; descompilação não é fonte oficial Mojang nem comprovação do JAR físico."
+    }
+   }
+  },
+  "✅-apotheosis/affixes/armor/attribute/fortunate.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+   "version": "8.8.0",
+   "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+   "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "scope_note": "Contrato estático do afixo oficial e consumidor LUCK, GenContext, LootPool, LeafEntry e entradas de contexto; descompilação vanilla de terceiros pinada como 1.21.1, corroborada com mappings e patches oficiais. Sem binário/config física.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/fortunate.md",
+     "reason": "JSON oficial, registry, release do afixo e SHA-1 físico histórico; nenhuma equivalência binária alegada."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/fortunate.md",
+     "reason": "Produtor oficial já demonstrado; consumidor LUCK, GenContext, LootPool, LeafEntry e entradas de contexto investigado em descompilação 1.21.1 identificada por commit, mappings e patches oficiais correspondentes."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/fortunate.md",
+     "reason": "Raridades, magnitude, StepFunction, composição, limites e fórmula/gates relevantes do consumidor documentados."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/fortunate.md",
+     "reason": "Portador, slots e categorias filtrados, condições do consumidor registradas; sem alvo de cast próprio."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/fortunate.md",
+     "reason": "Afixo passivo, sem custo de cast/mana/carga; aquisição por loot e workstation separada."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md",
+     "reason": "Fronteira de atributo/host, sem duplicação e NO_MUTATION; efeitos de terceiros/pack não inferidos."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md",
+     "reason": "Dossiê fixa blobs oficiais e espelho terceiro por commit, verifica mappings e patches NeoForge; descompilação não é fonte oficial Mojang nem comprovação do JAR físico."
+    }
+   }
+  },
+  "✅-apotheosis/affixes/armor/attribute/gravitational.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+   "version": "8.8.0",
+   "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+   "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "scope_note": "Contrato estático do afixo oficial e consumidor GRAVITY, travel, getFluidFallingAdjustedMovement, EntityMixin de queda e cálculo de dano; descompilação vanilla de terceiros pinada como 1.21.1, corroborada com mappings e patches oficiais. Sem binário/config física.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/gravitational.md",
+     "reason": "JSON oficial, registry, release do afixo e SHA-1 físico histórico; nenhuma equivalência binária alegada."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/gravitational.md",
+     "reason": "Produtor oficial já demonstrado; consumidor GRAVITY, travel, getFluidFallingAdjustedMovement, EntityMixin de queda e cálculo de dano investigado em descompilação 1.21.1 identificada por commit, mappings e patches oficiais correspondentes."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/gravitational.md",
+     "reason": "Raridades, magnitude, StepFunction, composição, limites e fórmula/gates relevantes do consumidor documentados."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/gravitational.md",
+     "reason": "Portador, slots e categorias filtrados, condições do consumidor registradas; sem alvo de cast próprio."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/gravitational.md",
+     "reason": "Afixo passivo, sem custo de cast/mana/carga; aquisição por loot e workstation separada."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md",
+     "reason": "Fronteira de atributo/host, sem duplicação e NO_MUTATION; efeitos de terceiros/pack não inferidos."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md",
+     "reason": "Dossiê fixa blobs oficiais e espelho terceiro por commit, verifica mappings e patches NeoForge; descompilação não é fonte oficial Mojang nem comprovação do JAR físico."
+    }
+   }
+  },
+  "✅-apotheosis/affixes/armor/attribute/oxygenated.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+   "version": "8.8.0",
+   "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+   "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "scope_note": "Contrato estático do afixo oficial e consumidor OXYGEN_BONUS, decreaseAirSupply, CommonHooks.onLivingBreathe e eventos; descompilação vanilla de terceiros pinada como 1.21.1, corroborada com mappings e patches oficiais. Sem binário/config física.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/oxygenated.md",
+     "reason": "JSON oficial, registry, release do afixo e SHA-1 físico histórico; nenhuma equivalência binária alegada."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/oxygenated.md",
+     "reason": "Produtor oficial já demonstrado; consumidor OXYGEN_BONUS, decreaseAirSupply, CommonHooks.onLivingBreathe e eventos investigado em descompilação 1.21.1 identificada por commit, mappings e patches oficiais correspondentes."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/oxygenated.md",
+     "reason": "Raridades, magnitude, StepFunction, composição, limites e fórmula/gates relevantes do consumidor documentados."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/oxygenated.md",
+     "reason": "Portador, slots e categorias filtrados, condições do consumidor registradas; sem alvo de cast próprio."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/oxygenated.md",
+     "reason": "Afixo passivo, sem custo de cast/mana/carga; aquisição por loot e workstation separada."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md",
+     "reason": "Fronteira de atributo/host, sem duplicação e NO_MUTATION; efeitos de terceiros/pack não inferidos."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md",
+     "reason": "Dossiê fixa blobs oficiais e espelho terceiro por commit, verifica mappings e patches NeoForge; descompilação não é fonte oficial Mojang nem comprovação do JAR físico."
+    }
+   }
+  },
+  "✅-apotheosis/affixes/armor/attribute/windswept.md": {
+   "status": "COMPLETE_PERK_READY",
+   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+   "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+   "version": "8.8.0",
+   "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+   "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+   "mutating_hook": "NOT_VERIFIED",
+   "physical_qa": "NOT_TESTED",
+   "scope_note": "Contrato estático do afixo oficial e consumidor MOVEMENT_SPEED, Player.getSpeed, travel, fricção e ramo aéreo; descompilação vanilla de terceiros pinada como 1.21.1, corroborada com mappings e patches oficiais. Sem binário/config física.",
+   "evidence": {
+    "identity": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/windswept.md",
+     "reason": "JSON oficial, registry, release do afixo e SHA-1 físico histórico; nenhuma equivalência binária alegada."
+    },
+    "behavior": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/windswept.md",
+     "reason": "Produtor oficial já demonstrado; consumidor MOVEMENT_SPEED, Player.getSpeed, travel, fricção e ramo aéreo investigado em descompilação 1.21.1 identificada por commit, mappings e patches oficiais correspondentes."
+    },
+    "parameters": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/windswept.md",
+     "reason": "Raridades, magnitude, StepFunction, composição, limites e fórmula/gates relevantes do consumidor documentados."
+    },
+    "targeting": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/windswept.md",
+     "reason": "Portador, slots e categorias filtrados, condições do consumidor registradas; sem alvo de cast próprio."
+    },
+    "costs": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/armor/attribute/windswept.md",
+     "reason": "Afixo passivo, sem custo de cast/mana/carga; aquisição por loot e workstation separada."
+    },
+    "integration": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md",
+     "reason": "Fronteira de atributo/host, sem duplicação e NO_MUTATION; efeitos de terceiros/pack não inferidos."
+    },
+    "validation": {
+     "path": "wiki/modpack-catalog/providers/✅-apotheosis/ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md",
+     "reason": "Dossiê fixa blobs oficiais e espelho terceiro por commit, verifica mappings e patches NeoForge; descompilação não é fonte oficial Mojang nem comprovação do JAR físico."
+    }
+   }
   }
  },
  "providers": {},
@@ -33193,6 +33849,11 @@
    "scope": "raízes sobrenaturais do recorte SHA-exato 1.0.10 (não universo integral de integrações)",
    "total": 8,
    "source": "EXACT-TECHNICAL-CONTRACTS-1.0.10.md"
+  },
+  "✅-apotheosis": {
+   "scope": "afixos de atributo de armadura stock na fonte 8.8.0 (recorte, não universo integral)",
+   "total": 16,
+   "source": "ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md"
   }
  }
 }

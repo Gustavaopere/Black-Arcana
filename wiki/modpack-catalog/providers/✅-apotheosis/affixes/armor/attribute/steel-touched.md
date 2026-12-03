@@ -1,0 +1,39 @@
+# Steel Touched
+
+**✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
+
+Aumenta dureza de armadura (armor toughness).
+
+## Identidade e proveniência
+
+- Registry dinâmico `apotheosis:affix`; entrada `apotheosis:armor/attribute/steel_touched`; codec `apotheosis:attribute`; tipo `stat`.
+- Provider `apotheosis`, JAR `Apotheosis-1.21.1-8.8.0.jar`, Minecraft 1.21.1 / NeoForge / Java 21; SHA-1 físico historicamente registrado `1e4837fcaf24fe73dba1082656736d872690b303`. JAR não relido nesta sessão.
+- [steel_touched.json](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/generated/resources/data/apotheosis/affixes/armor/attribute/steel_touched.json), Git blob `6e24ea09b45130bdf1bacff3e1b6803a372bc442`; fonte oficial fixada à release `e825cd9dcb9a6fff5e163659812ff32390e343a6`. Não equivale a prova do JAR nem configuração/datapack efetivo. [Contrato compartilhado](../../../ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md).
+
+## Parâmetros e escalonamento
+
+- Atributo `minecraft:generic.armor_toughness`; operação `add_value` (soma absoluta). Magnitude do modificador não é resultado final do atributo.
+- Categorias: `apotheosis:helmet`, `apotheosis:chestplate`, `apotheosis:leggings`, `apotheosis:boots`; raridade ausente na tabela é inelegível.
+- Todos os tiers: peso base 25, qualidade 0,1; exclusividade declarada vazia. Peso efetivo = max(0, peso + Math.round(sorte × qualidade)); exclusividade é checada nos dois sentidos durante seleção.
+- Geração normal por nextFloat em [0,1); estado persistido admite [0,2]. StepFunction não faz clamp em 1. Tabela deriva da fórmula float32, arredondada na apresentação, não execução do JAR.
+
+| Raridade | Definição (min → max / passo) | L=0 | L=0,5 | L=1 | L=2 |
+|---|---|---:|---:|---:|---:|
+| common | — | — | — | — | — |
+| uncommon | — | — | — | — | — |
+| rare | 1 (constante) | 1 | 1 | 1 | 1 |
+| epic | 1.5 → 3; passo 0.25 | 1.5 | 2.25 | 3 | 4.5 |
+| mythic | 2 → 6; passo 0.25 | 2 | 4 | 6 | 10 |
+
+## Ativação, estado e integração
+
+Afixo passivo do item. LootRule.AffixLootRule.execute seleciona pool compatível ponderado e guarda nível em `apotheosis:affixes`; raridade em `apotheosis:rarity`. AffixHelper.getAffixesImpl rejeita stack vazia, raridade/afixo não ligados e categoria/raridade incompatível. AdventureEvents.affixModifiers(StackAttributeModifiersEvent) entrega stack ao pipeline de gemas e afixos; AffixInstance.addModifiers delega a AttributeAffix.addModifiers, ModifierInst.build cria AttributeModifier e envia ao grupo de slot. Alvo é portador do equipamento elegível. ID incorpora afixo/grupo de slot; host rejeita duplicata atributo+ID. Sem mana, carga, custo de ativação, alvo externo, projétil, AOE, duração ou cooldown de cast próprios. Aquisição/reforja/augment pertence ao sistema de loot/workstations. Nível/raridade persistem na stack; não há owner de dano independente criado pelo afixo. Dados efetivos podem mudar com reload/datapack.
+
+## Consumidor final — contrato estático em fonte
+
+O consumidor substituto do host é [CombatRulesMixin.getDamageAfterAbsorb(LivingEntity,float,DamageSource,float,float): float](https://github.com/Shadows-of-Fire/Apothic-Attributes/blob/686361b2c7b0e76bf4158890bb8a2e42ef805622/src/main/java/dev/shadowsoffire/apothic_attributes/mixin/CombatRulesMixin.java) → [ALCombatRules.getDamageAfterArmor(LivingEntity,DamageSource,float,float,float): float](https://github.com/Shadows-of-Fire/Apothic-Attributes/blob/686361b2c7b0e76bf4158890bb8a2e42ef805622/src/main/java/dev/shadowsoffire/apothic_attributes/api/ALCombatRules.java). O dano D e a armadura/toughness efetivos são entradas, não valores brutos do afixo. Se src.getEntity() for LivingEntity, calcula a resistência a bypass R usando D, armadura inicial e toughness; shred >0,001 tem efetividade escalada por (1−R) e multiplica a armadura; depois pierce >0,001 é escalado por (1−R) e subtraído. Sem atacante LivingEntity não aplica esses dois bypasses. Se armadura residual A≤0, retorna D×(1+negativeArmorFactor×(−A)); fator default 0,015, faixa de configuração 0..1. Para A>0, a fórmula default retorna D×a/(a+A), com a=10 para D<20 e a=10+(D−20)/2 caso contrário. Com arma não nula e ServerLevel, o consumidor de encantamentos modifyArmorEffectiveness recebe 1−fator, resultado clamped [0,1] e reconvertido ao fator de dano. Fontes registram que dano que ignora armadura não segue essa rota. [ALConfig](https://github.com/Shadows-of-Fire/Apothic-Attributes/blob/686361b2c7b0e76bf4158890bb8a2e42ef805622/src/main/java/dev/shadowsoffire/apothic_attributes/ALConfig.java) permite expressões próprias para a, armor e toughness; configuração física NÃO VERIFICADA. R default=min(toughness×0,02;0,6), expressão custom clamped [0,1]. Não duplicar esse cálculo em perks; dano final também pode sofrer outras etapas do pipeline.
+Afixo ADD_VALUE de toughness; na regra default toughness não altera diretamente a fórmula positiva de mitigação de armadura, mas reduz a efetividade de shred/pierce. Exemplo: toughness 5 → 8 aumenta R de 0,10 para 0,16, sem outros modificadores; com shred 0,5, efetividade cai de 0,45 para 0,42. Acima de 30 toughness, R default já está saturada em 0,6. Expressões configuradas podem alterar essa relação.
+
+## Validação
+
+[Contrato compartilhado](../../../ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md) contém revisões, localizadores e algoritmo reproduzível. `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`; `NO_MUTATION`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`. Não implica configuração efetiva, paridade binária ou autorização de integração.
