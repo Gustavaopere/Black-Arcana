@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 65/65.**
+**Fichas catalogadas (somente fichas detectadas): 80/80.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 65/65.**
+**Homologadas para perks (somente fichas detectadas): 80/80.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -85,6 +85,21 @@
 | ✅ | Sophisticated | [melee/mob_effect/sophisticated.md](melee/mob_effect/sophisticated.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Weakening | [melee/mob_effect/weakening.md](melee/mob_effect/weakening.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Thunderstruck | [melee/thunderstruck.md](melee/thunderstruck.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Agile | [ranged/attribute/agile.md](ranged/attribute/agile.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Elven | [ranged/attribute/elven.md](ranged/attribute/elven.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Streamlined | [ranged/attribute/streamlined.md](ranged/attribute/streamlined.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Windswept | [ranged/attribute/windswept.md](ranged/attribute/windswept.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Prosperous | [ranged/enchantment/prosperous.md](ranged/enchantment/prosperous.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Magical | [ranged/magical.md](ranged/magical.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Acidic | [ranged/mob_effect/acidic.md](ranged/mob_effect/acidic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Blighted | [ranged/mob_effect/blighted.md](ranged/mob_effect/blighted.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Deathbound | [ranged/mob_effect/deathbound.md](ranged/mob_effect/deathbound.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ensnaring | [ranged/mob_effect/ensnaring.md](ranged/mob_effect/ensnaring.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Fleeting | [ranged/mob_effect/fleeting.md](ranged/mob_effect/fleeting.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Grievous | [ranged/mob_effect/grievous.md](ranged/mob_effect/grievous.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ivy Laced | [ranged/mob_effect/ivy_laced.md](ranged/mob_effect/ivy_laced.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Shulkers | [ranged/mob_effect/shulkers.md](ranged/mob_effect/shulkers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Spectral | [ranged/spectral.md](ranged/spectral.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
@@ -94,6 +109,7 @@
 | ✅ | Breaker | 13/13 (100.0%) | 13 | [Abrir índice](breaker/INDEX.md) |
 | ✅ | Generic | 2/2 (100.0%) | 2 | [Abrir índice](generic/INDEX.md) |
 | ✅ | Melee | 23/23 (100.0%) | 23 | [Abrir índice](melee/INDEX.md) |
+| ✅ | Ranged | 15/15 (100.0%) | 15 | [Abrir índice](ranged/INDEX.md) |
 
 ## Critério do ✅
 

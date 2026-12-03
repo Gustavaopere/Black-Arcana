@@ -1,0 +1,41 @@
+# Apotheosis 8.8.0 — Ranged: contratos técnicos stock
+
+Apotheosis-1.21.1-8.8.0.jar, modlist física histórica 22/09/2026 #30 SHA-1 1e4837fcaf24fe73dba1082656736d872690b303 (dossiê atual RPG Skill Tree consultado); JAR não relido. Minecraft 1.21.1 / Java 21 / NeoForge 21.1.250; Apothic Attributes 2.10.1 SHA-1 histórico 6a6b84d09801621df5cc2c8a68f35bd93a6cda0f, Placebo 9.9.2. Fonte stock pinada, sem paridade binária/configuração física.
+
+Revisões: Apotheosis e825cd9dcb9a6fff5e163659812ff32390e343a6; Apothic Attributes 686361b2c7b0e76bf4158890bb8a2e42ef805622; Placebo d0ca04e61ff805461fbc957e38f3f3741e18cdae; NeoForge 327897179428559b4dd7fd29ef3f9f83aa40452f; espelho vanilla de referência 414d16968de22d168f6b636a9e8d1f80401161d7, não fonte oficial Mojang. 15/15 Ranged, 80/94 afixos stock, universo integral do provider aberto.
+
+| Objeto | Blob Git SHA-1 | Ficha |
+|---|---|---|
+| ranged/attribute/agile | `1fb24d8c82d5b8072d21065709cf67cb48f66cae` | [Agile](affixes/ranged/attribute/agile.md) |
+| ranged/attribute/elven | `eba4645c862769532e50c494edb97be0498bc681` | [Elven](affixes/ranged/attribute/elven.md) |
+| ranged/attribute/streamlined | `0fbb4a4c9bdf24665aeb852da0a684c0ee32da0c` | [Streamlined](affixes/ranged/attribute/streamlined.md) |
+| ranged/attribute/windswept | `7f01db1214d27dbf7a9f2d259da1c81c4af88125` | [Windswept](affixes/ranged/attribute/windswept.md) |
+| ranged/enchantment/prosperous | `c54071c8cd57ad63e4788c22a8c584cb05cad459` | [Prosperous](affixes/ranged/enchantment/prosperous.md) |
+| ranged/magical | `07fb58faf8bfb8db945cbe8fff839cce5eee76b5` | [Magical](affixes/ranged/magical.md) |
+| ranged/mob_effect/acidic | `3009e45ff07c1e8f6210739c71ad02ff774b7d6a` | [Acidic](affixes/ranged/mob_effect/acidic.md) |
+| ranged/mob_effect/blighted | `012f7791bff84964fe698ec7784c3af3829ee461` | [Blighted](affixes/ranged/mob_effect/blighted.md) |
+| ranged/mob_effect/deathbound | `809caa38d8062230d3c4e93c085dcdd2df774267` | [Deathbound](affixes/ranged/mob_effect/deathbound.md) |
+| ranged/mob_effect/ensnaring | `d4b9eaa8db035391c098dfadf9a79d2a91829093` | [Ensnaring](affixes/ranged/mob_effect/ensnaring.md) |
+| ranged/mob_effect/fleeting | `cb7da42dc35a1eec0e98236bf9cba9c0bd1b0d72` | [Fleeting](affixes/ranged/mob_effect/fleeting.md) |
+| ranged/mob_effect/grievous | `e33ee504c4e4313ff2f385b4201ad0d3f546f5df` | [Grievous](affixes/ranged/mob_effect/grievous.md) |
+| ranged/mob_effect/ivy_laced | `368e21e0e01364ecc61c00b833650dce32ba056c` | [Ivy Laced](affixes/ranged/mob_effect/ivy_laced.md) |
+| ranged/mob_effect/shulkers | `3f4990e4e1b9bd6f91c80f9d5a070ba6f0e9d69d` | [Shulkers](affixes/ranged/mob_effect/shulkers.md) |
+| ranged/spectral | `b976009fed09132eaf7220467c9911a79d541450` | [Spectral](affixes/ranged/spectral.md) |
+
+## Atributos e nível
+
+[Apoth.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/Apoth.java) BOW = BowItem/CrossbowItem, grupo HAND; TRIDENT = TridentItem, MAINHAND. [AttributeAffix.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/affix/AttributeAffix.java) addModifiers por stack, categoria, raridade e ModifierInst; reutilizar [Melee](MELEE-ATTRIBUTE-AFFIXES-8.8.0.md) e [Armor](ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md). ADD_MULTIPLIED_TOTAL aplica fator 1+m ao estágio de total, clamp do atributo; m não é valor absoluto final. Nível normal [0,1), persistido [0,2]; StepFunction de Placebo float32, steps=round((max-min)/step), get(L)=min+int(steps*(L+0.5/steps))*step; getInt trunca, default step 0.01. [StepFunction.java](https://github.com/Shadows-of-Fire/Placebo/blob/d0ca04e61ff805461fbc957e38f3f3741e18cdae/src/main/java/dev/shadowsoffire/placebo/util/StepFunction.java). L=2 diagnóstico, não rolagem normal. Peso stock 25/quality 0.1 salvo indicação, peso efetivo max(0,weight+round(luck*quality)); raridades ausentes inelegíveis. Estado do afixo/raridade em componentes da stack. Sem cast, mana, charge ou CD próprio para atributos.
+
+## Produção e snapshot de projétil
+
+[AdventureEvents.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/AdventureEvents.java) fireProjectile(EntityJoinLevelEvent) HIGH exige Projectile, !apoth.generated e owner LivingEntity. Seleciona getUseItem; se vazio mainhand; se mainhand vazia ou não ranged, offhand; se vazia retorna. Não prova arma real para todo projétil custom; não há gate explícito de servidor/loadedFromDisk neste método. Executa gemas antes dos afixos de disparo e depois [AffixHelper.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/affix/AffixHelper.java) copyToProjectile(ItemStack,Entity):void serializa stack inteira em apoth.source_weapon se afixos ou gems presentes. getSourceWeapon parseOptional no impacto, getAffixes(Projectile) revalida categoria, rarity/holder e nível atuais do registry sobre snapshot; reload pode mudar definição. Sem promessa de snapshot imutável após novo join. [Entity.java.patch](https://github.com/neoforged/NeoForge/blob/327897179428559b4dd7fd29ef3f9f83aa40452f/patches/net/minecraft/world/entity/Entity.java.patch) salva/restaura persistentData em NeoForgeData. AA arrow join default usa marcador separado; não duplicar escalonamento ou snapshot.
+
+## Impacto e efeitos
+
+AdventureEvents.impact(ProjectileImpactEvent):void prioridade default, gems antes dos affixes do snapshot; AffixInstance.onProjectileImpact delega nível/raridade/resultado. [AbstractArrow.java.patch](https://github.com/neoforged/NeoForge/blob/327897179428559b4dd7fd29ef3f9f83aa40452f/patches/net/minecraft/world/entity/projectile/AbstractArrow.java.patch) posta evento antes de hitTargetOrDeflectSelf, cancelamento pode evitar impacto nativo; [EventHooks.java](https://github.com/neoforged/NeoForge/blob/327897179428559b4dd7fd29ef3f9f83aa40452f/src/main/java/net/neoforged/neoforge/event/EventHooks.java) onProjectileImpact retorna cancelamento. Não equivale a dano confirmado nem garante efeito se outros listeners cancelam antes; pode aplicar efeito antes de cálculo de dano. [MobEffectAffix.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/affix/effect/MobEffectAffix.java) exige ENTITY e vítima LivingEntity; ARROW_TARGET exige AbstractArrow, ARROW_SELF adicionalmente owner LivingEntity, sem requisito de arma ainda equipada. TridentEntity deriva de AbstractArrow na fonte host. Sem procura de área, alcance/linha de visão próprios, sem custo adicional de efeito; limites nativos do projétil permanecem.
+
+Reutiliza [Melee effects](MELEE-EFFECT-AFFIXES-8.8.0.md): applyEffect retorna no cliente; D/A = StepFunction.getInt; base CD default 0; positivo consulta AbilityCooldowns por entidade receptora+ID, CDR da receptora, max(1,round(B*(1-CDR))), janela inclusiva, inicia após tentativa até se addEffect rejeitado. Duração/amplificador candidatos em stacking max(D_atual,D_novo), min(cap,A_atual+1+A_novo); update de efeito existente + callback de atualização, sem mesma rota Applicable/Added; merge nativo pode manter amplificador mais alto. Sem stacking, addEffect sem source explícito e merge nativo; cooldown 0 não usa tracker. Efeitos/hidden effects persistem em active_effects, tracker conforme Timekeeping. [StatusEffectInstance.java](https://github.com/Soumeh/1.21.1-Deobfuscated/blob/414d16968de22d168f6b636a9e8d1f80401161d7/minecraft/src/net/minecraft/entity/effect/StatusEffectInstance.java) e [LivingEntity.java](https://github.com/Soumeh/1.21.1-Deobfuscated/blob/414d16968de22d168f6b636a9e8d1f80401161d7/minecraft/src/net/minecraft/entity/LivingEntity.java).
+
+## Limites de integração
+
+Distinguir dano de projétil, atributo de flecha, tag mágica, efeito periódico, dano real, XP e loot. Sem segundo cast; preservar owner e autoridade do provider. NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Valores calculados da fonte, não execução do JAR. Configurações e datapacks efetivos não lidos. Reproduzir pelas revisões e blobs indicados, consumer e tabelas; não promover hook ou QA física.
