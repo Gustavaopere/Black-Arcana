@@ -1,0 +1,20 @@
+# Leafforming
+
+**✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
+
+## Identidade e proveniência
+
+Registry dinâmico apotheosis:affix; ID apotheosis:shears/effect/leafforming; codec apotheosis:stoneforming; tipo basic_effect; categorias apotheosis:shears. Recurso #apotheosis:leafforming_candidates. Peso 25 qualidade .1; exclusive_set apotheosis:shears/effect/gardening. [leafforming.json](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/generated/resources/data/apotheosis/affixes/shears/effect/leafforming.json); blob Git SHA-1 `b0540807a11c3db47affd150d1e86be35c372c80`. Apotheosis-1.21.1-8.8.0.jar, modlist física histórica 22/09/2026 #30 SHA-1 1e4837fcaf24fe73dba1082656736d872690b303 (dossiê atual RPG Skill Tree consultado); JAR não relido. Minecraft 1.21.1 / Java 21 / NeoForge 21.1.250; Apothic Attributes 2.10.1 SHA-1 histórico 6a6b84d09801621df5cc2c8a68f35bd93a6cda0f; Placebo 9.9.2. Fonte stock pinada, sem paridade binária/configuração física. [Dossiê](../../../../SHEARS-SHIELD-WEAPON-AFFIXES-8.8.0.md).
+
+## Ativação, efeitos e targeting
+
+[StoneformingAffix.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/affix/effect/StoneformingAffix.java) canApplyTo exige categoria SHEARS, sem restrição explícita de raridade; isLevelIndependent true. onItemUse(AffixInstance,UseOnContext):InteractionResult só aceita bloco candidato diferente do target e player agachado; sem null-check local do player nessa conjunção. Servidor salva STONEFORMING_TARGET e envia mensagem, retorna SUCCESS também no cliente; caso contrário delega ao default null. getTarget lê componente, se inválido/ausente usa primeiro holder do conjunto ou AIR se vazio. Seleção é tipo de bloco, não estado/posição persistida; [Apoth.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/Apoth.java) componente apotheosis:stoneforming_target persistente por codec de block e networkSynchronized. modifyLoot(AffixInstance,ObjectArrayList<ItemStack>,LootContext):void exige BLOCK_STATE de candidato; percorre loot já gerado e troca apenas BlockItem cujo bloco também candidato por stack.transmuteCopy(target); [ItemStack.java](https://github.com/Soumeh/1.21.1-Deobfuscated/blob/414d16968de22d168f6b636a9e8d1f80401161d7/minecraft/src/net/minecraft/item/ItemStack.java) Yarn withItem copia count e patch de componentes para novo tipo; não adiciona drops nem transforma bloco no mundo. Sem mana/CD/proc RNG/raio próprios; durabilidade e regras de colheita continuam nativas. A ordem de tags e a disponibilidade real do pool dependem de reload/datapack; sem presumir primeira entrada específica. Tag [leafforming_candidates.json](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/resources/data/apotheosis/tags/block/leafforming_candidates.json) blob ec78c1fd080e6e38a77ffb29b7d3459c8190fb63, replace false, inclui #minecraft:leaves. Não converte saplings ou madeira automaticamente.
+
+## Parâmetros e escalonamento
+
+Sem mapa de raridades/nível no codec; alvo selecionável no conjunto de candidatos, independente de L. A geração real depende das regras de loot/raridade. 
+Sem mana ou consumo adicional próprio; custos nativos mantidos. Sem AOE própria nem novo cast; alcance nativo salvo gate de distância descrito. Dano, cura, projétil ou summon próprios N/A quando não previstos pelo comportamento acima.
+
+## Integração e validação
+
+Contrato stock em fonte; parâmetros observáveis para futura perk, sem autorização de mutação. Preservar o pipeline do provider, distinguir efeito solicitado de efetivo. Configuração/datapacks físicos e paridade source/JAR não verificados. PINNED_SOURCE_WITH_RELEASE_SHA_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. [Evidências e limites](../../../../SHEARS-SHIELD-WEAPON-AFFIXES-8.8.0.md).

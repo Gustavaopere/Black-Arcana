@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 80/80.**
+**Fichas catalogadas (somente fichas detectadas): 94/94.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 80/80.**
+**Homologadas para perks (somente fichas detectadas): 94/94.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -102,12 +102,26 @@
 | ✅ | Ivy Laced | [affixes/ranged/mob_effect/ivy_laced.md](affixes/ranged/mob_effect/ivy_laced.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Shulkers | [affixes/ranged/mob_effect/shulkers.md](affixes/ranged/mob_effect/shulkers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Spectral | [affixes/ranged/spectral.md](affixes/ranged/spectral.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gardening | [affixes/shears/effect/gardening.md](affixes/shears/effect/gardening.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Leafforming | [affixes/shears/effect/leafforming.md](affixes/shears/effect/leafforming.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ironforged | [affixes/shield/attribute/ironforged.md](affixes/shield/attribute/ironforged.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Stalwart | [affixes/shield/attribute/stalwart.md](affixes/shield/attribute/stalwart.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Steel Touched | [affixes/shield/attribute/steel_touched.md](affixes/shield/attribute/steel_touched.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Catalyzing | [affixes/shield/catalyzing.md](affixes/shield/catalyzing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Devilish | [affixes/shield/mob_effect/devilish.md](affixes/shield/mob_effect/devilish.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Galvanizing | [affixes/shield/mob_effect/galvanizing.md](affixes/shield/mob_effect/galvanizing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Reinforcing | [affixes/shield/mob_effect/reinforcing.md](affixes/shield/mob_effect/reinforcing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Venomous | [affixes/shield/mob_effect/venomous.md](affixes/shield/mob_effect/venomous.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Withering | [affixes/shield/mob_effect/withering.md](affixes/shield/mob_effect/withering.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Psychic | [affixes/shield/psychic.md](affixes/shield/psychic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Retreating | [affixes/shield/retreating.md](affixes/shield/retreating.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Shredding | [affixes/weapon/attribute/shredding.md](affixes/weapon/attribute/shredding.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ✅ | Affixes | 80/80 (100.0%) | 80 | [Abrir índice](affixes/INDEX.md) |
+| ✅ | Affixes | 94/94 (100.0%) | 94 | [Abrir índice](affixes/INDEX.md) |
 
 ## Critério do ✅
 
