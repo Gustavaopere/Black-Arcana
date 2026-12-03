@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 13/13.**
+**Fichas catalogadas (somente fichas detectadas): 23/23.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 13/13.**
+**Homologadas para perks (somente fichas detectadas): 23/23.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -33,12 +33,23 @@
 | ✅ | Piercing | [attribute/piercing.md](attribute/piercing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Vampiric | [attribute/vampiric.md](attribute/vampiric.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Violent | [attribute/violent.md](attribute/violent.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Cleaving | [ficha/cleaving.md](cleaving.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Executing | [ficha/executing.md](executing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Festive | [ficha/festive.md](festive.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Bloodletting | [mob_effect/bloodletting.md](mob_effect/bloodletting.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Caustic | [mob_effect/caustic.md](mob_effect/caustic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Elusive | [mob_effect/elusive.md](mob_effect/elusive.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Omniscient | [mob_effect/omniscient.md](mob_effect/omniscient.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sophisticated | [mob_effect/sophisticated.md](mob_effect/sophisticated.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Weakening | [mob_effect/weakening.md](mob_effect/weakening.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Thunderstruck | [ficha/thunderstruck.md](thunderstruck.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
 | ✅ | Attribute | 13/13 (100.0%) | 13 | [Abrir índice](attribute/INDEX.md) |
+| ✅ | Mob Effect | 6/6 (100.0%) | 6 | [Abrir índice](mob_effect/INDEX.md) |
 
 ## Critério do ✅
 

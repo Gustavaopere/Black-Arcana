@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 55/55.**
+**Fichas catalogadas (somente fichas detectadas): 65/65.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 55/55.**
+**Homologadas para perks (somente fichas detectadas): 65/65.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -77,12 +77,22 @@
 | ✅ | Piercing | [affixes/melee/attribute/piercing.md](affixes/melee/attribute/piercing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Vampiric | [affixes/melee/attribute/vampiric.md](affixes/melee/attribute/vampiric.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Violent | [affixes/melee/attribute/violent.md](affixes/melee/attribute/violent.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Cleaving | [affixes/melee/cleaving.md](affixes/melee/cleaving.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Executing | [affixes/melee/executing.md](affixes/melee/executing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Festive | [affixes/melee/festive.md](affixes/melee/festive.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Bloodletting | [affixes/melee/mob_effect/bloodletting.md](affixes/melee/mob_effect/bloodletting.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Caustic | [affixes/melee/mob_effect/caustic.md](affixes/melee/mob_effect/caustic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Elusive | [affixes/melee/mob_effect/elusive.md](affixes/melee/mob_effect/elusive.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Omniscient | [affixes/melee/mob_effect/omniscient.md](affixes/melee/mob_effect/omniscient.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sophisticated | [affixes/melee/mob_effect/sophisticated.md](affixes/melee/mob_effect/sophisticated.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Weakening | [affixes/melee/mob_effect/weakening.md](affixes/melee/mob_effect/weakening.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Thunderstruck | [affixes/melee/thunderstruck.md](affixes/melee/thunderstruck.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ✅ | Affixes | 55/55 (100.0%) | 55 | [Abrir índice](affixes/INDEX.md) |
+| ✅ | Affixes | 65/65 (100.0%) | 65 | [Abrir índice](affixes/INDEX.md) |
 
 ## Critério do ✅
 
