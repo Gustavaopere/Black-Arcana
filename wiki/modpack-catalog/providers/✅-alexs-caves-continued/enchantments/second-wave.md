@@ -8,8 +8,8 @@
 |---|---|
 | Provider / mod ID | Alex's Caves Continued / `alexscaves` |
 | Minecraft, loader, Java | 1.21.1, NeoForge, Java 21 |
-| JAR físico da modlist | `alexscaves-1.1.3-neoforge+1.21.1.jar`; 75,290,877 bytes |
-| SHA-1 / SHA-256 | `830099d350b8e80860a952e8491714ff7d78d957` / `3e1eba33454e93e862c47b4f4cc21873fde54806bebd09f4e240f4b7670f443d` |
+| JAR físico da modlist | `alexscaves-1.0.10-neoforge+1.21.1.jar`; 75.279.314 bytes |
+| SHA-1 / SHA-256 | `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570` / `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c` |
 | Resource ID / registro | `alexscaves:second_wave` / `ACEnchantmentRegistry.SECOND_WAVE` |
 | JSON | `data/alexscaves/enchantment/second_wave.json`; 413 bytes; SHA-256 `68d843242cc39b33eb952142b168fa8e72a2695bfa8adea6de3e4bba6febb97c` |
 | Item tag | `#alexscaves:enchantable/ortholance`, com `alexscaves:ortholance`; SHA-256 `1c96a26e08800182b9c4b3b2f5ba4043389fe1bec0dcd5b12f1e5392cc28a5ac` |
@@ -18,7 +18,7 @@
 | Método compilado | 435 instruções, digest `00705e7177cb6fe2914531158bd978b64d497ca4c8262f8e7634c1b4ec9ef7ae` |
 | Consumidor de ondas | `WaveEntity.tick` e `WaveEntity.attackEntities`, previamente selados no mesmo JAR |
 
-Fontes de reprodução: [sonda read-only exata](../../../../../docs/qa/alexscaves_1010_second_wave_probe.py), [manifesto de descoberta selado](../EXACT-SECOND-WAVE-DISCOVERY-1.1.3.json), [certificado individual](../EXACT-SECOND-WAVE-STATIC-1.1.3.md), [regressões semânticas](../../../../../docs/qa/alexscaves_1010_second_wave_cards_test.py), [inventário de Flinging/lançamento](../EXACT-FLINGING-1.1.3.json) e [contrato WaveEntity de Sea Swing](../EXACT-SEA-SWING-STATIC-1.1.3.md). A fonte pública adjacente 1.1.1 **não é autoridade** para esse JAR 1.0.10.
+Fontes de reprodução: [sonda read-only exata](../../../../../docs/qa/alexscaves_1010_second_wave_probe.py), [manifesto de descoberta selado](../EXACT-SECOND-WAVE-DISCOVERY-1.0.10.json), [certificado individual](../EXACT-SECOND-WAVE-STATIC-1.0.10.md), [regressões semânticas](../../../../../docs/qa/alexscaves_1010_second_wave_cards_test.py), [inventário de Flinging/lançamento](../EXACT-FLINGING-1.0.10.json) e [contrato WaveEntity de Sea Swing](../EXACT-SEA-SWING-STATIC-1.0.10.md). A fonte pública adjacente 1.1.1 **não é autoridade** para esse JAR 1.0.10.
 
 **Universo de referências compiladas:** a auditoria do JAR examinou **1.555 classfiles** do provider; a string binária `SECOND_WAVE` ocorreu somente em `ACEnchantmentRegistry.class` e `OrtholanceItem.class`. Este é um censo por referência de classfile, não uma garantia contra consumidores reflexivos ou datapacks externos.
 
@@ -81,8 +81,3 @@ A entidade só grava em seu NBT próprio `Owner` (UUID, quando existe) e `Lifesp
 **O recorte de contrato estático individual foi encerrado com prova SHA-exata; o runtime não.** Foram verificados 1.555 classfiles do provider, com somente duas referências compiladas diretas ao símbolo `SECOND_WAVE` (registro e OrtholanceItem). O método `releaseUsing` tem digest integral SHA-exato e janelas validadas; o consumidor `WaveEntity` reutiliza o manifesto completo do mesmo classfile. A varredura por token não comprova ausência de invocações dinâmicas e não demonstra a execução de todas as implementações de Minecraft/ACCompat.
 
 **Continuam pendentes:** hook seguro, implementação de perk na `main`, QA física de cliente/servidor, spawn recusado, proteção de mundo, PvP, aliados, reload da espera e owner, colisões, dano negado, compatibilidade com datapacks e regras de atribuição de XP/Mastery. Nenhum código Java, Stage ou gameplay foi alterado. A certificação **não** autoriza reexecutar dano, gerar ondas próprias ou cobrar custos adicionais.
-
-
-## Revalidação 1.1.3
-- **Status:** Reancorado para 1.1.3 (SHA-exato verificado para classes/recursos equivalentes).
-- **Evidência:** JAR 1.1.3 (`830099d350b8e80860a952e8491714ff7d78d957`). Equivalência funcional comprovada.

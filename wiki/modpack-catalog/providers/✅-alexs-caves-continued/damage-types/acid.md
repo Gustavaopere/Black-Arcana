@@ -1,12 +1,12 @@
-# Acid — dano ambiental e contato do Waste Drum (1.1.3)
+# Acid — dano ambiental e contato do Waste Drum (1.0.10)
 
 **Catálogo:** ✅ contrato estático dos dois emissores diretos de `alexscaves:acid` documentado. **Escopo:** `STATIC_TECHNICAL_CATALOG_ONLY` / `SHA_EXACT_BINARY_BEHAVIOR`. **Hooks mutadores:** `NOT_VERIFIED`; **QA física:** `NOT_TESTED`; **integração:** `NO_MUTATION` até homologação específica. Este recorte não conclui o provider, todo o sistema de fluidos, a armadura Hazmat ou a AI do Brainiac.
 
 ## 1. Identidade, proveniência e classificação
 
 - **Provider / mod ID:** Alex's Caves Continued / `alexscaves`.
-- **Artefato físico:** `alexscaves-1.1.3-neoforge+1.21.1.jar`, Minecraft 1.21.1, 75,290,877 bytes.
-- **JAR SHA-1:** `830099d350b8e80860a952e8491714ff7d78d957`; **SHA-256:** `3e1eba33454e93e862c47b4f4cc21873fde54806bebd09f4e240f4b7670f443d`.
+- **Artefato físico:** `alexscaves-1.0.10-neoforge+1.21.1.jar`, Minecraft 1.21.1, 75.279.314 bytes.
+- **JAR SHA-1:** `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570`; **SHA-256:** `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`.
 - **DamageType:** `alexscaves:acid`; ZIP `data/alexscaves/damage_type/acid.json`; SHA-256 `482b88005a50092f022c4cc7058402d148a4102461d6fefcaf837dcb6e4f3b17`.
 - **Emissor ambiental:** `com/github/alexmodguy/alexscaves/server/block/AcidBlock.class`; SHA-256 `e2f9c8213633debbcbae6f99f9d1987be60b7de6c73a9825a74eec96b453e959`.
 - **Emissor de contato:** `com/github/alexmodguy/alexscaves/server/entity/item/ThrownWasteDrumEntity.class`; entidade `alexscaves:thrown_waste_drum`, produzida pelo ramo de lançamento do Brainiac.
@@ -17,9 +17,9 @@
 | `scaling` | `never` | Campo do DamageType; não fixa dano efetivo ou resistência |
 | `exhaustion` | `0.1` | Exaustão declarada do tipo de dano; não é mana, stamina ou custo de cast |
 
-Nenhum dos seis JSONs `data/*/tags/damage_type/*.json` presentes no JAR lista diretamente `alexscaves:acid`. O [manifesto dos recursos](EXACT-RESOURCE-MANIFEST-1.1.3.json) sela esse inventário. Tags finais podem receber outras entradas por datapacks/dependências; ausência textual neste artefato não prova ausência na resolução do modpack.
+Nenhum dos seis JSONs `data/*/tags/damage_type/*.json` presentes no JAR lista diretamente `alexscaves:acid`. O [manifesto dos recursos](EXACT-RESOURCE-MANIFEST-1.0.10.json) sela esse inventário. Tags finais podem receber outras entradas por datapacks/dependências; ausência textual neste artefato não prova ausência na resolução do modpack.
 
-**Contabilidade:** **+0 raízes mágicas novas**. O tipo de dano e seus emissores são contratos de settlement, não dois novos feitiços. A fonte pública `Codx-org/AlexsCavesContinued@523308608422ab8e31974befa7111ecdf495dd37` declara **1.1.1** e não fornece os parâmetros certificados de 1.0.10. A [prova comum](../EXACT-ACID-CONTRACT-1.1.3.md) e o [manifesto de contratos](../EXACT-ACID-CONTRACT-1.1.3.json) selam ficha, classes, recursos e localizadores JVM.
+**Contabilidade:** **+0 raízes mágicas novas**. O tipo de dano e seus emissores são contratos de settlement, não dois novos feitiços. A fonte pública `Codx-org/AlexsCavesContinued@523308608422ab8e31974befa7111ecdf495dd37` declara **1.1.1** e não fornece os parâmetros certificados de 1.0.10. A [prova comum](../EXACT-ACID-CONTRACT-1.0.10.md) e o [manifesto de contratos](../EXACT-ACID-CONTRACT-1.0.10.json) selam ficha, classes, recursos e localizadores JVM.
 
 ## 2. AcidBlock — resistência, desgaste e dano probabilístico
 
@@ -128,7 +128,7 @@ Origem: `spawn = brainiac.getEyePosition() + offset.xRot(-xRot*0.017453292F).yRo
 
 Em `@0–31`, a factory busca `Registries.DAMAGE_TYPE`, usa `getHolderOrThrow(ACID)` e constrói `DamageSourceRandomMessages(holder,1)`. `<clinit>()V @0–13` liga a chave a `alexscaves:acid`. O construtor `(Lnet/minecraft/core/Holder$Reference;I)V` chama `DamageSource(Holder)` e armazena `messageCount=1`, sem parâmetro de `Entity`; não transporta ali um owner de Brainiac, tambor ou jogador. A função de mensagem consulta `getDirectEntity`/`getEntity` e um índice sorteado de `messageCount`; apresentação da mensagem e atribuição final de crédito por morte não substituem um contrato de owner.
 
-Os dois callsites diretos do [manifesto de consumidores](EXACT-CONSUMERS-1.1.3.json) permanecem `AcidBlock.entityInside @251` e `ThrownWasteDrumEntity.tick @161`; número de invocações no bytecode não é número de hits em jogo. O bloco usa `ACCompat.hurt(Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/damagesource/DamageSource;F)Z`, que encaminha os três argumentos para `Entity.hurt` e devolve seu booleano. O tambor chama `LivingEntity.hurt` diretamente e descarta o resultado.
+Os dois callsites diretos do [manifesto de consumidores](EXACT-CONSUMERS-1.0.10.json) permanecem `AcidBlock.entityInside @251` e `ThrownWasteDrumEntity.tick @161`; número de invocações no bytecode não é número de hits em jogo. O bloco usa `ACCompat.hurt(Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/damagesource/DamageSource;F)Z`, que encaminha os três argumentos para `Entity.hurt` e devolve seu booleano. O tambor chama `LivingEntity.hurt` diretamente e descarta o resultado.
 
 Não há mana, cooldown ou custo de casting de jogador nesses corpos de dano. O custo ambiental concreto é a solicitação de desgaste do equipamento por slot e sorteio descritos acima; `ACCompat.hurtAndBreak(Lnet/minecraft/world/item/ItemStack;ILnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/EquipmentSlot;)V` delega `ItemStack.hurtAndBreak`, sem fixar desgaste efetivo diante de encantamentos/hooks. No lançamento pelo mob, o recurso concreto é o estado `hasBarrel` consumido pelo ramo Brainiac; não inventar recarga, mana ou custo de item de um jogador. Aquisição de Acid Bucket e todos os métodos de colocação/fluxo de fluido são escopos de equipamento/mundo separados.
 
@@ -138,11 +138,6 @@ Uma perk de “resistência a ácido” deve escolher explicitamente a chance am
 
 Cast/AI, dano, eventos, desgaste, posição de fluido, persistência e remoção permanecem sob autoridade dos sistemas nativos. Não repetir settlement depois do provider nem transformar um setter ou callback em hook homologado. O recorte só dispõe os dois emissores de dano e seus helpers selecionados. `AcidBlock.onPlace` e `neighborChanged` chamam `tickCorrosion(Level,BlockPos)` após o super (`@11–17`, `@13–19`): corrosão de blocos é outro efeito ambiental, não outra solicitação `causeAcidDamage`; seu catálogo completo não é promovido por esta ficha.
 
-Sete campos estáticos fechados: identidade/recurso/factory; fluxos causais; fórmulas/temporização/geometria; targeting e predicados; custos; fronteiras de integração; prova compilada reproduzível. A [prova comum](../EXACT-ACID-CONTRACT-1.1.3.md) reproduz `javap -p -c -s` e a auditoria dos hashes, descritores e offsets do JAR 1.0.10. As [evidências anteriores de recursos](EXACT-RESOURCE-MANIFEST-1.1.3.json) e [factories/consumidores](EXACT-CONSUMERS-1.1.3.json) conservam seus escopos parciais; a certificação atual depende do novo contrato selado.
+Sete campos estáticos fechados: identidade/recurso/factory; fluxos causais; fórmulas/temporização/geometria; targeting e predicados; custos; fronteiras de integração; prova compilada reproduzível. A [prova comum](../EXACT-ACID-CONTRACT-1.0.10.md) reproduz `javap -p -c -s` e a auditoria dos hashes, descritores e offsets do JAR 1.0.10. As [evidências anteriores de recursos](EXACT-RESOURCE-MANIFEST-1.0.10.json) e [factories/consumidores](EXACT-CONSUMERS-1.0.10.json) conservam seus escopos parciais; a certificação atual depende do novo contrato selado.
 
 **Hooks:** `NOT_VERIFIED`; **QA física:** `NOT_TESTED`; configuração/tags efetivas do pack e comportamento multiplayer não certificados. QA necessária: combinações Hazmat/slots e tags, desgaste e dano recusados, entidades não vivas, altura limiar, chunks disponíveis, múltiplos contatos, contador em saltos, recolocação/cleanup de fluido, proteção de mundo, reload/removal externo, PvP e interação de perks entre os dois emissores. Nenhuma dessas questões é classificada como defeito reproduzido.
-
-
-## Revalidação 1.1.3
-- **Status:** Reancorado para 1.1.3 (SHA-exato verificado para classes/recursos equivalentes).
-- **Evidência:** JAR 1.1.3 (`830099d350b8e80860a952e8491714ff7d78d957`). Equivalência funcional comprovada.

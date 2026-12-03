@@ -2,7 +2,7 @@
 
 Provider **Alex's Caves Continued**; ID `alexscaves:sugar_rush`; campo `ACEffectRegistry.SUGAR_RUSH`; implementação `server.potion.SugarRushEffect`, subclasse de `ACMobEffect`. Categoria `BENEFICIAL`, cor decimal `16753899`. É um estado produzido por comida/poção; registrar seus consumidores não cria um novo spell nem duplica cada alimento como magia.
 
-Autoridade: JAR **1.0.10**, arquivo publisher `8856293`, 75,290,877 bytes, SHA-1 `830099d350b8e80860a952e8491714ff7d78d957`, SHA-256 `3e1eba33454e93e862c47b4f4cc21873fde54806bebd09f4e240f4b7670f443d`. A [prova comum dos efeitos](../EXACT-EFFECT-CONTRACTS-1.1.3.md) e seu manifesto selam os bytes. O source público `523308608422ab8e31974befa7111ecdf495dd37` declara **1.1.1**, sem paridade comprovada com este binário. Contrato estático `VERIFIED_EXACT_BINARY`; hook mutador `NOT_VERIFIED`; QA física `NOT_TESTED`; configuração efetiva `NOT_VERIFIED`.
+Autoridade: JAR **1.0.10**, arquivo publisher `8856293`, 75.279.314 bytes, SHA-1 `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570`, SHA-256 `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`. A [prova comum dos efeitos](../EXACT-EFFECT-CONTRACTS-1.0.10.md) e seu manifesto selam os bytes. O source público `523308608422ab8e31974befa7111ecdf495dd37` declara **1.1.1**, sem paridade comprovada com este binário. Contrato estático `VERIFIED_EXACT_BINARY`; hook mutador `NOT_VERIFIED`; QA física `NOT_TESTED`; configuração efetiva `NOT_VERIFIED`.
 
 ## Identidade, atributo e tick
 
@@ -98,8 +98,3 @@ Prefixo: `com.github.alexmodguy.alexscaves`; descritores JVM, offsets do artefat
 | `server.item.RainbounceBootsItem.onEntityLand` | `(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/phys/Vec3;)V @93–150` |
 
 Recursos selados incluem `assets/alexscaves/lang/en_us.json` e `assets/alexscaves/shaders/post/sugar_rush.json`; tradução e shader são evidência de apresentação, sem ampliar o claim servidor.
-
-
-## Revalidação 1.1.3
-- **Status:** Reancorado para 1.1.3 (SHA-exato verificado para classes/recursos equivalentes).
-- **Evidência:** JAR 1.1.3 (`830099d350b8e80860a952e8491714ff7d78d957`). Equivalência funcional comprovada.

@@ -2,7 +2,7 @@
 
 **Provider:** Alex's Caves Continued (`alexscaves`), **versão física 1.0.10**. **ID:** `alexscaves:bubbled`; campo `ACEffectRegistry.BUBBLED`; implementação `server.potion.BubbledEffect`. Categoria `HARMFUL`, cor `0x21B5FF`. É um efeito aplicado a uma entidade, sem cast, projétil, raio ou custo próprios; não acrescenta uma nona raiz mágica às [oito ações](../actions/INDEX.md).
 
-**Autoridade:** JAR publisher de 75,290,877 bytes, SHA-1 `830099d350b8e80860a952e8491714ff7d78d957`, SHA-256 `3e1eba33454e93e862c47b4f4cc21873fde54806bebd09f4e240f4b7670f443d`. A fonte pública `523308608422ab8e31974befa7111ecdf495dd37` declara **1.1.1** e não certifica os parâmetros desta ficha. Evidência `VERIFIED_EXACT_BINARY`; hook mutador `NOT_VERIFIED`; QA física `NOT_TESTED`. [Proveniência e reprodução](../EXACT-TECHNICAL-CONTRACTS-1.1.3.md).
+**Autoridade:** JAR publisher de 75.279.314 bytes, SHA-1 `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570`, SHA-256 `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`. A fonte pública `523308608422ab8e31974befa7111ecdf495dd37` declara **1.1.1** e não certifica os parâmetros desta ficha. Evidência `VERIFIED_EXACT_BINARY`; hook mutador `NOT_VERIFIED`; QA física `NOT_TESTED`. [Proveniência e reprodução](../EXACT-TECHNICAL-CONTRACTS-1.0.10.md).
 
 ## Identidade e execução
 
@@ -46,9 +46,4 @@ Não há cobrança de mana, cooldown, item ou durabilidade no tick do efeito. Cu
 
 Contrato estático documentado: identidade, ramo aquático, ar, fonte de dano, aplicação, consumidores de movimento/cliente e remoção. Qualquer perk deve atuar uma vez no caminho homologado do provider, respeitar o custo da origem e distinguir duração da instância de dano periódico. Não foi validado adapter Black Arcana/Enshrouded/RPG Skill Tree para alterar estes valores.
 
-QA pendente: alvos aquáticos e não aquáticos, tags alterados por datapack, Water Breathing, invulnerabilidade, recuperação de ar, qualquer fluido, dano negado, aplicação repetida, cliente/servidor, PvP, multiplayer e reload. A [prova técnica dos efeitos](../EXACT-EFFECT-CONTRACTS-1.1.3.md) sela classes, recursos e offsets; a aprovação do auditor confirma bytes e localizadores, sem executar o modpack. **`STATIC_TECHNICAL_CATALOG_ONLY`; `NOT_VERIFIED` para hooks; `NOT_TESTED` para QA física.**
-
-
-## Revalidação 1.1.3
-- **Status:** Reancorado para 1.1.3 (SHA-exato verificado para classes/recursos equivalentes).
-- **Evidência:** JAR 1.1.3 (`830099d350b8e80860a952e8491714ff7d78d957`). Equivalência funcional comprovada.
+QA pendente: alvos aquáticos e não aquáticos, tags alterados por datapack, Water Breathing, invulnerabilidade, recuperação de ar, qualquer fluido, dano negado, aplicação repetida, cliente/servidor, PvP, multiplayer e reload. A [prova técnica dos efeitos](../EXACT-EFFECT-CONTRACTS-1.0.10.md) sela classes, recursos e offsets; a aprovação do auditor confirma bytes e localizadores, sem executar o modpack. **`STATIC_TECHNICAL_CATALOG_ONLY`; `NOT_VERIFIED` para hooks; `NOT_TESTED` para QA física.**

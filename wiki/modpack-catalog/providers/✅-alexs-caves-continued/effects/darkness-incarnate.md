@@ -2,7 +2,7 @@
 
 Provider **Alex's Caves Continued**; ID `alexscaves:darkness_incarnate`; campo `ACEffectRegistry.DARKNESS_INCARNATE`; implementação `server.potion.DarknessIncarnateEffect`, subclasse de `ACMobEffect`. O registro constrói um efeito `BENEFICIAL`, cor decimal `5312014`. Este contrato descreve o estado aplicado à entidade; não acrescenta outra raiz ao [cast do Cloak](../actions/cloak-darkness-incarnate.md).
 
-Autoridade: JAR **1.0.10**, arquivo publisher `8856293`, 75,290,877 bytes, SHA-1 `830099d350b8e80860a952e8491714ff7d78d957`, SHA-256 `3e1eba33454e93e862c47b4f4cc21873fde54806bebd09f4e240f4b7670f443d`. A [prova comum dos efeitos](../EXACT-EFFECT-CONTRACTS-1.1.3.md) e seu manifesto selam os bytes examinados. O source público `523308608422ab8e31974befa7111ecdf495dd37` declara **1.1.1** e não é autoridade de parâmetros de 1.0.10. Estado estático `VERIFIED_EXACT_BINARY`; hook mutador `NOT_VERIFIED`; QA física `NOT_TESTED`; configuração efetiva do pack `NOT_VERIFIED`.
+Autoridade: JAR **1.0.10**, arquivo publisher `8856293`, 75.279.314 bytes, SHA-1 `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570`, SHA-256 `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`. A [prova comum dos efeitos](../EXACT-EFFECT-CONTRACTS-1.0.10.md) e seu manifesto selam os bytes examinados. O source público `523308608422ab8e31974befa7111ecdf495dd37` declara **1.1.1** e não é autoridade de parâmetros de 1.0.10. Estado estático `VERIFIED_EXACT_BINARY`; hook mutador `NOT_VERIFIED`; QA física `NOT_TESTED`; configuração efetiva do pack `NOT_VERIFIED`.
 
 ## Identidade e descrição funcional
 
@@ -77,8 +77,3 @@ Prefixo das classes: `com.github.alexmodguy.alexscaves`. Descritores são JVM; o
 | `client.render.ACLightmapAdditions.ambientBonus` | `()F @0–104` |
 
 Recursos selados: `data/alexscaves/recipe/darkened_apple.json` e `assets/alexscaves/lang/en_us.json`. A receita física do pack continua sujeita a overrides externos.
-
-
-## Revalidação 1.1.3
-- **Status:** Reancorado para 1.1.3 (SHA-exato verificado para classes/recursos equivalentes).
-- **Evidência:** JAR 1.1.3 (`830099d350b8e80860a952e8491714ff7d78d957`). Equivalência funcional comprovada.

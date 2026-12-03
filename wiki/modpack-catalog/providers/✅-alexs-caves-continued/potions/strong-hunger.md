@@ -4,7 +4,7 @@
 
 ## Identidade e proveniência
 
-Alex's Caves Continued, alexscaves, versão física 1.0.10; Minecraft 1.21.1, Java 21, NeoForge 21.1.250 documental. Registries.POTION ID `alexscaves:strong_hunger`, Supplier `ACEffectRegistry.STRONG_HUNGER_POTION`. JAR alexscaves-1.1.3-neoforge+1.21.1.jar, 75,290,877 bytes, SHA-1 `830099d350b8e80860a952e8491714ff7d78d957`, SHA-256 `3e1eba33454e93e862c47b4f4cc21873fde54806bebd09f4e240f4b7670f443d`. [Evidência compartilhada](../EXACT-POTION-REGISTRY-BREWING-1.1.3.md).
+Alex's Caves Continued, alexscaves, versão física 1.0.10; Minecraft 1.21.1, Java 21, NeoForge 21.1.250 documental. Registries.POTION ID `alexscaves:strong_hunger`, Supplier `ACEffectRegistry.STRONG_HUNGER_POTION`. JAR alexscaves-1.0.10-neoforge+1.21.1.jar, 75.279.314 bytes, SHA-1 `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570`, SHA-256 `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`. [Evidência compartilhada](../EXACT-POTION-REGISTRY-BREWING-1.0.10.md).
 
 com/github/alexmodguy/alexscaves/server/potion/ACEffectRegistry.<clinit>()V @298–311: nome @301, bootstrap @303 vincula `lambda$static$17()Lnet/minecraft/world/item/alchemy/Potion;`, putstatic @311. Factory Code SHA-256 `e55ff4e85f7542d91d30093bf138c11b200354fb91a7b03237a547f1eab7df68`.
 
@@ -16,7 +16,7 @@ Factory cria uma MobEffectInstance do holder `MobEffects.HUNGER` @16, duração 
 
 ## Aquisição, condições e custo
 
-Nenhuma receita em registerBrewing; produtor nativo localizado. `LicowitchEntity.hungerPotion()Lnet/minecraft/world/item/ItemStack;` lê STRONG_HUNGER_POTION @6, Code SHA-256 `09071125f7f27f09dcf47d4760d89b94a2b0bc019facaaa8782f18ae087ffdd0`. Censo tipado de 1.555 classes encontra esse owner e ACEffectRegistry.<clinit> @311; `RESOURCES {}` no filtro delimitado. Não prova aquisição pelo jogador ou ausência de referências externas/reflexivas; entrega nativa demonstrada abaixo. ProperBrewingRecipe.isInput(ItemStack)Z exige não nulo e ItemStack.isSameItemSameComponents; ingrediente via Ingredient.test; registry exige entrada count=1 não vazia e ingrediente não vazio. Custo e condição de receita específica NÃO VERIFICADOS; regras gerais não provam aquisição deste ID. [Descritores e âncoras](../EXACT-POTION-REGISTRY-BREWING-1.1.3.md). Mana, cargas, cooldown próprio, durabilidade, spell power: N/A na factory.
+Nenhuma receita em registerBrewing; produtor nativo localizado. `LicowitchEntity.hungerPotion()Lnet/minecraft/world/item/ItemStack;` lê STRONG_HUNGER_POTION @6, Code SHA-256 `09071125f7f27f09dcf47d4760d89b94a2b0bc019facaaa8782f18ae087ffdd0`. Censo tipado de 1.555 classes encontra esse owner e ACEffectRegistry.<clinit> @311; `RESOURCES {}` no filtro delimitado. Não prova aquisição pelo jogador ou ausência de referências externas/reflexivas; entrega nativa demonstrada abaixo. ProperBrewingRecipe.isInput(ItemStack)Z exige não nulo e ItemStack.isSameItemSameComponents; ingrediente via Ingredient.test; registry exige entrada count=1 não vazia e ingrediente não vazio. Custo e condição de receita específica NÃO VERIFICADOS; regras gerais não provam aquisição deste ID. [Descritores e âncoras](../EXACT-POTION-REGISTRY-BREWING-1.0.10.md). Mana, cargas, cooldown próprio, durabilidade, spell power: N/A na factory.
 
 ## Targeting, ownership e persistência
 
@@ -30,7 +30,7 @@ ID e parâmetros nominais distinguem variante do efeito compartilhado. Candidato
 
 ### Evidência complementar — 30/11/2026
 
-[Run 46451900094/job 141964372407](https://github.com/Gustavaopere/Black-Arcana/actions/runs/46451900094/job/141964372407), HEAD `4c2550cbb612311d8e22ec7968fece2eb27d83e7`, modo `--potion-vanilla-boundaries`, relatório `vanilla-boundaries.json` SHA-256 `0bdc53a89ed63270fd75db044b47bbeabdc54d4fc61c0a3bf4e5c76151dfc28b`. [Âncoras e limites](../EXACT-POTION-REGISTRY-BREWING-1.1.3.md). `PotionItem.lambda$finishUsingItem$0(Player,LivingEntity,MobEffectInstance)V` (Code SHA-256 `49c8f642f8d0a7fb72d49200bf94900c9db78f5f5c9ddbab426cb87f2c1bf435`) distingue efeito instantâneo @12–38; não instantâneo solicita `LivingEntity.addEffect(MobEffectInstance)Z` @46 e descarta o retorno @49. Solicitação não comprova aceitação. NO_MUTATION; QA física não executada.
+[Run 46451900094/job 141964372407](https://github.com/Gustavaopere/Black-Arcana/actions/runs/46451900094/job/141964372407), HEAD `4c2550cbb612311d8e22ec7968fece2eb27d83e7`, modo `--potion-vanilla-boundaries`, relatório `vanilla-boundaries.json` SHA-256 `0bdc53a89ed63270fd75db044b47bbeabdc54d4fc61c0a3bf4e5c76151dfc28b`. [Âncoras e limites](../EXACT-POTION-REGISTRY-BREWING-1.0.10.md). `PotionItem.lambda$finishUsingItem$0(Player,LivingEntity,MobEffectInstance)V` (Code SHA-256 `49c8f642f8d0a7fb72d49200bf94900c9db78f5f5c9ddbab426cb87f2c1bf435`) distingue efeito instantâneo @12–38; não instantâneo solicita `LivingEntity.addEffect(MobEffectInstance)Z` @46 e descarta o retorno @49. Solicitação não comprova aceitação. NO_MUTATION; QA física não executada.
 
 ### Limite histórico da coleta
 
@@ -55,8 +55,3 @@ Pendências desse checkpoint resolvidas na coleta final abaixo. Não declarar 90
 `ACEffectRegistry.createSplashPotion(Potion)ItemStack` lê `Items.SPLASH_POTION` @0 e delega `ACCompat.potionStack(Item,Potion)ItemStack` @4; o helper já comprovado no registro usa `potionHolder` e `PotionContents.createItemStack`. Assim a produção nativa é uma splash potion com o payload `alexscaves:strong_hunger`, não uma poção comum nem lingering. `MobEffectInstance.mapDuration(Int2IntFunction)I` @1–31 preserva duração infinita ou zero e aplica a função @19 às demais. `ThrownPotion.lambda$applySplash$1(DI)I` @0–9 calcula `(int)(fator × duração + 0.5D)` (truncamento JVM após soma). Para duração nominal 1800 e fator não negativo, equivale ao arredondamento para inteiro mais próximo com meio para cima. Fator 1 no hit direto elegível; demais `1−d/4`, d=distância euclidiana do projétil, com d²<16 e filtro/AABB já documentados. Exemplos nominais (antes de aceitação/reaplicação): hit direto 1800 ticks, d=1 → 1350, d=2 → 900, d=3 → 450. Instância finita com duração ≤20 não é solicitada a addEffect. Amplifier permanece 4; distância reduz duração, não intensidade por tick. `Projectile.getEffectSource()Entity` @1–11 retorna `MoreObjects.firstNonNull(getOwner(),this)`; addEffect recebe essa fonte @271. A atribuição resolve para o owner quando presente, senão projétil; não presumir crédito de dano de starvation/Mastery. Em Hunger V, exaustão nominal solicitada é ≈0,025 por tick elegível; 1800 ticks sem interrupção corresponderiam a ≈45 unidades solicitadas, não perda garantida de foodLevel. `FoodData` limita e liquida exaustão como documentado acima. Não presumir duração após reaplicação, aceitação por eventos, transformação do runtime ou QA física.
 
 Contrato estático concluído no escopo do payload e entrega nativa. Sem receita própria identificada, sem prova de aquisição pelo jogador, sem QA física ou homologação de runtime/hook. `NO_MUTATION`.
-
-
-## Revalidação 1.1.3
-- **Status:** Reancorado para 1.1.3 (SHA-exato verificado para classes/recursos equivalentes).
-- **Evidência:** JAR 1.1.3 (`830099d350b8e80860a952e8491714ff7d78d957`). Equivalência funcional comprovada.

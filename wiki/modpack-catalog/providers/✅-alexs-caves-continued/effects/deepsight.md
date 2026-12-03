@@ -2,7 +2,7 @@
 
 **Provider:** Alex's Caves Continued (`alexscaves`), **versão física 1.0.10**. **ID:** `alexscaves:deepsight`; campo `ACEffectRegistry.DEEPSIGHT`; implementação `server.potion.DeepsightEffect`. Categoria `BENEFICIAL`, cor `0x002972`. Modifica consumidores visuais de neblina e luz; não é spell independente nem amplia o número das [oito raízes mágicas](../actions/INDEX.md).
 
-**Autoridade:** JAR publisher de 75,290,877 bytes, SHA-1 `830099d350b8e80860a952e8491714ff7d78d957`, SHA-256 `3e1eba33454e93e862c47b4f4cc21873fde54806bebd09f4e240f4b7670f443d`. A fonte pública `523308608422ab8e31974befa7111ecdf495dd37` declara **1.1.1**, sem paridade comprovada com 1.0.10. Parâmetros abaixo `VERIFIED_EXACT_BINARY`; hook mutador `NOT_VERIFIED`; QA física `NOT_TESTED`. [Proveniência e reprodução](../EXACT-TECHNICAL-CONTRACTS-1.1.3.md).
+**Autoridade:** JAR publisher de 75.279.314 bytes, SHA-1 `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570`, SHA-256 `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`. A fonte pública `523308608422ab8e31974befa7111ecdf495dd37` declara **1.1.1**, sem paridade comprovada com 1.0.10. Parâmetros abaixo `VERIFIED_EXACT_BINARY`; hook mutador `NOT_VERIFIED`; QA física `NOT_TESTED`. [Proveniência e reprodução](../EXACT-TECHNICAL-CONTRACTS-1.0.10.md).
 
 ## Identidade e lifecycle
 
@@ -60,9 +60,4 @@ O efeito não escolhe destinatário, área ou projétil. Aplicação por bebida,
 
 Duração da instância e a função `getIntensity` são superfícies diferentes. Uma perk de duração deve preservar o lifecycle e provar que os campos compartilhados não contaminam o acompanhamento desejado. Uma perk de visão deve escolher explicitamente o consumidor de fog/lightmap e manter a separação entre efeito visual cliente e alcance/targeting servidor. Não foi validado hook mutador Black Arcana/Enshrouded/RPG Skill Tree, nem contrato de alteração de campos privados ou overrides de shader.
 
-Os bytes fixos e localizadores dos sete campos estáticos estão documentados na [prova técnica dos efeitos](../EXACT-EFFECT-CONTRACTS-1.1.3.md). QA pendente: duração finita/infinita, entrada/saída/reaplicação, duas entidades com tempos diferentes, multiplayer, respawn/reload, câmera remota, primeira/terceira pessoa, fluidos/magma e shaders com configurações reais. O auditor de evidências não executa essas situações. **`STATIC_TECHNICAL_CATALOG_ONLY`; hooks `NOT_VERIFIED`; QA física `NOT_TESTED`.**
-
-
-## Revalidação 1.1.3
-- **Status:** Reancorado para 1.1.3 (SHA-exato verificado para classes/recursos equivalentes).
-- **Evidência:** JAR 1.1.3 (`830099d350b8e80860a952e8491714ff7d78d957`). Equivalência funcional comprovada.
+Os bytes fixos e localizadores dos sete campos estáticos estão documentados na [prova técnica dos efeitos](../EXACT-EFFECT-CONTRACTS-1.0.10.md). QA pendente: duração finita/infinita, entrada/saída/reaplicação, duas entidades com tempos diferentes, multiplayer, respawn/reload, câmera remota, primeira/terceira pessoa, fluidos/magma e shaders com configurações reais. O auditor de evidências não executa essas situações. **`STATIC_TECHNICAL_CATALOG_ONLY`; hooks `NOT_VERIFIED`; QA física `NOT_TESTED`.**

@@ -1,15 +1,15 @@
-# Intentional Game Design — `alexscaves:intentional_game_design` (1.1.3)
+# Intentional Game Design — `alexscaves:intentional_game_design` (1.0.10)
 
 **Contrato técnico estático:** ✅ `STATIC_TECHNICAL_CATALOG_ONLY` / `SHA_EXACT_BINARY_BEHAVIOR`. **Hooks mutadores:** `NOT_VERIFIED`. **QA física:** `NOT_TESTED`. **Política:** `NO_MUTATION`. O certificado delimita esta classificação de dano e os consumidores descritos; não homologa runtime, cleanup físico ou o universo integral do provider.
 
 ## 1. Identidade e diferença entre variantes
 
-- **Provider / mod ID:** Alex's Caves Continued / `alexscaves`, Minecraft 1.21.1. Artefato `alexscaves-1.1.3-neoforge+1.21.1.jar`, CurseForge projeto `1645389`, arquivo `8856293`, **75,290,877 bytes**.
-- **JAR SHA-1:** `830099d350b8e80860a952e8491714ff7d78d957`; **SHA-256:** `3e1eba33454e93e862c47b4f4cc21873fde54806bebd09f4e240f4b7670f443d`.
+- **Provider / mod ID:** Alex's Caves Continued / `alexscaves`, Minecraft 1.21.1. Artefato `alexscaves-1.0.10-neoforge+1.21.1.jar`, CurseForge projeto `1645389`, arquivo `8856293`, **75.279.314 bytes**.
+- **JAR SHA-1:** `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570`; **SHA-256:** `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`.
 - **Recurso:** `data/alexscaves/damage_type/intentional_game_design.json`, SHA-256 `4146b42cc4a880583fd8e94600ec2bb34f70ac5d4249289932c627e3cac82a09`.
 - **Consumidor:** `com/github/alexmodguy/alexscaves/server/entity/item/NuclearExplosionEntity.class`, SHA-256 `d9c827a9acb2d0f9e7050252ed57e6a3d0a8ad49053e54f19a8eaeb6b84da912`.
 - **Factory desta variante:** `ACDamageTypes.causeIntentionalGameDesign(RegistryAccess)`, descritor `(Lnet/minecraft/core/RegistryAccess;)Lnet/minecraft/world/damagesource/DamageSource;`. O inteiro `1` do construtor de mensagem é quantidade de alternativas de mensagem, não hits ou multiplicador de dano.
-- **Prova comum:** [manifesto](../EXACT-NUCLEAR-CONTRACTS-1.1.3.json) e [escopo/reprodução](../EXACT-NUCLEAR-CONTRACTS-1.1.3.md).
+- **Prova comum:** [manifesto](../EXACT-NUCLEAR-CONTRACTS-1.0.10.json) e [escopo/reprodução](../EXACT-NUCLEAR-CONTRACTS-1.0.10.md).
 
 | Campo | Valor literal do recurso | Interpretação |
 |---|---|---|
@@ -125,9 +125,9 @@ As flags de segurança permanecem explícitas: `native_release_ticket_bucket_mis
 
 ## 7. Validação, localizadores e escopo do selo
 
-O [manifesto consolidado](../EXACT-NUCLEAR-CONTRACTS-1.1.3.json) sela a ficha e membros exatos do JAR, descritores JVM e instruções selecionadas. Foram lidos os **20 membros próprios** de `NuclearExplosionEntity`: construtor, métodos, lambda e inicializador estático. Os probes históricos contabilizavam 19 por excluir `<clinit>`; seus dados e limites continuam preservados, sem reescrever a evidência antiga.
+O [manifesto consolidado](../EXACT-NUCLEAR-CONTRACTS-1.0.10.json) sela a ficha e membros exatos do JAR, descritores JVM e instruções selecionadas. Foram lidos os **20 membros próprios** de `NuclearExplosionEntity`: construtor, métodos, lambda e inicializador estático. Os probes históricos contabilizavam 19 por excluir `<clinit>`; seus dados e limites continuam preservados, sem reescrever a evidência antiga.
 
-As seis provas anteriores permanecem imutáveis: [envelope](../EXACT-NUCLEAR-ENVELOPE-1.1.3.json), [produtores](../EXACT-NUCLEAR-PRODUCERS-1.1.3.json), [numérico](../EXACT-NUCLEAR-NUMERIC-1.1.3.json), [alvos/mundo](../EXACT-NUCLEAR-TARGET-WORLD-1.1.3.json), [lifecycle de chunks](../EXACT-NUCLEAR-CHUNK-LIFECYCLE-1.1.3.json) e [NeoForge TicketController](../EXACT-NEOFORGE-TICKETS-21.1.248.json). Os recortes de [JSONs/tags](EXACT-RESOURCE-MANIFEST-1.1.3.json), [factories/callers](EXACT-CONSUMERS-1.1.3.json) e [janelas de chamadas](EXACT-DAMAGE-PATH-ANCHORS-1.1.3.json) também permanecem como provas históricas parciais. Nenhum snapshot, isoladamente, certifica todo o mundo, toda a infraestrutura NeoForge ou o comportamento de um modpack.
+As seis provas anteriores permanecem imutáveis: [envelope](../EXACT-NUCLEAR-ENVELOPE-1.0.10.json), [produtores](../EXACT-NUCLEAR-PRODUCERS-1.0.10.json), [numérico](../EXACT-NUCLEAR-NUMERIC-1.0.10.json), [alvos/mundo](../EXACT-NUCLEAR-TARGET-WORLD-1.0.10.json), [lifecycle de chunks](../EXACT-NUCLEAR-CHUNK-LIFECYCLE-1.0.10.json) e [NeoForge TicketController](../EXACT-NEOFORGE-TICKETS-21.1.248.json). Os recortes de [JSONs/tags](EXACT-RESOURCE-MANIFEST-1.0.10.json), [factories/callers](EXACT-CONSUMERS-1.0.10.json) e [janelas de chamadas](EXACT-DAMAGE-PATH-ANCHORS-1.0.10.json) também permanecem como provas históricas parciais. Nenhum snapshot, isoladamente, certifica todo o mundo, toda a infraestrutura NeoForge ou o comportamento de um modpack.
 
 A contraparte externa auditada é `neoforge-21.1.248-universal.jar`, **3.551.268 bytes**, SHA-256 `90a56f70425711b4e1a4b94ff0c2904ae9f6d74ca6478b3b2152ac794a07b8e5`. A CI própria desse recorte continua validando o binário externo; classes NeoForge não são confundidas com classes do provider no perfil nuclear. A fonte pública de Alex's Caves `523308608422ab8e31974befa7111ecdf495dd37` declara versão **1.1.1**, apenas corroboração, sem substituir os parâmetros do JAR instalado.
 
@@ -157,8 +157,3 @@ A contraparte externa auditada é `neoforge-21.1.248-universal.jar`, **3.551.268
 | `addAdditionalSaveData` | `(Lnet/minecraft/nbt/CompoundTag;)V` |
 | `lambda$tick$0` | `(Lnet/minecraft/core/BlockPos;Lnet/minecraft/core/BlockPos;)I` |
 | `<clinit>` | `()V` |
-
-
-## Revalidação 1.1.3
-- **Status:** Reancorado para 1.1.3 (SHA-exato verificado para classes/recursos equivalentes).
-- **Evidência:** JAR 1.1.3 (`830099d350b8e80860a952e8491714ff7d78d957`). Equivalência funcional comprovada.

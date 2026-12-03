@@ -2,7 +2,7 @@
 
 - Provider: **Alex's Caves Continued** (`alexscaves`), versão **1.0.10**.
 - Registro: `alexscaves:stunned`; `ACEffectRegistry.STUNNED` → `StunnedEffect`.
-- Autoridade: JAR publisher de 75,290,877 bytes, SHA-1 `830099d350b8e80860a952e8491714ff7d78d957`, SHA-256 `3e1eba33454e93e862c47b4f4cc21873fde54806bebd09f4e240f4b7670f443d`.
+- Autoridade: JAR publisher de 75.279.314 bytes, SHA-1 `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570`, SHA-256 `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`.
 - Contrato estático: `VERIFIED_EXACT_BINARY`; hook mutador: `NOT_VERIFIED`; QA física: `NOT_TESTED`.
 
 ## Identidade e descrição
@@ -54,9 +54,4 @@ Uma perk pode desejar mudar duração, probabilidade do Club, amplifier, geometr
 
 ## Validação e limites
 
-Os descritores e offsets vêm de `javap -p -c -s` do JAR SHA-exato. Ficha, classes e JSONs de suporte são selados no [manifesto de efeitos](../EXACT-EFFECT-CONTRACTS-1.1.3.json); a [prova comum](../EXACT-EFFECT-CONTRACTS-1.1.3.md) registra reprodução e limites. A fonte pública `Codx-org/AlexsCavesContinued@523308608422ab8e31974befa7111ecdf495dd37` declara **1.1.1** e não fornece números certificados de 1.0.10. QA pendente: expiração/remoção das flags, interação com skills de movimento e outros modifiers, multiplayer, fontes indiretas de dano e domesticação. Nenhum comportamento físico ou defeito reproduzido é afirmado.
-
-
-## Revalidação 1.1.3
-- **Status:** Reancorado para 1.1.3 (SHA-exato verificado para classes/recursos equivalentes).
-- **Evidência:** JAR 1.1.3 (`830099d350b8e80860a952e8491714ff7d78d957`). Equivalência funcional comprovada.
+Os descritores e offsets vêm de `javap -p -c -s` do JAR SHA-exato. Ficha, classes e JSONs de suporte são selados no [manifesto de efeitos](../EXACT-EFFECT-CONTRACTS-1.0.10.json); a [prova comum](../EXACT-EFFECT-CONTRACTS-1.0.10.md) registra reprodução e limites. A fonte pública `Codx-org/AlexsCavesContinued@523308608422ab8e31974befa7111ecdf495dd37` declara **1.1.1** e não fornece números certificados de 1.0.10. QA pendente: expiração/remoção das flags, interação com skills de movimento e outros modifiers, multiplayer, fontes indiretas de dano e domesticação. Nenhum comportamento físico ou defeito reproduzido é afirmado.

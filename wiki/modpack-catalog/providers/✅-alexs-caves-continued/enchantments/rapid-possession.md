@@ -5,12 +5,12 @@
 ## 1. Identidade, versão e texto publisher
 
 - **Provider:** Alex's Caves Continued, `mod_id=alexscaves`, JAR publisher **1.0.10**, Minecraft 1.21.1 / NeoForge / Java 21. Artefato selecionado pela modlist do sibling RPG Skill Tree.
-- **Artefato:** CurseForge projeto `1645389`, arquivo `8856293`, `alexscaves-1.1.3-neoforge+1.21.1.jar` (**75,290,877 bytes**). SHA-1 `830099d350b8e80860a952e8491714ff7d78d957`; SHA-256 `3e1eba33454e93e862c47b4f4cc21873fde54806bebd09f4e240f4b7670f443d`.
+- **Artefato:** CurseForge projeto `1645389`, arquivo `8856293`, `alexscaves-1.0.10-neoforge+1.21.1.jar` (**75.279.314 bytes**). SHA-1 `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570`; SHA-256 `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`.
 - **Chave:** `alexscaves:rapid_possession`; recurso `data/alexscaves/enchantment/rapid_possession.json`, **376 bytes**, SHA-256 `449eda001a6bb6507ef4e43cc18e601659d970e8bd7d43967aff32dfed07288a`.
 - **Descrição literal en-US no JAR:** “Mobs possessed by the Totem of Possession will move faster”. Tradução explicativa: mobs controlados pelo Totem of Possession se deslocam mais rapidamente. A descrição não promete aumento de alcance, duração, ataques ou acerto.
 - **Tag de equipamento:** `#alexscaves:enchantable/totem_of_possession`; `data/alexscaves/tags/item/enchantable/totem_of_possession.json` contém `alexscaves:totem_of_possession`, SHA-256 `185a085206993877d91ca6d8c697273c14f945b1d55cb6179e3236c138c357cf`.
 
-Fonte primária: [sonda do JAR físico](../../../../../docs/qa/alexscaves_1010_rapid_possession_probe.py), [selo individual](../EXACT-RAPID-POSSESSION-CONTRACT-1.1.3.json), [contrato binário preexistente das oito ações](../EXACT-TECHNICAL-CONTRACTS-1.1.3.json) e [ação original de controle remoto](../actions/totem-possession-remote-control.md). O source público `Codx-org/AlexsCavesContinued@523308608422ab8e31974befa7111ecdf495dd37` declara versão **1.1.1**, não é autoridade para fixar os valores do JAR 1.0.10.
+Fonte primária: [sonda do JAR físico](../../../../../docs/qa/alexscaves_1010_rapid_possession_probe.py), [selo individual](../EXACT-RAPID-POSSESSION-CONTRACT-1.0.10.json), [contrato binário preexistente das oito ações](../EXACT-TECHNICAL-CONTRACTS-1.0.10.json) e [ação original de controle remoto](../actions/totem-possession-remote-control.md). O source público `Codx-org/AlexsCavesContinued@523308608422ab8e31974befa7111ecdf495dd37` declara versão **1.1.1**, não é autoridade para fixar os valores do JAR 1.0.10.
 
 ## 2. JSON, níveis, peso e custos
 
@@ -76,14 +76,9 @@ Para futuras perks, os campos **observados, não homologados** incluem `movement
 
 ## 6. Evidência e próximos testes
 
-- [Selo de Rapid Possession](../EXACT-RAPID-POSSESSION-CONTRACT-1.1.3.json) e [instruções de reprodução](../EXACT-RAPID-POSSESSION-CONTRACT-1.1.3.md).
-- [Contrato binário anterior do Totem](../EXACT-TECHNICAL-CONTRACTS-1.1.3.json), [ação original detalhada](../actions/totem-possession-remote-control.md), [sonda de recurso/bytecode](../../../../../docs/qa/alexscaves_1010_rapid_possession_probe.py), [regressões individuais](../../../../../docs/qa/alexscaves_1010_rapid_possession_cards_test.py).
+- [Selo de Rapid Possession](../EXACT-RAPID-POSSESSION-CONTRACT-1.0.10.json) e [instruções de reprodução](../EXACT-RAPID-POSSESSION-CONTRACT-1.0.10.md).
+- [Contrato binário anterior do Totem](../EXACT-TECHNICAL-CONTRACTS-1.0.10.json), [ação original detalhada](../actions/totem-possession-remote-control.md), [sonda de recurso/bytecode](../../../../../docs/qa/alexscaves_1010_rapid_possession_probe.py), [regressões individuais](../../../../../docs/qa/alexscaves_1010_rapid_possession_cards_test.py).
 
 Testes físicos ainda exigidos: Mobs com navegação ativa versus Player/entidades não-Mob; trajetórias, obstáculos e rampa com níveis 0/I/II/III; alcance de raio, visão/LOS/Sightless, alvo transferido, jogadores com config true/false, server/client de desgaste, desconexão/dimensão/reload, duplo controlador e autorização da rede, claims/PvP e custos sob outros mods. A ficha não afirma aprovação desses testes.
 
 **Conclusão limitada:** `STATIC_TECHNICAL_CATALOG_ONLY` / `SHA_EXACT_BINARY_BEHAVIOR`. `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `mutation=NO_MUTATION`, `provider_universe_closed=false`. Nenhuma implementação/runtime Black Arcana ou Stage foi modificada.
-
-
-## Revalidação 1.1.3
-- **Status:** Reancorado para 1.1.3 (SHA-exato verificado para classes/recursos equivalentes).
-- **Evidência:** JAR 1.1.3 (`830099d350b8e80860a952e8491714ff7d78d957`). Equivalência funcional comprovada.
