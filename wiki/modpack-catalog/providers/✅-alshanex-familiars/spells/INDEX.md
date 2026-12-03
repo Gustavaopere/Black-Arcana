@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 2/7.**
+**Fichas catalogadas (somente fichas detectadas): 3/7.**
 
-**Barra das fichas catalogadas:** `█████░░░░░░░░░░░░░░░ 28.6%`
+**Barra das fichas catalogadas:** `████████░░░░░░░░░░░░ 42.9%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 2/7.**
+**Homologadas para perks (somente fichas detectadas): 3/7.**
 
-**Barra dos contratos técnicos estáticos:** `█████░░░░░░░░░░░░░░░ 28.6%`
+**Barra dos contratos técnicos estáticos:** `████████░░░░░░░░░░░░ 42.9%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -22,7 +22,7 @@
 |---|---|---|---|---|---|
 | ✅ | End Mayhem | [ficha/end-mayhem.md](end-mayhem.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Fire Fist | [ficha/fire-fist.md](fire-fist.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ice Age | [ficha/ice-age.md](ice-age.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ice Age | [ficha/ice-age.md](ice-age.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Ice Chamber | [ficha/ice-chamber.md](ice-chamber.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Megido | [ficha/megido.md](megido.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Summon Shadows | [ficha/summon-shadows.md](summon-shadows.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
