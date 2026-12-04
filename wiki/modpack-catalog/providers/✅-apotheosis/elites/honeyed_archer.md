@@ -21,3 +21,7 @@ ApothMobEvents.trySpawnElite/delayedEliteMobs e Elite.transformMiniboss/initElit
 ## Validação e pendências
 
 JSON e EliteProvider.generate confrontados com consumidores compartilhados. Lacunas materiais: Consumidor arrow_damage do AA, gear sets, clamps host, agressividade/colmeia da abelha. Sem certificação nova, hook NOT_VERIFIED, QA NOT_TESTED.
+
+## Consumidores complementados
+
+AA arrow_damage default 1, clamp declarado [0,10]; sem outros modificadores, multiplicador 1.25–1.35 em baseDamage da AbstractArrow no ingresso servidor, uma vez, condicionado a owner LivingEntity. Não multiplica diretamente dano final. Chance de afixo 0.25 só permite tentativa, slot válido e raridade são sorteados; secundário em slots não vazios exclui o afixado. BeeEntity lê e decrementa CannotEnterHiveTicks no servidor; impede canEnterHive enquanto positivo. Angerable lê AngerTime, mas AngryAt ausente não fornece alvo; gamerule universal anger, target e tick podem alterar estado e duração. Não prometer agressão contínua. [Complemento e fontes](../ELITES-8.8.0.md#complemento-causal--placebo-992-aa-2101-e-fronteira-host-1211). Pendentes gear sets concretos e consumidores de combate da montaria/arqueiro relevantes; sem paridade física.

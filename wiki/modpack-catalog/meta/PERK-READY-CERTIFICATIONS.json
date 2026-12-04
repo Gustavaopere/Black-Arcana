@@ -38290,9 +38290,9 @@
       "source": "EXACT-TECHNICAL-CONTRACTS-1.0.10.md"
     },
     "✅-apotheosis": {
-      "scope": "afixos stock (94) + gemas stock (23) + World Tiers (5) + Augmentation stock de mobs (1) + raridades stock (5); recorte da fonte 8.8.0, não universo integral",
-      "total": 128,
-      "source": "RARITIES-8.8.0.md"
+      "scope": "afixos stock (94) + gemas stock (23) + World Tiers (5) + Augmentation stock de mobs (1) + raridades stock (5) + Elites stock (4); recorte da fonte 8.8.0, não universo integral",
+      "total": 132,
+      "source": "ELITES-8.8.0.md"
     }
   }
 }

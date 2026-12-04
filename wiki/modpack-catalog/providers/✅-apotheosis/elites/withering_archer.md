@@ -21,3 +21,7 @@ ApothMobEvents.trySpawnElite/delayedEliteMobs e Elite.transformMiniboss/initElit
 ## Validação e pendências
 
 JSON e EliteProvider.generate confrontados com consumidores compartilhados. Lacunas materiais: Consumidor arrow_damage, gear sets, poção AA, targeting, owner, aplicação, duração e descarte host da nuvem. Sem certificação nova, hook NOT_VERIFIED, QA NOT_TESTED.
+
+## Consumidores complementados
+
+AA arrow_damage sem outros modificadores implica 1.25 de baseDamage na AbstractArrow no ingresso servidor com owner LivingEntity. Poção apothic_attributes:wither: 3600 ticks de Wither I (amplifier 0); nuvem host divide duração por 4, solicita 900 ticks por aplicação. Consulta a cada 5 ticks, AABB de diâmetro 5 e altura 0.5; distância horizontal <=2.5; exclui espectador, exige splash elegível e efeito permitido. Delay por entidade 20 ticks, anotado antes da solicitação. WitherStatusEffect solicita 1 ponto de dano tipo wither quando duração %40==0 no amplifier 0; refresh e imunidades impedem prever DPS a partir do intervalo isolado. NBT sem Owner, raio fixo sem crescimento/delta, descarte nominal em age>=200000; persistência dos parâmetros, não mapa de afetados. tickRiding executa tick antes de reposicionar; remoção do veículo desmonta, não descarta automaticamente a nuvem. [Complemento e fontes](../ELITES-8.8.0.md#complemento-causal--placebo-992-aa-2101-e-fronteira-host-1211). Ainda falta fechar gear sets, imunidades e despacho/montagem host correspondente; não promover contrato com base em referência host de terceiro.

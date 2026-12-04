@@ -21,3 +21,7 @@ ApothMobEvents.trySpawnElite/delayedEliteMobs e Elite.transformMiniboss/initElit
 ## Validação e pendências
 
 JSON e EliteProvider.generate confrontados com consumidores compartilhados. Lacunas materiais: Consumidor arrow_damage, gear sets, leitura NBT de atributos, consumidor apoth.burns_in_sun e clamps host. Sem certificação nova, hook NOT_VERIFIED, QA NOT_TESTED.
+
+## Consumidores complementados
+
+AA arrow_damage sem outros modificadores implica fator 1.30–1.50 de baseDamage no ingresso da AbstractArrow servidor com owner LivingEntity; persistência done impede reaplicação. AdventureEvents.update(EntityTickEvent.Post) consome presença de apoth.burns_in_sun: servidor, dia, f>0.5, nextFloat()*30<(f-0.4)*2, sem água/chuva/bolha/neve fofa e céu visível no bloco dos olhos, solicita 160 ticks de fogo. Não comprova dano aceito. AttributeContainer.readNbt resolve ID de atributo, busca registry/instância, aplica base em EntityAttributeInstance.readNbt; falta confirmar parser de IDs sem namespace e desserialização NeoForgeData da montaria. [Complemento e fontes](../ELITES-8.8.0.md#complemento-causal--placebo-992-aa-2101-e-fronteira-host-1211). Gear sets concretos e equivalência host continuam pendentes.
