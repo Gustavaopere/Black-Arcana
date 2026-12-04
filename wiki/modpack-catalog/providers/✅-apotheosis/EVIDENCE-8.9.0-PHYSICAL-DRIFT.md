@@ -130,3 +130,7 @@ Host LivingEntity.getDamageAfterMagicAbsorb(DamageSource,float):float retorna im
 | config/apotheosis/apothic_attributes.cfg | 336a1dcfde783fb49e7f5ae3f5905179e2e7800c0cd41cee8fc6bd210edb2e06 |
 
 Reproduzir com os JARs e config acima, javap -p -c e javap -v -p para anotações Inject/Redirect dos mixins. Não copiar implementação. Estado das cinco fichas: SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Limites: datapacks externos não reconciliados, conflitos com outros mixins e execução física não testados; não expandir a auditoria para toda infraestrutura sem lacuna causal específica.
+
+## Continuidade — migração diferencial do lote de armadura
+
+[Comparação 8.8.0 -> 8.9.0, 94 recursos históricos e 13 certificados migrados](EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). Os cinco novos certificados permanecem inalterados. Contagem de objetos não aumenta pela troca de versão; o texto histórico acima corresponde ao checkpoint anterior.
