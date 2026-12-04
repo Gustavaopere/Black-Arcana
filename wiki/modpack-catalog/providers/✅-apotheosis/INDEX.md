@@ -4,19 +4,19 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 80/80.**
+**Fichas catalogadas (somente fichas detectadas): 123/138.**
 
-**Barra das fichas catalogadas:** `████████████████████ 100.0%`
+**Barra das fichas catalogadas:** `█████████████████░░░ 89.1%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 80/80.**
+**Homologadas para perks (somente fichas detectadas): 123/138.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
+**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 89.1%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Registro específico confirmado:** afixos stock na fonte 8.8.0 (94 JSONs; recorte, não universo integral): 94 ([fonte](BREAKER-AFFIXES-8.8.0.md)). Outros sistemas/objetos podem existir.
+**Registro específico confirmado:** afixos stock (94) + gemas stock (23) + World Tiers (5) + Augmentation stock de mobs (1) + raridades stock (5) + Elites stock (4) + Invaders stock (31, sendo 8 condicionados ao Twilight Forest); recorte da fonte 8.8.0, não universo integral: 163 ([fonte](INVADERS-8.8.0.md)). Outros sistemas/objetos podem existir.
 
 **Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; universo integral ainda depende de validação.
 
@@ -102,12 +102,76 @@
 | ✅ | Ivy Laced | [affixes/ranged/mob_effect/ivy_laced.md](affixes/ranged/mob_effect/ivy_laced.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Shulkers | [affixes/ranged/mob_effect/shulkers.md](affixes/ranged/mob_effect/shulkers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Spectral | [affixes/ranged/spectral.md](affixes/ranged/spectral.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gardening | [affixes/shears/effect/gardening.md](affixes/shears/effect/gardening.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Leafforming | [affixes/shears/effect/leafforming.md](affixes/shears/effect/leafforming.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ironforged | [affixes/shield/attribute/ironforged.md](affixes/shield/attribute/ironforged.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Stalwart | [affixes/shield/attribute/stalwart.md](affixes/shield/attribute/stalwart.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Steel Touched | [affixes/shield/attribute/steel_touched.md](affixes/shield/attribute/steel_touched.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Catalyzing | [affixes/shield/catalyzing.md](affixes/shield/catalyzing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Devilish | [affixes/shield/mob_effect/devilish.md](affixes/shield/mob_effect/devilish.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Galvanizing | [affixes/shield/mob_effect/galvanizing.md](affixes/shield/mob_effect/galvanizing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Reinforcing | [affixes/shield/mob_effect/reinforcing.md](affixes/shield/mob_effect/reinforcing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Venomous | [affixes/shield/mob_effect/venomous.md](affixes/shield/mob_effect/venomous.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Withering | [affixes/shield/mob_effect/withering.md](affixes/shield/mob_effect/withering.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Psychic | [affixes/shield/psychic.md](affixes/shield/psychic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Retreating | [affixes/shield/retreating.md](affixes/shield/retreating.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Shredding | [affixes/weapon/attribute/shredding.md](affixes/weapon/attribute/shredding.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Random Affix Items | [augmentations/random_affix_items.md](augmentations/random_affix_items.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Craig | [elites/craig.md](elites/craig.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Honeyed Archer | [elites/honeyed_archer.md](elites/honeyed_archer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Undead Knight | [elites/undead_knight.md](elites/undead_knight.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Withering Archer | [elites/withering_archer.md](elites/withering_archer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ballast | [gems/core/ballast.md](gems/core/ballast.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Brawlers | [gems/core/brawlers.md](gems/core/brawlers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Breach | [gems/core/breach.md](gems/core/breach.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Combatant | [gems/core/combatant.md](gems/core/combatant.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Guardian | [gems/core/guardian.md](gems/core/guardian.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Lightning | [gems/core/lightning.md](gems/core/lightning.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Lunar | [gems/core/lunar.md](gems/core/lunar.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Samurai | [gems/core/samurai.md](gems/core/samurai.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Slipstream | [gems/core/slipstream.md](gems/core/slipstream.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Solar | [gems/core/solar.md](gems/core/solar.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Splendor | [gems/core/splendor.md](gems/core/splendor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Tyrannical | [gems/core/tyrannical.md](gems/core/tyrannical.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Warlord | [gems/core/warlord.md](gems/core/warlord.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Earth | [gems/overworld/earth.md](gems/overworld/earth.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Royalty | [gems/overworld/royalty.md](gems/overworld/royalty.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Verdant Ruin | [gems/overworld/verdant_ruin.md](gems/overworld/verdant_ruin.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Endersurge | [gems/the_end/endersurge.md](gems/the_end/endersurge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mageslayer | [gems/the_end/mageslayer.md](gems/the_end/mageslayer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Blood Lord | [gems/the_nether/blood_lord.md](gems/the_nether/blood_lord.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Inferno | [gems/the_nether/inferno.md](gems/the_nether/inferno.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Molten Breach | [gems/the_nether/molten_breach.md](gems/the_nether/molten_breach.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Forest | [gems/twilight/forest.md](gems/twilight/forest.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Queen | [gems/twilight/queen.md](gems/twilight/queen.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Blaze The Nether | [invaders/blaze-the-nether.md](invaders/blaze-the-nether.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Bogged In Wet Overworld | [invaders/bogged-in-wet-overworld.md](invaders/bogged-in-wet-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Bogged Overworld | [invaders/bogged-overworld.md](invaders/bogged-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Breeze Overworld | [invaders/breeze-overworld.md](invaders/breeze-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Enderman Overworld | [invaders/enderman-overworld.md](invaders/enderman-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Enderman The End | [invaders/enderman-the-end.md](invaders/enderman-the-end.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Common | [rarities/common.md](rarities/common.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Epic | [rarities/epic.md](rarities/epic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mythic | [rarities/mythic.md](rarities/mythic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Rare | [rarities/rare.md](rarities/rare.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Uncommon | [rarities/uncommon.md](rarities/uncommon.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Ascent | [world-tiers/ascent.md](world-tiers/ascent.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Frontier | [world-tiers/frontier.md](world-tiers/frontier.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Haven | [world-tiers/haven.md](world-tiers/haven.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Pinnacle | [world-tiers/pinnacle.md](world-tiers/pinnacle.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Summit | [world-tiers/summit.md](world-tiers/summit.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ✅ | Affixes | 80/80 (100.0%) | 80 | [Abrir índice](affixes/INDEX.md) |
+| ✅ | Affixes | 94/94 (100.0%) | 94 | [Abrir índice](affixes/INDEX.md) |
+| ✅ | Augmentations | 1/1 (100.0%) | 1 | [Abrir índice](augmentations/INDEX.md) |
+| ✅ | Elites | 4/4 (100.0%) | 4 | [Abrir índice](elites/INDEX.md) |
+| ⚠️ | Gems | 18/23 (78.3%) | 18 | [Abrir índice](gems/INDEX.md) |
+| ⚠️ | Invaders | 0/6 (0.0%) | 0 | [Abrir índice](invaders/INDEX.md) |
+| ✅ | Rarities | 5/5 (100.0%) | 5 | [Abrir índice](rarities/INDEX.md) |
+| ⚠️ | World Tiers | 1/5 (20.0%) | 1 | [Abrir índice](world-tiers/INDEX.md) |
 
 ## Critério do ✅
 

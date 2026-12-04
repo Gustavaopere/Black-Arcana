@@ -1,0 +1,52 @@
+# Common — raridade
+
+**✅ Contrato técnico estático — perfil de geração stock, sem paridade binária comprovada**
+
+## Identidade e proveniência
+
+Apotheosis 8.8.0 / Minecraft 1.21.1 / NeoForge 21.1.250 / Java 21. JAR declarado `Apotheosis-1.21.1-8.8.0.jar`, SHA-1 histórico `1e4837fcaf24fe73dba1082656736d872690b303`; [modlist #030](https://github.com/Gustavaopere/neoforge-rpg-skilltree/blob/d487474675ac20a6fd11491c9e26fc1a031302e0/PROJECT-INSTRUCTIONS/modlist/modlist.md). Fonte fixada `Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6`; sem releitura física do JAR ou paridade binária comprovada.
+
+Registry dinâmico `rarities`, ID `apotheosis:common`, codec `apotheosis:rarity`. [JSON stock](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/generated/resources/data/apotheosis/rarities/common.json), blob Git SHA-1 `c566fe7e3169ce5dd2296e1f78e6ae4edef60b5c`. Material `apotheosis:mysterious_scrap_metal`, cor `#808080`, sort_index 300, som de invader `minecraft:intentionally_empty`. A raridade determina regras de geração e seleção de afixos; não é multiplicador universal de dano. Material associado univocamente ao holder no reload; uso em reforja seleciona perfil, não custo numérico fixo.
+
+## Ativação, condições e targeting
+
+LootRarity.random / randomFromHolders consultam RarityRegistry e GenContext; pesos dependem do tier e Luck. A raridade também pode ser fornecida explicitamente pelo chamador (ReforgingMenu.getRarity lê o material). LootController.createLootItem(ItemStack,LootCategory,LootRarity,GenContext):ItemStack reseta AFFIXES, define RARITY e executa as regras em ordem no stack. Overload sem categoria resolve LootCategory.forItem e retorna sem alteração se NONE. O alvo é ItemStack, contexto de geração não é caster ou owner de spell. Mana, cooldown de cast, alcance, AOE, projétil, dano, cura e efeitos temporizados próprios: N/A. Custos de reforja pertencem à receita/menu, não à raridade; não inferir consumo apenas da seleção.
+
+## Pesos stock
+
+| Tier | Peso | Quality |
+|---|---:|---:|
+| haven | 600 | 0 |
+| frontier | 290 | 0 |
+| ascent | 100 | 0 |
+| summit | 0 | 0 |
+| pinnacle | 0 | 0 |
+
+Peso efetivo max(0,w+Math.round(luck*q)); pools e fallback alteram seleção, inclusive candidatos de peso zero no fallback. Não são chances absolutas. [World Tiers](../WORLD-TIERS-8.8.0.md).
+
+## Regras base — ordem de execução
+
+| Ordem | Regra |
+|---:|---|
+| 1 | Tenta selecionar um afixo stat |
+| 2 | Chance declarada 0.25: Tenta selecionar um afixo stat |
+
+## Exceção stock: Shears
+
+[LootRarity.getRules](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/loot/LootRarity.java) substitui toda lista base por override quando categoria e raridade correspondem. [JSON shears](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/generated/resources/data/apotheosis/rarity_override/apotheosis/shears.json), blob `b711c275b19453b31a45e03383685a63ddc07a12`. Não soma regras base e override.
+
+| Ordem | Regra |
+|---:|---|
+| 1 | Sorteia 0–1 sockets (inclusive), só eleva se maior que a consulta atual |
+| 2 | Tenta selecionar um afixo stat |
+| 3 | Define bônus de conservação de durabilidade por interpolação 0.05–0.1 |
+
+## Consumidores e efeitos
+
+AffixLootRule.execute(ItemStack,LootRarity,GenContext):void filtra por tipo, canApplyTo, categoria/raridade e compatibilidade bilateral com afixos existentes; pool vazio ou peso total zero registra erro e retorna só daquela regra. Seleção ponderada usa RNG do contexto; upgrade com nextFloat>0 conserva maior nível e clamp ao máximo. Quantidades são tentativas, não número garantido de afixos distintos. Chanced/Select comparam nextFloat<=chance; Select executa exclusivamente um ramo.
+
+SocketLootRule compara sorteio inclusivo à consulta efetiva de SocketHelper.getSockets (GetItemSocketsEvent); setter limita componente a 0–16. Não reduz capacidade nessa execução nem insere gemas. DurabilityLootRule sobrescreve o componente com lerp(nextFloat,min,max); valor representa chance de evitar unidades de desgaste, não aumento de maxDamage. EnchantmentHelperMixin.apoth_processAffixDurability injeta no retorno de processDurabilityChange; para retorno positivo combina bônus de raridade, gemas e afixos por p+(1−p)*q, rola por unidade e retorna amount−blocked; composição negativa inverte sinal e pode aumentar desgaste. Unbreakable é componente nativo distinto: o ramo Mythic remove durability_bonus e aplica Unbreakable(true), enquanto o ramo numérico não remove explicitamente unbreakable preexistente. [ItemStack.isDamageable/damage](https://github.com/Soumeh/1.21.1-Deobfuscated/blob/414d16968de22d168f6b636a9e8d1f80401161d7/minecraft/src/net/minecraft/item/ItemStack.java) no host 1.21.1: presença de UNBREAKABLE exclui o caminho normal de perda de durabilidade; não torna o item invulnerável a toda forma de remoção. Ver [dossiê](../RARITIES-8.8.0.md).
+
+## Persistência, integração e validação
+
+RARITY, AFFIXES, SOCKETS e DURABILITY_BONUS são componentes persistentes e sincronizados; não reexecutar regras em todo tick ou consulta. Não duplicar loot, substituir geração nativa ou presumir hooks. [Dossiê compartilhado](../RARITIES-8.8.0.md) contém classes, métodos, hashes e reprodução. `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`, `NO_MUTATION`, hook `NOT_VERIFIED`, QA física `NOT_TESTED`. Certificação restrita ao perfil stock, sua exceção Shears e consumidores; receitas/custos completos de outras mecânicas e datapack/configuração efetivos não inferidos.

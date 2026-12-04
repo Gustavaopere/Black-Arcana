@@ -1,0 +1,33 @@
+# Splendor — gema
+
+**✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
+
+## Identidade e proveniência
+
+Registry dinâmico gems; ID `apotheosis:core/splendor`; item e codec `apotheosis:gem`. [JSON stock](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/generated/resources/data/apotheosis/gems/core/splendor.json), Git blob SHA-1 `df5380aee2702874b3c100a49a5df03ce839d237`. Apotheosis-1.21.1-8.8.0.jar, SHA-1 histórico 1e4837fcaf24fe73dba1082656736d872690b303 (modlist #30 22/09/2026); Minecraft 1.21.1 / NeoForge 21.1.250 / Java 21; Apothic Attributes 2.10.1 SHA-1 histórico 6a6b84d09801621df5cc2c8a68f35bd93a6cda0f; Placebo 9.9.2. JAR não relido; paridade binária não comprovada. [Dossiê](../../CORE-GEMS-8.8.0.md).
+
+Peso 100, qualidade .1, constraints default vazio, min_purity cracked, unique false. Não é restrição global por jogador. Categoria no namespace apotheosis; multi aplica ambas as linhas, não cria duas gemas.
+
+## Ativação, custos e estado
+
+Inserção SocketingRecipe/SocketHelper com slot vazio/inválido, categoria/pureza compatíveis e eventos de validação. Consumo nativo da gema na receita; helper cria cópia, não debita entrada diretamente. Componentes gem/purity/sockets/socketed_gems persistentes. Um bônus por categoria; pureza discreta, não StepFunction/nível de afixo. Gema solta não despacha bônus. [Cadeia causal](../../CORE-GEMS-8.8.0.md).
+
+## Parâmetros stock
+
+| Categoria | Recurso | Operação/unidade | Cracked | Chipped | Flawed | Normal | Flawless | Perfect |
+|---|---|---|---:|---:|---:|---:|---:|---:|
+| helmet,chestplate,leggings,boots | minecraft:generic.luck | ADD_VALUE | 0.5 | 1.25 | 2 | 2.25 | 3.5 | 5 |
+| melee_weapon,trident,bow,breaker | apothic_attributes:experience_gained | ADD_MULTIPLIED_BASE | 0.075 | 0.15 | 0.225 | 0.3 | 0.4 | 0.6 |
+
+D/A/CD = ticks/amplificador zero-based/ticks; — = inelegível, não zero. Valores de atributos são modificadores, não totais finais.
+
+## Consumidores e condições
+
+- **helmet,chestplate,leggings,boots / minecraft:generic.luck:** Sorte usada em loot/GenContext; peso depende do pool, não garante drop. [Consumidor](../../affixes/armor/attribute/fortunate.md).
+- **melee_weapon,trident,bow,breaker / apothic_attributes:experience_gained:** AA BlockDropsEvent breaker LivingEntity e LivingExperienceDropEvent attacking Player: int(xp*atributo); base 1 [0,1000]. Não XP instantânea. [Consumidor](../../affixes/breaker/attribute/experienced.md).
+
+Atributos passivos no portador conforme grupo de slots. Dano, cura, alcance, estado, owner e CD descritos onde aplicáveis. Sem AOE, summons, mana ou cast próprios. Custos de uso, mitigação e movimento são nativos; não duplicar pipeline.
+
+## Validação
+
+Reproduzir pela revisão, blob e mapa de pureza/categorias; seguir consumidores e dispatch. Configuração efetiva, extras de datapack, JAR e QA não verificados. PINNED_SOURCE_WITH_RELEASE_SHA_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

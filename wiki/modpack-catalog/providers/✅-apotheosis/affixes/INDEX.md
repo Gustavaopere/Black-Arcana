@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 80/80.**
+**Fichas catalogadas (somente fichas detectadas): 94/94.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 80/80.**
+**Homologadas para perks (somente fichas detectadas): 94/94.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -100,6 +100,20 @@
 | ✅ | Ivy Laced | [ranged/mob_effect/ivy_laced.md](ranged/mob_effect/ivy_laced.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Shulkers | [ranged/mob_effect/shulkers.md](ranged/mob_effect/shulkers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Spectral | [ranged/spectral.md](ranged/spectral.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gardening | [shears/effect/gardening.md](shears/effect/gardening.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Leafforming | [shears/effect/leafforming.md](shears/effect/leafforming.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ironforged | [shield/attribute/ironforged.md](shield/attribute/ironforged.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Stalwart | [shield/attribute/stalwart.md](shield/attribute/stalwart.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Steel Touched | [shield/attribute/steel_touched.md](shield/attribute/steel_touched.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Catalyzing | [shield/catalyzing.md](shield/catalyzing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Devilish | [shield/mob_effect/devilish.md](shield/mob_effect/devilish.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Galvanizing | [shield/mob_effect/galvanizing.md](shield/mob_effect/galvanizing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Reinforcing | [shield/mob_effect/reinforcing.md](shield/mob_effect/reinforcing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Venomous | [shield/mob_effect/venomous.md](shield/mob_effect/venomous.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Withering | [shield/mob_effect/withering.md](shield/mob_effect/withering.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Psychic | [shield/psychic.md](shield/psychic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Retreating | [shield/retreating.md](shield/retreating.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Shredding | [weapon/attribute/shredding.md](weapon/attribute/shredding.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
@@ -110,6 +124,9 @@
 | ✅ | Generic | 2/2 (100.0%) | 2 | [Abrir índice](generic/INDEX.md) |
 | ✅ | Melee | 23/23 (100.0%) | 23 | [Abrir índice](melee/INDEX.md) |
 | ✅ | Ranged | 15/15 (100.0%) | 15 | [Abrir índice](ranged/INDEX.md) |
+| ✅ | Shears | 2/2 (100.0%) | 2 | [Abrir índice](shears/INDEX.md) |
+| ✅ | Shield | 11/11 (100.0%) | 11 | [Abrir índice](shield/INDEX.md) |
+| ✅ | Weapon | 1/1 (100.0%) | 1 | [Abrir índice](weapon/INDEX.md) |
 
 ## Critério do ✅
 
