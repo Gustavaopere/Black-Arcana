@@ -130,15 +130,15 @@
 | ✅ | Tyrannical | [gems/core/tyrannical.md](gems/core/tyrannical.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Warlord | [gems/core/warlord.md](gems/core/warlord.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Earth | [gems/overworld/earth.md](gems/overworld/earth.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Royalty | [gems/overworld/royalty.md](gems/overworld/royalty.md) | ⚠️ não certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Royalty | [gems/overworld/royalty.md](gems/overworld/royalty.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Verdant Ruin | [gems/overworld/verdant_ruin.md](gems/overworld/verdant_ruin.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Endersurge | [gems/the_end/endersurge.md](gems/the_end/endersurge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mageslayer | [gems/the_end/mageslayer.md](gems/the_end/mageslayer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Blood Lord | [gems/the_nether/blood_lord.md](gems/the_nether/blood_lord.md) | ⚠️ não certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Inferno | [gems/the_nether/inferno.md](gems/the_nether/inferno.md) | ⚠️ não certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Blood Lord | [gems/the_nether/blood_lord.md](gems/the_nether/blood_lord.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Inferno | [gems/the_nether/inferno.md](gems/the_nether/inferno.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Molten Breach | [gems/the_nether/molten_breach.md](gems/the_nether/molten_breach.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Forest | [gems/twilight/forest.md](gems/twilight/forest.md) | ⚠️ não certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Queen | [gems/twilight/queen.md](gems/twilight/queen.md) | ⚠️ não certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Forest | [gems/twilight/forest.md](gems/twilight/forest.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Queen | [gems/twilight/queen.md](gems/twilight/queen.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 

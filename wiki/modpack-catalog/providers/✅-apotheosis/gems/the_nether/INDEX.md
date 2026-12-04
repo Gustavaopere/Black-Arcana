@@ -16,12 +16,12 @@
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ há contratos técnicos estáticos pendentes; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
+**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Blood Lord | [ficha/blood_lord.md](blood_lord.md) | ⚠️ não certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Inferno | [ficha/inferno.md](inferno.md) | ⚠️ não certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Blood Lord | [ficha/blood_lord.md](blood_lord.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Inferno | [ficha/inferno.md](inferno.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Molten Breach | [ficha/molten_breach.md](molten_breach.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅

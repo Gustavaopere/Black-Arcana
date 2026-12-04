@@ -21,7 +21,7 @@ Pureza mínima `flawed`, unique=true (uma instância válida do mesmo ID por ite
 | apotheosis:breaker | [enchantment](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/socket/gem/bonus/EnchantmentBonus.java) / minecraft:efficiency | — | — | 1 | 2 | 3 | 4 |
 | apotheosis:helmet | [attribute](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/socket/gem/bonus/AttributeBonus.java) / apothic_attributes:fire_damage / add_multiplied_total | — | — | 0.5 | 0.625 | 0.75 | 0.9 |
 
-— = ausência de valor no mapa, não zero; a pureza da gema é clampada ao mínimo e cada bônus testa suporte específico. Atributos são modificadores, não totais; cooldown/duração em ticks, amplifier zero-based, chances e frações em escala 0–1 quando aplicável. 
+— = ausência de valor no mapa, não zero; a pureza da gema é clampada ao mínimo e cada bônus testa suporte específico. Atributos são modificadores, não totais; cooldown/duração em ticks, amplifier zero-based, chances e frações em escala 0–1 quando aplicável.
 
 ## Efeitos e cadeia causal
 

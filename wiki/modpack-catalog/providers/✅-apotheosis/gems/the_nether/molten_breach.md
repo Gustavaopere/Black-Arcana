@@ -24,7 +24,7 @@ Pureza mínima `flawed`, unique=true (uma instância válida do mesmo ID por ite
 | apotheosis:leggings | [attribute](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/socket/gem/bonus/AttributeBonus.java) / minecraft:generic.scale / add_value | — | — | 0.075 | 0.125 | 0.15 | 0.25 |
 | apotheosis:breaker, apotheosis:shears | [omnetic](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/socket/gem/bonus/special/OmneticBonus.java) | — | — | items=minecraft:diamond_axe, minecraft:diamond_shovel, minecraft:diamond_pickaxe, minecraft:diamond_sword, minecraft:diamond_hoe; name=diamond | items=minecraft:diamond_axe, minecraft:diamond_shovel, minecraft:diamond_pickaxe, minecraft:diamond_sword, minecraft:diamond_hoe; name=diamond | items=minecraft:netherite_axe, minecraft:netherite_shovel, minecraft:netherite_pickaxe, minecraft:netherite_sword, minecraft:netherite_hoe; name=netherite | items=minecraft:netherite_axe, minecraft:netherite_shovel, minecraft:netherite_pickaxe, minecraft:netherite_sword, minecraft:netherite_hoe; name=netherite |
 
-— = ausência de valor no mapa, não zero; a pureza da gema é clampada ao mínimo e cada bônus testa suporte específico. Atributos são modificadores, não totais; cooldown/duração em ticks, amplifier zero-based, chances e frações em escala 0–1 quando aplicável. 
+— = ausência de valor no mapa, não zero; a pureza da gema é clampada ao mínimo e cada bônus testa suporte específico. Atributos são modificadores, não totais; cooldown/duração em ticks, amplifier zero-based, chances e frações em escala 0–1 quando aplicável.
 
 ## Efeitos e cadeia causal
 

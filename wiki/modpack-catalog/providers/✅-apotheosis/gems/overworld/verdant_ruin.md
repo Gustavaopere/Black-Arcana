@@ -23,7 +23,7 @@ Pureza mínima `flawed`, unique=true (uma instância válida do mesmo ID por ite
 | apotheosis:boots | [multi_attribute](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/socket/gem/bonus/MultiAttrBonus.java) / minecraft:generic.attack_knockback / add_multiplied_total | — | — | -0.075 | -0.1 | -0.125 | -0.15 |
 | apotheosis:breaker | [radial](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/socket/gem/bonus/special/RadialBonus.java) | — | — | x=3; xOff=0; y=2; yOff=1 | x=3; xOff=0; y=3; yOff=0 | x=5; xOff=0; y=3; yOff=0 | x=5; xOff=0; y=5; yOff=0 |
 
-— = ausência de valor no mapa, não zero; a pureza da gema é clampada ao mínimo e cada bônus testa suporte específico. Atributos são modificadores, não totais; cooldown/duração em ticks, amplifier zero-based, chances e frações em escala 0–1 quando aplicável. 
+— = ausência de valor no mapa, não zero; a pureza da gema é clampada ao mínimo e cada bônus testa suporte específico. Atributos são modificadores, não totais; cooldown/duração em ticks, amplifier zero-based, chances e frações em escala 0–1 quando aplicável.
 
 ## Efeitos e cadeia causal
 

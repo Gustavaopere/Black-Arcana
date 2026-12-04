@@ -16,12 +16,12 @@
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ há contratos técnicos estáticos pendentes; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
+**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Forest | [ficha/forest.md](forest.md) | ⚠️ não certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Queen | [ficha/queen.md](queen.md) | ⚠️ não certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Forest | [ficha/forest.md](forest.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Queen | [ficha/queen.md](queen.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

@@ -16,7 +16,7 @@
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ há contratos técnicos estáticos pendentes; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
+**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
@@ -34,15 +34,15 @@
 | ✅ | Tyrannical | [core/tyrannical.md](core/tyrannical.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Warlord | [core/warlord.md](core/warlord.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Earth | [overworld/earth.md](overworld/earth.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Royalty | [overworld/royalty.md](overworld/royalty.md) | ⚠️ não certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Royalty | [overworld/royalty.md](overworld/royalty.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Verdant Ruin | [overworld/verdant_ruin.md](overworld/verdant_ruin.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Endersurge | [the_end/endersurge.md](the_end/endersurge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mageslayer | [the_end/mageslayer.md](the_end/mageslayer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Blood Lord | [the_nether/blood_lord.md](the_nether/blood_lord.md) | ⚠️ não certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Inferno | [the_nether/inferno.md](the_nether/inferno.md) | ⚠️ não certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Blood Lord | [the_nether/blood_lord.md](the_nether/blood_lord.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Inferno | [the_nether/inferno.md](the_nether/inferno.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Molten Breach | [the_nether/molten_breach.md](the_nether/molten_breach.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Forest | [twilight/forest.md](twilight/forest.md) | ⚠️ não certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Queen | [twilight/queen.md](twilight/queen.md) | ⚠️ não certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Forest | [twilight/forest.md](twilight/forest.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Queen | [twilight/queen.md](twilight/queen.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
