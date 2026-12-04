@@ -141,10 +141,3 @@ Cast/AI, dano, eventos, desgaste, posição de fluido, persistência e remoção
 Sete campos estáticos fechados: identidade/recurso/factory; fluxos causais; fórmulas/temporização/geometria; targeting e predicados; custos; fronteiras de integração; prova compilada reproduzível. A [prova comum](../EXACT-ACID-CONTRACT-1.0.10.md) reproduz `javap -p -c -s` e a auditoria dos hashes, descritores e offsets do JAR 1.0.10. As [evidências anteriores de recursos](EXACT-RESOURCE-MANIFEST-1.0.10.json) e [factories/consumidores](EXACT-CONSUMERS-1.0.10.json) conservam seus escopos parciais; a certificação atual depende do novo contrato selado.
 
 **Hooks:** `NOT_VERIFIED`; **QA física:** `NOT_TESTED`; configuração/tags efetivas do pack e comportamento multiplayer não certificados. QA necessária: combinações Hazmat/slots e tags, desgaste e dano recusados, entidades não vivas, altura limiar, chunks disponíveis, múltiplos contatos, contador em saltos, recolocação/cleanup de fluido, proteção de mundo, reload/removal externo, PvP e interação de perks entre os dois emissores. Nenhuma dessas questões é classificada como defeito reproduzido.
-
-
-## Revalidação 1.1.3 (diferencial SHA-exato)
-
-- **Artefato 1.1.3:** lexscaves-1.1.3-neoforge+1.21.1.jar (SHA-1 830099d350b8e80860a952e8491714ff7d78d957, SHA-256 3e1eba33454e93e862c47b4f4cc21873fde54806bebd09f4e240f4b7670f443d, 75290877 bytes). Manifesto: [EVIDENCE-MANIFEST-1.1.3.json](../EVIDENCE-MANIFEST-1.1.3.json) / [CROSS-VERSION-REVALIDATION-1.0.10-1.1.3.md](../CROSS-VERSION-REVALIDATION-1.0.10-1.1.3.md).
-- **Resultado:** UNCHANGED_BY_HASH — todos os hashes de evidência provider referenciados nesta ficha foram encontrados no manifesto 1.1.3; elegível para reancoragem com evidência, sem promoção automática de QA física/hook.
-- **Limites:** selos/contratos 1.0.10 preservados; NO_MUTATION; mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED; perk_certification não promovida por identidade de hash isolada.

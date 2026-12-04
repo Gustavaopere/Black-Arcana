@@ -113,10 +113,3 @@ Prefix is `com.github.alexmodguy.alexscaves`; descriptors are JVM signatures and
 | D1 | `data/alexscaves/recipe/hood_of_darkness.json` | `1c3884eb43c47a87062f28461938a1ba4bde0c5af8676623707915c6a0ff7038` |
 
 Sources: [exact artifact audit](../EXACT-1.0.10-ARTIFACT-AUDIT.md), [item disposition](../ITEM-ACTION-DISPOSITION-1.0.10.md), [common technical proof](../EXACT-TECHNICAL-CONTRACTS-1.0.10.md).
-
-
-## Revalidação 1.1.3 (diferencial SHA-exato)
-
-- **Artefato 1.1.3:** lexscaves-1.1.3-neoforge+1.21.1.jar (SHA-1 830099d350b8e80860a952e8491714ff7d78d957, SHA-256 3e1eba33454e93e862c47b4f4cc21873fde54806bebd09f4e240f4b7670f443d, 75290877 bytes). Manifesto: [EVIDENCE-MANIFEST-1.1.3.json](../EVIDENCE-MANIFEST-1.1.3.json) / [CROSS-VERSION-REVALIDATION-1.0.10-1.1.3.md](../CROSS-VERSION-REVALIDATION-1.0.10-1.1.3.md).
-- **Resultado:** UNCHANGED_BY_HASH — todos os hashes de evidência provider referenciados nesta ficha foram encontrados no manifesto 1.1.3; elegível para reancoragem com evidência, sem promoção automática de QA física/hook.
-- **Limites:** selos/contratos 1.0.10 preservados; NO_MUTATION; mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED; perk_certification não promovida por identidade de hash isolada.

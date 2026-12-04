@@ -61,10 +61,3 @@ O efeito não escolhe destinatário, área ou projétil. Aplicação por bebida,
 Duração da instância e a função `getIntensity` são superfícies diferentes. Uma perk de duração deve preservar o lifecycle e provar que os campos compartilhados não contaminam o acompanhamento desejado. Uma perk de visão deve escolher explicitamente o consumidor de fog/lightmap e manter a separação entre efeito visual cliente e alcance/targeting servidor. Não foi validado hook mutador Black Arcana/Enshrouded/RPG Skill Tree, nem contrato de alteração de campos privados ou overrides de shader.
 
 Os bytes fixos e localizadores dos sete campos estáticos estão documentados na [prova técnica dos efeitos](../EXACT-EFFECT-CONTRACTS-1.0.10.md). QA pendente: duração finita/infinita, entrada/saída/reaplicação, duas entidades com tempos diferentes, multiplayer, respawn/reload, câmera remota, primeira/terceira pessoa, fluidos/magma e shaders com configurações reais. O auditor de evidências não executa essas situações. **`STATIC_TECHNICAL_CATALOG_ONLY`; hooks `NOT_VERIFIED`; QA física `NOT_TESTED`.**
-
-
-## Revalidação 1.1.3 (diferencial SHA-exato)
-
-- **Artefato 1.1.3:** lexscaves-1.1.3-neoforge+1.21.1.jar (SHA-1 830099d350b8e80860a952e8491714ff7d78d957, SHA-256 3e1eba33454e93e862c47b4f4cc21873fde54806bebd09f4e240f4b7670f443d, 75290877 bytes). Manifesto: [EVIDENCE-MANIFEST-1.1.3.json](../EVIDENCE-MANIFEST-1.1.3.json) / [CROSS-VERSION-REVALIDATION-1.0.10-1.1.3.md](../CROSS-VERSION-REVALIDATION-1.0.10-1.1.3.md).
-- **Resultado:** UNCHANGED_BY_HASH — todos os hashes de evidência provider referenciados nesta ficha foram encontrados no manifesto 1.1.3; elegível para reancoragem com evidência, sem promoção automática de QA física/hook.
-- **Limites:** selos/contratos 1.0.10 preservados; NO_MUTATION; mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED; perk_certification não promovida por identidade de hash isolada.
