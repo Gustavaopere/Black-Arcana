@@ -4,19 +4,19 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 123/132.**
+**Fichas catalogadas (somente fichas detectadas): 123/138.**
 
-**Barra das fichas catalogadas:** `██████████████████░░ 93.2%`
+**Barra das fichas catalogadas:** `█████████████████░░░ 89.1%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 123/132.**
+**Homologadas para perks (somente fichas detectadas): 123/138.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████████░░ 93.2%`
+**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 89.1%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Registro específico confirmado:** afixos stock (94) + gemas stock (23) + World Tiers (5) + Augmentation stock de mobs (1) + raridades stock (5) + Elites stock (4); recorte da fonte 8.8.0, não universo integral: 132 ([fonte](ELITES-8.8.0.md)). Outros sistemas/objetos podem existir.
+**Registro específico confirmado:** afixos stock (94) + gemas stock (23) + World Tiers (5) + Augmentation stock de mobs (1) + raridades stock (5) + Elites stock (4) + Invaders stock (31, sendo 8 condicionados ao Twilight Forest); recorte da fonte 8.8.0, não universo integral: 163 ([fonte](INVADERS-8.8.0.md)). Outros sistemas/objetos podem existir.
 
 **Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; universo integral ainda depende de validação.
 
@@ -144,6 +144,12 @@
 | ✅ | Molten Breach | [gems/the_nether/molten_breach.md](gems/the_nether/molten_breach.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Forest | [gems/twilight/forest.md](gems/twilight/forest.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Queen | [gems/twilight/queen.md](gems/twilight/queen.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Blaze The Nether | [invaders/blaze-the-nether.md](invaders/blaze-the-nether.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Bogged In Wet Overworld | [invaders/bogged-in-wet-overworld.md](invaders/bogged-in-wet-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Bogged Overworld | [invaders/bogged-overworld.md](invaders/bogged-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Breeze Overworld | [invaders/breeze-overworld.md](invaders/breeze-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Enderman Overworld | [invaders/enderman-overworld.md](invaders/enderman-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Enderman The End | [invaders/enderman-the-end.md](invaders/enderman-the-end.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Common | [rarities/common.md](rarities/common.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Epic | [rarities/epic.md](rarities/epic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mythic | [rarities/mythic.md](rarities/mythic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -163,6 +169,7 @@
 | ✅ | Augmentations | 1/1 (100.0%) | 1 | [Abrir índice](augmentations/INDEX.md) |
 | ✅ | Elites | 4/4 (100.0%) | 4 | [Abrir índice](elites/INDEX.md) |
 | ⚠️ | Gems | 18/23 (78.3%) | 18 | [Abrir índice](gems/INDEX.md) |
+| ⚠️ | Invaders | 0/6 (0.0%) | 0 | [Abrir índice](invaders/INDEX.md) |
 | ✅ | Rarities | 5/5 (100.0%) | 5 | [Abrir índice](rarities/INDEX.md) |
 | ⚠️ | World Tiers | 1/5 (20.0%) | 1 | [Abrir índice](world-tiers/INDEX.md) |
 

@@ -14642,8 +14642,9 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "4.0.3",
-      "artifact_sha1": "e5051c2385a426d05bf203ba8081a23d891f6686",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "installed_artifact_identity": "NOT_VERIFIED",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
       "perk_certification": "NOT_CERTIFIED",
@@ -14651,32 +14652,32 @@
       "provider_universe_closed": false,
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-DRUID-RITUAL.md",
-          "reason": "SHA-exact publisher 4.0.3 recipe, holder ID, DRUID_RUNE and constructor supplied by bootstrap 38."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Pinned 5.1 Druid recipe, typed egg and exact DruidPetEntity factory in the publisher registry."
         },
         "behavior": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-DRUID-RITUAL.md",
-          "reason": "Matching by total counts, three peripheral debits, retained Spore Blossom, one central shard and automated transfer."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Manual altar validity reset, preserved flower and typed output assembly; native bed and hatching flow."
         },
         "parameters": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-DRUID-RITUAL.md",
-          "reason": "Cardinal offsets of two blocks, 100 valid counter increments, particles every ten, and 20 active ticks per transfer."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/druid-shard.md",
+          "reason": "Exact stock ingredients and flags, particle, output component, 100 processed altar ticks and the 6,000 game tick egg threshold."
         },
         "targeting": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-DRUID-RITUAL.md",
-          "reason": "Craft operates on the central and peripheral block inventories. Composter and Evocation Blastwave are visual; damage and projectile mechanics are inapplicable."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Cardinal four-pedestal match, Sniffer Egg center and Druid entity registry route."
         },
         "costs": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-DRUID-RITUAL.md",
-          "reason": "One Familiar Soul and one of each of three consumed inputs, with one Spore Blossom required and retained. No mana, XP or player cooldown."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/druid-shard.md",
+          "reason": "Three peripheral inputs consumed. Required Spore Blossom stays on its pedestal after the stock manual debit."
         },
         "integration": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-DRUID-RITUAL.md",
-          "reason": "Native inventory and clock authority, automator reuse of a retained catalyst and separate FamiliarsLib consumer. Hook and Mastery attribution remain unverified."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/druid-shard.md",
+          "reason": "Manual craft and bed ownership remain separate native operations, with automation and mutations pending."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-DRUID-RITUAL.md",
-          "reason": "Replays both pinned publisher artifacts, shared altar seal, exact recipe, retention and resupply branch anchors, registry and downstream method."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "SHA-exact resource replay plus descriptor and bootstrap evidence from three pinned publishers."
         }
       }
     },
@@ -38429,6 +38430,49 @@
           "reason": "Dossiê compartilhado, hashes do produtor, consumidores e JSONs de gear sets; reprodução delimitada."
         }
       }
+    },
+    "✅-alshanex-familiars/rituals/duplicate-identity-vessel.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Pinned stock duplicate recipe, IdentityVesselItem registry and FamiliarIdentity persistent and network codecs."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Manual component gates, assembled dynamic result, native identity extraction and application."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/duplicate-identity-vessel.md",
+          "reason": "Declared unit output, four exact peripherals with consume flags, clock, particle and type and color fields."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Empty center and filled peripheral conditions, four-pedestal geometry and owner and same-type gates for subsequent use."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/duplicate-identity-vessel.md",
+          "reason": "One Timeless Slurry consumed; the source vessel, Arcane Rune and Sculk Catalyst remain in the manual layout."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/duplicate-identity-vessel.md",
+          "reason": "Manual copy, native server color interaction, and exact Automator comparison boundary with gameplay QA pending."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Reproducible resource, typed descriptors, code offsets and runtime event declaration seal on three pinned archives."
+        }
+      }
     }
   },
   "providers": {},
@@ -38454,9 +38498,9 @@
       "source": "EXACT-TECHNICAL-CONTRACTS-1.0.10.md"
     },
     "✅-apotheosis": {
-      "scope": "afixos stock (94) + gemas stock (23) + World Tiers (5) + Augmentation stock de mobs (1) + raridades stock (5) + Elites stock (4); recorte da fonte 8.8.0, não universo integral",
-      "total": 132,
-      "source": "ELITES-8.8.0.md"
+      "scope": "afixos stock (94) + gemas stock (23) + World Tiers (5) + Augmentation stock de mobs (1) + raridades stock (5) + Elites stock (4) + Invaders stock (31, sendo 8 condicionados ao Twilight Forest); recorte da fonte 8.8.0, não universo integral",
+      "total": 163,
+      "source": "INVADERS-8.8.0.md"
     }
   }
 }
