@@ -221,3 +221,7 @@ Fortunate, Unbound e Winged permanecem históricos: inspeções iniciais de algu
 | client-1.21.1-20240808.144430-srg.jar | net/minecraft/world/entity/ai/attributes/AttributeInstance.class | 734e75edbc569c72565a92e05653ae126fe554f4872faf72c0916463bef399ba |
 
 Reprodução: consultar API Modrinth version_file/<SHA-1>?algorithm=sha1 para o artefato histórico; calcular SHA-1/SHA-256 dos arquivos; zipfile.ZipFile para listar membros, comparar json.loads e bytes .class; javap -classpath JAR -p -c para as classes e métodos citados, javap -v -p para Inject, Redirect, SubscribeEvent e BootstrapMethods. Para host, classpath client patch; universal; SRG nesta ordem. Sem descompilar/copiar implementação. Sem QA física ou garantia de interação com mixins concorrentes; NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
+## Continuidade — fechamento de armadura
+
+O checkpoint de 13 migrações acima permanece histórico. [Lote complementar de 14 fichas](EVIDENCE-8.9.0-ARMOR-FLIGHT-REDUCTION-EFFECTS.md): Fortunate, Unbound, Winged, seis reduções e cinco efeitos. Agora 27/27 identidades das três famílias de armadura migradas, além dos cinco novos afixos 8.9.0 (32/99). Sem alteração do universo ou total de identidades certificadas. Próximo: breaker, em ordem de fichas e consumidores compartilhados.

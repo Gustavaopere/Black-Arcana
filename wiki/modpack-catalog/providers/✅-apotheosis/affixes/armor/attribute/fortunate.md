@@ -1,5 +1,20 @@
 # Fortunate
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
+
+## Atualização diferencial da versão instalada (04/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:armor/attribute/fortunate, codec apotheosis:attribute. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; Minecraft 1.21.1 / NeoForge 21.1.250 / Java 21. Recurso data/apotheosis/affixes/armor/attribute/fortunate.json, SHA-256 atual 4f71c51b5315cdd2f179bc3424f7422d39da3ab52c573a0b50335a4766c69335, histórico 4f71c51b5315cdd2f179bc3424f7422d39da3ab52c573a0b50335a4766c69335; JSON semanticamente igual. Magnitudes e parâmetros históricos mantidos. Definição stock: {"attribute": "minecraft:generic.luck", "categories": ["apotheosis:helmet", "apotheosis:chestplate", "apotheosis:leggings", "apotheosis:boots"], "definition": {"affix_type": "stat", "exclusive_set": [], "weights": {"quality": 0.1, "weight": 25}}, "operation": "add_value", "type": "apotheosis:attribute", "values": {"apotheosis:common": {"max": 1.5, "min": 0.5, "step": 0.25}, "apotheosis:epic": {"max": 3.5, "min": 1.5, "step": 0.25}, "apotheosis:mythic": {"max": 5.0, "min": 3.0, "step": 0.25}, "apotheosis:rare": {"max": 3.0, "min": 1.5, "step": 0.25}, "apotheosis:uncommon": {"max": 1.5, "min": 0.5, "step": 0.25}}}.
+
+LUCK ADD_VALUE, base 0, faixa declarada [-1024,1024]. Player.getLuck lê atributo (0–8). GenContext.forPlayerAtPos usa getLuck; forLoot usa LootContext.getLuck se findPlayer encontra Player (THIS_ENTITY, ATTACKING_ENTITY, DIRECT_ATTACKING_ENTITY, LAST_DAMAGE_PLAYER), senão null. AffixLootModifier.doApply gate de pattern e nextFloat<=chance separado da escolha ponderada. Peso de afixo = w+round(luck*q), só positivo elegível. Host LootPool.addRandomItems calcula rolls + floor(bonusRolls*luck), depois sorteia proporcionalmente ao peso positivo; EntryBase.getWeight = max(0,floor(w+q*luck)), diferente de Apotheosis. LivingEntity.dropFromLootTable (82–114) fornece sorte do último jogador atacante quando flag booleana e player presentes. FishingHook.retrieve (129–162) passa THIS_ENTITY=hook, ATTACKING_ENTITY=owner e luck do hook + sorte viva do Player; ItemFishedEvent pode cancelar. Não aumenta todo drop, XP, dano ou chance absoluta; depende de contexto/tabela.
+
+Composição de atributos, grupos de slot e produtor de nível já demonstrados no dossiê diferencial anterior. Produtor de nível e Malice, filtros, persistência, callsites e hashes em [dossiê físico deste lote](../../../EVIDENCE-8.9.0-ARMOR-FLIGHT-REDUCTION-EFFECTS.md) e [delta compartilhado](../../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). Não cria cast, fonte de dano, projétil, área ou custo próprio, salvo dano do consumidor instant_health invertido expressamente descrito. Pontos observáveis não constituem autorização de hooks. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Datapacks externos, coexistência e QA física não testados.
+
+## Registro histórico preservado — versão 8.8.0
+
+As seções seguintes mantêm a evidência histórica de fonte pinada. Em caso de divergência prevalece a seção atual.
+
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 Aumenta sorte, sem chance universal fixa de loot.

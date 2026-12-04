@@ -1,5 +1,20 @@
 # Revitalizing
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
+
+## Atualização diferencial da versão instalada (04/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:armor/mob_effect/revitalizing, codec apotheosis:mob_effect. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; Minecraft 1.21.1 / NeoForge 21.1.250 / Java 21. Recurso data/apotheosis/affixes/armor/mob_effect/revitalizing.json, SHA-256 atual 9c6681c7cc18d1141b5c2704a14d1f9e133ca7aa8bde6411c276f4c8035a0643, histórico 9c6681c7cc18d1141b5c2704a14d1f9e133ca7aa8bde6411c276f4c8035a0643; JSON semanticamente igual. Magnitudes e parâmetros históricos mantidos. Definição stock: {"definition": {"affix_type": "basic_effect", "exclusive_set": [], "weights": {"quality": 0.1, "weight": 25}}, "mob_effect": "minecraft:instant_health", "target": "hurt_self", "type": "apotheosis:mob_effect", "types": ["apotheosis:chestplate", "apotheosis:leggings"], "values": {"apotheosis:epic": {"amplifier": 0.0, "cooldown": 300, "duration": 1.0}, "apotheosis:mythic": {"amplifier": {"max": 1.0, "min": 0.0, "step": 0.25}, "cooldown": 240, "duration": 1.0}}}.
+
+HURT_SELF: minecraft:instant_health, duração 1 tick, não heal síncrono do ataque. InstantenousMobEffect.shouldApplyEffectTickThisTick exige duração>=1; MobEffectInstance.tick chama applyEffectTick e decrementa; HealOrHarmMobEffect.applyEffectTick compara isHarm=false e LivingEntity.isInvertedHealAndHarm (tag INVERTED_HEALING_AND_HARM). Normal heal(max(4<<A,0)); invertido hurt(damageSources.magic(),6<<A), sem source explícito do afixo. A=0/1/2 cura nominal 4/8/16 ou dano 6/12/24 HP. Cura passa por LivingHealEvent e HEALING_RECEIVED, vida máxima; dano segue pipeline existente. Não ressurreição; exclusão bilateral com Bursting.
+
+Cadeia TAIL EnchantmentHelper.doPostAttackEffectsWithItemSource -> vítima.getAllSlots -> AffixInstance.doPostHurt -> MobEffectAffix.applyEffect. Servidor, categoria/raridade, CD por receptor+ID com CDR vivo; addEffect sem owner explícito e inicia CD não zero mesmo se addEffect false. Sem stack_on_reapply stock; duração/A via getInt; persistência do efeito e tracker nativos. Produtor de nível e Malice, filtros, persistência, callsites e hashes em [dossiê físico deste lote](../../../EVIDENCE-8.9.0-ARMOR-FLIGHT-REDUCTION-EFFECTS.md) e [delta compartilhado](../../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). Não cria cast, fonte de dano, projétil, área ou custo próprio, salvo dano do consumidor instant_health invertido expressamente descrito. Pontos observáveis não constituem autorização de hooks. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Datapacks externos, coexistência e QA física não testados.
+
+## Registro histórico preservado — versão 8.8.0
+
+As seções seguintes mantêm a evidência histórica de fonte pinada. Em caso de divergência prevalece a seção atual.
+
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 Instant Health no portador, duração de 1 tick. Não chama heal diretamente. [InstantStatusEffect.java](https://github.com/Soumeh/1.21.1-Deobfuscated/blob/414d16968de22d168f6b636a9e8d1f80401161d7/minecraft/src/net/minecraft/entity/effect/InstantStatusEffect.java) permite atualização com duração≥1; [InstantHealthOrDamageStatusEffect.java](https://github.com/Soumeh/1.21.1-Deobfuscated/blob/414d16968de22d168f6b636a9e8d1f80401161d7/minecraft/src/net/minecraft/entity/effect/InstantHealthOrDamageStatusEffect.java) applyUpdateEffect cura max(4<<A,0) ou, se hasInvertedHealingAndHarm (tag INVERTED_HEALING_AND_HARM), dano magic 6<<A. A=0/1/2: cura nominal 4/8/16 HP ou dano 6/12/24 HP em invertidos. Cura passa pelo LivingHealEvent e [Spiritual](../attribute/spiritual.md), limitada ao máximo; dano sem owner explícito do afixo. Não equivale a cura síncrona do golpe ou ressurreição.

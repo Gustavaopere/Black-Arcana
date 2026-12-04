@@ -1,5 +1,20 @@
 # Nimble
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
+
+## Atualização diferencial da versão instalada (04/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:armor/mob_effect/nimble, codec apotheosis:mob_effect. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; Minecraft 1.21.1 / NeoForge 21.1.250 / Java 21. Recurso data/apotheosis/affixes/armor/mob_effect/nimble.json, SHA-256 atual 974e17528182e1151adc8508a55a018d420fe7ba859a95a95e3f8a8436a052ee, histórico 974e17528182e1151adc8508a55a018d420fe7ba859a95a95e3f8a8436a052ee; JSON semanticamente igual. Magnitudes e parâmetros históricos mantidos. Definição stock: {"definition": {"affix_type": "basic_effect", "exclusive_set": [], "weights": {"quality": 0.1, "weight": 25}}, "mob_effect": "minecraft:speed", "target": "hurt_self", "type": "apotheosis:mob_effect", "types": ["apotheosis:leggings", "apotheosis:boots"], "values": {"apotheosis:epic": {"amplifier": {"max": 2.0, "min": 0.0, "step": 0.25}, "cooldown": 700, "duration": {"max": 400.0, "min": 200.0, "step": 20.0}}, "apotheosis:mythic": {"amplifier": {"max": 2.0, "min": 0.0, "step": 0.5}, "cooldown": 600, "duration": {"max": 400.0, "min": 200.0, "step": 20.0}}, "apotheosis:rare": {"amplifier": 0.0, "cooldown": 800, "duration": {"max": 400.0, "min": 200.0, "step": 20.0}}, "apotheosis:uncommon": {"amplifier": 0.0, "cooldown": 800, "duration": {"max": 300.0, "min": 100.0, "step": 20.0}}}}.
+
+HURT_SELF: minecraft:speed; MobEffects inicializa MOVEMENT_SPEED ADD_MULTIPLIED_TOTAL de 0.20000000298023224; AttributeTemplate.create(A) sem curva multiplica por (A+1). A=0/1/2/4 implica +20/40/60/100% nominal como modificador (não velocidade terminal). Player.getSpeed e LivingEntity movimento usam atributo vivo; toggles Steadfast/Unhurried podem limitar bônus em getAttributeValue. CD do portador, não novo sprint ou teleporte.
+
+Cadeia TAIL EnchantmentHelper.doPostAttackEffectsWithItemSource -> vítima.getAllSlots -> AffixInstance.doPostHurt -> MobEffectAffix.applyEffect. Servidor, categoria/raridade, CD por receptor+ID com CDR vivo; addEffect sem owner explícito e inicia CD não zero mesmo se addEffect false. Sem stack_on_reapply stock; duração/A via getInt; persistência do efeito e tracker nativos. Produtor de nível e Malice, filtros, persistência, callsites e hashes em [dossiê físico deste lote](../../../EVIDENCE-8.9.0-ARMOR-FLIGHT-REDUCTION-EFFECTS.md) e [delta compartilhado](../../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). Não cria cast, fonte de dano, projétil, área ou custo próprio, salvo dano do consumidor instant_health invertido expressamente descrito. Pontos observáveis não constituem autorização de hooks. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Datapacks externos, coexistência e QA física não testados.
+
+## Registro histórico preservado — versão 8.8.0
+
+As seções seguintes mantêm a evidência histórica de fonte pinada. Em caso de divergência prevalece a seção atual.
+
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 Speed no portador. [StatusEffects.java](https://github.com/Soumeh/1.21.1-Deobfuscated/blob/414d16968de22d168f6b636a9e8d1f80401161d7/minecraft/src/net/minecraft/entity/effect/StatusEffects.java) registra minecraft:effect.speed, MOVEMENT_SPEED, ADD_MULTIPLIED_TOTAL 0,2F×(A+1); A=0/1/2 → +20/40/60%; L=2 pode gerar A=4 (+100%). [StatusEffect.java](https://github.com/Soumeh/1.21.1-Deobfuscated/blob/414d16968de22d168f6b636a9e8d1f80401161d7/minecraft/src/net/minecraft/entity/effect/StatusEffect.java) substitui modificador pelo ID e remove ao expirar. Consumidores [Windswept](../attribute/windswept.md) e [Aquatic](../attribute/aquatic.md): não equiparar bônus a velocidade fixa em blocos/s ou a velocidade de voo/projéteis.

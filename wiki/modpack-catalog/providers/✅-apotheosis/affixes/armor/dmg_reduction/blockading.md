@@ -1,5 +1,20 @@
 # Blockading
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
+
+## Atualização diferencial da versão instalada (04/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:armor/dmg_reduction/blockading, codec apotheosis:damage_reduction. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; Minecraft 1.21.1 / NeoForge 21.1.250 / Java 21. Recurso data/apotheosis/affixes/armor/dmg_reduction/blockading.json, SHA-256 atual 3adb57d999b85b2cd766033dbf53f14b7eaf4c78bdebe6514fa4898c9229f3cc, histórico 3adb57d999b85b2cd766033dbf53f14b7eaf4c78bdebe6514fa4898c9229f3cc; JSON semanticamente igual. Magnitudes e parâmetros históricos mantidos. Definição stock: {"categories": ["apotheosis:chestplate", "apotheosis:leggings"], "damage_type": "physical", "definition": {"affix_type": "ability", "exclusive_set": [], "weights": {"quality": 0.1, "weight": 25}}, "type": "apotheosis:damage_reduction", "values": {"apotheosis:common": {"max": 0.05, "min": 0.01}, "apotheosis:epic": {"max": 0.1, "min": 0.05}, "apotheosis:mythic": {"max": 0.15, "min": 0.05}, "apotheosis:rare": {"max": 0.1, "min": 0.05}, "apotheosis:uncommon": {"max": 0.05, "min": 0.01}}}.
+
+PHYSICAL -> AttributesUtil.isPhysicalDamage: exige neoforge:is_physical e ausência de apothic_attributes:is_non_physical. Stock inclui ataques, flecha, queda e outros; AA acrescenta current_hp_damage, exclusões magic, poison, wither, fire, explosion, lightning, freezing. O nome não implica bloquear com escudo. Tags extras da instância não são expandidas recursivamente pelo mixin, portanto adicionar magic à fonte não prova que se tornou não física. Exclusão bilateral com Runed via definição deste.
+
+Cadeia LOW LivingIncomingDamageEvent -> getAllSlots -> AffixInstance.onHurt -> DamageReductionAffix.onHurt -> setAmount. D*(1-r) se tipo e gates passam; BYPASSES_INVULNERABILITY e BYPASSES_ENCHANTMENTS retornam D; composição multiplicativa, sem clamp explícito de r. StepFunction default step 0.01; tabela histórica preservada. Não exige slot corporal real. Produtor de nível e Malice, filtros, persistência, callsites e hashes em [dossiê físico deste lote](../../../EVIDENCE-8.9.0-ARMOR-FLIGHT-REDUCTION-EFFECTS.md) e [delta compartilhado](../../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). Não cria cast, fonte de dano, projétil, área ou custo próprio, salvo dano do consumidor instant_health invertido expressamente descrito. Pontos observáveis não constituem autorização de hooks. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Datapacks externos, coexistência e QA física não testados.
+
+## Registro histórico preservado — versão 8.8.0
+
+As seções seguintes mantêm a evidência histórica de fonte pinada. Em caso de divergência prevalece a seção atual.
+
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 Reduz dano físico pela classificação do Apothic Attributes. Não exige bloqueio com escudo, não é imunidade física universal.
