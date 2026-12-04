@@ -4,19 +4,19 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 114/123.**
+**Fichas catalogadas (somente fichas detectadas): 119/128.**
 
-**Barra das fichas catalogadas:** `██████████████████░░ 92.7%`
+**Barra das fichas catalogadas:** `██████████████████░░ 93.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 114/123.**
+**Homologadas para perks (somente fichas detectadas): 119/128.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████████░░ 92.7%`
+**Barra dos contratos técnicos estáticos:** `██████████████████░░ 93.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Registro específico confirmado:** afixos stock (94) + gemas stock (23) + World Tiers (5) + Augmentation stock de mobs (1); recorte da fonte 8.8.0, não universo integral: 123 ([fonte](WORLD-TIERS-8.8.0.md)). Outros sistemas/objetos podem existir.
+**Registro específico confirmado:** afixos stock (94) + gemas stock (23) + World Tiers (5) + Augmentation stock de mobs (1) + raridades stock (5); recorte da fonte 8.8.0, não universo integral: 128 ([fonte](RARITIES-8.8.0.md)). Outros sistemas/objetos podem existir.
 
 **Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; universo integral ainda depende de validação.
 
@@ -140,6 +140,11 @@
 | ✅ | Molten Breach | [gems/the_nether/molten_breach.md](gems/the_nether/molten_breach.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Forest | [gems/twilight/forest.md](gems/twilight/forest.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Queen | [gems/twilight/queen.md](gems/twilight/queen.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Common | [rarities/common.md](rarities/common.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Epic | [rarities/epic.md](rarities/epic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mythic | [rarities/mythic.md](rarities/mythic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Rare | [rarities/rare.md](rarities/rare.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Uncommon | [rarities/uncommon.md](rarities/uncommon.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Ascent | [world-tiers/ascent.md](world-tiers/ascent.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Frontier | [world-tiers/frontier.md](world-tiers/frontier.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Haven | [world-tiers/haven.md](world-tiers/haven.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -153,6 +158,7 @@
 | ✅ | Affixes | 94/94 (100.0%) | 94 | [Abrir índice](affixes/INDEX.md) |
 | ✅ | Augmentations | 1/1 (100.0%) | 1 | [Abrir índice](augmentations/INDEX.md) |
 | ⚠️ | Gems | 18/23 (78.3%) | 18 | [Abrir índice](gems/INDEX.md) |
+| ✅ | Rarities | 5/5 (100.0%) | 5 | [Abrir índice](rarities/INDEX.md) |
 | ⚠️ | World Tiers | 1/5 (20.0%) | 1 | [Abrir índice](world-tiers/INDEX.md) |
 
 ## Critério do ✅

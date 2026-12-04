@@ -37930,6 +37930,297 @@
           "reason": "Dossiê compartilhado com blobs e fontes pinadas."
         }
       }
+    },
+    "✅-alshanex-familiars/spells/summon-shadows.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-SUMMON-SHADOWS.md",
+          "reason": "Exact publisher pins, registered ShadowSummonSpell and summoned_shadow, typed native factory and local display name."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/spells/summon-shadows.md",
+          "reason": "Initial formation, separate shadow expiry and one follow-up cast, native removal and persistence branches."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/spells/summon-shadows.md",
+          "reason": "Cast time, mana, cooldown, one placement attempt per level, formula for formation, lifespan and native melee attributes."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-SUMMON-SHADOWS.md",
+          "reason": "Owner goals, retaliation predicate, melee Blood damage attribution and inbound damage filtering."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/spells/summon-shadows.md",
+          "reason": "Initial player settlement, one recast without the initial debit, station eligibility and separate NPC cast flow."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/spells/summon-shadows.md",
+          "reason": "Separates cast, individual melee damage attempts and removal for Mastery and future perks, with mutation pending."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-SUMMON-SHADOWS.md",
+          "reason": "Reproducible three-archive verification of classes, resources, typed JVM paths and the shared station evidence."
+        }
+      }
+    },
+    "✅-alshanex-familiars/spells/switcheroo.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-SWITCHEROO.md",
+          "reason": "Pinned Alshanex 5.1, Iron’s 3.16.4 and FamiliarsLib 2.1. Switcheroo registration and exact familiar spellbook factory."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/spells/switcheroo.md",
+          "reason": "Target position and entity resolved by UUID; independent movement events, dismount, fall reset, visuals and cast data cleanup."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/spells/switcheroo.md",
+          "reason": "Mana, level, cooldown, instant cast, effective aim reach and hitbox inflation with exact modifier ownership."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-SWITCHEROO.md",
+          "reason": "Pre-cast raycast, occlusion and owner UUID gate; callback resolves the saved UUID before two moves."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/spells/switcheroo.md",
+          "reason": "Native mana and cooldown sources, station-only reroll conditions and level V innate spellbook route."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/spells/switcheroo.md",
+          "reason": "Separates native cast settlement, movement events, visual packets and server-side outcome for Mastery."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-SWITCHEROO.md",
+          "reason": "Reproducible pinned JAR verification of typed target helpers, listeners’ cancellation gates and spellbook initialization."
+        }
+      }
+    },
+    "✅-apotheosis/rarities/common.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Perfil stock de geração, override Shears e consumidores delimitados; sem paridade binária ou configuração física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/rarities/common.md",
+          "reason": "JSON stock e registry fixados."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/rarities/common.md",
+          "reason": "Pipeline de geração, override e consumidores."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/rarities/common.md",
+          "reason": "Pesos e regras ordenadas."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/rarities/common.md",
+          "reason": "ItemStack, categoria, contexto e filtros."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/rarities/common.md",
+          "reason": "Custos próprios N/A e fronteira de receita."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/rarities/common.md",
+          "reason": "Persistência e NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/RARITIES-8.8.0.md",
+          "reason": "Dossiê de hashes e reprodução."
+        }
+      }
+    },
+    "✅-apotheosis/rarities/epic.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Perfil stock de geração, override Shears e consumidores delimitados; sem paridade binária ou configuração física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/rarities/epic.md",
+          "reason": "JSON stock e registry fixados."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/rarities/epic.md",
+          "reason": "Pipeline de geração, override e consumidores."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/rarities/epic.md",
+          "reason": "Pesos e regras ordenadas."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/rarities/epic.md",
+          "reason": "ItemStack, categoria, contexto e filtros."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/rarities/epic.md",
+          "reason": "Custos próprios N/A e fronteira de receita."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/rarities/epic.md",
+          "reason": "Persistência e NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/RARITIES-8.8.0.md",
+          "reason": "Dossiê de hashes e reprodução."
+        }
+      }
+    },
+    "✅-apotheosis/rarities/mythic.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Perfil stock de geração, override Shears e consumidores delimitados; sem paridade binária ou configuração física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/rarities/mythic.md",
+          "reason": "JSON stock e registry fixados."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/rarities/mythic.md",
+          "reason": "Pipeline de geração, override e consumidores."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/rarities/mythic.md",
+          "reason": "Pesos e regras ordenadas."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/rarities/mythic.md",
+          "reason": "ItemStack, categoria, contexto e filtros."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/rarities/mythic.md",
+          "reason": "Custos próprios N/A e fronteira de receita."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/rarities/mythic.md",
+          "reason": "Persistência e NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/RARITIES-8.8.0.md",
+          "reason": "Dossiê de hashes e reprodução."
+        }
+      }
+    },
+    "✅-apotheosis/rarities/rare.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Perfil stock de geração, override Shears e consumidores delimitados; sem paridade binária ou configuração física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/rarities/rare.md",
+          "reason": "JSON stock e registry fixados."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/rarities/rare.md",
+          "reason": "Pipeline de geração, override e consumidores."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/rarities/rare.md",
+          "reason": "Pesos e regras ordenadas."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/rarities/rare.md",
+          "reason": "ItemStack, categoria, contexto e filtros."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/rarities/rare.md",
+          "reason": "Custos próprios N/A e fronteira de receita."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/rarities/rare.md",
+          "reason": "Persistência e NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/RARITIES-8.8.0.md",
+          "reason": "Dossiê de hashes e reprodução."
+        }
+      }
+    },
+    "✅-apotheosis/rarities/uncommon.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Perfil stock de geração, override Shears e consumidores delimitados; sem paridade binária ou configuração física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/rarities/uncommon.md",
+          "reason": "JSON stock e registry fixados."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/rarities/uncommon.md",
+          "reason": "Pipeline de geração, override e consumidores."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/rarities/uncommon.md",
+          "reason": "Pesos e regras ordenadas."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/rarities/uncommon.md",
+          "reason": "ItemStack, categoria, contexto e filtros."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/rarities/uncommon.md",
+          "reason": "Custos próprios N/A e fronteira de receita."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/rarities/uncommon.md",
+          "reason": "Persistência e NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/RARITIES-8.8.0.md",
+          "reason": "Dossiê de hashes e reprodução."
+        }
+      }
     }
   },
   "providers": {},
@@ -37955,9 +38246,9 @@
       "source": "EXACT-TECHNICAL-CONTRACTS-1.0.10.md"
     },
     "✅-apotheosis": {
-      "scope": "afixos stock (94) + gemas stock (23) + World Tiers (5) + Augmentation stock de mobs (1); recorte da fonte 8.8.0, não universo integral",
-      "total": 123,
-      "source": "WORLD-TIERS-8.8.0.md"
+      "scope": "afixos stock (94) + gemas stock (23) + World Tiers (5) + Augmentation stock de mobs (1) + raridades stock (5); recorte da fonte 8.8.0, não universo integral",
+      "total": 128,
+      "source": "RARITIES-8.8.0.md"
     }
   }
 }
