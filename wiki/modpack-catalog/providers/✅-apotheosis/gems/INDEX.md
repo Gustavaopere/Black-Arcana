@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 16/23.**
+**Fichas catalogadas (somente fichas detectadas): 18/23.**
 
-**Barra das fichas catalogadas:** `█████████████░░░░░░░ 69.6%`
+**Barra das fichas catalogadas:** `███████████████░░░░░ 78.3%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 16/23.**
+**Homologadas para perks (somente fichas detectadas): 18/23.**
 
-**Barra dos contratos técnicos estáticos:** `█████████████░░░░░░░ 69.6%`
+**Barra dos contratos técnicos estáticos:** `███████████████░░░░░ 78.3%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -33,14 +33,14 @@
 | ✅ | Splendor | [core/splendor.md](core/splendor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Tyrannical | [core/tyrannical.md](core/tyrannical.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Warlord | [core/warlord.md](core/warlord.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Earth | [overworld/earth.md](overworld/earth.md) | ⚠️ não certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Earth | [overworld/earth.md](overworld/earth.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Royalty | [overworld/royalty.md](overworld/royalty.md) | ⚠️ não certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Verdant Ruin | [overworld/verdant_ruin.md](overworld/verdant_ruin.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Endersurge | [the_end/endersurge.md](the_end/endersurge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mageslayer | [the_end/mageslayer.md](the_end/mageslayer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Blood Lord | [the_nether/blood_lord.md](the_nether/blood_lord.md) | ⚠️ não certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Inferno | [the_nether/inferno.md](the_nether/inferno.md) | ⚠️ não certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Molten Breach | [the_nether/molten_breach.md](the_nether/molten_breach.md) | ⚠️ não certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Molten Breach | [the_nether/molten_breach.md](the_nether/molten_breach.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Forest | [twilight/forest.md](twilight/forest.md) | ⚠️ não certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Queen | [twilight/queen.md](twilight/queen.md) | ⚠️ não certificado | ⚠️ não verificado | ⚠️ não testado |
 
@@ -49,9 +49,9 @@
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
 | ✅ | Core | 13/13 (100.0%) | 13 | [Abrir índice](core/INDEX.md) |
-| ⚠️ | Overworld | 1/3 (33.3%) | 1 | [Abrir índice](overworld/INDEX.md) |
+| ⚠️ | Overworld | 2/3 (66.7%) | 2 | [Abrir índice](overworld/INDEX.md) |
 | ✅ | The End | 2/2 (100.0%) | 2 | [Abrir índice](the_end/INDEX.md) |
-| ⚠️ | The Nether | 0/3 (0.0%) | 0 | [Abrir índice](the_nether/INDEX.md) |
+| ⚠️ | The Nether | 1/3 (33.3%) | 1 | [Abrir índice](the_nether/INDEX.md) |
 | ⚠️ | Twilight | 0/2 (0.0%) | 0 | [Abrir índice](twilight/INDEX.md) |
 
 ## Critério do ✅

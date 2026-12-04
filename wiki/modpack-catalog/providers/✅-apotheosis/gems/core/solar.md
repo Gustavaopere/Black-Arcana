@@ -25,7 +25,7 @@ D/A/CD = ticks/amplificador zero-based/ticks; — = inelegível, não zero. Valo
 ## Consumidores e condições
 
 - **melee_weapon,trident / apothic_attributes:fire_damage:** AuxDmgTracker com gates de frio, fonte fire_damage atribuída ao atacante, magic e bypass armor; após hurt true acrescenta int(10*dmg) fire ticks, dmg solicitado. Tipo auxiliar não implica IS_FIRE. [Consumidor](../../affixes/melee/attribute/infernal.md).
-- **chestplate,leggings / minecraft:generic.gravity:** Gravidade efetiva e ajuste de queda; m=-1.04 corresponde a fator -0.04 antes de clamp, não comprova voo controlado. [Consumidor](../../affixes/armor/attribute/gravitational.md).
+- **chestplate,leggings / minecraft:generic.gravity:** Gravidade efetiva e ajuste de queda; JSON stock tem modificadores positivos (0,1 a 1,04), ADD_MULTIPLIED_TOTAL. Em Perfect, m=+1,04 produz fator 2,04 antes de clamp, não −0,04. Com base 0,08 e sem outros modificadores, valor nominal 0,1632 (faixa GENERIC_GRAVITY [−1,1]). Corrigida interpretação de sinal; parâmetro original do JSON preservado. Não é efeito de voo. [Consumidor](../../affixes/armor/attribute/gravitational.md).
 - **boots / minecraft:generic.step_height:** Altura de degrau usada em movimento/colisão, não salto ou teleporte. [Consumidor](../../affixes/armor/attribute/elastic.md).
 
 Atributos passivos no portador conforme grupo de slots. Dano, cura, alcance, estado, owner e CD descritos onde aplicáveis. Sem AOE, summons, mana ou cast próprios. Custos de uso, mitigação e movimento são nativos; não duplicar pipeline.

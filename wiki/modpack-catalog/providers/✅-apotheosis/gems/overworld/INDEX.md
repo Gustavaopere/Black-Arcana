@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 1/3.**
+**Fichas catalogadas (somente fichas detectadas): 2/3.**
 
-**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 33.3%`
+**Barra das fichas catalogadas:** `█████████████░░░░░░░ 66.7%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 1/3.**
+**Homologadas para perks (somente fichas detectadas): 2/3.**
 
-**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 33.3%`
+**Barra dos contratos técnicos estáticos:** `█████████████░░░░░░░ 66.7%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -20,7 +20,7 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Earth | [ficha/earth.md](earth.md) | ⚠️ não certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Earth | [ficha/earth.md](earth.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Royalty | [ficha/royalty.md](royalty.md) | ⚠️ não certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Verdant Ruin | [ficha/verdant_ruin.md](verdant_ruin.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 

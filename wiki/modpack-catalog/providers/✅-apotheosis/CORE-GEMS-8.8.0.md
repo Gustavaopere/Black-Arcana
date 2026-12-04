@@ -2,7 +2,7 @@
 
 Apotheosis-1.21.1-8.8.0.jar, SHA-1 histórico 1e4837fcaf24fe73dba1082656736d872690b303 (modlist #30 22/09/2026); Minecraft 1.21.1 / NeoForge 21.1.250 / Java 21; Apothic Attributes 2.10.1 SHA-1 histórico 6a6b84d09801621df5cc2c8a68f35bd93a6cda0f; Placebo 9.9.2. JAR não relido; paridade binária não comprovada.
 
-Revisões: Apotheosis e825cd9dcb9a6fff5e163659812ff32390e343a6; Apothic Attributes 686361b2c7b0e76bf4158890bb8a2e42ef805622; Placebo d0ca04e61ff805461fbc957e38f3f3741e18cdae; NeoForge 327897179428559b4dd7fd29ef3f9f83aa40452f; espelho host Yarn de terceiro 414d16968de22d168f6b636a9e8d1f80401161d7 (não publicação Mojang). Inventário 23 JSON stock: 13 Core e 10 dimensionais, todas com ficha; 16 certificados no escopo estático da fonte e 7 parciais. Três JSONs condicionais: Inferno requer Apothic Enchanting; Forest e Queen requerem Twilight Forest. Denominador da família de gemas permanece 23; recorte combinado anteriormente registrado de 94 afixos passa a 117 objetos stock (94 + 23), não universo integral. Uma ficha por ID, não por pureza, categoria ou callback. Família distinta dos 94 afixos; não encerra universo integral.
+Revisões: Apotheosis e825cd9dcb9a6fff5e163659812ff32390e343a6; Apothic Attributes 686361b2c7b0e76bf4158890bb8a2e42ef805622; Placebo d0ca04e61ff805461fbc957e38f3f3741e18cdae; NeoForge 327897179428559b4dd7fd29ef3f9f83aa40452f; espelho host Yarn de terceiro 414d16968de22d168f6b636a9e8d1f80401161d7 (não publicação Mojang). Inventário 23 JSON stock: 13 Core e 10 dimensionais, todas com ficha; 18 certificados no escopo estático da fonte e 5 parciais. Três JSONs condicionais: Inferno requer Apothic Enchanting; Forest e Queen requerem Twilight Forest. Denominador da família de gemas permanece 23; recorte combinado anteriormente registrado de 94 afixos passa a 117 objetos stock (94 + 23), não universo integral. Uma ficha por ID, não por pureza, categoria ou callback. Família distinta dos 94 afixos; não encerra universo integral.
 
 | ID apotheosis | Git blob SHA-1 | Estado |
 |---|---|---|
@@ -19,14 +19,14 @@ Revisões: Apotheosis e825cd9dcb9a6fff5e163659812ff32390e343a6; Apothic Attribut
 | [core/splendor](gems/core/splendor.md) | df5380aee2702874b3c100a49a5df03ce839d237 | ✅ estático |
 | [core/tyrannical](gems/core/tyrannical.md) | 3b0b4dc6e8863183a1f300d7ff44e82087d7a364 | ✅ estático |
 | [core/warlord](gems/core/warlord.md) | c203dd177f0094459cb62b52118f48598bef47b9 | ✅ estático |
-| [overworld/earth](gems/overworld/earth.md) | f7974e9defe5f8d90662533a628e95aaf88d3c4a | ⚠️ parcial |
+| [overworld/earth](gems/overworld/earth.md) | f7974e9defe5f8d90662533a628e95aaf88d3c4a | ✅ estático |
 | [overworld/royalty](gems/overworld/royalty.md) | c0d78f19c780e41604ecf1c71887eaaeb6d4ae58 | ⚠️ parcial |
 | [overworld/verdant_ruin](gems/overworld/verdant_ruin.md) | 3f064623a048a7e4e8717bc3576eace920f6ebc6 | ✅ estático |
 | [the_end/endersurge](gems/the_end/endersurge.md) | a9693493623b6c2c977af0b40606b0dc04176af1 | ✅ estático |
 | [the_end/mageslayer](gems/the_end/mageslayer.md) | d510a9aca5c6c4c3c22a362293e52c2ac0051946 | ✅ estático |
 | [the_nether/blood_lord](gems/the_nether/blood_lord.md) | 10d6791d977f5573a6a6bfd676f5f72be8113281 | ⚠️ parcial |
 | [the_nether/inferno](gems/the_nether/inferno.md) | 9c16ffc38322c54c19c6e119dd1e7afc4ca13b1c | ⚠️ parcial |
-| [the_nether/molten_breach](gems/the_nether/molten_breach.md) | f1a6440f4c6191c8ef1e5d9415982e9509683c2b | ⚠️ parcial |
+| [the_nether/molten_breach](gems/the_nether/molten_breach.md) | f1a6440f4c6191c8ef1e5d9415982e9509683c2b | ✅ estático |
 | [twilight/forest](gems/twilight/forest.md) | 2a6e74d0eaf9cecd596eeac12deb80f1a3e1c8db | ⚠️ parcial |
 | [twilight/queen](gems/twilight/queen.md) | f646a64d349249760a40b29bd172151950c9afb6 | ⚠️ parcial |
 
@@ -85,3 +85,32 @@ Modlist atual [RPG Skill Tree](https://github.com/Gustavaopere/neoforge-rpg-skil
 | [FortificationBonus.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/compat/twilight/FortificationBonus.java) | 3a98a364d03555531007ae5336034e8a64b768ce | setShields e CD |
 
 Os objetos parciais têm lacunas individualizadas nas fichas; não elevar por evidência da classe intermediária. Sem novos workflows, hooks ou runtime.
+
+## Continuidade — 03/12/2026
+
+Fechados Earth e Molten Breach, atualizadas cinco parciais e corrigido o sinal de Solar (+1,04, não −1,04; JSON blob 4eab04ef61de60b1adbc9c411a950ad457a99c9c). Nenhum ID novo ou certificado removido. Universo 23 gemas e recorte 117. Prova de consumidores delimitada nas fichas; sem QA, hook ou paridade física.
+
+| Fonte fixada | Blob Git SHA-1 | Contrato |
+|---|---|---|
+| [Enchantments.java](https://github.com/Soumeh/1.21.1-Deobfuscated/blob/414d16968de22d168f6b636a9e8d1f80401161d7/minecraft/src/net/minecraft/enchantment/Enchantments.java) | `4f911dff5b02ec587645d5bd383c1c531f0bb49d` | Sharpness, Protection, Efficiency |
+| [Enchantment.java](https://github.com/Soumeh/1.21.1-Deobfuscated/blob/414d16968de22d168f6b636a9e8d1f80401161d7/minecraft/src/net/minecraft/enchantment/Enchantment.java) | `29778676a2db702a7b6d78d210abe52df846c7ae` | predicado e efeitos |
+| [EnchantmentHelper.java](https://github.com/Soumeh/1.21.1-Deobfuscated/blob/414d16968de22d168f6b636a9e8d1f80401161d7/minecraft/src/net/minecraft/enchantment/EnchantmentHelper.java) | `eb17f60ea41e38cbfab5f4a9425bec3a1fcd13b4` | dispatch |
+| [EnchantmentLevelBasedValue.java](https://github.com/Soumeh/1.21.1-Deobfuscated/blob/414d16968de22d168f6b636a9e8d1f80401161d7/minecraft/src/net/minecraft/enchantment/EnchantmentLevelBasedValue.java) | `86519e0e9d6009fd3069b8b4f30c81e24f0f8ff9` | linear e quadrado |
+| [AddEnchantmentEffect.java](https://github.com/Soumeh/1.21.1-Deobfuscated/blob/414d16968de22d168f6b636a9e8d1f80401161d7/minecraft/src/net/minecraft/enchantment/effect/value/AddEnchantmentEffect.java) | `23d6bbb130e8d698e8e708fe5c0b710358ffc6c8` | soma |
+| [EnchantmentHelper.java.patch](https://github.com/neoforged/NeoForge/blob/327897179428559b4dd7fd29ef3f9f83aa40452f/patches/net/minecraft/world/item/enchantment/EnchantmentHelper.java.patch) | `f04fd8c5f6a0bb3bdad564d5b117f5b5c9333211` | gameplay |
+| [DamageUtil.java](https://github.com/Soumeh/1.21.1-Deobfuscated/blob/414d16968de22d168f6b636a9e8d1f80401161d7/minecraft/src/net/minecraft/entity/DamageUtil.java) | `e0612aeee64b6310f6bc07a251bc44c1186a4faf` | proteção vanilla |
+| [LivingEntity.java](https://github.com/Soumeh/1.21.1-Deobfuscated/blob/414d16968de22d168f6b636a9e8d1f80401161d7/minecraft/src/net/minecraft/entity/LivingEntity.java) | `79979b1cb6f184fa33bc1a8e1691323b563c9cb1` | escala, proteção, cura |
+| [LivingEntity.java.patch](https://github.com/neoforged/NeoForge/blob/327897179428559b4dd7fd29ef3f9f83aa40452f/patches/net/minecraft/world/entity/LivingEntity.java.patch) | `56a087a75b0478dccd5a60371c01b55791da3678` | cura/eventos |
+| [ServerPlayerEntity.java](https://github.com/Soumeh/1.21.1-Deobfuscated/blob/414d16968de22d168f6b636a9e8d1f80401161d7/minecraft/src/net/minecraft/server/network/ServerPlayerEntity.java) | `97bf1718291ecd421e106149b01be7762c359c58` | dano |
+| [PlayerEntity.java](https://github.com/Soumeh/1.21.1-Deobfuscated/blob/414d16968de22d168f6b636a9e8d1f80401161d7/minecraft/src/net/minecraft/entity/player/PlayerEntity.java) | `0129bf3cf770b84040f6cc3f90abc8faa145ce65` | força e alcance |
+| [TridentEntity.java](https://github.com/Soumeh/1.21.1-Deobfuscated/blob/414d16968de22d168f6b636a9e8d1f80401161d7/minecraft/src/net/minecraft/entity/projectile/TridentEntity.java) | `949d6b76623281c90f6bc21c7e6abf770bdadfef` | tridente |
+| [ServerPlayNetworkHandler.java](https://github.com/Soumeh/1.21.1-Deobfuscated/blob/414d16968de22d168f6b636a9e8d1f80401161d7/minecraft/src/net/minecraft/server/network/ServerPlayNetworkHandler.java) | `882358955764ad0e269798484fab5c418f6d3b63` | interação |
+| [EntityAttributes.java](https://github.com/Soumeh/1.21.1-Deobfuscated/blob/414d16968de22d168f6b636a9e8d1f80401161d7/minecraft/src/net/minecraft/entity/attribute/EntityAttributes.java) | `4d07dec63df6136d1bedad19706efde5abacfd15` | clamps |
+| [EntityDimensions.java](https://github.com/Soumeh/1.21.1-Deobfuscated/blob/414d16968de22d168f6b636a9e8d1f80401161d7/minecraft/src/net/minecraft/entity/EntityDimensions.java) | `af4455b046fbe0f001b198d8337dcc768e18b90f` | dimensões |
+| [ALCombatRules.java](https://github.com/Shadows-of-Fire/Apothic-Attributes/blob/686361b2c7b0e76bf4158890bb8a2e42ef805622/src/main/java/dev/shadowsoffire/apothic_attributes/api/ALCombatRules.java) | `a80c270603d127ce4cbb69918328eee593a201e9` | mitigação |
+| [LivingEntityMixin.java](https://github.com/Shadows-of-Fire/Apothic-Attributes/blob/686361b2c7b0e76bf4158890bb8a2e42ef805622/src/main/java/dev/shadowsoffire/apothic_attributes/mixin/LivingEntityMixin.java) | `d01883c1607b8a590c29b04240d930ceef2cefea` | redirect |
+| [AttributeEvents.java](https://github.com/Shadows-of-Fire/Apothic-Attributes/blob/686361b2c7b0e76bf4158890bb8a2e42ef805622/src/main/java/dev/shadowsoffire/apothic_attributes/impl/AttributeEvents.java) | `9d20549dbbba4270ac9462a9401e71002c387968` | cura/flechas |
+| [DetonationEffect.java](https://github.com/Shadows-of-Fire/Apothic-Attributes/blob/686361b2c7b0e76bf4158890bb8a2e42ef805622/src/main/java/dev/shadowsoffire/apothic_attributes/mob_effect/DetonationEffect.java) | `ca2d7631cdd61c2c1b45c7dc1b7b5bb232442785` | BLEEDING |
+| [MatchesBlockCondition.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/loot/conditions/MatchesBlockCondition.java) | `c9ec2579f056fa15c9d5afe846e1a88aabaa6bb9` | BLOCK_STATE |
+| [Apoth.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/Apoth.java) | `7a26c869e82ba1376746dffa7c5a4822d19fd3f2` | attachment |
+| [treasure_goblin.json](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/generated/resources/data/apotheosis/loot_table/entity/treasure_goblin.json) | `6581eb69b26a5b1373a95d43e48d9cef425f5dfa` | loot stock |
