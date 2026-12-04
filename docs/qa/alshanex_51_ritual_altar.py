@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Replay the 5.1 ritual altar and its first two typed egg recipes on pinned publishers."""
+"""Replay the 5.1 manual altar, typed eggs and identity vessel on pinned publishers."""
 from __future__ import annotations
 
 import argparse
@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 import zipfile
 
+from alexscaves_1010_action_contract_audit import class_metadata
 from alexscaves_1010_armor_material_audit import canonical, require, unique_pairs
 from alshanex_403_archmage_ritual_contract import BASE
 from alshanex_403_end_mayhem import IRON_PREFIX, LIB_PREFIX, audit_jar
@@ -17,6 +18,13 @@ SEAL = INVENTORY_SEAL.with_name('EXACT-5.1-RITUAL-ALTAR.json')
 TYPED_EGGS = {
     'archmage_shard': 'alshanex_familiars:archmage_pet',
     'dragon_warrior_shard': 'alshanex_familiars:dragon_warrior_pet',
+    'druid_shard': 'alshanex_familiars:druid_pet',
+}
+DUPLICATE_VESSEL = 'duplicate_identity_vessel'
+VESSEL_ITEM = 'familiarslib:identity_vessel'
+PRESERVED_INGREDIENTS = {
+    'druid_shard': {'minecraft:spore_blossom'},
+    DUPLICATE_VESSEL: {VESSEL_ITEM, 'irons_spellbooks:arcane_rune', 'minecraft:sculk_catalyst'},
 }
 
 CORE = 'block/entity/RitualCorePedestalEntity'
@@ -187,6 +195,7 @@ IRON_PARTICLE_BINDINGS = {
 EGG_ENTITY_REGISTRY = 'registry/EntityRegistry'
 EGG_ARCHMAGE = 'entity/ArchmagePetEntity'
 EGG_DRAGON_WARRIOR = 'entity/DragonWarriorPetEntity'
+EGG_DRUID = 'entity/DruidPetEntity'
 EGG_COMPONENTS = 'registry/ComponentRegistry'
 EGG_ITEM_REGISTRY = 'registry/FItemRegistry'
 EGG_ITEM = 'item/FamiliarEggItem'
@@ -195,6 +204,7 @@ EGG_HATCHING = 'util/familiars/FamiliarEggHatching'
 EGG_BOUND = 'data/BoundFamiliar'
 EGG_FLYING = 'entity/AbstractFlyingSpellCastingPet'
 EGG_FLYING_MELEE = 'entity/AbstractFlyingMeleeSpellCastingPet'
+EGG_TERRESTRIAN = 'entity/AbstractTerrestrianSpellCastingPet'
 EGG_ENTITY_TYPE = 'Lnet/minecraft/world/entity/EntityType;'
 EGG_CREATE = f'({EGG_ENTITY_TYPE}Lnet/minecraft/world/level/Level;)V'
 EGG_FRESH = ('(Lnet/minecraft/resources/ResourceLocation;Ljava/util/UUID;I)'
@@ -204,22 +214,29 @@ EGG_PROVIDER_METHODS = {
     EGG_ENTITY_REGISTRY: {
         '<clinit>': [(0, 'Registries.ENTITY_TYPE:'), (3, 'String alshanex_familiars'),
                      (30, 'String archmage_pet'), (37, 'DeferredRegister.register:'),
-                     (40, 'Field ARCHMAGE_PET:'), (219, 'String dragon_warrior_pet'),
+                     (40, 'Field ARCHMAGE_PET:'), (94, 'String druid_pet'),
+                     (101, 'DeferredRegister.register:'), (104, 'Field DRUID_PET:'),
+                     (219, 'String dragon_warrior_pet'),
                      (226, 'DeferredRegister.register:'), (229, 'Field DRAGON_WARRIOR_PET:')],
         'lambda$static$1': [(8, 'EntityType$Builder.of:'), (13, 'EntityType$Builder.sized:'),
                             (27, 'String archmage_pet'), (35, 'EntityType$Builder.build:')],
+        'lambda$static$5': [(8, 'EntityType$Builder.of:'), (13, 'EntityType$Builder.sized:'),
+                            (27, 'String druid_pet'), (35, 'EntityType$Builder.build:')],
         'lambda$static$12': [(8, 'EntityType$Builder.of:'), (13, 'EntityType$Builder.sized:'),
                              (27, 'String dragon_warrior_pet'), (35, 'EntityType$Builder.build:')],
     },
     EGG_ARCHMAGE: {'<init>': [(3, 'AbstractFlyingSpellCastingPet."<init>":')]},
     EGG_DRAGON_WARRIOR: {'<init>': [(3, 'AbstractFlyingMeleeSpellCastingPet."<init>":')]},
+    EGG_DRUID: {'<init>': [(3, 'AbstractTerrestrianSpellCastingPet."<init>":')]},
 }
 
 EGG_PROVIDER_BINDINGS = {
     EGG_ENTITY_REGISTRY: (
         ('<clinit>', '()V', 32, 6, BASE + EGG_ENTITY_REGISTRY, 'lambda$static$1', f'(){EGG_ENTITY_TYPE}'),
+        ('<clinit>', '()V', 96, 6, BASE + EGG_ENTITY_REGISTRY, 'lambda$static$5', f'(){EGG_ENTITY_TYPE}'),
         ('<clinit>', '()V', 221, 6, BASE + EGG_ENTITY_REGISTRY, 'lambda$static$12', f'(){EGG_ENTITY_TYPE}'),
         ('lambda$static$1', f'(){EGG_ENTITY_TYPE}', 0, 8, BASE + EGG_ARCHMAGE, '<init>', EGG_CREATE),
+        ('lambda$static$5', f'(){EGG_ENTITY_TYPE}', 0, 8, BASE + EGG_DRUID, '<init>', EGG_CREATE),
         ('lambda$static$12', f'(){EGG_ENTITY_TYPE}', 0, 8, BASE + EGG_DRAGON_WARRIOR, '<init>', EGG_CREATE),
     ),
 }
@@ -227,15 +244,21 @@ EGG_PROVIDER_BINDINGS = {
 EGG_LIBRARY_METHODS = {
     EGG_COMPONENTS: {
         '<clinit>': [(0, 'Registries.DATA_COMPONENT_TYPE:'), (3, 'String familiarslib'),
-                     (158, 'String familiar_type'), (165, 'DeferredRegister.register:'),
+                     (94, 'String familiar_identity'), (101, 'DeferredRegister.register:'),
+                     (104, 'Field FAMILIAR_IDENTITY:'), (158, 'String familiar_type'), (165, 'DeferredRegister.register:'),
                      (168, 'Field FAMILIAR_TYPE:')],
+        'lambda$static$5': [(3, 'FamiliarIdentity.CODEC:'), (6, 'DataComponentType$Builder.persistent:'),
+                            (9, 'FamiliarIdentity.STREAM_CODEC:'),
+                            (12, 'DataComponentType$Builder.networkSynchronized:')],
         'lambda$static$9': [(3, 'ResourceLocation.CODEC:'), (6, 'DataComponentType$Builder.persistent:'),
                             (9, 'ResourceLocation.STREAM_CODEC:'),
                             (12, 'DataComponentType$Builder.networkSynchronized:')],
     },
     EGG_ITEM_REGISTRY: {
-        '<clinit>': [(0, 'Registries.ITEM:'), (3, 'String familiarslib'), (126, 'String familiar_egg'),
-                     (133, 'DeferredRegister.register:'), (136, 'Field FAMILIAR_EGG:')],
+        '<clinit>': [(0, 'Registries.ITEM:'), (3, 'String familiarslib'), (78, 'String identity_vessel'),
+                     (85, 'DeferredRegister.register:'), (88, 'Field IDENTITY_VESSEL:'),
+                     (126, 'String familiar_egg'), (133, 'DeferredRegister.register:'),
+                     (136, 'Field FAMILIAR_EGG:')],
     },
     EGG_ITEM: {
         '<init>': [(8, 'iconst_1'), (9, 'Item$Properties.stacksTo:')],
@@ -294,6 +317,7 @@ EGG_LIBRARY_METHODS = {
     },
     EGG_FLYING: {'<init>': [(3, 'AbstractSpellCastingPet."<init>":')]},
     EGG_FLYING_MELEE: {'<init>': [(3, 'AbstractFlyingSpellCastingPet."<init>":')]},
+    EGG_TERRESTRIAN: {'<init>': [(3, 'AbstractSpellCastingPet."<init>":')]},
 }
 
 EGG_LIBRARY_OVERLOADS = {
@@ -306,9 +330,110 @@ EGG_LIBRARY_BINDINGS = {
         ('<clinit>', '()V', 160, 6, LIB_PREFIX + EGG_COMPONENTS, 'lambda$static$9',
          '()Lnet/minecraft/core/component/DataComponentType;'),
     ),
-    EGG_ITEM_REGISTRY: (('<clinit>', '()V', 128, 8, LIB_PREFIX + EGG_ITEM, '<init>', '()V'),),
+    EGG_ITEM_REGISTRY: (
+        ('<clinit>', '()V', 128, 8, LIB_PREFIX + EGG_ITEM, '<init>', '()V'),
+    ),
 }
 
+
+VESSEL_AUTOMATOR_METHODS = {
+    'block/entity/RitualAutomatorBlockEntity': {
+        'performCollection': [(17, 'RitualRecipeType.result:'), (20, 'ItemStack.isSameItemSameComponents:'),
+                              (23, 'ifeq 76'), (35, 'RitualAutomatorQueue.isTargeted:'),
+                              (45, 'RitualCorePedestalEntity.setHeldItem:'), (71, 'spawnFlyingItem:')],
+        'performCleanup': [(17, 'RitualRecipeType.result:'), (20, 'ItemStack.isSameItemSameComponents:'),
+                           (27, 'RitualRecipeType.centralItem:'), (32, 'Ingredient.test:'),
+                           (47, 'ifne 75'), (67, 'tryReclaim:')],
+    },
+}
+VESSEL_LIBRARY_METHODS = {
+    'item/IdentityVesselItem': {
+        '<init>': [(8, 'iconst_1'), (9, 'Item$Properties.stacksTo:'), (12, 'Rarity.UNCOMMON:')],
+        'isFoil': [(1, 'ComponentRegistry.FAMILIAR_IDENTITY:'), (4, 'ItemStack.has:')],
+    },
+    'data/FamiliarIdentity': {
+        '<init>': [(5, 'List.copyOf:'), (11, 'Field entityType:'), (16, 'Field colors:')],
+        'lambda$static$0': [(1, 'ResourceLocation.CODEC:'), (4, 'String entity'),
+                            (19, 'Codec.INT:'), (22, 'PrimitiveCodec.listOf:'), (27, 'String colors')],
+        '<clinit>': [(8, 'Field CODEC:'), (11, 'ResourceLocation.STREAM_CODEC:'),
+                     (19, 'ByteBufCodecs.INT:'), (43, 'Field STREAM_CODEC:')],
+    },
+    'event/FamiliarIdentityHandler': {
+        'onEntityInteract': [(6, 'class ' + LIB_PREFIX + 'entity/AbstractSpellCastingPet'),
+                             (30, 'class ' + LIB_PREFIX + 'item/IdentityVesselItem'), (44, 'setCanceled:'),
+                             (48, 'AbstractSpellCastingPet.getOwnerUUID:'), (55, 'ifnull 70'), (61, 'Player.getUUID:'),
+                             (64, 'UUID.equals:'), (67, 'ifne 98'), (71, 'InteractionResult.FAIL:'),
+                             (106, 'InteractionResult.sidedSuccess:'),
+                             (113, 'class net/minecraft/server/level/ServerPlayer'), (128, 'return'),
+                             (130, 'ComponentRegistry.FAMILIAR_IDENTITY:'),
+                             (150, 'extract:'), (162, 'pour:')],
+        'extract': [(16, 'iconst_5'), (23, 'AbstractSpellCastingPet.getLayerColor:'),
+                    (44, 'iflt 51'), (63, 'ifne 77'), (76, 'return'), (84, 'DefaultedRegistry.getKey:'),
+                    (102, 'FamiliarIdentity."<init>":'), (105, 'ItemStack.set:'),
+                    (114, 'iconst_5'), (121, 'iconst_m1'), (122, 'AbstractSpellCastingPet.setLayerColor:'),
+                    (136, 'finish:')],
+        'pour': [(7, 'DefaultedRegistry.getKey:'), (15, 'FamiliarIdentity.entityType:'),
+                 (20, 'ResourceLocation.equals:'), (23, 'ifne 62'), (61, 'return'),
+                 (67, 'iconst_5'), (74, 'FamiliarIdentity.color:'), (81, 'ifge 87'),
+                 (90, 'AbstractSpellCastingPet.getLayerColor:'), (100, 'ifge 108'), (112, 'mix:'),
+                 (115, 'AbstractSpellCastingPet.setLayerColor:'), (128, 'ItemStack.remove:'), (137, 'finish:')],
+        'finish': [(12, 'Level.playSound:'), (20, 'AbstractSpellCastingPet.triggerAnim:'),
+                   (24, 'FamiliarManager.updateFamiliarData:'), (32, 'FamiliarSync.snapshot:'),
+                   (37, 'FamiliarCompendium.discover:')],
+        'mix': [(18, 'idiv'), (38, 'idiv'), (52, 'idiv'), (56, 'max:'), (60, 'max:'),
+                (66, 'fdiv'), (86, 'ifle 143'), (93, 'fdiv'), (104, 'Math.round:'),
+                (107, 'Math.min:'), (135, 'Math.round:'), (138, 'Math.min:'), (155, 'ireturn')],
+    },
+}
+
+
+VESSEL_IDENTITY = 'data/FamiliarIdentity'
+VESSEL_INTERACT = 'event/FamiliarIdentityHandler'
+VESSEL_RESOURCE = 'Lnet/minecraft/resources/ResourceLocation;'
+VESSEL_RECORD_CODEC = '(Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;'
+VESSEL_IDENTITY_BINDINGS = (
+    ('<clinit>', '()V', 0, 6, LIB_PREFIX + VESSEL_IDENTITY, 'lambda$static$0', VESSEL_RECORD_CODEC),
+    ('lambda$static$0', VESSEL_RECORD_CODEC, 11, 5, LIB_PREFIX + VESSEL_IDENTITY, 'entityType', '()' + VESSEL_RESOURCE),
+    ('lambda$static$0', VESSEL_RECORD_CODEC, 34, 5, LIB_PREFIX + VESSEL_IDENTITY, 'colors', '()Ljava/util/List;'),
+    ('lambda$static$0', VESSEL_RECORD_CODEC, 46, 8, LIB_PREFIX + VESSEL_IDENTITY, '<init>', f'({VESSEL_RESOURCE}Ljava/util/List;)V'),
+    ('<clinit>', '()V', 14, 5, LIB_PREFIX + VESSEL_IDENTITY, 'entityType', '()' + VESSEL_RESOURCE),
+    ('<clinit>', '()V', 30, 5, LIB_PREFIX + VESSEL_IDENTITY, 'colors', '()Ljava/util/List;'),
+    ('<clinit>', '()V', 35, 8, LIB_PREFIX + VESSEL_IDENTITY, '<init>', f'({VESSEL_RESOURCE}Ljava/util/List;)V'),
+)
+
+VESSEL_LIBRARY_BINDINGS = {
+    EGG_COMPONENTS: (
+        ('<clinit>', '()V', 96, 6, LIB_PREFIX + EGG_COMPONENTS, 'lambda$static$5',
+         '()Lnet/minecraft/core/component/DataComponentType;'),
+    ),
+    EGG_ITEM_REGISTRY: (
+        ('<clinit>', '()V', 80, 8, LIB_PREFIX + 'item/IdentityVesselItem', '<init>', '()V'),
+    ),
+    VESSEL_IDENTITY: VESSEL_IDENTITY_BINDINGS,
+}
+
+
+def vessel_metadata(jar):
+    with zipfile.ZipFile(jar) as archive:
+        handler = class_metadata(archive.read(LIB_PREFIX + VESSEL_INTERACT + '.class'))
+        identity = class_metadata(archive.read(LIB_PREFIX + VESSEL_IDENTITY + '.class'))
+    fields = {field['name']: field['descriptor'] for field in identity['fields'] if not field['access'] & 0x0008}
+    require(fields == {'entityType': VESSEL_RESOURCE, 'colors': 'Ljava/util/List;'},
+            'vessel identity instance fields changed')
+    listeners = [method for method in handler['methods'] if method['name'] == 'onEntityInteract'
+                 and method['descriptor'] == '(Lnet/neoforged/neoforge/event/entity/player/PlayerInteractEvent$EntityInteract;)V']
+    require(len(listeners) == 1, 'vessel listener declaration changed')
+    class_annotations = handler['annotations']
+    event_annotations = listeners[0]['annotations']
+    visibility = 'RuntimeVisibleAnnotations'
+    require({'visibility': visibility, 'type': 'Lnet/neoforged/fml/common/EventBusSubscriber;', 'values': {
+        'modid': {'tag': 's', 'constant': 'familiarslib'},
+        'bus': {'enum': ['Lnet/neoforged/fml/common/EventBusSubscriber$Bus;', 'GAME']},
+    }} in class_annotations, 'vessel event bus changed')
+    require({'visibility': visibility, 'type': 'Lnet/neoforged/bus/api/SubscribeEvent;', 'values': {
+        'priority': {'enum': ['Lnet/neoforged/bus/api/EventPriority;', 'HIGHEST']},
+    }} in event_annotations, 'vessel event priority changed')
+    return {'identity_fields': fields, 'class_annotations': class_annotations, 'method_annotations': event_annotations}
 
 def ritual_resources(jar, identity):
     seal = json.loads(INVENTORY_SEAL.read_bytes(), object_pairs_hook=unique_pairs)
@@ -318,20 +443,28 @@ def ritual_resources(jar, identity):
         paths = sorted(path for path in archive.namelist() if path.startswith(PREFIX) and path.endswith('.json'))
         require(len(paths) == 19, 'publisher ritual count drift')
         recipes = {path[len(PREFIX):-5]: read_recipe(archive, path) for path in paths}
+        vessel = json.loads(archive.read(recipes[DUPLICATE_VESSEL]['path']), object_pairs_hook=unique_pairs)
     require(recipes == prior, 'publisher ritual inventory drift')
+    certified = {name: recipes[name] for name in (*TYPED_EGGS, DUPLICATE_VESSEL)}
+    for name, data in certified.items():
+        inputs = data['peripheral_inputs']
+        preserved = {item['ingredient'] for item in inputs if not item['consume']}
+        require(len({item['ingredient'] for item in inputs}) == 4
+                and all(item['count'] == 1 for item in inputs)
+                and preserved == PRESERVED_INGREDIENTS.get(name, set()), 'manual recipe inputs drift: ' + name)
     for recipe, entity in TYPED_EGGS.items():
         data = recipes[recipe]
-        inputs = data['peripheral_inputs']
-        require(len({item['ingredient'] for item in inputs}) == 4
-                and all(item['count'] == 1 and item['consume'] for item in inputs),
-                'typed egg manual inputs drift: ' + recipe)
         require(data['central_item'] == 'minecraft:sniffer_egg'
                 and data['result_item'] == 'familiarslib:familiar_egg'
                 and data['familiar_type_declared'] == entity, 'typed egg recipe drift: ' + recipe)
+    require(vessel['central_item'] == {'item': VESSEL_ITEM}
+            and vessel['result'] == {'id': VESSEL_ITEM, 'count': 1}, 'identity vessel recipe drift')
     return {
         'publisher_roster_reference': INVENTORY_SEAL.name,
         'publisher_recipe_resource_sha256': {name: data['resource_sha256'] for name, data in recipes.items()},
-        'certified_manual_rituals': {name: recipes[name] for name in TYPED_EGGS},
+        'certified_manual_rituals': certified,
+        'duplicate_vessel_declared_result': vessel['result'],
+        'duplicate_vessel_dynamic_component': 'familiarslib:familiar_identity',
     }
 
 
@@ -344,14 +477,14 @@ def main():
     mode.add_argument('--verify', action='store_true')
     mode.add_argument('--output', type=Path)
     args = parser.parse_args()
-    alshanex = audit_jar(args.alshanex, PUBLISHER, args.javap, BASE, ALTAR_METHODS | EGG_PROVIDER_METHODS)
+    alshanex = audit_jar(args.alshanex, PUBLISHER, args.javap, BASE, ALTAR_METHODS | EGG_PROVIDER_METHODS | VESSEL_AUTOMATOR_METHODS)
     irons = audit_jar(args.irons, IRONS, args.javap, IRON_PREFIX, IRON_PARTICLES)
-    library = audit_jar(args.familiarslib, LIBRARY, args.javap, LIB_PREFIX, EGG_LIBRARY_METHODS)
+    library = audit_jar(args.familiarslib, LIBRARY, args.javap, LIB_PREFIX, EGG_LIBRARY_METHODS | VESSEL_LIBRARY_METHODS)
     result = canonical({
         'schema_version': 1, 'alshanex_version': '5.1', 'irons_version': '3.16.4',
         'familiarslib_version': '2.1', 'artifact_identity': 'EXACT_PUBLISHER_ONLY',
         'installed_artifact_identity': 'NOT_VERIFIED', 'claim_scope': 'STATIC_TECHNICAL_CATALOG_ONLY',
-        'covered_route': 'MANUAL_ALTAR_AND_NATIVE_TYPED_EGG', 'ritual_automator': 'NOT_CERTIFIED',
+        'covered_route': 'MANUAL_ALTAR_AND_NATIVE_OUTPUT_CONSUMERS', 'ritual_automator': 'NOT_CERTIFIED',
         'mutating_hook': 'NOT_VERIFIED', 'physical_qa': 'NOT_TESTED', 'perk_certification': 'NOT_CERTIFIED',
         'mutation': 'NO_MUTATION', 'provider_universe_closed': False,
         'alshanex': alshanex, 'irons': irons, 'familiarslib': library,
@@ -359,6 +492,9 @@ def main():
         'egg_factory_bytecode': scoped_bytecode(args.alshanex, args.javap, BASE, {}, EGG_PROVIDER_BINDINGS),
         'egg_library_bytecode': scoped_bytecode(args.familiarslib, args.javap, LIB_PREFIX,
                                                  EGG_LIBRARY_OVERLOADS, EGG_LIBRARY_BINDINGS),
+        'vessel_library_bytecode': scoped_bytecode(args.familiarslib, args.javap, LIB_PREFIX,
+                                                    {}, VESSEL_LIBRARY_BINDINGS),
+        'vessel_metadata': vessel_metadata(args.familiarslib),
         'irons_visual_bytecode': scoped_bytecode(args.irons, args.javap, IRON_PREFIX,
                                                  IRON_PARTICLE_OVERLOADS, IRON_PARTICLE_BINDINGS),
         **ritual_resources(args.alshanex, alshanex['publisher_artifact']),
@@ -367,7 +503,7 @@ def main():
         require(result == SEAL.read_text(encoding='utf-8'), 'Alshanex 5.1 altar seal drift')
     else:
         args.output.write_text(result, encoding='utf-8')
-    print('PASS: exact Alshanex 5.1 manual altar and typed egg contracts')
+    print('PASS: exact Alshanex 5.1 manual altar, typed egg and identity vessel contracts')
 
 
 if __name__ == '__main__':
