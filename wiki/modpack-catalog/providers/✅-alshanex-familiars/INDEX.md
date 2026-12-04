@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 17/26.**
+**Fichas catalogadas (somente fichas detectadas): 18/26.**
 
-**Barra das fichas catalogadas:** `█████████████░░░░░░░ 65.4%`
+**Barra das fichas catalogadas:** `█████████████░░░░░░░ 69.2%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 17/26.**
+**Homologadas para perks (somente fichas detectadas): 18/26.**
 
-**Barra dos contratos técnicos estáticos:** `█████████████░░░░░░░ 65.4%`
+**Barra dos contratos técnicos estáticos:** `█████████████░░░░░░░ 69.2%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -47,14 +47,14 @@
 | ✅ | Ice Chamber | [spells/ice-chamber.md](spells/ice-chamber.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Megido | [spells/megido.md](spells/megido.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Summon Shadows | [spells/summon-shadows.md](spells/summon-shadows.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Switcheroo | [spells/switcheroo.md](spells/switcheroo.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Switcheroo | [spells/switcheroo.md](spells/switcheroo.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
 | ⚠️ | Rituals | 11/19 (57.9%) | 11 | [Abrir índice](rituals/INDEX.md) |
-| ⚠️ | Spells | 6/7 (85.7%) | 6 | [Abrir índice](spells/INDEX.md) |
+| ✅ | Spells | 7/7 (100.0%) | 7 | [Abrir índice](spells/INDEX.md) |
 
 ## Critério do ✅
 

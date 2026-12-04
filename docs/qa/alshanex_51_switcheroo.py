@@ -1,0 +1,244 @@
+#!/usr/bin/env python3
+"""Replay Switcheroo targeting, independent teleports and spellbook paths on publisher 5.1."""
+from __future__ import annotations
+
+import argparse
+import json
+from pathlib import Path
+import zipfile
+
+from alexscaves_1010_armor_material_audit import canonical, require, unique_pairs
+from alshanex_403_archmage_ritual_contract import BASE
+from alshanex_403_end_mayhem import IRON_PREFIX, LIB_PREFIX, audit_jar
+from alshanex_51_fire_fist import IRONS, LIBRARY, PUBLISHER
+from alshanex_51_megido import HOST_BINDINGS, IRON_TARGET, IRON_TARGET_OVERLOADS, scoped_bytecode
+
+SEAL = (Path(__file__).resolve().parents[2] / 'wiki/modpack-catalog/providers/✅-alshanex-familiars'
+        / 'EXACT-5.1-SWITCHEROO.json')
+ID = 'alshanex_familiars:switcheroo'
+BOOK_ID = 'alshanex_familiars:familiar_spellbook'
+SPELL = 'spells/SwitcherooSpell'
+BOOK = 'item/curios/FamiliarSpellbook'
+STATION_TAG = 'data/alshanex_familiars/tags/irons_spellbooks/spells/station_only_roll.json'
+BOOK_RECIPE = 'data/alshanex_familiars/recipe/familiar_spellbook.json'
+BOOK_TAG = 'data/curios/tags/item/spellbook.json'
+TRINKET_TAG = 'data/alshanex_familiars/tags/item/familiar_trinkets.json'
+LANGUAGE = 'assets/alshanex_familiars/lang/en_us.json'
+
+PROVIDER_METHODS = {
+    'registry/PetSpellRegistry': {
+        '<clinit>': [(89, 'class ' + BASE + SPELL), (96, 'registerSpell:'), (99, 'Field FAMILIAR_SWAP:')],
+    },
+    SPELL: {
+        '<init>': [(7, 'String switcheroo'), (23, 'SpellRarity.UNCOMMON:'), (29, 'SchoolRegistry.ENDER_RESOURCE:'),
+                   (35, 'iconst_5'), (36, 'setMaxLevel:'), (39, 'double 5.0d'), (42, 'setCooldownSeconds:'),
+                   (52, 'bipush 10'), (54, 'Field baseSpellPower:I'), (58, 'bipush 10'),
+                   (60, 'Field spellPowerPerLevel:I'), (64, 'bipush 20'), (66, 'Field baseManaCost:I'),
+                   (70, 'iconst_5'), (71, 'Field manaCostPerLevel:I'), (75, 'iconst_0'), (76, 'Field castTime:I')],
+        'getCastType': [(0, 'CastType.INSTANT:')], 'allowCrafting': [(0, 'iconst_0')],
+        'allowLooting': [(0, 'iconst_0')], 'getSpellResource': [(1, 'Field spellId:')],
+        'getCastStartSound': [(0, 'Optional.empty:')], 'getCastFinishSound': [(0, 'SoundEvents.ENDERMAN_TELEPORT:')],
+        'getCastStartAnimation': [(0, 'AnimationHolder.none:')],
+        'getUniqueInfo': [(0, 'String ui.irons_spellbooks.distance'), (11, 'getDistance:'), (15, 'iconst_1'),
+                          (16, 'Utils.stringTruncation:')],
+        'getDistance': [(2, 'getEntityPowerMultiplier:'), (6, 'Utils.softCapFormula:'), (11, 'aconst_null'),
+                        (12, 'getSpellPower:'), (16, 'dmul'), (17, 'd2f')],
+        'checkPreCastConditions': [(8, 'getDistance:'), (11, 'f2i'), (12, 'float 0.35f'),
+                                   (14, 'Utils.preCastTargetHelper:'), (21, 'ifeq 181'),
+                                   (26, 'MagicData.getAdditionalCastData:'), (49, 'class net/minecraft/server/level/ServerLevel'),
+                                   (52, 'TargetEntityCastData.getTarget:'), (59, 'class ' + LIB_PREFIX + 'entity/AbstractSpellCastingPet'),
+                                   (74, 'AbstractSpellCastingPet.getSummoner:'), (77, 'ifnull 142'),
+                                   (82, 'AbstractSpellCastingPet.getSummoner:'), (85, 'LivingEntity.getUUID:'),
+                                   (89, 'LivingEntity.getUUID:'), (92, 'UUID.equals:'), (98, 'iconst_1'),
+                                   (122, 'String message.alshanex_familiars.not_your_familiar'),
+                                   (164, 'String message.alshanex_familiars.not_your_familiar'), (181, 'iconst_0')],
+        'onCast': [(1, 'LivingEntity.position:'), (14, 'MagicData.getAdditionalCastData:'), (24, 'ifeq 65'),
+                   (35, 'class net/minecraft/server/level/ServerLevel'), (38, 'ifeq 65'),
+                   (51, 'TargetEntityCastData.getTargetPosition:'), (60, 'TargetEntityCastData.getTarget:'),
+                   (67, 'ifnull 155'), (72, 'ifnull 155'), (80, 'aload 6'), (82, 'aload 7'),
+                   (84, 'TeleportParticlesPacket."<init>":'), (91, 'PacketDistributor.sendToPlayersTrackingEntityAndSelf:'),
+                   (99, 'aload 7'), (101, 'aload 6'), (103, 'TeleportParticlesPacket."<init>":'),
+                   (110, 'PacketDistributor.sendToPlayersTrackingEntityAndSelf:'),
+                   (114, 'LivingEntity.isPassenger:'), (121, 'LivingEntity.stopRiding:'),
+                   (125, 'aload_3'), (126, 'aload 7'), (128, 'Utils.handleSpellTeleport:'), (131, 'pop'),
+                   (133, 'aload 8'), (135, 'aload 6'), (137, 'Utils.handleSpellTeleport:'), (140, 'pop'),
+                   (142, 'LivingEntity.resetFallDistance:'), (147, 'LivingEntity.resetFallDistance:'),
+                   (152, 'MagicData.resetAdditionalCastData:'), (163, 'AbstractSpell.onCast:')],
+    },
+    'registry/ItemRegistry': {'<clinit>': [(368, 'String familiar_spellbook'), (371, 'InvokeDynamic #20:get:'),
+                                        (376, 'DeferredRegister.register:'), (379, 'Field FAMILIAR_SPELLBOOK:')]},
+    BOOK: {'<init>': [(1, 'iconst_1'), (11, 'PetSpellRegistry.FAMILIAR_SWAP:'), (14, 'iconst_5'),
+                      (15, 'SpellDataRegistryHolder."<init>":'), (19, 'SpellDataRegistryHolder.of:'),
+                      (22, 'bipush 9'), (24, 'AbstractFamiliarSpellbookItem."<init>":')]},
+}
+PROVIDER_BINDINGS = {
+    'registry/ItemRegistry': (('<clinit>', '()V', 371, 8, BASE + BOOK, '<init>', '()V'),),
+}
+LIB_METHODS = {
+    'entity/AbstractSpellCastingPet': {
+        'getSummoner': [(1, 'level:'), (5, 'cachedSummoner:'), (9, 'getOwnerUUID:'), (12, 'OwnerHelper.getAndCacheOwner:')],
+        'getOwnerUUID': [(4, 'DATA_ID_OWNER_UUID:'), (7, 'SynchedEntityData.get:'), (19, 'Optional.orElseGet:')],
+    },
+    'item/AbstractFamiliarSpellbookItem': {
+        '<init>': [(3, 'UniqueSpellBook."<init>":'), (8, 'getSpellbookAttributes:'), (11, 'withSpellbookAttributes:')],
+        'initializeSpellContainer': [(7, 'UniqueSpellBook.initializeSpellContainer:')],
+        'getSpellbookAttributes': [(10, 'AttributeRegistry.MAX_MANA:'), (13, 'double 200.0d'),
+                                  (16, 'AttributeModifier$Operation.ADD_VALUE:'),
+                                  (29, 'AttributeRegistry.CAST_TIME_REDUCTION:'), (32, 'double 0.12d'),
+                                  (35, 'ADD_MULTIPLIED_BASE:'), (48, 'AttributeRegistry.SPELL_POWER:'),
+                                  (51, 'double 0.08d'), (54, 'ADD_MULTIPLIED_BASE:')],
+    },
+}
+IRON_SWITCHEROO = {owner: IRON_TARGET[owner] for owner in (
+    'api/util/Utils', 'api/util/RaycastBuilder', 'capabilities/magic/TargetEntityCastData', 'api/magic/MagicData',
+)}
+IRON_SWITCHEROO['api/util/Utils'] = IRON_SWITCHEROO['api/util/Utils'] | {
+    'handleSpellTeleport': [(0, 'class ' + IRON_PREFIX + 'api/events/SpellTeleportEvent'),
+                            (18, 'SpellTeleportEvent."<init>":'), (26, 'IEventBus.post:'),
+                            (33, 'SpellTeleportEvent.isCanceled:'), (40, 'ifne 59'),
+                            (45, 'SpellTeleportEvent.getTargetX:'), (49, 'SpellTeleportEvent.getTargetY:'),
+                            (53, 'SpellTeleportEvent.getTargetZ:'), (56, 'Entity.teleportTo:'), (59, 'iload 4')],
+    'softCapFormula': [(1, 'double 1.5d'), (5, 'ifgt 12'), (12, 'double -0.25d'), (18, 'dsub'),
+                       (19, 'ddiv'), (20, 'dmul'), (21, 'double 2.0d'), (24, 'dadd')],
+}
+IRON_SWITCHEROO |= {
+    'api/spells/AbstractSpell': {
+        'getManaCost': [(1, 'baseManaCost:'), (5, 'manaCostPerLevel:'), (10, 'isub'), (11, 'imul'),
+                        (12, 'iadd'), (15, 'MANA_MULTIPLIER:'), (27, 'dmul'), (28, 'd2i')],
+        'getSpellCooldown': [(1, 'COOLDOWN_IN_SECONDS:'), (13, 'double 20.0d'), (16, 'dmul'), (17, 'd2i')],
+        'getSpellPower': [(0, 'dconst_1'), (2, 'dconst_1'), (6, 'POWER_MULTIPLIER:'), (24, 'ifeq 55'),
+                          (56, 'baseSpellPower:'), (60, 'spellPowerPerLevel:'), (65, 'isub'), (66, 'imul'),
+                          (67, 'iadd'), (70, 'dmul'), (73, 'dmul'), (77, 'dmul'), (78, 'd2f')],
+        'getEntityPowerMultiplier': [(1, 'POWER_MULTIPLIER:'), (15, 'ifnonnull 20'),
+                                     (21, 'AttributeRegistry.SPELL_POWER:'), (34, 'SchoolType.getPowerFor:'),
+                                     (41, 'fmul'), (45, 'dmul'), (46, 'd2f')],
+        'getRecastCount': [(0, 'iconst_0')],
+        'attemptInitiateCast': [(87, 'checkPreCastConditions:'), (90, 'ifeq 130'),
+                                (96, 'SpellPreCastEvent'), (124, 'SpellPreCastEvent.isCanceled:'),
+                                (149, 'getEffectiveCastTime:'), (164, 'MagicData.initiateCast:')],
+        'castSpell': [(55, 'IEventBus.post:'), (63, 'CastSource.consumesMana:'), (103, 'SpellOnCastEvent.getManaCost:'),
+                      (118, 'MagicData.setMana:'), (142, 'SpellOnCastEvent.getSpellLevel:'),
+                      (150, 'onCast:'), (193, 'ifeq 230'), (225, 'IMagicManager.addCooldown:')],
+        'onCast': [(2, 'getCastFinishSound:'), (6, 'playSound:')],
+    },
+    'api/registry/SchoolRegistry': {'<clinit>': [(297, 'Field ENDER_RESOURCE:'), (315, 'AttributeRegistry.ENDER_SPELL_POWER:'),
+                                               (333, 'Field ENDER:')]},
+    'api/spells/SchoolType': {'getPowerFor': [(5, 'powerAttribute:'), (8, 'AttributeMap.hasAttribute:'),
+                                             (19, 'LivingEntity.getAttributeValue:'), (25, 'dconst_1')]},
+    'util/OwnerHelper': {'getAndCacheOwner': [(1, 'ifnull 13'), (5, 'LivingEntity.isAlive:'), (8, 'ifeq 13'),
+                                             (18, 'class net/minecraft/server/level/ServerLevel'),
+                                             (31, 'ServerLevel.getEntity:'), (38, 'class net/minecraft/world/entity/LivingEntity'),
+                                             (56, 'aconst_null')]},
+    'api/events/SpellTeleportEvent': {'<init>': [(7, 'EntityTeleportEvent."<init>":'), (12, 'Field spell:')],
+                                     'getSpell': [(1, 'Field spell:')]},
+    'item/UniqueSpellBook': {
+        '<init>': [],
+        'getSpells': [(9, 'spellDataRegistryHolders:'), (15, 'InvokeDynamic #0:apply:'), (20, 'Stream.map:')],
+        'initializeSpellContainer': [(6, 'ISpellContainer.isSpellContainer:'), (9, 'ifne 52'),
+                                     (13, 'getMaxSpellSlots:'), (18, 'ISpellContainer.create:'),
+                                     (32, 'InvokeDynamic #1:accept:'), (49, 'ISpellContainer.set:')],
+        'lambda$initializeSpellContainer$0': [(2, 'SpellData.getSpell:'), (6, 'SpellData.getLevel:'),
+                                            (9, 'iconst_1'), (10, 'ISpellContainerMutable.addSpell:')],
+    },
+    'item/SpellBook': {'<init>': [], 'getMaxSpellSlots': [(1, 'maxSpellSlots:')]},
+    'api/registry/SpellDataRegistryHolder': {
+        '<init>': [(6, 'registrySpell:'), (11, 'spellLevel:I')],
+        'getSpellData': [(8, 'Supplier.get:'), (17, 'spellLevel:I'), (20, 'SpellData."<init>":')],
+    },
+    'network/particles/TeleportParticlesPacket': {
+        'handle': [(7, 'IPayloadContext.enqueueWork:')],
+        'lambda$handle$0': [(8, 'ClientSpellCastHelper.handleClientboundTeleport:')],
+    },
+}
+HOLDERS = '[Lio/redspace/ironsspellbooks/api/registry/SpellDataRegistryHolder;'
+PROPERTIES = 'Lnet/minecraft/world/item/Item$Properties;'
+IRON_SWITCHEROO_OVERLOADS = {'api/util/Utils': IRON_TARGET_OVERLOADS['api/util/Utils']} | {
+    'item/UniqueSpellBook': {
+        ('<init>', f'({HOLDERS}I)V'): [(16, '"<init>":' + f'({HOLDERS}I{PROPERTIES})V')],
+        ('<init>', f'({HOLDERS}I{PROPERTIES})V'): [(2, 'arraylength'), (4, 'iadd'), (6, 'SpellBook."<init>":')],
+    },
+    'item/SpellBook': {('<init>', f'(I{PROPERTIES})V'): [(7, 'Field maxSpellSlots:I')]},
+}
+IRON_SWITCHEROO_BINDINGS = {owner: HOST_BINDINGS[owner] for owner in ('api/util/Utils', 'api/util/RaycastBuilder')}
+STACK = 'Lnet/minecraft/world/item/ItemStack;'
+SPELL_DATA = f'L{IRON_PREFIX}api/spells/SpellData;'
+PACKAGE = 'network/particles/TeleportParticlesPacket'
+PACKET = f'L{IRON_PREFIX}{PACKAGE};'
+PAYLOAD_CONTEXT = 'Lnet/neoforged/neoforge/network/handling/IPayloadContext;'
+IRON_SWITCHEROO_BINDINGS |= {
+    'item/UniqueSpellBook': (
+        ('getSpells', '()Ljava/util/List;', 15, 5, IRON_PREFIX + 'api/registry/SpellDataRegistryHolder',
+         'getSpellData', f'(){SPELL_DATA}'),
+        ('initializeSpellContainer', f'({STACK})V', 32, 6, IRON_PREFIX + 'item/UniqueSpellBook',
+         'lambda$initializeSpellContainer$0', f'(L{IRON_PREFIX}api/spells/ISpellContainerMutable;{SPELL_DATA})V'),
+    ),
+    PACKAGE: (('handle', f'({PACKET}{PAYLOAD_CONTEXT})V', 2, 6, IRON_PREFIX + PACKAGE,
+               'lambda$handle$0', f'({PACKET})V'),),
+}
+LIB_BINDINGS = {
+    'entity/AbstractSpellCastingPet': (
+        ('getOwnerUUID', '()Ljava/util/UUID;', 14, 5, LIB_PREFIX + 'entity/AbstractSpellCastingPet',
+         'lambda$getOwnerUUID$1', '()Ljava/util/UUID;'),
+    ),
+}
+
+def acquisition(jar, current):
+    with zipfile.ZipFile(jar) as archive:
+        station = json.loads(archive.read(STATION_TAG), object_pairs_hook=unique_pairs)
+        recipe = json.loads(archive.read(BOOK_RECIPE), object_pairs_hook=unique_pairs)
+        curios = json.loads(archive.read(BOOK_TAG), object_pairs_hook=unique_pairs)
+        language = json.loads(archive.read(LANGUAGE), object_pairs_hook=unique_pairs)
+
+    require(station['values'].count(ID) == 1, 'Switcheroo missing from the station tag')
+    require(recipe['type'] == 'minecraft:crafting_shaped' and recipe['pattern'] == ['FMF', 'ISC', 'FMF']
+            and recipe['result'] == {'count': 1, 'id': BOOK_ID}, 'familiar spellbook recipe drift')
+    require(curios['values'].count(BOOK_ID) == 1, 'familiar spellbook slot missing')
+    require(language['spell.alshanex_familiars.switcheroo'] == 'Switcheroo', 'Switcheroo name changed')
+
+    station_source = 'EXACT-5.1-ICE-CHAMBER.json'
+    report = json.loads(SEAL.with_name(station_source).read_bytes(), object_pairs_hook=unique_pairs)
+    for owner in ('alshanex', 'irons', 'familiarslib'):
+        require(report[owner]['publisher_artifact'] == current[owner]['publisher_artifact'],
+                'station proof uses a different publisher: ' + owner)
+    require(current['alshanex']['resource_sha256'][STATION_TAG] == report['alshanex']['resource_sha256'][STATION_TAG],
+            'station tag differs from verified prior contract')
+    return {'station_proof': station_source, 'station_tag_contains': ID,
+            'spellbook_recipe': recipe, 'spellbook_slot_tag_contains': BOOK_ID}
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    for name in ('alshanex', 'irons', 'familiarslib'):
+        parser.add_argument('--' + name, type=Path, required=True)
+    parser.add_argument('--javap', default='javap')
+    mode = parser.add_mutually_exclusive_group(required=True)
+    mode.add_argument('--verify', action='store_true')
+    mode.add_argument('--output', type=Path)
+    args = parser.parse_args()
+    current = {
+        'alshanex': audit_jar(args.alshanex, PUBLISHER, args.javap, BASE, PROVIDER_METHODS,
+                             (STATION_TAG, BOOK_RECIPE, BOOK_TAG, TRINKET_TAG, LANGUAGE)),
+        'irons': audit_jar(args.irons, IRONS, args.javap, IRON_PREFIX, IRON_SWITCHEROO, ()),
+        'familiarslib': audit_jar(args.familiarslib, LIBRARY, args.javap, LIB_PREFIX, LIB_METHODS, ()),
+    }
+    result = canonical({
+        'schema_version': 1, 'spell_id': ID, 'alshanex_version': '5.1', 'irons_version': '3.16.4',
+        'familiarslib_version': '2.1', 'artifact_identity': 'EXACT_PUBLISHER_ONLY',
+        'installed_artifact_identity': 'NOT_VERIFIED', 'claim_scope': 'STATIC_TECHNICAL_CATALOG_ONLY',
+        'mutating_hook': 'NOT_VERIFIED', 'physical_qa': 'NOT_TESTED', 'perk_certification': 'NOT_CERTIFIED',
+        'mutation': 'NO_MUTATION', 'provider_universe_closed': False, **current,
+        'provider_bytecode': scoped_bytecode(args.alshanex, args.javap, BASE, {}, PROVIDER_BINDINGS),
+        'host_bytecode': scoped_bytecode(args.irons, args.javap, IRON_PREFIX,
+                                         IRON_SWITCHEROO_OVERLOADS, IRON_SWITCHEROO_BINDINGS),
+        'library_bytecode': scoped_bytecode(args.familiarslib, args.javap, LIB_PREFIX, {}, LIB_BINDINGS),
+        'acquisition': acquisition(args.alshanex, current),
+    })
+    if args.verify:
+        require(result == SEAL.read_text(encoding='utf-8'), 'Switcheroo 5.1 seal drift')
+    else:
+        args.output.write_text(result, encoding='utf-8')
+    print('PASS: Switcheroo publisher 5.1 aim, owner resolution, teleport lifecycle and familiar spellbook')
+
+
+if __name__ == '__main__':
+    main()
