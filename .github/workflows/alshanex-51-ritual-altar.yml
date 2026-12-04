@@ -19,6 +19,10 @@ on:
       - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/dragon-warrior-shard.md'
       - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/druid-shard.md'
       - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/duplicate-identity-vessel.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/familiar-egg.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/frostling-shard.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/hunter-shard.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/identity-vessel.md'
   push:
     branches: [main]
     paths:
@@ -38,6 +42,10 @@ on:
       - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/dragon-warrior-shard.md'
       - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/druid-shard.md'
       - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/duplicate-identity-vessel.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/familiar-egg.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/frostling-shard.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/hunter-shard.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/identity-vessel.md'
   workflow_dispatch:
 permissions:
   contents: read

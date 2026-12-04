@@ -867,6 +867,56 @@
         ],
         "superclass": "net/alshanex/familiarslib/entity/AbstractTerrestrianSpellCastingPet"
       },
+      "net/alshanex/alshanex_familiars/entity/FrostlingPetEntity": {
+        "class_sha256": "f9ef78454736cd87dc35723bc527b0d0e3ab174a8de2f700d776b6c28ef2203c",
+        "methods": [
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "AbstractTerrestrianSpellCastingPet.\"<init>\":",
+                "offset": 3
+              }
+            ],
+            "code_sha256": "c9756504eb86647f17f7c3673eb5662a089d87ac1c9f04fe03905f8ecfdc73df",
+            "code_size": 7,
+            "descriptor": "(Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/level/Level;)V",
+            "exception_handlers": [],
+            "instruction_count": 5,
+            "max_locals": 3,
+            "max_stack": 3,
+            "name": "<init>"
+          }
+        ],
+        "superclass": "net/alshanex/familiarslib/entity/AbstractTerrestrianSpellCastingPet"
+      },
+      "net/alshanex/alshanex_familiars/entity/HunterPetEntity": {
+        "class_sha256": "b459dcd0563c5a1571180be2a58bc48e347233554b0a0912076d4aee320ad0c7",
+        "methods": [
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "AbstractTerrestrianSpellCastingPet.\"<init>\":",
+                "offset": 3
+              },
+              {
+                "fact": "setRandomImpostor:",
+                "offset": 7
+              }
+            ],
+            "code_sha256": "2c3c599bdf8d5378098b5a8c5d3b641a15b56da62c90b52aafa70a522ac6d525",
+            "code_size": 11,
+            "descriptor": "(Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/level/Level;)V",
+            "exception_handlers": [],
+            "instruction_count": 7,
+            "max_locals": 3,
+            "max_stack": 3,
+            "name": "<init>"
+          }
+        ],
+        "superclass": "net/alshanex/familiarslib/entity/AbstractTerrestrianSpellCastingPet"
+      },
       "net/alshanex/alshanex_familiars/recipe_types/RitualRecipeType": {
         "class_sha256": "937a8a180d07c7229006cb56c4303febe44b8a046aa062071bd1321b5cdc130f",
         "methods": [
@@ -1130,6 +1180,51 @@
                 "offset": 8
               },
               {
+                "fact": "fconst_1",
+                "offset": 11
+              },
+              {
+                "fact": "fconst_1",
+                "offset": 12
+              },
+              {
+                "fact": "EntityType$Builder.sized:",
+                "offset": 13
+              },
+              {
+                "fact": "bipush 64",
+                "offset": 16
+              },
+              {
+                "fact": "EntityType$Builder.clientTrackingRange:",
+                "offset": 18
+              },
+              {
+                "fact": "String frostling_pet",
+                "offset": 27
+              },
+              {
+                "fact": "EntityType$Builder.build:",
+                "offset": 35
+              }
+            ],
+            "code_sha256": "73a4cecc251adcf702d2824a86918257869378a3cc42886f31bc4c9f81cd883f",
+            "code_size": 39,
+            "descriptor": "()Lnet/minecraft/world/entity/EntityType;",
+            "exception_handlers": [],
+            "instruction_count": 16,
+            "max_locals": 0,
+            "max_stack": 5,
+            "name": "lambda$static$11"
+          },
+          {
+            "access": 4106,
+            "anchors": [
+              {
+                "fact": "EntityType$Builder.of:",
+                "offset": 8
+              },
+              {
                 "fact": "EntityType$Builder.sized:",
                 "offset": 13
               },
@@ -1150,6 +1245,55 @@
             "max_locals": 0,
             "max_stack": 5,
             "name": "lambda$static$5"
+          },
+          {
+            "access": 4106,
+            "anchors": [
+              {
+                "fact": "MobCategory.MONSTER:",
+                "offset": 5
+              },
+              {
+                "fact": "EntityType$Builder.of:",
+                "offset": 8
+              },
+              {
+                "fact": "fconst_1",
+                "offset": 11
+              },
+              {
+                "fact": "float 1.25f",
+                "offset": 12
+              },
+              {
+                "fact": "EntityType$Builder.sized:",
+                "offset": 14
+              },
+              {
+                "fact": "bipush 64",
+                "offset": 17
+              },
+              {
+                "fact": "EntityType$Builder.clientTrackingRange:",
+                "offset": 19
+              },
+              {
+                "fact": "String hunter_pet",
+                "offset": 28
+              },
+              {
+                "fact": "EntityType$Builder.build:",
+                "offset": 36
+              }
+            ],
+            "code_sha256": "d880719d9eca113adf2aa7b81fac5404713b85b4738bde35ccaaebdb0b911f84",
+            "code_size": 40,
+            "descriptor": "()Lnet/minecraft/world/entity/EntityType;",
+            "exception_handlers": [],
+            "instruction_count": 16,
+            "max_locals": 0,
+            "max_stack": 5,
+            "name": "lambda$static$4"
           },
           {
             "access": 4106,
@@ -1204,6 +1348,18 @@
                 "offset": 40
               },
               {
+                "fact": "String hunter_pet",
+                "offset": 78
+              },
+              {
+                "fact": "DeferredRegister.register:",
+                "offset": 85
+              },
+              {
+                "fact": "Field HUNTER_PET:",
+                "offset": 88
+              },
+              {
                 "fact": "String druid_pet",
                 "offset": 94
               },
@@ -1214,6 +1370,18 @@
               {
                 "fact": "Field DRUID_PET:",
                 "offset": 104
+              },
+              {
+                "fact": "String frostling_pet",
+                "offset": 203
+              },
+              {
+                "fact": "DeferredRegister.register:",
+                "offset": 210
+              },
+              {
+                "fact": "Field FROSTLING_PET:",
+                "offset": 213
               },
               {
                 "fact": "String dragon_warrior_pet",
@@ -1967,16 +2135,185 @@
       "result_count_declared": 1,
       "result_item": "familiarslib:identity_vessel",
       "type": "alshanex_familiars:ritual_recipe"
+    },
+    "familiar_egg": {
+      "central_item": "minecraft:sniffer_egg",
+      "familiar_type_declared": null,
+      "particle": "minecraft:end_rod",
+      "path": "data/alshanex_familiars/recipe/ritual_recipes/familiar_egg.json",
+      "peripheral_inputs": [
+        {
+          "consume": true,
+          "count": 1,
+          "ingredient": "alshanex_familiars:pet_soul"
+        },
+        {
+          "consume": true,
+          "count": 1,
+          "ingredient": "irons_spellbooks:timeless_slurry"
+        },
+        {
+          "consume": true,
+          "count": 1,
+          "ingredient": "irons_spellbooks:arcane_essence"
+        },
+        {
+          "consume": true,
+          "count": 1,
+          "ingredient": "minecraft:friend_pottery_sherd"
+        }
+      ],
+      "resource_sha256": "2fcfa6f6f5b69e55c70e12888bc904d2e3faa72fa116b98621c2ad3cd7cf5380",
+      "result_count_declared": null,
+      "result_item": "familiarslib:familiar_egg",
+      "type": "alshanex_familiars:ritual_recipe"
+    },
+    "frostling_shard": {
+      "central_item": "minecraft:sniffer_egg",
+      "familiar_type_declared": "alshanex_familiars:frostling_pet",
+      "particle": "minecraft:snowflake",
+      "path": "data/alshanex_familiars/recipe/ritual_recipes/frostling_shard.json",
+      "peripheral_inputs": [
+        {
+          "consume": true,
+          "count": 1,
+          "ingredient": "minecraft:blue_ice"
+        },
+        {
+          "consume": true,
+          "count": 1,
+          "ingredient": "alshanex_familiars:pet_soul"
+        },
+        {
+          "consume": true,
+          "count": 1,
+          "ingredient": "irons_spellbooks:ice_rune"
+        },
+        {
+          "consume": true,
+          "count": 1,
+          "ingredient": "irons_spellbooks:frozen_bone"
+        }
+      ],
+      "resource_sha256": "d9d4482c72ad50cb3508fff901d3dbdb95172026cfb70ff1e61b89b5fe69de8a",
+      "result_count_declared": null,
+      "result_item": "familiarslib:familiar_egg",
+      "type": "alshanex_familiars:ritual_recipe"
+    },
+    "hunter_shard": {
+      "central_item": "minecraft:sniffer_egg",
+      "familiar_type_declared": "alshanex_familiars:hunter_pet",
+      "particle": "minecraft:crit",
+      "path": "data/alshanex_familiars/recipe/ritual_recipes/hunter_shard.json",
+      "peripheral_inputs": [
+        {
+          "consume": true,
+          "count": 1,
+          "ingredient": "irons_spellbooks:hogskin"
+        },
+        {
+          "consume": true,
+          "count": 1,
+          "ingredient": "alshanex_familiars:pet_soul"
+        },
+        {
+          "consume": true,
+          "count": 1,
+          "ingredient": "minecraft:crossbow"
+        },
+        {
+          "consume": true,
+          "count": 1,
+          "ingredient": "minecraft:rabbit_foot"
+        }
+      ],
+      "resource_sha256": "2a83b281e0644926839f077215616feb113791030713bba99ad24c762d60bd5d",
+      "result_count_declared": null,
+      "result_item": "familiarslib:familiar_egg",
+      "type": "alshanex_familiars:ritual_recipe"
+    },
+    "identity_vessel": {
+      "central_item": "alshanex_familiars:pet_soul",
+      "familiar_type_declared": null,
+      "particle": "minecraft:enchant",
+      "path": "data/alshanex_familiars/recipe/ritual_recipes/identity_vessel.json",
+      "peripheral_inputs": [
+        {
+          "consume": true,
+          "count": 1,
+          "ingredient": "irons_spellbooks:timeless_slurry"
+        },
+        {
+          "consume": true,
+          "count": 1,
+          "ingredient": "irons_spellbooks:shriving_stone"
+        },
+        {
+          "consume": false,
+          "count": 1,
+          "ingredient": "irons_spellbooks:arcane_rune"
+        },
+        {
+          "consume": false,
+          "count": 1,
+          "ingredient": "minecraft:brewer_pottery_sherd"
+        }
+      ],
+      "resource_sha256": "21f6ef5f2ec2a58bfda2c7e1fffbc61547add8fb5e9eb5e7cfb67d48b6fc062e",
+      "result_count_declared": null,
+      "result_item": "familiarslib:identity_vessel",
+      "type": "alshanex_familiars:ritual_recipe"
     }
   },
   "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
   "covered_route": "MANUAL_ALTAR_AND_NATIVE_OUTPUT_CONSUMERS",
+  "created_vessel_declared_result": {
+    "id": "familiarslib:identity_vessel"
+  },
   "duplicate_vessel_declared_result": {
     "count": 1,
     "id": "familiarslib:identity_vessel"
   },
   "duplicate_vessel_dynamic_component": "familiarslib:familiar_identity",
   "egg_factory_bytecode": {
+    "registry/EntityRegistry.<clinit>@205": {
+      "binding": {
+        "arguments": [
+          "()Ljava/lang/Object;",
+          {
+            "reference": [
+              10,
+              "net/alshanex/alshanex_familiars/registry/EntityRegistry",
+              [
+                12,
+                "lambda$static$11",
+                "()Lnet/minecraft/world/entity/EntityType;"
+              ]
+            ],
+            "reference_kind": 6
+          },
+          "()Lnet/minecraft/world/entity/EntityType;"
+        ],
+        "handle": {
+          "reference": [
+            10,
+            "java/lang/invoke/LambdaMetafactory",
+            [
+              12,
+              "metafactory",
+              "(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;"
+            ]
+          ],
+          "reference_kind": 6
+        }
+      },
+      "index": 37,
+      "signature": [
+        12,
+        "get",
+        "()Ljava/util/function/Supplier;"
+      ]
+    },
     "registry/EntityRegistry.<clinit>@221": {
       "binding": {
         "arguments": [
@@ -2053,6 +2390,44 @@
         "()Ljava/util/function/Supplier;"
       ]
     },
+    "registry/EntityRegistry.<clinit>@80": {
+      "binding": {
+        "arguments": [
+          "()Ljava/lang/Object;",
+          {
+            "reference": [
+              10,
+              "net/alshanex/alshanex_familiars/registry/EntityRegistry",
+              [
+                12,
+                "lambda$static$4",
+                "()Lnet/minecraft/world/entity/EntityType;"
+              ]
+            ],
+            "reference_kind": 6
+          },
+          "()Lnet/minecraft/world/entity/EntityType;"
+        ],
+        "handle": {
+          "reference": [
+            10,
+            "java/lang/invoke/LambdaMetafactory",
+            [
+              12,
+              "metafactory",
+              "(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;"
+            ]
+          ],
+          "reference_kind": 6
+        }
+      },
+      "index": 30,
+      "signature": [
+        12,
+        "get",
+        "()Ljava/util/function/Supplier;"
+      ]
+    },
     "registry/EntityRegistry.<clinit>@96": {
       "binding": {
         "arguments": [
@@ -2089,6 +2464,44 @@
         12,
         "get",
         "()Ljava/util/function/Supplier;"
+      ]
+    },
+    "registry/EntityRegistry.lambda$static$11@0": {
+      "binding": {
+        "arguments": [
+          "(Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/level/Level;)Lnet/minecraft/world/entity/Entity;",
+          {
+            "reference": [
+              10,
+              "net/alshanex/alshanex_familiars/entity/FrostlingPetEntity",
+              [
+                12,
+                "<init>",
+                "(Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/level/Level;)V"
+              ]
+            ],
+            "reference_kind": 8
+          },
+          "(Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/level/Level;)Lnet/alshanex/alshanex_familiars/entity/FrostlingPetEntity;"
+        ],
+        "handle": {
+          "reference": [
+            10,
+            "java/lang/invoke/LambdaMetafactory",
+            [
+              12,
+              "metafactory",
+              "(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;"
+            ]
+          ],
+          "reference_kind": 6
+        }
+      },
+      "index": 14,
+      "signature": [
+        12,
+        "create",
+        "()Lnet/minecraft/world/entity/EntityType$EntityFactory;"
       ]
     },
     "registry/EntityRegistry.lambda$static$12@0": {
@@ -2161,6 +2574,44 @@
         }
       },
       "index": 24,
+      "signature": [
+        12,
+        "create",
+        "()Lnet/minecraft/world/entity/EntityType$EntityFactory;"
+      ]
+    },
+    "registry/EntityRegistry.lambda$static$4@0": {
+      "binding": {
+        "arguments": [
+          "(Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/level/Level;)Lnet/minecraft/world/entity/Entity;",
+          {
+            "reference": [
+              10,
+              "net/alshanex/alshanex_familiars/entity/HunterPetEntity",
+              [
+                12,
+                "<init>",
+                "(Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/level/Level;)V"
+              ]
+            ],
+            "reference_kind": 8
+          },
+          "(Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/level/Level;)Lnet/alshanex/alshanex_familiars/entity/HunterPetEntity;"
+        ],
+        "handle": {
+          "reference": [
+            10,
+            "java/lang/invoke/LambdaMetafactory",
+            [
+              12,
+              "metafactory",
+              "(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;"
+            ]
+          ],
+          "reference_kind": 6
+        }
+      },
+      "index": 21,
       "signature": [
         12,
         "create",
@@ -2310,6 +2761,45 @@
   },
   "familiarslib": {
     "classes": {
+      "net/alshanex/familiarslib/FamiliarsServerConfig": {
+        "class_sha256": "e03babf5338c3a623f4cd331b6b19d0fc27e4cbac1c9521bb0ae87781da3be0b",
+        "methods": [
+          {
+            "access": 8,
+            "anchors": [
+              {
+                "fact": "String maxFamiliars",
+                "offset": 14
+              },
+              {
+                "fact": "bipush 10",
+                "offset": 16
+              },
+              {
+                "fact": "iconst_1",
+                "offset": 18
+              },
+              {
+                "fact": "bipush 50",
+                "offset": 19
+              },
+              {
+                "fact": "ModConfigSpec$Builder.defineInRange:",
+                "offset": 21
+              }
+            ],
+            "code_sha256": "bbb1f5040c2f339b2bd0eea6ad5ff78277c8b53e458549e34e4a533c7b667f1f",
+            "code_size": 35,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 17,
+            "max_locals": 1,
+            "max_stack": 5,
+            "name": "<clinit>"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
       "net/alshanex/familiarslib/block/entity/AbstractFamiliarBedBlockEntity": {
         "class_sha256": "2de98d9e937d29382e491f2c9a2831f22a3c20a5e3339997796adea5ee5f3e35",
         "methods": [
@@ -2519,6 +3009,27 @@
         "methods": [
           {
             "access": 9,
+            "anchors": [
+              {
+                "fact": "iconst_0",
+                "offset": 8
+              },
+              {
+                "fact": "\"<init>\":",
+                "offset": 9
+              }
+            ],
+            "code_sha256": "096b6c8be765b2f1422409f593ef2c498fb8af026e5856f9288de18aecd71bcf",
+            "code_size": 13,
+            "descriptor": "(Ljava/util/UUID;Ljava/util/UUID;Lnet/minecraft/nbt/CompoundTag;I)Lnet/alshanex/familiarslib/data/BoundFamiliar;",
+            "exception_handlers": [],
+            "instruction_count": 9,
+            "max_locals": 4,
+            "max_stack": 7,
+            "name": "recalled"
+          },
+          {
+            "access": 9,
             "code_sha256": "1b9ee2da1e6a4db8e1211796fadc2901cdeee79cf7c7ae5a1ec74a3aab5b55ef",
             "code_size": 33,
             "descriptor": "(Lnet/minecraft/resources/ResourceLocation;Ljava/util/UUID;I)Lnet/alshanex/familiarslib/data/BoundFamiliar;",
@@ -2557,6 +3068,84 @@
             "access": 1,
             "anchors": [
               {
+                "fact": "String familiar",
+                "offset": 9
+              },
+              {
+                "fact": "String owner",
+                "offset": 19
+              },
+              {
+                "fact": "String data",
+                "offset": 29
+              },
+              {
+                "fact": "CompoundTag.copy:",
+                "offset": 35
+              },
+              {
+                "fact": "String color",
+                "offset": 43
+              },
+              {
+                "fact": "String fresh",
+                "offset": 53
+              }
+            ],
+            "code_sha256": "2f9cd63d18707d1495537db05ffc764d28b90f5a55fe8fb52b29d5c5cfcd1fe3",
+            "code_size": 64,
+            "descriptor": "()Lnet/minecraft/nbt/CompoundTag;",
+            "exception_handlers": [],
+            "instruction_count": 33,
+            "max_locals": 2,
+            "max_stack": 3,
+            "name": "toTag"
+          },
+          {
+            "access": 9,
+            "anchors": [
+              {
+                "fact": "CompoundTag.hasUUID:",
+                "offset": 3
+              },
+              {
+                "fact": "CompoundTag.hasUUID:",
+                "offset": 12
+              },
+              {
+                "fact": "CompoundTag.getUUID:",
+                "offset": 57
+              },
+              {
+                "fact": "CompoundTag.getUUID:",
+                "offset": 63
+              },
+              {
+                "fact": "CompoundTag.getCompound:",
+                "offset": 69
+              },
+              {
+                "fact": "CompoundTag.copy:",
+                "offset": 72
+              },
+              {
+                "fact": "CompoundTag.getBoolean:",
+                "offset": 79
+              }
+            ],
+            "code_sha256": "d7e1ccedfafec62f2c93a224b721ec6c9394a4cac5e85561674f3ddcf617e8c5",
+            "code_size": 86,
+            "descriptor": "(Lnet/minecraft/nbt/CompoundTag;)Lnet/alshanex/familiarslib/data/BoundFamiliar;",
+            "exception_handlers": [],
+            "instruction_count": 42,
+            "max_locals": 2,
+            "max_stack": 8,
+            "name": "fromTag"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
                 "fact": "Field owner:",
                 "offset": 1
               }
@@ -2580,6 +3169,43 @@
             "max_locals": 1,
             "max_stack": 1,
             "name": "fresh"
+          },
+          {
+            "access": 4106,
+            "anchors": [
+              {
+                "fact": "String familiar",
+                "offset": 4
+              },
+              {
+                "fact": "String owner",
+                "offset": 22
+              },
+              {
+                "fact": "String data",
+                "offset": 40
+              },
+              {
+                "fact": "String color",
+                "offset": 58
+              },
+              {
+                "fact": "String fresh",
+                "offset": 81
+              },
+              {
+                "fact": "iconst_0",
+                "offset": 83
+              }
+            ],
+            "code_sha256": "94ac152a76e68a5ecb3390b01b4662301d954508286f3521357e049e71726a12",
+            "code_size": 113,
+            "descriptor": "(Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;",
+            "exception_handlers": [],
+            "instruction_count": 35,
+            "max_locals": 1,
+            "max_stack": 8,
+            "name": "lambda$static$0"
           }
         ],
         "superclass": "java/lang/Record"
@@ -2677,6 +3303,410 @@
         ],
         "superclass": "java/lang/Record"
       },
+      "net/alshanex/familiarslib/data/FamiliarRoster": {
+        "class_sha256": "5fd6686c3e0204d85aee69fada3783a523c7520b66fe3980efe549d6654f1450",
+        "methods": [
+          {
+            "access": 9,
+            "anchors": [
+              {
+                "fact": "ModConfigSpec.isLoaded:",
+                "offset": 3
+              },
+              {
+                "fact": "FamiliarsServerConfig.MAX_FAMILIARS:",
+                "offset": 9
+              },
+              {
+                "fact": "ModConfigSpec$IntValue.get:",
+                "offset": 12
+              },
+              {
+                "fact": "ModConfigSpec$IntValue.getDefault:",
+                "offset": 24
+              }
+            ],
+            "code_sha256": "3688f11e54066073aa6aa42792ab3424998fc36062d10f1937bcaed5c0fec645",
+            "code_size": 34,
+            "descriptor": "()I",
+            "exception_handlers": [],
+            "instruction_count": 12,
+            "max_locals": 0,
+            "max_stack": 1,
+            "name": "maxFamiliars"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "FamiliarSavedData.size:",
+                "offset": 4
+              },
+              {
+                "fact": "maxFamiliars:",
+                "offset": 7
+              },
+              {
+                "fact": "if_icmpge 17",
+                "offset": 10
+              }
+            ],
+            "code_sha256": "bad0a76f6680024808849adc5962aae22346393c8c0cbf26044999dd1961af46",
+            "code_size": 19,
+            "descriptor": "()Z",
+            "exception_handlers": [],
+            "instruction_count": 9,
+            "max_locals": 1,
+            "max_stack": 2,
+            "name": "canTameMoreFamiliars"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "FamiliarSavedData.contains:",
+                "offset": 5
+              },
+              {
+                "fact": "canTameMoreFamiliars:",
+                "offset": 12
+              },
+              {
+                "fact": "iconst_0",
+                "offset": 18
+              },
+              {
+                "fact": "FamiliarSavedData.put:",
+                "offset": 26
+              }
+            ],
+            "code_sha256": "9a58b292382472cc8fb9cbc9560769db713f5a76f6df02d9c604e1a2b147473e",
+            "code_size": 31,
+            "descriptor": "(Ljava/util/UUID;Lnet/minecraft/nbt/CompoundTag;)Z",
+            "exception_handlers": [],
+            "instruction_count": 17,
+            "max_locals": 3,
+            "max_stack": 3,
+            "name": "tryAddTamedFamiliar"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "net/alshanex/familiarslib/data/RecallableFamiliarsData": {
+        "class_sha256": "4b76108a23a27ffd09f7f8d2ebffa279a73e5a83f8464fc50c7f72f69f8b0345",
+        "methods": [
+          {
+            "access": 9,
+            "anchors": [
+              {
+                "fact": "ServerLevel.getDataStorage:",
+                "offset": 1
+              },
+              {
+                "fact": "String familiarslib_recallable_familiars",
+                "offset": 22
+              },
+              {
+                "fact": "DimensionDataStorage.computeIfAbsent:",
+                "offset": 24
+              }
+            ],
+            "code_sha256": "4dfcf7298950b96313ac0a2e1423e0374495a47f2ad6e431ff52b186ca05d52a",
+            "code_size": 31,
+            "descriptor": "(Lnet/minecraft/server/level/ServerLevel;)Lnet/alshanex/familiarslib/data/RecallableFamiliarsData;",
+            "exception_handlers": [],
+            "instruction_count": 12,
+            "max_locals": 1,
+            "max_stack": 6,
+            "name": "get"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "Map.computeIfAbsent:",
+                "offset": 10
+              },
+              {
+                "fact": "List.removeIf:",
+                "offset": 28
+              },
+              {
+                "fact": "CompoundTag.copy:",
+                "offset": 42
+              },
+              {
+                "fact": "List.add:",
+                "offset": 52
+              },
+              {
+                "fact": "bipush 20",
+                "offset": 65
+              },
+              {
+                "fact": "List.remove:(I)",
+                "offset": 73
+              },
+              {
+                "fact": "setDirty:",
+                "offset": 83
+              }
+            ],
+            "code_sha256": "b7744c1087ab113e4910316438019fc028ea24f4d3eaeffc4355febf18f52ed2",
+            "code_size": 87,
+            "descriptor": "(Ljava/util/UUID;Ljava/util/UUID;Lnet/minecraft/nbt/CompoundTag;Lnet/alshanex/familiarslib/data/RecallableFamiliarsData$Kind;J)V",
+            "exception_handlers": [],
+            "instruction_count": 35,
+            "max_locals": 8,
+            "max_stack": 8,
+            "name": "add"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "Field byOwner:",
+                "offset": 5
+              },
+              {
+                "fact": "Map.getOrDefault:",
+                "offset": 12
+              },
+              {
+                "fact": "Collections.reverse:",
+                "offset": 25
+              }
+            ],
+            "code_sha256": "24c2f27a2c0b565466057c37d205d1460798c38bb990a38c655deb535fd5f01d",
+            "code_size": 30,
+            "descriptor": "(Ljava/util/UUID;)Ljava/util/List;",
+            "exception_handlers": [],
+            "instruction_count": 14,
+            "max_locals": 3,
+            "max_stack": 5,
+            "name": "entriesFor"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "Field byOwner:",
+                "offset": 1
+              },
+              {
+                "fact": "Map.getOrDefault:",
+                "offset": 8
+              },
+              {
+                "fact": "InvokeDynamic #4:test:",
+                "offset": 22
+              },
+              {
+                "fact": "Stream.filter:",
+                "offset": 27
+              },
+              {
+                "fact": "Stream.findFirst:",
+                "offset": 32
+              }
+            ],
+            "code_sha256": "6abc2625af55b79edead1721585943aa400303c4e880ac6fabae337b5e22d6b9",
+            "code_size": 38,
+            "descriptor": "(Ljava/util/UUID;Ljava/util/UUID;)Ljava/util/Optional;",
+            "exception_handlers": [],
+            "instruction_count": 12,
+            "max_locals": 3,
+            "max_stack": 3,
+            "name": "find"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "Field byOwner:",
+                "offset": 1
+              },
+              {
+                "fact": "Map.get:",
+                "offset": 5
+              },
+              {
+                "fact": "InvokeDynamic #5:test:",
+                "offset": 20
+              },
+              {
+                "fact": "List.removeIf:",
+                "offset": 25
+              },
+              {
+                "fact": "setDirty:",
+                "offset": 54
+              }
+            ],
+            "code_sha256": "0790f81b187af7f50e4317bc1fc7cd7990b8d82cfbd178d637b214973cd3a6f4",
+            "code_size": 58,
+            "descriptor": "(Ljava/util/UUID;Ljava/util/UUID;)V",
+            "exception_handlers": [],
+            "instruction_count": 24,
+            "max_locals": 4,
+            "max_stack": 2,
+            "name": "remove"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "Map.forEach:",
+                "offset": 18
+              },
+              {
+                "fact": "String players",
+                "offset": 24
+              },
+              {
+                "fact": "CompoundTag.put:",
+                "offset": 27
+              }
+            ],
+            "code_sha256": "e791c2c8cc75fee8451dcf7855d3d25cead6cf23d8832d0de3d56ebf465c4376",
+            "code_size": 33,
+            "descriptor": "(Lnet/minecraft/nbt/CompoundTag;Lnet/minecraft/core/HolderLookup$Provider;)Lnet/minecraft/nbt/CompoundTag;",
+            "exception_handlers": [],
+            "instruction_count": 16,
+            "max_locals": 4,
+            "max_stack": 3,
+            "name": "save"
+          },
+          {
+            "access": 10,
+            "anchors": [
+              {
+                "fact": "String players",
+                "offset": 9
+              },
+              {
+                "fact": "String owner",
+                "offset": 49
+              },
+              {
+                "fact": "String entries",
+                "offset": 71
+              },
+              {
+                "fact": "String id",
+                "offset": 114
+              },
+              {
+                "fact": "String kind",
+                "offset": 127
+              },
+              {
+                "fact": "String data",
+                "offset": 162
+              },
+              {
+                "fact": "String time",
+                "offset": 171
+              }
+            ],
+            "code_sha256": "31a2e80b0b4aad5c02c0602b6b8dc85bf082a325b6d87af22ffa5bb1c068ec10",
+            "code_size": 222,
+            "descriptor": "(Lnet/minecraft/nbt/CompoundTag;Lnet/minecraft/core/HolderLookup$Provider;)Lnet/alshanex/familiarslib/data/RecallableFamiliarsData;",
+            "exception_handlers": [
+              {
+                "catch": "java/lang/IllegalArgumentException",
+                "end": 137,
+                "start": 125,
+                "target": 140
+              }
+            ],
+            "instruction_count": 90,
+            "max_locals": 12,
+            "max_stack": 8,
+            "name": "load"
+          },
+          {
+            "access": 4106,
+            "anchors": [
+              {
+                "fact": "String owner",
+                "offset": 9
+              },
+              {
+                "fact": "String id",
+                "offset": 65
+              },
+              {
+                "fact": "String kind",
+                "offset": 77
+              },
+              {
+                "fact": "String time",
+                "offset": 92
+              },
+              {
+                "fact": "String data",
+                "offset": 104
+              },
+              {
+                "fact": "String entries",
+                "offset": 127
+              }
+            ],
+            "code_sha256": "e57c3c9ceb5c3287ecb36ddc0afe582a25fd8b7bafdea8b5c4e098d6dd9b883e",
+            "code_size": 142,
+            "descriptor": "(Lnet/minecraft/nbt/ListTag;Ljava/util/UUID;Ljava/util/List;)V",
+            "exception_handlers": [],
+            "instruction_count": 63,
+            "max_locals": 8,
+            "max_stack": 4,
+            "name": "lambda$save$4"
+          },
+          {
+            "access": 4106,
+            "anchors": [
+              {
+                "fact": "RecallableFamiliarsData$Entry.familiarId:",
+                "offset": 1
+              },
+              {
+                "fact": "UUID.equals:",
+                "offset": 5
+              }
+            ],
+            "code_sha256": "78bc4ac026a8442ecd54c884e4f6bca62c7b8eb31742ecd7c7b31e1dac462a43",
+            "code_size": 9,
+            "descriptor": "(Ljava/util/UUID;Lnet/alshanex/familiarslib/data/RecallableFamiliarsData$Entry;)Z",
+            "exception_handlers": [],
+            "instruction_count": 5,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "lambda$remove$3"
+          },
+          {
+            "access": 4106,
+            "anchors": [
+              {
+                "fact": "RecallableFamiliarsData$Entry.familiarId:",
+                "offset": 1
+              },
+              {
+                "fact": "UUID.equals:",
+                "offset": 5
+              }
+            ],
+            "code_sha256": "78bc4ac026a8442ecd54c884e4f6bca62c7b8eb31742ecd7c7b31e1dac462a43",
+            "code_size": 9,
+            "descriptor": "(Ljava/util/UUID;Lnet/alshanex/familiarslib/data/RecallableFamiliarsData$Entry;)Z",
+            "exception_handlers": [],
+            "instruction_count": 5,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "lambda$find$2"
+          }
+        ],
+        "superclass": "net/minecraft/world/level/saveddata/SavedData"
+      },
       "net/alshanex/familiarslib/entity/AbstractFlyingMeleeSpellCastingPet": {
         "class_sha256": "7de68c39fd73af1ce5c98c7cea0df809dd4d2edbf6849ad63f12f4ccb45fc078",
         "methods": [
@@ -2722,6 +3752,62 @@
           }
         ],
         "superclass": "net/alshanex/familiarslib/entity/AbstractSpellCastingPet"
+      },
+      "net/alshanex/familiarslib/entity/AbstractSpellCastingPet": {
+        "class_sha256": "cd6e50db1ec21d2f519336d89a644ddefefa2c45eb5f0386c02b9f7a44eebc57",
+        "methods": [
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "String ownerUUID",
+                "offset": 13
+              },
+              {
+                "fact": "getOwnerUUID:",
+                "offset": 17
+              },
+              {
+                "fact": "CompoundTag.putUUID:",
+                "offset": 20
+              }
+            ],
+            "code_sha256": "233eaeb5f8a472da8206881ffc7bbb77585facc52574d9a6859174ce412b699a",
+            "code_size": 347,
+            "descriptor": "(Lnet/minecraft/nbt/CompoundTag;)V",
+            "exception_handlers": [],
+            "instruction_count": 160,
+            "max_locals": 6,
+            "max_stack": 4,
+            "name": "addAdditionalSaveData"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "String ownerUUID",
+                "offset": 6
+              },
+              {
+                "fact": "CompoundTag.getUUID:",
+                "offset": 38
+              },
+              {
+                "fact": "setOwnerUUID:",
+                "offset": 41
+              }
+            ],
+            "code_sha256": "b0270df0a2d4a871c0dd2da5a7b8975cf83395ed4984cbfffcf393b0f741de65",
+            "code_size": 579,
+            "descriptor": "(Lnet/minecraft/nbt/CompoundTag;)V",
+            "exception_handlers": [],
+            "instruction_count": 264,
+            "max_locals": 5,
+            "max_stack": 5,
+            "name": "readAdditionalSaveData"
+          }
+        ],
+        "superclass": "io/redspace/ironsspellbooks/entity/mobs/abstract_spell_casting_mob/AbstractSpellCastingMob"
       },
       "net/alshanex/familiarslib/entity/AbstractTerrestrianSpellCastingPet": {
         "class_sha256": "2add68a0b8e1fc9b309b72c6f132b1094983f395c904a8bb55892ea9945b4964",
@@ -3132,11 +4218,64 @@
             "anchors": [
               {
                 "fact": "isBound:",
+                "offset": 9
+              },
+              {
+                "fact": "ifne 26",
+                "offset": 12
+              },
+              {
+                "fact": "familiarType:",
+                "offset": 17
+              },
+              {
+                "fact": "ifeq 61",
+                "offset": 23
+              },
+              {
+                "fact": "String message.familiarslib.familiar_egg.place_on_bed",
+                "offset": 41
+              },
+              {
+                "fact": "InteractionResultHolder.fail:",
+                "offset": 57
+              },
+              {
+                "fact": "FamiliarRecall.openRecallList:",
+                "offset": 76
+              }
+            ],
+            "code_sha256": "ee86dfba3ea0525fb2892e9fa2938ef29b067b282841144251c5d3db1d40e5b3",
+            "code_size": 89,
+            "descriptor": "(Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/InteractionHand;)Lnet/minecraft/world/InteractionResultHolder;",
+            "exception_handlers": [],
+            "instruction_count": 39,
+            "max_locals": 6,
+            "max_stack": 3,
+            "name": "use"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "isBound:",
                 "offset": 17
               },
               {
                 "fact": "familiarType:",
                 "offset": 23
+              },
+              {
+                "fact": "iload 5",
+                "offset": 28
+              },
+              {
+                "fact": "ifne 41",
+                "offset": 30
+              },
+              {
+                "fact": "Optional.isEmpty:",
+                "offset": 35
               },
               {
                 "fact": "ifne 74",
@@ -3153,6 +4292,10 @@
               {
                 "fact": "class net/alshanex/familiarslib/block/entity/AbstractFamiliarBedBlockEntity",
                 "offset": 58
+              },
+              {
+                "fact": "InteractionResult.PASS:",
+                "offset": 74
               },
               {
                 "fact": "AbstractFamiliarBedBlockEntity.isBedTaken:",
@@ -3177,6 +4320,10 @@
               {
                 "fact": "ComponentRegistry.BOUND_FAMILIAR:",
                 "offset": 134
+              },
+              {
+                "fact": "ItemStack.get:",
+                "offset": 137
               },
               {
                 "fact": "DefaultedRegistry.getKey:",
@@ -3275,6 +4422,62 @@
         ],
         "superclass": "net/minecraft/world/item/Item"
       },
+      "net/alshanex/familiarslib/network/ServerboundRecallFamiliarPacket": {
+        "class_sha256": "f3673eb5864b22149612887f11aff5fb38c998d99d73255494d5c3d7e62615db",
+        "methods": [
+          {
+            "access": 9,
+            "anchors": [
+              {
+                "fact": "IPayloadContext.enqueueWork:",
+                "offset": 8
+              }
+            ],
+            "code_sha256": "4f818e0f043b3219a25c2b07e77e8ddf4fc96bdde0480edaf21c27a2ce61e90a",
+            "code_size": 15,
+            "descriptor": "(Lnet/alshanex/familiarslib/network/ServerboundRecallFamiliarPacket;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V",
+            "exception_handlers": [],
+            "instruction_count": 7,
+            "max_locals": 2,
+            "max_stack": 3,
+            "name": "handle"
+          },
+          {
+            "access": 4106,
+            "anchors": [
+              {
+                "fact": "IPayloadContext.player:",
+                "offset": 1
+              },
+              {
+                "fact": "class net/minecraft/server/level/ServerPlayer",
+                "offset": 8
+              },
+              {
+                "fact": "Field familiarId:",
+                "offset": 21
+              },
+              {
+                "fact": "Field layerSlot:",
+                "offset": 25
+              },
+              {
+                "fact": "FamiliarRecall.recall:",
+                "offset": 28
+              }
+            ],
+            "code_sha256": "3618cd31e337d97adf1c96bb06b8554277c9f90b3fbc2fecd994db283410ebfa",
+            "code_size": 32,
+            "descriptor": "(Lnet/neoforged/neoforge/network/handling/IPayloadContext;Lnet/alshanex/familiarslib/network/ServerboundRecallFamiliarPacket;)V",
+            "exception_handlers": [],
+            "instruction_count": 16,
+            "max_locals": 4,
+            "max_stack": 3,
+            "name": "lambda$handle$0"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
       "net/alshanex/familiarslib/registry/ComponentRegistry": {
         "class_sha256": "ca7f48e31b9e772df327b5824894ad1a0105b4926cd7fd62e5c9a856c8effd85",
         "methods": [
@@ -3306,6 +4509,35 @@
             "max_locals": 0,
             "max_stack": 2,
             "name": "lambda$static$9"
+          },
+          {
+            "access": 4106,
+            "anchors": [
+              {
+                "fact": "BoundFamiliar.CODEC:",
+                "offset": 3
+              },
+              {
+                "fact": "DataComponentType$Builder.persistent:",
+                "offset": 6
+              },
+              {
+                "fact": "BoundFamiliar.STREAM_CODEC:",
+                "offset": 9
+              },
+              {
+                "fact": "DataComponentType$Builder.networkSynchronized:",
+                "offset": 12
+              }
+            ],
+            "code_sha256": "301cfc8b96edb68f87a473da846f336b047c2d657b0e2d207af3d83f9c3d348b",
+            "code_size": 22,
+            "descriptor": "()Lnet/minecraft/core/component/DataComponentType;",
+            "exception_handlers": [],
+            "instruction_count": 8,
+            "max_locals": 0,
+            "max_stack": 2,
+            "name": "lambda$static$8"
           },
           {
             "access": 4106,
@@ -3358,6 +4590,18 @@
               {
                 "fact": "Field FAMILIAR_IDENTITY:",
                 "offset": 104
+              },
+              {
+                "fact": "String bound_familiar",
+                "offset": 142
+              },
+              {
+                "fact": "DeferredRegister.register:",
+                "offset": 149
+              },
+              {
+                "fact": "Field BOUND_FAMILIAR:",
+                "offset": 152
               },
               {
                 "fact": "String familiar_type",
@@ -3478,6 +4722,22 @@
                 "offset": 217
               },
               {
+                "fact": "BoundFamiliar.fresh:",
+                "offset": 229
+              },
+              {
+                "fact": "FamiliarRoster.hasFamiliar:",
+                "offset": 241
+              },
+              {
+                "fact": "ServerLevel.getEntity:",
+                "offset": 252
+              },
+              {
+                "fact": "popEgg:",
+                "offset": 278
+              },
+              {
                 "fact": "FamiliarRoster.canTameMoreFamiliars:",
                 "offset": 287
               },
@@ -3504,6 +4764,10 @@
               {
                 "fact": "hatchNew:",
                 "offset": 451
+              },
+              {
+                "fact": "hatch:",
+                "offset": 464
               }
             ],
             "code_sha256": "6669a96fafe796caec8d58385866335714b3a435883e21b9855353cc74ea339d",
@@ -3545,6 +4809,14 @@
               {
                 "fact": "AbstractFamiliarBedBlockEntity.getSleepPosition:",
                 "offset": 98
+              },
+              {
+                "fact": "iconst_0",
+                "offset": 105
+              },
+              {
+                "fact": "AbstractSpellCastingPet.setIsImpostor:",
+                "offset": 109
               },
               {
                 "fact": "AbstractSpellCastingPet.moveTo:",
@@ -3623,6 +4895,472 @@
             "max_locals": 10,
             "max_stack": 17,
             "name": "hatchNew"
+          },
+          {
+            "access": 10,
+            "anchors": [
+              {
+                "fact": "BoundFamiliar.data:",
+                "offset": 2
+              },
+              {
+                "fact": "CompoundTag.copy:",
+                "offset": 5
+              },
+              {
+                "fact": "EntityType.byString:",
+                "offset": 18
+              },
+              {
+                "fact": "EntityType.create:",
+                "offset": 38
+              },
+              {
+                "fact": "class net/alshanex/familiarslib/entity/AbstractSpellCastingPet",
+                "offset": 49
+              },
+              {
+                "fact": "popEgg:",
+                "offset": 90
+              },
+              {
+                "fact": "AbstractSpellCastingPet.load:",
+                "offset": 98
+              },
+              {
+                "fact": "AbstractSpellCastingPet.setUUID:",
+                "offset": 108
+              },
+              {
+                "fact": "loadConsumableData:",
+                "offset": 115
+              },
+              {
+                "fact": "applyConsumableModifiers:",
+                "offset": 120
+              },
+              {
+                "fact": "float 0.5f",
+                "offset": 130
+              },
+              {
+                "fact": "AbstractSpellCastingPet.setHealth:",
+                "offset": 133
+              },
+              {
+                "fact": "String currentHealth",
+                "offset": 138
+              },
+              {
+                "fact": "String Health",
+                "offset": 151
+              },
+              {
+                "fact": "FamiliarRoster.tryAddTamedFamiliar:",
+                "offset": 170
+              },
+              {
+                "fact": "ifne 177",
+                "offset": 173
+              },
+              {
+                "fact": "return",
+                "offset": 176
+              },
+              {
+                "fact": "AbstractFamiliarBedBlockEntity.takeEgg:",
+                "offset": 178
+              },
+              {
+                "fact": "FamiliarRoster.addSummonedFamiliar:",
+                "offset": 228
+              },
+              {
+                "fact": "FamiliarManager.unmarkFamiliarAsDead:",
+                "offset": 252
+              },
+              {
+                "fact": "ServerLevel.addFreshEntity:",
+                "offset": 258
+              },
+              {
+                "fact": "pop",
+                "offset": 261
+              },
+              {
+                "fact": "FamiliarSync.snapshot:",
+                "offset": 274
+              }
+            ],
+            "code_sha256": "e08587382ef06f5683d2db2cdd2e217338dd5db27bdeb9ce01173285fe725a74",
+            "code_size": 380,
+            "descriptor": "(Lnet/alshanex/familiarslib/block/entity/AbstractFamiliarBedBlockEntity;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Lnet/alshanex/familiarslib/data/FamiliarRoster;Lnet/alshanex/familiarslib/data/BoundFamiliar;)V",
+            "exception_handlers": [],
+            "instruction_count": 166,
+            "max_locals": 10,
+            "max_stack": 17,
+            "name": "hatch"
+          },
+          {
+            "access": 9,
+            "anchors": [
+              {
+                "fact": "AbstractFamiliarBedBlockEntity.takeEgg:",
+                "offset": 1
+              },
+              {
+                "fact": "FamiliarEggItem.boundEgg:",
+                "offset": 43
+              },
+              {
+                "fact": "Containers.dropItemStack:",
+                "offset": 46
+              }
+            ],
+            "code_sha256": "0224c0c150f4be60770a592eeb06ac284ac4abcbc4188fb2562ff2dd3532a116",
+            "code_size": 50,
+            "descriptor": "(Lnet/alshanex/familiarslib/block/entity/AbstractFamiliarBedBlockEntity;Lnet/minecraft/server/level/ServerLevel;)V",
+            "exception_handlers": [],
+            "instruction_count": 28,
+            "max_locals": 4,
+            "max_stack": 9,
+            "name": "popEgg"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "net/alshanex/familiarslib/util/familiars/FamiliarManager": {
+        "class_sha256": "84dc72f3602b45ae7edc777220fbe0a638d844f41012faec8debe7b08e25c459",
+        "methods": [
+          {
+            "access": 9,
+            "anchors": [
+              {
+                "fact": "AbstractSpellCastingPet.saveWithoutId:",
+                "offset": 10
+              },
+              {
+                "fact": "String id",
+                "offset": 50
+              },
+              {
+                "fact": "FamiliarConsumableIntegration.saveConsumableData:",
+                "offset": 81
+              },
+              {
+                "fact": "FamiliarSnapshots.trim:",
+                "offset": 91
+              }
+            ],
+            "code_sha256": "d863ace964964e5ce3bb84d0b1ad5371b28bc01a29797d49400513c9ab4ede53",
+            "code_size": 97,
+            "descriptor": "(Lnet/alshanex/familiarslib/entity/AbstractSpellCastingPet;)Lnet/minecraft/nbt/CompoundTag;",
+            "exception_handlers": [],
+            "instruction_count": 49,
+            "max_locals": 5,
+            "max_stack": 3,
+            "name": "createFamiliarNBT"
+          },
+          {
+            "access": 9,
+            "anchors": [
+              {
+                "fact": "FamiliarRoster.hasFamiliar:",
+                "offset": 12
+              },
+              {
+                "fact": "markFamiliarAsDead:",
+                "offset": 41
+              },
+              {
+                "fact": "FamiliarRecall.recordDeath:",
+                "offset": 46
+              },
+              {
+                "fact": "FamiliarRoster.removeTamedFamiliar:",
+                "offset": 51
+              }
+            ],
+            "code_sha256": "5bf29ddfc428d34fdcd874c9b9c0f09ffbb30578b03105fa7c723363189a9959",
+            "code_size": 119,
+            "descriptor": "(Lnet/alshanex/familiarslib/entity/AbstractSpellCastingPet;Lnet/minecraft/server/level/ServerPlayer;)V",
+            "exception_handlers": [
+              {
+                "catch": "java/lang/Exception",
+                "end": 39,
+                "start": 5,
+                "target": 82
+              },
+              {
+                "catch": "java/lang/Exception",
+                "end": 79,
+                "start": 40,
+                "target": 82
+              }
+            ],
+            "instruction_count": 61,
+            "max_locals": 4,
+            "max_stack": 6,
+            "name": "handleFamiliarDeath"
+          },
+          {
+            "access": 9,
+            "anchors": [
+              {
+                "fact": "FamiliarRoster.hasFamiliar:",
+                "offset": 7
+              },
+              {
+                "fact": "desummonSpecificFamiliar:",
+                "offset": 122
+              },
+              {
+                "fact": "FamiliarRoster.getFamiliarData:",
+                "offset": 129
+              },
+              {
+                "fact": "FamiliarRecall.recordRelease:",
+                "offset": 132
+              },
+              {
+                "fact": "FamiliarRoster.removeTamedFamiliar:",
+                "offset": 137
+              }
+            ],
+            "code_sha256": "dfe305c1f31a9d73990eaf8e57dfddc72861c6204b72415162df6051800ff622",
+            "code_size": 194,
+            "descriptor": "(Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;)V",
+            "exception_handlers": [],
+            "instruction_count": 95,
+            "max_locals": 7,
+            "max_stack": 4,
+            "name": "handleReleaseFamiliar"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "net/alshanex/familiarslib/util/familiars/FamiliarRecall": {
+        "class_sha256": "57f63800a9f264fccaa9fb34592e20084ccf378fd43fc148f62e6e22e6e94ff4",
+        "methods": [
+          {
+            "access": 9,
+            "anchors": [
+              {
+                "fact": "ServerPlayer.getUUID:",
+                "offset": 15
+              },
+              {
+                "fact": "RecallableFamiliarsData$Kind.RELEASED:",
+                "offset": 20
+              },
+              {
+                "fact": "RecallableFamiliarsData.add:",
+                "offset": 27
+              }
+            ],
+            "code_sha256": "549ab50b20bfd8748457f2f515bc042ddb6fd7c4975c7034f0c51909a69bba38",
+            "code_size": 31,
+            "descriptor": "(Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;Lnet/minecraft/nbt/CompoundTag;)V",
+            "exception_handlers": [],
+            "instruction_count": 17,
+            "max_locals": 4,
+            "max_stack": 7,
+            "name": "recordRelease"
+          },
+          {
+            "access": 9,
+            "anchors": [
+              {
+                "fact": "FamiliarManager.createFamiliarNBT:",
+                "offset": 1
+              },
+              {
+                "fact": "String currentHealth",
+                "offset": 11
+              },
+              {
+                "fact": "String Health",
+                "offset": 18
+              },
+              {
+                "fact": "RecallableFamiliarsData$Kind.DEAD:",
+                "offset": 100
+              },
+              {
+                "fact": "RecallableFamiliarsData.add:",
+                "offset": 108
+              }
+            ],
+            "code_sha256": "8d9fc03688625bad20d01c67ebf3433165e020d41ca5c53dd6cb7441e35c641c",
+            "code_size": 131,
+            "descriptor": "(Lnet/alshanex/familiarslib/entity/AbstractSpellCastingPet;Lnet/minecraft/server/level/ServerPlayer;)V",
+            "exception_handlers": [
+              {
+                "catch": "java/lang/Exception",
+                "end": 111,
+                "start": 0,
+                "target": 114
+              }
+            ],
+            "instruction_count": 63,
+            "max_locals": 7,
+            "max_stack": 7,
+            "name": "recordDeath"
+          },
+          {
+            "access": 9,
+            "anchors": [
+              {
+                "fact": "RecallableFamiliarsData.get:",
+                "offset": 6
+              },
+              {
+                "fact": "ServerPlayer.getUUID:",
+                "offset": 10
+              },
+              {
+                "fact": "RecallableFamiliarsData.entriesFor:",
+                "offset": 13
+              },
+              {
+                "fact": "ifeq 42",
+                "offset": 23
+              },
+              {
+                "fact": "String message.familiarslib.recall_shard.nothing",
+                "offset": 27
+              },
+              {
+                "fact": "RecallableFamiliarsData$Entry.familiarId:",
+                "offset": 94
+              },
+              {
+                "fact": "RecallableFamiliarsData$Entry.data:",
+                "offset": 99
+              },
+              {
+                "fact": "RecallableFamiliarsData$Kind.DEAD:",
+                "offset": 107
+              },
+              {
+                "fact": "RecallableFamiliarsData$Entry.gameTime:",
+                "offset": 122
+              },
+              {
+                "fact": "Math.max:",
+                "offset": 126
+              },
+              {
+                "fact": "PacketDistributor.sendToPlayer:",
+                "offset": 155
+              }
+            ],
+            "code_sha256": "a2ea425a5782896bdae9263da8f9d50de599e41b2aeb829fad502c0710e80687",
+            "code_size": 159,
+            "descriptor": "(Lnet/minecraft/server/level/ServerPlayer;)V",
+            "exception_handlers": [],
+            "instruction_count": 69,
+            "max_locals": 8,
+            "max_stack": 12,
+            "name": "openRecallList"
+          },
+          {
+            "access": 9,
+            "anchors": [
+              {
+                "fact": "heldEmptyEgg:",
+                "offset": 1
+              },
+              {
+                "fact": "ItemStack.isEmpty:",
+                "offset": 6
+              },
+              {
+                "fact": "ServerPlayer.getUUID:",
+                "offset": 29
+              },
+              {
+                "fact": "RecallableFamiliarsData.find:",
+                "offset": 33
+              },
+              {
+                "fact": "ifnonnull 66",
+                "offset": 47
+              },
+              {
+                "fact": "ServerPlayer.getUUID:",
+                "offset": 69
+              },
+              {
+                "fact": "RecallableFamiliarsData.remove:",
+                "offset": 73
+              },
+              {
+                "fact": "CompoundTag.copy:",
+                "offset": 81
+              },
+              {
+                "fact": "ComponentRegistry.BOUND_FAMILIAR:",
+                "offset": 87
+              },
+              {
+                "fact": "ServerPlayer.getUUID:",
+                "offset": 92
+              },
+              {
+                "fact": "BoundFamiliar.recalled:",
+                "offset": 105
+              },
+              {
+                "fact": "ItemStack.set:",
+                "offset": 108
+              }
+            ],
+            "code_sha256": "72da3502c4ae46751567e4d636321934cf90e8b036a393e5f2ea3d72c8dc9cf8",
+            "code_size": 170,
+            "descriptor": "(Lnet/minecraft/server/level/ServerPlayer;Ljava/util/UUID;I)V",
+            "exception_handlers": [],
+            "instruction_count": 81,
+            "max_locals": 8,
+            "max_stack": 12,
+            "name": "recall"
+          },
+          {
+            "access": 10,
+            "anchors": [
+              {
+                "fact": "InteractionHand.values:",
+                "offset": 0
+              },
+              {
+                "fact": "ServerPlayer.getItemInHand:",
+                "offset": 22
+              },
+              {
+                "fact": "class net/alshanex/familiarslib/item/FamiliarEggItem",
+                "offset": 32
+              },
+              {
+                "fact": "FamiliarEggItem.isBound:",
+                "offset": 40
+              },
+              {
+                "fact": "ifne 49",
+                "offset": 43
+              },
+              {
+                "fact": "ItemStack.EMPTY:",
+                "offset": 55
+              }
+            ],
+            "code_sha256": "da5e39e5cbc06c5ea1945d0f4d3c152f51f8c14dbc51e1fa3fd2047d00bb4777",
+            "code_size": 59,
+            "descriptor": "(Lnet/minecraft/server/level/ServerPlayer;)Lnet/minecraft/world/item/ItemStack;",
+            "exception_handlers": [],
+            "instruction_count": 31,
+            "max_locals": 6,
+            "max_stack": 2,
+            "name": "heldEmptyEgg"
           }
         ],
         "superclass": "java/lang/Object"
@@ -3633,9 +5371,14 @@
       "sha1": "01bc16e87f101c609e00c62d232470eb6eea1443",
       "sha256": "473ea6eafbdaa70b56c323667d055d6960cea3336deadf15df8d47e71d6ae10d"
     },
-    "resource_sha256": {}
+    "resource_sha256": {
+      "assets/familiarslib/lang/en_us.json": "6b2ad79a62199230b17529f4015e88b9dd8e978dadc384f7376f5ce0453d8a04"
+    }
   },
   "familiarslib_version": "2.1",
+  "generic_egg_declared_result": {
+    "id": "familiarslib:familiar_egg"
+  },
   "installed_artifact_identity": "NOT_VERIFIED",
   "irons": {
     "classes": {
@@ -3835,6 +5578,198 @@
     "truth_mirror": "b5c16686aa5b853955eb832be74fa5ae0beb2f3801f7742f6b31ee3ef9a7acff"
   },
   "publisher_roster_reference": "EXACT-5.1-FIRE-FIST.json",
+  "recall_library_bytecode": {
+    "data/RecallableFamiliarsData.find@22": {
+      "binding": {
+        "arguments": [
+          "(Ljava/lang/Object;)Z",
+          {
+            "reference": [
+              10,
+              "net/alshanex/familiarslib/data/RecallableFamiliarsData",
+              [
+                12,
+                "lambda$find$2",
+                "(Ljava/util/UUID;Lnet/alshanex/familiarslib/data/RecallableFamiliarsData$Entry;)Z"
+              ]
+            ],
+            "reference_kind": 6
+          },
+          "(Lnet/alshanex/familiarslib/data/RecallableFamiliarsData$Entry;)Z"
+        ],
+        "handle": {
+          "reference": [
+            10,
+            "java/lang/invoke/LambdaMetafactory",
+            [
+              12,
+              "metafactory",
+              "(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;"
+            ]
+          ],
+          "reference_kind": 6
+        }
+      },
+      "index": 4,
+      "signature": [
+        12,
+        "test",
+        "(Ljava/util/UUID;)Ljava/util/function/Predicate;"
+      ]
+    },
+    "data/RecallableFamiliarsData.remove@20": {
+      "binding": {
+        "arguments": [
+          "(Ljava/lang/Object;)Z",
+          {
+            "reference": [
+              10,
+              "net/alshanex/familiarslib/data/RecallableFamiliarsData",
+              [
+                12,
+                "lambda$remove$3",
+                "(Ljava/util/UUID;Lnet/alshanex/familiarslib/data/RecallableFamiliarsData$Entry;)Z"
+              ]
+            ],
+            "reference_kind": 6
+          },
+          "(Lnet/alshanex/familiarslib/data/RecallableFamiliarsData$Entry;)Z"
+        ],
+        "handle": {
+          "reference": [
+            10,
+            "java/lang/invoke/LambdaMetafactory",
+            [
+              12,
+              "metafactory",
+              "(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;"
+            ]
+          ],
+          "reference_kind": 6
+        }
+      },
+      "index": 5,
+      "signature": [
+        12,
+        "test",
+        "(Ljava/util/UUID;)Ljava/util/function/Predicate;"
+      ]
+    },
+    "data/RecallableFamiliarsData.save@13": {
+      "binding": {
+        "arguments": [
+          "(Ljava/lang/Object;Ljava/lang/Object;)V",
+          {
+            "reference": [
+              10,
+              "net/alshanex/familiarslib/data/RecallableFamiliarsData",
+              [
+                12,
+                "lambda$save$4",
+                "(Lnet/minecraft/nbt/ListTag;Ljava/util/UUID;Ljava/util/List;)V"
+              ]
+            ],
+            "reference_kind": 6
+          },
+          "(Ljava/util/UUID;Ljava/util/List;)V"
+        ],
+        "handle": {
+          "reference": [
+            10,
+            "java/lang/invoke/LambdaMetafactory",
+            [
+              12,
+              "metafactory",
+              "(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;"
+            ]
+          ],
+          "reference_kind": 6
+        }
+      },
+      "index": 6,
+      "signature": [
+        12,
+        "accept",
+        "(Lnet/minecraft/nbt/ListTag;)Ljava/util/function/BiConsumer;"
+      ]
+    },
+    "network/ServerboundRecallFamiliarPacket.handle@3": {
+      "binding": {
+        "arguments": [
+          "()V",
+          {
+            "reference": [
+              10,
+              "net/alshanex/familiarslib/network/ServerboundRecallFamiliarPacket",
+              [
+                12,
+                "lambda$handle$0",
+                "(Lnet/neoforged/neoforge/network/handling/IPayloadContext;Lnet/alshanex/familiarslib/network/ServerboundRecallFamiliarPacket;)V"
+              ]
+            ],
+            "reference_kind": 6
+          },
+          "()V"
+        ],
+        "handle": {
+          "reference": [
+            10,
+            "java/lang/invoke/LambdaMetafactory",
+            [
+              12,
+              "metafactory",
+              "(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;"
+            ]
+          ],
+          "reference_kind": 6
+        }
+      },
+      "index": 0,
+      "signature": [
+        12,
+        "run",
+        "(Lnet/neoforged/neoforge/network/handling/IPayloadContext;Lnet/alshanex/familiarslib/network/ServerboundRecallFamiliarPacket;)Ljava/lang/Runnable;"
+      ]
+    },
+    "registry/ComponentRegistry.<clinit>@144": {
+      "binding": {
+        "arguments": [
+          "()Ljava/lang/Object;",
+          {
+            "reference": [
+              10,
+              "net/alshanex/familiarslib/registry/ComponentRegistry",
+              [
+                12,
+                "lambda$static$8",
+                "()Lnet/minecraft/core/component/DataComponentType;"
+              ]
+            ],
+            "reference_kind": 6
+          },
+          "()Lnet/minecraft/core/component/DataComponentType;"
+        ],
+        "handle": {
+          "reference": [
+            10,
+            "java/lang/invoke/LambdaMetafactory",
+            [
+              12,
+              "metafactory",
+              "(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;"
+            ]
+          ],
+          "reference_kind": 6
+        }
+      },
+      "index": 9,
+      "signature": [
+        12,
+        "get",
+        "()Ljava/util/function/Supplier;"
+      ]
+    }
+  },
   "ritual_automator": "NOT_CERTIFIED",
   "schema_version": 1,
   "vessel_library_bytecode": {

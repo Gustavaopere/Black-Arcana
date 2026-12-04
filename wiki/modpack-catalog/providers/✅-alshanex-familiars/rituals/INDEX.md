@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 13/19.**
+**Fichas catalogadas (somente fichas detectadas): 15/19.**
 
-**Barra das fichas catalogadas:** `█████████████░░░░░░░ 68.4%`
+**Barra das fichas catalogadas:** `███████████████░░░░░ 78.9%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 13/19.**
+**Homologadas para perks (somente fichas detectadas): 15/19.**
 
-**Barra dos contratos técnicos estáticos:** `█████████████░░░░░░░ 68.4%`
+**Barra dos contratos técnicos estáticos:** `███████████████░░░░░ 78.9%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -24,10 +24,10 @@
 | ✅ | Dragon Warrior Shard | [ficha/dragon-warrior-shard.md](dragon-warrior-shard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Druid Shard | [ficha/druid-shard.md](druid-shard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Duplicate Identity Vessel | [ficha/duplicate-identity-vessel.md](duplicate-identity-vessel.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Familiar Egg | [ficha/familiar-egg.md](familiar-egg.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Familiar Egg | [ficha/familiar-egg.md](familiar-egg.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Frostling Shard | [ficha/frostling-shard.md](frostling-shard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Hunter Shard | [ficha/hunter-shard.md](hunter-shard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Identity Vessel | [ficha/identity-vessel.md](identity-vessel.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Identity Vessel | [ficha/identity-vessel.md](identity-vessel.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Lightning Mage Shard | [ficha/lightning-mage-shard.md](lightning-mage-shard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magic Power Tier 2 | [ficha/magic-power-tier-2.md](magic-power-tier-2.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magic Power Tier 3 | [ficha/magic-power-tier-3.md](magic-power-tier-3.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
