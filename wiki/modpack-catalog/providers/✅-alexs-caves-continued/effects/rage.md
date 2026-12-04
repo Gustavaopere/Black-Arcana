@@ -44,3 +44,10 @@ Perks futuras podem desejar alterar duração, amplifier, fórmula por vida perd
 ## Validação e limites
 
 Localizadores acima são métodos e offsets de `javap -p -c -s` do artefato SHA-exato. Classes, recursos e ficha são selados no [manifesto de efeitos](../EXACT-EFFECT-CONTRACTS-1.0.10.json); a [prova comum](../EXACT-EFFECT-CONTRACTS-1.0.10.md) registra reprodução e limites. A fonte pública `Codx-org/AlexsCavesContinued@523308608422ab8e31974befa7111ecdf495dd37` declara **1.1.1**, portanto não fornece os números certificados de 1.0.10. Testar no modpack: expiração/remoção/substituição do modifier, reload, vida alterada por outros mods, mobs com targets externos e PvP. Estes pontos são QA pendente, sem alegação de defeito reproduzido.
+
+
+## Revalidação 1.1.3 (diferencial SHA-exato)
+
+- **Artefato 1.1.3:** lexscaves-1.1.3-neoforge+1.21.1.jar (SHA-1 830099d350b8e80860a952e8491714ff7d78d957, SHA-256 3e1eba33454e93e862c47b4f4cc21873fde54806bebd09f4e240f4b7670f443d, 75290877 bytes). Manifesto: [EVIDENCE-MANIFEST-1.1.3.json](../EVIDENCE-MANIFEST-1.1.3.json) / [CROSS-VERSION-REVALIDATION-1.0.10-1.1.3.md](../CROSS-VERSION-REVALIDATION-1.0.10-1.1.3.md).
+- **Resultado:** UNCHANGED_BY_HASH — todos os hashes de evidência provider referenciados nesta ficha foram encontrados no manifesto 1.1.3; elegível para reancoragem com evidência, sem promoção automática de QA física/hook.
+- **Limites:** selos/contratos 1.0.10 preservados; NO_MUTATION; mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED; perk_certification não promovida por identidade de hash isolada.

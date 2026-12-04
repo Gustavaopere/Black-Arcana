@@ -47,3 +47,10 @@ Não há cobrança de mana, cooldown, item ou durabilidade no tick do efeito. Cu
 Contrato estático documentado: identidade, ramo aquático, ar, fonte de dano, aplicação, consumidores de movimento/cliente e remoção. Qualquer perk deve atuar uma vez no caminho homologado do provider, respeitar o custo da origem e distinguir duração da instância de dano periódico. Não foi validado adapter Black Arcana/Enshrouded/RPG Skill Tree para alterar estes valores.
 
 QA pendente: alvos aquáticos e não aquáticos, tags alterados por datapack, Water Breathing, invulnerabilidade, recuperação de ar, qualquer fluido, dano negado, aplicação repetida, cliente/servidor, PvP, multiplayer e reload. A [prova técnica dos efeitos](../EXACT-EFFECT-CONTRACTS-1.0.10.md) sela classes, recursos e offsets; a aprovação do auditor confirma bytes e localizadores, sem executar o modpack. **`STATIC_TECHNICAL_CATALOG_ONLY`; `NOT_VERIFIED` para hooks; `NOT_TESTED` para QA física.**
+
+
+## Revalidação 1.1.3 (diferencial SHA-exato)
+
+- **Artefato 1.1.3:** lexscaves-1.1.3-neoforge+1.21.1.jar (SHA-1 830099d350b8e80860a952e8491714ff7d78d957, SHA-256 3e1eba33454e93e862c47b4f4cc21873fde54806bebd09f4e240f4b7670f443d, 75290877 bytes). Manifesto: [EVIDENCE-MANIFEST-1.1.3.json](../EVIDENCE-MANIFEST-1.1.3.json) / [CROSS-VERSION-REVALIDATION-1.0.10-1.1.3.md](../CROSS-VERSION-REVALIDATION-1.0.10-1.1.3.md).
+- **Resultado:** UNCHANGED_BY_HASH — todos os hashes de evidência provider referenciados nesta ficha foram encontrados no manifesto 1.1.3; elegível para reancoragem com evidência, sem promoção automática de QA física/hook.
+- **Limites:** selos/contratos 1.0.10 preservados; NO_MUTATION; mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED; perk_certification não promovida por identidade de hash isolada.
