@@ -1,4 +1,4 @@
-name: Alshanex 5.1 ritual altar and typed eggs exact audit
+name: Alshanex 5.1 ritual altar and output consumers exact audit
 on:
   pull_request:
     branches: [main]
@@ -17,6 +17,8 @@ on:
       - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-FIRE-FIST.json'
       - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/archmage-shard.md'
       - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/dragon-warrior-shard.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/druid-shard.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/duplicate-identity-vessel.md'
   push:
     branches: [main]
     paths:
@@ -34,6 +36,8 @@ on:
       - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-FIRE-FIST.json'
       - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/archmage-shard.md'
       - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/dragon-warrior-shard.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/druid-shard.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/duplicate-identity-vessel.md'
   workflow_dispatch:
 permissions:
   contents: read
@@ -47,7 +51,7 @@ jobs:
         with:
           distribution: temurin
           java-version: '21'
-      - name: Download pinned publishers and replay ritual altar and typed eggs
+      - name: Download pinned publishers and replay ritual altar and output consumers
         shell: bash
         run: |
           set -euo pipefail
