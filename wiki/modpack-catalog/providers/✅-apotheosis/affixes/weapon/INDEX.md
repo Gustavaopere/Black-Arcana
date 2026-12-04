@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 1/1.**
+**Fichas catalogadas (somente fichas detectadas): 3/3.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 1/1.**
+**Homologadas para perks (somente fichas detectadas): 3/3.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -20,13 +20,15 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
+| ✅ | Nullifying | [attribute/nullifying.md](attribute/nullifying.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Runebreaking | [attribute/runebreaking.md](attribute/runebreaking.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Shredding | [attribute/shredding.md](attribute/shredding.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ✅ | Attribute | 1/1 (100.0%) | 1 | [Abrir índice](attribute/INDEX.md) |
+| ✅ | Attribute | 3/3 (100.0%) | 3 | [Abrir índice](attribute/INDEX.md) |
 
 ## Critério do ✅
 

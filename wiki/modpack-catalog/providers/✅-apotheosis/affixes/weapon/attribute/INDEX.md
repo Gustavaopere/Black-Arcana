@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 1/1.**
+**Fichas catalogadas (somente fichas detectadas): 3/3.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 1/1.**
+**Homologadas para perks (somente fichas detectadas): 3/3.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -20,6 +20,8 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
+| ✅ | Nullifying | [ficha/nullifying.md](nullifying.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Runebreaking | [ficha/runebreaking.md](runebreaking.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Shredding | [ficha/shredding.md](shredding.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅

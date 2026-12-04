@@ -38473,6 +38473,206 @@
           "reason": "Reproducible resource, typed descriptors, code offsets and runtime event declaration seal on three pinned archives."
         }
       }
+    },
+    "✅-apotheosis/affixes/boots/ability/steadfast.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato stock de cinco novos afixos do JAR físico; sem equivalência de versões, datapacks ou execução física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/boots/ability/steadfast.md",
+          "reason": "JSON stock, resource ID e SHA-256 do membro e JAR físico."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/boots/ability/steadfast.md",
+          "reason": "Cadeia causal individual e consumidores host/AA comprovados por bytecode."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/boots/ability/steadfast.md",
+          "reason": "Parâmetros stock, fórmulas e condições aplicáveis, limites de evidência explícitos."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/boots/ability/steadfast.md",
+          "reason": "Alvo, autoria e gates da rota física documentados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/boots/ability/steadfast.md",
+          "reason": "Ausência de mana/cast e custos próprios na cadeia observada, limites explícitos."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/boots/ability/steadfast.md",
+          "reason": "Pontos observáveis, authority preservada, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-PHYSICAL-DRIFT.md",
+          "reason": "Hashes dos JARs/classes, offsets javap e configuração física de referência."
+        }
+      }
+    },
+    "✅-apotheosis/affixes/boots/ability/surefooted.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato stock de cinco novos afixos do JAR físico; sem equivalência de versões, datapacks ou execução física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/boots/ability/surefooted.md",
+          "reason": "JSON stock, resource ID e SHA-256 do membro e JAR físico."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/boots/ability/surefooted.md",
+          "reason": "Cadeia causal individual e consumidores host/AA comprovados por bytecode."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/boots/ability/surefooted.md",
+          "reason": "Parâmetros stock, fórmulas e condições aplicáveis, limites de evidência explícitos."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/boots/ability/surefooted.md",
+          "reason": "Alvo, autoria e gates da rota física documentados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/boots/ability/surefooted.md",
+          "reason": "Ausência de mana/cast e custos próprios na cadeia observada, limites explícitos."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/boots/ability/surefooted.md",
+          "reason": "Pontos observáveis, authority preservada, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-PHYSICAL-DRIFT.md",
+          "reason": "Hashes dos JARs/classes, offsets javap e configuração física de referência."
+        }
+      }
+    },
+    "✅-apotheosis/affixes/boots/ability/unhurried.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato stock de cinco novos afixos do JAR físico; sem equivalência de versões, datapacks ou execução física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/boots/ability/unhurried.md",
+          "reason": "JSON stock, resource ID e SHA-256 do membro e JAR físico."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/boots/ability/unhurried.md",
+          "reason": "Cadeia causal individual e consumidores host/AA comprovados por bytecode."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/boots/ability/unhurried.md",
+          "reason": "Parâmetros stock, fórmulas e condições aplicáveis, limites de evidência explícitos."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/boots/ability/unhurried.md",
+          "reason": "Alvo, autoria e gates da rota física documentados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/boots/ability/unhurried.md",
+          "reason": "Ausência de mana/cast e custos próprios na cadeia observada, limites explícitos."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/boots/ability/unhurried.md",
+          "reason": "Pontos observáveis, authority preservada, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-PHYSICAL-DRIFT.md",
+          "reason": "Hashes dos JARs/classes, offsets javap e configuração física de referência."
+        }
+      }
+    },
+    "✅-apotheosis/affixes/weapon/attribute/nullifying.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato stock de cinco novos afixos do JAR físico; sem equivalência de versões, datapacks ou execução física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/weapon/attribute/nullifying.md",
+          "reason": "JSON stock, resource ID e SHA-256 do membro e JAR físico."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/weapon/attribute/nullifying.md",
+          "reason": "Cadeia causal individual e consumidores host/AA comprovados por bytecode."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/weapon/attribute/nullifying.md",
+          "reason": "Parâmetros stock, fórmulas e condições aplicáveis, limites de evidência explícitos."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/weapon/attribute/nullifying.md",
+          "reason": "Alvo, autoria e gates da rota física documentados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/weapon/attribute/nullifying.md",
+          "reason": "Ausência de mana/cast e custos próprios na cadeia observada, limites explícitos."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/weapon/attribute/nullifying.md",
+          "reason": "Pontos observáveis, authority preservada, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-PHYSICAL-DRIFT.md",
+          "reason": "Hashes dos JARs/classes, offsets javap e configuração física de referência."
+        }
+      }
+    },
+    "✅-apotheosis/affixes/weapon/attribute/runebreaking.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato stock de cinco novos afixos do JAR físico; sem equivalência de versões, datapacks ou execução física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/weapon/attribute/runebreaking.md",
+          "reason": "JSON stock, resource ID e SHA-256 do membro e JAR físico."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/weapon/attribute/runebreaking.md",
+          "reason": "Cadeia causal individual e consumidores host/AA comprovados por bytecode."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/weapon/attribute/runebreaking.md",
+          "reason": "Parâmetros stock, fórmulas e condições aplicáveis, limites de evidência explícitos."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/weapon/attribute/runebreaking.md",
+          "reason": "Alvo, autoria e gates da rota física documentados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/weapon/attribute/runebreaking.md",
+          "reason": "Ausência de mana/cast e custos próprios na cadeia observada, limites explícitos."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/weapon/attribute/runebreaking.md",
+          "reason": "Pontos observáveis, authority preservada, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-PHYSICAL-DRIFT.md",
+          "reason": "Hashes dos JARs/classes, offsets javap e configuração física de referência."
+        }
+      }
     }
   },
   "providers": {},
@@ -38498,9 +38698,9 @@
       "source": "EXACT-TECHNICAL-CONTRACTS-1.0.10.md"
     },
     "✅-apotheosis": {
-      "scope": "afixos stock (94) + gemas stock (23) + World Tiers (5) + Augmentation stock de mobs (1) + raridades stock (5) + Elites stock (4) + Invaders stock (31, sendo 8 condicionados ao Twilight Forest); recorte da fonte 8.8.0, não universo integral",
-      "total": 163,
-      "source": "INVADERS-8.8.0.md"
+      "scope": "união de identidades: recorte stock histórico 8.8.0 (163) + cinco afixos novos no JAR físico 8.9.0; certificados históricos não transferidos, migração diferencial pendente, não universo integral",
+      "total": 168,
+      "source": "EVIDENCE-8.9.0-PHYSICAL-DRIFT.md"
     }
   }
 }
