@@ -4,19 +4,19 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 112/117.**
+**Fichas catalogadas (somente fichas detectadas): 114/123.**
 
-**Barra das fichas catalogadas:** `███████████████████░ 95.7%`
+**Barra das fichas catalogadas:** `██████████████████░░ 92.7%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 112/117.**
+**Homologadas para perks (somente fichas detectadas): 114/123.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████████░ 95.7%`
+**Barra dos contratos técnicos estáticos:** `██████████████████░░ 92.7%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Registro específico confirmado:** afixos stock na fonte 8.8.0 (94) + gemas stock (23; três JSONs condicionados a dependências; recorte, não universo integral): 117 ([fonte](CORE-GEMS-8.8.0.md)). Outros sistemas/objetos podem existir.
+**Registro específico confirmado:** afixos stock (94) + gemas stock (23) + World Tiers (5) + Augmentation stock de mobs (1); recorte da fonte 8.8.0, não universo integral: 123 ([fonte](WORLD-TIERS-8.8.0.md)). Outros sistemas/objetos podem existir.
 
 **Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; universo integral ainda depende de validação.
 
@@ -116,6 +116,7 @@
 | ✅ | Psychic | [affixes/shield/psychic.md](affixes/shield/psychic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Retreating | [affixes/shield/retreating.md](affixes/shield/retreating.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Shredding | [affixes/weapon/attribute/shredding.md](affixes/weapon/attribute/shredding.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Random Affix Items | [augmentations/random_affix_items.md](augmentations/random_affix_items.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ballast | [gems/core/ballast.md](gems/core/ballast.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Brawlers | [gems/core/brawlers.md](gems/core/brawlers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Breach | [gems/core/breach.md](gems/core/breach.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -139,13 +140,20 @@
 | ✅ | Molten Breach | [gems/the_nether/molten_breach.md](gems/the_nether/molten_breach.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Forest | [gems/twilight/forest.md](gems/twilight/forest.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Queen | [gems/twilight/queen.md](gems/twilight/queen.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Ascent | [world-tiers/ascent.md](world-tiers/ascent.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Frontier | [world-tiers/frontier.md](world-tiers/frontier.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Haven | [world-tiers/haven.md](world-tiers/haven.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Pinnacle | [world-tiers/pinnacle.md](world-tiers/pinnacle.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Summit | [world-tiers/summit.md](world-tiers/summit.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
 | ✅ | Affixes | 94/94 (100.0%) | 94 | [Abrir índice](affixes/INDEX.md) |
+| ✅ | Augmentations | 1/1 (100.0%) | 1 | [Abrir índice](augmentations/INDEX.md) |
 | ⚠️ | Gems | 18/23 (78.3%) | 18 | [Abrir índice](gems/INDEX.md) |
+| ⚠️ | World Tiers | 1/5 (20.0%) | 1 | [Abrir índice](world-tiers/INDEX.md) |
 
 ## Critério do ✅
 
