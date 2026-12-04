@@ -16,10 +16,10 @@
 
 ## Resultado
 
-- UNCHANGED_BY_HASH: **121** (hashes idênticos entre 1.0.10 e 1.1.3)
-- CHANGED: **75** (revalidação causal diferencial concluída e documentada nas fichas)
+- UNCHANGED_BY_HASH: **121** (hashes referenciados na ficha idênticos entre 1.0.10 e 1.1.3; elegíveis para reancoragem com evidência, sem promoção automática de QA física/hook).
+- CHANGED: **75** (exigem revalidação causal diferencial por objeto antes de promoção 1.1.3; não certificados em massa por este PR).
 
-## Objetos CHANGED (revalidação causal diferencial documentada)
+## Objetos CHANGED (pendentes de revalidação causal diferencial 1.1.3)
 
 - `✅-alexs-caves-continued/actions/sea-staff-water-bolt.md`
 - `✅-alexs-caves-continued/actions/sugar-staff-hex-cast.md`
