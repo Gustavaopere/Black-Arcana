@@ -1,5 +1,20 @@
 # Windswept
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
+
+## Atualização diferencial da versão instalada (04/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:armor/attribute/windswept, codec apotheosis:attribute. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; MC 1.21.1 / NeoForge 21.1.250 / Java 21. JSON SHA-256 atual c0ae1c829ec4cd633366c78b429c9b082847cf70e23a79110e5467eeaa398fda, histórico c0ae1c829ec4cd633366c78b429c9b082847cf70e23a79110e5467eeaa398fda. JSON semanticamente igual ao histórico; valores e categorias da tabela histórica preservados. Atributo minecraft:generic.movement_speed, operação add_multiplied_total, categorias apotheosis:leggings, apotheosis:boots. Raridades e magnitudes declaradas: {"apotheosis:common": {"max": 0.2, "min": 0.1}, "apotheosis:epic": {"max": 0.4, "min": 0.15}, "apotheosis:mythic": {"max": 0.45, "min": 0.2}, "apotheosis:rare": {"max": 0.3, "min": 0.15}, "apotheosis:uncommon": {"max": 0.25, "min": 0.1}}. Pesos/exclusões: {"affix_type": "stat", "exclusive_set": [], "weights": {"quality": 0.1, "weight": 25}}.
+
+MOVEMENT_SPEED ADD_MULTIPLIED_TOTAL, base genérica 0.7, base Player 0.1F, faixa [0,1024]. Player.getSpeed lê atributo efetivo e aiStep alimenta setSpeed; LivingEntity.getFrictionInfluencedSpeed usa getSpeed * (0.21600002F / friction^3) quando onGround, caso contrário getFlyingSpeed; handleRelativeFrictionAndCalculateMovement passa resultado a moveRelative. Mudança material: Steadfast/Unhurried podem limitar bônus positivos de velocidade na leitura getAttributeValue, preservando base e minecraft:sprinting, sem apagar modificadores. Não é multiplicador universal de sprint, voo ou velocidade terminal.
+
+Aquisição, composição, filtros, nível, persistência de stack, mudança do produtor Malice e grupos de slot demonstrados no [dossiê diferencial físico](../../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). Contrato de versão atual limitado a JARs stock e consumidores demonstrados; não há custo/cooldown próprio, alvo externo, projétil, AOE ou novo cast. Pontos observáveis de integração não autorizam hooks mutadores. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Configuração efetivamente carregada, datapacks externos e coexistência em jogo não testados.
+
+## Registro histórico preservado — versão 8.8.0
+
+As seções seguintes conservam a certificação anterior de fonte pinada e suas limitações, sem atribuir afirmações específicas das dependências antigas à versão 8.9.0. Em caso de divergência, prevalece a seção atual acima.
+
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 Aumenta velocidade de movimento por multiplicação do total.
