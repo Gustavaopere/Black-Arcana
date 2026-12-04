@@ -1,6 +1,6 @@
 # Undead Knight — Elite
 
-**⚠️ Contrato técnico parcial — Apotheosis 8.8.0.**
+**✅ Contrato técnico estático certificado — Apotheosis 8.8.0 (escopo stock da fonte pinada).**
 
 ## Identidade e proveniência
 
@@ -12,16 +12,22 @@ Tipos Minecraft: skeleton, stray, bogged. Overworld; Frontier, Ascent, Summit, P
 
 ## Efeitos e parâmetros
 
-max_health ADD_VALUE 10–30; apothic_attributes:arrow_damage ADD_MULTIPLIED_TOTAL 0.30–0.50; knockback_resistance ADD_VALUE 0.5. Valores são modificadores solicitados, não totais nem clamps comprovados. Gear sets: #haven_ranged a #pinnacle_ranged; Haven não tem peso próprio. Chance de afixo: 0.35. Chance de encantamento / níveis primário e secundário: 25% / 20 e 12. Cavalo-esqueleto montaria; Tame=1, NeoForgeData apoth.burns_in_sun=1; bases NBT generic.movement_speed=0.3 e generic.knockback_resistance=0.5. Não há dano/projétil próprio declarado no perfil; os ataques herdados e equipamento ainda precisam de fechamento causal.
+max_health ADD_VALUE 10–30; apothic_attributes:arrow_damage ADD_MULTIPLIED_TOTAL 0.30–0.50; knockback_resistance ADD_VALUE 0.5. Valores são modificadores solicitados, não totais; clamps da referência host no dossiê, configuração instalada não comprovada. Gear sets: #haven_ranged a #pinnacle_ranged; Haven não tem peso próprio. Chance de afixo: 0.35. Chance de encantamento / níveis primário e secundário: 25% / 20 e 12. Cavalo-esqueleto montaria; Tame=1, NeoForgeData apoth.burns_in_sun=1; bases NBT generic.movement_speed=0.3 e generic.knockback_resistance=0.5. Não há novo cast ou projétil independente definido no perfil; ataques herdados e equipamento estão delimitados no dossiê.
 
 ## Estado e interoperabilidade
 
-ApothMobEvents.trySpawnElite/delayedEliteMobs e Elite.transformMiniboss/initElite são pontos observáveis para pesos, chances, atributos, equipamento e entidades auxiliares. UUID do jogador é contexto de geração, não prova de owner. Marca apoth.miniboss muda de string para boolean após init; PLAYER_KEY não removida por initElite. Persistência host e atribuição de dano ainda não verificadas. NO_MUTATION, fail-closed.
+ApothMobEvents.trySpawnElite/delayedEliteMobs e Elite.transformMiniboss/initElite são pontos observáveis para pesos, chances, atributos, equipamento e entidades auxiliares. UUID do jogador é contexto de geração, não prova de owner. Marca apoth.miniboss muda de string para boolean após init; PLAYER_KEY não removida por initElite. Persistência via NeoForgeData no host de referência; dano não atribuído ao jogador a partir dessas marcas. NO_MUTATION, fail-closed.
 
 ## Validação e pendências
 
-JSON e EliteProvider.generate confrontados com consumidores compartilhados. Lacunas materiais: Consumidor arrow_damage, gear sets, leitura NBT de atributos, consumidor apoth.burns_in_sun e clamps host. Sem certificação nova, hook NOT_VERIFIED, QA NOT_TESTED.
+JSON e EliteProvider.generate confrontados com consumidores compartilhados, parâmetros e filtros. Evidência PINNED_SOURCE_WITH_RELEASE_SHA_ONLY. Sem releitura física, paridade binária/config efetiva ou homologação de mutação; hook NOT_VERIFIED, QA NOT_TESTED.
 
 ## Consumidores complementados
 
-AA arrow_damage sem outros modificadores implica fator 1.30–1.50 de baseDamage no ingresso da AbstractArrow servidor com owner LivingEntity; persistência done impede reaplicação. AdventureEvents.update(EntityTickEvent.Post) consome presença de apoth.burns_in_sun: servidor, dia, f>0.5, nextFloat()*30<(f-0.4)*2, sem água/chuva/bolha/neve fofa e céu visível no bloco dos olhos, solicita 160 ticks de fogo. Não comprova dano aceito. AttributeContainer.readNbt resolve ID de atributo, busca registry/instância, aplica base em EntityAttributeInstance.readNbt; falta confirmar parser de IDs sem namespace e desserialização NeoForgeData da montaria. [Complemento e fontes](../ELITES-8.8.0.md#complemento-causal--placebo-992-aa-2101-e-fronteira-host-1211). Gear sets concretos e equivalência host continuam pendentes.
+AA arrow_damage sem outros modificadores implica fator 1.30–1.50 de baseDamage no ingresso da AbstractArrow servidor com owner LivingEntity; persistência done impede reaplicação. AdventureEvents.update(EntityTickEvent.Post) consome presença de apoth.burns_in_sun: servidor, dia, f>0.5, nextFloat()*30<(f-0.4)*2, sem água/chuva/bolha/neve fofa e céu visível no bloco dos olhos, solicita 160 ticks de fogo. Não comprova dano aceito. AttributeContainer.readNbt resolve ID de atributo, busca registry/instância, aplica base em EntityAttributeInstance.readNbt; parser e NeoForgeData confirmados na seção de fechamento. [Complemento e fontes](../ELITES-8.8.0.md#complemento-causal--placebo-992-aa-2101-e-fronteira-host-1211). Equivalência binária do host instalado não demonstrada.
+
+## Fechamento causal e limite do certificado
+
+Equipamento e ataque dos arqueiros conforme dossiê: não confundir CrossbowItem com BowItem. IDs sem namespace resolvidos como minecraft, bases 0.3/0.5 se instância disponível. NeoForge Entity.load lê NeoForgeData e getPersistentData expõe a chave de combustão solar; Tame é separado de Owner, sem UUID declarado. O consumidor de fogo já foi delimitado; dano final e estado da montaria no modpack não inferidos.
+
+[Equipamentos e evidências complementares](../ELITES-8.8.0.md#fechamento-estático-equipamentos-e-consumidores-nativos-delimitados). Nível 2 do perfil stock concluído; NO_MUTATION/fail-closed; não certifica IA genérica de terceiros, JAR físico ou QA futura.

@@ -1,6 +1,6 @@
 # Honeyed Archer — Elite
 
-**⚠️ Contrato técnico parcial — Apotheosis 8.8.0.**
+**✅ Contrato técnico estático certificado — Apotheosis 8.8.0 (escopo stock da fonte pinada).**
 
 ## Identidade e proveniência
 
@@ -12,16 +12,22 @@ Tipos Minecraft: skeleton, stray, bogged. Overworld; Frontier, Ascent, Summit, P
 
 ## Efeitos e parâmetros
 
-max_health ADD_VALUE 10–20; apothic_attributes:arrow_damage ADD_MULTIPLIED_TOTAL 0.25–0.35; knockback_resistance ADD_VALUE 0.5. Valores são modificadores solicitados, não totais nem clamps comprovados. Gear sets: #haven_ranged a #pinnacle_ranged; Haven não tem peso próprio. Chance de afixo: 0.25. Chance de encantamento / níveis primário e secundário: 25% / 20 e 12. Uma abelha montaria; NBT AngerTime=99999999 e CannotEnterHiveTicks=999999, sem garantia de duração ou targeting efetivos. Não há dano/projétil próprio declarado no perfil; os ataques herdados e equipamento ainda precisam de fechamento causal.
+max_health ADD_VALUE 10–20; apothic_attributes:arrow_damage ADD_MULTIPLIED_TOTAL 0.25–0.35; knockback_resistance ADD_VALUE 0.5. Valores são modificadores solicitados, não totais; clamps da referência host no dossiê, configuração instalada não comprovada. Gear sets: #haven_ranged a #pinnacle_ranged; Haven não tem peso próprio. Chance de afixo: 0.25. Chance de encantamento / níveis primário e secundário: 25% / 20 e 12. Uma abelha montaria; NBT AngerTime=99999999 e CannotEnterHiveTicks=999999, sem garantia de duração ou targeting efetivos. Não há novo cast ou projétil independente definido no perfil; ataques herdados e equipamento estão delimitados no dossiê.
 
 ## Estado e interoperabilidade
 
-ApothMobEvents.trySpawnElite/delayedEliteMobs e Elite.transformMiniboss/initElite são pontos observáveis para pesos, chances, atributos, equipamento e entidades auxiliares. UUID do jogador é contexto de geração, não prova de owner. Marca apoth.miniboss muda de string para boolean após init; PLAYER_KEY não removida por initElite. Persistência host e atribuição de dano ainda não verificadas. NO_MUTATION, fail-closed.
+ApothMobEvents.trySpawnElite/delayedEliteMobs e Elite.transformMiniboss/initElite são pontos observáveis para pesos, chances, atributos, equipamento e entidades auxiliares. UUID do jogador é contexto de geração, não prova de owner. Marca apoth.miniboss muda de string para boolean após init; PLAYER_KEY não removida por initElite. Persistência via NeoForgeData no host de referência; dano não atribuído ao jogador a partir dessas marcas. NO_MUTATION, fail-closed.
 
 ## Validação e pendências
 
-JSON e EliteProvider.generate confrontados com consumidores compartilhados. Lacunas materiais: Consumidor arrow_damage do AA, gear sets, clamps host, agressividade/colmeia da abelha. Sem certificação nova, hook NOT_VERIFIED, QA NOT_TESTED.
+JSON e EliteProvider.generate confrontados com consumidores compartilhados, parâmetros e filtros. Evidência PINNED_SOURCE_WITH_RELEASE_SHA_ONLY. Sem releitura física, paridade binária/config efetiva ou homologação de mutação; hook NOT_VERIFIED, QA NOT_TESTED.
 
 ## Consumidores complementados
 
-AA arrow_damage default 1, clamp declarado [0,10]; sem outros modificadores, multiplicador 1.25–1.35 em baseDamage da AbstractArrow no ingresso servidor, uma vez, condicionado a owner LivingEntity. Não multiplica diretamente dano final. Chance de afixo 0.25 só permite tentativa, slot válido e raridade são sorteados; secundário em slots não vazios exclui o afixado. BeeEntity lê e decrementa CannotEnterHiveTicks no servidor; impede canEnterHive enquanto positivo. Angerable lê AngerTime, mas AngryAt ausente não fornece alvo; gamerule universal anger, target e tick podem alterar estado e duração. Não prometer agressão contínua. [Complemento e fontes](../ELITES-8.8.0.md#complemento-causal--placebo-992-aa-2101-e-fronteira-host-1211). Pendentes gear sets concretos e consumidores de combate da montaria/arqueiro relevantes; sem paridade física.
+AA arrow_damage default 1, clamp declarado [0,10]; sem outros modificadores, multiplicador 1.25–1.35 em baseDamage da AbstractArrow no ingresso servidor, uma vez, condicionado a owner LivingEntity. Não multiplica diretamente dano final. Chance de afixo 0.25 só permite tentativa, slot válido e raridade são sorteados; secundário em slots não vazios exclui o afixado. BeeEntity lê e decrementa CannotEnterHiveTicks no servidor; impede canEnterHive enquanto positivo. Angerable lê AngerTime, mas AngryAt ausente não fornece alvo; gamerule universal anger, target e tick podem alterar estado e duração. Não prometer agressão contínua. [Complemento e fontes](../ELITES-8.8.0.md#complemento-causal--placebo-992-aa-2101-e-fronteira-host-1211). Sem paridade física.
+
+## Fechamento causal e limite do certificado
+
+Equipamento conforme tabela de gear sets: bow:crossbow 16:4, 12:8, 10:10, 10:10 conforme tier. NeoForge usa BowItem para selecionar IA de arco; besta não ativa por si esse caminho. Skeleton/Stray/Bogged conservam ataques herdados (incluindo Slowness/Poison nas flechas correspondentes); parâmetros de navegação/disparo no dossiê. Abelha sting: inteiro de attack_damage (base 2), sucesso contra LivingEntity incrementa ferrões e solicita Poison I 200 ticks Normal/360 Hard; HasStung e stopAnger, ramo de morte pós-ferroada probabilístico. Não assume targeting compartilhado nem owner do jogador.
+
+[Equipamentos e evidências complementares](../ELITES-8.8.0.md#fechamento-estático-equipamentos-e-consumidores-nativos-delimitados). Nível 2 do perfil stock concluído; NO_MUTATION/fail-closed; não certifica IA genérica de terceiros, JAR físico ou QA futura.
