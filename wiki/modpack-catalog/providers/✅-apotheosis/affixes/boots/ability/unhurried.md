@@ -1,6 +1,6 @@
 # Unhurried
 
-**⚠️ Contrato técnico parcial — Apotheosis 8.9.0, JAR físico.**
+**✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
 
 ## Identidade e proveniência
 
@@ -12,8 +12,14 @@ Habilidade de botas que alterna a supressão dos bônus de minecraft:generic.mov
 
 ## Targeting, estado e integração
 
-Alvo: próprio jogador. Dano, cura, projétil, AOE e alcance ofensivo N/A. Sem custo/cooldown explícito no corpo handleToggle; rota integral de input/payload não comprovada. Attachment AttributeToggles armazena Set suprimido; prune retém apenas atributos das botas atuais; sync é chamado nas mudanças observadas. Persistência, cache em troca de equipamento e consumidores finais pendentes. Pontos observáveis: AttributeToggleAffix.handleToggle, getWornAttributes, AttributeToggles.getCappedValue e LivingEntityMixin.
+Alvo: próprio jogador. Dano, cura, projétil, AOE e alcance ofensivo N/A. Sem custo/cooldown explícito no corpo handleToggle; rota integral de input/payload demonstrada no complemento abaixo. Attachment AttributeToggles armazena Set suprimido; prune retém apenas atributos das botas atuais; sync é chamado nas mudanças observadas. Persistência, cache em troca de equipamento e consumidores finais demonstrados no complemento. Pontos observáveis: AttributeToggleAffix.handleToggle, getWornAttributes, AttributeToggles.getCappedValue e LivingEntityMixin.
 
 ## Validação e pendências
 
-JSON e bytecode físico inspecionados. Fechar registro do attachment, input/payload, consumidores de movimento/step e leitores materiais. NO_MUTATION / fail-closed / NOT_VERIFIED / NOT_TESTED.
+JSON e bytecode físico inspecionados. O fechamento causal compartilhado abaixo demonstra attachment, input/payload e consumidores host. NO_MUTATION / fail-closed / NOT_VERIFIED / NOT_TESTED.
+
+## Fechamento estático individual (NeoForge 21.1.250 / Java 21)
+
+Unhurried elegível Epic/Mythic; não exclui Surefooted; Steadfast o exclui simetricamente. AdventureKeys.handleKeys em ClientTickEvent.Post, Control+K stock, envia intenção sem estado; AttributeTogglesPayload.Provider.handle usa ServerPlayer e ignora Set serverbound. Attachment apotheosis:attribute_toggles serializa Set não vazio, copyOnDeath; equip FEET e EntityJoinLevelEvent fazem prune/sync. A supressão é coletiva, limitada às botas válidas equipadas, não custo, cooldown ou duração em ticks; persiste até alternar/remover os atributos do conjunto autorizado. O cap retém base e minecraft:sprinting, limita leituras de movimento, sem apagar modificadores, sem elevar valores baixos. Player.getSpeed/aiStep e LivingEntity.maxUpStep/Entity colisão são os consumidores relevantes conforme o atributo. Leitores diretos de AttributeInstance podem não refletir o cap. Outros bônus/perks positivos também podem ser limitados. Sem hook novo; a eventual compatibilidade física não integra esta certificação.
+
+[Fechamento causal, hashes e reprodução](../../../EVIDENCE-8.9.0-PHYSICAL-DRIFT.md). SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY. Datapacks externos, mixins concorrentes e QA física não verificados.

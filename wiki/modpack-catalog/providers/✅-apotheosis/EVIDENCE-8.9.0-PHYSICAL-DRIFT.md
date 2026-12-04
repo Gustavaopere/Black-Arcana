@@ -1,6 +1,6 @@
 # Apotheosis 8.9.0 — divergência física e delta de afixos
 
-**⚠️ Migração diferencial em aberto.** Inspeção read-only em 04/12/2026 do diretório Mods indicado por MODS_PATH.txt, com ZIP e javap JDK 21. A [modlist RPG Skill Tree](https://github.com/Gustavaopere/neoforge-rpg-skilltree/blob/main/PROJECT-INSTRUCTIONS/modlist/modlist.md), blob 333c985699cd54cf0a7b622ff4d531f144507d73, ainda registra Apotheosis 8.8.0, AA 2.10.1, AE 1.6.2 e Placebo 9.9.2. Leitura física comprova divergência, não reconciliação editorial. NeoForge exato ativo, configs/datapacks e execução em jogo não verificados. Certificados históricos preservados, não transferidos à 8.9.0.
+**⚠️ Migração diferencial em aberto; cinco novos afixos certificados no escopo stock físico (ver fechamento ao final).** Inspeção read-only em 04/12/2026 do diretório Mods indicado por MODS_PATH.txt, com ZIP e javap JDK 21. A [modlist RPG Skill Tree](https://github.com/Gustavaopere/neoforge-rpg-skilltree/blob/main/PROJECT-INSTRUCTIONS/modlist/modlist.md), blob 333c985699cd54cf0a7b622ff4d531f144507d73, ainda registra Apotheosis 8.8.0, AA 2.10.1, AE 1.6.2 e Placebo 9.9.2. Leitura física comprova divergência, não reconciliação editorial. NeoForge exato ativo, configs/datapacks e execução em jogo não verificados. Certificados históricos preservados, não transferidos à 8.9.0.
 
 ## Identidade física
 
@@ -65,7 +65,7 @@ AA 2.11.0 LivingEntityMixin.apoth_applyProtPen(float,float,DamageSource,float):f
 | dev/shadowsoffire/apothic_attributes/mixin/LivingEntityMixin.class | 4edbdf0c2d9579e9e5116a35f349d46edee47485601de3a783d347cdd7e78292 |
 | dev/shadowsoffire/apothic_attributes/mixin/CombatRulesMixin.class | da01741d691bbff7db96ef3e78af13d8c9768853336ef5fd6fa329b6d48abcd0 |
 
-Reprodução: conferir hashes de JAR, listar ZIP via jar tf ou zipfile.ZipFile.namelist, calcular SHA-256 dos membros e executar javap -classpath JAR -p -c para as classes indicadas. Offsets relativos aos métodos compilados. Fichas novas parciais; NO_MUTATION / fail-closed / NOT_VERIFIED / NOT_TESTED. Próximo: conciliar modlist e instalação, fechar cinco novos objetos e comparar diferencialmente as fichas antigas.
+Reprodução: conferir hashes de JAR, listar ZIP via jar tf ou zipfile.ZipFile.namelist, calcular SHA-256 dos membros e executar javap -classpath JAR -p -c para as classes indicadas. Offsets relativos aos métodos compilados. Estado inicial das fichas novas: parciais (superado pelo fechamento abaixo); NO_MUTATION / fail-closed / NOT_VERIFIED / NOT_TESTED. Próximo: conciliar modlist e instalação, fechar cinco novos objetos e comparar diferencialmente as fichas antigas.
 
 ## Complemento físico — produtores e limites
 
@@ -78,3 +78,55 @@ AA 2.11.0 ALObjects.Attributes.lambda$static$19 (0–18) declara prot_shred Perc
 | dev/shadowsoffire/placebo/util/StepFunction.class | 63f4461328c9b39ae1636e7b5a847150a3e8e0b716867f8401a1a25f76419bae |
 | dev/shadowsoffire/apothic_attributes/api/ALObjects$Attributes.class | 9ae7ecd5454d1fb4e92619e39766b71aed37f4a39984f29e6ea36a2352ba03d8 |
 | dev/shadowsoffire/apotheosis/tiers/WorldTier.class | bcca48e3122bad15162041fad5b4827c77e6f818aca7dd70577e29252801f876 |
+
+
+## Fechamento causal dos cinco afixos — inspeção física 04/12/2026
+
+Este complemento resolve as pendências de nível 2 explicitadas nas seções anteriores para as cinco fichas novas. Escopo: contratos stock dos JARs físicos, host NeoForge 21.1.250 (versão do último lançamento confirmada no log), sem alegação de execução dos mixins ou paridade de datapacks externos. Os 123 contratos históricos do provider continuam vinculados à 8.8.0; não foram promovidos.
+
+### Ingresso, persistência e consumidores dos toggles
+
+AdventureKeys.handleKeys(ClientTickEvent.Post) exige player não nulo, consumeClick, contexto/modificador ativo e screen nula (54–98); mapeamento stock Control + K (KEYSYM 75). Envia AttributeTogglesPayload vazio ao servidor. O payload apotheosis:attribute_toggles usa protocolo PLAY, versão 1, fluxo bidirecional. Provider.handle (0–54): clientbound aplica o Set recebido ao player local; serverbound só aceita contexto ServerPlayer e chama handleToggle, ignorando completamente o Set recebido. Não há cooldown/custo/roll explícito nessa cadeia. sync(ServerPlayer) envia somente ao jogador o estado atual. Não confundir estado enviado pelo cliente com autoridade do servidor.
+
+Apoth.Attachments registra attribute_toggles com default EMPTY, serialize(AttributeToggles.CODEC,predicate não vazio) e copyOnDeath. CODEC serializa Set de holders de atributos por nome; STREAM_CODEC usa registry ATTRIBUTE. Cache de cap não serializado pelo codec de Set. withSuppressed adiciona ou remove o conjunto atual, retorna o mesmo objeto se inalterado, EMPTY se vazio. retain faz interseção com atributos autorizados pelas botas; AdventureEvents.equip(LivingEquipmentChangeEvent) chama prune no servidor quando FEET; syncAttributeToggles(EntityJoinLevelEvent) chama prune e sync para ServerPlayer. Não implica pruner a cada reload de datapack; troca de item/ingresso são os gatilhos demonstrados. AttributeInstanceMixin incrementa contador em setDirty HEAD. O cap retém apenas minecraft:sprinting e o valor base; LivingEntityMixin injeta em getAttributeValue HEAD, cancellable. Leitores diretos da instância não são interceptados por essa rota. Na base host, Player.getSpeed lê MOVEMENT_SPEED por getAttributeValue (1–8); aiStep também alimenta setSpeed (170–177). LivingEntity.maxUpStep lê STEP_HEIGHT pelo mesmo método (1–8), com piso 1 se passageiro controlador Player; Entity utiliza maxUpStep na resolução de colisão/candidatos de subida (127,186,242). Não é velocidade fixa nem altura de teleporte; somente limita o atributo consultado. Base Player MOVEMENT_SPEED 0.10000000149011612; leitura de dados salvos pode redefinir pelo walkingSpeed de Abilities. Bônus negativos abaixo do cap permanecem; bônus de outros mods/perks também podem ser limitados quando lidos pela rota interceptada.
+
+### Seleção, magnitude, equipamento e proteção
+
+AffixRegistry usa pasta dinâmica affixes e registra attribute/attribute_toggle. LootController.getAvailableAffixes filtra tipo, canApplyTo e Affix.isCompatibleWith(ItemAffixes). Este exige allMatch dos afixos vivos; isCompatibleWith(Affix) rejeita identidade igual ou exclusão em qualquer direção (0–54). Assim Steadfast exclui Surefooted/Unhurried simetricamente na seleção; os dois individuais não se excluem entre si pelos JSONs stock. Não é garantia de sanitização de stacks injetadas externamente.
+
+LootRule.AffixLootRule solicita upgrade com GenContext.rand.nextFloat (133), grava ItemAffixes no item via AffixHelper.setAffixes (148); ItemAffixes.CODEC usa floatRange(0,2), Builder.upgrade ignora incremento <=0 e limita entrada a [0,2] antes do merge; AffixInstance.withNewLevel limita [0,2]. O construtor do record em si armazena float recebido. AffixHelper.getAffixesImpl rejeita stack vazia, raridade/holder não bound e canApplyTo falso; lê nível de ItemAffixes e produz AffixInstance (121–151), cache usa componentes AFFIXES e RARITY. Não supor que todo nível 2 seja rolagem inicial. StepFunction com min/max/step calcula N=Math.round((max-min)/step), exige N positivo e consistência de max em tolerância 1e-5; get(L) usa a fórmula anterior sem clamp próprio. Magnitudes stock abaixo são calculadas nominalmente, sujeitas à representação float.
+
+AdventureEvents.affixModifiers recebe StackAttributeModifiersEvent, despacha sockets e AffixInstance.addModifiers para afixos válidos. Apoth.LootCategories registra BOW (bow/crossbow) com HAND; TRIDENT e MELEE_WEAPON com MAINHAND. AA ALObjects.EquipmentSlotGroups define HAND como MAINHAND+OFFHAND e MAINHAND somente mão principal. Affix.makeUniqueId usa namespace/path do afixo, grupo e sufixo (não UUID aleatório). AA StackAttributeModifiersBuilder.addModifier deduplica por holder do atributo e ID, retorna false se repetido; AttributeAffix ignora retorno. AA AttributeEvents.stackAttrModifierCompat cria evento a partir do ItemAttributeModifierEvent, posta em NeoForge.EVENT_BUS e, se houve alteração, reconstrói os modificadores compatíveis com grupos vanilla via EquipmentSlotCompat.toVanilla; grupo sem conversão é omitido. Afirmar solicitação/rota, não soma garantida em equipamentos concorrentes.
+
+Host LivingEntity.getDamageAfterMagicAbsorb(DamageSource,float):float retorna imediatamente para BYPASSES_EFFECTS (0–11); resistência é anterior e condicionada a não BYPASSES_RESISTANCE (12–175), dano <=0 retorna 0 (175–182); BYPASSES_ENCHANTMENTS retorna dano sem etapa (183–194). Em ServerLevel obtém proteção e somente P>0 chama CombatRules.getDamageAfterMagicAbsorb(FF)F (237), callsite redirecionado pelo mixin AA. Sem P positivo não há penetração útil. Depois registra redução ENCHANTMENTS no DamageContainer; não representa dano final. AA lê atributos vivos do responsável da fonte, inclusive ataques indiretos quando o responsável é LivingEntity; não usa snapshot específico da arma. No arquivo físico config/apotheosis/apothic_attributes.cfg a Protection Formula é o default 1 - min(0.025 * protPoints, 0.85); não alegar configuração efetivamente carregada pelo jogo. Para exemplo D=10, P=20, s=.15 e p=5: residual 12, resultado 7; sem ambos, 5. Com residual <=0 retorna D.
+
+### Proveniência complementar
+
+| Artefato/membro | SHA-256 |
+|---|---|
+| dev/shadowsoffire/apotheosis/AdventureEvents.class | 84868ffac4ba49da394351b87680964750d5e6ef5c0c6aadc88552871b4711c8 |
+| dev/shadowsoffire/apotheosis/Apoth$Attachments.class | 6161a5d23bbf9faaa2ce5966b29f1ce1dfd7f8459500903716df8bdccc995252 |
+| dev/shadowsoffire/apotheosis/client/AdventureKeys.class | aae199c749201dbf737cd64da54137be95d03388ef74c54555bb22d9ad821bcf |
+| dev/shadowsoffire/apotheosis/net/AttributeTogglesPayload.class | 39a68520578ddee471c9c6d7ec2cbcdb90d7a5ac4826dae39fe8e9e5ae2d0ed3 |
+| dev/shadowsoffire/apotheosis/net/AttributeTogglesPayload$Provider.class | 8ffc5ea32f91e045b557f599fdae3d633786599916e2e3c5a9325ddddac107b8 |
+| dev/shadowsoffire/apotheosis/mixin/AttributeInstanceMixin.class | 6bb2c08b5ed5193ec6b7d59202e8db709550e01d129a4b23c1a5f2e8e906d152 |
+| dev/shadowsoffire/apotheosis/affix/AffixRegistry.class | a96b9176bf5e882e41c22abd247e471619d680ae17eee6ca9df49d17d87a9d16 |
+| dev/shadowsoffire/apotheosis/affix/AffixHelper.class | 81f571c2b9abafa2ad0aff7c54f97633bdde076cb786b84dd270779b9fdfb270 |
+| dev/shadowsoffire/apotheosis/affix/Affix.class | 565f7193d2a7bd7a6f683a54ca96ea94155a6241d72ccc37daa147b18fbac7fb |
+| dev/shadowsoffire/apotheosis/affix/AffixInstance.class | e714a31e278877225d722ba4746e1d2bf441e0c64d6948b1c8c3a7a6bc22baf2 |
+| dev/shadowsoffire/apotheosis/affix/ItemAffixes.class | 76e5aef4d9aa3ef2e05093bc1b11e206b18863899930922b21ed3ea58d80dcd0 |
+| dev/shadowsoffire/apotheosis/affix/ItemAffixes$Builder.class | 8d1cbdd173ac6e324fd17e09751a908971f081dc717bd39ad41ec897e9afbe26 |
+| dev/shadowsoffire/apotheosis/loot/LootController.class | d63c4df6d0548d2d6a6ce78f3a41e51b0351a2cd8bc80bfcb165d432a7968983 |
+| dev/shadowsoffire/apotheosis/loot/LootRule$AffixLootRule.class | 818255d76fc589a4ed2c3294240ae79d13621f04293f6be84e4c154ce99670f2 |
+| dev/shadowsoffire/apotheosis/Apoth$LootCategories.class | 17372d88e6fc8ec2f0faf42062f1e6eb49920aa78e75134c4b9adfc2fe666285 |
+| dev/shadowsoffire/apothic_attributes/api/ALObjects$EquipmentSlotGroups.class | e6e194924fb97504eb1eba718981003fd2eea2e401761f0138e499fb391ed872 |
+| dev/shadowsoffire/apothic_attributes/impl/AttributeEvents.class | 5ebb4273ed9297716790b82bc542cc6d9a97765168ad91110f75ad7801405738 |
+| dev/shadowsoffire/apothic_attributes/modifiers/StackAttributeModifiersEvent.class | 6521c8118a590bcadfaca6e321413c1da5f7a04de5c5bfefac7493d992447bf3 |
+| dev/shadowsoffire/apothic_attributes/modifiers/StackAttributeModifiersEvent$StackAttributeModifiersBuilder.class | 6d4e220df04d3491b13fde6fad371079929157d1060cf1333137cf933bb0e97c |
+| net/minecraft/world/entity/LivingEntity.class | 52130dfb8dc4b5c48ec1ef12bf19b40ff29f6e38fc25b02b94202553f75ce5f4 |
+| net/minecraft/world/entity/player/Player.class | 277a886c7267e82baa4378282e3c892f16338c0a6a779f1cf361a0af7d7b09fd |
+| net/minecraft/world/entity/Entity.class | 4f65b7d5d4628e9f10a6a23e5a0f68814520d8019f4bc001924cd752c00eed84 |
+| neoforge-21.1.250-client.jar | 01ba27020f208050884661ff393be3c392e02853d91825f9d5f1bb694282e83b |
+| config/apotheosis/apothic_attributes.cfg | 336a1dcfde783fb49e7f5ae3f5905179e2e7800c0cd41cee8fc6bd210edb2e06 |
+
+Reproduzir com os JARs e config acima, javap -p -c e javap -v -p para anotações Inject/Redirect dos mixins. Não copiar implementação. Estado das cinco fichas: SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Limites: datapacks externos não reconciliados, conflitos com outros mixins e execução física não testados; não expandir a auditoria para toda infraestrutura sem lacuna causal específica.

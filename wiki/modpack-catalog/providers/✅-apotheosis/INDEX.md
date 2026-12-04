@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 123/143.**
+**Fichas catalogadas (somente fichas detectadas): 128/143.**
 
-**Barra das fichas catalogadas:** `█████████████████░░░ 86.0%`
+**Barra das fichas catalogadas:** `█████████████████░░░ 89.5%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 123/143.**
+**Homologadas para perks (somente fichas detectadas): 128/143.**
 
-**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 86.0%`
+**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 89.5%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -49,9 +49,9 @@
 | ✅ | Bursting | [affixes/armor/mob_effect/bursting.md](affixes/armor/mob_effect/bursting.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Nimble | [affixes/armor/mob_effect/nimble.md](affixes/armor/mob_effect/nimble.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Revitalizing | [affixes/armor/mob_effect/revitalizing.md](affixes/armor/mob_effect/revitalizing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Steadfast | [affixes/boots/ability/steadfast.md](affixes/boots/ability/steadfast.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Surefooted | [affixes/boots/ability/surefooted.md](affixes/boots/ability/surefooted.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Unhurried | [affixes/boots/ability/unhurried.md](affixes/boots/ability/unhurried.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Steadfast | [affixes/boots/ability/steadfast.md](affixes/boots/ability/steadfast.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Surefooted | [affixes/boots/ability/surefooted.md](affixes/boots/ability/surefooted.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Unhurried | [affixes/boots/ability/unhurried.md](affixes/boots/ability/unhurried.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Enlightened | [affixes/breaker/ability/enlightened.md](affixes/breaker/ability/enlightened.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sandforming | [affixes/breaker/ability/sandforming.md](affixes/breaker/ability/sandforming.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Stoneforming | [affixes/breaker/ability/stoneforming.md](affixes/breaker/ability/stoneforming.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -118,8 +118,8 @@
 | ✅ | Withering | [affixes/shield/mob_effect/withering.md](affixes/shield/mob_effect/withering.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Psychic | [affixes/shield/psychic.md](affixes/shield/psychic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Retreating | [affixes/shield/retreating.md](affixes/shield/retreating.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Nullifying | [affixes/weapon/attribute/nullifying.md](affixes/weapon/attribute/nullifying.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Runebreaking | [affixes/weapon/attribute/runebreaking.md](affixes/weapon/attribute/runebreaking.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Nullifying | [affixes/weapon/attribute/nullifying.md](affixes/weapon/attribute/nullifying.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Runebreaking | [affixes/weapon/attribute/runebreaking.md](affixes/weapon/attribute/runebreaking.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Shredding | [affixes/weapon/attribute/shredding.md](affixes/weapon/attribute/shredding.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Random Affix Items | [augmentations/random_affix_items.md](augmentations/random_affix_items.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Craig | [elites/craig.md](elites/craig.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -170,7 +170,7 @@
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ⚠️ | Affixes | 94/99 (94.9%) | 94 | [Abrir índice](affixes/INDEX.md) |
+| ✅ | Affixes | 99/99 (100.0%) | 99 | [Abrir índice](affixes/INDEX.md) |
 | ✅ | Augmentations | 1/1 (100.0%) | 1 | [Abrir índice](augmentations/INDEX.md) |
 | ✅ | Elites | 4/4 (100.0%) | 4 | [Abrir índice](elites/INDEX.md) |
 | ⚠️ | Gems | 18/23 (78.3%) | 18 | [Abrir índice](gems/INDEX.md) |
