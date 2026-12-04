@@ -4,19 +4,19 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 119/128.**
+**Fichas catalogadas (somente fichas detectadas): 119/132.**
 
-**Barra das fichas catalogadas:** `██████████████████░░ 93.0%`
+**Barra das fichas catalogadas:** `██████████████████░░ 90.2%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 119/128.**
+**Homologadas para perks (somente fichas detectadas): 119/132.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████████░░ 93.0%`
+**Barra dos contratos técnicos estáticos:** `██████████████████░░ 90.2%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Registro específico confirmado:** afixos stock (94) + gemas stock (23) + World Tiers (5) + Augmentation stock de mobs (1) + raridades stock (5); recorte da fonte 8.8.0, não universo integral: 128 ([fonte](RARITIES-8.8.0.md)). Outros sistemas/objetos podem existir.
+**Registro específico confirmado:** afixos stock (94) + gemas stock (23) + World Tiers (5) + Augmentation stock de mobs (1) + raridades stock (5) + Elites stock (4); recorte da fonte 8.8.0, não universo integral: 132 ([fonte](ELITES-8.8.0.md)). Outros sistemas/objetos podem existir.
 
 **Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; universo integral ainda depende de validação.
 
@@ -117,6 +117,10 @@
 | ✅ | Retreating | [affixes/shield/retreating.md](affixes/shield/retreating.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Shredding | [affixes/weapon/attribute/shredding.md](affixes/weapon/attribute/shredding.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Random Affix Items | [augmentations/random_affix_items.md](augmentations/random_affix_items.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Craig | [elites/craig.md](elites/craig.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Honeyed Archer | [elites/honeyed_archer.md](elites/honeyed_archer.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Undead Knight | [elites/undead_knight.md](elites/undead_knight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Withering Archer | [elites/withering_archer.md](elites/withering_archer.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ballast | [gems/core/ballast.md](gems/core/ballast.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Brawlers | [gems/core/brawlers.md](gems/core/brawlers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Breach | [gems/core/breach.md](gems/core/breach.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -157,6 +161,7 @@
 |---|---|---:|---:|---|
 | ✅ | Affixes | 94/94 (100.0%) | 94 | [Abrir índice](affixes/INDEX.md) |
 | ✅ | Augmentations | 1/1 (100.0%) | 1 | [Abrir índice](augmentations/INDEX.md) |
+| ⚠️ | Elites | 0/4 (0.0%) | 0 | [Abrir índice](elites/INDEX.md) |
 | ⚠️ | Gems | 18/23 (78.3%) | 18 | [Abrir índice](gems/INDEX.md) |
 | ✅ | Rarities | 5/5 (100.0%) | 5 | [Abrir índice](rarities/INDEX.md) |
 | ⚠️ | World Tiers | 1/5 (20.0%) | 1 | [Abrir índice](world-tiers/INDEX.md) |

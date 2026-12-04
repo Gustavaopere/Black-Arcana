@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 11/19.**
+**Fichas catalogadas (somente fichas detectadas): 12/19.**
 
-**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 57.9%`
+**Barra das fichas catalogadas:** `████████████░░░░░░░░ 63.2%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 11/19.**
+**Homologadas para perks (somente fichas detectadas): 12/19.**
 
-**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 57.9%`
+**Barra dos contratos técnicos estáticos:** `████████████░░░░░░░░ 63.2%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -21,7 +21,7 @@
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
 | ✅ | Archmage Shard | [ficha/archmage-shard.md](archmage-shard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Dragon Warrior Shard | [ficha/dragon-warrior-shard.md](dragon-warrior-shard.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Dragon Warrior Shard | [ficha/dragon-warrior-shard.md](dragon-warrior-shard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Druid Shard | [ficha/druid-shard.md](druid-shard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Duplicate Identity Vessel | [ficha/duplicate-identity-vessel.md](duplicate-identity-vessel.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Familiar Egg | [ficha/familiar-egg.md](familiar-egg.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |

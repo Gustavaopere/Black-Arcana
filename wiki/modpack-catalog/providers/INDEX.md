@@ -6,7 +6,7 @@
 
 **Barra dos providers catalogados:** `░░░░░░░░░░░░░░░░░░░░ 2.4%`
 
-**Fichas catalogadas (somente fichas detectadas): 1045/2665.**
+**Fichas catalogadas (somente fichas detectadas): 1046/2669.**
 
 **Barra das fichas catalogadas:** `███████░░░░░░░░░░░░░ 39.2%`
 
@@ -18,7 +18,7 @@
 
 **Próximo na fila alfabética:** Alexs Caves Continued.
 
-**Fichas com contrato técnico estático certificado: 879/2665.**
+**Fichas com contrato técnico estático certificado: 880/2669.**
 
 **Barra das fichas estáticas observadas:** `██████░░░░░░░░░░░░░░ 33.0%`
 
@@ -36,9 +36,9 @@
 | ✅ | Aeromancy Additions — ✅ catálogo da versão-fonte documentado | 58/58 (100.0%) | 10 | ⚠️ | ⚠️ 0/58 verificados | ⚠️ 0/58 testados | [Ver fichas](✅-aeromancy-additions/INDEX.md) |
 | ⚠️ | Alexs Caves Continued — 🟡 próximo na fila | 196/196 (100.0%) | 196 | ⚠️ | ⚠️ 0/196 verificados | ⚠️ 0/196 testados | [Ver fichas](✅-alexs-caves-continued/INDEX.md) |
 | ⚠️ | Alexs Mobs Continued | 3/3 (100.0%) | 3 | ⚠️ | ⚠️ 0/3 verificados | ⚠️ 0/3 testados | [Ver fichas](✅-alexs-mobs-continued/INDEX.md) |
-| ⚠️ | Alshanex Familiars | 18/26 (69.2%) | 18 | ⚠️ | ⚠️ 0/26 verificados | ⚠️ 0/26 testados | [Ver fichas](✅-alshanex-familiars/INDEX.md) |
+| ⚠️ | Alshanex Familiars | 19/26 (73.1%) | 19 | ⚠️ | ⚠️ 0/26 verificados | ⚠️ 0/26 testados | [Ver fichas](✅-alshanex-familiars/INDEX.md) |
 | ⚠️ | Apokinetics | 0/3 (0.0%) | 0 | ⚠️ | ⚠️ 0/3 verificados | ⚠️ 0/3 testados | [Ver fichas](✅-apokinetics/INDEX.md) |
-| ⚠️ | Apotheosis | 119/128 (93.0%) | 119 | ⚠️ | ⚠️ 0/128 verificados | ⚠️ 0/128 testados | [Ver fichas](✅-apotheosis/INDEX.md) |
+| ⚠️ | Apotheosis | 119/132 (90.2%) | 119 | ⚠️ | ⚠️ 0/132 verificados | ⚠️ 0/132 testados | [Ver fichas](✅-apotheosis/INDEX.md) |
 | ⚠️ | Apotheotic Creation | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-apotheotic-creation/INDEX.md) |
 | ⚠️ | Apothic Attributes | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-apothic-attributes/INDEX.md) |
 | ⚠️ | Apothic Compat | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-apothic-compat/INDEX.md) |

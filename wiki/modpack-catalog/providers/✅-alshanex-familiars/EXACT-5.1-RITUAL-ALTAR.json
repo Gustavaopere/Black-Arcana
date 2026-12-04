@@ -1,0 +1,3023 @@
+{
+  "alshanex": {
+    "classes": {
+      "net/alshanex/alshanex_familiars/block/ArchmageStatue": {
+        "class_sha256": "27ee3746b65eaf11cebbecf90a3c78c1182b8d49b56a3be39dcc0e86257d9b69",
+        "methods": [
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "Level.isClientSide:",
+                "offset": 1
+              },
+              {
+                "fact": "ItemStack.copy:",
+                "offset": 100
+              },
+              {
+                "fact": "ItemStack.setCount:",
+                "offset": 116
+              },
+              {
+                "fact": "setHeldItem:",
+                "offset": 123
+              },
+              {
+                "fact": "ItemStack.shrink:",
+                "offset": 129
+              }
+            ],
+            "code_sha256": "1197a918ebb77259033b0902436c493f16e90a3e19e0be6b14ddb192c41391cd",
+            "code_size": 149,
+            "descriptor": "(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/InteractionHand;Lnet/minecraft/world/phys/BlockHitResult;)Lnet/minecraft/world/ItemInteractionResult;",
+            "exception_handlers": [],
+            "instruction_count": 67,
+            "max_locals": 13,
+            "max_stack": 5,
+            "name": "useItemOn"
+          }
+        ],
+        "superclass": "io/redspace/ironsspellbooks/block/pedestal/PedestalBlock"
+      },
+      "net/alshanex/alshanex_familiars/block/ClericStatue": {
+        "class_sha256": "a6c4030cdc18cb68171996dc24f5afa2a1c2e790cbbffb0546fb508873d7bc63",
+        "methods": [
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "Level.isClientSide:",
+                "offset": 1
+              },
+              {
+                "fact": "ItemStack.copy:",
+                "offset": 100
+              },
+              {
+                "fact": "ItemStack.setCount:",
+                "offset": 116
+              },
+              {
+                "fact": "setHeldItem:",
+                "offset": 123
+              },
+              {
+                "fact": "ItemStack.shrink:",
+                "offset": 129
+              }
+            ],
+            "code_sha256": "1197a918ebb77259033b0902436c493f16e90a3e19e0be6b14ddb192c41391cd",
+            "code_size": 149,
+            "descriptor": "(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/InteractionHand;Lnet/minecraft/world/phys/BlockHitResult;)Lnet/minecraft/world/ItemInteractionResult;",
+            "exception_handlers": [],
+            "instruction_count": 67,
+            "max_locals": 13,
+            "max_stack": 5,
+            "name": "useItemOn"
+          }
+        ],
+        "superclass": "io/redspace/ironsspellbooks/block/pedestal/PedestalBlock"
+      },
+      "net/alshanex/alshanex_familiars/block/DruidStatue": {
+        "class_sha256": "8b86d71b6bc982219dbfd4e38a0e7c04334250e3998f9a45e4f0f1670d5496f5",
+        "methods": [
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "Level.isClientSide:",
+                "offset": 1
+              },
+              {
+                "fact": "ItemStack.copy:",
+                "offset": 100
+              },
+              {
+                "fact": "ItemStack.setCount:",
+                "offset": 116
+              },
+              {
+                "fact": "setHeldItem:",
+                "offset": 123
+              },
+              {
+                "fact": "ItemStack.shrink:",
+                "offset": 129
+              }
+            ],
+            "code_sha256": "1197a918ebb77259033b0902436c493f16e90a3e19e0be6b14ddb192c41391cd",
+            "code_size": 149,
+            "descriptor": "(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/InteractionHand;Lnet/minecraft/world/phys/BlockHitResult;)Lnet/minecraft/world/ItemInteractionResult;",
+            "exception_handlers": [],
+            "instruction_count": 67,
+            "max_locals": 13,
+            "max_stack": 5,
+            "name": "useItemOn"
+          }
+        ],
+        "superclass": "io/redspace/ironsspellbooks/block/pedestal/PedestalBlock"
+      },
+      "net/alshanex/alshanex_familiars/block/HunterStatue": {
+        "class_sha256": "0723a0b95c8599d76a5ed9c5d2142937de073962dc29cd69b15027d4c1f40881",
+        "methods": [
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "Level.isClientSide:",
+                "offset": 1
+              },
+              {
+                "fact": "ItemStack.copy:",
+                "offset": 100
+              },
+              {
+                "fact": "ItemStack.setCount:",
+                "offset": 116
+              },
+              {
+                "fact": "setHeldItem:",
+                "offset": 123
+              },
+              {
+                "fact": "ItemStack.shrink:",
+                "offset": 129
+              }
+            ],
+            "code_sha256": "1197a918ebb77259033b0902436c493f16e90a3e19e0be6b14ddb192c41391cd",
+            "code_size": 149,
+            "descriptor": "(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/InteractionHand;Lnet/minecraft/world/phys/BlockHitResult;)Lnet/minecraft/world/ItemInteractionResult;",
+            "exception_handlers": [],
+            "instruction_count": 67,
+            "max_locals": 13,
+            "max_stack": 5,
+            "name": "useItemOn"
+          }
+        ],
+        "superclass": "io/redspace/ironsspellbooks/block/pedestal/PedestalBlock"
+      },
+      "net/alshanex/alshanex_familiars/block/RitualCorePedestal": {
+        "class_sha256": "827b1bcfaa6bc27661b9e592b24d1626cc53384793dae9f54bfc6398c5896008",
+        "methods": [
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "RitualCorePedestalEntity.drops:",
+                "offset": 32
+              },
+              {
+                "fact": "PedestalBlock.onRemove:",
+                "offset": 43
+              }
+            ],
+            "code_sha256": "1b11476e0f9202b2cefdba87ba96c13bc9cf74619efd3e4239e96ebd07aea860",
+            "code_size": 47,
+            "descriptor": "(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;Z)V",
+            "exception_handlers": [],
+            "instruction_count": 23,
+            "max_locals": 7,
+            "max_stack": 6,
+            "name": "onRemove"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "Level.isClientSide:",
+                "offset": 1
+              },
+              {
+                "fact": "ItemStack.copy:",
+                "offset": 48
+              },
+              {
+                "fact": "Player.setItemInHand:",
+                "offset": 76
+              },
+              {
+                "fact": "ItemStack.copy:",
+                "offset": 100
+              },
+              {
+                "fact": "ItemStack.setCount:",
+                "offset": 116
+              },
+              {
+                "fact": "ItemStack.shrink:",
+                "offset": 129
+              },
+              {
+                "fact": "Level.sendBlockUpdated:",
+                "offset": 138
+              }
+            ],
+            "code_sha256": "1113aac649d56914b100aa0fe5bdba790684c459ccf7ee87da35c35a1266bba9",
+            "code_size": 149,
+            "descriptor": "(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/InteractionHand;Lnet/minecraft/world/phys/BlockHitResult;)Lnet/minecraft/world/ItemInteractionResult;",
+            "exception_handlers": [],
+            "instruction_count": 67,
+            "max_locals": 13,
+            "max_stack": 5,
+            "name": "useItemOn"
+          },
+          {
+            "access": 4,
+            "anchors": [
+              {
+                "fact": "fconst_0",
+                "offset": 0
+              }
+            ],
+            "code_sha256": "76790b5c8ead87f989332851cf78efea9767f8e7cdfef2fcbdd616a92d5ae24c",
+            "code_size": 2,
+            "descriptor": "(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/core/BlockPos;)F",
+            "exception_handlers": [],
+            "instruction_count": 2,
+            "max_locals": 5,
+            "max_stack": 1,
+            "name": "getDestroyProgress"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "iconst_0",
+                "offset": 0
+              }
+            ],
+            "code_sha256": "42ca1f85243342bd41983ab86f2235408fa46ded7466d4525196f66b9dbb5f3e",
+            "code_size": 2,
+            "descriptor": "(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/entity/Entity;)Z",
+            "exception_handlers": [],
+            "instruction_count": 2,
+            "max_locals": 5,
+            "max_stack": 1,
+            "name": "canEntityDestroy"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "BlockEntityRegistry.RITUAL_CORE:",
+                "offset": 1
+              },
+              {
+                "fact": "InvokeDynamic #0:tick:",
+                "offset": 12
+              },
+              {
+                "fact": "createTickerHelper:",
+                "offset": 17
+              }
+            ],
+            "code_sha256": "ec58d3f8b5158a0f0a0eb332d7b2f15a8c3295bd937bd73e5362fde55bca352c",
+            "code_size": 21,
+            "descriptor": "(Lnet/minecraft/world/level/Level;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/block/entity/BlockEntityType;)Lnet/minecraft/world/level/block/entity/BlockEntityTicker;",
+            "exception_handlers": [],
+            "instruction_count": 7,
+            "max_locals": 4,
+            "max_stack": 3,
+            "name": "getTicker"
+          },
+          {
+            "access": 4,
+            "anchors": [
+              {
+                "fact": "BlockEntity.triggerEvent:",
+                "offset": 18
+              }
+            ],
+            "code_sha256": "657e273a009621fa8fc75ca76cf8e3a2f0151ae3483cdaefef959f5a744f6962",
+            "code_size": 30,
+            "descriptor": "(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;II)Z",
+            "exception_handlers": [],
+            "instruction_count": 15,
+            "max_locals": 7,
+            "max_stack": 3,
+            "name": "triggerEvent"
+          },
+          {
+            "access": 4106,
+            "anchors": [
+              {
+                "fact": "RitualCorePedestalEntity.tick:",
+                "offset": 4
+              }
+            ],
+            "code_sha256": "3731cf10eace5910a2674e2576719922117761a1f955d646775ba205e5b94cb2",
+            "code_size": 8,
+            "descriptor": "(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;Lnet/alshanex/alshanex_familiars/block/entity/RitualCorePedestalEntity;)V",
+            "exception_handlers": [],
+            "instruction_count": 6,
+            "max_locals": 4,
+            "max_stack": 4,
+            "name": "lambda$getTicker$0"
+          }
+        ],
+        "superclass": "io/redspace/ironsspellbooks/block/pedestal/PedestalBlock"
+      },
+      "net/alshanex/alshanex_familiars/block/entity/FamiliarStatueEntity": {
+        "class_sha256": "71a7c61f69a40d51adb8a359c784df84251a9219eccbf26165e7a0aa4a8bac66",
+        "methods": [
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "Field heldItem:",
+                "offset": 2
+              },
+              {
+                "fact": "setChanged:",
+                "offset": 6
+              }
+            ],
+            "code_sha256": "0596afafcd9f895b30a27a57f7bc755051938f605f0f5c02aa64b276259a7ddf",
+            "code_size": 10,
+            "descriptor": "(Lnet/minecraft/world/item/ItemStack;)V",
+            "exception_handlers": [],
+            "instruction_count": 6,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "setHeldItem"
+          },
+          {
+            "access": 2,
+            "anchors": [
+              {
+                "fact": "ItemStack.save:",
+                "offset": 18
+              }
+            ],
+            "code_sha256": "63c4b7b4a0540f2fdec6c054738d2a73b95ef1ddbdf128e5549723e4ed520c84",
+            "code_size": 44,
+            "descriptor": "(Lnet/minecraft/nbt/CompoundTag;Lnet/minecraft/core/HolderLookup$Provider;)Lnet/minecraft/nbt/CompoundTag;",
+            "exception_handlers": [],
+            "instruction_count": 22,
+            "max_locals": 3,
+            "max_stack": 4,
+            "name": "writeNBT"
+          },
+          {
+            "access": 2,
+            "anchors": [
+              {
+                "fact": "ItemStack.parseOptional:",
+                "offset": 17
+              }
+            ],
+            "code_sha256": "adade67bbb401da5c2656a85bc28e7df36a1c96a9ee3b093c94e2c3c8383e55a",
+            "code_size": 25,
+            "descriptor": "(Lnet/minecraft/nbt/CompoundTag;Lnet/minecraft/core/HolderLookup$Provider;)Lnet/minecraft/nbt/CompoundTag;",
+            "exception_handlers": [],
+            "instruction_count": 13,
+            "max_locals": 3,
+            "max_stack": 4,
+            "name": "readNBT"
+          }
+        ],
+        "superclass": "net/minecraft/world/level/block/entity/BlockEntity"
+      },
+      "net/alshanex/alshanex_familiars/block/entity/RitualCorePedestalEntity": {
+        "class_sha256": "6fd3ef64bc7bec67ae7cbc3362e2d5dd3ed2b65a9c436ee37f22c66f809ed27f",
+        "methods": [
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "Field heldItem:",
+                "offset": 2
+              },
+              {
+                "fact": "Field counter:",
+                "offset": 7
+              },
+              {
+                "fact": "Field isValidRitual:",
+                "offset": 12
+              },
+              {
+                "fact": "Field itemInRecipe:",
+                "offset": 17
+              },
+              {
+                "fact": "RitualHelper.isItemInRecipeRecipe:",
+                "offset": 32
+              },
+              {
+                "fact": "setChanged:",
+                "offset": 44
+              }
+            ],
+            "code_sha256": "784799acb897cb9fad19655e9856952d01378f7ad87951b323c5fbb92016ed09",
+            "code_size": 48,
+            "descriptor": "(Lnet/minecraft/world/item/ItemStack;)V",
+            "exception_handlers": [],
+            "instruction_count": 26,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "setHeldItem"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "Containers.dropContents:",
+                "offset": 28
+              }
+            ],
+            "code_sha256": "611b1081881c40a4890d7dd6d13427dce475cd928c39223b89aa354109db67f3",
+            "code_size": 32,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 18,
+            "max_locals": 2,
+            "max_stack": 6,
+            "name": "drops"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "BlockEntity.setChanged:",
+                "offset": 1
+              },
+              {
+                "fact": "Level.sendBlockUpdated:",
+                "offset": 28
+              }
+            ],
+            "code_sha256": "5676e2f921cb0f69f8a6e1a0d67ac339424ef9f3f103bda75b3518298ed50132",
+            "code_size": 32,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 16,
+            "max_locals": 1,
+            "max_stack": 5,
+            "name": "setChanged"
+          },
+          {
+            "access": 2,
+            "anchors": [
+              {
+                "fact": "String heldItem",
+                "offset": 11
+              },
+              {
+                "fact": "ItemStack.save:",
+                "offset": 18
+              },
+              {
+                "fact": "String itemInRecipe",
+                "offset": 43
+              },
+              {
+                "fact": "String isValidRitual",
+                "offset": 53
+              },
+              {
+                "fact": "String counter",
+                "offset": 63
+              },
+              {
+                "fact": "String AutomatorQueue",
+                "offset": 73
+              },
+              {
+                "fact": "RitualAutomatorQueue.save:",
+                "offset": 79
+              }
+            ],
+            "code_sha256": "64e8a217cd7da36601053c5943bf8e61d5726a7d14cfb58fa401edd30da16828",
+            "code_size": 88,
+            "descriptor": "(Lnet/minecraft/nbt/CompoundTag;Lnet/minecraft/core/HolderLookup$Provider;)Lnet/minecraft/nbt/CompoundTag;",
+            "exception_handlers": [],
+            "instruction_count": 44,
+            "max_locals": 3,
+            "max_stack": 4,
+            "name": "writeNBT"
+          },
+          {
+            "access": 2,
+            "anchors": [
+              {
+                "fact": "ItemStack.parseOptional:",
+                "offset": 17
+              },
+              {
+                "fact": "Field itemInRecipe:",
+                "offset": 30
+              },
+              {
+                "fact": "Field isValidRitual:",
+                "offset": 40
+              },
+              {
+                "fact": "Field counter:",
+                "offset": 50
+              },
+              {
+                "fact": "RitualAutomatorQueue.load:",
+                "offset": 63
+              }
+            ],
+            "code_sha256": "c8cfadc3d853c86803d2e83b152a9eda3d7976fed6ac0c2e17989de02ccc3be6",
+            "code_size": 73,
+            "descriptor": "(Lnet/minecraft/nbt/CompoundTag;Lnet/minecraft/core/HolderLookup$Provider;)Lnet/minecraft/nbt/CompoundTag;",
+            "exception_handlers": [],
+            "instruction_count": 37,
+            "max_locals": 3,
+            "max_stack": 4,
+            "name": "readNBT"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "Level.isClientSide:",
+                "offset": 1
+              },
+              {
+                "fact": "clientTick:",
+                "offset": 10
+              },
+              {
+                "fact": "RitualHelper.isValidRecipe:",
+                "offset": 44
+              },
+              {
+                "fact": "Field isValidRitual:",
+                "offset": 55
+              },
+              {
+                "fact": "ifne 70",
+                "offset": 62
+              },
+              {
+                "fact": "iconst_0",
+                "offset": 66
+              },
+              {
+                "fact": "Field counter:",
+                "offset": 67
+              },
+              {
+                "fact": "setChanged:",
+                "offset": 80
+              },
+              {
+                "fact": "bipush 100",
+                "offset": 94
+              },
+              {
+                "fact": "iadd",
+                "offset": 105
+              },
+              {
+                "fact": "bipush 100",
+                "offset": 113
+              },
+              {
+                "fact": "completeRitual:",
+                "offset": 122
+              }
+            ],
+            "code_sha256": "e9f96591b417cfd0360e90e8a625d9c60b6df8728e385d206bc8900505ca148e",
+            "code_size": 126,
+            "descriptor": "(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;)V",
+            "exception_handlers": [],
+            "instruction_count": 64,
+            "max_locals": 5,
+            "max_stack": 4,
+            "name": "tick"
+          },
+          {
+            "access": 2,
+            "anchors": [
+              {
+                "fact": "bipush 100",
+                "offset": 22
+              },
+              {
+                "fact": "RitualHelper.getParticleForRecipe:",
+                "offset": 61
+              },
+              {
+                "fact": "RitualParticleEffects.tickRitual:",
+                "offset": 79
+              }
+            ],
+            "code_sha256": "ff7e5818a37729c2efefb399e1c3e954bad37225846ceaff6a60cd2d149d84f2",
+            "code_size": 83,
+            "descriptor": "(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;)V",
+            "exception_handlers": [],
+            "instruction_count": 42,
+            "max_locals": 3,
+            "max_stack": 5,
+            "name": "clientTick"
+          },
+          {
+            "access": 2,
+            "anchors": [
+              {
+                "fact": "RitualHelper.getResultStackForRecipe:",
+                "offset": 6
+              },
+              {
+                "fact": "RitualHelper.getParticleForRecipe:",
+                "offset": 17
+              },
+              {
+                "fact": "ItemStack.isEmpty:",
+                "offset": 24
+              },
+              {
+                "fact": "ifne 148",
+                "offset": 27
+              },
+              {
+                "fact": "SchoolRegistry.EVOCATION:",
+                "offset": 35
+              },
+              {
+                "fact": "float 6.0f",
+                "offset": 49
+              },
+              {
+                "fact": "BlastwaveParticleOptions.\"<init>\":",
+                "offset": 51
+              },
+              {
+                "fact": "MagicManager.spawnParticles:",
+                "offset": 87
+              },
+              {
+                "fact": "Level.blockEvent:",
+                "offset": 112
+              },
+              {
+                "fact": "RitualHelper.clearItemsFromPedestals:",
+                "offset": 117
+              },
+              {
+                "fact": "setHeldItem:",
+                "offset": 129
+              },
+              {
+                "fact": "Level.sendBlockUpdated:",
+                "offset": 145
+              },
+              {
+                "fact": "Field counter:",
+                "offset": 150
+              },
+              {
+                "fact": "Field itemInRecipe:",
+                "offset": 155
+              },
+              {
+                "fact": "Field isValidRitual:",
+                "offset": 160
+              }
+            ],
+            "code_sha256": "3c8802b170260a22f486e62495682783e5f74a1bbfcc9c86f05bd7227bcb38f2",
+            "code_size": 164,
+            "descriptor": "(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;)V",
+            "exception_handlers": [],
+            "instruction_count": 85,
+            "max_locals": 8,
+            "max_stack": 18,
+            "name": "completeRitual"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "Level.isClientSide:",
+                "offset": 16
+              },
+              {
+                "fact": "ParticleTypes.ENCHANT:",
+                "offset": 53
+              },
+              {
+                "fact": "RitualParticleEffects.completionBurst:",
+                "offset": 66
+              }
+            ],
+            "code_sha256": "b15146bd9ea885dda44967b94df38876533890c104d3fa62f0cbdb18ab4222a3",
+            "code_size": 78,
+            "descriptor": "(II)Z",
+            "exception_handlers": [],
+            "instruction_count": 37,
+            "max_locals": 6,
+            "max_stack": 3,
+            "name": "triggerEvent"
+          }
+        ],
+        "superclass": "net/minecraft/world/level/block/entity/BlockEntity"
+      },
+      "net/alshanex/alshanex_familiars/entity/ArchmagePetEntity": {
+        "class_sha256": "0789156cafc5a00579f4a8101c59bb7bba6e28d4733e9b809502fea05782e5d2",
+        "methods": [
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "AbstractFlyingSpellCastingPet.\"<init>\":",
+                "offset": 3
+              }
+            ],
+            "code_sha256": "c9756504eb86647f17f7c3673eb5662a089d87ac1c9f04fe03905f8ecfdc73df",
+            "code_size": 7,
+            "descriptor": "(Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/level/Level;)V",
+            "exception_handlers": [],
+            "instruction_count": 5,
+            "max_locals": 3,
+            "max_stack": 3,
+            "name": "<init>"
+          }
+        ],
+        "superclass": "net/alshanex/familiarslib/entity/AbstractFlyingSpellCastingPet"
+      },
+      "net/alshanex/alshanex_familiars/entity/DragonWarriorPetEntity": {
+        "class_sha256": "0caee62f1146c91db9519150cbfc700c4d9d1072c9c85df92b5d8b1b52404c97",
+        "methods": [
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "AbstractFlyingMeleeSpellCastingPet.\"<init>\":",
+                "offset": 3
+              }
+            ],
+            "code_sha256": "35ba26859355f976427fee42aa6942bd681a298c0a0963836f49f30995866262",
+            "code_size": 17,
+            "descriptor": "(Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/level/Level;)V",
+            "exception_handlers": [],
+            "instruction_count": 11,
+            "max_locals": 3,
+            "max_stack": 3,
+            "name": "<init>"
+          }
+        ],
+        "superclass": "net/alshanex/familiarslib/entity/AbstractFlyingMeleeSpellCastingPet"
+      },
+      "net/alshanex/alshanex_familiars/recipe_types/RitualRecipeType": {
+        "class_sha256": "937a8a180d07c7229006cb56c4303febe44b8a046aa062071bd1321b5cdc130f",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "2fecae597aaacf5d62557b1051ac86ffe4bfaa4abc615b966758d51fcb329c35",
+            "code_size": 367,
+            "descriptor": "(Lnet/alshanex/alshanex_familiars/recipe_types/RitualRecipeType$Input;Lnet/minecraft/world/level/Level;)Z",
+            "exception_handlers": [],
+            "instruction_count": 138,
+            "max_locals": 12,
+            "max_stack": 2,
+            "name": "matches"
+          },
+          {
+            "access": 1,
+            "code_sha256": "c9456eaa80367f41ca8c1d6fa20e2119ff3210f760974624b7191c99dd49ba9b",
+            "code_size": 95,
+            "descriptor": "(Lnet/alshanex/alshanex_familiars/recipe_types/RitualRecipeType$Input;Lnet/minecraft/core/HolderLookup$Provider;)Lnet/minecraft/world/item/ItemStack;",
+            "exception_handlers": [],
+            "instruction_count": 37,
+            "max_locals": 6,
+            "max_stack": 4,
+            "name": "assemble"
+          },
+          {
+            "access": 4161,
+            "code_sha256": "aff4b2a1e85cf13fd5e393a116f47439ac2e522a3646f4e2e6ac54d679fa51da",
+            "code_size": 10,
+            "descriptor": "(Lnet/minecraft/world/item/crafting/RecipeInput;Lnet/minecraft/core/HolderLookup$Provider;)Lnet/minecraft/world/item/ItemStack;",
+            "exception_handlers": [],
+            "instruction_count": 6,
+            "max_locals": 3,
+            "max_stack": 3,
+            "name": "assemble"
+          },
+          {
+            "access": 4161,
+            "code_sha256": "00aef5a126414ffed60cec560ab20b4f37efab721f2b72cf07fc7943b0da4e37",
+            "code_size": 10,
+            "descriptor": "(Lnet/minecraft/world/item/crafting/RecipeInput;Lnet/minecraft/world/level/Level;)Z",
+            "exception_handlers": [],
+            "instruction_count": 6,
+            "max_locals": 3,
+            "max_stack": 3,
+            "name": "matches"
+          },
+          {
+            "access": 4106,
+            "anchors": [
+              {
+                "fact": "RitualIngredient.consume:",
+                "offset": 1
+              },
+              {
+                "fact": "FItemRegistry.IDENTITY_VESSEL:",
+                "offset": 15
+              },
+              {
+                "fact": "Ingredient.test:",
+                "offset": 27
+              }
+            ],
+            "code_sha256": "495452e64d1bd0f38bd630f5d84606e60fb1c350e3146e45de2fed15cfaacdd2",
+            "code_size": 39,
+            "descriptor": "(Lnet/alshanex/alshanex_familiars/recipe_types/RitualRecipeType$RitualIngredient;)Z",
+            "exception_handlers": [],
+            "instruction_count": 17,
+            "max_locals": 1,
+            "max_stack": 4,
+            "name": "lambda$matches$0"
+          }
+        ],
+        "superclass": "java/lang/Record"
+      },
+      "net/alshanex/alshanex_familiars/recipe_types/RitualRecipeType$RitualIngredient": {
+        "class_sha256": "594fe091e5bcc3086c820f25bba5a7be06f64532953150c0b25f1de345ab7232",
+        "methods": [
+          {
+            "access": 4106,
+            "anchors": [
+              {
+                "fact": "String ingredient",
+                "offset": 4
+              },
+              {
+                "fact": "Codec.INT:",
+                "offset": 19
+              },
+              {
+                "fact": "String count",
+                "offset": 22
+              },
+              {
+                "fact": "iconst_1",
+                "offset": 24
+              },
+              {
+                "fact": "Codec.BOOL:",
+                "offset": 41
+              },
+              {
+                "fact": "String consume",
+                "offset": 44
+              },
+              {
+                "fact": "iconst_1",
+                "offset": 46
+              }
+            ],
+            "code_sha256": "dfff16d137c43cf7d3e7e0728f68cb86700c546044086662274aec8d76688580",
+            "code_size": 76,
+            "descriptor": "(Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;",
+            "exception_handlers": [],
+            "instruction_count": 25,
+            "max_locals": 1,
+            "max_stack": 6,
+            "name": "lambda$static$0"
+          },
+          {
+            "access": 8,
+            "anchors": [
+              {
+                "fact": "Ingredient.CONTENTS_STREAM_CODEC:",
+                "offset": 11
+              },
+              {
+                "fact": "ByteBufCodecs.VAR_INT:",
+                "offset": 19
+              },
+              {
+                "fact": "ByteBufCodecs.BOOL:",
+                "offset": 27
+              }
+            ],
+            "code_sha256": "48322dd5c922fbcc0cf4bce8cefc9e3082992f9fd0b43954b510459ec3b1becb",
+            "code_size": 47,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 13,
+            "max_locals": 0,
+            "max_stack": 7,
+            "name": "<clinit>"
+          }
+        ],
+        "superclass": "java/lang/Record"
+      },
+      "net/alshanex/alshanex_familiars/recipe_types/RitualRecipeType$Serializer": {
+        "class_sha256": "ccc56c60b1ad2050b1f4c345c62868e27a49172035bae9f762e41d444dba4349",
+        "methods": [
+          {
+            "access": 4106,
+            "anchors": [
+              {
+                "fact": "String central_item",
+                "offset": 4
+              },
+              {
+                "fact": "String inputs",
+                "offset": 27
+              },
+              {
+                "fact": "ItemStack.CODEC:",
+                "offset": 42
+              },
+              {
+                "fact": "String result",
+                "offset": 45
+              },
+              {
+                "fact": "String particle_type",
+                "offset": 68
+              },
+              {
+                "fact": "ParticleTypes.ASH:",
+                "offset": 73
+              }
+            ],
+            "code_sha256": "9cf93d84e330ef29b723c586cce18c544433298c99396283a287c14602850dbd",
+            "code_size": 107,
+            "descriptor": "(Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;",
+            "exception_handlers": [],
+            "instruction_count": 31,
+            "max_locals": 1,
+            "max_stack": 8,
+            "name": "lambda$static$0"
+          },
+          {
+            "access": 8,
+            "anchors": [
+              {
+                "fact": "Ingredient.CONTENTS_STREAM_CODEC:",
+                "offset": 11
+              },
+              {
+                "fact": "RitualIngredient.STREAM_CODEC:",
+                "offset": 19
+              },
+              {
+                "fact": "ByteBufCodecs.list:",
+                "offset": 22
+              },
+              {
+                "fact": "ItemStack.STREAM_CODEC:",
+                "offset": 35
+              },
+              {
+                "fact": "ByteBufCodecs.holderRegistry:",
+                "offset": 46
+              }
+            ],
+            "code_sha256": "cfbb571aba3acccc4681f3e6e3002b73c80b094bce87b0bf5dc7002e8935c6b5",
+            "code_size": 66,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 18,
+            "max_locals": 0,
+            "max_stack": 9,
+            "name": "<clinit>"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "net/alshanex/alshanex_familiars/registry/EntityRegistry": {
+        "class_sha256": "a557f37a1cab4b5f0393a42764b8eb378f2b3f80063e424f46a7a539b4c54372",
+        "methods": [
+          {
+            "access": 4106,
+            "anchors": [
+              {
+                "fact": "EntityType$Builder.of:",
+                "offset": 8
+              },
+              {
+                "fact": "EntityType$Builder.sized:",
+                "offset": 13
+              },
+              {
+                "fact": "String dragon_warrior_pet",
+                "offset": 27
+              },
+              {
+                "fact": "EntityType$Builder.build:",
+                "offset": 35
+              }
+            ],
+            "code_sha256": "94a3215e650fd8861f951c967a3aa3f1ba8bbe7eaa1e99ebcc6988f73702961e",
+            "code_size": 39,
+            "descriptor": "()Lnet/minecraft/world/entity/EntityType;",
+            "exception_handlers": [],
+            "instruction_count": 16,
+            "max_locals": 0,
+            "max_stack": 5,
+            "name": "lambda$static$12"
+          },
+          {
+            "access": 4106,
+            "anchors": [
+              {
+                "fact": "EntityType$Builder.of:",
+                "offset": 8
+              },
+              {
+                "fact": "EntityType$Builder.sized:",
+                "offset": 13
+              },
+              {
+                "fact": "String archmage_pet",
+                "offset": 27
+              },
+              {
+                "fact": "EntityType$Builder.build:",
+                "offset": 35
+              }
+            ],
+            "code_sha256": "235a4b7b3fa69b24c81977af09258cfb419d4cced921f955e33d51829af662a7",
+            "code_size": 39,
+            "descriptor": "()Lnet/minecraft/world/entity/EntityType;",
+            "exception_handlers": [],
+            "instruction_count": 16,
+            "max_locals": 0,
+            "max_stack": 5,
+            "name": "lambda$static$1"
+          },
+          {
+            "access": 8,
+            "anchors": [
+              {
+                "fact": "Registries.ENTITY_TYPE:",
+                "offset": 0
+              },
+              {
+                "fact": "String alshanex_familiars",
+                "offset": 3
+              },
+              {
+                "fact": "String archmage_pet",
+                "offset": 30
+              },
+              {
+                "fact": "DeferredRegister.register:",
+                "offset": 37
+              },
+              {
+                "fact": "Field ARCHMAGE_PET:",
+                "offset": 40
+              },
+              {
+                "fact": "String dragon_warrior_pet",
+                "offset": 219
+              },
+              {
+                "fact": "DeferredRegister.register:",
+                "offset": 226
+              },
+              {
+                "fact": "Field DRAGON_WARRIOR_PET:",
+                "offset": 229
+              }
+            ],
+            "code_sha256": "c15ffc8df41bdfb8f12ef20d1225563cb5857f2b3132e6043437339a1123e1a3",
+            "code_size": 441,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 140,
+            "max_locals": 0,
+            "max_stack": 3,
+            "name": "<clinit>"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "net/alshanex/alshanex_familiars/registry/RecipeRegistry": {
+        "class_sha256": "638c01e5e32cfb7f21d4a6ed0348b08f74d1128c84a2e443a2c283fe2ebffd00",
+        "methods": [
+          {
+            "access": 8,
+            "anchors": [
+              {
+                "fact": "String ritual_recipe",
+                "offset": 25
+              },
+              {
+                "fact": "Field RITUAL_RECIPE_SERIALIZER:",
+                "offset": 35
+              },
+              {
+                "fact": "String ritual_recipe",
+                "offset": 41
+              },
+              {
+                "fact": "Field RITUAL_RECIPE_TYPE:",
+                "offset": 51
+              }
+            ],
+            "code_sha256": "7e23b34a294be45d3298eef1e504133c2f0c0df94893d28658ffeda7123ab2a0",
+            "code_size": 55,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 19,
+            "max_locals": 0,
+            "max_stack": 3,
+            "name": "<clinit>"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "net/alshanex/alshanex_familiars/util/rituals/RitualHelper": {
+        "class_sha256": "6a51c1aea593cd2b31a786c9cea61753e9b8d7e195c989d6bc42f5d1f7b67a1c",
+        "methods": [
+          {
+            "access": 10,
+            "anchors": [
+              {
+                "fact": "getSurroundingPedestals:",
+                "offset": 17
+              },
+              {
+                "fact": "getItemStacksFromPedestals:",
+                "offset": 22
+              },
+              {
+                "fact": "Level.getRecipeManager:",
+                "offset": 40
+              },
+              {
+                "fact": "RecipeManager.getAllRecipesFor:",
+                "offset": 56
+              },
+              {
+                "fact": "InvokeDynamic #1:test:",
+                "offset": 77
+              },
+              {
+                "fact": "Stream.filter:",
+                "offset": 82
+              },
+              {
+                "fact": "Stream.findFirst:",
+                "offset": 87
+              }
+            ],
+            "code_sha256": "db15876d8812547c7164f088adca04260c3374bfc1854c96fd86364e3c765054",
+            "code_size": 93,
+            "descriptor": "(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/item/ItemStack;)Ljava/util/Optional;",
+            "exception_handlers": [],
+            "instruction_count": 37,
+            "max_locals": 7,
+            "max_stack": 4,
+            "name": "findMatchingRecipe"
+          },
+          {
+            "access": 9,
+            "anchors": [
+              {
+                "fact": "List.size:",
+                "offset": 17
+              },
+              {
+                "fact": "iconst_4",
+                "offset": 22
+              },
+              {
+                "fact": "findMatchingRecipe:",
+                "offset": 31
+              }
+            ],
+            "code_sha256": "f473695441ba033341e6cff684fb9ef89b60d44ad453cbba4938e8335727e8c5",
+            "code_size": 38,
+            "descriptor": "(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/item/ItemStack;)Z",
+            "exception_handlers": [],
+            "instruction_count": 22,
+            "max_locals": 4,
+            "max_stack": 3,
+            "name": "isValidRecipe"
+          },
+          {
+            "access": 9,
+            "anchors": [
+              {
+                "fact": "getItemStacksFromPedestals:",
+                "offset": 19
+              },
+              {
+                "fact": "findMatchingRecipe:",
+                "offset": 39
+              },
+              {
+                "fact": "InvokeDynamic #2:apply:",
+                "offset": 45
+              },
+              {
+                "fact": "Optional.map:",
+                "offset": 50
+              },
+              {
+                "fact": "ItemStack.EMPTY:",
+                "offset": 53
+              },
+              {
+                "fact": "Optional.orElse:",
+                "offset": 56
+              }
+            ],
+            "code_sha256": "400c37baa9cd82407239ebf70d229c357e121eb6768aabe7cd0441c0b68b29f1",
+            "code_size": 63,
+            "descriptor": "(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/item/ItemStack;)Lnet/minecraft/world/item/ItemStack;",
+            "exception_handlers": [],
+            "instruction_count": 31,
+            "max_locals": 6,
+            "max_stack": 4,
+            "name": "getResultStackForRecipe"
+          },
+          {
+            "access": 9,
+            "anchors": [
+              {
+                "fact": "findMatchingRecipe:",
+                "offset": 32
+              },
+              {
+                "fact": "RitualIngredient.consume:",
+                "offset": 143
+              },
+              {
+                "fact": "Ingredient.test:",
+                "offset": 197
+              },
+              {
+                "fact": "RitualIngredient.count:",
+                "offset": 210
+              },
+              {
+                "fact": "if_icmplt 262",
+                "offset": 213
+              },
+              {
+                "fact": "ItemStack.EMPTY:",
+                "offset": 225
+              },
+              {
+                "fact": "FamiliarStatueEntity.setHeldItem:",
+                "offset": 228
+              },
+              {
+                "fact": "Iterator.remove:",
+                "offset": 254
+              }
+            ],
+            "code_sha256": "a6508fab4920b3104ae340252877e38476e64490c5da114b98e37c56d5e1bce3",
+            "code_size": 269,
+            "descriptor": "(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;)V",
+            "exception_handlers": [],
+            "instruction_count": 102,
+            "max_locals": 15,
+            "max_stack": 5,
+            "name": "clearItemsFromPedestals"
+          },
+          {
+            "access": 9,
+            "anchors": [
+              {
+                "fact": "iconst_2",
+                "offset": 7
+              },
+              {
+                "fact": "BlockPos.north:",
+                "offset": 8
+              },
+              {
+                "fact": "iconst_2",
+                "offset": 15
+              },
+              {
+                "fact": "BlockPos.south:",
+                "offset": 16
+              },
+              {
+                "fact": "iconst_2",
+                "offset": 23
+              },
+              {
+                "fact": "BlockPos.east:",
+                "offset": 24
+              },
+              {
+                "fact": "iconst_2",
+                "offset": 31
+              },
+              {
+                "fact": "BlockPos.west:",
+                "offset": 32
+              },
+              {
+                "fact": "FamiliarStatueEntity",
+                "offset": 80
+              }
+            ],
+            "code_sha256": "f69f8619ebc876b5029704632301b8b81d84d01c62ed520ddb509ef55ad208d3",
+            "code_size": 103,
+            "descriptor": "(Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/Level;)Ljava/util/List;",
+            "exception_handlers": [],
+            "instruction_count": 60,
+            "max_locals": 9,
+            "max_stack": 5,
+            "name": "getSurroundingPedestals"
+          },
+          {
+            "access": 9,
+            "anchors": [
+              {
+                "fact": "ItemStack.copy:",
+                "offset": 64
+              }
+            ],
+            "code_sha256": "53b098263bc31c32d1fa9083cde2358fbb26fa80efec21d626ca645cf9e84530",
+            "code_size": 78,
+            "descriptor": "(Ljava/util/List;)Ljava/util/List;",
+            "exception_handlers": [],
+            "instruction_count": 33,
+            "max_locals": 5,
+            "max_stack": 2,
+            "name": "getItemStacksFromPedestals"
+          },
+          {
+            "access": 4106,
+            "anchors": [
+              {
+                "fact": "Level.registryAccess:",
+                "offset": 3
+              },
+              {
+                "fact": "RitualRecipeType.assemble:",
+                "offset": 6
+              }
+            ],
+            "code_sha256": "0ed10851fb89545a493763e28c7764d90e8c9f1def12a25c40096e3e7e41d088",
+            "code_size": 10,
+            "descriptor": "(Lnet/alshanex/alshanex_familiars/recipe_types/RitualRecipeType$Input;Lnet/minecraft/world/level/Level;Lnet/alshanex/alshanex_familiars/recipe_types/RitualRecipeType;)Lnet/minecraft/world/item/ItemStack;",
+            "exception_handlers": [],
+            "instruction_count": 6,
+            "max_locals": 3,
+            "max_stack": 3,
+            "name": "lambda$getResultStackForRecipe$1"
+          },
+          {
+            "access": 4106,
+            "anchors": [
+              {
+                "fact": "RitualRecipeType.matches:",
+                "offset": 3
+              }
+            ],
+            "code_sha256": "fc2efe13c9c20d9897e27ef1ad39e33acce27c20f2bfc270847a2c27060e7ba1",
+            "code_size": 7,
+            "descriptor": "(Lnet/alshanex/alshanex_familiars/recipe_types/RitualRecipeType$Input;Lnet/minecraft/world/level/Level;Lnet/alshanex/alshanex_familiars/recipe_types/RitualRecipeType;)Z",
+            "exception_handlers": [],
+            "instruction_count": 5,
+            "max_locals": 3,
+            "max_stack": 3,
+            "name": "lambda$findMatchingRecipe$0"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      }
+    },
+    "publisher_artifact": {
+      "bytes": 27068800,
+      "sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2"
+    },
+    "resource_sha256": {}
+  },
+  "alshanex_version": "5.1",
+  "altar_bytecode": {
+    "block/RitualCorePedestal.getTicker@12": {
+      "binding": {
+        "arguments": [
+          "(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/block/entity/BlockEntity;)V",
+          {
+            "reference": [
+              10,
+              "net/alshanex/alshanex_familiars/block/RitualCorePedestal",
+              [
+                12,
+                "lambda$getTicker$0",
+                "(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;Lnet/alshanex/alshanex_familiars/block/entity/RitualCorePedestalEntity;)V"
+              ]
+            ],
+            "reference_kind": 6
+          },
+          "(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;Lnet/alshanex/alshanex_familiars/block/entity/RitualCorePedestalEntity;)V"
+        ],
+        "handle": {
+          "reference": [
+            10,
+            "java/lang/invoke/LambdaMetafactory",
+            [
+              12,
+              "metafactory",
+              "(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;"
+            ]
+          ],
+          "reference_kind": 6
+        }
+      },
+      "index": 0,
+      "signature": [
+        12,
+        "tick",
+        "()Lnet/minecraft/world/level/block/entity/BlockEntityTicker;"
+      ]
+    },
+    "recipe_types/RitualRecipeType.assemble(Lnet/alshanex/alshanex_familiars/recipe_types/RitualRecipeType$Input;Lnet/minecraft/core/HolderLookup$Provider;)Lnet/minecraft/world/item/ItemStack;": {
+      "anchors": [
+        [
+          4,
+          "ItemStack.copy:"
+        ],
+        [
+          9,
+          "FItemRegistry.IDENTITY_VESSEL:"
+        ],
+        [
+          21,
+          "ifeq 93"
+        ],
+        [
+          59,
+          "ComponentRegistry.FAMILIAR_IDENTITY:"
+        ],
+        [
+          62,
+          "ItemStack.has:"
+        ],
+        [
+          77,
+          "ItemStack.get:"
+        ],
+        [
+          83,
+          "ItemStack.set:"
+        ],
+        [
+          87,
+          "goto 93"
+        ]
+      ]
+    },
+    "recipe_types/RitualRecipeType.matches(Lnet/alshanex/alshanex_familiars/recipe_types/RitualRecipeType$Input;Lnet/minecraft/world/level/Level;)Z": {
+      "anchors": [
+        [
+          8,
+          "Ingredient.test:"
+        ],
+        [
+          20,
+          "ComponentRegistry.FAMILIAR_IDENTITY:"
+        ],
+        [
+          38,
+          "InvokeDynamic #0:test:"
+        ],
+        [
+          43,
+          "Stream.anyMatch:"
+        ],
+        [
+          53,
+          "iconst_0"
+        ],
+        [
+          107,
+          "ItemStack.copy:"
+        ],
+        [
+          135,
+          "IntStream.sum:"
+        ],
+        [
+          161,
+          "IntStream.sum:"
+        ],
+        [
+          172,
+          "if_icmpeq 177"
+        ],
+        [
+          268,
+          "RitualIngredient.consume:"
+        ],
+        [
+          276,
+          "FItemRegistry.IDENTITY_VESSEL:"
+        ],
+        [
+          293,
+          "ComponentRegistry.FAMILIAR_IDENTITY:"
+        ],
+        [
+          302,
+          "goto 225"
+        ],
+        [
+          312,
+          "Ingredient.test:"
+        ],
+        [
+          325,
+          "Math.min:"
+        ],
+        [
+          334,
+          "ItemStack.shrink:"
+        ]
+      ]
+    },
+    "recipe_types/RitualRecipeType.matches@38": {
+      "binding": {
+        "arguments": [
+          "(Ljava/lang/Object;)Z",
+          {
+            "reference": [
+              10,
+              "net/alshanex/alshanex_familiars/recipe_types/RitualRecipeType",
+              [
+                12,
+                "lambda$matches$0",
+                "(Lnet/alshanex/alshanex_familiars/recipe_types/RitualRecipeType$RitualIngredient;)Z"
+              ]
+            ],
+            "reference_kind": 6
+          },
+          "(Lnet/alshanex/alshanex_familiars/recipe_types/RitualRecipeType$RitualIngredient;)Z"
+        ],
+        "handle": {
+          "reference": [
+            10,
+            "java/lang/invoke/LambdaMetafactory",
+            [
+              12,
+              "metafactory",
+              "(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;"
+            ]
+          ],
+          "reference_kind": 6
+        }
+      },
+      "index": 0,
+      "signature": [
+        12,
+        "test",
+        "()Ljava/util/function/Predicate;"
+      ]
+    },
+    "registry/RecipeRegistry.<clinit>@27": {
+      "binding": {
+        "arguments": [
+          "()Ljava/lang/Object;",
+          {
+            "reference": [
+              10,
+              "net/alshanex/alshanex_familiars/recipe_types/RitualRecipeType$Serializer",
+              [
+                12,
+                "<init>",
+                "()V"
+              ]
+            ],
+            "reference_kind": 8
+          },
+          "()Lnet/minecraft/world/item/crafting/RecipeSerializer;"
+        ],
+        "handle": {
+          "reference": [
+            10,
+            "java/lang/invoke/LambdaMetafactory",
+            [
+              12,
+              "metafactory",
+              "(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;"
+            ]
+          ],
+          "reference_kind": 6
+        }
+      },
+      "index": 0,
+      "signature": [
+        12,
+        "get",
+        "()Ljava/util/function/Supplier;"
+      ]
+    },
+    "util/rituals/RitualHelper.findMatchingRecipe@77": {
+      "binding": {
+        "arguments": [
+          "(Ljava/lang/Object;)Z",
+          {
+            "reference": [
+              10,
+              "net/alshanex/alshanex_familiars/util/rituals/RitualHelper",
+              [
+                12,
+                "lambda$findMatchingRecipe$0",
+                "(Lnet/alshanex/alshanex_familiars/recipe_types/RitualRecipeType$Input;Lnet/minecraft/world/level/Level;Lnet/alshanex/alshanex_familiars/recipe_types/RitualRecipeType;)Z"
+              ]
+            ],
+            "reference_kind": 6
+          },
+          "(Lnet/alshanex/alshanex_familiars/recipe_types/RitualRecipeType;)Z"
+        ],
+        "handle": {
+          "reference": [
+            10,
+            "java/lang/invoke/LambdaMetafactory",
+            [
+              12,
+              "metafactory",
+              "(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;"
+            ]
+          ],
+          "reference_kind": 6
+        }
+      },
+      "index": 1,
+      "signature": [
+        12,
+        "test",
+        "(Lnet/alshanex/alshanex_familiars/recipe_types/RitualRecipeType$Input;Lnet/minecraft/world/level/Level;)Ljava/util/function/Predicate;"
+      ]
+    },
+    "util/rituals/RitualHelper.getResultStackForRecipe@45": {
+      "binding": {
+        "arguments": [
+          "(Ljava/lang/Object;)Ljava/lang/Object;",
+          {
+            "reference": [
+              10,
+              "net/alshanex/alshanex_familiars/util/rituals/RitualHelper",
+              [
+                12,
+                "lambda$getResultStackForRecipe$1",
+                "(Lnet/alshanex/alshanex_familiars/recipe_types/RitualRecipeType$Input;Lnet/minecraft/world/level/Level;Lnet/alshanex/alshanex_familiars/recipe_types/RitualRecipeType;)Lnet/minecraft/world/item/ItemStack;"
+              ]
+            ],
+            "reference_kind": 6
+          },
+          "(Lnet/alshanex/alshanex_familiars/recipe_types/RitualRecipeType;)Lnet/minecraft/world/item/ItemStack;"
+        ],
+        "handle": {
+          "reference": [
+            10,
+            "java/lang/invoke/LambdaMetafactory",
+            [
+              12,
+              "metafactory",
+              "(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;"
+            ]
+          ],
+          "reference_kind": 6
+        }
+      },
+      "index": 2,
+      "signature": [
+        12,
+        "apply",
+        "(Lnet/alshanex/alshanex_familiars/recipe_types/RitualRecipeType$Input;Lnet/minecraft/world/level/Level;)Ljava/util/function/Function;"
+      ]
+    }
+  },
+  "artifact_identity": "EXACT_PUBLISHER_ONLY",
+  "certified_manual_rituals": {
+    "archmage_shard": {
+      "central_item": "minecraft:sniffer_egg",
+      "familiar_type_declared": "alshanex_familiars:archmage_pet",
+      "particle": "minecraft:end_rod",
+      "path": "data/alshanex_familiars/recipe/ritual_recipes/archmage_shard.json",
+      "peripheral_inputs": [
+        {
+          "consume": true,
+          "count": 1,
+          "ingredient": "irons_spellbooks:legendary_ink"
+        },
+        {
+          "consume": true,
+          "count": 1,
+          "ingredient": "alshanex_familiars:pet_soul"
+        },
+        {
+          "consume": true,
+          "count": 1,
+          "ingredient": "irons_spellbooks:arcane_rune"
+        },
+        {
+          "consume": true,
+          "count": 1,
+          "ingredient": "irons_spellbooks:magic_cloth"
+        }
+      ],
+      "resource_sha256": "735a4e94b0da08e49a8938d50c269ac98bc4397aacbec25e470cfbfe6a76d61d",
+      "result_count_declared": null,
+      "result_item": "familiarslib:familiar_egg",
+      "type": "alshanex_familiars:ritual_recipe"
+    },
+    "dragon_warrior_shard": {
+      "central_item": "minecraft:sniffer_egg",
+      "familiar_type_declared": "alshanex_familiars:dragon_warrior_pet",
+      "particle": "irons_spellbooks:unstable_ender",
+      "path": "data/alshanex_familiars/recipe/ritual_recipes/dragon_warrior_shard.json",
+      "peripheral_inputs": [
+        {
+          "consume": true,
+          "count": 1,
+          "ingredient": "irons_spellbooks:dragonskin"
+        },
+        {
+          "consume": true,
+          "count": 1,
+          "ingredient": "alshanex_familiars:pet_soul"
+        },
+        {
+          "consume": true,
+          "count": 1,
+          "ingredient": "irons_spellbooks:ender_rune"
+        },
+        {
+          "consume": true,
+          "count": 1,
+          "ingredient": "minecraft:dragon_breath"
+        }
+      ],
+      "resource_sha256": "462013ce9ba67ef5dccea4c18bc2885c96bcd685cf4145f86de644e15af39d37",
+      "result_count_declared": null,
+      "result_item": "familiarslib:familiar_egg",
+      "type": "alshanex_familiars:ritual_recipe"
+    }
+  },
+  "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+  "covered_route": "MANUAL_ALTAR_AND_NATIVE_TYPED_EGG",
+  "egg_factory_bytecode": {
+    "registry/EntityRegistry.<clinit>@221": {
+      "binding": {
+        "arguments": [
+          "()Ljava/lang/Object;",
+          {
+            "reference": [
+              10,
+              "net/alshanex/alshanex_familiars/registry/EntityRegistry",
+              [
+                12,
+                "lambda$static$12",
+                "()Lnet/minecraft/world/entity/EntityType;"
+              ]
+            ],
+            "reference_kind": 6
+          },
+          "()Lnet/minecraft/world/entity/EntityType;"
+        ],
+        "handle": {
+          "reference": [
+            10,
+            "java/lang/invoke/LambdaMetafactory",
+            [
+              12,
+              "metafactory",
+              "(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;"
+            ]
+          ],
+          "reference_kind": 6
+        }
+      },
+      "index": 38,
+      "signature": [
+        12,
+        "get",
+        "()Ljava/util/function/Supplier;"
+      ]
+    },
+    "registry/EntityRegistry.<clinit>@32": {
+      "binding": {
+        "arguments": [
+          "()Ljava/lang/Object;",
+          {
+            "reference": [
+              10,
+              "net/alshanex/alshanex_familiars/registry/EntityRegistry",
+              [
+                12,
+                "lambda$static$1",
+                "()Lnet/minecraft/world/entity/EntityType;"
+              ]
+            ],
+            "reference_kind": 6
+          },
+          "()Lnet/minecraft/world/entity/EntityType;"
+        ],
+        "handle": {
+          "reference": [
+            10,
+            "java/lang/invoke/LambdaMetafactory",
+            [
+              12,
+              "metafactory",
+              "(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;"
+            ]
+          ],
+          "reference_kind": 6
+        }
+      },
+      "index": 27,
+      "signature": [
+        12,
+        "get",
+        "()Ljava/util/function/Supplier;"
+      ]
+    },
+    "registry/EntityRegistry.lambda$static$12@0": {
+      "binding": {
+        "arguments": [
+          "(Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/level/Level;)Lnet/minecraft/world/entity/Entity;",
+          {
+            "reference": [
+              10,
+              "net/alshanex/alshanex_familiars/entity/DragonWarriorPetEntity",
+              [
+                12,
+                "<init>",
+                "(Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/level/Level;)V"
+              ]
+            ],
+            "reference_kind": 8
+          },
+          "(Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/level/Level;)Lnet/alshanex/alshanex_familiars/entity/DragonWarriorPetEntity;"
+        ],
+        "handle": {
+          "reference": [
+            10,
+            "java/lang/invoke/LambdaMetafactory",
+            [
+              12,
+              "metafactory",
+              "(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;"
+            ]
+          ],
+          "reference_kind": 6
+        }
+      },
+      "index": 13,
+      "signature": [
+        12,
+        "create",
+        "()Lnet/minecraft/world/entity/EntityType$EntityFactory;"
+      ]
+    },
+    "registry/EntityRegistry.lambda$static$1@0": {
+      "binding": {
+        "arguments": [
+          "(Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/level/Level;)Lnet/minecraft/world/entity/Entity;",
+          {
+            "reference": [
+              10,
+              "net/alshanex/alshanex_familiars/entity/ArchmagePetEntity",
+              [
+                12,
+                "<init>",
+                "(Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/level/Level;)V"
+              ]
+            ],
+            "reference_kind": 8
+          },
+          "(Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/level/Level;)Lnet/alshanex/alshanex_familiars/entity/ArchmagePetEntity;"
+        ],
+        "handle": {
+          "reference": [
+            10,
+            "java/lang/invoke/LambdaMetafactory",
+            [
+              12,
+              "metafactory",
+              "(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;"
+            ]
+          ],
+          "reference_kind": 6
+        }
+      },
+      "index": 24,
+      "signature": [
+        12,
+        "create",
+        "()Lnet/minecraft/world/entity/EntityType$EntityFactory;"
+      ]
+    }
+  },
+  "egg_library_bytecode": {
+    "data/BoundFamiliar.fresh(Lnet/minecraft/resources/ResourceLocation;Ljava/util/UUID;I)Lnet/alshanex/familiarslib/data/BoundFamiliar;": {
+      "anchors": [
+        [
+          9,
+          "String id"
+        ],
+        [
+          15,
+          "CompoundTag.putString:"
+        ],
+        [
+          22,
+          "UUID.randomUUID:"
+        ],
+        [
+          25,
+          "aload_1"
+        ],
+        [
+          28,
+          "iconst_1"
+        ]
+      ]
+    },
+    "registry/ComponentRegistry.<clinit>@160": {
+      "binding": {
+        "arguments": [
+          "()Ljava/lang/Object;",
+          {
+            "reference": [
+              10,
+              "net/alshanex/familiarslib/registry/ComponentRegistry",
+              [
+                12,
+                "lambda$static$9",
+                "()Lnet/minecraft/core/component/DataComponentType;"
+              ]
+            ],
+            "reference_kind": 6
+          },
+          "()Lnet/minecraft/core/component/DataComponentType;"
+        ],
+        "handle": {
+          "reference": [
+            10,
+            "java/lang/invoke/LambdaMetafactory",
+            [
+              12,
+              "metafactory",
+              "(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;"
+            ]
+          ],
+          "reference_kind": 6
+        }
+      },
+      "index": 10,
+      "signature": [
+        12,
+        "get",
+        "()Ljava/util/function/Supplier;"
+      ]
+    },
+    "registry/FItemRegistry.<clinit>@128": {
+      "binding": {
+        "arguments": [
+          "()Ljava/lang/Object;",
+          {
+            "reference": [
+              10,
+              "net/alshanex/familiarslib/item/FamiliarEggItem",
+              [
+                12,
+                "<init>",
+                "()V"
+              ]
+            ],
+            "reference_kind": 8
+          },
+          "()Lnet/minecraft/world/item/Item;"
+        ],
+        "handle": {
+          "reference": [
+            10,
+            "java/lang/invoke/LambdaMetafactory",
+            [
+              12,
+              "metafactory",
+              "(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;"
+            ]
+          ],
+          "reference_kind": 6
+        }
+      },
+      "index": 7,
+      "signature": [
+        12,
+        "get",
+        "()Ljava/util/function/Supplier;"
+      ]
+    }
+  },
+  "familiarslib": {
+    "classes": {
+      "net/alshanex/familiarslib/block/entity/AbstractFamiliarBedBlockEntity": {
+        "class_sha256": "2de98d9e937d29382e491f2c9a2831f22a3c20a5e3339997796adea5ee5f3e35",
+        "methods": [
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "Level.isClientSide:",
+                "offset": 11
+              },
+              {
+                "fact": "Field egg:",
+                "offset": 19
+              },
+              {
+                "fact": "Field eggTimer:",
+                "offset": 32
+              },
+              {
+                "fact": "bipush 20",
+                "offset": 39
+              },
+              {
+                "fact": "irem",
+                "offset": 41
+              },
+              {
+                "fact": "ifne 63",
+                "offset": 42
+              },
+              {
+                "fact": "FamiliarEggHatching.tick:",
+                "offset": 60
+              }
+            ],
+            "code_sha256": "6334457e54b179efeb20056a7e46d66b10180aaaeac199e2a6ed596e9d1dc905",
+            "code_size": 111,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 56,
+            "max_locals": 1,
+            "max_stack": 4,
+            "name": "tick"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "Field isBedTaken:",
+                "offset": 1
+              },
+              {
+                "fact": "Field hasEgg:",
+                "offset": 8
+              }
+            ],
+            "code_sha256": "97bbb82e0a8ec9436485c518ba9c38c2ca79cb23c10404aa9d40aa9a7bd6c1cc",
+            "code_size": 20,
+            "descriptor": "()Z",
+            "exception_handlers": [],
+            "instruction_count": 10,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "isBedTaken"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "Field egg:",
+                "offset": 2
+              },
+              {
+                "fact": "Field hasEgg:",
+                "offset": 7
+              },
+              {
+                "fact": "Field eggPlacedTime:",
+                "offset": 12
+              },
+              {
+                "fact": "BoundFamiliar.color:",
+                "offset": 17
+              },
+              {
+                "fact": "Field eggTimer:",
+                "offset": 25
+              },
+              {
+                "fact": "markUpdated:",
+                "offset": 29
+              }
+            ],
+            "code_sha256": "0ad9317df115d5576e48faf0f00e5505114d28c21983956223c616279dfcc2d5",
+            "code_size": 33,
+            "descriptor": "(Lnet/alshanex/familiarslib/data/BoundFamiliar;J)V",
+            "exception_handlers": [],
+            "instruction_count": 19,
+            "max_locals": 4,
+            "max_stack": 3,
+            "name": "placeEgg"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "Field eggPlacedTime:",
+                "offset": 2
+              },
+              {
+                "fact": "lsub",
+                "offset": 5
+              },
+              {
+                "fact": "float 6000.0f",
+                "offset": 7
+              },
+              {
+                "fact": "fdiv",
+                "offset": 9
+              },
+              {
+                "fact": "fconst_0",
+                "offset": 10
+              },
+              {
+                "fact": "fconst_1",
+                "offset": 11
+              },
+              {
+                "fact": "Mth.clamp:",
+                "offset": 12
+              }
+            ],
+            "code_sha256": "f605f1bba8011fdf7268a84ba195eef6e3e8d0958d9067fec721fd9b6763aebc",
+            "code_size": 16,
+            "descriptor": "(J)F",
+            "exception_handlers": [],
+            "instruction_count": 11,
+            "max_locals": 3,
+            "max_stack": 4,
+            "name": "getEggProgress"
+          },
+          {
+            "access": 4,
+            "anchors": [
+              {
+                "fact": "String Egg",
+                "offset": 27
+              },
+              {
+                "fact": "BoundFamiliar.fromTag:",
+                "offset": 41
+              },
+              {
+                "fact": "String EggPlaced",
+                "offset": 78
+              },
+              {
+                "fact": "Field eggPlacedTime:",
+                "offset": 83
+              }
+            ],
+            "code_sha256": "962c0500de20982450083eebcd625844259fde60e1a368ccd9fcb9759dfb5d63",
+            "code_size": 128,
+            "descriptor": "(Lnet/minecraft/nbt/CompoundTag;Lnet/minecraft/core/HolderLookup$Provider;)V",
+            "exception_handlers": [],
+            "instruction_count": 61,
+            "max_locals": 3,
+            "max_stack": 3,
+            "name": "loadAdditional"
+          },
+          {
+            "access": 4,
+            "anchors": [
+              {
+                "fact": "String Egg",
+                "offset": 24
+              },
+              {
+                "fact": "BoundFamiliar.toTag:",
+                "offset": 30
+              },
+              {
+                "fact": "String EggPlaced",
+                "offset": 45
+              },
+              {
+                "fact": "CompoundTag.putLong:",
+                "offset": 51
+              }
+            ],
+            "code_sha256": "5be6d475e52f373acf465bcf1dbf25751f9e19d735c49f2adbeb3e227b7fe0fc",
+            "code_size": 55,
+            "descriptor": "(Lnet/minecraft/nbt/CompoundTag;Lnet/minecraft/core/HolderLookup$Provider;)V",
+            "exception_handlers": [],
+            "instruction_count": 29,
+            "max_locals": 3,
+            "max_stack": 4,
+            "name": "saveAdditional"
+          }
+        ],
+        "superclass": "net/minecraft/world/level/block/entity/BlockEntity"
+      },
+      "net/alshanex/familiarslib/data/BoundFamiliar": {
+        "class_sha256": "e351af852148e0b49c25ddce0ef338ad22b62b8aa7792e0147fe3ee9459faff2",
+        "methods": [
+          {
+            "access": 9,
+            "code_sha256": "1b9ee2da1e6a4db8e1211796fadc2901cdeee79cf7c7ae5a1ec74a3aab5b55ef",
+            "code_size": 33,
+            "descriptor": "(Lnet/minecraft/resources/ResourceLocation;Ljava/util/UUID;I)Lnet/alshanex/familiarslib/data/BoundFamiliar;",
+            "exception_handlers": [],
+            "instruction_count": 18,
+            "max_locals": 4,
+            "max_stack": 7,
+            "name": "fresh"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "String id",
+                "offset": 4
+              },
+              {
+                "fact": "CompoundTag.getString:",
+                "offset": 6
+              },
+              {
+                "fact": "ResourceLocation.tryParse:",
+                "offset": 9
+              }
+            ],
+            "code_sha256": "58240dcc2b40c74799695f18b440df0614da7b12a71fb14d58f0fbe3fdcc9932",
+            "code_size": 13,
+            "descriptor": "()Lnet/minecraft/resources/ResourceLocation;",
+            "exception_handlers": [],
+            "instruction_count": 6,
+            "max_locals": 1,
+            "max_stack": 2,
+            "name": "type"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "Field owner:",
+                "offset": 1
+              }
+            ],
+            "code_sha256": "d0cf9f922ab010f8c80625ee6685ff3cb0a085a2217bde1a5d580997c5014bcb",
+            "code_size": 5,
+            "descriptor": "()Ljava/util/UUID;",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "owner"
+          },
+          {
+            "access": 1,
+            "code_sha256": "f33eb3645199a92a72da61be7b282d9a17a50e0648b912834e99f6b271d78e9e",
+            "code_size": 5,
+            "descriptor": "()Z",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "fresh"
+          }
+        ],
+        "superclass": "java/lang/Record"
+      },
+      "net/alshanex/familiarslib/entity/AbstractFlyingMeleeSpellCastingPet": {
+        "class_sha256": "7de68c39fd73af1ce5c98c7cea0df809dd4d2edbf6849ad63f12f4ccb45fc078",
+        "methods": [
+          {
+            "access": 4,
+            "anchors": [
+              {
+                "fact": "AbstractFlyingSpellCastingPet.\"<init>\":",
+                "offset": 3
+              }
+            ],
+            "code_sha256": "af2556f4efc0788c74d31551c3e288b6bba46b42475818711056931541fbb82e",
+            "code_size": 45,
+            "descriptor": "(Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/level/Level;)V",
+            "exception_handlers": [],
+            "instruction_count": 24,
+            "max_locals": 3,
+            "max_stack": 7,
+            "name": "<init>"
+          }
+        ],
+        "superclass": "net/alshanex/familiarslib/entity/AbstractFlyingSpellCastingPet"
+      },
+      "net/alshanex/familiarslib/entity/AbstractFlyingSpellCastingPet": {
+        "class_sha256": "b9a7f4c90498598f4417ceae70ae16d19fc941adb9dd26a16ad4ac76f77233f0",
+        "methods": [
+          {
+            "access": 4,
+            "anchors": [
+              {
+                "fact": "AbstractSpellCastingPet.\"<init>\":",
+                "offset": 3
+              }
+            ],
+            "code_sha256": "0452d95f256cbc7e558069d47d3b2e15cdeea3a7b8ba3e8a3c29bf7849aba583",
+            "code_size": 19,
+            "descriptor": "(Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/level/Level;)V",
+            "exception_handlers": [],
+            "instruction_count": 11,
+            "max_locals": 3,
+            "max_stack": 4,
+            "name": "<init>"
+          }
+        ],
+        "superclass": "net/alshanex/familiarslib/entity/AbstractSpellCastingPet"
+      },
+      "net/alshanex/familiarslib/item/FamiliarEggItem": {
+        "class_sha256": "05e6731b7702feb3880fe0e715205a72fe1ba3fee617681d605d494aac153a35",
+        "methods": [
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "iconst_1",
+                "offset": 8
+              },
+              {
+                "fact": "Item$Properties.stacksTo:",
+                "offset": 9
+              }
+            ],
+            "code_sha256": "a32a2a94d8eab2852b5d462cee575ef91f85edd54c23b8aeb6540ba5304a3edf",
+            "code_size": 25,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 11,
+            "max_locals": 1,
+            "max_stack": 3,
+            "name": "<init>"
+          },
+          {
+            "access": 9,
+            "anchors": [
+              {
+                "fact": "ComponentRegistry.BOUND_FAMILIAR:",
+                "offset": 1
+              },
+              {
+                "fact": "ItemStack.has:",
+                "offset": 4
+              }
+            ],
+            "code_sha256": "9909dc4004f82864ac0b930d8eab490a17e5c35f723b5df9308facf37eb52ca6",
+            "code_size": 8,
+            "descriptor": "(Lnet/minecraft/world/item/ItemStack;)Z",
+            "exception_handlers": [],
+            "instruction_count": 4,
+            "max_locals": 1,
+            "max_stack": 2,
+            "name": "isBound"
+          },
+          {
+            "access": 9,
+            "anchors": [
+              {
+                "fact": "ComponentRegistry.FAMILIAR_TYPE:",
+                "offset": 1
+              },
+              {
+                "fact": "ItemStack.get:",
+                "offset": 4
+              },
+              {
+                "fact": "BuiltInRegistries.ENTITY_TYPE:",
+                "offset": 21
+              },
+              {
+                "fact": "DefaultedRegistry.getOptional:",
+                "offset": 25
+              }
+            ],
+            "code_sha256": "84af1fff5a1646b3a2b338f39c55e5d6f0107a7b22442f8312fa0448d63eed65",
+            "code_size": 31,
+            "descriptor": "(Lnet/minecraft/world/item/ItemStack;)Ljava/util/Optional;",
+            "exception_handlers": [],
+            "instruction_count": 13,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "familiarType"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "isBound:",
+                "offset": 17
+              },
+              {
+                "fact": "familiarType:",
+                "offset": 23
+              },
+              {
+                "fact": "ifne 74",
+                "offset": 38
+              },
+              {
+                "fact": "ifnull 74",
+                "offset": 43
+              },
+              {
+                "fact": "Level.getBlockEntity:",
+                "offset": 51
+              },
+              {
+                "fact": "class net/alshanex/familiarslib/block/entity/AbstractFamiliarBedBlockEntity",
+                "offset": 58
+              },
+              {
+                "fact": "AbstractFamiliarBedBlockEntity.isBedTaken:",
+                "offset": 80
+              },
+              {
+                "fact": "ifeq 121",
+                "offset": 83
+              },
+              {
+                "fact": "Level.isClientSide:",
+                "offset": 122
+              },
+              {
+                "fact": "ifne 217",
+                "offset": 125
+              },
+              {
+                "fact": "ifeq 146",
+                "offset": 130
+              },
+              {
+                "fact": "ComponentRegistry.BOUND_FAMILIAR:",
+                "offset": 134
+              },
+              {
+                "fact": "DefaultedRegistry.getKey:",
+                "offset": 157
+              },
+              {
+                "fact": "Player.getUUID:",
+                "offset": 164
+              },
+              {
+                "fact": "FamiliarEggColors.defaultColor:",
+                "offset": 176
+              },
+              {
+                "fact": "BoundFamiliar.fresh:",
+                "offset": 179
+              },
+              {
+                "fact": "Level.getGameTime:",
+                "offset": 189
+              },
+              {
+                "fact": "AbstractFamiliarBedBlockEntity.placeEgg:",
+                "offset": 192
+              },
+              {
+                "fact": "iconst_1",
+                "offset": 196
+              },
+              {
+                "fact": "ItemStack.shrink:",
+                "offset": 197
+              }
+            ],
+            "code_sha256": "092b07a9f3263e4616df7c52b7a233b83590dd24937c454ea0a21220e7820cce",
+            "code_size": 225,
+            "descriptor": "(Lnet/minecraft/world/item/context/UseOnContext;)Lnet/minecraft/world/InteractionResult;",
+            "exception_handlers": [],
+            "instruction_count": 98,
+            "max_locals": 9,
+            "max_stack": 7,
+            "name": "useOn"
+          }
+        ],
+        "superclass": "net/minecraft/world/item/Item"
+      },
+      "net/alshanex/familiarslib/registry/ComponentRegistry": {
+        "class_sha256": "ca7f48e31b9e772df327b5824894ad1a0105b4926cd7fd62e5c9a856c8effd85",
+        "methods": [
+          {
+            "access": 4106,
+            "anchors": [
+              {
+                "fact": "ResourceLocation.CODEC:",
+                "offset": 3
+              },
+              {
+                "fact": "DataComponentType$Builder.persistent:",
+                "offset": 6
+              },
+              {
+                "fact": "ResourceLocation.STREAM_CODEC:",
+                "offset": 9
+              },
+              {
+                "fact": "DataComponentType$Builder.networkSynchronized:",
+                "offset": 12
+              }
+            ],
+            "code_sha256": "e8598c32af8129b4d0ff0c48707cd356de333350cd97b2f9a015e48164c51164",
+            "code_size": 19,
+            "descriptor": "()Lnet/minecraft/core/component/DataComponentType;",
+            "exception_handlers": [],
+            "instruction_count": 7,
+            "max_locals": 0,
+            "max_stack": 2,
+            "name": "lambda$static$9"
+          },
+          {
+            "access": 8,
+            "anchors": [
+              {
+                "fact": "Registries.DATA_COMPONENT_TYPE:",
+                "offset": 0
+              },
+              {
+                "fact": "String familiarslib",
+                "offset": 3
+              },
+              {
+                "fact": "String familiar_type",
+                "offset": 158
+              },
+              {
+                "fact": "DeferredRegister.register:",
+                "offset": 165
+              },
+              {
+                "fact": "Field FAMILIAR_TYPE:",
+                "offset": 168
+              }
+            ],
+            "code_sha256": "ba38728e722f3099b710b21bd0a86333e74d15eb5c30d5f8dbd032caf892d810",
+            "code_size": 190,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 60,
+            "max_locals": 0,
+            "max_stack": 3,
+            "name": "<clinit>"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "net/alshanex/familiarslib/registry/FItemRegistry": {
+        "class_sha256": "8acfcf5d521a249eb84b58b91d362d08adad64bf3ab0c51fe96fce3123a2c99b",
+        "methods": [
+          {
+            "access": 8,
+            "anchors": [
+              {
+                "fact": "Registries.ITEM:",
+                "offset": 0
+              },
+              {
+                "fact": "String familiarslib",
+                "offset": 3
+              },
+              {
+                "fact": "String familiar_egg",
+                "offset": 126
+              },
+              {
+                "fact": "DeferredRegister.register:",
+                "offset": 133
+              },
+              {
+                "fact": "Field FAMILIAR_EGG:",
+                "offset": 136
+              }
+            ],
+            "code_sha256": "e4064ce5c483e9214267da76066a3d72cf7a37682e30a0017d937b033a290bc0",
+            "code_size": 140,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 45,
+            "max_locals": 0,
+            "max_stack": 3,
+            "name": "<clinit>"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "net/alshanex/familiarslib/util/familiars/FamiliarEggHatching": {
+        "class_sha256": "b126f5280d400ee5145ea4582dc6a9a6e4b50e1e80873ac9092f1787cd2e506c",
+        "methods": [
+          {
+            "access": 9,
+            "anchors": [
+              {
+                "fact": "ServerLevel.getGameTime:",
+                "offset": 26
+              },
+              {
+                "fact": "AbstractFamiliarBedBlockEntity.getEggProgress:",
+                "offset": 29
+              },
+              {
+                "fact": "fconst_1",
+                "offset": 36
+              },
+              {
+                "fact": "ifge 190",
+                "offset": 38
+              },
+              {
+                "fact": "BoundFamiliar.owner:",
+                "offset": 198
+              },
+              {
+                "fact": "PlayerList.getPlayer:",
+                "offset": 201
+              },
+              {
+                "fact": "ifnull 220",
+                "offset": 208
+              },
+              {
+                "fact": "ServerPlayer.serverLevel:",
+                "offset": 213
+              },
+              {
+                "fact": "if_acmpeq 221",
+                "offset": 217
+              },
+              {
+                "fact": "FamiliarRoster.canTameMoreFamiliars:",
+                "offset": 287
+              },
+              {
+                "fact": "FamiliarManager.refreshSummonedFamiliars:",
+                "offset": 321
+              },
+              {
+                "fact": "FamiliarRoster.getSummonedFamiliarCount:",
+                "offset": 326
+              },
+              {
+                "fact": "bipush 10",
+                "offset": 329
+              },
+              {
+                "fact": "if_icmplt 355",
+                "offset": 331
+              },
+              {
+                "fact": "BoundFamiliar.fresh:",
+                "offset": 440
+              },
+              {
+                "fact": "hatchNew:",
+                "offset": 451
+              }
+            ],
+            "code_sha256": "6669a96fafe796caec8d58385866335714b3a435883e21b9855353cc74ea339d",
+            "code_size": 468,
+            "descriptor": "(Lnet/alshanex/familiarslib/block/entity/AbstractFamiliarBedBlockEntity;Lnet/minecraft/server/level/ServerLevel;I)V",
+            "exception_handlers": [],
+            "instruction_count": 213,
+            "max_locals": 9,
+            "max_stack": 17,
+            "name": "tick"
+          },
+          {
+            "access": 10,
+            "anchors": [
+              {
+                "fact": "BoundFamiliar.type:",
+                "offset": 1
+              },
+              {
+                "fact": "DefaultedRegistry.getOptional:",
+                "offset": 20
+              },
+              {
+                "fact": "EntityType.create:",
+                "offset": 42
+              },
+              {
+                "fact": "class net/alshanex/familiarslib/entity/AbstractSpellCastingPet",
+                "offset": 53
+              },
+              {
+                "fact": "popEgg:",
+                "offset": 88
+              },
+              {
+                "fact": "AbstractFamiliarBedBlockEntity.takeEgg:",
+                "offset": 93
+              },
+              {
+                "fact": "AbstractFamiliarBedBlockEntity.getSleepPosition:",
+                "offset": 98
+              },
+              {
+                "fact": "AbstractSpellCastingPet.moveTo:",
+                "offset": 143
+              },
+              {
+                "fact": "ServerPlayer.getUUID:",
+                "offset": 149
+              },
+              {
+                "fact": "AbstractSpellCastingPet.setOwnerUUID:",
+                "offset": 152
+              },
+              {
+                "fact": "setPersistenceRequired:",
+                "offset": 157
+              },
+              {
+                "fact": "ServerLevel.addFreshEntity:",
+                "offset": 163
+              },
+              {
+                "fact": "pop",
+                "offset": 166
+              },
+              {
+                "fact": "float 0.5f",
+                "offset": 174
+              },
+              {
+                "fact": "AbstractSpellCastingPet.setHealth:",
+                "offset": 177
+              },
+              {
+                "fact": "FamiliarRoster.tryAddTamedFamiliar:",
+                "offset": 198
+              },
+              {
+                "fact": "ifne 223",
+                "offset": 201
+              },
+              {
+                "fact": "AbstractSpellCastingPet.discard:",
+                "offset": 206
+              },
+              {
+                "fact": "long 6000l",
+                "offset": 215
+              },
+              {
+                "fact": "lsub",
+                "offset": 218
+              },
+              {
+                "fact": "AbstractFamiliarBedBlockEntity.placeEgg:",
+                "offset": 219
+              },
+              {
+                "fact": "FamiliarRoster.addSummonedFamiliar:",
+                "offset": 230
+              },
+              {
+                "fact": "FamiliarCompendium.discover:",
+                "offset": 260
+              },
+              {
+                "fact": "AbstractSpellCastingPet.onAdoptedBy:",
+                "offset": 266
+              }
+            ],
+            "code_sha256": "ae904b6e5de2efe897bc86c2521b974a61ede50d38e8589699167ebb6c78a3cb",
+            "code_size": 395,
+            "descriptor": "(Lnet/alshanex/familiarslib/block/entity/AbstractFamiliarBedBlockEntity;Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/server/level/ServerPlayer;Lnet/alshanex/familiarslib/data/BoundFamiliar;)V",
+            "exception_handlers": [],
+            "instruction_count": 175,
+            "max_locals": 10,
+            "max_stack": 17,
+            "name": "hatchNew"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      }
+    },
+    "publisher_artifact": {
+      "bytes": 817995,
+      "sha1": "01bc16e87f101c609e00c62d232470eb6eea1443",
+      "sha256": "473ea6eafbdaa70b56c323667d055d6960cea3336deadf15df8d47e71d6ae10d"
+    },
+    "resource_sha256": {}
+  },
+  "familiarslib_version": "2.1",
+  "installed_artifact_identity": "NOT_VERIFIED",
+  "irons": {
+    "classes": {
+      "io/redspace/ironsspellbooks/capabilities/magic/MagicManager": {
+        "class_sha256": "e2d8059c1567df8e9405dfd8b1f4c6e33e8962cfbbb51dd80f7f0967e05e8274",
+        "methods": [
+          {
+            "access": 9,
+            "anchors": [
+              {
+                "fact": "Level.getServer:",
+                "offset": 1
+              },
+              {
+                "fact": "InvokeDynamic #1:accept:",
+                "offset": 29
+              },
+              {
+                "fact": "List.forEach:",
+                "offset": 34
+              }
+            ],
+            "code_sha256": "17106201fe0fd8f13f40f92946af9c2c7adf8d165be00831c5e83e0b70888952",
+            "code_size": 40,
+            "descriptor": "(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/particles/ParticleOptions;DDDIDDDDZ)V",
+            "exception_handlers": [],
+            "instruction_count": 18,
+            "max_locals": 18,
+            "max_stack": 19,
+            "name": "spawnParticles"
+          },
+          {
+            "access": 4106,
+            "anchors": [
+              {
+                "fact": "ServerLevel.sendParticles:",
+                "offset": 23
+              },
+              {
+                "fact": "pop",
+                "offset": 26
+              }
+            ],
+            "code_sha256": "dad4f4d3e09b8621126b7c113f991836ade8335176271351eeb07308e3757a85",
+            "code_size": 28,
+            "descriptor": "(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/particles/ParticleOptions;ZDDDIDDDDLnet/minecraft/server/level/ServerPlayer;)V",
+            "exception_handlers": [],
+            "instruction_count": 16,
+            "max_locals": 19,
+            "max_stack": 19,
+            "name": "lambda$spawnParticles$1"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "io/redspace/ironsspellbooks/particle/BlastwaveParticleOptions": {
+        "class_sha256": "458a10d8b2f9bf6aff390ef1244e37f8ce7ccdd640ad2bed07749023e1f57a1b",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "6e6a09c37de3923621a214b1448b0ec6d94e84052bc5940ab40ec6d4f0fce418",
+            "code_size": 15,
+            "descriptor": "(Lorg/joml/Vector3f;F)V",
+            "exception_handlers": [],
+            "instruction_count": 9,
+            "max_locals": 3,
+            "max_stack": 2,
+            "name": "<init>"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "Field scale:",
+                "offset": 1
+              }
+            ],
+            "code_sha256": "17e80d5f4d8083444528775e0ecef874725e931583b0b8edb63466b815f85c4e",
+            "code_size": 5,
+            "descriptor": "()F",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "getScale"
+          },
+          {
+            "access": 1,
+            "code_sha256": "91cf4e9cb8450cbafa3520ffe79d56580a56aefdb5e5f0046acdd2665ec98fa3",
+            "code_size": 17,
+            "descriptor": "(FFFF)V",
+            "exception_handlers": [],
+            "instruction_count": 10,
+            "max_locals": 5,
+            "max_stack": 6,
+            "name": "<init>"
+          },
+          {
+            "access": 2,
+            "code_sha256": "5858ed2f4e0e04ff9270652686ff951f20fc631595ebbbd8f584f4fc96be1294",
+            "code_size": 21,
+            "descriptor": "(Lorg/joml/Vector4f;)V",
+            "exception_handlers": [],
+            "instruction_count": 11,
+            "max_locals": 2,
+            "max_stack": 5,
+            "name": "<init>"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      }
+    },
+    "publisher_artifact": {
+      "bytes": 13900016,
+      "sha1": "6a3758ab1861176cebe5fb0b3b536a0b3f678213",
+      "sha256": "c4db1ace9dc8b7440e53186c1f481d967af23a936abbcca372f6317cd354f9fd"
+    },
+    "resource_sha256": {}
+  },
+  "irons_version": "3.16.4",
+  "irons_visual_bytecode": {
+    "capabilities/magic/MagicManager.spawnParticles@29": {
+      "binding": {
+        "arguments": [
+          "(Ljava/lang/Object;)V",
+          {
+            "reference": [
+              10,
+              "io/redspace/ironsspellbooks/capabilities/magic/MagicManager",
+              [
+                12,
+                "lambda$spawnParticles$1",
+                "(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/particles/ParticleOptions;ZDDDIDDDDLnet/minecraft/server/level/ServerPlayer;)V"
+              ]
+            ],
+            "reference_kind": 6
+          },
+          "(Lnet/minecraft/server/level/ServerPlayer;)V"
+        ],
+        "handle": {
+          "reference": [
+            10,
+            "java/lang/invoke/LambdaMetafactory",
+            [
+              12,
+              "metafactory",
+              "(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;"
+            ]
+          ],
+          "reference_kind": 6
+        }
+      },
+      "index": 1,
+      "signature": [
+        12,
+        "accept",
+        "(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/particles/ParticleOptions;ZDDDIDDDD)Ljava/util/function/Consumer;"
+      ]
+    },
+    "particle/BlastwaveParticleOptions.<init>(Lorg/joml/Vector3f;F)V": {
+      "anchors": [
+        [
+          6,
+          "Field scale:"
+        ],
+        [
+          11,
+          "Field color:"
+        ]
+      ]
+    }
+  },
+  "mutating_hook": "NOT_VERIFIED",
+  "mutation": "NO_MUTATION",
+  "perk_certification": "NOT_CERTIFIED",
+  "physical_qa": "NOT_TESTED",
+  "provider_universe_closed": false,
+  "publisher_recipe_resource_sha256": {
+    "archmage_shard": "735a4e94b0da08e49a8938d50c269ac98bc4397aacbec25e470cfbfe6a76d61d",
+    "dragon_warrior_shard": "462013ce9ba67ef5dccea4c18bc2885c96bcd685cf4145f86de644e15af39d37",
+    "druid_shard": "80058b3484ed6ee7938046f2649d28c89b556baf5325e046c06c21462b2f7481",
+    "duplicate_identity_vessel": "e291d948f0009ca1c06631341016c44592fe329d12c03a75819718f67ece746b",
+    "familiar_egg": "2fcfa6f6f5b69e55c70e12888bc904d2e3faa72fa116b98621c2ad3cd7cf5380",
+    "frostling_shard": "d9d4482c72ad50cb3508fff901d3dbdb95172026cfb70ff1e61b89b5fe69de8a",
+    "hunter_shard": "2a83b281e0644926839f077215616feb113791030713bba99ad24c762d60bd5d",
+    "identity_vessel": "21f6ef5f2ec2a58bfda2c7e1fffbc61547add8fb5e9eb5e7cfb67d48b6fc062e",
+    "lightning_mage_shard": "a06a8ee5b5bf7a99d0c90b41b14adc6e27902aed43619e75f613ab744304cce0",
+    "magic_power_tier_2": "328b2a4879e22a6b7a66393a3958e5937ddc617a539a8fe8cf740addc5c67d26",
+    "magic_power_tier_3": "673bc997e74167cb874959a7ab7f73ea2773a31dd4b4c6e6fbf4b742344561b1",
+    "magic_resist_tier_2": "cb6635b9812bfc828d52e474917ce55dd74b0fd28161a5c93e77be8a8daf2d04",
+    "magic_resist_tier_3": "b526e59f225d56a4737745854eda875ce97c6acdf146fec7411b25dc5e09e465",
+    "necromancer_shard": "17bdf224069c34b2715f98dbe28b829575da8938621ce40b76e3dae643809595",
+    "scorcher_shard": "1815c39336455e05f4ce85c055bcee8d058a4263cd2a4e163cc3cbf2533cd78d",
+    "scroll_reroll_station": "d80a84950b17008136f14a2c164cdb3f38aa34a85f1aeb61a6eb4b13f2a50078",
+    "sculpture_workstation": "c66936d01be79b4ace091de61e2864064b4f619284477c50e58be75fb218721e",
+    "summoner_shard": "09b2f0fdcfabd4e41f0c8e564d78622b3c949d7036db7a85f16aee82b87dcb5b",
+    "truth_mirror": "b5c16686aa5b853955eb832be74fa5ae0beb2f3801f7742f6b31ee3ef9a7acff"
+  },
+  "publisher_roster_reference": "EXACT-5.1-FIRE-FIST.json",
+  "ritual_automator": "NOT_CERTIFIED",
+  "schema_version": 1
+}
