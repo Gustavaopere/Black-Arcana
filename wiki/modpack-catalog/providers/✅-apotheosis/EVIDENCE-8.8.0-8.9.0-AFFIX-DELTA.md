@@ -229,3 +229,7 @@ O checkpoint de 13 migrações acima permanece histórico. [Lote complementar de
 ## Continuidade — Breaker, abilities e radial
 
 [Cinco contratos físicos migrados](EVIDENCE-8.9.0-BREAKER-ABILITY-RADIAL.md), 13/13 JSONs breaker iguais; somente 5/13 contratos atuais fechados, total afixos 37/99. Radial agrupado com Supermassive por consumidor comum. Próximo: quatro atributos breaker, Omnetic, Prosperous, Spelunkers, Swift. Nenhuma nova identidade.
+
+## Continuidade — fechamento Breaker
+
+[Oito contratos físicos migrados](EVIDENCE-8.9.0-BREAKER-ATTRIBUTES-LOOT-EFFECTS.md): Destructive, Experienced, Lengthy, Submerged, Omnetic, Prosperous, Spelunkers, Swift. 13/13 breaker atuais, 45/99 afixos stock atuais (inclui 5 novos). 882 registros não alterados; sem nova identidade. Próximo: família de afixos seguinte em ordem alfabética, verificando consumidores compartilhados.
