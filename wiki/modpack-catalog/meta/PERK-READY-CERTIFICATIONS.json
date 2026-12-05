@@ -36019,410 +36019,410 @@
     "✅-apotheosis/affixes/ranged/magical.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
-      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.8.0",
-      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
-      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato stock da fonte pinada e dependências; sem paridade binária ou configuração física.",
+      "scope_note": "Contrato estático da fonte oficial da release 8.9.0, identidade de recurso SHA-256 física previamente auditada e SHA-256 da fonte recomputado; AA 2.11.0 fonte pinada e consumidores prévios. Sem releitura física nesta sessão, sem paridade comportamental binária integral.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/magical.md",
-          "reason": "JSON stock, versão, ID e blob Git pinados."
+          "reason": "Hash físico previamente registrado igual ao SHA-256 recomputado da fonte oficial da release; versão/ID e blob."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/magical.md",
-          "reason": "Produtor, dispatch e consumidor individual delimitados."
+          "reason": "Callbacks e consumidor da fonte oficial pinada, com reuso de consumidores físicos já auditados e limites explícitos."
         },
         "parameters": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/magical.md",
-          "reason": "Definições stock e cálculo StepFunction."
+          "reason": "JSON byte-idêntico, tabelas históricas e StepFunction física; fórmulas/limites individualizados."
         },
         "targeting": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/magical.md",
-          "reason": "Categoria, alvo, owner e gates nativos."
+          "reason": "Fonte da release: seleção de alvo, owner, equipamento e gates."
         },
         "costs": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/magical.md",
-          "reason": "Custos/cooldown e ausência de recurso próprio."
+          "reason": "Custos nativos, cooldown aplicável e ausência de recurso adicional próprio."
         },
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/magical.md",
-          "reason": "Authority preservada, NO_MUTATION."
+          "reason": "Fronteiras estáticas e autoridade original; NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/RANGED-AFFIXES-8.8.0.md",
-          "reason": "Dossiê de fontes pinadas; sem paridade binária."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-RANGED-RELEASE-SOURCE-EFFECTS.md",
+          "reason": "Dossiê com revisões, hashes e comparação de recursos; paridade de todos os corpos compilados não demonstrada."
         }
       }
     },
     "✅-apotheosis/affixes/ranged/mob_effect/acidic.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
-      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.8.0",
-      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
-      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato stock da fonte pinada e dependências; sem paridade binária ou configuração física.",
+      "scope_note": "Contrato estático da fonte oficial da release 8.9.0, identidade de recurso SHA-256 física previamente auditada e SHA-256 da fonte recomputado; AA 2.11.0 fonte pinada e consumidores prévios. Sem releitura física nesta sessão, sem paridade comportamental binária integral.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/acidic.md",
-          "reason": "JSON stock, versão, ID e blob Git pinados."
+          "reason": "Hash físico previamente registrado igual ao SHA-256 recomputado da fonte oficial da release; versão/ID e blob."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/acidic.md",
-          "reason": "Produtor, dispatch e consumidor individual delimitados."
+          "reason": "Callbacks e consumidor da fonte oficial pinada, com reuso de consumidores físicos já auditados e limites explícitos."
         },
         "parameters": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/acidic.md",
-          "reason": "Definições stock e cálculo StepFunction."
+          "reason": "JSON byte-idêntico, tabelas históricas e StepFunction física; fórmulas/limites individualizados."
         },
         "targeting": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/acidic.md",
-          "reason": "Categoria, alvo, owner e gates nativos."
+          "reason": "Fonte da release: seleção de alvo, owner, equipamento e gates."
         },
         "costs": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/acidic.md",
-          "reason": "Custos/cooldown e ausência de recurso próprio."
+          "reason": "Custos nativos, cooldown aplicável e ausência de recurso adicional próprio."
         },
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/acidic.md",
-          "reason": "Authority preservada, NO_MUTATION."
+          "reason": "Fronteiras estáticas e autoridade original; NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/RANGED-AFFIXES-8.8.0.md",
-          "reason": "Dossiê de fontes pinadas; sem paridade binária."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-RANGED-RELEASE-SOURCE-EFFECTS.md",
+          "reason": "Dossiê com revisões, hashes e comparação de recursos; paridade de todos os corpos compilados não demonstrada."
         }
       }
     },
     "✅-apotheosis/affixes/ranged/mob_effect/blighted.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
-      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.8.0",
-      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
-      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato stock da fonte pinada e dependências; sem paridade binária ou configuração física.",
+      "scope_note": "Contrato estático da fonte oficial da release 8.9.0, identidade de recurso SHA-256 física previamente auditada e SHA-256 da fonte recomputado; AA 2.11.0 fonte pinada e consumidores prévios. Sem releitura física nesta sessão, sem paridade comportamental binária integral.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/blighted.md",
-          "reason": "JSON stock, versão, ID e blob Git pinados."
+          "reason": "Hash físico previamente registrado igual ao SHA-256 recomputado da fonte oficial da release; versão/ID e blob."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/blighted.md",
-          "reason": "Produtor, dispatch e consumidor individual delimitados."
+          "reason": "Callbacks e consumidor da fonte oficial pinada, com reuso de consumidores físicos já auditados e limites explícitos."
         },
         "parameters": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/blighted.md",
-          "reason": "Definições stock e cálculo StepFunction."
+          "reason": "JSON byte-idêntico, tabelas históricas e StepFunction física; fórmulas/limites individualizados."
         },
         "targeting": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/blighted.md",
-          "reason": "Categoria, alvo, owner e gates nativos."
+          "reason": "Fonte da release: seleção de alvo, owner, equipamento e gates."
         },
         "costs": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/blighted.md",
-          "reason": "Custos/cooldown e ausência de recurso próprio."
+          "reason": "Custos nativos, cooldown aplicável e ausência de recurso adicional próprio."
         },
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/blighted.md",
-          "reason": "Authority preservada, NO_MUTATION."
+          "reason": "Fronteiras estáticas e autoridade original; NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/RANGED-AFFIXES-8.8.0.md",
-          "reason": "Dossiê de fontes pinadas; sem paridade binária."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-RANGED-RELEASE-SOURCE-EFFECTS.md",
+          "reason": "Dossiê com revisões, hashes e comparação de recursos; paridade de todos os corpos compilados não demonstrada."
         }
       }
     },
     "✅-apotheosis/affixes/ranged/mob_effect/deathbound.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
-      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.8.0",
-      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
-      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato stock da fonte pinada e dependências; sem paridade binária ou configuração física.",
+      "scope_note": "Contrato estático da fonte oficial da release 8.9.0, identidade de recurso SHA-256 física previamente auditada e SHA-256 da fonte recomputado; AA 2.11.0 fonte pinada e consumidores prévios. Sem releitura física nesta sessão, sem paridade comportamental binária integral.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/deathbound.md",
-          "reason": "JSON stock, versão, ID e blob Git pinados."
+          "reason": "Hash físico previamente registrado igual ao SHA-256 recomputado da fonte oficial da release; versão/ID e blob."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/deathbound.md",
-          "reason": "Produtor, dispatch e consumidor individual delimitados."
+          "reason": "Callbacks e consumidor da fonte oficial pinada, com reuso de consumidores físicos já auditados e limites explícitos."
         },
         "parameters": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/deathbound.md",
-          "reason": "Definições stock e cálculo StepFunction."
+          "reason": "JSON byte-idêntico, tabelas históricas e StepFunction física; fórmulas/limites individualizados."
         },
         "targeting": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/deathbound.md",
-          "reason": "Categoria, alvo, owner e gates nativos."
+          "reason": "Fonte da release: seleção de alvo, owner, equipamento e gates."
         },
         "costs": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/deathbound.md",
-          "reason": "Custos/cooldown e ausência de recurso próprio."
+          "reason": "Custos nativos, cooldown aplicável e ausência de recurso adicional próprio."
         },
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/deathbound.md",
-          "reason": "Authority preservada, NO_MUTATION."
+          "reason": "Fronteiras estáticas e autoridade original; NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/RANGED-AFFIXES-8.8.0.md",
-          "reason": "Dossiê de fontes pinadas; sem paridade binária."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-RANGED-RELEASE-SOURCE-EFFECTS.md",
+          "reason": "Dossiê com revisões, hashes e comparação de recursos; paridade de todos os corpos compilados não demonstrada."
         }
       }
     },
     "✅-apotheosis/affixes/ranged/mob_effect/ensnaring.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
-      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.8.0",
-      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
-      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato stock da fonte pinada e dependências; sem paridade binária ou configuração física.",
+      "scope_note": "Contrato estático da fonte oficial da release 8.9.0, identidade de recurso SHA-256 física previamente auditada e SHA-256 da fonte recomputado; AA 2.11.0 fonte pinada e consumidores prévios. Sem releitura física nesta sessão, sem paridade comportamental binária integral.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/ensnaring.md",
-          "reason": "JSON stock, versão, ID e blob Git pinados."
+          "reason": "Hash físico previamente registrado igual ao SHA-256 recomputado da fonte oficial da release; versão/ID e blob."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/ensnaring.md",
-          "reason": "Produtor, dispatch e consumidor individual delimitados."
+          "reason": "Callbacks e consumidor da fonte oficial pinada, com reuso de consumidores físicos já auditados e limites explícitos."
         },
         "parameters": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/ensnaring.md",
-          "reason": "Definições stock e cálculo StepFunction."
+          "reason": "JSON byte-idêntico, tabelas históricas e StepFunction física; fórmulas/limites individualizados."
         },
         "targeting": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/ensnaring.md",
-          "reason": "Categoria, alvo, owner e gates nativos."
+          "reason": "Fonte da release: seleção de alvo, owner, equipamento e gates."
         },
         "costs": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/ensnaring.md",
-          "reason": "Custos/cooldown e ausência de recurso próprio."
+          "reason": "Custos nativos, cooldown aplicável e ausência de recurso adicional próprio."
         },
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/ensnaring.md",
-          "reason": "Authority preservada, NO_MUTATION."
+          "reason": "Fronteiras estáticas e autoridade original; NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/RANGED-AFFIXES-8.8.0.md",
-          "reason": "Dossiê de fontes pinadas; sem paridade binária."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-RANGED-RELEASE-SOURCE-EFFECTS.md",
+          "reason": "Dossiê com revisões, hashes e comparação de recursos; paridade de todos os corpos compilados não demonstrada."
         }
       }
     },
     "✅-apotheosis/affixes/ranged/mob_effect/fleeting.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
-      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.8.0",
-      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
-      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato stock da fonte pinada e dependências; sem paridade binária ou configuração física.",
+      "scope_note": "Contrato estático da fonte oficial da release 8.9.0, identidade de recurso SHA-256 física previamente auditada e SHA-256 da fonte recomputado; AA 2.11.0 fonte pinada e consumidores prévios. Sem releitura física nesta sessão, sem paridade comportamental binária integral.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/fleeting.md",
-          "reason": "JSON stock, versão, ID e blob Git pinados."
+          "reason": "Hash físico previamente registrado igual ao SHA-256 recomputado da fonte oficial da release; versão/ID e blob."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/fleeting.md",
-          "reason": "Produtor, dispatch e consumidor individual delimitados."
+          "reason": "Callbacks e consumidor da fonte oficial pinada, com reuso de consumidores físicos já auditados e limites explícitos."
         },
         "parameters": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/fleeting.md",
-          "reason": "Definições stock e cálculo StepFunction."
+          "reason": "JSON byte-idêntico, tabelas históricas e StepFunction física; fórmulas/limites individualizados."
         },
         "targeting": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/fleeting.md",
-          "reason": "Categoria, alvo, owner e gates nativos."
+          "reason": "Fonte da release: seleção de alvo, owner, equipamento e gates."
         },
         "costs": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/fleeting.md",
-          "reason": "Custos/cooldown e ausência de recurso próprio."
+          "reason": "Custos nativos, cooldown aplicável e ausência de recurso adicional próprio."
         },
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/fleeting.md",
-          "reason": "Authority preservada, NO_MUTATION."
+          "reason": "Fronteiras estáticas e autoridade original; NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/RANGED-AFFIXES-8.8.0.md",
-          "reason": "Dossiê de fontes pinadas; sem paridade binária."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-RANGED-RELEASE-SOURCE-EFFECTS.md",
+          "reason": "Dossiê com revisões, hashes e comparação de recursos; paridade de todos os corpos compilados não demonstrada."
         }
       }
     },
     "✅-apotheosis/affixes/ranged/mob_effect/grievous.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
-      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.8.0",
-      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
-      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato stock da fonte pinada e dependências; sem paridade binária ou configuração física.",
+      "scope_note": "Contrato estático da fonte oficial da release 8.9.0, identidade de recurso SHA-256 física previamente auditada e SHA-256 da fonte recomputado; AA 2.11.0 fonte pinada e consumidores prévios. Sem releitura física nesta sessão, sem paridade comportamental binária integral.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/grievous.md",
-          "reason": "JSON stock, versão, ID e blob Git pinados."
+          "reason": "Hash físico previamente registrado igual ao SHA-256 recomputado da fonte oficial da release; versão/ID e blob."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/grievous.md",
-          "reason": "Produtor, dispatch e consumidor individual delimitados."
+          "reason": "Callbacks e consumidor da fonte oficial pinada, com reuso de consumidores físicos já auditados e limites explícitos."
         },
         "parameters": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/grievous.md",
-          "reason": "Definições stock e cálculo StepFunction."
+          "reason": "JSON byte-idêntico, tabelas históricas e StepFunction física; fórmulas/limites individualizados."
         },
         "targeting": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/grievous.md",
-          "reason": "Categoria, alvo, owner e gates nativos."
+          "reason": "Fonte da release: seleção de alvo, owner, equipamento e gates."
         },
         "costs": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/grievous.md",
-          "reason": "Custos/cooldown e ausência de recurso próprio."
+          "reason": "Custos nativos, cooldown aplicável e ausência de recurso adicional próprio."
         },
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/grievous.md",
-          "reason": "Authority preservada, NO_MUTATION."
+          "reason": "Fronteiras estáticas e autoridade original; NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/RANGED-AFFIXES-8.8.0.md",
-          "reason": "Dossiê de fontes pinadas; sem paridade binária."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-RANGED-RELEASE-SOURCE-EFFECTS.md",
+          "reason": "Dossiê com revisões, hashes e comparação de recursos; paridade de todos os corpos compilados não demonstrada."
         }
       }
     },
     "✅-apotheosis/affixes/ranged/mob_effect/ivy_laced.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
-      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.8.0",
-      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
-      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato stock da fonte pinada e dependências; sem paridade binária ou configuração física.",
+      "scope_note": "Contrato estático da fonte oficial da release 8.9.0, identidade de recurso SHA-256 física previamente auditada e SHA-256 da fonte recomputado; AA 2.11.0 fonte pinada e consumidores prévios. Sem releitura física nesta sessão, sem paridade comportamental binária integral.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/ivy_laced.md",
-          "reason": "JSON stock, versão, ID e blob Git pinados."
+          "reason": "Hash físico previamente registrado igual ao SHA-256 recomputado da fonte oficial da release; versão/ID e blob."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/ivy_laced.md",
-          "reason": "Produtor, dispatch e consumidor individual delimitados."
+          "reason": "Callbacks e consumidor da fonte oficial pinada, com reuso de consumidores físicos já auditados e limites explícitos."
         },
         "parameters": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/ivy_laced.md",
-          "reason": "Definições stock e cálculo StepFunction."
+          "reason": "JSON byte-idêntico, tabelas históricas e StepFunction física; fórmulas/limites individualizados."
         },
         "targeting": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/ivy_laced.md",
-          "reason": "Categoria, alvo, owner e gates nativos."
+          "reason": "Fonte da release: seleção de alvo, owner, equipamento e gates."
         },
         "costs": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/ivy_laced.md",
-          "reason": "Custos/cooldown e ausência de recurso próprio."
+          "reason": "Custos nativos, cooldown aplicável e ausência de recurso adicional próprio."
         },
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/ivy_laced.md",
-          "reason": "Authority preservada, NO_MUTATION."
+          "reason": "Fronteiras estáticas e autoridade original; NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/RANGED-AFFIXES-8.8.0.md",
-          "reason": "Dossiê de fontes pinadas; sem paridade binária."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-RANGED-RELEASE-SOURCE-EFFECTS.md",
+          "reason": "Dossiê com revisões, hashes e comparação de recursos; paridade de todos os corpos compilados não demonstrada."
         }
       }
     },
     "✅-apotheosis/affixes/ranged/mob_effect/shulkers.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
-      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.8.0",
-      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
-      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato stock da fonte pinada e dependências; sem paridade binária ou configuração física.",
+      "scope_note": "Contrato estático da fonte oficial da release 8.9.0, identidade de recurso SHA-256 física previamente auditada e SHA-256 da fonte recomputado; AA 2.11.0 fonte pinada e consumidores prévios. Sem releitura física nesta sessão, sem paridade comportamental binária integral.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/shulkers.md",
-          "reason": "JSON stock, versão, ID e blob Git pinados."
+          "reason": "Hash físico previamente registrado igual ao SHA-256 recomputado da fonte oficial da release; versão/ID e blob."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/shulkers.md",
-          "reason": "Produtor, dispatch e consumidor individual delimitados."
+          "reason": "Callbacks e consumidor da fonte oficial pinada, com reuso de consumidores físicos já auditados e limites explícitos."
         },
         "parameters": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/shulkers.md",
-          "reason": "Definições stock e cálculo StepFunction."
+          "reason": "JSON byte-idêntico, tabelas históricas e StepFunction física; fórmulas/limites individualizados."
         },
         "targeting": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/shulkers.md",
-          "reason": "Categoria, alvo, owner e gates nativos."
+          "reason": "Fonte da release: seleção de alvo, owner, equipamento e gates."
         },
         "costs": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/shulkers.md",
-          "reason": "Custos/cooldown e ausência de recurso próprio."
+          "reason": "Custos nativos, cooldown aplicável e ausência de recurso adicional próprio."
         },
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/mob_effect/shulkers.md",
-          "reason": "Authority preservada, NO_MUTATION."
+          "reason": "Fronteiras estáticas e autoridade original; NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/RANGED-AFFIXES-8.8.0.md",
-          "reason": "Dossiê de fontes pinadas; sem paridade binária."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-RANGED-RELEASE-SOURCE-EFFECTS.md",
+          "reason": "Dossiê com revisões, hashes e comparação de recursos; paridade de todos os corpos compilados não demonstrada."
         }
       }
     },
     "✅-apotheosis/affixes/ranged/spectral.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
-      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.8.0",
-      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
-      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato stock da fonte pinada e dependências; sem paridade binária ou configuração física.",
+      "scope_note": "Contrato estático da fonte oficial da release 8.9.0, identidade de recurso SHA-256 física previamente auditada e SHA-256 da fonte recomputado; AA 2.11.0 fonte pinada e consumidores prévios. Sem releitura física nesta sessão, sem paridade comportamental binária integral.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/spectral.md",
-          "reason": "JSON stock, versão, ID e blob Git pinados."
+          "reason": "Hash físico previamente registrado igual ao SHA-256 recomputado da fonte oficial da release; versão/ID e blob."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/spectral.md",
-          "reason": "Produtor, dispatch e consumidor individual delimitados."
+          "reason": "Callbacks e consumidor da fonte oficial pinada, com reuso de consumidores físicos já auditados e limites explícitos."
         },
         "parameters": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/spectral.md",
-          "reason": "Definições stock e cálculo StepFunction."
+          "reason": "JSON byte-idêntico, tabelas históricas e StepFunction física; fórmulas/limites individualizados."
         },
         "targeting": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/spectral.md",
-          "reason": "Categoria, alvo, owner e gates nativos."
+          "reason": "Fonte da release: seleção de alvo, owner, equipamento e gates."
         },
         "costs": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/spectral.md",
-          "reason": "Custos/cooldown e ausência de recurso próprio."
+          "reason": "Custos nativos, cooldown aplicável e ausência de recurso adicional próprio."
         },
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/ranged/spectral.md",
-          "reason": "Authority preservada, NO_MUTATION."
+          "reason": "Fronteiras estáticas e autoridade original; NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/RANGED-AFFIXES-8.8.0.md",
-          "reason": "Dossiê de fontes pinadas; sem paridade binária."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-RANGED-RELEASE-SOURCE-EFFECTS.md",
+          "reason": "Dossiê com revisões, hashes e comparação de recursos; paridade de todos os corpos compilados não demonstrada."
         }
       }
     },
@@ -37002,41 +37002,41 @@
     "✅-apotheosis/affixes/weapon/attribute/shredding.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
-      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.8.0",
-      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
-      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato stock da fonte pinada e dependências; sem paridade binária ou configuração física.",
+      "scope_note": "Contrato estático da fonte oficial da release 8.9.0, identidade de recurso SHA-256 física previamente auditada e SHA-256 da fonte recomputado; AA 2.11.0 fonte pinada e consumidores prévios. Sem releitura física nesta sessão, sem paridade comportamental binária integral.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/weapon/attribute/shredding.md",
-          "reason": "JSON stock, versão, ID e blob Git pinados."
+          "reason": "Hash físico previamente registrado igual ao SHA-256 recomputado da fonte oficial da release; versão/ID e blob."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/weapon/attribute/shredding.md",
-          "reason": "Produtor, dispatch e consumidor individual delimitados."
+          "reason": "Callbacks e consumidor da fonte oficial pinada, com reuso de consumidores físicos já auditados e limites explícitos."
         },
         "parameters": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/weapon/attribute/shredding.md",
-          "reason": "Definições stock e cálculo StepFunction quando aplicável."
+          "reason": "JSON byte-idêntico, tabelas históricas e StepFunction física; fórmulas/limites individualizados."
         },
         "targeting": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/weapon/attribute/shredding.md",
-          "reason": "Categoria, alvo, owner e gates nativos."
+          "reason": "Fonte da release: seleção de alvo, owner, equipamento e gates."
         },
         "costs": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/weapon/attribute/shredding.md",
-          "reason": "Custos/cooldown e ausência de recurso próprio."
+          "reason": "Custos nativos, cooldown aplicável e ausência de recurso adicional próprio."
         },
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/weapon/attribute/shredding.md",
-          "reason": "Authority preservada, NO_MUTATION."
+          "reason": "Fronteiras estáticas e autoridade original; NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/SHEARS-SHIELD-WEAPON-AFFIXES-8.8.0.md",
-          "reason": "Dossiê de fontes pinadas; sem paridade binária."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-RANGED-RELEASE-SOURCE-EFFECTS.md",
+          "reason": "Dossiê com revisões, hashes e comparação de recursos; paridade de todos os corpos compilados não demonstrada."
         }
       }
     },
