@@ -1,5 +1,20 @@
 # Giant Slaying
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
+
+## Atualização diferencial da versão instalada (04/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:melee/attribute/giant_slaying, codec apotheosis:attribute. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; MC 1.21.1 / NeoForge 21.1.250 / Java 21. Recurso data/apotheosis/affixes/melee/attribute/giant_slaying.json; SHA-256 atual d1521fdb6cbdf12ab6ca06ab46bff527824cdec4c5310cc9fd4a9ae5f2734918, histórico d1521fdb6cbdf12ab6ca06ab46bff527824cdec4c5310cc9fd4a9ae5f2734918; JSON semanticamente igual. Definição stock: {"attribute": "apothic_attributes:current_hp_damage", "categories": ["apotheosis:melee_weapon"], "definition": {"affix_type": "stat", "exclusive_set": [], "weights": {"pinnacle": {"quality": 0.75, "weight": 15}}}, "operation": "add_value", "type": "apotheosis:attribute", "values": {"apotheosis:epic": {"max": 0.2, "min": 0.1}, "apotheosis:mythic": {"max": 0.25, "min": 0.1}}}.
+
+CURRENT_HP_DAMAGE, PercentageAttribute base 0, faixa [0,1], sync, ADD_VALUE; melee_weapon MAINHAND, Epic/Mythic, Pinnacle weight 15 quality .75. Dano bruto q=H*C, H=getHealth da vítima antes de fire/cold e antes da liquidação do golpe principal, C=atributo efetivo vivo; não MAX_HEALTH. Dano solicitado ao hurt é q*s, sujeito ao ajuste de sweep. Tipo apothic_attributes:current_hp_damage, exhaustion .3, scaling never; stock neoforge:is_physical, cannot_critically_strike, não incluído no bypasses_armor. Portanto não é dano verdadeiro e pode passar pela armadura/proteção/resistência/absorção e Blockading; pode ativar LIFE_STEAL/OVERHEAL (source direto/físico) quando chega ao Post. Sem PostAttackEffect específico. Exemplo H=80, C=.2,s=.75, sem sweep: 12 HP solicitados antes de mitigação; não garante perda de 12. Se matar, cadeia restante é barrada por isDeadOrDying e evento original cancelado conforme consumidor comum.
+
+Cadeia compartilhada: LivingIncomingDamageEvent LOWEST (servidor, vítima viva, fonte direta LivingEntity e física, noRecurse) -> AuxDmgTracker.executeWith/attackWith -> hurt. Gate q>0.001 e força s>=.55, D=q*s, no sweep min(D,1+r*D); janela por tipo de dano/vítima, callback somente hurt true, restaura estado original de invulnerabilidade. Dano auxiliar pode cancelar ataque original se matar; tipos, autoria, persistência, gates, mitigação, custos e fórmulas no [dossiê físico](../../../EVIDENCE-8.9.0-MELEE-AUXILIARY-DAMAGE.md) e [delta compartilhado](../../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). Sem cast, custo, cooldown, AOE ou projétil próprios; custos nativos do ataque permanecem. AFFIXES/RARITY persistem na stack. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Datapacks e QA física não verificados.
+
+## Registro histórico preservado — versão 8.8.0
+
+As seções seguintes mantêm a evidência histórica de fonte pinada. Em divergência prevalece a seção atual.
+
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 ## Identidade e elegibilidade

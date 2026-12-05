@@ -237,3 +237,7 @@ O checkpoint de 13 migrações acima permanece histórico. [Lote complementar de
 ## Continuidade — Generic e primeiros Melee
 
 [Cinco contratos físicos migrados](EVIDENCE-8.9.0-GENERIC-MELEE-ABSORPTION-KNOCKBACK.md): Lucky, Telepathic, Berserking, Forceful e Vampiric. Generic 2/2, Melee 3/23, total 50/99 afixos atuais; 885 outros registros inalterados. Vampiric agrupado com Berserking por consumidor compartilhado. Próximo: Giant Slaying e Glacial/Infernal (cadeia de dano auxiliar), depois demais atributos Melee. Sem nova identidade.
+
+## Continuidade — dano auxiliar Melee
+
+[Três contratos físicos migrados](EVIDENCE-8.9.0-MELEE-AUXILIARY-DAMAGE.md): Giant Slaying, Glacial, Infernal. Melee 6/23, total 53/99 afixos atuais; 887 registros inalterados, sem nova identidade. Infernal agrupado por consumidor comum. Próximo Graceful, Intricate/Lacerating (crítico), Lengthy, Murderous, Piercing, Violent; preservar demais históricos.
