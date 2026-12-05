@@ -253,3 +253,7 @@ O checkpoint de 13 migrações acima permanece histórico. [Lote complementar de
 ## Continuidade — Ranged: atributos e Looting
 
 [Cinco contratos físicos migrados](EVIDENCE-8.9.0-RANGED-ATTRIBUTES-LOOTING.md): Agile, Elven, Streamlined, Windswept, Prosperous. 5/15 Ranged, 75/99 afixos atuais, 885 registros inalterados. Prosperous antecipado por consumidor comum de encantamentos. Próximo: Magical, Acidic, Blighted, Deathbound, Ensnaring, Fleeting, Grievous, Ivy Laced, Shulkers e Spectral. Sem nova identidade.
+
+## Continuidade — Shield: reuso de evidência física
+
+[Três contratos migrados com reuso SHA-exato](EVIDENCE-8.9.0-SHIELD-ATTRIBUTES-REUSE.md): Ironforged, Stalwart, Steel Touched. 78/99 afixos atuais, 3/11 Shield, 887 demais registros inalterados. Desktop offline; recursos da fonte pinada com hashes idênticos aos membros físicos previamente registrados e consumidores já auditados. Ranged e Shears bloqueados no delta por falta de evidência de seus callbacks próprios, sem perda do histórico. Retomar Ranged primeiro; não avançar runtime.
