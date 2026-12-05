@@ -1,5 +1,20 @@
 # Omniscient
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
+
+## Atualização diferencial da versão instalada (05/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:melee/mob_effect/omniscient, codec apotheosis:mob_effect. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; MC 1.21.1 / NeoForge 21.1.250 / Java 21. Recurso data/apotheosis/affixes/melee/mob_effect/omniscient.json; SHA-256 atual 19410a3127f1e8d874e767bf837dee2f0c1faf428fca93e49594228a917ed61c, histórico 19410a3127f1e8d874e767bf837dee2f0c1faf428fca93e49594228a917ed61c; JSON semanticamente igual. Definição stock: {"definition": {"affix_type": "basic_effect", "exclusive_set": ["apotheosis:melee/mob_effect/sophisticated"], "weights": {"pinnacle": {"quality": 0.75, "weight": 20}}}, "mob_effect": "apothic_attributes:knowledge", "stack_on_reapply": true, "stacking_limit": 8, "target": "attack_self", "type": "apotheosis:mob_effect", "types": ["apotheosis:melee_weapon", "apotheosis:trident"], "values": {"apotheosis:mythic": {"amplifier": {"max": 1.0, "min": 0.0, "step": 0.125}, "cooldown": 80, "duration": {"max": 160.0, "min": 100.0, "step": 20.0}}}}.
+
+ATTACK_SELF, apothic_attributes:knowledge, Mythic/Pinnacle peso20 qualidade.75, CD80, stacking=true/limite A=8, exclusão bilateral com Sophisticated na seleção. KnowledgeEffect.lambda$new$0 retorna K*(A+1)-1 (float antes de double), ADD_MULTIPLIED_TOTAL EXPERIENCE_GAINED, ID apothic_attributes:ancient_knowledge. ALConfig.knowledgeMultiplier default4 [1,1024], config física 4.0. Base1 isolada -> K*(A+1), clamp atributo [0,1000]; A=0/1/3/8 ->4x/8x/16x/36x. Substitui fórmula histórica 1+K*(A+1) para versão física atual, não afirma binário AA 2.10.1 sem JAR. XP de Experienced: BlockDropsEvent/LivingExperienceDropEvent HIGH, trunc(XP*atributo efetivo) para receptor elegível, sem XP novo por hit. Mesmo efeito de Sophisticated, CD separado por ID. Sem dano/AOE/projétil.
+
+CD da receptora por ID, servidor; D/A por getInt; reaplicação existente usa D=max(D_atual,D_novo), A=min(limite,A_atual+1+A_novo) quando stacking=true; update nativo pode manter efeito mais forte. Primeira aplicação sem esse cap. Sem source explícito no status. Produtores, consumidores, condições, fórmulas, autoria, estado, targeting e limites no [dossiê físico](../../../EVIDENCE-8.9.0-MELEE-POSTATTACK-LOOT-EFFECTS.md) e [delta compartilhado](../../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). AFFIXES/RARITY persistem na stack. Sem cast ou mana próprios; cooldown e efeitos conforme acima, custos nativos permanecem. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Datapacks externos, coexistência e QA física não verificados.
+
+## Registro histórico preservado — versão 8.8.0
+
+As seções seguintes mantêm a evidência histórica de fonte pinada. A fórmula histórica de Ancient Knowledge abaixo não é a fórmula física atual; prevalece K*(A+1)-1 para o modificador.
+
+
 ## Identidade e evidência
 
 - Apotheosis 8.8.0; ID apotheosis:melee/mob_effect/omniscient; tipo apotheosis:mob_effect; slot basic_effect; categorias apotheosis:melee_weapon, apotheosis:trident.

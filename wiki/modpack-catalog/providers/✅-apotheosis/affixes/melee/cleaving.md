@@ -1,5 +1,20 @@
 # Cleaving
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
+
+## Atualização diferencial da versão instalada (05/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:melee/cleaving, codec apotheosis:cleaving. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; MC 1.21.1 / NeoForge 21.1.250 / Java 21. Recurso data/apotheosis/affixes/melee/cleaving.json; SHA-256 atual 4a0a546f9004f358ba8575a5d4ea8c9ed63fb0a0d731dc910786a65ea2c4157a, histórico 4a0a546f9004f358ba8575a5d4ea8c9ed63fb0a0d731dc910786a65ea2c4157a; JSON semanticamente igual. Definição stock: {"definition": {"affix_type": "ability", "exclusive_set": [], "weights": {"quality": 0.1, "weight": 25}}, "type": "apotheosis:cleaving", "values": {"apotheosis:epic": {"chance": {"max": 0.5, "min": 0.3, "step": 0.05}, "targets": {"max": 5.0, "min": 2.0, "step": 1.0}}, "apotheosis:mythic": {"chance": {"max": 0.6, "min": 0.4, "step": 0.05}, "targets": {"max": 6.0, "min": 3.0, "step": 1.0}}}}.
+
+Epic/Mythic, ability, LootCategory.isMelee (melee_weapon/trident). doPostAttack (0–183): força local >=0.98 (float convertido a double), servidor, guarda estática cleaving falsa; ativa guarda antes de RNG, nextFloat do level do user estritamente <chance, exige Player. Consulta target.level.getEntities com alvo original excluído e AABB do bloco inflada 6 por eixo, predicado abaixo. Sem ordenação por distância; até getTargets tentativas (getInt), seta attackStrengthTicker=300 e chama Player.attack(candidate), decrementa mesmo sem sucesso. Ataque nativo não revalida pacote handleInteract/reach, mas preserva eventos, defesa, custos e condições de Player.attack; outros callbacks podem ocorrer, guarda não abrange outros afixos. Limpa guarda no fluxo normal, sem finally. Não copia dano original nem garante sucesso. Epic chance .30–.50/passo .05 e 2–5 alvos/passo1; Mythic .40–.60 e 3–6; L=2 .70/8 e .80/9. Sem CD ou mana próprios.
+
+Produtores, consumidores, condições, fórmulas, autoria, estado, targeting e limites no [dossiê físico](../../EVIDENCE-8.9.0-MELEE-POSTATTACK-LOOT-EFFECTS.md) e [delta compartilhado](../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). AFFIXES/RARITY persistem na stack. Sem cast ou mana próprios; cooldown e efeitos conforme acima, custos nativos permanecem. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Datapacks externos, coexistência e QA física não verificados.
+
+## Registro histórico preservado — versão 8.8.0
+
+As seções seguintes mantêm a evidência histórica de fonte pinada. Em divergência prevalece a seção atual.
+
+
 ## Identidade e evidência
 
 - Apotheosis 8.8.0; ID apotheosis:melee/cleaving; tipo apotheosis:cleaving; slot ability; categorias apotheosis:melee_weapon, apotheosis:trident.
