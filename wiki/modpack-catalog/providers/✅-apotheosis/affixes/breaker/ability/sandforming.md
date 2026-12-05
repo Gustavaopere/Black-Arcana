@@ -1,5 +1,20 @@
 # Sandforming
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
+
+## Atualização diferencial da versão instalada (04/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:breaker/ability/sandforming, codec apotheosis:stoneforming. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; MC 1.21.1 / NeoForge 21.1.250 / Java 21. Recurso data/apotheosis/affixes/breaker/ability/sandforming.json; SHA-256 atual 62543e123ddd8909bc17bcb32eefe7760f4eff7e77325f627f4701b5d885292a, histórico 62543e123ddd8909bc17bcb32eefe7760f4eff7e77325f627f4701b5d885292a; JSON semanticamente igual. Definição stock: {"candidates": "#apotheosis:sandforming_candidates", "categories": ["apotheosis:breaker"], "definition": {"affix_type": "ability", "exclusive_set": ["apotheosis:breaker/ability/stoneforming"], "weights": {"quality": 0.1, "weight": 25}}, "type": "apotheosis:stoneforming"}.
+
+Categoria breaker, nível independente (excluído de Malice); sem mapa de raridades, disponibilidade depende do loot. Candidatos stock #minecraft:sand, #minecraft:terracotta, minecraft:clay, minecraft:gravel; exclusão bilateral com Stoneforming. Shift+uso em bloco candidato diferente do alvo, no servidor grava STONEFORMING_TARGET na stack, notifica Player, retorna SUCCESS também no cliente; sem mudança de bloco nesse uso. Alvo persistido e sincronizado por registry de bloco; ausente/inválido escolhe primeiro candidato ou AIR se vazio. Loot modifier apotheosis:affix_hook usa TOOL prioritariamente, gemas e afixos; BLOCK_STATE e BlockItem de drop devem ambos ser candidatos, transmuteCopy troca identidade mantendo count e patch de componentes. Não duplica loot por si, sem custo extra próprio, dano, cooldown, área ou projétil. Não inferir ordem de expansão de tag/datapack.
+
+Cadeia de produtores, consumidores, filtros, persistência, custos e fronteira de autorização no [dossiê físico deste lote](../../../EVIDENCE-8.9.0-BREAKER-ABILITY-RADIAL.md) e [delta compartilhado](../../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). Magnitudes/definições históricas mantidas. AFFIXES/RARITY persistem na stack. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Datapacks externos, coexistência, proteção de região e QA física não verificados.
+
+## Registro histórico preservado — versão 8.8.0
+
+As seções seguintes mantêm a evidência histórica de fonte pinada. Em divergência prevalece a seção atual.
+
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 **Identidade:** provider apotheosis; registry dinâmico apotheosis:affix; ID `apotheosis:breaker/ability/sandforming`; codec `apotheosis:stoneforming`; tipo `ability`. JAR Apotheosis-1.21.1-8.8.0.jar, SHA-1 histórico `1e4837fcaf24fe73dba1082656736d872690b303`; Minecraft 1.21.1 / NeoForge 21.1.250 / Java 21; artefato não relido. [sandforming.json](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/generated/resources/data/apotheosis/affixes/breaker/ability/sandforming.json) blob `97ec6260d640b8c2239afb82888196cdcfccca82`. Categorias `apotheosis:breaker`. Peso/qualidade stock `{"quality":0.1,"weight":25}`; exclusividade `["apotheosis:breaker/ability/stoneforming"]`, filtro bilateral em geração.   Raridades ausentes no mapa são inelegíveis quando este existe.
