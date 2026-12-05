@@ -1,43 +1,47 @@
 # Magic Resist Tier 3
 
-**✅ Contrato técnico estático do ritual** · Alshanex’s Familiars 4.0.3 · `STATIC_TECHNICAL_CATALOG_ONLY`
+**✅ Contrato técnico estático do altar manual** · Alshanex’s Familiars 5.1 · `STATIC_TECHNICAL_CATALOG_ONLY` · `SHA_EXACT_BINARY_BEHAVIOR`
 
-O altar melhora o consumível de familiar do tier 2 para o tier 3. O bônus de atributo é aplicado mais tarde ao familiar que recebe o item. [Evidência no JAR exato](../EXACT-4.0.3-REMAINING-RITUALS.md#consumíveis-de-familiar)
+O altar transforma o consumível de tier 2 em **Greater Magic Resist Essence**, nome usado pelo guia em inglês. A FamiliarsLib aplica o aumento de `SPELL_RESIST` depois, na interação com o familiar. [Relatório técnico do altar](../EXACT-5.1-RITUAL-ALTAR.md)
 
-| Identidade | Valor |
+| Campo | Declaração ou valor verificado |
 |---|---|
-| Receita | `alshanex_familiars:ritual_recipes/magic_resist_tier_3` |
+| ID da receita | `alshanex_familiars:ritual_recipes/magic_resist_tier_3` |
 | Tipo | `alshanex_familiars:ritual_recipe` |
-| Saída | `alshanex_familiars:magic_resist_tier_3` |
-| Contagem semântica | `COUNTED_EXACT` · um ritual do provider |
+| Núcleo | `alshanex_familiars:magic_resist_tier_2` |
+| Saída | `alshanex_familiars:magic_resist_tier_3`. O recurso declara só o ID e a contagem vem do codec de `ItemStack`. |
+| Partícula da receita | `irons_spellbooks:unstable_ender` |
+| SHA-256 do recurso | `b526e59f225d56a4737745854eda875ce97c6acdf146fec7411b25dc5e09e465` |
 
-## Custo, montagem e resultado
-
-Coloque uma unidade de `alshanex_familiars:magic_resist_tier_2` no núcleo e os quatro itens abaixo nas estátuas. As `FamiliarStatueEntity` ficam na mesma altura, a dois blocos do núcleo nos pontos cardeais. A ordem é livre. `RitualRecipeType.matches` verifica o central e exige quatro unidades no total.
-
-| Item periférico | Quantidade | Destino ao concluir |
+| Periférico na ordem do JSON | `count` | `consume` |
 |---|---:|---|
-| `irons_spellbooks:divine_soulshard` | 1 | Retido |
-| `minecraft:popped_chorus_fruit` | 1 | Consumido |
-| `minecraft:crying_obsidian` | 1 | Consumido |
-| `irons_spellbooks:dragonskin` | 1 | Consumido |
+| `irons_spellbooks:divine_soulshard` | 1 | `false` |
+| `minecraft:popped_chorus_fruit` | 1 | `true` |
+| `minecraft:crying_obsidian` | 1 | `true` |
+| `irons_spellbooks:dragonskin` | 1 | `true` |
 
-`RitualCorePedestalEntity.completeRitual` chama a limpeza e substitui o item central por uma nova stack de uma unidade. O Divine Soulshard é obrigatório para o matching. O helper pula seu débito por `consume=false`, e o Automator considera o catalisador já presente na montagem seguinte enquanto ele continuar válido. A nova stack recebe os components padrão do item de saída. A produção usa inventário e tempo de altar, com mana, XP e cooldown de jogador inaplicáveis.
+## Montagem e duração
 
-## Duração e Ritual Automator
+O núcleo consulta as quatro estátuas à mesma altura e a dois blocos, nas direções cardeais. Os quatro ingredientes distintos podem trocar de posição entre as estátuas. O matching trabalha sobre cópias das pilhas. Divine Soulshard participa da validação e permanece na estátua pelo flag `consume=false`. O débito limpa os outros três periféricos.
 
-`RitualCorePedestalEntity.tick` conclui ao atingir **100 incrementos de servidor com a receita válida**. A falta de um periférico pausa o progresso enquanto o central permanece elegível. A troca do central reinicia a contagem. O núcleo solicita `irons_spellbooks:unstable_ender` a cada dez incrementos e o efeito visual de Evocation ao concluir. Os receptores do craft são os inventários do núcleo e das estátuas. O craft não solicita dano, projétil ou status em alvos vivos.
+A conclusão exige **100 ticks processados com a montagem válida**. Perder a validade reinicia o contador. `RitualCorePedestalEntity.completeRitual` solicita o débito periférico e instala no núcleo a pilha montada, substituindo o item central. O componente do consumível vem das propriedades padrão do item registrado. [Métodos e offsets do altar](../EXACT-5.1-RITUAL-ALTAR.md)
 
-O Ritual Automator busca a receita por ID completo. Usa o inventário imediatamente abaixo e programa transferências de 20 ticks ativos. O núcleo continua resolvendo o craft pela montagem presente. O Automator recolhe a saída e tenta inseri-la no inventário, com drop para o restante ou quando o armazenamento deixa de existir. [Geometria, relógio, persistência e automação](../EXACT-4.0.3-ARCHMAGE-RITUAL.md)
+## Aplicação ao familiar
 
-## Consumidor do resultado
+`ItemRegistry.<clinit> @1125–1136` registra o item com bootstrap 63 para `lambda$static$41`. A fábrica declara `EPIC`, pilha de até 64 e o componente persistente e sincronizado `familiarslib:familiar_consumable` com tipo `SPELL_RESIST` e tier 3.
 
-`ItemRegistry.<clinit> @1176–1187` registra `MAGIC_RESIST_TIER_3` com bootstrap 66 para `lambda$static$44`. A fábrica cria `Item` de raridade `EPIC` e stack máxima de 64. `FAMILIAR_CONSUMABLE` recebe o tipo `SPELL_RESIST` em `@37` e o tier 3 em `@40`.
+`AbstractSpellCastingPet.mobInteract` consulta o item na mão da interação em `@2`. A rota do familiar alojado verifica o dono do armazenamento em `@64` e chama o consumidor em `@87`. A rota em que o familiar está solto verifica o UUID do dono e chama o consumidor em `@352`. O alvo desse uso é o familiar com acesso de dono.
 
-`AbstractSpellCastingPet.mobInteract` delega ao FamiliarsLib 1.7.1 em `@87` na rota de familiar alojado com verificação do dono pelo armazenamento e em `@316` na rota de dono resolvido pelo UUID. `handleConsumableInteraction` lê o componente e o bônus acumulado `C` do familiar. No servidor, a aplicação do tier 3 exige `C < 45`. No caminho aceito, grava **`min(C + 15, 45)`**, aplica o modificador e reduz a stack em uma unidade. Os limites são próprios do item. A aplicação aceita o tier 3 a partir de `C = 0`; o tier anterior é insumo do craft.
+Para o acumulado `C` de `SPELL_RESIST`, o servidor exige **`C < 45`** e consulta `getMaxUsableTier`. O seletor parte do tier mais alto e procura um teto acima de `C`. Com os tetos stock de 15, 30 e 45, a condição do próprio tier 3 permite inclusive `C = 0`. No ramo aceito, o consumidor grava **`min(C + 15, 45)`**, reaplica os modificadores e só então reduz a pilha em uma unidade.
 
-`FamiliarConsumableSystem.applyAttributeModifiers` usa o total acumulado dividido por 100 como modificador permanente `ADD_MULTIPLIED_BASE` sobre o atributo `SPELL_RESIST` do Iron’s Spells no familiar. O estado do consumível é salvo e carregado pelo FamiliarsLib. Por exemplo, `C = 0` passa a 15 em uma aplicação deste item, e o amount enviado à base do atributo passa a `0.15`. O resultado de combate depende dos consumidores do atributo e da composição do host. [Fórmula, limites e métodos](../EXACT-4.0.3-REMAINING-RITUALS.md#consumíveis-de-familiar)
+O sistema remove os modificadores de consumível anteriores por ID e, quando o atributo existe e o total final é positivo, instala o modificador permanente `familiarslib:consumable_spell_resist` com o total dividido por 100 e operação `ADD_MULTIPLIED_BASE`. Partindo de zero, uma aplicação produz o valor `0,15` para essa operação. O cache usa o UUID do familiar. O acumulado `consumableSpellResist` fica em `FamiliarConsumableData` nos dados persistentes da entidade. O carregamento restaura o acumulado e reaplica os modificadores.
 
-## Integração e QA
+## Consumidor no Iron’s e integração
 
-O altar controla a produção e o FamiliarsLib aplica o bônus. Custos, duração, retenção e teto estão disponíveis para o desenho de perks do RPG Skill Tree e Enshrouded. A atribuição de Mastery e a mutação dos parâmetros exigem contratos específicos. `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `perk_certification=NOT_CERTIFIED`, `mutation=NO_MUTATION`.
+No Iron’s 3.16.4, `DamageSources.applyDamage` usa a resistência de alvo vivo quando a fonte é `SpellDamageSource`. Depois de consultar o valor ajustado por `SpellDamageEvent`, multiplica por `2 − softCap(SPELL_RESIST × resistênciaDaEscola)` antes de solicitar `LivingEntity.hurt`. O fator escolar vale 1 quando não há escola ou atributo escolar disponível. `softCap(x)` retorna `x` até 1,5 e `2 − 0,25 / (x − 1)` acima disso. O efeito final depende da fonte, das condições de fogo amigo e do restante do pipeline de dano.
+
+O craft e a aplicação do item têm custos e gatilhos próprios. A certificação cobre o altar manual e o fluxo nativo do consumível nos três JARs publicados. Automação, aceitação em jogo e integração executável com perks ficam pendentes. `installed_artifact_identity=NOT_VERIFIED` · `mutating_hook=NOT_VERIFIED` · `physical_qa=NOT_TESTED` · `perk_certification=NOT_CERTIFIED` · `NO_MUTATION`. [Selo 5.1](../EXACT-5.1-RITUAL-ALTAR.json)
+
+## Evidência histórica 4.0.3
+
+O recurso tem os mesmos bytes nos dois publishers. Na 4.0.3, perder um periférico com o item central ainda elegível pausava o relógio, e o núcleo criava uma pilha a partir do item de saída. As rotas históricas de montagem e uso ficam nos relatórios da versão. [Consumíveis 4.0.3](../EXACT-4.0.3-REMAINING-RITUALS.md#consumíveis-de-familiar) · [Altar 4.0.3](../EXACT-4.0.3-ARCHMAGE-RITUAL.md)

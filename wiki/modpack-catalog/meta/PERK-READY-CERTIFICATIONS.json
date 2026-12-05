@@ -31683,8 +31683,9 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "4.0.3",
-      "artifact_sha1": "e5051c2385a426d05bf203ba8081a23d891f6686",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "installed_artifact_identity": "NOT_VERIFIED",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
       "perk_certification": "NOT_CERTIFIED",
@@ -31692,32 +31693,32 @@
       "provider_universe_closed": false,
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-REMAINING-RITUALS.md",
-          "reason": "SHA-exact publisher 4.0.3 recipe, registered item and verified bootstrap binding."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Pinned 5.1 frostling_pet typed egg recipe and exact typed EntityRegistry factory."
         },
         "behavior": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/frostling-shard.md",
-          "reason": "Server matches exact ingredients, settles the central result and clears consumable inputs; Automator transport is separate."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Manual altar prepares the full typed egg stack. Native bed uses owner and roster gates before hatching."
         },
         "parameters": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/frostling-shard.md",
-          "reason": "Cardinal positions at two blocks, 100 valid increments, particle cadence of ten, and 20 active ticks per transfer."
+          "reason": "Exact stock ingredients and consumption flags, particle, type, registered dimensions, altar and bed thresholds."
         },
         "targeting": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/frostling-shard.md",
-          "reason": "The ritual targets the altar inventories and requests the visual minecraft:snowflake; no craft damage or projectile."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Four cardinal statue match, Sniffer Egg center and typed egg registry resolution."
         },
         "costs": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/frostling-shard.md",
-          "reason": "One central alshanex_familiars:pet_soul and 4 peripheral items consumed; No separate mana, XP or player cooldown in the craft."
+          "reason": "Four single-unit peripherals consumed with center replacement, and separate egg use on a bed."
         },
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/frostling-shard.md",
-          "reason": "FamiliarsLib consumes one shard and delegates spawn to FrostlingShard; the insertion result is discarded. Hook and Mastery attribution remain unverified."
+          "reason": "Manual craft and native bed ownership have separate settlement. Hooks, automation and gameplay pending."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-REMAINING-RITUALS.md",
-          "reason": "Replays both pinned JARs, Archmage and Druid seals, full ritual roster, specific recipe, and bounded output consumer methods."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Three pinned publisher artifacts, exact recipe resource, typed factory and native hatching replay."
         }
       }
     },
@@ -31725,8 +31726,9 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "4.0.3",
-      "artifact_sha1": "e5051c2385a426d05bf203ba8081a23d891f6686",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "installed_artifact_identity": "NOT_VERIFIED",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
       "perk_certification": "NOT_CERTIFIED",
@@ -31734,32 +31736,32 @@
       "provider_universe_closed": false,
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-REMAINING-RITUALS.md",
-          "reason": "SHA-exact publisher 4.0.3 recipe, registered item and verified bootstrap binding."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Pinned 5.1 hunter_pet typed egg recipe and exact typed EntityRegistry factory."
         },
         "behavior": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/hunter-shard.md",
-          "reason": "Server matches exact ingredients, settles the central result and clears consumable inputs; Automator transport is separate."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Manual altar prepares the full typed egg stack. Native bed uses owner and roster gates before hatching."
         },
         "parameters": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/hunter-shard.md",
-          "reason": "Cardinal positions at two blocks, 100 valid increments, particle cadence of ten, and 20 active ticks per transfer."
+          "reason": "Exact stock ingredients and consumption flags, particle, type, registered dimensions, altar and bed thresholds."
         },
         "targeting": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/hunter-shard.md",
-          "reason": "The ritual targets the altar inventories and requests the visual minecraft:crit; no craft damage or projectile."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Four cardinal statue match, Sniffer Egg center and typed egg registry resolution."
         },
         "costs": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/hunter-shard.md",
-          "reason": "One central alshanex_familiars:pet_soul and 4 peripheral items consumed; No separate mana, XP or player cooldown in the craft."
+          "reason": "Four single-unit peripherals consumed with center replacement, and separate egg use on a bed."
         },
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/hunter-shard.md",
-          "reason": "FamiliarsLib consumes one shard and delegates spawn to HunterShard; the insertion result is discarded. Hook and Mastery attribution remain unverified."
+          "reason": "Manual craft and native bed ownership have separate settlement. Hooks, automation and gameplay pending."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-REMAINING-RITUALS.md",
-          "reason": "Replays both pinned JARs, Archmage and Druid seals, full ritual roster, specific recipe, and bounded output consumer methods."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Three pinned publisher artifacts, exact recipe resource, typed factory and native hatching replay."
         }
       }
     },
@@ -31767,8 +31769,9 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "4.0.3",
-      "artifact_sha1": "e5051c2385a426d05bf203ba8081a23d891f6686",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "installed_artifact_identity": "NOT_VERIFIED",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
       "perk_certification": "NOT_CERTIFIED",
@@ -31776,32 +31779,32 @@
       "provider_universe_closed": false,
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-REMAINING-RITUALS.md",
-          "reason": "SHA-exact publisher 4.0.3 recipe, registered item and verified bootstrap binding."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Pinned stock recipe, typed mage egg and exact registry and MagePetEntity factory link."
         },
         "behavior": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/lightning-mage-shard.md",
-          "reason": "Server matches exact ingredients, settles the central result and clears consumable inputs; Automator transport is separate."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Manual altar keeps the typed ItemStack, and native bed and roster paths govern hatching."
         },
         "parameters": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/lightning-mage-shard.md",
-          "reason": "Cardinal positions at two blocks, 100 valid increments, particle cadence of ten, and 20 active ticks per transfer."
+          "reason": "Exact stock costs and particle, dimensions, attributes and native altar and hatching thresholds."
         },
         "targeting": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/lightning-mage-shard.md",
-          "reason": "The ritual targets the altar inventories and requests the visual irons_spellbooks:electricity; no craft damage or projectile."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Four cardinal statue match plus typed familiar registry and bed owner resolution."
         },
         "costs": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/lightning-mage-shard.md",
-          "reason": "One central alshanex_familiars:pet_soul and 4 peripheral items consumed; No separate mana, XP or player cooldown in the craft."
+          "reason": "Four single-unit peripherals consumed with center replacement and separate bed placement debit."
         },
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/lightning-mage-shard.md",
-          "reason": "FamiliarsLib consumes one shard and delegates spawn to MageShard; the insertion result is discarded. Hook and Mastery attribution remain unverified."
+          "reason": "Manual craft, native typed spawn and Mage spell AI have separate contracts."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-REMAINING-RITUALS.md",
-          "reason": "Replays both pinned JARs, Archmage and Druid seals, full ritual roster, specific recipe, and bounded output consumer methods."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Exact publisher pins, recipe digests, typed factory and familiar hatching replay."
         }
       }
     },
@@ -31809,8 +31812,9 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "4.0.3",
-      "artifact_sha1": "e5051c2385a426d05bf203ba8081a23d891f6686",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "installed_artifact_identity": "NOT_VERIFIED",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
       "perk_certification": "NOT_CERTIFIED",
@@ -31818,32 +31822,32 @@
       "provider_universe_closed": false,
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-REMAINING-RITUALS.md",
-          "reason": "SHA-exact publisher 4.0.3 recipe, registered item and verified bootstrap binding."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Exact stock recipe and item factory for SPELL_POWER tier 2, with persistent and synchronized component."
         },
         "behavior": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-power-tier-2.md",
-          "reason": "Server matches exact ingredients, settles the central result and clears consumable inputs; Automator transport is separate."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Manual altar and native consumable. Server clamps the accumulated SPELL_POWER after adding 5, persists and reapplies before debit."
         },
         "parameters": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-power-tier-2.md",
-          "reason": "Cardinal positions at two blocks, 100 valid increments, particle cadence of ten, and 20 active ticks per transfer."
+          "reason": "Exact stock cost, particle, altar clock, tier bonus 5, ceiling 30, and Iron’s attribute calculation."
         },
         "targeting": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-power-tier-2.md",
-          "reason": "The ritual targets the altar inventories and requests the visual irons_spellbooks:cleanse; no craft damage or projectile."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Four cardinal pedestal match and native current-hand application with ownership checks for housed or free familiars."
         },
         "costs": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-power-tier-2.md",
-          "reason": "One central alshanex_familiars:magic_power_tier_1 and 4 peripheral items consumed; No separate mana, XP or player cooldown in the craft."
+          "reason": "Exact center and peripheral consumption and catalysts, plus separate successful native application debit."
         },
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-power-tier-2.md",
-          "reason": "FamiliarsLib 1.7.1 applies SPELL_POWER tier 2 after crafting, with native cap, ownership and attribute gates. Hook and Mastery attribution remain unverified."
+          "reason": "Familiar modifier and Iron’s SPELL_POWER consumer, with explicit native conditions and gameplay QA pending."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-REMAINING-RITUALS.md",
-          "reason": "Replays both pinned JARs, Archmage and Druid seals, full ritual roster, specific recipe, and bounded output consumer methods."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Pinned three-JAR replay, stock recipe parity, factory bindings and native attribute and persistence checks."
         }
       }
     },
@@ -31851,8 +31855,9 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "4.0.3",
-      "artifact_sha1": "e5051c2385a426d05bf203ba8081a23d891f6686",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "installed_artifact_identity": "NOT_VERIFIED",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
       "perk_certification": "NOT_CERTIFIED",
@@ -31860,32 +31865,32 @@
       "provider_universe_closed": false,
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-REMAINING-RITUALS.md",
-          "reason": "SHA-exact publisher 4.0.3 recipe, registered item and verified bootstrap binding."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Exact stock recipe and item factory for SPELL_POWER tier 3, with persistent and synchronized component."
         },
         "behavior": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-power-tier-3.md",
-          "reason": "Server matches exact ingredients, settles the central result and clears consumable inputs; Automator transport is separate."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Manual altar and native consumable. Server clamps the accumulated SPELL_POWER after adding 15, persists and reapplies before debit."
         },
         "parameters": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-power-tier-3.md",
-          "reason": "Cardinal positions at two blocks, 100 valid increments, particle cadence of ten, and 20 active ticks per transfer."
+          "reason": "Exact stock cost, particle, altar clock, tier bonus 15, ceiling 45, and Iron’s attribute calculation."
         },
         "targeting": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-power-tier-3.md",
-          "reason": "The ritual targets the altar inventories and requests the visual irons_spellbooks:cleanse; no craft damage or projectile."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Four cardinal pedestal match and native current-hand application with ownership checks for housed or free familiars."
         },
         "costs": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-power-tier-3.md",
-          "reason": "One central alshanex_familiars:magic_power_tier_2 and 3 peripheral items consumed; irons_spellbooks:divine_soulshard required and retained. No separate mana, XP or player cooldown in the craft."
+          "reason": "Exact center and peripheral consumption and catalysts, plus separate successful native application debit."
         },
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-power-tier-3.md",
-          "reason": "FamiliarsLib 1.7.1 applies SPELL_POWER tier 3 after crafting, with native cap, ownership and attribute gates. Hook and Mastery attribution remain unverified."
+          "reason": "Familiar modifier and Iron’s SPELL_POWER consumer, with explicit native conditions and gameplay QA pending."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-REMAINING-RITUALS.md",
-          "reason": "Replays both pinned JARs, Archmage and Druid seals, full ritual roster, specific recipe, and bounded output consumer methods."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Pinned three-JAR replay, stock recipe parity, factory bindings and native attribute and persistence checks."
         }
       }
     },
@@ -31893,8 +31898,9 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "4.0.3",
-      "artifact_sha1": "e5051c2385a426d05bf203ba8081a23d891f6686",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "installed_artifact_identity": "NOT_VERIFIED",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
       "perk_certification": "NOT_CERTIFIED",
@@ -31902,32 +31908,32 @@
       "provider_universe_closed": false,
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-REMAINING-RITUALS.md",
-          "reason": "SHA-exact publisher 4.0.3 recipe, registered item and verified bootstrap binding."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Exact stock recipe and item factory for SPELL_RESIST tier 2, with persistent and synchronized component."
         },
         "behavior": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-resist-tier-2.md",
-          "reason": "Server matches exact ingredients, settles the central result and clears consumable inputs; Automator transport is separate."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Manual altar and native consumable. Server clamps the accumulated SPELL_RESIST after adding 5, persists and reapplies before debit."
         },
         "parameters": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-resist-tier-2.md",
-          "reason": "Cardinal positions at two blocks, 100 valid increments, particle cadence of ten, and 20 active ticks per transfer."
+          "reason": "Exact stock cost, particle, altar clock, tier bonus 5, ceiling 30, and Iron’s attribute calculation."
         },
         "targeting": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-resist-tier-2.md",
-          "reason": "The ritual targets the altar inventories and requests the visual irons_spellbooks:unstable_ender; no craft damage or projectile."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Four cardinal pedestal match and native current-hand application with ownership checks for housed or free familiars."
         },
         "costs": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-resist-tier-2.md",
-          "reason": "One central alshanex_familiars:magic_resist_tier_1 and 4 peripheral items consumed; No separate mana, XP or player cooldown in the craft."
+          "reason": "Exact center and peripheral consumption and catalysts, plus separate successful native application debit."
         },
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-resist-tier-2.md",
-          "reason": "FamiliarsLib 1.7.1 applies SPELL_RESIST tier 2 after crafting, with native cap, ownership and attribute gates. Hook and Mastery attribution remain unverified."
+          "reason": "Familiar modifier and Iron’s SPELL_RESIST consumer, with explicit native conditions and gameplay QA pending."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-REMAINING-RITUALS.md",
-          "reason": "Replays both pinned JARs, Archmage and Druid seals, full ritual roster, specific recipe, and bounded output consumer methods."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Pinned three-JAR replay, stock recipe parity, factory bindings and native attribute and persistence checks."
         }
       }
     },
@@ -31935,8 +31941,9 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "4.0.3",
-      "artifact_sha1": "e5051c2385a426d05bf203ba8081a23d891f6686",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "installed_artifact_identity": "NOT_VERIFIED",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
       "perk_certification": "NOT_CERTIFIED",
@@ -31944,32 +31951,32 @@
       "provider_universe_closed": false,
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-REMAINING-RITUALS.md",
-          "reason": "SHA-exact publisher 4.0.3 recipe, registered item and verified bootstrap binding."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Exact stock recipe and item factory for SPELL_RESIST tier 3, with persistent and synchronized component."
         },
         "behavior": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-resist-tier-3.md",
-          "reason": "Server matches exact ingredients, settles the central result and clears consumable inputs; Automator transport is separate."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Manual altar and native consumable. Server clamps the accumulated SPELL_RESIST after adding 15, persists and reapplies before debit."
         },
         "parameters": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-resist-tier-3.md",
-          "reason": "Cardinal positions at two blocks, 100 valid increments, particle cadence of ten, and 20 active ticks per transfer."
+          "reason": "Exact stock cost, particle, altar clock, tier bonus 15, ceiling 45, and Iron’s attribute calculation."
         },
         "targeting": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-resist-tier-3.md",
-          "reason": "The ritual targets the altar inventories and requests the visual irons_spellbooks:unstable_ender; no craft damage or projectile."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Four cardinal pedestal match and native current-hand application with ownership checks for housed or free familiars."
         },
         "costs": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-resist-tier-3.md",
-          "reason": "One central alshanex_familiars:magic_resist_tier_2 and 3 peripheral items consumed; irons_spellbooks:divine_soulshard required and retained. No separate mana, XP or player cooldown in the craft."
+          "reason": "Exact center and peripheral consumption and catalysts, plus separate successful native application debit."
         },
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-resist-tier-3.md",
-          "reason": "FamiliarsLib 1.7.1 applies SPELL_RESIST tier 3 after crafting, with native cap, ownership and attribute gates. Hook and Mastery attribution remain unverified."
+          "reason": "Familiar modifier and Iron’s SPELL_RESIST consumer, with explicit native conditions and gameplay QA pending."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-REMAINING-RITUALS.md",
-          "reason": "Replays both pinned JARs, Archmage and Druid seals, full ritual roster, specific recipe, and bounded output consumer methods."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Pinned three-JAR replay, stock recipe parity, factory bindings and native attribute and persistence checks."
         }
       }
     },
@@ -31977,8 +31984,9 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "4.0.3",
-      "artifact_sha1": "e5051c2385a426d05bf203ba8081a23d891f6686",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "installed_artifact_identity": "NOT_VERIFIED",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
       "perk_certification": "NOT_CERTIFIED",
@@ -31986,32 +31994,32 @@
       "provider_universe_closed": false,
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-REMAINING-RITUALS.md",
-          "reason": "SHA-exact publisher 4.0.3 recipe, registered item and verified bootstrap binding."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Pinned Summoner recipe with same historical identity and updated typed Summoner egg."
         },
         "behavior": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/summoner-shard.md",
-          "reason": "Server matches exact ingredients, settles the central result and clears consumable inputs; Automator transport is separate."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Manual altar and typed egg placement and native hatching, with historical shard flow retained."
         },
         "parameters": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/summoner-shard.md",
-          "reason": "Cardinal positions at two blocks, 100 valid increments, particle cadence of ten, and 20 active ticks per transfer."
+          "reason": "Exact stock costs, particles, clocks, attributes and Summon Shadows goal constants."
         },
         "targeting": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/summoner-shard.md",
-          "reason": "The ritual targets the altar inventories and requests the visual minecraft:sculk_charge_pop; no craft damage or projectile."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Four cardinal pedestal match and native typed familiar and owner paths."
         },
         "costs": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/summoner-shard.md",
-          "reason": "One central alshanex_familiars:pet_soul and 4 peripheral items consumed; No separate mana, XP or player cooldown in the craft."
+          "reason": "Four unit peripherals consumed and independent cost on placing the resulting egg."
         },
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/summoner-shard.md",
-          "reason": "FamiliarsLib consumes one shard and delegates spawn to SummonerShard; the insertion result is discarded. Hook and Mastery attribution remain unverified."
+          "reason": "Native altar, owner settlement and cast AI proofs preserved and linked."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-REMAINING-RITUALS.md",
-          "reason": "Replays both pinned JARs, Archmage and Druid seals, full ritual roster, specific recipe, and bounded output consumer methods."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Current publisher recipe and JVM factory replay plus historical recipe hash."
         }
       }
     },
@@ -32019,8 +32027,9 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "4.0.3",
-      "artifact_sha1": "e5051c2385a426d05bf203ba8081a23d891f6686",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "installed_artifact_identity": "NOT_VERIFIED",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
       "perk_certification": "NOT_CERTIFIED",
@@ -32028,32 +32037,32 @@
       "provider_universe_closed": false,
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-REMAINING-RITUALS.md",
-          "reason": "SHA-exact publisher 4.0.3 recipe, registered item and verified bootstrap binding."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Pinned recipe and native TruthMirror item and Illusionist factory, with historic resource parity."
         },
         "behavior": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/truth-mirror.md",
-          "reason": "Server matches exact ingredients, settles the central result and clears consumable inputs; Automator transport is separate."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Manual craft and native impostor interaction, replacement request and wear boundary."
         },
         "parameters": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/truth-mirror.md",
-          "reason": "Cardinal positions at two blocks, 100 valid increments, particle cadence of ten, and 20 active ticks per transfer."
+          "reason": "Stock ingredients, durability, targeting class, advancement criterion and declared 50 XP."
         },
         "targeting": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/truth-mirror.md",
-          "reason": "The ritual targets the altar inventories and requests the visual minecraft:enchanted_hit; no craft damage or projectile."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Four cardinal altar statues with server familiar, resolved summoner and owner cases for use."
         },
         "costs": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/truth-mirror.md",
-          "reason": "One central irons_spellbooks:visibility_ring and 4 peripheral items consumed; No separate mana, XP or player cooldown in the craft."
+          "reason": "Four consumed unit peripherals plus native one-durability request on the qualified server interaction."
         },
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/truth-mirror.md",
-          "reason": "TruthMirror checks familiar type, logical side, impostor status and resolved summoner before the applicable reveal branch. Hook and Mastery attribution remain unverified."
+          "reason": "Native craft, durability request, interaction result, advancement and entity acceptance are distinct."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-REMAINING-RITUALS.md",
-          "reason": "Replays both pinned JARs, Archmage and Druid seals, full ritual roster, specific recipe, and bounded output consumer methods."
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Three pinned publishers, historic recipe and class hashes, linked factories and native interaction replay."
         }
       }
     },
@@ -38598,6 +38607,264 @@
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-PHYSICAL-DRIFT.md",
           "reason": "Hashes dos JARs/classes, offsets javap e configuração física de referência."
+        }
+      }
+    },
+    "✅-alshanex-familiars/rituals/familiar-egg.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Pinned stock recipe declares the native Familiar Egg without a type or binding component."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Stock manual altar, server recall list and confirmation, snapshot binding, bed and native recalled hatch."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/familiar-egg.md",
+          "reason": "Exact stock input IDs and costs, particle, recipe hash, altar and bed clocks, recall storage and roster limits."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Four cardinal statues and center match. Native recall looks up the selected familiar for the current player in level storage."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/familiar-egg.md",
+          "reason": "Four peripheral stacks cleared, Sniffer Egg center replaced, existing output bound at selection and consumed at bed placement."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/familiar-egg.md",
+          "reason": "Manual craft, snapshot binding and native recalled hatch have separate settlement. Hooks and gameplay validation pending."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Three-publisher replay of resource, recall storage, owner, snapshot and hatching method pivots."
+        }
+      }
+    },
+    "✅-alshanex-familiars/rituals/identity-vessel.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Pinned Identity Vessel creation recipe and exact native item registry, distinct recipe resource from duplication."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Stock manual output stays empty. Shared assemble can copy an identity component if one is present on a peripheral."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/identity-vessel.md",
+          "reason": "Familiar Soul center, exact four peripheral flags, declared particle, ticks, item output and identity codec."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Manual four-statue recipe match and native owner and entity-type checks for later vessel use."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/identity-vessel.md",
+          "reason": "Timeless Slurry and Shriving Stone consumed. Required Arcane Rune and Brewer Pottery Sherd remain."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/identity-vessel.md",
+          "reason": "Native manual creation, identity transfer and Automator comparison have separate contracts. Gameplay QA pending."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Pinned recipe, manual altar, registry and persistent and network identity codec evidence."
+        }
+      }
+    },
+    "✅-alshanex-familiars/rituals/necromancer-shard.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Pinned Necromancer recipe, egg component and NecromancerPetEntity factory."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Manual altar installs a typed egg and native bed and roster paths govern insertion."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/necromancer-shard.md",
+          "reason": "Exact stock costs, particle, type, registered attributes and independent altar and hatch clocks."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Four cardinal pedestal match plus native typed registry and owner gates."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/necromancer-shard.md",
+          "reason": "Four unit peripherals consumed and separate native egg placement debit."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/necromancer-shard.md",
+          "reason": "Manual settlement, typed egg, and Raise Dead slot and roles are separately documented."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Publisher recipe digest, class hashes, JVM factory and typed egg replay."
+        }
+      }
+    },
+    "✅-alshanex-familiars/rituals/scorcher-shard.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Pinned Scorcher recipe, egg component and ScorcherPetEntity factory."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Manual altar installs a typed egg and native bed and roster paths govern insertion."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/scorcher-shard.md",
+          "reason": "Exact stock costs, particle, type and static Scorcher attributes."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Four cardinal statues, typed egg resolution and native bed ownership."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/scorcher-shard.md",
+          "reason": "Four unit peripherals consumed, Sniffer Egg replaced and bed use has separate debit."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/scorcher-shard.md",
+          "reason": "Manual settlement and native Fire Fist use and selection have distinct boundaries."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Pinned resource, typed factory and native hatching bytecode replay."
+        }
+      }
+    },
+    "✅-alshanex-familiars/rituals/scroll-reroll-station.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Pinned recipe plus item, block and block entity factories of the scroll reroll station."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Manual altar produces the station; Archmage, filters, fetch, reroll and delivery paths are documented."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/scroll-reroll-station.md",
+          "reason": "Stock recipe costs, one input scroll, ranges, phase timings, rarity branch and persistent fields."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Four cardinal altar statues and native owner, station range, loaded inventories and spell filters."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/scroll-reroll-station.md",
+          "reason": "Netherite Spell Book required and retained, other peripherals consumed and separate scroll processing."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/scroll-reroll-station.md",
+          "reason": "Manual craft and native reroll and delivery are distinct code contracts; physical proof pending."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Exact current archive replay and preserved Ice Chamber reroll class evidence."
+        }
+      }
+    },
+    "✅-alshanex-familiars/rituals/sculpture-workstation.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Pinned recipe plus registered sculpture station, sculpture blocks and item factories."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Manual craft, native job, cell validation, placement request or preserved sculpture fallback."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/sculpture-workstation.md",
+          "reason": "Stock ingredients, 105 job ticks, role and photo gates, scale, geometry and component persistence."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Four cardinal altar statues, station owner and range, workers, photo and facing-dependent output area."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/sculpture-workstation.md",
+          "reason": "Druidic Spell Book retained; three runes consumed and native photo use stays a separate step."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/sculpture-workstation.md",
+          "reason": "Manual settlement, sculpture job and item placement follow native code and have physical QA pending."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
+          "reason": "Exact stock recipe, class and typed factories and native station bytecode replay."
         }
       }
     }
