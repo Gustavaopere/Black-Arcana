@@ -233,3 +233,7 @@ O checkpoint de 13 migrações acima permanece histórico. [Lote complementar de
 ## Continuidade — fechamento Breaker
 
 [Oito contratos físicos migrados](EVIDENCE-8.9.0-BREAKER-ATTRIBUTES-LOOT-EFFECTS.md): Destructive, Experienced, Lengthy, Submerged, Omnetic, Prosperous, Spelunkers, Swift. 13/13 breaker atuais, 45/99 afixos stock atuais (inclui 5 novos). 882 registros não alterados; sem nova identidade. Próximo: família de afixos seguinte em ordem alfabética, verificando consumidores compartilhados.
+
+## Continuidade — Generic e primeiros Melee
+
+[Cinco contratos físicos migrados](EVIDENCE-8.9.0-GENERIC-MELEE-ABSORPTION-KNOCKBACK.md): Lucky, Telepathic, Berserking, Forceful e Vampiric. Generic 2/2, Melee 3/23, total 50/99 afixos atuais; 885 outros registros inalterados. Vampiric agrupado com Berserking por consumidor compartilhado. Próximo: Giant Slaying e Glacial/Infernal (cadeia de dano auxiliar), depois demais atributos Melee. Sem nova identidade.

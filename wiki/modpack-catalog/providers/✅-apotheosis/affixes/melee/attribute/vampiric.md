@@ -1,5 +1,20 @@
 # Vampiric
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
+
+## Atualização diferencial da versão instalada (04/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:melee/attribute/vampiric, codec apotheosis:attribute. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; MC 1.21.1 / NeoForge 21.1.250 / Java 21. Recurso data/apotheosis/affixes/melee/attribute/vampiric.json; SHA-256 atual 4a9b78a583d840eb5e4341ed71d2d79d77f070368861b6a4499e3a189ba7a718, histórico 4a9b78a583d840eb5e4341ed71d2d79d77f070368861b6a4499e3a189ba7a718; JSON semanticamente igual. Definição stock: {"attribute": "apothic_attributes:life_steal", "categories": ["apotheosis:melee_weapon", "apotheosis:trident"], "definition": {"affix_type": "stat", "exclusive_set": ["apotheosis:melee/attribute/berserking"], "weights": {"quality": 0.1, "weight": 25}}, "operation": "add_value", "type": "apotheosis:attribute", "values": {"apotheosis:common": {"max": 0.08, "min": 0.05}, "apotheosis:epic": {"max": 0.13, "min": 0.08}, "apotheosis:mythic": {"max": 0.15, "min": 0.1}, "apotheosis:rare": {"max": 0.1, "min": 0.05}, "apotheosis:uncommon": {"max": 0.08, "min": 0.05}}}.
+
+LIFE_STEAL ADD_VALUE (PercentageAttribute base 0, [0,10], sync), melee_weapon/trident MAINHAND, exclusão bilateral com Berserking. Mesmo consumidor Post e gate direto/físico; q=min(newDamage,H anterior vítima). Se S>0.001 solicita heal(q*S) no atacante antes do ramo OVERHEAL. Host heal consulta LivingHealEvent, AA AttributeEvents.heal HIGH multiplica por HEALING_RECEIVED e cancela se <=0; host exige HP atual>0 e setHealth limita [0,maxHealth]. Cura solicitada não equivale a HP efetivo nem revive; não concede absorção automaticamente. Exemplo q=8,S=.15 -> 1.2 HP solicitados antes de HEALING_RECEIVED. Tags stock e gate não permitem generalizar a todo dano ou projétil; sem cooldown próprio.
+
+Cadeia causal, produtores, consumidores, condições, fórmulas, persistência e fronteiras no [dossiê físico deste lote](../../../EVIDENCE-8.9.0-GENERIC-MELEE-ABSORPTION-KNOCKBACK.md) e [delta compartilhado](../../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). AFFIXES/RARITY persistem na stack; não cria cast, fonte de dano ou projétil independente. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Datapacks externos e QA física não verificados.
+
+## Registro histórico preservado — versão 8.8.0
+
+As seções seguintes mantêm a evidência histórica de fonte pinada. Em divergência prevalece a seção atual.
+
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 ## Identidade e elegibilidade
