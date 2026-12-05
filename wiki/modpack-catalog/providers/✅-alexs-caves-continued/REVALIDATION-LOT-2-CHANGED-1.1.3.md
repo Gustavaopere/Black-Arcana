@@ -32,12 +32,12 @@ For each object:
 
 ## Objects (CHANGED)
 
-### Actions (2)
+### Actions (3)
 - `actions/sea-staff-water-bolt.md`
 - `actions/sugar-staff-hex-cast.md`
 - `actions/sugar-staff-peppermint-cast.md`
 
-### Damage Types (5)
+### Damage Types (6)
 - `damage-types/dark-arrow.md`
 - `damage-types/desolate-dagger.md`
 - `damage-types/forsaken-sonic-boom.md`
@@ -45,7 +45,7 @@ For each object:
 - `damage-types/spirit-dinosaur.md`
 - `damage-types/tremorzilla-beam.md`
 
-### Enchantments (18)
+### Enchantments (38)
 - `enchantments/arrow-inducting.md`
 - `enchantments/bonking.md`
 - `enchantments/bouncing-bolt.md`
@@ -88,7 +88,7 @@ For each object:
 ### Equipment (1)
 - `equipment/limestone-spear.md`
 
-### Items (27)
+### Items (26)
 - `items/chocolate-ice-cream-scoop.md`
 - `items/cinder-brick.md`
 - `items/cloak-of-darkness.md`
@@ -119,7 +119,34 @@ For each object:
 ### Systems (1)
 - `systems/item-registry.md`
 
-**Total:** 75 objects (2 actions + 5 damage types + 18 enchantments + 1 equipment + 27 items + 1 system = 54 distinct entries, accounting for some multi-file objects)
+**Total:** 75 objects (3 actions + 6 damage types + 38 enchantments + 1 equipment + 26 items + 1 system = 75)
+
+## Progress by sub-lot
+
+### Sub-lote 2A — Actions (COMPLETED, pending publication)
+
+3/3 action contracts **causalmente provados** contra o selo 1.0.10; evidência complementar em [`REVALIDATION-LOT-2-ACTIONS-1.1.3.md`](REVALIDATION-LOT-2-ACTIONS-1.1.3.md).
+
+| Objeto | Classes 1.0.10→1.1.3 | Recursos | Resultado |
+|---|---|---|---|
+| `actions/sea-staff-water-bolt.md` | `SeaStaffItem` DIFF; `WaterBoltEntity` DIFF | idênticos | Equivalência material provada (som/swing não semântico) |
+| `actions/sugar-staff-hex-cast.md` | `SugarStaffItem` DIFF; `SugarStaffHexEntity` IDÊNTICO | idênticos | Equivalência material provada |
+| `actions/sugar-staff-peppermint-cast.md` | `SugarStaffItem` DIFF; `SpinningPeppermintEntity` DIFF; `SeaStaffItem` DIFF | idênticos | Equivalência material provada |
+
+### Sub-lote 2B — Damage types (COMPLETED, pending publication)
+
+6/6 contratos de tipo de dano **causalmente provados** contra o selo 1.0.10; evidência complementar em [`REVALIDATION-LOT-2-DAMAGE-TYPES-1.1.3.md`](REVALIDATION-LOT-2-DAMAGE-TYPES-1.1.3.md).
+
+| Objeto | JSON/factory | Consumidor(es) | Resultado |
+|---|---|---|---|
+| `damage-types/dark-arrow.md` | idênticos | `DarkArrowEntity` DIFF; factory @37 preservada | Contrato de dano preservado; delta de pickup (`Items.ARROW` + `tryPickup=false`) documentado |
+| `damage-types/desolate-dagger.md` | idênticos | `DesolateDaggerEntity` DIFF; 20/20 âncoras exatas; factory @339 | Equivalência material provada |
+| `damage-types/forsaken-sonic-boom.md` | idênticos | `ForsakenAttackGoal` e `ForsakenEntity` **byte-idênticos** | Equivalência material provada por hash |
+| `damage-types/gumball.md` | idênticos | `GumballEntity` DIFF; 29/29 âncoras exatas; `GumbeeperEntity` idêntico; factory @86 | Equivalência material provada (só constant pool) |
+| `damage-types/spirit-dinosaur.md` | idênticos | `DinosaurSpiritEntity` DIFF; 32/32 âncoras exatas; `ExtinctionSpearEntity` idêntico; factories @131/@58 | Equivalência material provada (só constant pool) |
+| `damage-types/tremorzilla-beam.md` | idênticos | `TremorzillaEntity` DIFF; helper com âncoras exatas; 2 callsites de feixe com `20.0F` + flag de feixe; Irradiated 6000/2 | Contrato de dano preservado; deslocamento de offsets em `tickBreath` documentado |
+
+Os 6 JSONs, as 6 tags de dano inventariadas e `ACDamageTypes.class` (`389fb88f…`) são **byte-idênticos** ao selo. `ACCompat.class` difere por hash, mas as âncoras usadas (`hurt`, `createEntity`, `effect`, `enchantLevel`) reaparecem com offset exato. Nenhuma ficha de damage-type foi promovida por mudança de hash; a única alteração material registrada é o pickup do Dark Arrow.
 
 ## Evidence Artifacts
 
@@ -127,7 +154,9 @@ For each object:
 - `EXACT-TECHNICAL-CONTRACTS-1.0.10.json` — sealed 1.0.10 technical contract manifest
 - `EXACT-EFFECT-CONTRACTS-1.0.10.json` — sealed 1.0.10 effect contract manifest
 - `CROSS-VERSION-REVALIDATION-1.0.10-1.1.3.md` — 121/75 cross-version triage
-- `REVALIDATION-LOT-1-UNCHANGED-TRIAGE-1.1.3.md` — Lot 1 complementary doc (methodologically conservative, needs per-object causal correction/supersession)
+- `REVALIDATION-LOT-1-UNCHANGED-TRIAGE-1.1.3.md` — Lot 1 complementary doc (17 UNCHANGED_BY_HASH)
+- `REVALIDATION-LOT-2-ACTIONS-1.1.3.md` — Sub-lote 2A complementary evidence (3/3 actions)
+- `REVALIDATION-LOT-2-DAMAGE-TYPES-1.1.3.md` — Sub-lote 2B complementary evidence (6/6 damage types)
 
 ## Tools
 
@@ -149,10 +178,12 @@ For each object:
 ## Progress Tracking
 
 - [x] Lot 1 completed (PR #1338 merged, HEAD `44e789306`)
-- [ ] Lot 2 analysis in progress
-- [ ] Per-object causal verification
-- [ ] 1.1.3 complementary evidence documentation
-- [ ] Indexes/ledger updates
+- [x] Lot 2 analysis in progress
+- [x] Sub-lote 2A actions: 3/3 causal equivalence proven (complementary doc written)
+- [x] Sub-lote 2B damage types: 6/6 contracts proven (complementary doc written)
+- [ ] Remaining Lot 2: 38 enchantments, 1 equipment, 26 items, 1 system
+- [x] 1.1.3 complementary evidence for actions and damage types documented
+- [ ] Indexes/ledger updates (ledger updated; provider INDEX unchanged per Lot 1 convention)
 - [ ] Validators run
 - [ ] PR creation
 - [ ] Gate verification
