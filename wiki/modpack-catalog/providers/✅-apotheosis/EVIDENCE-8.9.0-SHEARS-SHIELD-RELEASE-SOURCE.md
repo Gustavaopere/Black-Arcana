@@ -4,7 +4,7 @@ Estado: contrato técnico estático por fonte pinada e identidade de recurso bin
 
 ## Identidade reproduzível
 
-Os dez JSONs foram recuperados da revisão pinada em `src/main/resources/data/apotheosis/affixes/<id>.json`. SHA-256 recalculado sobre conteúdo UTF-8 sem reformatar (implementação SHA-256 conferida com vetor abc), com igualdade aos hashes de membros físicos das duas versões registrados em [delta](EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). Blob Git informado pelo fetch. Para reprodução: git show REV:PATH | sha256sum; confrontar também SHA-256 dos membros extraídos dos JARs físicos. Não se infere identidade de bytecode apenas do JSON.
+Os dez JSONs foram recuperados da revisão pinada em `src/generated/resources/data/apotheosis/affixes/<id>.json`. SHA-256 recalculado sobre conteúdo UTF-8 sem reformatar (implementação SHA-256 conferida com vetor abc), com igualdade aos hashes de membros físicos das duas versões registrados em [delta](EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). Blob Git informado pelo fetch. Para reprodução: git show REV:PATH | sha256sum; confrontar também SHA-256 dos membros extraídos dos JARs físicos. Não se infere identidade de bytecode apenas do JSON.
 
 | ID (namespace apotheosis) | Blob Git | SHA-256 do recurso |
 |---|---|---|
