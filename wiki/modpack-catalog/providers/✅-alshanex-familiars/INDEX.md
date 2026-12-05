@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 26/26.**
+**Fichas catalogadas (somente fichas detectadas): 27/27.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 26/26.**
+**Homologadas para perks (somente fichas detectadas): 27/27.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -48,6 +48,7 @@
 | ✅ | Megido | [spells/megido.md](spells/megido.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Summon Shadows | [spells/summon-shadows.md](spells/summon-shadows.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Switcheroo | [spells/switcheroo.md](spells/switcheroo.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Familiologist Familiar Survival | [systems/familiologist-familiar-survival.md](systems/familiologist-familiar-survival.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
@@ -55,6 +56,7 @@
 |---|---|---:|---:|---|
 | ✅ | Rituals | 19/19 (100.0%) | 19 | [Abrir índice](rituals/INDEX.md) |
 | ✅ | Spells | 7/7 (100.0%) | 7 | [Abrir índice](spells/INDEX.md) |
+| ✅ | Systems | 1/1 (100.0%) | 1 | [Abrir índice](systems/INDEX.md) |
 
 ## Critério do ✅
 

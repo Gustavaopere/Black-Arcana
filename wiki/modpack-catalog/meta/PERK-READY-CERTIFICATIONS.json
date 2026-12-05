@@ -38367,6 +38367,51 @@
         }
       }
     },
+    "✅-alshanex-familiars/systems/familiologist-familiar-survival.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/familiologist-familiar-survival.md",
+          "reason": "Registrador do evento e prioridade, ID interno do conjunto e nomes de equipamentos no publisher com SHA exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/familiologist-familiar-survival.md",
+          "reason": "Cancelamento, restauração de vida, restrições ao familiar, cancelamento de cast e recuperação delimitados no bytecode."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/familiologist-familiar-survival.md",
+          "reason": "Configuração de servidor, fórmula de ticks, piso da contagem, divisão inteira pelo Curio e persistência NBT."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/familiologist-familiar-survival.md",
+          "reason": "Evento fatal de familiar vinculado ao jogador, UUID no roster e reconciliação no ServerLevel do invocador."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/familiologist-familiar-survival.md",
+          "reason": "Gate das quatro peças e verificação do Curio sem débito ou cooldown próprio no handler do Alshanex."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/familiologist-familiar-survival.md",
+          "reason": "Autoridade do Alshanex, FamiliarsLib e Iron’s, prioridades dos handlers e atribuição de morte pendente de QA."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/familiologist-familiar-survival.md",
+          "reason": "Sonda e selo determinístico dos três JARs publisher, com instruções JVM e verificações de recursos e anotações."
+        }
+      }
+    },
     "✅-alshanex-familiars/rituals/duplicate-identity-vessel.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",

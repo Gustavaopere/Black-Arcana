@@ -1,10 +1,11 @@
-name: Alshanex 5.1 Fire Fist and publisher inventory
+name: Alshanex 5.1 publisher inventory, Fire Fist and familiar survival
 on:
   pull_request:
     branches: [main]
     paths:
       - '.github/workflows/alshanex-51-fire-fist.yml'
       - 'docs/qa/alshanex_51_fire_fist.py'
+      - 'docs/qa/alshanex_51_familiar_stun.*'
       - 'docs/qa/alshanex_403_end_mayhem.py'
       - 'docs/qa/alshanex_403_archmage_ritual_contract.py'
       - 'docs/qa/alshanex_403_exact_ritual_spell_abi.py'
@@ -13,11 +14,13 @@ on:
       - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-FIRE-FIST.*'
       - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/PUBLISHER-5.1-INVENTORY.md'
       - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/spells/fire-fist.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/familiologist-familiar-survival.md'
   push:
     branches: [main]
     paths:
       - '.github/workflows/alshanex-51-fire-fist.yml'
       - 'docs/qa/alshanex_51_fire_fist.py'
+      - 'docs/qa/alshanex_51_familiar_stun.*'
       - 'docs/qa/alshanex_403_end_mayhem.py'
       - 'docs/qa/alshanex_403_archmage_ritual_contract.py'
       - 'docs/qa/alshanex_403_exact_ritual_spell_abi.py'
@@ -26,6 +29,7 @@ on:
       - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-FIRE-FIST.*'
       - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/PUBLISHER-5.1-INVENTORY.md'
       - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/spells/fire-fist.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/familiologist-familiar-survival.md'
   workflow_dispatch:
 permissions:
   contents: read
@@ -54,6 +58,12 @@ jobs:
       - name: Replay Fire Fist and verify spell and ritual identities
         run: |
           python3 docs/qa/alshanex_51_fire_fist.py \
+            --alshanex build/alshanex-fire-fist/alshanex.jar \
+            --irons build/alshanex-fire-fist/irons.jar \
+            --familiarslib build/alshanex-fire-fist/familiarslib.jar --verify
+      - name: Replay Familiologist familiar survival
+        run: |
+          python3 docs/qa/alshanex_51_familiar_stun.py \
             --alshanex build/alshanex-fire-fist/alshanex.jar \
             --irons build/alshanex-fire-fist/irons.jar \
             --familiarslib build/alshanex-fire-fist/familiarslib.jar --verify
