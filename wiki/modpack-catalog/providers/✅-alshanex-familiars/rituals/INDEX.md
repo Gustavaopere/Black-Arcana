@@ -2,21 +2,21 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 15/19.**
+**Fichas catalogadas (somente fichas detectadas): 19/19.**
 
-**Barra das fichas catalogadas:** `███████████████░░░░░ 78.9%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 15/19.**
+**Homologadas para perks (somente fichas detectadas): 19/19.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████░░░░░ 78.9%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
@@ -33,10 +33,10 @@
 | ✅ | Magic Power Tier 3 | [ficha/magic-power-tier-3.md](magic-power-tier-3.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magic Resist Tier 2 | [ficha/magic-resist-tier-2.md](magic-resist-tier-2.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magic Resist Tier 3 | [ficha/magic-resist-tier-3.md](magic-resist-tier-3.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Necromancer Shard | [ficha/necromancer-shard.md](necromancer-shard.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Scorcher Shard | [ficha/scorcher-shard.md](scorcher-shard.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Scroll Reroll Station | [ficha/scroll-reroll-station.md](scroll-reroll-station.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Sculpture Workstation | [ficha/sculpture-workstation.md](sculpture-workstation.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Necromancer Shard | [ficha/necromancer-shard.md](necromancer-shard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Scorcher Shard | [ficha/scorcher-shard.md](scorcher-shard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Scroll Reroll Station | [ficha/scroll-reroll-station.md](scroll-reroll-station.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sculpture Workstation | [ficha/sculpture-workstation.md](sculpture-workstation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Summoner Shard | [ficha/summoner-shard.md](summoner-shard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Truth Mirror | [ficha/truth-mirror.md](truth-mirror.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 

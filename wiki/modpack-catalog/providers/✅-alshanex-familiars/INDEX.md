@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 22/26.**
+**Fichas catalogadas (somente fichas detectadas): 26/26.**
 
-**Barra das fichas catalogadas:** `████████████████░░░░ 84.6%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 22/26.**
+**Homologadas para perks (somente fichas detectadas): 26/26.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 84.6%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -35,10 +35,10 @@
 | ✅ | Magic Power Tier 3 | [rituals/magic-power-tier-3.md](rituals/magic-power-tier-3.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magic Resist Tier 2 | [rituals/magic-resist-tier-2.md](rituals/magic-resist-tier-2.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magic Resist Tier 3 | [rituals/magic-resist-tier-3.md](rituals/magic-resist-tier-3.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Necromancer Shard | [rituals/necromancer-shard.md](rituals/necromancer-shard.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Scorcher Shard | [rituals/scorcher-shard.md](rituals/scorcher-shard.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Scroll Reroll Station | [rituals/scroll-reroll-station.md](rituals/scroll-reroll-station.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Sculpture Workstation | [rituals/sculpture-workstation.md](rituals/sculpture-workstation.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Necromancer Shard | [rituals/necromancer-shard.md](rituals/necromancer-shard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Scorcher Shard | [rituals/scorcher-shard.md](rituals/scorcher-shard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Scroll Reroll Station | [rituals/scroll-reroll-station.md](rituals/scroll-reroll-station.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sculpture Workstation | [rituals/sculpture-workstation.md](rituals/sculpture-workstation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Summoner Shard | [rituals/summoner-shard.md](rituals/summoner-shard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Truth Mirror | [rituals/truth-mirror.md](rituals/truth-mirror.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | End Mayhem | [spells/end-mayhem.md](spells/end-mayhem.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -53,7 +53,7 @@
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ⚠️ | Rituals | 15/19 (78.9%) | 15 | [Abrir índice](rituals/INDEX.md) |
+| ✅ | Rituals | 19/19 (100.0%) | 19 | [Abrir índice](rituals/INDEX.md) |
 | ✅ | Spells | 7/7 (100.0%) | 7 | [Abrir índice](spells/INDEX.md) |
 
 ## Critério do ✅

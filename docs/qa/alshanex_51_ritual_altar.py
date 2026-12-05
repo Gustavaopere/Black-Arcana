@@ -14,6 +14,10 @@ from alshanex_403_end_mayhem import IRON_PREFIX, LIB_PREFIX, audit_jar
 from alshanex_51_familiar_tier_contract import TIER_CENTERS, TIER_OUTPUTS, TIER_PRESERVED_INGREDIENTS, audit_familiar_tiers
 from alshanex_51_fire_fist import IRONS, LIBRARY, PUBLISHER, PREFIX, SEAL as INVENTORY_SEAL, read_recipe
 from alshanex_51_megido import scoped_bytecode
+from alshanex_51_ritual_eggs import ADDITIONAL_TYPED_EGGS, audit_additional_eggs
+from alshanex_51_ritual_stations import STATION_OUTPUTS, audit_ritual_stations
+from alshanex_51_truth_mirror_contract import CENTER as MIRROR_CENTER, NAME as MIRROR_RECIPE, OUTPUT as MIRROR_OUTPUT
+from alshanex_51_truth_mirror_contract import audit_truth_mirror
 
 SEAL = INVENTORY_SEAL.with_name('EXACT-5.1-RITUAL-ALTAR.json')
 TYPED_EGGS = {
@@ -23,6 +27,7 @@ TYPED_EGGS = {
     'frostling_shard': 'alshanex_familiars:frostling_pet',
     'hunter_shard': 'alshanex_familiars:hunter_pet',
     'lightning_mage_shard': 'alshanex_familiars:mage_pet',
+    **ADDITIONAL_TYPED_EGGS,
 }
 GENERIC_EGG = 'familiar_egg'
 CREATE_VESSEL = 'identity_vessel'
@@ -34,17 +39,23 @@ PLAIN_OUTPUTS = {
     GENERIC_EGG: {'id': EGG_ITEM_ID},
     CREATE_VESSEL: {'id': VESSEL_ITEM},
     DUPLICATE_VESSEL: {'id': VESSEL_ITEM, 'count': 1},
+    MIRROR_RECIPE: MIRROR_OUTPUT,
+    **{name: {'id': facts['id']} for name, facts in STATION_OUTPUTS.items()},
 }
 PLAIN_CENTERS = {
     GENERIC_EGG: 'minecraft:sniffer_egg',
     CREATE_VESSEL: 'alshanex_familiars:pet_soul',
     DUPLICATE_VESSEL: VESSEL_ITEM,
+    MIRROR_RECIPE: MIRROR_CENTER,
+    **{name: facts['center'] for name, facts in STATION_OUTPUTS.items()},
 }
 PRESERVED_INGREDIENTS = {
     'druid_shard': {'minecraft:spore_blossom'},
     CREATE_VESSEL: {'irons_spellbooks:arcane_rune', 'minecraft:brewer_pottery_sherd'},
     DUPLICATE_VESSEL: {VESSEL_ITEM, 'irons_spellbooks:arcane_rune', 'minecraft:sculk_catalyst'},
     **TIER_PRESERVED_INGREDIENTS,
+    **{name: {item for item, consume in facts['inputs'] if not consume}
+       for name, facts in STATION_OUTPUTS.items()},
 }
 
 CORE = 'block/entity/RitualCorePedestalEntity'
@@ -652,6 +663,7 @@ def ritual_resources(jar, identity):
         }
     require(recipes == prior, 'publisher ritual inventory drift')
     certified = {name: recipes[name] for name in (*TYPED_EGGS, *PLAIN_OUTPUTS, *TIER_OUTPUTS)}
+    require(certified.keys() == recipes.keys(), 'certified stock ritual roster drift')
     for name, data in certified.items():
         inputs = data['peripheral_inputs']
         preserved = {item['ingredient'] for item in inputs if not item['consume']}
@@ -710,6 +722,9 @@ def main():
                                                     {}, VESSEL_LIBRARY_BINDINGS),
         'vessel_metadata': vessel_metadata(args.familiarslib),
         'familiar_tier_bytecode': audit_familiar_tiers(args.alshanex, args.irons, args.familiarslib, args.javap),
+        'additional_egg_bytecode': audit_additional_eggs(args.alshanex, args.irons, args.javap),
+        'truth_mirror_bytecode': audit_truth_mirror(args.alshanex, args.irons, args.familiarslib, args.javap),
+        'station_bytecode': audit_ritual_stations(args.alshanex, args.familiarslib, args.javap),
         'irons_visual_bytecode': scoped_bytecode(args.irons, args.javap, IRON_PREFIX,
                                                  IRON_PARTICLE_OVERLOADS, IRON_PARTICLE_BINDINGS),
         **ritual_resources(args.alshanex, alshanex['publisher_artifact']),
@@ -718,7 +733,7 @@ def main():
         require(result == SEAL.read_text(encoding='utf-8'), 'Alshanex 5.1 altar seal drift')
     else:
         args.output.write_text(result, encoding='utf-8')
-    print('PASS: exact Alshanex 5.1 manual altar and thirteen native recipe outputs')
+    print('PASS: exact Alshanex 5.1 manual altar and native recipe outputs')
 
 
 if __name__ == '__main__':

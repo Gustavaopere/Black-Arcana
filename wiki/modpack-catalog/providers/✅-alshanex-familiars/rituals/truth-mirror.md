@@ -1,44 +1,49 @@
 # Truth Mirror
 
-**✅ Contrato técnico estático do ritual** · Alshanex’s Familiars 4.0.3 · `STATIC_TECHNICAL_CATALOG_ONLY`
+**✅ Contrato técnico estático do altar manual** · Alshanex’s Familiars 5.1 · `STATIC_TECHNICAL_CATALOG_ONLY` · `SHA_EXACT_BINARY_BEHAVIOR`
 
-O altar transforma o Visibility Ring do Iron’s Spells em um espelho que pode revelar um familiar impostor. O craft e o uso posterior têm custos e receptores próprios. [Evidência no JAR exato](../EXACT-4.0.3-REMAINING-RITUALS.md#truth-mirror)
+O guia chama o item de **Mirror of Truth** e indica seu uso para revelar um Illusionist disfarçado de familiar. O altar fabrica o espelho a partir do Visibility Ring do Iron’s. A revelação é uma interação posterior. [Contrato do altar 5.1](../EXACT-5.1-RITUAL-ALTAR.md)
 
-| Identidade | Valor |
+| Campo | Declaração da receita |
 |---|---|
-| Receita | `alshanex_familiars:ritual_recipes/truth_mirror` |
+| ID | `alshanex_familiars:ritual_recipes/truth_mirror` |
+| Recurso | `data/alshanex_familiars/recipe/ritual_recipes/truth_mirror.json` |
 | Tipo | `alshanex_familiars:ritual_recipe` |
-| Saída | `alshanex_familiars:truth_mirror` |
-| Contagem semântica | `COUNTED_EXACT` · um ritual do provider |
+| Núcleo | `irons_spellbooks:visibility_ring` |
+| Saída | `alshanex_familiars:truth_mirror`. O recurso declara apenas o ID e a contagem vem do codec de `ItemStack`. |
+| Partícula | `minecraft:enchanted_hit` |
+| SHA-256 do JSON | `b5c16686aa5b853955eb832be74fa5ae0beb2f3801f7742f6b31ee3ef9a7acff` |
 
-## Custo e montagem
-
-O núcleo recebe `irons_spellbooks:visibility_ring`. O altar exige as quatro `FamiliarStatueEntity` nos pontos cardeais, na mesma altura e a dois blocos do núcleo. Cada estátua recebe uma unidade de um ingrediente. A ordem é livre.
-
-| Item periférico | Quantidade | Destino |
+| Periférico na ordem do JSON | `count` | `consume` |
 |---|---:|---|
-| `minecraft:gold_ingot` | 1 | Consumido |
-| `irons_spellbooks:mithril_ingot` | 1 | Consumido |
-| `irons_spellbooks:shriving_stone` | 1 | Consumido |
-| `irons_spellbooks:divine_pearl` | 1 | Consumido |
+| `minecraft:gold_ingot` | 1 | `true` |
+| `irons_spellbooks:mithril_ingot` | 1 | `true` |
+| `irons_spellbooks:shriving_stone` | 1 | `true` |
+| `irons_spellbooks:divine_pearl` | 1 | `true` |
 
-`RitualRecipeType.matches` verifica o item central e as quatro quantidades. `RitualCorePedestalEntity.completeRitual` limpa os ingredientes consumíveis e substitui o anel por uma unidade de Truth Mirror. O craft usa itens e tempo de altar, sem mana, XP ou cooldown por jogador na rota examinada.
+## Execução no altar manual
 
-## Duração, receptores e automação
+`RitualHelper.getSurroundingPedestals` consulta quatro estátuas na mesma altura do núcleo, a dois blocos nas direções cardeais. Os quatro ingredientes distintos podem trocar de posição entre elas. O matching usa cópias das pilhas. Na conclusão, o débito limpa as quatro pilhas periféricas e `completeRitual` instala a saída montada no lugar do anel.
 
-`RitualCorePedestalEntity.tick` conclui após **100 incrementos válidos** no servidor. A receita solicita a partícula `minecraft:enchanted_hit` a cada dez incrementos, e o núcleo solicita o efeito visual de Evocation no final. Retirar um periférico pausa o contador enquanto o central é elegível. Trocar o central reinicia o progresso. Os receptores do craft são os inventários de bloco. Dano, status e projéteis são inaplicáveis à produção do item.
+A fabricação exige **100 ticks processados com a receita válida**. A perda de validade zera o contador. O núcleo persiste a pilha, as flags e o contador em NBT. O alvo desse fluxo é o inventário de bloco. Os custos da montagem são o anel e os quatro periféricos. [Geometria, relógio e persistência](../EXACT-5.1-RITUAL-ALTAR.md)
 
-O Ritual Automator procura a receita pelo ID completo e usa o inventário abaixo dele. Cada transferência usa 20 ticks de processamento. O núcleo seleciona a receita pelos ingredientes presentes. A coleta compara item e components e tenta entregar o espelho ao inventário. A saída que não cabe ou perde o armazenamento é encaminhada para drop. [Fluxo comum do altar e da automação](../EXACT-4.0.3-ARCHMAGE-RITUAL.md)
+## Revelação, alvo e desgaste
 
-## Uso posterior do espelho
+`ItemRegistry.<clinit> @887–898` vincula `TRUTH_MIRROR` ao construtor do item. `TruthMirror.<init> @8–19` declara raridade `EPIC`, pilha máxima 1 e **durabilidade 3**. `interactLivingEntity @0–32` exige a classe `AbstractSpellCastingPet` e execução no servidor antes de ler a flag de impostor. Nos casos que passam, os ramos de revelação dependem dessa flag e de `getSummoner()`.
 
-`ItemRegistry.TRUTH_MIRROR` instancia `TruthMirror`, que configura raridade épica, stack máxima 1 e durabilidade máxima 3. `interactLivingEntity` recebe a entidade clicada e só entra na rota de uso em um `AbstractSpellCastingPet` no servidor. Para a troca de entidade, exige flag de impostor e um dos dois ramos a seguir.
+- **Invocador resolvido como nulo.** Em `@35–230`, cria um Illusionist na posição e no yaw do alvo. A criação usa os valores padrão da nova entidade para os campos que o outro ramo copia. O resolvedor trabalha com cache e UUID, então o retorno nulo deixa em aberto o estado de dono persistido.
+- **Invocador resolvido.** Em `@233–242`, `LivingEntity.is` compara o invocador com o jogador da interação. No ramo aceito, `@268–315` copia os acumulados de armadura, vida e fúria, estado de bloqueio e UUID de dono. Em seguida copia posição e yaw. O setter de dono grava o UUID em dados sincronizados.
 
-- Se `getSummoner()` devolve `null`, solicita um `IllusionistPetEntity` na posição e rotação do alvo, sem copiar os campos do ramo com invocador resolvido.
-- Se o retorno está presente, compara com o jogador por `LivingEntity.is`. No ramo aceito copia stacks de armadura, vida e fúria, estado de bloqueio, UUID de dono, posição e yaw. O resultado `null` vem do resolvedor de dono e, por si, não comprova ausência de um UUID salvo.
+Os dois ramos pedem a inserção da nova entidade, descartam o retorno de `addFreshEntity` e pedem a remoção do alvo original com `DISCARDED`. A apresentação inclui 25 partículas `POOF` e uma Blastwave de Evocation com parâmetro 2. A tentativa de inserção, a remoção e os efeitos visuais são chamadas distintas.
 
-Ambos os ramos solicitam partículas, descartam o retorno de `addFreshEntity` e pedem a remoção do impostor. A rota pede **1 de desgaste** com `EquipmentSlot.MAINHAND` e retorna `SUCCESS` mesmo quando o alvo é um familiar sem flag de impostor ou a comparação com o invocador falha. Alvo incompatível e execução cliente retornam `FAIL`. O débito efetivo e a aceitação da nova entidade dependem do host. [Offsets e limites](../EXACT-4.0.3-REMAINING-RITUALS.md#truth-mirror)
+A execução servidor que passa pelo gate inicial alcança `hurtAndBreak(1, jogador, MAINHAND) @488` e retorna `SUCCESS @491`. Isso inclui o familiar sem flag de impostor e o ramo de invocador resolvido cuja comparação falha. A classe incompatível ou o lado cliente seguem a `FAIL @495`. O código comprova a solicitação de desgaste. O débito efetivo, mão secundária e transição do familiar no registro continuam em QA. [Selo 5.1](../EXACT-5.1-RITUAL-ALTAR.json)
 
-## Integração e QA
+## Illusionist, avanço e integração
 
-Alshanex controla o consumo do altar e a revelação. RPG Skill Tree e Enshrouded podem usar esta ficha para identificar a fronteira entre craft, desgaste e troca de entidade. Hooks mutadores e atribuição de Mastery continuam `NOT_VERIFIED`. `physical_qa=NOT_TESTED`, `perk_certification=NOT_CERTIFIED`, `mutation=NO_MUTATION`.
+A fábrica `EntityRegistry.<clinit> @110–120` registra `alshanex_familiars:illusionist_pet` com dimensões 1,0 × 1,0 e parâmetro bruto de rastreamento 64. `CommonSetup.onAttributeCreate @115–130` associa os atributos declarados de vida 30, ataque 3, knockback 0, `FOLLOW_RANGE` 24 e movimento 0,30. A troca pede avanço para `ServerPlayer` com o critério `familiarslib:illusionist_reveal`. O recurso do avanço **Impostor!** declara recompensa de **50 XP**. A recompensa pertence ao avanço e a chamada ao critério sucede a tentativa de inserir o novo familiar.
+
+Para integração, a conclusão do altar, a solicitação de desgaste, o critério de avanço e a troca efetiva de entidade têm gatilhos próprios. O certificado cobre a execução estática do altar manual e do consumidor nativo. Automator, compatibilidade de autorização, persistência do dono e aceitação de spawn em jogo seguem pendentes. `installed_artifact_identity=NOT_VERIFIED` · `mutating_hook=NOT_VERIFIED` · `physical_qa=NOT_TESTED` · `perk_certification=NOT_CERTIFIED` · `NO_MUTATION`. [Relatório e reprodução](../EXACT-5.1-RITUAL-ALTAR.md)
+
+## Evidência histórica
+
+O recurso da receita e a classe `TruthMirror` preservam o SHA-256 da 4.0.3. A classe tem hash `19f0507b24940eb971ee495ad831b87ae80fe3e810d00b099641c196027154d3`. O selo 5.1 verifica novamente os registros e consumidores da versão atual. O relatório 4.0.3 registra o uso histórico e o relógio do altar que pausava ao perder um periférico com o centro elegível. [Espelho na 4.0.3](../EXACT-4.0.3-REMAINING-RITUALS.md#truth-mirror) · [Altar histórico](../EXACT-4.0.3-ARCHMAGE-RITUAL.md)
