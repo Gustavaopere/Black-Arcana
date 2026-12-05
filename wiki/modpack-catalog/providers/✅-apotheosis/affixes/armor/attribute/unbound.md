@@ -1,5 +1,20 @@
 # Unbound
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
+
+## Atualização diferencial da versão instalada (04/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:armor/attribute/unbound, codec apotheosis:attribute. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; Minecraft 1.21.1 / NeoForge 21.1.250 / Java 21. Recurso data/apotheosis/affixes/armor/attribute/unbound.json, SHA-256 atual 7ed9a36a07cade0b411a748352583e0cf23930f78dfa4c7e47a877612321af63, histórico 7ed9a36a07cade0b411a748352583e0cf23930f78dfa4c7e47a877612321af63; JSON semanticamente igual. Magnitudes e parâmetros históricos mantidos. Definição stock: {"attribute": "neoforge:creative_flight", "categories": ["apotheosis:chestplate"], "definition": {"affix_type": "stat", "exclusive_set": ["apotheosis:armor/attribute/winged"], "weights": {"pinnacle": {"quality": 0.2, "weight": 1}}}, "operation": "add_value", "type": "apotheosis:attribute", "values": {"apotheosis:mythic": 1.0}}.
+
+CREATIVE_FLIGHT BooleanAttribute default false, sync, sanitizeValue retorna 0 para NaN/valor<=0, 1 para positivo. ADD_VALUE +1 constante; Mythic, Pinnacle com peso base 1 qualidade .2; exclusão bilateral com Winged na seleção. IPlayerExtension.mayFly retorna abilities.mayfly OR atributo>0. ServerGamePacketListenerImpl.handlePlayerAbilities (0–44) assegura thread e grava flying = intenção && mayFly; ServerPlayer.doTick (472–501) desliga flying e chama onUpdateAbilities se perde permissão. LocalPlayer.aiStep consulta mayFly. Não inicia voo automaticamente, não retira permissão de game mode, não concede voo de élitro. Alvo Player; sem distância, custo, duração em ticks ou projétil próprios.
+
+Composição de atributos, grupos de slot e produtor de nível já demonstrados no dossiê diferencial anterior. Produtor de nível e Malice, filtros, persistência, callsites e hashes em [dossiê físico deste lote](../../../EVIDENCE-8.9.0-ARMOR-FLIGHT-REDUCTION-EFFECTS.md) e [delta compartilhado](../../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). Não cria cast, fonte de dano, projétil, área ou custo próprio, salvo dano do consumidor instant_health invertido expressamente descrito. Pontos observáveis não constituem autorização de hooks. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Datapacks externos, coexistência e QA física não testados.
+
+## Registro histórico preservado — versão 8.8.0
+
+As seções seguintes mantêm a evidência histórica de fonte pinada. Em caso de divergência prevalece a seção atual.
+
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 Solicita atributo de voo criativo; loot mítico restrito a Pinnacle.

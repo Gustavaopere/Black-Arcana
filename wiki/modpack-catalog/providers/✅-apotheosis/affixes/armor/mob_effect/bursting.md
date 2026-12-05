@@ -1,5 +1,20 @@
 # Bursting
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
+
+## Atualização diferencial da versão instalada (04/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:armor/mob_effect/bursting, codec apotheosis:mob_effect. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; Minecraft 1.21.1 / NeoForge 21.1.250 / Java 21. Recurso data/apotheosis/affixes/armor/mob_effect/bursting.json, SHA-256 atual 4ef2bbe96b53b267f5726cbdc6a7e8bed656c7aeca593f50a7de7b1609f6ba01, histórico 4ef2bbe96b53b267f5726cbdc6a7e8bed656c7aeca593f50a7de7b1609f6ba01; JSON semanticamente igual. Magnitudes e parâmetros históricos mantidos. Definição stock: {"definition": {"affix_type": "basic_effect", "exclusive_set": ["apotheosis:armor/mob_effect/revitalizing"], "weights": {"quality": 0.1, "weight": 25}}, "mob_effect": "apothic_attributes:vitality", "target": "hurt_self", "type": "apotheosis:mob_effect", "types": ["apotheosis:chestplate", "apotheosis:leggings"], "values": {"apotheosis:epic": {"amplifier": 0.0, "cooldown": 300, "duration": 200.0}, "apotheosis:mythic": {"amplifier": {"max": 1.0, "min": 0.0, "step": 0.25}, "cooldown": 300, "duration": 200.0}}}.
+
+HURT_SELF: apothic_attributes:vitality, Epic/Mythic, duração 200 ticks. VitalityEffect construtor (16–35) registra HEALING_RECEIVED ADD_VALUE +0.2 com ID bursting_vitality; MobEffect.AttributeTemplate.create(A) sem curva usa amount*(A+1). A=0/1/2 implica +0.2/+0.4/+0.6; AttributeEvents.heal HIGH multiplica cura solicitada pelo atributo efetivo (base 1), cancela <=0. Não cura por si nem aumenta cura de todo caster; interage com Spiritual e demais modificadores. Exclusão bilateral com Revitalizing.
+
+Cadeia TAIL EnchantmentHelper.doPostAttackEffectsWithItemSource -> vítima.getAllSlots -> AffixInstance.doPostHurt -> MobEffectAffix.applyEffect. Servidor, categoria/raridade, CD por receptor+ID com CDR vivo; addEffect sem owner explícito e inicia CD não zero mesmo se addEffect false. Sem stack_on_reapply stock; duração/A via getInt; persistência do efeito e tracker nativos. Produtor de nível e Malice, filtros, persistência, callsites e hashes em [dossiê físico deste lote](../../../EVIDENCE-8.9.0-ARMOR-FLIGHT-REDUCTION-EFFECTS.md) e [delta compartilhado](../../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). Não cria cast, fonte de dano, projétil, área ou custo próprio, salvo dano do consumidor instant_health invertido expressamente descrito. Pontos observáveis não constituem autorização de hooks. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Datapacks externos, coexistência e QA física não testados.
+
+## Registro histórico preservado — versão 8.8.0
+
+As seções seguintes mantêm a evidência histórica de fonte pinada. Em caso de divergência prevalece a seção atual.
+
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 Vitality no portador; [ALObjects.java](https://github.com/Shadows-of-Fire/Apothic-Attributes/blob/686361b2c7b0e76bf4158890bb8a2e42ef805622/src/main/java/dev/shadowsoffire/apothic_attributes/api/ALObjects.java) registra [VitalityEffect.java](https://github.com/Shadows-of-Fire/Apothic-Attributes/blob/686361b2c7b0e76bf4158890bb8a2e42ef805622/src/main/java/dev/shadowsoffire/apothic_attributes/mob_effect/VitalityEffect.java), modificador apothic_attributes:bursting_vitality, healing_received ADD_VALUE 0,2×(A+1). A=0/1/2 → fator isolado 1,2/1,4/1,6 sobre base 1. [Spiritual](../attribute/spiritual.md) documenta AttributeEvents.heal: multiplica cura solicitada pelo atributo efetivo; cancela resultado ≤0. Não gera cura sozinho; pode afetar Revitalizing se ativo na hora da cura. Exclusividade na geração do mesmo item, não entre peças.

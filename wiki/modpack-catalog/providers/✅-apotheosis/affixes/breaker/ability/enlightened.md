@@ -1,5 +1,20 @@
 # Enlightened
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
+
+## Atualização diferencial da versão instalada (04/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:breaker/ability/enlightened, codec apotheosis:enlightened. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; MC 1.21.1 / NeoForge 21.1.250 / Java 21. Recurso data/apotheosis/affixes/breaker/ability/enlightened.json; SHA-256 atual 1087ef1fd07bd1835148735cb1c6ffa45385a2f57997a41f749c7ddc2aba0df2, histórico 1087ef1fd07bd1835148735cb1c6ffa45385a2f57997a41f749c7ddc2aba0df2; JSON semanticamente igual. Definição stock: {"definition": {"affix_type": "ability", "exclusive_set": [], "weights": {"quality": 0.1, "weight": 25}}, "type": "apotheosis:enlightened", "values": {"apotheosis:epic": {"max": 5.0, "min": 10.0, "step": -1.0}, "apotheosis:mythic": {"max": 0.0, "min": 5.0, "step": -1.0}, "apotheosis:rare": {"max": 8.0, "min": 12.0, "step": -1.0}}}.
+
+Categoria isBreaker e raridade no mapa (Rare/Epic/Mythic). StepFunction.getInt usa truncamento depois da quantização; passo -1, nível persistível [0,2]. Custos solicitados Rare 12→8, Epic 10→5, Mythic 5→0; L=2 respectivamente 4, 0, -5. Não é custo líquido. ItemStackMixin.apoth_useItemOnBlockPost RETURN (0–99) só roda se resultado não consome ação e evento não cancelado, gemas primeiro e primeiro afixo com retorno não nulo. EnlightenedAffix.onItemUse (0–81) chama AdventureConfig.torchItem.useOn(ctx) diretamente, se consome ação restaura count em 1 apenas se stack vazia, solicita hurtAndBreak na mão de origem e retorna SUCCESS; caso contrário delega ao default. Configuração física Torch Placement Item=minecraft:torch, loader resolve registry e rejeita AIR/erro com fallback TORCH. Sem inventário separado de tochas; contexto pertence à ferramenta. Colocação nativa e liquidação de durabilidade detalhadas no dossiê; não há mana, cooldown, entidade, AOE ou dano de ataque. Valor negativo pode reparar item danificado no caminho default, sem garantia de coexistência física. Não considerar colocação pós-wrapper como coberta automaticamente pela transação de snapshots do host.
+
+Cadeia de produtores, consumidores, filtros, persistência, custos e fronteira de autorização no [dossiê físico deste lote](../../../EVIDENCE-8.9.0-BREAKER-ABILITY-RADIAL.md) e [delta compartilhado](../../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). Magnitudes/definições históricas mantidas. AFFIXES/RARITY persistem na stack. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Datapacks externos, coexistência, proteção de região e QA física não verificados.
+
+## Registro histórico preservado — versão 8.8.0
+
+As seções seguintes mantêm a evidência histórica de fonte pinada. Em divergência prevalece a seção atual.
+
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 **Identidade:** provider apotheosis; registry dinâmico apotheosis:affix; ID `apotheosis:breaker/ability/enlightened`; codec `apotheosis:enlightened`; tipo `ability`. JAR Apotheosis-1.21.1-8.8.0.jar, SHA-1 histórico `1e4837fcaf24fe73dba1082656736d872690b303`; Minecraft 1.21.1 / NeoForge 21.1.250 / Java 21; artefato não relido. [enlightened.json](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/generated/resources/data/apotheosis/affixes/breaker/ability/enlightened.json) blob `44f0e840f02721c0fdc55719695ac1b86efbad35`. Categorias `apotheosis:breaker` (canApplyTo testa cat.isBreaker(), não campo JSON). Peso/qualidade stock `{"quality":0.1,"weight":25}`; exclusividade `[]`, filtro bilateral em geração.   Raridades ausentes no mapa são inelegíveis quando este existe.

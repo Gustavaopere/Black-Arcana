@@ -1,5 +1,20 @@
 # Intricate
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
+
+## Atualização diferencial da versão instalada (04/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:melee/attribute/intricate, codec apotheosis:attribute. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; MC 1.21.1 / NeoForge 21.1.250 / Java 21. Recurso data/apotheosis/affixes/melee/attribute/intricate.json; SHA-256 atual e0f8bba5118ba3558d57430e124577e7b646bb49cb4a56a63c6eaff89038d290, histórico e0f8bba5118ba3558d57430e124577e7b646bb49cb4a56a63c6eaff89038d290; JSON semanticamente igual. Definição stock: {"attribute": "apothic_attributes:crit_chance", "categories": ["apotheosis:melee_weapon", "apotheosis:trident", "apotheosis:bow"], "definition": {"affix_type": "stat", "exclusive_set": [], "weights": {"quality": 0.1, "weight": 25}}, "operation": "add_value", "type": "apotheosis:attribute", "values": {"apotheosis:common": {"max": 0.2, "min": 0.1}, "apotheosis:epic": {"max": 0.35, "min": 0.15}, "apotheosis:mythic": {"max": 0.55, "min": 0.25}, "apotheosis:rare": {"max": 0.25, "min": 0.1}, "apotheosis:uncommon": {"max": 0.2, "min": 0.1}}}.
+
+CRIT_CHANCE ADD_VALUE, base .05, [0,10], sync; melee_weapon/trident MAINHAND, bow HAND. No callback AA apothCriticalStrike HIGH, source.getEntity LivingEntity (responsável, não direct entity), lê C e K vivos; rejeita tag cannot_critically_strike. RNG da vítima nextFloat<=C e K>1 para cada iteração; C-=1, bônus D0*(K-1), K*=.85F, até falha. Overcrit possível acima de 1, sem cap artificial de 100%; comparação inclusiva pode aceitar float zero mesmo C=0, não garantir chance nula matemática. D0 é o valor do evento na entrada deste listener; bônus aditivos, não multiplicativos entre iterações. Não muda CriticalHitEvent vanilla nem congela stats no disparo; projétil pode consumir atributo atual do responsável. Sem proc novo de cura ou dano independente.
+
+Produtores, consumidores, condições, fórmulas, atribuição e limites no [dossiê físico](../../../EVIDENCE-8.9.0-MELEE-COMBAT-ATTRIBUTES.md) e [delta compartilhado](../../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). AFFIXES/RARITY persistem na stack. Afixo passivo, sem cast, custo de mana, cooldown/charges, novo owner, área ou projétil próprios. Custos nativos do ataque permanecem. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Datapacks externos, coexistência e QA física não verificados.
+
+## Registro histórico preservado — versão 8.8.0
+
+As seções seguintes mantêm a evidência histórica de fonte pinada. Em divergência prevalece a seção atual.
+
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 ## Identidade e elegibilidade

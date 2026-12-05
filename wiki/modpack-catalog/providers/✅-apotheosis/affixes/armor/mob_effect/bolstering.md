@@ -1,5 +1,20 @@
 # Bolstering
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
+
+## Atualização diferencial da versão instalada (04/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:armor/mob_effect/bolstering, codec apotheosis:mob_effect. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; Minecraft 1.21.1 / NeoForge 21.1.250 / Java 21. Recurso data/apotheosis/affixes/armor/mob_effect/bolstering.json, SHA-256 atual b65c694204994048dc399f5b4bd84e7f0913c3979f74fce6ec3b04b4ed95d4c3, histórico b65c694204994048dc399f5b4bd84e7f0913c3979f74fce6ec3b04b4ed95d4c3; JSON semanticamente igual. Magnitudes e parâmetros históricos mantidos. Definição stock: {"definition": {"affix_type": "basic_effect", "exclusive_set": [], "weights": {"quality": 0.1, "weight": 25}}, "mob_effect": "minecraft:resistance", "target": "hurt_self", "type": "apotheosis:mob_effect", "types": ["apotheosis:chestplate", "apotheosis:leggings"], "values": {"apotheosis:epic": {"amplifier": {"max": 1.0, "min": 0.0, "step": 0.2}, "cooldown": 240, "duration": {"max": 140.0, "min": 80.0, "step": 20.0}}, "apotheosis:mythic": {"amplifier": {"max": 1.0, "min": 0.0, "step": 0.5}, "cooldown": 240, "duration": {"max": 160.0, "min": 80.0, "step": 20.0}}, "apotheosis:rare": {"amplifier": 0.0, "cooldown": 240, "duration": {"max": 120.0, "min": 80.0, "step": 20.0}}, "apotheosis:uncommon": {"amplifier": 0.0, "cooldown": 240, "duration": {"max": 100.0, "min": 40.0, "step": 20.0}}}}.
+
+HURT_SELF: minecraft:resistance no portador, não retroage ao ataque que disparou post-hurt. LivingEntity.getDamageAfterMagicAbsorb (0–73) retorna antes para BYPASSES_EFFECTS; resistência não aplicada para BYPASSES_RESISTANCE; com A zero-based, D_res=max(0,D*(25-5*(A+1))/25), redução positiva registrada em DamageContainer.MOB_EFFECTS (74–111). É etapa antes da proteção, não dano final; não equivale a invulnerabilidade. CD do receptor.
+
+Cadeia TAIL EnchantmentHelper.doPostAttackEffectsWithItemSource -> vítima.getAllSlots -> AffixInstance.doPostHurt -> MobEffectAffix.applyEffect. Servidor, categoria/raridade, CD por receptor+ID com CDR vivo; addEffect sem owner explícito e inicia CD não zero mesmo se addEffect false. Sem stack_on_reapply stock; duração/A via getInt; persistência do efeito e tracker nativos. Produtor de nível e Malice, filtros, persistência, callsites e hashes em [dossiê físico deste lote](../../../EVIDENCE-8.9.0-ARMOR-FLIGHT-REDUCTION-EFFECTS.md) e [delta compartilhado](../../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). Não cria cast, fonte de dano, projétil, área ou custo próprio, salvo dano do consumidor instant_health invertido expressamente descrito. Pontos observáveis não constituem autorização de hooks. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Datapacks externos, coexistência e QA física não testados.
+
+## Registro histórico preservado — versão 8.8.0
+
+As seções seguintes mantêm a evidência histórica de fonte pinada. Em caso de divergência prevalece a seção atual.
+
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 Resistance no portador; não retroage ao golpe que disparou o callback. [LivingEntity.java](https://github.com/Soumeh/1.21.1-Deobfuscated/blob/414d16968de22d168f6b636a9e8d1f80401161d7/minecraft/src/net/minecraft/entity/LivingEntity.java) modifyAppliedDamage (Mojang getDamageAfterMagicAbsorb) após armadura: se não BYPASSES_EFFECTS nem BYPASSES_RESISTANCE, D'=max(0,D×(25−5×(A+1))/25); A=0/1/2 corresponde a 20/40/60%. [LivingEntity.java.patch](https://github.com/neoforged/NeoForge/blob/327897179428559b4dd7fd29ef3f9f83aa40452f/patches/net/minecraft/world/entity/LivingEntity.java.patch) registra redução MOB_EFFECTS. Encantamentos, absorção e outros handlers permanecem. Não é atributo de armadura.

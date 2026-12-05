@@ -1,5 +1,20 @@
 # Telepathic
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
+
+## Atualização diferencial da versão instalada (04/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:generic/telepathic, codec apotheosis:telepathic. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; MC 1.21.1 / NeoForge 21.1.250 / Java 21. Recurso data/apotheosis/affixes/generic/telepathic.json; SHA-256 atual a8fae1a8b4e3c52369cf3ca9dcba2c48433f116817bd75d8ec3a5fc057d2d470, histórico a8fae1a8b4e3c52369cf3ca9dcba2c48433f116817bd75d8ec3a5fc057d2d470; JSON semanticamente igual. Definição stock: {"definition": {"affix_type": "basic_effect", "exclusive_set": [], "weights": {"quality": 0.1, "weight": 25}}, "rarities": ["apotheosis:rare", "apotheosis:epic", "apotheosis:mythic"], "type": "apotheosis:telepathic"}.
+
+Rare/Epic/Mythic, isLevelIndependent=true, excluído de Malice; isRanged=bow/trident, isMelee=melee_weapon/trident, isBreaker=breaker. Não inclui shears. AdventureEvents.dropsLowest (dois overloads, LOWEST) delega TelepathicAffix.drops. LivingDropsEvent (0–189): fonte direta AbstractArrow com owner não nulo consulta snapshot de afixos do projétil; destino posição atual do owner; senão direta LivingEntity usa mainhand atual. Nenhuma rota para Projectile genérico ou getEntity substituindo direct. Se habilitado e posição !=Vec3.ZERO, itera ItemEntity e setPos(DDD), setPickUpDelay(0). BlockDropsEvent (0–116): breaker LivingEntity, posição !=ZERO, consulta mainhand atual, não e.getTool; mesma operação. Não altera level, UUID target, stack, quantidade, movimento ou XP; não insere inventário. Sem distância máxima, raio, chance, mana, cooldown ou nível de efeito. Snapshot e coleta no dossiê, sem prometer proteção de região ou resultado entre dimensões.
+
+Cadeia causal, produtores, consumidores, condições, fórmulas, persistência e fronteiras no [dossiê físico deste lote](../../EVIDENCE-8.9.0-GENERIC-MELEE-ABSORPTION-KNOCKBACK.md) e [delta compartilhado](../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). AFFIXES/RARITY persistem na stack; não cria cast, fonte de dano ou projétil independente. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Datapacks externos e QA física não verificados.
+
+## Registro histórico preservado — versão 8.8.0
+
+As seções seguintes mantêm a evidência histórica de fonte pinada. Em divergência prevalece a seção atual.
+
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 Reposiciona drops existentes de blocos ou de entidades na posição do responsável elegível, zerando atraso de coleta. Não concede diretamente o item ao inventário.

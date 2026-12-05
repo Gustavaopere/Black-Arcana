@@ -1,5 +1,20 @@
 # Piercing
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
+
+## Atualização diferencial da versão instalada (04/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:melee/attribute/piercing, codec apotheosis:attribute. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; MC 1.21.1 / NeoForge 21.1.250 / Java 21. Recurso data/apotheosis/affixes/melee/attribute/piercing.json; SHA-256 atual 18c56649522dca6624a85c4c077f7d734f35a40a290cd97d919e9357e60bdece, histórico 18c56649522dca6624a85c4c077f7d734f35a40a290cd97d919e9357e60bdece; JSON semanticamente igual. Definição stock: {"attribute": "apothic_attributes:armor_pierce", "categories": ["apotheosis:melee_weapon", "apotheosis:trident", "apotheosis:bow"], "definition": {"affix_type": "stat", "exclusive_set": [], "weights": {"quality": 0.1, "weight": 25}}, "operation": "add_value", "type": "apotheosis:attribute", "values": {"apotheosis:common": {"max": 4.0, "min": 2.0, "step": 0.25}, "apotheosis:epic": {"max": 10.0, "min": 5.0, "step": 0.25}, "apotheosis:mythic": {"max": 12.0, "min": 5.0, "step": 0.25}, "apotheosis:rare": {"max": 8.0, "min": 4.0, "step": 0.25}, "apotheosis:uncommon": {"max": 4.0, "min": 2.0, "step": 0.25}}}.
+
+ARMOR_PIERCE ADD_VALUE, base 0, [0,1000], sync; melee_weapon/trident MAINHAND, bow HAND. Host LivingEntity.getDamageAfterArmorAbsorb pula esta rota se BYPASSES_ARMOR; caso contrário CombatRulesMixin overwrite getDamageAfterAbsorb(LivingEntity,float,DamageSource,float,float) delega ALCombatRules.getDamageAfterArmor. Responsável source.getEntity LivingEntity, valores atuais de ARMOR_SHRED e ARMOR_PIERCE. Calcula resistencia r=getBypassResistance(D,A,T) sobre armadura original antes das reduções. S>.001F -> A1=A*(1-S*(1-r)); P>.001F -> A2=A1-P*(1-r); sem cada gate, mantém valor anterior. Com fórmulas default e arquivo instalado r=min(.02*T,.6); A2<=0 retorna D*(1+.015*(-A2)) e não chama modificador de efetividade de encantamento. A2>0 calcula k=a/(a+A2), a=10 se D<20, senão 10+(D-20)/2; se source.getWeaponItem !=null e vítima em ServerLevel, e=clamp(modifyArmorEffectiveness(...,1-k),0,1), k=1-e; retorna D*k. Config custom pode alterar a, k, r, fator negativo; r custom clampa [0,1], k custom não tem clamp próprio antes do ramo de encantamento. Não altera atributo de armadura persistentemente, não é PROT_PIERCE nem encantamento Piercing. Exemplo D=10,A=20,T=10,S=.25,P=5 -> r=.2,A2=12,D_after=100/22=4.545 HP (sem encantamento de efetividade), antes de resistência/proteção/absorção.
+
+Produtores, consumidores, condições, fórmulas, atribuição e limites no [dossiê físico](../../../EVIDENCE-8.9.0-MELEE-COMBAT-ATTRIBUTES.md) e [delta compartilhado](../../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). AFFIXES/RARITY persistem na stack. Afixo passivo, sem cast, custo de mana, cooldown/charges, novo owner, área ou projétil próprios. Custos nativos do ataque permanecem. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Datapacks externos, coexistência e QA física não verificados.
+
+## Registro histórico preservado — versão 8.8.0
+
+As seções seguintes mantêm a evidência histórica de fonte pinada. Em divergência prevalece a seção atual.
+
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 ## Identidade e elegibilidade

@@ -1,5 +1,20 @@
 # Infernal
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
+
+## Atualização diferencial da versão instalada (04/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:melee/attribute/infernal, codec apotheosis:attribute. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; MC 1.21.1 / NeoForge 21.1.250 / Java 21. Recurso data/apotheosis/affixes/melee/attribute/infernal.json; SHA-256 atual 75fadcbc14398a5853d2075d6bf4f60b7537029caff46caf0ed4f237cbda058a, histórico 75fadcbc14398a5853d2075d6bf4f60b7537029caff46caf0ed4f237cbda058a; JSON semanticamente igual. Definição stock: {"attribute": "apothic_attributes:fire_damage", "categories": ["apotheosis:melee_weapon", "apotheosis:trident"], "definition": {"affix_type": "stat", "exclusive_set": ["apotheosis:melee/attribute/glacial"], "weights": {"quality": 0.1, "weight": 25}}, "operation": "add_value", "type": "apotheosis:attribute", "values": {"apotheosis:epic": {"max": 6.0, "min": 4.0, "step": 0.25}, "apotheosis:mythic": {"max": 10.0, "min": 4.0, "step": 0.25}, "apotheosis:rare": {"max": 5.0, "min": 2.0, "step": 0.25}, "apotheosis:uncommon": {"max": 4.0, "min": 2.0, "step": 0.25}}}.
+
+FIRE_DAMAGE, RangedAttribute base 0, faixa [0,1000], sync, ADD_VALUE; melee_weapon/trident MAINHAND, Uncommon–Mythic; exclusão bilateral com Glacial na seleção. q=atributo efetivo vivo, D=q*s ajustado por sweep. Tipo apothic_attributes:fire_damage, exhaustion .1, scaling when_caused_by_living_non_player; stock magic e bypasses_armor, não incluído em is_fire nem physical. Não excluído de crítico AA pelo tag stock. Dano direto mágico não é automaticamente bloqueado pelo gate IS_FIRE/Fire Resistance; outras imunidades/eventos podem rejeitar. Após hurt true, applyPostFireDamage soma int(10*D) ao remainingFireTicks existente usando setter direto, não delta de HP, sem cap explícito próprio, sem ignição via igniteForTicks/BURNING_TIME. Exemplo D=6, contador 20: passa a 80 ticks (nominal 4 s restantes a 20 TPS). Contador inicial pode ser negativo; soma não garante ignição. Entity.baseTick server aplica onFire com 1 HP solicitado a cada múltiplo positivo de 20 fora de lava, decrementa 1 por tick; fireImmune decrementa 4 e clearFire se negativo; ambiente/estado host pode apagar. onFire é fonte separada sem novo owner explícito do afixo, sujeita à resistência ao fogo. Entity.saveWithoutId persiste Fire como short (conversão i2s), load usa getShort; não garantir persistência exata de inteiro fora de faixa short. Sem novo projétil ou AOE.
+
+Cadeia compartilhada: LivingIncomingDamageEvent LOWEST (servidor, vítima viva, fonte direta LivingEntity e física, noRecurse) -> AuxDmgTracker.executeWith/attackWith -> hurt. Gate q>0.001 e força s>=.55, D=q*s, no sweep min(D,1+r*D); janela por tipo de dano/vítima, callback somente hurt true, restaura estado original de invulnerabilidade. Dano auxiliar pode cancelar ataque original se matar; tipos, autoria, persistência, gates, mitigação, custos e fórmulas no [dossiê físico](../../../EVIDENCE-8.9.0-MELEE-AUXILIARY-DAMAGE.md) e [delta compartilhado](../../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). Sem cast, custo, cooldown, AOE ou projétil próprios; custos nativos do ataque permanecem. AFFIXES/RARITY persistem na stack. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Datapacks e QA física não verificados.
+
+## Registro histórico preservado — versão 8.8.0
+
+As seções seguintes mantêm a evidência histórica de fonte pinada. Em divergência prevalece a seção atual.
+
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 ## Identidade e elegibilidade

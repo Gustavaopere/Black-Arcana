@@ -221,3 +221,31 @@ Fortunate, Unbound e Winged permanecem históricos: inspeções iniciais de algu
 | client-1.21.1-20240808.144430-srg.jar | net/minecraft/world/entity/ai/attributes/AttributeInstance.class | 734e75edbc569c72565a92e05653ae126fe554f4872faf72c0916463bef399ba |
 
 Reprodução: consultar API Modrinth version_file/<SHA-1>?algorithm=sha1 para o artefato histórico; calcular SHA-1/SHA-256 dos arquivos; zipfile.ZipFile para listar membros, comparar json.loads e bytes .class; javap -classpath JAR -p -c para as classes e métodos citados, javap -v -p para Inject, Redirect, SubscribeEvent e BootstrapMethods. Para host, classpath client patch; universal; SRG nesta ordem. Sem descompilar/copiar implementação. Sem QA física ou garantia de interação com mixins concorrentes; NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
+## Continuidade — fechamento de armadura
+
+O checkpoint de 13 migrações acima permanece histórico. [Lote complementar de 14 fichas](EVIDENCE-8.9.0-ARMOR-FLIGHT-REDUCTION-EFFECTS.md): Fortunate, Unbound, Winged, seis reduções e cinco efeitos. Agora 27/27 identidades das três famílias de armadura migradas, além dos cinco novos afixos 8.9.0 (32/99). Sem alteração do universo ou total de identidades certificadas. Próximo: breaker, em ordem de fichas e consumidores compartilhados.
+
+## Continuidade — Breaker, abilities e radial
+
+[Cinco contratos físicos migrados](EVIDENCE-8.9.0-BREAKER-ABILITY-RADIAL.md), 13/13 JSONs breaker iguais; somente 5/13 contratos atuais fechados, total afixos 37/99. Radial agrupado com Supermassive por consumidor comum. Próximo: quatro atributos breaker, Omnetic, Prosperous, Spelunkers, Swift. Nenhuma nova identidade.
+
+## Continuidade — fechamento Breaker
+
+[Oito contratos físicos migrados](EVIDENCE-8.9.0-BREAKER-ATTRIBUTES-LOOT-EFFECTS.md): Destructive, Experienced, Lengthy, Submerged, Omnetic, Prosperous, Spelunkers, Swift. 13/13 breaker atuais, 45/99 afixos stock atuais (inclui 5 novos). 882 registros não alterados; sem nova identidade. Próximo: família de afixos seguinte em ordem alfabética, verificando consumidores compartilhados.
+
+## Continuidade — Generic e primeiros Melee
+
+[Cinco contratos físicos migrados](EVIDENCE-8.9.0-GENERIC-MELEE-ABSORPTION-KNOCKBACK.md): Lucky, Telepathic, Berserking, Forceful e Vampiric. Generic 2/2, Melee 3/23, total 50/99 afixos atuais; 885 outros registros inalterados. Vampiric agrupado com Berserking por consumidor compartilhado. Próximo: Giant Slaying e Glacial/Infernal (cadeia de dano auxiliar), depois demais atributos Melee. Sem nova identidade.
+
+## Continuidade — dano auxiliar Melee
+
+[Três contratos físicos migrados](EVIDENCE-8.9.0-MELEE-AUXILIARY-DAMAGE.md): Giant Slaying, Glacial, Infernal. Melee 6/23, total 53/99 afixos atuais; 887 registros inalterados, sem nova identidade. Infernal agrupado por consumidor comum. Próximo Graceful, Intricate/Lacerating (crítico), Lengthy, Murderous, Piercing, Violent; preservar demais históricos.
+
+## Continuidade — conclusão dos atributos Melee
+
+[Sete contratos físicos migrados](EVIDENCE-8.9.0-MELEE-COMBAT-ATTRIBUTES.md): Graceful, Intricate, Lacerating, Lengthy, Murderous, Piercing, Violent. 13/13 atributos Melee, 13/23 família Melee, total 60/99 afixos atuais; 883 registros inalterados, sem nova identidade. Próximo: Cleaving, Executing, Festive, Bloodletting, Caustic, Elusive, Omniscient, Sophisticated, Weakening, Thunderstruck. Agrupar consumidores compartilhados.
+
+## Continuidade — fechamento de Melee
+
+[Dez contratos físicos migrados](EVIDENCE-8.9.0-MELEE-POSTATTACK-LOOT-EFFECTS.md). 23/23 Melee e 70/99 afixos atuais, 880 registros inalterados. KnowledgeEffect físico usa K*(A+1)-1, divergência explícita da fórmula histórica nas duas fichas. Próximo: Ranged. Sem nova identidade.

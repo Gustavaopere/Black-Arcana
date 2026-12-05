@@ -1,5 +1,20 @@
 # Festive
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
+
+## Atualização diferencial da versão instalada (05/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:melee/festive, codec apotheosis:festive. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; MC 1.21.1 / NeoForge 21.1.250 / Java 21. Recurso data/apotheosis/affixes/melee/festive.json; SHA-256 atual 1b58741c8bd4f7227b1aa2a08e6c8ba9364f4b5c1e03a7fdf844c759f2047a6b, histórico 1b58741c8bd4f7227b1aa2a08e6c8ba9364f4b5c1e03a7fdf844c759f2047a6b; JSON semanticamente igual. Definição stock: {"categories": ["apotheosis:melee_weapon", "apotheosis:trident"], "definition": {"affix_type": "basic_effect", "exclusive_set": [], "weights": {"quality": 0.1, "weight": 25}}, "type": "apotheosis:festive", "values": {"apotheosis:epic": {"chance": {"max": 0.05, "min": 0.02, "step": 0.005}, "rolls": 20}, "apotheosis:mythic": {"chance": {"max": 0.06, "min": 0.03, "step": 0.005}, "rolls": 20}}}.
+
+Epic/Mythic basic_effect, LivingDropsEvent LOW, source.getEntity Player e mão principal atual. modifyEntityLoot (0–486): rejeita vítima Player, apoth.no_pinata, fonte sem Player, coleção vazia ou instância inválida. RNG player.level.random.nextFloat <chance, Epic .02–.05, Mythic .03–.06 passo .005, L=2 .08/.09. Som/partículas, snapshot dos drops; para cada original não marcado e sem tag apotheosis:cannot_be_duplicated cria 20 ItemEntity adicionais com ItemStack.copy (count preservado, não nova loot roll). Novas entidades usam level do player, posição inicial do original; toda coleção reposicionada na vítima, velocidades x/z=-.3+.6U, y=.3+.3U, U=nextDouble da vítima. Sem explosão danosa, sem duplicar XP; 21 stacks por original elegível condicionadas ao proc, não 21 itens unitários nem 21x de todo loot. Sem CD/mana/projétil; eventos e inserção do host determinam resultado.
+
+Produtores, consumidores, condições, fórmulas, autoria, estado, targeting e limites no [dossiê físico](../../EVIDENCE-8.9.0-MELEE-POSTATTACK-LOOT-EFFECTS.md) e [delta compartilhado](../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). AFFIXES/RARITY persistem na stack. Sem cast ou mana próprios; cooldown e efeitos conforme acima, custos nativos permanecem. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Datapacks externos, coexistência e QA física não verificados.
+
+## Registro histórico preservado — versão 8.8.0
+
+As seções seguintes mantêm a evidência histórica de fonte pinada. Em divergência prevalece a seção atual.
+
+
 ## Identidade e evidência
 
 - Apotheosis 8.8.0; ID apotheosis:melee/festive; tipo apotheosis:festive; slot basic_effect; categorias apotheosis:melee_weapon, apotheosis:trident.
