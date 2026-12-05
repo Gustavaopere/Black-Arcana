@@ -1,5 +1,15 @@
 # Venomous
 
+## Contrato técnico estático — versão 8.9.0
+
+Registry ID: `apotheosis:shield/mob_effect/venomous`; codec `apotheosis:mob_effect`. Artefato e revisão conforme [evidência compartilhada](../../../EVIDENCE-8.9.0-SHEARS-SHIELD-RELEASE-SOURCE.md); JAR físico observado anteriormente, não relido nesta sessão. SHA-256 do JSON: `12c996707a26658d564c444c6bef60807269dcd2624e942d17f7f48d11fc75fb` (igual às duas versões físicas registradas). Grau PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY, NO_MUTATION, hook NOT_VERIFIED, QA NOT_TESTED.
+
+BLOCK_ATTACKER: Poison, entidade direta LivingEntity. CD base 200 ticks Uncommon/Rare, 120 Epic/Mythic; empilhamento limite 4. Intervalo I=25>>A; quando I>0, duração restante divisível por I, senão a cada tick; solicita 1 HP magic quando HP>1. Não há garantia de piso de 1 HP sob modificadores externos, nem owner explícito.
+
+Ver cadeia causal, condições, produtores/consumidores, limites de targeting, atribuição e persistência no dossiê acima. Tabelas históricas abaixo continuam aplicáveis aos recursos stock byte-idênticos; não se afirma equivalência integral do bytecode nem de datapacks alterados. Potenciais parâmetros de perks são apenas candidatos observáveis; sem hook mutador validado.
+
+## Registro histórico preservado — versão 8.8.0
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 ## Identidade e proveniência

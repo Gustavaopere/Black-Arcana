@@ -1,5 +1,15 @@
 # Reinforcing
 
+## Contrato técnico estático — versão 8.9.0
+
+Registry ID: `apotheosis:shield/mob_effect/reinforcing`; codec `apotheosis:mob_effect`. Artefato e revisão conforme [evidência compartilhada](../../../EVIDENCE-8.9.0-SHEARS-SHIELD-RELEASE-SOURCE.md); JAR físico observado anteriormente, não relido nesta sessão. SHA-256 do JSON: `25f7604ab871959174e944e1283c8ab6204859c76471af7a9612705a28909ec1` (igual às duas versões físicas registradas). Grau PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY, NO_MUTATION, hook NOT_VERIFIED, QA NOT_TESTED.
+
+BLOCK_SELF: Resistance, Rare–Mythic, CD base 200 ticks, sem empilhamento próprio. Galvanizing declara exclusividade na seleção, não bloqueio global de efeito. Valores de raridade da ficha histórica preservados pelo recurso idêntico. Dano final condicionado ao pipeline nativo e AA.
+
+Ver cadeia causal, condições, produtores/consumidores, limites de targeting, atribuição e persistência no dossiê acima. Tabelas históricas abaixo continuam aplicáveis aos recursos stock byte-idênticos; não se afirma equivalência integral do bytecode nem de datapacks alterados. Potenciais parâmetros de perks são apenas candidatos observáveis; sem hook mutador validado.
+
+## Registro histórico preservado — versão 8.8.0
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 ## Identidade e proveniência

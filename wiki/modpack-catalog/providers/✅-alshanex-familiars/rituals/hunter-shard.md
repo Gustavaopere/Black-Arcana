@@ -1,66 +1,41 @@
 # Hunter Shard
 
-**✅ Contrato técnico estático do ritual** · Alshanex’s Familiars 4.0.3 · `STATIC_TECHNICAL_CATALOG_ONLY`
+**✅ Contrato técnico estático do altar manual** · Alshanex’s Familiars 5.1 · `STATIC_TECHNICAL_CATALOG_ONLY` · `SHA_EXACT_BINARY_BEHAVIOR`
 
-O altar transforma uma Familiar Soul e quatro ingredientes em uma unidade de Hunter Shard no núcleo. As estátuas são esvaziadas ao concluir a montagem canônica. [Evidência específica do JAR](../EXACT-4.0.3-REMAINING-RITUALS.md) · [Contrato compartilhado do altar](../EXACT-4.0.3-ARCHMAGE-RITUAL.md)
+O altar usa um Sniffer Egg no núcleo e entrega um ovo tipado de Hunter. Os quatro periféricos são consumidos na montagem original. [Contrato do altar 5.1](../EXACT-5.1-RITUAL-ALTAR.md)
 
-| Identidade | Valor |
+| Campo | Declaração da receita |
 |---|---|
-| Receita | `alshanex_familiars:ritual_recipes/hunter_shard` |
-| Recurso exato | `data/alshanex_familiars/recipe/ritual_recipes/hunter_shard.json` |
+| ID | `alshanex_familiars:ritual_recipes/hunter_shard` |
+| Recurso | `data/alshanex_familiars/recipe/ritual_recipes/hunter_shard.json` |
 | Tipo | `alshanex_familiars:ritual_recipe` |
-| Item produzido | `alshanex_familiars:hunter_shard` |
-| Contagem semântica | `COUNTED_EXACT` · um ritual do provider |
-| Escopo | Montagem, resultado no núcleo e transporte pelo Automator |
+| Núcleo | `minecraft:sniffer_egg` |
+| Saída | `familiarslib:familiar_egg` com `familiarslib:familiar_type=alshanex_familiars:hunter_pet` |
+| Contagem da saída | O JSON omite `count`. O núcleo instala a pilha montada com a contagem do codec de `ItemStack`. |
+| Partícula | `minecraft:crit` |
+| SHA-256 do JSON | `2a83b281e0644926839f077215616feb113791030713bba99ad24c762d60bd5d` |
 
-## Custo e montagem
+| Periférico na ordem do JSON | `count` | `consume` |
+|---|---:|---|
+| `irons_spellbooks:hogskin` | 1 | `true` |
+| `alshanex_familiars:pet_soul` | 1 | `true` |
+| `minecraft:crossbow` | 1 | `true` |
+| `minecraft:rabbit_foot` | 1 | `true` |
 
-O núcleo recebe `alshanex_familiars:pet_soul`. As quatro `FamiliarStatueEntity` ficam exatamente a dois blocos nos pontos cardeais e no mesmo Y do núcleo. `RitualHelper.getSurroundingPedestals` consulta norte, sul, leste e oeste a cada avaliação. O matching usa multiconjunto de ingredientes, com ordem livre nas estátuas e total exato de quatro unidades. [Geometria e seleção](../EXACT-4.0.3-ARCHMAGE-RITUAL.md#geometria-cardinal-e-seleção-de-receita)
+## Execução no altar manual
 
-| Item periférico | Quantidade | Destino ao concluir |
-|---|---|---|
-| `irons_spellbooks:hogskin` | 1 | Consumido |
-| `irons_spellbooks:arcane_essence` | 1 | Consumido |
-| `minecraft:crossbow` | 1 | Consumido |
-| `minecraft:rabbit_foot` | 1 | Consumido |
+`RitualHelper.getSurroundingPedestals` procura quatro estátuas à altura do núcleo, a dois blocos nas direções cardeais. Os ingredientes distintos podem trocar de posição entre as estátuas. `RitualRecipeType.matches` confere o ingrediente central e a quantidade periférica em cópias das pilhas. `RitualHelper.clearItemsFromPedestals` limpa uma pilha real por requisito consumível, cada uma com uma unidade na montagem original.
 
-As quatro entradas do recurso têm `count=1` e `consume=true`. Na inserção manual, o provider coloca uma cópia de uma unidade e reduz a stack de origem em uma unidade. Esse caminho não apresenta exceção própria de creative. Na conclusão, `RitualHelper.clearItemsFromPedestals` esvazia uma stack real por requisito consumível. O total exato e os quatro ingredientes distintos limitam a montagem correspondente a uma unidade de cada. O núcleo substitui a alma pelo resultado. Mana, XP e cooldown de jogador são inaplicáveis ao craft.
+`RitualCorePedestalEntity.tick` revalida a montagem e exige **100 ticks processados com a receita válida**, aproximadamente 5 s a 20 TPS. A perda de validade zera o contador. `RitualRecipeType.assemble` copia a pilha declarada, e `completeRitual @117–129` solicita o débito periférico e instala no núcleo a saída com o tipo do familiar. O núcleo persiste a pilha central, o contador e as flags em NBT. `minecraft:crit` é a partícula declarada da receita. [Métodos, posições e reprodução](../EXACT-5.1-RITUAL-ALTAR.md)
 
-## Duração, execução e resultado
+## Ovo, autoria e integração
 
-| Eixo | Contrato estático 4.0.3 |
-|---|---|
-| Ativação | O tick do núcleo no servidor revalida o central e os periféricos. A escolha vem da primeira receita do tipo que passa em `matches`. |
-| Tempo | A conclusão ocorre ao atingir 100 incrementos válidos, aproximadamente 5 s com montagem contínua a 20 TPS. Retirar um periférico pausa o contador enquanto o central continuar elegível. `setHeldItem` no núcleo reinicia o progresso. |
-| Liquidação | `completeRitual` resolve o resultado atual, chama `clearItemsFromPedestals` e coloca `new ItemStack(resultItem)` no núcleo. A saída manual é uma unidade. O construtor não reaplica components arbitrários do stack de resultado da receita. |
-| Receptores | O núcleo e as quatro estátuas recebem as alterações de inventário. Alvo vivo, raio de combate, hitbox de projétil, dano e debuff são inaplicáveis. |
-| Apresentação | `particle_type=minecraft:crit` fornece o efeito de progresso a cada dez incrementos. A conclusão solicita Blastwave visual com a cor de Evocation e parâmetro `6.0f`. |
-| Persistência | HeldItem, flags e contador têm rotinas NBT. Save, unload e recuperação do processo permanecem sujeitos a QA físico. A presença dos campos não garante a gravação de cada incremento. |
+`EntityRegistry.<clinit> @78–88` vincula `hunter_pet` ao holder `HUNTER_PET`. O bootstrap em `@80` aponta a `lambda$static$4`, cuja fábrica chama o construtor de `HunterPetEntity`. O builder registra categoria `MONSTER`, dimensões de **1,0 × 1,25** e parâmetro bruto de rastreamento `64`. O construtor chama `setRandomImpostor @7`, e a eclosão tipada define o estado de impostor como falso em `FamiliarEggHatching.hatchNew @105–109`, antes de atribuir o dono em `@152` e solicitar a inserção em `@163`.
 
-A partícula de crítico é apresentação do progresso. Chance de crítico, disparo da besta, dano e status de combate são inaplicáveis ao craft. Os métodos do altar não definem uma chance aleatória de sucesso para esta receita. A remoção de bloco, troca de central e atualizações de dados continuam sujeitas aos gates nativos do provider e do host. [Relógio e liquidação](../EXACT-4.0.3-ARCHMAGE-RITUAL.md#ticker-pausa-e-duração)
+`FamiliarEggItem.useOn` resolve o tipo e grava o UUID do jogador que coloca o ovo na cama de familiar. A cama usa um prazo nominal de **6.000 ticks de tempo do mundo** e consulta a tentativa a cada 20 ticks processados. `FamiliarEggHatching.tick` verifica o dono online no mesmo nível e os limites do registro. Uma rejeição posterior pelo registro pode devolver o ovo à cama.
 
-## Ritual Automator
+O certificado cobre o altar manual e o consumidor nativo do ovo. Custo, duração, posse e tentativa de eclosão pertencem a métodos distintos para integração. Automator, recarga do mundo, sucesso da inserção em multiplayer e combate do familiar seguem em QA. `installed_artifact_identity=NOT_VERIFIED` · `mutating_hook=NOT_VERIFIED` · `physical_qa=NOT_TESTED` · `perk_certification=NOT_CERTIFIED` · `NO_MUTATION`. [Selo 5.1](../EXACT-5.1-RITUAL-ALTAR.json)
 
-O Automator seleciona `alshanex_familiars:ritual_recipes/hunter_shard` e abastece usando o inventário logo abaixo. Busca o primeiro núcleo no volume de ±10 em X/Z e ±5 em Y. O núcleo continua fazendo o matching pela montagem presente. Ingredientes compatíveis já presentes e entregas em trânsito participam do controle de abastecimento.
+## Evidência histórica
 
-Cada voo programado dura 20 ticks de processamento. A coleta compara item e components com a saída selecionada, retira a stack do núcleo e solicita entrega ao armazenamento. Destino ocupado ou indisponível segue o retorno nativo ao inventário ou drop do restante acima do Automator. As quatro entradas deste ritual são consumíveis, e o ciclo seguinte exige seu reabastecimento. Os 100 incrementos do core continuam sendo o relógio próprio do rito. [Seleção, transporte e coleta](../EXACT-4.0.3-ARCHMAGE-RITUAL.md#automação)
-
-## Registro e uso posterior do shard
-
-`ItemRegistry.<clinit> @704–715` registra `hunter_shard` em `HUNTER_RUNE`. O supplier usa bootstrap 39 e o construtor de `item.shards.HunterShard`. O nome Java conserva a identidade de registro do item. [Bindings e verificações](../EXACT-4.0.3-REMAINING-RITUALS.md)
-
-`HunterShard` estende `AbstractRuneItem` do FamiliarsLib 1.7.1. Na classe base, o uso em bloco reduz a stack em uma unidade `@25`, chama `spawnFamiliar @33` e encaminha o advancement no ramo `ServerPlayer @52`. Os defaults do item herdado são raridade EPIC e tamanho máximo de stack 16. O método não adiciona gate local de creative, lado, espaço seguro, ownership ou refund condicionado ao spawn.
-
-O override `spawnFamiliar(Level, Player, BlockPos)` tem 30 instruções JVM e nenhuma ramificação própria. Cria `HunterPetEntity` com `EntityRegistry.HUNTER_PET @4`, ligado ao ID `alshanex_familiars:hunter_pet` no registro `@78–88`, define impostor falso `@21–25` e posiciona no centro do bloco clicado mais `(0,1,0)` `@31–40`. A rotação usa `Player.getYRot @46`, **`fneg @49`** e `setYRot @50`, produzindo yaw igual a `-Player.getYRot()`. Solicita `Level.addFreshEntity @56` e descarta o booleano com `pop @59`. [Localizadores específicos](../EXACT-4.0.3-REMAINING-RITUALS.md)
-
-Esse uso ocorre depois da obtenção da shard. Aceitação da entidade, domesticação, vínculo com jogador, ciclo de vida e combate do familiar permanecem fora da certificação estática do ritual. Black Arcana mantém uma atribuição causal própria para progressão e não cria outro spawn ou débito para o mesmo uso. [Dependência FamiliarsLib e limites](../EXACT-4.0.3-ARCHMAGE-RITUAL.md)
-
-## Proveniência, integração e QA
-
-O publisher Alshanex `1171602/8675568` corresponde ao JAR `alshanex_familiars-1.21.1_v4.0.3.jar`, SHA-1 `e5051c2385a426d05bf203ba8081a23d891f6686`. A receita tem SHA-256 `cbe0aa9f5abfda200f8dfcaa42dc36dd43d8881710adb4a18055f225925ab770` e o classfile `HunterShard` tem SHA-256 `cdc20bbf2110813a896137bb5336aa05bb2352a8809212b74d4782532d5bd9fa`. O FamiliarsLib 1.7.1 é o publisher `1316458/8059464`, SHA-1 `7fa3f3116e35c12456425ae195924ced33fcc2eb`. A inspeção retém fatos, hashes e localizadores delimitados. Implementação e assets permanecem com os fornecedores.
-
-Alshanex gerencia montagem, relógio, consumo e entrega. RPG Skill Tree e Enshrouded podem consultar os parâmetros para planejamento de perks. Alterar custo, duração, resultado ou transporte depende de seam comprovada. O evento utilizável para Mastery e a autoria do ritual por jogador continuam `NOT_VERIFIED`. WorldEffectPolicy Black Arcana não intercepta automaticamente as alterações internas de outro mod.
-
-QA físico permanece `NOT_TESTED`. Conferir a Crossbow e o Rabbit Foot nos slots, preservação de components até o consumo, permutação dos quatro itens, interrupção e saída de uma unidade. Validar também coleta com inventário cheio, destino ocupado, troca da receita no Automator, save/unload/restart e ausência de entregas ou recompensas duplicadas. O teste do uso posterior deve observar consumo, rotação negada, quantidade de tentativas e resultado efetivo no cliente e servidor do pack.
-
-`mutating_hook=NOT_VERIFIED` · `physical_qa=NOT_TESTED` · `perk_certification=NOT_CERTIFIED` · `mutation=NO_MUTATION`. O universo integral do provider continua aberto. [Reprodução e escopo](../EXACT-4.0.3-REMAINING-RITUALS.md)
+Na 4.0.3, a receita usava a Familiar Soul no núcleo e Arcane Essence no segundo requisito periférico. Entregava `alshanex_familiars:hunter_shard` e pausava o contador quando faltava um periférico com o centro elegível. O consumidor histórico usava `HunterShard.spawnFamiliar`, chamado por `AbstractRuneItem` na FamiliarsLib 1.7.1. Os relatórios preservam os localizadores daquele spawn e do Automator. [Contrato específico 4.0.3](../EXACT-4.0.3-REMAINING-RITUALS.md) · [Contrato compartilhado 4.0.3](../EXACT-4.0.3-ARCHMAGE-RITUAL.md)

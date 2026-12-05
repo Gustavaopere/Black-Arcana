@@ -1,6 +1,6 @@
 # Inventário publisher 5.1 de Alshanex’s Familiars
 
-**26 identidades neste recorte** · **7 magias próprias e 19 receitas tipadas** · **11/26 contratos estáticos na 5.1 · 7/7 magias · 4/19 receitas**
+**26 identidades neste recorte** · **7 magias próprias e 19 receitas de altar** · **26/26 contratos estáticos na 5.1 · 7/7 magias · 19/19 receitas · 100% no recorte stock**
 
 O recorte usa o JAR publisher 1171602/9681347, SHA-1 `063a3422929d55ff2d96f5a3b4822ef3d933ac8e`, na versão declarada pela modlist. A cópia instalada segue com identidade física pendente. O escopo global do provider continua em aberto. [Auditoria e hashes](EXACT-5.1-FIRE-FIST.md) · [Índice geral do mod](INDEX.md)
 
@@ -44,15 +44,17 @@ Há 19 recursos JSON do tipo `alshanex_familiars:ritual_recipe`. As 11 receitas 
 
 A 5.1 também contém recursos de shrinking, brewing, smithing e crafting. IA, compêndio, armazenamento e passivas de familiares exigem inventário próprio antes de qualquer fechamento integral.
 
+A passiva de sobrevivência do Familiologist tem ficha estática no índice de sistemas, com duração, Cracked Hourglass e persistência. O total de 26 deste inventário corresponde aos registros de magia e às receitas de altar. [Sobrevivência do familiar](systems/familiologist-familiar-survival.md)
+
 ## Progresso por versão
 
 | Contratos estáticos do recorte | Fichas | Progresso |
 |---|---:|---|
-| Publisher 5.1 | 11/26 | `████████░░░░░░░░░░░░ 42,3%` |
+| Publisher 5.1 | 26/26 | `████████████████████ 100,0%` |
 | Magias do publisher 5.1 | 7/7 | `████████████████████ 100,0%` |
-| Receitas do publisher 5.1 | 4/19 | `████░░░░░░░░░░░░░░░░ 21,1%` |
+| Receitas do publisher 5.1 | 19/19 | `████████████████████ 100,0%` |
 | Histórico 4.0.3 | 12/18 | `█████████████░░░░░░░ 66,7%` |
 
-- **Publisher 5.1.** As sete magias registradas têm contrato estático no stack 5.1. Archmage Shard, Dragon Warrior Shard e Druid Shard têm contrato estático do altar manual e do consumidor do ovo. Duplicate Identity Vessel também cobre a saída dinâmica e o consumidor nativo do vaso. As outras 15 receitas aguardam certificação nessa versão. [Auditoria de End Mayhem](EXACT-5.1-END-MAYHEM.md) · [Auditoria de Fire Fist](EXACT-5.1-FIRE-FIST.md) · [Auditoria de Ice Age](EXACT-5.1-ICE-AGE.md) · [Auditoria de Ice Chamber](EXACT-5.1-ICE-CHAMBER.md) · [Auditoria de Megido](EXACT-5.1-MEGIDO.md) · [Auditoria de Summon Shadows](EXACT-5.1-SUMMON-SHADOWS.md) · [Auditoria de Switcheroo](EXACT-5.1-SWITCHEROO.md) · [Auditoria do altar](EXACT-5.1-RITUAL-ALTAR.md)
+- **Publisher 5.1.** As sete magias registradas e as 19 receitas stock têm contrato estático no stack 5.1. As receitas cobrem nove ovos tipados, o Familiar Egg genérico, a criação e a duplicação de Identity Vessel, quatro consumíveis, duas estações e o Truth Mirror. O escopo deste fechamento é o recorte de registros e receitas listado acima. [Auditoria de End Mayhem](EXACT-5.1-END-MAYHEM.md) · [Auditoria de Fire Fist](EXACT-5.1-FIRE-FIST.md) · [Auditoria de Ice Age](EXACT-5.1-ICE-AGE.md) · [Auditoria de Ice Chamber](EXACT-5.1-ICE-CHAMBER.md) · [Auditoria de Megido](EXACT-5.1-MEGIDO.md) · [Auditoria de Summon Shadows](EXACT-5.1-SUMMON-SHADOWS.md) · [Auditoria de Switcheroo](EXACT-5.1-SWITCHEROO.md) · [Auditoria do altar](EXACT-5.1-RITUAL-ALTAR.md)
 - **4.0.3 histórica.** 12/18, incluindo 11 rituais e End Mayhem. As evidências históricas preservam suas versões e hashes. O índice agregado conta cada ficha uma vez, mesmo com auditoria nas duas versões.
-- **Hooks mutadores e QA física.** Pendentes nos dois recortes. [Selo de End Mayhem](EXACT-5.1-END-MAYHEM.json) · [Selo de Fire Fist](EXACT-5.1-FIRE-FIST.json) · [Selo de Ice Age](EXACT-5.1-ICE-AGE.json) · [Selo de Ice Chamber](EXACT-5.1-ICE-CHAMBER.json) · [Selo de Megido](EXACT-5.1-MEGIDO.json) · [Selo de Summon Shadows](EXACT-5.1-SUMMON-SHADOWS.json) · [Selo de Switcheroo](EXACT-5.1-SWITCHEROO.json) · [Selo do altar e das quatro receitas](EXACT-5.1-RITUAL-ALTAR.json)
+- **Hooks mutadores e QA física.** Pendentes nos dois recortes. [Selo de End Mayhem](EXACT-5.1-END-MAYHEM.json) · [Selo de Fire Fist](EXACT-5.1-FIRE-FIST.json) · [Selo de Ice Age](EXACT-5.1-ICE-AGE.json) · [Selo de Ice Chamber](EXACT-5.1-ICE-CHAMBER.json) · [Selo de Megido](EXACT-5.1-MEGIDO.json) · [Selo de Summon Shadows](EXACT-5.1-SUMMON-SHADOWS.json) · [Selo de Switcheroo](EXACT-5.1-SWITCHEROO.json) · [Selo do altar e dos consumidores](EXACT-5.1-RITUAL-ALTAR.json)

@@ -1,5 +1,15 @@
 # Retreating
 
+## Contrato técnico estático — versão 8.9.0
+
+Registry ID: `apotheosis:shield/retreating`; codec `apotheosis:retreating`. Artefato e revisão conforme [evidência compartilhada](../../EVIDENCE-8.9.0-SHEARS-SHIELD-RELEASE-SOURCE.md); JAR físico observado anteriormente, não relido nesta sessão. SHA-256 do JSON: `952955e2685f89bd2ecbf20fc1cdaa1c74b9e7febf649de4baaec26caeb9cb78` (igual às duas versões físicas registradas). Grau PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY, NO_MUTATION, hook NOT_VERIFIED, QA NOT_TESTED.
+
+RetreatingAffix exige source.getEntity() e distância quadrada <=9. Define deltaMovement do defensor como (-look.x,.25,-look.z), hurtMarked=true, onGround=false. Direção oposta ao olhar, não necessariamente ao atacante; pitch afeta magnitude horizontal. Não usa knockback() nem resistência a knockback; Epic/Mythic, independente do nível, sem CD ou dano próprios. Retorna amount.
+
+Ver cadeia causal, condições, produtores/consumidores, limites de targeting, atribuição e persistência no dossiê acima. Tabelas históricas abaixo continuam aplicáveis aos recursos stock byte-idênticos; não se afirma equivalência integral do bytecode nem de datapacks alterados. Potenciais parâmetros de perks são apenas candidatos observáveis; sem hook mutador validado.
+
+## Registro histórico preservado — versão 8.8.0
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 ## Identidade e proveniência

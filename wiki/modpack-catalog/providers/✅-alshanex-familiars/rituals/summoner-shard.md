@@ -1,46 +1,47 @@
 # Summoner Shard
 
-**✅ Contrato técnico estático do ritual** · Alshanex’s Familiars 4.0.3 · `STATIC_TECHNICAL_CATALOG_ONLY`
+**✅ Contrato técnico estático do altar manual** · Alshanex’s Familiars 5.1 · `STATIC_TECHNICAL_CATALOG_ONLY` · `SHA_EXACT_BINARY_BEHAVIOR`
 
-O altar consome uma Familiar Soul e quatro insumos para produzir uma Summoner Shard no núcleo. O uso posterior do item solicita a invocação do familiar em uma fase separada do craft. [Prova da receita e do consumidor](../EXACT-4.0.3-REMAINING-RITUALS.md)
+O altar usa um Sniffer Egg no núcleo e entrega um ovo com o tipo do familiar Summoner. A colocação e a tentativa de eclosão usam a cama de familiar. [Contrato do altar 5.1](../EXACT-5.1-RITUAL-ALTAR.md)
 
-| Identidade | Valor |
+| Campo | Declaração da receita |
 |---|---|
-| Receita | `alshanex_familiars:ritual_recipes/summoner_shard` |
+| ID | `alshanex_familiars:ritual_recipes/summoner_shard` |
+| Recurso | `data/alshanex_familiars/recipe/ritual_recipes/summoner_shard.json` |
 | Tipo | `alshanex_familiars:ritual_recipe` |
-| Saída | `alshanex_familiars:summoner_shard` |
-| Binding do item | `ItemRegistry.SUMMONER_RUNE` → `item.shards.SummonerShard` |
-| Contagem semântica | `COUNTED_EXACT` · um ritual do provider |
+| Núcleo | `minecraft:sniffer_egg` |
+| Saída | `familiarslib:familiar_egg` com `familiarslib:familiar_type=alshanex_familiars:summoner_pet` |
+| Contagem da saída | O recurso omite `count`. O núcleo instala a pilha montada pelo codec de `ItemStack`. |
+| Partícula | `minecraft:sculk_charge_pop` |
+| SHA-256 do JSON | `09b2f0fdcfabd4e41f0c8e564d78622b3c949d7036db7a85f16aee82b87dcb5b` |
 
-## Custo e montagem
+| Periférico na ordem do JSON | `count` | `consume` |
+|---|---:|---|
+| `irons_spellbooks:ruined_book` | 1 | `true` |
+| `alshanex_familiars:pet_soul` | 1 | `true` |
+| `irons_spellbooks:eldritch_manuscript` | 1 | `true` |
+| `minecraft:sculk_catalyst` | 1 | `true` |
 
-O recurso `data/alshanex_familiars/recipe/ritual_recipes/summoner_shard.json` do JAR `alshanex_familiars-1.21.1_v4.0.3.jar` usa `alshanex_familiars:pet_soul` como ingrediente central. A evidência foi conferida no publisher 1171602/8675568, SHA-1 `e5051c2385a426d05bf203ba8081a23d891f6686`. O núcleo exige quatro estátuas `FamiliarStatueEntity`, no mesmo Y e a dois blocos nos pontos cardeais. A ordem dos ingredientes nas estátuas é livre.
+## Altar manual
 
-| Item periférico | Quantidade | `consume` | Destino ao concluir |
-|---|---:|---|---|
-| `irons_spellbooks:ruined_book` | 1 | true | Consumido |
-| `irons_spellbooks:arcane_essence` | 1 | true | Consumido |
-| `irons_spellbooks:eldritch_manuscript` | 1 | true | Consumido |
-| `minecraft:sculk_catalyst` | 1 | true | Consumido |
+`RitualHelper.getSurroundingPedestals` consulta quatro estátuas no mesmo Y, a dois blocos do núcleo nas direções cardeais. Os quatro ingredientes podem trocar de posição. `RitualRecipeType.matches` testa a pilha central e as quantidades periféricas. No ramo de conclusão, `clearItemsFromPedestals` limpa as pilhas das quatro estátuas e `completeRitual` substitui o Sniffer Egg pelo ovo tipado.
 
-`RitualRecipeType.matches` testa a alma central e exige exatamente quatro unidades periféricas, uma de cada item. Na montagem canônica, `RitualHelper.clearItemsFromPedestals` esvazia as quatro stacks consumíveis e `completeRitual` substitui a alma por uma nova stack de **uma** shard. O recurso declara somente o ID do resultado, sem count/components explícitos; o caminho do núcleo usa o construtor de uma unidade. Mana, XP, nível de magia e cooldown de jogador são inaplicáveis ao craft. A obtenção da Familiar Soul fica fora deste recorte. [Execução e limites do altar](../EXACT-4.0.3-ARCHMAGE-RITUAL.md)
+`RitualCorePedestalEntity.tick` exige **100 ticks processados com a montagem válida**, cerca de 5 s a 20 TPS. A perda de validade zera o contador. O núcleo persiste a pilha, as flags e o contador em NBT. A partícula declarada pertence à apresentação do rito. [Métodos e posições](../EXACT-5.1-RITUAL-ALTAR.md)
 
-## Duração, receptores e estado
+## Ovo e autoria
 
-`RitualCorePedestalEntity.tick` revalida a montagem no servidor e conclui ao atingir **100 incrementos válidos**, cerca de 5 s a 20 TPS com receita continuamente válida. Periféricos ausentes ou incompatíveis pausam o contador enquanto o central continuar elegível; a troca do central por `setHeldItem` reinicia o progresso. O núcleo persiste a stack, os flags e o contador em NBT. Persistência declarada não certifica recuperação exatamente uma vez após save/unload.
+`EntityRegistry.<clinit> @46–56` registra `summoner_pet` em `SUMMONER_PET`. O bootstrap em `@48` vincula `lambda$static$2`, cuja fábrica chama `SummonerPetEntity.<init>(EntityType, Level)` e usa `AbstractFlyingSpellCastingPet`. O builder declara categoria `MONSTER`, dimensões **1,0 × 1,0** e parâmetro bruto de rastreamento `64`.
 
-A receita solicita partículas `minecraft:sculk_charge_pop` a cada dez incrementos, e o final solicita o efeito visual Blastwave de Evocation. Os receptores do craft são os inventários do núcleo e das quatro estátuas. Dano, alvo vivo, projétil e status de combate são inaplicáveis ao procedimento; o familiar ainda não é criado nessa conclusão. A saída permanece no núcleo até retirada ou coleta. [Contrato comum](../EXACT-4.0.3-ARCHMAGE-RITUAL.md)
+`FamiliarEggItem.useOn` resolve o tipo e registra o UUID do jogador que coloca o ovo na cama. O prazo nominal é **6.000 ticks de tempo do mundo**, com verificação a cada 20 ticks processados. `FamiliarEggHatching.tick` exige dono online no mesmo nível e aplica os limites do registro de familiares. `hatchNew` define impostor falso, atribui o dono e solicita inserção no mundo. Uma rejeição posterior pelo registro pode devolver o ovo à cama. [Consumidor do ovo](../EXACT-5.1-RITUAL-ALTAR.md#autoria-integração-e-alcance-da-prova)
 
-## Ritual Automator e uso posterior
+## Atributos e IA nativa
 
-O Automator seleciona o ID completo da receita, abastece o altar pelo inventário abaixo dele e recolhe o resultado compatível por item/components. O núcleo continua resolvendo a receita pela montagem presente. Cada voo de item dura 20 ticks de processamento; a entrega tenta o inventário e solicita drop do restante quando necessário. Mudar a receita selecionada não é contrato de cancelamento do progresso do núcleo. [Abastecimento, coleta e estado em trânsito](../EXACT-4.0.3-ARCHMAGE-RITUAL.md#automação)
+`CommonSetup.onAttributeCreate @39–54` vincula o builder a `SUMMONER_PET`. A entidade declara vida 20, dano de ataque 3, knockback de ataque 0, `FOLLOW_RANGE` 24, velocidade de movimento 0,25 e velocidade de voo aproximadamente 0,10. `getPreferredPowerAttribute` devolve `ELDRITCH_SPELL_POWER`.
 
-`ItemRegistry.SUMMONER_RUNE` registra o ID `summoner_shard` pelo construtor de `SummonerShard`. A classe estende `AbstractRuneItem` de FamiliarsLib 1.7.1, JAR publisher 1316458/8059464, SHA-1 `7fa3f3116e35c12456425ae195924ced33fcc2eb`. O uso herdado em bloco reduz a stack em uma unidade, chama `spawnFamiliar` e retorna SUCCESS; o ramo de `ServerPlayer` dispara o advancement. O método herdado não contém gate local adicional de lado, creative ou ownership, nem refund ligado ao sucesso de spawn.
+A seleção comum lê as tags de ataque, defesa, movimento e suporte e encaminha as listas a `WizardAttackGoal.setSpells`. `SummonerPetEntity.createAttackGoal @73–92` configura **Summon Shadows** em `PetSpellRegistry.SUMMON_SHADOW`, com atraso de 200 a 400 ticks, nível 1 a 4 e condição de uso único. [Summon Shadows no JAR 5.1](../EXACT-5.1-SUMMON-SHADOWS.md)
 
-`SummonerShard.spawnFamiliar` cria `SummonerPetEntity` com `EntityRegistry.SUMMONER_PET`, marca impostor falso, posiciona no centro do bloco clicado mais `(0,1,0)` e aplica yaw `-Player.getYRot()`. Solicita `Level.addFreshEntity` e descarta o booleano retornado. Não há chamada direta a setter de dono/tame nesse override. A aceitação da entidade, o vínculo de familiar e seus ataques/spells permanecem fora do certificado do ritual. [Binding e observações exatas](../EXACT-4.0.3-REMAINING-RITUALS.md)
+A autoria da colocação pertence ao fluxo do ovo. A IA e as habilidades usam seus próprios métodos, com validação em combate em aberto. O certificado cobre o altar manual e a rota nativa do ovo. Automação, recarga e aceitação da entidade em multiplayer seguem pendentes. `installed_artifact_identity=NOT_VERIFIED` · `mutating_hook=NOT_VERIFIED` · `physical_qa=NOT_TESTED` · `perk_certification=NOT_CERTIFIED` · `NO_MUTATION`. [Selo 5.1](../EXACT-5.1-RITUAL-ALTAR.json)
 
-## Integração e QA
+## Evidência histórica 4.0.3
 
-Alshanex e seus consumidores nativos controlam matching, relógio, consumo e entrega. Black Arcana não deve executar o rito, duplicar débito/saída ou repetir a tentativa de spawn; sua WorldEffectPolicy não é aplicada automaticamente a operações de outro provider. RPG Skill Tree e Enshrouded podem consultar custo, duração e receptores documentados, mas mutação e crédito de Mastery exigem contrato próprio. Interação com um bloco não comprova autoria de todo o ritual.
-
-`mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `perk_certification=NOT_CERTIFIED`, `mutation=NO_MUTATION`. QA pendente: permutação e falta/excesso de insumos, pausa/retomada, troca central, dois ciclos, inventário cheio, quebra de bloco, save/unload e múltiplos jogadores. O uso posterior exige QA distinta de lado, consumo, spawn e ownership. A ficha não promove o universo integral do provider. [Prova e reprodução](../EXACT-4.0.3-REMAINING-RITUALS.md)
+A receita conserva seu ID. No publisher 4.0.3 `1171602/8675568`, com SHA-1 `e5051c2385a426d05bf203ba8081a23d891f6686`, o JSON de SHA-256 `ca75dd95ebc2c96bf71ee9fcb99177816fd790c7ba6ae7e27d7bb54c6ca30445` tinha Familiar Soul no centro, Arcane Essence no segundo periférico e `alshanex_familiars:summoner_shard` como saída. A perda de um periférico pausava o relógio enquanto o núcleo continuasse válido. `ItemRegistry.SUMMONER_RUNE` registrava `SummonerShard`. O uso em bloco via `AbstractRuneItem.useOn` da FamiliarsLib 1.7.1 reduzia uma unidade e chamava `SummonerShard.spawnFamiliar`, que definia impostor falso, posicionava no centro do bloco mais uma unidade em Y com yaw negado do jogador e solicitava inserção no nível. Os contratos antigos do item, do altar e da automação continuam documentados na versão histórica. [Rituais históricos](../EXACT-4.0.3-REMAINING-RITUALS.md) · [Altar histórico](../EXACT-4.0.3-ARCHMAGE-RITUAL.md)

@@ -261,3 +261,7 @@ O checkpoint de 13 migrações acima permanece histórico. [Lote complementar de
 ## Continuidade — Ranged e Weapon por fonte oficial da release
 
 [Onze contratos estáticos migrados](EVIDENCE-8.9.0-RANGED-RELEASE-SOURCE-EFFECTS.md): dez Ranged restantes e Shredding. 15/15 Ranged, 3/3 Weapon; 89/99 afixos atuais, 78 SHA_EXACT_BINARY_BEHAVIOR e 11 PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY. Onze recursos da fonte oficial com SHA-256 idênticos aos membros físicos prévios; sem promoção ao grau de comportamento binário. 879 demais registros preservados. Desktop offline, paridade dos callbacks pendente; retomar Shears e Shield. Sem nova identidade ou implementação.
+
+### Continuidade — Shears e Shield
+
+Dez migrações restantes de afixos stock, sem novas identidades: [fonte pinada, hashes e cadeia causal](EVIDENCE-8.9.0-SHEARS-SHIELD-RELEASE-SOURCE.md). Grau PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY, distinto de SHA_EXACT_BINARY_BEHAVIOR. Modlist publicada ainda diverge da versão física anteriormente observada; nova inspeção física pendente.

@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 20/26.**
+**Fichas catalogadas (somente fichas detectadas): 27/27.**
 
-**Barra das fichas catalogadas:** `███████████████░░░░░ 76.9%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 20/26.**
+**Homologadas para perks (somente fichas detectadas): 27/27.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████░░░░░ 76.9%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -26,19 +26,19 @@
 | ✅ | Dragon Warrior Shard | [rituals/dragon-warrior-shard.md](rituals/dragon-warrior-shard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Druid Shard | [rituals/druid-shard.md](rituals/druid-shard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Duplicate Identity Vessel | [rituals/duplicate-identity-vessel.md](rituals/duplicate-identity-vessel.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Familiar Egg | [rituals/familiar-egg.md](rituals/familiar-egg.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Familiar Egg | [rituals/familiar-egg.md](rituals/familiar-egg.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Frostling Shard | [rituals/frostling-shard.md](rituals/frostling-shard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Hunter Shard | [rituals/hunter-shard.md](rituals/hunter-shard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Identity Vessel | [rituals/identity-vessel.md](rituals/identity-vessel.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Identity Vessel | [rituals/identity-vessel.md](rituals/identity-vessel.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Lightning Mage Shard | [rituals/lightning-mage-shard.md](rituals/lightning-mage-shard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magic Power Tier 2 | [rituals/magic-power-tier-2.md](rituals/magic-power-tier-2.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magic Power Tier 3 | [rituals/magic-power-tier-3.md](rituals/magic-power-tier-3.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magic Resist Tier 2 | [rituals/magic-resist-tier-2.md](rituals/magic-resist-tier-2.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magic Resist Tier 3 | [rituals/magic-resist-tier-3.md](rituals/magic-resist-tier-3.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Necromancer Shard | [rituals/necromancer-shard.md](rituals/necromancer-shard.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Scorcher Shard | [rituals/scorcher-shard.md](rituals/scorcher-shard.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Scroll Reroll Station | [rituals/scroll-reroll-station.md](rituals/scroll-reroll-station.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Sculpture Workstation | [rituals/sculpture-workstation.md](rituals/sculpture-workstation.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Necromancer Shard | [rituals/necromancer-shard.md](rituals/necromancer-shard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Scorcher Shard | [rituals/scorcher-shard.md](rituals/scorcher-shard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Scroll Reroll Station | [rituals/scroll-reroll-station.md](rituals/scroll-reroll-station.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sculpture Workstation | [rituals/sculpture-workstation.md](rituals/sculpture-workstation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Summoner Shard | [rituals/summoner-shard.md](rituals/summoner-shard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Truth Mirror | [rituals/truth-mirror.md](rituals/truth-mirror.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | End Mayhem | [spells/end-mayhem.md](spells/end-mayhem.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -48,13 +48,15 @@
 | ✅ | Megido | [spells/megido.md](spells/megido.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Summon Shadows | [spells/summon-shadows.md](spells/summon-shadows.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Switcheroo | [spells/switcheroo.md](spells/switcheroo.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Familiologist Familiar Survival | [systems/familiologist-familiar-survival.md](systems/familiologist-familiar-survival.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ⚠️ | Rituals | 13/19 (68.4%) | 13 | [Abrir índice](rituals/INDEX.md) |
+| ✅ | Rituals | 19/19 (100.0%) | 19 | [Abrir índice](rituals/INDEX.md) |
 | ✅ | Spells | 7/7 (100.0%) | 7 | [Abrir índice](spells/INDEX.md) |
+| ✅ | Systems | 1/1 (100.0%) | 1 | [Abrir índice](systems/INDEX.md) |
 
 ## Critério do ✅
 
