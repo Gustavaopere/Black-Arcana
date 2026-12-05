@@ -178,12 +178,13 @@ Os 6 JSONs, as 6 tags de dano inventariadas e `ACDamageTypes.class` (`389fb88fâ€
 ## Progress Tracking
 
 - [x] Lot 1 completed (PR #1338 merged, HEAD `44e789306`)
-- [x] Lot 2 analysis in progress
+- [x] Lot 2 analysis completed (Sub-lots 2A, 2B, 2C, 2D revalidated)
 - [x] Sub-lote 2A actions: 3/3 causal equivalence proven (complementary doc written)
 - [x] Sub-lote 2B damage types: 6/6 contracts proven (complementary doc written)
-- [ ] Remaining Lot 2: 38 enchantments, 1 equipment, 26 items, 1 system
-- [x] 1.1.3 complementary evidence for actions and damage types documented
-- [ ] Indexes/ledger updates (ledger updated; provider INDEX unchanged per Lot 1 convention)
+- [x] Sub-lote 2C enchantments: 38/38 causal equivalence proven (complementary doc written)
+- [x] Sub-lote 2D equipment, items & systems: 28/28 contracts proven (complementary doc written)
+- [x] 1.1.3 complementary evidence for all Lot 2 sub-lots documented
+- [x] Indexes/ledger updates
 - [ ] Validators run
 - [ ] PR creation
 - [ ] Gate verification
