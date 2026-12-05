@@ -1,5 +1,22 @@
 # Steel Touched
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, reutilização de evidência física SHA-exata.**
+
+## Atualização diferencial da versão instalada (05/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:shield/attribute/steel_touched, codec apotheosis:attribute. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; MC 1.21.1 / NeoForge 21.1.250 / Java 21. Recurso data/apotheosis/affixes/shield/attribute/steel_touched.json; SHA-256 6a364ea45d297475e45020e0a32caffc2d017973dde426fc6ad66dabbc49fda2 em ambos JARs, recomputado nesta sessão sobre os bytes da fonte pinada (blob 1fe4a32e320402c3fb9cd9d9b0d9e145f89d5900). Definição stock: {"type":"apotheosis:attribute","attribute":"minecraft:generic.armor_toughness","categories":["apotheosis:shield"],"definition":{"affix_type":"stat","exclusive_set":[],"weights":{"quality":0.1,"weight":25}},"operation":"add_multiplied_base","values":{"apotheosis:rare":{"min":0.15,"max":0.2},"apotheosis:epic":{"min":0.15,"max":0.2},"apotheosis:mythic":{"min":0.2,"max":0.3}}}.
+
+ARMOR_TOUGHNESS ADD_MULTIPLIED_BASE, base 0, faixa host declarada [0,20]. Distinto do homônimo Armor ADD_VALUE. Contribuição isolada X*m sobre base pós-aditivos X; exemplo X=5,m=.3 ->6.5 antes de outros modificadores/clamp. LivingEntity.getDamageAfterArmorAbsorb lê toughness float (25–31) quando não BYPASSES_ARMOR; ALCombatRules.getBypassResistance usa T para atenuar Armor Shred/Pierce, default min(.02*T,.6), não soma diretamente T à armadura nem altera isoladamente a fração a/(a+A_residual). Exemplo T=5→6.5, R=.10→.13; expressões custom podem usar T em outras etapas. Não exige bloqueio ativo.
+
+AffixHelper.getAffixesImpl -> AdventureEvents.affixModifiers -> AffixInstance.addModifiers -> AttributeAffix.addModifiers -> ModifierInst.build -> StackAttributeModifiersEvent. SHIELD usa HAND (MAINHAND/OFFHAND), não exige uso ativo do escudo. Filtro de categoria/raridade/holder válido, identidade por afixo/grupo/sufixo e builder deduplica atributo+ID. Não presumir duas cópias aditivas do mesmo ID nas duas mãos. AFFIXES/RARITY e nível persistidos [0,2]; geração nextFloat; StepFunction N=round((max-min)/step), m=min+int(N*(L+0.5/N))*step, default .01, float32. Sem clamp próprio em L=1. Peso stock 25/quality .1, não probabilidade absoluta. Custo próprio, dano, duração, CD, projétil, summon, AOE e alvo externo N/A: atributo passivo do equipamento elegível; custos nativos permanecem.
+
+Produtor e consumidores físicos já inspecionados nos dossiês citados, sem nova leitura do JAR nesta sessão; bytes de recurso da fonte pinada comparados aos hashes SHA-256 de membros físicos anteriormente registrados. [Dossiê físico reutilizado](../../../EVIDENCE-8.9.0-SHIELD-ATTRIBUTES-REUSE.md), [delta de recursos e produtores](../../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md), [composição e mitigação](../../../EVIDENCE-8.9.0-MELEE-COMBAT-ATTRIBUTES.md). Parâmetros tabelados históricos válidos pelos bytes idênticos; não transferir automaticamente certificação para outras mecânicas. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Datapacks/configuração efetiva/coexistência e QA física não verificados.
+
+## Registro histórico preservado — versão 8.8.0
+
+Em divergência prevalece a seção atual.
+
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 ## Identidade e proveniência

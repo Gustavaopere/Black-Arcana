@@ -1,5 +1,22 @@
 # Stalwart
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, reutilização de evidência física SHA-exata.**
+
+## Atualização diferencial da versão instalada (05/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:shield/attribute/stalwart, codec apotheosis:attribute. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; MC 1.21.1 / NeoForge 21.1.250 / Java 21. Recurso data/apotheosis/affixes/shield/attribute/stalwart.json; SHA-256 a6abb838e372ad0b962e1c7b81364a95bee374a2332ca8ec0af7c8303720dcf9 em ambos JARs, recomputado nesta sessão sobre os bytes da fonte pinada (blob 01cf1f2ce24e69f8266c552429583c006df77a6a). Definição stock: {"type":"apotheosis:attribute","attribute":"minecraft:generic.knockback_resistance","categories":["apotheosis:shield"],"definition":{"affix_type":"stat","exclusive_set":[],"weights":{"quality":0.1,"weight":25}},"operation":"add_value","values":{"apotheosis:common":{"min":0.1,"max":0.2},"apotheosis:uncommon":{"min":0.1,"max":0.2},"apotheosis:rare":{"min":0.2,"max":0.3},"apotheosis:epic":{"min":0.2,"max":0.3},"apotheosis:mythic":{"min":0.25,"max":0.35}}}.
+
+KNOCKBACK_RESISTANCE ADD_VALUE, base 0, faixa host [0,1]. LivingEntity.knockback(double,double,double) chama CommonHooks.onLivingKnockBack, retorna se cancelado, lê força/ratios do evento e multiplica força por 1-K, sendo K atributo efetivo. Para F>0, normaliza vetor horizontal e combina vXZ anterior/2 com impulso oposto; no chão vY=min(.4,vY/2+F), no ar conserva vY. Ex.: força do evento 1, K=.3 -> .7 antes de integração de movimento. Não cobre toda explosão, teleporte, setDeltaMovement direto ou resistência a dano. Não exige bloqueio ativo.
+
+AffixHelper.getAffixesImpl -> AdventureEvents.affixModifiers -> AffixInstance.addModifiers -> AttributeAffix.addModifiers -> ModifierInst.build -> StackAttributeModifiersEvent. SHIELD usa HAND (MAINHAND/OFFHAND), não exige uso ativo do escudo. Filtro de categoria/raridade/holder válido, identidade por afixo/grupo/sufixo e builder deduplica atributo+ID. Não presumir duas cópias aditivas do mesmo ID nas duas mãos. AFFIXES/RARITY e nível persistidos [0,2]; geração nextFloat; StepFunction N=round((max-min)/step), m=min+int(N*(L+0.5/N))*step, default .01, float32. Sem clamp próprio em L=1. Peso stock 25/quality .1, não probabilidade absoluta. Custo próprio, dano, duração, CD, projétil, summon, AOE e alvo externo N/A: atributo passivo do equipamento elegível; custos nativos permanecem.
+
+Produtor e consumidores físicos já inspecionados nos dossiês citados, sem nova leitura do JAR nesta sessão; bytes de recurso da fonte pinada comparados aos hashes SHA-256 de membros físicos anteriormente registrados. [Dossiê físico reutilizado](../../../EVIDENCE-8.9.0-SHIELD-ATTRIBUTES-REUSE.md), [delta de recursos e produtores](../../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md), [composição e mitigação](../../../EVIDENCE-8.9.0-MELEE-COMBAT-ATTRIBUTES.md). Parâmetros tabelados históricos válidos pelos bytes idênticos; não transferir automaticamente certificação para outras mecânicas. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Datapacks/configuração efetiva/coexistência e QA física não verificados.
+
+## Registro histórico preservado — versão 8.8.0
+
+Em divergência prevalece a seção atual.
+
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 ## Identidade e proveniência

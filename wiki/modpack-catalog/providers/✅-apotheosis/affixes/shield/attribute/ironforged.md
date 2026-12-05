@@ -1,5 +1,22 @@
 # Ironforged
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, reutilização de evidência física SHA-exata.**
+
+## Atualização diferencial da versão instalada (05/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:shield/attribute/ironforged, codec apotheosis:attribute. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; MC 1.21.1 / NeoForge 21.1.250 / Java 21. Recurso data/apotheosis/affixes/shield/attribute/ironforged.json; SHA-256 1cbcd7c298ca65554c27b3fd583610a85816cc7b6563037d348a4c061b1b24ee em ambos JARs, recomputado nesta sessão sobre os bytes da fonte pinada (blob d8ef49fa4ffaed9451d5a056df49e5cf5b7e780e). Definição stock: {"type":"apotheosis:attribute","attribute":"minecraft:generic.armor","categories":["apotheosis:shield"],"definition":{"affix_type":"stat","exclusive_set":[],"weights":{"quality":0.1,"weight":25}},"operation":"add_multiplied_base","values":{"apotheosis:common":{"min":0.1,"max":0.15},"apotheosis:uncommon":{"min":0.1,"max":0.15},"apotheosis:rare":{"min":0.15,"max":0.2},"apotheosis:epic":{"min":0.15,"max":0.25},"apotheosis:mythic":{"min":0.2,"max":0.3}}}.
+
+ARMOR (base de registro 0, faixa host declarada [0,30] antes de modificações externas), ADD_MULTIPLIED_BASE. Se X=base+sum(ADD_VALUE), a contribuição isolada do afixo é X*m; os multiplicadores base são somados antes do produto de totais e sanitizeValue. Não é o ADD_VALUE do homônimo Armor; sem base pós-aditivos não há aumento. Ex.: X=20,m=.30 -> 26 antes de outros modificadores e clamp. getArmorValue faz floor; LivingEntity.getDamageAfterArmorAbsorb chama hurtArmor e CombatRules somente sem BYPASSES_ARMOR, usando armadura inteira e toughness float. A rota AA 2.11.0 delega ao ALCombatRules.getDamageAfterArmor, conforme fórmula compartilhada. Não é redução percentual direta ou bloqueio ativo; nenhuma defesa universal.
+
+AffixHelper.getAffixesImpl -> AdventureEvents.affixModifiers -> AffixInstance.addModifiers -> AttributeAffix.addModifiers -> ModifierInst.build -> StackAttributeModifiersEvent. SHIELD usa HAND (MAINHAND/OFFHAND), não exige uso ativo do escudo. Filtro de categoria/raridade/holder válido, identidade por afixo/grupo/sufixo e builder deduplica atributo+ID. Não presumir duas cópias aditivas do mesmo ID nas duas mãos. AFFIXES/RARITY e nível persistidos [0,2]; geração nextFloat; StepFunction N=round((max-min)/step), m=min+int(N*(L+0.5/N))*step, default .01, float32. Sem clamp próprio em L=1. Peso stock 25/quality .1, não probabilidade absoluta. Custo próprio, dano, duração, CD, projétil, summon, AOE e alvo externo N/A: atributo passivo do equipamento elegível; custos nativos permanecem.
+
+Produtor e consumidores físicos já inspecionados nos dossiês citados, sem nova leitura do JAR nesta sessão; bytes de recurso da fonte pinada comparados aos hashes SHA-256 de membros físicos anteriormente registrados. [Dossiê físico reutilizado](../../../EVIDENCE-8.9.0-SHIELD-ATTRIBUTES-REUSE.md), [delta de recursos e produtores](../../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md), [composição e mitigação](../../../EVIDENCE-8.9.0-MELEE-COMBAT-ATTRIBUTES.md). Parâmetros tabelados históricos válidos pelos bytes idênticos; não transferir automaticamente certificação para outras mecânicas. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Datapacks/configuração efetiva/coexistência e QA física não verificados.
+
+## Registro histórico preservado — versão 8.8.0
+
+Em divergência prevalece a seção atual.
+
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 ## Identidade e proveniência
