@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Replay the 5.1 manual altar and native egg and identity vessel consumers."""
+"""Replay the 5.1 manual altar and native consumers of its ritual outputs."""
 from __future__ import annotations
 
 import argparse
@@ -11,6 +11,7 @@ from alexscaves_1010_action_contract_audit import class_metadata
 from alexscaves_1010_armor_material_audit import canonical, require, unique_pairs
 from alshanex_403_archmage_ritual_contract import BASE
 from alshanex_403_end_mayhem import IRON_PREFIX, LIB_PREFIX, audit_jar
+from alshanex_51_familiar_tier_contract import TIER_CENTERS, TIER_OUTPUTS, TIER_PRESERVED_INGREDIENTS, audit_familiar_tiers
 from alshanex_51_fire_fist import IRONS, LIBRARY, PUBLISHER, PREFIX, SEAL as INVENTORY_SEAL, read_recipe
 from alshanex_51_megido import scoped_bytecode
 
@@ -21,6 +22,7 @@ TYPED_EGGS = {
     'druid_shard': 'alshanex_familiars:druid_pet',
     'frostling_shard': 'alshanex_familiars:frostling_pet',
     'hunter_shard': 'alshanex_familiars:hunter_pet',
+    'lightning_mage_shard': 'alshanex_familiars:mage_pet',
 }
 GENERIC_EGG = 'familiar_egg'
 CREATE_VESSEL = 'identity_vessel'
@@ -42,6 +44,7 @@ PRESERVED_INGREDIENTS = {
     'druid_shard': {'minecraft:spore_blossom'},
     CREATE_VESSEL: {'irons_spellbooks:arcane_rune', 'minecraft:brewer_pottery_sherd'},
     DUPLICATE_VESSEL: {VESSEL_ITEM, 'irons_spellbooks:arcane_rune', 'minecraft:sculk_catalyst'},
+    **TIER_PRESERVED_INGREDIENTS,
 }
 
 CORE = 'block/entity/RitualCorePedestalEntity'
@@ -215,6 +218,7 @@ EGG_DRAGON_WARRIOR = 'entity/DragonWarriorPetEntity'
 EGG_DRUID = 'entity/DruidPetEntity'
 EGG_FROSTLING = 'entity/FrostlingPetEntity'
 EGG_HUNTER = 'entity/HunterPetEntity'
+EGG_MAGE = 'entity/MagePetEntity'
 EGG_COMPONENTS = 'registry/ComponentRegistry'
 EGG_ITEM_REGISTRY = 'registry/FItemRegistry'
 EGG_ITEM = 'item/FamiliarEggItem'
@@ -232,7 +236,8 @@ EGG_FRESH = ('(Lnet/minecraft/resources/ResourceLocation;Ljava/util/UUID;I)'
 EGG_PROVIDER_METHODS = {
     EGG_ENTITY_REGISTRY: {
         '<clinit>': [(0, 'Registries.ENTITY_TYPE:'), (3, 'String alshanex_familiars'),
-                     (30, 'String archmage_pet'), (37, 'DeferredRegister.register:'),
+                     (14, 'String mage_pet'), (21, 'DeferredRegister.register:'),
+                     (24, 'Field MAGE_PET:'), (30, 'String archmage_pet'), (37, 'DeferredRegister.register:'),
                      (40, 'Field ARCHMAGE_PET:'), (78, 'String hunter_pet'),
                      (85, 'DeferredRegister.register:'), (88, 'Field HUNTER_PET:'),
                      (94, 'String druid_pet'),
@@ -240,6 +245,11 @@ EGG_PROVIDER_METHODS = {
                      (203, 'String frostling_pet'), (210, 'DeferredRegister.register:'),
                      (213, 'Field FROSTLING_PET:'), (219, 'String dragon_warrior_pet'),
                      (226, 'DeferredRegister.register:'), (229, 'Field DRAGON_WARRIOR_PET:')],
+        'lambda$static$0': [(5, 'MobCategory.MONSTER:'), (8, 'EntityType$Builder.of:'),
+                            (11, 'fconst_1'), (12, 'fconst_1'), (13, 'EntityType$Builder.sized:'),
+                            (16, 'bipush 64'), (18, 'EntityType$Builder.clientTrackingRange:'),
+                            (25, 'String alshanex_familiars'), (27, 'String mage_pet'),
+                            (35, 'EntityType$Builder.build:')],
         'lambda$static$1': [(8, 'EntityType$Builder.of:'), (13, 'EntityType$Builder.sized:'),
                             (27, 'String archmage_pet'), (35, 'EntityType$Builder.build:')],
         'lambda$static$4': [(5, 'MobCategory.MONSTER:'), (8, 'EntityType$Builder.of:'),
@@ -260,15 +270,33 @@ EGG_PROVIDER_METHODS = {
     EGG_DRUID: {'<init>': [(3, 'AbstractTerrestrianSpellCastingPet."<init>":')]},
     EGG_FROSTLING: {'<init>': [(3, 'AbstractTerrestrianSpellCastingPet."<init>":')]},
     EGG_HUNTER: {'<init>': [(3, 'AbstractTerrestrianSpellCastingPet."<init>":'), (7, 'setRandomImpostor:')]},
+    EGG_MAGE: {
+        '<init>': [(3, 'AbstractFlyingSpellCastingPet."<init>":'), (7, 'setRandomImpostor:')],
+        'prepareAttributes': [
+            (3, 'Attributes.ATTACK_DAMAGE:'), (6, 'double 3.0d'),
+            (12, 'Attributes.ATTACK_KNOCKBACK:'), (15, 'dconst_0'),
+            (19, 'Attributes.MAX_HEALTH:'), (22, 'double 20.0d'),
+            (28, 'Attributes.FOLLOW_RANGE:'), (31, 'double 24.0d'),
+            (37, 'Attributes.FLYING_SPEED:'), (40, 'double 0.15000000596046448d'),
+            (46, 'Attributes.MOVEMENT_SPEED:'), (49, 'double 0.25d'),
+        ],
+        'getPreferredPowerAttribute': [(0, 'AttributeRegistry.LIGHTNING_SPELL_POWER:')],
+    },
+    'setup/CommonSetup': {
+        'onAttributeCreate': [(1, 'EntityRegistry.MAGE_PET:'), (10, 'MagePetEntity.prepareAttributes:'),
+                              (16, 'EntityAttributeCreationEvent.put:')],
+    },
 }
 
 EGG_PROVIDER_BINDINGS = {
     EGG_ENTITY_REGISTRY: (
+        ('<clinit>', '()V', 16, 6, BASE + EGG_ENTITY_REGISTRY, 'lambda$static$0', f'(){EGG_ENTITY_TYPE}'),
         ('<clinit>', '()V', 32, 6, BASE + EGG_ENTITY_REGISTRY, 'lambda$static$1', f'(){EGG_ENTITY_TYPE}'),
         ('<clinit>', '()V', 80, 6, BASE + EGG_ENTITY_REGISTRY, 'lambda$static$4', f'(){EGG_ENTITY_TYPE}'),
         ('<clinit>', '()V', 96, 6, BASE + EGG_ENTITY_REGISTRY, 'lambda$static$5', f'(){EGG_ENTITY_TYPE}'),
         ('<clinit>', '()V', 205, 6, BASE + EGG_ENTITY_REGISTRY, 'lambda$static$11', f'(){EGG_ENTITY_TYPE}'),
         ('<clinit>', '()V', 221, 6, BASE + EGG_ENTITY_REGISTRY, 'lambda$static$12', f'(){EGG_ENTITY_TYPE}'),
+        ('lambda$static$0', f'(){EGG_ENTITY_TYPE}', 0, 8, BASE + EGG_MAGE, '<init>', EGG_CREATE),
         ('lambda$static$1', f'(){EGG_ENTITY_TYPE}', 0, 8, BASE + EGG_ARCHMAGE, '<init>', EGG_CREATE),
         ('lambda$static$4', f'(){EGG_ENTITY_TYPE}', 0, 8, BASE + EGG_HUNTER, '<init>', EGG_CREATE),
         ('lambda$static$5', f'(){EGG_ENTITY_TYPE}', 0, 8, BASE + EGG_DRUID, '<init>', EGG_CREATE),
@@ -623,7 +651,7 @@ def ritual_resources(jar, identity):
             for name in PLAIN_OUTPUTS
         }
     require(recipes == prior, 'publisher ritual inventory drift')
-    certified = {name: recipes[name] for name in (*TYPED_EGGS, *PLAIN_OUTPUTS)}
+    certified = {name: recipes[name] for name in (*TYPED_EGGS, *PLAIN_OUTPUTS, *TIER_OUTPUTS)}
     for name, data in certified.items():
         inputs = data['peripheral_inputs']
         preserved = {item['ingredient'] for item in inputs if not item['consume']}
@@ -635,6 +663,8 @@ def ritual_resources(jar, identity):
         require(data['central_item'] == 'minecraft:sniffer_egg'
                 and data['result_item'] == EGG_ITEM_ID
                 and data['familiar_type_declared'] == entity, 'typed egg recipe drift: ' + recipe)
+    for name, center in TIER_CENTERS.items():
+        require(recipes[name]['central_item'] == center, 'tier recipe center drift: ' + name)
     for name, result in PLAIN_OUTPUTS.items():
         require(recipes[name]['central_item'] == PLAIN_CENTERS[name] and plain_results[name] == result,
                 'untyped recipe result drift: ' + name)
@@ -679,6 +709,7 @@ def main():
         'vessel_library_bytecode': scoped_bytecode(args.familiarslib, args.javap, LIB_PREFIX,
                                                     {}, VESSEL_LIBRARY_BINDINGS),
         'vessel_metadata': vessel_metadata(args.familiarslib),
+        'familiar_tier_bytecode': audit_familiar_tiers(args.alshanex, args.irons, args.familiarslib, args.javap),
         'irons_visual_bytecode': scoped_bytecode(args.irons, args.javap, IRON_PREFIX,
                                                  IRON_PARTICLE_OVERLOADS, IRON_PARTICLE_BINDINGS),
         **ritual_resources(args.alshanex, alshanex['publisher_artifact']),
@@ -687,7 +718,7 @@ def main():
         require(result == SEAL.read_text(encoding='utf-8'), 'Alshanex 5.1 altar seal drift')
     else:
         args.output.write_text(result, encoding='utf-8')
-    print('PASS: exact Alshanex 5.1 manual altar, familiar eggs and identity vessel contracts')
+    print('PASS: exact Alshanex 5.1 manual altar and thirteen native recipe outputs')
 
 
 if __name__ == '__main__':
