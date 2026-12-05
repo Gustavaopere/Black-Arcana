@@ -22,43 +22,43 @@ All 38 enchantment JSON files (`data/alexscaves/enchantment/*.json`) in version 
 | # | Object Name | Resource ID (`alexscaves:`) | 1.1.3 JSON SHA-256 (prefix) | Status vs 1.0.10 |
 |---|---|---|---|---|
 | 1 | Arrow Inducting | `arrow_inducting` | `80d52e42318ad732` | ✅ Identical |
-| 2 | Astral Transferring | `astral_transferring` | `41133c10af9c9e8d` | ✅ Identical |
-| 3 | Bonking | `bonking` | `f03c4e8c2f8b00b3` | ✅ Identical |
-| 4 | Bouncing Bolt | `bouncing_bolt` | `bc103328ad554dd9` | ✅ Identical |
-| 5 | Bouncy Ball | `bouncy_ball` | `003c602b45f66154` | ✅ Identical |
-| 6 | Charting Call | `charting_call` | `352ec52d0e21298a` | ✅ Identical |
-| 7 | Chomping Spirit | `chomping_spirit` | `f0fb73c3e1c56483` | ✅ Identical |
-| 8 | Crystallization | `crystallization` | `b2394e226f7d3184` | ✅ Identical |
-| 9 | Dark Nock | `dark_nock` | `569cb5857db11189` | ✅ Identical |
-| 10 | Dazing Sweep | `dazing_sweep` | `c86a7aceb5dfec02` | ✅ Identical |
-| 11 | Double Stab | `double_stab` | `554b3d0fb8e157ef` | ✅ Identical |
-| 12 | Energy Efficiency | `energy_efficiency` | `c5771a00e6dd2dd0` | ✅ Identical |
-| 13 | Enveloping Bubble | `enveloping_bubble` | `d984c8cc3f8d72bf` | ✅ Identical |
-| 14 | Explosive Flavor | `explosive_flavor` | `2da6cbf1a482c69c` | ✅ Identical |
-| 15 | Far Flung | `far_flung` | `a7f48d6ad8eca7a8` | ✅ Identical |
-| 16 | Ferrous Haste | `ferrous_haste` | `38db83ed098b2765` | ✅ Identical |
-| 17 | Field Extension | `field_extension` | `c0f2998a08abbefc` | ✅ Identical |
-| 18 | Flinging | `flinging` | `0680721d1687f859` | ✅ Identical |
-| 19 | Heavy Slam | `heavy_slam` | `927532341a9a53ac` | ✅ Identical |
-| 20 | Humungous Hex | `humungous_hex` | `8c45ec4c64e1ed5e` | ✅ Identical |
-| 21 | Impending Stab | `impending_stab` | `bb3918b0fdf897ad` | ✅ Identical |
-| 22 | Lasting Morale | `lasting_morale` | `8c662fb7f68987d8` | ✅ Identical |
-| 23 | Multiple Mint | `multiple_mint` | `e7357f60b417fa10` | ✅ Identical |
-| 24 | Peppermint Punting | `peppermint_punting` | `ebe5a66b3d69d1d4` | ✅ Identical |
-| 25 | Relentless Darkness | `relentless_darkness` | `94edb103571eba0d` | ✅ Identical |
-| 26 | Sated Blade | `sated_blade` | `9f9857ce8d742c37` | ✅ Identical |
-| 27 | Seapairing | `seapairing` | `e814c593b935bca5` | ✅ Identical |
-| 28 | Shaded Respite | `shaded_respite` | `0c5bc4a73c8779c7` | ✅ Identical |
-| 29 | Sharp Cane | `sharp_cane` | `d9d75a98966a4881` | ✅ Identical |
-| 30 | Solar | `solar` | `6b89d32889d8da9a` | ✅ Identical |
-| 31 | Spell Lasting | `spell_lasting` | `839c95095540d2c4` | ✅ Identical |
-| 32 | Straight Hook | `straight_hook` | `75508b5c035e6e24` | ✅ Identical |
-| 33 | Swiftwood | `swiftwood` | `3d19fac156679ac5` | ✅ Identical |
-| 34 | Targeted Ricochet | `targeted_ricochet` | `adb5dfde437fbe38` | ✅ Identical |
-| 35 | Taxing Bellow | `taxing_bellow` | `275b7ef42207724a` | ✅ Identical |
-| 36 | Triple Splash | `triple_splash` | `6946e2d21814f3e3` | ✅ Identical |
-| 37 | Triple Split | `triple_split` | `fd4f773c48969b4c` | ✅ Identical |
-| 38 | Twilight Perception | `twilight_perfection` | `82a8e06c07b66be3` | ✅ Identical |
+| 2 | Bonking | `bonking` | `f03c4e8c2f8b00b3` | ✅ Identical |
+| 3 | Bouncing Bolt | `bouncing_bolt` | `bc103328ad554dd9` | ✅ Identical |
+| 4 | Bouncy Ball | `bouncy_ball` | `003c602b45f66154` | ✅ Identical |
+| 5 | Charting Call | `charting_call` | `352ec52d0e21298a` | ✅ Identical |
+| 6 | Chomping Spirit | `chomping_spirit` | `f0fb73c3e1c56483` | ✅ Identical |
+| 7 | Crystallization | `crystallization` | `b2394e226f7d3184` | ✅ Identical |
+| 8 | Dark Nock | `dark_nock` | `569cb5857db11189` | ✅ Identical |
+| 9 | Dazing Sweep | `dazing_sweep` | `c86a7aceb5dfec02` | ✅ Identical |
+| 10 | Double Stab | `double_stab` | `554b3d0fb8e157ef` | ✅ Identical |
+| 11 | Energy Efficiency | `energy_efficiency` | `c5771a00e6dd2dd0` | ✅ Identical |
+| 12 | Enveloping Bubble | `enveloping_bubble` | `d984c8cc3f8d72bf` | ✅ Identical |
+| 13 | Explosive Flavor | `explosive_flavor` | `2da6cbf1a482c69c` | ✅ Identical |
+| 14 | Far Flung | `far_flung` | `a7f48d6ad8eca7a8` | ✅ Identical |
+| 15 | Ferrous Haste | `ferrous_haste` | `38db83ed098b2765` | ✅ Identical |
+| 16 | Field Extension | `field_extension` | `c0f2998a08abbefc` | ✅ Identical |
+| 17 | Flinging | `flinging` | `0680721d1687f859` | ✅ Identical |
+| 18 | Heavy Slam | `heavy_slam` | `927532341a9a53ac` | ✅ Identical |
+| 19 | Humungous Hex | `humungous_hex` | `8c45ec4c64e1ed5e` | ✅ Identical |
+| 20 | Impending Stab | `impending_stab` | `bb3918b0fdf897ad` | ✅ Identical |
+| 21 | Lasting Morale | `lasting_morale` | `8c662fb7f68987d8` | ✅ Identical |
+| 22 | Multiple Mint | `multiple_mint` | `e7357f60b417fa10` | ✅ Identical |
+| 23 | Peppermint Punting | `peppermint_punting` | `ebe5a66b3d69d1d4` | ✅ Identical |
+| 24 | Relentless Darkness | `relentless_darkness` | `94edb103571eba0d` | ✅ Identical |
+| 25 | Sated Blade | `sated_blade` | `9f9857ce8d742c37` | ✅ Identical |
+| 26 | Seapairing | `seapairing` | `e814c593b935bca5` | ✅ Identical |
+| 27 | Shaded Respite | `shaded_respite` | `0c5bc4a73c8779c7` | ✅ Identical |
+| 28 | Sharp Cane | `sharp_cane` | `d9d75a98966a4881` | ✅ Identical |
+| 29 | Solar | `solar` | `6b89d32889d8da9a` | ✅ Identical |
+| 30 | Spell Lasting | `spell_lasting` | `839c95095540d2c4` | ✅ Identical |
+| 31 | Straight Hook | `straight_hook` | `75508b5c035e6e24` | ✅ Identical |
+| 32 | Swiftwood | `swiftwood` | `3d19fac156679ac5` | ✅ Identical |
+| 33 | Targeted Ricochet | `targeted_ricochet` | `adb5dfde437fbe38` | ✅ Identical |
+| 34 | Taxing Bellow | `taxing_bellow` | `275b7ef42207724a` | ✅ Identical |
+| 35 | Triple Splash | `triple_splash` | `6946e2d21814f3e3` | ✅ Identical |
+| 36 | Triple Split | `triple_split` | `fd4f773c48969b4c` | ✅ Identical |
+| 37 | Tsunami | `tsunami` | `37f1f8c3f8b98084` | ✅ Identical |
+| 38 | Twilight Perfection | `twilight_perfection` | `82a8e06c07b66be3` | ✅ Identical |
 
 ---
 
