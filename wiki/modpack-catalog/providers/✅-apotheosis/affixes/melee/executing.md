@@ -1,5 +1,20 @@
 # Executing
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
+
+## Atualização diferencial da versão instalada (05/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:melee/executing, codec apotheosis:executing. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; MC 1.21.1 / NeoForge 21.1.250 / Java 21. Recurso data/apotheosis/affixes/melee/executing.json; SHA-256 atual 82c6b304811b912ebb99969d2b1374fb884167cb101e6f0b441a83a4cb0d42ad, histórico 82c6b304811b912ebb99969d2b1374fb884167cb101e6f0b441a83a4cb0d42ad; JSON semanticamente igual. Definição stock: {"categories": ["apotheosis:melee_weapon", "apotheosis:trident"], "definition": {"affix_type": "ability", "exclusive_set": [], "weights": {"quality": 0.1, "weight": 25}}, "type": "apotheosis:executing", "values": {"apotheosis:epic": {"max": 0.2, "min": 0.1}, "apotheosis:mythic": {"max": 0.25, "min": 0.15}}}.
+
+Epic/Mythic, ability. doPostAttack (0–194): força local >=.98, alvo LivingEntity servidor não deadOrDying, H/Hmax estritamente abaixo do limiar Epic .10–.20, Mythic .15–.25, passo .01, L=2 .30/.35. Sem RNG. Fonte apotheosis:execute via vítima.damageSources().source(key,user), direct e causing user, exhaustion100/scaling never. LivingEntityInvoker.callCheckTotemDeathProtection: se true interrompe execução; host verifica bypasses_invulnerability, totem nas mãos, onLivingUseTotem, consome 1 se aceito, HP=1 e efeitos nativos. Apotheosis adiciona execute a bypasses_armor/effects/enchantments, não a bypasses_invulnerability. Sem totem aceito: som se presente, setLastHurtByMob(user), setLastHurtByPlayer se Player, CombatTracker.recordDamage(source,99999), setHealth(0), die(source). 99999 é registro, não hurt nem perda de HP quantificada. Não passa por shield, Incoming/Pre/Post ou mitigação normal. die chama onLivingDeath antes de marcar dead e produzir loot; pode cancelar, não reverte automaticamente setHealth(0). Sem garantia de morte inevitável, sem AOE/CD/mana/projétil próprio.
+
+Produtores, consumidores, condições, fórmulas, autoria, estado, targeting e limites no [dossiê físico](../../EVIDENCE-8.9.0-MELEE-POSTATTACK-LOOT-EFFECTS.md) e [delta compartilhado](../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). AFFIXES/RARITY persistem na stack. Sem cast ou mana próprios; cooldown e efeitos conforme acima, custos nativos permanecem. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Datapacks externos, coexistência e QA física não verificados.
+
+## Registro histórico preservado — versão 8.8.0
+
+As seções seguintes mantêm a evidência histórica de fonte pinada. Em divergência prevalece a seção atual.
+
+
 ## Identidade e evidência
 
 - Apotheosis 8.8.0; ID apotheosis:melee/executing; tipo apotheosis:executing; slot ability; categorias apotheosis:melee_weapon, apotheosis:trident.

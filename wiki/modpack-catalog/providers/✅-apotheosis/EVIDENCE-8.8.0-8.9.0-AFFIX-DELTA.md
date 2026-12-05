@@ -245,3 +245,7 @@ O checkpoint de 13 migrações acima permanece histórico. [Lote complementar de
 ## Continuidade — conclusão dos atributos Melee
 
 [Sete contratos físicos migrados](EVIDENCE-8.9.0-MELEE-COMBAT-ATTRIBUTES.md): Graceful, Intricate, Lacerating, Lengthy, Murderous, Piercing, Violent. 13/13 atributos Melee, 13/23 família Melee, total 60/99 afixos atuais; 883 registros inalterados, sem nova identidade. Próximo: Cleaving, Executing, Festive, Bloodletting, Caustic, Elusive, Omniscient, Sophisticated, Weakening, Thunderstruck. Agrupar consumidores compartilhados.
+
+## Continuidade — fechamento de Melee
+
+[Dez contratos físicos migrados](EVIDENCE-8.9.0-MELEE-POSTATTACK-LOOT-EFFECTS.md). 23/23 Melee e 70/99 afixos atuais, 880 registros inalterados. KnowledgeEffect físico usa K*(A+1)-1, divergência explícita da fórmula histórica nas duas fichas. Próximo: Ranged. Sem nova identidade.

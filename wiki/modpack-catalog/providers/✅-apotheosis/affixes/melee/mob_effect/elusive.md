@@ -1,5 +1,20 @@
 # Elusive
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
+
+## Atualização diferencial da versão instalada (05/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:melee/mob_effect/elusive, codec apotheosis:mob_effect. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; MC 1.21.1 / NeoForge 21.1.250 / Java 21. Recurso data/apotheosis/affixes/melee/mob_effect/elusive.json; SHA-256 atual addd19d1359f94d555b0374f83a6d5109d67b9301c2af3100896e2ad0ff53978, histórico addd19d1359f94d555b0374f83a6d5109d67b9301c2af3100896e2ad0ff53978; JSON semanticamente igual. Definição stock: {"definition": {"affix_type": "basic_effect", "exclusive_set": [], "weights": {"quality": 0.1, "weight": 25}}, "mob_effect": "minecraft:speed", "stack_on_reapply": true, "stacking_limit": 3, "target": "attack_self", "type": "apotheosis:mob_effect", "types": ["apotheosis:melee_weapon", "apotheosis:trident"], "values": {"apotheosis:epic": {"amplifier": {"max": 1.0, "min": 0.0, "step": 0.25}, "cooldown": 300, "duration": {"max": 600.0, "min": 200.0, "step": 20.0}}, "apotheosis:mythic": {"amplifier": {"max": 2.0, "min": 0.0, "step": 0.25}, "cooldown": 300, "duration": {"max": 800.0, "min": 200.0, "step": 20.0}}, "apotheosis:rare": {"amplifier": 0.0, "cooldown": 300, "duration": {"max": 600.0, "min": 200.0, "step": 20.0}}, "apotheosis:uncommon": {"amplifier": 0.0, "cooldown": 300, "duration": {"max": 400.0, "min": 200.0, "step": 20.0}}}}.
+
+ATTACK_SELF, minecraft:speed, Uncommon–Mythic, CD300, stacking=true/limite A=3 na reaplicação. Primeira aplicação não usa cap; Mythic L=2 A=4 extrapolado. MobEffects registra MOVEMENT_SPEED ADD_MULTIPLIED_TOTAL .20000000298023224*(A+1), ID minecraft:effect.speed. Mesmo efeito, onEffectUpdated remove/reinstala modificador; A=3 +80% nominal, sujeito a composição/sanitização/toggles Steadfast/Unhurried. Limite não diminui necessariamente efeito existente superior. Sem ataque, alcance, dano, AOE ou projétil próprios.
+
+CD da receptora por ID, servidor; D/A por getInt; reaplicação existente usa D=max(D_atual,D_novo), A=min(limite,A_atual+1+A_novo) quando stacking=true; update nativo pode manter efeito mais forte. Primeira aplicação sem esse cap. Sem source explícito no status. Produtores, consumidores, condições, fórmulas, autoria, estado, targeting e limites no [dossiê físico](../../../EVIDENCE-8.9.0-MELEE-POSTATTACK-LOOT-EFFECTS.md) e [delta compartilhado](../../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). AFFIXES/RARITY persistem na stack. Sem cast ou mana próprios; cooldown e efeitos conforme acima, custos nativos permanecem. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Datapacks externos, coexistência e QA física não verificados.
+
+## Registro histórico preservado — versão 8.8.0
+
+As seções seguintes mantêm a evidência histórica de fonte pinada. Em divergência prevalece a seção atual.
+
+
 ## Identidade e evidência
 
 - Apotheosis 8.8.0; ID apotheosis:melee/mob_effect/elusive; tipo apotheosis:mob_effect; slot basic_effect; categorias apotheosis:melee_weapon, apotheosis:trident.
