@@ -1,5 +1,20 @@
 # Fireproof
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
+
+## Atualização diferencial da versão instalada (04/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:armor/attribute/fireproof, codec apotheosis:attribute. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; MC 1.21.1 / NeoForge 21.1.250 / Java 21. JSON SHA-256 atual 6ec968c8b40d12cb4fb6bcd433db446cce30111893baa9be974f91097e9f9201, histórico 6ec968c8b40d12cb4fb6bcd433db446cce30111893baa9be974f91097e9f9201. JSON semanticamente igual ao histórico; valores e categorias da tabela histórica preservados. Atributo minecraft:generic.burning_time, operação add_multiplied_base, categorias apotheosis:helmet. Raridades e magnitudes declaradas: {"apotheosis:epic": {"max": -0.75, "min": -0.35, "step": -0.05}, "apotheosis:mythic": {"max": -1.0, "min": -0.6, "step": -0.05}, "apotheosis:rare": {"max": -0.4, "min": -0.2, "step": -0.05}, "apotheosis:uncommon": {"max": -0.35, "min": -0.15, "step": -0.05}}. Pesos/exclusões: {"affix_type": "stat", "exclusive_set": [], "weights": {"quality": 0.1, "weight": 25}}.
+
+BURNING_TIME base 1, faixa [0,1024], sync. LivingEntity.igniteForTicks (0–17) chama Entity.igniteForTicks(ceil(ticks*B)); igniteForSeconds converte floor(segundos*20). Entity.igniteForTicks só eleva o contador se novo valor excede o atual; setRemainingFireTicks direto contorna multiplicador. Reduz duração solicitada, não dano por tick nem contador existente; no novo AdventureEvents.tick ramo de queimadura solar continua setRemainingFireTicks(160), portanto não passa pelo afixo.
+
+Aquisição, composição, filtros, nível, persistência de stack, mudança do produtor Malice e grupos de slot demonstrados no [dossiê diferencial físico](../../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). Contrato de versão atual limitado a JARs stock e consumidores demonstrados; não há custo/cooldown próprio, alvo externo, projétil, AOE ou novo cast. Pontos observáveis de integração não autorizam hooks mutadores. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Configuração efetivamente carregada, datapacks externos e coexistência em jogo não testados.
+
+## Registro histórico preservado — versão 8.8.0
+
+As seções seguintes conservam a certificação anterior de fonte pinada e suas limitações, sem atribuir afirmações específicas das dependências antigas à versão 8.9.0. Em caso de divergência, prevalece a seção atual acima.
+
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 Diminui tempo de combustão; não é imunidade universal ao fogo.

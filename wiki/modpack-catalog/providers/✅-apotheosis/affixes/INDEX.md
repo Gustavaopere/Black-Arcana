@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 80/80.**
+**Fichas catalogadas (somente fichas detectadas): 99/99.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 80/80.**
+**Homologadas para perks (somente fichas detectadas): 99/99.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -47,6 +47,9 @@
 | ✅ | Bursting | [armor/mob_effect/bursting.md](armor/mob_effect/bursting.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Nimble | [armor/mob_effect/nimble.md](armor/mob_effect/nimble.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Revitalizing | [armor/mob_effect/revitalizing.md](armor/mob_effect/revitalizing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Steadfast | [boots/ability/steadfast.md](boots/ability/steadfast.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Surefooted | [boots/ability/surefooted.md](boots/ability/surefooted.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Unhurried | [boots/ability/unhurried.md](boots/ability/unhurried.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Enlightened | [breaker/ability/enlightened.md](breaker/ability/enlightened.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sandforming | [breaker/ability/sandforming.md](breaker/ability/sandforming.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Stoneforming | [breaker/ability/stoneforming.md](breaker/ability/stoneforming.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -100,16 +103,36 @@
 | ✅ | Ivy Laced | [ranged/mob_effect/ivy_laced.md](ranged/mob_effect/ivy_laced.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Shulkers | [ranged/mob_effect/shulkers.md](ranged/mob_effect/shulkers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Spectral | [ranged/spectral.md](ranged/spectral.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gardening | [shears/effect/gardening.md](shears/effect/gardening.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Leafforming | [shears/effect/leafforming.md](shears/effect/leafforming.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ironforged | [shield/attribute/ironforged.md](shield/attribute/ironforged.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Stalwart | [shield/attribute/stalwart.md](shield/attribute/stalwart.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Steel Touched | [shield/attribute/steel_touched.md](shield/attribute/steel_touched.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Catalyzing | [shield/catalyzing.md](shield/catalyzing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Devilish | [shield/mob_effect/devilish.md](shield/mob_effect/devilish.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Galvanizing | [shield/mob_effect/galvanizing.md](shield/mob_effect/galvanizing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Reinforcing | [shield/mob_effect/reinforcing.md](shield/mob_effect/reinforcing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Venomous | [shield/mob_effect/venomous.md](shield/mob_effect/venomous.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Withering | [shield/mob_effect/withering.md](shield/mob_effect/withering.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Psychic | [shield/psychic.md](shield/psychic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Retreating | [shield/retreating.md](shield/retreating.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Nullifying | [weapon/attribute/nullifying.md](weapon/attribute/nullifying.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Runebreaking | [weapon/attribute/runebreaking.md](weapon/attribute/runebreaking.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Shredding | [weapon/attribute/shredding.md](weapon/attribute/shredding.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
 | ✅ | Armor | 27/27 (100.0%) | 27 | [Abrir índice](armor/INDEX.md) |
+| ✅ | Boots | 3/3 (100.0%) | 3 | [Abrir índice](boots/INDEX.md) |
 | ✅ | Breaker | 13/13 (100.0%) | 13 | [Abrir índice](breaker/INDEX.md) |
 | ✅ | Generic | 2/2 (100.0%) | 2 | [Abrir índice](generic/INDEX.md) |
 | ✅ | Melee | 23/23 (100.0%) | 23 | [Abrir índice](melee/INDEX.md) |
 | ✅ | Ranged | 15/15 (100.0%) | 15 | [Abrir índice](ranged/INDEX.md) |
+| ✅ | Shears | 2/2 (100.0%) | 2 | [Abrir índice](shears/INDEX.md) |
+| ✅ | Shield | 11/11 (100.0%) | 11 | [Abrir índice](shield/INDEX.md) |
+| ✅ | Weapon | 3/3 (100.0%) | 3 | [Abrir índice](weapon/INDEX.md) |
 
 ## Critério do ✅
 

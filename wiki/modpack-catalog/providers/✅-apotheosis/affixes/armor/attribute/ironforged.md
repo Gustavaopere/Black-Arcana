@@ -1,5 +1,20 @@
 # Ironforged
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
+
+## Atualização diferencial da versão instalada (04/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:armor/attribute/ironforged, codec apotheosis:attribute. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; MC 1.21.1 / NeoForge 21.1.250 / Java 21. JSON SHA-256 atual 030c4b6e686d6cc48e54d52ec286e904761037450f2538f83a5d16d8a13c9e60, histórico 030c4b6e686d6cc48e54d52ec286e904761037450f2538f83a5d16d8a13c9e60. JSON semanticamente igual ao histórico; valores e categorias da tabela histórica preservados. Atributo minecraft:generic.armor, operação add_value, categorias apotheosis:helmet, apotheosis:chestplate, apotheosis:leggings, apotheosis:boots. Raridades e magnitudes declaradas: {"apotheosis:common": {"max": 1.5, "min": 1.0, "step": 0.25}, "apotheosis:epic": {"max": 5.0, "min": 2.0, "step": 0.25}, "apotheosis:mythic": {"max": 8.0, "min": 4.0, "step": 0.25}, "apotheosis:rare": {"max": 3.0, "min": 1.5, "step": 0.25}, "apotheosis:uncommon": {"max": 1.5, "min": 1.0, "step": 0.25}}. Pesos/exclusões: {"affix_type": "stat", "exclusive_set": [], "weights": {"quality": 0.1, "weight": 25}}.
+
+ARMOR ADD_VALUE, base 0 e faixa host declarada [0,30], composição e rota do dano idênticas ao Adamantine para o atributo efetivo. getArmorValue floor, BYPASSES_ARMOR não usa etapa; AA 2.11.0 fornece fórmula de mitigação com shred/pierce e dano de armadura negativa. Afixo não é dano nem proteção percentual direta.
+
+Aquisição, composição, filtros, nível, persistência de stack, mudança do produtor Malice e grupos de slot demonstrados no [dossiê diferencial físico](../../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). Contrato de versão atual limitado a JARs stock e consumidores demonstrados; não há custo/cooldown próprio, alvo externo, projétil, AOE ou novo cast. Pontos observáveis de integração não autorizam hooks mutadores. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Configuração efetivamente carregada, datapacks externos e coexistência em jogo não testados.
+
+## Registro histórico preservado — versão 8.8.0
+
+As seções seguintes conservam a certificação anterior de fonte pinada e suas limitações, sem atribuir afirmações específicas das dependências antigas à versão 8.9.0. Em caso de divergência, prevalece a seção atual acima.
+
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 Aumenta armadura por valor aditivo; não implica redução de dano em pontos fixos.
