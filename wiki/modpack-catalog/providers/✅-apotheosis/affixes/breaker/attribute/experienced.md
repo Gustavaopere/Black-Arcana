@@ -1,5 +1,20 @@
 # Experienced
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
+
+## Atualização diferencial da versão instalada (04/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:breaker/attribute/experienced, codec apotheosis:attribute. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; MC 1.21.1 / NeoForge 21.1.250 / Java 21. Recurso data/apotheosis/affixes/breaker/attribute/experienced.json; SHA-256 atual ce5adaac2e91351442478f425ca609b721252fde442af71e0702d400c35a1627, histórico ce5adaac2e91351442478f425ca609b721252fde442af71e0702d400c35a1627; JSON semanticamente igual. Definição stock: {"attribute": "apothic_attributes:experience_gained", "categories": ["apotheosis:breaker"], "definition": {"affix_type": "stat", "exclusive_set": [], "weights": {"quality": 0.1, "weight": 25}}, "operation": "add_multiplied_total", "type": "apotheosis:attribute", "values": {"apotheosis:common": {"max": 0.4, "min": 0.25}, "apotheosis:epic": {"max": 0.6, "min": 0.35}, "apotheosis:mythic": {"max": 0.65, "min": 0.55}, "apotheosis:rare": {"max": 0.5, "min": 0.35}, "apotheosis:uncommon": {"max": 0.4, "min": 0.25}}}.
+
+EXPERIENCE_GAINED (PercentageAttribute base 1, faixa [0,1000], sync) ADD_MULTIPLIED_TOTAL, breaker MAINHAND. AttributeEvents.blockBreak(BlockDropsEvent) HIGH exige breaker LivingEntity e grava trunc(XP*atributo); mobXp(LivingExperienceDropEvent) HIGH exige attackingPlayer não nulo, mesma fórmula em double->int. BlockDropsEvent construtor computa getExpDrop e processBlockExperience; setter rejeita negativos. CommonHooks.handleBlockDrops posta evento, se não cancelado insere drops, spawnAfterBreak(...,false) e popExperience somente XP>0. LivingEntity.dropExperience exige ServerLevel, não consumido, alwaysDrop ou lastHurtByPlayerTime>0/shouldDropExperience/doMobLoot, consulta EventHooks.getExperienceDrop com lastHurtByPlayer e getExperienceReward, cancelamento retorna 0, award usa resultado. Atributo lido do jogador/receptor relevante no evento, não do orbe; não multiplica todos os tipos de XP, quantidade de itens ou níveis já adquiridos.
+
+Cadeia de produtores, consumidores, condições, fórmulas, persistência e custos no [dossiê físico deste lote](../../../EVIDENCE-8.9.0-BREAKER-ATTRIBUTES-LOOT-EFFECTS.md) e [delta compartilhado](../../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). Afixo não cria cast, fonte de dano, projétil, AOE ou owner independente; custos e cooldown somente quando descritos. AFFIXES/RARITY persistem na stack. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Datapacks externos e QA física não verificados.
+
+## Registro histórico preservado — versão 8.8.0
+
+As seções seguintes mantêm a evidência histórica de fonte pinada. Em divergência prevalece a seção atual.
+
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 **Identidade:** provider apotheosis; registry dinâmico apotheosis:affix; ID `apotheosis:breaker/attribute/experienced`; codec `apotheosis:attribute`; tipo `stat`. JAR Apotheosis-1.21.1-8.8.0.jar, SHA-1 histórico `1e4837fcaf24fe73dba1082656736d872690b303`; Minecraft 1.21.1 / NeoForge 21.1.250 / Java 21; artefato não relido. [experienced.json](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/generated/resources/data/apotheosis/affixes/breaker/attribute/experienced.json) blob `8ab0126870af83b2a347acf0bb1bb56239c23201`. Categorias `apotheosis:breaker`. Peso/qualidade stock `{"quality":0.1,"weight":25}`; exclusividade `[]`, filtro bilateral em geração. Atributo `apothic_attributes:experience_gained`, operação `add_multiplied_total`.  Raridades ausentes no mapa são inelegíveis quando este existe.
