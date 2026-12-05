@@ -1,0 +1,1818 @@
+{
+  "alshanex_5_1": {
+    "classes": {
+      "net/alshanex/alshanex_familiars/AlshanexFamiliarsMod": {
+        "class_sha256": "6c42e0d28f3ef93eb26920f551760396eedc09a740269eec472ef67e41e12ad7",
+        "methods": [
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "ModConfig$Type.SERVER:",
+                "offset": 98
+              },
+              {
+                "fact": "Config.SPEC:",
+                "offset": 101
+              },
+              {
+                "fact": "ModContainer.registerConfig:",
+                "offset": 104
+              }
+            ],
+            "code_sha256": "06d10361bb42669b4032f94ddef805517b9d3ad221d3e656bd5e9c2fd7dba60c",
+            "code_size": 108,
+            "descriptor": "(Lnet/neoforged/bus/api/IEventBus;Lnet/neoforged/fml/ModContainer;)V",
+            "exception_handlers": [],
+            "instruction_count": 46,
+            "max_locals": 3,
+            "max_stack": 3,
+            "name": "<init>"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "net/alshanex/alshanex_familiars/Config": {
+        "class_sha256": "408551574620bcd99a0b7dfe95f44191b97dc277a44a09a22b946c6157bab461",
+        "methods": [
+          {
+            "access": 8,
+            "anchors": [
+              {
+                "fact": "String stunTimePerFamiliar",
+                "offset": 18
+              },
+              {
+                "fact": "iconst_5",
+                "offset": 20
+              },
+              {
+                "fact": "iconst_1",
+                "offset": 21
+              },
+              {
+                "fact": "int 2147483647",
+                "offset": 22
+              },
+              {
+                "fact": "ModConfigSpec$Builder.defineInRange:",
+                "offset": 24
+              },
+              {
+                "fact": "Field STUN_TIME_PER_FAMILIAR:",
+                "offset": 27
+              }
+            ],
+            "code_sha256": "d799bd7da78543b8ccdd5cd314a8d09b997ff28821e22029ad71fc59bdd5caae",
+            "code_size": 57,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 24,
+            "max_locals": 0,
+            "max_stack": 5,
+            "name": "<clinit>"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "net/alshanex/alshanex_familiars/event/FamiliarsStunHandler": {
+        "class_sha256": "9e8e61530858f77e818c8dad30be0969384bc61772b623d3c7cead2d72b68a8e",
+        "methods": [
+          {
+            "access": 9,
+            "anchors": [
+              {
+                "fact": "LivingDeathEvent.getEntity:",
+                "offset": 1
+              },
+              {
+                "fact": "Level.isClientSide:",
+                "offset": 7
+              },
+              {
+                "fact": "ifeq 14",
+                "offset": 10
+              },
+              {
+                "fact": "class net/alshanex/familiarslib/entity/AbstractSpellCastingPet",
+                "offset": 20
+              },
+              {
+                "fact": "ifeq 154",
+                "offset": 23
+              },
+              {
+                "fact": "AbstractSpellCastingPet.getSummoner:",
+                "offset": 32
+              },
+              {
+                "fact": "class net/minecraft/server/level/ServerPlayer",
+                "offset": 37
+              },
+              {
+                "fact": "ifeq 154",
+                "offset": 40
+              },
+              {
+                "fact": "ArmorSetUtils.hasCompleteFamiliarSet:",
+                "offset": 49
+              },
+              {
+                "fact": "ifeq 154",
+                "offset": 52
+              },
+              {
+                "fact": "FamiliarRoster.of:",
+                "offset": 56
+              },
+              {
+                "fact": "AbstractSpellCastingPet.getUUID:",
+                "offset": 62
+              },
+              {
+                "fact": "FamiliarRoster.hasFamiliar:",
+                "offset": 65
+              },
+              {
+                "fact": "ifeq 154",
+                "offset": 68
+              },
+              {
+                "fact": "FamiliarManager.refreshSummonedFamiliars:",
+                "offset": 73
+              },
+              {
+                "fact": "iconst_1",
+                "offset": 76
+              },
+              {
+                "fact": "FamiliarRoster.getSummonedFamiliarCount:",
+                "offset": 78
+              },
+              {
+                "fact": "Math.max:",
+                "offset": 81
+              },
+              {
+                "fact": "Config.STUN_TIME_PER_FAMILIAR:",
+                "offset": 86
+              },
+              {
+                "fact": "Integer.intValue:",
+                "offset": 95
+              },
+              {
+                "fact": "bipush 20",
+                "offset": 98
+              },
+              {
+                "fact": "imul",
+                "offset": 100
+              },
+              {
+                "fact": "imul",
+                "offset": 107
+              },
+              {
+                "fact": "ItemRegistry.CRACKED_HOURGLASS:",
+                "offset": 111
+              },
+              {
+                "fact": "CurioUtils.isWearingCurio:",
+                "offset": 122
+              },
+              {
+                "fact": "ifeq 134",
+                "offset": 125
+              },
+              {
+                "fact": "iconst_2",
+                "offset": 130
+              },
+              {
+                "fact": "idiv",
+                "offset": 131
+              },
+              {
+                "fact": "AbstractSpellCastingPet.getMaxHealth:",
+                "offset": 136
+              },
+              {
+                "fact": "AbstractSpellCastingPet.setHealth:",
+                "offset": 139
+              },
+              {
+                "fact": "iconst_1",
+                "offset": 143
+              },
+              {
+                "fact": "LivingDeathEvent.setCanceled:",
+                "offset": 144
+              },
+              {
+                "fact": "iconst_1",
+                "offset": 148
+              },
+              {
+                "fact": "AbstractSpellCastingPet.setStunned:",
+                "offset": 151
+              }
+            ],
+            "code_sha256": "623d18fdfdcd247cd5ed65f989d76afd6ccf01dca1ec529cd2979fb402d32ccd",
+            "code_size": 155,
+            "descriptor": "(Lnet/neoforged/neoforge/event/entity/living/LivingDeathEvent;)V",
+            "exception_handlers": [],
+            "instruction_count": 76,
+            "max_locals": 7,
+            "max_stack": 3,
+            "name": "onLivingDeath"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "net/alshanex/alshanex_familiars/registry/AFArmorSets": {
+        "class_sha256": "2043e6942387e624741b03a741bf4c803a8fe91cd4237ad4f2b04586dc6594e2",
+        "methods": [
+          {
+            "access": 8,
+            "anchors": [
+              {
+                "fact": "String familiar_armor",
+                "offset": 4
+              },
+              {
+                "fact": "ItemRegistry.FAMILIAR_HELMET:",
+                "offset": 6
+              },
+              {
+                "fact": "ItemRegistry.FAMILIAR_CHESTPLATE:",
+                "offset": 9
+              },
+              {
+                "fact": "ItemRegistry.FAMILIAR_LEGGINGS:",
+                "offset": 12
+              },
+              {
+                "fact": "ItemRegistry.FAMILIAR_BOOTS:",
+                "offset": 15
+              },
+              {
+                "fact": "Field FAMILIAR_SET:",
+                "offset": 31
+              }
+            ],
+            "code_sha256": "5d6125ae334f29f796a7bcd5b06f55a56b242a64d5722ba93ddf136fd53c1da6",
+            "code_size": 35,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 14,
+            "max_locals": 0,
+            "max_stack": 9,
+            "name": "<clinit>"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "net/alshanex/alshanex_familiars/registry/ItemRegistry": {
+        "class_sha256": "4d61d8304015270a67dcc555a2a41c291bf2fc15ba7a6652da9aa684672127e9",
+        "methods": [
+          {
+            "access": 8,
+            "anchors": [
+              {
+                "fact": "String cracked_hourglass",
+                "offset": 351
+              },
+              {
+                "fact": "DeferredRegister.register:",
+                "offset": 359
+              },
+              {
+                "fact": "Field CRACKED_HOURGLASS:",
+                "offset": 362
+              },
+              {
+                "fact": "String familiar_helmet",
+                "offset": 1159
+              },
+              {
+                "fact": "Field FAMILIAR_HELMET:",
+                "offset": 1170
+              },
+              {
+                "fact": "String familiar_chestplate",
+                "offset": 1176
+              },
+              {
+                "fact": "Field FAMILIAR_CHESTPLATE:",
+                "offset": 1187
+              },
+              {
+                "fact": "String familiar_leggings",
+                "offset": 1193
+              },
+              {
+                "fact": "Field FAMILIAR_LEGGINGS:",
+                "offset": 1204
+              },
+              {
+                "fact": "String familiar_boots",
+                "offset": 1210
+              },
+              {
+                "fact": "Field FAMILIAR_BOOTS:",
+                "offset": 1221
+              }
+            ],
+            "code_sha256": "91f1269174b4fdd9e47f0c159660ea52b687520625b4a3ac09c2ec3721b9c0c4",
+            "code_size": 1310,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 390,
+            "max_locals": 0,
+            "max_stack": 3,
+            "name": "<clinit>"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "net/alshanex/alshanex_familiars/util/ArmorSetUtils": {
+        "class_sha256": "40702ebf3c5d9605df4a7d9d06245ab3606609592ef26b46a61d2f08aafa638f",
+        "methods": [
+          {
+            "access": 9,
+            "anchors": [
+              {
+                "fact": "AFArmorSets.FAMILIAR_SET:",
+                "offset": 0
+              },
+              {
+                "fact": "ArmorSetDefinition.isFullSetEquipped:",
+                "offset": 4
+              }
+            ],
+            "code_sha256": "5abd86acb2339ecd5e0973e650bb30a8d0025ece416ba7d9ba1cedc902c5606d",
+            "code_size": 8,
+            "descriptor": "(Lnet/minecraft/world/entity/player/Player;)Z",
+            "exception_handlers": [],
+            "instruction_count": 4,
+            "max_locals": 1,
+            "max_stack": 2,
+            "name": "hasCompleteFamiliarSet"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      }
+    },
+    "publisher_artifact": {
+      "bytes": 27068800,
+      "sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2"
+    },
+    "resource_sha256": {
+      "assets/alshanex_familiars/lang/en_us.json": "c9667d34e8f0e08b1ad9a03532a4fb970fbf200994507a216fe95d446e190586",
+      "data/alshanex_familiars/recipe/alchemist_cauldron/cracked_hourglass.json": "646f5ddf5ef8b2762a43d3c18d93cc8bacfe9ddab9ecf30c8a50196b46c738f1",
+      "data/curios/tags/item/familiar_trinket.json": "70ff30ace228fecc3b1f4520f0aee8bef0a057a41fe94e603ffd95f2b022a548"
+    }
+  },
+  "artifact_identity": "EXACT_PUBLISHER_ONLY",
+  "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+  "familiarslib_2_1": {
+    "classes": {
+      "net/alshanex/familiarslib/block/entity/AbstractFamiliarStorageBlockEntity": {
+        "class_sha256": "96c3abcd0e3c4bffcb77b50ea12497667dfa39861e632b05cf3cbb73a114e6a0",
+        "methods": [
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "Field outsideFamiliars:",
+                "offset": 19
+              },
+              {
+                "fact": "Set.remove:",
+                "offset": 23
+              },
+              {
+                "fact": "Field storedFamiliars:",
+                "offset": 30
+              },
+              {
+                "fact": "Set.remove:",
+                "offset": 34
+              },
+              {
+                "fact": "ifeq 139",
+                "offset": 45
+              },
+              {
+                "fact": "FamiliarSavedData.removeHoused:",
+                "offset": 59
+              },
+              {
+                "fact": "setChanged:",
+                "offset": 64
+              },
+              {
+                "fact": "syncToClient:",
+                "offset": 68
+              },
+              {
+                "fact": "ServerPlayer.displayClientMessage:",
+                "offset": 136
+              }
+            ],
+            "code_sha256": "272996f0f2622acc4747b6d915f975f0acbcd824bcac961088be099dcf396d72",
+            "code_size": 140,
+            "descriptor": "(Ljava/util/UUID;)V",
+            "exception_handlers": [],
+            "instruction_count": 64,
+            "max_locals": 6,
+            "max_stack": 3,
+            "name": "handleFamiliarDeath"
+          }
+        ],
+        "superclass": "net/minecraft/world/level/block/entity/BlockEntity"
+      },
+      "net/alshanex/familiarslib/data/FamiliarRoster": {
+        "class_sha256": "5fd6686c3e0204d85aee69fada3783a523c7520b66fe3980efe549d6654f1450",
+        "methods": [
+          {
+            "access": 9,
+            "anchors": [
+              {
+                "fact": "AttachmentRegistry.PLAYER_FAMILIAR_DATA:",
+                "offset": 5
+              },
+              {
+                "fact": "FamiliarSavedData.get:",
+                "offset": 15
+              }
+            ],
+            "code_sha256": "cc963c9b3d923bc6dde1a9d617940e135d227f67b1fd9069bd75144ede77dfc2",
+            "code_size": 22,
+            "descriptor": "(Lnet/minecraft/server/level/ServerPlayer;)Lnet/alshanex/familiarslib/data/FamiliarRoster;",
+            "exception_handlers": [],
+            "instruction_count": 10,
+            "max_locals": 1,
+            "max_stack": 4,
+            "name": "of"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "PlayerFamiliarData.retainSummoned:",
+                "offset": 5
+              }
+            ],
+            "code_sha256": "0704d7824e63fa687d522c6a895e961a708de595a39b8fe44ff91442d7fcb5cb",
+            "code_size": 9,
+            "descriptor": "(Ljava/util/function/Predicate;)V",
+            "exception_handlers": [],
+            "instruction_count": 5,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "retainSummoned"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "FamiliarSavedData.contains:",
+                "offset": 5
+              }
+            ],
+            "code_sha256": "8e746ae80a5748ba2a4d3259f630b90093b6f7a4d11c7c6271355830e62da918",
+            "code_size": 9,
+            "descriptor": "(Ljava/util/UUID;)Z",
+            "exception_handlers": [],
+            "instruction_count": 5,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "hasFamiliar"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "FamiliarSavedData.ids:",
+                "offset": 4
+              }
+            ],
+            "code_sha256": "e73ae1a0015341183ff81b999c691dd85f63a8f8c74f93ad1b6d85206fa1569c",
+            "code_size": 8,
+            "descriptor": "()Ljava/util/List;",
+            "exception_handlers": [],
+            "instruction_count": 4,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "getFamiliarIds"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "PlayerFamiliarData.addSummonedFamiliar:",
+                "offset": 5
+              }
+            ],
+            "code_sha256": "247cecef234d7809a6b3356c6eaf79a85690b53dd216236279a14b136272f318",
+            "code_size": 9,
+            "descriptor": "(Ljava/util/UUID;)V",
+            "exception_handlers": [],
+            "instruction_count": 5,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "addSummonedFamiliar"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "PlayerFamiliarData.getSummonedFamiliarCount:",
+                "offset": 4
+              }
+            ],
+            "code_sha256": "eef00e16de82ac211fc90d6f5dcc80b8ef0cec4d0d8e244bdd1088cb08b6466f",
+            "code_size": 8,
+            "descriptor": "()I",
+            "exception_handlers": [],
+            "instruction_count": 4,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "getSummonedFamiliarCount"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "net/alshanex/familiarslib/data/PlayerFamiliarData": {
+        "class_sha256": "aba3e5760fd7b16ac0023f8820ce1e9c0a658648e5381410c72edfeb37507583",
+        "methods": [
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "Field summonedFamiliarIds:",
+                "offset": 1
+              },
+              {
+                "fact": "Set.size:",
+                "offset": 4
+              }
+            ],
+            "code_sha256": "1a62751bebbcc9ba979c1b5ff1ed88405bda9195cfcb60dd7d6d02c720c2cc8f",
+            "code_size": 10,
+            "descriptor": "()I",
+            "exception_handlers": [],
+            "instruction_count": 4,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "getSummonedFamiliarCount"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "net/alshanex/familiarslib/entity/AbstractSpellCastingPet": {
+        "class_sha256": "cd6e50db1ec21d2f519336d89a644ddefefa2c45eb5f0386c02b9f7a44eebc57",
+        "methods": [
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "Field DATA_ID_OWNER_UUID:",
+                "offset": 4
+              },
+              {
+                "fact": "SynchedEntityData.get:",
+                "offset": 7
+              }
+            ],
+            "code_sha256": "0d9537e0b511af810107761d20ddb54548cffd4762ab5a00330734067c4cae09",
+            "code_size": 26,
+            "descriptor": "()Ljava/util/UUID;",
+            "exception_handlers": [],
+            "instruction_count": 10,
+            "max_locals": 1,
+            "max_stack": 2,
+            "name": "getOwnerUUID"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "Field DATA_STUNNED:",
+                "offset": 4
+              },
+              {
+                "fact": "SynchedEntityData.get:",
+                "offset": 7
+              }
+            ],
+            "code_sha256": "d6c4f675367356fb86d3e5b6e248b33f2c18b53474d0c95d0c50ac7233879847",
+            "code_size": 17,
+            "descriptor": "()Z",
+            "exception_handlers": [],
+            "instruction_count": 7,
+            "max_locals": 1,
+            "max_stack": 2,
+            "name": "isStunned"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "Field DATA_STUNNED:",
+                "offset": 4
+              },
+              {
+                "fact": "SynchedEntityData.set:",
+                "offset": 11
+              },
+              {
+                "fact": "ifeq 38",
+                "offset": 15
+              },
+              {
+                "fact": "Field stunTimer:",
+                "offset": 20
+              },
+              {
+                "fact": "aconst_null",
+                "offset": 24
+              },
+              {
+                "fact": "setTarget:",
+                "offset": 25
+              },
+              {
+                "fact": "PathNavigation.stop:",
+                "offset": 32
+              },
+              {
+                "fact": "iconst_0",
+                "offset": 39
+              },
+              {
+                "fact": "Field stunTimer:",
+                "offset": 40
+              }
+            ],
+            "code_sha256": "0b5e67340dc8a8d25a92722e18b03e635ec275572ff47530825fafcc2cf4d6d0",
+            "code_size": 44,
+            "descriptor": "(ZI)V",
+            "exception_handlers": [],
+            "instruction_count": 22,
+            "max_locals": 3,
+            "max_stack": 3,
+            "name": "setStunned"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "isInvulnerableTo:",
+                "offset": 2
+              }
+            ],
+            "code_sha256": "a416d2a445e0af60fa252bac81f6a432db5f4117709c8f601c9e22714d62bece",
+            "code_size": 25,
+            "descriptor": "(Lnet/minecraft/world/damagesource/DamageSource;F)Z",
+            "exception_handlers": [],
+            "instruction_count": 15,
+            "max_locals": 3,
+            "max_stack": 3,
+            "name": "hurt"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "isAlliedTo:",
+                "offset": 12
+              },
+              {
+                "fact": "isStunned:",
+                "offset": 21
+              },
+              {
+                "fact": "ifeq 29",
+                "offset": 24
+              },
+              {
+                "fact": "iconst_1",
+                "offset": 27
+              }
+            ],
+            "code_sha256": "5ccb7781ef45695bbe87b396f4c17b922aa734da0191fa83f1b629f8e77996e8",
+            "code_size": 35,
+            "descriptor": "(Lnet/minecraft/world/damagesource/DamageSource;)Z",
+            "exception_handlers": [],
+            "instruction_count": 19,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "isInvulnerableTo"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "String IsStunned",
+                "offset": 320
+              },
+              {
+                "fact": "CompoundTag.putBoolean:",
+                "offset": 327
+              },
+              {
+                "fact": "String StunTimer",
+                "offset": 331
+              },
+              {
+                "fact": "CompoundTag.putInt:",
+                "offset": 338
+              }
+            ],
+            "code_sha256": "233eaeb5f8a472da8206881ffc7bbb77585facc52574d9a6859174ce412b699a",
+            "code_size": 347,
+            "descriptor": "(Lnet/minecraft/nbt/CompoundTag;)V",
+            "exception_handlers": [],
+            "instruction_count": 160,
+            "max_locals": 6,
+            "max_stack": 4,
+            "name": "addAdditionalSaveData"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "String IsStunned",
+                "offset": 541
+              },
+              {
+                "fact": "CompoundTag.contains:",
+                "offset": 544
+              },
+              {
+                "fact": "ifeq 578",
+                "offset": 547
+              },
+              {
+                "fact": "String StunTimer",
+                "offset": 551
+              },
+              {
+                "fact": "CompoundTag.contains:",
+                "offset": 554
+              },
+              {
+                "fact": "ifeq 578",
+                "offset": 557
+              },
+              {
+                "fact": "CompoundTag.getBoolean:",
+                "offset": 565
+              },
+              {
+                "fact": "CompoundTag.getInt:",
+                "offset": 572
+              },
+              {
+                "fact": "setStunned:",
+                "offset": 575
+              }
+            ],
+            "code_sha256": "b0270df0a2d4a871c0dd2da5a7b8975cf83395ed4984cbfffcf393b0f741de65",
+            "code_size": 579,
+            "descriptor": "(Lnet/minecraft/nbt/CompoundTag;)V",
+            "exception_handlers": [],
+            "instruction_count": 264,
+            "max_locals": 5,
+            "max_stack": 5,
+            "name": "readAdditionalSaveData"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "Field cachedSummoner:",
+                "offset": 5
+              },
+              {
+                "fact": "getOwnerUUID:",
+                "offset": 9
+              },
+              {
+                "fact": "OwnerHelper.getAndCacheOwner:",
+                "offset": 12
+              }
+            ],
+            "code_sha256": "644fa00aaf95d0cdab34f69c98de66cd94a97a6bb16f72c09111b2e01eaee60c",
+            "code_size": 16,
+            "descriptor": "()Lnet/minecraft/world/entity/LivingEntity;",
+            "exception_handlers": [],
+            "instruction_count": 8,
+            "max_locals": 1,
+            "max_stack": 3,
+            "name": "getSummoner"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "Level.isClientSide:",
+                "offset": 4
+              },
+              {
+                "fact": "ifne 14",
+                "offset": 7
+              },
+              {
+                "fact": "onDeathHelper:",
+                "offset": 11
+              },
+              {
+                "fact": "getIsInHouse:",
+                "offset": 15
+              },
+              {
+                "fact": "ifeq 35",
+                "offset": 21
+              },
+              {
+                "fact": "Field housePosition:",
+                "offset": 25
+              },
+              {
+                "fact": "ifnull 35",
+                "offset": 28
+              },
+              {
+                "fact": "FamiliarDeathStorageHandler.notifyFamiliarDeath:",
+                "offset": 32
+              },
+              {
+                "fact": "AbstractSpellCastingMob.die:",
+                "offset": 37
+              }
+            ],
+            "code_sha256": "7c41912063fd8df5f3dce2d93444314c2db56b6fa4ec6b8c3c5a13a6d65d86f2",
+            "code_size": 41,
+            "descriptor": "(Lnet/minecraft/world/damagesource/DamageSource;)V",
+            "exception_handlers": [],
+            "instruction_count": 19,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "die"
+          },
+          {
+            "access": 2,
+            "anchors": [
+              {
+                "fact": "LivingEntity.getCombatTracker:",
+                "offset": 17
+              },
+              {
+                "fact": "CombatTracker.getDeathMessage:",
+                "offset": 20
+              },
+              {
+                "fact": "GameRules.RULE_SHOWDEATHMESSAGES:",
+                "offset": 35
+              },
+              {
+                "fact": "ifeq 71",
+                "offset": 41
+              },
+              {
+                "fact": "getSummoner:",
+                "offset": 45
+              },
+              {
+                "fact": "class net/minecraft/server/level/ServerPlayer",
+                "offset": 52
+              },
+              {
+                "fact": "ifeq 71",
+                "offset": 55
+              },
+              {
+                "fact": "ServerPlayer.sendSystemMessage:",
+                "offset": 68
+              }
+            ],
+            "code_sha256": "e06dadbc3d393382de5ab147321e39e14374008db442fa704f7cab992b23692f",
+            "code_size": 72,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 35,
+            "max_locals": 6,
+            "max_stack": 2,
+            "name": "onDeathHelper"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "AbstractSpellCastingMob.tick:",
+                "offset": 1
+              },
+              {
+                "fact": "Level.isClientSide:",
+                "offset": 58
+              },
+              {
+                "fact": "isStunned:",
+                "offset": 65
+              },
+              {
+                "fact": "spawnStunParticles:",
+                "offset": 76
+              },
+              {
+                "fact": "Level.isClientSide:",
+                "offset": 83
+              },
+              {
+                "fact": "isStunned:",
+                "offset": 90
+              },
+              {
+                "fact": "handleStunTick:",
+                "offset": 97
+              }
+            ],
+            "code_sha256": "97be0a25dc8d83f7b131ae6dd7d9faf75f771901cb6e249933ad9de488f18068",
+            "code_size": 1020,
+            "descriptor": "()V",
+            "exception_handlers": [
+              {
+                "catch": "java/lang/Exception",
+                "end": 323,
+                "start": 290,
+                "target": 326
+              }
+            ],
+            "instruction_count": 476,
+            "max_locals": 5,
+            "max_stack": 11,
+            "name": "tick"
+          },
+          {
+            "access": 2,
+            "anchors": [
+              {
+                "fact": "isStunned:",
+                "offset": 1
+              },
+              {
+                "fact": "MagicData.isCasting:",
+                "offset": 14
+              },
+              {
+                "fact": "cancelCast:",
+                "offset": 23
+              },
+              {
+                "fact": "Field stunTimer:",
+                "offset": 27
+              },
+              {
+                "fact": "ifle 64",
+                "offset": 30
+              },
+              {
+                "fact": "isub",
+                "offset": 39
+              },
+              {
+                "fact": "Field stunTimer:",
+                "offset": 40
+              },
+              {
+                "fact": "ifgt 64",
+                "offset": 47
+              },
+              {
+                "fact": "setStunned:",
+                "offset": 53
+              },
+              {
+                "fact": "getMaxHealth:",
+                "offset": 58
+              },
+              {
+                "fact": "heal:",
+                "offset": 61
+              }
+            ],
+            "code_sha256": "700585d966c2f3252e223bab4f84eac851256e66a967c74fa3070174d2161817",
+            "code_size": 65,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 35,
+            "max_locals": 3,
+            "max_stack": 3,
+            "name": "handleStunTick"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "isStunned:",
+                "offset": 8
+              }
+            ],
+            "code_sha256": "948c5d40f30726cc458cba3d6c508838916b4e155f6eeb196c3fffcecd510a48",
+            "code_size": 31,
+            "descriptor": "()Z",
+            "exception_handlers": [],
+            "instruction_count": 15,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "isImmobile"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "isImmobile:",
+                "offset": 1
+              }
+            ],
+            "code_sha256": "1991498930d7d76b631aae2df22bfe042290da817bafac80ed36ad3a32cfd761",
+            "code_size": 15,
+            "descriptor": "(Lnet/minecraft/world/entity/LivingEntity;)Z",
+            "exception_handlers": [],
+            "instruction_count": 9,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "canAttack"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "isImmobile:",
+                "offset": 1
+              },
+              {
+                "fact": "Vec3.ZERO:",
+                "offset": 8
+              }
+            ],
+            "code_sha256": "bcbf84cec8d5c4ee946547d828dc1a68ba2db080fed5bc3b1712f3599efd3393",
+            "code_size": 21,
+            "descriptor": "(Lnet/minecraft/world/phys/Vec3;)V",
+            "exception_handlers": [],
+            "instruction_count": 11,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "travel"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "isStunned:",
+                "offset": 1
+              },
+              {
+                "fact": "iconst_0",
+                "offset": 7
+              }
+            ],
+            "code_sha256": "5bd26c91a9c52482543b4cae09f4d2dba123ccc2601a111a8f8ff6c9c455d49c",
+            "code_size": 15,
+            "descriptor": "(Lnet/minecraft/world/effect/MobEffectInstance;)Z",
+            "exception_handlers": [],
+            "instruction_count": 9,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "canBeAffected"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "isStunned:",
+                "offset": 1
+              }
+            ],
+            "code_sha256": "75fc1abc12fcd3d80b2dde73c376b9acb7d6caf7af39aef71488d52e69d545f6",
+            "code_size": 20,
+            "descriptor": "()Z",
+            "exception_handlers": [],
+            "instruction_count": 10,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "isPickable"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "isStunned:",
+                "offset": 1
+              }
+            ],
+            "code_sha256": "4ef6f648f89d585eda4f62cdcc1d9bf931eaeff564b5a580f889f3ff74b764ae",
+            "code_size": 14,
+            "descriptor": "()Z",
+            "exception_handlers": [],
+            "instruction_count": 8,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "canBeSeenAsEnemy"
+          }
+        ],
+        "superclass": "io/redspace/ironsspellbooks/entity/mobs/abstract_spell_casting_mob/AbstractSpellCastingMob"
+      },
+      "net/alshanex/familiarslib/event/FamiliarDeathEventHandler": {
+        "class_sha256": "7d9cd4d0f38aac32164d5fa735494bd58fa6300340284e55bb5b49ab8bf1c26b",
+        "methods": [
+          {
+            "access": 9,
+            "anchors": [
+              {
+                "fact": "Level.isClientSide:",
+                "offset": 7
+              },
+              {
+                "fact": "class net/alshanex/familiarslib/entity/AbstractSpellCastingPet",
+                "offset": 20
+              },
+              {
+                "fact": "AbstractSpellCastingPet.getSummoner:",
+                "offset": 32
+              },
+              {
+                "fact": "FamiliarAdvancementsHelper.hasRevivalAdvancement:",
+                "offset": 56
+              },
+              {
+                "fact": "float 80.0f",
+                "offset": 71
+              },
+              {
+                "fact": "fdiv",
+                "offset": 83
+              },
+              {
+                "fact": "float 80.0f",
+                "offset": 91
+              },
+              {
+                "fact": "fsub",
+                "offset": 93
+              },
+              {
+                "fact": "MagicData.setMana:",
+                "offset": 103
+              },
+              {
+                "fact": "LivingDeathEvent.setCanceled:",
+                "offset": 124
+              },
+              {
+                "fact": "findBoundSoulLink:",
+                "offset": 130
+              },
+              {
+                "fact": "LivingDeathEvent.setCanceled:",
+                "offset": 152
+              },
+              {
+                "fact": "ItemStack.shrink:",
+                "offset": 158
+              },
+              {
+                "fact": "findBoundSoulLink:",
+                "offset": 179
+              },
+              {
+                "fact": "LivingDeathEvent.setCanceled:",
+                "offset": 199
+              },
+              {
+                "fact": "ItemStack.shrink:",
+                "offset": 204
+              },
+              {
+                "fact": "handleDeath:",
+                "offset": 221
+              }
+            ],
+            "code_sha256": "7e7bcafc8f050507369e60fd5d1a15d0ddd4b474f9cedf7010a52f91a6547873",
+            "code_size": 225,
+            "descriptor": "(Lnet/neoforged/neoforge/event/entity/living/LivingDeathEvent;)V",
+            "exception_handlers": [],
+            "instruction_count": 120,
+            "max_locals": 5,
+            "max_stack": 4,
+            "name": "onLivingDeath"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "net/alshanex/familiarslib/util/CurioUtils": {
+        "class_sha256": "71d50c176d7283c4736c6c230072b72702b0cd89816ee55475ee8a20c99190e6",
+        "methods": [
+          {
+            "access": 9,
+            "anchors": [
+              {
+                "fact": "CuriosApi.getCuriosInventory:",
+                "offset": 1
+              },
+              {
+                "fact": "InvokeDynamic #0:apply:",
+                "offset": 5
+              },
+              {
+                "fact": "Optional.map:",
+                "offset": 10
+              },
+              {
+                "fact": "iconst_0",
+                "offset": 13
+              },
+              {
+                "fact": "Optional.orElse:",
+                "offset": 17
+              }
+            ],
+            "code_sha256": "734a7cff53ed7f01671e71413b41d6fc272b14f0025d5267b9d0b94cf09f17ce",
+            "code_size": 27,
+            "descriptor": "(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/item/Item;)Z",
+            "exception_handlers": [],
+            "instruction_count": 11,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "isWearingCurio"
+          },
+          {
+            "access": 4106,
+            "anchors": [
+              {
+                "fact": "InvokeDynamic #9:test:",
+                "offset": 2
+              },
+              {
+                "fact": "ICuriosItemHandler.findCurios:",
+                "offset": 7
+              },
+              {
+                "fact": "List.isEmpty:",
+                "offset": 12
+              }
+            ],
+            "code_sha256": "7fa971606b1158fd13a6083e512adee5e308b907923fde2e2d9d7d7e9a74e04f",
+            "code_size": 29,
+            "descriptor": "(Lnet/minecraft/world/item/Item;Ltop/theillusivec4/curios/api/type/capability/ICuriosItemHandler;)Ljava/lang/Boolean;",
+            "exception_handlers": [],
+            "instruction_count": 11,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "lambda$isWearingCurio$1"
+          },
+          {
+            "access": 4106,
+            "anchors": [
+              {
+                "fact": "ifnull 16",
+                "offset": 1
+              },
+              {
+                "fact": "ItemStack.is:",
+                "offset": 6
+              }
+            ],
+            "code_sha256": "d11edd6932396e6e499b873e94b175c4dbcc11e419ff7df4dd710687cca35bfd",
+            "code_size": 18,
+            "descriptor": "(Lnet/minecraft/world/item/Item;Lnet/minecraft/world/item/ItemStack;)Z",
+            "exception_handlers": [],
+            "instruction_count": 10,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "lambda$isWearingCurio$0"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "net/alshanex/familiarslib/util/armor_sets/ArmorSetDefinition": {
+        "class_sha256": "43544f0f5e367a35cdef651f1d59d45e728f15f4fda1c4b060a8479dc562bcfe",
+        "methods": [
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "EquipmentSlot.HEAD:",
+                "offset": 1
+              },
+              {
+                "fact": "EquipmentSlot.CHEST:",
+                "offset": 9
+              },
+              {
+                "fact": "EquipmentSlot.LEGS:",
+                "offset": 17
+              },
+              {
+                "fact": "EquipmentSlot.FEET:",
+                "offset": 26
+              },
+              {
+                "fact": "ItemStack.isEmpty:",
+                "offset": 35
+              },
+              {
+                "fact": "Field helmet:",
+                "offset": 46
+              },
+              {
+                "fact": "if_acmpne 134",
+                "offset": 54
+              },
+              {
+                "fact": "ItemStack.isEmpty:",
+                "offset": 58
+              },
+              {
+                "fact": "Field chestplate:",
+                "offset": 69
+              },
+              {
+                "fact": "if_acmpne 134",
+                "offset": 77
+              },
+              {
+                "fact": "ItemStack.isEmpty:",
+                "offset": 82
+              },
+              {
+                "fact": "Field leggings:",
+                "offset": 94
+              },
+              {
+                "fact": "if_acmpne 134",
+                "offset": 102
+              },
+              {
+                "fact": "ItemStack.isEmpty:",
+                "offset": 107
+              },
+              {
+                "fact": "Field boots:",
+                "offset": 119
+              },
+              {
+                "fact": "if_acmpne 134",
+                "offset": 127
+              }
+            ],
+            "code_sha256": "df34133bcb5e1b8895d366994361114d5df1262a2031d14da142d65c9a26074c",
+            "code_size": 136,
+            "descriptor": "(Lnet/minecraft/world/entity/player/Player;)Z",
+            "exception_handlers": [],
+            "instruction_count": 56,
+            "max_locals": 6,
+            "max_stack": 2,
+            "name": "isFullSetEquipped"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "net/alshanex/familiarslib/util/familiars/FamiliarDeathStorageHandler": {
+        "class_sha256": "62928f363f6e9175fc75cf37ad80b05893a26a8501e05fc0e9915d3904661a39",
+        "methods": [
+          {
+            "access": 9,
+            "anchors": [
+              {
+                "fact": "Level.isClientSide:",
+                "offset": 4
+              },
+              {
+                "fact": "AbstractSpellCastingPet.getUUID:",
+                "offset": 12
+              },
+              {
+                "fact": "ServerLevel.getBlockEntity:",
+                "offset": 46
+              },
+              {
+                "fact": "class net/alshanex/familiarslib/block/entity/AbstractFamiliarStorageBlockEntity",
+                "offset": 51
+              },
+              {
+                "fact": "AbstractFamiliarStorageBlockEntity.handleFamiliarDeath:",
+                "offset": 66
+              }
+            ],
+            "code_sha256": "8722a3f85c401da96a77fdb0560e92cc276ea0cae2e6f27fd30e2bbf7e29c9a3",
+            "code_size": 70,
+            "descriptor": "(Lnet/alshanex/familiarslib/entity/AbstractSpellCastingPet;)V",
+            "exception_handlers": [],
+            "instruction_count": 34,
+            "max_locals": 5,
+            "max_stack": 2,
+            "name": "notifyFamiliarDeath"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "net/alshanex/familiarslib/util/familiars/FamiliarManager": {
+        "class_sha256": "84dc72f3602b45ae7edc777220fbe0a638d844f41012faec8debe7b08e25c459",
+        "methods": [
+          {
+            "access": 9,
+            "anchors": [
+              {
+                "fact": "ServerPlayer.serverLevel:",
+                "offset": 1
+              },
+              {
+                "fact": "FamiliarRoster.getFamiliarIds:",
+                "offset": 14
+              },
+              {
+                "fact": "ServerLevel.getEntity:",
+                "offset": 49
+              },
+              {
+                "fact": "class net/alshanex/familiarslib/entity/AbstractSpellCastingPet",
+                "offset": 56
+              },
+              {
+                "fact": "AbstractSpellCastingPet.getSummoner:",
+                "offset": 71
+              },
+              {
+                "fact": "ifnull 98",
+                "offset": 74
+              },
+              {
+                "fact": "AbstractSpellCastingPet.getSummoner:",
+                "offset": 79
+              },
+              {
+                "fact": "LivingEntity.is:",
+                "offset": 83
+              },
+              {
+                "fact": "ifeq 98",
+                "offset": 86
+              },
+              {
+                "fact": "Set.add:",
+                "offset": 92
+              },
+              {
+                "fact": "InvokeDynamic #0:test:",
+                "offset": 108
+              },
+              {
+                "fact": "FamiliarRoster.retainSummoned:",
+                "offset": 113
+              },
+              {
+                "fact": "InvokeDynamic #1:accept:",
+                "offset": 123
+              },
+              {
+                "fact": "Set.forEach:",
+                "offset": 128
+              }
+            ],
+            "code_sha256": "984b3855385d0176fce0399ec2758086ad057bdde0b94e638ccabd5bcf5c9fea",
+            "code_size": 134,
+            "descriptor": "(Lnet/minecraft/server/level/ServerPlayer;Lnet/alshanex/familiarslib/data/FamiliarRoster;)V",
+            "exception_handlers": [],
+            "instruction_count": 56,
+            "max_locals": 8,
+            "max_stack": 3,
+            "name": "refreshSummonedFamiliars"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      }
+    },
+    "publisher_artifact": {
+      "bytes": 817995,
+      "sha1": "01bc16e87f101c609e00c62d232470eb6eea1443",
+      "sha256": "473ea6eafbdaa70b56c323667d055d6960cea3336deadf15df8d47e71d6ae10d"
+    },
+    "resource_sha256": {}
+  },
+  "installed_artifact_identity": "NOT_VERIFIED",
+  "irons_3_16_4": {
+    "classes": {
+      "io/redspace/ironsspellbooks/entity/mobs/abstract_spell_casting_mob/AbstractSpellCastingMob": {
+        "class_sha256": "10c24d677e7064fdf550c1d663d68199f19b9e47374ac68fbb26cabdff9246bf",
+        "methods": [
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "isCasting:",
+                "offset": 1
+              },
+              {
+                "fact": "Level.isClientSide:",
+                "offset": 11
+              },
+              {
+                "fact": "Field DATA_CANCEL_CAST:",
+                "offset": 29
+              },
+              {
+                "fact": "SynchedEntityData.set:",
+                "offset": 59
+              },
+              {
+                "fact": "castComplete:",
+                "offset": 63
+              }
+            ],
+            "code_sha256": "d85829e083ce3259055f79691b42233822a1490b2f5e6c2d4d13b44815d94dcb",
+            "code_size": 67,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 29,
+            "max_locals": 1,
+            "max_stack": 4,
+            "name": "cancelCast"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "ifne 47",
+                "offset": 7
+              },
+              {
+                "fact": "ifnull 54",
+                "offset": 14
+              },
+              {
+                "fact": "iconst_0",
+                "offset": 40
+              },
+              {
+                "fact": "AbstractSpell.onServerCastComplete:",
+                "offset": 41
+              },
+              {
+                "fact": "MagicData.resetCastingState:",
+                "offset": 51
+              },
+              {
+                "fact": "Field castingSpell:",
+                "offset": 56
+              }
+            ],
+            "code_sha256": "80bf1fa54db4bcf4877f028320a11e30f50421cc4b9764dde64bb7b1292901db",
+            "code_size": 60,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 28,
+            "max_locals": 1,
+            "max_stack": 6,
+            "name": "castComplete"
+          }
+        ],
+        "superclass": "net/minecraft/world/entity/PathfinderMob"
+      },
+      "io/redspace/ironsspellbooks/util/OwnerHelper": {
+        "class_sha256": "04c6708d440a760d35b8b7687a7e46c2624a19dcd7f5fff0a7ef2a3a169cc0eb",
+        "methods": [
+          {
+            "access": 9,
+            "anchors": [
+              {
+                "fact": "LivingEntity.isAlive:",
+                "offset": 5
+              },
+              {
+                "fact": "class net/minecraft/server/level/ServerLevel",
+                "offset": 18
+              },
+              {
+                "fact": "ServerLevel.getEntity:",
+                "offset": 31
+              },
+              {
+                "fact": "class net/minecraft/world/entity/LivingEntity",
+                "offset": 38
+              }
+            ],
+            "code_sha256": "debab5a85a489d332347b7d52319f3e1f01c58cb567afdf3ff8b17659feaa957",
+            "code_size": 58,
+            "descriptor": "(Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/LivingEntity;Ljava/util/UUID;)Lnet/minecraft/world/entity/LivingEntity;",
+            "exception_handlers": [],
+            "instruction_count": 31,
+            "max_locals": 6,
+            "max_stack": 2,
+            "name": "getAndCacheOwner"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      }
+    },
+    "publisher_artifact": {
+      "bytes": 13900016,
+      "sha1": "6a3758ab1861176cebe5fb0b3b536a0b3f678213",
+      "sha256": "c4db1ace9dc8b7440e53186c1f481d967af23a936abbcca372f6317cd354f9fd"
+    },
+    "resource_sha256": {}
+  },
+  "mutating_hook": "NOT_VERIFIED",
+  "mutation": "NO_MUTATION",
+  "perk_certification": "NOT_CERTIFIED",
+  "physical_qa": "NOT_TESTED",
+  "provider_universe_closed": false,
+  "publisher_metadata": {
+    "alshanex_living_death": {
+      "handler": {
+        "type": "Lnet/neoforged/bus/api/SubscribeEvent;",
+        "values": {
+          "priority": {
+            "enum": [
+              "Lnet/neoforged/bus/api/EventPriority;",
+              "HIGHEST"
+            ]
+          }
+        },
+        "visibility": "RuntimeVisibleAnnotations"
+      },
+      "subscriber": {
+        "type": "Lnet/neoforged/fml/common/EventBusSubscriber;",
+        "values": {
+          "modid": {
+            "constant": "alshanex_familiars",
+            "tag": "s"
+          }
+        },
+        "visibility": "RuntimeVisibleAnnotations"
+      }
+    },
+    "bootstrap_bindings": {
+      "net/alshanex/familiarslib/util/CurioUtils#0": {
+        "arguments": [
+          "(Ljava/lang/Object;)Ljava/lang/Object;",
+          {
+            "reference": [
+              10,
+              "net/alshanex/familiarslib/util/CurioUtils",
+              [
+                12,
+                "lambda$isWearingCurio$1",
+                "(Lnet/minecraft/world/item/Item;Ltop/theillusivec4/curios/api/type/capability/ICuriosItemHandler;)Ljava/lang/Boolean;"
+              ]
+            ],
+            "reference_kind": 6
+          },
+          "(Ltop/theillusivec4/curios/api/type/capability/ICuriosItemHandler;)Ljava/lang/Boolean;"
+        ],
+        "handle": {
+          "reference": [
+            10,
+            "java/lang/invoke/LambdaMetafactory",
+            [
+              12,
+              "metafactory",
+              "(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;"
+            ]
+          ],
+          "reference_kind": 6
+        }
+      },
+      "net/alshanex/familiarslib/util/CurioUtils#9": {
+        "arguments": [
+          "(Ljava/lang/Object;)Z",
+          {
+            "reference": [
+              10,
+              "net/alshanex/familiarslib/util/CurioUtils",
+              [
+                12,
+                "lambda$isWearingCurio$0",
+                "(Lnet/minecraft/world/item/Item;Lnet/minecraft/world/item/ItemStack;)Z"
+              ]
+            ],
+            "reference_kind": 6
+          },
+          "(Lnet/minecraft/world/item/ItemStack;)Z"
+        ],
+        "handle": {
+          "reference": [
+            10,
+            "java/lang/invoke/LambdaMetafactory",
+            [
+              12,
+              "metafactory",
+              "(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;"
+            ]
+          ],
+          "reference_kind": 6
+        }
+      },
+      "net/alshanex/familiarslib/util/familiars/FamiliarManager#0": {
+        "arguments": [
+          "(Ljava/lang/Object;)Z",
+          {
+            "reference": [
+              11,
+              "java/util/Set",
+              [
+                12,
+                "contains",
+                "(Ljava/lang/Object;)Z"
+              ]
+            ],
+            "reference_kind": 9
+          },
+          "(Ljava/util/UUID;)Z"
+        ],
+        "handle": {
+          "reference": [
+            10,
+            "java/lang/invoke/LambdaMetafactory",
+            [
+              12,
+              "metafactory",
+              "(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;"
+            ]
+          ],
+          "reference_kind": 6
+        }
+      },
+      "net/alshanex/familiarslib/util/familiars/FamiliarManager#1": {
+        "arguments": [
+          "(Ljava/lang/Object;)V",
+          {
+            "reference": [
+              10,
+              "net/alshanex/familiarslib/data/FamiliarRoster",
+              [
+                12,
+                "addSummonedFamiliar",
+                "(Ljava/util/UUID;)V"
+              ]
+            ],
+            "reference_kind": 5
+          },
+          "(Ljava/util/UUID;)V"
+        ],
+        "handle": {
+          "reference": [
+            10,
+            "java/lang/invoke/LambdaMetafactory",
+            [
+              12,
+              "metafactory",
+              "(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;"
+            ]
+          ],
+          "reference_kind": 6
+        }
+      }
+    },
+    "english_labels": {
+      "guide.alshanex_familiars.familiologist_armor": "Familiologist Armor",
+      "item.alshanex_familiars.cracked_hourglass": "Cracked Hourglass",
+      "item.alshanex_familiars.cracked_hourglass.desc": "Halves the amount of time that familiars stay stunned when Familiologist Armor Set equipped.",
+      "item.alshanex_familiars.familiar_boots": "Familiologist Boots",
+      "item.alshanex_familiars.familiar_chestplate": "Familiologist Chestplate",
+      "item.alshanex_familiars.familiar_helmet": "Familiologist Helmet",
+      "item.alshanex_familiars.familiar_leggings": "Familiologist Leggings"
+    },
+    "familiarslib_living_death": {
+      "handler": {
+        "type": "Lnet/neoforged/bus/api/SubscribeEvent;",
+        "values": {
+          "priority": {
+            "enum": [
+              "Lnet/neoforged/bus/api/EventPriority;",
+              "HIGH"
+            ]
+          }
+        },
+        "visibility": "RuntimeVisibleAnnotations"
+      },
+      "subscriber": {
+        "type": "Lnet/neoforged/fml/common/EventBusSubscriber;",
+        "values": {
+          "modid": {
+            "constant": "familiarslib",
+            "tag": "s"
+          }
+        },
+        "visibility": "RuntimeVisibleAnnotations"
+      }
+    },
+    "hourglass_trinket_tag_entry": "alshanex_familiars:cracked_hourglass"
+  },
+  "schema_version": 1
+}

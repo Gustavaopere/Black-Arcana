@@ -44,6 +44,8 @@ Há 19 recursos JSON do tipo `alshanex_familiars:ritual_recipe`. As 11 receitas 
 
 A 5.1 também contém recursos de shrinking, brewing, smithing e crafting. IA, compêndio, armazenamento e passivas de familiares exigem inventário próprio antes de qualquer fechamento integral.
 
+A passiva de sobrevivência do Familiologist tem ficha estática no índice de sistemas, com duração, Cracked Hourglass e persistência. O total de 26 deste inventário corresponde aos registros de magia e às receitas de altar. [Sobrevivência do familiar](systems/familiologist-familiar-survival.md)
+
 ## Progresso por versão
 
 | Contratos estáticos do recorte | Fichas | Progresso |
