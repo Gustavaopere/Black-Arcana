@@ -1,5 +1,20 @@
 # Violent
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
+
+## Atualização diferencial da versão instalada (04/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:melee/attribute/violent, codec apotheosis:attribute. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; MC 1.21.1 / NeoForge 21.1.250 / Java 21. Recurso data/apotheosis/affixes/melee/attribute/violent.json; SHA-256 atual 25a8ab1e8e0e773e5f70bf77809ae58d6701a57e9651f83b064c715c84a72d22, histórico 25a8ab1e8e0e773e5f70bf77809ae58d6701a57e9651f83b064c715c84a72d22; JSON semanticamente igual. Definição stock: {"attribute": "minecraft:generic.attack_damage", "categories": ["apotheosis:melee_weapon", "apotheosis:trident"], "definition": {"affix_type": "stat", "exclusive_set": [], "weights": {"quality": 0.1, "weight": 25}}, "operation": "add_value", "type": "apotheosis:attribute", "values": {"apotheosis:common": {"max": 3.0, "min": 2.0, "step": 0.25}, "apotheosis:epic": {"max": 6.0, "min": 4.0, "step": 0.25}, "apotheosis:mythic": {"max": 8.0, "min": 5.0, "step": 0.25}, "apotheosis:rare": {"max": 5.0, "min": 3.0, "step": 0.25}, "apotheosis:uncommon": {"max": 3.0, "min": 2.0, "step": 0.25}}}.
+
+ATTACK_DAMAGE ADD_VALUE, base registro 2, jogador 1, faixa [0,2048]; melee_weapon/trident MAINHAND. Soma m na etapa d=base+sum(ADD_VALUE), depois multiplicadores base e total e sanitização. Não há exclusão stock com Murderous; o ganho final pode exceder m devido aos outros multiplicadores. Consumidores Player.attack e Mob.doHurtTarget e escala de força demonstrados no mesmo dossiê; autoSpinAttackDmg substitui a leitura de ATTACK_DAMAGE no ramo de giro do Player. Não garante m HP adicionais finais, não modifica automaticamente projétil/magia, não cria novo tipo de dano ou proc.
+
+Produtores, consumidores, condições, fórmulas, atribuição e limites no [dossiê físico](../../../EVIDENCE-8.9.0-MELEE-COMBAT-ATTRIBUTES.md) e [delta compartilhado](../../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). AFFIXES/RARITY persistem na stack. Afixo passivo, sem cast, custo de mana, cooldown/charges, novo owner, área ou projétil próprios. Custos nativos do ataque permanecem. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Datapacks externos, coexistência e QA física não verificados.
+
+## Registro histórico preservado — versão 8.8.0
+
+As seções seguintes mantêm a evidência histórica de fonte pinada. Em divergência prevalece a seção atual.
+
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 ## Identidade e elegibilidade

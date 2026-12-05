@@ -1,5 +1,20 @@
 # Murderous
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
+
+## Atualização diferencial da versão instalada (04/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:melee/attribute/murderous, codec apotheosis:attribute. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; MC 1.21.1 / NeoForge 21.1.250 / Java 21. Recurso data/apotheosis/affixes/melee/attribute/murderous.json; SHA-256 atual af290dcbb57dc4969f754cdb0deb848bbc90205d5157ca9534423a54272c5f54, histórico af290dcbb57dc4969f754cdb0deb848bbc90205d5157ca9534423a54272c5f54; JSON semanticamente igual. Definição stock: {"attribute": "minecraft:generic.attack_damage", "categories": ["apotheosis:melee_weapon", "apotheosis:trident"], "definition": {"affix_type": "stat", "exclusive_set": [], "weights": {"quality": 0.1, "weight": 25}}, "operation": "add_multiplied_base", "type": "apotheosis:attribute", "values": {"apotheosis:epic": {"max": 0.48, "min": 0.18}, "apotheosis:mythic": {"max": 0.55, "min": 0.25}, "apotheosis:rare": {"max": 0.43, "min": 0.15}}}.
+
+ATTACK_DAMAGE ADD_MULTIPLIED_BASE, base de registro 2, jogador 1, faixa [0,2048]; melee_weapon/trident MAINHAND, Rare–Mythic. AttributeInstance.calculateValue: d=base+sum(ADD_VALUE); e=d+sum(d*m_base); total=e*product(1+m_total), sanitizeValue. Murderous aplica m*d sobre base pós-aditivos, não só base de registro; pode combinar com Violent (sem exclusão stock). Exemplo d=10 e m=.3, sem outros multiplicadores: 13; com Violent +4, 18.2. Player.attack lê ATTACK_DAMAGE exceto isAutoSpinAttack usa autoSpinAttackDmg, getEnchantedDamage-Dbase, escala base por .2+.8*h² e bônus encantado por h, depois Item.getAttackDamageBonus, CriticalHitEvent e soma bônus encantado, hurt. ServerPlayer.getEnchantedDamage delega EnchantmentHelper.modifyDamage com arma atual; base Player retorna D inalterado. Mob.doHurtTarget lê atributo, aplica EnchantmentHelper.modifyDamage em ServerLevel, fonte mobAttack e hurt. Sem novo dano, tipo, alvo ou garantia de dano final; não generalizar a outros mods.
+
+Produtores, consumidores, condições, fórmulas, atribuição e limites no [dossiê físico](../../../EVIDENCE-8.9.0-MELEE-COMBAT-ATTRIBUTES.md) e [delta compartilhado](../../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). AFFIXES/RARITY persistem na stack. Afixo passivo, sem cast, custo de mana, cooldown/charges, novo owner, área ou projétil próprios. Custos nativos do ataque permanecem. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Datapacks externos, coexistência e QA física não verificados.
+
+## Registro histórico preservado — versão 8.8.0
+
+As seções seguintes mantêm a evidência histórica de fonte pinada. Em divergência prevalece a seção atual.
+
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 ## Identidade e elegibilidade
