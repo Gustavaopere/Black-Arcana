@@ -241,3 +241,7 @@ O checkpoint de 13 migrações acima permanece histórico. [Lote complementar de
 ## Continuidade — dano auxiliar Melee
 
 [Três contratos físicos migrados](EVIDENCE-8.9.0-MELEE-AUXILIARY-DAMAGE.md): Giant Slaying, Glacial, Infernal. Melee 6/23, total 53/99 afixos atuais; 887 registros inalterados, sem nova identidade. Infernal agrupado por consumidor comum. Próximo Graceful, Intricate/Lacerating (crítico), Lengthy, Murderous, Piercing, Violent; preservar demais históricos.
+
+## Continuidade — conclusão dos atributos Melee
+
+[Sete contratos físicos migrados](EVIDENCE-8.9.0-MELEE-COMBAT-ATTRIBUTES.md): Graceful, Intricate, Lacerating, Lengthy, Murderous, Piercing, Violent. 13/13 atributos Melee, 13/23 família Melee, total 60/99 afixos atuais; 883 registros inalterados, sem nova identidade. Próximo: Cleaving, Executing, Festive, Bloodletting, Caustic, Elusive, Omniscient, Sophisticated, Weakening, Thunderstruck. Agrupar consumidores compartilhados.
