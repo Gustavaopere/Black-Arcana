@@ -1,5 +1,20 @@
 # Lucky
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
+
+## Atualização diferencial da versão instalada (04/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:generic/attribute/lucky, codec apotheosis:attribute. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; MC 1.21.1 / NeoForge 21.1.250 / Java 21. Recurso data/apotheosis/affixes/generic/attribute/lucky.json; SHA-256 atual dfc7722009806673206d21c73e910312b04060101d31223a7e6ce048ba01ad66, histórico dfc7722009806673206d21c73e910312b04060101d31223a7e6ce048ba01ad66; JSON semanticamente igual. Definição stock: {"attribute": "minecraft:generic.luck", "categories": ["apotheosis:bow", "apotheosis:breaker", "apotheosis:helmet", "apotheosis:chestplate", "apotheosis:leggings", "apotheosis:boots", "apotheosis:shield", "apotheosis:trident", "apotheosis:melee_weapon", "apotheosis:shears"], "definition": {"affix_type": "stat", "exclusive_set": [], "weights": {"quality": 0.1, "weight": 25}}, "operation": "add_value", "type": "apotheosis:attribute", "values": {"apotheosis:epic": {"max": 4.0, "min": 2.5, "step": 0.25}, "apotheosis:mythic": {"max": 6.0, "min": 3.0, "step": 0.25}, "apotheosis:rare": {"max": 3.0, "min": 2.0, "step": 0.25}, "apotheosis:uncommon": {"max": 1.5, "min": 1.0, "step": 0.25}}}.
+
+LUCK ADD_VALUE, base 0, faixa declarada [-1024,1024], sync. Uncommon–Mythic, 10 categorias stock (bow/shield HAND; breaker/trident/melee_weapon/shears MAINHAND; quatro slots de armadura). Magnitude 1–1.5/2–3/2.5–4/3–6, passo .25; L=2: 2/4/5.5/9. Player.getLuck lê atributo efetivo, não número de drops. Afixo de ID por grupo: não presumir duas instâncias aditivas da mesma identificação em duas mãos. Consumidores físicos já demonstrados em Fortunate: GenContext.forPlayerAtPos lê sorte viva, forLoot lê sorte do contexto, não substitui pela do jogador encontrado; TieredWeights.Weight.getWeight w+round(luck*q), filtro de pesos positivos; LootPool rolls+floor(bonusRolls*luck), EntryBase max(0,floor(w+q*luck)); loot de morte e pesca têm produtores condicionais de sorte. Chance de injeção AffixLootModifier é gate separado. Sem mana, cast, dano, projétil, cooldown, área ou mudança garantida de raridade.
+
+Cadeia causal, produtores, consumidores, condições, fórmulas, persistência e fronteiras no [dossiê físico deste lote](../../../EVIDENCE-8.9.0-GENERIC-MELEE-ABSORPTION-KNOCKBACK.md) e [delta compartilhado](../../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). AFFIXES/RARITY persistem na stack; não cria cast, fonte de dano ou projétil independente. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Datapacks externos e QA física não verificados.
+
+## Registro histórico preservado — versão 8.8.0
+
+As seções seguintes mantêm a evidência histórica de fonte pinada. Em divergência prevalece a seção atual.
+
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 Afixo passivo de sorte do portador do equipamento. Descrição funcional derivada do JSON e dos consumidores, não um texto oficial traduzido.
