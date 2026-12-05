@@ -1,5 +1,20 @@
 # Streamlined
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
+
+## Atualização diferencial da versão instalada (05/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:ranged/attribute/streamlined, codec apotheosis:attribute. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; MC 1.21.1 / NeoForge 21.1.250 / Java 21. Recurso data/apotheosis/affixes/ranged/attribute/streamlined.json; SHA-256 atual a9098aa1814b3340b56721ee3d7d6bbf49fb711d6c82502cc6c0dc7f18f0cb42, histórico a9098aa1814b3340b56721ee3d7d6bbf49fb711d6c82502cc6c0dc7f18f0cb42; JSON semanticamente igual. Definição stock: {"attribute": "apothic_attributes:arrow_velocity", "categories": ["apotheosis:bow", "apotheosis:trident"], "definition": {"affix_type": "stat", "exclusive_set": [], "weights": {"quality": 0.1, "weight": 25}}, "operation": "add_multiplied_total", "type": "apotheosis:attribute", "values": {"apotheosis:common": {"max": 0.2, "min": 0.15}, "apotheosis:epic": {"max": 0.3, "min": 0.15}, "apotheosis:mythic": {"max": 0.35, "min": 0.15}, "apotheosis:rare": {"max": 0.25, "min": 0.15}, "apotheosis:uncommon": {"max": 0.2, "min": 0.15}}}.
+
+ARROW_VELOCITY, PercentageAttribute base1 [0,10] sync, ADD_MULTIPLIED_TOTAL, bow HAND/trident MAINHAND. Mesmo join/marker de Elven; owner LivingEntity -> setDeltaMovement(deltaMovement.scale(atributo efetivo)), vetor completo, sem mudar orientação de mira ou owner. Snapshot de valor aplicado no join, não multiplicador continuamente reavaliado. AbstractArrow.tick em voo aplica inércia .99F ou getWaterInertia (.6F; ThrownTrident override .99F) e applyGravity quando ramo noPhysics falso, getDefaultGravity=.05; colisões, retorno de tridente e outras mutações nativas continuam. Velocidade no impacto entra em B de AbstractArrow, por isso pode modificar dano de flecha além de trajetória; tridente tem cálculo independente 8 HP. Ex.: baseDamage=2, velocidade de impacto hipotética 3, ARROW_DAMAGE=1.4 e ARROW_VELOCITY=1.35 aplicados ao vetor sem perdas intermediárias, B=ceil(11.34)=12 sem encantamento/crítico; não previsão de alcance/HP real. Sem nova entidade, área, mana ou cooldown próprio.
+
+Produtores, consumidores, condições, fórmulas, atribuição, persistência e limites no [dossiê físico](../../../EVIDENCE-8.9.0-RANGED-ATTRIBUTES-LOOTING.md) e [delta compartilhado](../../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). AFFIXES/RARITY persistem na stack. Sem cast, mana ou cooldown próprios; custos nativos permanecem. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Datapacks externos, coexistência e QA física não verificados.
+
+## Registro histórico preservado — versão 8.8.0
+
+As seções seguintes mantêm a evidência histórica de fonte pinada. Em divergência prevalece a seção atual.
+
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 ## Identidade e proveniência

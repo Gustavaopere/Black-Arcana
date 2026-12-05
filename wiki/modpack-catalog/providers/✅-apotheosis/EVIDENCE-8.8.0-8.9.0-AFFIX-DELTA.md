@@ -249,3 +249,7 @@ O checkpoint de 13 migrações acima permanece histórico. [Lote complementar de
 ## Continuidade — fechamento de Melee
 
 [Dez contratos físicos migrados](EVIDENCE-8.9.0-MELEE-POSTATTACK-LOOT-EFFECTS.md). 23/23 Melee e 70/99 afixos atuais, 880 registros inalterados. KnowledgeEffect físico usa K*(A+1)-1, divergência explícita da fórmula histórica nas duas fichas. Próximo: Ranged. Sem nova identidade.
+
+## Continuidade — Ranged: atributos e Looting
+
+[Cinco contratos físicos migrados](EVIDENCE-8.9.0-RANGED-ATTRIBUTES-LOOTING.md): Agile, Elven, Streamlined, Windswept, Prosperous. 5/15 Ranged, 75/99 afixos atuais, 885 registros inalterados. Prosperous antecipado por consumidor comum de encantamentos. Próximo: Magical, Acidic, Blighted, Deathbound, Ensnaring, Fleeting, Grievous, Ivy Laced, Shulkers e Spectral. Sem nova identidade.
