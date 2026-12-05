@@ -1,5 +1,20 @@
 # Agile
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
+
+## Atualização diferencial da versão instalada (05/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:ranged/attribute/agile, codec apotheosis:attribute. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; MC 1.21.1 / NeoForge 21.1.250 / Java 21. Recurso data/apotheosis/affixes/ranged/attribute/agile.json; SHA-256 atual 7691a289340eaf8de52c8511e1b0f07f2a81313f41e71b8eb0a4b44cb1836a88, histórico 7691a289340eaf8de52c8511e1b0f07f2a81313f41e71b8eb0a4b44cb1836a88; JSON semanticamente igual. Definição stock: {"attribute": "apothic_attributes:draw_speed", "categories": ["apotheosis:bow"], "definition": {"affix_type": "stat", "exclusive_set": [], "weights": {"quality": 0.1, "weight": 25}}, "operation": "add_multiplied_total", "type": "apotheosis:attribute", "values": {"apotheosis:common": {"max": 0.4, "min": 0.2}, "apotheosis:epic": {"max": 0.6, "min": 0.5}, "apotheosis:mythic": {"max": 0.65, "min": 0.5}, "apotheosis:rare": {"max": 0.5, "min": 0.3}, "apotheosis:uncommon": {"max": 0.4, "min": 0.2}}}.
+
+DRAW_SPEED, PercentageAttribute base1 [0,4] sync, ADD_MULTIPLIED_TOTAL, bow (grupo HAND, inclui crossbow). AttributeEvents.drawSpeed(LivingEntityUseItemEvent.Tick), prioridade padrão: apenas Player, item ProjectileWeaponItem ou TridentItem, t=atributo efetivo-1, retorna se t=0. Sem gate explícito de lado. Usa offset -1 se t>0 e +1 se t<0 (depois t=abs(t)). Enquanto t>1 modifica duração restante por offset e subtrai1; se t>.5, modifica em tickCount par e subtrai .5; depois n=(int)floor(1/min(1,t)), modifica se tickCount%n=0. Comparações estritas, fase global da entidade e quantização, não divisão contínua exata. Ex.: atributo1.4 nominal, t=.4, n=2, avança 1 tick adicional a cada dois ticks (além do decremento host), não exatamente 40% de aceleração. Host onItemUseTick retorna -1 se cancelado, senão duração, updateUsingItem grava antes de onUseTick e decrementa 1. BowItem.releaseUsing usa u=getUseDuration-restante ajustado por EventHooks.onArrowLoose (negativo cancela), p=min(1,((u/20)^2+2u/20)/3) em float, exige munição e p>=.1, servidor shoot se lista não vazia, velocidade solicitada 3p, crit flag p=1. Crossbow charge=floor(20*modifyCrossbowChargingTime(stack,user,1.25F)), power=min(1,u/charge); release carrega se power>=1, não carregado e tryLoadProjectiles true. TridentItem exige u>=10, gate durabilidade/Riptide e clima, ramo sem spin cria ThrownTrident e shootFromRotation 2.5; não usar fórmula de arco para todos. Afixo não é redução direta de cooldown/mana, não altera custo próprio, munição, desgaste ou targeting. Pode afetar uso elegível distinto do item que fornece atributo; outros mods podem ter rota própria.
+
+Produtores, consumidores, condições, fórmulas, atribuição, persistência e limites no [dossiê físico](../../../EVIDENCE-8.9.0-RANGED-ATTRIBUTES-LOOTING.md) e [delta compartilhado](../../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). AFFIXES/RARITY persistem na stack. Sem cast, mana ou cooldown próprios; custos nativos permanecem. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Datapacks externos, coexistência e QA física não verificados.
+
+## Registro histórico preservado — versão 8.8.0
+
+As seções seguintes mantêm a evidência histórica de fonte pinada. Em divergência prevalece a seção atual.
+
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 ## Identidade e proveniência

@@ -1,5 +1,20 @@
 # Prosperous
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
+
+## Atualização diferencial da versão instalada (05/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:ranged/enchantment/prosperous, codec apotheosis:enchantment. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; MC 1.21.1 / NeoForge 21.1.250 / Java 21. Recurso data/apotheosis/affixes/ranged/enchantment/prosperous.json; SHA-256 atual 1a0da1ae6015c880d83dc8901fcd87acdd378e4b39a86502e967655de910443b, histórico 1a0da1ae6015c880d83dc8901fcd87acdd378e4b39a86502e967655de910443b; JSON semanticamente igual. Definição stock: {"categories": ["apotheosis:bow"], "definition": {"affix_type": "ability", "exclusive_set": [], "weights": {"quality": 0.1, "weight": 25}}, "enchantment": "minecraft:looting", "type": "apotheosis:enchantment", "values": {"apotheosis:epic": {"max": 8.0, "min": 6.0, "step": 0.25}, "apotheosis:mythic": {"max": 10.0, "min": 8.0, "step": 0.25}}}.
+
+LOOTING, mode SINGLE default (ausência de mode no JSON), bow, Epic6–8 e Mythic8–10, passo .25, getInt trunca; L=2 10/12. EnchantmentAffix.getEnchantmentLevels (144–163) upgrade(ench,n_atual+bonus) inclusive n_atual=0, ao contrário do modo EXISTING de breaker Prosperous. Mutable.upgrade ignora candidato<=0, limita candidato a255 e merge max, não cap vanilla 3. AdventureEvents.enchLevels HIGH, lock ThreadLocal, gemas antes dos afixos; consulta gameplay, não grava componente/NBT de encantamento. Host getEnchantmentLevel(Holder,LivingEntity) percorre getSlotItems elegíveis e retorna máximo; bootstrap stock Looting MAINHAND, sword_enchantable para elegibilidade normal, mas getSlotItems filtra slot e stack não vazia, não item suportado. Logo arco na mão principal pode fornecer Looting virtual; apenas arco na offhand não basta por essa rota stock. LivingEntity.dropFromLootTable preenche ATTACKING_ENTITY=source.getEntity, DIRECT_ATTACKING_ENTITY=source.getDirectEntity, não snapshot da arma. EnchantedCountIncreaseFunction.run com atacante LivingEntity, n efetivo, n!=0 -> grow(round(n*NumberProvider.getFloat(ctx))), limitSize se limite definido. LootItemRandomChanceWithEnchantedBonusCondition.test usa enchantedChance.calculate(n) se n>0 senão unenchantedChance, nextFloat<chance. Bootstrap Enchantments Looting também EQUIPMENT_DROPS ATTACKER->VICTIM, AddValue perLevel(.01F), exige atacante Player. Mob.dropCustomDeathLoot (48–165) pula chance original zero; chama processEquipmentDropChance com responsável LivingEntity como argumento de entidade (ver callsite, não presumir vítima passada), helper percorre equipamento desse argumento e do responsável, aplica efeitos targeted condicionais; compara RNG ao resultado somente se stack elegível, sem prevent drop e killedByPlayer ou drop garantido. Sem nova rolagem universal, não afirmar que todo provider de equipamento respeita essa rota. Modlist efetiva pode alterar definição Looting; sem snapshot, dano, XP, AOE, cooldown ou mana próprios.
+
+Produtores, consumidores, condições, fórmulas, atribuição, persistência e limites no [dossiê físico](../../../EVIDENCE-8.9.0-RANGED-ATTRIBUTES-LOOTING.md) e [delta compartilhado](../../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). AFFIXES/RARITY persistem na stack. Sem cast, mana ou cooldown próprios; custos nativos permanecem. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Datapacks externos, coexistência e QA física não verificados.
+
+## Registro histórico preservado — versão 8.8.0
+
+As seções seguintes mantêm a evidência histórica de fonte pinada. Em divergência prevalece a seção atual.
+
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 ## Identidade e proveniência
