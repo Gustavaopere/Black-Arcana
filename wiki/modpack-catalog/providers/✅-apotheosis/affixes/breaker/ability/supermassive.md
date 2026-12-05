@@ -1,5 +1,20 @@
 # Supermassive
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
+
+## Atualização diferencial da versão instalada (04/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:breaker/ability/supermassive, codec apotheosis:radial. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; MC 1.21.1 / NeoForge 21.1.250 / Java 21. Recurso data/apotheosis/affixes/breaker/ability/supermassive.json; SHA-256 atual 1012f5c50d34b5239d208a28dd88bf5363b3e7758d96372aaa8f9242179aa28b, histórico 1012f5c50d34b5239d208a28dd88bf5363b3e7758d96372aaa8f9242179aa28b; JSON semanticamente igual. Definição stock: {"categories": ["apotheosis:breaker"], "definition": {"affix_type": "ability", "exclusive_set": ["apotheosis:breaker/effect/radial"], "weights": {"pinnacle": {"quality": 0.75, "weight": 20}}}, "type": "apotheosis:radial", "values": {"apotheosis:mythic": [{"x": 7, "xOff": 0, "y": 7, "yOff": 0}]}}.
+
+Mythic; peso stock Pinnacle 20, qualidade .75; exclusivo bilateralmente com Radial. Dados x=7,y=7,xOff=0,yOff=0 constantes para qualquer nível válido. Retângulo 49 posições incluindo origem, até 48 candidatas adicionais, não raio de 7 blocos nem cubo 7³. Usa mão principal, evento BreakEvent LOW e estado radial do jogador, seleção por categoria/raridade, raycast com alcance vivo BLOCK_INTERACTION_RANGE e face do hit; centro é posição do evento. Filtra ar, origem, dureza -1, dureza superior a 3 vezes a origem e ferramenta incorreta. Cada posição usa destroyBlock do ServerPlayer com evento e custo/loot nativo por bloco, sem raycast adicional por candidato, sem transação atômica nem garantia de 49 drops. Cliente possui rota de previsão, servidor é autoridade. Sem mana, cooldown, projétil ou dano a entidade.
+
+Cadeia de produtores, consumidores, filtros, persistência, custos e fronteira de autorização no [dossiê físico deste lote](../../../EVIDENCE-8.9.0-BREAKER-ABILITY-RADIAL.md) e [delta compartilhado](../../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). Magnitudes/definições históricas mantidas. AFFIXES/RARITY persistem na stack. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Datapacks externos, coexistência, proteção de região e QA física não verificados.
+
+## Registro histórico preservado — versão 8.8.0
+
+As seções seguintes mantêm a evidência histórica de fonte pinada. Em divergência prevalece a seção atual.
+
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 **Identidade:** provider apotheosis; registry dinâmico apotheosis:affix; ID `apotheosis:breaker/ability/supermassive`; codec `apotheosis:radial`; tipo `ability`. JAR Apotheosis-1.21.1-8.8.0.jar, SHA-1 histórico `1e4837fcaf24fe73dba1082656736d872690b303`; Minecraft 1.21.1 / NeoForge 21.1.250 / Java 21; artefato não relido. [supermassive.json](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/generated/resources/data/apotheosis/affixes/breaker/ability/supermassive.json) blob `45919d595e4254a8e66d34673f8351251ed98686`. Categorias `apotheosis:breaker`. Peso/qualidade stock `{"pinnacle":{"quality":0.75,"weight":20}}`; exclusividade `["apotheosis:breaker/effect/radial"]`, filtro bilateral em geração.   Raridades ausentes no mapa são inelegíveis quando este existe.

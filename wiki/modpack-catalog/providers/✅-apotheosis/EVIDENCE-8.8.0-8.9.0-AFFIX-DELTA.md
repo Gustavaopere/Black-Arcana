@@ -225,3 +225,7 @@ Reprodução: consultar API Modrinth version_file/<SHA-1>?algorithm=sha1 para o 
 ## Continuidade — fechamento de armadura
 
 O checkpoint de 13 migrações acima permanece histórico. [Lote complementar de 14 fichas](EVIDENCE-8.9.0-ARMOR-FLIGHT-REDUCTION-EFFECTS.md): Fortunate, Unbound, Winged, seis reduções e cinco efeitos. Agora 27/27 identidades das três famílias de armadura migradas, além dos cinco novos afixos 8.9.0 (32/99). Sem alteração do universo ou total de identidades certificadas. Próximo: breaker, em ordem de fichas e consumidores compartilhados.
+
+## Continuidade — Breaker, abilities e radial
+
+[Cinco contratos físicos migrados](EVIDENCE-8.9.0-BREAKER-ABILITY-RADIAL.md), 13/13 JSONs breaker iguais; somente 5/13 contratos atuais fechados, total afixos 37/99. Radial agrupado com Supermassive por consumidor comum. Próximo: quatro atributos breaker, Omnetic, Prosperous, Spelunkers, Swift. Nenhuma nova identidade.
