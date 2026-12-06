@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 16/21.**
+**Homologadas para perks (somente fichas detectadas): 19/21.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████░░░░░ 76.2%`
+**Barra dos contratos técnicos estáticos:** `██████████████████░░ 90.5%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -41,10 +41,10 @@
 | ✅ | Passive Cooldown Curios | [ficha/passive-cooldown-curios.md](passive-cooldown-curios.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Roar Command Visual Triggers | [ficha/roar-command-visual-triggers.md](roar-command-visual-triggers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Spell Animation Holders | [ficha/spell-animation-holders.md](spell-animation-holders.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Summon Spell Helper | [ficha/summon-spell-helper.md](summon-spell-helper.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Unused Summon Template | [ficha/unused-summon-template.md](unused-summon-template.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Summon Spell Helper | [ficha/summon-spell-helper.md](summon-spell-helper.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Unused Summon Template | [ficha/unused-summon-template.md](unused-summon-template.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Vfx Client Payloads | [ficha/vfx-client-payloads.md](vfx-client-payloads.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Wizard Spell Combo Ai | [ficha/wizard-spell-combo-ai.md](wizard-spell-combo-ai.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wizard Spell Combo Ai | [ficha/wizard-spell-combo-ai.md](wizard-spell-combo-ai.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 
