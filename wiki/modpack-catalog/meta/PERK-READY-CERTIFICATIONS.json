@@ -2,6 +2,358 @@
   "schema_version": 1,
   "definition": "COMPLETE_PERK_READY denotes complete scoped STATIC technical catalog of one object with version, targeting applicability and bounded evidence; it NEVER certifies a mutating hook, live gameplay, installed config or provider-wide 100%.",
   "objects": {
+    "✅-aces-spell-utils/systems/active-passive-swords.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático do objeto delimitado na fonte oficial pinada, release SHA como proveniência; sem equivalência dos corpos binários, host atual, configuração efetiva, mutação ou QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/active-passive-swords.md",
+          "reason": "Identidade de classe/registry, mod ID, versão, SHA de proveniência e commit fixo explícitos."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/active-passive-swords.md",
+          "reason": "As duas classes concretizam somente construtores, getters e appendHoverText(ItemStack, TooltipContext, List<Component>, TooltipFlag). Chamam super.appendHoverText primeiro; Shift vence Alt, senão exibem instruções. A variante mágica encaminha SpellDataRegistryHolder[] ao construtor de MagicSwordItem. Exemplos consumidores: [espada](../examples/example_ap_sword.md) e [espada mágica](../examples/example_ap_magic_sword.md)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/active-passive-swords.md",
+          "reason": "getPassiveCooldownTicks():int e getActiveCooldownTicks():int retornam 0; Utils.timeFromTicks(valor, 1) apenas formata tooltip. Chaves .desc/.desc2. Cores de texto não são multiplicadores de combate."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/active-passive-swords.md",
+          "reason": "Stack e contexto de tooltip são receptores diretos. Sem seleção de alvo, ataque, alcance, dano, projétil, área ou cast implementados nestas subclasses."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/active-passive-swords.md",
+          "reason": "0 é default de exibição, não cooldown efetivo. Mana, cast e execução de habilidades N/A para método próprio da base; valores dependem do consumidor/host."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/active-passive-swords.md",
+          "reason": "Pontos observáveis: getters sobrescrevíveis, construtor e tooltip; Iron's controla casting herdado e subclass controla procs. Não aplicar perk de cooldown pelo tooltip, nem duplicar casting."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/active-passive-swords.md",
+          "reason": "Releitura das fontes oficiais imutáveis listadas na ficha; manifesto de origem existente e hash da ficha atualizado; sem nova leitura de JAR/QA."
+        }
+      }
+    },
+    "✅-aces-spell-utils/payloads/add_shader_effect.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático do objeto delimitado na fonte oficial pinada, release SHA como proveniência; sem equivalência dos corpos binários, host atual, configuração efetiva, mutação ou QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/add_shader_effect.md",
+          "reason": "Identidade de classe/registry, mod ID, versão, SHA de proveniência e commit fixo explícitos."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/add_shader_effect.md",
+          "reason": "Construtor (String modid,String location), construtor (FriendlyByteBuf) e write(FriendlyByteBuf) com dois UTF; handle(packet, IPayloadContext) agenda handleClientBoundShaderEffect(String,String). LocalPlayer nulo impede loadEffect(ResourceLocation.fromNamespaceAndPath(modid,location))."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/add_shader_effect.md",
+          "reason": "TYPE aces_spell_utils:add_shader_effect; protocolo opcional 4.0.0, playToClient; campos modid, location nessa ordem; nenhuma whitelist local ou duração."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/add_shader_effect.md",
+          "reason": "Receptor é o cliente para o qual produtor enviar o pacote; nenhum alvo/raio/hitbox de combate. O construtor público permite producer externo; escolha de destinatário cabe ao chamador, não ao codec."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/add_shader_effect.md",
+          "reason": "Nenhuma mana, cooldown, dano, cura ou cast. N/A para custo de recurso mágico. Não há timer próprio no handler."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/add_shader_effect.md",
+          "reason": "Registrar apenas S2C; ponto observável codec/handler e GameRenderer. Não transformar visual em intenção de cast nem reconhecer Mastery por packet. Encerramento separado em [remove](remove_shader_effect.md)."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/add_shader_effect.md",
+          "reason": "Releitura das fontes oficiais imutáveis listadas na ficha; manifesto de origem existente e hash da ficha atualizado; sem nova leitura de JAR/QA."
+        }
+      }
+    },
+    "✅-aces-spell-utils/payloads/remove_shader_effect.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático do objeto delimitado na fonte oficial pinada, release SHA como proveniência; sem equivalência dos corpos binários, host atual, configuração efetiva, mutação ou QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/remove_shader_effect.md",
+          "reason": "Identidade de classe/registry, mod ID, versão, SHA de proveniência e commit fixo explícitos."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/remove_shader_effect.md",
+          "reason": "Construtores () e (RegistryFriendlyByteBuf), write(FriendlyByteBuf) vazio. handle(packet, IPayloadContext) agenda removeClientBoundShaderEffect(); se LocalPlayer != null, GameRenderer.shutdownEffect()."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/remove_shader_effect.md",
+          "reason": "TYPE aces_spell_utils:remove_shader_effect; protocolo opcional 4.0.0, playToClient; zero campos, zero parâmetros de seleção de shader."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/remove_shader_effect.md",
+          "reason": "Receptor é o cliente para o qual produtor enviar o pacote; nenhum alvo/raio/hitbox de combate. O construtor público permite producer externo; escolha de destinatário cabe ao chamador, não ao codec."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/remove_shader_effect.md",
+          "reason": "Nenhuma mana, cooldown, dano, cura ou cast. N/A para custo de recurso mágico. Não há timer próprio no handler."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/remove_shader_effect.md",
+          "reason": "Registrar apenas S2C; ponto observável codec/handler e GameRenderer. Não transformar visual em intenção de cast nem reconhecer Mastery por packet. Não há token de ownership que limite shutdown ao shader do Ace."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/remove_shader_effect.md",
+          "reason": "Releitura das fontes oficiais imutáveis listadas na ficha; manifesto de origem existente e hash da ficha atualizado; sem nova leitura de JAR/QA."
+        }
+      }
+    },
+    "✅-aces-spell-utils/systems/asutils-casting-unlock-helpers.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático do objeto delimitado na fonte oficial pinada, release SHA como proveniência; sem equivalência dos corpos binários, host atual, configuração efetiva, mutação ou QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/asutils-casting-unlock-helpers.md",
+          "reason": "Identidade de classe/registry, mod ID, versão, SHA de proveniência e commit fixo explícitos."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/asutils-casting-unlock-helpers.md",
+          "reason": "Métodos static: hasCurio(Player,Item):boolean, isLongAnimCast(AbstractSpell):boolean, isContAnimCast(AbstractSpell):boolean, getSpellsFromTag(TagKey<AbstractSpell>):List<AbstractSpell>, isValidUnlockItemInInventory(Item,Player):boolean e isValidConsumableUnlockItemInInventory(Item,Player):boolean. Os dois últimos percorrem getContainerSize e retornam no primeiro Item por identidade; somente consumível chama shrink(1), sem grant ou rollback."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/asutils-casting-unlock-helpers.md",
+          "reason": "getDamageForAttributes(AbstractSpell,LivingEntity,int,Holder<Attribute> ×1–3,float):float devolve cast float de modifier*(spellPower+soma dos atributos double); basicDamageCap(float,float,float):float delega a Mth.clamp. Partículas: count por raio, theta=radians(int(360/count))*i, centro entity.position, deltas zero, speed fornecido, force=false. Eye Y-0.2, chunk X/Z>>4, ticks/20, RGB/255F sem clamp. rainbowName(String,float) usa hue=((i*40)+(ticks*speed))%360/360f, HSB saturation/value 1; ticks=0 se level nulo."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/asutils-casting-unlock-helpers.md",
+          "reason": "Player ou LivingEntity explícito; enabled spells filtrados pelo holder/tag, não todos registrados. isUnderTheSun exige dia, servidor, light>0.5, céu visível no olho e ausência água/chuva/bolha/neve atual ou anterior. Não há AOE de hit nos helpers visuais."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/asutils-casting-unlock-helpers.md",
+          "reason": "Consumível remove exatamente 1 do primeiro stack por chamada que encontra Item; sem side guard ou transação local. Demais métodos não debitam mana nem cooldown. Resultado da fórmula de dano é solicitação numérica, não liquidação."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/asutils-casting-unlock-helpers.md",
+          "reason": "Identidade de item e consulta de tag/atributo são APIs observáveis; não chamar variante consumível em validação read-only. Caller é authority da transação, Iron's dos recursos; NO_MUTATION para integração futura."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/asutils-casting-unlock-helpers.md",
+          "reason": "Releitura das fontes oficiais imutáveis listadas na ficha; manifesto de origem existente e hash da ficha atualizado; sem nova leitura de JAR/QA."
+        }
+      }
+    },
+    "✅-aces-spell-utils/damage-types/hydro_magic.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático do objeto delimitado na fonte oficial pinada, release SHA como proveniência; sem equivalência dos corpos binários, host atual, configuração efetiva, mutação ou QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/damage-types/hydro_magic.md",
+          "reason": "Identidade de classe/registry, mod ID, versão, SHA de proveniência e commit fixo explícitos."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/damage-types/hydro_magic.md",
+          "reason": "ASDamageTypes.register(String):ResourceKey<DamageType> cria key no Registries.DAMAGE_TYPE; campo HYDRO_MAGIC é fornecido ao construtor de SchoolType pelo ASSchoolRegistry.ABYSSAL. O objeto de dados é definido no JSON; criar a key não cria DamageSource nem executa hit."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/damage-types/hydro_magic.md",
+          "reason": "exhaustion=0.0, message_id=hydro_magic, scaling=when_caused_by_living_non_player. Tag correspondente possui exatamente o próprio ID no recurso de origem, sem replace explícito. Nenhum valor de dano fixado."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/damage-types/hydro_magic.md",
+          "reason": "O receptor do dano e a entidade causadora/direta são definidos por DamageSource do consumidor; condição de scaling declarada delegada ao host. Não há mira, alcance ou área autônoma."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/damage-types/hydro_magic.md",
+          "reason": "N/A mana, cooldown, projétil, duração, charges e custo por hit: o objeto apenas fornece metadados de tipo de dano."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/damage-types/hydro_magic.md",
+          "reason": "Ponto observável ResourceKey/TagKey; não registrar dano adicional, bypass ou segundo pipeline. Vanilla/host controla aplicação da escala e consumidor determina source."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/damage-types/hydro_magic.md",
+          "reason": "Releitura das fontes oficiais imutáveis listadas na ficha; manifesto de origem existente e hash da ficha atualizado; sem nova leitura de JAR/QA."
+        }
+      }
+    },
+    "✅-aces-spell-utils/damage-types/ritual_magic.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático do objeto delimitado na fonte oficial pinada, release SHA como proveniência; sem equivalência dos corpos binários, host atual, configuração efetiva, mutação ou QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/damage-types/ritual_magic.md",
+          "reason": "Identidade de classe/registry, mod ID, versão, SHA de proveniência e commit fixo explícitos."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/damage-types/ritual_magic.md",
+          "reason": "ASDamageTypes.register(String):ResourceKey<DamageType> cria key no Registries.DAMAGE_TYPE; campo RITUAL_MAGIC é fornecido ao construtor de SchoolType pelo ASSchoolRegistry.RITUAL. O objeto de dados é definido no JSON; criar a key não cria DamageSource nem executa hit."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/damage-types/ritual_magic.md",
+          "reason": "exhaustion=0.0, message_id=ritual_magic, scaling=when_caused_by_living_non_player. Tag correspondente possui exatamente o próprio ID no recurso de origem, sem replace explícito. Nenhum valor de dano fixado."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/damage-types/ritual_magic.md",
+          "reason": "O receptor do dano e a entidade causadora/direta são definidos por DamageSource do consumidor; condição de scaling declarada delegada ao host. Não há mira, alcance ou área autônoma."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/damage-types/ritual_magic.md",
+          "reason": "N/A mana, cooldown, projétil, duração, charges e custo por hit: o objeto apenas fornece metadados de tipo de dano."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/damage-types/ritual_magic.md",
+          "reason": "Ponto observável ResourceKey/TagKey; não registrar dano adicional, bypass ou segundo pipeline. Vanilla/host controla aplicação da escala e consumidor determina source."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/damage-types/ritual_magic.md",
+          "reason": "Releitura das fontes oficiais imutáveis listadas na ficha; manifesto de origem existente e hash da ficha atualizado; sem nova leitura de JAR/QA."
+        }
+      }
+    },
+    "✅-aces-spell-utils/damage-types/technomancy_magic.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático do objeto delimitado na fonte oficial pinada, release SHA como proveniência; sem equivalência dos corpos binários, host atual, configuração efetiva, mutação ou QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/damage-types/technomancy_magic.md",
+          "reason": "Identidade de classe/registry, mod ID, versão, SHA de proveniência e commit fixo explícitos."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/damage-types/technomancy_magic.md",
+          "reason": "ASDamageTypes.register(String):ResourceKey<DamageType> cria key no Registries.DAMAGE_TYPE; campo TECHNOMANCY_MAGIC é fornecido ao construtor de SchoolType pelo ASSchoolRegistry.TECHNOMANCY. O objeto de dados é definido no JSON; criar a key não cria DamageSource nem executa hit."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/damage-types/technomancy_magic.md",
+          "reason": "exhaustion=0.0, message_id=technomancy_magic, scaling=when_caused_by_living_non_player. Tag correspondente possui exatamente o próprio ID no recurso de origem, sem replace explícito. Nenhum valor de dano fixado."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/damage-types/technomancy_magic.md",
+          "reason": "O receptor do dano e a entidade causadora/direta são definidos por DamageSource do consumidor; condição de scaling declarada delegada ao host. Não há mira, alcance ou área autônoma."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/damage-types/technomancy_magic.md",
+          "reason": "N/A mana, cooldown, projétil, duração, charges e custo por hit: o objeto apenas fornece metadados de tipo de dano."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/damage-types/technomancy_magic.md",
+          "reason": "Ponto observável ResourceKey/TagKey; não registrar dano adicional, bypass ou segundo pipeline. Vanilla/host controla aplicação da escala e consumidor determina source."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/damage-types/technomancy_magic.md",
+          "reason": "Releitura das fontes oficiais imutáveis listadas na ficha; manifesto de origem existente e hash da ficha atualizado; sem nova leitura de JAR/QA."
+        }
+      }
+    },
+    "✅-aces-spell-utils/tags/entity_type-boss_like_entities.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático do objeto delimitado na fonte oficial pinada, release SHA como proveniência; sem equivalência dos corpos binários, host atual, configuração efetiva, mutação ou QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/tags/entity_type-boss_like_entities.md",
+          "reason": "Identidade de classe/registry, mod ID, versão, SHA de proveniência e commit fixo explícitos."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/tags/entity_type-boss_like_entities.md",
+          "reason": "ASTags.BOSS_LIKE_ENTITES (grafia exata) é TagKey<EntityType<?>>. ASUtils.isBossEntity(EntityType<?>):boolean consulta is(tag); goliathSlayerEvent(LivingIncomingDamageEvent) exige atacante LivingEntity, atributo presente >0 e vítima com tipo nessa tag."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/tags/entity_type-boss_like_entities.md",
+          "reason": "replace=false; #c:bosses e discerning_the_eldritch:ascended_one (required:false). Goliath usa base=event.getOriginalAmount(), bonus=(float)(base*atributo), setAmount(base+bonus); não soma ao valor corrente."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/tags/entity_type-boss_like_entities.md",
+          "reason": "Filtro examina tipo da vítima, não directEntity nem nome do boss; seleção de vítima pertence ao evento de dano. Membership efetiva depende dos datapacks."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/tags/entity_type-boss_like_entities.md",
+          "reason": "N/A mana, cooldown, range, área, dano autônomo; tag é predicado, cálculo condicionado no handler de Goliath."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/tags/entity_type-boss_like_entities.md",
+          "reason": "Ponto observável TagKey e gate de Goliath; leitura não concede dano/perk/Mastery. Não duplicar efeito nem usar tag como identidade genérica de boss."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/tags/entity_type-boss_like_entities.md",
+          "reason": "Releitura das fontes oficiais imutáveis listadas na ficha; manifesto de origem existente e hash da ficha atualizado; sem nova leitura de JAR/QA."
+        }
+      }
+    },
     "✅-aces-spell-utils/rarities/accursed.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",

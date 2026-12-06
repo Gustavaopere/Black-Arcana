@@ -1,6 +1,6 @@
 # boss_like_entities — Ace's Spell Utils 1.2.7.2
 
-**Registry associado:** `minecraft:entity_type` · **tag:** `aces_spell_utils:boss_like_entities` · **símbolo:** `ASTags.BOSS_LIKE_ENTITES` · **estado:** ⚠️ fonte pinada / membership condicionado.
+**Registry associado:** `minecraft:entity_type` · **tag:** `aces_spell_utils:boss_like_entities` · **símbolo:** `ASTags.BOSS_LIKE_ENTITES` · **estado:** ✅ contrato estático source-pinned delimitado; binário/QA/host não homologados.
 
 ## Contrato e consumers
 
@@ -12,4 +12,15 @@
 
 ## Validação
 
-Source `AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac`; JAR catalogado `aces_spell_utils-1.2.7.2-1.21.1.jar`, SHA-1 `8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca`, sem bytecode parity. `build.gradle` depende de Iron's `3.16.2`, modpack usa `3.16.3`. Confirmar carregamento das tags, membros, datapacks e consumers em servidor dedicado. `physical_qa=NOT_TESTED`; `mutating_hook=NOT_VERIFIED`; `COMPLETE_PERK_READY=false`.
+Source `AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac`; JAR catalogado `aces_spell_utils-1.2.7.2-1.21.1.jar`, SHA-1 `8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca`, sem bytecode parity. `build.gradle` depende de Iron's `3.16.2`, modpack usa `3.16.4`. Confirmar carregamento das tags, membros, datapacks e consumers em servidor dedicado. `physical_qa=NOT_TESTED`; `mutating_hook=NOT_VERIFIED`; `claim_scope=STATIC_TECHNICAL_CATALOG_ONLY`; `mutation=NO_MUTATION`.
+
+## Contrato técnico estático — revisão 05/12/2026
+
+- **Identidade:** Ace's Spell Utils / `aces_spell_utils`, Minecraft 1.21.1, NeoForge, Java 21; versão instalada `1.2.7.2-1.21.1` segundo [modlist ordinal #003](https://github.com/Gustavaopere/neoforge-rpg-skilltree/blob/d487474675ac20a6fd11491c9e26fc1a031302e0/PROJECT-INSTRUCTIONS/modlist/modlist.md). JAR `aces_spell_utils-1.2.7.2-1.21.1.jar`, release [8789930](https://www.curseforge.com/minecraft/mc-mods/aces-spell-utils/files/8789930), SHA-1 `8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca` e SHA-256 `da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be` de proveniência publisher conforme [evidência anterior](../EVIDENCE-AND-PROVENANCE.md). A modlist também atualizou o host Iron's (#342) para 3.16.4; fonte Ace compila contra 3.16.2, sem paridade de host inferida.
+- **Ativação e consumidor:** ASTags.BOSS_LIKE_ENTITES (grafia exata) é TagKey<EntityType<?>>. ASUtils.isBossEntity(EntityType<?>):boolean consulta is(tag); goliathSlayerEvent(LivingIncomingDamageEvent) exige atacante LivingEntity, atributo presente >0 e vítima com tipo nessa tag.
+- **Parâmetros:** replace=false; #c:bosses e discerning_the_eldritch:ascended_one (required:false). Goliath usa base=event.getOriginalAmount(), bonus=(float)(base*atributo), setAmount(base+bonus); não soma ao valor corrente.
+- **Targeting:** Filtro examina tipo da vítima, não directEntity nem nome do boss; seleção de vítima pertence ao evento de dano. Membership efetiva depende dos datapacks.
+- **Custos e efeitos:** N/A mana, cooldown, range, área, dano autônomo; tag é predicado, cálculo condicionado no handler de Goliath.
+- **Autoria, estado e persistência:** Sem estado por entidade; resolução de tag pelo registry/datapack do host. Valores finais instalados não observados.
+- **Interoperabilidade:** Ponto observável TagKey e gate de Goliath; leitura não concede dano/perk/Mastery. Não duplicar efeito nem usar tag como identidade genérica de boss. `NO_MUTATION`, fail-closed.
+- **Validação reproduzível:** fontes oficiais relidas no commit `a0b2f4c2fcfa938c8e47239279c77c2ef82647ac`: [ASTags.java](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/blob/a0b2f4c2fcfa938c8e47239279c77c2ef82647ac/src/main/java/net/acetheeldritchking/aces_spell_utils/utils/ASTags.java), [AcesSpellUtilsServerEvents.java](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/blob/a0b2f4c2fcfa938c8e47239279c77c2ef82647ac/src/main/java/net/acetheeldritchking/aces_spell_utils/events/AcesSpellUtilsServerEvents.java), [ASUtils.java](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/blob/a0b2f4c2fcfa938c8e47239279c77c2ef82647ac/src/main/java/net/acetheeldritchking/aces_spell_utils/utils/ASUtils.java), [boss_like_entities.json](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/blob/a0b2f4c2fcfa938c8e47239279c77c2ef82647ac/src/main/resources/data/aces_spell_utils/tags/entity_type/boss_like_entities.json). Localizar os símbolos, condições e valores acima; confrontar os caminhos e hashes de origem no [manifesto](../SOURCE-CATALOG-MANIFEST-1.2.7.2.json). O contrato certifica somente a cadeia causal declarada da fonte pinada para este objeto, grau `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`; SHA do JAR é proveniência da release, sem nova inspeção de bytecode nem comprovação de equivalência dos métodos. Config/datapack instalado, linkage host 3.16.4 e QA física não verificados. `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`.

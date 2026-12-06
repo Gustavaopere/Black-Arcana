@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 0/14.**
+**Homologadas para perks (somente fichas detectadas): 1/14.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `█░░░░░░░░░░░░░░░░░░░ 7.1%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -24,7 +24,7 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ✅ | Entity Type Boss Like Entities | [ficha/entity_type-boss_like_entities.md](entity_type-boss_like_entities.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Entity Type Boss Like Entities | [ficha/entity_type-boss_like_entities.md](entity_type-boss_like_entities.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Entity Type Mana Rend Whitelist | [ficha/entity_type-mana_rend_whitelist.md](entity_type-mana_rend_whitelist.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Entity Type Mana Steal Whitelist | [ficha/entity_type-mana_steal_whitelist.md](entity_type-mana_steal_whitelist.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Item Hydro Focus | [ficha/item-hydro_focus.md](item-hydro_focus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
