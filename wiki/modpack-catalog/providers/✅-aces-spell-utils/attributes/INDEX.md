@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 11/19.**
+**Homologadas para perks (somente fichas detectadas): 18/19.**
 
-**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 57.9%`
+**Barra dos contratos técnicos estáticos:** `██████████████████░░ 94.7%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -27,8 +27,8 @@
 | ✅ | Evasive | [ficha/evasive.md](evasive.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Goliath Slayer | [ficha/goliath_slayer.md](goliath_slayer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Hunger Steal | [ficha/hunger_steal.md](hunger_steal.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Hydro Magic Resist | [ficha/hydro_magic_resist.md](hydro_magic_resist.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Hydro Spell Power | [ficha/hydro_spell_power.md](hydro_spell_power.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Hydro Magic Resist | [ficha/hydro_magic_resist.md](hydro_magic_resist.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Hydro Spell Power | [ficha/hydro_spell_power.md](hydro_spell_power.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Life Recovery | [ficha/life_recovery.md](life_recovery.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magic Damage Crit Chance | [ficha/magic_damage_crit_chance.md](magic_damage_crit_chance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magic Damage Crit Damage | [ficha/magic_damage_crit_damage.md](magic_damage_crit_damage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -37,11 +37,11 @@
 | ✅ | Magic Projectile Damage | [ficha/magic_projectile_damage.md](magic_projectile_damage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mana Rend | [ficha/mana_rend.md](mana_rend.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mana Steal | [ficha/mana_steal.md](mana_steal.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Ritual Magic Resist | [ficha/ritual_magic_resist.md](ritual_magic_resist.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Ritual Spell Power | [ficha/ritual_spell_power.md](ritual_spell_power.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Spell Res Penetration | [ficha/spell_res_penetration.md](spell_res_penetration.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Technomancy Magic Resist | [ficha/technomancy_magic_resist.md](technomancy_magic_resist.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Technomancy Spell Power | [ficha/technomancy_spell_power.md](technomancy_spell_power.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ritual Magic Resist | [ficha/ritual_magic_resist.md](ritual_magic_resist.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ritual Spell Power | [ficha/ritual_spell_power.md](ritual_spell_power.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Spell Res Penetration | [ficha/spell_res_penetration.md](spell_res_penetration.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Technomancy Magic Resist | [ficha/technomancy_magic_resist.md](technomancy_magic_resist.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Technomancy Spell Power | [ficha/technomancy_spell_power.md](technomancy_spell_power.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Vigor Reap | [ficha/vigor_reap.md](vigor_reap.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅

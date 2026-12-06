@@ -2,6 +2,314 @@
   "schema_version": 1,
   "definition": "COMPLETE_PERK_READY denotes complete scoped STATIC technical catalog of one object with version, targeting applicability and bounded evidence; it NEVER certifies a mutating hook, live gameplay, installed config or provider-wide 100%.",
   "objects": {
+    "✅-aces-spell-utils/attributes/hydro_magic_resist.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático de registro/consumo Ace e fronteira do source oficial Iron's 3.16.4; equivalência binária, linkage e resultado físico não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/hydro_magic_resist.md",
+          "reason": "ASAttributeRegistry.HYDRO_MAGIC_RESIST → aces_spell_utils:hydro_magic_resist; MagicPercentAttribute (subclass de PercentageAttribute), default 1.0, faixa -100..100, syncable=true; ASSchoolRegistry.ABYSSAL liga o holder à SchoolType aces_spell_utils:hydro."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/hydro_magic_resist.md",
+          "reason": "SchoolType.getResistanceFor(LivingEntity):double retorna atributo escolar se presente, senão 1. DamageSources.getResist(LivingEntity,SchoolType):float multiplica resistência escolar pela resistência global e aplica soft cap. DamageSources.applyDamage(Entity,float,DamageSource):boolean cria SpellDamageEvent em alvo LivingEntity com SpellDamageSource, retorna false se cancelado, lê amount modificado, multiplica resistência, trata no-knockback/friendly-fire e solicita hurt."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/hydro_magic_resist.md",
+          "reason": "G=irons_spellbooks:spell_resist, S=resistência escolar (fallback 1), x=G*S; softCapFormula(x)=x se x<=1.5, senão 2-0.25/(x-1). R=2-(float)softCapFormula(x); se escola nula, x=G. Amount solicitado ao hurt = float(amount do SpellDamageEvent * R), depois de guardas. Ex.: G=1,S=2 → R=0.25; S=0.5 → R=1.5. Sem clamp local do produto; não implica resistência linear ou dano final."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/hydro_magic_resist.md",
+          "reason": "Atributo da vítima LivingEntity, apenas se a escola de dano resolvida usar holder HYDRO_MAGIC_RESIST; seleção/alvo/projétil pertencem ao spell produtor. Não é resistência global a todos os ataques."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/hydro_magic_resist.md",
+          "reason": "Sem mana, duração, cooldown, charges ou evento de cast próprios; não executa uma magia. Recursos e efeitos concretos pertencem ao consumidor."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/hydro_magic_resist.md",
+          "reason": "Ponto observável: holder, getResistanceFor, SpellDamageEvent e getResist; não multiplicar R novamente, não confundir valor cru com redução linear. Penetração Ace consulta o mesmo getResist; efeito final depende da ordem, cancelamentos e hurt do host. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/hydro_magic_resist.md",
+          "reason": "Revisão Ace imutável com SHA-256 confrontados no manifesto; source host 3.16.4 identificado pelo commit de bump e métodos lidos no pin; hash anterior da ficha conferido; SHA de release como proveniência, sem execução física."
+        }
+      }
+    },
+    "✅-aces-spell-utils/attributes/hydro_spell_power.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático de registro/consumo Ace e fronteira do source oficial Iron's 3.16.4; equivalência binária, linkage e resultado físico não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/hydro_spell_power.md",
+          "reason": "ASAttributeRegistry.HYDRO_MAGIC_POWER → aces_spell_utils:hydro_spell_power; MagicPercentAttribute (subclass de PercentageAttribute), default 1.0, faixa -100..100, syncable=true; ASSchoolRegistry.ABYSSAL liga o holder à SchoolType aces_spell_utils:hydro."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/hydro_spell_power.md",
+          "reason": "SchoolType.getPowerFor(LivingEntity):double retorna atributo escolar se presente, senão 1. AbstractSpell.getSpellPower(int,Entity):float usa poder global e da escola se sourceEntity LivingEntity; do contrário ambos ficam 1. getEntityPowerMultiplier(LivingEntity):float aplica o mesmo produto sem parcela base/nível. Escola vem da config da spell do host."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/hydro_spell_power.md",
+          "reason": "P=(float)((baseSpellPower+spellPowerPerLevel*(L-1))*globalPower*schoolPower*configPowerMultiplier); globalPower é convertido a float, schoolPower double; L é argumento recebido, não recalculado nesse método. getEntityPowerMultiplier retorna float(config*globalPower*schoolPower), ou config quando entidade nula. Ex.: G=1.2,S=1.5,C=1 → fator ~1.8. Sem clamp local de potência; consumer pode sobrescrever ou usar outras fórmulas."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/hydro_spell_power.md",
+          "reason": "Atributo da entidade source LivingEntity, apenas para spell cuja escola resolvida usa holder HYDRO_MAGIC_POWER; não define targeting, alcance, geometria, quantidade ou tamanho de projéteis."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/hydro_spell_power.md",
+          "reason": "Sem mana, duração, cooldown, charges ou evento de cast próprios; não executa uma magia. Recursos e efeitos concretos pertencem ao consumidor."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/hydro_spell_power.md",
+          "reason": "Ponto observável: holder, getPowerFor e getSpellPower/getEntityPowerMultiplier; evitar double scaling, não assumir que toda spell usa implementação base ou que potência altera mana/range. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/hydro_spell_power.md",
+          "reason": "Revisão Ace imutável com SHA-256 confrontados no manifesto; source host 3.16.4 identificado pelo commit de bump e métodos lidos no pin; hash anterior da ficha conferido; SHA de release como proveniência, sem execução física."
+        }
+      }
+    },
+    "✅-aces-spell-utils/attributes/ritual_magic_resist.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático de registro/consumo Ace e fronteira do source oficial Iron's 3.16.4; equivalência binária, linkage e resultado físico não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/ritual_magic_resist.md",
+          "reason": "ASAttributeRegistry.RITUAL_MAGIC_RESIST → aces_spell_utils:ritual_magic_resist; MagicPercentAttribute (subclass de PercentageAttribute), default 1.0, faixa -100..100, syncable=true; ASSchoolRegistry.RITUAL liga o holder à SchoolType aces_spell_utils:ritual."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/ritual_magic_resist.md",
+          "reason": "SchoolType.getResistanceFor(LivingEntity):double retorna atributo escolar se presente, senão 1. DamageSources.getResist(LivingEntity,SchoolType):float multiplica resistência escolar pela resistência global e aplica soft cap. DamageSources.applyDamage(Entity,float,DamageSource):boolean cria SpellDamageEvent em alvo LivingEntity com SpellDamageSource, retorna false se cancelado, lê amount modificado, multiplica resistência, trata no-knockback/friendly-fire e solicita hurt."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/ritual_magic_resist.md",
+          "reason": "G=irons_spellbooks:spell_resist, S=resistência escolar (fallback 1), x=G*S; softCapFormula(x)=x se x<=1.5, senão 2-0.25/(x-1). R=2-(float)softCapFormula(x); se escola nula, x=G. Amount solicitado ao hurt = float(amount do SpellDamageEvent * R), depois de guardas. Ex.: G=1,S=2 → R=0.25; S=0.5 → R=1.5. Sem clamp local do produto; não implica resistência linear ou dano final."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/ritual_magic_resist.md",
+          "reason": "Atributo da vítima LivingEntity, apenas se a escola de dano resolvida usar holder RITUAL_MAGIC_RESIST; seleção/alvo/projétil pertencem ao spell produtor. Não é resistência global a todos os ataques."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/ritual_magic_resist.md",
+          "reason": "Sem mana, duração, cooldown, charges ou evento de cast próprios; não executa uma magia. Recursos e efeitos concretos pertencem ao consumidor."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/ritual_magic_resist.md",
+          "reason": "Ponto observável: holder, getResistanceFor, SpellDamageEvent e getResist; não multiplicar R novamente, não confundir valor cru com redução linear. Penetração Ace consulta o mesmo getResist; efeito final depende da ordem, cancelamentos e hurt do host. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/ritual_magic_resist.md",
+          "reason": "Revisão Ace imutável com SHA-256 confrontados no manifesto; source host 3.16.4 identificado pelo commit de bump e métodos lidos no pin; hash anterior da ficha conferido; SHA de release como proveniência, sem execução física."
+        }
+      }
+    },
+    "✅-aces-spell-utils/attributes/ritual_spell_power.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático de registro/consumo Ace e fronteira do source oficial Iron's 3.16.4; equivalência binária, linkage e resultado físico não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/ritual_spell_power.md",
+          "reason": "ASAttributeRegistry.RITUAL_MAGIC_POWER → aces_spell_utils:ritual_spell_power; MagicPercentAttribute (subclass de PercentageAttribute), default 1.0, faixa -100..100, syncable=true; ASSchoolRegistry.RITUAL liga o holder à SchoolType aces_spell_utils:ritual."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/ritual_spell_power.md",
+          "reason": "SchoolType.getPowerFor(LivingEntity):double retorna atributo escolar se presente, senão 1. AbstractSpell.getSpellPower(int,Entity):float usa poder global e da escola se sourceEntity LivingEntity; do contrário ambos ficam 1. getEntityPowerMultiplier(LivingEntity):float aplica o mesmo produto sem parcela base/nível. Escola vem da config da spell do host."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/ritual_spell_power.md",
+          "reason": "P=(float)((baseSpellPower+spellPowerPerLevel*(L-1))*globalPower*schoolPower*configPowerMultiplier); globalPower é convertido a float, schoolPower double; L é argumento recebido, não recalculado nesse método. getEntityPowerMultiplier retorna float(config*globalPower*schoolPower), ou config quando entidade nula. Ex.: G=1.2,S=1.5,C=1 → fator ~1.8. Sem clamp local de potência; consumer pode sobrescrever ou usar outras fórmulas."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/ritual_spell_power.md",
+          "reason": "Atributo da entidade source LivingEntity, apenas para spell cuja escola resolvida usa holder RITUAL_MAGIC_POWER; não define targeting, alcance, geometria, quantidade ou tamanho de projéteis."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/ritual_spell_power.md",
+          "reason": "Sem mana, duração, cooldown, charges ou evento de cast próprios; não executa uma magia. Recursos e efeitos concretos pertencem ao consumidor."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/ritual_spell_power.md",
+          "reason": "Ponto observável: holder, getPowerFor e getSpellPower/getEntityPowerMultiplier; evitar double scaling, não assumir que toda spell usa implementação base ou que potência altera mana/range. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/ritual_spell_power.md",
+          "reason": "Revisão Ace imutável com SHA-256 confrontados no manifesto; source host 3.16.4 identificado pelo commit de bump e métodos lidos no pin; hash anterior da ficha conferido; SHA de release como proveniência, sem execução física."
+        }
+      }
+    },
+    "✅-aces-spell-utils/attributes/technomancy_magic_resist.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático de registro/consumo Ace e fronteira do source oficial Iron's 3.16.4; equivalência binária, linkage e resultado físico não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/technomancy_magic_resist.md",
+          "reason": "ASAttributeRegistry.TECHNOMANCY_MAGIC_RESIST → aces_spell_utils:technomancy_magic_resist; MagicPercentAttribute (subclass de PercentageAttribute), default 1.0, faixa -100..100, syncable=true; ASSchoolRegistry.TECHNOMANCY liga o holder à SchoolType aces_spell_utils:technomancy."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/technomancy_magic_resist.md",
+          "reason": "SchoolType.getResistanceFor(LivingEntity):double retorna atributo escolar se presente, senão 1. DamageSources.getResist(LivingEntity,SchoolType):float multiplica resistência escolar pela resistência global e aplica soft cap. DamageSources.applyDamage(Entity,float,DamageSource):boolean cria SpellDamageEvent em alvo LivingEntity com SpellDamageSource, retorna false se cancelado, lê amount modificado, multiplica resistência, trata no-knockback/friendly-fire e solicita hurt."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/technomancy_magic_resist.md",
+          "reason": "G=irons_spellbooks:spell_resist, S=resistência escolar (fallback 1), x=G*S; softCapFormula(x)=x se x<=1.5, senão 2-0.25/(x-1). R=2-(float)softCapFormula(x); se escola nula, x=G. Amount solicitado ao hurt = float(amount do SpellDamageEvent * R), depois de guardas. Ex.: G=1,S=2 → R=0.25; S=0.5 → R=1.5. Sem clamp local do produto; não implica resistência linear ou dano final."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/technomancy_magic_resist.md",
+          "reason": "Atributo da vítima LivingEntity, apenas se a escola de dano resolvida usar holder TECHNOMANCY_MAGIC_RESIST; seleção/alvo/projétil pertencem ao spell produtor. Não é resistência global a todos os ataques."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/technomancy_magic_resist.md",
+          "reason": "Sem mana, duração, cooldown, charges ou evento de cast próprios; não executa uma magia. Recursos e efeitos concretos pertencem ao consumidor."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/technomancy_magic_resist.md",
+          "reason": "Ponto observável: holder, getResistanceFor, SpellDamageEvent e getResist; não multiplicar R novamente, não confundir valor cru com redução linear. Penetração Ace consulta o mesmo getResist; efeito final depende da ordem, cancelamentos e hurt do host. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/technomancy_magic_resist.md",
+          "reason": "Revisão Ace imutável com SHA-256 confrontados no manifesto; source host 3.16.4 identificado pelo commit de bump e métodos lidos no pin; hash anterior da ficha conferido; SHA de release como proveniência, sem execução física."
+        }
+      }
+    },
+    "✅-aces-spell-utils/attributes/technomancy_spell_power.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático de registro/consumo Ace e fronteira do source oficial Iron's 3.16.4; equivalência binária, linkage e resultado físico não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/technomancy_spell_power.md",
+          "reason": "ASAttributeRegistry.TECHNOMANCY_MAGIC_POWER → aces_spell_utils:technomancy_spell_power; MagicPercentAttribute (subclass de PercentageAttribute), default 1.0, faixa -100..100, syncable=true; ASSchoolRegistry.TECHNOMANCY liga o holder à SchoolType aces_spell_utils:technomancy."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/technomancy_spell_power.md",
+          "reason": "SchoolType.getPowerFor(LivingEntity):double retorna atributo escolar se presente, senão 1. AbstractSpell.getSpellPower(int,Entity):float usa poder global e da escola se sourceEntity LivingEntity; do contrário ambos ficam 1. getEntityPowerMultiplier(LivingEntity):float aplica o mesmo produto sem parcela base/nível. Escola vem da config da spell do host."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/technomancy_spell_power.md",
+          "reason": "P=(float)((baseSpellPower+spellPowerPerLevel*(L-1))*globalPower*schoolPower*configPowerMultiplier); globalPower é convertido a float, schoolPower double; L é argumento recebido, não recalculado nesse método. getEntityPowerMultiplier retorna float(config*globalPower*schoolPower), ou config quando entidade nula. Ex.: G=1.2,S=1.5,C=1 → fator ~1.8. Sem clamp local de potência; consumer pode sobrescrever ou usar outras fórmulas."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/technomancy_spell_power.md",
+          "reason": "Atributo da entidade source LivingEntity, apenas para spell cuja escola resolvida usa holder TECHNOMANCY_MAGIC_POWER; não define targeting, alcance, geometria, quantidade ou tamanho de projéteis."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/technomancy_spell_power.md",
+          "reason": "Sem mana, duração, cooldown, charges ou evento de cast próprios; não executa uma magia. Recursos e efeitos concretos pertencem ao consumidor."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/technomancy_spell_power.md",
+          "reason": "Ponto observável: holder, getPowerFor e getSpellPower/getEntityPowerMultiplier; evitar double scaling, não assumir que toda spell usa implementação base ou que potência altera mana/range. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/technomancy_spell_power.md",
+          "reason": "Revisão Ace imutável com SHA-256 confrontados no manifesto; source host 3.16.4 identificado pelo commit de bump e métodos lidos no pin; hash anterior da ficha conferido; SHA de release como proveniência, sem execução física."
+        }
+      }
+    },
+    "✅-aces-spell-utils/attributes/spell_res_penetration.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático de registro/consumo Ace e fronteira do source oficial Iron's 3.16.4; equivalência binária, linkage e resultado físico não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/spell_res_penetration.md",
+          "reason": "ASAttributeRegistry.SPELL_RES_PENETRATION → aces_spell_utils:spell_res_penetration; PercentageAttribute default 0, faixa 0..1, syncable=true."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/spell_res_penetration.md",
+          "reason": "spellResPenetrationEvent(SpellDamageEvent):void exige atacante lógico LivingEntity, atributos penetração e SPELL_RESIST presentes, p>0 e resistência GLOBAL da vítima >1, SpellDamageSource. Host DamageSources.applyDamage posta o evento antes de hurt, retorna false se cancelado, usa amount editado e multiplica pelo getResist da escola; verifica friendly fire antes de hurt."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/spell_res_penetration.md",
+          "reason": "B=event.getOriginalAmount(); G=SPELL_RESIST global; S=SchoolType.getResistanceFor(vítima), fallback 1; x=G*S (ou G se escola nula). f(x)=x se x<=1.5, senão 2-0.25/(x-1); R=2-(float)f(x). Ace define q=2-R, k=(float)(1+p), M=2-(k>q?1:q/k), event.setAmount(B*M/R). Se R não mudou após evento, multiplicação host por R cancela divisor em aritmética ideal, solicitando ~B*M (float); não é dano final. Ex.: G=2,S=1,p=.5 → R=.25,q=1.75,k=1.5,M≈.8333. Não há guarda local de divisor zero/finitude; gate global pode impedir pen mesmo com resistência escolar alta; se G>1 mas x<1, M pode limitar vulnerabilidade a 1."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/spell_res_penetration.md",
+          "reason": "Vítima e escola de SpellDamageSource do evento Iron's; não cria alvo, AoE ou projétil. Atacante lógico não necessariamente entidade direta."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/spell_res_penetration.md",
+          "reason": "N/A mana, cooldown, duração, charges e cast próprios; altera amount existente, não causa dano separado ou consome atributo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/spell_res_penetration.md",
+          "reason": "Pontos observáveis: atributo, SpellDamageEvent, getResist e applyDamage. Não aplicar compensação 1/R duas vezes; amount original pode sobrescrever edição anterior, e friendly-fire/cancelamento/hurt podem impedir liquidação. Não assumir imunidade universal a p=1. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/spell_res_penetration.md",
+          "reason": "Revisão Ace imutável com SHA-256 confrontados no manifesto; source host 3.16.4 identificado pelo commit de bump e métodos lidos no pin; hash anterior da ficha conferido; SHA de release como proveniência, sem execução física."
+        }
+      }
+    },
     "✅-aces-spell-utils/attachments/keep_inv_on_death.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
