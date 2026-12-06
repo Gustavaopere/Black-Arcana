@@ -2,6 +2,138 @@
   "schema_version": 1,
   "definition": "COMPLETE_PERK_READY denotes complete scoped STATIC technical catalog of one object with version, targeting applicability and bounded evidence; it NEVER certifies a mutating hook, live gameplay, installed config or provider-wide 100%.",
   "objects": {
+    "✅-aces-spell-utils/systems/animated-spellcasting-mobs.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático da família/declaração Ace e fronteira causal pertinente; subclass concreta, linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/animated-spellcasting-mobs.md",
+          "reason": "UniqueAbstractSpellCastingMob extends AbstractSpellCastingMob implements GeoEntity, IMagicEntity; UniqueAbstractMeleeCastingMob extends UniqueAbstractSpellCastingMob implements IAnimatedAttacker. Classes-base, sem entity type próprio."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/animated-spellcasting-mobs.md",
+          "reason": "initiateCastSpell(AbstractSpell,int):void cria SpellData, orienta ao alvo, aborta se none ou falha checkPreCastConditions servidor; prepara dados especiais, chama MagicData.initiateCast com tempo efetivo, CastSource.MOB e MAINHAND, e onServerPreCast no servidor. customServerAiStep chama super primeiro, trata recreateSpell, decrementa duração e chama onServerCastTick enquanto isCasting; LONG/INSTANT chamam onCast quando remaining<=0, CONTINUOUS somente se remaining>0 e (remaining+1)%10==0; conclui no zero. cancelCast alterna accessor servidor ou flag de animação cliente, depois castComplete. Base AbstractSpell.onServerCastComplete chama resetCastingState; Ace passa cancelled=false mesmo pelo caminho de cancelamento; overrides podem mudar cleanup."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/animated-spellcasting-mobs.md",
+          "reason": "Tempo efetivo host=round(getCastTime(L)*float(k)), k=2-softCapFormula(CAST_TIME_REDUCTION) para não contínuas, k=atributo cru para contínuas. MagicData.handleCastDuration decrementa e limita remaining a 0. LookControl usa maxDelta*2.5F; melee mantém sourceAngle se dx²+dz²<0.5F, senão delega rotlerp com maxChange*0.25F. Controllers: contínua precede tags stomp/slash, depois long/instant; animação não confirma hit. Teleport/FrostStep chamam helper herdado com 10, BloodStep 3; BurningDash define override no MagicData próprio."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/animated-spellcasting-mobs.md",
+          "reason": "getTarget() fornece LivingEntity da AI; rotação usa diferença X/Z e eyeY, atan2; nenhuma spell nova. Host setTeleportLocationBehindTarget(int) tenta até 24 candidatos: distância dividida por (i/7 inteiro+1), yaw em passos de 45°, jitter horizontal .15*i, ajuste vertical via moveToRelativeGroundLevel(...,5), +0.1 Y, teste de bounding box contra bloco sufocante; fallback posição atual. Porém grava TeleportData no campo privado da SUPERCLASSE. Ace usa outro MagicData privado em onCast: não afirmar teleporte atrás do alvo. Os consumidores host TeleportSpell/FrostStep/BloodStep leem o MagicData recebido e, sem dado, usam busca própria. BurningDash lê override recebido, não esse helper herdado."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/animated-spellcasting-mobs.md",
+          "reason": "Não chama attemptInitiateCast de jogador nem debita mana/cooldown no corpo Ace; callbacks da spell concreta podem fazê-lo. Nível recebido, duração e cadência são do mob; não inferir custo de jogador, dano, range ou cooldown fixos para toda subclass."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/animated-spellcasting-mobs.md",
+          "reason": "Boundary observável: MagicData do Ace, callbacks nativos, métodos de movimento e controllers; preservar distinção de estado pai/filho, não repetir cast/pre-cast, teleport data ou cancelar por animação. Não homologar hook nem afirmar que toda spell host é compatível. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/animated-spellcasting-mobs.md",
+          "reason": "Fonte oficial imutável, SHA-256 das fontes Ace e ficha antiga confrontados com manifesto; fronteira Iron's 3.16.4 lida no pin; proveniência de release, sem alegar execução física."
+        }
+      }
+    },
+    "✅-aces-spell-utils/systems/domain-entity-runtime.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático da família/declaração Ace e fronteira causal pertinente; subclass concreta, linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/domain-entity-runtime.md",
+          "reason": "AbstractDomainEntity extends Entity implements AntiMagicSusceptible, INBTSerializable<CompoundTag>; classe abstrata de domínio, sem spell/entity registry próprio."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/domain-entity-runtime.md",
+          "reason": "tick(): assegura lista de clash; tickCount==1 chama onActivation; owner LivingEntity dead/dying chama destroyDomain mas sem retorno; se lista vazia e clashing, limpa flag; em clash incrementa contador e chama handleDomainClash; canTransport e sure-hit seguem; super.tick por último. onActivation no servidor define gameTime e solicita ticket FORCED level 20 forceTicks=true; scan de outros domínios não tem guarda explícita de side. Ignora outro não clashable ou mesmo owner não nulo. Primeiro compara outro/este>=factor e descarta este; senão este/outro>=factor descarta outro; senão adiciona ambos às listas, marca flags. Não testa clashable do próprio domínio nem interrompe stream após descarte. handleDomainClash e handleSureHit são vazios; handleTransportation default só marca transported=true; onAntiMagic vazio."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/domain-entity-runtime.md",
+          "reason": "radius/refinement/timeSpentClashing int default 0; open/transported/clashing false; clashable true; spawnTime Long.MIN_VALUE, spawnAnimTime Integer.MAX_VALUE. Fator default 1.5 double, comparação >=; divisão em double, 0/0 NaN não passa, positivo/0 +Infinity passa, negativos/limiar<=1 seguem comparação sem validação local. canTransport private: !open,!transported,!clashing,tickCount>spawnAnimTime,!removed. Scan e sure hit: AABB ±radius/2 seguido de distanceTo<radius; não esfera completa, sem clamp de raio. Ticket chunk X/Z parte inteira truncada da coordenada depois >>4; posições negativas fracionárias podem divergir do floor."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/domain-entity-runtime.md",
+          "reason": "Scan de clash: AbstractDomainEntity; sure-hit: Entity geral, não somente LivingEntity. canTarget exclui this, owner e shareOwner: ramo TamableAnimal compara o owner do mesmo candidato consigo, inclusive null, portanto exclui todo tamable; ramo Projectile compara proj.getOwner() com o próprio projétil candidato, não com owner do domínio. Não inferir filtro de aliado, LoS ou segurança de mundo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/domain-entity-runtime.md",
+          "reason": "N/A mana, cooldown, custo de spell, duração total, dano, projétil ou teleporte concreto na classe-base. Callback de subclass é authority; não há dano automático nem counterspell de remoção na implementação vazia. Ticket e scan representam custo de mundo/processamento, sem budget/clamp local."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/domain-entity-runtime.md",
+          "reason": "Pontos observáveis: getters/setters, onActivation, handleDomainClash, handleSureHit, handleTransportation, onAntiMagic e destroyDomain; canTransport não é overridable. Não espelhar domínio, criar novo ticket ou duplicar sure-hit. Qualquer integração futura de Black Arcana preserva WorldEffectPolicy e autoridade de lifecycle; não homologar mutação. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/domain-entity-runtime.md",
+          "reason": "Fonte oficial imutável, SHA-256 das fontes Ace e ficha antiga confrontados com manifesto; proveniência de release, sem alegar execução física."
+        }
+      }
+    },
+    "✅-aces-spell-utils/config/refinement-victory-factor.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático da família/declaração Ace e fronteira causal pertinente; subclass concreta, linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/config/refinement-victory-factor.md",
+          "reason": "AcesSpellUtilsConfig.REFINEMENT_DIFFERENCE ConfigValue<Double>, chave TOML Refinement victory factor, campo static double refinementDifference, COMMON aces_spell_utils-common.toml."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/config/refinement-victory-factor.md",
+          "reason": "AcesSpellUtilsConfig.onLoad(ModConfigEvent) copia REFINEMENT_DIFFERENCE.get() ao campo; AbstractDomainEntity.onActivation() consome fator após filtro espacial e exclusão de outro domínio não clashable ou mesmo owner não nulo. Primeiro testa otherRefinement/thisRefinement>=f; destrói este se true; senão testa inverso e destrói outro; senão marca clash recíproco."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/config/refinement-victory-factor.md",
+          "reason": "Default 1.5D por Builder.define; comentário pede >1, mas não há defineInRange ou validação explícita nessa classe. Ex.: refinements 10/15, f=1.5: outro/este=1.5 → descarta este. 0/0 NaN, positivo/0 +Infinity; zero/negativo não guardado, f<=1 pode abrir primeiro ramo inclusive com refinements iguais. Refinement inteiro convertido a double antes da divisão."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/config/refinement-victory-factor.md",
+          "reason": "Domínios AbstractDomainEntity na consulta AABB ±radius/2 e distanceTo<radius; não seleciona jogador, projétil ou alvo de dano. O valor atua na resolução dos domínios, não na definição de raio."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/config/refinement-victory-factor.md",
+          "reason": "Sem mana, cooldown, duração, chance ou custo próprio; altera branch de resolução da colisão, sem adicionar spell ou dano."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/config/refinement-victory-factor.md",
+          "reason": "Observar config e branches do clash; não usar como perk diretamente nem duplicar destruição, tick ou ticket. NO_MUTATION. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/config/refinement-victory-factor.md",
+          "reason": "Fonte oficial imutável, SHA-256 das fontes Ace e ficha antiga confrontados com manifesto; proveniência de release, sem alegar execução física."
+        }
+      }
+    },
     "✅-aces-spell-utils/attributes/hydro_magic_resist.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",

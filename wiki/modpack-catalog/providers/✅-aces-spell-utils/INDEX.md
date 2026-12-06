@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 58/118.**
+**Homologadas para perks (somente fichas detectadas): 61/118.**
 
-**Barra dos contratos técnicos estáticos:** `█████████░░░░░░░░░░░ 49.2%`
+**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░ 51.7%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -48,7 +48,7 @@
 | ✅ | Mana Rend Entity Blacklist | [config/mana-rend-entity-blacklist.md](config/mana-rend-entity-blacklist.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mana Steal Drains Mana | [config/mana-steal-drains-mana.md](config/mana-steal-drains-mana.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mana Steal Entity Blacklist | [config/mana-steal-entity-blacklist.md](config/mana-steal-entity-blacklist.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Refinement Victory Factor | [config/refinement-victory-factor.md](config/refinement-victory-factor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Refinement Victory Factor | [config/refinement-victory-factor.md](config/refinement-victory-factor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Hydro Magic | [damage-types/hydro_magic.md](damage-types/hydro_magic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ritual Magic | [damage-types/ritual_magic.md](damage-types/ritual_magic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Technomancy Magic | [damage-types/technomancy_magic.md](damage-types/technomancy_magic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -103,10 +103,10 @@
 | ✅ | Ritual | [schools/ritual.md](schools/ritual.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Technomancy | [schools/technomancy.md](schools/technomancy.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Active Passive Swords | [systems/active-passive-swords.md](systems/active-passive-swords.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Animated Spellcasting Mobs | [systems/animated-spellcasting-mobs.md](systems/animated-spellcasting-mobs.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Animated Spellcasting Mobs | [systems/animated-spellcasting-mobs.md](systems/animated-spellcasting-mobs.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Asutils Casting Unlock Helpers | [systems/asutils-casting-unlock-helpers.md](systems/asutils-casting-unlock-helpers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Boss Phases Music | [systems/boss-phases-music.md](systems/boss-phases-music.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Domain Entity Runtime | [systems/domain-entity-runtime.md](systems/domain-entity-runtime.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Domain Entity Runtime | [systems/domain-entity-runtime.md](systems/domain-entity-runtime.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Emissive Geo Armor Rendering | [systems/emissive-geo-armor-rendering.md](systems/emissive-geo-armor-rendering.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Geo Armor Attribute Helper | [systems/geo-armor-attribute-helper.md](systems/geo-armor-attribute-helper.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Imbue Curios | [systems/imbue-curios.md](systems/imbue-curios.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -149,7 +149,7 @@
 |---|---|---:|---:|---|
 | ✅ | Attachments | 1/1 (100.0%) | 1 | [Abrir índice](attachments/INDEX.md) |
 | ✅ | Attributes | 19/19 (100.0%) | 18 | [Abrir índice](attributes/INDEX.md) |
-| ✅ | Config | 5/5 (100.0%) | 4 | [Abrir índice](config/INDEX.md) |
+| ✅ | Config | 5/5 (100.0%) | 5 | [Abrir índice](config/INDEX.md) |
 | ✅ | Damage Types | 3/3 (100.0%) | 3 | [Abrir índice](damage-types/INDEX.md) |
 | ✅ | Examples | 28/28 (100.0%) | 0 | [Abrir índice](examples/INDEX.md) |
 | ✅ | Mixins | 2/2 (100.0%) | 2 | [Abrir índice](mixins/INDEX.md) |
@@ -157,7 +157,7 @@
 | ✅ | Payloads | 8/8 (100.0%) | 2 | [Abrir índice](payloads/INDEX.md) |
 | ✅ | Rarities | 8/8 (100.0%) | 8 | [Abrir índice](rarities/INDEX.md) |
 | ✅ | Schools | 3/3 (100.0%) | 3 | [Abrir índice](schools/INDEX.md) |
-| ✅ | Systems | 21/21 (100.0%) | 3 | [Abrir índice](systems/INDEX.md) |
+| ✅ | Systems | 21/21 (100.0%) | 5 | [Abrir índice](systems/INDEX.md) |
 | ✅ | Tags | 14/14 (100.0%) | 14 | [Abrir índice](tags/INDEX.md) |
 | ✅ | Vfx Runtime | 5/5 (100.0%) | 0 | [Abrir índice](vfx-runtime/INDEX.md) |
 
