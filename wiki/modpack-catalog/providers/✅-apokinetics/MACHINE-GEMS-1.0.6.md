@@ -126,3 +126,7 @@ A [nova evidência causal](EXACT-1.0.6-CAUSAL-EVIDENCE.md) confirma 12 JSONs reg
 ### Individualização dos objetos — mesmo PR canônico
 
 As 12 gemas têm agora fichas próprias, além de Kinetic Pylon e Rotation. São **14 fichas observadas, 0 certificadas**; não 14 magias. O inventário de objetos relevantes ainda não está fechado. Os novos contratos incluem fórmulas e guards estáticos dos helpers de máquina, com lacunas explícitas nos consumidores. [Índice](INDEX.md) · [prova SHA-exata](EXACT-1.0.6-CAUSAL-EVIDENCE.md). A segunda passagem de bindings e consumidores está registrada no [run 47588713599](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47588713599), sem conclusão presumida.
+
+### Segunda passagem confirmada
+
+O job 145889777709 concluiu SUCCESS e confirmou registros, corpos de consumidores e annotations. Consulte [evidência compartilhada](EXACT-1.0.6-CAUSAL-EVIDENCE.md#segunda-passagem-de-bindings-e-consumidores--05122026). A persistência das gemas é attachment de block entity, com lista de ItemStacks, prefixo de slots ativos e atualização/sincronização no produtor MachineSocketContainer; não é uma lista de buffs do jogador. O recorte de 14 fichas permanece sem promoção automática. A triagem de ferramentas e do subsistema de sockets continua necessária.

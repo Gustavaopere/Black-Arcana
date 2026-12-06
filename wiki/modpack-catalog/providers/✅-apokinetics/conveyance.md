@@ -21,4 +21,20 @@ Namespace de classes: `com.fishguy129.apokinetics`; os helpers de máquina citad
 
 ## Lacunas para fechamento
 
-BeltBlockEntityMixin, ChuteBlockEntityMixin, FunnelBlockEntityMixin, PackagerBlockEntityMixin e RepackagerBlockEntityMixin: bindings e calls pendentes. Confirmar limites e defaults relevantes, consumidor final, estado/persistência e validação estática de toda a cadeia. `NO_MUTATION`; hook mutador não homologado; QA física não executada. 
+BeltBlockEntityMixin, ChuteBlockEntityMixin, FunnelBlockEntityMixin, PackagerBlockEntityMixin e RepackagerBlockEntityMixin: bindings e calls pendentes. Confirmar limites e defaults relevantes, consumidor final, estado/persistência e validação estática de toda a cadeia. `NO_MUTATION`; hook mutador não homologado; QA física não executada.
+
+## Consumidores confirmados na segunda passagem SHA-exata
+
+Evidência: [job 145889777709](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47588713599/job/145889777709), classes `com.fishguy129.apokinetics.mixin`, blocos CLASS/BINDING, `javap -p -s -c` e `-p -v`.
+
+| Consumidor nativo | Binding estático | Efeito demonstrado |
+|---|---|---|
+| BeltBlockEntityMixin.apokinetics$applyConveyance(CallbackInfoReturnable):void | getBeltMovementSpeed RETURN, cancellable | @6–15 lê float de retorno, adjustBeltMovementSpeed, substitui retorno |
+| ChuteBlockEntityMixin.apokinetics$applyConveyance(CallbackInfoReturnable):void | getItemMotion RETURN, cancellable | @6–15 ajusta float com adjustChuteMotion |
+| FunnelBlockEntityMixin.apokinetics$applyConveyance(CallbackInfoReturnable):void | startCooldown RETURN, cancellable | @6–23 ajusta retorno int, escreve extractionCooldown, retorna valor do campo |
+| PackagerBlockEntityMixin | tick / attemptToSend / unwrapBox / activate RETURN | acelera ciclo iniciado; unwrapBox só quando retorna true; activate também acelera buttonCooldown |
+| RepackagerBlockEntityMixin | attemptToSend / unwrapBox RETURN | ciclo iniciado; unwrapBox só quando retorna true |
+
+Ambos os `apokinetics$accelerateStartedCycle()V` exigem level não nulo, lado servidor e animationTicks=20 (@5–31); @32–58 ajustam somente o ciclo de início e notificam atualização se o valor muda. No packager, `apokinetics$accelerateButtonCooldown(CallbackInfo)V` @5–53 também exige servidor, ajusta buttonCooldown e chama setChanged somente quando há alteração. O cálculo não é divisão repetida indiscriminadamente a cada tick: há guarda de animação exatamente 20. O host mantém autoridade sobre a logística e o cooldown. Não há nova entidade, dano, recurso de jogador ou cast. O estado da gema reside no attachment de máquina (ver evidência compartilhada); não atribuir a owner pessoal. Estas annotations são bindings internos existentes, não hooks aprovados para mutação por terceiros.
+
+As lacunas de binding listadas anteriormente estão resolvidas neste recorte; permanecem a validação individual pelo gate, revisão dos limites compartilhados de sockets e eventual configuração do mundo (esta última não é requisito para certificar os defaults estáticos).

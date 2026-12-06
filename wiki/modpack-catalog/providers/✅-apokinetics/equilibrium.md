@@ -21,4 +21,12 @@ Namespace de classes: `com.fishguy129.apokinetics`; os helpers de máquina citad
 
 ## Lacunas para fechamento
 
-KineticBlockEntityMixin e KineticNetworkMixin: confirmar pontos de aplicação e composição com Pylon. Confirmar limites e defaults relevantes, consumidor final, estado/persistência e validação estática de toda a cadeia. `NO_MUTATION`; hook mutador não homologado; QA física não executada. 
+KineticBlockEntityMixin e KineticNetworkMixin: confirmar pontos de aplicação e composição com Pylon. Confirmar limites e defaults relevantes, consumidor final, estado/persistência e validação estática de toda a cadeia. `NO_MUTATION`; hook mutador não homologado; QA física não executada.
+
+## Consumidores confirmados na segunda passagem SHA-exata
+
+[Job 145889777709](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47588713599/job/145889777709), `com.fishguy129.apokinetics.mixin.KineticBlockEntityMixin`: apokinetics$applyEquilibrium(CallbackInfoReturnable):void é Inject cancellable RETURN em calculateStressApplied. @5–22 lê float do host, invoca adjustStressApplied, grava lastStressApplied e substitui retorno. Em calculateAddedStressCapacity RETURN, apokinetics$applyArcanaCapacity @5–22 chama adjustStressCapacity e grava lastCapacityProvided; esse helper é identidade no primeiro dump, portanto Equilibrium não aumenta capacidade.
+
+A redução de Pylon opera em etapa diferente: KineticNetworkMixin aplica Eterna no RETURN de calculateStress (require=0), registra rawStress antes da transformação @7–12, grava appliedStressReduction @49 e chama applyEternaReduction @56. Analogamente calculateCapacity RETURN registra rawCapacity e aplica Arcana. Os HEADs respectivos descartam estado legado; o caminho é total de rede, distinto da redução individual de máquina. KineticBlockEntityMixin serializa ApokineticsPylonNetwork e totais raw separadamente, com read/write TAIL; isso é estado de Pylon, não segunda gema Equilibrium. Não reaplicar a redução da máquina sobre total já efetivo. N/A dano/targeting de entidade/mana; alvo é BE compatível da rede. A configuração de compatibilidade/eficácia e o attachment compartilhado estão documentados na evidência causal. Os bindings originais não autorizam hook externo.
+
+A lacuna anterior de bindings está resolvida; manter parcial até revisão do settlement e gate individual.

@@ -26,3 +26,7 @@ Defaults: base=16 (0–1024), fator=(150000/4096)^(1/99) (1–128), maxSU=150000
 ## Interoperabilidade
 
 Pontos observáveis: GemRotation.add, multiplier, scaleAtLeast, scaleEffectAmplifier, Table.tick/currentStressImpact e consumidores de gem bonus. Não duplicar estado persistido na Mastery, nem aplicar Quanta duas vezes. Falta fechar registry do componente, detalhes do Gem Case e demais consumidores de combate/atributos materialmente relevantes. Nenhuma mutação externa autorizada: NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
+## Identidade de registro e persistência confirmadas — segunda passagem
+
+[Job 145889777709](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47588713599/job/145889777709), classe `com.fishguy129.apokinetics.registry.AKRegistries`: `<clinit>()V` @355–369 registra GEM_ROTATION como data component `apokinetics:rotation`; `lambda$static$14(DataComponentType.Builder):DataComponentType.Builder` @1 e @7 usa Codec.LONG e ByteBufCodecs.VAR_LONG, respectivamente. Logo o valor long persistido e a codificação de rede são componentes da própria ItemStack, não experiência ou capability pessoal do jogador. A tabela `apokinetics:apokinetic_table` tem blocos, itens, BE e menu homônimos; são produtores/representações de Rotation, não quatro habilidades. A lacuna anterior do resource ID está resolvida. Consumidores de bônus e demais fronteiras ainda devem ser revisados individualmente; sem promoção automática.
