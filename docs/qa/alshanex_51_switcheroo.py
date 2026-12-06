@@ -290,15 +290,24 @@ def next_contract_discovery(args):
         'network/ServerboundAssignAutomatorFamiliarPacket', 'setup/PayloadHandler',
         'util/familiars/AlshanexFamiliarManager', 'util/TunesCompat', 'AlshanexFamiliarsMod',
         'item/armor/FamiliarArmorItem', 'item/armor/FamiliarLinkedArmorItem',
+        'item/consumables/BrokenShield', 'item/consumables/LifeGem', 'item/consumables/RustyHelmet',
+        'item/consumables/StrangeMushroom', 'item/TinyTotem', 'item/PandoraBox', 'item/MonocleItem',
+        'item/familiar_idol/FamiliarIdolStaff', 'item/BottledSoul', 'item/MemoryFragment',
+        'item/MysteriousOrb', 'datagen/loot/ConditionalAddModifier', 'datagen/loot/ModLootCodec',
+        'util/familiars/AlshanexFamiliarGoals',
     }
     lib_names = {'event/FDamageSources', 'registry/AttributeRegistry',
                  'entity/AbstractSpellCastingPet', 'util/consumables/FamiliarConsumableSystem',
-                 'util/consumables/FamiliarConsumableIntegration'}
+                 'util/consumables/FamiliarConsumableIntegration',
+                 'util/consumables/FamiliarConsumableSystem$ConsumableType',
+                 'util/consumables/FamiliarConsumableSystem$ConsumableData',
+                 'util/consumables/FamiliarConsumableComponent'}
     host_names = {'item/curios/CurioBaseItem', 'api/spells/AbstractSpell',
-                  'capabilities/magic/MagicManager', 'api/magic/MagicData'}
-    host_tokens = (b'COOLDOWN_REDUCTION', b'EVASION', b'TRUE_INVISIBILITY', b'OAKSKIN', b'MANA_REGEN')
-    lib_tokens = (b'getFamiliarsResist', b'getTrinket', b'getFamiliarTrinket')
-    consumer_re = re.compile(r'(?i)(trinket|spellpower|spellresist|castspell|manaregen|mana_regen|evasion|oakskin|true_invisibility|trueinvisibility)')
+                  'capabilities/magic/MagicManager', 'api/magic/MagicData',
+                  'capabilities/magic/SyncedSpellData', 'entity/mobs/goals/WizardAttackGoal'}
+    host_tokens = (b'COOLDOWN_REDUCTION', b'EVASION', b'TRUE_INVISIBILITY', b'OAKSKIN', b'MANA_REGEN', b'regenPlayerMana')
+    lib_tokens = (b'getFamiliarsResist', b'getTrinket', b'getFamiliarTrinket', b'createAttackGoal', b'getOriginalQualityValues')
+    consumer_re = re.compile(r'(?i)(trinket|quality|createattackgoal|spellpower|spellresist|castspell|manaregen|mana_regen|evasion|oakskin|true_invisibility|trueinvisibility|regenplayermana|entitypowermultiplier)')
     for label, jar, prefix in (('provider', args.alshanex, BASE),
                                ('library', args.familiarslib, LIB_PREFIX),
                                ('host', args.irons, IRON_PREFIX)):
@@ -342,10 +351,10 @@ def next_contract_discovery(args):
                             r'^(get|set)(ArmorStacks|HealthStacks|EnragedStacks|IsBlocking|PreferredPowerAttribute)$', name) and not consumer_re.search(name + ' ' + symbols):
                         continue
                     if label == 'library' and rel.startswith('util/consumables/') and not re.match(
-                            r'^(get|set|apply|load|save|handle|can|update)', name):
+                            r'^(get|set|apply|load|save|handle|can|update|<clinit>|<init>)', name):
                         continue
                     if label == 'host':
-                        if not (is_host_effect or re.search(r'(?i)(cooldown|attribute|mana)', name)
+                        if not (is_host_effect or rel == 'entity/mobs/goals/WizardAttackGoal' or re.search(r'(?i)(cooldown|attribute|mana|evasion)', name)
                                 or consumer_re.search(name + ' ' + symbols)
                                 or 'COOLDOWN_REDUCTION' in symbols):
                             continue
@@ -372,7 +381,7 @@ def next_contract_discovery(args):
                               or op in {'bipush','sipush','iadd','isub','imul','idiv','fadd','fsub',
                                         'fmul','fdiv','dadd','dsub','dmul','ddiv','i2d','i2f','d2i',
                                         'f2i','f2d','d2f','goto','checkcast','instanceof','irem',
-                                        'lrem','frem','drem','iinc','dneg','ineg','pop'}
+                                        'lrem','frem','drem','iinc','dneg','ineg','pop','iastore','fastore','iaload','faload','newarray','anewarray','arraylength','tableswitch','lookupswitch'}
                               or (op.startswith('ldc') and re.match(r'(int|float|double|long|String) ', sym))):
                             anchors.append([off, op, sym if sym else arg])
                     print('ALSHANEX_51_NEXT ' + json.dumps({
@@ -393,7 +402,7 @@ def next_contract_discovery(args):
                     if not path.startswith('data/alshanex_familiars/loot_table/') or not path.endswith('.json'):
                         continue
                     raw = archive.read(path)
-                    if not re.search(rb'(?:trinket|healing_curio|statue_curio|invisibility_curio|evasion_curio|cracked_hourglass|poison_vial)', raw):
+                    if not re.search(rb'(?:trinket|healing_curio|statue_curio|invisibility_curio|evasion_curio|cracked_hourglass|poison_vial|broken_shield|life_gem|rusty_helmet|strange_mushroom|tiny_totem|pandora_box|monocle|familiar_idol|magic_power_tier_1|magic_resist_tier_1|armor_plate|life_fruit)', raw):
                         continue
                     print('ALSHANEX_51_LOOT ' + json.dumps({'path': path, 'sha256': hashlib.sha256(raw).hexdigest(),
                         'data': json.loads(raw, object_pairs_hook=unique_pairs)}, separators=(',', ':')))

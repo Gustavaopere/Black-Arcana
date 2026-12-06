@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 36/53.**
+**Fichas catalogadas (somente fichas detectadas): 36/61.**
 
-**Barra das fichas catalogadas:** `█████████████░░░░░░░ 67.9%`
+**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 59.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 36/53.**
+**Homologadas para perks (somente fichas detectadas): 36/61.**
 
-**Barra dos contratos técnicos estáticos:** `█████████████░░░░░░░ 67.9%`
+**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 59.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -23,6 +23,9 @@
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
 | ⚠️ | Archmage Trinket | [items/archmage-trinket.md](items/archmage-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Armor Plate Tier 1 | [items/armor-plate-tier-1.md](items/armor-plate-tier-1.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Armor Plate Tier 2 | [items/armor-plate-tier-2.md](items/armor-plate-tier-2.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Armor Plate Tier 3 | [items/armor-plate-tier-3.md](items/armor-plate-tier-3.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Bard Trinket | [items/bard-trinket.md](items/bard-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Cleric Trinket | [items/cleric-trinket.md](items/cleric-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cracked Hourglass | [items/cracked-hourglass.md](items/cracked-hourglass.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -39,7 +42,12 @@
 | ⚠️ | Hunter Trinket | [items/hunter-trinket.md](items/hunter-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Illusionist Trinket | [items/illusionist-trinket.md](items/illusionist-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invisibility Curio | [items/invisibility-curio.md](items/invisibility-curio.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Life Fruit Tier 1 | [items/life-fruit-tier-1.md](items/life-fruit-tier-1.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Life Fruit Tier 2 | [items/life-fruit-tier-2.md](items/life-fruit-tier-2.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Life Fruit Tier 3 | [items/life-fruit-tier-3.md](items/life-fruit-tier-3.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Mage Trinket | [items/mage-trinket.md](items/mage-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Magic Power Tier 1 | [items/magic-power-tier-1.md](items/magic-power-tier-1.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Magic Resist Tier 1 | [items/magic-resist-tier-1.md](items/magic-resist-tier-1.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Necromancer Trinket | [items/necromancer-trinket.md](items/necromancer-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Plague Trinket | [items/plague-trinket.md](items/plague-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Poison Vial | [items/poison-vial.md](items/poison-vial.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -80,7 +88,7 @@
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ⚠️ | Items | 7/24 (29.2%) | 7 | [Abrir índice](items/INDEX.md) |
+| ⚠️ | Items | 7/32 (21.9%) | 7 | [Abrir índice](items/INDEX.md) |
 | ✅ | Rituals | 19/19 (100.0%) | 19 | [Abrir índice](rituals/INDEX.md) |
 | ✅ | Spells | 7/7 (100.0%) | 7 | [Abrir índice](spells/INDEX.md) |
 | ✅ | Systems | 3/3 (100.0%) | 3 | [Abrir índice](systems/INDEX.md) |
