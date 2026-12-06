@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 15/21.**
+**Fichas catalogadas (somente fichas detectadas): 15/37.**
 
-**Barra das fichas catalogadas:** `██████████████░░░░░░ 71.4%`
+**Barra das fichas catalogadas:** `████████░░░░░░░░░░░░ 40.5%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 15/21.**
+**Homologadas para perks (somente fichas detectadas): 15/37.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████░░░░░░ 71.4%`
+**Barra dos contratos técnicos estáticos:** `████████░░░░░░░░░░░░ 40.5%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -32,22 +32,40 @@
 | ✅ | Tendon Whip | [actions/tendon-whip.md](actions/tendon-whip.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Vine Lasso | [actions/vine-lasso.md](actions/vine-lasso.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Void Worm Summoning | [actions/void-worm-summoning.md](actions/void-worm-summoning.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Farseer | [damage-types/farseer.md](damage-types/farseer.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Freddy | [damage-types/freddy.md](damage-types/freddy.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Bug Pheromones | [effects/bug-pheromones.md](effects/bug-pheromones.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Clinging | [effects/clinging.md](effects/clinging.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Debilitating Sting | [effects/debilitating-sting.md](effects/debilitating-sting.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Earthquake | [effects/earthquake.md](effects/earthquake.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Ender Flu | [effects/ender-flu.md](effects/ender-flu.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Exsanguination | [effects/exsanguination.md](effects/exsanguination.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Fear | [effects/fear.md](effects/fear.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Fleet Footed | [effects/fleet-footed.md](effects/fleet-footed.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Knockback Resistance | [effects/knockback-resistance.md](effects/knockback-resistance.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Lava Vision | [effects/lava-vision.md](effects/lava-vision.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Mosquito Repellent | [effects/mosquito-repellent.md](effects/mosquito-repellent.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Oiled | [effects/oiled.md](effects/oiled.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Orcas Might | [effects/orcas-might.md](effects/orcas-might.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Poison Resistance | [effects/poison-resistance.md](effects/poison-resistance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Power Down | [effects/power-down.md](effects/power-down.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Soulsteal | [effects/soulsteal.md](effects/soulsteal.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Sunbird Blessing | [effects/sunbird-blessing.md](effects/sunbird-blessing.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Sunbird Curse | [effects/sunbird-curse.md](effects/sunbird-curse.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Tigers Blessing | [effects/tigers-blessing.md](effects/tigers-blessing.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Board Return | [enchantments/board-return.md](enchantments/board-return.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Lavawax | [enchantments/lavawax.md](enchantments/lavawax.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Serpentfriend | [enchantments/serpentfriend.md](enchantments/serpentfriend.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Straddle Jump | [enchantments/straddle-jump.md](enchantments/straddle-jump.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
-|---|---|---:|---:|---|
+|---|---|---|---|---|
 | ⚠️ | Actions | 11/12 (91.7%) | 11 | [Abrir índice](actions/INDEX.md) |
-| ⚠️ | Effects | 4/9 (44.4%) | 4 | [Abrir índice](effects/INDEX.md) |
+| ⚠️ | Damage Types | 0/2 (0.0%) | 0 | [Abrir índice](damage-types/INDEX.md) |
+| ⚠️ | Effects | 4/19 (21.1%) | 4 | [Abrir índice](effects/INDEX.md) |
+| ⚠️ | Enchantments | 0/4 (0.0%) | 0 | [Abrir índice](enchantments/INDEX.md) |
 
 ## Critério do ✅
 

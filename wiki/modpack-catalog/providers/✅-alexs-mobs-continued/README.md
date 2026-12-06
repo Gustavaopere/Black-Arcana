@@ -141,3 +141,7 @@ O [mapa de operandos e decisões SHA-exatas](EXACT-CONTROL-OPERANDS-2.1.13.md) d
 ## Divergência de artefato físico (2026-11-29)
 
 A instalação local autorizada contém `alexsmobs-2.3.0-neoforge-1.21.1.jar` (SHA-1 `334e83466ebbe1f9261cbe0a313066142c283472`, SHA-256 `6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898`), enquanto a modlist do sibling registra 2.1.13. A divergência foi registrada em [ARTIFACT-VERSION-DIVERGENCE-2.3.0.md](ARTIFACT-VERSION-DIVERGENCE-2.3.0.md) com hashes, metadados e continuidade de offsets nos pontos auditados. As certificações permanecem ancoradas no artefato 2.1.13; valores de release do 2.3.0 não foram transportados para as fichas, nenhuma raiz adicional foi contada e o universo do provider não foi fechado.
+
+## Estado atual do recorte 2.3.0 — 05/12/2026
+
+[Índice atualizado](INDEX.md): 15/37 certificados estáticos observados (11 ações, 4 efeitos); 19/19 registros MobEffect com ficha, quatro encantamentos e dois tipos de dano documentados. Lacunas materiais mantidas nas 22 fichas parciais. O inventário anterior de três raízes sobrenaturais é histórico e não equivale ao recorte atual. [Evidência e continuidade](ARTIFACT-VERSION-DIVERGENCE-2.3.0.md). Universo aberto, sem merge parcial.
