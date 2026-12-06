@@ -1,6 +1,14 @@
 # Stray Overworld — Invader
 
-**⚠️ Contrato técnico parcial — Apotheosis 8.9.0.**
+**✅ Contrato técnico estático — Apotheosis 8.9.0, fonte pinada e identidade física prévia, sem nova paridade binária comprovada.**
+
+## Contrato vigente — 8.9.0
+
+[JSON da release](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/generated/resources/data/apotheosis/apothic_invaders/overworld/stray.json), blob `10b03ba15a3854c9448a0c5d00c14d7c64bba06f`; JAR 8.9.0 previamente observado SHA-1 `2d8b59070a221bcc2e3ea08b3b48cbf034b77c71`, SHA-256 `23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e`. Minecraft 1.21.1 / NeoForge 21.1.250 / Java 21; AA 2.11.0, Placebo 9.9.4. Modlist publicada ainda declara 8.8.0; esta ficha certifica fonte 8.9.0, não identidade atual do arquivo local. [Dossiê causal de ataques e loot](../INVADERS-RANGED-8.9.0.md) complementa os parâmetros abaixo; [delta de gear sets](../ELITES-8.9.0.md), [cadeia de geração](../INVADERS-8.9.0.md) e [prova histórica](../INVADERS-8.8.0.md) permanecem. Em caso de divergência vale a seção atual.
+
+Stray no Overworld, peso 50 quality .1 Frontier–Pinnacle; arco 20/40 ticks conforme dificuldade, Arrow recebe Slowness I 600 ticks; PROJECTILE_DAMAGE no dano, não baseDamage ou velocidade.
+
+Afixos/gear são escolhidos pelo provider; ausência de ataque próprio de item ou de cast adicional não autoriza simular outro ataque. Invader bem-sucedido retorna antes de aplicar Tier Augments, Augmentation e Elite ao mob original; não pressupor imunidade a outros listeners. Custo próprio mana/charges N/A; cooldown de geração compartilhado. Consumidores de status/armadura/HP/velocidade, escala e efeitos de equipamentos no dossiê. NO_MUTATION.
 
 ## Identidade e proveniência
 
@@ -70,6 +78,6 @@ Efeitos `[{"amplifier":1,"effect":"minecraft:fire_resistance"}]`; duração soli
 
 Invader.initBoss marca apoth.boss/apoth.boss.rarity, restaura vida, glow condicional, equipamento e appendBonusLoot. AutoAggro define target inicial se configurado; jogador de contexto não é owner de dano. Pontos observáveis: trySpawnInvader, createBoss/initBoss, RandomAttributeModifier.apply, modifyBossItem. NO_MUTATION.
 
-## Lacunas e validação
+## Validação e limites
 
-JSON oficial lido, blob confrontado com inventário diferencial. Falta fechar consumidor de ataque/IA de `minecraft:stray`, alcance, dano, tipo, autoria, status, projétil e cooldown quando aplicáveis, gear/loot e atributos específicos. Não certificada. Sem QA física, hook NOT_VERIFIED, QA NOT_TESTED.
+JSON idêntico entre as releases; contrato da versão 8.9.0 e cadeia causal delimitados pelo dossiê atual. Não se certifica IA de terceiros, configuração carregada, dano efetivamente aceito ou hook mutador. `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY` / `STATIC_TECHNICAL_CATALOG_ONLY` / `NO_MUTATION` / `NOT_VERIFIED` / `NOT_TESTED`.

@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 135/168.**
+**Fichas catalogadas (somente fichas detectadas): 142/168.**
 
-**Barra das fichas catalogadas:** `████████████████░░░░ 80.4%`
+**Barra das fichas catalogadas:** `████████████████░░░░ 84.5%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 135/168.**
+**Homologadas para perks (somente fichas detectadas): 142/168.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 80.4%`
+**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 84.5%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -149,9 +149,9 @@
 | ✅ | Molten Breach | [gems/the_nether/molten_breach.md](gems/the_nether/molten_breach.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Forest | [gems/twilight/forest.md](gems/twilight/forest.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Queen | [gems/twilight/queen.md](gems/twilight/queen.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Blaze The Nether | [invaders/blaze-the-nether.md](invaders/blaze-the-nether.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Bogged In Wet Overworld | [invaders/bogged-in-wet-overworld.md](invaders/bogged-in-wet-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Bogged Overworld | [invaders/bogged-overworld.md](invaders/bogged-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Blaze The Nether | [invaders/blaze-the-nether.md](invaders/blaze-the-nether.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Bogged In Wet Overworld | [invaders/bogged-in-wet-overworld.md](invaders/bogged-in-wet-overworld.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Bogged Overworld | [invaders/bogged-overworld.md](invaders/bogged-overworld.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Breeze Overworld | [invaders/breeze-overworld.md](invaders/breeze-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Carminite Golem Twilight | [invaders/carminite-golem-twilight.md](invaders/carminite-golem-twilight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Enderman Overworld | [invaders/enderman-overworld.md](invaders/enderman-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -170,12 +170,12 @@
 | ⚠️ | Redcap Twilight | [invaders/redcap-twilight.md](invaders/redcap-twilight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Shulker The End | [invaders/shulker-the-end.md](invaders/shulker-the-end.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Skeleton Druid Twilight | [invaders/skeleton-druid-twilight.md](invaders/skeleton-druid-twilight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Skeleton Overworld | [invaders/skeleton-overworld.md](invaders/skeleton-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Skeleton Overworld | [invaders/skeleton-overworld.md](invaders/skeleton-overworld.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Skeleton Twilight | [invaders/skeleton-twilight.md](invaders/skeleton-twilight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Stray In Cold Overworld | [invaders/stray-in-cold-overworld.md](invaders/stray-in-cold-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Stray Overworld | [invaders/stray-overworld.md](invaders/stray-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Stray In Cold Overworld | [invaders/stray-in-cold-overworld.md](invaders/stray-in-cold-overworld.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Stray Overworld | [invaders/stray-overworld.md](invaders/stray-overworld.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Vindicator Overworld | [invaders/vindicator-overworld.md](invaders/vindicator-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Wither Skeleton The Nether | [invaders/wither-skeleton-the-nether.md](invaders/wither-skeleton-the-nether.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wither Skeleton The Nether | [invaders/wither-skeleton-the-nether.md](invaders/wither-skeleton-the-nether.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Wolf Overworld | [invaders/wolf-overworld.md](invaders/wolf-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Zoglin The Nether | [invaders/zoglin-the-nether.md](invaders/zoglin-the-nether.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Zombie Overworld | [invaders/zombie-overworld.md](invaders/zombie-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -199,7 +199,7 @@
 | ✅ | Augmentations | 1/1 (100.0%) | 1 | [Abrir índice](augmentations/INDEX.md) |
 | ✅ | Elites | 4/4 (100.0%) | 4 | [Abrir índice](elites/INDEX.md) |
 | ⚠️ | Gems | 21/23 (91.3%) | 21 | [Abrir índice](gems/INDEX.md) |
-| ⚠️ | Invaders | 0/31 (0.0%) | 0 | [Abrir índice](invaders/INDEX.md) |
+| ⚠️ | Invaders | 7/31 (22.6%) | 7 | [Abrir índice](invaders/INDEX.md) |
 | ✅ | Rarities | 5/5 (100.0%) | 5 | [Abrir índice](rarities/INDEX.md) |
 | ✅ | World Tiers | 5/5 (100.0%) | 5 | [Abrir índice](world-tiers/INDEX.md) |
 
