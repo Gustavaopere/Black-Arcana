@@ -2,6 +2,94 @@
   "schema_version": 1,
   "definition": "COMPLETE_PERK_READY denotes complete scoped STATIC technical catalog of one object with version, targeting applicability and bounded evidence; it NEVER certifies a mutating hook, live gameplay, installed config or provider-wide 100%.",
   "objects": {
+    "✅-alshanex-familiars/items/cracked-hourglass.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/cracked-hourglass.md",
+          "reason": "Pinned item registry factory, Curios slot and exact recipe identity."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/cracked-hourglass.md",
+          "reason": "Native death handler divides stun and host cooldown consumers resolve effective attribute and settlement."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/cracked-hourglass.md",
+          "reason": "Integer stun division, exact attribute magnitude and host soft cap formula with cast-source modifier."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/cracked-hourglass.md",
+          "reason": "Equipment predicate and eligible victim roster plus host living-entity cooldown target."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/cracked-hourglass.md",
+          "reason": "Exact stock cauldron recipe and no item debit in stun handler."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/cracked-hourglass.md",
+          "reason": "Separated native stun counter, Curios attribute, event-adjusted host cooldown and no mutation."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/cracked-hourglass.md",
+          "reason": "Successful pinned publisher replay 47596409251 with code locators and prior survival seal."
+        }
+      }
+    },
+    "✅-alshanex-familiars/items/poison-vial.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/poison-vial.md",
+          "reason": "Pinned item and entity registry factories, recipe and native constructor."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/poison-vial.md",
+          "reason": "Exact Druid conversion callback, owner checks, roster transition and consumable transfer."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/poison-vial.md",
+          "reason": "Stack size, four copied progression values, clamped setters and modifier operations."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/poison-vial.md",
+          "reason": "ServerPlayer and owned Druid resolved by summoner and roster UUID."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/poison-vial.md",
+          "reason": "Exact stock cauldron ingredients and callback shrink of one item."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/poison-vial.md",
+          "reason": "Native spawn attempt and new identity, progression snapshot and no automatic Mastery."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/poison-vial.md",
+          "reason": "Successful pinned publisher replay 47596409251 plus exact altar consumable data seal."
+        }
+      }
+    },
     "✅-alshanex-familiars/items/familiar-spellbook.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",

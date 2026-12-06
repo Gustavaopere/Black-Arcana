@@ -1,0 +1,21 @@
+# Holy Water Grail
+
+**⚠️ Contrato parcial — Alshanex 5.1.**
+
+## Identidade
+
+`alshanex_familiars:healing_curio`, classe `net/alshanex/alshanex_familiars/item/curios/HealingCurio`, SHA-256 `43fa2d8e1261ba8869bf03c5d8be9a792f5691b98215ae0e0f42aef999208adb`; ItemRegistry.<clinit> @286 e factory lambda$static$15. Raridade UNCOMMON, slot ring via SimpleDescriptiveCurio. Publisher e dependências pinados no [dossiê](../EXACT-5.1-NATIVE-ITEM-CONSUMERS.md).
+
+## Parâmetros e comportamento
+
+Atributo do portador: `MANA_REGEN +0,05 ADD_MULTIPLIED_BASE`. curioTick chama superclass e em tickCount % 10 == 0 verifica entidade não nula, servidor e CurioUtils.isWearingCurio para o item. Busca entidades em AABB do portador inflada em 20 blocos (não esfera), com predicado AbstractSpellCastingPet cujo summoner resolvido é o portador. Gate por pet: HP < maxHP, dono ServerPlayer e mana ≥5. Solicitação nativa: setMana(max(0,mana−5)), heal(1F), SyncManaPacket por pet elegível; sequência por lista de busca. 5 mana por tentativa elegível, não cast; não garantir cura efetiva além da chamada heal. Aquisição exata e consumidor de MANA_REGEN pendentes.
+
+## Localizadores e integração
+
+- `<init>(Lnet/minecraft/world/item/Item$Properties;)V` code SHA-256 `0c49f8c266dd3f61e9397be2d203492fbfa028309c48060f838d70532fb52ca6`; offsets 2, 5, 8, 11.
+- `handleHeal(Ltop/theillusivec4/curios/api/SlotContext;)V` code SHA-256 `c8f7b1dd0ec5fbd605fb4aed615a2eabc3fcb66a66e59eee1aabbbae21a76805`; offsets 1, 6, 10, 13, 16, 19, 23, 26, 29, 34, 37, 40, 45, 48, 52, 55.
+- `curioTick(Ltop/theillusivec4/curios/api/SlotContext;Lnet/minecraft/world/item/ItemStack;)V` code SHA-256 `d1240e9b488301669d329f3ad477ab0e5d4a576bb68f998ef496190aac95dc04`; offsets 3, 7, 10, 13, 15, 16, 21.
+- `healPets(Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/LivingEntity;)V` code SHA-256 `f69b5e783b812448180d9e760f972270aa901b61db82e9e207cadfb15a64fee8`; offsets 3, 6, 9, 13, 18, 23, 32, 37, 42, 47, 54, 61, 66, 70, 74, 77, 81, 88, 95, 98, 101, 106, 109, 111, 112, 113, 122, 127, 128, 139, 142, 146, 149.
+- `lambda$healPets$0(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/Entity;)Z` code SHA-256 `796190db2698573e773345327470f9edc0eb467625bce228dc8fba025fc2c71b`; offsets 1, 4, 8, 13, 16, 20, 24, 27, 30, 31, 34.
+
+A autoridade de efeitos e atributo pertence ao host. Não atribuir Mastery por tick, equip ou aplicação de efeito sem contrato próprio; não homologar hook. [Replay 47596409251](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47596409251/job/145914310754). `NO_MUTATION`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`.

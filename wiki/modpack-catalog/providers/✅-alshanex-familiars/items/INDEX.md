@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 1/3.**
+**Fichas catalogadas (somente fichas detectadas): 3/7.**
 
-**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 33.3%`
+**Barra das fichas catalogadas:** `████████░░░░░░░░░░░░ 42.9%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 1/3.**
+**Homologadas para perks (somente fichas detectadas): 3/7.**
 
-**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 33.3%`
+**Barra dos contratos técnicos estáticos:** `████████░░░░░░░░░░░░ 42.9%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -20,9 +20,13 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Cracked Hourglass | [ficha/cracked-hourglass.md](cracked-hourglass.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Cracked Hourglass | [ficha/cracked-hourglass.md](cracked-hourglass.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Heart of Ender | [ficha/evasion-curio.md](evasion-curio.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiar Spellbook | [ficha/familiar-spellbook.md](familiar-spellbook.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Poison Vial | [ficha/poison-vial.md](poison-vial.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Holy Water Grail | [ficha/healing-curio.md](healing-curio.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invisibility Robes | [ficha/invisibility-curio.md](invisibility-curio.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Poison Vial | [ficha/poison-vial.md](poison-vial.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Statue of Willpower | [ficha/statue-curio.md](statue-curio.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 
