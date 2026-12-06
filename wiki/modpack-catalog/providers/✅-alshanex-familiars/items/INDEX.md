@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 10/38.**
+**Fichas catalogadas (somente fichas detectadas): 10/41.**
 
-**Barra das fichas catalogadas:** `█████░░░░░░░░░░░░░░░ 26.3%`
+**Barra das fichas catalogadas:** `████░░░░░░░░░░░░░░░░ 24.4%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 10/38.**
+**Homologadas para perks (somente fichas detectadas): 10/41.**
 
-**Barra dos contratos técnicos estáticos:** `█████░░░░░░░░░░░░░░░ 26.3%`
+**Barra dos contratos técnicos estáticos:** `████░░░░░░░░░░░░░░░░ 24.4%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -48,9 +48,12 @@
 | ⚠️ | Mage Trinket | [ficha/mage-trinket.md](mage-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Magic Power Tier 1 | [ficha/magic-power-tier-1.md](magic-power-tier-1.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Magic Resist Tier 1 | [ficha/magic-resist-tier-1.md](magic-resist-tier-1.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Memory Fragment | [ficha/memory-fragment.md](memory-fragment.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Monocle | [ficha/monocle.md](monocle.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Mysterious Orb | [ficha/mysterious-orb.md](mysterious-orb.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Necromancer Trinket | [ficha/necromancer-trinket.md](necromancer-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Pandora Box | [ficha/pandora-box.md](pandora-box.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Pet Soul | [ficha/pet-soul.md](pet-soul.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Plague Trinket | [ficha/plague-trinket.md](plague-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Poison Vial | [ficha/poison-vial.md](poison-vial.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Scorcher Trinket | [ficha/scorcher-trinket.md](scorcher-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |

@@ -295,12 +295,14 @@ def next_contract_discovery(args):
         'item/familiar_idol/FamiliarIdolStaff', 'item/BottledSoul', 'item/MemoryFragment',
         'item/MysteriousOrb', 'datagen/loot/ConditionalAddModifier', 'datagen/loot/ModLootCodec',
         'util/familiars/AlshanexFamiliarGoals',
-        'util/FamiliarsStaffTier', 'screen/MonocleOverlay',
+        'util/FamiliarsStaffTier', 'screen/MonocleOverlay', 'entity/misc/SoulEntity',
+        'entity/misc/MemoryFragmentEntity', 'util/AFStructureTags', 'util/HelperMethods',
     }
     lib_names = {'event/FDamageSources', 'registry/AttributeRegistry',
                  'entity/AbstractSpellCastingPet', 'entity/AbstractTerrestrianSpellCastingPet',
                  'entity/AbstractFlyingSpellCastingPet', 'entity/AbstractFlyingMeleeSpellCastingPet',
                  'item/AbstractFamiliarTotem', 'item/AbstractMultiSelectionCurio',
+                 'util/familiars/FamiliarAdvancementsHelper',
                  'util/familiars/FamiliarGoals$FlyingWizardAttackGoal',
                  'util/familiars/FamiliarGoals$FlyingSkirmisherAttackGoal',
                  'util/consumables/FamiliarConsumableSystem',
@@ -310,7 +312,8 @@ def next_contract_discovery(args):
                  'util/consumables/FamiliarConsumableComponent'}
     host_names = {'item/curios/CurioBaseItem', 'api/spells/AbstractSpell',
                   'capabilities/magic/MagicManager', 'api/magic/MagicData',
-                  'capabilities/magic/SyncedSpellData', 'entity/mobs/goals/WizardAttackGoal'}
+                  'capabilities/magic/SyncedSpellData', 'entity/mobs/goals/WizardAttackGoal', 'api/spells/SchoolType',
+                  'entity/mobs/goals/WarlockAttackGoal', 'item/weapons/StaffItem', 'api/item/weapons/ExtendedSwordItem'}
     host_tokens = (b'COOLDOWN_REDUCTION', b'EVASION', b'TRUE_INVISIBILITY', b'OAKSKIN', b'MANA_REGEN', b'regenPlayerMana')
     lib_tokens = (b'getFamiliarsResist', b'getTrinket', b'getFamiliarTrinket', b'createAttackGoal', b'getOriginalQualityValues', b'canFamiliarBlock', b'getIsBlocking', b'AbstractFamiliarTotem', b'ShrinkingRecipe')
     consumer_re = re.compile(r'(?i)(trinket|quality|createattackgoal|spellpower|spellresist|castspell|manaregen|mana_regen|evasion|oakskin|true_invisibility|trueinvisibility|regenplayermana|entitypowermultiplier|canfamiliarblock|getisblocking|abstractfamiliartotem|shrinkingrecipe)')
@@ -324,7 +327,7 @@ def next_contract_discovery(args):
                     continue
                 owner = path[:-6]
                 rel = owner[len(prefix):]
-                if rel != 'screen/MonocleOverlay' and re.search(r'(?i)(/client/|/screen/|renderer|model|/renderers/)', owner):
+                if rel != 'screen/MonocleOverlay' and re.search(r'(?i)(/client/|/screen/|renderer|model|/renderers/)', owner) and not (label == 'host' and b'TRUE_INVISIBILITY' in archive.read(path)):
                     continue
                 raw = archive.read(path)
                 is_pet = label == 'provider' and re.fullmatch(r'entity/[^/$]+PetEntity', rel)
@@ -360,7 +363,7 @@ def next_contract_discovery(args):
                             r'^(get|set|apply|load|save|handle|can|update|<clinit>|<init>)', name):
                         continue
                     if label == 'host':
-                        if not (is_host_effect or rel == 'entity/mobs/goals/WizardAttackGoal' or re.search(r'(?i)(cooldown|attribute|mana|evasion)', name)
+                        if not (is_host_effect or rel in {'entity/mobs/goals/WizardAttackGoal','entity/mobs/goals/WarlockAttackGoal','api/spells/SchoolType','item/weapons/StaffItem','api/item/weapons/ExtendedSwordItem'} or (rel == 'capabilities/magic/MagicManager' and name == 'tick') or re.search(r'(?i)(cooldown|attribute|mana|evasion)', name)
                                 or consumer_re.search(name + ' ' + symbols)
                                 or 'COOLDOWN_REDUCTION' in symbols):
                             continue
@@ -405,7 +408,13 @@ def next_contract_discovery(args):
                         'path': path, 'sha256': hashlib.sha256(raw).hexdigest(),
                         'data': json.loads(raw, object_pairs_hook=unique_pairs)}, separators=(',', ':')))
                 for path in paths:
-                    if not path.startswith('data/alshanex_familiars/loot_table/') or not path.endswith('.json'):
+                    if not path.endswith('.json'):
+                        continue
+                    if path.startswith('data/alshanex_familiars/loot_modifiers/') or path == 'data/neoforge/loot_modifiers/global_loot_modifiers.json' or (path.startswith('data/alshanex_familiars/tags/') and ('structure' in path or 'spell' in path)):
+                        raw = archive.read(path)
+                        print('ALSHANEX_51_RESOURCE ' + json.dumps({'path': path, 'sha256': hashlib.sha256(raw).hexdigest(), 'data': json.loads(raw, object_pairs_hook=unique_pairs)}, separators=(',', ':')))
+                        continue
+                    if not path.startswith('data/alshanex_familiars/loot_table/'):
                         continue
                     raw = archive.read(path)
                     if not re.search(rb'(?:trinket|healing_curio|statue_curio|invisibility_curio|evasion_curio|cracked_hourglass|poison_vial|broken_shield|life_gem|rusty_helmet|strange_mushroom|tiny_totem|pandora_box|monocle|familiar_idol|magic_power_tier_1|magic_resist_tier_1|armor_plate|life_fruit)', raw):

@@ -25,3 +25,9 @@ A autoridade de efeitos e atributo pertence ao host. Não atribuir Mastery por t
 MagicManager.regenPlayerMana(ServerPlayer,MagicData)Z lê MAX_MANA convertido para int e mana atual; se diferentes, calcula Δ=(float MAX_MANA convertido a int) × MANA_REGEN efetivo × 0,01F × MANA_REGEN_MULTIPLIER (config float), grava clamp(mana+Δ,0,maxMana), retorna true. Config declara default 1,0. Cadência do chamador não selada; não interpretar Δ como mana por tick. O anel debita 5 por pet elegível em seu relógio próprio.
 
 Loot stock observado: `data/alshanex_familiars/loot_table/archaeology/origin_island.json`; `data/alshanex_familiars/loot_table/chests/inserts/additional_priest_house_loot.json`. Não inferir ativação de inserts. [Localizadores e recursos](../EXACT-5.1-AUTHORITY-AND-TRINKETS.md). [Replay 47598001080](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47598001080/job/145919430437) success. Manter parcial enquanto lacuna material permanecer.
+
+## Complemento de autoridade — replay 47682325633
+
+`io/redspace/ironsspellbooks/capabilities/magic/MagicManager.lambda$tick$0(ZLnet/minecraft/world/entity/player/Player;)V` — class SHA-256 `e2d8059c1567df8e9405dfd8b1f4c6e33e8962cfbbb51dd80f7f0967e05e8274`; code SHA-256 `a44401eb7e629fcdd8bb717c433f0178090038e28815858b4fae8ae75625bf36`: ServerPlayer @1–8, flag booleana capturada controla chamada regenPlayerMana @322–332 e envio SyncManaPacket @342–349 quando retorna true. Cadência não dedutível da lambda isolada: falta produtor MagicManager.tick e valor da flag. O débito do anel de 5 por familiar elegível permanece independente da regeneração.
+
+[Replay SHA-exato](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47682325633/job/146186012648) success; NO_MUTATION; manter parcial enquanto as lacunas materiais indicadas permanecerem.
