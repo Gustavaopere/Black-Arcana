@@ -2,6 +2,446 @@
   "schema_version": 1,
   "definition": "COMPLETE_PERK_READY denotes complete scoped STATIC technical catalog of one object with version, targeting applicability and bounded evidence; it NEVER certifies a mutating hook, live gameplay, installed config or provider-wide 100%.",
   "objects": {
+    "✅-aces-spell-utils/schools/hydro.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial pinada, release SHA como proveniência; sem equivalência binária, host atual, configuração efetiva, mutação ou QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/schools/hydro.md",
+          "reason": "Identidade de classe/registry, mod ID, versão, SHA de proveniência e commit fixo explícitos."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/schools/hydro.md",
+          "reason": "AcesSpellUtils(IEventBus,ModContainer) chama ASSchoolRegistry.register(IEventBus). DeferredRegister<SchoolType> usa SCHOOL_REGISTRY_KEY e namespace Ace; registerSchool(SchoolType):Supplier<SchoolType> registra path de getId e retorna supplier. Campo ABYSSAL liga a escola à tag de foco e aos holders de atributos, som e damage key."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/schools/hydro.md",
+          "reason": "ResourceLocation aces_spell_utils:hydro; HYDRO_FOCUS, HYDRO_MAGIC_POWER, HYDRO_MAGIC_RESIST, SoundRegistry.EVOCATION_CAST, HYDRO_MAGIC; tradução school.aces_spell_utils.hydro e RGB #36156C. Ambos atributos MagicPercentAttribute são registrados com default 1, limites declarados -100 a 100 e syncable=true."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/schools/hydro.md",
+          "reason": "O receptor da metadata é SchoolType consultada pelo spell consumidor; nenhum alvo de combate, área, alcance ou projétil criado pelo registro."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/schools/hydro.md",
+          "reason": "N/A custo, cooldown, duração ou charges da escola por si: pertencem ao spell concreto do host."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/schools/hydro.md",
+          "reason": "Pontos observáveis: school ID, supplier, holders de atributos, focus tag e damage key. Não duplicar school/cast nem alterar fórmula de host; efeitos de poder/resistência são contratos separados dos atributos e do Iron's."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/schools/hydro.md",
+          "reason": "Releitura das fontes oficiais imutáveis listadas na ficha; manifesto existente e hash da ficha atualizado; sem nova leitura do JAR."
+        }
+      }
+    },
+    "✅-aces-spell-utils/schools/ritual.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial pinada, release SHA como proveniência; sem equivalência binária, host atual, configuração efetiva, mutação ou QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/schools/ritual.md",
+          "reason": "Identidade de classe/registry, mod ID, versão, SHA de proveniência e commit fixo explícitos."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/schools/ritual.md",
+          "reason": "AcesSpellUtils(IEventBus,ModContainer) chama ASSchoolRegistry.register(IEventBus). DeferredRegister<SchoolType> usa SCHOOL_REGISTRY_KEY e namespace Ace; registerSchool(SchoolType):Supplier<SchoolType> registra path de getId e retorna supplier. Campo RITUAL liga a escola à tag de foco e aos holders de atributos, som e damage key."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/schools/ritual.md",
+          "reason": "ResourceLocation aces_spell_utils:ritual; RITUAL_FOCUS, RITUAL_MAGIC_POWER, RITUAL_MAGIC_RESIST, SoundRegistry.EVOCATION_CAST, RITUAL_MAGIC; tradução school.aces_spell_utils.ritual e RGB #870B32. Ambos atributos MagicPercentAttribute são registrados com default 1, limites declarados -100 a 100 e syncable=true."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/schools/ritual.md",
+          "reason": "O receptor da metadata é SchoolType consultada pelo spell consumidor; nenhum alvo de combate, área, alcance ou projétil criado pelo registro."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/schools/ritual.md",
+          "reason": "N/A custo, cooldown, duração ou charges da escola por si: pertencem ao spell concreto do host."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/schools/ritual.md",
+          "reason": "Pontos observáveis: school ID, supplier, holders de atributos, focus tag e damage key. Não duplicar school/cast nem alterar fórmula de host; efeitos de poder/resistência são contratos separados dos atributos e do Iron's."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/schools/ritual.md",
+          "reason": "Releitura das fontes oficiais imutáveis listadas na ficha; manifesto existente e hash da ficha atualizado; sem nova leitura do JAR."
+        }
+      }
+    },
+    "✅-aces-spell-utils/schools/technomancy.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial pinada, release SHA como proveniência; sem equivalência binária, host atual, configuração efetiva, mutação ou QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/schools/technomancy.md",
+          "reason": "Identidade de classe/registry, mod ID, versão, SHA de proveniência e commit fixo explícitos."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/schools/technomancy.md",
+          "reason": "AcesSpellUtils(IEventBus,ModContainer) chama ASSchoolRegistry.register(IEventBus). DeferredRegister<SchoolType> usa SCHOOL_REGISTRY_KEY e namespace Ace; registerSchool(SchoolType):Supplier<SchoolType> registra path de getId e retorna supplier. Campo TECHNOMANCY liga a escola à tag de foco e aos holders de atributos, som e damage key."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/schools/technomancy.md",
+          "reason": "ResourceLocation aces_spell_utils:technomancy; TECHNOMANCY_FOCUS, TECHNOMANCY_MAGIC_POWER, TECHNOMANCY_MAGIC_RESIST, SoundRegistry.EVOCATION_CAST, TECHNOMANCY_MAGIC; tradução school.aces_spell_utils.technomancy e RGB #B3BEC5. Ambos atributos MagicPercentAttribute são registrados com default 1, limites declarados -100 a 100 e syncable=true."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/schools/technomancy.md",
+          "reason": "O receptor da metadata é SchoolType consultada pelo spell consumidor; nenhum alvo de combate, área, alcance ou projétil criado pelo registro."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/schools/technomancy.md",
+          "reason": "N/A custo, cooldown, duração ou charges da escola por si: pertencem ao spell concreto do host."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/schools/technomancy.md",
+          "reason": "Pontos observáveis: school ID, supplier, holders de atributos, focus tag e damage key. Não duplicar school/cast nem alterar fórmula de host; efeitos de poder/resistência são contratos separados dos atributos e do Iron's."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/schools/technomancy.md",
+          "reason": "Releitura das fontes oficiais imutáveis listadas na ficha; manifesto existente e hash da ficha atualizado; sem nova leitura do JAR."
+        }
+      }
+    },
+    "✅-aces-spell-utils/tags/entity_type-mana_rend_whitelist.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial pinada, release SHA como proveniência; sem equivalência binária, host atual, configuração efetiva, mutação ou QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/tags/entity_type-mana_rend_whitelist.md",
+          "reason": "Identidade de classe/registry, mod ID, versão, SHA de proveniência e commit fixo explícitos."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/tags/entity_type-mana_rend_whitelist.md",
+          "reason": "ASTags.MANA_REND_WHITELIST é TagKey<EntityType<?>>; manaRendEvent(LivingIncomingDamageEvent) exige atacante LivingEntity e directEntity != null. Se config manaRendWhitelist=true, aceita tipo da directEntity na tag OU directEntity.is(atacante); false pula apenas esse gate."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/tags/entity_type-mana_rend_whitelist.md",
+          "reason": "replace=false; irons_spellbooks:magic_missile, irons_spellbooks:firebolt, irons_spellbooks:icicle, identidades EntityType. TOML contém 'blacklist' mas comportamento é whitelist, default true."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/tags/entity_type-mana_rend_whitelist.md",
+          "reason": "Filtro testa entidade direta do dano; não testa spell ID, alvo ou causal entity como substituto. Atacante e vítima vêm do evento, directEntity nula sempre retorna."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/tags/entity_type-mana_rend_whitelist.md",
+          "reason": "N/A custo, cooldown, range, duração próprios da tag; demais requisitos e fórmula estão nas fichas [atributo](../attributes/mana_rend.md) e config."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/tags/entity_type-mana_rend_whitelist.md",
+          "reason": "Ponto observável TagKey e branch de filtro; não fazer segunda resolução nem ignorar a diferença entre fonte direta e causador."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/tags/entity_type-mana_rend_whitelist.md",
+          "reason": "Releitura das fontes oficiais imutáveis listadas na ficha; manifesto existente e hash da ficha atualizado; sem nova leitura do JAR."
+        }
+      }
+    },
+    "✅-aces-spell-utils/tags/entity_type-mana_steal_whitelist.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial pinada, release SHA como proveniência; sem equivalência binária, host atual, configuração efetiva, mutação ou QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/tags/entity_type-mana_steal_whitelist.md",
+          "reason": "Identidade de classe/registry, mod ID, versão, SHA de proveniência e commit fixo explícitos."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/tags/entity_type-mana_steal_whitelist.md",
+          "reason": "ASTags.MANA_STEAL_WHITELIST é TagKey<EntityType<?>>; manaStealEvent(LivingDamageEvent.Post) exige atacante ServerPlayer e directEntity != null. Se config manaStealWhitelist=true, aceita tipo da directEntity na tag OU directEntity.is(atacante); false pula apenas esse gate."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/tags/entity_type-mana_steal_whitelist.md",
+          "reason": "replace=false; irons_spellbooks:magic_missile, irons_spellbooks:firebolt, irons_spellbooks:icicle, identidades EntityType. TOML contém 'blacklist' mas comportamento é whitelist, default true."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/tags/entity_type-mana_steal_whitelist.md",
+          "reason": "Filtro testa entidade direta do dano; não testa spell ID, alvo ou causal entity como substituto. Atacante e vítima vêm do evento, directEntity nula sempre retorna."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/tags/entity_type-mana_steal_whitelist.md",
+          "reason": "N/A custo, cooldown, range, duração próprios da tag; demais requisitos e fórmula estão nas fichas [atributo](../attributes/mana_steal.md) e config."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/tags/entity_type-mana_steal_whitelist.md",
+          "reason": "Ponto observável TagKey e branch de filtro; não fazer segunda resolução nem ignorar a diferença entre fonte direta e causador."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/tags/entity_type-mana_steal_whitelist.md",
+          "reason": "Releitura das fontes oficiais imutáveis listadas na ficha; manifesto existente e hash da ficha atualizado; sem nova leitura do JAR."
+        }
+      }
+    },
+    "✅-aces-spell-utils/tags/spell-slash_like_spell.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial pinada, release SHA como proveniência; sem equivalência binária, host atual, configuração efetiva, mutação ou QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/tags/spell-slash_like_spell.md",
+          "reason": "Identidade de classe/registry, mod ID, versão, SHA de proveniência e commit fixo explícitos."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/tags/spell-slash_like_spell.md",
+          "reason": "ASTags.SLASH_LIKE_SPELL usa createSpellTag(ResourceLocation):TagKey<AbstractSpell> com SpellRegistry.SPELL_REGISTRY_KEY. ASUtils.getSpellsFromTag filtra enabled spells pelo registry holder.is(tag). UniqueAbstractSpellCastingMob.setStartAnimationFromSpell(AnimationController,AbstractSpell) verifica CONTINUOUS primeiro, depois stomp, depois slash, depois LONG e fallback instant."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/tags/spell-slash_like_spell.md",
+          "reason": "JSON values irons_spellbooks:blood_slash, irons_spellbooks:flaming_strike, irons_spellbooks:divine_smite, discerning_the_eldritch:esoteric_edge (required:false); replace não declarado. Nome da animação slash_cast."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/tags/spell-slash_like_spell.md",
+          "reason": "Receptor é spell habilitada/holder; não seleciona jogador, mob alvo ou hitbox. Se spell pertence a ambas tags e não é continuous, stomp tem precedência."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/tags/spell-slash_like_spell.md",
+          "reason": "N/A dano, mana, cooldown, duração de cast, alcance e projétil; apenas escolha de animação visual."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/tags/spell-slash_like_spell.md",
+          "reason": "Ponto observável TagKey e predicate do controller; não tratar escolha de animação como sucesso de cast, custo ou Mastery."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/tags/spell-slash_like_spell.md",
+          "reason": "Releitura das fontes oficiais imutáveis listadas na ficha; manifesto existente e hash da ficha atualizado; sem nova leitura do JAR."
+        }
+      }
+    },
+    "✅-aces-spell-utils/tags/spell-stomp_like_spell.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial pinada, release SHA como proveniência; sem equivalência binária, host atual, configuração efetiva, mutação ou QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/tags/spell-stomp_like_spell.md",
+          "reason": "Identidade de classe/registry, mod ID, versão, SHA de proveniência e commit fixo explícitos."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/tags/spell-stomp_like_spell.md",
+          "reason": "ASTags.STOMP_LIKE_SPELL usa createSpellTag(ResourceLocation):TagKey<AbstractSpell> com SpellRegistry.SPELL_REGISTRY_KEY. ASUtils.getSpellsFromTag filtra enabled spells pelo registry holder.is(tag). UniqueAbstractSpellCastingMob.setStartAnimationFromSpell(AnimationController,AbstractSpell) verifica CONTINUOUS primeiro, depois stomp, depois slash, depois LONG e fallback instant."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/tags/spell-stomp_like_spell.md",
+          "reason": "JSON values irons_spellbooks:stomp, irons_spellbooks:earthquake, cataclysm_spellbooks:tectonic_tremble (required:false); replace não declarado. Nome da animação stomp_cast."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/tags/spell-stomp_like_spell.md",
+          "reason": "Receptor é spell habilitada/holder; não seleciona jogador, mob alvo ou hitbox. Se spell pertence a ambas tags e não é continuous, stomp tem precedência."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/tags/spell-stomp_like_spell.md",
+          "reason": "N/A dano, mana, cooldown, duração de cast, alcance e projétil; apenas escolha de animação visual."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/tags/spell-stomp_like_spell.md",
+          "reason": "Ponto observável TagKey e predicate do controller; não tratar escolha de animação como sucesso de cast, custo ou Mastery."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/tags/spell-stomp_like_spell.md",
+          "reason": "Releitura das fontes oficiais imutáveis listadas na ficha; manifesto existente e hash da ficha atualizado; sem nova leitura do JAR."
+        }
+      }
+    },
+    "✅-aces-spell-utils/config/mana-rend-entity-blacklist.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial pinada, release SHA como proveniência; sem equivalência binária, host atual, configuração efetiva, mutação ou QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/config/mana-rend-entity-blacklist.md",
+          "reason": "Identidade de classe/registry, mod ID, versão, SHA de proveniência e commit fixo explícitos."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/config/mana-rend-entity-blacklist.md",
+          "reason": "AcesSpellUtilsConfig.onLoad(ModConfigEvent):void copia BooleanValue para manaRendWhitelist; modContainer.registerConfig(COMMON,SPEC,\"aces_spell_utils-common.toml\"). manaRendEvent(LivingIncomingDamageEvent) retorna se directEntity nula; se flag true exige directEntity.getType().is(ASTags.MANA_REND_WHITELIST) ou directEntity.is(atacante); se false não verifica membership."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/config/mana-rend-entity-blacklist.md",
+          "reason": "Chave Mana Rend entity blacklist; default true via Builder.define; boolean sem escala. Nome blacklist não muda a condição whitelist."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/config/mana-rend-entity-blacklist.md",
+          "reason": "Atacante LivingEntity, directEntity do DamageSource; vítima é event.getEntity(). Não é filtro de spell ID nem blacklist de vítimas."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/config/mana-rend-entity-blacklist.md",
+          "reason": "N/A mana/cooldown/range/duração próprios da flag; altera elegibilidade do handler, cujos parâmetros são separados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/config/mana-rend-entity-blacklist.md",
+          "reason": "Ponto observável campo estático manaRendWhitelist e branch no handler; não alterar config em runtime como perk nem repetir efeito."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/config/mana-rend-entity-blacklist.md",
+          "reason": "Releitura das fontes oficiais imutáveis listadas na ficha; manifesto existente e hash da ficha atualizado; sem nova leitura do JAR."
+        }
+      }
+    },
+    "✅-aces-spell-utils/config/mana-steal-entity-blacklist.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial pinada, release SHA como proveniência; sem equivalência binária, host atual, configuração efetiva, mutação ou QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/config/mana-steal-entity-blacklist.md",
+          "reason": "Identidade de classe/registry, mod ID, versão, SHA de proveniência e commit fixo explícitos."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/config/mana-steal-entity-blacklist.md",
+          "reason": "AcesSpellUtilsConfig.onLoad(ModConfigEvent):void copia BooleanValue para manaStealWhitelist; modContainer.registerConfig(COMMON,SPEC,\"aces_spell_utils-common.toml\"). manaStealEvent(LivingDamageEvent.Post) retorna se directEntity nula; se flag true exige directEntity.getType().is(ASTags.MANA_STEAL_WHITELIST) ou directEntity.is(atacante); se false não verifica membership."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/config/mana-steal-entity-blacklist.md",
+          "reason": "Chave Mana Steal entity blacklist; default true via Builder.define; boolean sem escala. Nome blacklist não muda a condição whitelist."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/config/mana-steal-entity-blacklist.md",
+          "reason": "Atacante ServerPlayer, directEntity do DamageSource; vítima é event.getEntity(). Não é filtro de spell ID nem blacklist de vítimas."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/config/mana-steal-entity-blacklist.md",
+          "reason": "N/A mana/cooldown/range/duração próprios da flag; altera elegibilidade do handler, cujos parâmetros são separados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/config/mana-steal-entity-blacklist.md",
+          "reason": "Ponto observável campo estático manaStealWhitelist e branch no handler; não alterar config em runtime como perk nem repetir efeito."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/config/mana-steal-entity-blacklist.md",
+          "reason": "Releitura das fontes oficiais imutáveis listadas na ficha; manifesto existente e hash da ficha atualizado; sem nova leitura do JAR."
+        }
+      }
+    },
+    "✅-aces-spell-utils/config/mana-steal-drains-mana.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial pinada, release SHA como proveniência; sem equivalência binária, host atual, configuração efetiva, mutação ou QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/config/mana-steal-drains-mana.md",
+          "reason": "Identidade de classe/registry, mod ID, versão, SHA de proveniência e commit fixo explícitos."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/config/mana-steal-drains-mana.md",
+          "reason": "AcesSpellUtilsConfig.onLoad(ModConfigEvent):void copia BooleanValue para manaStealDrain; manaStealEvent(LivingDamageEvent.Post) exige atacante ServerPlayer, directEntity não nula, filtro condicional e atributo >0. Quando alvo ServerPlayer e flag true, retorna se victimMaxMana<=0, debita vítima e credita atacante; demais casos creditam atacante sem débito."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/config/mana-steal-drains-mana.md",
+          "reason": "Chave Mana Steal drains mana; default true. potential=(int)(float atributo * originalDamage); stolen=min(potential,(int)manaVítima); débito vítima=manaVítima-stolen; crédito atacante=min(manaAtacante+stolen,maxAtacante). No ramo sem débito usa potential; todos os valores de mana lidos são truncados para int."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/config/mana-steal-drains-mana.md",
+          "reason": "Atacante e vítima do evento, vítima precisa ser ServerPlayer para ramo de débito; filtro de entidade direta separado. Não é cast nem seleção de alvo adicional."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/config/mana-steal-drains-mana.md",
+          "reason": "A flag não tem custo/cooldown próprio, mas controla transferência versus geração de mana condicionada ao dano. Excedente após cap do atacante não é devolvido à vítima no corpo observado."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/config/mana-steal-drains-mana.md",
+          "reason": "Ponto observável campo manaStealDrain, ramo de débito e MagicData.setMana. Não duplicar transação, não creditar em evento separado nem presumir sync ao destinatário correto."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/config/mana-steal-drains-mana.md",
+          "reason": "Releitura das fontes oficiais imutáveis listadas na ficha; manifesto existente e hash da ficha atualizado; sem nova leitura do JAR."
+        }
+      }
+    },
     "✅-aces-spell-utils/systems/active-passive-swords.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",

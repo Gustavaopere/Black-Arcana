@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 16/118.**
+**Homologadas para perks (somente fichas detectadas): 26/118.**
 
-**Barra dos contratos técnicos estáticos:** `██░░░░░░░░░░░░░░░░░░ 13.6%`
+**Barra dos contratos técnicos estáticos:** `████░░░░░░░░░░░░░░░░ 22.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -45,9 +45,9 @@
 | ✅ | Technomancy Spell Power | [attributes/technomancy_spell_power.md](attributes/technomancy_spell_power.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Vigor Reap | [attributes/vigor_reap.md](attributes/vigor_reap.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Enable Dev Mode | [config/enable-dev-mode.md](config/enable-dev-mode.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Mana Rend Entity Blacklist | [config/mana-rend-entity-blacklist.md](config/mana-rend-entity-blacklist.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Mana Steal Drains Mana | [config/mana-steal-drains-mana.md](config/mana-steal-drains-mana.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Mana Steal Entity Blacklist | [config/mana-steal-entity-blacklist.md](config/mana-steal-entity-blacklist.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mana Rend Entity Blacklist | [config/mana-rend-entity-blacklist.md](config/mana-rend-entity-blacklist.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mana Steal Drains Mana | [config/mana-steal-drains-mana.md](config/mana-steal-drains-mana.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mana Steal Entity Blacklist | [config/mana-steal-entity-blacklist.md](config/mana-steal-entity-blacklist.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Refinement Victory Factor | [config/refinement-victory-factor.md](config/refinement-victory-factor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Hydro Magic | [damage-types/hydro_magic.md](damage-types/hydro_magic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ritual Magic | [damage-types/ritual_magic.md](damage-types/ritual_magic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -99,9 +99,9 @@
 | ✅ | Glacial | [rarities/glacial.md](rarities/glacial.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sculk | [rarities/sculk.md](rarities/sculk.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Verdant | [rarities/verdant.md](rarities/verdant.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Hydro | [schools/hydro.md](schools/hydro.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Ritual | [schools/ritual.md](schools/ritual.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Technomancy | [schools/technomancy.md](schools/technomancy.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Hydro | [schools/hydro.md](schools/hydro.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ritual | [schools/ritual.md](schools/ritual.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Technomancy | [schools/technomancy.md](schools/technomancy.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Active Passive Swords | [systems/active-passive-swords.md](systems/active-passive-swords.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Animated Spellcasting Mobs | [systems/animated-spellcasting-mobs.md](systems/animated-spellcasting-mobs.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Asutils Casting Unlock Helpers | [systems/asutils-casting-unlock-helpers.md](systems/asutils-casting-unlock-helpers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -124,8 +124,8 @@
 | ✅ | Vfx Client Payloads | [systems/vfx-client-payloads.md](systems/vfx-client-payloads.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Wizard Spell Combo Ai | [systems/wizard-spell-combo-ai.md](systems/wizard-spell-combo-ai.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Entity Type Boss Like Entities | [tags/entity_type-boss_like_entities.md](tags/entity_type-boss_like_entities.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Entity Type Mana Rend Whitelist | [tags/entity_type-mana_rend_whitelist.md](tags/entity_type-mana_rend_whitelist.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Entity Type Mana Steal Whitelist | [tags/entity_type-mana_steal_whitelist.md](tags/entity_type-mana_steal_whitelist.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Entity Type Mana Rend Whitelist | [tags/entity_type-mana_rend_whitelist.md](tags/entity_type-mana_rend_whitelist.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Entity Type Mana Steal Whitelist | [tags/entity_type-mana_steal_whitelist.md](tags/entity_type-mana_steal_whitelist.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Item Hydro Focus | [tags/item-hydro_focus.md](tags/item-hydro_focus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Item Hydro Runes | [tags/item-hydro_runes.md](tags/item-hydro_runes.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Item Hydro Upgrade Orbs | [tags/item-hydro_upgrade_orbs.md](tags/item-hydro_upgrade_orbs.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -135,8 +135,8 @@
 | ✅ | Item Technomancy Focus | [tags/item-technomancy_focus.md](tags/item-technomancy_focus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Item Technomancy Runes | [tags/item-technomancy_runes.md](tags/item-technomancy_runes.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Item Technomancy Upgrade Orbs | [tags/item-technomancy_upgrade_orbs.md](tags/item-technomancy_upgrade_orbs.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Spell Slash Like Spell | [tags/spell-slash_like_spell.md](tags/spell-slash_like_spell.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Spell Stomp Like Spell | [tags/spell-stomp_like_spell.md](tags/spell-stomp_like_spell.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Spell Slash Like Spell | [tags/spell-slash_like_spell.md](tags/spell-slash_like_spell.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Spell Stomp Like Spell | [tags/spell-stomp_like_spell.md](tags/spell-stomp_like_spell.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dome Shake Coordination | [vfx-runtime/dome-shake-coordination.md](vfx-runtime/dome-shake-coordination.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Impact Aberration Visual Dispatch | [vfx-runtime/impact-aberration-visual-dispatch.md](vfx-runtime/impact-aberration-visual-dispatch.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ribbon Attachment Tracking | [vfx-runtime/ribbon-attachment-tracking.md](vfx-runtime/ribbon-attachment-tracking.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -149,16 +149,16 @@
 |---|---|---:|---:|---|
 | ✅ | Attachments | 1/1 (100.0%) | 0 | [Abrir índice](attachments/INDEX.md) |
 | ✅ | Attributes | 19/19 (100.0%) | 0 | [Abrir índice](attributes/INDEX.md) |
-| ✅ | Config | 5/5 (100.0%) | 0 | [Abrir índice](config/INDEX.md) |
+| ✅ | Config | 5/5 (100.0%) | 3 | [Abrir índice](config/INDEX.md) |
 | ✅ | Damage Types | 3/3 (100.0%) | 3 | [Abrir índice](damage-types/INDEX.md) |
 | ✅ | Examples | 28/28 (100.0%) | 0 | [Abrir índice](examples/INDEX.md) |
 | ✅ | Mixins | 2/2 (100.0%) | 0 | [Abrir índice](mixins/INDEX.md) |
 | ✅ | Particles | 1/1 (100.0%) | 0 | [Abrir índice](particles/INDEX.md) |
 | ✅ | Payloads | 8/8 (100.0%) | 2 | [Abrir índice](payloads/INDEX.md) |
 | ✅ | Rarities | 8/8 (100.0%) | 8 | [Abrir índice](rarities/INDEX.md) |
-| ✅ | Schools | 3/3 (100.0%) | 0 | [Abrir índice](schools/INDEX.md) |
+| ✅ | Schools | 3/3 (100.0%) | 3 | [Abrir índice](schools/INDEX.md) |
 | ✅ | Systems | 21/21 (100.0%) | 2 | [Abrir índice](systems/INDEX.md) |
-| ✅ | Tags | 14/14 (100.0%) | 1 | [Abrir índice](tags/INDEX.md) |
+| ✅ | Tags | 14/14 (100.0%) | 5 | [Abrir índice](tags/INDEX.md) |
 | ✅ | Vfx Runtime | 5/5 (100.0%) | 0 | [Abrir índice](vfx-runtime/INDEX.md) |
 
 ## Critério do ✅

@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 0/5.**
+**Homologadas para perks (somente fichas detectadas): 3/5.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████░░░░░░░░ 60.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -25,9 +25,9 @@
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
 | ✅ | Enable Dev Mode | [ficha/enable-dev-mode.md](enable-dev-mode.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Mana Rend Entity Blacklist | [ficha/mana-rend-entity-blacklist.md](mana-rend-entity-blacklist.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Mana Steal Drains Mana | [ficha/mana-steal-drains-mana.md](mana-steal-drains-mana.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Mana Steal Entity Blacklist | [ficha/mana-steal-entity-blacklist.md](mana-steal-entity-blacklist.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mana Rend Entity Blacklist | [ficha/mana-rend-entity-blacklist.md](mana-rend-entity-blacklist.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mana Steal Drains Mana | [ficha/mana-steal-drains-mana.md](mana-steal-drains-mana.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mana Steal Entity Blacklist | [ficha/mana-steal-entity-blacklist.md](mana-steal-entity-blacklist.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Refinement Victory Factor | [ficha/refinement-victory-factor.md](refinement-victory-factor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
