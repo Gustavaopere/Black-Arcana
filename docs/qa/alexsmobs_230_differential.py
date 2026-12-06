@@ -737,6 +737,105 @@ def last_gaps_pass(old, new, javap, output):
     print("LAST_GAPS_REPORT_BYTES", len(blob), "LAST_GAPS_REPORT_SHA256", digest(blob))
 
 
+
+# Residual provider discovery. Reuse the same fingerprint and reader; no
+# replay of already-certified objects and no inferred universe closure.
+def residual_pass(old, javap, output):
+    selectors = {
+        "EntitySunbird$1": None,
+        "EntitySunbird": {"registerGoals", "setScorching", "isScorching"},
+        "EntityBoneSerpent": {"tick", "aiStep"},
+        "EntityTarantulaHawk": {"tick", "aiStep", "addAdditionalSaveData", "readAdditionalSaveData"},
+        "EntityTarantulaHawk$AIMelee": {"tick", "canContinueToUse"},
+        "MessageTarantulaHawkSting$Handler": None,
+        "AMBlockPos": {"fromVec3"},
+    }
+    data = gap_snapshot(old, "2.1.13", javap, selectors,
+                        {"setScorching", "getScorchingMobs", "shouldSerpentFriend"},
+                        {"SCORCH_PRED", "STRADDLEBOARD_FRIENDLY", "DEBILITATING_STING"})
+    with ZipFile(old) as z:
+        roster = sorted(n for n in z.namelist() if n.startswith(PREFIX) and n.endswith(".class"))
+        inventory = {}
+        registries = {}
+        names = {"AMItemRegistry", "AMEntityRegistry", "AMBlockRegistry", "AMTileEntityRegistry"}
+        for path in roster:
+            short = path.rsplit("/", 1)[-1].removesuffix(".class")
+            family = path[len(PREFIX):].split("/", 1)[0]
+            if family not in {"item", "block", "tileentity", "entity", "message"} and short not in names:
+                continue
+            raw = z.read(path)
+            rd = ClassReader(raw)
+            inventory[path] = {"class_sha256": digest(raw), "parent": rd.parent, "interfaces": rd.interfaces,
+                               "methods": [{"name": m["name"], "descriptor": m["descriptor"],
+                                            "access": m["access"]} for m in rd.methods]}
+            if short in names:
+                methods = disassemble(old, javap, rd.name)
+                regs = {}
+                for key, body in methods.items():
+                    if key[0] != "<clinit>" or not body:
+                        continue
+                    regs[key[0]+key[1]] = summarize(rd, key, body)
+                registries[path] = {"fields": rd.fields, "bootstrap_methods": rd.attributes.get("bootstrap_methods", []),
+                                    "initializer": regs}
+        resources = {p: digest(z.read(p)) for p in sorted(z.namelist())
+                     if p.startswith("data/alexsmobs/") and not p.endswith("/")}
+    report = {"scope": "RESIDUAL_NATIVE_BOUNDARIES_AND_ROSTER_DISCOVERY",
+              "old": data, "inventory": inventory, "registries": registries,
+              "resource_hashes": resources, "mutation": "NO_MUTATION",
+              "universe_closed": False, "new_certificates": 0, "physical_qa": "NOT_TESTED"}
+    write_residual(report, output)
+
+
+def write_residual(report, output):
+    blob = canonical(report).encode("utf8")
+    require(len(blob) < 20_000_000, "residual report exceeds bound")
+    output.parent.mkdir(parents=True, exist_ok=True)
+    with output.open("xb") as stream:
+        stream.write(blob)
+    print("RESIDUAL_REPORT_BYTES", len(blob), "SHA256", digest(blob))
+
+
+# Narrow host closure for the three outstanding cards. The host distributions
+# are pinned to the exact previously validated NeoForge 21.1.250 artifacts.
+def host_residual_pass(server, srg, javap, output):
+    pins = [(server, 5675624, "1808fab692dc44b2d474295d1cdd9f1fe8a7dceab4f594210873646fafdf1359"),
+            (srg, 14246609, "26ca9c40d7e1681190b428583c38816852218e78df3f8bdb60a59a78503aec71")]
+    identity = {}
+    for path, size, sha in pins:
+        raw = path.read_bytes()
+        require(len(raw) == size and digest(raw) == sha, "host artifact drift " + path.name)
+        identity[path.name] = {"size_bytes": size, "sha256": sha}
+    p = "net/minecraft/world/"
+    selectors = {
+        p+"effect/MobEffects": {"<clinit>"},
+        p+"entity/ai/attributes/Attributes": {"<clinit>"},
+        p+"entity/ai/attributes/RangedAttribute": {"<init>", "sanitizeValue"},
+        p+"entity/LivingEntity": {"knockback"},
+        p+"entity/projectile/FireworkRocketEntity": {"<init>", "defineSynchedData", "tick", "explode",
+            "dealExplosionDamage", "onHitEntity", "onHitBlock", "onHit", "addAdditionalSaveData",
+            "readAdditionalSaveData", "getItem", "getFireworks", "hasExplosion", "isAttachedToEntity"},
+        p+"entity/projectile/Projectile": {"setOwner", "getOwner", "addAdditionalSaveData", "readAdditionalSaveData"},
+    }
+    records = {}
+    with ZipFile(server) as overlay, ZipFile(srg) as base:
+        for owner, selected in selectors.items():
+            path = owner+".class"
+            source = overlay if path in overlay.namelist() else base
+            require(path in source.namelist(), "host class absent " + owner)
+            raw = source.read(path)
+            rd = ClassReader(raw)
+            methods = {}
+            for key, body in disassemble(str(server)+":"+str(srg), javap, owner).items():
+                if key[0] in selected and body:
+                    methods[key[0]+key[1]] = summarize(rd, key, body)
+            records[owner] = {"source": "overlay" if source is overlay else "srg",
+                              "class_sha256": digest(raw), "fields": rd.fields, "methods": methods,
+                              "selected_missing": sorted(selected - {m["name"] for m in rd.methods})}
+    write_residual({"scope": "HOST_BOUNDARY_DISCOVERY_ONLY", "neoforge": "21.1.250",
+                    "artifact": identity, "records": records, "mutation": "NO_MUTATION",
+                    "physical_qa": "NOT_TESTED", "new_certificates": 0}, output)
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     for name in ("old", "new", "javap", "output"):
@@ -748,7 +847,18 @@ def main():
     p.add_argument("--remaining-output", type=Path)
     p.add_argument("--old-consumer-output", type=Path)
     p.add_argument("--last-gaps-output", type=Path)
+    p.add_argument("--residual-output", type=Path)
+    p.add_argument("--host-residual-output", type=Path)
+    p.add_argument("--host-server", type=Path)
+    p.add_argument("--host-srg", type=Path)
     args = p.parse_args()
+    if args.residual_output:
+        residual_pass(args.old, args.javap, args.residual_output)
+        return
+    if args.host_residual_output:
+        require(args.host_server is not None and args.host_srg is not None, "host paths required")
+        host_residual_pass(args.host_server, args.host_srg, args.javap, args.host_residual_output)
+        return
     if args.last_gaps_output or args.old_consumer_output:
         if args.last_gaps_output:
             last_gaps_pass(args.old, args.new, args.javap, args.last_gaps_output)
