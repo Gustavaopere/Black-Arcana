@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 72/89.**
+**Fichas catalogadas (somente fichas detectadas): 73/96.**
 
-**Barra das fichas catalogadas:** `████████████████░░░░ 80.9%`
+**Barra das fichas catalogadas:** `███████████████░░░░░ 76.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 72/89.**
+**Homologadas para perks (somente fichas detectadas): 73/96.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 80.9%`
+**Barra dos contratos técnicos estáticos:** `███████████████░░░░░ 76.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -26,7 +26,7 @@
 | ✅ | Armor Plate Tier 1 | [items/armor-plate-tier-1.md](items/armor-plate-tier-1.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Armor Plate Tier 2 | [items/armor-plate-tier-2.md](items/armor-plate-tier-2.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Armor Plate Tier 3 | [items/armor-plate-tier-3.md](items/armor-plate-tier-3.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Bard Trinket | [items/bard-trinket.md](items/bard-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Bard Trinket | [items/bard-trinket.md](items/bard-trinket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Broken Shield | [items/broken-shield.md](items/broken-shield.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cleric Trinket | [items/cleric-trinket.md](items/cleric-trinket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cracked Hourglass | [items/cracked-hourglass.md](items/cracked-hourglass.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -91,6 +91,8 @@
 | ✅ | Summon Shadows | [spells/summon-shadows.md](spells/summon-shadows.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Switcheroo | [spells/switcheroo.md](spells/switcheroo.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Archmage Shulker Interception | [systems/archmage-shulker-interception.md](systems/archmage-shulker-interception.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Bard Melody Transformation | [systems/bard-melody-transformation.md](systems/bard-melody-transformation.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Cleric Support | [systems/cleric-support.md](systems/cleric-support.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Cleric Zombie Conversion | [systems/cleric-zombie-conversion.md](systems/cleric-zombie-conversion.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dragon Warrior Breath Collection | [systems/dragon-warrior-breath-collection.md](systems/dragon-warrior-breath-collection.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Dragon Warrior Echoing Strikes | [systems/dragon-warrior-echoing-strikes.md](systems/dragon-warrior-echoing-strikes.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -102,24 +104,29 @@
 | ✅ | Familiologist Familiar Survival | [systems/familiologist-familiar-survival.md](systems/familiologist-familiar-survival.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Frostling Frost Protection | [systems/frostling-frost-protection.md](systems/frostling-frost-protection.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Illusionist Decoy | [systems/illusionist-decoy.md](systems/illusionist-decoy.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Illusionist Item Stealing | [systems/illusionist-item-stealing.md](systems/illusionist-item-stealing.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Illusionist Owner Invisibility | [systems/illusionist-owner-invisibility.md](systems/illusionist-owner-invisibility.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Mage Charged Support | [systems/mage-charged-support.md](systems/mage-charged-support.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Mage Thunderstrike | [systems/mage-thunderstrike.md](systems/mage-thunderstrike.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Necromancer Undead Chaos | [systems/necromancer-undead-chaos.md](systems/necromancer-undead-chaos.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Necromancer Witherify | [systems/necromancer-witherify.md](systems/necromancer-witherify.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Plague Poison Cleansing | [systems/plague-poison-cleansing.md](systems/plague-poison-cleansing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Plague Poison Retaliation | [systems/plague-poison-retaliation.md](systems/plague-poison-retaliation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Plague Spider Aspect | [systems/plague-spider-aspect.md](systems/plague-spider-aspect.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ritual Automator | [systems/ritual-automator.md](systems/ritual-automator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Scorcher Fire Resistance | [systems/scorcher-fire-resistance.md](systems/scorcher-fire-resistance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Scorcher Fire Retaliation | [systems/scorcher-fire-retaliation.md](systems/scorcher-fire-retaliation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Summoner Sculk Shrieker | [systems/summoner-sculk-shrieker.md](systems/summoner-sculk-shrieker.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Summoner Vision Protection | [systems/summoner-vision-protection.md](systems/summoner-vision-protection.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ⚠️ | Items | 34/42 (81.0%) | 34 | [Abrir índice](items/INDEX.md) |
+| ⚠️ | Items | 35/42 (83.3%) | 35 | [Abrir índice](items/INDEX.md) |
 | ✅ | Rituals | 19/19 (100.0%) | 19 | [Abrir índice](rituals/INDEX.md) |
 | ✅ | Spells | 7/7 (100.0%) | 7 | [Abrir índice](spells/INDEX.md) |
-| ⚠️ | Systems | 12/21 (57.1%) | 12 | [Abrir índice](systems/INDEX.md) |
+| ⚠️ | Systems | 12/28 (42.9%) | 12 | [Abrir índice](systems/INDEX.md) |
 
 ## Critério do ✅
 

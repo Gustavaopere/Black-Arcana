@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 34/42.**
+**Fichas catalogadas (somente fichas detectadas): 35/42.**
 
-**Barra das fichas catalogadas:** `████████████████░░░░ 81.0%`
+**Barra das fichas catalogadas:** `████████████████░░░░ 83.3%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 34/42.**
+**Homologadas para perks (somente fichas detectadas): 35/42.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 81.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 83.3%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -24,7 +24,7 @@
 | ✅ | Armor Plate Tier 1 | [ficha/armor-plate-tier-1.md](armor-plate-tier-1.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Armor Plate Tier 2 | [ficha/armor-plate-tier-2.md](armor-plate-tier-2.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Armor Plate Tier 3 | [ficha/armor-plate-tier-3.md](armor-plate-tier-3.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Bard Trinket | [ficha/bard-trinket.md](bard-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Bard Trinket | [ficha/bard-trinket.md](bard-trinket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Broken Shield | [ficha/broken-shield.md](broken-shield.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cleric Trinket | [ficha/cleric-trinket.md](cleric-trinket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cracked Hourglass | [ficha/cracked-hourglass.md](cracked-hourglass.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
