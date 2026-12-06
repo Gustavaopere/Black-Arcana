@@ -39440,6 +39440,226 @@
           "reason": "Successful pinned replay 47682325633, exact enum and consumer method SHA locators."
         }
       }
+    },
+    "✅-alshanex-familiars/items/healing-curio.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/healing-curio.md",
+          "reason": "Factory ring SHA-exata."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/healing-curio.md",
+          "reason": "Cura solicitada e débito por pet; regen host."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/healing-curio.md",
+          "reason": "AABB20, HP<max, mana≥5, heal1; +0.05 MANA_REGEN e cadência."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/healing-curio.md",
+          "reason": "Familiar do dono, servidor."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/healing-curio.md",
+          "reason": "5 mana por pet, loot mapeado."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/healing-curio.md",
+          "reason": "Native causal points; no mutating hook certified."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/healing-curio.md",
+          "reason": "Successful publisher replay 47685863463; method and resource hashes."
+        }
+      }
+    },
+    "✅-alshanex-familiars/items/magic-power-tier-1.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/magic-power-tier-1.md",
+          "reason": "Factory SPELL_POWER tier1."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/magic-power-tier-1.md",
+          "reason": "Consumo e persistência."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/magic-power-tier-1.md",
+          "reason": "Bônus3 cap15, C/100."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/magic-power-tier-1.md",
+          "reason": "Familiar do dono."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/magic-power-tier-1.md",
+          "reason": "Uma unidade e loot de oito tabelas."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/magic-power-tier-1.md",
+          "reason": "Native causal points; no mutating hook certified."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/magic-power-tier-1.md",
+          "reason": "Successful publisher replay 47685863463; method and resource hashes."
+        }
+      }
+    },
+    "✅-alshanex-familiars/items/monocle.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/monocle.md",
+          "reason": "Factory, classe, recipe."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/monocle.md",
+          "reason": "Uso e overlay read-only."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/monocle.md",
+          "reason": "1200 ticks, raycast64 e dois acumulados/caps."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/monocle.md",
+          "reason": "Câmera e predicate nativo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/monocle.md",
+          "reason": "Sem mana/débito, crafting stock."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/monocle.md",
+          "reason": "Native causal points; no mutating hook certified."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/monocle.md",
+          "reason": "Successful publisher replay 47685863463; method and resource hashes."
+        }
+      }
+    },
+    "✅-alshanex-familiars/items/statue-curio.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/statue-curio.md",
+          "reason": "Factory StatueCurio."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/statue-curio.md",
+          "reason": "Oakskin e consumidor dano."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/statue-curio.md",
+          "reason": "Amp3, 7 ticks, cadência5, R=min(0.75,0.25P)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/statue-curio.md",
+          "reason": "Familiar do dono, HP≤50%, AABB20."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/statue-curio.md",
+          "reason": "Sem mana no callback, recipe stock."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/statue-curio.md",
+          "reason": "Native causal points; no mutating hook certified."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/statue-curio.md",
+          "reason": "Successful publisher replay 47685863463; method and resource hashes."
+        }
+      }
+    },
+    "✅-alshanex-familiars/items/strange-mushroom.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/strange-mushroom.md",
+          "reason": "Classe, registry, ENRAGED tier1."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/strange-mushroom.md",
+          "reason": "Consumo e persistência."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/strange-mushroom.md",
+          "reason": "Bônus1 cap10, ATTACK_DAMAGE ADD_VALUE 0.5C."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/strange-mushroom.md",
+          "reason": "Familiar do dono."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/strange-mushroom.md",
+          "reason": "Uma unidade, loot mooshroom/shearing."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/strange-mushroom.md",
+          "reason": "Native causal points; no mutating hook certified."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/strange-mushroom.md",
+          "reason": "Successful publisher replay 47685863463; method and resource hashes."
+        }
+      }
     }
   },
   "providers": {},

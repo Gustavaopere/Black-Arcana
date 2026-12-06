@@ -26,3 +26,7 @@ O ID serializado não é o ordinal nos últimos dois tipos. `getTierBonus(I)I` (
 ## Aquisição e limites
 
 Os três Life Fruit têm receitas stock vanilla documentadas nas fichas; o consumo não depende do Shrinkinator. Armor Plate e Magic Resist I mantêm a pendência do consumidor de shrinking como mecanismo separado; não atribuir tempo/custo não provado. O loot table `data/alshanex_familiars/loot_table/entities/additional_power_essence.json` (SHA-256 `7a4542b80664df7a55b8a1fc3d4f2c67c181e5d4fcf09f77505f90853aae5810`) declara Magic Power I, uma rolagem, killed_by_player e chance 0,50 sem Looting; com Looting nível L≥1, 0,55+0,05×(L−1) como parâmetro declarado. O vínculo exato do modificador ao loot table e tipos de alvo ainda precisa confirmação. `NO_MUTATION`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `provider_universe_closed=false`.
+
+## Revisão de aquisição stock
+
+Replay 47685863463 fecha IDs dos loot tables Magic Power I e Strange Mushroom, inclusive shearing/bogged. [Vínculos](EXACT-5.1-LOOT-BINDINGS.md). Tempo de shrinking ainda pendente.

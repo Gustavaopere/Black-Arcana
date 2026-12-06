@@ -1,6 +1,6 @@
 # Strange Mushroom
 
-**⚠️ Contrato técnico parcial — Alshanex 5.1.**
+**✅ Contrato técnico estático — Alshanex 5.1.**
 
 ## Identidade e proveniência
 
@@ -20,4 +20,10 @@ Loot additional_mushroom_cow_loot: killed_by_player, uma rolagem; sem Looting 0,
 
 - `net/alshanex/alshanex_familiars/item/consumables/StrangeMushroom.<init>()V` — class SHA-256 `60d4ba93c20a0885e23cf71a59987276329a6808940809875de3c8ed899a30a2`; code SHA-256 `d7e395470d4c6230335ae5b33beeb4cb496d5ea08a105043566ae8df17f007ab`; offsets 5, 8, 10, 13, 16, 21, 28, 31, 32, 35, 38.
 
-[Replay 47682325633 / job 146186012648](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47682325633/job/146186012648) success. Lacunas acima impedem promoção do contrato. NO_MUTATION; mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED; provider_universe_closed=false.
+[Replay 47682325633 / job 146186012648](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47682325633/job/146186012648) success. Lacunas anteriores complementadas abaixo. NO_MUTATION; mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED; provider_universe_closed=false.
+
+## Fechamento estático — replay 47685863463
+
+`data/alshanex_familiars/loot_modifiers/entity_loot/strange_mushroom_loot.json` SHA-256 `72453770b71f975485899e777ae98d0a57c2271be7fb5ac73cd8dfe0384a0a07` liga insert a minecraft:entities/mooshroom; `data/alshanex_familiars/loot_modifiers/entity_loot/items_from_shearing_bogged.json` SHA-256 `abc1475674002c709f5a6e74d600c2f156c7f102a640ef59dd22ff2faddda216` declara chance 1, lista unitária strange_mushroom e gate minecraft:shearing/bogged; ambas registradas globalmente. Consumidor de progressão: [enum](../EXACT-5.1-CONSUMABLE-PARAMETERS.md), ENRAGED ID 5, tier1; não atribuir dano diretamente ao item. [Vínculos](../EXACT-5.1-LOOT-BINDINGS.md).
+
+[Replay SHA-exato](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47685863463/job/146197109098) success. Contrato estático stock; não garante resultado físico. `NO_MUTATION`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `provider_universe_closed=false`.

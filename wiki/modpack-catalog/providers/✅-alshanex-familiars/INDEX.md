@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 39/70.**
+**Fichas catalogadas (somente fichas detectadas): 44/70.**
 
-**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 55.7%`
+**Barra das fichas catalogadas:** `████████████░░░░░░░░ 62.9%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 39/70.**
+**Homologadas para perks (somente fichas detectadas): 44/70.**
 
-**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 55.7%`
+**Barra dos contratos técnicos estáticos:** `████████████░░░░░░░░ 62.9%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -40,7 +40,7 @@
 | ✅ | Familiar Spellbook | [items/familiar-spellbook.md](items/familiar-spellbook.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Forest Trinket | [items/forest-trinket.md](items/forest-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Frostling Trinket | [items/frostling-trinket.md](items/frostling-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Healing Curio | [items/healing-curio.md](items/healing-curio.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Healing Curio | [items/healing-curio.md](items/healing-curio.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Hunter Trinket | [items/hunter-trinket.md](items/hunter-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Illusionist Trinket | [items/illusionist-trinket.md](items/illusionist-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invisibility Curio | [items/invisibility-curio.md](items/invisibility-curio.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -48,10 +48,10 @@
 | ✅ | Life Fruit Tier 2 | [items/life-fruit-tier-2.md](items/life-fruit-tier-2.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Life Fruit Tier 3 | [items/life-fruit-tier-3.md](items/life-fruit-tier-3.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Mage Trinket | [items/mage-trinket.md](items/mage-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Magic Power Tier 1 | [items/magic-power-tier-1.md](items/magic-power-tier-1.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Magic Power Tier 1 | [items/magic-power-tier-1.md](items/magic-power-tier-1.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Magic Resist Tier 1 | [items/magic-resist-tier-1.md](items/magic-resist-tier-1.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Memory Fragment | [items/memory-fragment.md](items/memory-fragment.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Monocle | [items/monocle.md](items/monocle.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Monocle | [items/monocle.md](items/monocle.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Mysterious Orb | [items/mysterious-orb.md](items/mysterious-orb.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Necromancer Trinket | [items/necromancer-trinket.md](items/necromancer-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Pandora Box | [items/pandora-box.md](items/pandora-box.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -59,8 +59,8 @@
 | ⚠️ | Plague Trinket | [items/plague-trinket.md](items/plague-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Poison Vial | [items/poison-vial.md](items/poison-vial.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Scorcher Trinket | [items/scorcher-trinket.md](items/scorcher-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Statue Curio | [items/statue-curio.md](items/statue-curio.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Strange Mushroom | [items/strange-mushroom.md](items/strange-mushroom.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Statue Curio | [items/statue-curio.md](items/statue-curio.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Strange Mushroom | [items/strange-mushroom.md](items/strange-mushroom.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Summoner Trinket | [items/summoner-trinket.md](items/summoner-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Tiny Totem | [items/tiny-totem.md](items/tiny-totem.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Archmage Shard | [rituals/archmage-shard.md](rituals/archmage-shard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -97,7 +97,7 @@
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ⚠️ | Items | 10/41 (24.4%) | 10 | [Abrir índice](items/INDEX.md) |
+| ⚠️ | Items | 15/41 (36.6%) | 15 | [Abrir índice](items/INDEX.md) |
 | ✅ | Rituals | 19/19 (100.0%) | 19 | [Abrir índice](rituals/INDEX.md) |
 | ✅ | Spells | 7/7 (100.0%) | 7 | [Abrir índice](spells/INDEX.md) |
 | ✅ | Systems | 3/3 (100.0%) | 3 | [Abrir índice](systems/INDEX.md) |

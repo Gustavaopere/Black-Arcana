@@ -6,9 +6,9 @@
 
 **Barra dos providers catalogados:** `░░░░░░░░░░░░░░░░░░░░ 2.4%`
 
-**Fichas catalogadas (somente fichas detectadas): 1075/2724.**
+**Fichas catalogadas (somente fichas detectadas): 1080/2724.**
 
-**Barra das fichas catalogadas:** `███████░░░░░░░░░░░░░ 39.5%`
+**Barra das fichas catalogadas:** `███████░░░░░░░░░░░░░ 39.6%`
 
 **Escopo:** pastas atuais de providers; a modlist pode conter outros mods/sistemas ainda não representados. Objetos ausentes do catálogo não são presumidos inexistentes.
 
@@ -18,9 +18,9 @@
 
 **Próximo na fila alfabética:** Alexs Caves Continued.
 
-**Fichas com contrato técnico estático certificado: 909/2724.**
+**Fichas com contrato técnico estático certificado: 914/2724.**
 
-**Barra das fichas estáticas observadas:** `██████░░░░░░░░░░░░░░ 33.4%`
+**Barra das fichas estáticas observadas:** `██████░░░░░░░░░░░░░░ 33.6%`
 
 **Mods com escopo integral certificado: 0/164.**
 
@@ -36,7 +36,7 @@
 | ✅ | Aeromancy Additions — ✅ catálogo da versão-fonte documentado | 58/58 (100.0%) | 10 | ⚠️ | ⚠️ 0/58 verificados | ⚠️ 0/58 testados | [Ver fichas](✅-aeromancy-additions/INDEX.md) |
 | ⚠️ | Alexs Caves Continued — 🟡 próximo na fila | 196/196 (100.0%) | 196 | ⚠️ | ⚠️ 0/196 verificados | ⚠️ 0/196 testados | [Ver fichas](✅-alexs-caves-continued/INDEX.md) |
 | ⚠️ | Alexs Mobs Continued | 3/3 (100.0%) | 3 | ⚠️ | ⚠️ 0/3 verificados | ⚠️ 0/3 testados | [Ver fichas](✅-alexs-mobs-continued/INDEX.md) |
-| ⚠️ | Alshanex Familiars | 39/70 (55.7%) | 39 | ⚠️ | ⚠️ 0/70 verificados | ⚠️ 0/70 testados | [Ver fichas](✅-alshanex-familiars/INDEX.md) |
+| ⚠️ | Alshanex Familiars | 44/70 (62.9%) | 44 | ⚠️ | ⚠️ 0/70 verificados | ⚠️ 0/70 testados | [Ver fichas](✅-alshanex-familiars/INDEX.md) |
 | ⚠️ | Apokinetics | 0/3 (0.0%) | 0 | ⚠️ | ⚠️ 0/3 verificados | ⚠️ 0/3 testados | [Ver fichas](✅-apokinetics/INDEX.md) |
 | ⚠️ | Apotheosis | 128/143 (89.5%) | 128 | ⚠️ | ⚠️ 0/143 verificados | ⚠️ 0/143 testados | [Ver fichas](✅-apotheosis/INDEX.md) |
 | ⚠️ | Apotheotic Creation | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-apotheotic-creation/INDEX.md) |
@@ -145,9 +145,9 @@
 | ⚠️ | Legendary Spellbooks | 0/30 (0.0%) | 0 | ⚠️ | ⚠️ 0/30 verificados | ⚠️ 0/30 testados | [Ver fichas](✅-legendary-spellbooks/INDEX.md) |
 | ⚠️ | Leyline Spellbooks | 0/14 (0.0%) | 0 | ⚠️ | ⚠️ 0/14 verificados | ⚠️ 0/14 testados | [Ver fichas](✅-leyline-spellbooks/INDEX.md) |
 | ⚠️ | Malum | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-malum/INDEX.md) |
-| ⚠️ | Mobstein | 0/61 (0.0%) | 0 | ⚠️ | ⚠️ 0/70 verificados | ⚠️ 0/70 testados | [Ver fichas](✅-mobstein/INDEX.md) |
+| ⚠️ | Mobstein | 0/61 (0.0%) | 0 | ⚠️ | ⚠️ 0/61 verificados | ⚠️ 0/61 testados | [Ver fichas](✅-mobstein/INDEX.md) |
 | ⚠️ | Monsters Spellbooks | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-monsters-spellbooks/INDEX.md) |
-| ⚠️ | More Relics | 0/61 (0.0%) | 0 | ⚠️ | ⚠️ 0/70 verificados | ⚠️ 0/70 testados | [Ver fichas](✅-more-relics/INDEX.md) |
+| ⚠️ | More Relics | 0/61 (0.0%) | 0 | ⚠️ | ⚠️ 0/61 verificados | ⚠️ 0/61 testados | [Ver fichas](✅-more-relics/INDEX.md) |
 | ⚠️ | Mowzies Cataclysm | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-mowzies-cataclysm/INDEX.md) |
 | ⚠️ | Mowzies Mobs | 0/11 (0.0%) | 0 | ⚠️ | ⚠️ 0/11 verificados | ⚠️ 0/11 testados | [Ver fichas](✅-mowzies-mobs/INDEX.md) |
 | ⚠️ | Northstar Redux | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-northstar-redux/INDEX.md) |

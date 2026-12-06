@@ -1,6 +1,6 @@
 # Holy Water Grail
 
-**⚠️ Contrato parcial — Alshanex 5.1.**
+**✅ Contrato técnico estático — Alshanex 5.1.**
 
 ## Identidade
 
@@ -24,10 +24,16 @@ A autoridade de efeitos e atributo pertence ao host. Não atribuir Mastery por t
 
 MagicManager.regenPlayerMana(ServerPlayer,MagicData)Z lê MAX_MANA convertido para int e mana atual; se diferentes, calcula Δ=(float MAX_MANA convertido a int) × MANA_REGEN efetivo × 0,01F × MANA_REGEN_MULTIPLIER (config float), grava clamp(mana+Δ,0,maxMana), retorna true. Config declara default 1,0. Cadência do chamador não selada; não interpretar Δ como mana por tick. O anel debita 5 por pet elegível em seu relógio próprio.
 
-Loot stock observado: `data/alshanex_familiars/loot_table/archaeology/origin_island.json`; `data/alshanex_familiars/loot_table/chests/inserts/additional_priest_house_loot.json`. Não inferir ativação de inserts. [Localizadores e recursos](../EXACT-5.1-AUTHORITY-AND-TRINKETS.md). [Replay 47598001080](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47598001080/job/145919430437) success. Manter parcial enquanto lacuna material permanecer.
+Loot stock observado: `data/alshanex_familiars/loot_table/archaeology/origin_island.json`; `data/alshanex_familiars/loot_table/chests/inserts/additional_priest_house_loot.json`. Não inferir ativação de inserts. [Localizadores e recursos](../EXACT-5.1-AUTHORITY-AND-TRINKETS.md). [Replay 47598001080](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47598001080/job/145919430437) success. Limites desta etapa, complementados abaixo.
 
 ## Complemento de autoridade — replay 47682325633
 
 `io/redspace/ironsspellbooks/capabilities/magic/MagicManager.lambda$tick$0(ZLnet/minecraft/world/entity/player/Player;)V` — class SHA-256 `e2d8059c1567df8e9405dfd8b1f4c6e33e8962cfbbb51dd80f7f0967e05e8274`; code SHA-256 `a44401eb7e629fcdd8bb717c433f0178090038e28815858b4fae8ae75625bf36`: ServerPlayer @1–8, flag booleana capturada controla chamada regenPlayerMana @322–332 e envio SyncManaPacket @342–349 quando retorna true. Cadência não dedutível da lambda isolada: falta produtor MagicManager.tick e valor da flag. O débito do anel de 5 por familiar elegível permanece independente da regeneração.
 
-[Replay SHA-exato](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47682325633/job/146186012648) success; NO_MUTATION; manter parcial enquanto as lacunas materiais indicadas permanecerem.
+[Replay SHA-exato](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47682325633/job/146186012648) success; NO_MUTATION; Limites desta etapa, complementados abaixo.
+
+## Fechamento estático — replay 47685863463
+
+`io/redspace/ironsspellbooks/capabilities/magic/MagicManager.tick(Lnet/minecraft/world/level/Level;)V` — class SHA-256 `e2d8059c1567df8e9405dfd8b1f4c6e33e8962cfbbb51dd80f7f0967e05e8274`; code SHA-256 `4b084a990654e5a13efd7657fa4b7f58d1dc08626baa852f407dd7b4c511b9b2`: @1–18 flag serverTickCount %10==0, @20–40 lista players e lambda capturada; esta limita a ServerPlayer e flag verdadeira. Δ de regeneração por 10 ticks do servidor (2/s a 20 TPS), separado do débito de cura. `io/redspace/ironsspellbooks/capabilities/magic/MagicManager.regenPlayerMana(Lnet/minecraft/server/level/ServerPlayer;Lio/redspace/ironsspellbooks/api/magic/MagicData;)Z` — class SHA-256 `e2d8059c1567df8e9405dfd8b1f4c6e33e8962cfbbb51dd80f7f0967e05e8274`; code SHA-256 `3647dcf5eda22ce22031f5f8fc2dfe6f421a88719e680515b07bcf33d12878e8` confirma MAX_MANA inteiro, MANA_REGEN efetivo e multiplicador config; clamp e setMana. Aquisição: origin_island, peso default 1 entre total 224 (14×1, seis×15, quatro×30); chance nominal 1/224 por rolagem stock. `data/alshanex_familiars/loot_modifiers/chest_loot/priest_house_modifier.json` SHA-256 `190e762b4d01ac4fd30956efa51ef866e0ca2ee1d3cb7491147a8ae8f6189811` liga irons_spellbooks:chests/priest_house ao insert 30%, duas entradas de peso default (0,15 por rolagem do insert). [Vínculos](../EXACT-5.1-LOOT-BINDINGS.md).
+
+[Replay SHA-exato](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47685863463/job/146197109098) success. Contrato estático stock; não garante resultado físico. `NO_MUTATION`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `provider_universe_closed=false`.
