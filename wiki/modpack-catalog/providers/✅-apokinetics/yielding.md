@@ -1,6 +1,6 @@
 # Yielding — Apokinetics 1.0.6
 
-**Estado:** ⚠️ contrato estático parcial, sem certificação. 
+**Estado:** ⚠️ contrato estático parcial, sem certificação.
 
 ## Identidade e proveniência
 
@@ -11,7 +11,7 @@
 
 ## Ativação, parâmetros e efeitos
 
-Máquina compatível, socket ativo e gema correspondente. Valor B = bônus efetivo da gema, não o valor cru do JSON. [Settlement compartilhado e limites](MACHINE-GEMS-1.0.6.md); Rotation [documentada separadamente](rotation.md). Não há custo de mana, cast, cooldown de spell ou targeting mágico: a ativação é passiva pelo caminho da máquina. 
+Máquina compatível, socket ativo e gema correspondente. Valor B = bônus efetivo da gema, não o valor cru do JSON. [Settlement compartilhado e limites](MACHINE-GEMS-1.0.6.md); Rotation [documentada separadamente](rotation.md). Não há custo de mana, cast, cooldown de spell ou targeting mágico: a ativação é passiva pelo caminho da máquina.
 
 `MachineGemRuntime.addYieldingBonus(List,ItemStack,RandomSource,double)` (`@0–170`) rejeita bônus≤0, stack vazio e, se YIELDING_STACKABLE_OUTPUTS_ONLY, maxStackSize≤1. `rollBonusCount(I,D,RandomSource)` (`@0–49`) calcula n×trunc(B)+n tentativas Bernoulli(B−trunc(B)); para B≥0 finito é n×floor(B)+Binomial(n,frac(B)). Copia item e componentes, preenche pilhas equivalentes até maxStackSize e distribui saldo por `addSplitStacks`. `addYieldingToBlockDrops`, `addDrillYieldingToBlockDrops`, `addMovingDrillYieldingToBlockDrops`, `addMovingYieldingToBlockDrops`, `addCrusherYieldingToBlockDrops` e `addContextYieldingToOutputs` são caminhos distintos observados; não assumir que compartilham a mesma política de drops sem fechar consumidores.
 
@@ -21,4 +21,4 @@ Namespace de classes: `com.fishguy129.apokinetics`; os helpers de máquina citad
 
 ## Lacunas para fechamento
 
-BlockDropsMixin, ProcessingRecipeMixin, BlockBreakingKineticBlockEntityMixin, BlockBreakingMovementBehaviourMixin e CrushingWheelControllerBlockEntityMixin: conferir os gates, paths Fortune-like e prevenção de duplicação. Confirmar limites e defaults relevantes, consumidor final, estado/persistência e validação estática de toda a cadeia. `NO_MUTATION`; hook mutador não homologado; QA física não executada. 
+BlockDropsMixin, ProcessingRecipeMixin, BlockBreakingKineticBlockEntityMixin, BlockBreakingMovementBehaviourMixin e CrushingWheelControllerBlockEntityMixin: conferir os gates, paths Fortune-like e prevenção de duplicação. Confirmar limites e defaults relevantes, consumidor final, estado/persistência e validação estática de toda a cadeia. `NO_MUTATION`; hook mutador não homologado; QA física não executada.

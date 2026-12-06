@@ -1,6 +1,6 @@
 # Extension — Apokinetics 1.0.6
 
-**Estado:** ⚠️ contrato estático parcial, sem certificação. 
+**Estado:** ⚠️ contrato estático parcial, sem certificação.
 
 ## Identidade e proveniência
 
@@ -11,7 +11,7 @@
 
 ## Ativação, parâmetros e efeitos
 
-Máquina compatível, socket ativo e gema correspondente. Valor B = bônus efetivo da gema, não o valor cru do JSON. [Settlement compartilhado e limites](MACHINE-GEMS-1.0.6.md); Rotation [documentada separadamente](rotation.md). Não há custo de mana, cast, cooldown de spell ou targeting mágico: a ativação é passiva pelo caminho da máquina. 
+Máquina compatível, socket ativo e gema correspondente. Valor B = bônus efetivo da gema, não o valor cru do JSON. [Settlement compartilhado e limites](MACHINE-GEMS-1.0.6.md); Rotation [documentada separadamente](rotation.md). Não há custo de mana, cast, cooldown de spell ou targeting mágico: a ativação é passiva pelo caminho da máquina.
 
 `MachineGemRuntime.adjustFanMaxDistance(IAirCurrentSource,float)` (`@0–34`) preserva base se fonte não vira BlockEntity ou base≤0; senão `saturatingFloat(max(0,base+B))`. `adjustMechanicalArmRange`, `adjustEjectorRange`, `adjustPulleyRange` delegam a `addExtensionRange` (`@0–21`), que preserva base se máquina nula ou base≤0. `addWhole` (`@0–34`) soma bônus positivo e arredonda para cima, cap Integer.MAX_VALUE. `adjustPistonRangeLimit` (`@0–41`) primeiro aplica multiplicador Impact via `scaleWhole`, depois soma Extension por `addWhole`; o contexto de pistão é necessário. São alcances mecânicos, sem targeting de spell.
 

@@ -1,6 +1,6 @@
 # Velocity — Apokinetics 1.0.6
 
-**Estado:** ⚠️ contrato estático parcial, sem certificação. 
+**Estado:** ⚠️ contrato estático parcial, sem certificação.
 
 ## Identidade e proveniência
 
@@ -11,7 +11,7 @@
 
 ## Ativação, parâmetros e efeitos
 
-Máquina compatível, socket ativo e gema correspondente. Valor B = bônus efetivo da gema, não o valor cru do JSON. [Settlement compartilhado e limites](MACHINE-GEMS-1.0.6.md); Rotation [documentada separadamente](rotation.md). Não há custo de mana, cast, cooldown de spell ou targeting mágico: a ativação é passiva pelo caminho da máquina. 
+Máquina compatível, socket ativo e gema correspondente. Valor B = bônus efetivo da gema, não o valor cru do JSON. [Settlement compartilhado e limites](MACHINE-GEMS-1.0.6.md); Rotation [documentada separadamente](rotation.md). Não há custo de mana, cast, cooldown de spell ou targeting mágico: a ativação é passiva pelo caminho da máquina.
 
 `MachineGemRuntime.adjustKineticSpeed(KineticBlockEntity,float)` (`@0–65`) preserva zero e fonte cinética, senão `scaleSigned(v,1+Velocity+Flowing+Ignition+[Conveyance se não BeltBlockEntity])`. `adjustStressApplied` usa fator 1+B apenas com VELOCITY_ADDS_STRESS, multiplicado pela redução Equilibrium. `adjustFanProcessingTime` usa Velocity×FAN_VELOCITY_PROCESSING_SCALE + Ignition×FAN_IGNITION_PROCESSING_SCALE, tempo base dividido por 1+max(0,finiteOrZero(soma)), ceil com epsilon 1e-9 e piso configurado, como detalhado em Ignition. Não confundir RPM de processamento com geração.
 
@@ -21,4 +21,4 @@ Namespace de classes: `com.fishguy129.apokinetics`; os helpers de máquina citad
 
 ## Lacunas para fechamento
 
-KineticBlockEntityMixin, FanProcessingMixin e mixins das máquinas processadoras: conferir pontos de substituição e interação com o host. Confirmar limites e defaults relevantes, consumidor final, estado/persistência e validação estática de toda a cadeia. `NO_MUTATION`; hook mutador não homologado; QA física não executada. 
+KineticBlockEntityMixin, FanProcessingMixin e mixins das máquinas processadoras: conferir pontos de substituição e interação com o host. Confirmar limites e defaults relevantes, consumidor final, estado/persistência e validação estática de toda a cadeia. `NO_MUTATION`; hook mutador não homologado; QA física não executada.

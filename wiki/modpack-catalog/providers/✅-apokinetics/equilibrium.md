@@ -11,7 +11,7 @@
 
 ## Ativação, parâmetros e efeitos
 
-Máquina compatível, socket ativo e gema correspondente. Valor B = bônus efetivo da gema, não o valor cru do JSON. [Settlement compartilhado e limites](MACHINE-GEMS-1.0.6.md); Rotation [documentada separadamente](rotation.md). Não há custo de mana, cast, cooldown de spell ou targeting mágico: a ativação é passiva pelo caminho da máquina. 
+Máquina compatível, socket ativo e gema correspondente. Valor B = bônus efetivo da gema, não o valor cru do JSON. [Settlement compartilhado e limites](MACHINE-GEMS-1.0.6.md); Rotation [documentada separadamente](rotation.md). Não há custo de mana, cast, cooldown de spell ou targeting mágico: a ativação é passiva pelo caminho da máquina.
 
 `MachineGemRuntime.adjustStressApplied(BlockEntity,float)` (`@0–88`) preserva base zero; calcula `stress × (1+V) × max(0,1-B)`, onde V é Velocity se `VELOCITY_ADDS_STRESS` estiver ativo, senão zero. Saturação em ±Float.MAX_VALUE. `adjustStressCapacity` (`@0–1`) é identidade: não atribuir aumento de geração à gema. A redução é sobre stress da máquina, não mana nem atributo pessoal.
 

@@ -1,6 +1,6 @@
 # Momentum — Apokinetics 1.0.6
 
-**Estado:** ⚠️ contrato estático parcial, sem certificação. 
+**Estado:** ⚠️ contrato estático parcial, sem certificação.
 
 ## Identidade e proveniência
 
@@ -11,7 +11,7 @@
 
 ## Ativação, parâmetros e efeitos
 
-Máquina compatível, socket ativo e gema correspondente. Valor B = bônus efetivo da gema, não o valor cru do JSON. [Settlement compartilhado e limites](MACHINE-GEMS-1.0.6.md); Rotation [documentada separadamente](rotation.md). Não há custo de mana, cast, cooldown de spell ou targeting mágico: a ativação é passiva pelo caminho da máquina. 
+Máquina compatível, socket ativo e gema correspondente. Valor B = bônus efetivo da gema, não o valor cru do JSON. [Settlement compartilhado e limites](MACHINE-GEMS-1.0.6.md); Rotation [documentada separadamente](rotation.md). Não há custo de mana, cast, cooldown de spell ou targeting mágico: a ativação é passiva pelo caminho da máquina.
 
 Para receitas, `recipeLevelValue`, `maxRecipeLevel` e `wholeRecipeLevel` calculam maior nível elegível após Rotation/config, com floor(x+0,0001). Para geradores, `combinedMomentumGeneratorLevel` (`@0–49`) soma contribuições com saturação e clamp, diferentemente do máximo de receita. `uncappedMomentumGeneratorBonus(D)D` multiplica nível por MOMENTUM_GENERATOR_BONUS_PER_LEVEL com `safeMultiply`; `capMomentumGeneratorBonus(D)D` retorna 0 se ≤0, senão min(config maximum,valor). `adjustGeneratedSpeed(KineticBlockEntity,float)` preserva zero e escala por 1+cachedGeneratorBonus. Não equivale a velocidade de movimento pessoal.
 

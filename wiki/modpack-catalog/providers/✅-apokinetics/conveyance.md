@@ -11,7 +11,7 @@
 
 ## Ativação, parâmetros e efeitos
 
-Máquina compatível, socket ativo e gema correspondente. Valor B = bônus efetivo da gema, não o valor cru do JSON. [Settlement compartilhado e limites](MACHINE-GEMS-1.0.6.md); Rotation [documentada separadamente](rotation.md). Não há custo de mana, cast, cooldown de spell ou targeting mágico: a ativação é passiva pelo caminho da máquina. 
+Máquina compatível, socket ativo e gema correspondente. Valor B = bônus efetivo da gema, não o valor cru do JSON. [Settlement compartilhado e limites](MACHINE-GEMS-1.0.6.md); Rotation [documentada separadamente](rotation.md). Não há custo de mana, cast, cooldown de spell ou targeting mágico: a ativação é passiva pelo caminho da máquina.
 
 `MachineGemRuntime.adjustBeltMovementSpeed(BlockEntity,float)` e `adjustChuteMotion(BlockEntity,float)` (`@0–23`) preservam velocidade zero, senão aplicam `scaleSigned(v,1+B)`. `adjustFunnelCooldown`, `adjustPackagerCycle` e `adjustPackagerButtonCooldown` (`@0–39`) preservam t≤1 ou B≤0; senão `max(1,ceil(t/(1+B)))` ticks. `adjustKineticSpeed` soma Conveyance a Velocity, Flowing e Ignition apenas fora de `BeltBlockEntity` (`@41–58`), evitando duplicar o caminho próprio da esteira. O efeito é sobre a máquina, não movimento do jogador.
 
