@@ -2,6 +2,94 @@
   "schema_version": 1,
   "definition": "COMPLETE_PERK_READY denotes complete scoped STATIC technical catalog of one object with version, targeting applicability and bounded evidence; it NEVER certifies a mutating hook, live gameplay, installed config or provider-wide 100%.",
   "objects": {
+    "✅-aces-spell-utils/vfx-runtime/dome-shake-coordination.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/vfx-runtime/dome-shake-coordination.md",
+          "reason": "DomeHandler/ShakeHandler e respectivos configs, packets S2C, managers, ActiveDome/ActiveShake e renderer/camera; sem entidade de domínio física."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/vfx-runtime/dome-shake-coordination.md",
+          "reason": "DomeHandler.trigger(ServerLevel,Vec3,DomeConfig) exige três não-null, envia dome em audiência 256 e chama ShakeHandler com radius*3, mag1.6, hold min(12,max(1,duration/3)), fade10. ShakeHandler usa seu radius clamp e posição. Client spawn lista MAX_ACTIVE32 por manager, remove primeiro se cheia; tick limpa em troca de ClientLevel, pausa congela, remove expirados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/vfx-runtime/dome-shake-coordination.md",
+          "reason": "Dome radius .5..128 fallback8, duration1..1200, settle .01..1 fallback.18, growth default EASE_OUT_QUAD; radius(t)=R*ease(clamp(p/settle,0,1)), p=clamp((age+partial)/d,0,1), settleRamp=clamp((p-settle)/.10,0,1). Shell alpha default 1-p, rimPower .1..16 default2.25, crownFade0..1 default.25; pulse amount0..4 default.18, speed0..8 default.8; rim=max(.1,base+amount*settled*sin(p*d*speed)). Warp strength0.. .2 default.012, rows1..1080 default120, density0..1 default.35, rate0..20 default1. Shake radius1..256 fallback16, magnitude0..20 fallback2, hold0..1200, fade1..1200; amplitude=held*(1-clamp(distance/radius,0,1))², held=mag até hold e mag*(1-(elapsed-hold)/fade)² depois (zero se tail<=0). Soma cap12 graus. Dome expires age>=d, shake age>hold+fade."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/vfx-runtime/dome-shake-coordination.md",
+          "reason": "Centro Vec3 e viewer visual, sem colisão. DomeRenderer ignora alpha/radius<=0 e distância²>(renderDistance*16+radius)², malha 64*16*4=4096 vértices, alpha=clamp(round(max((1-facing)^rimPower,engulf)*crown*alphaScale*255),0,255); engulf=clamp(1-dist/radius,0,1)*.25, crown=1-crownFade*(.5+.5*ny). Warp projeta centro clamp -2..3, engulfed radius UV4; fora usa clamp(tan(asin(R/dist))*projection.m11*.5,1e-4,4), atrás da câmera rejeita salvo engulfed. Máximo 4 passes elegíveis na ordem da lista, não sort por distância."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/vfx-runtime/dome-shake-coordination.md",
+          "reason": "Sem mana, cooldown, dano, cast, bloco ou persistência. Duração é VFX. Câmara soma pitch A*cos(time*3+2), yaw A*cos(time*5+1), roll A*cos(time*4), A=amplitude na posição dos olhos. Não equivale a controle de entidade."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/vfx-runtime/dome-shake-coordination.md",
+          "reason": "Server handlers/record config são APIs observáveis, clientes internos; sem hook seguro. RenderType lightning/noCull/LEQUAL/color-write, warp shader e falha failed=true sem retry local, close no logout. Estado em memória, budgets de 32 e 4 independentes. Não converter cascata em dois hits; NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/vfx-runtime/dome-shake-coordination.md",
+          "reason": "Sete fontes textuais Ace relidas e SHA-256 confrontadas com manifesto; hash desta ficha anterior confirmado. Reuso de fontes e contratos certificados de payloads e VFX (lotes 16–20), demais classes relidas no pin conforme escopo. Sem paridade binária ou QA física."
+        }
+      }
+    },
+    "✅-aces-spell-utils/systems/vfx-client-payloads.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/vfx-client-payloads.md",
+          "reason": "PayloadHandler @EventBusSubscriber Bus.MOD; RegisterPayloadHandlersEvent registrar aces_spell_utils versioned(\"4.0.0\").optional(); oito playToClient Add/RemoveShaderEffect, TriggerImpactFrame/ChromaticAberration/Ribbon/Roar/Dome/Shake. Nenhum C2S nesse registrar."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/vfx-client-payloads.md",
+          "reason": "AcesSpellUtilsClient @Mod dist CLIENT e @EventBusSubscriber CLIENT: ClientTickEvent.Post chama ImpactFrame, ChromaticAberration, RibbonManager, Roar, DomeManager, ShakeManager nessa ordem. RenderGuiEvent.Pre chama process ImpactFrame→ChromaticAberration→Roar→DomeWarp com getGameTimeDeltaPartialTick(false). RenderLevelStage AFTER_ENTITIES render Ribbon→Dome, capture matrices Roar→DomeWarp. ViewportEvent.ComputeCameraAngles usa LocalPlayer eye position e ShakeManager.amplitude; se null ou A<=0 retorna."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/vfx-client-payloads.md",
+          "reason": "Pitch += A*cos((tickCount+partial)*3+2), yaw += A*cos(time*5+1), roll += A*cos(time*4). Managers Ribbon/Dome/Shake checam pause; timelines Impact/Chromatic/Roar não fazem guarda própria de pause. Add shader helper localPlayer!=null→gameRenderer.loadEffect(ResourceLocation(modid,location)); remove→shutdownEffect. Oito codecs e limites nas fichas individuais certificadas; sem budget global comum."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/vfx-client-payloads.md",
+          "reason": "Cliente receptor; entidade/posição de apresentação conforme produtor, não alvo ofensivo. A câmera/GUI não prova hit, LOS, dano ou autoridade servidor."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/vfx-client-payloads.md",
+          "reason": "Nenhum mana, cooldown ou cast; add/remove shader sem ownership de caster ou duração própria. VFX não liquida recursos."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/vfx-client-payloads.md",
+          "reason": "Client logout hardStop BossMusic e UniqueBossMusic, RibbonManager.clear, DomeManager.clear, DomeWarpEffect.closeChain, ShakeManager.clear; não limpa explicitamente timelines Impact/Chromatic/Roar. ServerTick.Post TrailManager.tick e RibbonHandler.pruneDead; stopping clear ambos; StartTracking resend ribbon. Sem QA de negociação, render físico ou classloading; NO_MUTATION, fail-closed."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/vfx-client-payloads.md",
+          "reason": "Sete fontes textuais Ace relidas e SHA-256 confrontadas com manifesto; hash desta ficha anterior confirmado. Reuso de fontes e contratos certificados de payloads e VFX (lotes 16–20), demais classes relidas no pin conforme escopo. Sem paridade binária ou QA física."
+        }
+      }
+    },
     "✅-aces-spell-utils/examples/example_ribbon.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",

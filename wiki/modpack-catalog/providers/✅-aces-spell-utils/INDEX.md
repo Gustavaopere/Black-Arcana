@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 105/118.**
+**Homologadas para perks (somente fichas detectadas): 107/118.**
 
-**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 89.0%`
+**Barra dos contratos técnicos estáticos:** `██████████████████░░ 90.7%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -121,7 +121,7 @@
 | ✅ | Spell Animation Holders | [systems/spell-animation-holders.md](systems/spell-animation-holders.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Summon Spell Helper | [systems/summon-spell-helper.md](systems/summon-spell-helper.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Unused Summon Template | [systems/unused-summon-template.md](systems/unused-summon-template.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Vfx Client Payloads | [systems/vfx-client-payloads.md](systems/vfx-client-payloads.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Vfx Client Payloads | [systems/vfx-client-payloads.md](systems/vfx-client-payloads.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Wizard Spell Combo Ai | [systems/wizard-spell-combo-ai.md](systems/wizard-spell-combo-ai.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Entity Type Boss Like Entities | [tags/entity_type-boss_like_entities.md](tags/entity_type-boss_like_entities.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Entity Type Mana Rend Whitelist | [tags/entity_type-mana_rend_whitelist.md](tags/entity_type-mana_rend_whitelist.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -137,7 +137,7 @@
 | ✅ | Item Technomancy Upgrade Orbs | [tags/item-technomancy_upgrade_orbs.md](tags/item-technomancy_upgrade_orbs.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Spell Slash Like Spell | [tags/spell-slash_like_spell.md](tags/spell-slash_like_spell.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Spell Stomp Like Spell | [tags/spell-stomp_like_spell.md](tags/spell-stomp_like_spell.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Dome Shake Coordination | [vfx-runtime/dome-shake-coordination.md](vfx-runtime/dome-shake-coordination.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Dome Shake Coordination | [vfx-runtime/dome-shake-coordination.md](vfx-runtime/dome-shake-coordination.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Impact Aberration Visual Dispatch | [vfx-runtime/impact-aberration-visual-dispatch.md](vfx-runtime/impact-aberration-visual-dispatch.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ribbon Attachment Tracking | [vfx-runtime/ribbon-attachment-tracking.md](vfx-runtime/ribbon-attachment-tracking.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Roar Notification Routing | [vfx-runtime/roar-notification-routing.md](vfx-runtime/roar-notification-routing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -157,9 +157,9 @@
 | ✅ | Payloads | 8/8 (100.0%) | 8 | [Abrir índice](payloads/INDEX.md) |
 | ✅ | Rarities | 8/8 (100.0%) | 8 | [Abrir índice](rarities/INDEX.md) |
 | ✅ | Schools | 3/3 (100.0%) | 3 | [Abrir índice](schools/INDEX.md) |
-| ✅ | Systems | 21/21 (100.0%) | 14 | [Abrir índice](systems/INDEX.md) |
+| ✅ | Systems | 21/21 (100.0%) | 15 | [Abrir índice](systems/INDEX.md) |
 | ✅ | Tags | 14/14 (100.0%) | 14 | [Abrir índice](tags/INDEX.md) |
-| ✅ | Vfx Runtime | 5/5 (100.0%) | 4 | [Abrir índice](vfx-runtime/INDEX.md) |
+| ✅ | Vfx Runtime | 5/5 (100.0%) | 5 | [Abrir índice](vfx-runtime/INDEX.md) |
 
 ## Critério do ✅
 

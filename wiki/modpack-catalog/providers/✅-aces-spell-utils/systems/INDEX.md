@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 14/21.**
+**Homologadas para perks (somente fichas detectadas): 15/21.**
 
-**Barra dos contratos técnicos estáticos:** `█████████████░░░░░░░ 66.7%`
+**Barra dos contratos técnicos estáticos:** `██████████████░░░░░░ 71.4%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -43,7 +43,7 @@
 | ✅ | Spell Animation Holders | [ficha/spell-animation-holders.md](spell-animation-holders.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Summon Spell Helper | [ficha/summon-spell-helper.md](summon-spell-helper.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Unused Summon Template | [ficha/unused-summon-template.md](unused-summon-template.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Vfx Client Payloads | [ficha/vfx-client-payloads.md](vfx-client-payloads.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Vfx Client Payloads | [ficha/vfx-client-payloads.md](vfx-client-payloads.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Wizard Spell Combo Ai | [ficha/wizard-spell-combo-ai.md](wizard-spell-combo-ai.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
