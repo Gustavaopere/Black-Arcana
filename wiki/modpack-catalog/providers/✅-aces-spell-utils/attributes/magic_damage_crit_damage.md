@@ -1,6 +1,6 @@
 # magic damage crit damage — Ace's Spell Utils 1.2.7.2
 
-**ID de atributo:** `aces_spell_utils:magic_damage_crit_damage` · **Tipo:** `PercentageAttribute` · **Status:** ⚠️ source-pinned / integração física e certificação de perk pendentes.
+**ID de atributo:** `aces_spell_utils:magic_damage_crit_damage` · **Tipo:** `PercentageAttribute` · **Status:** ✅ contrato estático source-pinned; hook e QA não homologados.
 
 ## Registro e parâmetros
 
@@ -28,6 +28,17 @@ Para n sucessos, antes dos arredondamentos float, o fator sobre o amount B de en
 O default multiplier `1.5` não significa 50% de dano extra em todo evento; precisa ocorrer proc e o valor é consumido pelo algoritmo com iterações sucessivas.
 
 - Ace's Spell Utils controla o consumidor e o registro de atributo. Iron's é autoridade sobre spells e recursos nativos; Black Arcana preserva casting, segurança de mundo, Strain, Corruption e Arcane Danger; RPG Skill Tree fornece apenas progressão por integração comprovada.
-- Build pinado do source usa Iron's `1.21.1-3.16.2`; o host físico informado no catálogo está em `3.16.3`. **Paridade binária e assinatura do hook atual: NOT_VERIFIED**.
+- Build pinado do source usa Iron's `1.21.1-3.16.2`; o host físico informado no catálogo está em `3.16.4`. **Paridade binária e assinatura do hook atual: NOT_VERIFIED**.
 - **Validação pendente:** confronto com JAR exato instalado, matriz de eventos com dano original/corrente/final, configuração real, side cliente/servidor, competição com atributos/perks de outros mods; `physical_qa=NOT_TESTED` e `mutating_hook=NOT_VERIFIED`.
 - Nenhuma alteração de runtime, registro extra, segunda rolagem de proc ou recompensa Mastery foi autorizada por esta ficha.
+
+## Contrato técnico estático — revisão 05/12/2026
+
+- **Identidade e parâmetros de registro:** ASAttributeRegistry.MAGIC_DAMAGE_CRIT_DAMAGE → aces_spell_utils:magic_damage_crit_damage; PercentageAttribute, default 1.5, min 1, max 100, syncable=true; inserção via EntityAttributeModificationEvent.
+- **Causalidade e consumidor:** magicDamageCriticalStrike(LivingIncomingDamageEvent):void, LOWEST. Atacante lógico LivingEntity, ambos atributos do par presentes, chance c>0.05, multiplicador m>1, SpellDamageSource.
+- **Cálculo:** B=amount corrente no ingresso, d=B; enquanto RNG nextFloat da vítima <=c e m>1, c-=1, d+=float(B*(m-1)), m*=0.85F; setAmount(d) após loop. As parcelas são float e acumuladas sobre B fixo. Multiplicador não é potência m^n; m0=1.5 permite até três parcelas positivas e fator aproximado 1.85875 se houver chance suficiente.
+- **Targeting:** Vítima e atacante do evento de dano existente; não cria novo alvo, ataque, alcance, área ou projétil.
+- **Custos:** Não consome mana, atributo, cooldown ou charge próprios; c e m são variáveis locais por callback, sem persistência de proc. Dano solicitado não equivale a HP perdido.
+- **Estado e autoria:** Se d>B e lado do atacante não cliente, solicita som de crítico (volume/pitch 1); Player.crit(vítima) ou ASUtils.spawnParticlesInCircle(16,0.75F,1.5F,0.15F,vítima,CRIT). Guarda de side dessa apresentação não é uma guarda global do cálculo. Sem estado persistente, sincronização própria de atributo além de syncable ou deduplicação por cast.
+- **Integração:** Observar valores dos dois atributos e amount no listener; não repetir RNG nem evento. Ambos listeners LOWEST podem agir no mesmo dano de projétil; ordem relativa não assegurada. Nenhum hook mutador homologado. `NO_MUTATION`, fail-closed.
+- **Reprodução:** fontes oficiais da revisão `a0b2f4c2fcfa938c8e47239279c77c2ef82647ac`: [ASAttributeRegistry.java](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/blob/a0b2f4c2fcfa938c8e47239279c77c2ef82647ac/src/main/java/net/acetheeldritchking/aces_spell_utils/registries/ASAttributeRegistry.java), [AcesSpellUtilsServerEvents.java](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/blob/a0b2f4c2fcfa938c8e47239279c77c2ef82647ac/src/main/java/net/acetheeldritchking/aces_spell_utils/events/AcesSpellUtilsServerEvents.java), [ASUtils.java](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/blob/a0b2f4c2fcfa938c8e47239279c77c2ef82647ac/src/main/java/net/acetheeldritchking/aces_spell_utils/utils/ASUtils.java). SHA-256 dos arquivos confrontados com [manifesto](../SOURCE-CATALOG-MANIFEST-1.2.7.2.json). Minecraft 1.21.1 / NeoForge / Java 21; mod `aces_spell_utils`, release `1.2.7.2-1.21.1`, JAR `aces_spell_utils-1.2.7.2-1.21.1.jar`, SHA-1 `8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca`, SHA-256 publisher `da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be` conforme [proveniência existente](../EVIDENCE-AND-PROVENANCE.md). Grau PINNED_SOURCE_WITH_RELEASE_SHA_ONLY; Iron's instalado 3.16.4 versus build Ace 3.16.2; não inferir equivalência binária, linkage ou QA. `physical_qa=NOT_TESTED`, `mutating_hook=NOT_VERIFIED`.

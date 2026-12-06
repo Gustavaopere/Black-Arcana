@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 7/19.**
+**Homologadas para perks (somente fichas detectadas): 11/19.**
 
-**Barra dos contratos técnicos estáticos:** `███████░░░░░░░░░░░░░ 36.8%`
+**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 57.9%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -30,10 +30,10 @@
 | ✅ | Hydro Magic Resist | [ficha/hydro_magic_resist.md](hydro_magic_resist.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Hydro Spell Power | [ficha/hydro_spell_power.md](hydro_spell_power.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Life Recovery | [ficha/life_recovery.md](life_recovery.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Magic Damage Crit Chance | [ficha/magic_damage_crit_chance.md](magic_damage_crit_chance.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Magic Damage Crit Damage | [ficha/magic_damage_crit_damage.md](magic_damage_crit_damage.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Magic Projectile Crit Chance | [ficha/magic_projectile_crit_chance.md](magic_projectile_crit_chance.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Magic Projectile Crit Damage | [ficha/magic_projectile_crit_damage.md](magic_projectile_crit_damage.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Magic Damage Crit Chance | [ficha/magic_damage_crit_chance.md](magic_damage_crit_chance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Magic Damage Crit Damage | [ficha/magic_damage_crit_damage.md](magic_damage_crit_damage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Magic Projectile Crit Chance | [ficha/magic_projectile_crit_chance.md](magic_projectile_crit_chance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Magic Projectile Crit Damage | [ficha/magic_projectile_crit_damage.md](magic_projectile_crit_damage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magic Projectile Damage | [ficha/magic_projectile_damage.md](magic_projectile_damage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mana Rend | [ficha/mana_rend.md](mana_rend.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mana Steal | [ficha/mana_steal.md](mana_steal.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
