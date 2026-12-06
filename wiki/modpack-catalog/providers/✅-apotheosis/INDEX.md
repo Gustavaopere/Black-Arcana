@@ -4,22 +4,179 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 0/0.**
+**Fichas catalogadas (somente fichas detectadas): 128/143.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ — não determinado`
+**Barra das fichas catalogadas:** `█████████████████░░░ 89.5%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/0.**
+**Homologadas para perks (somente fichas detectadas): 128/143.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ — não determinado`
+**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 89.5%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
+**Registro específico confirmado:** união de identidades: recorte stock histórico 8.8.0 (163) + cinco afixos novos no JAR físico 8.9.0; certificados históricos não transferidos, migração diferencial pendente, não universo integral: 168 ([fonte](EVIDENCE-8.9.0-PHYSICAL-DRIFT.md)). Outros sistemas/objetos podem existir.
+
 **Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; universo integral ainda depende de validação.
 
-*Nenhuma ficha individual detectada nesta árvore pelas regras conservadoras.* Isso **não significa zero** magias/habilidades: podem existir inventários agregados, JSONs, classes ou registros ainda não desmembrados.
+| Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
+|---|---|---|---|---|---|
+| ✅ | Adamantine | [affixes/armor/attribute/adamantine.md](affixes/armor/attribute/adamantine.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Aquatic | [affixes/armor/attribute/aquatic.md](affixes/armor/attribute/aquatic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Blessed | [affixes/armor/attribute/blessed.md](affixes/armor/attribute/blessed.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Elastic | [affixes/armor/attribute/elastic.md](affixes/armor/attribute/elastic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Fireproof | [affixes/armor/attribute/fireproof.md](affixes/armor/attribute/fireproof.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Fortunate | [affixes/armor/attribute/fortunate.md](affixes/armor/attribute/fortunate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gravitational | [affixes/armor/attribute/gravitational.md](affixes/armor/attribute/gravitational.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ironforged | [affixes/armor/attribute/ironforged.md](affixes/armor/attribute/ironforged.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Oxygenated | [affixes/armor/attribute/oxygenated.md](affixes/armor/attribute/oxygenated.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Spiritual | [affixes/armor/attribute/spiritual.md](affixes/armor/attribute/spiritual.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Stalwart | [affixes/armor/attribute/stalwart.md](affixes/armor/attribute/stalwart.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Steel Touched | [affixes/armor/attribute/steel-touched.md](affixes/armor/attribute/steel-touched.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Timekeeping | [affixes/armor/attribute/timekeeping.md](affixes/armor/attribute/timekeeping.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Unbound | [affixes/armor/attribute/unbound.md](affixes/armor/attribute/unbound.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Windswept | [affixes/armor/attribute/windswept.md](affixes/armor/attribute/windswept.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Winged | [affixes/armor/attribute/winged.md](affixes/armor/attribute/winged.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Blast Forged | [affixes/armor/dmg_reduction/blast-forged.md](affixes/armor/dmg_reduction/blast-forged.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Blockading | [affixes/armor/dmg_reduction/blockading.md](affixes/armor/dmg_reduction/blockading.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Deflective | [affixes/armor/dmg_reduction/deflective.md](affixes/armor/dmg_reduction/deflective.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Feathery | [affixes/armor/dmg_reduction/feathery.md](affixes/armor/dmg_reduction/feathery.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Grounded | [affixes/armor/dmg_reduction/grounded.md](affixes/armor/dmg_reduction/grounded.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Runed | [affixes/armor/dmg_reduction/runed.md](affixes/armor/dmg_reduction/runed.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Blinding | [affixes/armor/mob_effect/blinding.md](affixes/armor/mob_effect/blinding.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Bolstering | [affixes/armor/mob_effect/bolstering.md](affixes/armor/mob_effect/bolstering.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Bursting | [affixes/armor/mob_effect/bursting.md](affixes/armor/mob_effect/bursting.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Nimble | [affixes/armor/mob_effect/nimble.md](affixes/armor/mob_effect/nimble.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Revitalizing | [affixes/armor/mob_effect/revitalizing.md](affixes/armor/mob_effect/revitalizing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Steadfast | [affixes/boots/ability/steadfast.md](affixes/boots/ability/steadfast.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Surefooted | [affixes/boots/ability/surefooted.md](affixes/boots/ability/surefooted.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Unhurried | [affixes/boots/ability/unhurried.md](affixes/boots/ability/unhurried.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Enlightened | [affixes/breaker/ability/enlightened.md](affixes/breaker/ability/enlightened.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sandforming | [affixes/breaker/ability/sandforming.md](affixes/breaker/ability/sandforming.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Stoneforming | [affixes/breaker/ability/stoneforming.md](affixes/breaker/ability/stoneforming.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Supermassive | [affixes/breaker/ability/supermassive.md](affixes/breaker/ability/supermassive.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Destructive | [affixes/breaker/attribute/destructive.md](affixes/breaker/attribute/destructive.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Experienced | [affixes/breaker/attribute/experienced.md](affixes/breaker/attribute/experienced.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Lengthy | [affixes/breaker/attribute/lengthy.md](affixes/breaker/attribute/lengthy.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Submerged | [affixes/breaker/attribute/submerged.md](affixes/breaker/attribute/submerged.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Omnetic | [affixes/breaker/effect/omnetic.md](affixes/breaker/effect/omnetic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Radial | [affixes/breaker/effect/radial.md](affixes/breaker/effect/radial.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Prosperous | [affixes/breaker/enchantment/prosperous.md](affixes/breaker/enchantment/prosperous.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Spelunkers | [affixes/breaker/mob_effect/spelunkers.md](affixes/breaker/mob_effect/spelunkers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Swift | [affixes/breaker/mob_effect/swift.md](affixes/breaker/mob_effect/swift.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Lucky | [affixes/generic/attribute/lucky.md](affixes/generic/attribute/lucky.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Telepathic | [affixes/generic/telepathic.md](affixes/generic/telepathic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Berserking | [affixes/melee/attribute/berserking.md](affixes/melee/attribute/berserking.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Forceful | [affixes/melee/attribute/forceful.md](affixes/melee/attribute/forceful.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Giant Slaying | [affixes/melee/attribute/giant_slaying.md](affixes/melee/attribute/giant_slaying.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Glacial | [affixes/melee/attribute/glacial.md](affixes/melee/attribute/glacial.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Graceful | [affixes/melee/attribute/graceful.md](affixes/melee/attribute/graceful.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Infernal | [affixes/melee/attribute/infernal.md](affixes/melee/attribute/infernal.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Intricate | [affixes/melee/attribute/intricate.md](affixes/melee/attribute/intricate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Lacerating | [affixes/melee/attribute/lacerating.md](affixes/melee/attribute/lacerating.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Lengthy | [affixes/melee/attribute/lengthy.md](affixes/melee/attribute/lengthy.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Murderous | [affixes/melee/attribute/murderous.md](affixes/melee/attribute/murderous.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Piercing | [affixes/melee/attribute/piercing.md](affixes/melee/attribute/piercing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Vampiric | [affixes/melee/attribute/vampiric.md](affixes/melee/attribute/vampiric.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Violent | [affixes/melee/attribute/violent.md](affixes/melee/attribute/violent.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Cleaving | [affixes/melee/cleaving.md](affixes/melee/cleaving.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Executing | [affixes/melee/executing.md](affixes/melee/executing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Festive | [affixes/melee/festive.md](affixes/melee/festive.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Bloodletting | [affixes/melee/mob_effect/bloodletting.md](affixes/melee/mob_effect/bloodletting.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Caustic | [affixes/melee/mob_effect/caustic.md](affixes/melee/mob_effect/caustic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Elusive | [affixes/melee/mob_effect/elusive.md](affixes/melee/mob_effect/elusive.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Omniscient | [affixes/melee/mob_effect/omniscient.md](affixes/melee/mob_effect/omniscient.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sophisticated | [affixes/melee/mob_effect/sophisticated.md](affixes/melee/mob_effect/sophisticated.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Weakening | [affixes/melee/mob_effect/weakening.md](affixes/melee/mob_effect/weakening.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Thunderstruck | [affixes/melee/thunderstruck.md](affixes/melee/thunderstruck.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Agile | [affixes/ranged/attribute/agile.md](affixes/ranged/attribute/agile.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Elven | [affixes/ranged/attribute/elven.md](affixes/ranged/attribute/elven.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Streamlined | [affixes/ranged/attribute/streamlined.md](affixes/ranged/attribute/streamlined.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Windswept | [affixes/ranged/attribute/windswept.md](affixes/ranged/attribute/windswept.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Prosperous | [affixes/ranged/enchantment/prosperous.md](affixes/ranged/enchantment/prosperous.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Magical | [affixes/ranged/magical.md](affixes/ranged/magical.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Acidic | [affixes/ranged/mob_effect/acidic.md](affixes/ranged/mob_effect/acidic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Blighted | [affixes/ranged/mob_effect/blighted.md](affixes/ranged/mob_effect/blighted.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Deathbound | [affixes/ranged/mob_effect/deathbound.md](affixes/ranged/mob_effect/deathbound.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ensnaring | [affixes/ranged/mob_effect/ensnaring.md](affixes/ranged/mob_effect/ensnaring.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Fleeting | [affixes/ranged/mob_effect/fleeting.md](affixes/ranged/mob_effect/fleeting.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Grievous | [affixes/ranged/mob_effect/grievous.md](affixes/ranged/mob_effect/grievous.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ivy Laced | [affixes/ranged/mob_effect/ivy_laced.md](affixes/ranged/mob_effect/ivy_laced.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Shulkers | [affixes/ranged/mob_effect/shulkers.md](affixes/ranged/mob_effect/shulkers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Spectral | [affixes/ranged/spectral.md](affixes/ranged/spectral.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gardening | [affixes/shears/effect/gardening.md](affixes/shears/effect/gardening.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Leafforming | [affixes/shears/effect/leafforming.md](affixes/shears/effect/leafforming.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ironforged | [affixes/shield/attribute/ironforged.md](affixes/shield/attribute/ironforged.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Stalwart | [affixes/shield/attribute/stalwart.md](affixes/shield/attribute/stalwart.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Steel Touched | [affixes/shield/attribute/steel_touched.md](affixes/shield/attribute/steel_touched.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Catalyzing | [affixes/shield/catalyzing.md](affixes/shield/catalyzing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Devilish | [affixes/shield/mob_effect/devilish.md](affixes/shield/mob_effect/devilish.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Galvanizing | [affixes/shield/mob_effect/galvanizing.md](affixes/shield/mob_effect/galvanizing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Reinforcing | [affixes/shield/mob_effect/reinforcing.md](affixes/shield/mob_effect/reinforcing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Venomous | [affixes/shield/mob_effect/venomous.md](affixes/shield/mob_effect/venomous.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Withering | [affixes/shield/mob_effect/withering.md](affixes/shield/mob_effect/withering.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Psychic | [affixes/shield/psychic.md](affixes/shield/psychic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Retreating | [affixes/shield/retreating.md](affixes/shield/retreating.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Nullifying | [affixes/weapon/attribute/nullifying.md](affixes/weapon/attribute/nullifying.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Runebreaking | [affixes/weapon/attribute/runebreaking.md](affixes/weapon/attribute/runebreaking.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Shredding | [affixes/weapon/attribute/shredding.md](affixes/weapon/attribute/shredding.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Random Affix Items | [augmentations/random_affix_items.md](augmentations/random_affix_items.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Craig | [elites/craig.md](elites/craig.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Honeyed Archer | [elites/honeyed_archer.md](elites/honeyed_archer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Undead Knight | [elites/undead_knight.md](elites/undead_knight.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Withering Archer | [elites/withering_archer.md](elites/withering_archer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ballast | [gems/core/ballast.md](gems/core/ballast.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Brawlers | [gems/core/brawlers.md](gems/core/brawlers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Breach | [gems/core/breach.md](gems/core/breach.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Combatant | [gems/core/combatant.md](gems/core/combatant.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Guardian | [gems/core/guardian.md](gems/core/guardian.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Lightning | [gems/core/lightning.md](gems/core/lightning.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Lunar | [gems/core/lunar.md](gems/core/lunar.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Samurai | [gems/core/samurai.md](gems/core/samurai.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Slipstream | [gems/core/slipstream.md](gems/core/slipstream.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Solar | [gems/core/solar.md](gems/core/solar.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Splendor | [gems/core/splendor.md](gems/core/splendor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Tyrannical | [gems/core/tyrannical.md](gems/core/tyrannical.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Warlord | [gems/core/warlord.md](gems/core/warlord.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Earth | [gems/overworld/earth.md](gems/overworld/earth.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Royalty | [gems/overworld/royalty.md](gems/overworld/royalty.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Verdant Ruin | [gems/overworld/verdant_ruin.md](gems/overworld/verdant_ruin.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Endersurge | [gems/the_end/endersurge.md](gems/the_end/endersurge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mageslayer | [gems/the_end/mageslayer.md](gems/the_end/mageslayer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Blood Lord | [gems/the_nether/blood_lord.md](gems/the_nether/blood_lord.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Inferno | [gems/the_nether/inferno.md](gems/the_nether/inferno.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Molten Breach | [gems/the_nether/molten_breach.md](gems/the_nether/molten_breach.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Forest | [gems/twilight/forest.md](gems/twilight/forest.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Queen | [gems/twilight/queen.md](gems/twilight/queen.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Blaze The Nether | [invaders/blaze-the-nether.md](invaders/blaze-the-nether.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Bogged In Wet Overworld | [invaders/bogged-in-wet-overworld.md](invaders/bogged-in-wet-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Bogged Overworld | [invaders/bogged-overworld.md](invaders/bogged-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Breeze Overworld | [invaders/breeze-overworld.md](invaders/breeze-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Enderman Overworld | [invaders/enderman-overworld.md](invaders/enderman-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Enderman The End | [invaders/enderman-the-end.md](invaders/enderman-the-end.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Common | [rarities/common.md](rarities/common.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Epic | [rarities/epic.md](rarities/epic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mythic | [rarities/mythic.md](rarities/mythic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Rare | [rarities/rare.md](rarities/rare.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Uncommon | [rarities/uncommon.md](rarities/uncommon.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Ascent | [world-tiers/ascent.md](world-tiers/ascent.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Frontier | [world-tiers/frontier.md](world-tiers/frontier.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Haven | [world-tiers/haven.md](world-tiers/haven.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Pinnacle | [world-tiers/pinnacle.md](world-tiers/pinnacle.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Summit | [world-tiers/summit.md](world-tiers/summit.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
+## Subpastas
+
+| Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
+|---|---|---:|---:|---|
+| ✅ | Affixes | 99/99 (100.0%) | 99 | [Abrir índice](affixes/INDEX.md) |
+| ✅ | Augmentations | 1/1 (100.0%) | 1 | [Abrir índice](augmentations/INDEX.md) |
+| ✅ | Elites | 4/4 (100.0%) | 4 | [Abrir índice](elites/INDEX.md) |
+| ⚠️ | Gems | 18/23 (78.3%) | 18 | [Abrir índice](gems/INDEX.md) |
+| ⚠️ | Invaders | 0/6 (0.0%) | 0 | [Abrir índice](invaders/INDEX.md) |
+| ✅ | Rarities | 5/5 (100.0%) | 5 | [Abrir índice](rarities/INDEX.md) |
+| ⚠️ | World Tiers | 1/5 (20.0%) | 1 | [Abrir índice](world-tiers/INDEX.md) |
 
 ## Critério do ✅
 

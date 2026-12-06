@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 11/12.**
+**Fichas catalogadas (somente fichas detectadas): 12/13.**
 
-**Barra das fichas catalogadas:** `██████████████████░░ 91.7%`
+**Barra das fichas catalogadas:** `██████████████████░░ 92.3%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 11/12.**
+**Homologadas para perks (somente fichas detectadas): 12/13.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████████░░ 91.7%`
+**Barra dos contratos técnicos estáticos:** `██████████████████░░ 92.3%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -32,12 +32,14 @@
 | ✅ | Tendon Whip | [actions/tendon-whip.md](actions/tendon-whip.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Vine Lasso | [actions/vine-lasso.md](actions/vine-lasso.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Void Worm Summoning | [actions/void-worm-summoning.md](actions/void-worm-summoning.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Exsanguination | [effects/exsanguination.md](effects/exsanguination.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
 | ⚠️ | Actions | 11/12 (91.7%) | 11 | [Abrir índice](actions/INDEX.md) |
+| ✅ | Effects | 1/1 (100.0%) | 1 | [Abrir índice](effects/INDEX.md) |
 
 ## Critério do ✅
 

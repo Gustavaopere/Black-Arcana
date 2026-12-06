@@ -2,31 +2,31 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 3/7.**
+**Fichas catalogadas (somente fichas detectadas): 7/7.**
 
-**Barra das fichas catalogadas:** `████████░░░░░░░░░░░░ 42.9%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 3/7.**
+**Homologadas para perks (somente fichas detectadas): 7/7.**
 
-**Barra dos contratos técnicos estáticos:** `████████░░░░░░░░░░░░ 42.9%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
 | ✅ | End Mayhem | [ficha/end-mayhem.md](end-mayhem.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Fire Fist | [ficha/fire-fist.md](fire-fist.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ice Age | [ficha/ice-age.md](ice-age.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ice Chamber | [ficha/ice-chamber.md](ice-chamber.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Megido | [ficha/megido.md](megido.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Summon Shadows | [ficha/summon-shadows.md](summon-shadows.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Switcheroo | [ficha/switcheroo.md](switcheroo.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ice Chamber | [ficha/ice-chamber.md](ice-chamber.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Megido | [ficha/megido.md](megido.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Summon Shadows | [ficha/summon-shadows.md](summon-shadows.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Switcheroo | [ficha/switcheroo.md](switcheroo.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

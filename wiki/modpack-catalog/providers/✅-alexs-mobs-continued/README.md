@@ -1,6 +1,8 @@
-# Alex's Mobs Continued — 2.1.13
+# Alex's Mobs Continued — 2.1.13 / 2.3.0
 
-Status: `⚠️ HISTORICAL PUBLISHER SCOPE DOCUMENTED / SIBLING MAIN MODLIST ENTRY RECONFIRMED AT 2.1.13 / PHYSICAL ARTIFACT DIVERGENCE 2.3.0 REGISTERED / PHYSICAL RUNTIME QA NOT TESTED / 3 SUPERNATURAL ROOTS IN OBSERVED ARTIFACT / 3 OF 3 STATIC CONTRACTS CERTIFIED IN OBSERVED SCOPE / PROVIDER UNIVERSE NOT CLOSED / NO_MUTATION`
+Status: `⚠️ 12/13 STATIC CONTRACTS IN OBSERVED SCOPE / PUBLISHER 2.3.0 MATCHES HISTORICAL PHYSICAL FINGERPRINT / MODLIST 2.1.13 / PROVIDER UNIVERSE NOT CLOSED / NO_MUTATION`
+
+**Estado vigente da branch (05/12/2026):** 12 ações (11 certificadas) e 1 efeito independente ([Exsanguination](effects/exsanguination.md), certificado). Todos os 12 contratos atuais ancorados no publisher 2.3.0, coincidente com hash físico observado em 29/11. Modlist publicada ainda 2.1.13. Enderiophage Rocket parcial e demais efeitos/encantamentos/tipos de dano requerem delimitação. [Índice](INDEX.md) · [Diferencial vigente](ARTIFACT-VERSION-DIVERGENCE-2.3.0.md). As contagens e auditorias 2.1.13 abaixo são histórico, não o denominador atual. Sem hook ou QA física homologados.
 
 ## Identidade registrada na modlist atual do sibling
 
