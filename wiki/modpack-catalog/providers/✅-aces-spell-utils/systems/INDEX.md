@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 8/21.**
+**Homologadas para perks (somente fichas detectadas): 12/21.**
 
-**Barra dos contratos técnicos estáticos:** `███████░░░░░░░░░░░░░ 38.1%`
+**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 57.1%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -31,14 +31,14 @@
 | ✅ | Domain Entity Runtime | [ficha/domain-entity-runtime.md](domain-entity-runtime.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Emissive Geo Armor Rendering | [ficha/emissive-geo-armor-rendering.md](emissive-geo-armor-rendering.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Geo Armor Attribute Helper | [ficha/geo-armor-attribute-helper.md](geo-armor-attribute-helper.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Imbue Curios | [ficha/imbue-curios.md](imbue-curios.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Imbue Staves | [ficha/imbue-staves.md](imbue-staves.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Imbue Curios | [ficha/imbue-curios.md](imbue-curios.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Imbue Staves | [ficha/imbue-staves.md](imbue-staves.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Keep Inventory Companion | [ficha/keep-inventory-companion.md](keep-inventory-companion.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Loot Bag Helper | [ficha/loot-bag-helper.md](loot-bag-helper.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Loot Bag Helper | [ficha/loot-bag-helper.md](loot-bag-helper.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mace Casting Family | [ficha/mace-casting-family.md](mace-casting-family.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magic Gun Casting | [ficha/magic-gun-casting.md](magic-gun-casting.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Passive Ability Spellbooks | [ficha/passive-ability-spellbooks.md](passive-ability-spellbooks.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Passive Cooldown Curios | [ficha/passive-cooldown-curios.md](passive-cooldown-curios.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Passive Cooldown Curios | [ficha/passive-cooldown-curios.md](passive-cooldown-curios.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Roar Command Visual Triggers | [ficha/roar-command-visual-triggers.md](roar-command-visual-triggers.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Spell Animation Holders | [ficha/spell-animation-holders.md](spell-animation-holders.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Summon Spell Helper | [ficha/summon-spell-helper.md](summon-spell-helper.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |

@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 64/118.**
+**Homologadas para perks (somente fichas detectadas): 68/118.**
 
-**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░ 54.2%`
+**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 57.6%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -109,14 +109,14 @@
 | ✅ | Domain Entity Runtime | [systems/domain-entity-runtime.md](systems/domain-entity-runtime.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Emissive Geo Armor Rendering | [systems/emissive-geo-armor-rendering.md](systems/emissive-geo-armor-rendering.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Geo Armor Attribute Helper | [systems/geo-armor-attribute-helper.md](systems/geo-armor-attribute-helper.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Imbue Curios | [systems/imbue-curios.md](systems/imbue-curios.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Imbue Staves | [systems/imbue-staves.md](systems/imbue-staves.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Imbue Curios | [systems/imbue-curios.md](systems/imbue-curios.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Imbue Staves | [systems/imbue-staves.md](systems/imbue-staves.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Keep Inventory Companion | [systems/keep-inventory-companion.md](systems/keep-inventory-companion.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Loot Bag Helper | [systems/loot-bag-helper.md](systems/loot-bag-helper.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Loot Bag Helper | [systems/loot-bag-helper.md](systems/loot-bag-helper.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mace Casting Family | [systems/mace-casting-family.md](systems/mace-casting-family.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magic Gun Casting | [systems/magic-gun-casting.md](systems/magic-gun-casting.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Passive Ability Spellbooks | [systems/passive-ability-spellbooks.md](systems/passive-ability-spellbooks.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Passive Cooldown Curios | [systems/passive-cooldown-curios.md](systems/passive-cooldown-curios.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Passive Cooldown Curios | [systems/passive-cooldown-curios.md](systems/passive-cooldown-curios.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Roar Command Visual Triggers | [systems/roar-command-visual-triggers.md](systems/roar-command-visual-triggers.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Spell Animation Holders | [systems/spell-animation-holders.md](systems/spell-animation-holders.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Summon Spell Helper | [systems/summon-spell-helper.md](systems/summon-spell-helper.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -157,7 +157,7 @@
 | ✅ | Payloads | 8/8 (100.0%) | 2 | [Abrir índice](payloads/INDEX.md) |
 | ✅ | Rarities | 8/8 (100.0%) | 8 | [Abrir índice](rarities/INDEX.md) |
 | ✅ | Schools | 3/3 (100.0%) | 3 | [Abrir índice](schools/INDEX.md) |
-| ✅ | Systems | 21/21 (100.0%) | 8 | [Abrir índice](systems/INDEX.md) |
+| ✅ | Systems | 21/21 (100.0%) | 12 | [Abrir índice](systems/INDEX.md) |
 | ✅ | Tags | 14/14 (100.0%) | 14 | [Abrir índice](tags/INDEX.md) |
 | ✅ | Vfx Runtime | 5/5 (100.0%) | 0 | [Abrir índice](vfx-runtime/INDEX.md) |
 

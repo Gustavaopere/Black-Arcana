@@ -2,6 +2,182 @@
   "schema_version": 1,
   "definition": "COMPLETE_PERK_READY denotes complete scoped STATIC technical catalog of one object with version, targeting applicability and bounded evidence; it NEVER certifies a mutating hook, live gameplay, installed config or provider-wide 100%.",
   "objects": {
+    "✅-aces-spell-utils/systems/imbue-curios.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/imbue-curios.md",
+          "reason": "ImbueableCurioItem e PresetImbueCurio extends SimpleDescriptiveCurio implements IPresetSpellContainer; slotIdentifier vem do consumidor."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/imbue-curios.md",
+          "reason": "initializeSpellContainer(ItemStack) retorna em null; base exige CurioBaseItem e ausência de container, usa ISpellContainer.set. Preset não exige tipo de item no callback, apenas ausência de container; resolve holders lazy no Item, adiciona entradas e grava componente imutável."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/imbue-curios.md",
+          "reason": "Base create(1,true,false), preset create(1,true,true). No host 3.16.4 addSpell usa getNextAvailableIndex e addSpellAtIndex aceita índice válido, slot vazio e spell ainda ausente; retorno boolean ignorado por Ace. Capacidade 1: primeira entrada admitida ocupa o slot e demais não expandem capacidade. Flags wheel/mustEquip e locked=true são declarativas; nível vem do holder, sem clamp local."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/imbue-curios.md",
+          "reason": "ItemStack passado ao inicializador e slot do consumidor; nenhum targeting ofensivo, raio ou projétil."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/imbue-curios.md",
+          "reason": "Nenhum cast, mana, cooldown, consumo ou dano próprios. Host liquida eventual cast."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/imbue-curios.md",
+          "reason": "Host ItemStackMixin injeta na cauda de <init>(ItemLike,int,PatchedDataComponentMap); ISpellContainer.isSpellContainer exige stack não vazio e componente presente. Cache de presets no Item, não jogador. SpellContainer.CODEC persiste maxSpells, spellWheel, mustEquip, improved e slots id/index/level/locked; STREAM_CODEC serializa flags e slots. Não assumir linkage ou execução física. Preservar container existente; NO_MUTATION, fail-closed."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/imbue-curios.md",
+          "reason": "Fontes Ace textuais relidas e SHA-256 comparados com manifesto; hash da ficha anterior conferido. Para recipientes, host oficial 3.16.4: api/spells/ISpellContainer.java, capabilities/magic/SpellContainer.java, api/registry/SpellDataRegistryHolder.java, mixin/ItemStackMixin.java, no pin https://github.com/iron431/Irons-Spells-n-Spellbooks/tree/3d6165c75f374e2924016201699f4aa1f573baea/src/main/java/io/redspace/ironsspellbooks. Sem afirmar igualdade binária ou QA."
+        }
+      }
+    },
+    "✅-aces-spell-utils/systems/imbue-staves.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/imbue-staves.md",
+          "reason": "ImbueableStaffItem e PresetImbueStaffItem extends StaffItem implements IPresetSpellContainer."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/imbue-staves.md",
+          "reason": "Base initializeSpellContainer(ItemStack) exige não null, StaffItem e ausência de container; preset exige não null e ausência de container, resolve holders lazy, adiciona cada spell e grava componente imutável."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/imbue-staves.md",
+          "reason": "Base create(1,true,false), preset create(spells.size(),true,false). addSpellAtIndex host exige índice válido, slot vazio e ausência da mesma spell; entradas repetidas são rejeitadas, retorno ignorado, portanto capacidade da lista não garante igual número de slots ativos. locked=true; nível do holder, sem clamp Ace. Lista vazia cria capacidade zero."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/imbue-staves.md",
+          "reason": "ItemStack do staff; nenhum inimigo, alcance, LOS, área ou projétil próprios."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/imbue-staves.md",
+          "reason": "Nenhum cast ou custo neste inicializador. StaffItem e host governam uso posterior."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/imbue-staves.md",
+          "reason": "Host ItemStackMixin injeta na cauda de <init>(ItemLike,int,PatchedDataComponentMap); ISpellContainer.isSpellContainer exige stack não vazio e componente presente. SpellContainer.CODEC e STREAM_CODEC definem slots/flags; cache de holders resolvidos é por Item. Não alterar cache ou duplicar container/cast; NO_MUTATION, fail-closed."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/imbue-staves.md",
+          "reason": "Fontes Ace textuais relidas e SHA-256 comparados com manifesto; hash da ficha anterior conferido. Para recipientes, host oficial 3.16.4: api/spells/ISpellContainer.java, capabilities/magic/SpellContainer.java, api/registry/SpellDataRegistryHolder.java, mixin/ItemStackMixin.java, no pin https://github.com/iron431/Irons-Spells-n-Spellbooks/tree/3d6165c75f374e2924016201699f4aa1f573baea/src/main/java/io/redspace/ironsspellbooks. Sem afirmar igualdade binária ou QA."
+        }
+      }
+    },
+    "✅-aces-spell-utils/systems/loot-bag-helper.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/loot-bag-helper.md",
+          "reason": "LootBagItem extends Item; construtores (Properties,ResourceLocation) e (Properties,ResourceLocation,ParticleOptions)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/loot-bag-helper.md",
+          "reason": "use(Level,Player,InteractionHand): apenas servidor ServerLevel consulta tabela reloadable; constrói LootParams ENTITY com usuário em THIS_ENTITY/LAST_DAMAGE_PLAYER e opcionais ATTACKING_ENTITY/DIRECT_ATTACKING_ENTITY, ORIGIN posição, DAMAGE_SOURCE playerAttack(player), luck do jogador. getRandomItems uma vez e player.drop(stack,true) para cada resultado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/loot-bag-helper.md",
+          "reason": "Partícula definida ou HAPPY_VILLAGER; ASUtils.spawnParticlesInCircle(8,0.55F,0.5F,0.1F,...), passo 45 graus por divisão inteira 360/count; 8 emissões, quantidade 1, offsets zero. Som BUNDLE_DROP_CONTENTS volume/pitch 1. Pesos e quantidade da tabela carregada, sem multiplicador local."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/loot-bag-helper.md",
+          "reason": "Usuário e sua posição; contexto sintético, não aplica ataque nem busca alvo. Raio visual não é área de loot."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/loot-bag-helper.md",
+          "reason": "Fora da guarda server, !isCreative reduz mainhand em 1, independentemente de usedHand; retorna success(stack da mão usada). Nenhum mana/cooldown ou rollback local. Offhand pode consumir outro item; não confundir retorno com entrega."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/loot-bag-helper.md",
+          "reason": "Tabela e partícula são parâmetros de construção; host controla loot/drop e reload. Nenhuma garantia de pickup, cancelamento, recompensa única ou efeito de luck. QA mãos, creative, drops negados, tabela vazia e cliente/servidor. NO_MUTATION, fail-closed."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/loot-bag-helper.md",
+          "reason": "Fontes Ace textuais relidas e SHA-256 comparados com manifesto; hash da ficha anterior conferido. Para recipientes, host oficial 3.16.4: api/spells/ISpellContainer.java, capabilities/magic/SpellContainer.java, api/registry/SpellDataRegistryHolder.java, mixin/ItemStackMixin.java, no pin https://github.com/iron431/Irons-Spells-n-Spellbooks/tree/3d6165c75f374e2924016201699f4aa1f573baea/src/main/java/io/redspace/ironsspellbooks. Sem afirmar igualdade binária ou QA."
+        }
+      }
+    },
+    "✅-aces-spell-utils/systems/passive-cooldown-curios.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/passive-cooldown-curios.md",
+          "reason": "FlatCooldownPassiveAbilityCurio extends SimpleDescriptiveCurio; SheathCurioItem é subclass abstrata sem implementação de efeito; slotIdentifier é argumento de construtor."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/passive-cooldown-curios.md",
+          "reason": "tryProcCooldown(Player): se player.getCooldowns().isOnCooldown(this) retorna false; caso contrário addCooldown(this,getCooldownTicks()) e true. getCooldownTicks() protected abstract int; consumidor decide quando chamar."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/passive-cooldown-curios.md",
+          "reason": "Cooldown literal em ticks do subclass, chave Item por jogador, sem redução ou clamp local. Tooltip chama Utils.timeFromTicks(getCooldownTicks(),1) e usa tradução tooltip.irons_spellbooks.passive_ability."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/passive-cooldown-curios.md",
+          "reason": "Player recebido, sem validação de slot/equip, alvo, range, LOS ou chance."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/passive-cooldown-curios.md",
+          "reason": "Gate pode iniciar antes de efeito; não confirma proc, não cobra mana nem dá refund ou testa dano. Nenhum trigger automático."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/passive-cooldown-curios.md",
+          "reason": "API nativa de gate; subclasses são responsáveis por condições e efeito. Sem guarda local de lado, não usar retorno true como confirmação de liquidação/Mastery. Curios/host controlam equipamento e cooldown; NO_MUTATION, fail-closed."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/passive-cooldown-curios.md",
+          "reason": "Fontes Ace textuais relidas e SHA-256 comparados com manifesto; hash da ficha anterior conferido. Para recipientes, host oficial 3.16.4: api/spells/ISpellContainer.java, capabilities/magic/SpellContainer.java, api/registry/SpellDataRegistryHolder.java, mixin/ItemStackMixin.java, no pin https://github.com/iron431/Irons-Spells-n-Spellbooks/tree/3d6165c75f374e2924016201699f4aa1f573baea/src/main/java/io/redspace/ironsspellbooks. Sem afirmar igualdade binária ou QA."
+        }
+      }
+    },
     "✅-aces-spell-utils/systems/emissive-geo-armor-rendering.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",

@@ -1,6 +1,6 @@
 # ImbueableCurioItem e PresetImbueCurio
 
-**Provider:** Ace's Spell Utils `1.2.7.2-1.21.1` · **tipo:** família de API/runtime compartilhado · **estado:** ⚠️ ficha source-pinned, não perk-ready.
+**Provider:** Ace's Spell Utils `1.2.7.2-1.21.1` · **tipo:** família de API/runtime compartilhado · **estado:** ✅ contrato técnico estático source-pinned; hook e QA não homologados.
 
 ## Identidade técnica e fonte
 
@@ -27,6 +27,17 @@ Não há **um registro de `AbstractSpell` próprio** para esta família de helpe
 
 O slot, possíveis spells e recursos não são universais; não criar automaticamente um cast, bônus ou mana por equipar e não duplicar os containers de Iron's.
 
-**Black Arcana** permanece autoridade sobre seus próprios casts, domains, rituais, Strain, Corruption e WorldEffectPolicy; **Iron's** permanece autoridade de recursos/casting host; **RPG Skill Tree** apenas de progressão/gates por contrato comprovado. Não duplicar execução de provider. O `build.gradle` do source fixa a dependência Iron's `3.16.2`; o pack informa `3.16.3`. Não há comprovação de compilação/teste desse conjunto de versões.
+**Black Arcana** permanece autoridade sobre seus próprios casts, domains, rituais, Strain, Corruption e WorldEffectPolicy; **Iron's** permanece autoridade de recursos/casting host; **RPG Skill Tree** apenas de progressão/gates por contrato comprovado. Não duplicar execução de provider. O `build.gradle` do source fixa a dependência Iron's `3.16.2`; a modlist atual declara `3.16.4`. Não há comprovação de compilação/teste desse conjunto de versões.
 
-**Evidência/QA:** `source_pinned=true`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`. Faltam confronto com JAR instalado, contrato host 3.16.3, ordenação dos eventos, datapack/config e QA cliente/servidor. **+0 magias semânticas, +0 certificações estáticas.**
+**Evidência/QA:** `source_pinned=true`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`. Paridade binária, ordenação física dos eventos, datapack/config e QA cliente/servidor não verificados; limites estáticos abaixo. **+0 magias semânticas.**
+
+## Contrato técnico estático — revisão 06/12/2026
+
+- **Identidade:** ImbueableCurioItem e PresetImbueCurio extends SimpleDescriptiveCurio implements IPresetSpellContainer; slotIdentifier vem do consumidor.
+- **Causalidade:** initializeSpellContainer(ItemStack) retorna em null; base exige CurioBaseItem e ausência de container, usa ISpellContainer.set. Preset não exige tipo de item no callback, apenas ausência de container; resolve holders lazy no Item, adiciona entradas e grava componente imutável.
+- **Parâmetros:** Base create(1,true,false), preset create(1,true,true). No host 3.16.4 addSpell usa getNextAvailableIndex e addSpellAtIndex aceita índice válido, slot vazio e spell ainda ausente; retorno boolean ignorado por Ace. Capacidade 1: primeira entrada admitida ocupa o slot e demais não expandem capacidade. Flags wheel/mustEquip e locked=true são declarativas; nível vem do holder, sem clamp local.
+- **Targeting:** ItemStack passado ao inicializador e slot do consumidor; nenhum targeting ofensivo, raio ou projétil.
+- **Custos:** Nenhum cast, mana, cooldown, consumo ou dano próprios. Host liquida eventual cast.
+- **Estado, autoria e integração:** Host ItemStackMixin injeta na cauda de <init>(ItemLike,int,PatchedDataComponentMap); ISpellContainer.isSpellContainer exige stack não vazio e componente presente. Cache de presets no Item, não jogador. SpellContainer.CODEC persiste maxSpells, spellWheel, mustEquip, improved e slots id/index/level/locked; STREAM_CODEC serializa flags e slots. Não assumir linkage ou execução física. Preservar container existente; NO_MUTATION, fail-closed.
+- **Reprodução:** [ImbueableCurioItem.java](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/blob/a0b2f4c2fcfa938c8e47239279c77c2ef82647ac/src/main/java/net/acetheeldritchking/aces_spell_utils/items/curios/ImbueableCurioItem.java), [PresetImbueCurio.java](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/blob/a0b2f4c2fcfa938c8e47239279c77c2ef82647ac/src/main/java/net/acetheeldritchking/aces_spell_utils/items/curios/PresetImbueCurio.java). Fontes Ace textuais relidas e SHA-256 comparados com manifesto; hash da ficha anterior conferido. Para recipientes, host oficial 3.16.4: api/spells/ISpellContainer.java, capabilities/magic/SpellContainer.java, api/registry/SpellDataRegistryHolder.java, mixin/ItemStackMixin.java, no pin https://github.com/iron431/Irons-Spells-n-Spellbooks/tree/3d6165c75f374e2924016201699f4aa1f573baea/src/main/java/io/redspace/ironsspellbooks. Sem afirmar igualdade binária ou QA.
+- **Proveniência:** Minecraft 1.21.1 / NeoForge 21.1.250 / Java 21; mod `aces_spell_utils`, release `1.2.7.2-1.21.1`, JAR `aces_spell_utils-1.2.7.2-1.21.1.jar`; SHA-1 `8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca`, SHA-256 publisher `da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be`. [Proveniência](../EVIDENCE-AND-PROVENANCE.md), [manifesto](../SOURCE-CATALOG-MANIFEST-1.2.7.2.json). Grau `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`; build Ace 3.16.2, host declarado 3.16.4. `NO_MUTATION`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`.
