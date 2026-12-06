@@ -122,3 +122,7 @@ O inventário anterior de 12 tipos de Machine Gem não é alterado. Três superf
 ## Auditoria SHA-exata — 05/12/2026
 
 A [nova evidência causal](EXACT-1.0.6-CAUSAL-EVIDENCE.md) confirma 12 JSONs regulares de gemas e 12 membros do enum, com valores declarativos e defaults de código distintos. As três fichas existentes foram aprofundadas a partir do bytecode verificado. O registro histórico acima permanece como checkpoint anterior; não representa o estado da evidência atual. Os valores efetivos dependem da configuração e da combinação de gemas. Nenhum certificado foi promovido sem demonstração do consumidor.
+
+### Individualização dos objetos — mesmo PR canônico
+
+As 12 gemas têm agora fichas próprias, além de Kinetic Pylon e Rotation. São **14 fichas observadas, 0 certificadas**; não 14 magias. O inventário de objetos relevantes ainda não está fechado. Os novos contratos incluem fórmulas e guards estáticos dos helpers de máquina, com lacunas explícitas nos consumidores. [Índice](INDEX.md) · [prova SHA-exata](EXACT-1.0.6-CAUSAL-EVIDENCE.md). A segunda passagem de bindings e consumidores está registrada no [run 47588713599](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47588713599), sem conclusão presumida.
