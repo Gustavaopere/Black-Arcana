@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 11/11.**
+**Fichas catalogadas (somente fichas detectadas): 26/26.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 11/11.**
+**Homologadas para perks (somente fichas detectadas): 26/26.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -20,9 +20,20 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
+| ✅ | Ascent Spawner Upgrade Rune | [ficha/ascent-spawner-upgrade-rune.md](ascent-spawner-upgrade-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Boss Summoner | [ficha/boss-summoner.md](boss-summoner.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Burning Spawner Rune | [ficha/burning-spawner-rune.md](burning-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Echoing Spawner Rune | [ficha/echoing-spawner-rune.md](echoing-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Frontier Spawner Upgrade Rune | [ficha/frontier-spawner-upgrade-rune.md](frontier-spawner-upgrade-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gem Purity Upgrade | [ficha/gem-purity-upgrade.md](gem-purity-upgrade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ignore Conditions Spawner Rune | [ficha/ignore-conditions-spawner-rune.md](ignore-conditions-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ignore Light Spawner Rune | [ficha/ignore-light-spawner-rune.md](ignore-light-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ignore Players Spawner Rune | [ficha/ignore-players-spawner-rune.md](ignore-players-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Initial Health Spawner Rune | [ficha/initial-health-spawner-rune.md](initial-health-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | No Ai Spawner Rune | [ficha/no-ai-spawner-rune.md](no-ai-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Pinnacle Spawner Upgrade Rune | [ficha/pinnacle-spawner-upgrade-rune.md](pinnacle-spawner-upgrade-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Potion Charm | [ficha/potion-charm.md](potion-charm.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Redstone Control Spawner Rune | [ficha/redstone-control-spawner-rune.md](redstone-control-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Salvaging | [ficha/salvaging.md](salvaging.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sigil Of Enhancement | [ficha/sigil-of-enhancement.md](sigil-of-enhancement.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sigil Of Malice | [ficha/sigil-of-malice.md](sigil-of-malice.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -30,7 +41,11 @@
 | ✅ | Sigil Of Socketing | [ficha/sigil-of-socketing.md](sigil-of-socketing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sigil Of Supremacy | [ficha/sigil-of-supremacy.md](sigil-of-supremacy.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sigil Of Withdrawal | [ficha/sigil-of-withdrawal.md](sigil-of-withdrawal.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Silent Spawner Rune | [ficha/silent-spawner-rune.md](silent-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Socketing | [ficha/socketing.md](socketing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Spawn Range Spawner Rune | [ficha/spawn-range-spawner-rune.md](spawn-range-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Summit Spawner Upgrade Rune | [ficha/summit-spawner-upgrade-rune.md](summit-spawner-upgrade-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Youthful Spawner Rune | [ficha/youthful-spawner-rune.md](youthful-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

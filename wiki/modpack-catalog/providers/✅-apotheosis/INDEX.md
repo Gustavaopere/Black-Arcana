@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 205/215.**
+**Fichas catalogadas (somente fichas detectadas): 220/230.**
 
-**Barra das fichas catalogadas:** `███████████████████░ 95.3%`
+**Barra das fichas catalogadas:** `███████████████████░ 95.7%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 205/215.**
+**Homologadas para perks (somente fichas detectadas): 220/230.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████████░ 95.3%`
+**Barra dos contratos técnicos estáticos:** `███████████████████░ 95.7%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -180,9 +180,20 @@
 | ✅ | Zoglin The Nether | [invaders/zoglin-the-nether.md](invaders/zoglin-the-nether.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Zombie Overworld | [invaders/zombie-overworld.md](invaders/zombie-overworld.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Zombified Piglin The Nether | [invaders/zombified-piglin-the-nether.md](invaders/zombified-piglin-the-nether.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ascent Spawner Upgrade Rune | [items/ascent-spawner-upgrade-rune.md](items/ascent-spawner-upgrade-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Boss Summoner | [items/boss-summoner.md](items/boss-summoner.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Burning Spawner Rune | [items/burning-spawner-rune.md](items/burning-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Echoing Spawner Rune | [items/echoing-spawner-rune.md](items/echoing-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Frontier Spawner Upgrade Rune | [items/frontier-spawner-upgrade-rune.md](items/frontier-spawner-upgrade-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gem Purity Upgrade | [items/gem-purity-upgrade.md](items/gem-purity-upgrade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ignore Conditions Spawner Rune | [items/ignore-conditions-spawner-rune.md](items/ignore-conditions-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ignore Light Spawner Rune | [items/ignore-light-spawner-rune.md](items/ignore-light-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ignore Players Spawner Rune | [items/ignore-players-spawner-rune.md](items/ignore-players-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Initial Health Spawner Rune | [items/initial-health-spawner-rune.md](items/initial-health-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | No Ai Spawner Rune | [items/no-ai-spawner-rune.md](items/no-ai-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Pinnacle Spawner Upgrade Rune | [items/pinnacle-spawner-upgrade-rune.md](items/pinnacle-spawner-upgrade-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Potion Charm | [items/potion-charm.md](items/potion-charm.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Redstone Control Spawner Rune | [items/redstone-control-spawner-rune.md](items/redstone-control-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Salvaging | [items/salvaging.md](items/salvaging.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sigil Of Enhancement | [items/sigil-of-enhancement.md](items/sigil-of-enhancement.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sigil Of Malice | [items/sigil-of-malice.md](items/sigil-of-malice.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -190,7 +201,11 @@
 | ✅ | Sigil Of Socketing | [items/sigil-of-socketing.md](items/sigil-of-socketing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sigil Of Supremacy | [items/sigil-of-supremacy.md](items/sigil-of-supremacy.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sigil Of Withdrawal | [items/sigil-of-withdrawal.md](items/sigil-of-withdrawal.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Silent Spawner Rune | [items/silent-spawner-rune.md](items/silent-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Socketing | [items/socketing.md](items/socketing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Spawn Range Spawner Rune | [items/spawn-range-spawner-rune.md](items/spawn-range-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Summit Spawner Upgrade Rune | [items/summit-spawner-upgrade-rune.md](items/summit-spawner-upgrade-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Youthful Spawner Rune | [items/youthful-spawner-rune.md](items/youthful-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Common | [rarities/common.md](rarities/common.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Epic | [rarities/epic.md](rarities/epic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mythic | [rarities/mythic.md](rarities/mythic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -247,7 +262,7 @@
 | ✅ | Elites | 4/4 (100.0%) | 4 | [Abrir índice](elites/INDEX.md) |
 | ⚠️ | Gems | 21/23 (91.3%) | 21 | [Abrir índice](gems/INDEX.md) |
 | ⚠️ | Invaders | 23/31 (74.2%) | 23 | [Abrir índice](invaders/INDEX.md) |
-| ✅ | Items | 11/11 (100.0%) | 11 | [Abrir índice](items/INDEX.md) |
+| ✅ | Items | 26/26 (100.0%) | 26 | [Abrir índice](items/INDEX.md) |
 | ✅ | Rarities | 5/5 (100.0%) | 5 | [Abrir índice](rarities/INDEX.md) |
 | ✅ | Rogue Spawners | 9/9 (100.0%) | 9 | [Abrir índice](rogue-spawners/INDEX.md) |
 | ✅ | Tier Augments | 27/27 (100.0%) | 27 | [Abrir índice](tier-augments/INDEX.md) |
