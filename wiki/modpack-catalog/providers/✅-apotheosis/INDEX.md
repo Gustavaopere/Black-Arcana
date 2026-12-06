@@ -4,19 +4,19 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 167/177.**
+**Fichas catalogadas (somente fichas detectadas): 176/186.**
 
-**Barra das fichas catalogadas:** `██████████████████░░ 94.4%`
+**Barra das fichas catalogadas:** `██████████████████░░ 94.6%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 167/177.**
+**Homologadas para perks (somente fichas detectadas): 176/186.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████████░░ 94.4%`
+**Barra dos contratos técnicos estáticos:** `██████████████████░░ 94.6%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Registro específico confirmado:** recorte stock histórico 8.8.0 (163), cinco afixos novos na 8.9.0 e nove ações independentes de itens/progressão (revisão 06/12/2026); não universo integral: 177 ([fonte](EVIDENCE-8.9.0-ITEM-PROGRESSION.md)). Outros sistemas/objetos podem existir.
+**Registro específico confirmado:** recorte stock histórico 8.8.0 (163), cinco afixos novos na 8.9.0, nove ações independentes de itens/progressão e nove rogue spawners (revisão 06/12/2026); não universo integral: 186 ([fonte](EVIDENCE-8.9.0-ROGUE-SPAWNERS.md)). Outros sistemas/objetos podem existir.
 
 **Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; universo integral ainda depende de validação.
 
@@ -194,6 +194,15 @@
 | ✅ | Mythic | [rarities/mythic.md](rarities/mythic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rare | [rarities/rare.md](rarities/rare.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Uncommon | [rarities/uncommon.md](rarities/uncommon.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Brutal Husk | [rogue-spawners/brutal-husk.md](rogue-spawners/brutal-husk.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Brutal Pillager | [rogue-spawners/brutal-pillager.md](rogue-spawners/brutal-pillager.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Brutal Rotating | [rogue-spawners/brutal-rotating.md](rogue-spawners/brutal-rotating.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Brutal Zombie | [rogue-spawners/brutal-zombie.md](rogue-spawners/brutal-zombie.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Swarm Baby Zombie | [rogue-spawners/swarm-baby-zombie.md](rogue-spawners/swarm-baby-zombie.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Swarm Cave Spider | [rogue-spawners/swarm-cave-spider.md](rogue-spawners/swarm-cave-spider.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Swarm Fast Cave Spider | [rogue-spawners/swarm-fast-cave-spider.md](rogue-spawners/swarm-fast-cave-spider.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Swarm Silverfish | [rogue-spawners/swarm-silverfish.md](rogue-spawners/swarm-silverfish.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Swarm Spider | [rogue-spawners/swarm-spider.md](rogue-spawners/swarm-spider.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ascent | [world-tiers/ascent.md](world-tiers/ascent.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Frontier | [world-tiers/frontier.md](world-tiers/frontier.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Haven | [world-tiers/haven.md](world-tiers/haven.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -211,6 +220,7 @@
 | ⚠️ | Invaders | 23/31 (74.2%) | 23 | [Abrir índice](invaders/INDEX.md) |
 | ✅ | Items | 9/9 (100.0%) | 9 | [Abrir índice](items/INDEX.md) |
 | ✅ | Rarities | 5/5 (100.0%) | 5 | [Abrir índice](rarities/INDEX.md) |
+| ✅ | Rogue Spawners | 9/9 (100.0%) | 9 | [Abrir índice](rogue-spawners/INDEX.md) |
 | ✅ | World Tiers | 5/5 (100.0%) | 5 | [Abrir índice](world-tiers/INDEX.md) |
 
 ## Critério do ✅
