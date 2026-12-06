@@ -4,19 +4,19 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 158/168.**
+**Fichas catalogadas (somente fichas detectadas): 164/174.**
 
-**Barra das fichas catalogadas:** `██████████████████░░ 94.0%`
+**Barra das fichas catalogadas:** `██████████████████░░ 94.3%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 158/168.**
+**Homologadas para perks (somente fichas detectadas): 164/174.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████████░░ 94.0%`
+**Barra dos contratos técnicos estáticos:** `██████████████████░░ 94.3%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Registro específico confirmado:** união de identidades: recorte stock histórico 8.8.0 (163) + cinco afixos novos no JAR físico 8.9.0; certificados históricos não transferidos, migração diferencial pendente, não universo integral: 168 ([fonte](EVIDENCE-8.9.0-PHYSICAL-DRIFT.md)). Outros sistemas/objetos podem existir.
+**Registro específico confirmado:** recorte stock histórico 8.8.0 (163), cinco afixos novos na 8.9.0 e seis ações independentes de itens (revisão 06/12/2026); não universo integral: 174 ([fonte](EVIDENCE-8.9.0-ITEM-ACTIONS.md)). Outros sistemas/objetos podem existir.
 
 **Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; universo integral ainda depende de validação.
 
@@ -180,6 +180,12 @@
 | ✅ | Zoglin The Nether | [invaders/zoglin-the-nether.md](invaders/zoglin-the-nether.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Zombie Overworld | [invaders/zombie-overworld.md](invaders/zombie-overworld.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Zombified Piglin The Nether | [invaders/zombified-piglin-the-nether.md](invaders/zombified-piglin-the-nether.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Boss Summoner | [items/boss-summoner.md](items/boss-summoner.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Potion Charm | [items/potion-charm.md](items/potion-charm.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sigil of Malice | [items/sigil-of-malice.md](items/sigil-of-malice.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sigil of Socketing | [items/sigil-of-socketing.md](items/sigil-of-socketing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sigil of Supremacy | [items/sigil-of-supremacy.md](items/sigil-of-supremacy.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sigil of Withdrawal | [items/sigil-of-withdrawal.md](items/sigil-of-withdrawal.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Common | [rarities/common.md](rarities/common.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Epic | [rarities/epic.md](rarities/epic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mythic | [rarities/mythic.md](rarities/mythic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -199,7 +205,8 @@
 | ✅ | Augmentations | 1/1 (100.0%) | 1 | [Abrir índice](augmentations/INDEX.md) |
 | ✅ | Elites | 4/4 (100.0%) | 4 | [Abrir índice](elites/INDEX.md) |
 | ⚠️ | Gems | 21/23 (91.3%) | 21 | [Abrir índice](gems/INDEX.md) |
-| ⚠️ | Invaders | 15/31 (48.4%) | 15 | [Abrir índice](invaders/INDEX.md) |
+| ⚠️ | Invaders | 23/31 (74.2%) | 23 | [Abrir índice](invaders/INDEX.md) |
+| ✅ | Items | 6/6 (100.0%) | 6 | [Abrir índice](items/INDEX.md) |
 | ✅ | Rarities | 5/5 (100.0%) | 5 | [Abrir índice](rarities/INDEX.md) |
 | ✅ | World Tiers | 5/5 (100.0%) | 5 | [Abrir índice](world-tiers/INDEX.md) |
 
