@@ -33,11 +33,22 @@ Valores JSON na ordem Cracked / Chipped / Flawed / Normal / Flawless / Perfect. 
 
 `MachineGem.gemId` usa namespace apokinetics e nome minúsculo do enum. `usesRecipeLevels` distingue Frostwork e Momentum. Para os demais, `AKConfig.defaultGemValue` calcula defaultStrength × defaultPurityScale; `AKConfig.gemValue` lê configuração e aplica strength configurado. `MachineGemEffects` incorpora Rotation sem Quanta e agrega conforme o tipo, com limites e eficácia da máquina. A discrepância entre JSON e defaultStrength (por exemplo Rupture: 0,75 versus 0,5) é real; não se deve assumir equivalência. Configuração efetiva de um mundo não foi fornecida e não é substituída por valores inventados.
 
-## Fichas aprofundadas
+## Fichas individuais
 
+- [Conveyance](conveyance.md)
+- [Equilibrium](equilibrium.md)
+- [Extension](extension.md)
+- [Flowing](flowing.md)
+- [Frostwork](frostwork.md)
+- [Ignition](ignition.md)
+- [Impact](impact.md)
 - [Kinetic Pylon](kinetic-pylon.md)
+- [Momentum](momentum.md)
+- [Precision](precision.md)
 - [Rotation](rotation.md)
 - [Rupture](rupture.md)
+- [Velocity](velocity.md)
+- [Yielding](yielding.md)
 
 Os offsets de bytecode citados nas fichas referem-se à extração acima. Ainda faltam provas específicas de alguns consumidores e bindings; não promover certificados antes de fechar os contratos. Nenhum runtime novo, nenhuma alteração mutadora e nenhuma QA física alegada.
 
