@@ -206,6 +206,71 @@ def acquisition(jar, current):
             'spellbook_recipe': recipe, 'spellbook_slot_tag_contains': BOOK_ID}
 
 
+def equipment_discovery(args):
+    """Bounded symbolic anchors for remaining equipment contracts, after pinned replay."""
+    import hashlib
+    import re
+    from alexscaves_1010_armor_material_audit import ClassReader
+    from alshanex_51_end_mayhem import disassemble, CP_OPERAND
+    tokens = (b'FAMILIAR_SPELLBOOK', b'AbstractFamiliarSpellbookItem', b'CRACKED_HOURGLASS')
+    direct_classes = {BASE + suffix for suffix in (
+        'item/curios/CrackedHourglassItem', 'item/curios/FamiliarSpellbook',
+        'event/FamiliarArmorBonusHandler', 'item/armor/FamiliarArmorItem',
+        'item/armor/FamiliarLinkedArmorItem')}
+    for label, jar, prefix in (('provider', args.alshanex, BASE), ('library', args.familiarslib, LIB_PREFIX)):
+        with zipfile.ZipFile(jar) as archive:
+            for path in sorted(archive.namelist()):
+                if not path.startswith(prefix) or not path.endswith('.class'):
+                    continue
+                owner = path[:-6]
+                if re.search(r'(?i)(/client/|/screen/|renderer|model)', owner):
+                    continue
+                raw = archive.read(path)
+                direct = owner in direct_classes or owner.endswith('/AbstractFamiliarSpellbookItem')
+                if not direct and not any(token in raw for token in tokens):
+                    continue
+                reader = ClassReader(raw)
+                require(reader.name == owner, 'discovery owner mismatch')
+                bodies = disassemble(args.javap, jar, owner)
+                for m in reader.methods:
+                    body = bodies.get((m['name'], m['descriptor']))
+                    if not body:
+                        continue
+                    matches = [off for off, (_, _, sym) in body.items()
+                               if any(t.decode() in sym for t in tokens)]
+                    if not direct and not matches:
+                        continue
+                    anchors, bindings = [], []
+                    for off, (op, arg, sym) in body.items():
+                        if owner.endswith('/ItemRegistry') and m['name'] == '<clinit>' and not any(
+                                abs(off-hit) <= 18 for hit in matches):
+                            continue
+                        if op.startswith(('invoke', 'getfield', 'putfield', 'getstatic', 'putstatic')):
+                            anchors.append([off, op, sym])
+                            if op == 'invokedynamic':
+                                cp = CP_OPERAND.fullmatch(arg)
+                                if cp and reader.pool[int(cp[1])][0] == 18:
+                                    _, bi, _ = reader.resolve(int(cp[1]))
+                                    bindings.append([off, reader.attributes['bootstrap_methods'][bi]])
+                        elif (op.startswith(('iconst_', 'lconst_', 'fconst_', 'dconst_', 'if'))
+                              or op in {'bipush','sipush','iadd','isub','imul','idiv','fadd','fsub','fmul','fdiv',
+                                        'dadd','dsub','dmul','ddiv','i2d','i2f','d2i','f2i','f2d','d2f',
+                                        'goto','checkcast','instanceof'}
+                              or (op.startswith('ldc') and re.match(r'(int|float|double|long) ', sym))):
+                            anchors.append([off, op, sym if sym else arg])
+                    print('ALSHANEX_51_EQUIPMENT ' + json.dumps({
+                        'owner': owner, 'superclass': reader.parent,
+                        'class_sha256': hashlib.sha256(raw).hexdigest(), 'method': m['name'],
+                        'descriptor': m['descriptor'], 'code_sha256': m.get('code_sha256'),
+                        'anchors': anchors, 'bindings': bindings}, ensure_ascii=True, separators=(',', ':')))
+            if label == 'provider':
+                recipe = 'data/alshanex_familiars/recipe/alchemist_cauldron/cracked_hourglass.json'
+                raw = archive.read(recipe)
+                print('ALSHANEX_51_RECIPE ' + json.dumps({
+                    'path': recipe, 'sha256': hashlib.sha256(raw).hexdigest(),
+                    'data': json.loads(raw, object_pairs_hook=unique_pairs)}, separators=(',', ':')))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     for name in ('alshanex', 'irons', 'familiarslib'):
@@ -251,6 +316,7 @@ def main():
             elif name.startswith('data/alshanex_familiars/') and name.endswith('.json'):
                 print('resource ' + name)
         print('ALSHANEX_51_DISCOVERY_END')
+        equipment_discovery(args)
 
 
 if __name__ == '__main__':
