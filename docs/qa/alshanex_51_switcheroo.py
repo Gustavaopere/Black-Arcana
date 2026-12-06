@@ -274,6 +274,264 @@ def equipment_discovery(args):
                     'data': json.loads(raw, object_pairs_hook=unique_pairs)}, separators=(',', ':')))
 
 
+def next_contract_discovery(args):
+    """Scoped metadata for unresolved item, pet and automation contracts after the pinned replay."""
+    import hashlib
+    import re
+    from alexscaves_1010_armor_material_audit import ClassReader
+    from alshanex_51_end_mayhem import disassemble, CP_OPERAND
+
+    # Avoid broad decompilation: resolve only identified producer/consumer classes,
+    # registry factories and the exact remaining host attribute reference.
+    provider_names = {
+        'registry/ItemRegistry', 'registry/EntityRegistry', 'registry/ArmorMaterialRegistry',
+        'item/consumables/PoisonVial', 'util/rituals/FlyingItem',
+        'block/RitualAutomatorBlock', 'network/ServerboundSetAutomatorRecipePacket',
+        'network/ServerboundAssignAutomatorFamiliarPacket', 'setup/PayloadHandler',
+    }
+    lib_names = {'event/FDamageSources', 'registry/AttributeRegistry',
+                 'entity/AbstractSpellCastingPet', 'util/consumables/FamiliarConsumableSystem',
+                 'util/consumables/FamiliarConsumableIntegration'}
+    host_names = {'item/curios/CurioBaseItem', 'api/spells/AbstractSpell',
+                  'capabilities/magic/MagicManager', 'api/magic/MagicData'}
+    host_tokens = (b'COOLDOWN_REDUCTION',)
+    lib_tokens = (b'getFamiliarsResist',)
+    for label, jar, prefix in (('provider', args.alshanex, BASE),
+                               ('library', args.familiarslib, LIB_PREFIX),
+                               ('host', args.irons, IRON_PREFIX)):
+        with zipfile.ZipFile(jar) as archive:
+            paths = sorted(archive.namelist())
+            for path in paths:
+                if not path.startswith(prefix) or not path.endswith('.class'):
+                    continue
+                owner = path[:-6]
+                rel = owner[len(prefix):]
+                if re.search(r'(?i)(/client/|/screen/|renderer|model|/renderers/)', owner):
+                    continue
+                raw = archive.read(path)
+                is_pet = label == 'provider' and re.fullmatch(r'entity/[^/$]+PetEntity', rel)
+                is_curio = label == 'provider' and re.fullmatch(r'item/curios/[^/$]+', rel)
+                is_trinket_base = label == 'library' and 'trinket' in rel.lower() and rel.startswith('item/')
+                is_host_cooldown = (label == 'host' and not rel.startswith(('item/', 'datagen/'))
+                                    and any(t in raw for t in host_tokens))
+                is_lib_consumer = label == 'library' and any(t in raw for t in lib_tokens)
+                named = (label == 'provider' and rel in provider_names
+                         or label == 'library' and rel in lib_names
+                         or label == 'host' and rel in host_names)
+                if not (named or is_pet or is_curio or is_trinket_base or is_host_cooldown or is_lib_consumer):
+                    continue
+                reader = ClassReader(raw)
+                require(reader.name == owner, 'contract discovery owner mismatch')
+                bodies = disassemble(args.javap, jar, owner)
+                for m in reader.methods:
+                    name = m['name']
+                    body = bodies.get((name, m['descriptor']))
+                    if not body:
+                        continue
+                    if is_pet and name != 'getPreferredPowerAttribute':
+                        continue
+                    if is_curio or is_trinket_base:
+                        if re.search(r'(?i)(hover|tooltip|render|texture|animation|model)', name):
+                            continue
+                    if label == 'library' and rel == 'entity/AbstractSpellCastingPet' and not re.match(
+                            r'^(get|set)(ArmorStacks|HealthStacks|EnragedStacks|IsBlocking|PreferredPowerAttribute)
+    parser = argparse.ArgumentParser(description=__doc__)
+    for name in ('alshanex', 'irons', 'familiarslib'):
+        parser.add_argument('--' + name, type=Path, required=True)
+    parser.add_argument('--javap', default='javap')
+    mode = parser.add_mutually_exclusive_group(required=True)
+    mode.add_argument('--verify', action='store_true')
+    mode.add_argument('--output', type=Path)
+    args = parser.parse_args()
+    current = {
+        'alshanex': audit_jar(args.alshanex, PUBLISHER, args.javap, BASE, PROVIDER_METHODS,
+                             (STATION_TAG, BOOK_RECIPE, BOOK_TAG, TRINKET_TAG, LANGUAGE)),
+        'irons': audit_jar(args.irons, IRONS, args.javap, IRON_PREFIX, IRON_SWITCHEROO, ()),
+        'familiarslib': audit_jar(args.familiarslib, LIBRARY, args.javap, LIB_PREFIX, LIB_METHODS, ()),
+    }
+    result = canonical({
+        'schema_version': 1, 'spell_id': ID, 'alshanex_version': '5.1', 'irons_version': '3.16.4',
+        'familiarslib_version': '2.1', 'artifact_identity': 'EXACT_PUBLISHER_ONLY',
+        'installed_artifact_identity': 'NOT_VERIFIED', 'claim_scope': 'STATIC_TECHNICAL_CATALOG_ONLY',
+        'mutating_hook': 'NOT_VERIFIED', 'physical_qa': 'NOT_TESTED', 'perk_certification': 'NOT_CERTIFIED',
+        'mutation': 'NO_MUTATION', 'provider_universe_closed': False, **current,
+        'provider_bytecode': scoped_bytecode(args.alshanex, args.javap, BASE, {}, PROVIDER_BINDINGS),
+        'host_bytecode': scoped_bytecode(args.irons, args.javap, IRON_PREFIX,
+                                         IRON_SWITCHEROO_OVERLOADS, IRON_SWITCHEROO_BINDINGS),
+        'library_bytecode': scoped_bytecode(args.familiarslib, args.javap, LIB_PREFIX, {}, LIB_BINDINGS),
+        'acquisition': acquisition(args.alshanex, current),
+    })
+    if args.verify:
+        require(result == SEAL.read_text(encoding='utf-8'), 'Switcheroo 5.1 seal drift')
+    else:
+        args.output.write_text(result, encoding='utf-8')
+    print('PASS: Switcheroo publisher 5.1 aim, owner resolution, teleport lifecycle and familiar spellbook')
+    if args.verify:
+        # Reuse the verified publisher download; metadata only, no class bodies or assets.
+        # This inventory does not confer any certificate or alter the existing seal.
+        with zipfile.ZipFile(args.alshanex) as archive:
+            names = sorted(archive.namelist())
+        print('ALSHANEX_51_DISCOVERY_BEGIN')
+        for name in names:
+            if (name.startswith(BASE) and name.endswith('.class')
+                    and not any(part in name.lower().split('/') for part in ('client', 'renderer', 'render', 'model', 'models'))):
+                print('class ' + name)
+            elif name.startswith('data/alshanex_familiars/') and name.endswith('.json'):
+                print('resource ' + name)
+        print('ALSHANEX_51_DISCOVERY_END')
+        equipment_discovery(args)
+        next_contract_discovery(args)
+
+
+if __name__ == '__main__':
+    main()
+, name):
+                        continue
+                    if label == 'library' and rel.startswith('util/consumables/') and not re.match(
+                            r'^(get|set|apply|load|save|handle|can|update)', name):
+                        continue
+                    if label == 'host':
+                        if not (re.search(r'(?i)(cooldown|attribute)', name)
+                                or any('COOLDOWN_REDUCTION' in v[2] for v in body.values())):
+                            continue
+                    if is_lib_consumer and not named and not any('getFamiliarsResist' in v[2] for v in body.values()):
+                        continue
+                    if label == 'provider' and rel in {'registry/EntityRegistry','registry/ArmorMaterialRegistry'} and name != '<clinit>' and not name.startswith('lambda
+    parser = argparse.ArgumentParser(description=__doc__)
+    for name in ('alshanex', 'irons', 'familiarslib'):
+        parser.add_argument('--' + name, type=Path, required=True)
+    parser.add_argument('--javap', default='javap')
+    mode = parser.add_mutually_exclusive_group(required=True)
+    mode.add_argument('--verify', action='store_true')
+    mode.add_argument('--output', type=Path)
+    args = parser.parse_args()
+    current = {
+        'alshanex': audit_jar(args.alshanex, PUBLISHER, args.javap, BASE, PROVIDER_METHODS,
+                             (STATION_TAG, BOOK_RECIPE, BOOK_TAG, TRINKET_TAG, LANGUAGE)),
+        'irons': audit_jar(args.irons, IRONS, args.javap, IRON_PREFIX, IRON_SWITCHEROO, ()),
+        'familiarslib': audit_jar(args.familiarslib, LIBRARY, args.javap, LIB_PREFIX, LIB_METHODS, ()),
+    }
+    result = canonical({
+        'schema_version': 1, 'spell_id': ID, 'alshanex_version': '5.1', 'irons_version': '3.16.4',
+        'familiarslib_version': '2.1', 'artifact_identity': 'EXACT_PUBLISHER_ONLY',
+        'installed_artifact_identity': 'NOT_VERIFIED', 'claim_scope': 'STATIC_TECHNICAL_CATALOG_ONLY',
+        'mutating_hook': 'NOT_VERIFIED', 'physical_qa': 'NOT_TESTED', 'perk_certification': 'NOT_CERTIFIED',
+        'mutation': 'NO_MUTATION', 'provider_universe_closed': False, **current,
+        'provider_bytecode': scoped_bytecode(args.alshanex, args.javap, BASE, {}, PROVIDER_BINDINGS),
+        'host_bytecode': scoped_bytecode(args.irons, args.javap, IRON_PREFIX,
+                                         IRON_SWITCHEROO_OVERLOADS, IRON_SWITCHEROO_BINDINGS),
+        'library_bytecode': scoped_bytecode(args.familiarslib, args.javap, LIB_PREFIX, {}, LIB_BINDINGS),
+        'acquisition': acquisition(args.alshanex, current),
+    })
+    if args.verify:
+        require(result == SEAL.read_text(encoding='utf-8'), 'Switcheroo 5.1 seal drift')
+    else:
+        args.output.write_text(result, encoding='utf-8')
+    print('PASS: Switcheroo publisher 5.1 aim, owner resolution, teleport lifecycle and familiar spellbook')
+    if args.verify:
+        # Reuse the verified publisher download; metadata only, no class bodies or assets.
+        # This inventory does not confer any certificate or alter the existing seal.
+        with zipfile.ZipFile(args.alshanex) as archive:
+            names = sorted(archive.namelist())
+        print('ALSHANEX_51_DISCOVERY_BEGIN')
+        for name in names:
+            if (name.startswith(BASE) and name.endswith('.class')
+                    and not any(part in name.lower().split('/') for part in ('client', 'renderer', 'render', 'model', 'models'))):
+                print('class ' + name)
+            elif name.startswith('data/alshanex_familiars/') and name.endswith('.json'):
+                print('resource ' + name)
+        print('ALSHANEX_51_DISCOVERY_END')
+        equipment_discovery(args)
+
+
+if __name__ == '__main__':
+    main()
+):
+                        continue
+                    if label == 'provider' and rel == 'registry/ItemRegistry' and name != '<clinit>' and not name.startswith('lambda$static
+    parser = argparse.ArgumentParser(description=__doc__)
+    for name in ('alshanex', 'irons', 'familiarslib'):
+        parser.add_argument('--' + name, type=Path, required=True)
+    parser.add_argument('--javap', default='javap')
+    mode = parser.add_mutually_exclusive_group(required=True)
+    mode.add_argument('--verify', action='store_true')
+    mode.add_argument('--output', type=Path)
+    args = parser.parse_args()
+    current = {
+        'alshanex': audit_jar(args.alshanex, PUBLISHER, args.javap, BASE, PROVIDER_METHODS,
+                             (STATION_TAG, BOOK_RECIPE, BOOK_TAG, TRINKET_TAG, LANGUAGE)),
+        'irons': audit_jar(args.irons, IRONS, args.javap, IRON_PREFIX, IRON_SWITCHEROO, ()),
+        'familiarslib': audit_jar(args.familiarslib, LIBRARY, args.javap, LIB_PREFIX, LIB_METHODS, ()),
+    }
+    result = canonical({
+        'schema_version': 1, 'spell_id': ID, 'alshanex_version': '5.1', 'irons_version': '3.16.4',
+        'familiarslib_version': '2.1', 'artifact_identity': 'EXACT_PUBLISHER_ONLY',
+        'installed_artifact_identity': 'NOT_VERIFIED', 'claim_scope': 'STATIC_TECHNICAL_CATALOG_ONLY',
+        'mutating_hook': 'NOT_VERIFIED', 'physical_qa': 'NOT_TESTED', 'perk_certification': 'NOT_CERTIFIED',
+        'mutation': 'NO_MUTATION', 'provider_universe_closed': False, **current,
+        'provider_bytecode': scoped_bytecode(args.alshanex, args.javap, BASE, {}, PROVIDER_BINDINGS),
+        'host_bytecode': scoped_bytecode(args.irons, args.javap, IRON_PREFIX,
+                                         IRON_SWITCHEROO_OVERLOADS, IRON_SWITCHEROO_BINDINGS),
+        'library_bytecode': scoped_bytecode(args.familiarslib, args.javap, LIB_PREFIX, {}, LIB_BINDINGS),
+        'acquisition': acquisition(args.alshanex, current),
+    })
+    if args.verify:
+        require(result == SEAL.read_text(encoding='utf-8'), 'Switcheroo 5.1 seal drift')
+    else:
+        args.output.write_text(result, encoding='utf-8')
+    print('PASS: Switcheroo publisher 5.1 aim, owner resolution, teleport lifecycle and familiar spellbook')
+    if args.verify:
+        # Reuse the verified publisher download; metadata only, no class bodies or assets.
+        # This inventory does not confer any certificate or alter the existing seal.
+        with zipfile.ZipFile(args.alshanex) as archive:
+            names = sorted(archive.namelist())
+        print('ALSHANEX_51_DISCOVERY_BEGIN')
+        for name in names:
+            if (name.startswith(BASE) and name.endswith('.class')
+                    and not any(part in name.lower().split('/') for part in ('client', 'renderer', 'render', 'model', 'models'))):
+                print('class ' + name)
+            elif name.startswith('data/alshanex_familiars/') and name.endswith('.json'):
+                print('resource ' + name)
+        print('ALSHANEX_51_DISCOVERY_END')
+        equipment_discovery(args)
+
+
+if __name__ == '__main__':
+    main()
+):
+                        continue
+                    anchors, bindings = [], []
+                    for off, (op, arg, sym) in body.items():
+                        if op.startswith(('invoke', 'getfield', 'putfield', 'getstatic', 'putstatic')):
+                            anchors.append([off, op, sym])
+                            if op == 'invokedynamic':
+                                cp = CP_OPERAND.fullmatch(arg)
+                                if cp and reader.pool[int(cp[1])][0] == 18:
+                                    _, bi, _ = reader.resolve(int(cp[1]))
+                                    bindings.append([off, reader.attributes['bootstrap_methods'][bi]])
+                        elif (op.startswith(('iconst_', 'lconst_', 'fconst_', 'dconst_', 'if'))
+                              or op in {'bipush','sipush','iadd','isub','imul','idiv','fadd','fsub',
+                                        'fmul','fdiv','dadd','dsub','dmul','ddiv','i2d','i2f','d2i',
+                                        'f2i','f2d','d2f','goto','checkcast','instanceof','irem',
+                                        'lrem','frem','drem','iinc','dneg','ineg','pop'}
+                              or (op.startswith('ldc') and re.match(r'(int|float|double|long|String) ', sym))):
+                            anchors.append([off, op, sym if sym else arg])
+                    print('ALSHANEX_51_NEXT ' + json.dumps({
+                        'owner': owner, 'superclass': reader.parent, 'class_sha256': hashlib.sha256(raw).hexdigest(),
+                        'method': name, 'descriptor': m['descriptor'], 'code_sha256': m.get('code_sha256'),
+                        'anchors': anchors, 'bindings': bindings}, ensure_ascii=True, separators=(',', ':')))
+            if label == 'provider':
+                for path in paths:
+                    if not path.startswith('data/alshanex_familiars/recipe/') or not path.endswith('.json'):
+                        continue
+                    if '/ritual_recipes/' in path:
+                        continue
+                    raw = archive.read(path)
+                    print('ALSHANEX_51_NEXT_RECIPE ' + json.dumps({
+                        'path': path, 'sha256': hashlib.sha256(raw).hexdigest(),
+                        'data': json.loads(raw, object_pairs_hook=unique_pairs)}, separators=(',', ':')))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     for name in ('alshanex', 'irons', 'familiarslib'):

@@ -54,6 +54,8 @@ O [inventário binário 5.1](EXACT-5.1-DISCOVERY-ROSTER.md) confirma a superfíc
 
 A segunda rodada de inspeção dos publishers (run 47588758355) fecha a transferência do Familiar Spellbook e amplia os contratos de Cracked Hourglass e Ritual Automator; detecta passiva independente [Familiologist Attribute Sharing](systems/familiologist-attribute-sharing.md). [Prova](EXACT-5.1-EQUIPMENT-CONSUMERS.md). Recorte anterior 27/30; novo 28/31 certificados, três parciais; universo integral aberto e 26 magias/receitas sem mudança.
 
+A prova 47588758355 também confirma a transformação de Druid por PoisonVial; [ficha parcial](items/poison-vial.md) é uma ação independente, não uma nova magia. Recorte 28/31 → 28/32, mantendo os 28 certificados. Próxima descoberta causal reutiliza o replay dos mesmos publishers para factories, Curios, atributos preferidos, Poison Vial, host de cooldown e automação.
+
 ## Progresso por versão
 
 | Contratos estáticos do recorte | Fichas | Progresso |

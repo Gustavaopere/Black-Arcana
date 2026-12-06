@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 28/31.**
+**Fichas catalogadas (somente fichas detectadas): 28/32.**
 
-**Barra das fichas catalogadas:** `██████████████████░░ 90.3%`
+**Barra das fichas catalogadas:** `█████████████████░░░ 87.5%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 28/31.**
+**Homologadas para perks (somente fichas detectadas): 28/32.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████████░░ 90.3%`
+**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 87.5%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -24,6 +24,7 @@
 |---|---|---|---|---|---|
 | ⚠️ | Cracked Hourglass | [items/cracked-hourglass.md](items/cracked-hourglass.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiar Spellbook | [items/familiar-spellbook.md](items/familiar-spellbook.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Poison Vial | [items/poison-vial.md](items/poison-vial.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Archmage Shard | [rituals/archmage-shard.md](rituals/archmage-shard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dragon Warrior Shard | [rituals/dragon-warrior-shard.md](rituals/dragon-warrior-shard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Druid Shard | [rituals/druid-shard.md](rituals/druid-shard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -58,7 +59,7 @@
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ⚠️ | Items | 1/2 (50.0%) | 1 | [Abrir índice](items/INDEX.md) |
+| ⚠️ | Items | 1/3 (33.3%) | 1 | [Abrir índice](items/INDEX.md) |
 | ✅ | Rituals | 19/19 (100.0%) | 19 | [Abrir índice](rituals/INDEX.md) |
 | ✅ | Spells | 7/7 (100.0%) | 7 | [Abrir índice](spells/INDEX.md) |
 | ⚠️ | Systems | 1/3 (33.3%) | 1 | [Abrir índice](systems/INDEX.md) |
