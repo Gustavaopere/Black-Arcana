@@ -2,6 +2,94 @@
   "schema_version": 1,
   "definition": "COMPLETE_PERK_READY denotes complete scoped STATIC technical catalog of one object with version, targeting applicability and bounded evidence; it NEVER certifies a mutating hook, live gameplay, installed config or provider-wide 100%.",
   "objects": {
+    "✅-aces-spell-utils/examples/example_gun.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_gun.md",
+          "reason": "ExampleGunItem extends MagicGunItem; registro production aces_spell_utils:example_gun."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_gun.md",
+          "reason": "Construtor entrega EXAMPLE_GUN, equipment(1).fireResistant().rarity(AQUATIC).attributes(ExtendedSwordItem.createAttributes(tier)) e holder BALL_LIGHTNING_SPELL 10. Override isHeavyGun=true, getPassiveCooldownTicks/getActiveCooldownTicks=200; base usa getters para tooltip. Host MagicSwordItem inicializa recipiente ausente, sem sobrescrever existente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_gun.md",
+          "reason": "Tier uses=1680, damage 7.5F, speed -3.0F, enchantmentValue 10, INCORRECT_FOR_NETHERITE_TOOL, reparo MITHRIL_INGOT. Modifiers MAINHAND: ATTACK_DAMAGE 7.5F e ATTACK_SPEED -3.0F ADD_VALUE; LIGHTNING_SPELL_POWER 0.25F, SPELL_POWER 0.1F, COOLDOWN_REDUCTION 0.10F ADD_MULTIPLIED_BASE; MAGIC_PROJECTILE_DAMAGE 0.50F e LIFE_RECOVERY 0.10F ADD_VALUE. Container create(1,true,false), preset locked; 200 ticks são getters de tooltip, não liquidação."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_gun.md",
+          "reason": "Mainhand para modifiers e RightClickItem heavy; selection global do host, não necessariamente Ball Lightning do item. Alcance, área, dano e projétil da spell selecionada pertencem ao host."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_gun.md",
+          "reason": "Sem munição, cast ou custo próprio da subclasse. Handler Ace chama attemptInitiateCast, servidor host admite/cancela cast, não confirma hit. Não converter modifiers em dano final ou cooldown garantido."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_gun.md",
+          "reason": "Reuso de ../systems/magic-gun-casting.md e contratos de atributos certificados. Preset não unlock global; não duplicar cast, mana, cura ou dano. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_gun.md",
+          "reason": "Fontes Ace SHA-256 e hash anterior da ficha confrontados com manifesto. Host Iron's 3.16.4 consultado: https://github.com/iron431/Irons-Spells-n-Spellbooks/blob/3d6165c75f374e2924016201699f4aa1f573baea/src/main/java/io/redspace/ironsspellbooks/api/item/weapons/ExtendedSwordItem.java ; https://github.com/iron431/Irons-Spells-n-Spellbooks/blob/3d6165c75f374e2924016201699f4aa1f573baea/src/main/java/io/redspace/ironsspellbooks/api/item/weapons/MagicSwordItem.java ; https://github.com/iron431/Irons-Spells-n-Spellbooks/blob/3d6165c75f374e2924016201699f4aa1f573baea/src/main/java/io/redspace/ironsspellbooks/api/spells/AbstractSpell.java. Sem inferir equivalência binária ou execução física."
+        }
+      }
+    },
+    "✅-aces-spell-utils/systems/magic-gun-casting.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/magic-gun-casting.md",
+          "reason": "MagicGunItem extends MagicSwordItem, isHeavyGun() default true, getters ativo/passivo default 0; ExampleGunItem consumidor concreto. Handler AcesSpellUtilsServerEvents.onUseItem(PlayerInteractEvent.RightClickItem), SubscribeEvent."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/magic-gun-casting.md",
+          "reason": "Light aceita ambas as mãos, heavy apenas MAIN_HAND; seleção global de new SpellSelectionManager(player), null/EMPTY retorna sem cancelamento. getLevelFor(selectedLevel,player) no host soma afinidades Curios e publica ModifySpellLevelEvent. Cliente: se casting define CONSUME mas continua; senão retorna sem cancelamento se mana insuficiente/cooldown/unlearned; demais definem CONSUME e continuam. attemptInitiateCast(stack,level,world,player,selectionCastSource,true,slot) uma vez; true CONSUME, false FAIL, depois setCanceled(true). Host 3.16.4 attemptInitiateCast retorna false no cliente, logo sobrescreve CONSUME com FAIL nos ramos que chegam ao método; no servidor casting existente cancela via Utils.serverSideCancelCast e retorna false. Se não casting, avalia canBeCastedBy, checkPreCastConditions, SpellPreCastEvent cancelável; falha retorna false; sucesso inicia MagicData, grava castingItem, callback e packets, true."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/magic-gun-casting.md",
+          "reason": "Light slot hand.ordinal()==0 ? MAINHAND : OFFHAND; heavy MAINHAND. CastSource da seleção não necessariamente do item/mão. Getters 0 em base e 200 no ExampleGunItem, apenas tooltip Shift (passivo) > Alt (ativo) > instruções/heavy-light. Host MagicSwordItem recipiente create(spells.size(),true,false), locked; não altera existente. Sem munição/ballistics próprios."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/magic-gun-casting.md",
+          "reason": "Player e ItemStack da mão; seleção de spell global não verifica pertencer ao recipiente da gun. Alvo/range/área/dano/entidade são da spell/host."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/magic-gun-casting.md",
+          "reason": "Host canBeCastedBy: adventure config, aprendizado quando required, recasts em scroll proibidos, cooldown para SPELLBOOK/SWORD salvo creative config, mana quando fonte consome e sem recast salvo creative config. Retorno true indica início, não execução/custo final; boolean triggerCooldown é encaminhado true, sem afirmar liquidação nesse método. Não adicionar custo independente."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/magic-gun-casting.md",
+          "reason": "Host é autoridade de casting e recursos; fronteira observável de RightClickItem e attemptInitiateCast, não hook mutador seguro. Não duplicar execução, inclusive cliente/servidor. QA light/heavy/offhand, seleção externa, cast ativo, falha cliente, cancelamento e custo final. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/magic-gun-casting.md",
+          "reason": "Fontes Ace SHA-256 e hash anterior da ficha confrontados com manifesto. Host Iron's 3.16.4 consultado: https://github.com/iron431/Irons-Spells-n-Spellbooks/blob/3d6165c75f374e2924016201699f4aa1f573baea/src/main/java/io/redspace/ironsspellbooks/api/item/weapons/ExtendedSwordItem.java ; https://github.com/iron431/Irons-Spells-n-Spellbooks/blob/3d6165c75f374e2924016201699f4aa1f573baea/src/main/java/io/redspace/ironsspellbooks/api/item/weapons/MagicSwordItem.java ; https://github.com/iron431/Irons-Spells-n-Spellbooks/blob/3d6165c75f374e2924016201699f4aa1f573baea/src/main/java/io/redspace/ironsspellbooks/api/spells/AbstractSpell.java. Sem inferir equivalência binária ou execução física."
+        }
+      }
+    },
     "✅-aces-spell-utils/systems/summon-spell-helper.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",

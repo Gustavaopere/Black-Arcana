@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 114/118.**
+**Homologadas para perks (somente fichas detectadas): 116/118.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████████░ 96.6%`
+**Barra dos contratos técnicos estáticos:** `███████████████████░ 98.3%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -62,7 +62,7 @@
 | ✅ | Example Chromatic Aberration | [examples/example_chromatic_aberration.md](examples/example_chromatic_aberration.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Curio | [examples/example_curio.md](examples/example_curio.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Dome | [examples/example_dome.md](examples/example_dome.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Example Gun | [examples/example_gun.md](examples/example_gun.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Example Gun | [examples/example_gun.md](examples/example_gun.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Imbue Curio | [examples/example_imbue_curio.md](examples/example_imbue_curio.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Imbue Staff | [examples/example_imbue_staff.md](examples/example_imbue_staff.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Impact Frame Blue | [examples/example_impact_frame_blue.md](examples/example_impact_frame_blue.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -114,7 +114,7 @@
 | ✅ | Keep Inventory Companion | [systems/keep-inventory-companion.md](systems/keep-inventory-companion.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Loot Bag Helper | [systems/loot-bag-helper.md](systems/loot-bag-helper.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mace Casting Family | [systems/mace-casting-family.md](systems/mace-casting-family.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Magic Gun Casting | [systems/magic-gun-casting.md](systems/magic-gun-casting.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Magic Gun Casting | [systems/magic-gun-casting.md](systems/magic-gun-casting.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Passive Ability Spellbooks | [systems/passive-ability-spellbooks.md](systems/passive-ability-spellbooks.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Passive Cooldown Curios | [systems/passive-cooldown-curios.md](systems/passive-cooldown-curios.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Roar Command Visual Triggers | [systems/roar-command-visual-triggers.md](systems/roar-command-visual-triggers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -151,13 +151,13 @@
 | ✅ | Attributes | 19/19 (100.0%) | 18 | [Abrir índice](attributes/INDEX.md) |
 | ✅ | Config | 5/5 (100.0%) | 5 | [Abrir índice](config/INDEX.md) |
 | ✅ | Damage Types | 3/3 (100.0%) | 3 | [Abrir índice](damage-types/INDEX.md) |
-| ✅ | Examples | 28/28 (100.0%) | 27 | [Abrir índice](examples/INDEX.md) |
+| ✅ | Examples | 28/28 (100.0%) | 28 | [Abrir índice](examples/INDEX.md) |
 | ✅ | Mixins | 2/2 (100.0%) | 2 | [Abrir índice](mixins/INDEX.md) |
 | ✅ | Particles | 1/1 (100.0%) | 1 | [Abrir índice](particles/INDEX.md) |
 | ✅ | Payloads | 8/8 (100.0%) | 8 | [Abrir índice](payloads/INDEX.md) |
 | ✅ | Rarities | 8/8 (100.0%) | 8 | [Abrir índice](rarities/INDEX.md) |
 | ✅ | Schools | 3/3 (100.0%) | 3 | [Abrir índice](schools/INDEX.md) |
-| ✅ | Systems | 21/21 (100.0%) | 19 | [Abrir índice](systems/INDEX.md) |
+| ✅ | Systems | 21/21 (100.0%) | 20 | [Abrir índice](systems/INDEX.md) |
 | ✅ | Tags | 14/14 (100.0%) | 14 | [Abrir índice](tags/INDEX.md) |
 | ✅ | Vfx Runtime | 5/5 (100.0%) | 5 | [Abrir índice](vfx-runtime/INDEX.md) |
 

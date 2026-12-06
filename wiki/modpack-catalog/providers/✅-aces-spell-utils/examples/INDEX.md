@@ -14,13 +14,13 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 27/28.**
+**Homologadas para perks (somente fichas detectadas): 28/28.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████████░ 96.4%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ todas as fichas detectadas possuem certificado estático.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
@@ -34,7 +34,7 @@
 | ✅ | Example Chromatic Aberration | [ficha/example_chromatic_aberration.md](example_chromatic_aberration.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Curio | [ficha/example_curio.md](example_curio.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Dome | [ficha/example_dome.md](example_dome.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Example Gun | [ficha/example_gun.md](example_gun.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Example Gun | [ficha/example_gun.md](example_gun.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Imbue Curio | [ficha/example_imbue_curio.md](example_imbue_curio.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Imbue Staff | [ficha/example_imbue_staff.md](example_imbue_staff.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Impact Frame Blue | [ficha/example_impact_frame_blue.md](example_impact_frame_blue.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
