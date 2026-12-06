@@ -31,13 +31,13 @@ jobs:
           echo 'Fetch 2.3.0 via published Modrinth version coordinate W1GpuQLg'
           curl --fail --silent --show-error --location --retry 2 --max-time 180 'https://api.modrinth.com/maven/maven/modrinth/kYIaHHfw/W1GpuQLg/kYIaHHfw-W1GpuQLg.jar' -o build/alexsmobs-differential/new.jar
           echo '6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898  build/alexsmobs-differential/new.jar' | sha256sum -c -
-      - name: Collect bounded missing helpers, tags and modlist-version contracts
-        run: python3 docs/qa/alexsmobs_230_differential.py --old build/alexsmobs-differential/old.jar --new build/alexsmobs-differential/new.jar --javap "$JAVA_HOME/bin/javap" --output build/alexsmobs-differential/report.json --remaining-output build/alexsmobs-differential/remaining.json --old-independent-output build/alexsmobs-differential/old-independent.json
+      - name: Collect only missing helper bodies and old-version action consumers
+        run: python3 docs/qa/alexsmobs_230_differential.py --old build/alexsmobs-differential/old.jar --new build/alexsmobs-differential/new.jar --javap "$JAVA_HOME/bin/javap" --output build/alexsmobs-differential/report.json --last-gaps-output build/alexsmobs-differential/last-gaps.json --old-consumer-output build/alexsmobs-differential/old-consumers.json
       - uses: actions/upload-artifact@v7
         with:
           name: alexsmobs-230-differential-catalog-evidence
           path: |
-            build/alexsmobs-differential/remaining.json
-            build/alexsmobs-differential/old-independent.json
+            build/alexsmobs-differential/last-gaps.json
+            build/alexsmobs-differential/old-consumers.json
           if-no-files-found: error
           retention-days: 14

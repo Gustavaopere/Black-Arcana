@@ -134,13 +134,14 @@ EXTRA_ITEM = {"<init>", "<clinit>", "findAmmo", "isUsable", "lambda$static$0",
               "getMaxDamage", "isItemInUse", "inventoryTickImpl"}
 CONFIG_PATTERN = re.compile(r"(?i)(voidWormSummonable|voidWormSpawnDimensions|voidWormMaxHealth|transmuting|transmutationBlacklist|limitTransmutingToLootTables)")
 EFFECT_METHOD = re.compile(r"(?i)(^<init>$|^<clinit>$|tick|hit|hurt|damage|shoot|owner|target|life|discard|remove|save|load|readAdditional|addAdditional|attach|hook|retract|return|grapple|tendon|lasso|launch|pull|push|ride|set|get|can|is|create|spawn|effect|collid|impact)")
-def consumer_pass(jar, javap, output):
-    identity = fingerprint(jar, "2.3.0")
+def consumer_pass(jar, javap, output, version="2.3.0"):
+    require(not output.exists(), "consumer output must be new")
+    identity = fingerprint(jar, version)
     with ZipFile(jar) as z:
         names = z.namelist()
-        require(len(names) == len(set(names)) == PINS["2.3.0"][4], "ZIP roster drift")
+        require(len(names) == len(set(names)) == PINS[version][4], "ZIP roster drift")
         paths = sorted(n for n in names if n.endswith(".class"))
-        require(len(paths) == PINS["2.3.0"][3], "class roster drift")
+        require(len(paths) == PINS[version][3], "class roster drift")
         targets = set(CANDIDATES) | set(CONSUMERS) | {
             "AMDamageTypes", "AMItemRegistry", "AMEntityRegistry", "AMCompat",
             "AMConfig", "CommonConfig", "ServerEvents", "ItemShatteredDimensionalCarver",
@@ -556,7 +557,10 @@ GAP_CALL_NAMES = {"shouldSerpentFriend", "earthquake", "isFlippedUpsideDown", "i
                   "applyEarthquakeShake", "tickClinging"}
 GAP_FIELD_NAMES = {"LAST_SCARED_MOB_ID", "jumpFor", "removeIn", "returnToPlayer"}
 GAP_REGISTRY_FIELDS = {"GAZELLE_HORN", "ENDER_FLU", "MOSQUITO_REPELLENT"}
-def gap_snapshot(jar, version, javap):
+def gap_snapshot(jar, version, javap, gap_methods=None, call_names=None, field_names=None):
+    gap_methods = GAP_METHODS if gap_methods is None else gap_methods
+    call_names = GAP_CALL_NAMES if call_names is None else call_names
+    field_names = GAP_FIELD_NAMES if field_names is None else field_names
     identity = fingerprint(jar, version)
     with ZipFile(jar) as z:
         names = z.namelist()
@@ -565,7 +569,7 @@ def gap_snapshot(jar, version, javap):
         require(len(paths) == PINS[version][3], "class roster drift")
         roots = {}
         absent = []
-        for name, selected in GAP_METHODS.items():
+        for name, selected in gap_methods.items():
             found = [p for p in paths if p.startswith(PREFIX) and p.rsplit("/",1)[-1] == name+".class"]
             require(len(found) <= 1, "ambiguous gap root " + name)
             if found:
@@ -583,8 +587,8 @@ def gap_snapshot(jar, version, javap):
                     continue
                 ref = reader.resolve(i)
                 owner, name = ref[1], ref[2][1]
-                if owner.startswith(PREFIX) and ((entry[0] in (10,11) and name in GAP_CALL_NAMES)
-                                                  or (entry[0] == 9 and name in GAP_FIELD_NAMES)):
+                if owner.startswith(PREFIX) and ((entry[0] in (10,11) and name in call_names)
+                                                  or (entry[0] == 9 and name in field_names)):
                     refs.append({"index":i,"reference":ref})
             if refs:
                 callers[path] = refs
@@ -680,6 +684,59 @@ def remaining_pass(old,new,javap,output):
     print("GAP_REPORT_BYTES",len(blob),"GAP_REPORT_SHA256",digest(blob))
 
 
+
+# The previous remaining/independent reports are immutable evidence. This
+# pass only retains missing native helper/predicate/goal bodies and material
+# config windows; no replay of completed independent effects.
+LAST_GAP_METHODS = {
+    "AMCompat": {"attributeModifier", "spawnAtLocation", "isInvulnerableTo", "getNearestPlayer"},
+    "AMCompat$Meats": {"<clinit>"},
+    "EntityStraddleboard": {"isOnLava", "isInLava"},
+    "EntityBoneSerpent": {"<clinit>", "registerGoals"},
+    "EntitySunbird": {"<clinit>"},
+    "EntityOrca": {"<clinit>"},
+    "EntityCrimsonMosquito$FlyAwayFromTarget": {"<init>", "canUse", "canContinueToUse", "start", "stop", "tick"},
+    "EntityCrimsonMosquito$FlyTowardsTarget": {"<init>", "canUse", "canContinueToUse", "start", "stop", "tick"},
+    "EntityAINearestTarget3D": {"<init>", "canUse", "findTarget"},
+    "EntityFarseer": {"calculateLaserHit", "canUseLaser"},
+    "AMConfig": {"<clinit>", "bake", "refresh"},
+    "CommonConfig": {"<init>", "<clinit>"},
+}
+LAST_GAP_CALLS = {"isOnLava", "shouldSerpentFriend", "calculateLaserHit", "canUseLaser"}
+LAST_GAP_FIELDS = {"REPELLENT", "NO_REPELLENT", "SCORCH_PRED", "PLAYER_PREDICATE"}
+
+def last_gaps_pass(old, new, javap, output):
+    require(not output.exists(), "last gaps output must be new")
+    reports = {}
+    for jar, version, key in ((old, "2.1.13", "old"), (new, "2.3.0", "new")):
+        data = gap_snapshot(jar, version, javap, LAST_GAP_METHODS,
+                            LAST_GAP_CALLS, LAST_GAP_FIELDS)
+        # Retain relevant config operands and neighboring instructions only.
+        # Keep class/method identity and declared hashes. A window is not a
+        # complete method body and cannot prove unrelated configuration.
+        pattern = re.compile(r"(?i)(lavaOpacity|shadersCompat|superSecretSettings)")
+        for path, record in data["records"].items():
+            if path.rsplit("/", 1)[-1] not in {"AMConfig.class", "CommonConfig.class"}:
+                continue
+            for method in record["methods"].values():
+                rows = method["rows"]
+                indices = {i for j, row in enumerate(rows) if pattern.search(row["symbol"])
+                           for i in range(max(0, j-18), min(len(rows), j+8))}
+                method["rows"] = [rows[i] for i in sorted(indices)]
+                method["retained_rows"] = len(method["rows"])
+        reports[key] = data
+    report = {"scope": "BOUNDED_FINAL_MISSING_NATIVE_HELPERS_ONLY", **reports,
+              "mutation": "NO_MUTATION", "physical_qa": "NOT_TESTED",
+              "mutating_hook": "NOT_VERIFIED", "universe_closed": False,
+              "new_certificates": 0}
+    blob = canonical(report).encode("utf8")
+    require(len(blob) < 18_000_000, "last gap report exceeds bound")
+    output.parent.mkdir(parents=True, exist_ok=True)
+    with output.open("xb") as f:
+        f.write(blob)
+    print("LAST_GAPS_REPORT_BYTES", len(blob), "LAST_GAPS_REPORT_SHA256", digest(blob))
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     for name in ("old", "new", "javap", "output"):
@@ -689,7 +746,15 @@ def main():
     p.add_argument("--independent-output", type=Path)
     p.add_argument("--old-independent-output", type=Path)
     p.add_argument("--remaining-output", type=Path)
+    p.add_argument("--old-consumer-output", type=Path)
+    p.add_argument("--last-gaps-output", type=Path)
     args = p.parse_args()
+    if args.last_gaps_output or args.old_consumer_output:
+        if args.last_gaps_output:
+            last_gaps_pass(args.old, args.new, args.javap, args.last_gaps_output)
+        if args.old_consumer_output:
+            consumer_pass(args.old, args.javap, args.old_consumer_output, version="2.1.13")
+        return
     if args.remaining_output:
         remaining_pass(args.old,args.new,args.javap,args.remaining_output)
         if args.old_independent_output:
