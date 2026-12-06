@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 51/58.**
+**Homologadas para perks (somente fichas detectadas): 56/58.**
 
-**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 87.9%`
+**Barra dos contratos técnicos estáticos:** `███████████████████░ 96.6%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -74,14 +74,14 @@
 | ✅ | Wind Charge | [spells/wind-charge.md](spells/wind-charge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Wind Shield | [spells/wind-shield.md](spells/wind-shield.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Aeromancy Spell Data | [systems/aeromancy-spell-data.md](systems/aeromancy-spell-data.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Airstep Counter Bar | [systems/airstep-counter-bar.md](systems/airstep-counter-bar.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Breathless Overlay | [systems/breathless-overlay.md](systems/breathless-overlay.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Airstep Counter Bar | [systems/airstep-counter-bar.md](systems/airstep-counter-bar.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Breathless Overlay | [systems/breathless-overlay.md](systems/breathless-overlay.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Client Data Cache | [systems/client-data-cache.md](systems/client-data-cache.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Client Events | [systems/client-events.md](systems/client-events.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Client Events | [systems/client-events.md](systems/client-events.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Payload Registration | [systems/payload-registration.md](systems/payload-registration.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Server Events | [systems/server-events.md](systems/server-events.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Server Events | [systems/server-events.md](systems/server-events.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | State Lifecycle Network Ui | [systems/state-lifecycle-network-ui.md](systems/state-lifecycle-network-ui.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Unregistered Spell Code | [systems/unregistered-spell-code.md](systems/unregistered-spell-code.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Unregistered Spell Code | [systems/unregistered-spell-code.md](systems/unregistered-spell-code.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
@@ -97,7 +97,7 @@
 | ✅ | Payloads | 4/4 (100.0%) | 4 | [Abrir índice](payloads/INDEX.md) |
 | ✅ | Schools | 1/1 (100.0%) | 1 | [Abrir índice](schools/INDEX.md) |
 | ✅ | Spells | 10/10 (100.0%) | 10 | [Abrir índice](spells/INDEX.md) |
-| ✅ | Systems | 9/9 (100.0%) | 4 | [Abrir índice](systems/INDEX.md) |
+| ✅ | Systems | 9/9 (100.0%) | 9 | [Abrir índice](systems/INDEX.md) |
 
 ## Critério do ✅
 

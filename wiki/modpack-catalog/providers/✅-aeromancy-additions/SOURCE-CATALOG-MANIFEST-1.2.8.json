@@ -58,14 +58,14 @@
   "✅-aeromancy-additions/spells/wind-charge.md": "da3c85576294807dd30f1bc97ed31871ca5340f27144dd0feb6a107ac6526c74",
   "✅-aeromancy-additions/spells/wind-shield.md": "b8f4c000445f0123433458b84eae4ee4623f12adc2ba003a057cc65c68559907",
   "✅-aeromancy-additions/systems/aeromancy-spell-data.md": "c1c534d0fd11d8d98d1554f1d67b944eeb1521c30d933b032e71b80d0ed826b3",
-  "✅-aeromancy-additions/systems/airstep-counter-bar.md": "28cf10008157e43df33490934c5ec41d55e1760f0338f5f6a6703e86cecbd609",
-  "✅-aeromancy-additions/systems/breathless-overlay.md": "3a3ae019a28fa6c566f10a47d2e9a19caa6021b6f5729b69f738de51764ee757",
+  "✅-aeromancy-additions/systems/airstep-counter-bar.md": "bfb4388633884582c3677fea69e894ecbb4e5cecf2df71acccc83a83d34ca148",
+  "✅-aeromancy-additions/systems/breathless-overlay.md": "e7c27c0061db5fb8f183c88dba80326bfd07ff09707a5e022beb55f7c7642903",
   "✅-aeromancy-additions/systems/client-data-cache.md": "9922e76cb840a886ac2980bc5444a067ff5dff544cfbc40c3a38073d5d06dbe2",
-  "✅-aeromancy-additions/systems/client-events.md": "a2379dba33c43dd5afc16dad9796c8c4eb348dcc972938879f9c135017ebc68d",
+  "✅-aeromancy-additions/systems/client-events.md": "8578958baa4a3c8f4bb6ff0766045a6f3926a2bbc455e7e29e6f075fdcb31f01",
   "✅-aeromancy-additions/systems/payload-registration.md": "37d4c2c441d4a1f3d6fa8adfaa12f663012a98d6618a6930f3002fead083cc1c",
-  "✅-aeromancy-additions/systems/server-events.md": "0ad745556ed39eeb92a255cd030e8bc933ae31638ea12dd1fbf8c71ac35b1cde",
+  "✅-aeromancy-additions/systems/server-events.md": "eb8096fb1087133cb336228a17f838acc74ed298697bbd25f54f9fdacaa78fd6",
   "✅-aeromancy-additions/systems/state-lifecycle-network-ui.md": "66eba6c5ec4470005a8766094ce883714c7b95b83cf151a9755c8d5070d704ef",
-  "✅-aeromancy-additions/systems/unregistered-spell-code.md": "910f2c6711a83dce9c4189bca33df9bdaad2df99aee0bfa91feac448a5426f22"
+  "✅-aeromancy-additions/systems/unregistered-spell-code.md": "8bd3431c2bd79d8b1c37366fcacf6883ee759207574e6cb502d93ff5afa8ed29"
  },
  "catalog_objects": {
   "CARD:attachments/aeromancy-magic-data": "✅-aeromancy-additions/attachments/aeromancy-magic-data.md",

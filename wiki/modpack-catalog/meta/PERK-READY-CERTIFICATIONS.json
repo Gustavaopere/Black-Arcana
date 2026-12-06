@@ -40839,6 +40839,241 @@
           "reason": "Fonte fixada, crosswalk individual e proveniência do publisher; sem equivalência binária ou QA física."
         }
       }
+    },
+    "✅-aeromancy-additions/systems/airstep-counter-bar.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "1.2.8",
+      "artifact_sha1": "dee32c9fa84a9b3796e39846608f8f77591ea56f",
+      "artifact_sha256": "b2dad354467a2cf1a92519ba68c8e2c32807a976d7b235132d625b7f0f90eea8",
+      "artifact_size_bytes": 753884,
+      "source_revision": "snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato técnico estático da fonte fixada da release 1.2.8, sem prova de equivalência de métodos compilados ou identidade instalada; recursos publicados conforme crosswalk. Nenhuma mutação, configuração efetiva ou QA física homologada.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/systems/airstep-counter-bar.md",
+          "reason": "AirstepCounterBar LayeredDraw.Layer registrado sobre screen_effects."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/systems/airstep-counter-bar.md",
+          "reason": "Renderiza ícone e contador do cache sem alterar carga ou attachment."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/systems/airstep-counter-bar.md",
+          "reason": "12x12, x=width/2+100, y=height-43-(creative?0:10), texto x+13/y+2."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/systems/airstep-counter-bar.md",
+          "reason": "Player local com AIRSTEPPING, GUI visível e não espectador; saldo zero permitido."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/systems/airstep-counter-bar.md",
+          "reason": "N/A: apenas leitura por render, sem cast ou débito."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/systems/airstep-counter-bar.md",
+          "reason": "Cache AAClientData; getter em snapshot sem referência não emite pacote; não é autoridade."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/SOURCE-CONTRACTS-1.2.8.md",
+          "reason": "Fonte fixada, crosswalk individual e proveniência do publisher; sem equivalência binária ou QA física."
+        }
+      }
+    },
+    "✅-aeromancy-additions/systems/breathless-overlay.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "1.2.8",
+      "artifact_sha1": "dee32c9fa84a9b3796e39846608f8f77591ea56f",
+      "artifact_sha256": "b2dad354467a2cf1a92519ba68c8e2c32807a976d7b235132d625b7f0f90eea8",
+      "artifact_size_bytes": 753884,
+      "source_revision": "snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato técnico estático da fonte fixada da release 1.2.8, sem prova de equivalência de métodos compilados ou identidade instalada; recursos publicados conforme crosswalk. Nenhuma mutação, configuração efetiva ou QA física homologada.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/systems/breathless-overlay.md",
+          "reason": "AAOverlay LayeredDraw.Layer registrado como screen_effects acima de todas as camadas."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/systems/breathless-overlay.md",
+          "reason": "Overlay aditivo condicionado ao MobEffect BREATHLESS; sem aplicar status ou dano."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/systems/breathless-overlay.md",
+          "reason": "ticks+=delta; RGB .35, alpha .1; offset 80*ticks/ticks, textura 2x tela."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/systems/breathless-overlay.md",
+          "reason": "Player local não espectador, GUI visível; overlay cobre tela."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/systems/breathless-overlay.md",
+          "reason": "N/A: render não liquida mana, duração ou custo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/systems/breathless-overlay.md",
+          "reason": "RenderSystem restaura profundidade, cor e blend; não ligar progressão ao render."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/SOURCE-CONTRACTS-1.2.8.md",
+          "reason": "Fonte fixada, crosswalk individual e proveniência do publisher; sem equivalência binária ou QA física."
+        }
+      }
+    },
+    "✅-aeromancy-additions/systems/client-events.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "1.2.8",
+      "artifact_sha1": "dee32c9fa84a9b3796e39846608f8f77591ea56f",
+      "artifact_sha256": "b2dad354467a2cf1a92519ba68c8e2c32807a976d7b235132d625b7f0f90eea8",
+      "artifact_size_bytes": 753884,
+      "source_revision": "snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato técnico estático da fonte fixada da release 1.2.8, sem prova de equivalência de métodos compilados ou identidade instalada; recursos publicados conforme crosswalk. Nenhuma mutação, configuração efetiva ou QA física homologada.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/systems/client-events.md",
+          "reason": "AAClientEvents/Game Dist.CLIENT, eventos de renderer, layer e input."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/systems/client-events.md",
+          "reason": "Cinco renderers de entidades, renderer Curios, layers player/GUI e predição de Airstep."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/systems/client-events.md",
+          "reason": "wasJumping estático, delta dos inputs -1..1; skin SLIM/WIDE; WindySwirl consulta MobEffect."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/systems/client-events.md",
+          "reason": "Player local não espectador, borda Jump, airborne, não fall-flying; C2S separado."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/systems/client-events.md",
+          "reason": "Somente ação delegada de Airstep consome carga; UI e eventos não pagam cast."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/systems/client-events.md",
+          "reason": "Callbacks cliente não validam autoridade servidor; render Geo e shapeshift comentados."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/SOURCE-CONTRACTS-1.2.8.md",
+          "reason": "Fonte fixada, crosswalk individual e proveniência do publisher; sem equivalência binária ou QA física."
+        }
+      }
+    },
+    "✅-aeromancy-additions/systems/server-events.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "1.2.8",
+      "artifact_sha1": "dee32c9fa84a9b3796e39846608f8f77591ea56f",
+      "artifact_sha256": "b2dad354467a2cf1a92519ba68c8e2c32807a976d7b235132d625b7f0f90eea8",
+      "artifact_size_bytes": 753884,
+      "source_revision": "snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato técnico estático da fonte fixada da release 1.2.8, sem prova de equivalência de métodos compilados ou identidade instalada; recursos publicados conforme crosswalk. Nenhuma mutação, configuração efetiva ou QA física homologada.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/systems/server-events.md",
+          "reason": "AAServerEvents/Game subscriber aero_additions; callbacks ativos verificados."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/systems/server-events.md",
+          "reason": "Atributos player e Breeze, deflexão, sync lifecycle, Flight swim SUCCESS."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/systems/server-events.md",
+          "reason": "Deflexão 0.3+a/10 sem clamp; ramo Breeze determinístico se primeiro if não entrou."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/systems/server-events.md",
+          "reason": "LivingEntity atingida; owner do summon; sync ServerPlayer, tracker para target."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/systems/server-events.md",
+          "reason": "N/A: evento não efetua cast, mana, XP ou cooldown."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/systems/server-events.md",
+          "reason": "Não supor gate universal de side pelo nome; owner/event binding físico não homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/SOURCE-CONTRACTS-1.2.8.md",
+          "reason": "Fonte fixada, crosswalk individual e proveniência do publisher; sem equivalência binária ou QA física."
+        }
+      }
+    },
+    "✅-aeromancy-additions/systems/unregistered-spell-code.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "1.2.8",
+      "artifact_sha1": "dee32c9fa84a9b3796e39846608f8f77591ea56f",
+      "artifact_sha256": "b2dad354467a2cf1a92519ba68c8e2c32807a976d7b235132d625b7f0f90eea8",
+      "artifact_size_bytes": 753884,
+      "source_revision": "snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato técnico estático da fonte fixada da release 1.2.8, sem prova de equivalência de métodos compilados ou identidade instalada; recursos publicados conforme crosswalk. Nenhuma mutação, configuração efetiva ou QA física homologada.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/systems/unregistered-spell-code.md",
+          "reason": "Cinco classes de AbstractSpell com registro comentado; Shockwave sem EntityType ativo."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/systems/unregistered-spell-code.md",
+          "reason": "Tornado, Summon Breeze e Telelink têm corpos condicionais; Thunderclap não tem onCast local; Shapeshift setter no-op quanto a estado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/systems/unregistered-spell-code.md",
+          "reason": "Tornado size 4+2L; summon TTL 12000/recast 2; Telelink 80 ticks de seleção, duração int((3LP+12)*20); demais defaults na ficha."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/systems/unregistered-spell-code.md",
+          "reason": "Raycast, target e owner descritos apenas hipoteticamente; sem aquisição ativa."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/systems/unregistered-spell-code.md",
+          "reason": "Mana/power/cooldown são defaults inativos, não custos observados em gameplay."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/systems/unregistered-spell-code.md",
+          "reason": "Sem ativação, sem novas roots; Shapeshift chama setter que apenas sincroniza, não persiste tipo."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/SOURCE-CONTRACTS-1.2.8.md",
+          "reason": "Fonte fixada, crosswalk individual e proveniência do publisher; sem equivalência binária ou QA física."
+        }
+      }
     }
   },
   "providers": {},

@@ -14,25 +14,25 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 4/9.**
+**Homologadas para perks (somente fichas detectadas): 9/9.**
 
-**Barra dos contratos técnicos estáticos:** `████████░░░░░░░░░░░░ 44.4%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
 | ✅ | Aeromancy Spell Data | [ficha/aeromancy-spell-data.md](aeromancy-spell-data.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Airstep Counter Bar | [ficha/airstep-counter-bar.md](airstep-counter-bar.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Breathless Overlay | [ficha/breathless-overlay.md](breathless-overlay.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Airstep Counter Bar | [ficha/airstep-counter-bar.md](airstep-counter-bar.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Breathless Overlay | [ficha/breathless-overlay.md](breathless-overlay.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Client Data Cache | [ficha/client-data-cache.md](client-data-cache.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Client Events | [ficha/client-events.md](client-events.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Client Events | [ficha/client-events.md](client-events.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Payload Registration | [ficha/payload-registration.md](payload-registration.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Server Events | [ficha/server-events.md](server-events.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Server Events | [ficha/server-events.md](server-events.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | State Lifecycle Network Ui | [ficha/state-lifecycle-network-ui.md](state-lifecycle-network-ui.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Unregistered Spell Code | [ficha/unregistered-spell-code.md](unregistered-spell-code.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Unregistered Spell Code | [ficha/unregistered-spell-code.md](unregistered-spell-code.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 
