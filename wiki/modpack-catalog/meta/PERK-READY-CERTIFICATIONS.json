@@ -13246,6 +13246,50 @@
         }
       }
     },
+    "✅-alshanex-familiars/items/mage-trinket.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/mage-trinket.md",
+          "reason": "Registro, factory e classe de Curio e Mage no publisher 5.1."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/mage-trinket.md",
+          "reason": "Modificadores do portador; troca de goal herdada, duas chamadas sobrescrevem single-use, dispatch FlyingWizard/Wizard comprovado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/mage-trinket.md",
+          "reason": "0,10 por atributo; pares de qualidade, tags, parâmetros de goal e single-use nível 0, delay 400–500."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/mage-trinket.md",
+          "reason": "Summoner equipado e pet Mage correspondente, seleção de alvo e tags do WizardAttackGoal."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/mage-trinket.md",
+          "reason": "Equipamento no slot; sem débito explícito de mana/item pela troca de goal; loot stock vinculado."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/mage-trinket.md",
+          "reason": "FamiliarsLib/Iron’s detêm autoridade de atributos, goal e cast, sem hook mutador."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/mage-trinket.md",
+          "reason": "Replay SHA-exato 47708945519/job 146269860523 success e localizadores individuais."
+        }
+      }
+    },
     "✅-alshanex-familiars/items/magic-power-tier-1.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",

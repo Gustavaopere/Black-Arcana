@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 32/42.**
+**Fichas catalogadas (somente fichas detectadas): 33/42.**
 
-**Barra das fichas catalogadas:** `███████████████░░░░░ 76.2%`
+**Barra das fichas catalogadas:** `███████████████░░░░░ 78.6%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 32/42.**
+**Homologadas para perks (somente fichas detectadas): 33/42.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████░░░░░ 76.2%`
+**Barra dos contratos técnicos estáticos:** `███████████████░░░░░ 78.6%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -46,7 +46,7 @@
 | ✅ | Life Fruit Tier 1 | [ficha/life-fruit-tier-1.md](life-fruit-tier-1.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Life Fruit Tier 2 | [ficha/life-fruit-tier-2.md](life-fruit-tier-2.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Life Fruit Tier 3 | [ficha/life-fruit-tier-3.md](life-fruit-tier-3.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Mage Trinket | [ficha/mage-trinket.md](mage-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mage Trinket | [ficha/mage-trinket.md](mage-trinket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magic Power Tier 1 | [ficha/magic-power-tier-1.md](magic-power-tier-1.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magic Resist Tier 1 | [ficha/magic-resist-tier-1.md](magic-resist-tier-1.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Memory Fragment | [ficha/memory-fragment.md](memory-fragment.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
