@@ -19517,6 +19517,47 @@
         }
       }
     },
+    "✅-apotheosis/items/gem-purity-upgrade.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Ação de inventário/progressão stock 8.9.0; receitas parametrizam o contrato; modlist 8.8.0; sem nova paridade binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/gem-purity-upgrade.md",
+          "reason": "Contrato de gem-purity-upgrade: identity demonstrado por fonte pinada, parâmetros e fronteiras nativas."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/gem-purity-upgrade.md",
+          "reason": "Contrato de gem-purity-upgrade: behavior demonstrado por fonte pinada, parâmetros e fronteiras nativas."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/gem-purity-upgrade.md",
+          "reason": "Contrato de gem-purity-upgrade: parameters demonstrado por fonte pinada, parâmetros e fronteiras nativas."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/gem-purity-upgrade.md",
+          "reason": "Contrato de gem-purity-upgrade: targeting demonstrado por fonte pinada, parâmetros e fronteiras nativas."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/gem-purity-upgrade.md",
+          "reason": "Contrato de gem-purity-upgrade: costs demonstrado por fonte pinada, parâmetros e fronteiras nativas."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/gem-purity-upgrade.md",
+          "reason": "Contrato de gem-purity-upgrade: integration demonstrado por fonte pinada, parâmetros e fronteiras nativas."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-GEM-CUTTING-SALVAGING.md",
+          "reason": "Dossiê pinado com datagen, consumidores, blobs e limites; QA física não realizada."
+        }
+      }
+    },
     "✅-apotheosis/items/potion-charm.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
@@ -19555,6 +19596,47 @@
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-ITEM-ACTIONS.md",
           "reason": "Dossiê de fontes, recursos, blobs e consumidores pinados; limite explícito."
+        }
+      }
+    },
+    "✅-apotheosis/items/salvaging.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Ação de inventário/progressão stock 8.9.0; receitas parametrizam o contrato; modlist 8.8.0; sem nova paridade binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/salvaging.md",
+          "reason": "Contrato de salvaging: identity demonstrado por fonte pinada, parâmetros e fronteiras nativas."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/salvaging.md",
+          "reason": "Contrato de salvaging: behavior demonstrado por fonte pinada, parâmetros e fronteiras nativas."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/salvaging.md",
+          "reason": "Contrato de salvaging: parameters demonstrado por fonte pinada, parâmetros e fronteiras nativas."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/salvaging.md",
+          "reason": "Contrato de salvaging: targeting demonstrado por fonte pinada, parâmetros e fronteiras nativas."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/salvaging.md",
+          "reason": "Contrato de salvaging: costs demonstrado por fonte pinada, parâmetros e fronteiras nativas."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/salvaging.md",
+          "reason": "Contrato de salvaging: integration demonstrado por fonte pinada, parâmetros e fronteiras nativas."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-GEM-CUTTING-SALVAGING.md",
+          "reason": "Dossiê pinado com datagen, consumidores, blobs e limites; QA física não realizada."
         }
       }
     },
@@ -42046,9 +42128,9 @@
       "source": "EXACT-TECHNICAL-CONTRACTS-1.0.10.md"
     },
     "✅-apotheosis": {
-      "scope": "recorte stock histórico 8.8.0 (163), cinco afixos novos na 8.9.0, nove ações de itens/progressão, nove rogue spawners e 27 tier augments individualizados (06/12/2026); não universo integral",
-      "total": 213,
-      "source": "EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md"
+      "scope": "recorte stock histórico 8.8.0 (163), cinco afixos novos na 8.9.0, onze ações de itens/progressão, nove rogue spawners e 27 tier augments individualizados (06/12/2026); não universo integral",
+      "total": 215,
+      "source": "EVIDENCE-8.9.0-GEM-CUTTING-SALVAGING.md"
     }
   }
 }

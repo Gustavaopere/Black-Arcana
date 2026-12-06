@@ -4,19 +4,19 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 203/213.**
+**Fichas catalogadas (somente fichas detectadas): 205/215.**
 
 **Barra das fichas catalogadas:** `███████████████████░ 95.3%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 203/213.**
+**Homologadas para perks (somente fichas detectadas): 205/215.**
 
 **Barra dos contratos técnicos estáticos:** `███████████████████░ 95.3%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Registro específico confirmado:** recorte stock histórico 8.8.0 (163), cinco afixos novos na 8.9.0, nove ações de itens/progressão, nove rogue spawners e 27 tier augments individualizados (06/12/2026); não universo integral: 213 ([fonte](EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md)). Outros sistemas/objetos podem existir.
+**Registro específico confirmado:** recorte stock histórico 8.8.0 (163), cinco afixos novos na 8.9.0, onze ações de itens/progressão, nove rogue spawners e 27 tier augments individualizados (06/12/2026); não universo integral: 215 ([fonte](EVIDENCE-8.9.0-GEM-CUTTING-SALVAGING.md)). Outros sistemas/objetos podem existir.
 
 **Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; universo integral ainda depende de validação.
 
@@ -181,7 +181,9 @@
 | ✅ | Zombie Overworld | [invaders/zombie-overworld.md](invaders/zombie-overworld.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Zombified Piglin The Nether | [invaders/zombified-piglin-the-nether.md](invaders/zombified-piglin-the-nether.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Boss Summoner | [items/boss-summoner.md](items/boss-summoner.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gem Purity Upgrade | [items/gem-purity-upgrade.md](items/gem-purity-upgrade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Potion Charm | [items/potion-charm.md](items/potion-charm.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Salvaging | [items/salvaging.md](items/salvaging.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sigil Of Enhancement | [items/sigil-of-enhancement.md](items/sigil-of-enhancement.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sigil Of Malice | [items/sigil-of-malice.md](items/sigil-of-malice.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sigil Of Rebirth | [items/sigil-of-rebirth.md](items/sigil-of-rebirth.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -245,7 +247,7 @@
 | ✅ | Elites | 4/4 (100.0%) | 4 | [Abrir índice](elites/INDEX.md) |
 | ⚠️ | Gems | 21/23 (91.3%) | 21 | [Abrir índice](gems/INDEX.md) |
 | ⚠️ | Invaders | 23/31 (74.2%) | 23 | [Abrir índice](invaders/INDEX.md) |
-| ✅ | Items | 9/9 (100.0%) | 9 | [Abrir índice](items/INDEX.md) |
+| ✅ | Items | 11/11 (100.0%) | 11 | [Abrir índice](items/INDEX.md) |
 | ✅ | Rarities | 5/5 (100.0%) | 5 | [Abrir índice](rarities/INDEX.md) |
 | ✅ | Rogue Spawners | 9/9 (100.0%) | 9 | [Abrir índice](rogue-spawners/INDEX.md) |
 | ✅ | Tier Augments | 27/27 (100.0%) | 27 | [Abrir índice](tier-augments/INDEX.md) |

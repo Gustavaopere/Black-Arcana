@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 9/9.**
+**Fichas catalogadas (somente fichas detectadas): 11/11.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 9/9.**
+**Homologadas para perks (somente fichas detectadas): 11/11.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -21,7 +21,9 @@
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
 | ✅ | Boss Summoner | [ficha/boss-summoner.md](boss-summoner.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gem Purity Upgrade | [ficha/gem-purity-upgrade.md](gem-purity-upgrade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Potion Charm | [ficha/potion-charm.md](potion-charm.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Salvaging | [ficha/salvaging.md](salvaging.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sigil Of Enhancement | [ficha/sigil-of-enhancement.md](sigil-of-enhancement.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sigil Of Malice | [ficha/sigil-of-malice.md](sigil-of-malice.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sigil Of Rebirth | [ficha/sigil-of-rebirth.md](sigil-of-rebirth.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
