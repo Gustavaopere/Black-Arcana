@@ -219,3 +219,7 @@ A leitura dos corpos e bindings existentes nos jobs 145887135337/145889777709 fo
 ### Fechamento estático de Ignition e Impact
 
 Jobs 145887135337 e 145889777709: [Ignition](ignition.md) fecha caminhos de entrada, extensão, rescale e persistência de combustível, além de fan/fluido/gerador; [Impact](impact.md) fecha produtor do contexto, limite de blocos, alcance e controlador da colisão. Ambos reutilizam settlement de slots, configuração e eficácia já demonstrados. [Frostwork](frostwork.md) registra o match guloso por identidade, consumo e separação de rotas, sem promoção enquanto faltar evidência de receitas/tag e settlement do host. A certificação é estática, não homologação mutadora.
+
+### Terceira passagem — Pylon e Momentum
+
+Reutilização dos jobs SHA-exatos: [Kinetic Pylon](kinetic-pylon.md) registra orçamento, scan de fontes, clamps, vínculos/caches de rede, consumidores e remoção/reload. [Momentum](momentum.md) registra gating, vetor de ejeção, seleção/consumo multi, ausência de restituição explícita do saldo primário e proteção isMergable. [Rotation](rotation.md) registra contextos Quanta e pontos de aplicação. Nenhuma certificação adicional nesta passagem; 4/14 observadas.
