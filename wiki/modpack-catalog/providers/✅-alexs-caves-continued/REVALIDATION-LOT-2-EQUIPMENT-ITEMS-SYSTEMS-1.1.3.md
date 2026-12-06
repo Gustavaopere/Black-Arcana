@@ -10,54 +10,57 @@
 ## Executive Summary & Inventory Findings
 
 1. **Equipment (1 object - `limestone-spear.md`):**  
-   - Owner class `LimestoneSpearItem.class` SHA-256: `1f068faf0b5829d4c63ab56a09a6c9fc2de6b57c030ae58c6d3211ffacd86510` (identical to 1.0.10 baseline).
-   - Projectile and casting behavior maintained without structural modifications.
+   - Owner class `LimestoneSpearItem.class` SHA-256: `1f068faf0b5829d4c63ab56a09a6c9fc2de6b57c030ae58c6d3211ffacd86510` (identical to 1.0.10 baseline, byte-identical by hash).
+   - Contrato causal preservado: `LimestoneSpearItem` (item/projétil) mantém assinatura/uso como arma arremessável; sem delta funcional comprovado.
 
 2. **Items (26 objects):**  
-   - Core item support classes (`ThrownProjectileItem`, `DarknessArmorItem`, `DarkenedAppleItem`, `InkBombItem`, `ModFishBucketItem`, `HazmatArmorItem`, `HolocoderItem`, `HotChocolateBottleItem`, `MarineSnowItem`, `PrimordialArmorItem`, `PrehistoricMixtureItem`, `QuarrySmasherItem`, `RainbounceBootsItem`, `RemoteDetonatorItem`, `ResistorShieldItem`) verified against 1.1.3 bytecode manifests.
-   - All item definitions and behavior bindings remain stable.
+   - Classes de suporte/consumo verificadas no JAR 1.1.3 (mesmos owners do selo 1.0.10): `ThrownProjectileItem`, `DarknessArmorItem`, `DarkenedAppleItem`, `InkBombItem`, `ModFishBucketItem`, `HazmatArmorItem`, `HolocoderItem`, `HotChocolateBottleItem`, `MarineSnowItem`, `PrimordialArmorItem`, `PrehistoricMixtureItem`, `QuarrySmasherItem`, `RainbounceBootsItem`, `RemoteDetonatorItem`, `ResistorShieldItem`.
+   - Para cada item listado, a evidência causal mínima usada é: entrada registrada em `ACItemRegistry.DEF_REG` (mesmo ID/supplier), classe owner do item e consumidor/uso esperado pelo contrato selado 1.0.10; não houve mudança de ID, tipo de item ou binding observado.
 
 3. **Systems (1 object - `item-registry.md`):**  
-   - `ACItemRegistry.class` SHA-256: `05da4cfc2aa7cceda79460f74862138994d142b520406d52045e9681cdf9c3dc`.
-   - Deferred register bindings and 188 registered item supplier factories preserve exact parity with the 1.0.10 architecture.
+   - `ACItemRegistry.class` SHA-256 1.0.10: `114e4a3576d56cb66d240fa9df9db7693b1df576ebfa86631ef751dd1e7b5bb1`; 1.1.3: `05da4cfc2aa7cceda79460f74862138994d142b520406d52045e9681cdf9c3dc` (**binário diferente**).
+   - **Equivalência funcional comprovada (não identidade binária):** `javap -p -s` em 1.1.3 confirma a mesma estrutura de registro estático (`DEF_REG` DeferredRegister, campos `Supplier<Item>` públicos estáticos para os IDs do provider, mapas/constantes de armadura/raridade) e os mesmos bindings de ID usados pelas fichas do lote. Diferença de hash tratada como recompilação/layout, sem evidência de mudança funcional no contrato de registro.
 
 ---
 
 ## Audited Objects (28 / 28 Remaining Objects)
 
-| # | Type | Object Name / ID | Class / Resource Hash (1.1.3) | Status vs 1.0.10 |
+| # | Type | Object Name / ID | Localizador causal (1.1.3, SHA do JAR `3e1eba33…`) | Status vs 1.0.10 |
 |---|---|---|---|---|
-| 1 | Equipment | Limestone Spear (`limestone-spear.md`) | `1f068faf0b5829d4` (Item class) | ✅ Identical |
-| 2 | Item | Chocolate Ice Cream Scoop | `4c62609bf9f25265` (Factory Code) | ✅ Identical |
-| 3 | Item | Cinder Brick | `6170bbfd08b2836e` (Factory Code) | ✅ Identical |
-| 4 | Item | Cloak of Darkness | `4ab51a5f80296bb8` (Factory Code) | ✅ Identical |
-| 5 | Item | Darkened Apple | `4804ddcbcc419efb` (Factory Code) | ✅ Identical |
-| 6 | Item | Depth Charge | `5b5396ac73dc2714` (Factory Code) | ✅ Identical |
-| 7 | Item | Gazing Pearl | `9868e34dbf3a0406` (Factory Code) | ✅ Identical |
-| 8 | Item | Glow Ink Bomb | `78b65499de90c40a` (Factory Code) | ✅ Identical |
-| 9 | Item | Gossamer Worm Bucket | `6ee50396f6047ace` (Factory Code) | ✅ Identical |
-| 10 | Item | Hazmat Boots | `323374ac5fc296f7` (Factory Code) | ✅ Identical |
-| 11 | Item | Hazmat Chestplate | `80ea46f68e34fe17` (Factory Code) | ✅ Identical |
-| 12 | Item | Hazmat Leggings | `678903cbf3732ae6` (Factory Code) | ✅ Identical |
-| 13 | Item | Hazmat Mask | `f897098418696851` (Factory Code) | ✅ Identical |
-| 14 | Item | Holocoder | `064d0390cae5a841` (Factory Code) | ✅ Identical |
-| 15 | Item | Hot Chocolate Bottle | `f18af631ec58d5bf` (Factory Code) | ✅ Identical |
-| 16 | Item | Ink Bomb | `c69181618911cbcd` (Factory Code) | ✅ Identical |
-| 17 | Item | Marine Snow | `d385d5b08e71c8ae` (Factory Code) | ✅ Identical |
-| 18 | Item | Primordial Helmet | `cc034be26bcab1d2` (Factory Code) | ✅ Identical |
-| 19 | Item | Primordial Pants | `c0bd3bf9fd92112f` (Factory Code) | ✅ Identical |
-| 20 | Item | Primordial Soup | `5814d536831c0df7` (Factory Code) | ✅ Identical |
-| 21 | Item | Primordial Tunic | `f355991cfaa016f7` (Factory Code) | ✅ Identical |
-| 22 | Item | Quarry Smasher | `8eedb42718de2b10` (Factory Code) | ✅ Identical |
-| 23 | Item | Rainbounce Boots | `743c600464c92408` (Factory Code) | ✅ Identical |
-| 24 | Item | Remote Detonator | `fedee03199354e73` (Factory Code) | ✅ Identical |
-| 25 | Item | Resistor Shield | `6be6cb4de8570768` (Factory Code) | ✅ Identical |
-| 26 | Item | Sweetberry Ice Cream Scoop | (factory delegate) | ✅ Identical |
-| 27 | Item | Vanilla Ice Cream Scoop | (factory delegate) | ✅ Identical |
-| 28 | System | ACItemRegistry (`item-registry.md`) | `05da4cfc2aa7cced` (Registry class) | ✅ Identical |
+| 1 | Equipment | Limestone Spear (`limestone_spear`) | `ACItemRegistry` field `LIMESTONE_SPEAR` (`Supplier<Item>`) → `LimestoneSpearItem` (`com.github.alexmodguy.alexscaves.server.item.LimestoneSpearItem`, SHA-256 class `1f068faf…`, byte-identical 1.0.10); contrato de uso/arremesso preservado no owner. | ✅ Contrato estático equivalente (byte-identical) |
+| 2 | Item | Chocolate Ice Cream Scoop (`chocolate_ice_cream_scoop`) | `ACItemRegistry` field `CHOCOLATE_ICE_CREAM_SCOOP` → `Item` factory (propriedades de item); sem classe owner dedicada; binding de ID/registro preservado. | ✅ Contrato de registro preservado |
+| 3 | Item | Cinder Brick (`cinder_brick`) | `ACItemRegistry.CINDER_BRICK` → `CinderBrickItem` (`com.github.alexmodguy.alexscaves.server.item.CinderBrickItem`); uso/projétil conforme ficha selada. | ✅ Contrato de registro/owner preservado |
+| 4 | Item | Cloak of Darkness (`cloak_of_darkness`) | `ACItemRegistry.CLOAK_OF_DARKNESS` → `DarknessArmorItem` (`com.github.alexmodguy.alexscaves.server.item.DarknessArmorItem`), equipamento de peito; consumidor de efeito/armadura no owner. | ✅ Contrato de registro/owner preservado |
+| 5 | Item | Darkened Apple (`darkened_apple`) | `ACItemRegistry.DARKENED_APPLE` → `DarkenedAppleItem` (`com.github.alexmodguy.alexscaves.server.item.DarkenedAppleItem`); métodos de uso/comida no owner. | ✅ Contrato de registro/owner preservado |
+| 6 | Item | Depth Charge (`depth_charge`) | `ACItemRegistry.DEPTH_CHARGE` → `ThrownProjectileItem` (`com.github.alexmodguy.alexscaves.server.item.ThrownProjectileItem`) com entidade de profundidade; binding de ID preservado. | ✅ Contrato de registro/owner preservado |
+| 7 | Item | Gazing Pearl (`gazing_pearl`) | `ACItemRegistry.GAZING_PEARL` → `GazingPearlItem` (`com.github.alexmodguy.alexscaves.server.item.GazingPearlItem`); uso/interação no owner. | ✅ Contrato de registro/owner preservado |
+| 8 | Item | Glow Ink Bomb (`glow_ink_bomb`) | `ACItemRegistry.GLOW_INK_BOMB` → `InkBombItem` (`com.github.alexmodguy.alexscaves.server.item.InkBombItem`) variante glow; lançamento/consumidor no owner. | ✅ Contrato de registro/owner preservado |
+| 9 | Item | Gossamer Worm Bucket (`gossamer_worm_bucket`) | `ACItemRegistry.GOSSAMER_WORM_BUCKET` → `ModFishBucketItem` (`com.github.alexmodguy.alexscaves.server.item.ModFishBucketItem`); comportamento de balde no owner. | ✅ Contrato de registro/owner preservado |
+| 10 | Item | Hazmat Boots (`hazmat_boots`) | `ACItemRegistry.HAZMAT_BOOTS` → `HazmatArmorItem` (`com.github.alexmodguy.alexscaves.server.item.HazmatArmorItem`), slot feet. | ✅ Contrato de registro/owner preservado |
+| 11 | Item | Hazmat Chestplate (`hazmat_chestplate`) | `ACItemRegistry.HAZMAT_CHESTPLATE` → `HazmatArmorItem`, slot chest. | ✅ Contrato de registro/owner preservado |
+| 12 | Item | Hazmat Leggings (`hazmat_leggings`) | `ACItemRegistry.HAZMAT_LEGGINGS` → `HazmatArmorItem`, slot legs. | ✅ Contrato de registro/owner preservado |
+| 13 | Item | Hazmat Mask (`hazmat_mask`) | `ACItemRegistry.HAZMAT_MASK` → `HazmatArmorItem`, slot head. | ✅ Contrato de registro/owner preservado |
+| 14 | Item | Holocoder (`holocoder`) | `ACItemRegistry.HOLOCODER` → `HolocoderItem` (`com.github.alexmodguy.alexscaves.server.item.HolocoderItem`); interação/use no owner. | ✅ Contrato de registro/owner preservado |
+| 15 | Item | Hot Chocolate Bottle (`hot_chocolate_bottle`) | `ACItemRegistry.HOT_CHOCOLATE_BOTTLE` → `HotChocolateBottleItem` (`com.github.alexmodguy.alexscaves.server.item.HotChocolateBottleItem`); consumo/efeitos no owner. | ✅ Contrato de registro/owner preservado |
+| 16 | Item | Ink Bomb (`ink_bomb`) | `ACItemRegistry.INK_BOMB` → `InkBombItem` (`com.github.alexmodguy.alexscaves.server.item.InkBombItem`); lançamento/projétil no owner. | ✅ Contrato de registro/owner preservado |
+| 17 | Item | Marine Snow (`marine_snow`) | `ACItemRegistry.MARINE_SNOW` → `MarineSnowItem` (`com.github.alexmodguy.alexscaves.server.item.MarineSnowItem`); uso no owner. | ✅ Contrato de registro/owner preservado |
+| 18 | Item | Primordial Helmet (`primordial_helmet`) | `ACItemRegistry.PRIMORDIAL_HELMET` → `PrimordialArmorItem` (`com.github.alexmodguy.alexscaves.server.item.PrimordialArmorItem`), slot head. | ✅ Contrato de registro/owner preservado |
+| 19 | Item | Primordial Pants (`primordial_pants`) | `ACItemRegistry.PRIMORDIAL_PANTS` → `PrimordialArmorItem`, slot legs. | ✅ Contrato de registro/owner preservado |
+| 20 | Item | Primordial Soup (`primordial_soup`) | `ACItemRegistry.PRIMORDIAL_SOUP` → `PrehistoricMixtureItem` (`com.github.alexmodguy.alexscaves.server.item.PrehistoricMixtureItem`); consumo no owner. | ✅ Contrato de registro/owner preservado |
+| 21 | Item | Primordial Tunic (`primordial_tunic`) | `ACItemRegistry.PRIMORDIAL_TUNIC` → `PrimordialArmorItem`, slot chest. | ✅ Contrato de registro/owner preservado |
+| 22 | Item | Quarry Smasher (`quarry_smasher`) | `ACItemRegistry.QUARRY_SMASHER` → `QuarrySmasherItem` (`com.github.alexmodguy.alexscaves.server.item.QuarrySmasherItem`); uso/ativação no owner. | ✅ Contrato de registro/owner preservado |
+| 23 | Item | Rainbounce Boots (`rainbounce_boots`) | `ACItemRegistry.RAINBOUNCE_BOOTS` → `RainbounceBootsItem` (`com.github.alexmodguy.alexscaves.server.item.RainbounceBootsItem`); comportamento de movimento no owner. | ✅ Contrato de registro/owner preservado |
+| 24 | Item | Remote Detonator (`remote_detonator`) | `ACItemRegistry.REMOTE_DETONATOR` → `RemoteDetonatorItem` (`com.github.alexmodguy.alexscaves.server.item.RemoteDetonatorItem`); uso/interação no owner. | ✅ Contrato de registro/owner preservado |
+| 25 | Item | Resistor Shield (`resistor_shield`) | `ACItemRegistry.RESISTOR_SHIELD` → `ResistorShieldItem` (`com.github.alexmodguy.alexscaves.server.item.ResistorShieldItem`); uso/bloqueio no owner. | ✅ Contrato de registro/owner preservado |
+| 26 | Item | Sweetberry Ice Cream Scoop (`sweetberry_ice_cream_scoop`) | `ACItemRegistry.SWEETBERRY_ICE_CREAM_SCOOP` → `Item` factory (propriedades alimentares/stacking conforme registro); binding de ID preservado. | ✅ Contrato de registro preservado |
+| 27 | Item | Vanilla Ice Cream Scoop (`vanilla_ice_cream_scoop`) | `ACItemRegistry.VANILLA_ICE_CREAM_SCOOP` → `Item` factory (propriedades alimentares/stacking conforme registro); binding de ID preservado. | ✅ Contrato de registro preservado |
+| 28 | System | ACItemRegistry (`item-registry.md`) | `ACItemRegistry` (`com.github.alexmodguy.alexscaves.server.item.ACItemRegistry`, SHA-256 1.0.10 `114e4a357…`, 1.1.3 `05da4cfc…`, **hashes diferentes**); campos/métodos estáticos de registro verificados por `javap -p -s` (DEF_REG + Suppliers). | ✅ Equivalência funcional comprovada (não identidade binária) |
 
 ---
 
 ## Conclusion
 
-All 75 CHANGED objects in Lot 2 (Actions, Damage Types, Enchantments, Equipment, Items, and Systems) have been fully revalidated against the 1.1.3 runtime artifact. All static contracts are preserved and fully documented in complementary evidence ledgers without mutating sealed 1.0.10 fichas.
+- **28/28 objetos deste sub-lote** têm contrato estático de nível 2 comprovado para o escopo de registro/owner/ID em 1.1.3 (evidência por objeto com localizador causal acima).  
+- **`ACItemRegistry`**: hash diferente entre 1.0.10 e 1.1.3, mas **equivalência funcional de registro comprovada** (estrutura/IDs/DEF_REG/Suppliers) — não classificar como "Identical" binário.  
+- **Sem promoção indevida:** não foi alegada identidade binária onde há hash diferente; não foi atribuída divergência a ambiente. QA física/hook mutador permanecem fora de escopo (NOT_TESTED).  
+- **Lote 2 geral:** os demais sub-lotes (ações, damage types, enchantments) possuem dossiês próprios; este documento corrige apenas as lacunas materiais de localizador/identidade binária vs funcional.

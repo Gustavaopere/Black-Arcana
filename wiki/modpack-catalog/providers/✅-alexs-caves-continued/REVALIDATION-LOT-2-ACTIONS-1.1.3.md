@@ -50,6 +50,10 @@ Nenhum dos três objetos gera nova raiz semântica em 1.1.3: os ramos, entidades
 | `getEnchantmentValue=1`; `isEnchantable` exige `count==1` | constantes preservadas |
 | `acInventoryTick` `SEAPAIRING`: `nextFloat()<0.02F` + `Math.min(0,damage-1)`, `hurtAndBreak 1` se `!instabuild` | `0.02f` presente; `hurtAndBreakUsedHand`/`Math.min` coerentes |
 
+**Localizadores de método/descritor (1.1.3, `javap -p -s -c`):** `SeaStaffItem.use(Lnet/minecraft/world/InteractionHand;)Lnet/minecraft/world/InteractionResultHolder;`, `SeaStaffItem.acInventoryTick(...)V`, `SeaStaffItem.getClosestLookingAtEntityFor(...)Lnet/minecraft/world/entity/Entity;`; `WaterBoltEntity.tick()V`, `WaterBoltEntity.damageMobs()Z`, `WaterBoltEntity.onHitEntity(Lnet/minecraft/world/phys/EntityHitResult;)V`, `WaterBoltEntity.onHitBlock(Lnet/minecraft/world/phys/BlockHitResult;)V`, `WaterBoltEntity.onRicochetHit(Lnet/minecraft/world/phys/Vec3;)V`, `WaterBoltEntity.readAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V` / `addAdditionalSaveData(Lnet/minecraft/nbt/CompoundTag;)V`.
+
+**Evidência de limites de tick (WaterBoltEntity.tick, 1.1.3):** os gates de arco/homing observados no bytecode permanecem `tickCount <= 3` (fase inicial de arco), `tickCount < 20` (janela base) e `tickCount < 40` quando `seekAmount > 0.3F` (janela estendida por seeking). Esses limites são os mesmos ancorados no contrato selado 1.0.10; a diferença de hash da classe não demonstrou alteração funcional nesses gates. Sem evidência de divergência estrutural no `tick()`; não atribuir variação observada a ambiente sem prova causal.
+
 ### 1.3 Delta não semântico em 1.1.3
 
 `SeaStaffItem.use` 1.1.3 executa, **antes** do teste `isClientSide`, `ACSoundRegistry.SEA_STAFF_CAST` via `Level.playSound` e `ACCompat.swing(entity,hand)`. O selo 1.0.10 não registrou esse prelúdio. Ele é feedback de uso (som/swing), não cria raiz, entidade, dano ou custo adicional; a lógica server-side posterior é a mesma. Registrado como **nota complementar**, sem alterar o contrato.

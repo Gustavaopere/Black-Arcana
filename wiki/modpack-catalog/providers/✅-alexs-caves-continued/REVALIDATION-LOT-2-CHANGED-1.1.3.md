@@ -157,6 +157,8 @@ Os 6 JSONs, as 6 tags de dano inventariadas e `ACDamageTypes.class` (`389fb88f�
 - `REVALIDATION-LOT-1-UNCHANGED-TRIAGE-1.1.3.md` — Lot 1 complementary doc (17 UNCHANGED_BY_HASH)
 - `REVALIDATION-LOT-2-ACTIONS-1.1.3.md` — Sub-lote 2A complementary evidence (3/3 actions)
 - `REVALIDATION-LOT-2-DAMAGE-TYPES-1.1.3.md` — Sub-lote 2B complementary evidence (6/6 damage types)
+- `REVALIDATION-LOT-2-ENCHANTMENTS-1.1.3.md` — Sub-lote 2C complementary evidence (38/38 enchantments, definição/registro)
+- `REVALIDATION-LOT-2-EQUIPMENT-ITEMS-SYSTEMS-1.1.3.md` — Sub-lote 2D complementary evidence (28/28, registro/owner/ID; ACItemRegistry = equivalência funcional)
 
 ## Tools
 
@@ -179,13 +181,12 @@ Os 6 JSONs, as 6 tags de dano inventariadas e `ACDamageTypes.class` (`389fb88f�
 
 - [x] Lot 1 completed (PR #1338 merged, HEAD `44e789306`)
 - [x] Lot 2 analysis completed (Sub-lots 2A, 2B, 2C, 2D revalidated)
-- [x] Sub-lote 2A actions: 3/3 causal equivalence proven (complementary doc written)
+- [x] Sub-lote 2A actions: 3/3 causal equivalence proven (dossiê com métodos/descritores/limites de tick consolidados)
 - [x] Sub-lote 2B damage types: 6/6 contracts proven (complementary doc written)
-- [x] Sub-lote 2C enchantments: 38/38 causal equivalence proven (complementary doc written)
-- [x] Sub-lote 2D equipment, items & systems: 28/28 contracts proven (complementary doc written)
-- [x] 1.1.3 complementary evidence for all Lot 2 sub-lots documented
-- [x] Indexes/ledger updates
+- [x] Sub-lote 2C enchantments: 38/38 definição/registro comprovados (JSON idênticos + keys ACEnchantmentRegistry; consumidores referenciados por owner selado)
+- [x] Sub-lote 2D equipment, items & systems: 28/28 contratos de registro/owner/ID comprovados; `ACItemRegistry` = equivalência funcional (hash diferente), não identidade binária
+- [x] 1.1.3 complementary evidence for all Lot 2 sub-lots documented (sem doc auxiliar órfão contabilizado como objeto)
+- [x] Indexes/ledger reconciliados
 - [ ] Validators run
-- [ ] PR creation
-- [ ] Gate verification
+- [ ] PR updated / gates verdes
 - [ ] Merge
