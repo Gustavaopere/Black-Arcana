@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 8/19.**
+**Fichas catalogadas (somente fichas detectadas): 9/19.**
 
-**Barra das fichas catalogadas:** `████████░░░░░░░░░░░░ 42.1%`
+**Barra das fichas catalogadas:** `█████████░░░░░░░░░░░ 47.4%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 8/19.**
+**Homologadas para perks (somente fichas detectadas): 9/19.**
 
-**Barra dos contratos técnicos estáticos:** `████████░░░░░░░░░░░░ 42.1%`
+**Barra dos contratos técnicos estáticos:** `█████████░░░░░░░░░░░ 47.4%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -21,7 +21,7 @@
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
 | ✅ | Bug Pheromones | [ficha/bug-pheromones.md](bug-pheromones.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Clinging | [ficha/clinging.md](clinging.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Clinging | [ficha/clinging.md](clinging.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Debilitating Sting | [ficha/debilitating-sting.md](debilitating-sting.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Earthquake | [ficha/earthquake.md](earthquake.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Ender Flu | [ficha/ender-flu.md](ender-flu.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |

@@ -39740,6 +39740,144 @@
           "reason": "CI 47598868027 / job 145922217631 SUCCESS / artifact 15967068079; ZIP SHA-256 e4f1b4e3fec8cd00d90f0b52b0413c1b0464927014c8313ebec5d15c40ce6532; remaining.json SHA-256 72bceacf9317f80363812fe5a131b4de74ac1efcc325d155f361de781e0a46ee; old-independent.json SHA-256 5a4c6bfa4b0e5c80105f90a333090cba8e02fadb1ebb57dba16b59798b6f7b0b. ZIP e membros recalculados nesta sessão; confronto com independent.json 2.3.0 (15962321343) e report.json/consumers.json (15666579488) para helpers. Reprodução no auditor existente docs/qa/alexsmobs_230_differential.py --remaining-output e --old-independent-output."
         }
       }
+    },
+    "✅-alexs-mobs-continued/effects/clinging.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "N2 restrito ao objeto nativo; 2.1.13 primário, prova 2.3.0 separada. Não promover comportamento do host, ataque completo, QA ou universo.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/clinging.md",
+          "reason": "alexsmobs:clinging; AMEffectRegistry.<clinit> @178–188, factory $9; EffectClinging class SHA-256 da69b681c9a76ac137ec2524b9fd53765fb276b0993548c104df6424745587a3 igual nos dois publishers; BENEFICIAL, cor 12405579. Registro 2.1.13 class SHA-256 caa7c7ec0234e7f7321fdaf5bdfc557498a434662d5fccf2ed5dfe15b5bac6f1."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/clinging.md",
+          "reason": "shouldApplyEffectTickThisTick(II)Z testa duration>0, ignora amplifier. applyEffectTick @0–70: refreshDimensions(), setNoGravity(false) incondicionais. isUpsideDown(LivingEntity) testa (verticalCollision || face DOWN sturdy do blockstate acima) && !onGround. Se verdadeiro, fallDistance=0. Se não shift, soma +0.30000001192092896 ao Y quando !horizontalCollision e multiplica X/Z por 0.9980000257492065, Y por 1. Não fixa velocidade nem inverte gravidade; não promete locomoção física no teto."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/clinging.md",
+          "reason": "getPositionUnderneath(Entity) usa X, bbox.maxY+1.5099999904632568, Z → AMBlockPos.fromCoords(DDD)BlockPos. Helper usa d2i (truncamento Java rumo a zero), NÃO floor. Class SHA-256 6bbaaf56af2c7cdd0e6f2ea789dc56b1420cf14f39a9130bc8579a84e86feba1; Code SHA-256 0fa9ddb407df2d17e603092aee0e3b8d513b94dbed7b97be3a750710c605e54e. isFlippedUpsideDown exige status e predicado geométrico. Nenhum dano, raio ou escala por amplifier."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/clinging.md",
+          "reason": "LivingEntity portadora. ClientEvents preRender antigo @372–463 testa isFlippedUpsideDown OU ramo separado de Debilitating Sting (artrópode e largura>altura); pushPose, translate Y=getBbHeight()+0.1f, rotação ZP 180°, flipUpsideDown nega yBodyRotO/yBodyRot/yHeadRotO/yHeadRot. postRender @50–106 aplica popPose e nega novamente sob o predicado. tickClinging cliente é no-op. Isso é transformação visual, não mudança comprovada de hitbox, física ou alcance. Scan tipado retém efeito, registry e ClientEvents; nenhuma garantia de dispatch físico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/clinging.md",
+          "reason": "Poções clinging 3600 ticks amp0 e long_clinging 9600 amp0, factories $32/$33, registry @563–589. registerBrewingRecipes0 antigo @660–701 AWKWARD + AMItemRegistry.DROPBEAR_CLAW; @704–737 base + REDSTONE. ProperBrewingRecipe.isInput antigo exige não nulo, isSameItem e isSameItemSameComponents. Class antiga ef891795731e8295920d28916e6c8549e5031f20c9432211f6220388a5429426; classe nova diferente, predicado equivalente observado. Campo DROPBEAR_CLAW prova ingrediente referenciado, não binding independente de item. Custo/consumo do host; nenhum custo próprio do status."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/clinging.md",
+          "reason": "Code SHA-256 applyEffectTick 10b42a0a935a79e79ee0629789ba47f73cd4cf7e234a45e7cff105d8fcebf9ae, isUpsideDown 9cc74886c31cb4000247859664f667bd8da8028c17da6f26ef1a2f8d5e237e6e, getPositionUnderneath 710f93275f5b031930f438a6d9c80ca517601609f5081364521600bbdaa9e5ea. Lifecycle do host, sem propriedade de dano/caster; não duplicar movimento ou renderer. N2 limitado ao efeito e consumidores nativos, não física/QA. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/clinging.md",
+          "reason": "CI 47598868027 / job 145922217631 SUCCESS / artifact 15967068079; ZIP SHA-256 e4f1b4e3fec8cd00d90f0b52b0413c1b0464927014c8313ebec5d15c40ce6532; remaining.json SHA-256 72bceacf9317f80363812fe5a131b4de74ac1efcc325d155f361de781e0a46ee; old-independent.json SHA-256 5a4c6bfa4b0e5c80105f90a333090cba8e02fadb1ebb57dba16b59798b6f7b0b; confronto independent.json 2.3.0 artifact 15962321343. Reprodução: docs/qa/alexsmobs_230_differential.py --remaining-output e --old-independent-output."
+        }
+      }
+    },
+    "✅-alexs-mobs-continued/damage-types/farseer.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "N2 restrito ao objeto nativo; 2.1.13 primário, prova 2.3.0 separada. Não promover comportamento do host, ataque completo, QA ou universo.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/damage-types/farseer.md",
+          "reason": "alexsmobs:farseer; AMDamageTypes.<clinit> @0–11; class SHA-256 a2cab97ac1b967031aaad8472dac95af7504a026bc5b91e110504173826c5bd7; JSON f602630f0a9da8121c275ca9fc64042c743d9311b18783f71885d88e946a6288. Iguais nos dois publishers. message_id=farseer, exhaustion=0.1, scaling=when_caused_by_living_non_player."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/damage-types/farseer.md",
+          "reason": "causeFarseerDamage(LivingEntity)DamageSource @0–37 obtém level do argumento, registry(DAMAGE_TYPE).Optional.get().getHolderOrThrow(FARSEER), cria DamageSourceRandomMessages(holder,entity) que delega construtor. Fonte é argumento LivingEntity. Subclasse SHA-256 2539d8ce81ad5f24459587c0d4b79f99a523f56f256efdfe1b600b4fd03813be; getLocalizedDeathMessage usa nextInt(3) do RNG da vítima e getKillCredit para nome extra se não nulo; não reatribui autoria da fonte."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/damage-types/farseer.md",
+          "reason": "Tipo não fornece valor absoluto de dano. Consumidor EntityFarseer$AttackGoal.tick()V @69–252: alvo != null, willLaserHit verdadeiro, laserCooldown=0, attackDecision=true, distância>2; incrementa laserUseTime e se >10 reseta e solicita AMCompat.hurt(target,source,nextInt(2)+max(6.0f,0.1f*target.maxHealth)). Flag87 apenas se hurt aceito e alvo não vivo; timeSinceLastSuccessfulAttack=0 no ramo da tentativa. lasersShot postincrement; valor anterior>5 reseta contador, cooldown=80+nextInt(40). Não são propriedades intrínsecas do DamageType."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/damage-types/farseer.md",
+          "reason": "Goal canUse exige alvo não nulo e vivo; willLaserHit usa calculateLaserHit(target.eyePosition), distância do resultado ao olho <1 e canUseLaser. Farseer é fonte, alvo do produtor é receptor. Tipo não seleciona alvo nem implementa raycast; raytrace e ciclo integral do ataque pertencem a futura unidade de ação, não este certificado."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/damage-types/farseer.md",
+          "reason": "Sem custo, mana, charge ou cooldown próprios do tipo de dano; exhaustion=0.1 é dado declarativo do DamageType, não custo de conjuração. Cadência do goal é do produtor. Não duplicar hurt."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/damage-types/farseer.md",
+          "reason": "O seletor gap_snapshot examina todos os recursos data/*/tags/damage_type/**/*.json e data/*/damage_type/*.json dos dois JARs pinados, inclusive namespaces diferentes. Nos dois relatórios remaining.json, o conjunto retido contém os dois JSONs de DamageType e quatro tags de entidade/item não relacionadas; nenhuma tag de damage_type fornecida pelo provider. Não se infere ausência de tags vanilla, datapack, overrides ou alterações no runtime implantado. Scaling/exhaustion são dados nativos; não se promete dano final, bypass, mitigação ou imunidade. A unidade certificada é o tipo de dano/fábrica nativos, não o ciclo completo da ação do mob. Code SHA-256 factory 4c1ccb88e12c253369dcadbd8b6ddb59b959410ff913a46e8a457f1d95a7211d, death message 4110cf881f3586666f2cd22b10761b5beebb4c0a12439acf5e81bc0afa9a5575; AttackGoal class 7aabdf24249f08ff8bc7b3c5ac6af6205f1072cd772957b1efdec257c304daee e tick e1b6c9e5f7b4444634ecaf76be0fc54e729dd2b8f6496dcca4ffdded7a96206b iguais nos publishers. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/damage-types/farseer.md",
+          "reason": "CI 47598868027 / job 145922217631 SUCCESS / artifact 15967068079; ZIP SHA-256 e4f1b4e3fec8cd00d90f0b52b0413c1b0464927014c8313ebec5d15c40ce6532; remaining.json SHA-256 72bceacf9317f80363812fe5a131b4de74ac1efcc325d155f361de781e0a46ee; old-independent.json SHA-256 5a4c6bfa4b0e5c80105f90a333090cba8e02fadb1ebb57dba16b59798b6f7b0b; confronto independent.json 2.3.0 artifact 15962321343. Reprodução: docs/qa/alexsmobs_230_differential.py --remaining-output e --old-independent-output."
+        }
+      }
+    },
+    "✅-alexs-mobs-continued/damage-types/freddy.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "N2 restrito ao objeto nativo; 2.1.13 primário, prova 2.3.0 separada. Não promover comportamento do host, ataque completo, QA ou universo.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/damage-types/freddy.md",
+          "reason": "alexsmobs:freddy; AMDamageTypes.<clinit> @14–25; class SHA-256 a2cab97ac1b967031aaad8472dac95af7504a026bc5b91e110504173826c5bd7; JSON 6e5afd2e53f12d5450749e388fa8353cb0ecb0ccbaaf14b894863a4c03de9e46. Iguais nos dois publishers. message_id=freddy, exhaustion=0.1, scaling=never."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/damage-types/freddy.md",
+          "reason": "causeFreddyBearDamage(LivingEntity)DamageSource @0–37 resolve registry/holder FREDDY no level do argumento e cria DamageSource(holder,entity). Fonte é entidade argumento. GrizzlyBearAIAprilFools.tick em distância<=6, LOS e flag5 incrementa leapTimer, em 7 sinal visual87; >=10 reseta flag0 e tenta dano. Hardcore chama hurt(maxHealth−1) seguido de setHealth(1) sem gate do retorno de hurt; outro modo hurt(maxHealth+1000) seguido de stop. Não se garante dano aceito, morte ou sobrevivência. Tipo de dano não é o ataque inteiro."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/damage-types/freddy.md",
+          "reason": "scaling=never, exhaustion=0.1, mensagem freddy. maxHealth−1 ou maxHealth+1000 são argumentos do produtor, não constantes do tipo de dano. Nenhuma escala própria por amplifier/tier, raio ou duração."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/damage-types/freddy.md",
+          "reason": "Goal canUse adulto, AlexsMobs.isAprilFools (flag sazonal OU AMConfig.superSecretSettings), runDelay postdecrement<=0 e RNG nextInt(30)==0; reset 400+nextInt(350), procura Player dentro de 13, LOS e sem POWER_DOWN. canContinue exige alvo!=null e distância<26. Grizzly é fonte, Player é alvo selecionado pelo goal. Tipo não tem targeting autônomo. Config/sazonalidade efetiva do mundo não inferidas."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/damage-types/freddy.md",
+          "reason": "Sem mana, item, charge ou cooldown próprios do DamageType. Exhaustion declarada não equivale a custo de conjuração; execução/cadência do goal são nativas. Não reexecutar hurt nem setHealth via bridge."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/damage-types/freddy.md",
+          "reason": "O seletor gap_snapshot examina todos os recursos data/*/tags/damage_type/**/*.json e data/*/damage_type/*.json dos dois JARs pinados, inclusive namespaces diferentes. Nos dois relatórios remaining.json, o conjunto retido contém os dois JSONs de DamageType e quatro tags de entidade/item não relacionadas; nenhuma tag de damage_type fornecida pelo provider. Não se infere ausência de tags vanilla, datapack, overrides ou alterações no runtime implantado. Scaling/exhaustion são dados nativos; não se promete dano final, bypass, mitigação ou imunidade. A unidade certificada é o tipo de dano/fábrica nativos, não o ciclo completo da ação do mob. Code SHA-256 factory 759dced6968283dd85f666b7914f8b565f2c18211b0ec74e979bd1f89349d0ee; GrizzlyBearAIAprilFools class 45b4e9611183edb0f8bfa4d734ee1eab17f11474b9b04d9804f0dff1864af1d9 e tick b70bff70ca2c805aec3ee2a949f95077f62ffaf8ae8dc1522c8f3d6a54dc2598 iguais nos publishers. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/damage-types/freddy.md",
+          "reason": "CI 47598868027 / job 145922217631 SUCCESS / artifact 15967068079; ZIP SHA-256 e4f1b4e3fec8cd00d90f0b52b0413c1b0464927014c8313ebec5d15c40ce6532; remaining.json SHA-256 72bceacf9317f80363812fe5a131b4de74ac1efcc325d155f361de781e0a46ee; old-independent.json SHA-256 5a4c6bfa4b0e5c80105f90a333090cba8e02fadb1ebb57dba16b59798b6f7b0b; confronto independent.json 2.3.0 artifact 15962321343. Reprodução: docs/qa/alexsmobs_230_differential.py --remaining-output e --old-independent-output."
+        }
+      }
     }
   },
   "providers": {},

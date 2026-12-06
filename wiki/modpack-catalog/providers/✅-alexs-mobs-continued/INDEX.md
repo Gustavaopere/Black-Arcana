@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 21/38.**
+**Fichas catalogadas (somente fichas detectadas): 24/38.**
 
-**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 55.3%`
+**Barra das fichas catalogadas:** `████████████░░░░░░░░ 63.2%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 21/38.**
+**Homologadas para perks (somente fichas detectadas): 24/38.**
 
-**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 55.3%`
+**Barra dos contratos técnicos estáticos:** `████████████░░░░░░░░ 63.2%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -32,10 +32,10 @@
 | ✅ | Tendon Whip | [actions/tendon-whip.md](actions/tendon-whip.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Vine Lasso | [actions/vine-lasso.md](actions/vine-lasso.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Void Worm Summoning | [actions/void-worm-summoning.md](actions/void-worm-summoning.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Farseer | [damage-types/farseer.md](damage-types/farseer.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Freddy | [damage-types/freddy.md](damage-types/freddy.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Farseer | [damage-types/farseer.md](damage-types/farseer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Freddy | [damage-types/freddy.md](damage-types/freddy.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Bug Pheromones | [effects/bug-pheromones.md](effects/bug-pheromones.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Clinging | [effects/clinging.md](effects/clinging.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Clinging | [effects/clinging.md](effects/clinging.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Debilitating Sting | [effects/debilitating-sting.md](effects/debilitating-sting.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Earthquake | [effects/earthquake.md](effects/earthquake.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Ender Flu | [effects/ender-flu.md](effects/ender-flu.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -64,8 +64,8 @@
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
 | ⚠️ | Actions | 11/12 (91.7%) | 11 | [Abrir índice](actions/INDEX.md) |
-| ⚠️ | Damage Types | 0/2 (0.0%) | 0 | [Abrir índice](damage-types/INDEX.md) |
-| ⚠️ | Effects | 8/19 (42.1%) | 8 | [Abrir índice](effects/INDEX.md) |
+| ✅ | Damage Types | 2/2 (100.0%) | 2 | [Abrir índice](damage-types/INDEX.md) |
+| ⚠️ | Effects | 9/19 (47.4%) | 9 | [Abrir índice](effects/INDEX.md) |
 | ⚠️ | Enchantments | 2/4 (50.0%) | 2 | [Abrir índice](enchantments/INDEX.md) |
 | ⚠️ | Potions | 0/1 (0.0%) | 0 | [Abrir índice](potions/INDEX.md) |
 
