@@ -1,36 +1,46 @@
 # Kinetic Pylon
 
-**⚠️ Parcial — 1.0.6, identidade do artefato e localizadores binários históricos; contrato causal não certificado.** Sistema de área com relevância direta para atributos de gemas de jogadores; não é uma magia ou três casts distintos.
+**⚠️ Contrato causal aprofundado; certificação ainda não promovida.** Sistema de área para rede cinética e gemas de jogadores, não magia autônoma.
 
-## Identidade e proveniência
+Provider: Create: Apokinetics (`apokinetics`), 1.0.6, Minecraft 1.21.1 / NeoForge / Java 21. JAR oficial CF 1606442/8790422, 1.323.324 bytes, SHA-1 `8af4fc7fb17f4d60ead9d0c098d0650d6fdefa68`, SHA-256 `ca4f24cec8f5c9b5126989967498bb4857225a062f183e54000f17a4ca2a74fb`. Mesma identidade registrada no dossiê físico da modlist #029. [Evidência causal](EXACT-1.0.6-CAUSAL-EVIDENCE.md) · [job Java 21](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47587885399/job/145887135337).
 
-- Provider / mod ID: Create: Apokinetics / `apokinetics`; Minecraft 1.21.1, NeoForge, Java 21 (ambiente da wiki).
-- Artefato: `apokinetics-1.0.6.jar`, CF 1606442/8790422, 1.323.324 bytes; SHA-1 `8af4fc7fb17f4d60ead9d0c098d0650d6fdefa68`; SHA-256 `ca4f24cec8f5c9b5126989967498bb4857225a062f183e54000f17a4ca2a74fb`.
-- [Modlist publicada #029](https://github.com/Gustavaopere/neoforge-rpg-skilltree/blob/d487474675ac20a6fd11491c9e26fc1a031302e0/PROJECT-INSTRUCTIONS/modlist/modlist.md) mantém 1.0.6. [Dossiê físico](https://github.com/Gustavaopere/neoforge-rpg-skilltree/blob/d487474675ac20a6fd11491c9e26fc1a031302e0/PROJECT-INSTRUCTIONS/modlist/Addons%20%2B%20Automation%20%2B%20Create%20%2B%20Magic%20%2B%20Technology/%E2%9C%85-create-apokinetics%20v1.0.6.md) registra o SHA-1 físico anterior; [auditoria binária](EXACT-1.0.6-BINARY-SEMANTIC-AUDIT.md) e log do job [107897363847](https://github.com/Gustavaopere/Black-Arcana/actions/runs/36079263855/job/107897363847) confirmam igualdade naquele checkpoint. Não houve releitura física nesta sessão.
-- Localizadores de classe abaixo recuperados das linhas `APOKINETICS_REGISTRYISH_CLASS=` desse log, não de corpos de método. Prefixo JVM: `com/fishguy129/apokinetics/`. Nenhuma assinatura, CFG ou relação de chamada é inferida da presença de uma classe.
+## Ativação e aquisição
 
-## Comportamento descrito pelo publisher
+Bloco `apokinetics:kinetic_pylon` indicado pelo recurso de receita e loot table correspondentes. Registro Java ainda requer conferência do binding. `content.pylon.KineticPylonBlockEntity.tick(Level,BlockPos,BlockState,KineticPylonBlockEntity):void` chama tick interno; lado cliente registra efeito corrente e retorna; lado servidor continua scan em andamento, agenda inicialmente por hash da posição e intervalo, e inicia nova varredura no vencimento (PC 0–155). `rescan():void` cria ScanProgress se ausente; `continueScan():void` revalida parâmetros, chama advance com orçamento, finaliza resultados e reseta intervalo (PC 0–179).
+`isPotentialEnergySource(Level,BlockPos,BlockState):boolean` aceita estatística positiva de Apothic Enchanting ou correspondência a um dos três SourceMatcher configurados (PC 0–75). `safeEterna/Arcana/Quanta` consultam EnchantingStatRegistry e aplicam máximo com zero. `applyScanResult(ScanResult)` troca totais, contagens e links e reavalia efeito (PC 152–257). Não há cast, mana ou cooldown pessoal nessa rota; fontes ambientais e rede Create são os requisitos.
 
-O Pylon usa estatísticas de encantamento próximas: Eterna reduz stress de rede, Arcana aumenta capacidade de stress gerada e Quanta concede bônus temporário às estatísticas de gemas de jogadores próximos. A descrição afirma seleção do Pylon de maior potência em áreas sobrepostas. Configuração expõe raio, intervalo de revarredura, tetos por estatística e fontes adicionais por bloco/tag. Isso é descrição funcional, não prova de fórmula ou regra exata de desempate. [Publisher](https://www.curseforge.com/minecraft/mc-mods/apokinetics) · [Ledger agregado](MACHINE-GEMS-1.0.6.md).
+## Parâmetros (defaults declarados, não configuração implantada)
 
-## Localizadores binários recuperados
+| Campo de AKConfig | Default | Intervalo |
+|---|---:|---|
+| kineticPylon.radius | 24 blocos | 1–128 |
+| kineticPylon.scanIntervalTicks | 80 ticks | 5–72000 |
+| kineticPylon.performance.quantaRefreshIntervalTicks | 5 ticks | 1–72000 |
+| kineticPylon.performance.scanBlocksPerTick | 4096 | 64–1000000 |
+| kineticPylon.performance.maxKineticCandidates | 4096 | 0–65536 |
+| kineticPylon.performance.maxRetainedSourceLinks | 512 | 0–8192 |
+| kineticPylon.performance.maxDerivedMachineLinks | 1024 | 0–16384 |
+| kineticPylon.performance.maxAnchorsPerNetwork | 16 | 1–1024 |
+| kineticPylon.buffs.eternaStressReductionPercent | 60% | 0–100 |
+| kineticPylon.buffs.arcanaCapacityPercent | 60% | 0–1000000 |
+| kineticPylon.buffs.quantaGemPercent | 60% | 0–1000000 |
 
-| Caminho relativo ao prefixo JVM (sem extensão .class) | Questão causal a comprovar |
-|---|---|
-| `content/pylon/KineticPylonBlock`, `KineticPylonBlockEntity`, `KineticPylonBlockItem` | Registro, ativação, varredura e lifecycle do bloco |
-| `content/pylon/KineticPylonBlockEntity$ConfiguredSources`, `$SourceMatcher`, `$ScanProgress`, `$ScanResult` | Fontes aceitas, geometria, cadência e filtros |
-| `content/pylon/KineticPylonManager`, `KineticPylonManager$Selection`, `$NetworkSources`, `$Energy` | Seleção entre pylons, agregação, limites |
-| `content/pylon/KineticPylonPlayerEvents`, `KineticPylonPlayerEvents$PlayerQuantaState`, `KineticPylonGemHooks`, `KineticPylonCuriosCompat`, `compat/apotheosis/ApotheosisGemCompat` | Aplicação/remoção do bônus do jogador, gemas e equipamentos elegíveis |
-| `content/pylon/KineticPylonStressMath`, `KineticPylonEffect`, `KineticPylonNetworkData`, `KineticPylonNetworkState`, `KineticPylonWorldEvents` | Consumidores cinéticos, persistência e atualização do mundo |
+`AKConfig.<clinit> @1286–1610`. Para energia E e percentual configurado M, `scaledBuffPercent(FD)D @0–21` retorna max(0,M) × clamp(E,0,100)/100; `currentEffect() @36–59` divide mais uma vez por 100, produzindo fração B. Energia 50 e M=60 dão B=0,30. Cada canal fica ativo quando seu campo de energia é positivo; currentEffect retorna null quando não há energia.
+`KineticPylonEffect.contains(BlockPos,BlockPos,int):boolean @0–31` usa distância euclidiana quadrática entre posições de bloco <= raio², inclusiva. `effectRadius()I` aplica max(1,config).
 
-As classes são localizadores candidatos; a tabela não estabelece ordem de chamadas nem authority de métodos individuais.
+## Efeitos e consumidores
 
-## Parâmetros e integração
+- Eterna: `KineticPylonStressMath.applyEternaReduction(DD)D @0–36` mantém base não finita/zero ou bônus não positivo; no ramo efetivo, base × max(0,1−B), saturado ao intervalo float (NaN→0).
+- Arcana: `applyArcanaBonus(DD)D @0–32` análoga, base × (1+B), saturada. B não finito vira zero no helper.
+- Quanta: `KineticPylonManager.quantaBonus(LivingEntity):double @0–25` somente Player, consulta nível e blockPosition; `currentQuantaBonus()D` consulta topo de Deque ThreadLocal GEM_OWNERS, vazio→0. `GemRotation.canReceiveQuanta(ItemStack):boolean` exige gem bound não vazia e não Machine Gem; `multiplier(ItemStack):double` multiplica fator Rotation por 1+max(0,Quanta), sem gravar Rotation. Sem dano direto, projétil ou invocação nessa rota; ver [Rotation](rotation.md).
 
-Registry ID, trigger/tick server-side, raio/unidade, geometria e filtros de jogadores, duração, regras de saída da área, custos/energia, escalonamento e caps numéricos: **NÃO VERIFICADO**. Dano direto, projéteis e mana de cast não são descritos pelo publisher; não presumir ausência no bytecode. Owner, persistência, deduplicação de bônus, aplicação em Curios e interação com Rotation exigem os consumidores reais.
+`bestEffect(Map,BlockPos,Energy):KineticPylonEffect @45–130` filtra canal ativo, posição dentro do raio e B>0. Escolhe maior B; empate escolhe menor distSqr, empate absoluto retém primeiro visitado. A seleção de rede separada `selectStronger(Selection,Effect,Energy,double):Selection @30–102` também desempata por BlockPos.compareTo quando magnitude e distância empatam. Não somar efeitos de pylons indiscriminadamente; seleção é por canal.
 
-Perks de alcance, duração, potência ou atributos de gemas poderiam interagir conceitualmente com Quanta. Investigar primeiro seleção e liquidação de modificadores, inclusive remoção ao sair da área. Create conserva autoridade cinética; Apokinetics possui o sistema de Pylon; a composição efetiva de atributos depende do host Apotheosis/Apothic. Nenhuma API/evento público ou ponto mutador foi comprovado.
+## Estado, atribuição e ciclo de vida
 
-## Reprodução, limites e pendências
+`KineticPylonPlayerEvents.onPlayerTick(PlayerTickEvent.Post):void @0–54` é servidor e roda quando floorMod(tickCount+entityId,max(1,intervalo))=0; `onEquipmentChanged(LivingEquipmentChangeEvent):void` atualiza Player imediatamente no servidor. `refreshPlayer(Player):void @0–142` quantiza Quanta com int(round(max(0,B)*10000)), compara snapshot de equipamento e valor anterior por UUID, remove rastreamento/estado ao sair da área e reaplica modificadores quando necessário. `refreshEquipmentAttributes(Player,boolean):void @0–131` remove modificadores por slot, reaplica sob contexto de owner quando ativo e limpa contexto mesmo em exceção; chama Curios compat quando carregado. `ownerOfEquippedStack(ServerLevel,ItemStack):LivingEntity` procura jogadores no nível, identidade de stack em EquipmentSlot, depois Curios. Logout e Clone limpam estado/rastreamento por UUID. 
+`writeStats/readStats(CompoundTag)` persistem Eterna/Arcana/Quanta (float), contagens (int), SourceLinks e MachineLinks limitados, posições long. Métodos onLoad, setRemoved e onChunkUnloaded existem; falta conferir chamadas completas de limpeza de rede e regra de scan de fontes adicionais.
 
-Consultar o [log original](https://github.com/Gustavaopere/Black-Arcana/actions/runs/36079263855/job/107897363847) (passo Temporary Apokinetics 1.0.6 exact binary semantic audit NON-MERGE), comparando as linhas de hashes e os caminhos acima. Para fechar nível 2, obter o mesmo artefato pela coordenada `curse.maven:apokinetics-1606442:8790422`, conferir SHA-1 e SHA-256 e inspecionar somente as classes produtoras/consumidoras pertinentes com Java 21 (`javap -p -s -c`), seguindo chamadas até o efeito material. O JAR não foi acessível ao terminal nesta sessão; a auditoria anterior comprova identidade e presença, não o comportamento causal. Nenhum hook mutador homologado ou QA físico executado: `NO_MUTATION`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`. Não inserir certificado estático até resolver os eixos materiais.
+## Fronteira de integração e pendências materiais
+
+Apokinetics produz B e resolve owner/contexto; Apothic Enchanting fornece estatísticas, Apotheosis aplica bônus de gemas, Create resolve rede e stress. Não duplicar Quanta como atributo persistente. Pontos observáveis: scaledBuffPercent, bestEffect, quantaBonus, refreshEquipmentAttributes, StressMath. Falta fechar ScanProgress.advance/finish, SourceMatcher e consumidores de KineticNetworkMixin, além do binding e comportamento dos hooks de host selecionados. Nenhuma API mutadora homologada; NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Reproduzir a partir do job e JAR pinados, sem copiar implementação proprietária.

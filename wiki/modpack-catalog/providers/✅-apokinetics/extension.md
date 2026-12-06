@@ -1,0 +1,36 @@
+# Extension — Apokinetics 1.0.6
+
+**Estado:** ⚠️ contrato estático parcial, sem certificação. 
+
+## Identidade e proveniência
+
+- ID `apokinetics:extension`; membro `MachineGem.EXTENSION`; tipo `apotheosis:gem`; bônus/classe `apokinetics:machine`.
+- Função: Alcance de mecanismos. Gema de máquina, não identidade de magia, ritual ou habilidade de jogador.
+- JAR SHA-exato: [evidência causal](EXACT-1.0.6-CAUSAL-EVIDENCE.md). JSON `data/apokinetics/gems/extension.json`, SHA-256 `6c861bbcc076b7c640aa90ca9b2f80e80a28339ea3cdb3a7f244972a5e7d4f7b`.
+- Valores declarativos Cracked / Chipped / Flawed / Normal / Flawless / Perfect: 5.333333 / 7.466667 / 9.066667 / 10.666667 / 12.8 / 16. DefaultStrength de código: 10,666666666666666. Os valores JSON não substituem o valor efetivo de configuração.
+
+## Ativação, parâmetros e efeitos
+
+Máquina compatível, socket ativo e gema correspondente. Valor B = bônus efetivo da gema, não o valor cru do JSON. [Settlement compartilhado e limites](MACHINE-GEMS-1.0.6.md); Rotation [documentada separadamente](rotation.md). Não há custo de mana, cast, cooldown de spell ou targeting mágico: a ativação é passiva pelo caminho da máquina. 
+
+`MachineGemRuntime.adjustFanMaxDistance(IAirCurrentSource,float)` (`@0–34`) preserva base se fonte não vira BlockEntity ou base≤0; senão `saturatingFloat(max(0,base+B))`. `adjustMechanicalArmRange`, `adjustEjectorRange`, `adjustPulleyRange` delegam a `addExtensionRange` (`@0–21`), que preserva base se máquina nula ou base≤0. `addWhole` (`@0–34`) soma bônus positivo e arredonda para cima, cap Integer.MAX_VALUE. `adjustPistonRangeLimit` (`@0–41`) primeiro aplica multiplicador Impact via `scaleWhole`, depois soma Extension por `addWhole`; o contexto de pistão é necessário. São alcances mecânicos, sem targeting de spell.
+
+## Contrato técnico e fronteiras
+
+Namespace de classes: `com.fishguy129.apokinetics`; os helpers de máquina citados ficam em `content.socket`, o config em `config.AKConfig`. Os offsets referem-se ao bytecode SHA-exato do job 145887135337. Authority da máquina e do consumo/produção permanece no provider/host Create; alterações futuras do RPG Skill Tree não estão autorizadas por esta ficha. Não atribuir o efeito automaticamente a jogador, Mastery ou perk de combate.
+
+## Lacunas para fechamento
+
+AirCurrentMixin, ArmBlockEntityMixin, EjectorBlockEntityMixin, PulleyBlockEntityMixin e PistonContraptionMixin: bindings e limites próprios do host pendentes. Confirmar limites e defaults relevantes, consumidor final, estado/persistência e validação estática de toda a cadeia. `NO_MUTATION`; hook mutador não homologado; QA física não executada.
+
+## Consumidores, geometria e fronteiras — segunda passagem
+
+[Job 145889777709](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47588713599/job/145889777709), blocos CLASS/BINDING do bytecode SHA-exato. Classes no pacote `com.fishguy129.apokinetics.mixin`.
+
+- AirCurrentMixin.apokinetics$applyExtension(F)F @1–5: substitui resultado de IAirCurrentSource.getMaxDistance()F em rebuild (require=0), usando a fonte do fluxo; não aumenta indiscriminadamente todas as distâncias.
+- ArmBlockEntityMixin.apokinetics$applyExtensionToLoadedTargetRange(I)I @5: modifica o retorno de ArmBlockEntity.getRange()I durante initInteractionPoints (require=0), logo a validação dos pontos carregados recebe o alcance ajustado.
+- EjectorBlockEntityMixin.apokinetics$setExtendedTarget(I,I,CallbackInfo)V @0–11: antes do envio de dados em setTarget, aplica launcher.clamp(adjustedMaxDistance()); a base vem de CServer.kinetics.maxEjectorDistance. Em read, apokinetics$clampLoadedTargetWithExtension(I)I transforma argumento de EntityLauncher.clamp(I)V. O limite recarregado e o limite aplicado ao alvo usam o mesmo helper; não há novo projétil próprio.
+- PulleyBlockEntityMixin ajusta Integer.intValue()I em assemble e getExtensionRange; ElevatorPulleyBlockEntityMixin ajusta o mesmo retorno em assemble (require=0). Base de configuração do host é acrescida pelo helper, sem inventar valor instalado.
+- PistonContraptionMixin altera MechanicalPistonBlock.maxAllowedPistonPoles()I em collectExtensions e Integer.intValue()I em addToInitialFrontier; ambos invocam adjustPistonRangeLimit(I)I. MechanicalPistonBlockEntityMixin envolve PistonContraption.assemble(Level,BlockPos)Z, instala contexto com pushPistonForceContext @4 e restaura em saída normal/excepcional @42/52. Impact e Extension são compostos no mesmo limite, não multiplicadores independentes de spell.
+
+ArmItemMixin/EjectorItemMixin vinculam updateCustomBlockEntityTag HEAD para restauração de sockets antes da colocação; isso não é habilidade separada. Os bindings acima resolvem os pontos enumerados na lacuna anterior; ainda faltam confirmar a cadeia de restauração de sockets e os limites relevantes de validação dos alvos do host. QA e hook externo continuam não certificados.
