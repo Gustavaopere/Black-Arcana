@@ -14,18 +14,18 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 117/118.**
+**Homologadas para perks (somente fichas detectadas): 118/118.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████████░ 99.2%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; universo integral ainda depende de validação.
+**Homologação integral para perks:** ✅ 100% certificado com escopo fechado.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
 | ✅ | Keep Inv On Death | [attachments/keep_inv_on_death.md](attachments/keep_inv_on_death.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Evasive | [attributes/evasive.md](attributes/evasive.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Evasive | [attributes/evasive.md](attributes/evasive.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Goliath Slayer | [attributes/goliath_slayer.md](attributes/goliath_slayer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Hunger Steal | [attributes/hunger_steal.md](attributes/hunger_steal.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Hydro Magic Resist | [attributes/hydro_magic_resist.md](attributes/hydro_magic_resist.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

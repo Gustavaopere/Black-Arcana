@@ -2,6 +2,50 @@
   "schema_version": 1,
   "definition": "COMPLETE_PERK_READY denotes complete scoped STATIC technical catalog of one object with version, targeting applicability and bounded evidence; it NEVER certifies a mutating hook, live gameplay, installed config or provider-wide 100%.",
   "objects": {
+    "✅-aces-spell-utils/attributes/evasive.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático source-pinned com cadeia de renovação server-side NeoForge 21.1.250; resultado condicional por escrita, sem homologação de mixins transformados ou paridade binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/evasive.md",
+          "reason": "Registro RangedAttribute, default 0, bounds 0..100, sync e proveniência publisher/source."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/evasive.md",
+          "reason": "Evento guarda atributo positivo, substitui ticks do DamageContainer; ramo NeoForge 21.1.250 consome o valor antes de actuallyHurt e mixin declara adição após PUTFIELD. Ramo de invulnerabilidade não renova."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/evasive.md",
+          "reason": "B=(int)A; T*B no evento e +B na escrita de renovação, condicional; T default 20, frações positivas inferiores a 1 produzem zero; threshold I>10 e bypass do host. Partículas 25, deltas .4/.8/.4, speed .03."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/evasive.md",
+          "reason": "LivingEntity receptora; sem seleção atacante, RNG, AOE ou criação de dano."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/evasive.md",
+          "reason": "Sem spell, mana, charge ou cooldown autônomo; altera campo de invulnerabilidade, não cria recurso."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/evasive.md",
+          "reason": "Pontos observáveis do evento e PUTFIELD; composição de listeners e transformação real não homologadas, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/evasive.md",
+          "reason": "Três hashes SHA-256 Ace e hash da ficha anterior conferidos; NeoForge changelog 21.1.250 associa PR #3461, quatro blobs source pinados, sem execução física nem paridade binária."
+        }
+      }
+    },
     "✅-aces-spell-utils/systems/mace-casting-family.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
@@ -44062,7 +44106,13 @@
       }
     }
   },
-  "providers": {},
+  "providers": {
+    "✅-aces-spell-utils": {
+      "universe_closed": true,
+      "evidence": "wiki/modpack-catalog/providers/✅-aces-spell-utils/SOURCE-CATALOG-CLOSURE-1.2.7.2.md",
+      "scope_note": "118 objetos no universo source-pinned, 245 arquivos/132 Java e inventário publisher 132 classes externas, 150 classfiles; todos 118 certificados estáticos. Sem paridade integral de corpos, mutação ou QA física."
+    }
+  },
   "known_rosters": {
     "✅-alshanex-familiars": {
       "scope": "registros de magia e receitas do publisher 5.1",
