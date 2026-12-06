@@ -138,3 +138,7 @@ Conveyance e Equilibrium têm settlement e consumidores confirmados e certificad
 ### Terceira passagem — 06/12/2026
 
 Ignition e Impact: contratos estáticos individuais certificados após revisão dos consumidores, fórmulas, persistência e contexto. Frostwork: settlement multi/solo e integração Precision/Yielding aprofundados, ainda parcial. 4/14 fichas observadas certificadas. Universo integral aberto; nenhuma alteração de runtime/hook/QA.
+
+### Quarta passagem — 06/12/2026
+
+Kinetic Pylon e Velocity: consumidores, atribuição, limites e persistência fechados no escopo técnico estático. Rupture, Precision, Rotation e Yielding aprofundados, não promovidos. 6/14 fichas observadas certificadas; universo integral ainda aberto. Jobs SHA-exatos 145887135337/145889777709 reutilizados. Novo job 146198363326 para lacunas de host/receitas/triagem ainda sem resultado.

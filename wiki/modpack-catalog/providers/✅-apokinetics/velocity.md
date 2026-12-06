@@ -1,6 +1,6 @@
 # Velocity — Apokinetics 1.0.6
 
-**Estado:** ⚠️ contrato estático parcial, sem certificação.
+**Estado:** ✅ contrato técnico estático certificado — Nível 2.
 
 ## Identidade e proveniência
 
@@ -21,4 +21,10 @@ Namespace de classes: `com.fishguy129.apokinetics`; os helpers de máquina citad
 
 ## Lacunas para fechamento
 
-KineticBlockEntityMixin, FanProcessingMixin e mixins das máquinas processadoras: conferir pontos de substituição e interação com o host. Confirmar limites e defaults relevantes, consumidor final, estado/persistência e validação estática de toda a cadeia. `NO_MUTATION`; hook mutador não homologado; QA física não executada.
+Consumidores nativos e limites fechados abaixo; configuração implantada e QA física seguem distintos da certificação estática. `NO_MUTATION`; hook mutador não homologado; QA física não executada.
+
+## Consumidores finais e limites — quarta passagem
+
+Job 145889777709: KineticBlockEntityMixin.apokinetics$applySpeedGems(CallbackInfoReturnable)V Inject getSpeed RETURN cancellable, @9 chama adjustKineticSpeed e @15 setReturnValue. calculateStressApplied RETURN @8–25 chama adjustStressApplied, grava lastStressApplied e substitui retorno. A velocidade zero e isSource=true ficam intactos; não confundir geração (Flowing/Momentum) com velocidade lida pelo processamento. Default socketSystem.velocityAddsStress=false; fórmula de stress S×(1+B_V se flag, senão 1)×max(0,1−B_E), saturação float. Para fan, FanProcessingMixin modifica Integer.intValue() em decrementProcessingTime(ItemEntity,FanProcessingType)I e applyProcessing(TransportedItemStack,Level,FanProcessingType)TransportedResult, require=0. Helpers @0–154 substituem base por processingTicks de Frostwork quando tipo/stack/level válidos, retornam max(1,base) se base≤1, senão ceil(base/(1+max(0,finiteOrZero(V×scaleV+I×scaleI)))−1e-9) limitado pelo piso; resultado não finito ou ≥Integer.MAX_VALUE usa max(piso,base). Defaults e matriz de máquinas: [evidência causal](EXACT-1.0.6-CAUSAL-EVIDENCE.md). O contexto de fan vem de AirCurrentMixin e não é uma nova fonte de velocidade global.
+
+CrushingWheelControllerBlockEntityMixin modifica leitura ordinal 1 de crushingspeed:F em tick (require=0, expect=1), chama adjustCrusherCrushingSpeed @5. Primeiro par oposto de rodas do controller, eixos iguais e perpendiculares à separação (crusherWheels @0–194); roda overstressed zera processamento, senão maior abs(theoreticalSpeed)/50, fallback base se não positivo, fator 1+crusherBonus(Velocity)+crusherBonus(Rupture). crusherBonus(List,MachineGem) @0–127 deduplica resolved socket targets por identidade, aplica combineFinalBonuses × CRUSHER_PAIR_EFFECTIVENESS e clamp. Não multiplicar cada roda nem usar getSpeed já modificado como base. Sem gasto de mana/cast; o stress adicional pode existir por flag. Persistência de sockets/Rotation e filtros compartilhados documentados no ledger e na evidência. Não se afirma aceleração de máquinas cujo caminho não usa o retorno modificado, nem homologação de hook/QA física. NO_MUTATION.

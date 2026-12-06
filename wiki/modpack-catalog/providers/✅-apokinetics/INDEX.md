@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 4/14.**
+**Fichas catalogadas (somente fichas detectadas): 6/14.**
 
-**Barra das fichas catalogadas:** `█████░░░░░░░░░░░░░░░ 28.6%`
+**Barra das fichas catalogadas:** `████████░░░░░░░░░░░░ 42.9%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 4/14.**
+**Homologadas para perks (somente fichas detectadas): 6/14.**
 
-**Barra dos contratos técnicos estáticos:** `█████░░░░░░░░░░░░░░░ 28.6%`
+**Barra dos contratos técnicos estáticos:** `████████░░░░░░░░░░░░ 42.9%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -27,12 +27,12 @@
 | ⚠️ | Frostwork | [ficha/frostwork.md](frostwork.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ignition | [ficha/ignition.md](ignition.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Impact | [ficha/impact.md](impact.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Kinetic Pylon | [ficha/kinetic-pylon.md](kinetic-pylon.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Kinetic Pylon | [ficha/kinetic-pylon.md](kinetic-pylon.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Momentum | [ficha/momentum.md](momentum.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Precision | [ficha/precision.md](precision.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Rotation | [ficha/rotation.md](rotation.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Rupture | [ficha/rupture.md](rupture.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Velocity | [ficha/velocity.md](velocity.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Velocity | [ficha/velocity.md](velocity.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Yielding | [ficha/yielding.md](yielding.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
