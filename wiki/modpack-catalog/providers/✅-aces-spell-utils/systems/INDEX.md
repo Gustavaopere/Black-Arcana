@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 6/21.**
+**Homologadas para perks (somente fichas detectadas): 8/21.**
 
-**Barra dos contratos técnicos estáticos:** `█████░░░░░░░░░░░░░░░ 28.6%`
+**Barra dos contratos técnicos estáticos:** `███████░░░░░░░░░░░░░ 38.1%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -29,8 +29,8 @@
 | ✅ | Asutils Casting Unlock Helpers | [ficha/asutils-casting-unlock-helpers.md](asutils-casting-unlock-helpers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Boss Phases Music | [ficha/boss-phases-music.md](boss-phases-music.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Domain Entity Runtime | [ficha/domain-entity-runtime.md](domain-entity-runtime.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Emissive Geo Armor Rendering | [ficha/emissive-geo-armor-rendering.md](emissive-geo-armor-rendering.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Geo Armor Attribute Helper | [ficha/geo-armor-attribute-helper.md](geo-armor-attribute-helper.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Emissive Geo Armor Rendering | [ficha/emissive-geo-armor-rendering.md](emissive-geo-armor-rendering.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Geo Armor Attribute Helper | [ficha/geo-armor-attribute-helper.md](geo-armor-attribute-helper.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Imbue Curios | [ficha/imbue-curios.md](imbue-curios.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Imbue Staves | [ficha/imbue-staves.md](imbue-staves.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Keep Inventory Companion | [ficha/keep-inventory-companion.md](keep-inventory-companion.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

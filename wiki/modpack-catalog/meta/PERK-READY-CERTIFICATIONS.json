@@ -2,6 +2,94 @@
   "schema_version": 1,
   "definition": "COMPLETE_PERK_READY denotes complete scoped STATIC technical catalog of one object with version, targeting applicability and bounded evidence; it NEVER certifies a mutating hook, live gameplay, installed config or provider-wide 100%.",
   "objects": {
+    "✅-aces-spell-utils/systems/emissive-geo-armor-rendering.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/emissive-geo-armor-rendering.md",
+          "reason": "API cliente, EmissiveGenericCustomArmorRenderer<T extends Item & GeoItem> extends GenericCustomArmorRenderer<T>; GeoArmorGlowmaskLayer<T extends GeoAnimatable> extends GeoRenderLayer<T>. Consumidor concreto ExampleWarlockArmorItem.supplyRenderer()."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/emissive-geo-armor-rendering.md",
+          "reason": "Construtor super(model), addRenderLayer(new GeoArmorGlowmaskLayer<>(this,glowLayer,renderType)); getRenderType retorna entityTranslucent(getTextureLocation(animatable)). Layer render chama reRender com default baked model, pose/buffer source/animatable/partialTick recebidos, RENDER_TYPE e bufferSource.getBuffer(RENDER_TYPE), packedLight recebido, NO_OVERLAY e 0xFFFFFFFF. GLOW_LAYER guardado mas não consultado pelo callback; consumidor usa breezeEyes(LAYER)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/emissive-geo-armor-rendering.md",
+          "reason": "Modelo aces_spell_utils:geo/evil_armor.geo.json, textura evil_armor.png, layer evil_armor_tips.png em textures/models/armor; animação irons_spellbooks:animations/wizard_armor_animation.json. JSON format 1.12.0, atlas 128×128, bounds 3×3.5 offset (0,1.25,0). Host GenericCustomArmorRenderer 3.16.4 define bones auxiliares armorLeggingTorsoLayer LEGS/zero, armorTorsoExtensionRightLeg CHEST/(2,12,0), LeftLeg CHEST/(-2,12,0); resolve Optional.orElse(null), segue transformações de ModelPart. Esses três nomes não constam no JSON de exemplo. Nenhum fullbright explícito na layer Ace."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/emissive-geo-armor-rendering.md",
+          "reason": "Render do wearer/slot/modelo; nenhum alvo ofensivo, hitbox, colisão, alcance ou raio. Host resolve visibilidade por slot/parte e transformações de bones."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/emissive-geo-armor-rendering.md",
+          "reason": "Nenhum mana, cooldown, dano, duração de spell, estado de gameplay ou payload próprios. Chamada de render no ciclo cliente não equivale a proc."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/emissive-geo-armor-rendering.md",
+          "reason": "Fronteira observável de modelo/render/camada, sem mutação de gameplay. Host renderer: https://github.com/iron431/Irons-Spells-n-Spellbooks/blob/3d6165c75f374e2924016201699f4aa1f573baea/src/main/java/io/redspace/ironsspellbooks/entity/armor/GenericCustomArmorRenderer.java . QA cliente/dedicado, textura, transparência, iluminação, bones ausentes, slot e reload; não converter frame em Mastery. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/emissive-geo-armor-rendering.md",
+          "reason": "Fonte oficial imutável, SHA-256 das fontes textuais Ace e ficha antiga confrontados com manifesto; host oficial 3.16.4 consultado separadamente, proveniência de release sem execução física."
+        }
+      }
+    },
+    "✅-aces-spell-utils/systems/geo-armor-attribute-helper.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/geo-armor-attribute-helper.md",
+          "reason": "ExtendedGeoArmorItem extends ArmorItem implements GeoItem, ImbuableExtendedGeoArmorItem extends base implements IPresetSpellContainer. API de equipamento/stack, não spell registrada."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/geo-armor-attribute-helper.md",
+          "reason": "Construtor memoiza ItemAttributeModifiers: ARMOR=material.getDefense(type), ARMOR_TOUGHNESS=material.toughness(), KNOCKBACK_RESISTANCE=material.knockbackResistance() apenas >0, ADD_VALUE, grupo bySlot(type.getSlot()), ID minecraft:armor.<type.getName()>. Itera AttributeContainer... e cria modifier com nome do slot. getDefaultAttributeModifiers retorna supplier. initializeSpellContainer retorna em null; exige ArmorItem CHESTPLATE e !ISpellContainer.isSpellContainer(stack); grava SPELL_CONTAINER=create(1,true,true), preservando existente. Host ItemStackMixin chama initializer na cauda de <init>(ItemLike,int,PatchedDataComponentMap)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/geo-armor-attribute-helper.md",
+          "reason": "schoolAttributes(school,mana,schoolSpellPower,spellPower): MAX_MANA ADD_VALUE, school e SPELL_POWER ADD_MULTIPLIED_BASE. schoolAttributesWithResistance adiciona resistSchool ADD_MULTIPLIED_BASE, sem validar tipo. ExampleWarlock: 150 mana, ELDRITCH_SPELL_POWER 0.10F, SPELL_POWER 0.05F, MANA_REGEN 0.05F (não resistência). Host AttributeContainer cria irons_spellbooks:<slot>_<attribute-path>_modifier, omite namespace do atributo. Container capacidade 1, wheel=true, mustEquip=true. Não promete nível/spell ou valor final dos atributos."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/geo-armor-attribute-helper.md",
+          "reason": "Portador do item no slot de equipamento; recipiente no ItemStack de peitoral. Não define seleção de inimigo, AOE, LOS ou projétil."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/geo-armor-attribute-helper.md",
+          "reason": "Não cobra mana: MAX_MANA é modificador de capacidade. Nenhum cast time, cooldown, consumo ou dano próprios; casting e custo da spell inserida são autoridade do Iron's."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/geo-armor-attribute-helper.md",
+          "reason": "Fronteira nativa de factories, modifiers e inicialização por host, sem setter seletivo homologado. Host pin 3.16.4 conferido nos arquivos item/weapons/AttributeContainer.java, api/spells/ISpellContainer.java e mixin/ItemStackMixin.java (https://github.com/iron431/Irons-Spells-n-Spellbooks/tree/3d6165c75f374e2924016201699f4aa1f573baea/src/main/java/io/redspace/ironsspellbooks). Não duplicar modificadores; QA slots, colisão de IDs, stacking, cópia/load de stack e render. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/geo-armor-attribute-helper.md",
+          "reason": "Fonte oficial imutável, SHA-256 das fontes textuais Ace e ficha antiga confrontados com manifesto; host oficial 3.16.4 consultado separadamente, proveniência de release sem execução física."
+        }
+      }
+    },
     "✅-aces-spell-utils/systems/boss-phases-music.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
