@@ -18984,6 +18984,129 @@
         }
       }
     },
+    "✅-apotheosis/invaders/piglin-brute-the-nether.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Perfil stock 8.9.0 e consumidor host pinado; identidade física anterior, sem nova paridade binária/configuração instalada; modlist publicada 8.8.0.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/invaders/piglin-brute-the-nether.md",
+          "reason": "ID, JSON e blob release fixados."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/invaders/piglin-brute-the-nether.md",
+          "reason": "Consumidor de ataque/IA, estado e autoria delimitados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/invaders/piglin-brute-the-nether.md",
+          "reason": "Faixas declaradas, fórmulas e cooldown do consumidor documentados."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/invaders/piglin-brute-the-nether.md",
+          "reason": "Restrições de geração e gates do alvo/impacto nativo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/invaders/piglin-brute-the-nether.md",
+          "reason": "Cooldown de geração distinto do ataque; custo nativo/N/A mana."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/invaders/piglin-brute-the-nether.md",
+          "reason": "Pontos de consumo e limites NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/INVADERS-BRAIN-SHULKER-WOLF-8.9.0.md",
+          "reason": "Dossiê de fontes pinadas, blobs, patches e limites."
+        }
+      }
+    },
+    "✅-apotheosis/invaders/piglin-the-nether.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Perfil stock 8.9.0 e consumidor host pinado; identidade física anterior, sem nova paridade binária/configuração instalada; modlist publicada 8.8.0.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/invaders/piglin-the-nether.md",
+          "reason": "ID, JSON e blob release fixados."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/invaders/piglin-the-nether.md",
+          "reason": "Consumidor de ataque/IA, estado e autoria delimitados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/invaders/piglin-the-nether.md",
+          "reason": "Faixas declaradas, fórmulas e cooldown do consumidor documentados."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/invaders/piglin-the-nether.md",
+          "reason": "Restrições de geração e gates do alvo/impacto nativo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/invaders/piglin-the-nether.md",
+          "reason": "Cooldown de geração distinto do ataque; custo nativo/N/A mana."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/invaders/piglin-the-nether.md",
+          "reason": "Pontos de consumo e limites NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/INVADERS-BRAIN-SHULKER-WOLF-8.9.0.md",
+          "reason": "Dossiê de fontes pinadas, blobs, patches e limites."
+        }
+      }
+    },
+    "✅-apotheosis/invaders/shulker-the-end.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Perfil stock 8.9.0 e consumidor host pinado; identidade física anterior, sem nova paridade binária/configuração instalada; modlist publicada 8.8.0.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/invaders/shulker-the-end.md",
+          "reason": "ID, JSON e blob release fixados."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/invaders/shulker-the-end.md",
+          "reason": "Consumidor de ataque/IA, estado e autoria delimitados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/invaders/shulker-the-end.md",
+          "reason": "Faixas declaradas, fórmulas e cooldown do consumidor documentados."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/invaders/shulker-the-end.md",
+          "reason": "Restrições de geração e gates do alvo/impacto nativo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/invaders/shulker-the-end.md",
+          "reason": "Cooldown de geração distinto do ataque; custo nativo/N/A mana."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/invaders/shulker-the-end.md",
+          "reason": "Pontos de consumo e limites NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/INVADERS-BRAIN-SHULKER-WOLF-8.9.0.md",
+          "reason": "Dossiê de fontes pinadas, blobs, patches e limites."
+        }
+      }
+    },
     "✅-apotheosis/invaders/skeleton-overworld.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
@@ -19186,6 +19309,88 @@
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/INVADERS-RANGED-8.9.0.md",
           "reason": "Proveniência de fontes, patches host, equipamento e consumidor de loot."
+        }
+      }
+    },
+    "✅-apotheosis/invaders/wolf-overworld.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Perfil stock 8.9.0 e consumidor host pinado; identidade física anterior, sem nova paridade binária/configuração instalada; modlist publicada 8.8.0.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/invaders/wolf-overworld.md",
+          "reason": "ID, JSON e blob release fixados."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/invaders/wolf-overworld.md",
+          "reason": "Consumidor de ataque/IA, estado e autoria delimitados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/invaders/wolf-overworld.md",
+          "reason": "Faixas declaradas, fórmulas e cooldown do consumidor documentados."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/invaders/wolf-overworld.md",
+          "reason": "Restrições de geração e gates do alvo/impacto nativo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/invaders/wolf-overworld.md",
+          "reason": "Cooldown de geração distinto do ataque; custo nativo/N/A mana."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/invaders/wolf-overworld.md",
+          "reason": "Pontos de consumo e limites NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/INVADERS-BRAIN-SHULKER-WOLF-8.9.0.md",
+          "reason": "Dossiê de fontes pinadas, blobs, patches e limites."
+        }
+      }
+    },
+    "✅-apotheosis/invaders/zoglin-the-nether.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Perfil stock 8.9.0 e consumidor host pinado; identidade física anterior, sem nova paridade binária/configuração instalada; modlist publicada 8.8.0.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/invaders/zoglin-the-nether.md",
+          "reason": "ID, JSON e blob release fixados."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/invaders/zoglin-the-nether.md",
+          "reason": "Consumidor de ataque/IA, estado e autoria delimitados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/invaders/zoglin-the-nether.md",
+          "reason": "Faixas declaradas, fórmulas e cooldown do consumidor documentados."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/invaders/zoglin-the-nether.md",
+          "reason": "Restrições de geração e gates do alvo/impacto nativo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/invaders/zoglin-the-nether.md",
+          "reason": "Cooldown de geração distinto do ataque; custo nativo/N/A mana."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/invaders/zoglin-the-nether.md",
+          "reason": "Pontos de consumo e limites NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/INVADERS-BRAIN-SHULKER-WOLF-8.9.0.md",
+          "reason": "Dossiê de fontes pinadas, blobs, patches e limites."
         }
       }
     },

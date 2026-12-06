@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 18/31.**
+**Fichas catalogadas (somente fichas detectadas): 23/31.**
 
-**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 58.1%`
+**Barra das fichas catalogadas:** `██████████████░░░░░░ 74.2%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 18/31.**
+**Homologadas para perks (somente fichas detectadas): 23/31.**
 
-**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 58.1%`
+**Barra dos contratos técnicos estáticos:** `██████████████░░░░░░ 74.2%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -35,11 +35,11 @@
 | ✅ | Husk Overworld | [ficha/husk-overworld.md](husk-overworld.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Kobold Twilight | [ficha/kobold-twilight.md](kobold-twilight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Phantom The End | [ficha/phantom-the-end.md](phantom-the-end.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Piglin Brute The Nether | [ficha/piglin-brute-the-nether.md](piglin-brute-the-nether.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Piglin The Nether | [ficha/piglin-the-nether.md](piglin-the-nether.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Piglin Brute The Nether | [ficha/piglin-brute-the-nether.md](piglin-brute-the-nether.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Piglin The Nether | [ficha/piglin-the-nether.md](piglin-the-nether.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Redcap Sapper Twilight | [ficha/redcap-sapper-twilight.md](redcap-sapper-twilight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Redcap Twilight | [ficha/redcap-twilight.md](redcap-twilight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Shulker The End | [ficha/shulker-the-end.md](shulker-the-end.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Shulker The End | [ficha/shulker-the-end.md](shulker-the-end.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Skeleton Druid Twilight | [ficha/skeleton-druid-twilight.md](skeleton-druid-twilight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Skeleton Overworld | [ficha/skeleton-overworld.md](skeleton-overworld.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Skeleton Twilight | [ficha/skeleton-twilight.md](skeleton-twilight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -47,8 +47,8 @@
 | ✅ | Stray Overworld | [ficha/stray-overworld.md](stray-overworld.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Vindicator Overworld | [ficha/vindicator-overworld.md](vindicator-overworld.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Wither Skeleton The Nether | [ficha/wither-skeleton-the-nether.md](wither-skeleton-the-nether.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Wolf Overworld | [ficha/wolf-overworld.md](wolf-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Zoglin The Nether | [ficha/zoglin-the-nether.md](zoglin-the-nether.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wolf Overworld | [ficha/wolf-overworld.md](wolf-overworld.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Zoglin The Nether | [ficha/zoglin-the-nether.md](zoglin-the-nether.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Zombie Overworld | [ficha/zombie-overworld.md](zombie-overworld.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Zombified Piglin The Nether | [ficha/zombified-piglin-the-nether.md](zombified-piglin-the-nether.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 

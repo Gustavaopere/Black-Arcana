@@ -1,6 +1,6 @@
 # Wolf Overworld — Invader
 
-**⚠️ Contrato técnico parcial — Apotheosis 8.9.0.**
+**✅ Contrato técnico estático certificado — Apotheosis 8.9.0, recorte stock e fontes pinadas.**
 
 ## Identidade e proveniência
 
@@ -54,10 +54,16 @@ Efeitos `[{"amplifier":1,"effect":"minecraft:fire_resistance"}]`; duração soli
 
 Efeitos `[{"amplifier":1,"effect":"minecraft:fire_resistance"}]`; duração solicitada na inicialização Integer.MAX_VALUE ticks (exceção Creeper no dossiê). Chance secundária `0.75`; níveis `{"primary":35,"secondary":25}`; demais campos `{}`.
 
+### Consumidor nativo e contrato de combate
+
+Host WolfEntity base HP8, movimento .3, attack4; escala +1.25 ADD_MULTIPLIED_TOTAL → fator isolado 2.25; mythic attack 6.8–8.4 antes de item/mitigação. JSON AngerTime=99999999 lido por Angerable.readAngerFromNbt; AngryAt e Owner ausentes; stock não domesticado, sem owner de jogador; não garante ataque imediato contra todos. shouldAngerAt exige canTarget e UUID igual ou universal anger com gamerule ativa, timer>0, UUID null. tickAngerLogic(server,true) redefine timer 20–39 s quando alvo muda, decrementa se alvo não player ou ausente, não decrementa para jogador com persistência true. Alvos: TrackOwnerAttacker/AttackWithOwner condicionais a owner, RevengeGoal em grupo, Player com shouldAngerAt, animais untamed sheep/rabbit/fox, tartaruga bebê em terra, skeletons, universal anger. AvoidLlamaGoal untamed até24, strength>=nextInt(5), limpa target. PounceAtTargetGoal(.4) exige alvo, sem controlling passenger, distância² 4..16, chão e nextInt(toGoalTicks(5))==0; vXZ = normalized(targetXZ)*.4 + oldV*.2 se vetor não nulo, Y .4, não dano separado. MeleeAttackGoal(1,true), cooldown20, attack box/visão e Mob.tryAttack conforme dossiê melee. Sem projétil, status próprio ou AOE ofensivo.
+
+TameableEntity NBT Owner/Sitting; Wolf NBT AngerTime/AngryAt, variant, CollarColor. Domesticação apenas rota nativa osso, não tamed, sem raiva, chance 1/3 e NeoForge onAnimalTame cancelável; updateAttributesForTamed base HP40 e setHealth40 se tamed, senão base8; não presumir perda/transferência de boss. Se body armor exatamente WOLF_ARMOR e dano sem BYPASSES_WOLF_ARMOR, applyDamage solicita perda ceil(amount) de durabilidade em BODY em vez de super.applyDamage; não confundir armadura convencional do gear melee com essa rota. Dano recebido pode cancelar sitting; armadura física e modificadores do perfil continuam relevantes. Bioma #c:is_snowy é filtro HolderSet do provider, dependente de tags carregadas; não inferir biomas além da tag. Não há novo recurso ou custo de ataque.
+
 ## Estado, autoria e integração
 
 Invader.initBoss marca apoth.boss/apoth.boss.rarity, restaura vida, glow condicional, equipamento e appendBonusLoot. AutoAggro define target inicial se configurado; jogador de contexto não é owner de dano. Pontos observáveis: trySpawnInvader, createBoss/initBoss, RandomAttributeModifier.apply, modifyBossItem. NO_MUTATION.
 
-## Lacunas e validação
+## Evidências, validação e limites
 
-JSON oficial lido, blob confrontado com inventário diferencial. Falta fechar consumidor de ataque/IA de `minecraft:wolf`, alcance, dano, tipo, autoria, status, projétil e cooldown quando aplicáveis, gear/loot e atributos específicos. Não certificada. Sem QA física, hook NOT_VERIFIED, QA NOT_TESTED.
+[Dossiê de consumidores, blobs e patches](../INVADERS-BRAIN-SHULKER-WOLF-8.9.0.md). [Geração/loot/AA](../INVADERS-RANGED-8.9.0.md), [melee/gear](../INVADERS-MELEE-CASTERS-8.9.0.md), [Pinnacle](../ELITES-8.9.0.md). Contrato delimitado à fonte de release 8.9.0 e host pinado; modlist publicada permanece 8.8.0, não se afirma equivalência do binário efetivamente instalado, configuração, hooks mutadores ou QA física. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

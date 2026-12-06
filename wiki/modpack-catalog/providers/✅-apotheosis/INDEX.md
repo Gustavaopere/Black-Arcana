@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 153/168.**
+**Fichas catalogadas (somente fichas detectadas): 158/168.**
 
-**Barra das fichas catalogadas:** `██████████████████░░ 91.1%`
+**Barra das fichas catalogadas:** `██████████████████░░ 94.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 153/168.**
+**Homologadas para perks (somente fichas detectadas): 158/168.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████████░░ 91.1%`
+**Barra dos contratos técnicos estáticos:** `██████████████████░░ 94.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -164,11 +164,11 @@
 | ✅ | Husk Overworld | [invaders/husk-overworld.md](invaders/husk-overworld.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Kobold Twilight | [invaders/kobold-twilight.md](invaders/kobold-twilight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Phantom The End | [invaders/phantom-the-end.md](invaders/phantom-the-end.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Piglin Brute The Nether | [invaders/piglin-brute-the-nether.md](invaders/piglin-brute-the-nether.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Piglin The Nether | [invaders/piglin-the-nether.md](invaders/piglin-the-nether.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Piglin Brute The Nether | [invaders/piglin-brute-the-nether.md](invaders/piglin-brute-the-nether.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Piglin The Nether | [invaders/piglin-the-nether.md](invaders/piglin-the-nether.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Redcap Sapper Twilight | [invaders/redcap-sapper-twilight.md](invaders/redcap-sapper-twilight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Redcap Twilight | [invaders/redcap-twilight.md](invaders/redcap-twilight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Shulker The End | [invaders/shulker-the-end.md](invaders/shulker-the-end.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Shulker The End | [invaders/shulker-the-end.md](invaders/shulker-the-end.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Skeleton Druid Twilight | [invaders/skeleton-druid-twilight.md](invaders/skeleton-druid-twilight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Skeleton Overworld | [invaders/skeleton-overworld.md](invaders/skeleton-overworld.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Skeleton Twilight | [invaders/skeleton-twilight.md](invaders/skeleton-twilight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -176,8 +176,8 @@
 | ✅ | Stray Overworld | [invaders/stray-overworld.md](invaders/stray-overworld.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Vindicator Overworld | [invaders/vindicator-overworld.md](invaders/vindicator-overworld.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Wither Skeleton The Nether | [invaders/wither-skeleton-the-nether.md](invaders/wither-skeleton-the-nether.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Wolf Overworld | [invaders/wolf-overworld.md](invaders/wolf-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Zoglin The Nether | [invaders/zoglin-the-nether.md](invaders/zoglin-the-nether.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wolf Overworld | [invaders/wolf-overworld.md](invaders/wolf-overworld.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Zoglin The Nether | [invaders/zoglin-the-nether.md](invaders/zoglin-the-nether.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Zombie Overworld | [invaders/zombie-overworld.md](invaders/zombie-overworld.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Zombified Piglin The Nether | [invaders/zombified-piglin-the-nether.md](invaders/zombified-piglin-the-nether.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Common | [rarities/common.md](rarities/common.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

@@ -1,6 +1,6 @@
 # Piglin Brute The Nether — Invader
 
-**⚠️ Contrato técnico parcial — Apotheosis 8.9.0.**
+**✅ Contrato técnico estático certificado — Apotheosis 8.9.0, recorte stock e fontes pinadas.**
 
 ## Identidade e proveniência
 
@@ -66,10 +66,16 @@ Efeitos `[{"amplifier":1,"effect":"minecraft:fire_resistance"}]`; duração soli
 
 Efeitos `[{"amplifier":1,"effect":"minecraft:fire_resistance"}]`; duração solicitada na inicialização Integer.MAX_VALUE ticks (exceção Creeper no dossiê). Chance secundária `0.75`; níveis `{"primary":35,"secondary":25}`; demais campos `{}`.
 
+### Consumidor nativo e contrato de combate
+
+Base host HP50, movimento .35, attack_damage 7. Brain FIGHT: ForgetAttackTargetTask se diverge de getTarget, RangedApproachTask(1.0F), MeleeAttackTask.create(20). Alvo: ANGRY_AT resolvido e attackable sem visão; senão NEAREST_VISIBLE_TARGETABLE_PLAYER até 12 blocos, senão NEAREST_VISIBLE_NEMESIS. Não há filtro de armadura de ouro nesse seletor. Vingança não inicia para AbstractPiglinEntity; ANGRY_AT tem expiração 600 ticks. Ataque exige alvo em memória, visibilidade na memória, interseção da attack box e ausência de arma ranged utilizável; cooldown em ATTACK_COOLING_DOWN é gravado mesmo se tryAttack rejeitado. Dano mobAttack nativo, valor vivo, encantamento/knockback conforme dossiê melee. Mythic isolado 11.9–14.35 antes de item, AA e mitigação. Não há projétil próprio, magia, AOE, status no hit ou custo adicional. Gear stock melee, sem garantir machado dourado de finalizeSpawn.
+
+**NBT:** JSON declara ImmuneToZombification:1, mas AbstractPiglinEntity.readCustomDataFromNbt lê IsImmuneToZombification. Não transferir imunidade da intenção ao consumidor: chave declarada não ativa o flag neste host. Em dimensão não piglinSafe, IA ativa e sem flag real, contador TimeInOverworld cresce; >300 ticks tenta conversão, NeoForge canLivingConvert pode cancelar/alterar timer. Conversão aceita aplica Nausea 200 ticks nível I ao novo mob, onLivingConvert; transferência dos dados de boss não presumida. Nether stock piglinSafe não aciona esse ramo. Brain, atributos e persistência nativa são fronteiras; não confundir Mob.setTarget com memória ATTACK_TARGET.
+
 ## Estado, autoria e integração
 
 Invader.initBoss marca apoth.boss/apoth.boss.rarity, restaura vida, glow condicional, equipamento e appendBonusLoot. AutoAggro define target inicial se configurado; jogador de contexto não é owner de dano. Pontos observáveis: trySpawnInvader, createBoss/initBoss, RandomAttributeModifier.apply, modifyBossItem. NO_MUTATION.
 
-## Lacunas e validação
+## Evidências, validação e limites
 
-JSON oficial lido, blob confrontado com inventário diferencial. Falta fechar consumidor de ataque/IA de `minecraft:piglin_brute`, alcance, dano, tipo, autoria, status, projétil e cooldown quando aplicáveis, gear/loot e atributos específicos. Não certificada. Sem QA física, hook NOT_VERIFIED, QA NOT_TESTED.
+[Dossiê de consumidores, blobs e patches](../INVADERS-BRAIN-SHULKER-WOLF-8.9.0.md). [Geração/loot/AA](../INVADERS-RANGED-8.9.0.md), [melee/gear](../INVADERS-MELEE-CASTERS-8.9.0.md), [Pinnacle](../ELITES-8.9.0.md). Contrato delimitado à fonte de release 8.9.0 e host pinado; modlist publicada permanece 8.8.0, não se afirma equivalência do binário efetivamente instalado, configuração, hooks mutadores ou QA física. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

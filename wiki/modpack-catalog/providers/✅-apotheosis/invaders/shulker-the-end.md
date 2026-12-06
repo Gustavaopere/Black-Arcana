@@ -1,6 +1,6 @@
 # Shulker The End — Invader
 
-**⚠️ Contrato técnico parcial — Apotheosis 8.9.0.**
+**✅ Contrato técnico estático certificado — Apotheosis 8.9.0, recorte stock e fontes pinadas.**
 
 ## Identidade e proveniência
 
@@ -66,10 +66,18 @@ Efeitos `[{"amplifier":1,"effect":"minecraft:fire_resistance"}]`; duração soli
 
 Efeitos `[{"amplifier":1,"effect":"minecraft:fire_resistance"}]`; duração solicitada na inicialização Integer.MAX_VALUE ticks (exceção Creeper no dossiê). Chance secundária `0.75`; níveis `{"primary":35,"secondary":25}`; demais campos `{}`.
 
+### Consumidor nativo e contrato de combate
+
+HP base30, movimento por fixação/teleporte; setVelocity do host não altera deslocamento como Mob comum. TargetPlayerGoal não inicia em Peaceful, visibilidade; TargetOtherTeamGoal exige scoreboard team e Monster; revenge goal. AABB de busca expandida 4 no eixo da face de fixação, follow range nos outros eixos; não é raio do projétil. ShootBulletGoal alvo vivo, não Peaceful; start counter20/peek100, every tick, distância²<400, recarga 20+nextInt(10)*10 (20–110 ticks), um ShulkerBullet por disparo com owner shulker, alvo e eixo da face. Fora do alcance limpa alvo; stop peek0. Não usa arco/besta do gear como produtor desse ataque. Armor +20 ADD_VALUE quando setPeekAmount(0); remove quando abre. Peek fechado rejeita PersistentProjectileEntity antes de super.damage (não todos projéteis). Escala modifica AABB, abertura progressiva .05/tick, extensão .5-.5*sin((.5+openProgress)*PI), empurra entidades não spectator/noClip/shulker/mesmo veículo pelo delta da extensão*scale; sem dano direto.
+
+ShulkerBullet.tick: vetor desejado por eixo *=1.025 clamp [-1,1]; v += .2*(desired-v); alvo ausente/morto/espectador player aplica gravidade .04. Recalcula caminho por steps, obstáculo ou alinhamento; alvo UUID, Dir, Steps, TXD/Y/Z em NBT. Colisão usa canHit/hitOrDeflect; NeoForge onProjectileImpact cancelável. onEntityHit chama DamageSources.mobProjectile(this,owner living ou null), target.damage 4F; se aceito, onTargetDamaged no servidor e Levitation I 200 ticks com fonte owner ou projétil. Apothic Attributes projectile_damage é consumidor de dano vivo para Projectile/owner living (não arrow snapshot); mythic base 4*(1+.75..1.2)=7–8.8 isolado, antes de mitigação/outros modificadores. onBlockHit partículas/som; onCollision descarte, sem explosão real ou AOE. Dano recebido pelo projétil descarta no servidor; Peaceful descarta. Não há duração fixa garantida nem mana.
+
+Shulker.damage aceito: HP<50% e nextInt(4)==0 tenta teleport; senão se fonte projectile e ShulkerBullet tenta duplicação. Teleport: vivo, IA ativa, até5 offsets inteiros independentes [-8,8], Y acima do bottom, ar, world border, espaço vazio com box deflate 1e-6, face válida; patch EnderEntity cancelável/altera destino após teste da face; sucesso fecha peek via tracker, limpa target. Duplicação exige aberto e teleporte bem sucedido; conta Shulker vivos na AABB original expandida8, chance de criar quando randomFloat >= (n-1)/5; novo EntityType.SHULKER, copia variante/posição antiga, não Invader.initBoss. Não presumir novo boss, herança de afixo ou loot adicional. Gear ranged/loot aplicam-se ao invader original.
+
 ## Estado, autoria e integração
 
 Invader.initBoss marca apoth.boss/apoth.boss.rarity, restaura vida, glow condicional, equipamento e appendBonusLoot. AutoAggro define target inicial se configurado; jogador de contexto não é owner de dano. Pontos observáveis: trySpawnInvader, createBoss/initBoss, RandomAttributeModifier.apply, modifyBossItem. NO_MUTATION.
 
-## Lacunas e validação
+## Evidências, validação e limites
 
-JSON oficial lido, blob confrontado com inventário diferencial. Falta fechar consumidor de ataque/IA de `minecraft:shulker`, alcance, dano, tipo, autoria, status, projétil e cooldown quando aplicáveis, gear/loot e atributos específicos. Não certificada. Sem QA física, hook NOT_VERIFIED, QA NOT_TESTED.
+[Dossiê de consumidores, blobs e patches](../INVADERS-BRAIN-SHULKER-WOLF-8.9.0.md). [Geração/loot/AA](../INVADERS-RANGED-8.9.0.md), [melee/gear](../INVADERS-MELEE-CASTERS-8.9.0.md), [Pinnacle](../ELITES-8.9.0.md). Contrato delimitado à fonte de release 8.9.0 e host pinado; modlist publicada permanece 8.8.0, não se afirma equivalência do binário efetivamente instalado, configuração, hooks mutadores ou QA física. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

@@ -1,6 +1,6 @@
 # Piglin The Nether — Invader
 
-**⚠️ Contrato técnico parcial — Apotheosis 8.9.0.**
+**✅ Contrato técnico estático certificado — Apotheosis 8.9.0, recorte stock e fontes pinadas.**
 
 ## Identidade e proveniência
 
@@ -66,10 +66,18 @@ Efeitos `[{"amplifier":1,"effect":"minecraft:fire_resistance"}]`; duração soli
 
 Efeitos `[{"amplifier":1,"effect":"minecraft:fire_resistance"}]`; duração solicitada na inicialização Integer.MAX_VALUE ticks (exceção Creeper no dossiê). Chance secundária `0.75`; níveis `{"primary":35,"secondary":25}`; demais campos `{}`.
 
+### Consumidor nativo e contrato de combate
+
+HP16, movimento .35, attack_damage 5; mythic isolado 8.5–10.25 antes de gear/mitigação. Stock adulto (BABY false, IsBaby ausente; finalizeSpawn não executado), gear melee por sorteio. CannotHunt:1 é consumido por readCustomDataFromNbt e canHunt retorna false; impede a tarefa HuntHoglinTask, não imunidade a hoglins. ImmuneToZombification:1 não coincide com IsImmuneToZombification lido pelo host; ver contrato do Brute. >300 ticks em dimensão não piglinSafe com IA ativa e flag falso, NeoForge canLivingConvert, Nausea 200 ticks após conversão. Piglin.zombify processa offhand e libera inventário antes da conversão; não presumir transferência de boss.
+
+PiglinBrain.getPreferredTarget: nenhum se zombified visível a <6 (teste isInRange); senão ANGRY_AT elegível ignorando visão, UNIVERSAL_ANGER e jogador visível targetable, nemesis, por último jogador targetable sem ouro e predicado attackable. FIGHT usa ForgetAttackTargetTask, AttackTask(5,.75) se crossbow, RangedApproachTask(1), MeleeAttackTask(20), CrossbowAttackTask, HuntFinishTask e forget perto de zombified. onAttacked ignora PiglinEntity, limpa admiração/celebração; jogador desabilita admiração 400 ticks; bebê foge 100 ticks; hoglin superior em número pode provocar fuga; vingança em grupo via ANGRY_AT 600 ticks e universal anger quando gamerule. MeleeAttackTask exige visibilidade em memória, hitbox e ausência de ranged utilizável; cooldown 20 mesmo se dano rejeitado. Dano mobAttack vivo conforme melee.
+
+Ramo alternativo se equipado com crossbow (não arma garantida pelo perfil): canUseRangedWeapon apenas CROSSBOW; CrossbowAttackTask requer target memory, crossbow em mão, visibilidade e LookTargetUtil.isTargetWithinAttackRange, que usa alcance 8 se ranged utilizável na mão principal, senão attack box. Duração máxima task 1200 ticks; UNCHARGED→CHARGING→CHARGED→READY_TO_ATTACK, carga floor(20*EnchantmentHelper.getCrossbowChargeTime(stack,user,1.25)), base 25 ticks, espera 20+nextInt(20), shootAt chama CrossbowUser.shoot(this,1.6F), divergência 14-4*difficulty id, alvo brain; projéteis carregados no componente CHARGED_PROJECTILES, efeitos/dano do item e projétil conforme dossiê ranged, não valor fixo do perfil. Não é cast nem custo de mana. NBT inventário, IsBaby, CannotHunt, TimeInOverworld e flag correto são estado host. Gear pode mudar por comportamento nativo; não garantir crossbow ou status no hit.
+
 ## Estado, autoria e integração
 
 Invader.initBoss marca apoth.boss/apoth.boss.rarity, restaura vida, glow condicional, equipamento e appendBonusLoot. AutoAggro define target inicial se configurado; jogador de contexto não é owner de dano. Pontos observáveis: trySpawnInvader, createBoss/initBoss, RandomAttributeModifier.apply, modifyBossItem. NO_MUTATION.
 
-## Lacunas e validação
+## Evidências, validação e limites
 
-JSON oficial lido, blob confrontado com inventário diferencial. Falta fechar consumidor de ataque/IA de `minecraft:piglin`, alcance, dano, tipo, autoria, status, projétil e cooldown quando aplicáveis, gear/loot e atributos específicos. Não certificada. Sem QA física, hook NOT_VERIFIED, QA NOT_TESTED.
+[Dossiê de consumidores, blobs e patches](../INVADERS-BRAIN-SHULKER-WOLF-8.9.0.md). [Geração/loot/AA](../INVADERS-RANGED-8.9.0.md), [melee/gear](../INVADERS-MELEE-CASTERS-8.9.0.md), [Pinnacle](../ELITES-8.9.0.md). Contrato delimitado à fonte de release 8.9.0 e host pinado; modlist publicada permanece 8.8.0, não se afirma equivalência do binário efetivamente instalado, configuração, hooks mutadores ou QA física. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
