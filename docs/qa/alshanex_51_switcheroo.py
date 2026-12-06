@@ -212,7 +212,7 @@ def equipment_discovery(args):
     import re
     from alexscaves_1010_armor_material_audit import ClassReader
     from alshanex_51_end_mayhem import disassemble, CP_OPERAND
-    tokens = (b'FAMILIAR_SPELLBOOK', b'AbstractFamiliarSpellbookItem', b'CRACKED_HOURGLASS')
+    tokens = (b'FAMILIAR_SPELLBOOK', b'AbstractFamiliarSpellbookItem', b'CRACKED_HOURGLASS', b'FamiliarAttributesHelper', b'FAMILIAR_RESIST')
     direct_classes = {BASE + suffix for suffix in (
         'item/curios/CrackedHourglassItem', 'item/curios/FamiliarSpellbook',
         'event/FamiliarArmorBonusHandler', 'item/armor/FamiliarArmorItem',
@@ -226,7 +226,10 @@ def equipment_discovery(args):
                 if re.search(r'(?i)(/client/|/screen/|renderer|model)', owner):
                     continue
                 raw = archive.read(path)
-                direct = owner in direct_classes or owner.endswith('/AbstractFamiliarSpellbookItem')
+                direct = (owner in direct_classes or owner.endswith(('/AbstractFamiliarSpellbookItem',
+                          '/FamiliarAttributesHelper', '/FamiliarAttributesEventHandler', '/CurioUtils',
+                          '/AFArmorSets', '/RitualAutomatorBlockEntity', '/RitualAutomatorQueue'))
+                          or owner.endswith('/FamiliarAttributesHelper$1'))
                 if not direct and not any(token in raw for token in tokens):
                     continue
                 reader = ClassReader(raw)
@@ -238,7 +241,7 @@ def equipment_discovery(args):
                         continue
                     matches = [off for off, (_, _, sym) in body.items()
                                if any(t.decode() in sym for t in tokens)]
-                    if not direct and not matches:
+                    if not direct and not matches and not (owner.endswith('/ItemRegistry') and m['name'] == 'lambda$static$19'):
                         continue
                     anchors, bindings = [], []
                     for off, (op, arg, sym) in body.items():
@@ -255,8 +258,8 @@ def equipment_discovery(args):
                         elif (op.startswith(('iconst_', 'lconst_', 'fconst_', 'dconst_', 'if'))
                               or op in {'bipush','sipush','iadd','isub','imul','idiv','fadd','fsub','fmul','fdiv',
                                         'dadd','dsub','dmul','ddiv','i2d','i2f','d2i','f2i','f2d','d2f',
-                                        'goto','checkcast','instanceof'}
-                              or (op.startswith('ldc') and re.match(r'(int|float|double|long) ', sym))):
+                                        'goto','checkcast','instanceof','irem','frem','drem','iinc','dneg','ineg'}
+                              or (op.startswith('ldc') and re.match(r'(int|float|double|long|String) ', sym))):
                             anchors.append([off, op, sym if sym else arg])
                     print('ALSHANEX_51_EQUIPMENT ' + json.dumps({
                         'owner': owner, 'superclass': reader.parent,

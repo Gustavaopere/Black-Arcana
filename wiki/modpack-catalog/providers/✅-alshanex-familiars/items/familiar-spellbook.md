@@ -8,7 +8,7 @@ Equipamento de magia `alshanex_familiars:familiar_spellbook`, Minecraft 1.21.1 /
 
 ## 2. Ativação e condições
 
-O registro em `ItemRegistry.<clinit> @368–379` usa factory JVM em 371 para `FamiliarSpellbook.<init>()V`. A tag stock `data/curios/tags/item/spellbook.json` inclui o ID. A classe é filha de `AbstractFamiliarSpellbookItem` da FamiliarsLib 2.1, que estende `UniqueSpellBook` do Iron’s 3.16.4. A efetivação/remoção dos modificadores ao equipar pertence ao host/Curios; os callbacks de equipamento não estão fechados por esta prova.
+O registro em `ItemRegistry.<clinit> @368–379` usa factory JVM em 371 para `FamiliarSpellbook.<init>()V`. A tag stock `data/curios/tags/item/spellbook.json` inclui o ID. A classe é filha de `AbstractFamiliarSpellbookItem` da FamiliarsLib 2.1, que estende `UniqueSpellBook` do Iron’s 3.16.4. A efetivação/remoção dos modificadores ao equipar pertence ao host/Curios; o callback foi localizado pela auditoria remota: `FamiliarAttributesEventHandler.onCurioEquip/Unequip(CurioChangeEvent)V` exige `ServerPlayer`, verifica `getTo()` ou `getFrom()` contra `AbstractFamiliarSpellbookItem` e chama `FamiliarAttributesHelper.handleSpellbookEquipChange(ServerPlayer,Z)V` com true/false @31–32.
 
 O construtor usa holder de Switcheroo V e nove slots adicionais. `UniqueSpellBook.initializeSpellContainer(ItemStack)V` só cria e grava o container se ainda não existir; o ramo que já possui container pula a inicialização (@6–9, 13–18, 32–49). O lambda vinculado adiciona a magia e nível com flag verdadeira (@2–10). Não se presume que a reinicialização substitua dados de uma stack existente.
 
@@ -40,7 +40,7 @@ A wiki descreve metade do excedente de bônus do dono dividido pelos familiares 
 | `io.redspace.ironsspellbooks.item.UniqueSpellBook.<init>([Lio/redspace/ironsspellbooks/api/registry/SpellDataRegistryHolder;ILnet/minecraft/world/item/Item$Properties;)V` | @2–6: comprimento + adicionais; `SpellBook.getMaxSpellSlots()I` lê o campo |
 | `UniqueSpellBook.initializeSpellContainer(Lnet/minecraft/world/item/ItemStack;)V` | @6–49: criação condicional, lambda e gravação no container |
 
-As assinaturas, offsets e hashes provêm do selo Switcheroo 5.1. A classe que distribui atributos do dono aos pets é uma lacuna material, não uma API inferida.
+As assinaturas, offsets e hashes provêm do selo Switcheroo 5.1. A nova prova identifica `net.alshanex.familiarslib.util.familiars.FamiliarAttributesHelper` como consumidor dos callbacks de equipamento, e `CurioUtils.lambda$isWearingFamiliarSpellbook$2(ItemStack)Z` verifica a classe do item. A fórmula e o ciclo completo do helper ainda não foram demonstrados.
 
 ## 6. Autoria, estado e persistência
 
@@ -52,4 +52,4 @@ Parâmetros observáveis para perks: modificadores do equipamento, capacidade do
 
 ## 8. Validação e pendências
 
-Reutilizar `python3 docs/qa/alshanex_51_switcheroo.py --alshanex alshanex.jar --irons irons.jar --familiarslib familiarslib.jar --verify` com os três publishers e hashes fixados no [dossiê](../EXACT-5.1-SWITCHEROO.md). A prova existente cobre o registro, receita, slot, inicialização, atributos declarados e cast inato. Para concluir Nível 2, localizar o handler da distribuição dos bônus, seus filtros, cálculo, lifecycle e consumidores. Esta sessão não reproduziu o JAR: download remoto indisponível no ambiente local. `NO_MUTATION`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `provider_universe_closed=false`. Não conceder certificado integral antes de resolver a lacuna funcional.
+Reutilizar `python3 docs/qa/alshanex_51_switcheroo.py --alshanex alshanex.jar --irons irons.jar --familiarslib familiarslib.jar --verify` com os três publishers e hashes fixados no [dossiê](../EXACT-5.1-SWITCHEROO.md). A prova existente cobre o registro, receita, slot, inicialização, atributos declarados e cast inato. Para concluir Nível 2, localizar o handler da distribuição dos bônus, seus filtros, cálculo, lifecycle e consumidores. Replay remoto dos três publishers confirmado em [job 145889137370](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47588515021/job/145889137370), success, HEAD `1a67f478e6a4ef80e1c3e7419c2a617807322e67`; [âncoras dos callbacks](../EXACT-5.1-EQUIPMENT-DISCOVERY.json). Não houve replay local. `NO_MUTATION`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `provider_universe_closed=false`. Não conceder certificado integral antes de resolver a lacuna funcional.
