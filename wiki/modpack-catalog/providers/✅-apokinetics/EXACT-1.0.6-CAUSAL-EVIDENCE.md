@@ -93,3 +93,50 @@ Os offsets de bytecode citados nas fichas referem-se à extração acima. Ainda 
 ## Limites
 
 A prova histórica de zero ações mágicas permanece válida no seu escopo semântico, mas não equivale a cobertura de mecânicas de máquinas, gemas, progressão ou estatísticas. A auditoria é de comportamento estático, não uma simulação de Minecraft. O catálogo não incorpora JAR nem implementações proprietárias.
+
+## Configuração compartilhada: defaults do construtor estático
+
+Valores do JAR, não configuração efetivamente instalada. A tabela deriva das chamadas define/defineInRange de `AKConfig.<clinit>()V` no job 145887135337. Cada PC aponta para o literal da chave.
+
+| Chave | Default | Domínio | PC |
+|---|---:|---|---:|
+| `socketSystem.enabled` | true | boolean | 38 |
+| `socketSystem.defaultSocketCount` | 4 | 0–4 | 57 |
+| `socketSystem.globalSocketCap` | 4 | 1–4 | 78 |
+| `socketSystem.dropSocketedGemsOnBreak` | true | boolean | 99 |
+| `socketSystem.velocityAddsStress` | false | boolean | 268 |
+| `antiDuplication.allowBonusOutputs` | true | boolean | 287 |
+| `antiDuplication.yieldingStackableOutputsOnly` | true | boolean | 306 |
+| `processing.fan.velocityScale` | 1 | 0–1000000.0 | 325 |
+| `processing.fan.ignitionScale` | 1 | 0–1000000.0 | 348 |
+| `processing.fan.minimumTicks` | 1 | 1–72000 | 371 |
+| `processing.fluidMachines.flowingScale` | 1 | 0–1000000.0 | 394 |
+| `processing.fluidMachines.ignitionScale` | 1 | 0–1000000.0 | 417 |
+| `processing.fluidMachines.minimumTicks` | 5 | 1–72000 | 440 |
+| `processing.crushingWheelPair.effectiveness` | 1 | 0–1000000.0 | 463 |
+| `processing.generators.flowingScale` | 1 | 0–1000000.0 | 499 |
+| `processing.generators.ignitionScale` | 1 | 0–1000000.0 | 535 |
+| `processing.ignition.fuelEfficiencyScale` | 1 | 0–1000000.0 | 571 |
+| `processing.momentum.generatorBonusPerLevel` | 0.08 | 0–1000000.0 | 594 |
+| `processing.momentum.generatorMaximumBonus` | 1000000.0 | 0–1000000.0 | 619 |
+| `performance.generatorBonusCacheTicks` | 20 | 0–72000 | 644 |
+| `stacking.ignition.secondSocketWeight` | 0.8 | 0–1000000.0 | 668 |
+| `stacking.ignition.thirdSocketWeight` | 0.6 | 0–1000000.0 | 693 |
+| `stacking.ignition.fourthSocketWeight` | 0.4 | 0–1000000.0 | 718 |
+| `stacking.ignition.extraSocketFalloff` | 0.5 | 0–1 | 743 |
+| `frostwork.enabled` | true | boolean | 766 |
+| `frostwork.processingTicks` | 100 | 5–72000 | 785 |
+| `frostwork.ingredientSearchRadius` | 1.65 | 0–128.0 | 809 |
+| `frostwork.maxCraftsPerCompletion` | 64 | 1–65536 | 834 |
+| `frostwork.slowDurationTicks` | 25 | 0–72000 | 858 |
+| `frostwork.slowAmplifier` | 0 | 0–255 | 882 |
+| `frostwork.freezeTicksPerTick` | 3 | 0–72000 | 905 |
+| `momentum.enabled` | true | boolean | 974 |
+| `momentum.minimumBeltSpeed` | 32.0 | 0–1000000.0 | 993 |
+| `momentum.processingTicks` | 80 | 5–72000 | 1018 |
+| `momentum.ingredientSearchRadius` | 1.65 | 0–128.0 | 1042 |
+| `momentum.maxCraftsPerTick` | 64 | 1–65536 | 1067 |
+
+Em `gems.<id>` (PC 2234–2624), cada tipo começa enabled=true; strengthMultiplier=1 (0–1000000); minimumCombinedEffect=0, maximumCombinedEffect=1000000 (faixa 0–1000000), exceto Precision: máximo 0,90, limites configuráveis 0–1, diminishingExponent=1 (1e-6–1000000). Yielding usa nomes minimumCombinedBonusCopies / maximumCombinedBonusCopies. `values.<purity>` é definido por defaultGemValue e não pelo JSON. Lista default vazia para máquinas desabilitadas, overrides de quantidade/compatibilidade e eficácia (PC 118, 149, 180, 224).
+
+A combinação não é universal: para efeito simples, soma saturante das contribuições de sockets elegíveis; para Precision, combinação probabilística com teto; Ignition tem pesos ordenados; níveis de receita usam maior contribuição; Momentum de gerador soma níveis. O resultado ainda passa por eficácia da máquina e clamp, conforme os caminhos específicos. Não presumir que um efeito de jogador, uma receita e um gerador usam a mesma fórmula.
