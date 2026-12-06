@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 24/38.**
+**Fichas catalogadas (somente fichas detectadas): 27/38.**
 
-**Barra das fichas catalogadas:** `████████████░░░░░░░░ 63.2%`
+**Barra das fichas catalogadas:** `██████████████░░░░░░ 71.1%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 24/38.**
+**Homologadas para perks (somente fichas detectadas): 27/38.**
 
-**Barra dos contratos técnicos estáticos:** `████████████░░░░░░░░ 63.2%`
+**Barra dos contratos técnicos estáticos:** `██████████████░░░░░░ 71.1%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -44,7 +44,7 @@
 | ✅ | Fleet Footed | [effects/fleet-footed.md](effects/fleet-footed.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Knockback Resistance | [effects/knockback-resistance.md](effects/knockback-resistance.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Lava Vision | [effects/lava-vision.md](effects/lava-vision.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Mosquito Repellent | [effects/mosquito-repellent.md](effects/mosquito-repellent.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mosquito Repellent | [effects/mosquito-repellent.md](effects/mosquito-repellent.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Oiled | [effects/oiled.md](effects/oiled.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Orcas Might | [effects/orcas-might.md](effects/orcas-might.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Poison Resistance | [effects/poison-resistance.md](effects/poison-resistance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -52,11 +52,11 @@
 | ✅ | Soulsteal | [effects/soulsteal.md](effects/soulsteal.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sunbird Blessing | [effects/sunbird-blessing.md](effects/sunbird-blessing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Sunbird Curse | [effects/sunbird-curse.md](effects/sunbird-curse.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Tigers Blessing | [effects/tigers-blessing.md](effects/tigers-blessing.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Tigers Blessing | [effects/tigers-blessing.md](effects/tigers-blessing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Board Return | [enchantments/board-return.md](enchantments/board-return.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Lavawax | [enchantments/lavawax.md](enchantments/lavawax.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Serpentfriend | [enchantments/serpentfriend.md](enchantments/serpentfriend.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Straddle Jump | [enchantments/straddle-jump.md](enchantments/straddle-jump.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Straddle Jump | [enchantments/straddle-jump.md](enchantments/straddle-jump.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Speed Iii | [potions/speed-iii.md](potions/speed-iii.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
@@ -65,8 +65,8 @@
 |---|---|---:|---:|---|
 | ⚠️ | Actions | 11/12 (91.7%) | 11 | [Abrir índice](actions/INDEX.md) |
 | ✅ | Damage Types | 2/2 (100.0%) | 2 | [Abrir índice](damage-types/INDEX.md) |
-| ⚠️ | Effects | 9/19 (47.4%) | 9 | [Abrir índice](effects/INDEX.md) |
-| ⚠️ | Enchantments | 2/4 (50.0%) | 2 | [Abrir índice](enchantments/INDEX.md) |
+| ⚠️ | Effects | 11/19 (57.9%) | 11 | [Abrir índice](effects/INDEX.md) |
+| ⚠️ | Enchantments | 3/4 (75.0%) | 3 | [Abrir índice](enchantments/INDEX.md) |
 | ⚠️ | Potions | 0/1 (0.0%) | 0 | [Abrir índice](potions/INDEX.md) |
 
 ## Critério do ✅

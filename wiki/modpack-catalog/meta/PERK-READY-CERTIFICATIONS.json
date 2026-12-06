@@ -39878,6 +39878,144 @@
           "reason": "CI 47598868027 / job 145922217631 SUCCESS / artifact 15967068079; ZIP SHA-256 e4f1b4e3fec8cd00d90f0b52b0413c1b0464927014c8313ebec5d15c40ce6532; remaining.json SHA-256 72bceacf9317f80363812fe5a131b4de74ac1efcc325d155f361de781e0a46ee; old-independent.json SHA-256 5a4c6bfa4b0e5c80105f90a333090cba8e02fadb1ebb57dba16b59798b6f7b0b; confronto independent.json 2.3.0 artifact 15962321343. Reprodução: docs/qa/alexsmobs_230_differential.py --remaining-output e --old-independent-output."
         }
       }
+    },
+    "✅-alexs-mobs-continued/enchantments/straddle-jump.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "N2 estático do objeto nativo documentado; primário 2.1.13; prova 2.3.0 separada; não certifica AI/host/QA integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/enchantments/straddle-jump.md",
+          "reason": "alexsmobs:straddle_jump; registro e JSON SHA-exatos iguais nos publishers; EntityStraddleboard SHA-256 fef46eed6191b19786f2a89837a81a65b5b6e9bee23b804a0feee612c1eebf13."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/enchantments/straddle-jump.md",
+          "reason": "handleStartJump(I)V seta hasImpulse=true; se canJump(), jumpFor=5+(int)(input*(0.075f+0.05f*level)). canJump() delega isOnLava(): FluidTags.LAVA no getOnPos e ausência de lava em BlockPos.containing(x,y+0.4000000059604645,z). tick decrementa jumpFor positivo antes do movimento. tickMovement calcula Y base 0 na superfície, 0.1f dentro da lava, -1f caso contrário; se jumpFor>0 soma f+f*1.0f, f=min(1,jumpFor/5f). Atribui velocidade vertical, não altura."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/enchantments/straddle-jump.md",
+          "reason": "max_level3, weight10, anvil_cost1, min=4+5*(level-1), max=28+6*(level-1). Horizontal: delta anterior*0.9750000238418579 + (-sin(yRot*0.017453292f),0,cos(...))*min(boardForwards,1). tick @385–442 move(SELF,delta), multiplica delta por 0.05f se água/bolha ou chão, senão 0.98f. onPlayerJump(I)V no-op; input vem do host, não presumir faixa/clamp."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/enchantments/straddle-jump.md",
+          "reason": "Nível lido da stack via getEnchant/AMCompat.enchantLevel. Tag publisher #alexsmobs:straddleboard_enchantable, replace=false, alexsmobs:straddleboard, SHA-256 cf346bf03e78a6a39cebb774a766a6e284123888ff21360ddcb303868b0d4876. Gate da superfície de lava, não qualquer montaria."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/enchantments/straddle-jump.md",
+          "reason": "Custos declarativos host; nenhum débito por salto demonstrado no callback. Custos do veículo separados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/enchantments/straddle-jump.md",
+          "reason": "Leitura de nível, canJump, handleStartJump e tickMovement observáveis. jumpFor não persistido pelo NBT próprio verificado. Não duplicar salto/movimento; altura, duração física, aceitação e hook não homologados."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/enchantments/straddle-jump.md",
+          "reason": "handleStartJump code SHA-256 57004b6e4cdbb111dca297fbe0e4f9a863a3e2cbe30858132b960016e961ba36; canJump e0a14024bd6a8fda775a1b0b496aea8446101595110b45855f3a19ac260a1d19; isOnLava f4b4fe3130b701000704dbbad58d5e096718542db10211b59e099ae5a670f07a; tickMovement d376ad7b7a0330dc06e8baf970ab4f5247aa7ea0db12acd010cb6033bd1a86c5. CI 47598868027 (artifact 15967068079) e 47685366215 / job 146195559160 SUCCESS (artifact 16003330039); remaining.json SHA-256 72bceacf9317f80363812fe5a131b4de74ac1efcc325d155f361de781e0a46ee, old-independent.json 5a4c6bfa4b0e5c80105f90a333090cba8e02fadb1ebb57dba16b59798b6f7b0b, last-gaps.json f25fcb8029d911e42b20779623481c0dc8e1f4ddb20f8010830ac3f7fa2e9e9c, old-consumers.json 6e56efa56259039599dccd392d5619a23cfb0a7f9776c85d4e7fce2f9e3a73c6. SHA recalculados. Prova independente 2.3.0 preservada."
+        }
+      }
+    },
+    "✅-alexs-mobs-continued/effects/tigers-blessing.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "N2 estático do objeto nativo documentado; primário 2.1.13; prova 2.3.0 separada; não certifica AI/host/QA integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/tigers-blessing.md",
+          "reason": "alexsmobs:tigers_blessing; registry @228–239 factory $12; EffectTigersBlessing SHA-256 1fb8d3eefe7fed5a1e3f8086f996f443182fc314ed1e5c37b6e928e69eb090fb; EntityTiger e4faf98897bf13f94b18e670354a03c275e2b9a303fb11920ed2d2c03ae4aa34."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/tigers-blessing.md",
+          "reason": "BENEFICIAL; tick no-op, predicado duração>0. Tiger.tick @1093–1134 limpa target e lastHurtByMob se target possui status. hurt @0–82 remove status de source.getEntity LivingEntity quando Animal.hurt retorna true. onPlayerAttackEntityEvent pede setTarget nos tigres vivos não bebês encontrados quando Player portador ataca LivingEntity não aliada e não Tiger."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/tigers-blessing.md",
+          "reason": "onGetItem @0–174 limpa dontSitFlag; FOOD presente, propriedades não nulas, isMeat, item != ROTTEN_FLESH; EAT/som e heal(5) no tigre. Owner não nulo, nextFloat convertido a double < chance, resolve Player por UUID, pede status 12000 ticks amp0 e limpa target/lastHurtByMob. Chance porkchop cru/cozido 0.4000000059604645, chicken cru/cozido 0.30000001192092896, outros 0.10000000149011612. AMCompat$Meats.SET: BEEF, COOKED_BEEF, PORKCHOP, COOKED_PORKCHOP, CHICKEN, COOKED_CHICKEN, MUTTON, COOKED_MUTTON, RABBIT, COOKED_RABBIT, COD, COOKED_COD, SALMON, COOKED_SALMON, TROPICAL_FISH, PUFFERFISH, ROTTEN_FLESH, SPIDER_EYE; ainda exige FOOD e exclui rotten flesh."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/tigers-blessing.md",
+          "reason": "NO_BLESSING_EFFECT vinculado a lambda$static$0 (!hasEffect), <clinit> @130–135. Assistência usa AABB literal min=(x-32,y-32,z-32), max=(z+32,y+32,z+32), EntitySelector.ENTITY_STILL_ALIVE, exclui bebês. Não corrigir eixo X nem declarar raio simétrico. Contrato do status e consumidores diretos, não todas as metas AI/pathfinding."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/tigers-blessing.md",
+          "reason": "Sem custo autônomo; callback de alimento sem shrink próprio demonstrado; coleta/consumo externos separados. Cura do produtor não é custo do status."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/tigers-blessing.md",
+          "reason": "Observar status, predicates, pedido de alvo, limpeza e revogação; não replicar heal, ataque, aplicação, consumo ou setTarget. Aceitação de addEffect/assistência/ataque não garantida; não homologar AI completa."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/tigers-blessing.md",
+          "reason": "Corpos de onGetItem, getChanceForEffect, tick, hurt, onPlayerAttackEntityEvent; helpers AMCompat.isEdible/getFoodProperties/isMeat, conjunto AMCompat$Meats.SET e vinculação do predicado inspecionados. CI 47598868027 (artifact 15967068079) e 47685366215 / job 146195559160 SUCCESS (artifact 16003330039); remaining.json SHA-256 72bceacf9317f80363812fe5a131b4de74ac1efcc325d155f361de781e0a46ee, old-independent.json 5a4c6bfa4b0e5c80105f90a333090cba8e02fadb1ebb57dba16b59798b6f7b0b, last-gaps.json f25fcb8029d911e42b20779623481c0dc8e1f4ddb20f8010830ac3f7fa2e9e9c, old-consumers.json 6e56efa56259039599dccd392d5619a23cfb0a7f9776c85d4e7fce2f9e3a73c6. SHA recalculados. Prova independente 2.3.0 preservada."
+        }
+      }
+    },
+    "✅-alexs-mobs-continued/effects/mosquito-repellent.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "N2 estático do objeto nativo documentado; primário 2.1.13; prova 2.3.0 separada; não certifica AI/host/QA integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/mosquito-repellent.md",
+          "reason": "alexsmobs:mosquito_repellent; registry @330–341 factory $18; EffectMosquitoRepellent SHA-256 49a9863cd8c23a981a8a10c11946bf1ef7d3c49f3ca518cfc21d99c3ffa2ecb8; EntityCrimsonMosquito d88f2fb4652969695bfd573e4e2e05e31daa60ca2d513af33860298fb1aceb9c."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/mosquito-repellent.md",
+          "reason": "BENEFICIAL cor13401712; tick no-op, duração>0. REPELLENT = hasEffect OU EntityTriops; NO_REPELLENT = !hasEffect. tick servidor, sem fleeing ID e target nulo, tickCount-repellentCheckTime>50, atualiza tempo, AABB inflate(30) com REPELLENT, menor distância, guarda ID. Target existente REPELLENT a distância<20 também seta ID. Resolve ID; LivingEntity REPELLENT e distância<20 limpa target/lastHurtByMob, stopRiding se passageiro. Se fleePos nulo, distância<3 ou nextInt(40)==0, LandRandomPos.getPosAway(this,8,4,entity.position), guarda só se não nula; senão setFlying(true), MoveControl.setWantedPosition(x,y+1,z,1.2000000476837158). Inválido/fora do alcance limpa ID."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/mosquito-repellent.md",
+          "reason": "mosquito_repellent_stew: registry @2696–2707 bootstrap #242 -> factory $147, nutrition4 saturation0.3 alwaysEdible retorna BOWL stack1, efeito 24000 ticks amp0 chance1. Distâncias 30 (AABB), 20 e 3; cadência >50; não equivalem a imunidade geral."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/mosquito-repellent.md",
+          "reason": "registerGoals @117–140: prioridade2 EntityAINearestTarget3D Player, 20,true,false,NO_REPELLENT; construtor encaminha por AMCompat.selector ao NearestAttackableTargetGoal. @143–169 rota separada LivingEntity, 50,false,true, predicate tag CRIMSON_MOSQUITO_TARGETS. FlyAwayFromTarget.canUse: voo, (bloodLevel>0 ou drinkTime<0), ID==-1, não passageiro, target. FlyTowardsTarget: voo, bloodLevel<=0, drinkTime>=0, ID==-1, não passageiro, target não mordido. Contrato de status/fuga direta, não toda AI/algoritmo host."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/mosquito-repellent.md",
+          "reason": "Comida declarativa e conversão em bowl; consumo/settlement host separado. Sem custo mana ou débito autônomo demonstrado."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/mosquito-repellent.md",
+          "reason": "Observar predicate, status, pedidos de fuga; não duplicar alimentação, movimento, status, ID ou limpeza de alvo. Pathfinding e metas concorrentes não homologados."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/mosquito-repellent.md",
+          "reason": "tick()V code SHA-256 1806b35104e0bbf3057f9e8eb7150154c5428558424af5f076e77b1439d475e0, 658/658 instruções; registry, lambdas, alimento, registerGoals, canUse e construtor EntityAINearestTarget3D (class SHA-256 e104ca21414fa496d677389348c093a7fb0842faf25a85fc8b79d9220ed222e6) inspecionados. CI 47598868027 (artifact 15967068079) e 47685366215 / job 146195559160 SUCCESS (artifact 16003330039); remaining.json SHA-256 72bceacf9317f80363812fe5a131b4de74ac1efcc325d155f361de781e0a46ee, old-independent.json 5a4c6bfa4b0e5c80105f90a333090cba8e02fadb1ebb57dba16b59798b6f7b0b, last-gaps.json f25fcb8029d911e42b20779623481c0dc8e1f4ddb20f8010830ac3f7fa2e9e9c, old-consumers.json 6e56efa56259039599dccd392d5619a23cfb0a7f9776c85d4e7fce2f9e3a73c6. SHA recalculados. Prova independente 2.3.0 preservada."
+        }
+      }
     }
   },
   "providers": {},
