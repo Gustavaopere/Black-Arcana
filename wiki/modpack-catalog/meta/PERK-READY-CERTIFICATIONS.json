@@ -39467,6 +39467,98 @@
           "reason": "CI 47588917226 job 145890435767 SUCCESS; artifact 15962321343; independent.json SHA-256 e8e176a3a2c93c816615a1257cba25022b1c1ee377201fbb33a4f8f6371f4d27; ZIP SHA-256 697cdb1a99c9516107608014d2d653e799659363730f731e3aa39d9f44d5b230; ambos conferidos localmente."
         }
       }
+    },
+    "✅-alexs-mobs-continued/effects/bug-pheromones.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Efeito independente N2 no publisher primário 2.1.13 e prova separada 2.3.0. Nenhuma promoção do universo ou runtime.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/bug-pheromones.md",
+          "reason": "alexsmobs:bug_pheromones; factory lambda$static$7; efeito idêntico e registry confrontado."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/bug-pheromones.md",
+          "reason": "Evento cancela aquisição de alvo de Mob arthropod quando novo alvo possui status e não foi o último agressor. Callback próprio sem mutação."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/bug-pheromones.md",
+          "reason": "Presença do status; duração 3600/9600, amp0; sem raio, dano ou escala por amplifier."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/bug-pheromones.md",
+          "reason": "Predicado tipado EntityTypeTags.ARTHROPOD; tag publisher replace=false e 13 additions; exceção de retaliação."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/bug-pheromones.md",
+          "reason": "AWKWARD + COCKROACH_WING; extensão REDSTONE; consumo host, sem custo próprio."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/bug-pheromones.md",
+          "reason": "Cancelar alvo não equivale a limpar alvo anterior ou impedir todo ataque; event ordering e registry host não testados; NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/bug-pheromones.md",
+          "reason": "CI 47596734222 job 145915367503 SUCCESS; artifact 15965670524 ZIP SHA-256 dc779351e07146a3322ef755ea1d792389939a97d9e1036d4c257e326f1aad58; remaining.json SHA-256 72bceacf9317f80363812fe5a131b4de74ac1efcc325d155f361de781e0a46ee; old-independent.json SHA-256 5a4c6bfa4b0e5c80105f90a333090cba8e02fadb1ebb57dba16b59798b6f7b0b. Comparado com independent.json 2.3.0 (artifact 15962321343)."
+        }
+      }
+    },
+    "✅-alexs-mobs-continued/effects/sunbird-blessing.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Efeito independente N2 no publisher primário 2.1.13 e prova separada 2.3.0. Nenhuma promoção do universo ou runtime.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/sunbird-blessing.md",
+          "reason": "alexsmobs:sunbird_blessing; factory lambda$static$2 com curse=false."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/sunbird-blessing.md",
+          "reason": "Zera fallDistance, boost vertical condicionado à inclinação em voo; amortecimento Y em queda; produtor periódico e revogação via dano aceito."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/sunbird-blessing.md",
+          "reason": "600 ticks amp0; periodicidade 100 ticks; delta Y 0.02d+0.02d×double(abs(pitch)/90f); amortecimento 0.6."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/sunbird-blessing.md",
+          "reason": "Servidor: Player na AABB do Sunbird expandida 15,32,15; sem Blessing/Curse; portador no callback."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/sunbird-blessing.md",
+          "reason": "Sem mana, cooldown de cast, consumo ou poção própria; produtor natural."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/sunbird-blessing.md",
+          "reason": "Não inferir física resultante, imunidade a queda ou aceitação de status. Curse é objeto separado; NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/sunbird-blessing.md",
+          "reason": "CI 47596734222 job 145915367503 SUCCESS; artifact 15965670524 ZIP SHA-256 dc779351e07146a3322ef755ea1d792389939a97d9e1036d4c257e326f1aad58; remaining.json SHA-256 72bceacf9317f80363812fe5a131b4de74ac1efcc325d155f361de781e0a46ee; old-independent.json SHA-256 5a4c6bfa4b0e5c80105f90a333090cba8e02fadb1ebb57dba16b59798b6f7b0b. Comparado com independent.json 2.3.0 (artifact 15962321343)."
+        }
+      }
     }
   },
   "providers": {},

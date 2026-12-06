@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 15/38.**
+**Fichas catalogadas (somente fichas detectadas): 17/38.**
 
-**Barra das fichas catalogadas:** `███████░░░░░░░░░░░░░ 39.5%`
+**Barra das fichas catalogadas:** `████████░░░░░░░░░░░░ 44.7%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 15/38.**
+**Homologadas para perks (somente fichas detectadas): 17/38.**
 
-**Barra dos contratos técnicos estáticos:** `███████░░░░░░░░░░░░░ 39.5%`
+**Barra dos contratos técnicos estáticos:** `████████░░░░░░░░░░░░ 44.7%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -34,7 +34,7 @@
 | ✅ | Void Worm Summoning | [actions/void-worm-summoning.md](actions/void-worm-summoning.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Farseer | [damage-types/farseer.md](damage-types/farseer.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Freddy | [damage-types/freddy.md](damage-types/freddy.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Bug Pheromones | [effects/bug-pheromones.md](effects/bug-pheromones.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Bug Pheromones | [effects/bug-pheromones.md](effects/bug-pheromones.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Clinging | [effects/clinging.md](effects/clinging.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Debilitating Sting | [effects/debilitating-sting.md](effects/debilitating-sting.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Earthquake | [effects/earthquake.md](effects/earthquake.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -50,7 +50,7 @@
 | ✅ | Poison Resistance | [effects/poison-resistance.md](effects/poison-resistance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Power Down | [effects/power-down.md](effects/power-down.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Soulsteal | [effects/soulsteal.md](effects/soulsteal.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Sunbird Blessing | [effects/sunbird-blessing.md](effects/sunbird-blessing.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sunbird Blessing | [effects/sunbird-blessing.md](effects/sunbird-blessing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Sunbird Curse | [effects/sunbird-curse.md](effects/sunbird-curse.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Tigers Blessing | [effects/tigers-blessing.md](effects/tigers-blessing.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Board Return | [enchantments/board-return.md](enchantments/board-return.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -65,7 +65,7 @@
 |---|---|---:|---:|---|
 | ⚠️ | Actions | 11/12 (91.7%) | 11 | [Abrir índice](actions/INDEX.md) |
 | ⚠️ | Damage Types | 0/2 (0.0%) | 0 | [Abrir índice](damage-types/INDEX.md) |
-| ⚠️ | Effects | 4/19 (21.1%) | 4 | [Abrir índice](effects/INDEX.md) |
+| ⚠️ | Effects | 6/19 (31.6%) | 6 | [Abrir índice](effects/INDEX.md) |
 | ⚠️ | Enchantments | 0/4 (0.0%) | 0 | [Abrir índice](enchantments/INDEX.md) |
 | ⚠️ | Potions | 0/1 (0.0%) | 0 | [Abrir índice](potions/INDEX.md) |
 
