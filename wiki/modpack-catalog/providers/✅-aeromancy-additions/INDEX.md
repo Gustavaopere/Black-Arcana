@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 41/58.**
+**Homologadas para perks (somente fichas detectadas): 51/58.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████░░░░░░ 70.7%`
+**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 87.9%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -56,12 +56,12 @@
 | ✅ | Windmaker Headpiece | [items/windmaker-headpiece.md](items/windmaker-headpiece.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Windmaker Leggings | [items/windmaker-leggings.md](items/windmaker-leggings.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Windmaker Robes | [items/windmaker-robes.md](items/windmaker-robes.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Server Packet Listener | [mixins/server-packet-listener.md](mixins/server-packet-listener.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Server Player | [mixins/server-player.md](mixins/server-player.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Airstep | [payloads/airstep.md](payloads/airstep.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Dash Particles | [payloads/dash-particles.md](payloads/dash-particles.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Sync Entity Data | [payloads/sync-entity-data.md](payloads/sync-entity-data.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Sync Magic Data | [payloads/sync-magic-data.md](payloads/sync-magic-data.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Server Packet Listener | [mixins/server-packet-listener.md](mixins/server-packet-listener.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Server Player | [mixins/server-player.md](mixins/server-player.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Airstep | [payloads/airstep.md](payloads/airstep.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Dash Particles | [payloads/dash-particles.md](payloads/dash-particles.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sync Entity Data | [payloads/sync-entity-data.md](payloads/sync-entity-data.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sync Magic Data | [payloads/sync-magic-data.md](payloads/sync-magic-data.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Wind | [schools/wind.md](schools/wind.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Airblast | [spells/airblast.md](spells/airblast.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Airstep | [spells/airstep.md](spells/airstep.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -73,14 +73,14 @@
 | ✅ | Wind Blade | [spells/wind-blade.md](spells/wind-blade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Wind Charge | [spells/wind-charge.md](spells/wind-charge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Wind Shield | [spells/wind-shield.md](spells/wind-shield.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Aeromancy Spell Data | [systems/aeromancy-spell-data.md](systems/aeromancy-spell-data.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Aeromancy Spell Data | [systems/aeromancy-spell-data.md](systems/aeromancy-spell-data.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Airstep Counter Bar | [systems/airstep-counter-bar.md](systems/airstep-counter-bar.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Breathless Overlay | [systems/breathless-overlay.md](systems/breathless-overlay.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Client Data Cache | [systems/client-data-cache.md](systems/client-data-cache.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Client Data Cache | [systems/client-data-cache.md](systems/client-data-cache.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Client Events | [systems/client-events.md](systems/client-events.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Payload Registration | [systems/payload-registration.md](systems/payload-registration.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Payload Registration | [systems/payload-registration.md](systems/payload-registration.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Server Events | [systems/server-events.md](systems/server-events.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | State Lifecycle Network Ui | [systems/state-lifecycle-network-ui.md](systems/state-lifecycle-network-ui.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | State Lifecycle Network Ui | [systems/state-lifecycle-network-ui.md](systems/state-lifecycle-network-ui.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Unregistered Spell Code | [systems/unregistered-spell-code.md](systems/unregistered-spell-code.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
@@ -93,11 +93,11 @@
 | ✅ | Effects | 6/6 (100.0%) | 6 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Entities | 5/5 (100.0%) | 4 | [Abrir índice](entities/INDEX.md) |
 | ✅ | Items | 9/9 (100.0%) | 9 | [Abrir índice](items/INDEX.md) |
-| ✅ | Mixins | 2/2 (100.0%) | 0 | [Abrir índice](mixins/INDEX.md) |
-| ✅ | Payloads | 4/4 (100.0%) | 0 | [Abrir índice](payloads/INDEX.md) |
+| ✅ | Mixins | 2/2 (100.0%) | 2 | [Abrir índice](mixins/INDEX.md) |
+| ✅ | Payloads | 4/4 (100.0%) | 4 | [Abrir índice](payloads/INDEX.md) |
 | ✅ | Schools | 1/1 (100.0%) | 1 | [Abrir índice](schools/INDEX.md) |
 | ✅ | Spells | 10/10 (100.0%) | 10 | [Abrir índice](spells/INDEX.md) |
-| ✅ | Systems | 9/9 (100.0%) | 0 | [Abrir índice](systems/INDEX.md) |
+| ✅ | Systems | 9/9 (100.0%) | 4 | [Abrir índice](systems/INDEX.md) |
 
 ## Critério do ✅
 
