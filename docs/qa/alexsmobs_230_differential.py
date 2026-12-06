@@ -410,14 +410,14 @@ def closure_pass(old, new, javap, output):
 # Full native methods are retained for the small effect/enchantment/damage
 # classes, plus methods with direct typed references. This does not establish
 # indirect call-graph closure or a certificate by itself.
-def independent_objects_pass(jar, javap, output):
-    identity = fingerprint(jar, "2.3.0")
+def independent_objects_pass(jar, javap, output, version="2.3.0"):
+    identity = fingerprint(jar, version)
     require(not output.exists(), "independent output must be new")
     with ZipFile(jar) as z:
         names = z.namelist()
-        require(len(names) == len(set(names)) == PINS["2.3.0"][4], "ZIP roster drift")
+        require(len(names) == len(set(names)) == PINS[version][4], "ZIP roster drift")
         paths = sorted(n for n in names if n.endswith(".class"))
-        require(len(paths) == PINS["2.3.0"][3], "class roster drift")
+        require(len(paths) == PINS[version][3], "class roster drift")
         roots = {
             p for p in paths if p.startswith(PREFIX) and (
                 p.startswith(PREFIX + "effect/")
@@ -425,8 +425,9 @@ def independent_objects_pass(jar, javap, output):
                 or p.startswith(PREFIX + "misc/AMDamageTypes")
             )
         }
-        require(sum(p.startswith(PREFIX + "effect/Effect") for p in roots) == 18,
-                "effect implementation roster drift")
+        if version == "2.3.0":
+            require(sum(p.startswith(PREFIX + "effect/Effect") for p in roots) == 18,
+                    "effect implementation roster drift")
         owners = {p.removesuffix(".class") for p in roots}
         # Exsanguination implementation and direct users already have a
         # certified read-only proof. Registry is retained for all identities.
@@ -512,6 +513,173 @@ def independent_objects_pass(jar, javap, output):
           "RESOURCES", len(resources), "REPORT_SHA256", digest(blob))
 
 
+
+# Follow only known, materially missing producer/consumer methods. The previous
+# independent.json remains the evidence for 2.3.0 root bodies, not replayed here.
+GAP_METHODS = {
+    "AMCompat": {"isArthropod", "attrModId", "hasModifier", "rl", "isEdible",
+                 "getFoodProperties", "isMeat", "enchantLevel", "enchantHolder", "effect"},
+    "AMBlockPos": {"fromCoords"},
+    "EffectDebilitatingSting": {"isEntityInsideOpaqueBlock"},
+    "ClientEvents": {"clientTick", "tickClinging", "onRenderWorldLastEvent", "updateAllChunks",
+                     "flipUpsideDown", "onGetStarBrightness"},
+    "CameraMixin": None,
+    "LivingEntityMixin": None,
+    "LavaVisionFluidRenderer": None,
+    "LavaVisionFluidRenderer$1": None,
+    "EntitySunbird": {"getScorchArea", "getScorchingMobs", "setScorching", "isScorching", "defineSynchedData"},
+    "EntityStraddleboard": {"getEnchant", "getItemBoard", "getItemStack", "setItemStack",
+                           "canJump", "onPlayerJump", "tickMovement", "hurt", "isRemoveLogic",
+                           "getControllingPassenger", "getControllingPlayer", "addAdditionalSaveData",
+                           "readAdditionalSaveData", "interact", "defineSynchedData"},
+    "EntityEnderiophage": {"onSpawnFromEffect", "setStandardFleeTime", "setSkinForDimension", "isMissingEye"},
+    "EntityRockyRoller": {"isHangingDripstone", "handleRoll", "launch", "tick"},
+    "EntityTiger": {"getChanceForEffect", "registerGoals", "defineSynchedData", "<clinit>"},
+    "EntityTiger$AIMelee": {"<init>", "canUse", "stop"},
+    "EntityCrimsonMosquito": {"registerGoals", "<clinit>"},
+    "EntityOrca": {"registerGoals"},
+    "EntityOrca$SwimWithPlayerGoal": None,
+    "EntityJerboa": {"isFood"},
+    "EntityTarantulaHawk$AIMelee": {"<init>", "canUse", "start", "stop"},
+    "EntityTarantulaHawk": {"registerGoals", "spawnChildFromBreeding"},
+    "EntityFarseer$AttackGoal": {"willLaserHit", "canUse", "stop"},
+    "GrizzlyBearAIAprilFools": {"<init>", "canUse", "canContinueToUse", "start", "stop"},
+    "EntityGrizzlyBear": {"registerGoals"},
+    "AlexsMobs": {"isAprilFools", "setup", "setupClient", "<clinit>"},
+    "CommonProxy": {"init", "commonInit", "setup"},
+    "ClientProxy": {"init", "clientInit", "setup"},
+    "ServerEvents": {"onInteractWithEntity", "onInteractWithEntitySpecific",
+                     "lambda$onInteractWithEntity$2", "lambda$onInteractWithEntitySpecific$3"},
+    "AMItemRegistry": {"<clinit>"},
+}
+GAP_CALL_NAMES = {"shouldSerpentFriend", "earthquake", "isFlippedUpsideDown", "isUpsideDown",
+                  "applyEarthquakeShake", "tickClinging"}
+GAP_FIELD_NAMES = {"LAST_SCARED_MOB_ID", "jumpFor", "removeIn", "returnToPlayer"}
+GAP_REGISTRY_FIELDS = {"GAZELLE_HORN", "ENDER_FLU", "MOSQUITO_REPELLENT"}
+def gap_snapshot(jar, version, javap):
+    identity = fingerprint(jar, version)
+    with ZipFile(jar) as z:
+        names = z.namelist()
+        require(len(names) == len(set(names)) == PINS[version][4], "ZIP roster drift")
+        paths = sorted(n for n in names if n.endswith(".class"))
+        require(len(paths) == PINS[version][3], "class roster drift")
+        roots = {}
+        absent = []
+        for name, selected in GAP_METHODS.items():
+            found = [p for p in paths if p.startswith(PREFIX) and p.rsplit("/",1)[-1] == name+".class"]
+            require(len(found) <= 1, "ambiguous gap root " + name)
+            if found:
+                roots[found[0]] = selected
+            else:
+                absent.append(name)
+        callers = {}
+        for path in paths:
+            if not path.startswith(PREFIX):
+                continue
+            reader = ClassReader(z.read(path))
+            refs = []
+            for i, entry in enumerate(reader.pool):
+                if entry is None or entry[0] not in (9,10,11):
+                    continue
+                ref = reader.resolve(i)
+                owner, name = ref[1], ref[2][1]
+                if owner.startswith(PREFIX) and ((entry[0] in (10,11) and name in GAP_CALL_NAMES)
+                                                  or (entry[0] == 9 and name in GAP_FIELD_NAMES)):
+                    refs.append({"index":i,"reference":ref})
+            if refs:
+                callers[path] = refs
+        require(len(callers) <= 60, "gap caller roster exceeds bound")
+        records = {}
+        for path in sorted(set(roots) | set(callers)):
+            raw = z.read(path)
+            reader = ClassReader(raw)
+            short = reader.name.rsplit("/",1)[-1]
+            selected = roots.get(path,set())
+            boots = reader.attributes.get("bootstrap_methods", [])
+            refs = callers.get(path, [])
+            members = [{"name":m["name"],"descriptor":m["descriptor"],"code_sha256":m.get("code_sha256")}
+                       for m in reader.methods]
+            record = {"path":path,"class_sha256":digest(raw),"parent":reader.parent,
+                      "interfaces":reader.interfaces,"fields":reader.fields,
+                      "typed_calls":refs,"declared_methods":members,"methods":{},
+                      "selected_missing":sorted(set(selected or ()) - {m["name"] for m in members})}
+            bodies = disassemble(jar,javap,reader.name) if any("code_sha256" in m for m in reader.methods) else {}
+            factories = set()
+            if short == "AMItemRegistry":
+                # Discover the two effect-food factories and the gazelle horn
+                # binding from actual symbols, not fixed lambda numbers.
+                for key, body in bodies.items():
+                    if key[0].startswith("lambda$") and any(
+                            any(re.search(r"\b"+f+r":", row[2]) for f in ("ENDER_FLU","MOSQUITO_REPELLENT"))
+                            for row in body.values()):
+                        factories.add(key[0])
+            for key, body in sorted(bodies.items()):
+                if not body:
+                    continue
+                name = key[0]
+                matches = any(any(
+                    ref["reference"][1]+"."+ref["reference"][2][1]+":" in row[2]
+                    or (ref["reference"][1] == reader.name and
+                        (" "+ref["reference"][2][1]+":") in row[2])
+                    for ref in refs) for row in body.values())
+                if not ((path in roots and (selected is None or name in selected or name in factories)) or matches):
+                    continue
+                method = summarize(reader,key,body)
+                ins = method.pop("instructions")
+                if short == "AMItemRegistry" and name == "<clinit>":
+                    # Preserve exact registry windows and resolved bootstrap
+                    # targets, not the unrelated item registry body.
+                    factory_boots = {i for i, boot in enumerate(boots)
+                                     if any('"'+f+'"' in json.dumps(boot) for f in factories)}
+                    hits = set()
+                    for i,row in enumerate(ins):
+                        m = re.match(r"InvokeDynamic #(\d+):",row["symbol"])
+                        if (m and int(m.group(1)) in factory_boots) or "GAZELLE_HORN:" in row["symbol"]:
+                            hits.update(range(max(0,i-9),min(len(ins),i+10)))
+                    ins = [ins[i] for i in sorted(hits)]
+                used = {int(m.group(1)) for row in ins
+                        if (m:=re.match(r"InvokeDynamic #(\d+):",row["symbol"]))}
+                require(all(i<len(boots) for i in used),"invalid gap bootstrap")
+                method["rows"] = ins
+                method["retained_rows"] = len(ins)
+                method["bootstraps"] = {str(i):boots[i] for i in sorted(used)}
+                record["methods"][name+key[1]] = method
+            records[path] = record
+        resources = {}
+        # Damage tags may reference other tags. Retain all damage_type tags
+        # shipped by this exact provider archive, not only direct ID hits.
+        for path in sorted(names):
+            if not path.endswith(".json"):
+                continue
+            raw = z.read(path) if path.startswith("data/") else None
+            keep = (raw is not None and (
+                "/tags/damage_type/" in path or "/damage_type/" in path
+                or ("/tags/" in path and (any(x in path.lower() for x in
+                    ("straddleboard_enchantable","jerboa_begs_for","endergrade_breedables","arthropod","meat"))
+                    or any(x in raw for x in (b"alexsmobs:board_return",b"alexsmobs:lavawax",
+                        b"alexsmobs:serpentfriend",b"alexsmobs:straddle_jump"))))))
+            if keep:
+                resources[path] = {"sha256":digest(raw),"data":json.loads(raw)}
+        return {"artifact":identity,"absent_roots":absent,
+                "typed_caller_paths":sorted(callers),"records":records,"resources":resources}
+def remaining_pass(old,new,javap,output):
+    require(not output.exists(), "remaining output must be new")
+    a=gap_snapshot(old,"2.1.13",javap)
+    b=gap_snapshot(new,"2.3.0",javap)
+    report={"scope":"BOUNDED_MISSING_HELPERS_AND_TAGS_ONLY","old":a,"new":b,
+            "mutation":"NO_MUTATION","physical_qa":"NOT_TESTED","mutating_hook":"NOT_VERIFIED",
+            "universe_closed":False,"new_certificates":0}
+    blob=canonical(report).encode("utf8")
+    require(len(blob)<18_000_000,"gap report exceeds bound")
+    output.parent.mkdir(parents=True,exist_ok=True)
+    with output.open("xb") as f:
+        f.write(blob)
+    for v,data in (("old",a),("new",b)):
+        print("GAPS",v,"classes",len(data["records"]),"resources",len(data["resources"]),
+              "absent",data["absent_roots"])
+    print("GAP_REPORT_BYTES",len(blob),"GAP_REPORT_SHA256",digest(blob))
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     for name in ("old", "new", "javap", "output"):
@@ -519,7 +687,14 @@ def main():
     p.add_argument("--consumer-output", type=Path)
     p.add_argument("--closure-output", type=Path)
     p.add_argument("--independent-output", type=Path)
+    p.add_argument("--old-independent-output", type=Path)
+    p.add_argument("--remaining-output", type=Path)
     args = p.parse_args()
+    if args.remaining_output:
+        remaining_pass(args.old,args.new,args.javap,args.remaining_output)
+        if args.old_independent_output:
+            independent_objects_pass(args.old,args.javap,args.old_independent_output,version="2.1.13")
+        return
     if args.independent_output:
         independent_objects_pass(args.new, args.javap, args.independent_output)
         return

@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 15/37.**
+**Fichas catalogadas (somente fichas detectadas): 15/38.**
 
-**Barra das fichas catalogadas:** `████████░░░░░░░░░░░░ 40.5%`
+**Barra das fichas catalogadas:** `███████░░░░░░░░░░░░░ 39.5%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 15/37.**
+**Homologadas para perks (somente fichas detectadas): 15/38.**
 
-**Barra dos contratos técnicos estáticos:** `████████░░░░░░░░░░░░ 40.5%`
+**Barra dos contratos técnicos estáticos:** `███████░░░░░░░░░░░░░ 39.5%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -57,15 +57,17 @@
 | ⚠️ | Lavawax | [enchantments/lavawax.md](enchantments/lavawax.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Serpentfriend | [enchantments/serpentfriend.md](enchantments/serpentfriend.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Straddle Jump | [enchantments/straddle-jump.md](enchantments/straddle-jump.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Speed Iii | [potions/speed-iii.md](potions/speed-iii.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
-|---|---|---|---|---|
+|---|---|---:|---:|---|
 | ⚠️ | Actions | 11/12 (91.7%) | 11 | [Abrir índice](actions/INDEX.md) |
 | ⚠️ | Damage Types | 0/2 (0.0%) | 0 | [Abrir índice](damage-types/INDEX.md) |
 | ⚠️ | Effects | 4/19 (21.1%) | 4 | [Abrir índice](effects/INDEX.md) |
 | ⚠️ | Enchantments | 0/4 (0.0%) | 0 | [Abrir índice](enchantments/INDEX.md) |
+| ⚠️ | Potions | 0/1 (0.0%) | 0 | [Abrir índice](potions/INDEX.md) |
 
 ## Critério do ✅
 
