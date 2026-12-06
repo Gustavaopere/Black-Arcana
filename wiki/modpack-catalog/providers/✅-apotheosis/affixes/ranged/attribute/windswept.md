@@ -1,5 +1,20 @@
 # Windswept
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
+
+## Atualização diferencial da versão instalada (05/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:ranged/attribute/windswept, codec apotheosis:attribute. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; MC 1.21.1 / NeoForge 21.1.250 / Java 21. Recurso data/apotheosis/affixes/ranged/attribute/windswept.json; SHA-256 atual 2a122888fa3dd6f75f285b14d7cb0ee86c937f85368383b9f5c730f520fc0003, histórico 2a122888fa3dd6f75f285b14d7cb0ee86c937f85368383b9f5c730f520fc0003; JSON semanticamente igual. Definição stock: {"attribute": "minecraft:generic.movement_speed", "categories": ["apotheosis:bow", "apotheosis:trident"], "definition": {"affix_type": "stat", "exclusive_set": [], "weights": {"quality": 0.1, "weight": 25}}, "operation": "add_multiplied_total", "type": "apotheosis:attribute", "values": {"apotheosis:common": {"max": 0.25, "min": 0.15}, "apotheosis:epic": {"max": 0.35, "min": 0.15}, "apotheosis:mythic": {"max": 0.4, "min": 0.2}, "apotheosis:rare": {"max": 0.3, "min": 0.15}, "apotheosis:uncommon": {"max": 0.3, "min": 0.15}}}.
+
+MOVEMENT_SPEED ADD_MULTIPLIED_TOTAL, bow HAND/trident MAINHAND. Mesmo atributo e cadeia física de Armor Windswept/Nimble, com ID, grupo e valores próprios. Base registro .7, jogador .1F, faixa [0,1024], sync; isolamento .1*(1+m), ex. m=.4 -> .14. Player.getSpeed lê atributo vivo, LivingEntity.travel usa velocidade em aceleração/fricção e ramos próprios; não blocos/s fixos. Steadfast/Unhurried podem limitar leitura do Player, conforme dossiê físico, sem remoção do modificador. Não altera draw speed, velocidade de flecha, cooldown, alcance, voo ou mana próprios. Reuso de evidência SHA-exata do mesmo host e dependências.
+
+Produtores, consumidores, condições, fórmulas, atribuição, persistência e limites no [dossiê físico](../../../EVIDENCE-8.9.0-RANGED-ATTRIBUTES-LOOTING.md) e [delta compartilhado](../../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). AFFIXES/RARITY persistem na stack. Sem cast, mana ou cooldown próprios; custos nativos permanecem. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Datapacks externos, coexistência e QA física não verificados.
+
+## Registro histórico preservado — versão 8.8.0
+
+As seções seguintes mantêm a evidência histórica de fonte pinada. Em divergência prevalece a seção atual.
+
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 ## Identidade e proveniência

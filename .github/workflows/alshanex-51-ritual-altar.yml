@@ -1,10 +1,14 @@
-name: Alshanex 5.1 ritual altar and typed eggs exact audit
+name: Alshanex 5.1 ritual altar and output consumers exact audit
 on:
   pull_request:
     branches: [main]
     paths:
       - '.github/workflows/alshanex-51-ritual-altar.yml'
       - 'docs/qa/alshanex_51_ritual_altar.py'
+      - 'docs/qa/alshanex_51_ritual_eggs.py'
+      - 'docs/qa/alshanex_51_ritual_stations.py'
+      - 'docs/qa/alshanex_51_truth_mirror_contract.py'
+      - 'docs/qa/alshanex_51_familiar_tier_contract.py'
       - 'docs/qa/alshanex_51_megido.py'
       - 'docs/qa/alshanex_51_end_mayhem.py'
       - 'docs/qa/alshanex_51_fire_fist.py'
@@ -17,11 +21,34 @@ on:
       - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-FIRE-FIST.json'
       - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/archmage-shard.md'
       - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/dragon-warrior-shard.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/druid-shard.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/duplicate-identity-vessel.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/familiar-egg.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/frostling-shard.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/hunter-shard.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/identity-vessel.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-REMAINING-RITUALS.json'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-ICE-CHAMBER.json'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/necromancer-shard.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/scorcher-shard.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/summoner-shard.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/scroll-reroll-station.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/sculpture-workstation.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/truth-mirror.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/lightning-mage-shard.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-power-tier-2.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-power-tier-3.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-resist-tier-2.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-resist-tier-3.md'
   push:
     branches: [main]
     paths:
       - '.github/workflows/alshanex-51-ritual-altar.yml'
       - 'docs/qa/alshanex_51_ritual_altar.py'
+      - 'docs/qa/alshanex_51_ritual_eggs.py'
+      - 'docs/qa/alshanex_51_ritual_stations.py'
+      - 'docs/qa/alshanex_51_truth_mirror_contract.py'
+      - 'docs/qa/alshanex_51_familiar_tier_contract.py'
       - 'docs/qa/alshanex_51_megido.py'
       - 'docs/qa/alshanex_51_end_mayhem.py'
       - 'docs/qa/alshanex_51_fire_fist.py'
@@ -34,6 +61,25 @@ on:
       - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-FIRE-FIST.json'
       - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/archmage-shard.md'
       - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/dragon-warrior-shard.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/druid-shard.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/duplicate-identity-vessel.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/familiar-egg.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/frostling-shard.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/hunter-shard.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/identity-vessel.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-4.0.3-REMAINING-RITUALS.json'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-ICE-CHAMBER.json'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/necromancer-shard.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/scorcher-shard.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/summoner-shard.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/scroll-reroll-station.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/sculpture-workstation.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/truth-mirror.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/lightning-mage-shard.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-power-tier-2.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-power-tier-3.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-resist-tier-2.md'
+      - 'wiki/modpack-catalog/providers/✅-alshanex-familiars/rituals/magic-resist-tier-3.md'
   workflow_dispatch:
 permissions:
   contents: read
@@ -47,7 +93,7 @@ jobs:
         with:
           distribution: temurin
           java-version: '21'
-      - name: Download pinned publishers and replay ritual altar and typed eggs
+      - name: Download pinned publishers and replay ritual altar and output consumers
         shell: bash
         run: |
           set -euo pipefail

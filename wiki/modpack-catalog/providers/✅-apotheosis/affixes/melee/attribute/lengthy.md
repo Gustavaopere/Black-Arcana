@@ -1,5 +1,20 @@
 # Lengthy
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
+
+## Atualização diferencial da versão instalada (04/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:melee/attribute/lengthy, codec apotheosis:attribute. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; MC 1.21.1 / NeoForge 21.1.250 / Java 21. Recurso data/apotheosis/affixes/melee/attribute/lengthy.json; SHA-256 atual 3544e09b9b08c9c5fe01e60ade50f698ceff5a0e3eccbfb3f069e29b54dd3b71, histórico 3544e09b9b08c9c5fe01e60ade50f698ceff5a0e3eccbfb3f069e29b54dd3b71; JSON semanticamente igual. Definição stock: {"attribute": "minecraft:player.entity_interaction_range", "categories": ["apotheosis:melee_weapon", "apotheosis:trident"], "definition": {"affix_type": "stat", "exclusive_set": [], "weights": {"quality": 0.1, "weight": 25}}, "operation": "add_value", "type": "apotheosis:attribute", "values": {"apotheosis:common": {"max": 1.5, "min": 0.5, "step": 0.25}, "apotheosis:epic": {"max": 2.5, "min": 1.0, "step": 0.25}, "apotheosis:mythic": {"max": 3.0, "min": 1.5, "step": 0.25}, "apotheosis:rare": {"max": 2.5, "min": 0.75, "step": 0.25}, "apotheosis:uncommon": {"max": 1.5, "min": 0.5, "step": 0.25}}}.
+
+ENTITY_INTERACTION_RANGE ADD_VALUE, base 3, [0,64], sync; melee_weapon/trident MAINHAND, blocos de alcance. Player.entityInteractionRange lê valor vivo. canInteractWithEntity(Entity,double) rejeita removed, delega overload AABB; este testa distância quadrática olho à caixa estritamente <(R+d)^2. ServerGamePacketListenerImpl.handleInteract assegura thread, resolve alvo no ServerLevel, world border, AABB com d=1 e dispatch. Handler onAttack rejeita ItemEntity, ExperienceOrb, self, AbstractArrow não atacável, testa item habilitado e chama ServerPlayer.attack. Cliente GameRenderer.pick usa max(R_block,R_entity) para raycast, encurta ao bloco encontrado e seleciona hit de entidade mais próximo, filterHitResult testa alcance próprio sem tolerância do servidor; não é bypass de oclusão no cliente. Não altera BLOCK_INTERACTION_RANGE, raio sweep, voo de projétil ou alcance universal de magia; outros mods podem ter validações próprias.
+
+Produtores, consumidores, condições, fórmulas, atribuição e limites no [dossiê físico](../../../EVIDENCE-8.9.0-MELEE-COMBAT-ATTRIBUTES.md) e [delta compartilhado](../../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). AFFIXES/RARITY persistem na stack. Afixo passivo, sem cast, custo de mana, cooldown/charges, novo owner, área ou projétil próprios. Custos nativos do ataque permanecem. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Datapacks externos, coexistência e QA física não verificados.
+
+## Registro histórico preservado — versão 8.8.0
+
+As seções seguintes mantêm a evidência histórica de fonte pinada. Em divergência prevalece a seção atual.
+
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 ## Identidade e elegibilidade

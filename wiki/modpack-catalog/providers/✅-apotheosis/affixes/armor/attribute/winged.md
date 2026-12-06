@@ -1,5 +1,20 @@
 # Winged
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
+
+## Atualização diferencial da versão instalada (04/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:armor/attribute/winged, codec apotheosis:attribute. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; Minecraft 1.21.1 / NeoForge 21.1.250 / Java 21. Recurso data/apotheosis/affixes/armor/attribute/winged.json, SHA-256 atual cc44f59a4ca45e8d3e3b13e76188b533eeed3faf62dfb522338bf3c3e22f54da, histórico cc44f59a4ca45e8d3e3b13e76188b533eeed3faf62dfb522338bf3c3e22f54da; JSON semanticamente igual. Magnitudes e parâmetros históricos mantidos. Definição stock: {"attribute": "apothic_attributes:elytra_flight", "categories": ["apotheosis:chestplate"], "definition": {"affix_type": "stat", "exclusive_set": [], "weights": {"quality": 0.1, "weight": 25}}, "operation": "add_value", "type": "apotheosis:attribute", "values": {"apotheosis:epic": 1.0, "apotheosis:mythic": 1.0}}.
+
+ELYTRA_FLIGHT BooleanAttribute default false, sync (AA ALObjects.Attributes.lambda$static$20). ADD_VALUE +1 constante Epic/Mythic, CHEST. Exclusão bilateral com Unbound via definição deste. IItemExtensionMixin.canElytraFly e elytraFlightTick retornam atributo efetivo>0, sem solicitação de desgaste no corpo default; IItemStackExtension delega ao Item correspondente, sobrescritas podem ignorar default. AttributeEvents.affixModifiers adiciona ADD_VALUE +1 a ElytraItem sem entrada existente desse atributo. Player.tryToStartFallFlying (0–54) exige fora do chão, não em fallFlying, fora d’água, sem levitação, stack CHEST.canElytraFly; startFallFlying grava flag 7. ServerGamePacketListenerImpl.handlePlayerCommand chama tentativa e stopFallFlying se falha. LivingEntity.updateFallFlying (0–91) exige flag, fora do chão, não passageiro, sem levitação, CHEST.canElytraFly e elytraFlightTick, atualiza flag no servidor. Não garante voo sem item nem ausência de desgaste em sobrescritas; não é voo criativo, propulsão ou cast.
+
+Composição de atributos, grupos de slot e produtor de nível já demonstrados no dossiê diferencial anterior. Produtor de nível e Malice, filtros, persistência, callsites e hashes em [dossiê físico deste lote](../../../EVIDENCE-8.9.0-ARMOR-FLIGHT-REDUCTION-EFFECTS.md) e [delta compartilhado](../../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). Não cria cast, fonte de dano, projétil, área ou custo próprio, salvo dano do consumidor instant_health invertido expressamente descrito. Pontos observáveis não constituem autorização de hooks. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Datapacks externos, coexistência e QA física não testados.
+
+## Registro histórico preservado — versão 8.8.0
+
+As seções seguintes mantêm a evidência histórica de fonte pinada. Em caso de divergência prevalece a seção atual.
+
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 Habilita capacidade de voo de élitro pelo atributo Apothic Attributes; não inicia voo automaticamente.

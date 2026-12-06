@@ -1,5 +1,20 @@
 # Elastic
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
+
+## Atualização diferencial da versão instalada (04/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:armor/attribute/elastic, codec apotheosis:attribute. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; MC 1.21.1 / NeoForge 21.1.250 / Java 21. JSON SHA-256 atual 6d4dd518b2bde2a20b672750b6e8b2dbf5c65c362704f1ca04650518b27ce706, histórico 6d4dd518b2bde2a20b672750b6e8b2dbf5c65c362704f1ca04650518b27ce706. JSON semanticamente igual ao histórico; valores e categorias da tabela histórica preservados. Atributo minecraft:generic.step_height, operação add_value, categorias apotheosis:boots. Raridades e magnitudes declaradas: {"apotheosis:common": 0.5, "apotheosis:epic": {"max": 1.5, "min": 0.5, "step": 0.25}, "apotheosis:mythic": {"max": 2.0, "min": 1.0, "step": 0.25}, "apotheosis:rare": {"max": 1.5, "min": 0.5, "step": 0.25}, "apotheosis:uncommon": 0.5}. Pesos/exclusões: {"affix_type": "stat", "exclusive_set": [], "weights": {"quality": 0.1, "weight": 25}}.
+
+STEP_HEIGHT base 0.6, faixa [0,10]. LivingEntity.maxUpStep lê atributo (1–8), com piso 1 quando passageiro controlador Player; Entity.collide usa altura na coleta de candidatos e resolução de colisão (127,186,242). Afixo ADD_VALUE modifica teto de degrau, não salto/teleporte. Mudança material: Steadfast/Surefooted 8.9.0 podem limitar bônus positivo de STEP_HEIGHT na leitura getAttributeValue; instância armazenada não é alterada. Ver dossiê dos toggles.
+
+Aquisição, composição, filtros, nível, persistência de stack, mudança do produtor Malice e grupos de slot demonstrados no [dossiê diferencial físico](../../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). Contrato de versão atual limitado a JARs stock e consumidores demonstrados; não há custo/cooldown próprio, alvo externo, projétil, AOE ou novo cast. Pontos observáveis de integração não autorizam hooks mutadores. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Configuração efetivamente carregada, datapacks externos e coexistência em jogo não testados.
+
+## Registro histórico preservado — versão 8.8.0
+
+As seções seguintes conservam a certificação anterior de fonte pinada e suas limitações, sem atribuir afirmações específicas das dependências antigas à versão 8.9.0. Em caso de divergência, prevalece a seção atual acima.
+
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 Aumenta altura de transposição de degraus.

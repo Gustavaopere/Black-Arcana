@@ -1,46 +1,43 @@
 # Lightning Mage Shard
 
-**✅ Contrato técnico estático do ritual** · Alshanex’s Familiars 4.0.3 · `STATIC_TECHNICAL_CATALOG_ONLY`
+**✅ Contrato técnico estático do altar manual** · Alshanex’s Familiars 5.1 · `STATIC_TECHNICAL_CATALOG_ONLY` · `SHA_EXACT_BINARY_BEHAVIOR`
 
-O altar consome uma Familiar Soul e quatro insumos para produzir uma Lightning Mage Shard no núcleo. O uso posterior do item solicita a criação do familiar Mage e pertence a uma fase separada do craft. [Prova da receita e do consumidor](../EXACT-4.0.3-REMAINING-RITUALS.md)
+O ritual usa um Sniffer Egg no núcleo e entrega um ovo tipado de Lightning Mage. O uso posterior do ovo segue a rota de colocação e eclosão em uma cama de familiar. [Contrato do altar 5.1](../EXACT-5.1-RITUAL-ALTAR.md)
 
-| Identidade | Valor |
+| Campo | Declaração da receita |
 |---|---|
-| Receita | `alshanex_familiars:ritual_recipes/lightning_mage_shard` |
+| ID | `alshanex_familiars:ritual_recipes/lightning_mage_shard` |
+| Recurso | `data/alshanex_familiars/recipe/ritual_recipes/lightning_mage_shard.json` |
 | Tipo | `alshanex_familiars:ritual_recipe` |
-| Saída | `alshanex_familiars:lightning_mage_shard` |
-| Binding do item | `ItemRegistry.MAGE_RUNE` → `item.shards.MageShard` |
-| Contagem semântica | `COUNTED_EXACT` · um ritual do provider |
+| Núcleo | `minecraft:sniffer_egg` |
+| Saída | `familiarslib:familiar_egg` com `familiarslib:familiar_type=alshanex_familiars:mage_pet` |
+| Contagem da saída | O JSON omite `count`. O núcleo instala a pilha montada com a contagem do codec de `ItemStack`. |
+| Partícula | `irons_spellbooks:electricity` |
+| SHA-256 do JSON | `a06a8ee5b5bf7a99d0c90b41b14adc6e27902aed43619e75f613ab744304cce0` |
 
-## Custo e montagem
+| Periférico na ordem do JSON | `count` | `consume` |
+|---|---:|---|
+| `irons_spellbooks:lightning_bottle` | 1 | `true` |
+| `alshanex_familiars:pet_soul` | 1 | `true` |
+| `irons_spellbooks:lightning_rune` | 1 | `true` |
+| `minecraft:lightning_rod` | 1 | `true` |
 
-O recurso `data/alshanex_familiars/recipe/ritual_recipes/lightning_mage_shard.json` do JAR `alshanex_familiars-1.21.1_v4.0.3.jar` usa `alshanex_familiars:pet_soul` como ingrediente central. A evidência foi conferida no publisher 1171602/8675568, SHA-1 `e5051c2385a426d05bf203ba8081a23d891f6686`. O núcleo exige quatro estátuas `FamiliarStatueEntity`, no mesmo Y e a dois blocos nos pontos cardeais. A ordem dos ingredientes nas estátuas é livre.
+## Execução no altar manual
 
-| Item periférico | Quantidade | `consume` | Destino ao concluir |
-|---|---:|---|---|
-| `irons_spellbooks:lightning_bottle` | 1 | true | Consumido |
-| `irons_spellbooks:arcane_essence` | 1 | true | Consumido |
-| `irons_spellbooks:lightning_rune` | 1 | true | Consumido |
-| `minecraft:lightning_rod` | 1 | true | Consumido |
+`RitualHelper.getSurroundingPedestals` consulta quatro estátuas na mesma altura do núcleo, a dois blocos nas direções cardeais. Os quatro ingredientes distintos podem trocar de posição. `RitualRecipeType.matches` valida o núcleo e as quantidades periféricas em cópias das pilhas. Ao concluir, `clearItemsFromPedestals` limpa as quatro pilhas participantes, e `completeRitual` instala o ovo tipado no lugar do Sniffer Egg.
 
-`RitualRecipeType.matches` testa a alma central e exige exatamente quatro unidades periféricas, uma de cada item. Na montagem canônica, `RitualHelper.clearItemsFromPedestals` esvazia as quatro stacks consumíveis e `completeRitual` substitui a alma por uma nova stack de **uma** shard. O recurso declara somente o ID do resultado, sem count/components explícitos; o caminho do núcleo usa o construtor de uma unidade. Mana, XP, nível de magia e cooldown de jogador são inaplicáveis ao craft. A obtenção da Familiar Soul fica fora deste recorte. [Execução e limites do altar](../EXACT-4.0.3-ARCHMAGE-RITUAL.md)
+`RitualCorePedestalEntity.tick` exige **100 ticks processados com a receita válida**, cerca de 5 s a 20 TPS. A perda de validade zera o contador. O núcleo persiste a pilha central, as flags e o contador em NBT. A partícula de eletricidade pertence à apresentação do ritual. [Métodos, posições e reprodução](../EXACT-5.1-RITUAL-ALTAR.md)
 
-## Duração, receptores e estado
+## Ovo, autoria e integração
 
-`RitualCorePedestalEntity.tick` revalida a montagem no servidor e conclui ao atingir **100 incrementos válidos**, cerca de 5 s a 20 TPS com receita continuamente válida. Periféricos ausentes ou incompatíveis pausam o contador enquanto o central continuar elegível; a troca do central por `setHeldItem` reinicia o progresso. O núcleo persiste a stack, os flags e o contador em NBT. Persistência declarada não certifica recuperação exatamente uma vez após save/unload.
+`EntityRegistry.<clinit> @14–24` vincula `mage_pet` a `MAGE_PET`. O bootstrap em `@16` aponta a `lambda$static$0`, cuja fábrica chama `MagePetEntity.<init>(EntityType, Level)`. O builder registra a categoria `MONSTER`, as dimensões **1,0 × 1,0** e o parâmetro bruto de rastreamento `64`. O construtor delega a `AbstractFlyingSpellCastingPet` e chama `setRandomImpostor @7`. O ramo de eclosão tipada usa `setIsImpostor(false) @105–109` antes de atribuir dono e solicitar inserção da entidade.
 
-A receita solicita partículas `irons_spellbooks:electricity` a cada dez incrementos, e o final solicita o efeito visual Blastwave de Evocation. Os receptores do craft são os inventários do núcleo e das quatro estátuas. Dano, alvo vivo, projétil e status de combate são inaplicáveis ao procedimento; o familiar ainda não é criado nessa conclusão. A saída permanece no núcleo até retirada ou coleta. [Contrato comum](../EXACT-4.0.3-ARCHMAGE-RITUAL.md)
+`FamiliarEggItem.useOn` resolve o tipo e registra o UUID do jogador que coloca o ovo na cama. A cama usa prazo nominal de **6.000 ticks de tempo do mundo** e verifica a tentativa a cada 20 ticks processados. `FamiliarEggHatching.tick` exige o dono online no mesmo nível e aplica os limites do registro de familiares. Uma rejeição posterior pelo registro pode devolver o ovo à cama. [Consumidor do ovo tipado](../EXACT-5.1-RITUAL-ALTAR.md#autoria-integração-e-alcance-da-prova)
 
-## Ritual Automator e uso posterior
+`CommonSetup.onAttributeCreate @1–16` vincula `MagePetEntity.prepareAttributes` a `MAGE_PET`. O builder declara vida 20, dano de ataque 3, knockback de ataque 0, `FOLLOW_RANGE` 24, velocidade de voo 0,15 e velocidade de movimento 0,25. `getPreferredPowerAttribute` devolve `LIGHTNING_SPELL_POWER`. O compêndio apresenta o Lightning Mage como especialista em magia elétrica contra múltiplos alvos. A auditoria da magia documenta o slot de conjuração do familiar e o consumidor de Megido, incluindo os valores de alcance e dano. [Megido e seleção do familiar](../EXACT-5.1-MEGIDO.md)
 
-O Automator seleciona o ID completo da receita, abastece o altar pelo inventário abaixo dele e recolhe o resultado compatível por item/components. O núcleo continua resolvendo a receita pela montagem presente. Cada voo de item dura 20 ticks de processamento; a entrega tenta o inventário e solicita drop do restante quando necessário. Mudar a receita selecionada não é contrato de cancelamento do progresso do núcleo. [Abastecimento, coleta e estado em trânsito](../EXACT-4.0.3-ARCHMAGE-RITUAL.md#automação)
+O certificado cobre o altar manual e a rota nativa do ovo. O custo, o relógio, a posse e a execução de cada magia têm métodos próprios para integração. Automator, recarga, confirmação da inserção em multiplayer e comportamento de combate seguem em QA. `installed_artifact_identity=NOT_VERIFIED` · `mutating_hook=NOT_VERIFIED` · `physical_qa=NOT_TESTED` · `perk_certification=NOT_CERTIFIED` · `NO_MUTATION`. [Selo 5.1](../EXACT-5.1-RITUAL-ALTAR.json)
 
-`ItemRegistry.MAGE_RUNE` registra o ID `lightning_mage_shard` pelo construtor de `MageShard`. A classe estende `AbstractRuneItem` de FamiliarsLib 1.7.1, JAR publisher 1316458/8059464, SHA-1 `7fa3f3116e35c12456425ae195924ced33fcc2eb`. O uso herdado em bloco reduz a stack em uma unidade, chama `spawnFamiliar` e retorna SUCCESS; o ramo de `ServerPlayer` dispara o advancement. O método herdado não contém gate local adicional de lado, creative ou ownership, nem refund ligado ao sucesso de spawn.
+## Evidência histórica
 
-`MageShard.spawnFamiliar` cria `MagePetEntity` com `EntityRegistry.MAGE_PET`, marca impostor falso, posiciona no centro do bloco clicado mais `(0,1,0)` e aplica yaw `-Player.getYRot()`. Solicita `Level.addFreshEntity` e descarta o booleano retornado. Não há chamada direta a setter de dono/tame nesse override. A aceitação da entidade, o vínculo de familiar e seus ataques/spells permanecem fora do certificado do ritual. [Binding e observações exatas](../EXACT-4.0.3-REMAINING-RITUALS.md)
-
-## Integração e QA
-
-Alshanex e seus consumidores nativos controlam matching, relógio, consumo e entrega. Black Arcana não deve executar o rito, duplicar débito/saída ou repetir a tentativa de spawn; sua WorldEffectPolicy não é aplicada automaticamente a operações de outro provider. RPG Skill Tree e Enshrouded podem consultar custo, duração e receptores documentados, mas mutação e crédito de Mastery exigem contrato próprio. Interação com um bloco não comprova autoria de todo o ritual.
-
-`mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `perk_certification=NOT_CERTIFIED`, `mutation=NO_MUTATION`. QA pendente: permutação e falta/excesso de insumos, pausa/retomada, troca central, dois ciclos, inventário cheio, quebra de bloco, save/unload e múltiplos jogadores. O uso posterior exige QA distinta de lado, consumo, spawn e ownership. A ficha não promove o universo integral do provider. [Prova e reprodução](../EXACT-4.0.3-REMAINING-RITUALS.md)
+Na 4.0.3, o mesmo ID de receita usava Familiar Soul no núcleo e Arcane Essence no segundo requisito periférico. A saída era `alshanex_familiars:lightning_mage_shard`. A perda de um periférico pausava o contador com o centro ainda elegível. O item `MageShard`, registrado em `ItemRegistry.MAGE_RUNE`, estendia `AbstractRuneItem` da FamiliarsLib 1.7.1 e solicitava a criação direta do familiar no bloco clicado. O JSON histórico tem SHA-256 `476e89f5d13c4ce133435b11eb78e670a50db132e6ad67c00e3d423b2a8aff96`. [Rituais históricos](../EXACT-4.0.3-REMAINING-RITUALS.md) · [Altar histórico](../EXACT-4.0.3-ARCHMAGE-RITUAL.md)

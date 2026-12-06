@@ -1,5 +1,20 @@
 # Deflective
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
+
+## Atualização diferencial da versão instalada (04/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:armor/dmg_reduction/deflective, codec apotheosis:damage_reduction. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; Minecraft 1.21.1 / NeoForge 21.1.250 / Java 21. Recurso data/apotheosis/affixes/armor/dmg_reduction/deflective.json, SHA-256 atual 533f722971c6b37007b0e09fc16dbeb843e2b2b3e5f0b9c42bd6f243aeb34678, histórico 533f722971c6b37007b0e09fc16dbeb843e2b2b3e5f0b9c42bd6f243aeb34678; JSON semanticamente igual. Magnitudes e parâmetros históricos mantidos. Definição stock: {"categories": ["apotheosis:helmet", "apotheosis:chestplate"], "damage_type": "projectile", "definition": {"affix_type": "basic_effect", "exclusive_set": [], "weights": {"quality": 0.1, "weight": 25}}, "type": "apotheosis:damage_reduction", "values": {"apotheosis:common": {"max": 0.1, "min": 0.05}, "apotheosis:epic": {"max": 0.2, "min": 0.15}, "apotheosis:mythic": {"max": 0.3, "min": 0.15}, "apotheosis:rare": {"max": 0.2, "min": 0.15}, "apotheosis:uncommon": {"max": 0.15, "min": 0.1}}}.
+
+PROJECTILE -> DamageSource.is(DamageTypeTags.IS_PROJECTILE), tag stock contém arrow, trident, mob_projectile, unattributed_fireball, fireball, wither_skull, thrown, wind_charge. Não testa entidade direta nem reflete ou destrói projéteis.
+
+Cadeia LOW LivingIncomingDamageEvent -> getAllSlots -> AffixInstance.onHurt -> DamageReductionAffix.onHurt -> setAmount. D*(1-r) se tipo e gates passam; BYPASSES_INVULNERABILITY e BYPASSES_ENCHANTMENTS retornam D; composição multiplicativa, sem clamp explícito de r. StepFunction default step 0.01; tabela histórica preservada. Não exige slot corporal real. Produtor de nível e Malice, filtros, persistência, callsites e hashes em [dossiê físico deste lote](../../../EVIDENCE-8.9.0-ARMOR-FLIGHT-REDUCTION-EFFECTS.md) e [delta compartilhado](../../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). Não cria cast, fonte de dano, projétil, área ou custo próprio, salvo dano do consumidor instant_health invertido expressamente descrito. Pontos observáveis não constituem autorização de hooks. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Datapacks externos, coexistência e QA física não testados.
+
+## Registro histórico preservado — versão 8.8.0
+
+As seções seguintes mantêm a evidência histórica de fonte pinada. Em caso de divergência prevalece a seção atual.
+
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 Reduz dano de fontes marcadas como projétil; não reflete, desvia ou destrói a entidade projetada.

@@ -1,39 +1,40 @@
 # Druid Shard
 
-**✅ Contrato técnico estático do ritual** · Alshanex’s Familiars 4.0.3 · `STATIC_TECHNICAL_CATALOG_ONLY`
+**✅ Contrato técnico estático do altar manual** · Alshanex’s Familiars 5.1 · `STATIC_TECHNICAL_CATALOG_ONLY` · `SHA_EXACT_BINARY_BEHAVIOR`
 
-O altar transforma uma Familiar Soul em um Druid Shard. A flor de esporos ocupa uma das quatro estátuas e permanece disponível para o próximo ciclo. [Evidência no JAR exato](../EXACT-4.0.3-DRUID-RITUAL.md)
+O altar usa um Sniffer Egg no núcleo e entrega um ovo tipado de Druid. A Spore Blossom é obrigatória durante a montagem e permanece na estátua após a conclusão. [Contrato do altar 5.1](../EXACT-5.1-RITUAL-ALTAR.md)
 
-| Identidade | Valor |
+| Campo | Declaração da receita |
 |---|---|
-| Receita | `alshanex_familiars:ritual_recipes/druid_shard` |
+| ID | `alshanex_familiars:ritual_recipes/druid_shard` |
 | Tipo | `alshanex_familiars:ritual_recipe` |
-| Saída | `alshanex_familiars:druid_shard` |
-| Contagem semântica | `COUNTED_EXACT` · um ritual do provider |
+| Núcleo | `minecraft:sniffer_egg` |
+| Saída | `familiarslib:familiar_egg` com `familiarslib:familiar_type=alshanex_familiars:druid_pet` |
+| Contagem da saída | O JSON omite `count`. O núcleo instala a pilha montada com a contagem do codec de `ItemStack`. |
+| Partícula | `minecraft:composter` |
+| SHA-256 do JSON | `80058b3484ed6ee7938046f2649d28c89b556baf5325e046c06c21462b2f7481` |
 
-## Custo e montagem
-
-O núcleo recebe `alshanex_familiars:pet_soul`. As quatro estátuas ficam a dois blocos nos pontos cardeais e na mesma altura do núcleo. A ordem dos itens nas estátuas é livre. `RitualRecipeType.matches` exige quatro unidades no total, uma de cada item abaixo.
-
-| Item periférico | Quantidade | Destino ao concluir |
+| Periférico na ordem do JSON | `count` | `consume` |
 |---|---:|---|
-| `irons_spellbooks:greater_oakskin_elixir` | 1 | Consumido |
-| `irons_spellbooks:arcane_essence` | 1 | Consumido |
-| `irons_spellbooks:nature_rune` | 1 | Consumido |
-| `minecraft:spore_blossom` | 1 | Retido |
+| `irons_spellbooks:greater_oakskin_elixir` | 1 | `true` |
+| `alshanex_familiars:pet_soul` | 1 | `true` |
+| `irons_spellbooks:nature_rune` | 1 | `true` |
+| `minecraft:spore_blossom` | 1 | `false` |
 
-`RitualHelper.clearItemsFromPedestals` pula o ingrediente quando `consume=false`. A flor continua obrigatória para o matching. O núcleo substitui a alma por uma unidade de Druid Shard. Custos de mana e XP e cooldown de jogador são inaplicáveis ao craft.
+## Execução no altar manual
 
-## Duração, alvo e resultado
+`RitualHelper.getSurroundingPedestals` procura quatro estátuas à mesma altura e a dois blocos do núcleo nas direções cardeais. Os quatro ingredientes distintos podem trocar de posição entre elas. `RitualRecipeType.matches` testa o núcleo e exige as quatro unidades periféricas em cópias das pilhas. Na conclusão, `RitualHelper.clearItemsFromPedestals @143–149` pula a flor pelo flag `consume=false`. As pilhas das outras três estátuas são limpas na montagem original da receita.
 
-O servidor conclui ao atingir **100 incrementos válidos** em `RitualCorePedestalEntity.tick`, cerca de 5 s com montagem contínua a 20 TPS. Retirar um periférico pausa o contador enquanto a alma continuar no núcleo e elegível. Trocar o item central reinicia o progresso. `minecraft:composter` é a partícula solicitada a cada 10 incrementos, e a conclusão solicita o efeito visual de Evocation. Núcleo e estátuas são os receptores do craft. Dano, projétil, status de combate e alcance de alvo vivo são inaplicáveis. [Contrato comum do altar](../EXACT-4.0.3-ARCHMAGE-RITUAL.md)
+`RitualCorePedestalEntity.tick` exige **100 ticks processados com a receita válida**, cerca de 5 s a 20 TPS. Retirar a flor durante o processo invalida a receita e zera o contador. `RitualRecipeType.assemble` copia a pilha declarada e `completeRitual` instala o ovo completo no núcleo, preservando o componente de tipo. O núcleo serializa a pilha, as flags e o contador em NBT. [Métodos, posições e reprodução](../EXACT-5.1-RITUAL-ALTAR.md)
 
-## Ritual Automator e uso posterior
+## Ovo, autoria e integração
 
-O Automator usa o ID completo da receita para abastecer a partir do inventário abaixo dele. Reconhece a flor compatível na estátua e marca seu requisito como atendido enquanto ela permanecer ali. Cada voo dura 20 ticks de processamento. A coleta pede a inserção do shard no armazenamento e solicita drop do restante se necessário. O núcleo continua fazendo o matching pela montagem presente. [Seleção, abastecimento e coleta](../EXACT-4.0.3-DRUID-RITUAL.md#ritual-automator)
+`EntityRegistry.<clinit> @94–104` registra `druid_pet` em `DRUID_PET`. O vínculo JVM em `@96` aponta para `lambda$static$5`, que usa a fábrica de `DruidPetEntity`. O construtor delega para `AbstractTerrestrianSpellCastingPet` da FamiliarsLib 2.1.
 
-Ao usar o shard em bloco, `AbstractRuneItem.useOn` do FamiliarsLib 1.7.1 reduz a stack em uma unidade e chama `DruidShard.spawnFamiliar`. O override cria `DruidPetEntity` com `DRUID_PET`, marca impostor falso e solicita spawn no centro do bloco mais um bloco em Y, com yaw igual a `-Player.getYRot()`. O override descarta o booleano de `Level.addFreshEntity`. Aceitação do spawn, domesticação e autoria efetiva ficam fora da certificação do ritual. [Métodos e localizadores](../EXACT-4.0.3-DRUID-RITUAL.md#binding-e-uso-do-shard)
+`FamiliarEggItem.useOn` resolve o tipo e grava o UUID do jogador ao colocar o ovo numa cama de familiar elegível. A cama usa um prazo nominal de **6.000 ticks de tempo do mundo** e consulta a eclosão a cada 20 ticks processados. `FamiliarEggHatching.tick` verifica o dono online no mesmo nível e os limites do registro de familiares antes de tentar inserir a entidade. A rejeição pelo registro pode devolver o ovo à cama.
 
-## Integração e QA
+Para perks, o relógio do altar, o consumo e a eclosão têm métodos próprios. O certificado cobre a execução manual e o consumidor nativo do ovo. O Automator, a retomada após recarga e o resultado em multiplayer aguardam validação em jogo. `installed_artifact_identity=NOT_VERIFIED` · `mutating_hook=NOT_VERIFIED` · `physical_qa=NOT_TESTED` · `perk_certification=NOT_CERTIFIED` · `NO_MUTATION`. [Selo 5.1](../EXACT-5.1-RITUAL-ALTAR.json)
 
-Alshanex gerencia o relógio, o consumo e a entrega. As fichas de RPG Skill Tree e Enshrouded podem usar os parâmetros documentados de custo, retenção de catalisador e duração. A mutação desses valores e a atribuição de Mastery ainda exigem um contrato do provider. `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `perk_certification=NOT_CERTIFIED`, `mutation=NO_MUTATION`. [Reprodução](../EXACT-4.0.3-DRUID-RITUAL.md#reprodução)
+## Evidência histórica
+
+Na 4.0.3, a Familiar Soul ocupava o núcleo, a Arcane Essence era o segundo periférico e a saída era `alshanex_familiars:druid_shard`. A flor já permanecia na estátua. Nessa versão, o núcleo pausava o contador quando faltava um periférico com o item central ainda elegível. O shard usava `DruidShard.spawnFamiliar` pela interação herdada de `AbstractRuneItem` da FamiliarsLib 1.7.1. O relatório histórico registra os custos, a coleta do Automator e os localizadores desse fluxo. [Contrato 4.0.3](../EXACT-4.0.3-DRUID-RITUAL.md) · [Evidência comum 4.0.3](../EXACT-4.0.3-ARCHMAGE-RITUAL.md)

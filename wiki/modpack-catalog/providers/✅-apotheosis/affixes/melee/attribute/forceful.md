@@ -1,5 +1,20 @@
 # Forceful
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
+
+## Atualização diferencial da versão instalada (04/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:melee/attribute/forceful, codec apotheosis:attribute. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; MC 1.21.1 / NeoForge 21.1.250 / Java 21. Recurso data/apotheosis/affixes/melee/attribute/forceful.json; SHA-256 atual 7ce59a2024d027fa730767b6cb400c02fa30cb5253d29f7dddad6504e453754c, histórico 7ce59a2024d027fa730767b6cb400c02fa30cb5253d29f7dddad6504e453754c; JSON semanticamente igual. Definição stock: {"attribute": "minecraft:generic.attack_knockback", "categories": ["apotheosis:melee_weapon"], "definition": {"affix_type": "stat", "exclusive_set": [], "weights": {"quality": 0.1, "weight": 25}}, "operation": "add_value", "type": "apotheosis:attribute", "values": {"apotheosis:common": {"max": 1.0, "min": 0.5, "step": 0.25}, "apotheosis:epic": {"max": 2.5, "min": 1.0, "step": 0.25}, "apotheosis:mythic": {"max": 3.0, "min": 1.5, "step": 0.25}, "apotheosis:rare": {"max": 2.5, "min": 0.75, "step": 0.25}, "apotheosis:uncommon": {"max": 1.5, "min": 0.5, "step": 0.25}}}.
+
+ATTACK_KNOCKBACK ADD_VALUE, base de registro 0, faixa [0,5], melee_weapon MAINHAND. LivingEntity.getKnockback(Entity,DamageSource): float lê atributo vivo, em ServerLevel EnchantmentHelper.modifyKnockback com arma atual, alvo e fonte. Player.attack após hurt true calcula k=resultado+1 se ramo sprint elegível, se k>0, para LivingEntity força k/2 e direção yaw; não living recebe push horizontal e vertical. Mob.doHurtTarget após hurt true usa k/2 para LivingEntity sem bônus sprint. Atacante reduz velocidade horizontal por .6 na rota de knockback; Player desativa sprint. LivingEntity.knockback posta evento, cancelamento retorna, lê força/ratios do evento, multiplica força por 1-KNOCKBACK_RESISTANCE. Para F>0 normaliza vetor horizontal (se quase zero reamostra), vXZ/2 menos impulso; no chão vY=min(.4,vY/2+F), no ar conserva vY. Não traduzir magnitude em distância fixa, não cria dano ou área adicional, não altera resistência do portador.
+
+Cadeia causal, produtores, consumidores, condições, fórmulas, persistência e fronteiras no [dossiê físico deste lote](../../../EVIDENCE-8.9.0-GENERIC-MELEE-ABSORPTION-KNOCKBACK.md) e [delta compartilhado](../../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). AFFIXES/RARITY persistem na stack; não cria cast, fonte de dano ou projétil independente. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Datapacks externos e QA física não verificados.
+
+## Registro histórico preservado — versão 8.8.0
+
+As seções seguintes mantêm a evidência histórica de fonte pinada. Em divergência prevalece a seção atual.
+
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 ## Identidade e elegibilidade

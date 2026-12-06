@@ -1,5 +1,20 @@
 # Runed
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
+
+## Atualização diferencial da versão instalada (04/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:armor/dmg_reduction/runed, codec apotheosis:damage_reduction. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; Minecraft 1.21.1 / NeoForge 21.1.250 / Java 21. Recurso data/apotheosis/affixes/armor/dmg_reduction/runed.json, SHA-256 atual 0d43e5196eccf121288a4f42c27fd0d0a27427a6250fb80eea16578f2796b94b, histórico 0d43e5196eccf121288a4f42c27fd0d0a27427a6250fb80eea16578f2796b94b; JSON semanticamente igual. Magnitudes e parâmetros históricos mantidos. Definição stock: {"categories": ["apotheosis:helmet", "apotheosis:chestplate", "apotheosis:leggings", "apotheosis:boots"], "damage_type": "magic", "definition": {"affix_type": "ability", "exclusive_set": ["apotheosis:armor/dmg_reduction/blockading"], "weights": {"quality": 0.1, "weight": 25}}, "type": "apotheosis:damage_reduction", "values": {"apotheosis:common": {"max": 0.05, "min": 0.01}, "apotheosis:epic": {"max": 0.1, "min": 0.05}, "apotheosis:mythic": {"max": 0.15, "min": 0.05}, "apotheosis:rare": {"max": 0.1, "min": 0.05}, "apotheosis:uncommon": {"max": 0.05, "min": 0.01}}}.
+
+MAGIC -> DamageSource.is(NeoForge Tags.DamageTypes.IS_MAGIC). Tag stock NeoForge inclui magic, indirect_magic, thorns, dragon_breath, poison/wither e compat forge:is_magic opcional; AA adiciona detonation/fire_damage/cold_damage; Apotheosis adiciona psychic. Não equivale à classificação de toda magia/spell de terceiros. Exclusão bilateral com Blockading na seleção.
+
+Cadeia LOW LivingIncomingDamageEvent -> getAllSlots -> AffixInstance.onHurt -> DamageReductionAffix.onHurt -> setAmount. D*(1-r) se tipo e gates passam; BYPASSES_INVULNERABILITY e BYPASSES_ENCHANTMENTS retornam D; composição multiplicativa, sem clamp explícito de r. StepFunction default step 0.01; tabela histórica preservada. Não exige slot corporal real. Produtor de nível e Malice, filtros, persistência, callsites e hashes em [dossiê físico deste lote](../../../EVIDENCE-8.9.0-ARMOR-FLIGHT-REDUCTION-EFFECTS.md) e [delta compartilhado](../../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). Não cria cast, fonte de dano, projétil, área ou custo próprio, salvo dano do consumidor instant_health invertido expressamente descrito. Pontos observáveis não constituem autorização de hooks. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Datapacks externos, coexistência e QA física não testados.
+
+## Registro histórico preservado — versão 8.8.0
+
+As seções seguintes mantêm a evidência histórica de fonte pinada. Em caso de divergência prevalece a seção atual.
+
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 Reduz dano marcado como mágico pelo NeoForge, não todo dano produzido por uma habilidade ou magia.

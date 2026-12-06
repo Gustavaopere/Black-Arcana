@@ -1,5 +1,20 @@
 # Glacial
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
+
+## Atualização diferencial da versão instalada (04/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:melee/attribute/glacial, codec apotheosis:attribute. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; MC 1.21.1 / NeoForge 21.1.250 / Java 21. Recurso data/apotheosis/affixes/melee/attribute/glacial.json; SHA-256 atual f067ff94348e84d1aea4b672bd05d333348325ba07b907825f81208642cc59b0, histórico f067ff94348e84d1aea4b672bd05d333348325ba07b907825f81208642cc59b0; JSON semanticamente igual. Definição stock: {"attribute": "apothic_attributes:cold_damage", "categories": ["apotheosis:melee_weapon", "apotheosis:trident"], "definition": {"affix_type": "stat", "exclusive_set": ["apotheosis:melee/attribute/infernal"], "weights": {"quality": 0.1, "weight": 25}}, "operation": "add_value", "type": "apotheosis:attribute", "values": {"apotheosis:epic": {"max": 6.0, "min": 4.0, "step": 0.25}, "apotheosis:mythic": {"max": 10.0, "min": 4.0, "step": 0.25}, "apotheosis:rare": {"max": 5.0, "min": 2.0, "step": 0.25}, "apotheosis:uncommon": {"max": 4.0, "min": 2.0, "step": 0.25}}}.
+
+COLD_DAMAGE, RangedAttribute base 0, faixa [0,1000], sync, ADD_VALUE; melee_weapon/trident MAINHAND, Uncommon–Mythic; exclusão bilateral com Infernal na seleção. q=atributo efetivo vivo (HP), D=q*s ajustado por sweep. Tipo apothic_attributes:cold_damage, exhaustion .1, scaling when_caused_by_living_non_player; stock magic, bypasses_armor, não is_freezing, não is_fire nem physical. Não excluído do crítico AA pelo tag stock. Não presumir imunidade de congelamento. Após hurt retornar true, callback applyPostColdDamage usa D solicitado, não delta real de HP: duração int(min(150,15*D)) ticks, A=max(0,Mth.log2(round(D/5))); para inteiro positivo log2 é floor(log2), zero limitado a 0. addEffect(MobEffectInstance(MOVEMENT_SLOWDOWN,duração,A)) sem source explícito; retorno ignorado. Slowness usa MOVEMENT_SPEED ADD_MULTIPLIED_TOTAL -0.15000000596046448*(A+1) antes de composição/sanitização; merge, imunidade, eventos e outros modificadores do host continuam aplicáveis. Exemplo D=10: 150 ticks, A=1 (Slowness II), modificador nominal -30%; D=6: 90 ticks, A=0 (-15%). Sem gelo em blocos, projétil, dano periódico de congelamento ou AOE próprios.
+
+Cadeia compartilhada: LivingIncomingDamageEvent LOWEST (servidor, vítima viva, fonte direta LivingEntity e física, noRecurse) -> AuxDmgTracker.executeWith/attackWith -> hurt. Gate q>0.001 e força s>=.55, D=q*s, no sweep min(D,1+r*D); janela por tipo de dano/vítima, callback somente hurt true, restaura estado original de invulnerabilidade. Dano auxiliar pode cancelar ataque original se matar; tipos, autoria, persistência, gates, mitigação, custos e fórmulas no [dossiê físico](../../../EVIDENCE-8.9.0-MELEE-AUXILIARY-DAMAGE.md) e [delta compartilhado](../../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). Sem cast, custo, cooldown, AOE ou projétil próprios; custos nativos do ataque permanecem. AFFIXES/RARITY persistem na stack. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Datapacks e QA física não verificados.
+
+## Registro histórico preservado — versão 8.8.0
+
+As seções seguintes mantêm a evidência histórica de fonte pinada. Em divergência prevalece a seção atual.
+
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 ## Identidade e elegibilidade
