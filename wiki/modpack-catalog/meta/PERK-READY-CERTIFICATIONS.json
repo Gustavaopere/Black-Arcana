@@ -39602,6 +39602,144 @@
           "reason": "CI 47596734222 / job 145915367503 SUCCESS / artifact 15965670524; ZIP SHA-256 dc779351e07146a3322ef755ea1d792389939a97d9e1036d4c257e326f1aad58; remaining.json SHA-256 72bceacf9317f80363812fe5a131b4de74ac1efcc325d155f361de781e0a46ee; old-independent.json SHA-256 5a4c6bfa4b0e5c80105f90a333090cba8e02fadb1ebb57dba16b59798b6f7b0b; confronto com independent.json 2.3.0 (artifact 15962321343)."
         }
       }
+    },
+    "✅-alexs-mobs-continued/effects/earthquake.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "N2 do objeto nativo delimitado; 2.1.13 primário, publisher 2.3.0 evidência separada. Não promover comportamento de host, QA ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/earthquake.md",
+          "reason": "alexsmobs:earthquake; AMEffectRegistry.<clinit> @279–290, factory $15, EffectEarthquake SHA-256 77acf98aad3e8e88d618e68358f2375d76aec69a347d6225ebc2952ebcf5b31a, HARMFUL, cor 15788513. Classfile idêntico nos dois publishers."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/earthquake.md",
+          "reason": "EntityRockyRoller.tick()V @62–110 no servidor atualiza angry quando target != null, vivo e distanceToSqr <400. @113–128 chama handleRoll se isRolling e rollCooldown<=0. handleRoll()V @0–56 incrementa rollCounter; no servidor, horizontalCollision && (earthquakeCooldown==0 & isAngry), grava earthquakeCooldown=maxRollTime e chama earthquake(). O contador positivo é decrementado no fim do tick @339–353. @59–108, rollCounter>maxRollTime encerra rolling, cooldown=10+nextInt(10), rollCounter=0 e vetor ZERO. earthquake()V @2–109 consulta LivingEntity na AABB própria inflada (6,8,6), exclui RockyRoller e mortos, solicita status 20 ticks amp0, ambient=false, visible=false, showIcon=true. Booleano addEffect descartado. EffectEarthquake.applyEffectTick retorna true sem escrever estado; predicate duration>0. O CameraMixin.alexsmobs$earthquakeShake(BlockGetter,Entity,ZZF,CallbackInfo)V @0–7 chama ClientEvents.applyEarthquakeShake(Camera)V. Este, se há LocalPlayer, status presente e jogo não pausado, lê duração e pede deslocamento apenas de câmera; método nativo do mixin está comprovado, dispatch físico não."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/earthquake.md",
+          "reason": "s=(min(10,duration)+getGameTimeDeltaPartialTick(true))*0.1f*screenEffectScale (float). Camera.move(r1*0.1f*s,r2*0.2f*s,r3*0.4f*s), r1/r2/r3 são três RandomSource.nextFloat() independentes como chamadas, sem centrar sinal. Duração pedida 20 ticks (1 s nominal a 20 TPS); sem escalonamento pelo amplifier, dano, deslocamento de entidade ou AOE autônoma do status. A AABB do produtor não é raio euclidiano. Cadência depende de maxRollTime, contador, colisão e estado angry, não cooldown fixo do MobEffect."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/earthquake.md",
+          "reason": "Alvos potenciais são LivingEntity vivas dentro da consulta AABB, exceto EntityRockyRoller. Consumidor visual aplica apenas à câmera do jogador local que possui status, não a todos os espectadores. Sem caster guardado ou atribuição de dano própria."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/earthquake.md",
+          "reason": "Sem custo de mana, item, charge, XP ou cooldown do MobEffect. O ciclo de rolagem mantém seus próprios rollCounter/maxRollTime/rollCooldown/earthquakeCooldown. O ramo de blocos @110–511 de earthquake, condicionado a !canSeeSky/MOB_GRIEFING, e dano/launch de rolagem em tick são mecânicas produtoras separadas, não causadas pelo status; não duplicar ou certificar seus efeitos por esta ficha."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/earthquake.md",
+          "reason": "Classe EffectEarthquake e EntityRockyRoller idênticas nos dois publishers (Roller SHA-256 37a85e81c1856978dda0f673f981c68b2c8d85baaad3655b81ac0de84e6dde84); CameraMixin idêntico (32def3a65ce7559e5913eec663596784b66381710aeb20f5aa4a87397ec97a12). ClientEvents 2.1.13 SHA-256 f54d164f81f7e1e2ff91e1d90167635f4a6a50f0b143a5f2d1bd09ad7e5c4587; o corpo applyEarthquakeShake foi retido integralmente no old-independent.json (70/70 instruções); o corpo do produtor earthquake tem 247/247; handleRoll 130/130, tick 172/172. A injeção é callback nativo observado, não autorização de novo mixin; não afirmar ponto exato de injeção/ordem efetiva ou frequência de frames sem prova. N2 limitado à mecânica do status e à chamada de câmera nativa; demais consequências da rolagem devem ter disposição própria. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/earthquake.md",
+          "reason": "CI 47598868027 / job 145922217631 SUCCESS / artifact 15967068079; ZIP SHA-256 e4f1b4e3fec8cd00d90f0b52b0413c1b0464927014c8313ebec5d15c40ce6532; remaining.json SHA-256 72bceacf9317f80363812fe5a131b4de74ac1efcc325d155f361de781e0a46ee; old-independent.json SHA-256 5a4c6bfa4b0e5c80105f90a333090cba8e02fadb1ebb57dba16b59798b6f7b0b. ZIP e membros recalculados nesta sessão; confronto com independent.json 2.3.0 (15962321343) e report.json/consumers.json (15666579488) para helpers. Reprodução no auditor existente docs/qa/alexsmobs_230_differential.py --remaining-output e --old-independent-output."
+        }
+      }
+    },
+    "✅-alexs-mobs-continued/effects/fleet-footed.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "N2 do objeto nativo delimitado; 2.1.13 primário, publisher 2.3.0 evidência separada. Não promover comportamento de host, QA ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/fleet-footed.md",
+          "reason": "alexsmobs:fleet_footed; AMEffectRegistry.<clinit> @296–307, factory $16; EffectFleetFooted SHA-256 f2593c54ade88d4a8b1a5dc4dcd009747388bb29c393dc0e32f72c62399ebabe em ambos publishers. Beneficial; registry primário 2.1.13 class SHA-256 caa7c7ec0234e7f7321fdaf5bdfc557498a434662d5fccf2ed5dfe15b5bac6f1."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/fleet-footed.md",
+          "reason": "EffectFleetFooted.shouldApplyEffectTickThisTick(II)Z grava duration em lastDuration, retorna duration>0. applyEffectTick @0–35 lê atributo MOVEMENT_SPEED e condição sprint && !onGround && lastDuration>2. @37–53 decrementa removeEffectAfter se positivo ANTES de testar a condição. @54–78 se elegível e modifier ausente chama addPermanentModifier; em todo tick elegível escreve contador=5. @81–103 remove modifier quando contador<=0 OU lastDuration<2. Retorna true. AMCompat.hasModifier(AttributeInstance,ResourceLocation)Z retorna atributo!=null && hasModifier(id). O tick, porém, não protege todas as dereferências do atributo nulo (add/remove), não inferir null-safety. removeAttributeModifiers(AttributeMap)V obtém atributo, chama amRemoveBonus que verifica atributo e modifier não nulos antes de removeModifier, depois super."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/fleet-footed.md",
+          "reason": "Modifier ID alexsmobs:fleet_footed_speed; AMCompat.rl(String,String)ResourceLocation delega fromNamespaceAndPath. SPRINT_JUMP_SPEED_BONUS magnitude 0.20000000298023224d, ADD_VALUE sobre MOVEMENT_SPEED; não é +20% relativo. <clinit> @0–24 fornece o ID, magnitude e operação ao helper attributeModifier(ResourceLocation,String,D,Operation). Code hash desse helper nos dois publishers a3d455e546de31b0020aaa3653678ffd5ef1f988c0767eb2a269e115dca9ca86 no report.json 15666579488; no consumers.json 2.3.0 corpo resolve construtor AttributeModifier(ResourceLocation,D,Operation), descarta nome. Para 2.1.13 o Code hash e a assinatura são comprovados; não alegar resolução integral do constant pool desse helper antigo. No efeito antigo os argumentos do callsite são explícitos. Sem escala pelo amplifier. Duração nominal do proc 12000 ticks amp0 (10 min a 20 TPS)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/fleet-footed.md",
+          "reason": "EntityJerboa.mobInteract(Player,InteractionHand)InteractionResult @0–70: stack em mão; (JERBOA_BEGS_FOR || isFood) && (health<maxHealth || !isBefriended) leva a shrink(1) salvo creative, befriended=true, heal(4), SUCCESS, sem Fleet Footed. @71–104 chama super, exige retorno != SUCCESS, !isFood(stack) e tag JERBOA_BEGS_FOR; @105–321 acorda, gameEvent/som/partículas; @322–370 nextFloat<=0.3f pede efeito ao Player, 12000 ticks com overload de duração (amp0), descarta resultado, retorna SUCCESS mesmo se chance falhar. EntityJerboa.isFood(ItemStack)Z testa tag JERBOA_BREEDABLES. JERBOA_BEGS_FOR recurso publicado replace=false, values=[#c:seeds], SHA-256 8c5b6a3dcf4b28ea0479034764b85222ae77e8eae07cfd4cad2696e9722d29f4; resolução das tags no pack não presumida. hurt(DamageSource,F)Z após super true acorda e remove o status de source.getEntity LivingEntity portadora @11–83."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/fleet-footed.md",
+          "reason": "Ramo nativo que pede Fleet Footed não executa shrink no corpo após super, ao contrário do ramo de cura/befriended; não inferir consumo zero universal porque Animal.mobInteract roda antes e pode executar lógica própria. Sem custo autônomo do status ou por modifier; não cobrar ou replicar consumo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/fleet-footed.md",
+          "reason": "EntityJerboa class SHA-256 45b43d165aa1e20f1483b5711b49b61f244026e14501fc83619fe348f6ca03ef em ambos. Code SHA-256: mobInteract 985fe4e5e1c64ca9e51e79ae01917c066cd0abbd0c5e45bd7db7981555f2a9e0, hurt c938779e18b82d6705831903a7064d975ec89ddf1ecc821828fff4b634364120, applyEffectTick 56ea2f24626b2fca5f0846417e94e21687835db7f9587928074636c995d785ff, hasModifier 59f8edb2d5a369e7f0924291be902e74972b332df01f960a7547a3ae3ec8e286, isFood b6ee9d2989e4fafc497bdc9811a7121f8ae9094337e47d30883dbb9e8a0fc467. lastDuration e removeEffectAfter são campos da instância de MobEffect, não mapa por entidade nem NBT próprio; não inferir isolamento por jogador ou teardown aceito. Não confundir speed com altura de salto; não duplicar modifier ou ação de consumo. N2 do comportamento pedido; composição de atributos e ordem efetiva host são limites runtime. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/fleet-footed.md",
+          "reason": "CI 47598868027 / job 145922217631 SUCCESS / artifact 15967068079; ZIP SHA-256 e4f1b4e3fec8cd00d90f0b52b0413c1b0464927014c8313ebec5d15c40ce6532; remaining.json SHA-256 72bceacf9317f80363812fe5a131b4de74ac1efcc325d155f361de781e0a46ee; old-independent.json SHA-256 5a4c6bfa4b0e5c80105f90a333090cba8e02fadb1ebb57dba16b59798b6f7b0b. ZIP e membros recalculados nesta sessão; confronto com independent.json 2.3.0 (15962321343) e report.json/consumers.json (15666579488) para helpers. Reprodução no auditor existente docs/qa/alexsmobs_230_differential.py --remaining-output e --old-independent-output."
+        }
+      }
+    },
+    "✅-alexs-mobs-continued/enchantments/board-return.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "N2 do objeto nativo delimitado; 2.1.13 primário, publisher 2.3.0 evidência separada. Não promover comportamento de host, QA ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/enchantments/board-return.md",
+          "reason": "alexsmobs:board_return; AMEnchantmentRegistry.<clinit> @24–29, class SHA-256 668a1ca58fafdfeb015d49ee21433d4c981efe22db5bfbc658fbe2bdced09bd4. JSON board_return SHA-256 a6832f0a272d587b769fd4e8370b82f8f45720f78fe97c0800552fda9f679cb6. Ambos idênticos nos dois publishers. Tag supported_items #alexsmobs:straddleboard_enchantable, recurso SHA-256 cf346bf03e78a6a39cebb774a766a6e284123888ff21360ddcb303868b0d4876, replace=false, valor alexsmobs:straddleboard; não inferir extensões datapack."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/enchantments/board-return.md",
+          "reason": "EntityStraddleboard.hurt(DamageSource,F)Z @0–44: se AMCompat.isInvulnerableTo retorna true, retorna false; caso contrário no servidor e !isRemoved solicita REMOVE_SOON=true, retorna true; cliente/removido também retorna true, sem a escrita nesse ramo. onSyncedDataUpdated(EntityDataAccessor)V @5–17 se accessor REMOVE_SOON, removeIn=5. tick @60–114 se REMOVE_SOON true decrementa removeIn e roda animação; @115–204 se removeIn<=0 no servidor, zera contador e consulta nível. Nível>0 e returnToPlayer!=null: tenta Player.addItem(getItemBoard()), drop iff retorno false; nível>0 e referência null: não solicita drop; nível<=0: solicita drop. Quando flag drop true chama AMCompat.spawnAtLocation(this,getItemStack().copy()) e descarta retorno; depois discard() independentemente do retorno de addItem/drop. Não garantir retorno ou perda zero."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/enchantments/board-return.md",
+          "reason": "Max level 1, weight5, anvil_cost2, min_cost 18+6*(level−1), max 21+10*(level−1), slot mainhand; execução testa >0 sem escala. Contador inicial 5 após atualização de REMOVE_SOON, decremento por tick; não inferir temporização exata na rede. tick @89–112 calcula rotação sin(removeIn*0.3f*π)*50. Não é teleport, summon ou multiplicação de itens."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/enchantments/board-return.md",
+          "reason": "getControllingPlayer() retorna primeiro Player entre passageiros ou null. tick servidor @482–498 atualiza returnToPlayer para esse Player. Não é UUID de dono, não é necessariamente quem criou o board. ITEMSTACK vem de SynchedEntityData; getItemBoard delega getItemStack; getEnchant(ResourceKey) chama AMCompat.enchantLevel(key,stack,level) → enchantHolder via registryAccess/registryOrThrow(ENCHANTMENT)/getHolderOrThrow → EnchantmentHelper.getItemEnchantmentLevel. Nível é da stack do veículo, não do jogador."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/enchantments/board-return.md",
+          "reason": "Custos declarativos do JSON pertencem ao host de encantamentos, não há mana ou custo adicional do retorno. O efeito move a stack para inventário ou solicita drop dependendo de retorno host; não tentar restituição suplementar. NBT BoardStack gravado se stack não vazia via AMCompat.saveInto e carregado via AMCompat.loadItem/setItemStack; também IsDefColor e Color. returnToPlayer, removeIn e jumpFor não são escritos nesses métodos de persistência; returnToPlayer é referência em memória."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/enchantments/board-return.md",
+          "reason": "EntityStraddleboard SHA-256 fef46eed6191b19786f2a89837a81a65b5b6e9bee23b804a0feee612c1eebf13 em ambos. tick Code c60b5302856d4f0a9bab58ca5f2dd3d634fd9a7e777dd977b3cbad5132105045; hurt 5f2a227daa373a985bbfef1e9a0f00c586f68105f5a7a31a214d1b61c913caa9; onSyncedDataUpdated 734f97e48a69b6fd156d62bcb27bb1bf2fd6af1081053b7f2f26e2bcead74120; getEnchant 171c7c391079672bb835e62a8effe24d8b3a1647bcf37f9f82ee05724e16e498. AMCompat.spawnAtLocation(Entity,ItemStack) Code 00e30c59ccc5cf3936f3a5e627a5c7e8974551ea2b07c8a49991bf989244ad3d igual nos dois no report.json; consumers.json 2.3.0 resolve delegação a Entity.spawnAtLocation(ItemStack). AMCompat.isInvulnerableTo Code 693c51ac3680873442b6900ae10c555bfbb9e04e7851648ed25166f7db9d6afb igual nos dois; não inferir lista de fontes imunes. N2 do settlement do encantamento condicionado ao gatilho REMOVE_SOON, não de toda a física/vida do veículo ou garantias host de inserção/drop. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/enchantments/board-return.md",
+          "reason": "CI 47598868027 / job 145922217631 SUCCESS / artifact 15967068079; ZIP SHA-256 e4f1b4e3fec8cd00d90f0b52b0413c1b0464927014c8313ebec5d15c40ce6532; remaining.json SHA-256 72bceacf9317f80363812fe5a131b4de74ac1efcc325d155f361de781e0a46ee; old-independent.json SHA-256 5a4c6bfa4b0e5c80105f90a333090cba8e02fadb1ebb57dba16b59798b6f7b0b. ZIP e membros recalculados nesta sessão; confronto com independent.json 2.3.0 (15962321343) e report.json/consumers.json (15666579488) para helpers. Reprodução no auditor existente docs/qa/alexsmobs_230_differential.py --remaining-output e --old-independent-output."
+        }
+      }
     }
   },
   "providers": {},

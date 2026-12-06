@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 18/38.**
+**Fichas catalogadas (somente fichas detectadas): 21/38.**
 
-**Barra das fichas catalogadas:** `█████████░░░░░░░░░░░ 47.4%`
+**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 55.3%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 18/38.**
+**Homologadas para perks (somente fichas detectadas): 21/38.**
 
-**Barra dos contratos técnicos estáticos:** `█████████░░░░░░░░░░░ 47.4%`
+**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 55.3%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -37,11 +37,11 @@
 | ✅ | Bug Pheromones | [effects/bug-pheromones.md](effects/bug-pheromones.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Clinging | [effects/clinging.md](effects/clinging.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Debilitating Sting | [effects/debilitating-sting.md](effects/debilitating-sting.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Earthquake | [effects/earthquake.md](effects/earthquake.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Earthquake | [effects/earthquake.md](effects/earthquake.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Ender Flu | [effects/ender-flu.md](effects/ender-flu.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Exsanguination | [effects/exsanguination.md](effects/exsanguination.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Fear | [effects/fear.md](effects/fear.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Fleet Footed | [effects/fleet-footed.md](effects/fleet-footed.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Fleet Footed | [effects/fleet-footed.md](effects/fleet-footed.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Knockback Resistance | [effects/knockback-resistance.md](effects/knockback-resistance.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Lava Vision | [effects/lava-vision.md](effects/lava-vision.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Mosquito Repellent | [effects/mosquito-repellent.md](effects/mosquito-repellent.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -53,7 +53,7 @@
 | ✅ | Sunbird Blessing | [effects/sunbird-blessing.md](effects/sunbird-blessing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Sunbird Curse | [effects/sunbird-curse.md](effects/sunbird-curse.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Tigers Blessing | [effects/tigers-blessing.md](effects/tigers-blessing.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Board Return | [enchantments/board-return.md](enchantments/board-return.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Board Return | [enchantments/board-return.md](enchantments/board-return.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Lavawax | [enchantments/lavawax.md](enchantments/lavawax.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Serpentfriend | [enchantments/serpentfriend.md](enchantments/serpentfriend.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Straddle Jump | [enchantments/straddle-jump.md](enchantments/straddle-jump.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -65,8 +65,8 @@
 |---|---|---:|---:|---|
 | ⚠️ | Actions | 11/12 (91.7%) | 11 | [Abrir índice](actions/INDEX.md) |
 | ⚠️ | Damage Types | 0/2 (0.0%) | 0 | [Abrir índice](damage-types/INDEX.md) |
-| ⚠️ | Effects | 6/19 (31.6%) | 6 | [Abrir índice](effects/INDEX.md) |
-| ⚠️ | Enchantments | 1/4 (25.0%) | 1 | [Abrir índice](enchantments/INDEX.md) |
+| ⚠️ | Effects | 8/19 (42.1%) | 8 | [Abrir índice](effects/INDEX.md) |
+| ⚠️ | Enchantments | 2/4 (50.0%) | 2 | [Abrir índice](enchantments/INDEX.md) |
 | ⚠️ | Potions | 0/1 (0.0%) | 0 | [Abrir índice](potions/INDEX.md) |
 
 ## Critério do ✅

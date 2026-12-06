@@ -1,8 +1,8 @@
 # Alex's Mobs Continued — 2.1.13 / 2.3.0
 
-Status: `⚠️ 18/38 STATIC CONTRACTS IN OBSERVED SCOPE / PUBLISHER 2.3.0 MATCHES HISTORICAL PHYSICAL FINGERPRINT / MODLIST 2.1.13 / PROVIDER UNIVERSE NOT CLOSED / NO_MUTATION`
+Status: `⚠️ 21/38 STATIC CONTRACTS IN OBSERVED SCOPE / PUBLISHER 2.3.0 MATCHES HISTORICAL PHYSICAL FINGERPRINT / MODLIST 2.1.13 / PROVIDER UNIVERSE NOT CLOSED / NO_MUTATION`
 
-**Estado vigente da branch (05/12/2026):** 38 fichas observadas, 18 certificados: 8 primários 2.3.0 e 10 primários 2.1.13 (com prova 2.3.0 também retida nas fichas). 12 ações, 19 efeitos, 4 encantamentos, 2 tipos de dano e 1 poção própria de efeito vanilla. A modlist publicada seleciona 2.1.13: não transportar certificados entre versões sem prova. [Índice](INDEX.md) · [Evidência e continuidade](ARTIFACT-VERSION-DIVERGENCE-2.3.0.md). Universo aberto, sem hooks ou QA física homologados.
+**Estado vigente da branch (06/12/2026):** 38 fichas observadas, 21 certificados: 13 primários 2.1.13 e 8 primários 2.3.0. 12 ações, 19 efeitos (8 certificados), 4 encantamentos (2 certificados), 2 tipos de dano e 1 poção de efeito vanilla. Modlist publicada seleciona 2.1.13; não transferir certificados sem evidência. [Índice](INDEX.md) · [Evidência e continuidade](ARTIFACT-VERSION-DIVERGENCE-2.3.0.md). Universo aberto, sem hooks ou QA física homologados.
 
 ## Identidade registrada na modlist atual do sibling
 
