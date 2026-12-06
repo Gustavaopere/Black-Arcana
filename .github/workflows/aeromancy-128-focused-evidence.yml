@@ -56,11 +56,17 @@ jobs:
                   print("CLASS", cls, "SHA256", hashlib.sha256(b).hexdigest(), flush=True)
               out = subprocess.run(["javap", "-p", "-s", "-c", "-classpath", str(jar), cls], text=True, capture_output=True, check=True, timeout=45).stdout
               # Only the disputed method windows or constructor/default methods; no source or assets redistributed.
-              for block in re.split(r"(?=^  (?:public|protected|private|static) [^\n]*\([^\n]*\);$)", out, flags=re.M):
+              matched = set()
+              for block in re.split(r"(?=^  [^ \n][^\n]*\([^\n]*\)(?: throws [^\n]+)?;\s*$)", out, flags=re.M):
                   first = block.splitlines()[0] if block else ""
-                  if any(re.search(p, first) for p in keep):
+                  hits = {p for p in keep if re.search(p, first)}
+                  if hits:
+                      matched.update(hits)
                       print("METHOD", first, flush=True)
                       print("\n".join(block.splitlines()[1:]), flush=True)
+              missing = set(keep) - matched
+              if missing:
+                  raise SystemExit(f"FAIL_CLOSED: missing method windows in {cls}: {sorted(missing)}")
           prefix = "com.snackpirate.aeromancy.spells."
           for group, name, extra in [
               ("airblast", "AirblastSpell", []),
@@ -76,17 +82,30 @@ jobs:
               inspect(aero, prefix + group + "." + name, [re.escape(name) + r"\(", "getCastType\\(", "getDefaultConfig\\("] + extra)
           inspect(aero, prefix + "wind_charge.MagicWindCharge", ["onHitEntity\\(", "onHitBlock\\(", "onHit\\(", "explode\\("])
           data = mappings.read_text(encoding="utf8")
-          for simple in ["AbstractWindCharge", "WindCharge", "Projectile", "AbstractHurtingProjectile"]:
-              pattern = r"^([\w.]+\." + simple + r") -> (\w+):\n((?:[ \t].*\n)*)"
-              found = re.findall(pattern, data, re.M)
-              found = [v for v in found if ".entity.projectile." in v[0]]
-              if len(found) != 1:
+          # Metadata comments may interrupt indented mapping rows.
+          headers = list(re.finditer(r"^([\w.$]+) -> ([\w$]+):$", data, re.M))
+          required = {
+              "AbstractWindCharge": {"onHitEntity", "onHitBlock", "onHit", "explode", "tick", "canHitEntity"},
+              "WindCharge": {"tick", "deflect", "explode"},
+              "Projectile": {"onHit", "onHitEntity", "onHitBlock", "getOwner", "setOwner"},
+              "AbstractHurtingProjectile": {"tick", "getInertia", "getLiquidInertia"},
+          }
+          for simple, needed in required.items():
+              matches = [(i, m) for i, m in enumerate(headers)
+                         if m.group(1).endswith("." + simple) and ".entity.projectile." in m.group(1)]
+              if len(matches) != 1:
                   raise SystemExit("FAIL_CLOSED: ambiguous mapping " + simple)
-              name, obf, body = found[0]
-              methods = ["onHitEntity", "onHitBlock", "onHit", "explode", "tick", "canHitEntity", "getInertia", "getLiquidInertia", "getOwner", "setOwner"]
-              rows = [s.strip() for s in body.splitlines() if any(re.search(r"\b" + n + r"\(", s) for n in methods)]
-              print("HOST_MAPPING", name, obf, "\n".join(rows), flush=True)
-              names = set(s.rsplit(" -> ",1)[1] for s in rows)
-              inspect(host, obf, [r"\b" + re.escape(n) + r"\(" for n in names])
+              i, header = matches[0]
+              name, obf = header.groups()
+              body = data[header.end():headers[i+1].start() if i+1 < len(headers) else len(data)]
+              methods = needed | {"canHitEntity", "deflect", "getInertia", "getLiquidInertia", "getOwner", "setOwner", "makeBoundingBox", "hurt", "addAdditionalSaveData", "readAdditionalSaveData"}
+              rows = [(n, s.strip()) for s in body.splitlines() for n in methods
+                      if " -> " in s and re.search(r"\b" + n + r"\(", s)]
+              missing = needed - {n for n, _ in rows}
+              if missing:
+                  raise SystemExit(f"FAIL_CLOSED: missing official mapping for {name}: {sorted(missing)}")
+              print("HOST_MAPPING", name, obf, "\n".join(s for _, s in rows), flush=True)
+              names = {s.rsplit(" -> ", 1)[1] for _, s in rows}
+              inspect(host, obf, [r"\b" + re.escape(n) + r"\(" for n in sorted(names)])
           print("STATIC_EVIDENCE_CAPTURED; NO_MUTATION; PHYSICAL_QA_NOT_TESTED", flush=True)
           PY
