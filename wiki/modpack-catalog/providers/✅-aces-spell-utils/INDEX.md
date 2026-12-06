@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 47/118.**
+**Homologadas para perks (somente fichas detectadas): 51/118.**
 
-**Barra dos contratos técnicos estáticos:** `███████░░░░░░░░░░░░░ 39.8%`
+**Barra dos contratos técnicos estáticos:** `████████░░░░░░░░░░░░ 43.2%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -24,7 +24,7 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ✅ | Keep Inv On Death | [attachments/keep_inv_on_death.md](attachments/keep_inv_on_death.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Keep Inv On Death | [attachments/keep_inv_on_death.md](attachments/keep_inv_on_death.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Evasive | [attributes/evasive.md](attributes/evasive.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Goliath Slayer | [attributes/goliath_slayer.md](attributes/goliath_slayer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Hunger Steal | [attributes/hunger_steal.md](attributes/hunger_steal.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -80,8 +80,8 @@
 | ✅ | Example Staff | [examples/example_staff.md](examples/example_staff.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Trail | [examples/example_trail.md](examples/example_trail.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Unqiue Ability Spellbook | [examples/example_unqiue_ability_spellbook.md](examples/example_unqiue_ability_spellbook.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Living Entity Evasive Iframe | [mixins/living-entity-evasive-iframe.md](mixins/living-entity-evasive-iframe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Player Keep Inventory Drop | [mixins/player-keep-inventory-drop.md](mixins/player-keep-inventory-drop.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Living Entity Evasive Iframe | [mixins/living-entity-evasive-iframe.md](mixins/living-entity-evasive-iframe.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Player Keep Inventory Drop | [mixins/player-keep-inventory-drop.md](mixins/player-keep-inventory-drop.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Trail | [particles/trail.md](particles/trail.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Add Shader Effect | [payloads/add_shader_effect.md](payloads/add_shader_effect.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Remove Shader Effect | [payloads/remove_shader_effect.md](payloads/remove_shader_effect.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -111,7 +111,7 @@
 | ✅ | Geo Armor Attribute Helper | [systems/geo-armor-attribute-helper.md](systems/geo-armor-attribute-helper.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Imbue Curios | [systems/imbue-curios.md](systems/imbue-curios.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Imbue Staves | [systems/imbue-staves.md](systems/imbue-staves.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Keep Inventory Companion | [systems/keep-inventory-companion.md](systems/keep-inventory-companion.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Keep Inventory Companion | [systems/keep-inventory-companion.md](systems/keep-inventory-companion.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Loot Bag Helper | [systems/loot-bag-helper.md](systems/loot-bag-helper.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mace Casting Family | [systems/mace-casting-family.md](systems/mace-casting-family.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magic Gun Casting | [systems/magic-gun-casting.md](systems/magic-gun-casting.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -147,17 +147,17 @@
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ✅ | Attachments | 1/1 (100.0%) | 0 | [Abrir índice](attachments/INDEX.md) |
+| ✅ | Attachments | 1/1 (100.0%) | 1 | [Abrir índice](attachments/INDEX.md) |
 | ✅ | Attributes | 19/19 (100.0%) | 11 | [Abrir índice](attributes/INDEX.md) |
 | ✅ | Config | 5/5 (100.0%) | 4 | [Abrir índice](config/INDEX.md) |
 | ✅ | Damage Types | 3/3 (100.0%) | 3 | [Abrir índice](damage-types/INDEX.md) |
 | ✅ | Examples | 28/28 (100.0%) | 0 | [Abrir índice](examples/INDEX.md) |
-| ✅ | Mixins | 2/2 (100.0%) | 0 | [Abrir índice](mixins/INDEX.md) |
+| ✅ | Mixins | 2/2 (100.0%) | 2 | [Abrir índice](mixins/INDEX.md) |
 | ✅ | Particles | 1/1 (100.0%) | 0 | [Abrir índice](particles/INDEX.md) |
 | ✅ | Payloads | 8/8 (100.0%) | 2 | [Abrir índice](payloads/INDEX.md) |
 | ✅ | Rarities | 8/8 (100.0%) | 8 | [Abrir índice](rarities/INDEX.md) |
 | ✅ | Schools | 3/3 (100.0%) | 3 | [Abrir índice](schools/INDEX.md) |
-| ✅ | Systems | 21/21 (100.0%) | 2 | [Abrir índice](systems/INDEX.md) |
+| ✅ | Systems | 21/21 (100.0%) | 3 | [Abrir índice](systems/INDEX.md) |
 | ✅ | Tags | 14/14 (100.0%) | 14 | [Abrir índice](tags/INDEX.md) |
 | ✅ | Vfx Runtime | 5/5 (100.0%) | 0 | [Abrir índice](vfx-runtime/INDEX.md) |
 

@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 2/21.**
+**Homologadas para perks (somente fichas detectadas): 3/21.**
 
-**Barra dos contratos técnicos estáticos:** `█░░░░░░░░░░░░░░░░░░░ 9.5%`
+**Barra dos contratos técnicos estáticos:** `██░░░░░░░░░░░░░░░░░░ 14.3%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -33,7 +33,7 @@
 | ✅ | Geo Armor Attribute Helper | [ficha/geo-armor-attribute-helper.md](geo-armor-attribute-helper.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Imbue Curios | [ficha/imbue-curios.md](imbue-curios.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Imbue Staves | [ficha/imbue-staves.md](imbue-staves.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Keep Inventory Companion | [ficha/keep-inventory-companion.md](keep-inventory-companion.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Keep Inventory Companion | [ficha/keep-inventory-companion.md](keep-inventory-companion.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Loot Bag Helper | [ficha/loot-bag-helper.md](loot-bag-helper.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mace Casting Family | [ficha/mace-casting-family.md](mace-casting-family.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magic Gun Casting | [ficha/magic-gun-casting.md](magic-gun-casting.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |

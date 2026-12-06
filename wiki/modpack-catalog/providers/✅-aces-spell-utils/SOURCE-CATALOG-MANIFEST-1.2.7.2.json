@@ -19,7 +19,7 @@
     "claim_scope": "CLASS_NAME_INVENTORY_ONLY"
   },
   "cards": {
-    "✅-aces-spell-utils/attachments/keep_inv_on_death.md": "bcd43e9e7671f48d8f867da4aafbd4f08377e2a7dc19b6886de6c7cf34948599",
+    "✅-aces-spell-utils/attachments/keep_inv_on_death.md": "9b3140df4172503f1644c789e65d40c1a5f1cd19473ae746fa12e32a5434b7c1",
     "✅-aces-spell-utils/attributes/evasive.md": "f7e67385a9042533e48c3d46a10da9f993cd3ef75337f3a29f0036abe54fa5d6",
     "✅-aces-spell-utils/attributes/goliath_slayer.md": "e81b89bbc12fd34be783838f4848c0a169434e5f5a52271149759149ce2afd98",
     "✅-aces-spell-utils/attributes/hunger_steal.md": "5776235b98f00d48376941a534e0d8a3494cd51b5583c7655019e523f75933c3",
@@ -75,8 +75,8 @@
     "✅-aces-spell-utils/examples/example_staff.md": "3a549a7f1a41e993c2fd7bf6786facc5e95ea374734324ed96f5f28021994631",
     "✅-aces-spell-utils/examples/example_trail.md": "3686288aa29f20b8b237c752033847142b41d9a882691bc6ef577157a2de7d03",
     "✅-aces-spell-utils/examples/example_unqiue_ability_spellbook.md": "0dcab1b4a54990044b1fcc7b343ef1b14d2fd5ff99d4102a2fa129cbf5f61ca3",
-    "✅-aces-spell-utils/mixins/living-entity-evasive-iframe.md": "d247f92f7af3897ff4ca701fc9cf4fdc1899ca0d2bd0ecc1ac52097641ed4007",
-    "✅-aces-spell-utils/mixins/player-keep-inventory-drop.md": "8223c3ad8a733cc1c8c536faf783b1f129ab9c88cfbfb2eb1ca8730c490b21b5",
+    "✅-aces-spell-utils/mixins/living-entity-evasive-iframe.md": "818a7d35968aa2dab787bb64ecf9efaf91dae61bdcb8180e9cd55e77df8e4e43",
+    "✅-aces-spell-utils/mixins/player-keep-inventory-drop.md": "a8bfa23fb86560bcab6ec4cdc2aea11b65a6e2bc3c20cf08bc96e4d3bad0eff5",
     "✅-aces-spell-utils/particles/trail.md": "9a2b95d1d6c413709d6435d7b65ba04ab461b4b40f3ff4dd3d6aa638e48c6655",
     "✅-aces-spell-utils/payloads/add_shader_effect.md": "713c5ec3c18a453b4130fb722a64b25bc303d663d9f7be048cc2cc52b019f14d",
     "✅-aces-spell-utils/payloads/remove_shader_effect.md": "c33c461a529ad07d9652ba5a3222598af54bc082005e21948b7ab9c3f54a1bb9",
@@ -106,7 +106,7 @@
     "✅-aces-spell-utils/systems/geo-armor-attribute-helper.md": "a4959a93192961419f4337bbbeb61316ed1fcdebe4a84476a891eefb280d9a44",
     "✅-aces-spell-utils/systems/imbue-curios.md": "de3b80cc5bec864578133a0a9528bd0cdbeefe37b3ac53abe7c399a9e1d117c8",
     "✅-aces-spell-utils/systems/imbue-staves.md": "4bf2bae1636599d0ceaffeb63d12c2761b3e4457bb0964c107211a74e7372679",
-    "✅-aces-spell-utils/systems/keep-inventory-companion.md": "c2dfcce80ddb82e9bbaaf64f6db2ccbe86cfceba153e8053cc92ffe018f0b53a",
+    "✅-aces-spell-utils/systems/keep-inventory-companion.md": "6ac375418476a55b4bbc5109c537296091fc9f81055d015b057dbdc86a12098a",
     "✅-aces-spell-utils/systems/loot-bag-helper.md": "fe8e7fbd8b436b838f09662015e5743c4cd8cd95989a30de3444247add9ea5c0",
     "✅-aces-spell-utils/systems/mace-casting-family.md": "76088cf419098f5da9a4e4aacb8b225c033a506085f15d01b354ddf67247b978",
     "✅-aces-spell-utils/systems/magic-gun-casting.md": "eede594a337a6d612a980c1772d3e69e9ccc1fa129251b71fcb40df151bc62bd",

@@ -2,6 +2,182 @@
   "schema_version": 1,
   "definition": "COMPLETE_PERK_READY denotes complete scoped STATIC technical catalog of one object with version, targeting applicability and bounded evidence; it NEVER certifies a mutating hook, live gameplay, installed config or provider-wide 100%.",
   "objects": {
+    "✅-aces-spell-utils/attachments/keep_inv_on_death.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado dos corpos/declaracões Ace; ordem de host, resultado liquidado, transformação, equivalência binária e QA não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attachments/keep_inv_on_death.md",
+          "reason": "ASAttachmentRegistry.KEEP_INV_ON_DEATH: Supplier<AttachmentType<Boolean>>, aces_spell_utils:keep_inv_on_death, NeoForgeRegistries.ATTACHMENT_TYPES."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attachments/keep_inv_on_death.md",
+          "reason": "AttachmentType.builder(() -> false).serialize(Codec.BOOL).copyOnDeath().build(); LivingDeathEvent de ServerPlayer escreve !RULE_KEEPINVENTORY por marcador encontrado; XP drop, Curios DropRulesEvent, PlayerMixin.dropEquipment e Clone leem a flag."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attachments/keep_inv_on_death.md",
+          "reason": "Default false, valor boolean; 128 é constante da interface, expandida para AABB inflate(256). Sem marcador encontrado, o handler não limpa flag anterior."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attachments/keep_inv_on_death.md",
+          "reason": "Attachment pertence ao ServerPlayer falecido; marcador é LivingEntity implementando IKeepInventoryEntity; sem filtro owner, aliado, alive explícito ou killer."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attachments/keep_inv_on_death.md",
+          "reason": "Sem mana, cooldown, spell, duração temporal ou charges. Flag false/true é persistida por Codec.BOOL; não é um escudo, cura ou ressurreição."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attachments/keep_inv_on_death.md",
+          "reason": "Attachment é ponto observável de estado, não autorização para repetir cópia, cancelamento ou drops. Autoridade do host e Curios permanece; NO_MUTATION. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attachments/keep_inv_on_death.md",
+          "reason": "Revisão source imutável e SHA-256 de todas as fontes listadas confrontados com manifesto; hash anterior da ficha conferido; SHA de release publisher como proveniência, sem execução física."
+        }
+      }
+    },
+    "✅-aces-spell-utils/mixins/player-keep-inventory-drop.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado dos corpos/declaracões Ace; ordem de host, resultado liquidado, transformação, equivalência binária e QA não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/mixins/player-keep-inventory-drop.md",
+          "reason": "PlayerMixin @Mixin(Player.class); configuração aces_spell_utils.mixins.json declarada em [[mixins]] no template NeoForge."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/mixins/player-keep-inventory-drop.md",
+          "reason": "@Inject(method=\"dropEquipment\", at=@At(\"HEAD\"), cancellable=true), assinatura callback dropEquipment(CallbackInfo):void; ci.cancel() exclusivamente se this instanceof ServerPlayer e getData(KEEP_INV_ON_DEATH.get()) true."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/mixins/player-keep-inventory-drop.md",
+          "reason": "Mixin required=true, defaultRequire=1, JAVA_17 declarado, minVersion 0.8; consta da lista mixins comum, client vazia; package server não é side guard automático."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/mixins/player-keep-inventory-drop.md",
+          "reason": "Recebedor Player; apenas ServerPlayer com flag verdadeira cancela a execução do método alvo. Outros casos prosseguem pelo host."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/mixins/player-keep-inventory-drop.md",
+          "reason": "N/A mana, cooldown, cast, dano, área e charges; cancela rotina de drop, não evento autônomo de magia."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/mixins/player-keep-inventory-drop.md",
+          "reason": "Registrar a injeção nativa como evidência, sem instalar outra ou homologar intervenção. Confirmar target transformado e ordem real no loader antes de qualquer integração mutadora. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/mixins/player-keep-inventory-drop.md",
+          "reason": "Revisão source imutável e SHA-256 de todas as fontes listadas confrontados com manifesto; hash anterior da ficha conferido; SHA de release publisher como proveniência, sem execução física."
+        }
+      }
+    },
+    "✅-aces-spell-utils/systems/keep-inventory-companion.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado dos corpos/declaracões Ace; ordem de host, resultado liquidado, transformação, equivalência binária e QA não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/keep-inventory-companion.md",
+          "reason": "IKeepInventoryEntity (interface marcador, int range=128) e família nativa de callbacks em AcesSpellUtilsServerEvents; não há entity type ou spell criado pela interface."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/keep-inventory-companion.md",
+          "reason": "keepInvEntityPlayerDeathEvent(LivingDeathEvent): para ServerPlayer, calcula !RULE_KEEPINVENTORY e consulta getEntitiesOfClass(LivingEntity.class, boundingBox.inflate(range*2)); para cada marcador escreve a flag. keepInvEntityExpDropEvent(LivingExperienceDropEvent) cancela XP, keepInvEntityCurioDropRulesEvent(DropRulesEvent) adiciona ALWAYS_KEEP para todo stack, PlayerMixin cancela dropEquipment se flag true. keepInvEntityPlayerCloneEvent(PlayerEvent.Clone) exige isWasDeath e original ServerPlayer com flag true, copia dados e remove flags."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/keep-inventory-companion.md",
+          "reason": "range=128, inflate=256 em cada direção do AABB original; sem distância euclidiana, contagem mínima além de um marcador, cooldown, consumo ou chance. Se não há marcador, flag anterior não é limpa pelo death handler; se há e gamerule=true, escreve false."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/keep-inventory-companion.md",
+          "reason": "Jogador morto ServerPlayer e LivingEntity próximas no mesmo level pela consulta AABB, sem owner, aliança, LoS ou filtro adicional de vida no corpo Ace. Killer lido mas não consumido."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/keep-inventory-companion.md",
+          "reason": "N/A custos mágicos, cooldown, dano e cura; efeito consiste em pedidos de cancelamento de drops, retenção de Curios e cópia de inventário/XP/score."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/keep-inventory-companion.md",
+          "reason": "Pontos observáveis: interface, attachment, death/drop/clone callbacks e mixin nativo; não criar segundo pipeline de preservação, inferir propriedade do marcador ou deduplicar ficticiamente. Escopo estático é a cadeia de pedidos do Ace; ordem efetiva e conflitos pertencem ao host/QA. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/keep-inventory-companion.md",
+          "reason": "Revisão source imutável e SHA-256 de todas as fontes listadas confrontados com manifesto; hash anterior da ficha conferido; SHA de release publisher como proveniência, sem execução física."
+        }
+      }
+    },
+    "✅-aces-spell-utils/mixins/living-entity-evasive-iframe.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado dos corpos/declaracões Ace; ordem de host, resultado liquidado, transformação, equivalência binária e QA não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/mixins/living-entity-evasive-iframe.md",
+          "reason": "LivingEntityMixin @Mixin(LivingEntity.class), declarado em aces_spell_utils.mixins.json pelo template NeoForge."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/mixins/living-entity-evasive-iframe.md",
+          "reason": "Injeções hurt(DamageSource,float,CallbackInfoReturnable<Boolean>) e handleDamageEvent(DamageSource,CallbackInfo) depois de PUTFIELD LivingEntity.invulnerableTime:I, sem ordinal. Ambas chamam asu$applyEvasiveAttributeIframeTicks():void."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/mixins/living-entity-evasive-iframe.md",
+          "reason": "B=(int)entity.getAttributeValue(ASAttributeRegistry.EVASIVE); invulnerableTime += B, em int, sem clamp ou guarda local de atributo positivo. Não é chance de esquiva."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/mixins/living-entity-evasive-iframe.md",
+          "reason": "LivingEntity receptora da escrita do campo no método transformado; não seleciona atacante, projétil ou vítima nova."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/mixins/living-entity-evasive-iframe.md",
+          "reason": "Sem mana, cooldown de spell ou charge; altera ticks de invulnerabilidade existentes. Sem duração autônoma de efeito mágico."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/mixins/living-entity-evasive-iframe.md",
+          "reason": "Certifica somente operação declarada da injeção nativa, não a fórmula efetiva conjunta de Evasive. Não homologar hook, nova injeção ou terceiro alterador de iframe. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/mixins/living-entity-evasive-iframe.md",
+          "reason": "Revisão source imutável e SHA-256 de todas as fontes listadas confrontados com manifesto; hash anterior da ficha conferido; SHA de release publisher como proveniência, sem execução física."
+        }
+      }
+    },
     "✅-aces-spell-utils/attributes/magic_damage_crit_chance.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
