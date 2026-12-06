@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 35/118.**
+**Homologadas para perks (somente fichas detectadas): 42/118.**
 
-**Barra dos contratos técnicos estáticos:** `█████░░░░░░░░░░░░░░░ 29.7%`
+**Barra dos contratos técnicos estáticos:** `███████░░░░░░░░░░░░░ 35.6%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -26,24 +26,24 @@
 |---|---|---|---|---|---|
 | ✅ | Keep Inv On Death | [attachments/keep_inv_on_death.md](attachments/keep_inv_on_death.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Evasive | [attributes/evasive.md](attributes/evasive.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Goliath Slayer | [attributes/goliath_slayer.md](attributes/goliath_slayer.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Hunger Steal | [attributes/hunger_steal.md](attributes/hunger_steal.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Goliath Slayer | [attributes/goliath_slayer.md](attributes/goliath_slayer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Hunger Steal | [attributes/hunger_steal.md](attributes/hunger_steal.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Hydro Magic Resist | [attributes/hydro_magic_resist.md](attributes/hydro_magic_resist.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Hydro Spell Power | [attributes/hydro_spell_power.md](attributes/hydro_spell_power.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Life Recovery | [attributes/life_recovery.md](attributes/life_recovery.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Life Recovery | [attributes/life_recovery.md](attributes/life_recovery.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magic Damage Crit Chance | [attributes/magic_damage_crit_chance.md](attributes/magic_damage_crit_chance.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magic Damage Crit Damage | [attributes/magic_damage_crit_damage.md](attributes/magic_damage_crit_damage.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magic Projectile Crit Chance | [attributes/magic_projectile_crit_chance.md](attributes/magic_projectile_crit_chance.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magic Projectile Crit Damage | [attributes/magic_projectile_crit_damage.md](attributes/magic_projectile_crit_damage.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Magic Projectile Damage | [attributes/magic_projectile_damage.md](attributes/magic_projectile_damage.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Mana Rend | [attributes/mana_rend.md](attributes/mana_rend.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Mana Steal | [attributes/mana_steal.md](attributes/mana_steal.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Magic Projectile Damage | [attributes/magic_projectile_damage.md](attributes/magic_projectile_damage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mana Rend | [attributes/mana_rend.md](attributes/mana_rend.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mana Steal | [attributes/mana_steal.md](attributes/mana_steal.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ritual Magic Resist | [attributes/ritual_magic_resist.md](attributes/ritual_magic_resist.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ritual Spell Power | [attributes/ritual_spell_power.md](attributes/ritual_spell_power.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Spell Res Penetration | [attributes/spell_res_penetration.md](attributes/spell_res_penetration.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Technomancy Magic Resist | [attributes/technomancy_magic_resist.md](attributes/technomancy_magic_resist.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Technomancy Spell Power | [attributes/technomancy_spell_power.md](attributes/technomancy_spell_power.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Vigor Reap | [attributes/vigor_reap.md](attributes/vigor_reap.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Vigor Reap | [attributes/vigor_reap.md](attributes/vigor_reap.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Enable Dev Mode | [config/enable-dev-mode.md](config/enable-dev-mode.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mana Rend Entity Blacklist | [config/mana-rend-entity-blacklist.md](config/mana-rend-entity-blacklist.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mana Steal Drains Mana | [config/mana-steal-drains-mana.md](config/mana-steal-drains-mana.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -148,7 +148,7 @@
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
 | ✅ | Attachments | 1/1 (100.0%) | 0 | [Abrir índice](attachments/INDEX.md) |
-| ✅ | Attributes | 19/19 (100.0%) | 0 | [Abrir índice](attributes/INDEX.md) |
+| ✅ | Attributes | 19/19 (100.0%) | 7 | [Abrir índice](attributes/INDEX.md) |
 | ✅ | Config | 5/5 (100.0%) | 3 | [Abrir índice](config/INDEX.md) |
 | ✅ | Damage Types | 3/3 (100.0%) | 3 | [Abrir índice](damage-types/INDEX.md) |
 | ✅ | Examples | 28/28 (100.0%) | 0 | [Abrir índice](examples/INDEX.md) |

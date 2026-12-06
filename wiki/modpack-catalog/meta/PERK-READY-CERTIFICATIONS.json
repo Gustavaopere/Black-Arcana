@@ -2,6 +2,314 @@
   "schema_version": 1,
   "definition": "COMPLETE_PERK_READY denotes complete scoped STATIC technical catalog of one object with version, targeting applicability and bounded evidence; it NEVER certifies a mutating hook, live gameplay, installed config or provider-wide 100%.",
   "objects": {
+    "✅-aces-spell-utils/attributes/goliath_slayer.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático da solicitação e causalidade no source Ace; host, resultado liquidado e equivalência binária não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/goliath_slayer.md",
+          "reason": "Registry de atributos com ID, classe, default e faixa declarados em ASAttributeRegistry."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/goliath_slayer.md",
+          "reason": "goliathSlayerEvent(LivingIncomingDamageEvent): Atacante lógico LivingEntity, atributo presente e positivo, vítima cujo tipo está em BOSS_LIKE_ENTITES."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/goliath_slayer.md",
+          "reason": "float original=event.getOriginalAmount(); float bonus=(float)(original*attr); event.setAmount(original+bonus). Dois arredondamentos float, não amount corrente."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/goliath_slayer.md",
+          "reason": "Vítima do evento; não cria ataque, área ou alvo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/goliath_slayer.md",
+          "reason": "Sem mana/cooldown próprios; recursos modificados exclusivamente conforme cálculo delimitado na ficha."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/goliath_slayer.md",
+          "reason": "Pode substituir modificadores anteriores de prioridade padrão; tag de boss efetiva é resolvida pelo datapack. Não afirmar HP liquidado. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/goliath_slayer.md",
+          "reason": "Fontes oficiais imutáveis e dois SHA-256 confrontados com manifesto, hash da ficha antiga conferido, proveniência do JAR publicada; sem alegar execução física."
+        }
+      }
+    },
+    "✅-aces-spell-utils/attributes/hunger_steal.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático da solicitação e causalidade no source Ace; host, resultado liquidado e equivalência binária não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/hunger_steal.md",
+          "reason": "Registry de atributos com ID, classe, default e faixa declarados em ASAttributeRegistry."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/hunger_steal.md",
+          "reason": "hungerStealEvent(LivingDamageEvent.Pre): Entidade direta ServerPlayer, atributo presente e positivo, getAttackStrengthScale(0)>=1."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/hunger_steal.md",
+          "reason": "H'=int(clamp(H+attr,0,20)); para vítima Player, V'=int(clamp(H'-attr,0,20)). A segunda leitura é do FoodData do atacante já alterado, não da vítima."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/hunger_steal.md",
+          "reason": "Atacante direto e, se Player, vítima; sem teste de classe de DamageSource."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/hunger_steal.md",
+          "reason": "Sem mana/cooldown próprios; recursos modificados exclusivamente conforme cálculo delimitado na ficha."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/hunger_steal.md",
+          "reason": "Duas escritas FoodData.setFoodLevel, sem débito conservativo nem alteração explícita de saturação; pode elevar fome da vítima. Sem carry fracionário. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/hunger_steal.md",
+          "reason": "Fontes oficiais imutáveis e dois SHA-256 confrontados com manifesto, hash da ficha antiga conferido, proveniência do JAR publicada; sem alegar execução física."
+        }
+      }
+    },
+    "✅-aces-spell-utils/attributes/life_recovery.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático da solicitação e causalidade no source Ace; host, resultado liquidado e equivalência binária não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/life_recovery.md",
+          "reason": "Registry de atributos com ID, classe, default e faixa declarados em ASAttributeRegistry."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/life_recovery.md",
+          "reason": "lifeRecovery(LivingDamageEvent.Post): Causador lógico LivingEntity, atributo presente e positivo; ServerPlayer precisa de getAttackStrengthScale(0)>=1."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/life_recovery.md",
+          "reason": "heal((float)(getMaxHealth()*attr)); não depende de dano final ou déficit."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/life_recovery.md",
+          "reason": "Cura solicitada ao causador lógico, inclusive dano indireto elegível; sem filtro de tipo de fonte."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/life_recovery.md",
+          "reason": "Sem mana/cooldown próprios; recursos modificados exclusivamente conforme cálculo delimitado na ficha."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/life_recovery.md",
+          "reason": "Não pressupor cura efetiva, deduplicação ou evento de Mastery; heal pode ser limitado pelo host. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/life_recovery.md",
+          "reason": "Fontes oficiais imutáveis e dois SHA-256 confrontados com manifesto, hash da ficha antiga conferido, proveniência do JAR publicada; sem alegar execução física."
+        }
+      }
+    },
+    "✅-aces-spell-utils/attributes/magic_projectile_damage.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático da solicitação e causalidade no source Ace; host, resultado liquidado e equivalência binária não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/magic_projectile_damage.md",
+          "reason": "Registry de atributos com ID, classe, default e faixa declarados em ASAttributeRegistry."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/magic_projectile_damage.md",
+          "reason": "magicProjectileBonusDamage(LivingIncomingDamageEvent), LOW: Causador lógico LivingEntity, entidade direta AbstractMagicProjectile, atributo presente, 1+attr>1 e fonte SpellDamageSource."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/magic_projectile_damage.md",
+          "reason": "event.setAmount((float)(event.getAmount()*(1+attr))); 1..2 vezes o amount corrente para faixa positiva."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/magic_projectile_damage.md",
+          "reason": "Vítima e projétil já existentes; não cria projétil nem altera geometria."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/magic_projectile_damage.md",
+          "reason": "Sem mana/cooldown próprios; recursos modificados exclusivamente conforme cálculo delimitado na ficha."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/magic_projectile_damage.md",
+          "reason": "LOW antecede LOWEST dos críticos do próprio mod; não pressupor ordem de outros mods ou resolução final. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/magic_projectile_damage.md",
+          "reason": "Fontes oficiais imutáveis e dois SHA-256 confrontados com manifesto, hash da ficha antiga conferido, proveniência do JAR publicada; sem alegar execução física."
+        }
+      }
+    },
+    "✅-aces-spell-utils/attributes/mana_rend.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático da solicitação e causalidade no source Ace; host, resultado liquidado e equivalência binária não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/mana_rend.md",
+          "reason": "Registry de atributos com ID, classe, default e faixa declarados em ASAttributeRegistry."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/mana_rend.md",
+          "reason": "manaRendEvent(LivingIncomingDamageEvent): Causador lógico LivingEntity, entidade direta não nula, whitelist opcional, atributo próprio e MAX_MANA da vítima presentes, attr>0 e vítima max>0."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/mana_rend.md",
+          "reason": "event.setAmount((float)(event.getAmount()*(1+attr*(maxMana-baseMana)/1000))); sem clamp próprio; base lida do atributo da vítima."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/mana_rend.md",
+          "reason": "Vítima do evento; whitelist filtra entidade direta, não alvo ou spell ID."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/mana_rend.md",
+          "reason": "Sem mana/cooldown próprios; recursos modificados exclusivamente conforme cálculo delimitado na ficha."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/mana_rend.md",
+          "reason": "Não lê/debita mana atual; fator pode ser negativo; disputa com Goliath que usa original. Host fornece MAX_MANA; não inferir resultado liquidado. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/mana_rend.md",
+          "reason": "Fontes oficiais imutáveis e dois SHA-256 confrontados com manifesto, hash da ficha antiga conferido, proveniência do JAR publicada; sem alegar execução física."
+        }
+      }
+    },
+    "✅-aces-spell-utils/attributes/mana_steal.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático da solicitação e causalidade no source Ace; host, resultado liquidado e equivalência binária não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/mana_steal.md",
+          "reason": "Registry de atributos com ID, classe, default e faixa declarados em ASAttributeRegistry."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/mana_steal.md",
+          "reason": "manaStealEvent(LivingDamageEvent.Post): Causador lógico ServerPlayer, entidade direta não nula, whitelist opcional e attr>0; ramo de drenagem se vítima ServerPlayer e manaStealDrain=true."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/mana_steal.md",
+          "reason": "P=int((float)attr*originalDamage); mana atual/máxima em int. Se drenagem e vítima max>0, S=min(P,V), V'=V-S, A'=min(A+S,Amax); se vítima max<=0 retorna; caso contrário A'=min(A+P,Amax)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/mana_steal.md",
+          "reason": "Atacante lógico e vítima se jogador; whitelist filtra entidade direta, não spell ID."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/mana_steal.md",
+          "reason": "Sem mana/cooldown próprios; recursos modificados exclusivamente conforme cálculo delimitado na ficha."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/mana_steal.md",
+          "reason": "MagicData.setMana, SyncManaPacket(victimMagicData) enviado ao atacante e não explicitamente à vítima; crédito limitado após débito, não conservativo; sem confirmação de mana efetiva ou HUD. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/mana_steal.md",
+          "reason": "Fontes oficiais imutáveis e dois SHA-256 confrontados com manifesto, hash da ficha antiga conferido, proveniência do JAR publicada; sem alegar execução física."
+        }
+      }
+    },
+    "✅-aces-spell-utils/attributes/vigor_reap.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático da solicitação e causalidade no source Ace; host, resultado liquidado e equivalência binária não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/vigor_reap.md",
+          "reason": "Registry de atributos com ID, classe, default e faixa declarados em ASAttributeRegistry."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/vigor_reap.md",
+          "reason": "vigorReap(LivingDamageEvent.Post): Entidade direta LivingEntity, atributo presente e positivo; ServerPlayer precisa de getAttackStrengthScale(0)>=1."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/vigor_reap.md",
+          "reason": "heal((float)((getMaxHealth()-getHealth())*attr)); déficit lido no momento do callback."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/vigor_reap.md",
+          "reason": "Cura própria da entidade direta; não transfere a owner de summon ou projétil."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/vigor_reap.md",
+          "reason": "Sem mana/cooldown próprios; recursos modificados exclusivamente conforme cálculo delimitado na ficha."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/vigor_reap.md",
+          "reason": "Sem clamp próprio, threshold de dano final ou deduplicação; Life Recovery pode alterar déficit conforme ordem real. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/attributes/vigor_reap.md",
+          "reason": "Fontes oficiais imutáveis e dois SHA-256 confrontados com manifesto, hash da ficha antiga conferido, proveniência do JAR publicada; sem alegar execução física."
+        }
+      }
+    },
     "✅-aces-spell-utils/tags/item-hydro_focus.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
