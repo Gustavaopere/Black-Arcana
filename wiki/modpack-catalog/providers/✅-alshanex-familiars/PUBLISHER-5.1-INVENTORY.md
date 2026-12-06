@@ -46,6 +46,16 @@ A 5.1 também contém recursos de shrinking, brewing, smithing e crafting. IA, c
 
 A passiva de sobrevivência do Familiologist tem ficha estática no índice de sistemas, com duração, Cracked Hourglass e persistência. O total de 26 deste inventário corresponde aos registros de magia e às receitas de altar. [Sobrevivência do familiar](systems/familiologist-familiar-survival.md)
 
+## Ampliação do universo — revisão 05/12/2026
+
+As duas identidades de equipamento já comprovadas pelos selos de Switcheroo e sobrevivência passam a ter fichas próprias, ainda parciais: [Cracked Hourglass](items/cracked-hourglass.md) e [Familiar Spellbook](items/familiar-spellbook.md). São equipamentos com parâmetros próprios relevantes para perks, não magias adicionais. O catálogo observado passa de 27 para 29 fichas, conservando 27 certificados; o recorte stock de 26 permanece inalterado. A transferência de atributos aos familiares e o bônus próprio de cooldown são lacunas materiais. O universo integral não está fechado.
+
+O [inventário binário 5.1](EXACT-5.1-DISCOVERY-ROSTER.md) confirma a superfície independente de automação. [Ritual Automator](systems/ritual-automator.md) individualiza os métodos de coleta e limpeza; rotas restantes abertas. Agora são 27 certificados / 30 observados, sem mudança no recorte de 26 magias/receitas.
+
+A segunda rodada de inspeção dos publishers (run 47588758355) fecha a transferência do Familiar Spellbook e amplia os contratos de Cracked Hourglass e Ritual Automator; detecta passiva independente [Familiologist Attribute Sharing](systems/familiologist-attribute-sharing.md). [Prova](EXACT-5.1-EQUIPMENT-CONSUMERS.md). Recorte anterior 27/30; novo 28/31 certificados, três parciais; universo integral aberto e 26 magias/receitas sem mudança.
+
+A prova 47588758355 também confirma a transformação de Druid por PoisonVial; [ficha parcial](items/poison-vial.md) é uma ação independente, não uma nova magia. Recorte 28/31 → 28/32, mantendo os 28 certificados. Próxima descoberta causal reutiliza o replay dos mesmos publishers para factories, Curios, atributos preferidos, Poison Vial, host de cooldown e automação.
+
 ## Progresso por versão
 
 | Contratos estáticos do recorte | Fichas | Progresso |
