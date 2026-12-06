@@ -1,6 +1,6 @@
 # Momentum — Apokinetics 1.0.6
 
-**Estado:** ⚠️ contrato estático parcial, sem certificação.
+**Estado:** ✅ contrato técnico estático individual concluído (Nível 2). Hook mutador não homologado; QA física não executada; NO_MUTATION.
 
 ## Identidade e proveniência
 
@@ -46,3 +46,11 @@ Ainda pendente provar conteúdo dos JSONs Momentum, evento servidor que chama ti
 [job 146198363326](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47686267830/job/146198363326): [tabela de receitas SHA-exatas](EXACT-1.0.6-CAUSAL-EVIDENCE.md#receitas-nativas-de-processamento-parâmetros-declarativos). As quatro simples têm 80 ticks: cobblestone→gravel ×1 e andesite→polished_andesite ×1 nível 2; gravel→sand ×1 nível 3; sandstone→sand ×4 nível 4. Não declaram required_rpm; o limiar global continua aplicável. As multi incluem apokinetic_shard (2 unidades, 80 ticks, 64 RPM, nível 1) e seis receitas de gemas Cracked (Conveyance, Extension, Frostwork, Impact, Rupture, Velocity), com parâmetros e insumos na tabela. Não confundir processing_time declarado com espera obrigatória: o tick observado verifica janela, RPM e nível e tenta match.
 
 MachineGemGameplayEvents.onEntityTick(EntityTickEvent.Post)V @18 chama MomentumProcessing.tickMomentumItem(ItemEntity)V; o dump ANNOTATIONS contém SubscribeEvent. O corpo de tick já documentado contém guard servidor. A coleta filtrada de annotations não mostra a inscrição da classe no bus; não inferir registro automático sem prova adicional. Create BeltInventory.eject(TransportedItemStack)V @0–141 calcula mesmo vetor/offset de ejeção, cria ItemEntity, define pickup delay, hurtMarked e solicita addFreshEntity. O wrapper Momentum cancela esse corpo quando aceita; não deve ser somado à ejeção original. Falta conferir a remoção da stack do BeltInventory.tick e binding completo de registro de evento. O risco de saldo primário continua registrado, não corrigido neste projeto.
+
+## Registro, remoção da esteira e contrato de receita — fechamento estático
+
+O construtor `com.fishguy129.apokinetics.Apokinetics.<init>(IEventBus,ModContainer)V` @73–78 registra MachineGemGameplayEvents.class no NeoForge.EVENT_BUS (job 145889777709). Junto da assinatura e SubscribeEvent no job 146198363326, fecha a inscrição do consumidor EntityTickEvent.Post; o ramo ItemEntity @18 chama tickMomentumItem e esse método mantém guard servidor. Não é um hook mutador externo homologado.
+
+Create 6.0.10 BeltInventory.tick()V @968–1003, ramo Ending.EJECT: chama eject @978, remove a entrada pelo Iterator.remove @982, flapa túnel e notifyUpdate. O cancelamento interno de eject pelo wrapper Momentum não cancela a remoção do caller. Assim a cópia expelida substitui a stack da esteira; addFreshEntity não é uma transação validada de sucesso, e o risco de saldo primário multi permanece como comportamento observado, não um veto a documentar o contrato original. A marca força isMergable=false no método interceptado; não se afirma cobertura de caminhos de merge não demonstrados nem conservação física em falha de spawn.
+
+AKProcessingRecipe.lambda$static$0 @68–132 define defaults processing_time=100, required_rpm=0, required_gem_level=1. Construtor (List,List,int,double,int)V @4–97 rejeita lista de ingredientes vazia, armazena inputs, limita tempo e nível a pelo menos 1 e RPM a max(0,valor) se finito, senão 0. Logo as receitas simples sem RPM requerem o mínimo global (32 default), não RPM zero efetivo. A janela, match/consumo, outputs, vetores, cache e composição dos geradores estão documentados; a proteção de merge não equivale a prova de todos os caminhos externos. Ponto de intervenção potencial: gates de RPM/nível e janela, bônus de geração, cap de crafts e raio, preservando autoridade e sem mutação. Contrato original fechado no escopo estático; não afirmar QA, igualdade de configuração do mundo ou inexistência de perdas. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

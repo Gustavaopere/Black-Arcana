@@ -142,3 +142,7 @@ Ignition e Impact: contratos estáticos individuais certificados após revisão 
 ### Quarta passagem — 06/12/2026
 
 Kinetic Pylon e Velocity: consumidores, atribuição, limites e persistência fechados no escopo técnico estático. Rupture, Precision, Rotation e Yielding aprofundados, não promovidos. 6/14 fichas observadas certificadas; universo integral ainda aberto. Jobs SHA-exatos 145887135337/145889777709 reutilizados. Novo job 146198363326 para lacunas de host/receitas/triagem ainda sem resultado.
+
+### Quinta passagem — 06/12/2026
+
+Job 146198363326 SUCCESS; recursos, codec, consumidor Create e registro de evento reconciliados. Frostwork, Momentum e Rupture certificados no nível 2 estático individual. **9/14 fichas observadas**, universo integral ainda aberto; Extension, Flowing, Precision, Rotation e Yielding permanecem parciais. Triagem de sockets e Factory Locator ainda necessária. Nenhum hook mutador ou QA promovido.

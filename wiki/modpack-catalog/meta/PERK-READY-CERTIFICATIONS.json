@@ -13576,6 +13576,52 @@
         }
       }
     },
+    "✅-apokinetics/frostwork.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.6",
+      "artifact_sha1": "8af4fc7fb17f4d60ead9d0c098d0650d6fdefa68",
+      "artifact_sha256": "ca4f24cec8f5c9b5126989967498bb4857225a062f183e54000f17a4ca2a74fb",
+      "artifact_size_bytes": 1323324,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato técnico estático individual de Machine Gem; sem configuração implantada, QA física, hook mutador ou fechamento integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apokinetics/frostwork.md",
+          "reason": "Enum, identidade de registry e JSON SHA-exato, proveniência do JAR e modlist #029."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apokinetics/frostwork.md",
+          "reason": "Cold fan: fontes, nível, lentidão/congelamento, receitas simples/multi e settlement do host."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apokinetics/frostwork.md",
+          "reason": "Tempo escalado, grupos de 16, níveis, AABB, cap, duração e incremento de congelamento documentados."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apokinetics/frostwork.md",
+          "reason": "Contexto de fan, seleção de fontes e receitas, LivingEntity servidor, stacks e filtros."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apokinetics/frostwork.md",
+          "reason": "Insumos por unidade, reserva/consumo multi, sobras Precision e Yielding separados; sem cast/mana."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apokinetics/frostwork.md",
+          "reason": "Registry do tipo, bindings AirCurrent/FanProcessing, autoridade host e limites de spawn."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apokinetics/EXACT-1.0.6-CAUSAL-EVIDENCE.md",
+          "reason": "Jobs SHA-exatos 145887135337, 145889777709 e 146198363326 SUCCESS; corpos, annotations, recursos e consumidores host revisados."
+        }
+      }
+    },
     "✅-apokinetics/ignition.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
@@ -13711,6 +13757,98 @@
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apokinetics/EXACT-1.0.6-CAUSAL-EVIDENCE.md",
           "reason": "Jobs SHA-exatos 145887135337 e 145889777709, corpos e annotations javap e settlement revisados."
+        }
+      }
+    },
+    "✅-apokinetics/momentum.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.6",
+      "artifact_sha1": "8af4fc7fb17f4d60ead9d0c098d0650d6fdefa68",
+      "artifact_sha256": "ca4f24cec8f5c9b5126989967498bb4857225a062f183e54000f17a4ca2a74fb",
+      "artifact_size_bytes": 1323324,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato técnico estático individual de Machine Gem; sem configuração implantada, QA física, hook mutador ou fechamento integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apokinetics/momentum.md",
+          "reason": "Enum, identidade de registry e JSON SHA-exato, proveniência do JAR e modlist #029."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apokinetics/momentum.md",
+          "reason": "Ejeção nativa substituída, janela persistente, match/consumo, outputs e bônus de geração."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apokinetics/momentum.md",
+          "reason": "RPM mínimo/nível, vetores, prazo, raio/cap, fórmula de gerador e defaults do codec."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apokinetics/momentum.md",
+          "reason": "Esteira/controller, ItemEntity marcado, filtros servidor e match guloso."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apokinetics/momentum.md",
+          "reason": "Consumo de ingredientes e remoção da esteira; risco de saldo primário não restituído documentado; sem mana/cast."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apokinetics/momentum.md",
+          "reason": "Evento registrado e callbacks de belt/gerador, autoridade e NO_MUTATION; isMergable limitado ao binding."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apokinetics/EXACT-1.0.6-CAUSAL-EVIDENCE.md",
+          "reason": "Jobs SHA-exatos 145887135337, 145889777709 e 146198363326 SUCCESS; corpos, annotations, recursos e consumidores host revisados."
+        }
+      }
+    },
+    "✅-apokinetics/rupture.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.6",
+      "artifact_sha1": "8af4fc7fb17f4d60ead9d0c098d0650d6fdefa68",
+      "artifact_sha256": "ca4f24cec8f5c9b5126989967498bb4857225a062f183e54000f17a4ca2a74fb",
+      "artifact_size_bytes": 1323324,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato técnico estático individual de Machine Gem; sem configuração implantada, QA física, hook mutador ou fechamento integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apokinetics/rupture.md",
+          "reason": "Enum, identidade de registry e JSON SHA-exato, proveniência do JAR e modlist #029."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apokinetics/rupture.md",
+          "reason": "Dano de contato e nativo, quebra, processamento de crusher e movimento; registro de evento provado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apokinetics/rupture.md",
+          "reason": "Fórmula de bônus/dano, interval/cooldown, inflação AABB, saturação, contexto móvel e par de rodas."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apokinetics/rupture.md",
+          "reason": "LivingEntity no servidor, candidatos carregados e primeira tentativa, BE compatível, context NBT."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apokinetics/rupture.md",
+          "reason": "Passivo por socket, sem mana/cast; cooldown só em hurt aceito, operação de máquina nativa."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apokinetics/rupture.md",
+          "reason": "Bindings de hurt e quebra, evento registrado, owner/atribuição nativos e NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apokinetics/EXACT-1.0.6-CAUSAL-EVIDENCE.md",
+          "reason": "Jobs SHA-exatos 145887135337, 145889777709 e 146198363326 SUCCESS; corpos, annotations, recursos e consumidores host revisados."
         }
       }
     },

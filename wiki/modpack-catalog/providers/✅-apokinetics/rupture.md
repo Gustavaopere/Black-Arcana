@@ -1,6 +1,6 @@
 # Rupture
 
-**⚠️ Contrato causal aprofundado; certificação ainda não promovida.** Machine Gem de dano por contato, quebra e processamento. Não é magia autônoma.
+**✅ Contrato técnico estático individual concluído (Nível 2).** Machine Gem de dano por contato, quebra e processamento. Não é magia autônoma.
 
 Provider: Create: Apokinetics (`apokinetics`), 1.0.6, Minecraft 1.21.1 / NeoForge / Java 21. JAR oficial CF 1606442/8790422, 1.323.324 bytes, SHA-1 `8af4fc7fb17f4d60ead9d0c098d0650d6fdefa68`, SHA-256 `ca4f24cec8f5c9b5126989967498bb4857225a062f183e54000f17a4ca2a74fb`. Mesma identidade registrada no dossiê físico da modlist #029. [Evidência causal](EXACT-1.0.6-CAUSAL-EVIDENCE.md) · [job Java 21](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47587885399/job/145887135337).
 
@@ -46,3 +46,7 @@ Job 145887135337, `MachineGemRuntime.decodeSocketAttachment(CompoundTag):Machine
 ## Evento compartilhado — sexta passagem
 
 [job 146198363326](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47686267830/job/146198363326) confirma corpo de MachineGemGameplayEvents.onEntityTick(EntityTickEvent.Post)V e a assinatura JVM (Lnet/neoforged/neoforge/event/tick/EntityTickEvent$Post;)V. Antes do ramo LivingEntity de Rupture, @18 despacha ItemEntity para MomentumProcessing.tickMomentumItem. ANNOTATIONS contém net.neoforged.bus.api.SubscribeEvent. A coleta filtrada não mostra inscrição da classe no event bus, de modo que a anotação sozinha não confirma registro automático no runtime. Permanecem independentes o dano nativo modificado e o fallback de contato; não inferir dupla aplicação aceita por Minecraft. Sem promover certificado até provar o vínculo material restante.
+
+## Registro do evento e fechamento estático
+
+Job 145889777709, bloco CLASS com.fishguy129.apokinetics.Apokinetics: construtor (IEventBus,ModContainer)V @73–78 lê NeoForge.EVENT_BUS, carrega MachineGemGameplayEvents.class e chama IEventBus.register(Object)V. Job 146198363326 confirma SubscribeEvent e onEntityTick(EntityTickEvent.Post)V, fechando a lacuna de registro. O ramo ItemEntity é Momentum, não novo efeito de Rupture. A rota LivingEntity, servidor, interval/cooldown, AABB e primeira tentativa de dano estão comprovados; o resultado de hurt determina gravação de cooldown, não promessa de dano aceito. A autoridade das outras rotas permanece no host, via modificadores de argumentos/retornos e dados do contexto móvel; a fórmula de crusher e agregação por par estão em [Velocity](velocity.md), a matriz e settlement de slots/clamps na [evidência comum](EXACT-1.0.6-CAUSAL-EVIDENCE.md). Não há mana, cast, owner pessoal obrigatório ou custo transacional adicional inerente ao bônus passivo; operação e custos das máquinas são nativos. A certificação cobre o contrato original e não a composição física com outros mods, nem autoriza alterações de mundo. Futuros pontos candidatos: B, dano base, cadence, inflação e chamadas de quebra, sempre com deduplicação/atribuição e fail-closed. As lacunas históricas de binding e decode foram resolvidas nas passagens acima. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
