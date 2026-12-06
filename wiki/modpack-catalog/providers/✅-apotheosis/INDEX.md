@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 132/143.**
+**Fichas catalogadas (somente fichas detectadas): 134/143.**
 
-**Barra das fichas catalogadas:** `██████████████████░░ 92.3%`
+**Barra das fichas catalogadas:** `██████████████████░░ 93.7%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 132/143.**
+**Homologadas para perks (somente fichas detectadas): 134/143.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████████░░ 92.3%`
+**Barra dos contratos técnicos estáticos:** `██████████████████░░ 93.7%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -144,8 +144,8 @@
 | ✅ | Verdant Ruin | [gems/overworld/verdant_ruin.md](gems/overworld/verdant_ruin.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Endersurge | [gems/the_end/endersurge.md](gems/the_end/endersurge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mageslayer | [gems/the_end/mageslayer.md](gems/the_end/mageslayer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Blood Lord | [gems/the_nether/blood_lord.md](gems/the_nether/blood_lord.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Inferno | [gems/the_nether/inferno.md](gems/the_nether/inferno.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Blood Lord | [gems/the_nether/blood_lord.md](gems/the_nether/blood_lord.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Inferno | [gems/the_nether/inferno.md](gems/the_nether/inferno.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Molten Breach | [gems/the_nether/molten_breach.md](gems/the_nether/molten_breach.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Forest | [gems/twilight/forest.md](gems/twilight/forest.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Queen | [gems/twilight/queen.md](gems/twilight/queen.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -173,7 +173,7 @@
 | ✅ | Affixes | 99/99 (100.0%) | 99 | [Abrir índice](affixes/INDEX.md) |
 | ✅ | Augmentations | 1/1 (100.0%) | 1 | [Abrir índice](augmentations/INDEX.md) |
 | ✅ | Elites | 4/4 (100.0%) | 4 | [Abrir índice](elites/INDEX.md) |
-| ⚠️ | Gems | 18/23 (78.3%) | 18 | [Abrir índice](gems/INDEX.md) |
+| ⚠️ | Gems | 20/23 (87.0%) | 20 | [Abrir índice](gems/INDEX.md) |
 | ⚠️ | Invaders | 0/6 (0.0%) | 0 | [Abrir índice](invaders/INDEX.md) |
 | ✅ | Rarities | 5/5 (100.0%) | 5 | [Abrir índice](rarities/INDEX.md) |
 | ✅ | World Tiers | 5/5 (100.0%) | 5 | [Abrir índice](world-tiers/INDEX.md) |

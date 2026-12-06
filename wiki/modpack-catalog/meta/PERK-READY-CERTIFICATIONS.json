@@ -39081,6 +39081,90 @@
           "reason": "Comparação oficial de blobs/diffs, consumidor Eterna e dependências com proveniência."
         }
       }
+    },
+    "✅-apotheosis/gems/the_nether/blood_lord.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Gema stock 8.9.0, consumidor AE 1.6.4/AA 2.11.0, sem paridade binária e sem datapack instalado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/gems/the_nether/blood_lord.md",
+          "reason": "ID de gema, versão, JSON pinado e identidade física anterior."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/gems/the_nether/blood_lord.md",
+          "reason": "Dispatch, gates, efeitos e consumidores externos identificados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/gems/the_nether/blood_lord.md",
+          "reason": "Valores por pureza, fórmulas e limites delimitados."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/gems/the_nether/blood_lord.md",
+          "reason": "Categorias, receptores, fonte de dano, condições e contexto."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/gems/the_nether/blood_lord.md",
+          "reason": "Custo de inserção e ativação, cooldown e ausência de cast explicitados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/gems/the_nether/blood_lord.md",
+          "reason": "Autoridade nativa, pontos de observação e NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/GEMS-NETHER-8.9.0.md",
+          "reason": "Delta dos blobs de releases oficiais, callbacks e tags confirmados."
+        }
+      }
+    },
+    "✅-apotheosis/gems/the_nether/inferno.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Gema stock 8.9.0, consumidor AE 1.6.4/AA 2.11.0, sem paridade binária e sem datapack instalado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/gems/the_nether/inferno.md",
+          "reason": "ID de gema, versão, JSON pinado e identidade física anterior."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/gems/the_nether/inferno.md",
+          "reason": "Dispatch, gates, efeitos e consumidores externos identificados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/gems/the_nether/inferno.md",
+          "reason": "Valores por pureza, fórmulas e limites delimitados."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/gems/the_nether/inferno.md",
+          "reason": "Categorias, receptores, fonte de dano, condições e contexto."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/gems/the_nether/inferno.md",
+          "reason": "Custo de inserção e ativação, cooldown e ausência de cast explicitados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/gems/the_nether/inferno.md",
+          "reason": "Autoridade nativa, pontos de observação e NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/GEMS-NETHER-8.9.0.md",
+          "reason": "Delta dos blobs de releases oficiais, callbacks e tags confirmados."
+        }
+      }
     }
   },
   "providers": {},
