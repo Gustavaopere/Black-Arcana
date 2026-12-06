@@ -1,6 +1,6 @@
 # Familiar Idol
 
-**⚠️ Contrato técnico parcial — Alshanex 5.1.**
+**✅ Contrato técnico estático — Alshanex 5.1.**
 
 ## Identidade e proveniência
 
@@ -8,7 +8,7 @@
 
 ## Ativação, efeitos, parâmetros e limites
 
-Estende StaffItem; construtor passa FamiliarsStaffTier.FAMILIAR_IDOL a ExtendedSwordItem.createAttributes. Valores do tier e consumidor ainda pendentes. Não presumir bônus ou invocação. [Parâmetros comuns](../EXACT-5.1-CONSUMABLE-PARAMETERS.md). Não atribuir Mastery à mera tentativa ou alteração de estado.
+Estende StaffItem; construtor passa FamiliarsStaffTier.FAMILIAR_IDOL a ExtendedSwordItem.createAttributes. Valores do tier e consumidor detalhados abaixo. Não presumir bônus ou invocação. [Parâmetros comuns](../EXACT-5.1-CONSUMABLE-PARAMETERS.md). Não atribuir Mastery à mera tentativa ou alteração de estado.
 
 ## Aquisição
 
@@ -24,4 +24,10 @@ Loot origin_island.
 - `net/alshanex/alshanex_familiars/item/familiar_idol/FamiliarIdolStaff.idlePredicate(Lsoftware/bernie/geckolib/animation/AnimationState;)Lsoftware/bernie/geckolib/animation/PlayState;` — class SHA-256 `0cc230737552bb67677ab1551d2e4fc0067be885b0906a95900d1858959024c3`; code SHA-256 `9186c66c0b6c8a27f9a4e60d4afbc694d701472ab23fb0c9335777091999eda7`; offsets 1, 5, 8, 11.
 - `net/alshanex/alshanex_familiars/item/familiar_idol/FamiliarIdolStaff.getAnimatableInstanceCache()Lsoftware/bernie/geckolib/animatable/instance/AnimatableInstanceCache;` — class SHA-256 `0cc230737552bb67677ab1551d2e4fc0067be885b0906a95900d1858959024c3`; code SHA-256 `467a97148fa9d245fc85693c97f83c6dab9a7e191883cab77106c605b83a67ca`; offsets 1.
 
-[Replay 47682325633 / job 146186012648](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47682325633/job/146186012648) success. Lacunas acima impedem promoção do contrato. NO_MUTATION; mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED; provider_universe_closed=false.
+[Replay 47682325633 / job 146186012648](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47682325633/job/146186012648) success. Contrato estático fechado no complemento abaixo. NO_MUTATION; mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED; provider_universe_closed=false.
+
+## Tier, aplicação e consumidores — 5.1
+
+[Replay SHA-exato 47685863463](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47685863463/job/146197109098), success. `net/alshanex/alshanex_familiars/util/FamiliarsStaffTier.<clinit>()V`, code SHA-256 `7e0b1023ad60c526ea29e839a13d1b1bec64e2e497d5b51475902e0980cecd9e`, constrói FAMILIAR_IDOL com damage=7, speed=-3 e três AttributeContainer: FAMILIAR_DAMAGE +0,15 (@18–27), COOLDOWN_REDUCTION +0,05 (@37–46), SPELL_POWER +0,05 (@56–65), todos ADD_MULTIPLIED_BASE. O construtor `(FF[Lio/redspace/ironsspellbooks/item/weapons/AttributeContainer;)V` guarda damage/speed/attributes (@6/11/16). `ExtendedSwordItem.createAttributes(Lio/redspace/ironsspellbooks/item/weapons/IronsWeaponTier;)Lnet/minecraft/world/item/component/ItemAttributeModifiers;`, code SHA-256 `b020eadb7618ed6ad836c45cbf5ca5933e7dcb45cb6bc03c20be6a88af672040`, aplica ATTACK_DAMAGE +7 e ATTACK_SPEED −3 por ADD_VALUE, @3–58, e os três containers @63–118, todos MAINHAND. Não confundir +7 de modificador com dano final nem −3 com velocidade final. Sem mana/cooldown próprios, alvo primário é o portador; atributos alimentam os consumidores nativos de ataque, magia e cooldown do host.
+
+`FamiliarsLib FDamageSources.preHitEffects(Lnet/neoforged/neoforge/event/entity/living/LivingIncomingDamageEvent;)V` code SHA-256 `37e0767bb9f07c3c44dcedcfe10e6c222d816150548454b6c587ad819430e75d`: resolve AbstractSpellCastingPet pela fonte direta ou indireta, cancela dano ao dono e multiplica amount pelo FAMILIAR_DAMAGE efetivo do summoner (@105–118). A base declarada é 1; somente o modificador isolado eleva a 1,15. Outros modificadores e handlers alteram o resultado; [atributos e consumidores](../systems/familiologist-attribute-sharing.md), [cooldown](cracked-hourglass.md). Não é invocação independente nem prova de kill/Mastery. Aquisição por tabela stock de arqueologia acima. NO_MUTATION; mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED.

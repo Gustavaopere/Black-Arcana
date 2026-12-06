@@ -12630,6 +12630,50 @@
         }
       }
     },
+    "✅-alshanex-familiars/items/familiar-idol.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/familiar-idol.md",
+          "reason": "Exact registry and staff tier factory."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/familiar-idol.md",
+          "reason": "Mainhand modifiers and native damage/cooldown consumers."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/familiar-idol.md",
+          "reason": "+7 damage, -3 attack speed, +0.15 familiar damage, +0.05 cooldown and spell power."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/familiar-idol.md",
+          "reason": "Equipped holder and resolved familiar summoner."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/familiar-idol.md",
+          "reason": "No independent cast cost, stock archaeology loot."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/familiar-idol.md",
+          "reason": "Native attribute and incoming damage authorities, no mutating hook."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/familiar-idol.md",
+          "reason": "Successful exact publisher replay 47685863463; tier and consumer method digests."
+        }
+      }
+    },
     "✅-alshanex-familiars/items/familiar-leggings.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
@@ -13023,6 +13067,50 @@
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/monocle.md",
           "reason": "Successful publisher replay 47685863463; method and resource hashes."
+        }
+      }
+    },
+    "✅-alshanex-familiars/items/pet-soul.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/pet-soul.md",
+          "reason": "Exact item registry, BottledSoul and SoulEntity methods."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/pet-soul.md",
+          "reason": "Block release and server bottle capture, discard and requested spawn/drop."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/pet-soul.md",
+          "reason": "Unit consumption, release position, entity attributes and goals."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/pet-soul.md",
+          "reason": "Clicked block and glass bottle interaction; no owner restriction in capture."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/pet-soul.md",
+          "reason": "One soul or one bottle; no mana or cooldown."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/pet-soul.md",
+          "reason": "Native useOn and mobInteract; do not infer actual spawn from success."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/pet-soul.md",
+          "reason": "Successful exact publisher replay 47685863463; methods and digests."
         }
       }
     },

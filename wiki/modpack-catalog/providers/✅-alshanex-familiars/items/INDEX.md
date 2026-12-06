@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 18/41.**
+**Fichas catalogadas (somente fichas detectadas): 20/41.**
 
-**Barra das fichas catalogadas:** `████████░░░░░░░░░░░░ 43.9%`
+**Barra das fichas catalogadas:** `█████████░░░░░░░░░░░ 48.8%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 18/41.**
+**Homologadas para perks (somente fichas detectadas): 20/41.**
 
-**Barra dos contratos técnicos estáticos:** `████████░░░░░░░░░░░░ 43.9%`
+**Barra dos contratos técnicos estáticos:** `█████████░░░░░░░░░░░ 48.8%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -33,7 +33,7 @@
 | ✅ | Familiar Boots | [ficha/familiar-boots.md](familiar-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiar Chestplate | [ficha/familiar-chestplate.md](familiar-chestplate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiar Helmet | [ficha/familiar-helmet.md](familiar-helmet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Familiar Idol | [ficha/familiar-idol.md](familiar-idol.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Familiar Idol | [ficha/familiar-idol.md](familiar-idol.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiar Leggings | [ficha/familiar-leggings.md](familiar-leggings.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiar Spellbook | [ficha/familiar-spellbook.md](familiar-spellbook.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Forest Trinket | [ficha/forest-trinket.md](forest-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -53,7 +53,7 @@
 | ⚠️ | Mysterious Orb | [ficha/mysterious-orb.md](mysterious-orb.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Necromancer Trinket | [ficha/necromancer-trinket.md](necromancer-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Pandora Box | [ficha/pandora-box.md](pandora-box.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Pet Soul | [ficha/pet-soul.md](pet-soul.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Pet Soul | [ficha/pet-soul.md](pet-soul.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Plague Trinket | [ficha/plague-trinket.md](plague-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Poison Vial | [ficha/poison-vial.md](poison-vial.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Scorcher Trinket | [ficha/scorcher-trinket.md](scorcher-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |

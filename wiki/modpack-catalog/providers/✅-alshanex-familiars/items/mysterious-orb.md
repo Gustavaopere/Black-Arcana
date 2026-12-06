@@ -8,7 +8,7 @@
 
 ## Ativação e comportamento
 
-use consulta FamiliarAdvancementsHelper.hasCompletedTamingEvents @8 e isTunesNTomesInstalled @14; quando ambos verdadeiros, shrink(1), Inventory.add(TunesCompat.getBardHarp), se holder BARD_TRINKET não nulo adiciona uma unidade. Os retornos de add são descartados; ao fim delega Item.use. Não há gate explícito de servidor no callback; não assumir atomicidade ou entrega efetiva. TunesCompat.getBardHarp cria ItemStack de TItemRegistry.BARD_HARP count 1. Falta prova dos critérios exatos de taming e origem do orb; não inferir conjuração, cooldown ou acesso fora da condição.
+use consulta FamiliarAdvancementsHelper.hasCompletedTamingEvents @8 e isTunesNTomesInstalled @14; quando ambos verdadeiros, shrink(1), Inventory.add(TunesCompat.getBardHarp), se holder BARD_TRINKET não nulo adiciona uma unidade. Os retornos de add são descartados; ao fim delega Item.use. O gate de servidor é indireto, por hasCompletedTamingEvents; não assumir atomicidade ou entrega efetiva. TunesCompat.getBardHarp cria ItemStack de TItemRegistry.BARD_HARP count 1. O advancement exato está identificado abaixo; falta origem stock do orb; não inferir conjuração, cooldown ou acesso fora da condição.
 
 ## Localizadores e autoridade
 
@@ -16,3 +16,7 @@ use consulta FamiliarAdvancementsHelper.hasCompletedTamingEvents @8 e isTunesNTo
 - `net/alshanex/alshanex_familiars/item/MysteriousOrb.use(Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/InteractionHand;)Lnet/minecraft/world/InteractionResultHolder;` — class SHA-256 `89c311c2446750a60044631479a6d41d0fde1c3724404149a209c802ee10f1bf`; code SHA-256 `6f96ca3a69ffbc9623ac59717d64f62d0e4bbf727fc20a37d5248d7a575cdf7f`; offsets 2, 8, 11, 14, 17, 22, 23, 27, 30, 33, 36, 37, 40, 44, 51, 54, 59, 62, 63, 66, 69, 74.
 
 [Replay](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47682325633/job/146186012648) success. Não há hook homologado; NO_MUTATION; physical_qa=NOT_TESTED; provider_universe_closed=false. Manter parcial até fechar a cadeia causal material.
+
+## Gate de progressão — 5.1
+
+[Replay SHA-exato 47685863463](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47685863463/job/146197109098), success. `net/alshanex/familiarslib/util/familiars/FamiliarAdvancementsHelper.hasCompletedTamingEvents(Lnet/minecraft/world/entity/player/Player;)Z` code SHA-256 `dcd8099abd002e0e22699e3f7ef69f939f7dbf2ffee6f848784fbe3010951be8`: @1–8 exige ServerPlayer; @23–30 resolve advancement `alshanex_familiars:alshanex_familiars/anthropologist`; @35 exige holder existente; @39–48 consulta AdvancementProgress.isDone, senão false. Não tratar como contagem arbitrária de pets. Não presume que Tunes esteja instalado. A rota de obtenção stock permanece em pesquisa; o gate binário e a ação de recompensa estão localizados.
