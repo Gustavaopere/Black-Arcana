@@ -2,6 +2,138 @@
   "schema_version": 1,
   "definition": "COMPLETE_PERK_READY denotes complete scoped STATIC technical catalog of one object with version, targeting applicability and bounded evidence; it NEVER certifies a mutating hook, live gameplay, installed config or provider-wide 100%.",
   "objects": {
+    "✅-aces-spell-utils/examples/example_ap_sword.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_ap_sword.md",
+          "reason": "Item aces_spell_utils:example_ap_sword; ExampleAPSwordItem extends ActiveAndPassiveAbilitySwordItem; registro production em ExampleItemRegistry."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_ap_sword.md",
+          "reason": "Construtor encaminha ASWeaponTiers.EXAMPLE_AP_SWORD, equipment(1).fireResistant().rarity(COSMIC).attributes(ExtendedSwordItem.createAttributes(tier)). Host 3.16.4 gera modifiers MAINHAND via factory; não encaminha holders de spells ou recipiente. Overrides getPassiveCooldownTicks() e getActiveCooldownTicks() retornam 10*20; a base Ace os consome no tooltip."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_ap_sword.md",
+          "reason": "Tier: uses 1680, damage bonus 7.5F, speed -3.0F, enchantmentValue 10, INCORRECT_FOR_NETHERITE_TOOL, reparo MITHRIL_INGOT. Modifiers ATTACK_DAMAGE 7.5F e ATTACK_SPEED -3.0F ADD_VALUE; ENDER_SPELL_POWER 0.25F e SPELL_POWER 0.1F ADD_MULTIPLIED_BASE; MAGIC_DAMAGE_CRIT_CHANCE 0.70F e MAGIC_DAMAGE_CRIT_DAMAGE 1.50F ADD_VALUE. Getters 200 ticks cada, não cooldown aplicado. Nenhum preset."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_ap_sword.md",
+          "reason": "Portador MAINHAND para modifiers; nenhum targeting, área, raio ou projétil definido pela subclasse. Ataque melee herdado, sem habilidade ativa/passiva própria."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_ap_sword.md",
+          "reason": "Sem proc, use ou hurtEnemy implementados pela subclasse; sem cobrança de mana, cooldown real ou spawn por getter. Dano melee final depende do host."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_ap_sword.md",
+          "reason": "Reuso do contrato ../systems/active-passive-swords.md e dos atributos de crítico certificados. O tier fornece termos de modifier, não dano final; não duplicar bônus, cast ou Mastery.  NO_MUTATION, fail-closed."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_ap_sword.md",
+          "reason": "Fontes textuais Ace e ficha anterior SHA-256 conferidos com manifesto. Reuso da base active-passive-swords; host https://github.com/iron431/Irons-Spells-n-Spellbooks/blob/3d6165c75f374e2924016201699f4aa1f573baea/src/main/java/io/redspace/ironsspellbooks/api/item/weapons/ExtendedSwordItem.java e https://github.com/iron431/Irons-Spells-n-Spellbooks/blob/3d6165c75f374e2924016201699f4aa1f573baea/src/main/java/io/redspace/ironsspellbooks/api/item/weapons/MagicSwordItem.java . Sem inferir execução física ou equivalência binária."
+        }
+      }
+    },
+    "✅-aces-spell-utils/examples/example_ap_magic_sword.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_ap_magic_sword.md",
+          "reason": "Item aces_spell_utils:example_ap_magic_sword; ExampleAPMagicSwordItem extends ActiveAndPassiveAbilityMagicSwordItem; registro production em ExampleItemRegistry."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_ap_magic_sword.md",
+          "reason": "Construtor encaminha ASWeaponTiers.EXAMPLE_AP_MAGIC_SWORD, equipment(1).fireResistant().rarity(SCULK).attributes(ExtendedSwordItem.createAttributes(tier)). Host 3.16.4 gera modifiers MAINHAND via factory; encaminha dois holders ao MagicSwordItem host, que resolve lista lazy por Item e inicializa recipiente ausente, preservando existente. Overrides getPassiveCooldownTicks() e getActiveCooldownTicks() retornam 10*20; a base Ace os consome no tooltip."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_ap_magic_sword.md",
+          "reason": "Tier: uses 1680, damage bonus 7.5F, speed -3.0F, enchantmentValue 10, INCORRECT_FOR_NETHERITE_TOOL, reparo MITHRIL_INGOT. Modifiers ATTACK_DAMAGE 7.5F e ATTACK_SPEED -3.0F ADD_VALUE; ELDRITCH_SPELL_POWER 0.25F e SPELL_POWER 0.1F ADD_MULTIPLIED_BASE; MAGIC_PROJECTILE_CRIT_CHANCE 0.70F e MAGIC_PROJECTILE_CRIT_DAMAGE 1.50F ADD_VALUE. Getters 200 ticks cada, não cooldown aplicado. TELEKINESIS_SPELL 10 e ABYSSAL_SHROUD_SPELL 10; create(2,true,false), slots locked; host rejeita duplicatas/índices indisponíveis."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_ap_magic_sword.md",
+          "reason": "Portador MAINHAND para modifiers; nenhum targeting, área, raio ou projétil definido pela subclasse. Targeting das duas spells é do host."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_ap_magic_sword.md",
+          "reason": "Sem proc, use ou hurtEnemy implementados pela subclasse; sem cobrança de mana, cooldown real ou spawn por getter. Custo e cast das spells pertencem ao Iron's."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_ap_magic_sword.md",
+          "reason": "Reuso do contrato ../systems/active-passive-swords.md e dos atributos de crítico certificados. O tier fornece termos de modifier, não dano final; não duplicar bônus, cast ou Mastery. Recipiente é host-owned, sem unlock global. NO_MUTATION, fail-closed."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_ap_magic_sword.md",
+          "reason": "Fontes textuais Ace e ficha anterior SHA-256 conferidos com manifesto. Reuso da base active-passive-swords; host https://github.com/iron431/Irons-Spells-n-Spellbooks/blob/3d6165c75f374e2924016201699f4aa1f573baea/src/main/java/io/redspace/ironsspellbooks/api/item/weapons/ExtendedSwordItem.java e https://github.com/iron431/Irons-Spells-n-Spellbooks/blob/3d6165c75f374e2924016201699f4aa1f573baea/src/main/java/io/redspace/ironsspellbooks/api/item/weapons/MagicSwordItem.java . Sem inferir execução física ou equivalência binária."
+        }
+      }
+    },
+    "✅-aces-spell-utils/systems/spell-animation-holders.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/spell-animation-holders.md",
+          "reason": "ASSpellAnimations fornece 27 constantes AnimationHolder e campo público não-final ANIMATION_RESOURCE aces_spell_utils:animation; não são registros de spell."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/spell-animation-holders.md",
+          "reason": "Construtor Iron's 3.16.4 AnimationHolder(ResourceLocation,boolean) delega ao overload com animatesLegs=false; playerAnimation armazena ResourceLocation, geckoAnimation usa RawAnimation.begin().then(path, loopType), isPass=false. getForMob()/getForPlayer() retornam Optional dos campos."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/spell-animation-holders.md",
+          "reason": "25 holders true solicitam PLAY_ONCE; punch_flurry e spin_slash_loop false solicitam HOLD_ON_LAST_FRAME (não LOOP). Todos animatesLegs=false pelo overload. Asset player_animation é separado da semântica Gecko. Confronto com asset player_animation: clap: animation_length=0.2917, loop=omitido; gaoler_summon: animation_length=1.25, loop=hold_on_last_frame; malevolent_hand_sign: animation_length=1, loop=hold_on_last_frame; malevolent_hand_sign_release: animation_length=0.745, loop=omitido; charge_gun: animation_length=1.5, loop=hold_on_last_frame; charged_gun_release: animation_length=0.7917, loop=omitido; full_gun_shoot: animation_length=2.4583, loop=omitido; simple_shoot: animation_length=0.8483, loop=omitido; charged_ground_slam: animation_length=1.9167, loop=omitido; construct_summon: animation_length=0.625, loop=true; wrathful_roar: animation_length=1.7064, loop=omitido; sword_stance_start: animation_length=2.25, loop=hold_on_last_frame; sword_stance_finish: animation_length=2.25, loop=omitido; powerful_sword_slash: animation_length=3.9583, loop=omitido; right_horizontal_slash_one_handed: animation_length=0.5846, loop=omitido; left_horizontal_slash_one_handed: animation_length=0.5846, loop=omitido; rude_buster_slash: animation_length=1, loop=omitido; ground_fist_slam: animation_length=0.754, loop=omitido; snowgrave_spell_cast_start: animation_length=2.4224, loop=hold_on_last_frame; snowgrave_spell_cast_stop: animation_length=1.4167, loop=omitido; impact_punch: animation_length=0.5, loop=omitido; overhead_swing_start: animation_length=0.6667, loop=true; overhead_swing_finish: animation_length=0.5833, loop=omitido; right_handed_punch: animation_length=0.4017, loop=omitido; left_handed_punch: animation_length=0.4017, loop=omitido; punch_flurry: animation_length=0.5833, loop=true; spin_slash_loop: animation_length=0.5, loop=true. Não inferir playback pelo mero nome."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/spell-animation-holders.md",
+          "reason": "Apresentação de entidade/player animado; não define seleção de alvo, hitbox, alcance ou AOE."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/spell-animation-holders.md",
+          "reason": "Sem cast, dano, mana cost, cooldown, estado de combate ou duração de spell. animation_length do JSON é parâmetro visual, não cast time."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/spell-animation-holders.md",
+          "reason": "API de holder e resource identity; consumidores externos decidem start/end/cancel. Não converter frames em dano ou Mastery, não inferir compatibilidade Epic Fight. NO_MUTATION; QA carregamento, blending, sync e integração física."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/spell-animation-holders.md",
+          "reason": "Fontes textuais Ace e ficha anterior SHA-256 conferidos com manifesto. Host https://github.com/iron431/Irons-Spells-n-Spellbooks/blob/3d6165c75f374e2924016201699f4aa1f573baea/src/main/java/io/redspace/ironsspellbooks/api/util/AnimationHolder.java ; 27 IDs confrontados com asset. Sem inferir execução física ou equivalência binária."
+        }
+      }
+    },
     "✅-aces-spell-utils/examples/example_curio.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",

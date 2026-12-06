@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 12/21.**
+**Homologadas para perks (somente fichas detectadas): 13/21.**
 
-**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 57.1%`
+**Barra dos contratos técnicos estáticos:** `████████████░░░░░░░░ 61.9%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -40,7 +40,7 @@
 | ✅ | Passive Ability Spellbooks | [ficha/passive-ability-spellbooks.md](passive-ability-spellbooks.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Passive Cooldown Curios | [ficha/passive-cooldown-curios.md](passive-cooldown-curios.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Roar Command Visual Triggers | [ficha/roar-command-visual-triggers.md](roar-command-visual-triggers.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Spell Animation Holders | [ficha/spell-animation-holders.md](spell-animation-holders.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Spell Animation Holders | [ficha/spell-animation-holders.md](spell-animation-holders.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Summon Spell Helper | [ficha/summon-spell-helper.md](summon-spell-helper.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Unused Summon Template | [ficha/unused-summon-template.md](unused-summon-template.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Vfx Client Payloads | [ficha/vfx-client-payloads.md](vfx-client-payloads.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |

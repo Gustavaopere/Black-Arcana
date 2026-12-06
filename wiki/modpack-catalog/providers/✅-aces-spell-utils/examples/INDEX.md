@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 10/28.**
+**Homologadas para perks (somente fichas detectadas): 12/28.**
 
-**Barra dos contratos técnicos estáticos:** `███████░░░░░░░░░░░░░ 35.7%`
+**Barra dos contratos técnicos estáticos:** `████████░░░░░░░░░░░░ 42.9%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -24,8 +24,8 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ✅ | Example Ap Magic Sword | [ficha/example_ap_magic_sword.md](example_ap_magic_sword.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Example Ap Sword | [ficha/example_ap_sword.md](example_ap_sword.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Example Ap Magic Sword | [ficha/example_ap_magic_sword.md](example_ap_magic_sword.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Example Ap Sword | [ficha/example_ap_sword.md](example_ap_sword.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Armor Boots | [ficha/example_armor_boots.md](example_armor_boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Armor Chestplate | [ficha/example_armor_chestplate.md](example_armor_chestplate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Armor Helmet | [ficha/example_armor_helmet.md](example_armor_helmet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

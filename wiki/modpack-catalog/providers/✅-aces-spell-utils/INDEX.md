@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 78/118.**
+**Homologadas para perks (somente fichas detectadas): 81/118.**
 
-**Barra dos contratos técnicos estáticos:** `█████████████░░░░░░░ 66.1%`
+**Barra dos contratos técnicos estáticos:** `█████████████░░░░░░░ 68.6%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -52,8 +52,8 @@
 | ✅ | Hydro Magic | [damage-types/hydro_magic.md](damage-types/hydro_magic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ritual Magic | [damage-types/ritual_magic.md](damage-types/ritual_magic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Technomancy Magic | [damage-types/technomancy_magic.md](damage-types/technomancy_magic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Example Ap Magic Sword | [examples/example_ap_magic_sword.md](examples/example_ap_magic_sword.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Example Ap Sword | [examples/example_ap_sword.md](examples/example_ap_sword.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Example Ap Magic Sword | [examples/example_ap_magic_sword.md](examples/example_ap_magic_sword.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Example Ap Sword | [examples/example_ap_sword.md](examples/example_ap_sword.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Armor Boots | [examples/example_armor_boots.md](examples/example_armor_boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Armor Chestplate | [examples/example_armor_chestplate.md](examples/example_armor_chestplate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Armor Helmet | [examples/example_armor_helmet.md](examples/example_armor_helmet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -118,7 +118,7 @@
 | ✅ | Passive Ability Spellbooks | [systems/passive-ability-spellbooks.md](systems/passive-ability-spellbooks.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Passive Cooldown Curios | [systems/passive-cooldown-curios.md](systems/passive-cooldown-curios.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Roar Command Visual Triggers | [systems/roar-command-visual-triggers.md](systems/roar-command-visual-triggers.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Spell Animation Holders | [systems/spell-animation-holders.md](systems/spell-animation-holders.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Spell Animation Holders | [systems/spell-animation-holders.md](systems/spell-animation-holders.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Summon Spell Helper | [systems/summon-spell-helper.md](systems/summon-spell-helper.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Unused Summon Template | [systems/unused-summon-template.md](systems/unused-summon-template.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Vfx Client Payloads | [systems/vfx-client-payloads.md](systems/vfx-client-payloads.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -151,13 +151,13 @@
 | ✅ | Attributes | 19/19 (100.0%) | 18 | [Abrir índice](attributes/INDEX.md) |
 | ✅ | Config | 5/5 (100.0%) | 5 | [Abrir índice](config/INDEX.md) |
 | ✅ | Damage Types | 3/3 (100.0%) | 3 | [Abrir índice](damage-types/INDEX.md) |
-| ✅ | Examples | 28/28 (100.0%) | 10 | [Abrir índice](examples/INDEX.md) |
+| ✅ | Examples | 28/28 (100.0%) | 12 | [Abrir índice](examples/INDEX.md) |
 | ✅ | Mixins | 2/2 (100.0%) | 2 | [Abrir índice](mixins/INDEX.md) |
 | ✅ | Particles | 1/1 (100.0%) | 0 | [Abrir índice](particles/INDEX.md) |
 | ✅ | Payloads | 8/8 (100.0%) | 2 | [Abrir índice](payloads/INDEX.md) |
 | ✅ | Rarities | 8/8 (100.0%) | 8 | [Abrir índice](rarities/INDEX.md) |
 | ✅ | Schools | 3/3 (100.0%) | 3 | [Abrir índice](schools/INDEX.md) |
-| ✅ | Systems | 21/21 (100.0%) | 12 | [Abrir índice](systems/INDEX.md) |
+| ✅ | Systems | 21/21 (100.0%) | 13 | [Abrir índice](systems/INDEX.md) |
 | ✅ | Tags | 14/14 (100.0%) | 14 | [Abrir índice](tags/INDEX.md) |
 | ✅ | Vfx Runtime | 5/5 (100.0%) | 0 | [Abrir índice](vfx-runtime/INDEX.md) |
 
