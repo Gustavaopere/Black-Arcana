@@ -1,10 +1,18 @@
 # Vindicator Overworld — Invader
 
-**⚠️ Contrato técnico parcial — Apotheosis 8.9.0.**
+**✅ Contrato técnico estático — Apotheosis 8.9.0, fonte pinada e identidade física prévia, sem nova paridade binária comprovada.**
 
 ## Identidade e proveniência
 
 Registry apothic_invaders, codec `apotheosis:invader`, ID `apotheosis:overworld/vindicator`, entidade `minecraft:vindicator`. [JSON 8.9.0](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/generated/resources/data/apotheosis/apothic_invaders/overworld/vindicator.json), blob d550c460df9527551210f2b23c75f57397275f7f idêntico à 8.8.0. JAR SHA-1 físico anteriormente registrado 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, Minecraft 1.21.1 / NeoForge / Java 21. [Delta](../INVADERS-8.9.0.md), [cadeia histórica](../INVADERS-8.8.0.md).
+
+## Contrato vigente — 8.9.0
+
+[Geração, loot e atributos AA](../INVADERS-RANGED-8.9.0.md), [ataque melee e gear sets](../INVADERS-MELEE-CASTERS-8.9.0.md), [gear Pinnacle](../ELITES-8.9.0.md), [atributos e mitigação](../ROYALTY-8.9.0.md). JAR 8.9.0 SHA-256 previamente registrado `23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e`; modlist e dossiê ainda 8.8.0. Contrato da fonte 8.9.0, não comprovação de runtime instalado. NeoForge 21.1.250 como referência histórica, Java 21. Sem finalizeSpawn executado, suporte/montaria, mana ou charges próprias.
+
+[Proveniência dos consumidores](../INVADERS-PHANTOM-VINDICATOR-ZOMBIFIED-8.9.0.md).
+
+**Ataque e targeting.** VindicatorEntity.initGoals: MeleeAttackGoal(this,1.0,false) prioridade 4, RevengeGoal de raiders, alvos PlayerEntity, MerchantEntity e IronGolemEntity. ActiveTargetGoal usa follow_range como distância-base, predicado attackable/visão, AABB expandida horizontalmente pela distância e verticalmente 4 para não jogadores; jogadores pela busca closestPlayer. Reciprocidade default 10 convertida por toGoalTicks. IllagerEntity.canTarget rejeita MerchantEntity bebê; isTeammate considera ILLAGER_FRIENDS sem equipes explícitas. Invader.initBoss remove do goalSelector classe alvo exata Villager; não comprova remoção do targetSelector MerchantEntity. TargetGoal Johnny prioridade 4, LivingEntity::isMobOrPlayer, visão/navegação, sem sorteio de busca; exige flag johnny. NBT Johnny e setCustomName exatamente "Johnny" ativam essa variante; nome gerado não garante o ramo. NeoForge pode cancelar/substituir setTarget. Ataque único, sem projétil/status próprio; MeleeAttackGoal cooldown 20 ticks, attack box e visão, MobEntity.tryAttack lê atributo vivo, mobAttack(this), encantamentos e consequências condicionadas à aceitação. HP24, mov .35, follow12, attack5; mythic isolado 5*(1+.7..1.05)=8.5..10.25 pré-gear. Não é dano líquido. Gear melee por tier; initEquipment nativo (iron axe fora de raid) não executado pelo createBoss, não garantir machado. Navegação por portas condicionada a raid ativa, BreakDoorGoal dificuldade NORMAL/HARD, tentativa nextInt(toGoalTicks(10))==0 e super; LongDoorInteractGoal exige raid. Não é spell de destruição; gates do host continuam. Johnny salvo quando true; gear/atributos persistem pela cadeia nativa.
 
 ## Ativação, targeting e custos
 
@@ -70,6 +78,6 @@ Efeitos `[{"amplifier":1,"effect":"minecraft:fire_resistance"}]`; duração soli
 
 Invader.initBoss marca apoth.boss/apoth.boss.rarity, restaura vida, glow condicional, equipamento e appendBonusLoot. AutoAggro define target inicial se configurado; jogador de contexto não é owner de dano. Pontos observáveis: trySpawnInvader, createBoss/initBoss, RandomAttributeModifier.apply, modifyBossItem. NO_MUTATION.
 
-## Lacunas e validação
+## Validação e limites
 
-JSON oficial lido, blob confrontado com inventário diferencial. Falta fechar consumidor de ataque/IA de `minecraft:vindicator`, alcance, dano, tipo, autoria, status, projétil e cooldown quando aplicáveis, gear/loot e atributos específicos. Não certificada. Sem QA física, hook NOT_VERIFIED, QA NOT_TESTED.
+JSON idêntico entre releases; consumidores e fronteiras do contrato stock rastreados em fontes pinadas. [Evidência e reprodução](../INVADERS-PHANTOM-VINDICATOR-ZOMBIFIED-8.9.0.md). Não se certifica dano efetivamente aceito, comportamento de mixins externos, configuração carregada, instalação atual ou hook mutador. `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY` / `STATIC_TECHNICAL_CATALOG_ONLY` / `NO_MUTATION` / `NOT_VERIFIED` / `NOT_TESTED`.

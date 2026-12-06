@@ -1,10 +1,20 @@
 # Zombified Piglin The Nether — Invader
 
-**⚠️ Contrato técnico parcial — Apotheosis 8.9.0.**
+**✅ Contrato técnico estático — Apotheosis 8.9.0, fonte pinada e identidade física prévia, sem nova paridade binária comprovada.**
 
 ## Identidade e proveniência
 
 Registry apothic_invaders, codec `apotheosis:invader`, ID `apotheosis:the_nether/zombified_piglin`, entidade `minecraft:zombified_piglin`. [JSON 8.9.0](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/generated/resources/data/apotheosis/apothic_invaders/the_nether/zombified_piglin.json), blob be03b59590b56ff7c63d815b9bb0f9b6dab8a744 idêntico à 8.8.0. JAR SHA-1 físico anteriormente registrado 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, Minecraft 1.21.1 / NeoForge / Java 21. [Delta](../INVADERS-8.9.0.md), [cadeia histórica](../INVADERS-8.8.0.md).
+
+## Contrato vigente — 8.9.0
+
+[Geração, loot e atributos AA](../INVADERS-RANGED-8.9.0.md), [ataque melee e gear sets](../INVADERS-MELEE-CASTERS-8.9.0.md), [gear Pinnacle](../ELITES-8.9.0.md), [atributos e mitigação](../ROYALTY-8.9.0.md). JAR 8.9.0 SHA-256 previamente registrado `23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e`; modlist e dossiê ainda 8.8.0. Contrato da fonte 8.9.0, não comprovação de runtime instalado. NeoForge 21.1.250 como referência histórica, Java 21. Sem finalizeSpawn executado, suporte/montaria, mana ou charges próprias.
+
+[Proveniência dos consumidores](../INVADERS-PHANTOM-VINDICATOR-ZOMBIFIED-8.9.0.md).
+
+**Ataque.** ZombifiedPiglinEntity.initCustomGoals: ZombieAttackGoal(this,1.0,false), vingança em grupo, ActiveTargetGoal(PlayerEntity,10,true,false,this::shouldAngerAt) e UniversalAngerGoal. Base attack5, mov .23, reforços 0, demais bases herdadas de Zombie. MeleeAttackGoal cooldown20, interseção da attack box e visão. ZombieEntity.tryAttack delega MobEntity.tryAttack: atributo vivo, mobAttack(this), encantamentos e efeitos condicionados à aceitação; se aceito, mão principal vazia, mob em fogo e nextFloat<localDifficulty*.3, solicita ignição por 2*(int)localDifficulty segundos. Sem projétil próprio. Mythic isolado 5*(1+.7..1.05)=8.5..10.25 pré-gear/mitigação. Gear melee por tier, não espada dourada garantida do initialize (não executado). canConvertInWater=false; conversão de aldeão em zombie villager herdada, Normal (1/2) ou Hard, canLivingConvert cancelável e onLivingConvert após sucesso; não presumir transferência do boss.
+
+**Raiva, targeting e persistência.** mobTick adiciona temporariamente minecraft:attacking +.05 ADD_VALUE se adulto, angerTime>0 e modifier ausente; remove ao cessar raiva. tickAngerLogic(server,true) sincroniza UUID com alvo, sorteia 20–39s quando muda; não decrementa enquanto alvo jogador e persistência true; alvo morto/ausente com UUID de mob resolvido pode encerrar, ao zerar limpa alvo/UUID/attacker. shouldAngerAt exige canTarget e UUID correspondente, ou jogador sob UNIVERSAL_ANGER, raiva positiva e UUID nulo. FORGIVE_DEAD_PLAYERS condiciona forgive. Com alvo, tickAngerPassing rearma 4–6s; se visível, busca zombified piglins em box a partir da posição expandida (follow_range vivo,10,follow_range), exclui si/espectadores, exige target nulo e não aliado do alvo; chama setTarget, evento NeoForge cancelável/substituível. Não transfere dano nem estado de invader, sem AOE ofensivo próprio. NBT AngerTime, AngryAt(UUID) por Angerable.readAngerFromNbt com resolução no servidor; cooldown da propagação e som não persistidos na rotina específica. NBT IsBaby não fornecido pelo perfil; não presume bebê. Player de contexto não é owner de dano.
 
 ## Ativação, targeting e custos
 
@@ -70,6 +80,6 @@ Efeitos `[{"amplifier":1,"effect":"minecraft:fire_resistance"}]`; duração soli
 
 Invader.initBoss marca apoth.boss/apoth.boss.rarity, restaura vida, glow condicional, equipamento e appendBonusLoot. AutoAggro define target inicial se configurado; jogador de contexto não é owner de dano. Pontos observáveis: trySpawnInvader, createBoss/initBoss, RandomAttributeModifier.apply, modifyBossItem. NO_MUTATION.
 
-## Lacunas e validação
+## Validação e limites
 
-JSON oficial lido, blob confrontado com inventário diferencial. Falta fechar consumidor de ataque/IA de `minecraft:zombified_piglin`, alcance, dano, tipo, autoria, status, projétil e cooldown quando aplicáveis, gear/loot e atributos específicos. Não certificada. Sem QA física, hook NOT_VERIFIED, QA NOT_TESTED.
+JSON idêntico entre releases; consumidores e fronteiras do contrato stock rastreados em fontes pinadas. [Evidência e reprodução](../INVADERS-PHANTOM-VINDICATOR-ZOMBIFIED-8.9.0.md). Não se certifica dano efetivamente aceito, comportamento de mixins externos, configuração carregada, instalação atual ou hook mutador. `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY` / `STATIC_TECHNICAL_CATALOG_ONLY` / `NO_MUTATION` / `NOT_VERIFIED` / `NOT_TESTED`.
