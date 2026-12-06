@@ -37791,40 +37791,41 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.8.0",
-      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
-      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato estático do perfil ou Augmentation stock na fonte pinada; sem paridade binária ou configuração física.",
+      "scope_note": "Perfil stock 8.9.0; fonte oficial, identidade física anterior, comparação diferencial e AE 1.6.4. Sem paridade binária ou configuração instalada.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/world-tiers/pinnacle.md",
-          "reason": "Identidade stock e recurso/enum na revisão fixada."
+          "reason": "Enum, identidade stock, versão e proveniência física anterior delimitada."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/world-tiers/pinnacle.md",
-          "reason": "Gatilhos, despacho e consequências nativas delimitados."
+          "reason": "Seleção de tier, aplicação e remoção de ajustes, consumidores externos e efeitos documentados."
         },
         "parameters": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/world-tiers/pinnacle.md",
-          "reason": "Parâmetros stock e fórmulas de seleção/composição."
+          "reason": "Tabelas individuais, pesos e fórmulas stock; cap isolado e limites de Eterna."
         },
         "targeting": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/world-tiers/pinnacle.md",
-          "reason": "Receptor, contexto, filtros e autoridade nativa."
+          "reason": "Jogador, mobs elegíveis, filtros do contexto e autoridade do dispatcher."
         },
         "costs": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/world-tiers/pinnacle.md",
-          "reason": "Gates de ativação e custos inexistentes justificados."
+          "reason": "Gates de progressão e custos de cast inexistentes explicitados."
         },
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/world-tiers/pinnacle.md",
-          "reason": "Fronteiras observáveis e NO_MUTATION explícitos."
+          "reason": "Pontos observáveis, fronteiras e política NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/WORLD-TIERS-8.8.0.md",
-          "reason": "Dossiê compartilhado com blobs e fontes pinadas."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/WORLD-TIERS-8.9.0.md",
+          "reason": "Comparação oficial de blobs/diffs, consumidor Eterna e dependências com proveniência."
         }
       }
     },
@@ -38910,6 +38911,174 @@
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/EXACT-5.1-RITUAL-ALTAR.md",
           "reason": "Exact stock recipe, class and typed factories and native station bytecode replay."
+        }
+      }
+    },
+    "✅-apotheosis/world-tiers/ascent.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Perfil stock 8.9.0; fonte oficial, identidade física anterior, comparação diferencial e AE 1.6.4. Sem paridade binária ou configuração instalada.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/world-tiers/ascent.md",
+          "reason": "Enum, identidade stock, versão e proveniência física anterior delimitada."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/world-tiers/ascent.md",
+          "reason": "Seleção de tier, aplicação e remoção de ajustes, consumidores externos e efeitos documentados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/world-tiers/ascent.md",
+          "reason": "Tabelas individuais, pesos e fórmulas stock; cap isolado e limites de Eterna."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/world-tiers/ascent.md",
+          "reason": "Jogador, mobs elegíveis, filtros do contexto e autoridade do dispatcher."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/world-tiers/ascent.md",
+          "reason": "Gates de progressão e custos de cast inexistentes explicitados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/world-tiers/ascent.md",
+          "reason": "Pontos observáveis, fronteiras e política NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/WORLD-TIERS-8.9.0.md",
+          "reason": "Comparação oficial de blobs/diffs, consumidor Eterna e dependências com proveniência."
+        }
+      }
+    },
+    "✅-apotheosis/world-tiers/frontier.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Perfil stock 8.9.0; fonte oficial, identidade física anterior, comparação diferencial e AE 1.6.4. Sem paridade binária ou configuração instalada.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/world-tiers/frontier.md",
+          "reason": "Enum, identidade stock, versão e proveniência física anterior delimitada."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/world-tiers/frontier.md",
+          "reason": "Seleção de tier, aplicação e remoção de ajustes, consumidores externos e efeitos documentados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/world-tiers/frontier.md",
+          "reason": "Tabelas individuais, pesos e fórmulas stock; cap isolado e limites de Eterna."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/world-tiers/frontier.md",
+          "reason": "Jogador, mobs elegíveis, filtros do contexto e autoridade do dispatcher."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/world-tiers/frontier.md",
+          "reason": "Gates de progressão e custos de cast inexistentes explicitados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/world-tiers/frontier.md",
+          "reason": "Pontos observáveis, fronteiras e política NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/WORLD-TIERS-8.9.0.md",
+          "reason": "Comparação oficial de blobs/diffs, consumidor Eterna e dependências com proveniência."
+        }
+      }
+    },
+    "✅-apotheosis/world-tiers/haven.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Perfil stock 8.9.0; fonte oficial, identidade física anterior, comparação diferencial e AE 1.6.4. Sem paridade binária ou configuração instalada.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/world-tiers/haven.md",
+          "reason": "Enum, identidade stock, versão e proveniência física anterior delimitada."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/world-tiers/haven.md",
+          "reason": "Seleção de tier, aplicação e remoção de ajustes, consumidores externos e efeitos documentados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/world-tiers/haven.md",
+          "reason": "Tabelas individuais, pesos e fórmulas stock; cap isolado e limites de Eterna."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/world-tiers/haven.md",
+          "reason": "Jogador, mobs elegíveis, filtros do contexto e autoridade do dispatcher."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/world-tiers/haven.md",
+          "reason": "Gates de progressão e custos de cast inexistentes explicitados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/world-tiers/haven.md",
+          "reason": "Pontos observáveis, fronteiras e política NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/WORLD-TIERS-8.9.0.md",
+          "reason": "Comparação oficial de blobs/diffs, consumidor Eterna e dependências com proveniência."
+        }
+      }
+    },
+    "✅-apotheosis/world-tiers/summit.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Perfil stock 8.9.0; fonte oficial, identidade física anterior, comparação diferencial e AE 1.6.4. Sem paridade binária ou configuração instalada.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/world-tiers/summit.md",
+          "reason": "Enum, identidade stock, versão e proveniência física anterior delimitada."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/world-tiers/summit.md",
+          "reason": "Seleção de tier, aplicação e remoção de ajustes, consumidores externos e efeitos documentados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/world-tiers/summit.md",
+          "reason": "Tabelas individuais, pesos e fórmulas stock; cap isolado e limites de Eterna."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/world-tiers/summit.md",
+          "reason": "Jogador, mobs elegíveis, filtros do contexto e autoridade do dispatcher."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/world-tiers/summit.md",
+          "reason": "Gates de progressão e custos de cast inexistentes explicitados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/world-tiers/summit.md",
+          "reason": "Pontos observáveis, fronteiras e política NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/WORLD-TIERS-8.9.0.md",
+          "reason": "Comparação oficial de blobs/diffs, consumidor Eterna e dependências com proveniência."
         }
       }
     }

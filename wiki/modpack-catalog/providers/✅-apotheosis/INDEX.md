@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 128/143.**
+**Fichas catalogadas (somente fichas detectadas): 132/143.**
 
-**Barra das fichas catalogadas:** `█████████████████░░░ 89.5%`
+**Barra das fichas catalogadas:** `██████████████████░░ 92.3%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 128/143.**
+**Homologadas para perks (somente fichas detectadas): 132/143.**
 
-**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 89.5%`
+**Barra dos contratos técnicos estáticos:** `██████████████████░░ 92.3%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -160,11 +160,11 @@
 | ✅ | Mythic | [rarities/mythic.md](rarities/mythic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rare | [rarities/rare.md](rarities/rare.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Uncommon | [rarities/uncommon.md](rarities/uncommon.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ascent | [world-tiers/ascent.md](world-tiers/ascent.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Frontier | [world-tiers/frontier.md](world-tiers/frontier.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Haven | [world-tiers/haven.md](world-tiers/haven.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ascent | [world-tiers/ascent.md](world-tiers/ascent.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Frontier | [world-tiers/frontier.md](world-tiers/frontier.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Haven | [world-tiers/haven.md](world-tiers/haven.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Pinnacle | [world-tiers/pinnacle.md](world-tiers/pinnacle.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Summit | [world-tiers/summit.md](world-tiers/summit.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Summit | [world-tiers/summit.md](world-tiers/summit.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
@@ -176,7 +176,7 @@
 | ⚠️ | Gems | 18/23 (78.3%) | 18 | [Abrir índice](gems/INDEX.md) |
 | ⚠️ | Invaders | 0/6 (0.0%) | 0 | [Abrir índice](invaders/INDEX.md) |
 | ✅ | Rarities | 5/5 (100.0%) | 5 | [Abrir índice](rarities/INDEX.md) |
-| ⚠️ | World Tiers | 1/5 (20.0%) | 1 | [Abrir índice](world-tiers/INDEX.md) |
+| ✅ | World Tiers | 5/5 (100.0%) | 5 | [Abrir índice](world-tiers/INDEX.md) |
 
 ## Critério do ✅
 
