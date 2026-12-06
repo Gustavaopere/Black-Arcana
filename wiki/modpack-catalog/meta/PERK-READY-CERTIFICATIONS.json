@@ -39899,6 +39899,476 @@
           "reason": "Fonte fixada, crosswalk individual e proveniência do publisher; sem equivalência binária ou QA física."
         }
       }
+    },
+    "✅-aeromancy-additions/items/air-staff.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "1.2.8",
+      "artifact_sha1": "dee32c9fa84a9b3796e39846608f8f77591ea56f",
+      "artifact_sha256": "b2dad354467a2cf1a92519ba68c8e2c32807a976d7b235132d625b7f0f90eea8",
+      "artifact_size_bytes": 753884,
+      "source_revision": "snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato técnico estático da fonte fixada da release 1.2.8, sem prova de equivalência de métodos compilados ou identidade instalada; recursos publicados conforme crosswalk. Nenhuma mutação, configuração efetiva ou QA física homologada.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/air-staff.md",
+          "reason": "AAItems AIR_STAFF, StaffItem e receita publicada."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/air-staff.md",
+          "reason": "Cinco atributos passivos quando equipado na mão principal, sem spell embutido."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/air-staff.md",
+          "reason": "Pilha 1 RARE; +2 dano, -3 velocidade, +0.15 Wind, +0.05 potência geral, -0.25 gravidade; operações documentadas."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/air-staff.md",
+          "reason": "MAINHAND exclusivamente; flight_light computa peso zero."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/air-staff.md",
+          "reason": "4 Magic Cloth, 2 Stick, 1 Wind Rune; não executa cast próprio."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/air-staff.md",
+          "reason": "Modificadores de atributo e tags; composição efetiva no host, sem mutação."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/SOURCE-CONTRACTS-1.2.8.md",
+          "reason": "Fonte fixada, crosswalk individual e recursos publisher; sem equivalência binária ou QA física."
+        }
+      }
+    },
+    "✅-aeromancy-additions/items/updraft-tome.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "1.2.8",
+      "artifact_sha1": "dee32c9fa84a9b3796e39846608f8f77591ea56f",
+      "artifact_sha256": "b2dad354467a2cf1a92519ba68c8e2c32807a976d7b235132d625b7f0f90eea8",
+      "artifact_size_bytes": 753884,
+      "source_revision": "snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato técnico estático da fonte fixada da release 1.2.8, sem prova de equivalência de métodos compilados ou identidade instalada; recursos publicados conforme crosswalk. Nenhuma mutação, configuração efetiva ou QA física homologada.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/updraft-tome.md",
+          "reason": "AAItems UPDRAFT_TOME, UniqueSpellBook e loot modifier publicado."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/updraft-tome.md",
+          "reason": "Preset Updraft V bloqueado e sete slots adicionais; bônus Curios spellbook."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/updraft-tome.md",
+          "reason": "8 slots no host 3.16.3, +0.10 Wind ADD_MULTIPLIED_BASE e +200 Max Mana ADD_VALUE."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/updraft-tome.md",
+          "reason": "Slot Curios spellbook; container mustEquip e spellWheel true; alvo de cast do spell separado."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/updraft-tome.md",
+          "reason": "Loot adicional Ominous Vault 2/9 condicional; Updraft V 160 vezes multiplicador de mana no host, não gratuito."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/updraft-tome.md",
+          "reason": "UniqueSpellBook e CurioBaseItem host fixado; loot e settlement condicionados ao host."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/SOURCE-CONTRACTS-1.2.8.md",
+          "reason": "Fonte fixada, crosswalk individual e recursos publisher; sem equivalência binária ou QA física."
+        }
+      }
+    },
+    "✅-aeromancy-additions/items/wind-rune.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "1.2.8",
+      "artifact_sha1": "dee32c9fa84a9b3796e39846608f8f77591ea56f",
+      "artifact_sha256": "b2dad354467a2cf1a92519ba68c8e2c32807a976d7b235132d625b7f0f90eea8",
+      "artifact_size_bytes": 753884,
+      "source_revision": "snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato técnico estático da fonte fixada da release 1.2.8, sem prova de equivalência de métodos compilados ou identidade instalada; recursos publicados conforme crosswalk. Nenhuma mutação, configuração efetiva ou QA física homologada.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/wind-rune.md",
+          "reason": "AAItems WIND_RUNE, Item e recipe JSON publicados."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/wind-rune.md",
+          "reason": "Material sem uso ativo; ingrediente de itens e template de smithing."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/wind-rune.md",
+          "reason": "Pilha 64; uma Rune por 8 Breeze Rods e 1 Blank Rune; tag inscribed_rune."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/wind-rune.md",
+          "reason": "Sem alvo de combate; consumidores são receita e material Jewelry."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/wind-rune.md",
+          "reason": "8 Breeze Rods + 1 Blank Rune; nenhum custo de mana próprio."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/wind-rune.md",
+          "reason": "A distinção entre Wind Rune, Breeze Rod como foco e material Jewelry impede duplicação."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/SOURCE-CONTRACTS-1.2.8.md",
+          "reason": "Fonte fixada, crosswalk individual e recursos publisher; sem equivalência binária ou QA física."
+        }
+      }
+    },
+    "✅-aeromancy-additions/items/wind-sword.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "1.2.8",
+      "artifact_sha1": "dee32c9fa84a9b3796e39846608f8f77591ea56f",
+      "artifact_sha256": "b2dad354467a2cf1a92519ba68c8e2c32807a976d7b235132d625b7f0f90eea8",
+      "artifact_size_bytes": 753884,
+      "source_revision": "snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato técnico estático da fonte fixada da release 1.2.8, sem prova de equivalência de métodos compilados ou identidade instalada; recursos publicados conforme crosswalk. Nenhuma mutação, configuração efetiva ou QA física homologada.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/wind-sword.md",
+          "reason": "AAItems WIND_SWORD, MagicSwordItem e recipe publicado."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/wind-sword.md",
+          "reason": "Preset Wind Blade X locked e atributos MAINHAND."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/wind-sword.md",
+          "reason": "Tier Diamond, EPIC, +4 dano, -2 velocidade, +1.5 knockback, +0.1 Wind; 1 slot no host."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/wind-sword.md",
+          "reason": "MAINHAND para atributos; container mustEquip=false não comprova todos os caminhos de cast."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/wind-sword.md",
+          "reason": "3 Breeze Rods + Weapon Parts + Wind Rune; Wind Blade X 28 vezes manaMultiplier no host."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/wind-sword.md",
+          "reason": "Host MagicSwordItem inicializa container; não presume cast gratuito ou hook de dano."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/SOURCE-CONTRACTS-1.2.8.md",
+          "reason": "Fonte fixada, crosswalk individual e recursos publisher; sem equivalência binária ou QA física."
+        }
+      }
+    },
+    "✅-aeromancy-additions/items/wind-upgrade-orb.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "1.2.8",
+      "artifact_sha1": "dee32c9fa84a9b3796e39846608f8f77591ea56f",
+      "artifact_sha256": "b2dad354467a2cf1a92519ba68c8e2c32807a976d7b235132d625b7f0f90eea8",
+      "artifact_size_bytes": 753884,
+      "source_revision": "snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato técnico estático da fonte fixada da release 1.2.8, sem prova de equivalência de métodos compilados ou identidade instalada; recursos publicados conforme crosswalk. Nenhuma mutação, configuração efetiva ou QA física homologada.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/wind-upgrade-orb.md",
+          "reason": "AAItems WIND_UPGRADE_ORB e tipo de componente UpgradeOrbType."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/wind-upgrade-orb.md",
+          "reason": "Item material de upgrade; não concede bônus em inventário."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/wind-upgrade-orb.md",
+          "reason": "Pilha 64 UNCOMMON; 0.05 ADD_MULTIPLIED_BASE no tipo de upgrade associado."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/wind-upgrade-orb.md",
+          "reason": "Alvo elegível, slots e bancada pertencem ao host; sem aplicação autônoma."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/wind-upgrade-orb.md",
+          "reason": "8 Wind Runes + Upgrade Orb; consumo de aplicação pelo host."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/wind-upgrade-orb.md",
+          "reason": "Registry de tipo distinto do atributo e do item; sem inferir aplicação ilimitada."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/SOURCE-CONTRACTS-1.2.8.md",
+          "reason": "Fonte fixada, crosswalk individual e recursos publisher; sem equivalência binária ou QA física."
+        }
+      }
+    },
+    "✅-aeromancy-additions/schools/wind.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "1.2.8",
+      "artifact_sha1": "dee32c9fa84a9b3796e39846608f8f77591ea56f",
+      "artifact_sha256": "b2dad354467a2cf1a92519ba68c8e2c32807a976d7b235132d625b7f0f90eea8",
+      "artifact_size_bytes": 753884,
+      "source_revision": "snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato técnico estático da fonte fixada da release 1.2.8, sem prova de equivalência de métodos compilados ou identidade instalada; recursos publicados conforme crosswalk. Nenhuma mutação, configuração efetiva ou QA física homologada.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/schools/wind.md",
+          "reason": "AASpells SchoolType wind e vínculos de atributos, som, foco e dano."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/schools/wind.md",
+          "reason": "Escola agrupa dez spells e configura atributos; override de Gust é dado host."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/schools/wind.md",
+          "reason": "Cor 0xa3b6ff; fallback de atributos 1; fórmula host basePower+powerPerLevel*(L-1), multiplicadores documentados."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/schools/wind.md",
+          "reason": "Atributos concedidos a PLAYER; não implica resistência a todo dano vanilla ou asfixia."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/schools/wind.md",
+          "reason": "Foco Breeze Rod; aprendizado, loot, mana e cooldown no host."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/schools/wind.md",
+          "reason": "SchoolRegistry host e datapack Gust; não criar décima primeira raiz Aero."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/SOURCE-CONTRACTS-1.2.8.md",
+          "reason": "Fonte fixada, crosswalk individual e recursos publisher; sem equivalência binária ou QA física."
+        }
+      }
+    },
+    "✅-aeromancy-additions/items/windmaker-boots.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "1.2.8",
+      "artifact_sha1": "dee32c9fa84a9b3796e39846608f8f77591ea56f",
+      "artifact_sha256": "b2dad354467a2cf1a92519ba68c8e2c32807a976d7b235132d625b7f0f90eea8",
+      "artifact_size_bytes": 753884,
+      "source_revision": "snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato técnico estático da fonte fixada da release 1.2.8, sem prova de equivalência de métodos compilados ou identidade instalada; recursos publicados conforme crosswalk. Nenhuma mutação, configuração efetiva ou QA física homologada.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/windmaker-boots.md",
+          "reason": "AAItems windmaker_boots, WindmakerRobeItem e material SCHOOL host."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/windmaker-boots.md",
+          "reason": "Passivos da peça equipada e peso zero em Flight; sem container de imbuing inicializado no slot."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/windmaker-boots.md",
+          "reason": "Durability getDurability(37); host +3 Armor, +125 Mana, +0.10 Wind e +0.05 Spell Power, sem toughness positivo."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/windmaker-boots.md",
+          "reason": "Atributos exclusivamente no slot FEET; não concede Flight por vestir."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/windmaker-boots.md",
+          "reason": "Smithing minecraft:windmaker_boots: 1 Wind Rune, 1 wizard_boots, addition vazia; sem cast gratuito."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/windmaker-boots.md",
+          "reason": "SchoolAttributes, ImbuableChestplateArmorItem e renderer host; sem bônus de set extra Aero."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/SOURCE-CONTRACTS-1.2.8.md",
+          "reason": "Fonte fixada, crosswalk individual e recursos publisher; sem equivalência binária ou QA física."
+        }
+      }
+    },
+    "✅-aeromancy-additions/items/windmaker-headpiece.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "1.2.8",
+      "artifact_sha1": "dee32c9fa84a9b3796e39846608f8f77591ea56f",
+      "artifact_sha256": "b2dad354467a2cf1a92519ba68c8e2c32807a976d7b235132d625b7f0f90eea8",
+      "artifact_size_bytes": 753884,
+      "source_revision": "snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato técnico estático da fonte fixada da release 1.2.8, sem prova de equivalência de métodos compilados ou identidade instalada; recursos publicados conforme crosswalk. Nenhuma mutação, configuração efetiva ou QA física homologada.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/windmaker-headpiece.md",
+          "reason": "AAItems windmaker_headpiece, WindmakerRobeItem e material SCHOOL host."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/windmaker-headpiece.md",
+          "reason": "Passivos da peça equipada e peso zero em Flight; sem container de imbuing inicializado no slot."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/windmaker-headpiece.md",
+          "reason": "Durability getDurability(37); host +3 Armor, +125 Mana, +0.10 Wind e +0.05 Spell Power, sem toughness positivo."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/windmaker-headpiece.md",
+          "reason": "Atributos exclusivamente no slot HEAD; não concede Flight por vestir."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/windmaker-headpiece.md",
+          "reason": "Smithing minecraft:windmaker_headpiece: 1 Wind Rune, 1 wizard_helmet, addition vazia; sem cast gratuito."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/windmaker-headpiece.md",
+          "reason": "SchoolAttributes, ImbuableChestplateArmorItem e renderer host; sem bônus de set extra Aero."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/SOURCE-CONTRACTS-1.2.8.md",
+          "reason": "Fonte fixada, crosswalk individual e recursos publisher; sem equivalência binária ou QA física."
+        }
+      }
+    },
+    "✅-aeromancy-additions/items/windmaker-leggings.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "1.2.8",
+      "artifact_sha1": "dee32c9fa84a9b3796e39846608f8f77591ea56f",
+      "artifact_sha256": "b2dad354467a2cf1a92519ba68c8e2c32807a976d7b235132d625b7f0f90eea8",
+      "artifact_size_bytes": 753884,
+      "source_revision": "snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato técnico estático da fonte fixada da release 1.2.8, sem prova de equivalência de métodos compilados ou identidade instalada; recursos publicados conforme crosswalk. Nenhuma mutação, configuração efetiva ou QA física homologada.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/windmaker-leggings.md",
+          "reason": "AAItems windmaker_leggings, WindmakerRobeItem e material SCHOOL host."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/windmaker-leggings.md",
+          "reason": "Passivos da peça equipada e peso zero em Flight; sem container de imbuing inicializado no slot."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/windmaker-leggings.md",
+          "reason": "Durability getDurability(37); host +6 Armor, +125 Mana, +0.10 Wind e +0.05 Spell Power, sem toughness positivo."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/windmaker-leggings.md",
+          "reason": "Atributos exclusivamente no slot LEGS; não concede Flight por vestir."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/windmaker-leggings.md",
+          "reason": "Smithing minecraft:windmaker_skirt: 1 Wind Rune, 1 wizard_leggings, addition vazia; sem cast gratuito."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/windmaker-leggings.md",
+          "reason": "SchoolAttributes, ImbuableChestplateArmorItem e renderer host; sem bônus de set extra Aero."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/SOURCE-CONTRACTS-1.2.8.md",
+          "reason": "Fonte fixada, crosswalk individual e recursos publisher; sem equivalência binária ou QA física."
+        }
+      }
+    },
+    "✅-aeromancy-additions/items/windmaker-robes.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "1.2.8",
+      "artifact_sha1": "dee32c9fa84a9b3796e39846608f8f77591ea56f",
+      "artifact_sha256": "b2dad354467a2cf1a92519ba68c8e2c32807a976d7b235132d625b7f0f90eea8",
+      "artifact_size_bytes": 753884,
+      "source_revision": "snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato técnico estático da fonte fixada da release 1.2.8, sem prova de equivalência de métodos compilados ou identidade instalada; recursos publicados conforme crosswalk. Nenhuma mutação, configuração efetiva ou QA física homologada.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/windmaker-robes.md",
+          "reason": "AAItems windmaker_robes, WindmakerRobeItem e material SCHOOL host."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/windmaker-robes.md",
+          "reason": "Passivos da peça equipada e peso zero em Flight; container vazio de imbuing no CHEST."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/windmaker-robes.md",
+          "reason": "Durability getDurability(37); host +8 Armor, +125 Mana, +0.10 Wind e +0.05 Spell Power, sem toughness positivo."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/windmaker-robes.md",
+          "reason": "Atributos exclusivamente no slot CHEST; não concede Flight por vestir."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/windmaker-robes.md",
+          "reason": "Smithing minecraft:windmaker_robes: 1 Wind Rune, 1 wizard_chestplate, addition vazia; sem cast gratuito."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/items/windmaker-robes.md",
+          "reason": "SchoolAttributes, ImbuableChestplateArmorItem e renderer host; sem bônus de set extra Aero."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/SOURCE-CONTRACTS-1.2.8.md",
+          "reason": "Fonte fixada, crosswalk individual e recursos publisher; sem equivalência binária ou QA física."
+        }
+      }
     }
   },
   "providers": {},

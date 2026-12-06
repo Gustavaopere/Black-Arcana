@@ -26,4 +26,15 @@ O host 3.16.3 calcula **`(basePower + powerPerLevel×(L−1)) × SpellPower × W
 
 **Localizadores host distintos:** [SchoolType.java — Iron's 3.16.3](https://github.com/iron431/irons-spells-n-spellbooks/blob/e4056af90302d37eb1739f5ff05020b020e6e252/src/main/java/io/redspace/ironsspellbooks/api/spells/SchoolType.java#L30-L59) · [AbstractSpell.java — Iron's 3.16.3](https://github.com/iron431/irons-spells-n-spellbooks/blob/e4056af90302d37eb1739f5ff05020b020e6e252/src/main/java/io/redspace/ironsspellbooks/api/spells/AbstractSpell.java#L211-L225). [Wind Magic](../data-contracts/wind-magic-damage.md) · [Asphyxiation](../data-contracts/asphyxiation-damage.md).
 
-**Consumo e QA:** Black Arcana/RPG pode catalogar esta superfície; mudanças de perks precisam de consumidor real e validação causal. Hook/adaptação **`NOT_VERIFIED`**; execução cliente/servidor, configuração efetiva e composição no modpack **`NOT_TESTED`**; **0 certificados**. Valores descritos são contratos de fonte/dados publicados, sem homologação de gameplay.
+**Consumo e QA:** Black Arcana/RPG pode catalogar esta superfície; mudanças de perks precisam de consumidor real e validação causal. Hook/adaptação **`NOT_VERIFIED`**; execução cliente/servidor, configuração efetiva e composição no modpack **`NOT_TESTED`**; **contrato estático de fonte certificado**. Valores descritos são contratos de fonte/dados publicados, sem homologação de gameplay.
+
+## Certificação estática individual — fonte fixada 1.2.8
+
+- Identidade: AASpells SchoolType wind e vínculos de atributos, som, foco e dano.
+- Comportamento: Escola agrupa dez spells e configura atributos; override de Gust é dado host.
+- Parâmetros: Cor 0xa3b6ff; fallback de atributos 1; fórmula host basePower+powerPerLevel*(L-1), multiplicadores documentados.
+- Targeting: Atributos concedidos a PLAYER; não implica resistência a todo dano vanilla ou asfixia.
+- Custos: Foco Breeze Rod; aprendizado, loot, mana e cooldown no host.
+- Integração: SchoolRegistry host e datapack Gust; não criar décima primeira raiz Aero.
+
+`PINNED_SOURCE_WITH_RELEASE_SHA_ONLY` — revisão `ae282b32d25ad76ef8d01c637ec05566a767ae4c`, publisher 8251034, ficha confrontada com a fonte e vinculada ao manifesto. Contratos de host separados; não afirma equivalência dos corpos compilados. `NO_MUTATION`, `fail-closed`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `installed_artifact_identity=NOT_VERIFIED`.

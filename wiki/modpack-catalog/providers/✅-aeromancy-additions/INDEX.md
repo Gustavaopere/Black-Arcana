@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 31/58.**
+**Homologadas para perks (somente fichas detectadas): 41/58.**
 
-**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░ 53.4%`
+**Barra dos contratos técnicos estáticos:** `██████████████░░░░░░ 70.7%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -47,22 +47,22 @@
 | ✅ | Tornado | [entities/tornado.md](entities/tornado.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Updraft Visual | [entities/updraft-visual.md](entities/updraft-visual.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Wind Blade | [entities/wind-blade.md](entities/wind-blade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Air Staff | [items/air-staff.md](items/air-staff.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Updraft Tome | [items/updraft-tome.md](items/updraft-tome.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Wind Rune | [items/wind-rune.md](items/wind-rune.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Wind Sword | [items/wind-sword.md](items/wind-sword.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Wind Upgrade Orb | [items/wind-upgrade-orb.md](items/wind-upgrade-orb.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Windmaker Boots | [items/windmaker-boots.md](items/windmaker-boots.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Windmaker Headpiece | [items/windmaker-headpiece.md](items/windmaker-headpiece.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Windmaker Leggings | [items/windmaker-leggings.md](items/windmaker-leggings.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Windmaker Robes | [items/windmaker-robes.md](items/windmaker-robes.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Air Staff | [items/air-staff.md](items/air-staff.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Updraft Tome | [items/updraft-tome.md](items/updraft-tome.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wind Rune | [items/wind-rune.md](items/wind-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wind Sword | [items/wind-sword.md](items/wind-sword.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wind Upgrade Orb | [items/wind-upgrade-orb.md](items/wind-upgrade-orb.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Windmaker Boots | [items/windmaker-boots.md](items/windmaker-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Windmaker Headpiece | [items/windmaker-headpiece.md](items/windmaker-headpiece.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Windmaker Leggings | [items/windmaker-leggings.md](items/windmaker-leggings.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Windmaker Robes | [items/windmaker-robes.md](items/windmaker-robes.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Server Packet Listener | [mixins/server-packet-listener.md](mixins/server-packet-listener.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Server Player | [mixins/server-player.md](mixins/server-player.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Airstep | [payloads/airstep.md](payloads/airstep.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dash Particles | [payloads/dash-particles.md](payloads/dash-particles.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sync Entity Data | [payloads/sync-entity-data.md](payloads/sync-entity-data.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sync Magic Data | [payloads/sync-magic-data.md](payloads/sync-magic-data.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Wind | [schools/wind.md](schools/wind.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wind | [schools/wind.md](schools/wind.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Airblast | [spells/airblast.md](spells/airblast.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Airstep | [spells/airstep.md](spells/airstep.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Asphyxiate | [spells/asphyxiate.md](spells/asphyxiate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -92,10 +92,10 @@
 | ✅ | Data Contracts | 9/9 (100.0%) | 8 | [Abrir índice](data-contracts/INDEX.md) |
 | ✅ | Effects | 6/6 (100.0%) | 6 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Entities | 5/5 (100.0%) | 4 | [Abrir índice](entities/INDEX.md) |
-| ✅ | Items | 9/9 (100.0%) | 0 | [Abrir índice](items/INDEX.md) |
+| ✅ | Items | 9/9 (100.0%) | 9 | [Abrir índice](items/INDEX.md) |
 | ✅ | Mixins | 2/2 (100.0%) | 0 | [Abrir índice](mixins/INDEX.md) |
 | ✅ | Payloads | 4/4 (100.0%) | 0 | [Abrir índice](payloads/INDEX.md) |
-| ✅ | Schools | 1/1 (100.0%) | 0 | [Abrir índice](schools/INDEX.md) |
+| ✅ | Schools | 1/1 (100.0%) | 1 | [Abrir índice](schools/INDEX.md) |
 | ✅ | Spells | 10/10 (100.0%) | 10 | [Abrir índice](spells/INDEX.md) |
 | ✅ | Systems | 9/9 (100.0%) | 0 | [Abrir índice](systems/INDEX.md) |
 
