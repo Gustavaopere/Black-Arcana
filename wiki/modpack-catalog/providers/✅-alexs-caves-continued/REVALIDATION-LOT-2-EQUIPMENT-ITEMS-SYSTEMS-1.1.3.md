@@ -19,7 +19,7 @@
 
 3. **Systems (1 object - `item-registry.md`):**  
    - `ACItemRegistry.class` SHA-256 1.0.10: `114e4a3576d56cb66d240fa9df9db7693b1df576ebfa86631ef751dd1e7b5bb1`; 1.1.3: `05da4cfc2aa7cceda79460f74862138994d142b520406d52045e9681cdf9c3dc` (**binário diferente**).
-   - **Equivalência funcional comprovada (não identidade binária):** `javap -p -s` em 1.1.3 confirma a mesma estrutura de registro estático (`DEF_REG` DeferredRegister, campos `Supplier<Item>` públicos estáticos para os IDs do provider, mapas/constantes de armadura/raridade) e os mesmos bindings de ID usados pelas fichas do lote. Diferença de hash tratada como recompilação/layout, sem evidência de mudança funcional no contrato de registro.
+   - **Equivalência funcional de superfície de registro comprovada (não identidade binária):** `javap -p -s` em 1.1.3 confirma a mesma superfície de registro estático (campos `Supplier<Item>` públicos estáticos para os IDs do provider, `DEF_REG`, constantes/raridades/armor materials) e os mesmos bindings de ID usados pelas fichas do lote. `javap -p -s` **não** prova isoladamente corpos de factories/lambdas; para este lote a prova usada é o contrato de registro/ID/owner já selado nas fichas 1.0.10 + mesma superfície de campos/IDs observada em 1.1.3 + ausência de delta nos owners/IDs consumidos. Diferença de hash tratada como recompilação/layout, sem evidência de mudança no contrato de registro observável.
 
 ---
 
