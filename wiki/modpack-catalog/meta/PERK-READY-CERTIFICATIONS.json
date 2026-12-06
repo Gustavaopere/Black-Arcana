@@ -2,6 +2,50 @@
   "schema_version": 1,
   "definition": "COMPLETE_PERK_READY denotes complete scoped STATIC technical catalog of one object with version, targeting applicability and bounded evidence; it NEVER certifies a mutating hook, live gameplay, installed config or provider-wide 100%.",
   "objects": {
+    "✅-aces-spell-utils/systems/boss-phases-music.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/boss-phases-music.md",
+          "reason": "Família de duas classes abstratas de boss e interfaces IPhaseEntity/IPhaseMusicEntity; não registra boss concreto nem spell. GenericBossEntity estende AbstractSpellCastingMob do Iron's, GenericUniqueBossEntity estende UniqueAbstractMeleeCastingMob do Ace."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/boss-phases-music.md",
+          "reason": "setPhase(int) escreve PHASE sincronizado, setPhase(Phase) usa phase.value, isPhase compara igualdade. read/addAdditionalSaveData delegam super e leem/gravam phase. Ambos managers deprecated têm singleton próprio; createOrResumeInstance cria quando nulo ou isDonePlaying(), senão chama triggerResumeMusic. init para MUSIC e, se hasCustomMusic, seleciona faixa base na fase 0; nas fases 1..11, transição tem precedência sobre alternativa quando changeMusicOnPhaseChange e índice correspondente. Tick Pre cliente não pausado retorna se acabou/finishedPlaying, interrompe layers se morte/remoção, e nas fases 1..11 troca somente quando fase interna difere e condição de mudança coincide. Na fase 0 tenta tocar base se inativa; não atualiza phase nesse braço. addLayer remove layers parados/inativos, toca e insere; stopLayers chama triggerStop, efetivado pelo tick de BossSoundInstance. hardStop chama SoundManager.stop por layer e zera singleton; logout executa ambos."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/boss-phases-music.md",
+          "reason": "Enum FirstPhase=0 até TwelfthPhase=11 (NinethPhase=8). PHASE default 0, setter sem clamp. Flags boolean default false; índices de transição/mudança default 0 (comentário 1..11); três getters SoundEvent retornam null por default. Três instâncias de som looping=true, SoundSource.RECORDS, antes do teste de custom music; sem interpolação/volume/duração numérica próprios. BossSoundInstance.tick limpa starting e chama stop se triggerEnd; triggerStart limpa triggerEnd e marca starting. Nenhum threshold de HP definido."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/boss-phases-music.md",
+          "reason": "Fase pertence ao boss concreto que implementa interface; música cliente sobre referência de IPhaseMusicEntity e UUID. Não há raio, seleção de vítimas, dano ou projétil. GenericUniqueBossEntity fornece UUID e flags reais de entidade; GenericBossEntity conserva defaults null/false da interface."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/boss-phases-music.md",
+          "reason": "Nenhum mana, cooldown, dano, duração de combate ou custo de cast próprio; transições de fase são decisão do addon. O manager não autoriza efeito de gameplay."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/boss-phases-music.md",
+          "reason": "Observar fase, interface, eventos de cliente e lifecycle; não escrever phase nem inferir autorização de cast por áudio. Managers deprecated e handleClientEvent(byte) vazio exigem consumidor concreto. Verificar null sounds, phase inválida, UUID, alternância de boss, unload/logout no QA; não afirmar comportamento físico. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/boss-phases-music.md",
+          "reason": "Fonte oficial imutável, SHA-256 das fontes Ace e ficha antiga confrontados com manifesto; proveniência de release, sem alegar execução física."
+        }
+      }
+    },
     "✅-aces-spell-utils/systems/animated-spellcasting-mobs.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",

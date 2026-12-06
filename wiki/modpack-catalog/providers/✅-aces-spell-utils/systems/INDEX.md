@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 5/21.**
+**Homologadas para perks (somente fichas detectadas): 6/21.**
 
-**Barra dos contratos técnicos estáticos:** `████░░░░░░░░░░░░░░░░ 23.8%`
+**Barra dos contratos técnicos estáticos:** `█████░░░░░░░░░░░░░░░ 28.6%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -27,7 +27,7 @@
 | ✅ | Active Passive Swords | [ficha/active-passive-swords.md](active-passive-swords.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Animated Spellcasting Mobs | [ficha/animated-spellcasting-mobs.md](animated-spellcasting-mobs.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Asutils Casting Unlock Helpers | [ficha/asutils-casting-unlock-helpers.md](asutils-casting-unlock-helpers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Boss Phases Music | [ficha/boss-phases-music.md](boss-phases-music.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Boss Phases Music | [ficha/boss-phases-music.md](boss-phases-music.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Domain Entity Runtime | [ficha/domain-entity-runtime.md](domain-entity-runtime.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Emissive Geo Armor Rendering | [ficha/emissive-geo-armor-rendering.md](emissive-geo-armor-rendering.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Geo Armor Attribute Helper | [ficha/geo-armor-attribute-helper.md](geo-armor-attribute-helper.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
