@@ -2,7 +2,7 @@
 
 Status: `⚠️ 24/38 STATIC CONTRACTS IN OBSERVED SCOPE / PUBLISHER 2.3.0 MATCHES HISTORICAL PHYSICAL FINGERPRINT / MODLIST 2.1.13 / PROVIDER UNIVERSE NOT CLOSED / NO_MUTATION`
 
-**Estado vigente da branch (06/12/2026):** 38 fichas observadas, 24 certificados: 16 primários 2.1.13 e 8 primários 2.3.0. 12 ações (11 certificados), 19 efeitos (9), 4 encantamentos (2), 2 tipos de dano (2) e 1 poção vanilla (0). Modlist publicada seleciona 2.1.13; não transferir certificados sem evidência. [Índice](INDEX.md) · [Evidência e continuidade](ARTIFACT-VERSION-DIVERGENCE-2.3.0.md). Universo aberto, sem hooks ou QA física homologados.
+**Estado vigente da branch (06/12/2026):** 38 fichas observadas, 24 certificados, todos primários 2.1.13; provas 2.3.0 preservadas separadamente. 12 ações (11 certificados), 19 efeitos (9), 4 encantamentos (2), 2 tipos de dano (2), 1 poção vanilla (0). Modlist publicada seleciona 2.1.13. [Índice](INDEX.md) · [Evidência e continuidade](ARTIFACT-VERSION-DIVERGENCE-2.3.0.md). Universo aberto, sem hooks ou QA física homologados.
 
 ## Identidade registrada na modlist atual do sibling
 

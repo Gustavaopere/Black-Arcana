@@ -38917,45 +38917,45 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "2.3.0",
-      "artifact_sha1": "334e83466ebbe1f9261cbe0a313066142c283472",
-      "artifact_sha256": "6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898",
-      "artifact_size_bytes": 27476475,
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
       "perk_certification": "NOT_CERTIFIED",
       "runtime_dispatch": "NOT_VERIFIED",
       "mutation": "NO_MUTATION",
       "provider_universe_closed": false,
-      "scope_note": "Contrato estatico nivel 2 da acao nativa no publisher 2.3.0 coincidente com fingerprint local anterior; modlist publicada 2.1.13. Nao homologa config implantada, mutacao, QA, nem universo integral.",
+      "scope_note": "Certificado primário 2.1.13; 2.3.0 previamente certificado e preservado na ficha/histórico; cadeia material comparada, não equivalência de provider inteiro.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
-          "reason": "Registry de item e entidade, receita e SHA-exato 2.3.0 demonstrados nos tres lotes de coleta."
+          "reason": "Registry de item e entidade, receita e SHA-exato 2.3.0 demonstrados nos tres lotes de coleta. | Reancoragem 2.1.13: Publisher primário da modlist 2.1.13, alexsmobs-2.1.13-neoforge+1.21.1.jar, 27452738 bytes, SHA-1 50ddafdf3d12b33331e4eecb4ab514ae451baadd, SHA-256 eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8. A evidência 2.3.0 permanece separada; versão física atual não inferida. ItemBloodSprayer dc65efcdc2be60b48bf7d1150171477457118c98de5fe81831570da94c9180c5; EntityMosquitoSpit 103a06073f0aff7d2db2802dbac951467f1728adf8a463ce666cafc614107cb5; EntityCrimsonMosquito d88f2fb4652969695bfd573e4e2e05e31daa60ca2d513af33860298fb1aceb9c"
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/blood-sprayer.md",
-          "reason": "Uso continuado, spawn de Mosquito Spit e impacto mobProjectile de 4.0; incremento de sangue de mosquito independente do hurt."
+          "reason": "Uso continuado, spawn de Mosquito Spit e impacto mobProjectile de 4.0; incremento de sangue de mosquito independente do hurt. | Reancoragem 2.1.13: Item registry @904–915, bootstrap114 → factory $19; entity registry @219–230 bootstrap206 → factory $12, nested #181 → EntityMosquitoSpit.<init>(EntityType,Level), sized 0.5×0.5, fireImmune. Corpos do item, projétil e consumidor blood level iguais, incluindo predicados/handles. 4 de dano solicitado, recarga/munição, desgaste e cadência preservados."
         },
         "parameters": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/blood-sprayer.md",
-          "reason": "Durabilidade 100, remainingUseTicks modulo 2, velocidade 1, dispersao 10, cooldown de recarga 20, hitbox 0.5x0.5, drag 0.99 e gravidade -0.06."
+          "reason": "Durabilidade 100, remainingUseTicks modulo 2, velocidade 1, dispersao 10, cooldown de recarga 20, hitbox 0.5x0.5, drag 0.99 e gravidade -0.06. | Reancoragem 2.1.13: Item registry @904–915, bootstrap114 → factory $19; entity registry @219–230 bootstrap206 → factory $12, nested #181 → EntityMosquitoSpit.<init>(EntityType,Level), sized 0.5×0.5, fireImmune. Corpos do item, projétil e consumidor blood level iguais, incluindo predicados/handles. 4 de dano solicitado, recarga/munição, desgaste e cadência preservados."
         },
         "targeting": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/blood-sprayer.md",
-          "reason": "Predicados dinamicos, owner UUID/ID e exclusao de mesmo veiculo antes de leftOwner; nenhum AOE ou raio fixo de hit."
+          "reason": "Predicados dinamicos, owner UUID/ID e exclusao de mesmo veiculo antes de leftOwner; nenhum AOE ou raio fixo de hit. | Reancoragem 2.1.13: Item registry @904–915, bootstrap114 → factory $19; entity registry @219–230 bootstrap206 → factory $12, nested #181 → EntityMosquitoSpit.<init>(EntityType,Level), sized 0.5×0.5, fireImmune. Corpos do item, projétil e consumidor blood level iguais, incluindo predicados/handles. 4 de dano solicitado, recarga/munição, desgaste e cadência preservados."
         },
         "costs": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/blood-sprayer.md",
-          "reason": "Desgaste solicitado de 1 por disparo; BLOOD_SAC unitario em recarga, ramo criativo e reset documentados."
+          "reason": "Desgaste solicitado de 1 por disparo; BLOOD_SAC unitario em recarga, ramo criativo e reset documentados. | Reancoragem 2.1.13: Item registry @904–915, bootstrap114 → factory $19; entity registry @219–230 bootstrap206 → factory $12, nested #181 → EntityMosquitoSpit.<init>(EntityType,Level), sized 0.5×0.5, fireImmune. Corpos do item, projétil e consumidor blood level iguais, incluindo predicados/handles. 4 de dano solicitado, recarga/munição, desgaste e cadência preservados."
         },
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/blood-sprayer.md",
-          "reason": "Produtor e consumidor nativos observados; pontos de parametros documentados, sem segundo cast/custo; NO_MUTATION."
+          "reason": "Produtor e consumidor nativos observados; pontos de parametros documentados, sem segundo cast/custo; NO_MUTATION. | Reancoragem 2.1.13: Item registry @904–915, bootstrap114 → factory $19; entity registry @219–230 bootstrap206 → factory $12, nested #181 → EntityMosquitoSpit.<init>(EntityType,Level), sized 0.5×0.5, fireImmune. Corpos do item, projétil e consumidor blood level iguais, incluindo predicados/handles. 4 de dano solicitado, recarga/munição, desgaste e cadência preservados."
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
-          "reason": "Artefatos 15642922541, 15667595818 e 15666579488, com digests locais e bootstrap resolvido, conforme dossie."
+          "reason": "Artefatos 15642922541, 15667595818 e 15666579488, com digests locais e bootstrap resolvido, conforme dossie. | Reancoragem 2.1.13: CI 47685366215 / job 146195559160 SUCCESS / artifact 16003330039; ZIP SHA-256 432055a1c20d8f55283d50faa91d06533abd33703f7b74d911d7c34e902d52aa, old-consumers.json SHA-256 6e56efa56259039599dccd392d5619a23cfb0a7f9776c85d4e7fce2f9e3a73c6, last-gaps.json SHA-256 f25fcb8029d911e42b20779623481c0dc8e1f4ddb20f8010830ac3f7fa2e9e9c. Recalculados nesta sessão; confronto consumers.json 2.3.0 artifact 15666579488 e closure.json artifact 15675140022. Comparação local das instruções usando opcode e operandos/símbolos resolvidos; invokedynamic resolvido para MethodHandle/descritor, não apenas índice CP. As 43 entradas de recursos retidas são iguais (conteúdo e hashes). Todos os métodos de registry selecionados têm projeção resolvida igual; não afirmar igualdade do registry inteiro. 25 métodos comuns AMCompat iguais por projeção simbólica. 7 classes Item principais byte-idênticas; Stink Ray delta explícito. Não inferir igualdade de outros métodos ou runtime."
         }
       }
     },
@@ -38963,45 +38963,45 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "2.3.0",
-      "artifact_sha1": "334e83466ebbe1f9261cbe0a313066142c283472",
-      "artifact_sha256": "6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898",
-      "artifact_size_bytes": 27476475,
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
       "perk_certification": "NOT_CERTIFIED",
       "runtime_dispatch": "NOT_VERIFIED",
       "mutation": "NO_MUTATION",
       "provider_universe_closed": false,
-      "scope_note": "Contrato estatico nivel 2 da acao nativa no publisher 2.3.0 coincidente com fingerprint local anterior; modlist publicada 2.1.13. Nao homologa config implantada, mutacao, QA, nem universo integral.",
+      "scope_note": "Certificado primário 2.1.13; 2.3.0 previamente certificado e preservado na ficha/histórico; cadeia material comparada, não equivalência de provider inteiro.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
-          "reason": "Registry de item e entidade, receita e SHA-exato 2.3.0 demonstrados nos tres lotes de coleta."
+          "reason": "Registry de item e entidade, receita e SHA-exato 2.3.0 demonstrados nos tres lotes de coleta. | Reancoragem 2.1.13: Publisher primário da modlist 2.1.13, alexsmobs-2.1.13-neoforge+1.21.1.jar, 27452738 bytes, SHA-1 50ddafdf3d12b33331e4eecb4ab514ae451baadd, SHA-256 eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8. A evidência 2.3.0 permanece separada; versão física atual não inferida. ItemHemolymphBlaster 72a560d5df7ebae66311c1a194283ee22822a10de7049a69b9d1f3fe667ffb96; EntityHemolymph dd0db40a0f0e9e3d379205f7ff520b5c727b4ec9f21498091d8ad0f7d8d3c662"
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/hemolymph-blaster.md",
-          "reason": "Uso continuado cria EntityHemolymph; onEntityHit solicita 7.0 mobProjectile com owner LivingEntity."
+          "reason": "Uso continuado cria EntityHemolymph; onEntityHit solicita 7.0 mobProjectile com owner LivingEntity. | Reancoragem 2.1.13: Item registry @1450–1461 bootstrap153 → factory $58; entity registry @780–791 bootstrap239 → factory $45, nested #148 → EntityHemolymph.<init>(EntityType,Level), 0.5×0.5 fireImmune. Corpos e handles de lançamento, colisão, dano 7, munição e desgaste iguais."
         },
         "parameters": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/hemolymph-blaster.md",
-          "reason": "Durabilidade 150, cadencia 2 ticks, velocidade 1, dispersao 3, cooldown de recarga 20, hitbox 0.5x0.5, drag 0.99 e gravidade -0.02."
+          "reason": "Durabilidade 150, cadencia 2 ticks, velocidade 1, dispersao 3, cooldown de recarga 20, hitbox 0.5x0.5, drag 0.99 e gravidade -0.02. | Reancoragem 2.1.13: Item registry @1450–1461 bootstrap153 → factory $58; entity registry @780–791 bootstrap239 → factory $45, nested #148 → EntityHemolymph.<init>(EntityType,Level), 0.5×0.5 fireImmune. Corpos e handles de lançamento, colisão, dano 7, munição e desgaste iguais."
         },
         "targeting": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/hemolymph-blaster.md",
-          "reason": "Bootstrap do canHitEntity e isAir, owner UUID/ID, filtros e leftOwner antes do impacto; sem AOE."
+          "reason": "Bootstrap do canHitEntity e isAir, owner UUID/ID, filtros e leftOwner antes do impacto; sem AOE. | Reancoragem 2.1.13: Item registry @1450–1461 bootstrap153 → factory $58; entity registry @780–791 bootstrap239 → factory $45, nested #148 → EntityHemolymph.<init>(EntityType,Level), 0.5×0.5 fireImmune. Corpos e handles de lançamento, colisão, dano 7, munição e desgaste iguais."
         },
         "costs": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/hemolymph-blaster.md",
-          "reason": "Desgaste solicitado 1 e recarga unitaria de HEMOLYMPH_SAC com ramo criativo e reset."
+          "reason": "Desgaste solicitado 1 e recarga unitaria de HEMOLYMPH_SAC com ramo criativo e reset. | Reancoragem 2.1.13: Item registry @1450–1461 bootstrap153 → factory $58; entity registry @780–791 bootstrap239 → factory $45, nested #148 → EntityHemolymph.<init>(EntityType,Level), 0.5×0.5 fireImmune. Corpos e handles de lançamento, colisão, dano 7, munição e desgaste iguais."
         },
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/hemolymph-blaster.md",
-          "reason": "Produtor e consumidor nativos observados; pontos de parametros documentados, sem segundo cast/custo; NO_MUTATION."
+          "reason": "Produtor e consumidor nativos observados; pontos de parametros documentados, sem segundo cast/custo; NO_MUTATION. | Reancoragem 2.1.13: Item registry @1450–1461 bootstrap153 → factory $58; entity registry @780–791 bootstrap239 → factory $45, nested #148 → EntityHemolymph.<init>(EntityType,Level), 0.5×0.5 fireImmune. Corpos e handles de lançamento, colisão, dano 7, munição e desgaste iguais."
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
-          "reason": "Artefatos 15642922541, 15667595818 e 15666579488, com digests locais e bootstrap resolvido, conforme dossie."
+          "reason": "Artefatos 15642922541, 15667595818 e 15666579488, com digests locais e bootstrap resolvido, conforme dossie. | Reancoragem 2.1.13: CI 47685366215 / job 146195559160 SUCCESS / artifact 16003330039; ZIP SHA-256 432055a1c20d8f55283d50faa91d06533abd33703f7b74d911d7c34e902d52aa, old-consumers.json SHA-256 6e56efa56259039599dccd392d5619a23cfb0a7f9776c85d4e7fce2f9e3a73c6, last-gaps.json SHA-256 f25fcb8029d911e42b20779623481c0dc8e1f4ddb20f8010830ac3f7fa2e9e9c. Recalculados nesta sessão; confronto consumers.json 2.3.0 artifact 15666579488 e closure.json artifact 15675140022. Comparação local das instruções usando opcode e operandos/símbolos resolvidos; invokedynamic resolvido para MethodHandle/descritor, não apenas índice CP. As 43 entradas de recursos retidas são iguais (conteúdo e hashes). Todos os métodos de registry selecionados têm projeção resolvida igual; não afirmar igualdade do registry inteiro. 25 métodos comuns AMCompat iguais por projeção simbólica. 7 classes Item principais byte-idênticas; Stink Ray delta explícito. Não inferir igualdade de outros métodos ou runtime."
         }
       }
     },
@@ -39009,45 +39009,45 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "2.3.0",
-      "artifact_sha1": "334e83466ebbe1f9261cbe0a313066142c283472",
-      "artifact_sha256": "6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898",
-      "artifact_size_bytes": 27476475,
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
       "perk_certification": "NOT_CERTIFIED",
       "runtime_dispatch": "NOT_VERIFIED",
       "mutation": "NO_MUTATION",
       "provider_universe_closed": false,
-      "scope_note": "Contrato estatico nivel 2 da acao nativa no publisher 2.3.0 coincidente com fingerprint local anterior; modlist publicada 2.1.13. Nao homologa config implantada, mutacao, QA, nem universo integral.",
+      "scope_note": "Certificado primário 2.1.13; 2.3.0 previamente certificado e preservado na ficha/histórico; cadeia material comparada, não equivalência de provider inteiro.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
-          "reason": "Registry de item e entidade, receita e SHA-exato 2.3.0 demonstrados nos tres lotes de coleta."
+          "reason": "Registry de item e entidade, receita e SHA-exato 2.3.0 demonstrados nos tres lotes de coleta. | Reancoragem 2.1.13: Publisher primário da modlist 2.1.13, alexsmobs-2.1.13-neoforge+1.21.1.jar, 27452738 bytes, SHA-1 50ddafdf3d12b33331e4eecb4ab514ae451baadd, SHA-256 eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8. A evidência 2.3.0 permanece separada; versão física atual não inferida. ItemPocketSand c5111257dbe0bcaeb8f116b1cc4881fc591c714d7ea37e547e80999570bdfa5b; EntitySandShot 9bf13306f598dec90a048e94da41f2672671202c642f92d5809d4537d04e1245"
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/pocket-sand.md",
-          "reason": "Uso com areia cria EntitySandShot, impacto solicita 2.5 mobProjectile e aplica cegueira individual se owner Player."
+          "reason": "Uso com areia cria EntitySandShot, impacto solicita 2.5 mobProjectile e aplica cegueira individual se owner Player. | Reancoragem 2.1.13: Item registry @1408–1419 bootstrap150 → factory $55; entity registry @729–740 bootstrap236 → factory $42, nested #151 → EntitySandShot.<init>(EntityType,Level), 0.95×0.65 fireImmune. Corpos, constantes, owner e impactos iguais; receita e helper de custo comprovados na versão antiga."
         },
         "parameters": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/pocket-sand.md",
-          "reason": "Velocidade 1.2, dispersao 11, durabilidade 220, cooldown 2 ticks, cegueira 100 ticks amplifier 0; hitbox 0.95x0.65 e gravidade dupla condicional."
+          "reason": "Velocidade 1.2, dispersao 11, durabilidade 220, cooldown 2 ticks, cegueira 100 ticks amplifier 0; hitbox 0.95x0.65 e gravidade dupla condicional. | Reancoragem 2.1.13: Item registry @1408–1419 bootstrap150 → factory $55; entity registry @729–740 bootstrap236 → factory $42, nested #151 → EntitySandShot.<init>(EntityType,Level), 0.95×0.65 fireImmune. Corpos, constantes, owner e impactos iguais; receita e helper de custo comprovados na versão antiga."
         },
         "targeting": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/pocket-sand.md",
-          "reason": "Bootstrap canHitEntity/isAir, owner e leftOwner, origem por mao; variante default 0 nao alterada pelo produtor Pocket Sand."
+          "reason": "Bootstrap canHitEntity/isAir, owner e leftOwner, origem por mao; variante default 0 nao alterada pelo produtor Pocket Sand. | Reancoragem 2.1.13: Item registry @1408–1419 bootstrap150 → factory $55; entity registry @729–740 bootstrap236 → factory $42, nested #151 → EntitySandShot.<init>(EntityType,Level), 0.95×0.65 fireImmune. Corpos, constantes, owner e impactos iguais; receita e helper de custo comprovados na versão antiga."
         },
         "costs": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/pocket-sand.md",
-          "reason": "Areia do tag ItemTags.SAND, stack temporario criativo; shrink 1, desgaste 1 e cooldown apos tentativa de spawn."
+          "reason": "Areia do tag ItemTags.SAND, stack temporario criativo; shrink 1, desgaste 1 e cooldown apos tentativa de spawn. | Reancoragem 2.1.13: Item registry @1408–1419 bootstrap150 → factory $55; entity registry @729–740 bootstrap236 → factory $42, nested #151 → EntitySandShot.<init>(EntityType,Level), 0.95×0.65 fireImmune. Corpos, constantes, owner e impactos iguais; receita e helper de custo comprovados na versão antiga."
         },
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/pocket-sand.md",
-          "reason": "Produtor e consumidor nativos observados; pontos de parametros documentados, sem segundo cast/custo; NO_MUTATION."
+          "reason": "Produtor e consumidor nativos observados; pontos de parametros documentados, sem segundo cast/custo; NO_MUTATION. | Reancoragem 2.1.13: Item registry @1408–1419 bootstrap150 → factory $55; entity registry @729–740 bootstrap236 → factory $42, nested #151 → EntitySandShot.<init>(EntityType,Level), 0.95×0.65 fireImmune. Corpos, constantes, owner e impactos iguais; receita e helper de custo comprovados na versão antiga."
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
-          "reason": "Artefatos 15642922541, 15667595818 e 15666579488, com digests locais e bootstrap resolvido, conforme dossie."
+          "reason": "Artefatos 15642922541, 15667595818 e 15666579488, com digests locais e bootstrap resolvido, conforme dossie. | Reancoragem 2.1.13: CI 47685366215 / job 146195559160 SUCCESS / artifact 16003330039; ZIP SHA-256 432055a1c20d8f55283d50faa91d06533abd33703f7b74d911d7c34e902d52aa, old-consumers.json SHA-256 6e56efa56259039599dccd392d5619a23cfb0a7f9776c85d4e7fce2f9e3a73c6, last-gaps.json SHA-256 f25fcb8029d911e42b20779623481c0dc8e1f4ddb20f8010830ac3f7fa2e9e9c. Recalculados nesta sessão; confronto consumers.json 2.3.0 artifact 15666579488 e closure.json artifact 15675140022. Comparação local das instruções usando opcode e operandos/símbolos resolvidos; invokedynamic resolvido para MethodHandle/descritor, não apenas índice CP. As 43 entradas de recursos retidas são iguais (conteúdo e hashes). Todos os métodos de registry selecionados têm projeção resolvida igual; não afirmar igualdade do registry inteiro. 25 métodos comuns AMCompat iguais por projeção simbólica. 7 classes Item principais byte-idênticas; Stink Ray delta explícito. Não inferir igualdade de outros métodos ou runtime."
         }
       }
     },
@@ -39055,45 +39055,45 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "2.3.0",
-      "artifact_sha1": "334e83466ebbe1f9261cbe0a313066142c283472",
-      "artifact_sha256": "6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898",
-      "artifact_size_bytes": 27476475,
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
       "perk_certification": "NOT_CERTIFIED",
       "runtime_dispatch": "NOT_VERIFIED",
       "mutation": "NO_MUTATION",
       "provider_universe_closed": false,
-      "scope_note": "Contrato estatico nivel 2 da acao nativa no publisher 2.3.0 coincidente com fingerprint local anterior; modlist publicada 2.1.13. Nao homologa config implantada, mutacao, QA, nem universo integral.",
+      "scope_note": "Certificado primário 2.1.13; 2.3.0 previamente certificado e preservado na ficha/histórico; cadeia material comparada, não equivalência de provider inteiro.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
-          "reason": "Registry de item e entidade, receita e SHA-exato 2.3.0 demonstrados nos tres lotes de coleta."
+          "reason": "Registry de item e entidade, receita e SHA-exato 2.3.0 demonstrados nos tres lotes de coleta. | Reancoragem 2.1.13: Publisher primário da modlist 2.1.13, alexsmobs-2.1.13-neoforge+1.21.1.jar, 27452738 bytes, SHA-1 50ddafdf3d12b33331e4eecb4ab514ae451baadd, SHA-256 eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8. A evidência 2.3.0 permanece separada; versão física atual não inferida. ItemSquidGrapple c9dc65836377f49c7c78bd064dcf34f46eaec9dc675194255912b26620aa6ec5; EntitySquidGrapple 16410f6c6fec39e93ddd6ae8931a41fd45d94a46f6e84856c9b9c5941354db41; SquidGrappleUtil 18cf9c16b1478552aa785fd011f59674c5a1dbb6e1ee27efd4c043aa02b0ff99"
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/squid-grapple.md",
-          "reason": "Lanca gancho em bloco, ancora, traciona owner, recupera por retirada e substitui slots de forma circular."
+          "reason": "Lanca gancho em bloco, ancora, traciona owner, recupera por retirada e substitui slots de forma circular. | Reancoragem 2.1.13: Item registry @2276–2287 bootstrap212 → factory $117; entity registry @1579–1590 bootstrap286 → factory $92, nested #101 → EntitySquidGrapple.<init>(EntityType,Level), 0.5×0.5 fireImmune. Classes byte-idênticas; condições de ancoragem/retração, geometria e estado nativo preservados."
         },
         "parameters": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/squid-grapple.md",
-          "reason": "Potencia (f²+3f)/4 limitada acima em 1, velocidade 3p, dispersao 1, durabilidade 450, tracao 0.2c, distancia >2, retirada 200 ticks e 1.2 bloco."
+          "reason": "Potencia (f²+3f)/4 limitada acima em 1, velocidade 3p, dispersao 1, durabilidade 450, tracao 0.2c, distancia >2, retirada 200 ticks e 1.2 bloco. | Reancoragem 2.1.13: Item registry @2276–2287 bootstrap212 → factory $117; entity registry @1579–1590 bootstrap286 → factory $92, nested #101 → EntitySquidGrapple.<init>(EntityType,Level), 0.5×0.5 fireImmune. Classes byte-idênticas; condições de ancoragem/retração, geometria e estado nativo preservados."
         },
         "targeting": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/squid-grapple.md",
-          "reason": "Predicado de entidades sempre falso; colisao bloco, ancora pos/face, owner UUID, quatro slots e estado sincronizado."
+          "reason": "Predicado de entidades sempre falso; colisao bloco, ancora pos/face, owner UUID, quatro slots e estado sincronizado. | Reancoragem 2.1.13: Item registry @2276–2287 bootstrap212 → factory $117; entity registry @1579–1590 bootstrap286 → factory $92, nested #101 → EntitySquidGrapple.<init>(EntityType,Level), 0.5×0.5 fireImmune. Classes byte-idênticas; condições de ancoragem/retração, geometria e estado nativo preservados."
         },
         "costs": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/squid-grapple.md",
-          "reason": "Desgaste solicitado 1 por lancamento, sem custo de mana ou cooldown proprio; nao duplicar tracao nativa."
+          "reason": "Desgaste solicitado 1 por lancamento, sem custo de mana ou cooldown proprio; nao duplicar tracao nativa. | Reancoragem 2.1.13: Item registry @2276–2287 bootstrap212 → factory $117; entity registry @1579–1590 bootstrap286 → factory $92, nested #101 → EntitySquidGrapple.<init>(EntityType,Level), 0.5×0.5 fireImmune. Classes byte-idênticas; condições de ancoragem/retração, geometria e estado nativo preservados."
         },
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/squid-grapple.md",
-          "reason": "Produtor e consumidor nativos observados; pontos de parametros documentados, sem segundo cast/custo; NO_MUTATION."
+          "reason": "Produtor e consumidor nativos observados; pontos de parametros documentados, sem segundo cast/custo; NO_MUTATION. | Reancoragem 2.1.13: Item registry @2276–2287 bootstrap212 → factory $117; entity registry @1579–1590 bootstrap286 → factory $92, nested #101 → EntitySquidGrapple.<init>(EntityType,Level), 0.5×0.5 fireImmune. Classes byte-idênticas; condições de ancoragem/retração, geometria e estado nativo preservados."
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
-          "reason": "Artefatos 15642922541, 15667595818 e 15666579488, com digests locais e bootstrap resolvido, conforme dossie."
+          "reason": "Artefatos 15642922541, 15667595818 e 15666579488, com digests locais e bootstrap resolvido, conforme dossie. | Reancoragem 2.1.13: CI 47685366215 / job 146195559160 SUCCESS / artifact 16003330039; ZIP SHA-256 432055a1c20d8f55283d50faa91d06533abd33703f7b74d911d7c34e902d52aa, old-consumers.json SHA-256 6e56efa56259039599dccd392d5619a23cfb0a7f9776c85d4e7fce2f9e3a73c6, last-gaps.json SHA-256 f25fcb8029d911e42b20779623481c0dc8e1f4ddb20f8010830ac3f7fa2e9e9c. Recalculados nesta sessão; confronto consumers.json 2.3.0 artifact 15666579488 e closure.json artifact 15675140022. Comparação local das instruções usando opcode e operandos/símbolos resolvidos; invokedynamic resolvido para MethodHandle/descritor, não apenas índice CP. As 43 entradas de recursos retidas são iguais (conteúdo e hashes). Todos os métodos de registry selecionados têm projeção resolvida igual; não afirmar igualdade do registry inteiro. 25 métodos comuns AMCompat iguais por projeção simbólica. 7 classes Item principais byte-idênticas; Stink Ray delta explícito. Não inferir igualdade de outros métodos ou runtime."
         }
       }
     },
@@ -39101,45 +39101,45 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "2.3.0",
-      "artifact_sha1": "334e83466ebbe1f9261cbe0a313066142c283472",
-      "artifact_sha256": "6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898",
-      "artifact_size_bytes": 27476475,
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
       "perk_certification": "NOT_CERTIFIED",
       "runtime_dispatch": "NOT_VERIFIED",
       "mutation": "NO_MUTATION",
       "provider_universe_closed": false,
-      "scope_note": "Contrato estatico nivel 2 da acao nativa no publisher 2.3.0 coincidente com fingerprint local anterior; modlist publicada 2.1.13. Nao homologa config implantada, mutacao, QA, nem universo integral.",
+      "scope_note": "Certificado primário 2.1.13; 2.3.0 previamente certificado e preservado na ficha/histórico; cadeia material comparada, não equivalência de provider inteiro.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
-          "reason": "Registry de item e entidade, receita e SHA-exato 2.3.0 demonstrados nos tres lotes de coleta."
+          "reason": "Registry de item e entidade, receita e SHA-exato 2.3.0 demonstrados nos tres lotes de coleta. | Reancoragem 2.1.13: Publisher primário da modlist 2.1.13, alexsmobs-2.1.13-neoforge+1.21.1.jar, 27452738 bytes, SHA-1 50ddafdf3d12b33331e4eecb4ab514ae451baadd, SHA-256 eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8. A evidência 2.3.0 permanece separada; versão física atual não inferida. ItemStinkRay 2.1.13 500d7143e223a9b90dfd0e85de11596fb58489ba7a4f506d869f3ab1812a4572 (2.3.0 9745ea5697e4b34eb2bd7735345e35f40a7908f91c3787350cb9907a52ab9255); EntityFart fff72706d654d535dd80cc1adbf4836e32fc99018a9a0389bcbaa598595379f2"
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/stink-ray.md",
-          "reason": "Preparacao e disparo de EntityFart; nausea individual e redirecionamento de mobs nao aliados ao alvo."
+          "reason": "Preparacao e disparo de EntityFart; nausea individual e redirecionamento de mobs nao aliados ao alvo. | Reancoragem 2.1.13: Item registry @2668–2679 bootstrap240 → factory $145; entity registry @1902–1913 bootstrap305 → factory $111, nested #82 → EntityFart.<init>(EntityType,Level), 0.7×0.3 fireImmune. 12 métodos selecionados: 11 iguais; único delta use @72: 2.1.13 chama Player.drop(ItemStack,Z) diretamente; 2.3.0 chama AMCompat.drop, cuja implementação @0–6 carrega os mesmos três argumentos, invokevirtual Player.drop e areturn. Flag false, tentativa após addItem false, shrink e reset mantidos. Não inferir drop aceito. Entidade e demais parâmetros idênticos."
         },
         "parameters": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/stink-ray.md",
-          "reason": "Durabilidade 5, preparo minimo 10 ticks, potencia quadratica, velocidade 0.2+0.4p, dispersao 10, hitbox 0.7x0.3, descarte tickCount>30 e AABB inflada 15."
+          "reason": "Durabilidade 5, preparo minimo 10 ticks, potencia quadratica, velocidade 0.2+0.4p, dispersao 10, hitbox 0.7x0.3, descarte tickCount>30 e AABB inflada 15. | Reancoragem 2.1.13: Item registry @2668–2679 bootstrap240 → factory $145; entity registry @1902–1913 bootstrap305 → factory $111, nested #82 → EntityFart.<init>(EntityType,Level), 0.7×0.3 fireImmune. 12 métodos selecionados: 11 iguais; único delta use @72: 2.1.13 chama Player.drop(ItemStack,Z) diretamente; 2.3.0 chama AMCompat.drop, cuja implementação @0–6 carrega os mesmos três argumentos, invokevirtual Player.drop e areturn. Flag false, tentativa após addItem false, shrink e reset mantidos. Não inferir drop aceito. Entidade e demais parâmetros idênticos."
         },
         "targeting": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/stink-ray.md",
-          "reason": "Bootstrap canHitEntity, owner UUID/ID e leftOwner default falso sem atualizacao no tick; filtros de alianca e multipart."
+          "reason": "Bootstrap canHitEntity, owner UUID/ID e leftOwner default falso sem atualizacao no tick; filtros de alianca e multipart. | Reancoragem 2.1.13: Item registry @2668–2679 bootstrap240 → factory $145; entity registry @1902–1913 bootstrap305 → factory $111, nested #82 → EntityFart.<init>(EntityType,Level), 0.7×0.3 fireImmune. 12 métodos selecionados: 11 iguais; único delta use @72: 2.1.13 chama Player.drop(ItemStack,Z) diretamente; 2.3.0 chama AMCompat.drop, cuja implementação @0–6 carrega os mesmos três argumentos, invokevirtual Player.drop e areturn. Flag false, tentativa após addItem false, shrink e reset mantidos. Não inferir drop aceito. Entidade e demais parâmetros idênticos."
         },
         "costs": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/stink-ray.md",
-          "reason": "Recarga STINK_BOTTLE unitaria, devolucao GLASS_BOTTLE, desgaste 1 e sem cooldown proprio de disparo."
+          "reason": "Recarga STINK_BOTTLE unitaria, devolucao GLASS_BOTTLE, desgaste 1 e sem cooldown proprio de disparo. | Reancoragem 2.1.13: Item registry @2668–2679 bootstrap240 → factory $145; entity registry @1902–1913 bootstrap305 → factory $111, nested #82 → EntityFart.<init>(EntityType,Level), 0.7×0.3 fireImmune. 12 métodos selecionados: 11 iguais; único delta use @72: 2.1.13 chama Player.drop(ItemStack,Z) diretamente; 2.3.0 chama AMCompat.drop, cuja implementação @0–6 carrega os mesmos três argumentos, invokevirtual Player.drop e areturn. Flag false, tentativa após addItem false, shrink e reset mantidos. Não inferir drop aceito. Entidade e demais parâmetros idênticos."
         },
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/stink-ray.md",
-          "reason": "Produtor e consumidor nativos observados; pontos de parametros documentados, sem segundo cast/custo; NO_MUTATION."
+          "reason": "Produtor e consumidor nativos observados; pontos de parametros documentados, sem segundo cast/custo; NO_MUTATION. | Reancoragem 2.1.13: Item registry @2668–2679 bootstrap240 → factory $145; entity registry @1902–1913 bootstrap305 → factory $111, nested #82 → EntityFart.<init>(EntityType,Level), 0.7×0.3 fireImmune. 12 métodos selecionados: 11 iguais; único delta use @72: 2.1.13 chama Player.drop(ItemStack,Z) diretamente; 2.3.0 chama AMCompat.drop, cuja implementação @0–6 carrega os mesmos três argumentos, invokevirtual Player.drop e areturn. Flag false, tentativa após addItem false, shrink e reset mantidos. Não inferir drop aceito. Entidade e demais parâmetros idênticos."
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
-          "reason": "Artefatos 15642922541, 15667595818 e 15666579488, com digests locais e bootstrap resolvido, conforme dossie."
+          "reason": "Artefatos 15642922541, 15667595818 e 15666579488, com digests locais e bootstrap resolvido, conforme dossie. | Reancoragem 2.1.13: CI 47685366215 / job 146195559160 SUCCESS / artifact 16003330039; ZIP SHA-256 432055a1c20d8f55283d50faa91d06533abd33703f7b74d911d7c34e902d52aa, old-consumers.json SHA-256 6e56efa56259039599dccd392d5619a23cfb0a7f9776c85d4e7fce2f9e3a73c6, last-gaps.json SHA-256 f25fcb8029d911e42b20779623481c0dc8e1f4ddb20f8010830ac3f7fa2e9e9c. Recalculados nesta sessão; confronto consumers.json 2.3.0 artifact 15666579488 e closure.json artifact 15675140022. Comparação local das instruções usando opcode e operandos/símbolos resolvidos; invokedynamic resolvido para MethodHandle/descritor, não apenas índice CP. As 43 entradas de recursos retidas são iguais (conteúdo e hashes). Todos os métodos de registry selecionados têm projeção resolvida igual; não afirmar igualdade do registry inteiro. 25 métodos comuns AMCompat iguais por projeção simbólica. 7 classes Item principais byte-idênticas; Stink Ray delta explícito. Não inferir igualdade de outros métodos ou runtime."
         }
       }
     },
@@ -39147,45 +39147,45 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "2.3.0",
-      "artifact_sha1": "334e83466ebbe1f9261cbe0a313066142c283472",
-      "artifact_sha256": "6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898",
-      "artifact_size_bytes": 27476475,
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
       "perk_certification": "NOT_CERTIFIED",
       "runtime_dispatch": "NOT_VERIFIED",
       "mutation": "NO_MUTATION",
       "provider_universe_closed": false,
-      "scope_note": "Contrato estatico nivel 2 da acao nativa no publisher 2.3.0 coincidente com fingerprint local anterior; modlist publicada 2.1.13. Nao homologa config implantada, mutacao, QA, nem universo integral.",
+      "scope_note": "Certificado primário 2.1.13; 2.3.0 previamente certificado e preservado na ficha/histórico; cadeia material comparada, não equivalência de provider inteiro.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
-          "reason": "Registry de item e entidade, receita e SHA-exato 2.3.0 demonstrados nos tres lotes de coleta."
+          "reason": "Registry de item e entidade, receita e SHA-exato 2.3.0 demonstrados nos tres lotes de coleta. | Reancoragem 2.1.13: Publisher primário da modlist 2.1.13, alexsmobs-2.1.13-neoforge+1.21.1.jar, 27452738 bytes, SHA-1 50ddafdf3d12b33331e4eecb4ab514ae451baadd, SHA-256 eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8. A evidência 2.3.0 permanece separada; versão física atual não inferida. ItemVineLasso 6990ae77f89e61c69525092dfae38d178b5fd26abe356f3ed1133c435ec76332; EntityVineLasso 551d37712a7a1a41e23be316e73f63a345210b3d8cd0f532db40c9625a7d42f6; VineLassoUtil c05a5451b46f9b5560a34ad348dd709b10a34cee823c3bbf88ad2b3fcee2faa9"
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/vine-lasso.md",
-          "reason": "Lanca laco, estabelece vinculo Citadel, traciona alvo, devolve item em falha/soltura/morte."
+          "reason": "Lanca laco, estabelece vinculo Citadel, traciona alvo, devolve item em falha/soltura/morte. | Reancoragem 2.1.13: Item registry @2122–2133 bootstrap201 → factory $106; entity registry @1358–1369 bootstrap273 → factory $79, nested #114 → EntityVineLasso.<init>(EntityType,Level), 0.85×0.2 fireImmune. Classes byte-idênticas. ServerEvents.interactWithEntity 217 instruções: único delta simbólico é Player.drop direto vs wrapper (ramo esponja, não o retorno do laço). ServerEvents.onUseItem 122 instruções: dois Player.swing diretos vs wrapper; onUseItemAir 54: Player.swing e Player.drop diretos vs wrappers. Os wrappers 2.3.0 delegam sem alterar argumentos; onLevelTick/consumidores comuns mantidos. Não inferir aceitação de eventos/queda."
         },
         "parameters": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/vine-lasso.md",
-          "reason": "Potencia (f²+2f)/3, velocidade p, dispersao 1, hitbox 0.85x0.2, recuperacao distancia >15, navegacao >3, tracao >10 quadratica por eixo."
+          "reason": "Potencia (f²+2f)/3, velocidade p, dispersao 1, hitbox 0.85x0.2, recuperacao distancia >15, navegacao >3, tracao >10 quadratica por eixo. | Reancoragem 2.1.13: Item registry @2122–2133 bootstrap201 → factory $106; entity registry @1358–1369 bootstrap273 → factory $79, nested #114 → EntityVineLasso.<init>(EntityType,Level), 0.85×0.2 fireImmune. Classes byte-idênticas. ServerEvents.interactWithEntity 217 instruções: único delta simbólico é Player.drop direto vs wrapper (ramo esponja, não o retorno do laço). ServerEvents.onUseItem 122 instruções: dois Player.swing diretos vs wrapper; onUseItemAir 54: Player.swing e Player.drop diretos vs wrappers. Os wrappers 2.3.0 delegam sem alterar argumentos; onLevelTick/consumidores comuns mantidos. Não inferir aceitação de eventos/queda."
         },
         "targeting": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/vine-lasso.md",
-          "reason": "canHitEntity/isAir/checkLeftOwner, owner UUID/ID, alvo LivingEntity distinto sem vinculo; soltura por interacao nao exige owner."
+          "reason": "canHitEntity/isAir/checkLeftOwner, owner UUID/ID, alvo LivingEntity distinto sem vinculo; soltura por interacao nao exige owner. | Reancoragem 2.1.13: Item registry @2122–2133 bootstrap201 → factory $106; entity registry @1358–1369 bootstrap273 → factory $79, nested #114 → EntityVineLasso.<init>(EntityType,Level), 0.85×0.2 fireImmune. Classes byte-idênticas. ServerEvents.interactWithEntity 217 instruções: único delta simbólico é Player.drop direto vs wrapper (ramo esponja, não o retorno do laço). ServerEvents.onUseItem 122 instruções: dois Player.swing diretos vs wrapper; onUseItemAir 54: Player.swing e Player.drop diretos vs wrappers. Os wrappers 2.3.0 delegam sem alterar argumentos; onLevelTick/consumidores comuns mantidos. Não inferir aceitação de eventos/queda."
         },
         "costs": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/vine-lasso.md",
-          "reason": "Consome 1 laco apos tentativa de spawn, devolve por inventario/drop ou LivingDropsEvent; sem mana/cooldown proprio."
+          "reason": "Consome 1 laco apos tentativa de spawn, devolve por inventario/drop ou LivingDropsEvent; sem mana/cooldown proprio. | Reancoragem 2.1.13: Item registry @2122–2133 bootstrap201 → factory $106; entity registry @1358–1369 bootstrap273 → factory $79, nested #114 → EntityVineLasso.<init>(EntityType,Level), 0.85×0.2 fireImmune. Classes byte-idênticas. ServerEvents.interactWithEntity 217 instruções: único delta simbólico é Player.drop direto vs wrapper (ramo esponja, não o retorno do laço). ServerEvents.onUseItem 122 instruções: dois Player.swing diretos vs wrapper; onUseItemAir 54: Player.swing e Player.drop diretos vs wrappers. Os wrappers 2.3.0 delegam sem alterar argumentos; onLevelTick/consumidores comuns mantidos. Não inferir aceitação de eventos/queda."
         },
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/vine-lasso.md",
-          "reason": "Produtor e consumidor nativos observados; pontos de parametros documentados, sem segundo cast/custo; NO_MUTATION."
+          "reason": "Produtor e consumidor nativos observados; pontos de parametros documentados, sem segundo cast/custo; NO_MUTATION. | Reancoragem 2.1.13: Item registry @2122–2133 bootstrap201 → factory $106; entity registry @1358–1369 bootstrap273 → factory $79, nested #114 → EntityVineLasso.<init>(EntityType,Level), 0.85×0.2 fireImmune. Classes byte-idênticas. ServerEvents.interactWithEntity 217 instruções: único delta simbólico é Player.drop direto vs wrapper (ramo esponja, não o retorno do laço). ServerEvents.onUseItem 122 instruções: dois Player.swing diretos vs wrapper; onUseItemAir 54: Player.swing e Player.drop diretos vs wrappers. Os wrappers 2.3.0 delegam sem alterar argumentos; onLevelTick/consumidores comuns mantidos. Não inferir aceitação de eventos/queda."
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
-          "reason": "Artefatos 15642922541, 15667595818 e 15666579488, com digests locais e bootstrap resolvido, conforme dossie."
+          "reason": "Artefatos 15642922541, 15667595818 e 15666579488, com digests locais e bootstrap resolvido, conforme dossie. | Reancoragem 2.1.13: CI 47685366215 / job 146195559160 SUCCESS / artifact 16003330039; ZIP SHA-256 432055a1c20d8f55283d50faa91d06533abd33703f7b74d911d7c34e902d52aa, old-consumers.json SHA-256 6e56efa56259039599dccd392d5619a23cfb0a7f9776c85d4e7fce2f9e3a73c6, last-gaps.json SHA-256 f25fcb8029d911e42b20779623481c0dc8e1f4ddb20f8010830ac3f7fa2e9e9c. Recalculados nesta sessão; confronto consumers.json 2.3.0 artifact 15666579488 e closure.json artifact 15675140022. Comparação local das instruções usando opcode e operandos/símbolos resolvidos; invokedynamic resolvido para MethodHandle/descritor, não apenas índice CP. As 43 entradas de recursos retidas são iguais (conteúdo e hashes). Todos os métodos de registry selecionados têm projeção resolvida igual; não afirmar igualdade do registry inteiro. 25 métodos comuns AMCompat iguais por projeção simbólica. 7 classes Item principais byte-idênticas; Stink Ray delta explícito. Não inferir igualdade de outros métodos ou runtime."
         }
       }
     },
@@ -39193,45 +39193,45 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "2.3.0",
-      "artifact_sha1": "334e83466ebbe1f9261cbe0a313066142c283472",
-      "artifact_sha256": "6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898",
-      "artifact_size_bytes": 27476475,
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
       "perk_certification": "NOT_CERTIFIED",
       "runtime_dispatch": "NOT_VERIFIED",
       "mutation": "NO_MUTATION",
       "provider_universe_closed": false,
-      "scope_note": "Contrato tecnico estatico nivel 2 no publisher 2.3.0 coincidente com fingerprint local anterior; modlist publicada 2.1.13. Certificados historicos preservados na ficha/selos quando aplicavel. Sem config implantada, mutacao, QA ou universo integral.",
+      "scope_note": "Certificado primário 2.1.13; 2.3.0 previamente certificado e preservado na ficha/histórico; cadeia material comparada, não equivalência de provider inteiro.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
-          "reason": "Registry item/receita e efeito alexsmobs:exsanguination SHA-exatos 2.3.0."
+          "reason": "Registry item/receita e efeito alexsmobs:exsanguination SHA-exatos 2.3.0. | Reancoragem 2.1.13: Publisher primário da modlist 2.1.13, alexsmobs-2.1.13-neoforge+1.21.1.jar, 27452738 bytes, SHA-1 50ddafdf3d12b33331e4eecb4ab514ae451baadd, SHA-256 eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8. A evidência 2.3.0 permanece separada; versão física atual não inferida. ItemShieldOfTheDeep 20cafb069b339e5cc3c912f7f1352f8e615319322c0ea2d990c6b3879f5c6c78; EffectExsanguination 8943a9af7d445578bda267a45a6cca48ad0fbb1f4cfbeea03f12e64ca79184f4"
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/shield-of-the-deep.md",
-          "reason": "Guarda nativa e callback LivingIncomingDamageEvent; sangramento do atacante e recuperacao de ar."
+          "reason": "Guarda nativa e callback LivingIncomingDamageEvent; sangramento do atacante e recuperacao de ar. | Reancoragem 2.1.13: Item registry @1968–1979 bootstrap190 → factory $95. ServerEvents.onLivingAttack 90 instruções, Code SHA-256 0d1f8d92b4b1b4ba0edbd355a679cbfce276233f95385d11ce7572403a304126; projeção resolvida igual em closure.json dos dois publishers. 60 ticks amp2 Exsanguination, raio/condição do atacante, ar+150 clamp maxAirSupply e desgaste 1 permanecem; efeito reativo e host shield separados. AMCompat.shieldProperties, consume e hurtAndBreak resolvidos também no publisher antigo."
         },
         "parameters": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/shield-of-the-deep.md",
-          "reason": "Durabilidade 400; efeito 60 ticks amplifier 2; dano magic min(a+1,round(lastDuration/20)), tick positivo divisivel por 20; ar +150 limitado."
+          "reason": "Durabilidade 400; efeito 60 ticks amplifier 2; dano magic min(a+1,round(lastDuration/20)), tick positivo divisivel por 20; ar +150 limitado. | Reancoragem 2.1.13: Item registry @1968–1979 bootstrap190 → factory $95. ServerEvents.onLivingAttack 90 instruções, Code SHA-256 0d1f8d92b4b1b4ba0edbd355a679cbfce276233f95385d11ce7572403a304126; projeção resolvida igual em closure.json dos dois publishers. 60 ticks amp2 Exsanguination, raio/condição do atacante, ar+150 clamp maxAirSupply e desgaste 1 permanecem; efeito reativo e host shield separados. AMCompat.shieldProperties, consume e hurtAndBreak resolvidos também no publisher antigo."
         },
         "targeting": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/shield-of-the-deep.md",
-          "reason": "Atacante LivingEntity <=4 sem efeito; agua/bolhas para ar; sem AOE ou owner do DOT; nao exige bloqueio aceito no callback."
+          "reason": "Atacante LivingEntity <=4 sem efeito; agua/bolhas para ar; sem AOE ou owner do DOT; nao exige bloqueio aceito no callback. | Reancoragem 2.1.13: Item registry @1968–1979 bootstrap190 → factory $95. ServerEvents.onLivingAttack 90 instruções, Code SHA-256 0d1f8d92b4b1b4ba0edbd355a679cbfce276233f95385d11ce7572403a304126; projeção resolvida igual em closure.json dos dois publishers. 60 ticks amp2 Exsanguination, raio/condição do atacante, ar+150 clamp maxAirSupply e desgaste 1 permanecem; efeito reativo e host shield separados. AMCompat.shieldProperties, consume e hurtAndBreak resolvidos também no publisher antigo."
         },
         "costs": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/shield-of-the-deep.md",
-          "reason": "Desgaste adicional unitario se qualquer ramo ativo, mesmo se efeito rejeitado; sem mana/cooldown proprio."
+          "reason": "Desgaste adicional unitario se qualquer ramo ativo, mesmo se efeito rejeitado; sem mana/cooldown proprio. | Reancoragem 2.1.13: Item registry @1968–1979 bootstrap190 → factory $95. ServerEvents.onLivingAttack 90 instruções, Code SHA-256 0d1f8d92b4b1b4ba0edbd355a679cbfce276233f95385d11ce7572403a304126; projeção resolvida igual em closure.json dos dois publishers. 60 ticks amp2 Exsanguination, raio/condição do atacante, ar+150 clamp maxAirSupply e desgaste 1 permanecem; efeito reativo e host shield separados. AMCompat.shieldProperties, consume e hurtAndBreak resolvidos também no publisher antigo."
         },
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/shield-of-the-deep.md",
-          "reason": "Reacao propria e efeito compartilhado comprovados, guarda host generica delegada; NO_MUTATION."
+          "reason": "Reacao propria e efeito compartilhado comprovados, guarda host generica delegada; NO_MUTATION. | Reancoragem 2.1.13: Item registry @1968–1979 bootstrap190 → factory $95. ServerEvents.onLivingAttack 90 instruções, Code SHA-256 0d1f8d92b4b1b4ba0edbd355a679cbfce276233f95385d11ce7572403a304126; projeção resolvida igual em closure.json dos dois publishers. 60 ticks amp2 Exsanguination, raio/condição do atacante, ar+150 clamp maxAirSupply e desgaste 1 permanecem; efeito reativo e host shield separados. AMCompat.shieldProperties, consume e hurtAndBreak resolvidos também no publisher antigo."
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
-          "reason": "Artifact 15673675883, ZIP e closure.json verificados, evidencia complementar aos tres lotes anteriores; comparacao e callbacks delimitados."
+          "reason": "Artifact 15673675883, ZIP e closure.json verificados, evidencia complementar aos tres lotes anteriores; comparacao e callbacks delimitados. | Reancoragem 2.1.13: CI 47685366215 / job 146195559160 SUCCESS / artifact 16003330039; ZIP SHA-256 432055a1c20d8f55283d50faa91d06533abd33703f7b74d911d7c34e902d52aa, old-consumers.json SHA-256 6e56efa56259039599dccd392d5619a23cfb0a7f9776c85d4e7fce2f9e3a73c6, last-gaps.json SHA-256 f25fcb8029d911e42b20779623481c0dc8e1f4ddb20f8010830ac3f7fa2e9e9c. Recalculados nesta sessão; confronto consumers.json 2.3.0 artifact 15666579488 e closure.json artifact 15675140022. Comparação local das instruções usando opcode e operandos/símbolos resolvidos; invokedynamic resolvido para MethodHandle/descritor, não apenas índice CP. As 43 entradas de recursos retidas são iguais (conteúdo e hashes). Todos os métodos de registry selecionados têm projeção resolvida igual; não afirmar igualdade do registry inteiro. 25 métodos comuns AMCompat iguais por projeção simbólica. 7 classes Item principais byte-idênticas; Stink Ray delta explícito. Não inferir igualdade de outros métodos ou runtime."
         }
       }
     },
@@ -39239,45 +39239,45 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "2.3.0",
-      "artifact_sha1": "334e83466ebbe1f9261cbe0a313066142c283472",
-      "artifact_sha256": "6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898",
-      "artifact_size_bytes": 27476475,
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
       "perk_certification": "NOT_CERTIFIED",
       "runtime_dispatch": "NOT_VERIFIED",
       "mutation": "NO_MUTATION",
       "provider_universe_closed": false,
-      "scope_note": "Contrato tecnico estatico nivel 2 no publisher 2.3.0 coincidente com fingerprint local anterior; modlist publicada 2.1.13. Certificados historicos preservados na ficha/selos quando aplicavel. Sem config implantada, mutacao, QA ou universo integral.",
+      "scope_note": "Certificado primário 2.1.13; 2.3.0 previamente certificado e preservado na ficha/histórico; cadeia material comparada, não equivalência de provider inteiro.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
-          "reason": "Registry item/receita/segmento, interface ILeftClick e consumidores SHA-exatos 2.3.0."
+          "reason": "Registry item/receita/segmento, interface ILeftClick e consumidores SHA-exatos 2.3.0. | Reancoragem 2.1.13: Publisher primário da modlist 2.1.13, alexsmobs-2.1.13-neoforge+1.21.1.jar, 27452738 bytes, SHA-1 50ddafdf3d12b33331e4eecb4ab514ae451baadd, SHA-256 eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8. A evidência 2.3.0 permanece separada; versão física atual não inferida. ItemTendonWhip 7d0ce3e97d7470f064fa7d340f0105d0d0c7afb943ab2fdc5863c47670a5249c; EntityTendonSegment 7d63606d63fd1eb3b7b25ef14c74b8f1ae09f4bf2980a4d6d8458a26e9937f55; TendonWhipUtil e4550563f4ca49d65be68ce0d6cf02b3451648af6d4a52c457e794c65db697cf"
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/tendon-whip.md",
-          "reason": "Cliques vazios offhand/mainhand e lambda por sender; hurtEnemy/launchTendonsAt/tick e retracao."
+          "reason": "Cliques vazios offhand/mainhand e lambda por sender; hurtEnemy/launchTendonsAt/tick e retracao. | Reancoragem 2.1.13: Item registry @2570–2581 bootstrap233 → factory $138; entity registry @1868–1879 bootstrap303 → factory $109, nested #84 → EntityTendonSegment.<init>(EntityType,Level), 0.1×0.1 fireImmune. AMCompat.attackDamageOf e lambda$attackDamageOf$0 têm projeção simbólica igual (CP/Code hash não usados isoladamente). closure.json: ILeftClick e MessageSwingArm$Handler classes byte-idênticas; ServerEvents.onPlayerLeftClick 53 instruções SHA-256 Code b70868ee4933e8f6b7b2aa6e913e2e1906ab1a67d3fc974c68a78b2d55dd72df igual; AlexsMobs.setup @186–204 bootstraps #35/36/37 mesmos write/read/handle. O corpo externo handle não foi retido, enfileiramento e deduplicação seguem limites explícitos. Dano raiz/decrescente, alcance e cadeia mantidos."
         },
         "parameters": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/tendon-whip.md",
-          "reason": "Durabilidade 450, charge>0.9, ATTACK_DAMAGE +4, ATTACK_SPEED -3; onJoinWorld recalcula dano e decai max(2,prev-1), ate 5 segmentos."
+          "reason": "Durabilidade 450, charge>0.9, ATTACK_DAMAGE +4, ATTACK_SPEED -3; onJoinWorld recalcula dano e decai max(2,prev-1), ate 5 segmentos. | Reancoragem 2.1.13: Item registry @2570–2581 bootstrap233 → factory $138; entity registry @1868–1879 bootstrap303 → factory $109, nested #84 → EntityTendonSegment.<init>(EntityType,Level), 0.1×0.1 fireImmune. AMCompat.attackDamageOf e lambda$attackDamageOf$0 têm projeção simbólica igual (CP/Code hash não usados isoladamente). closure.json: ILeftClick e MessageSwingArm$Handler classes byte-idênticas; ServerEvents.onPlayerLeftClick 53 instruções SHA-256 Code b70868ee4933e8f6b7b2aa6e913e2e1906ab1a67d3fc974c68a78b2d55dd72df igual; AlexsMobs.setup @186–204 bootstraps #35/36/37 mesmos write/read/handle. O corpo externo handle não foi retido, enfileiramento e deduplicação seguem limites explícitos. Dano raiz/decrescente, alcance e cadeia mantidos."
         },
         "targeting": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/tendon-whip.md",
-          "reason": "Busca AABB 12 e 8, LOS e filtros, owner UUID/ID, segment lifecycle e NBT proprio vazio."
+          "reason": "Busca AABB 12 e 8, LOS e filtros, owner UUID/ID, segment lifecycle e NBT proprio vazio. | Reancoragem 2.1.13: Item registry @2570–2581 bootstrap233 → factory $138; entity registry @1868–1879 bootstrap303 → factory $109, nested #84 → EntityTendonSegment.<init>(EntityType,Level), 0.1×0.1 fireImmune. AMCompat.attackDamageOf e lambda$attackDamageOf$0 têm projeção simbólica igual (CP/Code hash não usados isoladamente). closure.json: ILeftClick e MessageSwingArm$Handler classes byte-idênticas; ServerEvents.onPlayerLeftClick 53 instruções SHA-256 Code b70868ee4933e8f6b7b2aa6e913e2e1906ab1a67d3fc974c68a78b2d55dd72df igual; AlexsMobs.setup @186–204 bootstraps #35/36/37 mesmos write/read/handle. O corpo externo handle não foi retido, enfileiramento e deduplicação seguem limites explícitos. Dano raiz/decrescente, alcance e cadeia mantidos."
         },
         "costs": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/tendon-whip.md",
-          "reason": "Desgaste de 1 no ramo de clique com alvo, gate de carga/segmento; sem mana/cooldown proprio."
+          "reason": "Desgaste de 1 no ramo de clique com alvo, gate de carga/segmento; sem mana/cooldown proprio. | Reancoragem 2.1.13: Item registry @2570–2581 bootstrap233 → factory $138; entity registry @1868–1879 bootstrap303 → factory $109, nested #84 → EntityTendonSegment.<init>(EntityType,Level), 0.1×0.1 fireImmune. AMCompat.attackDamageOf e lambda$attackDamageOf$0 têm projeção simbólica igual (CP/Code hash não usados isoladamente). closure.json: ILeftClick e MessageSwingArm$Handler classes byte-idênticas; ServerEvents.onPlayerLeftClick 53 instruções SHA-256 Code b70868ee4933e8f6b7b2aa6e913e2e1906ab1a67d3fc974c68a78b2d55dd72df igual; AlexsMobs.setup @186–204 bootstraps #35/36/37 mesmos write/read/handle. O corpo externo handle não foi retido, enfileiramento e deduplicação seguem limites explícitos. Dano raiz/decrescente, alcance e cadeia mantidos."
         },
         "integration": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/tendon-whip.md",
-          "reason": "Authority nativa do dano e cadeia; NO_MUTATION, scheduling/replay/QA de integracao nao inferidos."
+          "reason": "Authority nativa do dano e cadeia; NO_MUTATION, scheduling/replay/QA de integracao nao inferidos. | Reancoragem 2.1.13: Item registry @2570–2581 bootstrap233 → factory $138; entity registry @1868–1879 bootstrap303 → factory $109, nested #84 → EntityTendonSegment.<init>(EntityType,Level), 0.1×0.1 fireImmune. AMCompat.attackDamageOf e lambda$attackDamageOf$0 têm projeção simbólica igual (CP/Code hash não usados isoladamente). closure.json: ILeftClick e MessageSwingArm$Handler classes byte-idênticas; ServerEvents.onPlayerLeftClick 53 instruções SHA-256 Code b70868ee4933e8f6b7b2aa6e913e2e1906ab1a67d3fc974c68a78b2d55dd72df igual; AlexsMobs.setup @186–204 bootstraps #35/36/37 mesmos write/read/handle. O corpo externo handle não foi retido, enfileiramento e deduplicação seguem limites explícitos. Dano raiz/decrescente, alcance e cadeia mantidos."
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
-          "reason": "Artifact 15673675883, ZIP e closure.json verificados, evidencia complementar aos tres lotes anteriores; comparacao e callbacks delimitados."
+          "reason": "Artifact 15673675883, ZIP e closure.json verificados, evidencia complementar aos tres lotes anteriores; comparacao e callbacks delimitados. | Reancoragem 2.1.13: CI 47685366215 / job 146195559160 SUCCESS / artifact 16003330039; ZIP SHA-256 432055a1c20d8f55283d50faa91d06533abd33703f7b74d911d7c34e902d52aa, old-consumers.json SHA-256 6e56efa56259039599dccd392d5619a23cfb0a7f9776c85d4e7fce2f9e3a73c6, last-gaps.json SHA-256 f25fcb8029d911e42b20779623481c0dc8e1f4ddb20f8010830ac3f7fa2e9e9c. Recalculados nesta sessão; confronto consumers.json 2.3.0 artifact 15666579488 e closure.json artifact 15675140022. Comparação local das instruções usando opcode e operandos/símbolos resolvidos; invokedynamic resolvido para MethodHandle/descritor, não apenas índice CP. As 43 entradas de recursos retidas são iguais (conteúdo e hashes). Todos os métodos de registry selecionados têm projeção resolvida igual; não afirmar igualdade do registry inteiro. 25 métodos comuns AMCompat iguais por projeção simbólica. 7 classes Item principais byte-idênticas; Stink Ray delta explícito. Não inferir igualdade de outros métodos ou runtime."
         }
       }
     },

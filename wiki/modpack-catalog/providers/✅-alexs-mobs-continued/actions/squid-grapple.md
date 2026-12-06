@@ -1,6 +1,6 @@
 # Squid Grapple
 
-**✅ Contrato técnico estático certificado — publisher 2.3.0 — 02/12/2026.** Tipo: ação independente de item para combate/mobilidade. Ação de mobilidade por lançamento de gancho. A métrica histórica de magias estritas excluía este objeto; sua ficha não cria novo spell/cast.
+**✅ Contrato técnico estático certificado — publisher primário 2.1.13 (evidência 2.3.0 preservada) — 02/12/2026.** Tipo: ação independente de item para combate/mobilidade. Ação de mobilidade por lançamento de gancho. A métrica histórica de magias estritas excluía este objeto; sua ficha não cria novo spell/cast.
 
 ## Identidade e proveniência
 
@@ -57,3 +57,15 @@ AMEntityRegistry.lambda$static$92, bootstrap #102 liga EntitySquidGrapple, alexs
 EntitySquidGrapple.tick @382–387 liga bootstrap #0 REF_invokeStatic lambda$tick$0(Entity)Z, que retorna false para qualquer entidade; @473–478 liga #1 isAir, @483–497 zera movimento se nenhum estado da AABB é ar e !isInWater. onImpact bloco/servidor fecha âncora; não dano, colisão de alvo vivo, captura ou AOE. O lançamento recusa fallFlying, não tem mínimo de carga próprio no corpo; f=t/20 e p=min(1,(f²+3f)/4); 3p e dispersão 1.0. Tração só ancorado e distância>2 conforme a fórmula anterior; saída de retirada aos 200 ticks ou proximidade<=1.2000000476837158, owner ausente/morto e chunk ausente tratados pelo provider. Nenhum alcance fixo independente da trajetória/âncora. OwnerUUID em NBT; posição/facing/withdrawal não persistidos nos próprios métodos. Slots e defaults documentados acima; não exigir quatro entidades físicas como cap rígido.
 
 Sete campos comprovados no escopo causal da ação: identidade, comportamento, parâmetros, targeting, custos, integração observável e validação. Mana/escola/nível de spell e escalonamento próprio não aplicáveis à ação nativa de item; não presumir modificadores externos. Config implantada, aceitação física de efeitos, mutadores e implementação de perks continuam fora desta certificação. Evidências: [dossiê e artefato SHA-exato](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md), [ledger](../../../meta/PERK-READY-CERTIFICATIONS.json). `STATIC_TECHNICAL_CATALOG_ONLY`; `SHA_EXACT_BINARY_BEHAVIOR`; `NO_MUTATION`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `perk_certification=NOT_CERTIFIED` (runtime), `provider_universe_closed=false`.
+
+## ✅ Reancoragem primária 2.1.13 — 06/12/2026
+
+Publisher primário da modlist 2.1.13, alexsmobs-2.1.13-neoforge+1.21.1.jar, 27452738 bytes, SHA-1 50ddafdf3d12b33331e4eecb4ab514ae451baadd, SHA-256 eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8. A evidência 2.3.0 permanece separada; versão física atual não inferida.
+
+Classfile SHA-256: ItemSquidGrapple c9dc65836377f49c7c78bd064dcf34f46eaec9dc675194255912b26620aa6ec5; EntitySquidGrapple 16410f6c6fec39e93ddd6ae8931a41fd45d94a46f6e84856c9b9c5941354db41; SquidGrappleUtil 18cf9c16b1478552aa785fd011f59674c5a1dbb6e1ee27efd4c043aa02b0ff99.
+
+Item registry @2276–2287 bootstrap212 → factory $117; entity registry @1579–1590 bootstrap286 → factory $92, nested #101 → EntitySquidGrapple.<init>(EntityType,Level), 0.5×0.5 fireImmune. Classes byte-idênticas; condições de ancoragem/retração, geometria e estado nativo preservados.
+
+CI 47685366215 / job 146195559160 SUCCESS / artifact 16003330039; ZIP SHA-256 432055a1c20d8f55283d50faa91d06533abd33703f7b74d911d7c34e902d52aa, old-consumers.json SHA-256 6e56efa56259039599dccd392d5619a23cfb0a7f9776c85d4e7fce2f9e3a73c6, last-gaps.json SHA-256 f25fcb8029d911e42b20779623481c0dc8e1f4ddb20f8010830ac3f7fa2e9e9c. Recalculados nesta sessão; confronto consumers.json 2.3.0 artifact 15666579488 e closure.json artifact 15675140022. Comparação local das instruções usando opcode e operandos/símbolos resolvidos; invokedynamic resolvido para MethodHandle/descritor, não apenas índice CP. As 43 entradas de recursos retidas são iguais (conteúdo e hashes). Todos os métodos de registry selecionados têm projeção resolvida igual; não afirmar igualdade do registry inteiro. 25 métodos comuns AMCompat iguais por projeção simbólica. 7 classes Item principais byte-idênticas; Stink Ray delta explícito. Não inferir igualdade de outros métodos ou runtime.
+
+Ação já certificada em 2.3.0; o certificado vigente passa a 2.1.13 pela prova independente de suas cadeias materiais, não mera troca de metadados. Preservam-se parâmetros/custos e limites do fechamento anterior, com deltas explicitados acima. NO_MUTATION; mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED; provider_universe_closed=false.
