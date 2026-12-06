@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 24/28.**
+**Homologadas para perks (somente fichas detectadas): 27/28.**
 
-**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 85.7%`
+**Barra dos contratos técnicos estáticos:** `███████████████████░ 96.4%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -44,14 +44,14 @@
 | ✅ | Example Impact Frame White | [ficha/example_impact_frame_white.md](example_impact_frame_white.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Impact Frame White Aberration | [ficha/example_impact_frame_white_aberration.md](example_impact_frame_white_aberration.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Loot Bag | [ficha/example_loot_bag.md](example_loot_bag.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Example Passive Ability Spellbook | [ficha/example_passive_ability_spellbook.md](example_passive_ability_spellbook.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Example Passive Ability Spellbook | [ficha/example_passive_ability_spellbook.md](example_passive_ability_spellbook.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Ribbon | [ficha/example_ribbon.md](example_ribbon.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Roar | [ficha/example_roar.md](example_roar.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Roar Ring | [ficha/example_roar_ring.md](example_roar_ring.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Example Sheath | [ficha/example_sheath.md](example_sheath.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Example Sheath | [ficha/example_sheath.md](example_sheath.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Staff | [ficha/example_staff.md](example_staff.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Trail | [ficha/example_trail.md](example_trail.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Example Unqiue Ability Spellbook | [ficha/example_unqiue_ability_spellbook.md](example_unqiue_ability_spellbook.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Example Unqiue Ability Spellbook | [ficha/example_unqiue_ability_spellbook.md](example_unqiue_ability_spellbook.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

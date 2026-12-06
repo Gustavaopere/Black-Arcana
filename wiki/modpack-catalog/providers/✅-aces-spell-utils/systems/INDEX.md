@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 15/21.**
+**Homologadas para perks (somente fichas detectadas): 16/21.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████░░░░░░ 71.4%`
+**Barra dos contratos técnicos estáticos:** `███████████████░░░░░ 76.2%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -37,7 +37,7 @@
 | ✅ | Loot Bag Helper | [ficha/loot-bag-helper.md](loot-bag-helper.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mace Casting Family | [ficha/mace-casting-family.md](mace-casting-family.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magic Gun Casting | [ficha/magic-gun-casting.md](magic-gun-casting.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Passive Ability Spellbooks | [ficha/passive-ability-spellbooks.md](passive-ability-spellbooks.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Passive Ability Spellbooks | [ficha/passive-ability-spellbooks.md](passive-ability-spellbooks.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Passive Cooldown Curios | [ficha/passive-cooldown-curios.md](passive-cooldown-curios.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Roar Command Visual Triggers | [ficha/roar-command-visual-triggers.md](roar-command-visual-triggers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Spell Animation Holders | [ficha/spell-animation-holders.md](spell-animation-holders.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

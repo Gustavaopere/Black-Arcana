@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 107/118.**
+**Homologadas para perks (somente fichas detectadas): 111/118.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████████░░ 90.7%`
+**Barra dos contratos técnicos estáticos:** `██████████████████░░ 94.1%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -72,14 +72,14 @@
 | ✅ | Example Impact Frame White | [examples/example_impact_frame_white.md](examples/example_impact_frame_white.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Impact Frame White Aberration | [examples/example_impact_frame_white_aberration.md](examples/example_impact_frame_white_aberration.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Loot Bag | [examples/example_loot_bag.md](examples/example_loot_bag.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Example Passive Ability Spellbook | [examples/example_passive_ability_spellbook.md](examples/example_passive_ability_spellbook.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Example Passive Ability Spellbook | [examples/example_passive_ability_spellbook.md](examples/example_passive_ability_spellbook.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Ribbon | [examples/example_ribbon.md](examples/example_ribbon.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Roar | [examples/example_roar.md](examples/example_roar.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Roar Ring | [examples/example_roar_ring.md](examples/example_roar_ring.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Example Sheath | [examples/example_sheath.md](examples/example_sheath.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Example Sheath | [examples/example_sheath.md](examples/example_sheath.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Staff | [examples/example_staff.md](examples/example_staff.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Trail | [examples/example_trail.md](examples/example_trail.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Example Unqiue Ability Spellbook | [examples/example_unqiue_ability_spellbook.md](examples/example_unqiue_ability_spellbook.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Example Unqiue Ability Spellbook | [examples/example_unqiue_ability_spellbook.md](examples/example_unqiue_ability_spellbook.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Living Entity Evasive Iframe | [mixins/living-entity-evasive-iframe.md](mixins/living-entity-evasive-iframe.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Player Keep Inventory Drop | [mixins/player-keep-inventory-drop.md](mixins/player-keep-inventory-drop.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Trail | [particles/trail.md](particles/trail.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -115,7 +115,7 @@
 | ✅ | Loot Bag Helper | [systems/loot-bag-helper.md](systems/loot-bag-helper.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mace Casting Family | [systems/mace-casting-family.md](systems/mace-casting-family.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magic Gun Casting | [systems/magic-gun-casting.md](systems/magic-gun-casting.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Passive Ability Spellbooks | [systems/passive-ability-spellbooks.md](systems/passive-ability-spellbooks.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Passive Ability Spellbooks | [systems/passive-ability-spellbooks.md](systems/passive-ability-spellbooks.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Passive Cooldown Curios | [systems/passive-cooldown-curios.md](systems/passive-cooldown-curios.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Roar Command Visual Triggers | [systems/roar-command-visual-triggers.md](systems/roar-command-visual-triggers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Spell Animation Holders | [systems/spell-animation-holders.md](systems/spell-animation-holders.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -151,13 +151,13 @@
 | ✅ | Attributes | 19/19 (100.0%) | 18 | [Abrir índice](attributes/INDEX.md) |
 | ✅ | Config | 5/5 (100.0%) | 5 | [Abrir índice](config/INDEX.md) |
 | ✅ | Damage Types | 3/3 (100.0%) | 3 | [Abrir índice](damage-types/INDEX.md) |
-| ✅ | Examples | 28/28 (100.0%) | 24 | [Abrir índice](examples/INDEX.md) |
+| ✅ | Examples | 28/28 (100.0%) | 27 | [Abrir índice](examples/INDEX.md) |
 | ✅ | Mixins | 2/2 (100.0%) | 2 | [Abrir índice](mixins/INDEX.md) |
 | ✅ | Particles | 1/1 (100.0%) | 1 | [Abrir índice](particles/INDEX.md) |
 | ✅ | Payloads | 8/8 (100.0%) | 8 | [Abrir índice](payloads/INDEX.md) |
 | ✅ | Rarities | 8/8 (100.0%) | 8 | [Abrir índice](rarities/INDEX.md) |
 | ✅ | Schools | 3/3 (100.0%) | 3 | [Abrir índice](schools/INDEX.md) |
-| ✅ | Systems | 21/21 (100.0%) | 15 | [Abrir índice](systems/INDEX.md) |
+| ✅ | Systems | 21/21 (100.0%) | 16 | [Abrir índice](systems/INDEX.md) |
 | ✅ | Tags | 14/14 (100.0%) | 14 | [Abrir índice](tags/INDEX.md) |
 | ✅ | Vfx Runtime | 5/5 (100.0%) | 5 | [Abrir índice](vfx-runtime/INDEX.md) |
 
