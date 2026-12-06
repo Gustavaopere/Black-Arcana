@@ -19558,6 +19558,47 @@
         }
       }
     },
+    "✅-apotheosis/items/sigil-of-enhancement.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Ação independente de progressão stock 8.9.0; fonte/consumidores pinados; modlist publicada 8.8.0; sem nova paridade binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/sigil-of-enhancement.md",
+          "reason": "Item registrado, fonte e revisão release, hash previamente documentado."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/sigil-of-enhancement.md",
+          "reason": "Gatilho, fluxo, consequências e ramos nativos descritos."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/sigil-of-enhancement.md",
+          "reason": "Parâmetros, gates, fórmulas e limites documentados."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/sigil-of-enhancement.md",
+          "reason": "Alvo/portador/item de entrada e restrições; N/A justificado para efeitos não existentes."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/sigil-of-enhancement.md",
+          "reason": "Custos e consumo da ação nativa, N/A mana/charges quando não aplicáveis."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/sigil-of-enhancement.md",
+          "reason": "Authority, estado e fronteiras observáveis, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-ITEM-PROGRESSION.md",
+          "reason": "Dossiê pinado com blobs, receitas, fórmulas e limites de authority; QA física não realizada."
+        }
+      }
+    },
     "✅-apotheosis/items/sigil-of-malice.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
@@ -19596,6 +19637,47 @@
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-ITEM-ACTIONS.md",
           "reason": "Dossiê de fontes, recursos, blobs e consumidores pinados; limite explícito."
+        }
+      }
+    },
+    "✅-apotheosis/items/sigil-of-rebirth.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Ação independente de progressão stock 8.9.0; fonte/consumidores pinados; modlist publicada 8.8.0; sem nova paridade binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/sigil-of-rebirth.md",
+          "reason": "Item registrado, fonte e revisão release, hash previamente documentado."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/sigil-of-rebirth.md",
+          "reason": "Gatilho, fluxo, consequências e ramos nativos descritos."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/sigil-of-rebirth.md",
+          "reason": "Parâmetros, gates, fórmulas e limites documentados."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/sigil-of-rebirth.md",
+          "reason": "Alvo/portador/item de entrada e restrições; N/A justificado para efeitos não existentes."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/sigil-of-rebirth.md",
+          "reason": "Custos e consumo da ação nativa, N/A mana/charges quando não aplicáveis."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/sigil-of-rebirth.md",
+          "reason": "Authority, estado e fronteiras observáveis, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-ITEM-PROGRESSION.md",
+          "reason": "Dossiê pinado com blobs, receitas, fórmulas e limites de authority; QA física não realizada."
         }
       }
     },
@@ -19719,6 +19801,47 @@
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-ITEM-ACTIONS.md",
           "reason": "Dossiê de fontes, recursos, blobs e consumidores pinados; limite explícito."
+        }
+      }
+    },
+    "✅-apotheosis/items/socketing.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Ação independente de progressão stock 8.9.0; fonte/consumidores pinados; modlist publicada 8.8.0; sem nova paridade binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/socketing.md",
+          "reason": "Item registrado, fonte e revisão release, hash previamente documentado."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/socketing.md",
+          "reason": "Gatilho, fluxo, consequências e ramos nativos descritos."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/socketing.md",
+          "reason": "Parâmetros, gates, fórmulas e limites documentados."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/socketing.md",
+          "reason": "Alvo/portador/item de entrada e restrições; N/A justificado para efeitos não existentes."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/socketing.md",
+          "reason": "Custos e consumo da ação nativa, N/A mana/charges quando não aplicáveis."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/socketing.md",
+          "reason": "Authority, estado e fronteiras observáveis, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-ITEM-PROGRESSION.md",
+          "reason": "Dossiê pinado com blobs, receitas, fórmulas e limites de authority; QA física não realizada."
         }
       }
     },
@@ -40420,9 +40543,9 @@
       "source": "EXACT-TECHNICAL-CONTRACTS-1.0.10.md"
     },
     "✅-apotheosis": {
-      "scope": "recorte stock histórico 8.8.0 (163), cinco afixos novos na 8.9.0 e seis ações independentes de itens (revisão 06/12/2026); não universo integral",
-      "total": 174,
-      "source": "EVIDENCE-8.9.0-ITEM-ACTIONS.md"
+      "scope": "recorte stock histórico 8.8.0 (163), cinco afixos novos na 8.9.0 e nove ações independentes de itens/progressão (revisão 06/12/2026); não universo integral",
+      "total": 177,
+      "source": "EVIDENCE-8.9.0-ITEM-PROGRESSION.md"
     }
   }
 }

@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 6/6.**
+**Fichas catalogadas (somente fichas detectadas): 9/9.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 6/6.**
+**Homologadas para perks (somente fichas detectadas): 9/9.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -22,10 +22,13 @@
 |---|---|---|---|---|---|
 | ✅ | Boss Summoner | [ficha/boss-summoner.md](boss-summoner.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Potion Charm | [ficha/potion-charm.md](potion-charm.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Sigil of Malice | [ficha/sigil-of-malice.md](sigil-of-malice.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Sigil of Socketing | [ficha/sigil-of-socketing.md](sigil-of-socketing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Sigil of Supremacy | [ficha/sigil-of-supremacy.md](sigil-of-supremacy.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Sigil of Withdrawal | [ficha/sigil-of-withdrawal.md](sigil-of-withdrawal.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sigil Of Enhancement | [ficha/sigil-of-enhancement.md](sigil-of-enhancement.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sigil Of Malice | [ficha/sigil-of-malice.md](sigil-of-malice.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sigil Of Rebirth | [ficha/sigil-of-rebirth.md](sigil-of-rebirth.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sigil Of Socketing | [ficha/sigil-of-socketing.md](sigil-of-socketing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sigil Of Supremacy | [ficha/sigil-of-supremacy.md](sigil-of-supremacy.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sigil Of Withdrawal | [ficha/sigil-of-withdrawal.md](sigil-of-withdrawal.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Socketing | [ficha/socketing.md](socketing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 
