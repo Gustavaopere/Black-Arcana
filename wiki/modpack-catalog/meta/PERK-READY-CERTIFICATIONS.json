@@ -12322,6 +12322,50 @@
         }
       }
     },
+    "✅-alshanex-familiars/items/archmage-trinket.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/archmage-trinket.md",
+          "reason": "Exact registry, class, item factory, slot and getValidTrinket."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/archmage-trinket.md",
+          "reason": "Native summoner equipment gate and deferred goal replacement; verified inheritance and goal dispatch."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/archmage-trinket.md",
+          "reason": "Exact holder modifiers, factory settings, quality pairs and normal spell level formula; fixed single-use parameters."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/archmage-trinket.md",
+          "reason": "Equipped summoner and corresponding pet type; native spell target selection remains host authority."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/archmage-trinket.md",
+          "reason": "No independent item or mana debit for equip/goal swap; exact stock loot pools and applicable modifiers."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/archmage-trinket.md",
+          "reason": "Native Curios attributes and familiar AI; no mutating hook or actual cast certification."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/archmage-trinket.md",
+          "reason": "Successful pinned replays 47598001080, 47682325633 and 47685863463, method and resource locators."
+        }
+      }
+    },
     "✅-alshanex-familiars/items/armor-plate-tier-1.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
@@ -12451,6 +12495,50 @@
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/armor-plate-tier-3.md",
           "reason": "Successful exact publisher replays 47682325633 and 47685863463; method and recipe digests."
+        }
+      }
+    },
+    "✅-alshanex-familiars/items/cleric-trinket.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/cleric-trinket.md",
+          "reason": "Exact registry, class, item factory, slot and getValidTrinket."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/cleric-trinket.md",
+          "reason": "Native summoner equipment gate and deferred goal replacement; verified inheritance and goal dispatch."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/cleric-trinket.md",
+          "reason": "Exact holder modifiers, factory settings, quality pairs and normal spell level formula; fixed single-use parameters."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/cleric-trinket.md",
+          "reason": "Equipped summoner and corresponding pet type; native spell target selection remains host authority."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/cleric-trinket.md",
+          "reason": "No independent item or mana debit for equip/goal swap; exact stock loot pools and applicable modifiers."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/cleric-trinket.md",
+          "reason": "Native Curios attributes and familiar AI; no mutating hook or actual cast certification."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/cleric-trinket.md",
+          "reason": "Successful pinned replays 47598001080, 47682325633 and 47685863463, method and resource locators."
         }
       }
     },
@@ -12762,6 +12850,50 @@
         }
       }
     },
+    "✅-alshanex-familiars/items/forest-trinket.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/forest-trinket.md",
+          "reason": "Exact registry, class, item factory, slot and getValidTrinket."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/forest-trinket.md",
+          "reason": "Native summoner equipment gate and deferred goal replacement; verified inheritance and goal dispatch."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/forest-trinket.md",
+          "reason": "Exact holder modifiers, factory settings, quality pairs and normal spell level formula; fixed single-use parameters."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/forest-trinket.md",
+          "reason": "Equipped summoner and corresponding pet type; native spell target selection remains host authority."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/forest-trinket.md",
+          "reason": "No independent item or mana debit for equip/goal swap; exact stock loot pools and applicable modifiers."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/forest-trinket.md",
+          "reason": "Native Curios attributes and familiar AI; no mutating hook or actual cast certification."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/forest-trinket.md",
+          "reason": "Successful pinned replays 47598001080, 47682325633 and 47685863463, method and resource locators."
+        }
+      }
+    },
     "✅-alshanex-familiars/items/healing-curio.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
@@ -12803,6 +12935,94 @@
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/healing-curio.md",
           "reason": "Successful publisher replay 47685863463; method and resource hashes."
+        }
+      }
+    },
+    "✅-alshanex-familiars/items/hunter-trinket.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/hunter-trinket.md",
+          "reason": "Exact registry, class, item factory, slot and getValidTrinket."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/hunter-trinket.md",
+          "reason": "Native summoner equipment gate and deferred goal replacement; verified inheritance and goal dispatch."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/hunter-trinket.md",
+          "reason": "Exact holder modifiers, factory settings, quality pairs and normal spell level formula; fixed single-use parameters."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/hunter-trinket.md",
+          "reason": "Equipped summoner and corresponding pet type; native spell target selection remains host authority."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/hunter-trinket.md",
+          "reason": "No independent item or mana debit for equip/goal swap; exact stock loot pools and applicable modifiers."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/hunter-trinket.md",
+          "reason": "Native Curios attributes and familiar AI; no mutating hook or actual cast certification."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/hunter-trinket.md",
+          "reason": "Successful pinned replays 47598001080, 47682325633 and 47685863463, method and resource locators."
+        }
+      }
+    },
+    "✅-alshanex-familiars/items/illusionist-trinket.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/illusionist-trinket.md",
+          "reason": "Exact registry, class, item factory, slot and getValidTrinket."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/illusionist-trinket.md",
+          "reason": "Native summoner equipment gate and deferred goal replacement; verified inheritance and goal dispatch."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/illusionist-trinket.md",
+          "reason": "Exact holder modifiers, factory settings, quality pairs and normal spell level formula; fixed single-use parameters."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/illusionist-trinket.md",
+          "reason": "Equipped summoner and corresponding pet type; native spell target selection remains host authority."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/illusionist-trinket.md",
+          "reason": "No independent item or mana debit for equip/goal swap; exact stock loot pools and applicable modifiers."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/illusionist-trinket.md",
+          "reason": "Native Curios attributes and familiar AI; no mutating hook or actual cast certification."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/illusionist-trinket.md",
+          "reason": "Successful pinned replays 47598001080, 47682325633 and 47685863463, method and resource locators."
         }
       }
     },
@@ -13070,6 +13290,50 @@
         }
       }
     },
+    "✅-alshanex-familiars/items/necromancer-trinket.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/necromancer-trinket.md",
+          "reason": "Exact registry, class, item factory, slot and getValidTrinket."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/necromancer-trinket.md",
+          "reason": "Native summoner equipment gate and deferred goal replacement; verified inheritance and goal dispatch."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/necromancer-trinket.md",
+          "reason": "Exact holder modifiers, factory settings, quality pairs and normal spell level formula; fixed single-use parameters."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/necromancer-trinket.md",
+          "reason": "Equipped summoner and corresponding pet type; native spell target selection remains host authority."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/necromancer-trinket.md",
+          "reason": "No independent item or mana debit for equip/goal swap; exact stock loot pools and applicable modifiers."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/necromancer-trinket.md",
+          "reason": "Native Curios attributes and familiar AI; no mutating hook or actual cast certification."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/necromancer-trinket.md",
+          "reason": "Successful pinned replays 47598001080, 47682325633 and 47685863463, method and resource locators."
+        }
+      }
+    },
     "✅-alshanex-familiars/items/pet-soul.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
@@ -13111,6 +13375,50 @@
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/pet-soul.md",
           "reason": "Successful exact publisher replay 47685863463; methods and digests."
+        }
+      }
+    },
+    "✅-alshanex-familiars/items/plague-trinket.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/plague-trinket.md",
+          "reason": "Exact registry, class, item factory, slot and getValidTrinket."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/plague-trinket.md",
+          "reason": "Native summoner equipment gate and deferred goal replacement; verified inheritance and goal dispatch."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/plague-trinket.md",
+          "reason": "Exact holder modifiers, factory settings, quality pairs and normal spell level formula; fixed single-use parameters."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/plague-trinket.md",
+          "reason": "Equipped summoner and corresponding pet type; native spell target selection remains host authority."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/plague-trinket.md",
+          "reason": "No independent item or mana debit for equip/goal swap; exact stock loot pools and applicable modifiers."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/plague-trinket.md",
+          "reason": "Native Curios attributes and familiar AI; no mutating hook or actual cast certification."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/plague-trinket.md",
+          "reason": "Successful pinned replays 47598001080, 47682325633 and 47685863463, method and resource locators."
         }
       }
     },
@@ -13199,6 +13507,50 @@
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/statue-curio.md",
           "reason": "Successful publisher replay 47685863463; method and resource hashes."
+        }
+      }
+    },
+    "✅-alshanex-familiars/items/summoner-trinket.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/summoner-trinket.md",
+          "reason": "Exact registry, class, item factory, slot and getValidTrinket."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/summoner-trinket.md",
+          "reason": "Native summoner equipment gate and deferred goal replacement; verified inheritance and goal dispatch."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/summoner-trinket.md",
+          "reason": "Exact holder modifiers, factory settings, quality pairs and normal spell level formula; fixed single-use parameters."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/summoner-trinket.md",
+          "reason": "Equipped summoner and corresponding pet type; native spell target selection remains host authority."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/summoner-trinket.md",
+          "reason": "No independent item or mana debit for equip/goal swap; exact stock loot pools and applicable modifiers."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/summoner-trinket.md",
+          "reason": "Native Curios attributes and familiar AI; no mutating hook or actual cast certification."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/summoner-trinket.md",
+          "reason": "Successful pinned replays 47598001080, 47682325633 and 47685863463, method and resource locators."
         }
       }
     },
