@@ -1,6 +1,10 @@
 # Royalty — gema
 
-**⚠️ Contrato técnico parcial — fonte da versão exata; lacuna funcional explicitada** · Apotheosis 8.8.0
+**✅ Contrato técnico estático — fonte da versão exata, sem nova paridade binária comprovada** · Apotheosis 8.9.0
+
+## Contrato vigente — 8.9.0
+
+[JSON stock atual](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/generated/resources/data/apotheosis/gems/overworld/royalty.json), blob `c0d78f19c780e41604ecf1c71887eaaeb6d4ae58`, idêntico ao histórico. JAR 8.9.0 previamente observado SHA-1 `2d8b59070a221bcc2e3ea08b3b48cbf034b77c71`, SHA-256 `23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e`. MC 1.21.1 / NeoForge 21.1.250 / Java 21; AA 2.11.0 / Placebo 9.9.4. [Dossiê atual](../../ROYALTY-8.9.0.md) mapeia cada um dos 31 atributos, confirma Ghost Health como atributo registrado sem consumidor funcional stock de AA, atualiza OVERHEAL e PROT_SHRED e delimita os toggles. Demais parâmetros e cadeia histórica abaixo preservados. Em divergência prevalece a versão atual. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
 
 ## Identidade e proveniência
 
@@ -48,4 +52,4 @@ No capacete, cada modificador atua sobre a composição do atributo, não o efei
 
 Parâmetros observáveis: mapa de pureza/categoria e consumidores indicados; manter autoridade nativa, deduplicação e custos. `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY` / `NO_MUTATION` / `mutating_hook=NOT_VERIFIED` / `physical_qa=NOT_TESTED`. Reprodução: consultar revisão e blob do JSON, conferir mapa e seguir dispatch/consumidor no source fixado. Sem paridade binária, datapack ou configuração instalada confirmada.
 
-**Pendência de nível 2:** Predicado, draw_speed e consumidores AA adicionais delimitados; restam consolidar o mapeamento individual de atributos host/AA já auditados e a fronteira de ghost_health (registro e texto de não implementação, sem efeito funcional comprovado). Não presumir que todos afetam feitiços.
+**Fechamento diferencial 8.9.0:** a lacuna histórica de consumidores foi delimitada no dossiê atual. Ghost Health não é absorção nem regeneração; nenhuma implementação stock demonstrada e não se infere consumidor de terceiros. Atribuição e parâmetros de cada ramo permanecem conforme o provider. Sem nova prova binária ou QA física.
