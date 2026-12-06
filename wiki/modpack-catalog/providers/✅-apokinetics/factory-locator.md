@@ -1,0 +1,31 @@
+# Factory Locator — rastreamento de stacks
+
+**Estado:** ⚠️ parcial; contrato de seleção e marcação nativas comprovado, fronteira de pacotes e lifecycle residual pendentes. NO_MUTATION.
+
+Provider Create: Apokinetics (`apokinetics`), 1.0.6, Minecraft 1.21.1 / NeoForge / Java 21. Modlist física #029: `apokinetics-1.0.6.jar`, SHA-1 `8af4fc7fb17f4d60ead9d0c098d0650d6fdefa68`, SHA-256 `ca4f24cec8f5c9b5126989967498bb4857225a062f183e54000f17a4ca2a74fb`, 1.323.324 bytes. [Proveniência e reprodução](EXACT-1.0.6-CAUSAL-EVIDENCE.md). Namespaces abreviados abaixo pertencem a `com.fishguy129.apokinetics` salvo indicação em contrário.
+
+## Identidade e relevância
+
+Item `apokinetics:factory_locator`, AKRegistries.<clinit> @154–165 (145889777709). Não é magia ou bônus cinético, mas identifica stacks por componente persistente e altera a representação usada por logística, inventários e comparação de itens; por isso é uma mecânica independente de interoperabilidade.
+
+## Ativação e autoridade
+
+FactoryLocatorItem.useOn(UseOnContext)InteractionResult @0–135 (146198363326): player null PASS; agachado abre seletor de cor e sidedSuccess; normal resolve findBlockTarget(level,clickedPos,clickLocation). Sem target e BE ausente, PASS; servidor com target presente chama Tracker.toggleTracking(player,target,color); BE sem target ainda retorna sidedSuccess, não comprova marcação. use(Level,Player,InteractionHand)InteractionResultHolder @0–57: normal tenta toggle de item hovered exclusivamente no cliente, ou PASS; agachado seletor. FactoryLocatorEvents.onEntityInteract/Specific delegam a handleItemEntityInteraction (ItemEntity e item Locator); fluxo cliente demanda revisão de pacote, sem inferir que cliente pode gravar marca autoritativa. Apokinetics ctor @43–48 registra FactoryLocatorEvents.class no NeoForge.EVENT_BUS; o job de annotations confirma SubscribeEvent.
+
+Tracker.toggleTracking(Player,LocatedStack,int)V @0–90 exige ServerPlayer e stack não vazia; TRACKED_ITEMS indexa lista por UUID do jogador; target correspondente já rastreado → stopTrackedItem e remoção da entrada vazia. @91–213 gera trace UUID, tenta markLocatedStack ou fallback para stack de target, cria TrackedItem com dimensão, posição, TargetKey e cor; registra contagem do inventário e, se target em container, posição/contagem local. @220–272 escolhe feedback de bloco ou pacote visible ao solicitante. O item não ganha mana/cooldown/consumo nesse caminho.
+
+## Identidade dos componentes
+
+FactoryLocatorData.getLocatorColor(ItemStack)I @0–46 default 10181887, máscara 0xFFFFFF. CUSTOM_DATA, chave int `ApokineticsFactoryLocatorColor`. newTraceId()String usa UUID.randomUUID.toString; chave string `ApokineticsFactoryLocatorTrace`. getTraceId @0–59 retorna Optional.empty para stack vazia, componente/chave ausente; copyWithTrace @0–11 copia e grava trace, sem alterar count. updateCustomData @0–62 copia tag anterior, modifica apenas chave pertinente e remove componente se tag ficar vazia; caso contrário grava CustomData.of. matchesTrackedStack(ItemStack,ItemStack)Z @0–42 rejeita vazias, se referência tem trace compara Optional de trace, senão isSameItemSameComponents. sameItemSameComponentsIgnoringTrace @0–39 copia ambas, limpa somente trace e compara. Portanto igual ID de item não basta para identificação; compare também componentes, exceto trace na rota explicitamente prevista.
+
+Tracker.markLocatedStack encaminha para setters em ItemEntity, belt, basin, depot, chute e inventário; jobs 146198363326 contém markEntityStack, markBeltStack, markBasinInventorySlot, markChuteStack, markInventoryStack e respectivas rotas de clearTrace. Não assumir que todos os handlers permitem substituição, que qualquer item é rastreável, ou que o trace representa uma única unidade após split/merge. O estado lógico tracked e o componente persistido na stack são distintos.
+
+## Parâmetros e ciclo
+
+AKConfig.<clinit> @1091–1103: factoryLocator.highlightRange=32 blocos (4–256). Tracker.findBestCandidate(ServerPlayer,TrackedItem,List)SearchResult lê range, usa quadrado e posição atual do player. @37–181 verifica ramo de inventário/carried e contagens; @188–230 tenta entidade exata, limpa outras marcas; @235–292 tenta fresh dropped candidate; @295–362 tenta transição container→mão e posição de inventário anterior; @366–614 percorre chunks com getChunkNow, seleciona candidato de inventário por menor distância quadrada. Sem concluir todos os filtros da seleção fallback ainda.
+
+Tracker.tick(MinecraftServer)V @0–312 percorre UUIDs online e itens; outra dimensão → sendDormant; mesma dimensão, incrementa contador e busca a cada 5 ticks; se target visible no cliente e sync com idade <=20, pula busca do servidor. Após expirar visibilidade, busca findBestCandidate; sem resultado incrementa missingTicks por tentativa, mantém estado held, preserva último bloco na primeira falta e envia dormant nos demais ramos. Com resultado chama applySearchResultAndSend. Remove listas vazias. FactoryLocatorEvents.onServerTick(Post)V chama tick; login restore, logout pause, server stopping clearServerState. Não afirmar persistência do mapa entre reinícios: corpos de pause/restore/clear e limpeza precisam ser reconciliados com componentes de stack.
+
+## Integração, limites e prova
+
+Pontos candidatos: range, cadence de busca, TargetKey, matchesTrackedStack, mark/clear e políticas de fallback. Evitar apropriar-se de traces alheios, confundir cor com identidade ou substituir stacks por ID cru ignorando componentes de gemas/Rotation. Autoridade do mundo no servidor; pacote de visualização não é permissão para mutar. Não há efeito de combate, projétil, custo de mana ou alvo vivo de dano nesta mecânica. Não copiar implementação. Validar filtros e identidade dos handlers, sync e limpeza no lifecycle; ações de cliente e autorização de requests ainda não demonstradas. [Job 146198363326](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47686267830/job/146198363326), [job 145889777709](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47588713599/job/145889777709), [job 145887135337](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47587885399/job/145887135337); javap -p -s -c. NOT_VERIFIED / NOT_TESTED.

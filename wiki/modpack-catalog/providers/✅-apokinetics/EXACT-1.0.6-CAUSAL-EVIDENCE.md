@@ -268,3 +268,7 @@ A inscrição do evento não depende de presumir EventBusSubscriber: o construto
 ## Fechamento Extension e seleção residual
 
 145887135337 (MachineSocketItemData), 145889777709 (ArmItemMixin/EjectorItemMixin), 146198363326 (ArmItem/EjectorItem, ArmBlockEntity e limites host). [Extension](extension.md) certificado sem afirmar alcance UI/pacote/jogador. Coleta residual: Create 6.0.10 SHA-1 0e97e49837bed766e6f28a4c95b04885d6acc353 e Apotheosis 8.8.0, modlist #030 SHA-1 1e4837fcaf24fe73dba1082656736d872690b303, [CF 313970/8826922](https://www.curseforge.com/minecraft/mc-mods/apotheosis/files/8826922). Não inferir resultado de job antes de executar.
+
+## Revisão do universo de objetos (14 → 17)
+
+A distinção causal das ferramentas está comprovada nos jobs 145887135337, 145889777709 e 146198363326: [Machine Sockets](machine-sockets.md) tem attachment, capacidade, transferência/drop e owner próprios; Wrench é entrada do sistema. [Factory Locator](factory-locator.md) gera trace UUID e altera CUSTOM_DATA da stack, rastreando transições em logística. [Factory Scanner](factory-scanner.md) gera snapshot espacial com cooldown de item e leitura de estatísticas cinéticas (inclusive Pylon), não um modificador de rede. Os três são objetos técnicos independentes, não casts; shard/recipes/menus/callbacks permanecem componentes auxiliares. 17 fichas observadas, 10 certificadas. Ainda faltam contratos residuais de cada ficha parcial e prova de fechamento integral. O job residual 47712138464/146280055411 permanece queued na consulta; nenhuma execução presumida.

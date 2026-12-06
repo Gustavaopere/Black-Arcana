@@ -146,3 +146,7 @@ Kinetic Pylon e Velocity: consumidores, atribuição, limites e persistência fe
 ### Quinta passagem — 06/12/2026
 
 Job 146198363326 SUCCESS; recursos, codec, consumidor Create e registro de evento reconciliados. Frostwork, Momentum e Rupture certificados no nível 2 estático individual. **9/14 fichas observadas**, universo integral ainda aberto; Extension, Flowing, Precision, Rotation e Yielding permanecem parciais. Triagem de sockets e Factory Locator ainda necessária. Nenhum hook mutador ou QA promovido.
+
+### Sexta passagem e revisão de universo — 06/12/2026
+
+Extension já certificado (10/14 na revisão anterior). Evidência nativa de componentes, cooldowns e settlement justifica incluir [Factory Locator](factory-locator.md), [Factory Scanner](factory-scanner.md) e [Machine Sockets](machine-sockets.md). Recorte 14→17, **10/17 certificados**, sem alterar o total de 12 Machine Gems ou criar spell IDs. Wrench e Table são produtores; shard insumo. As novas fichas são parciais, com lacunas explícitas; ainda não fechar universo nem promover hooks/QA. Mesmo PR #1360.

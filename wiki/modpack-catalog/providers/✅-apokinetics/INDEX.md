@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 10/14.**
+**Fichas catalogadas (somente fichas detectadas): 10/17.**
 
-**Barra das fichas catalogadas:** `██████████████░░░░░░ 71.4%`
+**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 58.8%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 10/14.**
+**Homologadas para perks (somente fichas detectadas): 10/17.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████░░░░░░ 71.4%`
+**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 58.8%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -23,17 +23,24 @@
 | ✅ | Conveyance | [ficha/conveyance.md](conveyance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Equilibrium | [ficha/equilibrium.md](equilibrium.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Extension | [ficha/extension.md](extension.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Factory Locator | [ficha/factory-locator.md](factory-locator.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Factory Scanner | [ficha/factory-scanner.md](factory-scanner.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Flowing | [ficha/flowing.md](flowing.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Frostwork | [ficha/frostwork.md](frostwork.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ignition | [ficha/ignition.md](ignition.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Impact | [ficha/impact.md](impact.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Kinetic Pylon | [ficha/kinetic-pylon.md](kinetic-pylon.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Machine Sockets | [ficha/machine-sockets.md](machine-sockets.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Momentum | [ficha/momentum.md](momentum.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Precision | [ficha/precision.md](precision.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Rotation | [ficha/rotation.md](rotation.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rupture | [ficha/rupture.md](rupture.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Velocity | [ficha/velocity.md](velocity.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Yielding | [ficha/yielding.md](yielding.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+
+## Revisão de universo — 06/12/2026
+
+Recorte anterior 14 → 17 fichas: adicionados Factory Locator (trace persistido e transições de ItemStack), Factory Scanner (ação diagnóstica, cooldown e snapshot cinético) e Machine Sockets (capacidade, instalação, owner e transferência persistida). Wrench e Table são produtores de Sockets e Rotation; shard é insumo; menus, packets, recipes e callbacks não são novos casts. Nenhuma nova identidade de magia. Ainda não declarar universo integral fechado.
 
 ## Critério do ✅
 
