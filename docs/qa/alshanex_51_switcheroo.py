@@ -288,14 +288,17 @@ def next_contract_discovery(args):
         'item/consumables/PoisonVial', 'util/rituals/FlyingItem',
         'block/RitualAutomatorBlock', 'network/ServerboundSetAutomatorRecipePacket',
         'network/ServerboundAssignAutomatorFamiliarPacket', 'setup/PayloadHandler',
+        'util/familiars/AlshanexFamiliarManager', 'util/TunesCompat', 'AlshanexFamiliarsMod',
+        'item/armor/FamiliarArmorItem', 'item/armor/FamiliarLinkedArmorItem',
     }
     lib_names = {'event/FDamageSources', 'registry/AttributeRegistry',
                  'entity/AbstractSpellCastingPet', 'util/consumables/FamiliarConsumableSystem',
                  'util/consumables/FamiliarConsumableIntegration'}
     host_names = {'item/curios/CurioBaseItem', 'api/spells/AbstractSpell',
                   'capabilities/magic/MagicManager', 'api/magic/MagicData'}
-    host_tokens = (b'COOLDOWN_REDUCTION',)
-    lib_tokens = (b'getFamiliarsResist',)
+    host_tokens = (b'COOLDOWN_REDUCTION', b'EVASION', b'TRUE_INVISIBILITY', b'OAKSKIN', b'MANA_REGEN')
+    lib_tokens = (b'getFamiliarsResist', b'getTrinket', b'getFamiliarTrinket')
+    consumer_re = re.compile(r'(?i)(trinket|spellpower|spellresist|castspell|manaregen|mana_regen|evasion|oakskin|true_invisibility|trueinvisibility)')
     for label, jar, prefix in (('provider', args.alshanex, BASE),
                                ('library', args.familiarslib, LIB_PREFIX),
                                ('host', args.irons, IRON_PREFIX)):
@@ -312,8 +315,9 @@ def next_contract_discovery(args):
                 is_pet = label == 'provider' and re.fullmatch(r'entity/[^/$]+PetEntity', rel)
                 is_curio = label == 'provider' and re.fullmatch(r'item/curios/[^/$]+', rel)
                 is_trinket_base = label == 'library' and 'trinket' in rel.lower() and rel.startswith('item/')
+                is_host_effect = label == 'host' and bool(re.search(r'(?i)(evasion|oakskin|trueinvisibility)', rel))
                 is_host_cooldown = (label == 'host' and not rel.startswith(('item/', 'datagen/'))
-                                    and any(t in raw for t in host_tokens))
+                                    and (is_host_effect or any(t in raw for t in host_tokens)))
                 is_lib_consumer = label == 'library' and any(t in raw for t in lib_tokens)
                 named = (label == 'provider' and rel in provider_names
                          or label == 'library' and rel in lib_names
@@ -328,26 +332,32 @@ def next_contract_discovery(args):
                     body = bodies.get((name, m['descriptor']))
                     if not body:
                         continue
-                    if is_pet and name != 'getPreferredPowerAttribute':
+                    symbols = ' '.join(v[2] for v in body.values())
+                    if is_pet and name != 'getPreferredPowerAttribute' and not consumer_re.search(name + ' ' + symbols):
                         continue
                     if is_curio or is_trinket_base:
                         if re.search(r'(?i)(hover|tooltip|render|texture|animation|model)', name):
                             continue
                     if label == 'library' and rel == 'entity/AbstractSpellCastingPet' and not re.match(
-                            r'^(get|set)(ArmorStacks|HealthStacks|EnragedStacks|IsBlocking|PreferredPowerAttribute)$', name):
+                            r'^(get|set)(ArmorStacks|HealthStacks|EnragedStacks|IsBlocking|PreferredPowerAttribute)$', name) and not consumer_re.search(name + ' ' + symbols):
                         continue
                     if label == 'library' and rel.startswith('util/consumables/') and not re.match(
                             r'^(get|set|apply|load|save|handle|can|update)', name):
                         continue
                     if label == 'host':
-                        if not (re.search(r'(?i)(cooldown|attribute)', name)
-                                or any('COOLDOWN_REDUCTION' in v[2] for v in body.values())):
+                        if not (is_host_effect or re.search(r'(?i)(cooldown|attribute|mana)', name)
+                                or consumer_re.search(name + ' ' + symbols)
+                                or 'COOLDOWN_REDUCTION' in symbols):
                             continue
-                    if is_lib_consumer and not named and not any('getFamiliarsResist' in v[2] for v in body.values()):
+                    if is_lib_consumer and not named and not ('getFamiliarsResist' in symbols or consumer_re.search(name + ' ' + symbols)):
                         continue
                     if label == 'provider' and rel in {'registry/EntityRegistry','registry/ArmorMaterialRegistry'} and name != '<clinit>' and not name.startswith('lambda$'):
                         continue
                     if label == 'provider' and rel == 'registry/ItemRegistry' and name != '<clinit>' and not name.startswith('lambda$static$'):
+                        continue
+                    if label == 'provider' and rel == 'util/familiars/AlshanexFamiliarManager' and not re.search(r'(?i)(automator|automation|lambda)', name):
+                        continue
+                    if label == 'provider' and rel == 'AlshanexFamiliarsMod' and name != 'isTunesNTomesInstalled':
                         continue
                     anchors, bindings = [], []
                     for off, (op, arg, sym) in body.items():
@@ -378,6 +388,14 @@ def next_contract_discovery(args):
                     raw = archive.read(path)
                     print('ALSHANEX_51_NEXT_RECIPE ' + json.dumps({
                         'path': path, 'sha256': hashlib.sha256(raw).hexdigest(),
+                        'data': json.loads(raw, object_pairs_hook=unique_pairs)}, separators=(',', ':')))
+                for path in paths:
+                    if not path.startswith('data/alshanex_familiars/loot_table/') or not path.endswith('.json'):
+                        continue
+                    raw = archive.read(path)
+                    if not re.search(rb'(?:trinket|healing_curio|statue_curio|invisibility_curio|evasion_curio|cracked_hourglass|poison_vial)', raw):
+                        continue
+                    print('ALSHANEX_51_LOOT ' + json.dumps({'path': path, 'sha256': hashlib.sha256(raw).hexdigest(),
                         'data': json.loads(raw, object_pairs_hook=unique_pairs)}, separators=(',', ':')))
 
 
