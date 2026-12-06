@@ -255,7 +255,7 @@ def equipment_discovery(args):
                                 if cp and reader.pool[int(cp[1])][0] == 18:
                                     _, bi, _ = reader.resolve(int(cp[1]))
                                     bindings.append([off, reader.attributes['bootstrap_methods'][bi]])
-                        elif (op.startswith(('iconst_', 'lconst_', 'fconst_', 'dconst_', 'if'))
+                        elif (op.startswith(('iconst_', 'lconst_', 'fconst_', 'dconst_', 'if', 'fload', 'iload'))
                               or op in {'bipush','sipush','iadd','isub','imul','idiv','fadd','fsub','fmul','fdiv',
                                         'dadd','dsub','dmul','ddiv','i2d','i2f','d2i','f2i','f2d','d2f',
                                         'goto','checkcast','instanceof','irem','frem','drem','iinc','dneg','ineg'}
@@ -295,9 +295,15 @@ def next_contract_discovery(args):
         'item/familiar_idol/FamiliarIdolStaff', 'item/BottledSoul', 'item/MemoryFragment',
         'item/MysteriousOrb', 'datagen/loot/ConditionalAddModifier', 'datagen/loot/ModLootCodec',
         'util/familiars/AlshanexFamiliarGoals',
+        'util/FamiliarsStaffTier', 'screen/MonocleOverlay',
     }
     lib_names = {'event/FDamageSources', 'registry/AttributeRegistry',
-                 'entity/AbstractSpellCastingPet', 'util/consumables/FamiliarConsumableSystem',
+                 'entity/AbstractSpellCastingPet', 'entity/AbstractTerrestrianSpellCastingPet',
+                 'entity/AbstractFlyingSpellCastingPet', 'entity/AbstractFlyingMeleeSpellCastingPet',
+                 'item/AbstractFamiliarTotem', 'item/AbstractMultiSelectionCurio',
+                 'util/familiars/FamiliarGoals$FlyingWizardAttackGoal',
+                 'util/familiars/FamiliarGoals$FlyingSkirmisherAttackGoal',
+                 'util/consumables/FamiliarConsumableSystem',
                  'util/consumables/FamiliarConsumableIntegration',
                  'util/consumables/FamiliarConsumableSystem$ConsumableType',
                  'util/consumables/FamiliarConsumableSystem$ConsumableData',
@@ -306,8 +312,8 @@ def next_contract_discovery(args):
                   'capabilities/magic/MagicManager', 'api/magic/MagicData',
                   'capabilities/magic/SyncedSpellData', 'entity/mobs/goals/WizardAttackGoal'}
     host_tokens = (b'COOLDOWN_REDUCTION', b'EVASION', b'TRUE_INVISIBILITY', b'OAKSKIN', b'MANA_REGEN', b'regenPlayerMana')
-    lib_tokens = (b'getFamiliarsResist', b'getTrinket', b'getFamiliarTrinket', b'createAttackGoal', b'getOriginalQualityValues')
-    consumer_re = re.compile(r'(?i)(trinket|quality|createattackgoal|spellpower|spellresist|castspell|manaregen|mana_regen|evasion|oakskin|true_invisibility|trueinvisibility|regenplayermana|entitypowermultiplier)')
+    lib_tokens = (b'getFamiliarsResist', b'getTrinket', b'getFamiliarTrinket', b'createAttackGoal', b'getOriginalQualityValues', b'canFamiliarBlock', b'getIsBlocking', b'AbstractFamiliarTotem', b'ShrinkingRecipe')
+    consumer_re = re.compile(r'(?i)(trinket|quality|createattackgoal|spellpower|spellresist|castspell|manaregen|mana_regen|evasion|oakskin|true_invisibility|trueinvisibility|regenplayermana|entitypowermultiplier|canfamiliarblock|getisblocking|abstractfamiliartotem|shrinkingrecipe)')
     for label, jar, prefix in (('provider', args.alshanex, BASE),
                                ('library', args.familiarslib, LIB_PREFIX),
                                ('host', args.irons, IRON_PREFIX)):
@@ -318,7 +324,7 @@ def next_contract_discovery(args):
                     continue
                 owner = path[:-6]
                 rel = owner[len(prefix):]
-                if re.search(r'(?i)(/client/|/screen/|renderer|model|/renderers/)', owner):
+                if rel != 'screen/MonocleOverlay' and re.search(r'(?i)(/client/|/screen/|renderer|model|/renderers/)', owner):
                     continue
                 raw = archive.read(path)
                 is_pet = label == 'provider' and re.fullmatch(r'entity/[^/$]+PetEntity', rel)

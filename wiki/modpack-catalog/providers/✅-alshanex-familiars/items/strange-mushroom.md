@@ -1,0 +1,23 @@
+# Strange Mushroom
+
+**⚠️ Contrato técnico parcial — Alshanex 5.1.**
+
+## Identidade e proveniência
+
+`alshanex_familiars:strange_mushroom`, ItemRegistry.<clinit> @436; stack 16; FAMILIAR_CONSUMABLE ENRAGED tier 1. Superclasse `net/minecraft/world/item/Item`. Minecraft 1.21.1, NeoForge, Java 21; [publisher pinado](../PUBLISHER-5.1-INVENTORY.md); identidade física instalada não verificada.
+
+## Ativação, efeitos, parâmetros e limites
+
+Interação do dono: C'=min(C+1,10); rejeita C≥10; shrink(1) após aplicação. ATTACK_DAMAGE ADD_VALUE=0,5×C', até +5 no atributo, não dano final. Enum e consumidor comprovados no dossiê compartilhado. [Parâmetros comuns](../EXACT-5.1-CONSUMABLE-PARAMETERS.md). Não atribuir Mastery à mera tentativa ou alteração de estado.
+
+## Aquisição
+
+Loot additional_mushroom_cow_loot: killed_by_player, uma rolagem; sem Looting 0,20; com nível L≥1, 0,25+0,05×(L−1). Vínculo efetivo do modificador ainda pendente.
+
+- `data/alshanex_familiars/loot_table/entities/additional_mushroom_cow_loot.json` SHA-256 `bafcdc4bbb8b18d8e7371e42b6b3ccc58dbb149486f8a975595350fa87bdc27a`.
+
+## Localizadores e validação
+
+- `net/alshanex/alshanex_familiars/item/consumables/StrangeMushroom.<init>()V` — class SHA-256 `60d4ba93c20a0885e23cf71a59987276329a6808940809875de3c8ed899a30a2`; code SHA-256 `d7e395470d4c6230335ae5b33beeb4cb496d5ea08a105043566ae8df17f007ab`; offsets 5, 8, 10, 13, 16, 21, 28, 31, 32, 35, 38.
+
+[Replay 47682325633 / job 146186012648](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47682325633/job/146186012648) success. Lacunas acima impedem promoção do contrato. NO_MUTATION; mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED; provider_universe_closed=false.

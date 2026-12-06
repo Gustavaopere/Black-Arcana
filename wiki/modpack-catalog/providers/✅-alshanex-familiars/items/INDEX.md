@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 10/32.**
+**Fichas catalogadas (somente fichas detectadas): 10/38.**
 
-**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 31.3%`
+**Barra das fichas catalogadas:** `█████░░░░░░░░░░░░░░░ 26.3%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 10/32.**
+**Homologadas para perks (somente fichas detectadas): 10/38.**
 
-**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 31.3%`
+**Barra dos contratos técnicos estáticos:** `█████░░░░░░░░░░░░░░░ 26.3%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -25,6 +25,7 @@
 | ⚠️ | Armor Plate Tier 2 | [ficha/armor-plate-tier-2.md](armor-plate-tier-2.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Armor Plate Tier 3 | [ficha/armor-plate-tier-3.md](armor-plate-tier-3.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Bard Trinket | [ficha/bard-trinket.md](bard-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Broken Shield | [ficha/broken-shield.md](broken-shield.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Cleric Trinket | [ficha/cleric-trinket.md](cleric-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cracked Hourglass | [ficha/cracked-hourglass.md](cracked-hourglass.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Dragon Warrior Trinket | [ficha/dragon-warrior-trinket.md](dragon-warrior-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -32,6 +33,7 @@
 | ✅ | Familiar Boots | [ficha/familiar-boots.md](familiar-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiar Chestplate | [ficha/familiar-chestplate.md](familiar-chestplate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiar Helmet | [ficha/familiar-helmet.md](familiar-helmet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Familiar Idol | [ficha/familiar-idol.md](familiar-idol.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiar Leggings | [ficha/familiar-leggings.md](familiar-leggings.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiar Spellbook | [ficha/familiar-spellbook.md](familiar-spellbook.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Forest Trinket | [ficha/forest-trinket.md](forest-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -46,12 +48,16 @@
 | ⚠️ | Mage Trinket | [ficha/mage-trinket.md](mage-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Magic Power Tier 1 | [ficha/magic-power-tier-1.md](magic-power-tier-1.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Magic Resist Tier 1 | [ficha/magic-resist-tier-1.md](magic-resist-tier-1.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Monocle | [ficha/monocle.md](monocle.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Necromancer Trinket | [ficha/necromancer-trinket.md](necromancer-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Pandora Box | [ficha/pandora-box.md](pandora-box.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Plague Trinket | [ficha/plague-trinket.md](plague-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Poison Vial | [ficha/poison-vial.md](poison-vial.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Scorcher Trinket | [ficha/scorcher-trinket.md](scorcher-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Statue Curio | [ficha/statue-curio.md](statue-curio.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Strange Mushroom | [ficha/strange-mushroom.md](strange-mushroom.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Summoner Trinket | [ficha/summoner-trinket.md](summoner-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Tiny Totem | [ficha/tiny-totem.md](tiny-totem.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

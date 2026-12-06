@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 39/61.**
+**Fichas catalogadas (somente fichas detectadas): 39/67.**
 
-**Barra das fichas catalogadas:** `████████████░░░░░░░░ 63.9%`
+**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 58.2%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 39/61.**
+**Homologadas para perks (somente fichas detectadas): 39/67.**
 
-**Barra dos contratos técnicos estáticos:** `████████████░░░░░░░░ 63.9%`
+**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 58.2%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -27,6 +27,7 @@
 | ⚠️ | Armor Plate Tier 2 | [items/armor-plate-tier-2.md](items/armor-plate-tier-2.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Armor Plate Tier 3 | [items/armor-plate-tier-3.md](items/armor-plate-tier-3.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Bard Trinket | [items/bard-trinket.md](items/bard-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Broken Shield | [items/broken-shield.md](items/broken-shield.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Cleric Trinket | [items/cleric-trinket.md](items/cleric-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cracked Hourglass | [items/cracked-hourglass.md](items/cracked-hourglass.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Dragon Warrior Trinket | [items/dragon-warrior-trinket.md](items/dragon-warrior-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -34,6 +35,7 @@
 | ✅ | Familiar Boots | [items/familiar-boots.md](items/familiar-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiar Chestplate | [items/familiar-chestplate.md](items/familiar-chestplate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiar Helmet | [items/familiar-helmet.md](items/familiar-helmet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Familiar Idol | [items/familiar-idol.md](items/familiar-idol.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiar Leggings | [items/familiar-leggings.md](items/familiar-leggings.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiar Spellbook | [items/familiar-spellbook.md](items/familiar-spellbook.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Forest Trinket | [items/forest-trinket.md](items/forest-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -48,12 +50,16 @@
 | ⚠️ | Mage Trinket | [items/mage-trinket.md](items/mage-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Magic Power Tier 1 | [items/magic-power-tier-1.md](items/magic-power-tier-1.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Magic Resist Tier 1 | [items/magic-resist-tier-1.md](items/magic-resist-tier-1.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Monocle | [items/monocle.md](items/monocle.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Necromancer Trinket | [items/necromancer-trinket.md](items/necromancer-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Pandora Box | [items/pandora-box.md](items/pandora-box.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Plague Trinket | [items/plague-trinket.md](items/plague-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Poison Vial | [items/poison-vial.md](items/poison-vial.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Scorcher Trinket | [items/scorcher-trinket.md](items/scorcher-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Statue Curio | [items/statue-curio.md](items/statue-curio.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Strange Mushroom | [items/strange-mushroom.md](items/strange-mushroom.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Summoner Trinket | [items/summoner-trinket.md](items/summoner-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Tiny Totem | [items/tiny-totem.md](items/tiny-totem.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Archmage Shard | [rituals/archmage-shard.md](rituals/archmage-shard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dragon Warrior Shard | [rituals/dragon-warrior-shard.md](rituals/dragon-warrior-shard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Druid Shard | [rituals/druid-shard.md](rituals/druid-shard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -88,7 +94,7 @@
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ⚠️ | Items | 10/32 (31.3%) | 10 | [Abrir índice](items/INDEX.md) |
+| ⚠️ | Items | 10/38 (26.3%) | 10 | [Abrir índice](items/INDEX.md) |
 | ✅ | Rituals | 19/19 (100.0%) | 19 | [Abrir índice](rituals/INDEX.md) |
 | ✅ | Spells | 7/7 (100.0%) | 7 | [Abrir índice](spells/INDEX.md) |
 | ✅ | Systems | 3/3 (100.0%) | 3 | [Abrir índice](systems/INDEX.md) |
