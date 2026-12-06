@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 0/21.**
+**Homologadas para perks (somente fichas detectadas): 8/21.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `███████░░░░░░░░░░░░░ 38.1%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -24,16 +24,16 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ✅ | Active Passive Swords | [ficha/active-passive-swords.md](active-passive-swords.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Animated Spellcasting Mobs | [ficha/animated-spellcasting-mobs.md](animated-spellcasting-mobs.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Asutils Casting Unlock Helpers | [ficha/asutils-casting-unlock-helpers.md](asutils-casting-unlock-helpers.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Boss Phases Music | [ficha/boss-phases-music.md](boss-phases-music.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Domain Entity Runtime | [ficha/domain-entity-runtime.md](domain-entity-runtime.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Emissive Geo Armor Rendering | [ficha/emissive-geo-armor-rendering.md](emissive-geo-armor-rendering.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Geo Armor Attribute Helper | [ficha/geo-armor-attribute-helper.md](geo-armor-attribute-helper.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Active Passive Swords | [ficha/active-passive-swords.md](active-passive-swords.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Animated Spellcasting Mobs | [ficha/animated-spellcasting-mobs.md](animated-spellcasting-mobs.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Asutils Casting Unlock Helpers | [ficha/asutils-casting-unlock-helpers.md](asutils-casting-unlock-helpers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Boss Phases Music | [ficha/boss-phases-music.md](boss-phases-music.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Domain Entity Runtime | [ficha/domain-entity-runtime.md](domain-entity-runtime.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Emissive Geo Armor Rendering | [ficha/emissive-geo-armor-rendering.md](emissive-geo-armor-rendering.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Geo Armor Attribute Helper | [ficha/geo-armor-attribute-helper.md](geo-armor-attribute-helper.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Imbue Curios | [ficha/imbue-curios.md](imbue-curios.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Imbue Staves | [ficha/imbue-staves.md](imbue-staves.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Keep Inventory Companion | [ficha/keep-inventory-companion.md](keep-inventory-companion.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Keep Inventory Companion | [ficha/keep-inventory-companion.md](keep-inventory-companion.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Loot Bag Helper | [ficha/loot-bag-helper.md](loot-bag-helper.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mace Casting Family | [ficha/mace-casting-family.md](mace-casting-family.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magic Gun Casting | [ficha/magic-gun-casting.md](magic-gun-casting.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
