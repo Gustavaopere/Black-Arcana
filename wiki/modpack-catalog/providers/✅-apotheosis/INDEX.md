@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 134/148.**
+**Fichas catalogadas (somente fichas detectadas): 134/156.**
 
-**Barra das fichas catalogadas:** `██████████████████░░ 90.5%`
+**Barra das fichas catalogadas:** `█████████████████░░░ 85.9%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 134/148.**
+**Homologadas para perks (somente fichas detectadas): 134/156.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████████░░ 90.5%`
+**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 85.9%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -160,6 +160,14 @@
 | ⚠️ | Husk In Dry Overworld | [invaders/husk-in-dry-overworld.md](invaders/husk-in-dry-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Husk Overworld | [invaders/husk-overworld.md](invaders/husk-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Phantom The End | [invaders/phantom-the-end.md](invaders/phantom-the-end.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Piglin Brute The Nether | [invaders/piglin-brute-the-nether.md](invaders/piglin-brute-the-nether.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Piglin The Nether | [invaders/piglin-the-nether.md](invaders/piglin-the-nether.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Shulker The End | [invaders/shulker-the-end.md](invaders/shulker-the-end.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Skeleton Overworld | [invaders/skeleton-overworld.md](invaders/skeleton-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Stray In Cold Overworld | [invaders/stray-in-cold-overworld.md](invaders/stray-in-cold-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Stray Overworld | [invaders/stray-overworld.md](invaders/stray-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Vindicator Overworld | [invaders/vindicator-overworld.md](invaders/vindicator-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Wither Skeleton The Nether | [invaders/wither-skeleton-the-nether.md](invaders/wither-skeleton-the-nether.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Common | [rarities/common.md](rarities/common.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Epic | [rarities/epic.md](rarities/epic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mythic | [rarities/mythic.md](rarities/mythic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -179,7 +187,7 @@
 | ✅ | Augmentations | 1/1 (100.0%) | 1 | [Abrir índice](augmentations/INDEX.md) |
 | ✅ | Elites | 4/4 (100.0%) | 4 | [Abrir índice](elites/INDEX.md) |
 | ⚠️ | Gems | 20/23 (87.0%) | 20 | [Abrir índice](gems/INDEX.md) |
-| ⚠️ | Invaders | 0/11 (0.0%) | 0 | [Abrir índice](invaders/INDEX.md) |
+| ⚠️ | Invaders | 0/19 (0.0%) | 0 | [Abrir índice](invaders/INDEX.md) |
 | ✅ | Rarities | 5/5 (100.0%) | 5 | [Abrir índice](rarities/INDEX.md) |
 | ✅ | World Tiers | 5/5 (100.0%) | 5 | [Abrir índice](world-tiers/INDEX.md) |
 

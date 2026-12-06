@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 0/11.**
+**Fichas catalogadas (somente fichas detectadas): 0/19.**
 
 **Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/11.**
+**Homologadas para perks (somente fichas detectadas): 0/19.**
 
 **Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
 
@@ -31,6 +31,14 @@
 | ⚠️ | Husk In Dry Overworld | [ficha/husk-in-dry-overworld.md](husk-in-dry-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Husk Overworld | [ficha/husk-overworld.md](husk-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Phantom The End | [ficha/phantom-the-end.md](phantom-the-end.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Piglin Brute The Nether | [ficha/piglin-brute-the-nether.md](piglin-brute-the-nether.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Piglin The Nether | [ficha/piglin-the-nether.md](piglin-the-nether.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Shulker The End | [ficha/shulker-the-end.md](shulker-the-end.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Skeleton Overworld | [ficha/skeleton-overworld.md](skeleton-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Stray In Cold Overworld | [ficha/stray-in-cold-overworld.md](stray-in-cold-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Stray Overworld | [ficha/stray-overworld.md](stray-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Vindicator Overworld | [ficha/vindicator-overworld.md](vindicator-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Wither Skeleton The Nether | [ficha/wither-skeleton-the-nether.md](wither-skeleton-the-nether.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 
