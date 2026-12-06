@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 28/41.**
+**Fichas catalogadas (somente fichas detectadas): 28/42.**
 
-**Barra das fichas catalogadas:** `█████████████░░░░░░░ 68.3%`
+**Barra das fichas catalogadas:** `█████████████░░░░░░░ 66.7%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 28/41.**
+**Homologadas para perks (somente fichas detectadas): 28/42.**
 
-**Barra dos contratos técnicos estáticos:** `█████████████░░░░░░░ 68.3%`
+**Barra dos contratos técnicos estáticos:** `█████████████░░░░░░░ 66.7%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -28,6 +28,7 @@
 | ⚠️ | Broken Shield | [ficha/broken-shield.md](broken-shield.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cleric Trinket | [ficha/cleric-trinket.md](cleric-trinket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cracked Hourglass | [ficha/cracked-hourglass.md](cracked-hourglass.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Crystal Berry | [ficha/crystal-berry.md](crystal-berry.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Dragon Warrior Trinket | [ficha/dragon-warrior-trinket.md](dragon-warrior-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Evasion Curio | [ficha/evasion-curio.md](evasion-curio.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiar Boots | [ficha/familiar-boots.md](familiar-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
