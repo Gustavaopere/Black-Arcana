@@ -130,3 +130,7 @@ As 12 gemas têm agora fichas próprias, além de Kinetic Pylon e Rotation. São
 ### Segunda passagem confirmada
 
 O job 145889777709 concluiu SUCCESS e confirmou registros, corpos de consumidores e annotations. Consulte [evidência compartilhada](EXACT-1.0.6-CAUSAL-EVIDENCE.md#segunda-passagem-de-bindings-e-consumidores--05122026). A persistência das gemas é attachment de block entity, com lista de ItemStacks, prefixo de slots ativos e atualização/sincronização no produtor MachineSocketContainer; não é uma lista de buffs do jogador. O recorte de 14 fichas permanece sem promoção automática. A triagem de ferramentas e do subsistema de sockets continua necessária.
+
+### Fechamento estático individual
+
+Conveyance e Equilibrium têm settlement e consumidores confirmados e certificados estáticos individuais registrados (2/14 observadas). Nenhuma afirmação de fechamento integral, hook mutador ou QA física.
