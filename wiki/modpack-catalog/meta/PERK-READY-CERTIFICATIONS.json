@@ -37053,12 +37053,12 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.8.0",
-      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
-      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato stock da fonte pinada e dependências; sem paridade binária ou configuração física.",
+      "scope_note": "Contrato stock 8.9.0 por fonte pinada; JSON idêntico ao histórico e delta causal delimitado, sem nova prova de paridade binária ou configuração efetiva.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/gems/core/ballast.md",
@@ -37085,8 +37085,8 @@
           "reason": "Autoridade preservada, NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/CORE-GEMS-8.8.0.md",
-          "reason": "Dossiê pinado, sem paridade binária."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/GEMS-CORE-8.9.0.md",
+          "reason": "Blob da release confirmado e comparação de callbacks/dependências, ressalvas de estado e consumidores atuais."
         }
       }
     },
@@ -37094,12 +37094,12 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.8.0",
-      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
-      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato stock da fonte pinada e dependências; sem paridade binária ou configuração física.",
+      "scope_note": "Contrato stock 8.9.0 por fonte pinada; JSON idêntico ao histórico e delta causal delimitado, sem nova prova de paridade binária ou configuração efetiva.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/gems/core/brawlers.md",
@@ -37126,8 +37126,8 @@
           "reason": "Autoridade preservada, NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/CORE-GEMS-8.8.0.md",
-          "reason": "Dossiê pinado, sem paridade binária."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/GEMS-CORE-8.9.0.md",
+          "reason": "Blob da release confirmado e comparação de callbacks/dependências, ressalvas de estado e consumidores atuais."
         }
       }
     },
@@ -37135,12 +37135,12 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.8.0",
-      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
-      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato stock da fonte pinada e dependências; sem paridade binária ou configuração física.",
+      "scope_note": "Contrato stock 8.9.0 por fonte pinada; JSON idêntico ao histórico e delta causal delimitado, sem nova prova de paridade binária ou configuração efetiva.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/gems/core/breach.md",
@@ -37167,8 +37167,8 @@
           "reason": "Autoridade preservada, NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/CORE-GEMS-8.8.0.md",
-          "reason": "Dossiê pinado, sem paridade binária."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/GEMS-CORE-8.9.0.md",
+          "reason": "Blob da release confirmado e comparação de callbacks/dependências, ressalvas de estado e consumidores atuais."
         }
       }
     },
@@ -37176,12 +37176,12 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.8.0",
-      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
-      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato stock da fonte pinada e dependências; sem paridade binária ou configuração física.",
+      "scope_note": "Contrato stock 8.9.0 por fonte pinada; JSON idêntico ao histórico e delta causal delimitado, sem nova prova de paridade binária ou configuração efetiva.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/gems/core/combatant.md",
@@ -37208,8 +37208,8 @@
           "reason": "Autoridade preservada, NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/CORE-GEMS-8.8.0.md",
-          "reason": "Dossiê pinado, sem paridade binária."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/GEMS-CORE-8.9.0.md",
+          "reason": "Blob da release confirmado e comparação de callbacks/dependências, ressalvas de estado e consumidores atuais."
         }
       }
     },
@@ -37217,12 +37217,12 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.8.0",
-      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
-      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato stock da fonte pinada e dependências; sem paridade binária ou configuração física.",
+      "scope_note": "Contrato stock 8.9.0 por fonte pinada; JSON idêntico ao histórico e delta causal delimitado, sem nova prova de paridade binária ou configuração efetiva.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/gems/core/guardian.md",
@@ -37249,8 +37249,8 @@
           "reason": "Autoridade preservada, NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/CORE-GEMS-8.8.0.md",
-          "reason": "Dossiê pinado, sem paridade binária."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/GEMS-CORE-8.9.0.md",
+          "reason": "Blob da release confirmado e comparação de callbacks/dependências, ressalvas de estado e consumidores atuais."
         }
       }
     },
@@ -37258,12 +37258,12 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.8.0",
-      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
-      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato stock da fonte pinada e dependências; sem paridade binária ou configuração física.",
+      "scope_note": "Contrato stock 8.9.0 por fonte pinada; JSON idêntico ao histórico e delta causal delimitado, sem nova prova de paridade binária ou configuração efetiva.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/gems/core/lightning.md",
@@ -37290,8 +37290,8 @@
           "reason": "Autoridade preservada, NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/CORE-GEMS-8.8.0.md",
-          "reason": "Dossiê pinado, sem paridade binária."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/GEMS-CORE-8.9.0.md",
+          "reason": "Blob da release confirmado e comparação de callbacks/dependências, ressalvas de estado e consumidores atuais."
         }
       }
     },
@@ -37340,12 +37340,12 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.8.0",
-      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
-      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato stock da fonte pinada e dependências; sem paridade binária ou configuração física.",
+      "scope_note": "Contrato stock 8.9.0 por fonte pinada; JSON idêntico ao histórico e delta causal delimitado, sem nova prova de paridade binária ou configuração efetiva.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/gems/core/samurai.md",
@@ -37372,8 +37372,8 @@
           "reason": "Autoridade preservada, NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/CORE-GEMS-8.8.0.md",
-          "reason": "Dossiê pinado, sem paridade binária."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/GEMS-CORE-8.9.0.md",
+          "reason": "Blob da release confirmado e comparação de callbacks/dependências, ressalvas de estado e consumidores atuais."
         }
       }
     },
@@ -37381,12 +37381,12 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.8.0",
-      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
-      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato stock da fonte pinada e dependências; sem paridade binária ou configuração física.",
+      "scope_note": "Contrato stock 8.9.0 por fonte pinada; JSON idêntico ao histórico e delta causal delimitado, sem nova prova de paridade binária ou configuração efetiva.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/gems/core/slipstream.md",
@@ -37413,8 +37413,8 @@
           "reason": "Autoridade preservada, NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/CORE-GEMS-8.8.0.md",
-          "reason": "Dossiê pinado, sem paridade binária."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/GEMS-CORE-8.9.0.md",
+          "reason": "Blob da release confirmado e comparação de callbacks/dependências, ressalvas de estado e consumidores atuais."
         }
       }
     },
@@ -37422,12 +37422,12 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.8.0",
-      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
-      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato stock da fonte pinada e dependências; sem paridade binária ou configuração física.",
+      "scope_note": "Contrato stock 8.9.0 por fonte pinada; JSON idêntico ao histórico e delta causal delimitado, sem nova prova de paridade binária ou configuração efetiva.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/gems/core/solar.md",
@@ -37454,8 +37454,8 @@
           "reason": "Autoridade preservada, NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/CORE-GEMS-8.8.0.md",
-          "reason": "Dossiê pinado, sem paridade binária."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/GEMS-CORE-8.9.0.md",
+          "reason": "Blob da release confirmado e comparação de callbacks/dependências, ressalvas de estado e consumidores atuais."
         }
       }
     },
@@ -37463,12 +37463,12 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.8.0",
-      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
-      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato stock da fonte pinada e dependências; sem paridade binária ou configuração física.",
+      "scope_note": "Contrato stock 8.9.0 por fonte pinada; JSON idêntico ao histórico e delta causal delimitado, sem nova prova de paridade binária ou configuração efetiva.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/gems/core/splendor.md",
@@ -37495,8 +37495,8 @@
           "reason": "Autoridade preservada, NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/CORE-GEMS-8.8.0.md",
-          "reason": "Dossiê pinado, sem paridade binária."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/GEMS-CORE-8.9.0.md",
+          "reason": "Blob da release confirmado e comparação de callbacks/dependências, ressalvas de estado e consumidores atuais."
         }
       }
     },
@@ -37504,12 +37504,12 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.8.0",
-      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
-      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato stock da fonte pinada e dependências; sem paridade binária ou configuração física.",
+      "scope_note": "Contrato stock 8.9.0 por fonte pinada; JSON idêntico ao histórico e delta causal delimitado, sem nova prova de paridade binária ou configuração efetiva.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/gems/core/tyrannical.md",
@@ -37536,8 +37536,8 @@
           "reason": "Autoridade preservada, NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/CORE-GEMS-8.8.0.md",
-          "reason": "Dossiê pinado, sem paridade binária."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/GEMS-CORE-8.9.0.md",
+          "reason": "Blob da release confirmado e comparação de callbacks/dependências, ressalvas de estado e consumidores atuais."
         }
       }
     },
@@ -37545,12 +37545,12 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.8.0",
-      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
-      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato stock da fonte pinada e dependências; sem paridade binária ou configuração física.",
+      "scope_note": "Contrato stock 8.9.0 por fonte pinada; JSON idêntico ao histórico e delta causal delimitado, sem nova prova de paridade binária ou configuração efetiva.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/gems/core/warlord.md",
@@ -37577,8 +37577,8 @@
           "reason": "Autoridade preservada, NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/CORE-GEMS-8.8.0.md",
-          "reason": "Dossiê pinado, sem paridade binária."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/GEMS-CORE-8.9.0.md",
+          "reason": "Blob da release confirmado e comparação de callbacks/dependências, ressalvas de estado e consumidores atuais."
         }
       }
     },
