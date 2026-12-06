@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 3/20.**
+**Fichas catalogadas (somente fichas detectadas): 7/24.**
 
-**Barra das fichas catalogadas:** `███░░░░░░░░░░░░░░░░░ 15.0%`
+**Barra das fichas catalogadas:** `█████░░░░░░░░░░░░░░░ 29.2%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 3/20.**
+**Homologadas para perks (somente fichas detectadas): 7/24.**
 
-**Barra dos contratos técnicos estáticos:** `███░░░░░░░░░░░░░░░░░ 15.0%`
+**Barra dos contratos técnicos estáticos:** `█████░░░░░░░░░░░░░░░ 29.2%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -20,26 +20,30 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Shiny Crown | [ficha/archmage-trinket.md](archmage-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Lost Melody | [ficha/bard-trinket.md](bard-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Blessed Calyx | [ficha/cleric-trinket.md](cleric-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Archmage Trinket | [ficha/archmage-trinket.md](archmage-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Bard Trinket | [ficha/bard-trinket.md](bard-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Cleric Trinket | [ficha/cleric-trinket.md](cleric-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cracked Hourglass | [ficha/cracked-hourglass.md](cracked-hourglass.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Dragon Tear | [ficha/dragon-warrior-trinket.md](dragon-warrior-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Heart of Ender | [ficha/evasion-curio.md](evasion-curio.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Dragon Warrior Trinket | [ficha/dragon-warrior-trinket.md](dragon-warrior-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Evasion Curio | [ficha/evasion-curio.md](evasion-curio.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Familiar Boots | [ficha/familiar-boots.md](familiar-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Familiar Chestplate | [ficha/familiar-chestplate.md](familiar-chestplate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Familiar Helmet | [ficha/familiar-helmet.md](familiar-helmet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Familiar Leggings | [ficha/familiar-leggings.md](familiar-leggings.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiar Spellbook | [ficha/familiar-spellbook.md](familiar-spellbook.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Magic Leaf | [ficha/forest-trinket.md](forest-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Frostbloom | [ficha/frostling-trinket.md](frostling-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Holy Water Grail | [ficha/healing-curio.md](healing-curio.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Chain of the Hunter | [ficha/hunter-trinket.md](hunter-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Golden Bell | [ficha/illusionist-trinket.md](illusionist-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Invisibility Robes | [ficha/invisibility-curio.md](invisibility-curio.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Emblem of Electricity | [ficha/mage-trinket.md](mage-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Insignia of Lich | [ficha/necromancer-trinket.md](necromancer-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Contaminated Cheese | [ficha/plague-trinket.md](plague-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Forest Trinket | [ficha/forest-trinket.md](forest-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Frostling Trinket | [ficha/frostling-trinket.md](frostling-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Healing Curio | [ficha/healing-curio.md](healing-curio.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Hunter Trinket | [ficha/hunter-trinket.md](hunter-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Illusionist Trinket | [ficha/illusionist-trinket.md](illusionist-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invisibility Curio | [ficha/invisibility-curio.md](invisibility-curio.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Mage Trinket | [ficha/mage-trinket.md](mage-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Necromancer Trinket | [ficha/necromancer-trinket.md](necromancer-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Plague Trinket | [ficha/plague-trinket.md](plague-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Poison Vial | [ficha/poison-vial.md](poison-vial.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Conjurer’s Candlestick | [ficha/scorcher-trinket.md](scorcher-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Statue of Willpower | [ficha/statue-curio.md](statue-curio.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Forgotten Crown | [ficha/summoner-trinket.md](summoner-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Scorcher Trinket | [ficha/scorcher-trinket.md](scorcher-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Statue Curio | [ficha/statue-curio.md](statue-curio.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Summoner Trinket | [ficha/summoner-trinket.md](summoner-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 
