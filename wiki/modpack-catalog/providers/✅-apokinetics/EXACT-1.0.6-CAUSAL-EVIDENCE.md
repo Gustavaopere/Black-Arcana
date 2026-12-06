@@ -140,3 +140,50 @@ Valores do JAR, não configuração efetivamente instalada. A tabela deriva das 
 Em `gems.<id>` (PC 2234–2624), cada tipo começa enabled=true; strengthMultiplier=1 (0–1000000); minimumCombinedEffect=0, maximumCombinedEffect=1000000 (faixa 0–1000000), exceto Precision: máximo 0,90, limites configuráveis 0–1, diminishingExponent=1 (1e-6–1000000). Yielding usa nomes minimumCombinedBonusCopies / maximumCombinedBonusCopies. `values.<purity>` é definido por defaultGemValue e não pelo JSON. Lista default vazia para máquinas desabilitadas, overrides de quantidade/compatibilidade e eficácia (PC 118, 149, 180, 224).
 
 A combinação não é universal: para efeito simples, soma saturante das contribuições de sockets elegíveis; para Precision, combinação probabilística com teto; Ignition tem pesos ordenados; níveis de receita usam maior contribuição; Momentum de gerador soma níveis. O resultado ainda passa por eficácia da máquina e clamp, conforme os caminhos específicos. Não presumir que um efeito de jogador, uma receita e um gerador usam a mesma fórmula.
+
+## Compatibilidade de máquinas por default
+
+Matriz de `MachineCompatibility.<clinit>()V` (38 chamadas diretas a add), extraída dos pares de literal ResourceLocation e membros MachineGem no bytecode. Não presume existência de todos os blocos no host nem garante que cada gema tenha consumidor específico em toda máquina compatível. Configuração pode substituir a aceitação por máquina.
+
+| Bloco do Create | Gemas aceitas no default |
+|---|---|
+| `create:andesite_belt_funnel` | [conveyance](conveyance.md) |
+| `create:andesite_funnel` | [conveyance](conveyance.md) |
+| `create:belt` | [conveyance](conveyance.md), [momentum](momentum.md) |
+| `create:blaze_burner` | [ignition](ignition.md) |
+| `create:brass_belt_funnel` | [conveyance](conveyance.md) |
+| `create:brass_funnel` | [conveyance](conveyance.md) |
+| `create:chain_conveyor` | [conveyance](conveyance.md), [equilibrium](equilibrium.md) |
+| `create:chute` | [conveyance](conveyance.md) |
+| `create:crushing_wheel` | [velocity](velocity.md), [equilibrium](equilibrium.md), [precision](precision.md), [yielding](yielding.md), [rupture](rupture.md) |
+| `create:deployer` | [velocity](velocity.md), [equilibrium](equilibrium.md), [precision](precision.md), [yielding](yielding.md) |
+| `create:elevator_pulley` | [velocity](velocity.md), [equilibrium](equilibrium.md), [extension](extension.md) |
+| `create:encased_fan` | [velocity](velocity.md), [equilibrium](equilibrium.md), [impact](impact.md), [extension](extension.md), [precision](precision.md), [ignition](ignition.md), [frostwork](frostwork.md), [yielding](yielding.md) |
+| `create:gantry_shaft` | [velocity](velocity.md) |
+| `create:hand_crank` | [momentum](momentum.md) |
+| `create:hose_pulley` | [velocity](velocity.md), [equilibrium](equilibrium.md), [flowing](flowing.md) |
+| `create:item_drain` | [flowing](flowing.md), [ignition](ignition.md) |
+| `create:large_water_wheel` | [flowing](flowing.md), [momentum](momentum.md) |
+| `create:mechanical_arm` | [velocity](velocity.md), [equilibrium](equilibrium.md), [conveyance](conveyance.md), [extension](extension.md) |
+| `create:mechanical_bearing` | [equilibrium](equilibrium.md), [velocity](velocity.md) |
+| `create:mechanical_crafter` | [velocity](velocity.md), [equilibrium](equilibrium.md) |
+| `create:mechanical_drill` | [velocity](velocity.md), [equilibrium](equilibrium.md), [yielding](yielding.md), [rupture](rupture.md) |
+| `create:mechanical_mixer` | [velocity](velocity.md), [equilibrium](equilibrium.md), [precision](precision.md), [yielding](yielding.md), [ignition](ignition.md) |
+| `create:mechanical_piston` | [velocity](velocity.md), [impact](impact.md), [equilibrium](equilibrium.md), [extension](extension.md) |
+| `create:mechanical_press` | [velocity](velocity.md), [precision](precision.md), [yielding](yielding.md), [equilibrium](equilibrium.md) |
+| `create:mechanical_pump` | [velocity](velocity.md), [equilibrium](equilibrium.md), [flowing](flowing.md) |
+| `create:mechanical_saw` | [velocity](velocity.md), [equilibrium](equilibrium.md), [precision](precision.md), [yielding](yielding.md), [rupture](rupture.md) |
+| `create:millstone` | [velocity](velocity.md), [equilibrium](equilibrium.md), [yielding](yielding.md), [precision](precision.md) |
+| `create:packager` | [conveyance](conveyance.md) |
+| `create:repackager` | [conveyance](conveyance.md) |
+| `create:rope_pulley` | [velocity](velocity.md), [equilibrium](equilibrium.md), [extension](extension.md) |
+| `create:smart_chute` | [conveyance](conveyance.md) |
+| `create:spout` | [precision](precision.md), [flowing](flowing.md), [ignition](ignition.md) |
+| `create:steam_engine` | [ignition](ignition.md), [momentum](momentum.md) |
+| `create:sticky_mechanical_piston` | [velocity](velocity.md), [impact](impact.md), [equilibrium](equilibrium.md), [extension](extension.md) |
+| `create:turntable` | [velocity](velocity.md), [equilibrium](equilibrium.md) |
+| `create:water_wheel` | [flowing](flowing.md), [momentum](momentum.md) |
+| `create:weighted_ejector` | [velocity](velocity.md), [equilibrium](equilibrium.md), [conveyance](conveyance.md), [extension](extension.md) |
+| `create:windmill_bearing` | [momentum](momentum.md) |
+
+`addValveHandles()V` acrescenta `create:copper_valve_handle` e percorre 16 nomes de cor (white, orange, magenta, light_blue, yellow, lime, pink, gray, light_gray, cyan, purple, blue, brown, green, red, black), atribuindo MOMENTUM; a expansão exata do template de ID das variantes depende do bootstrap de concatenação. Não extrapolar a matriz para outros mods ou outras versões.
