@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 0/4.**
+**Fichas catalogadas (somente fichas detectadas): 1/4.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `█████░░░░░░░░░░░░░░░ 25.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/4.**
+**Homologadas para perks (somente fichas detectadas): 1/4.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `█████░░░░░░░░░░░░░░░ 25.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -21,7 +21,7 @@
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
 | ⚠️ | Board Return | [ficha/board-return.md](board-return.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Lavawax | [ficha/lavawax.md](lavawax.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Lavawax | [ficha/lavawax.md](lavawax.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Serpentfriend | [ficha/serpentfriend.md](serpentfriend.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Straddle Jump | [ficha/straddle-jump.md](straddle-jump.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 

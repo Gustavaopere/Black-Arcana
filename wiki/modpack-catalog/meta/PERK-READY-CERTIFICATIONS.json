@@ -39556,6 +39556,52 @@
           "reason": "CI 47596734222 job 145915367503 SUCCESS; artifact 15965670524 ZIP SHA-256 dc779351e07146a3322ef755ea1d792389939a97d9e1036d4c257e326f1aad58; remaining.json SHA-256 72bceacf9317f80363812fe5a131b4de74ac1efcc325d155f361de781e0a46ee; old-independent.json SHA-256 5a4c6bfa4b0e5c80105f90a333090cba8e02fadb1ebb57dba16b59798b6f7b0b. Comparado com independent.json 2.3.0 (artifact 15962321343)."
         }
       }
+    },
+    "✅-alexs-mobs-continued/enchantments/lavawax.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "N2 do encantamento nativo; 2.1.13 primário da modlist; prova 2.3.0 separada. Não é certificado de toda a física do veículo.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/enchantments/lavawax.md",
+          "reason": "alexsmobs:lavawax; registry e JSON SHA-exatos iguais nos dois publishers; max_level1, weight5, anvil_cost2."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/enchantments/lavawax.md",
+          "reason": "EntityStraddleboard.tick @385–559 servidor; primeiro Player entre passageiros; tickCount%50==0 e getEnchant>0 pede FIRE_RESISTANCE por 100 ticks, amplifier 0, ambient true e visible false; retorno addEffect descartado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/enchantments/lavawax.md",
+          "reason": "Cadência 50 ticks, duração 100, amplifier 0, nível positivo sem escala; não atribuir clearFire @560–580 ao encantamento."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/enchantments/lavawax.md",
+          "reason": "Tag publisher #alexsmobs:straddleboard_enchantable replace=false, valor alexsmobs:straddleboard; level consultado na própria stack ITEMSTACK da entidade; controlador Player."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/enchantments/lavawax.md",
+          "reason": "Min cost 18+6*(level-1), max 21+10*(level-1), custos declarativos host; sem cobrança por proc."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/enchantments/lavawax.md",
+          "reason": "RegistryAccess/ENCHANTMENT/holder → EnchantmentHelper.getItemEnchantmentLevel, autoridade do host; NBT BoardStack; não duplicar resistência ou consumo. QA e hook não homologados."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/enchantments/lavawax.md",
+          "reason": "CI 47596734222 / job 145915367503 SUCCESS / artifact 15965670524; ZIP SHA-256 dc779351e07146a3322ef755ea1d792389939a97d9e1036d4c257e326f1aad58; remaining.json SHA-256 72bceacf9317f80363812fe5a131b4de74ac1efcc325d155f361de781e0a46ee; old-independent.json SHA-256 5a4c6bfa4b0e5c80105f90a333090cba8e02fadb1ebb57dba16b59798b6f7b0b; confronto com independent.json 2.3.0 (artifact 15962321343)."
+        }
+      }
     }
   },
   "providers": {},
