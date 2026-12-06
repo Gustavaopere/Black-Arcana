@@ -118,3 +118,7 @@ This does not prohibit Black Arcana spells with superficially similar outcomes; 
 ## Individualização parcial — 02/12/2026
 
 O inventário anterior de 12 tipos de Machine Gem não é alterado. Três superfícies previamente descritas foram individualizadas por relevância direta a atributos, progressão ou dano: [Kinetic Pylon](kinetic-pylon.md), [Rotation](rotation.md) e [Rupture](rupture.md). Os localizadores vêm do log binário histórico da versão 1.0.6, sem nova inspeção de corpos de método. O recorte de fichas observadas passa de 0 para 3; **0/3 certificados**, universo integral não fechado, nenhuma nova identidade de magia. Os outros 11 tipos de Machine Gem permanecem no inventário agregado enquanto a relevância funcional e os consumidores forem triados. A auditoria observou 13 recursos de gemas; ainda não há correspondência demonstrada entre recursos e 12 tipos, portanto o universo não deve ser aumentado por inferência. `NO_MUTATION`.
+
+## Auditoria SHA-exata — 05/12/2026
+
+A [nova evidência causal](EXACT-1.0.6-CAUSAL-EVIDENCE.md) confirma 12 JSONs regulares de gemas e 12 membros do enum, com valores declarativos e defaults de código distintos. As três fichas existentes foram aprofundadas a partir do bytecode verificado. O registro histórico acima permanece como checkpoint anterior; não representa o estado da evidência atual. Os valores efetivos dependem da configuração e da combinação de gemas. Nenhum certificado foi promovido sem demonstração do consumidor.
