@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 6/8.**
+**Homologadas para perks (somente fichas detectadas): 7/8.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████░░░░░ 75.0%`
+**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 87.5%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -30,7 +30,7 @@
 | ✅ | Trigger Dome | [ficha/trigger_dome.md](trigger_dome.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Trigger Impact Frame | [ficha/trigger_impact_frame.md](trigger_impact_frame.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Trigger Ribbon | [ficha/trigger_ribbon.md](trigger_ribbon.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Trigger Roar | [ficha/trigger_roar.md](trigger_roar.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Trigger Roar | [ficha/trigger_roar.md](trigger_roar.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Trigger Shake | [ficha/trigger_shake.md](trigger_shake.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅

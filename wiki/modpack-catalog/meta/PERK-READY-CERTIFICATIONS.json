@@ -2,6 +2,226 @@
   "schema_version": 1,
   "definition": "COMPLETE_PERK_READY denotes complete scoped STATIC technical catalog of one object with version, targeting applicability and bounded evidence; it NEVER certifies a mutating hook, live gameplay, installed config or provider-wide 100%.",
   "objects": {
+    "✅-aces-spell-utils/examples/example_roar.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_roar.md",
+          "reason": "aces_spell_utils:example_roar; ExampleRoarItem extends Item, registro production; Item.Properties sem parâmetros extras na factory."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_roar.md",
+          "reason": "use(Level,Player,InteractionHand): lado não cliente chama RoarHandler.trigger(player,RoarConfig.zoom(1.0F,0.5F,30,EASE_OUT_QUAD)); retorno sidedSuccess do stack da mão em ambos lados. RoarHandler rejeita fonte null/removida/cliente e envia tracking entity and self; packet entityId e config→enqueueWork→RoarEffect.trigger."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_roar.md",
+          "reason": "ZOOM style ordinal 0, strength 1.0, sharpness .5, radius 0, thickness .15, blur/refraction 0, duration 30 ticks, growth EASE_OUT_QUAD. Timeline intensidade normalizada p<.1: p/.1; .1<=p<.66:1; p>=.66:1-(p-.66)/.34; p=clamp((elapsed+partial)/30,0,1); expira elapsed>=30."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_roar.md",
+          "reason": "Fonte é o player, audiência tracking+self, não somente usuário; centro interpolado source position+0.5*bbHeight; se distância²<2.25 centro UV (.5,.5); se fora, projeta matriz e rejeita clip.w<=0; clamp UV -1..2. Não seleciona alvo de combate."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_roar.md",
+          "reason": "Nenhum dano, mana, cooldown, consumo ou cast local. Duração visual não é cooldown; sidedSuccess não prova render."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_roar.md",
+          "reason": "RoarEffect singleton, novo trigger substitui estado; shader shaders/roar.json, sem segundo evento de hit/Mastery. QA render/sync, acessibilidade, tracking. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_roar.md",
+          "reason": "Fontes oficiais do pin Ace relidas (classe concreta, handler, command, config, timeline, packet e effect conforme escopo); quatro fontes textuais SHA-256 confrontadas com manifesto nesta transação, hash desta ficha anterior confirmado. Reuso do inventário fixado e do registro production. Sem paridade binária ou QA física."
+        }
+      }
+    },
+    "✅-aces-spell-utils/examples/example_roar_ring.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_roar_ring.md",
+          "reason": "aces_spell_utils:example_roar_ring; ExampleRoarRingItem extends Item (não Curio); registry production."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_roar_ring.md",
+          "reason": "use(Level,Player,InteractionHand) em !level.isClientSide() chama RoarHandler.trigger(player,RoarConfig.ring(1.2F,.18F,.3F,.12F,30,EASE_OUT_QUAD)); retorno sidedSuccess(stack da mão, side). Handler rejeita fonte null/removida/cliente e envia tracking+self; packet entityId→cliente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_roar_ring.md",
+          "reason": "RING ordinal 1, strength 0, sharpness 1, radius 1.2 UV corrigido por aspect, thickness .18 UV, blur .3, refraction .12, duration 30 ticks, growth EASE_OUT_QUAD. Radius visual=1.2*p*(2-p), p=clamp((elapsed+partial)/30,0,1); envelope intensity p/.1 antes .1, hold até .66, fade linear até 1; expira elapsed>=30."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_roar_ring.md",
+          "reason": "Centro segue entidade player interpolada + metade da altura; câmera próxima d²<2.25 usa centro (.5,.5); projeção rejeita atrás da câmera, clamp UV -1..2. Raio UV não é raio em blocos, não hitbox nem Curios slot."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_roar_ring.md",
+          "reason": "Sem consumo, mana, cooldown, cast ou dano local. Retorno sidedSuccess não garante efeito recebido."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_roar_ring.md",
+          "reason": "Singleton visual substitui anterior; shader e tracking são autoridade de apresentação. Não inferir ataque AoE, perk passiva ou Mastery. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_roar_ring.md",
+          "reason": "Fontes oficiais do pin Ace relidas (classe concreta, handler, command, config, timeline, packet e effect conforme escopo); quatro fontes textuais SHA-256 confrontadas com manifesto nesta transação, hash desta ficha anterior confirmado. Reuso do inventário fixado e do registro production. Sem paridade binária ou QA física."
+        }
+      }
+    },
+    "✅-aces-spell-utils/payloads/trigger_roar.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/trigger_roar.md",
+          "reason": "CustomPacketPayload.Type aces_spell_utils:trigger_roar; TriggerRoarPacket; playToClient optional 4.0.0."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/trigger_roar.md",
+          "reason": "Codec: entityId int, se id<0 pos x/y/z doubles; RoarStyle ordinal byte; strength, sharpness, radius, thickness, blur, refraction floats; duration VarInt; growth ordinal byte. Construtor de posição usa -1; de entidade pos=ZERO; decoder aceita qualquer id<0 como posição. handle enqueueWork seleciona RoarEffect.trigger(pos/config ou id/config)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/trigger_roar.md",
+          "reason": "RoarConfig: strength 0..1 fallback .4; sharpness 0..8 fallback 1; radius 0..2 fallback 1; thickness .01..1 fallback .15; blur/refraction 0.. .5 fallback 0; duration 1..1200; style inválido→ZOOM, easing inválido→LINEAR. Radius/thickness em UV corrigido por aspect. Envelope timeline: ataque 10% da vida, hold até 66%, fade até fim; radius=radius*growth.ease(progress)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/trigger_roar.md",
+          "reason": "Entidade: tracking+self ou Collection explícita; posição: ServerLevel e 128 blocos via sendToPlayersNear. Cliente resolve sourceId ou pos fixa, não alvo de combate. Sem validação local de finitude pos."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/trigger_roar.md",
+          "reason": "Sem dano, cast, mana, cooldown, status ou consumo; packet de apresentação."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/trigger_roar.md",
+          "reason": "RoarEffect sourceId/sourcePos e timeline estáticos, novo trigger substitui; ausência de entity/camera/matrizes ou clip.w<=0 pula render; chain falha failed=true sem reset explícito. Não deduzir hit por envio. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/trigger_roar.md",
+          "reason": "Fontes oficiais do pin Ace relidas (classe concreta, handler, command, config, timeline, packet e effect conforme escopo); quatro fontes textuais SHA-256 confrontadas com manifesto nesta transação, hash desta ficha anterior confirmado. Reuso do inventário fixado e do registro production. Sem paridade binária ou QA física."
+        }
+      }
+    },
+    "✅-aces-spell-utils/systems/roar-command-visual-triggers.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/roar-command-visual-triggers.md",
+          "reason": "RoarCommand.onRegisterCommands(RegisterCommandsEvent) registra literal /roar; requires source.hasPermission(2)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/roar-command-visual-triggers.md",
+          "reason": "zoom/ring recebem EntityArgument.entities() ou literal at + Vec3Argument.vec3(); dispatchEntity percorre sources, chama RoarHandler.trigger e retorna tamanho; dispatchPos envia pelo ServerLevel e retorna 1. shake/dome somente at pos, chamam ShakeHandler/DomeHandler, sendSuccess e retornam 1; não comprovam entrega."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/roar-command-visual-triggers.md",
+          "reason": "zoom default strength .9 sharpness .6 duration 30, EASE_OUT_QUAD; args strength 0..1, sharpness 0..8, duration 1..1200. ring defaults radius 1.2 thickness .18 blur .3 refraction .12 duration 30; args 0..2,.01..1,0.. .5,0.. .5,1..1200. shake defaults radius 24,magnitude 1.6,hold10, fade10; args radius1..256,magnitude0..20,hold0..1200. dome defaults radius8,duration200,color0xFF2020; args radius .5..128,duration1..1200; cascata shake conforme DomeHandler. Args adicionais são aninhados e executam somente no final do conjunto, não defaults parciais."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/roar-command-visual-triggers.md",
+          "reason": "Entidades são fontes de visual, não vítimas; pos é centro, audiência pelos handlers (roar tracking+self ou 128, dome 256, shake radius). Sem alvo ofensivo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/roar-command-visual-triggers.md",
+          "reason": "Sem mana/cooldown/dano/cast; exige permissão 2, retorno conta fontes/dispatch, não hits ou render."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/roar-command-visual-triggers.md",
+          "reason": "Comando/handlers nativos são observáveis, sem autorização de integração mutadora. Não promover comando de visual a cast/kill/XP/Mastery. QA permission, command block, tracking e multiplayer. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/systems/roar-command-visual-triggers.md",
+          "reason": "Fontes oficiais do pin Ace relidas (classe concreta, handler, command, config, timeline, packet e effect conforme escopo); quatro fontes textuais SHA-256 confrontadas com manifesto nesta transação, hash desta ficha anterior confirmado. Reuso do inventário fixado e do registro production. Sem paridade binária ou QA física."
+        }
+      }
+    },
+    "✅-aces-spell-utils/vfx-runtime/roar-notification-routing.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/vfx-runtime/roar-notification-routing.md",
+          "reason": "RoarHandler, TriggerRoarPacket, RoarConfig/RoarTimeline/RoarStyle e RoarEffect: cadeia S2C de apresentação zoom/ring."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/vfx-runtime/roar-notification-routing.md",
+          "reason": "trigger(Entity,config) rejeita null/removida/cliente e envia tracking+self; trigger(ServerLevel,Vec3,config) rejeita level/pos null, envia 128 blocos; trigger(Collection<ServerPlayer>,Entity,config) usa mesmos gates e envia individualmente. Sem guarda local config null. Packet segue entityId>=0 ou posição id<0, decode reconstrói config e enqueueWork aciona singleton effect."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/vfx-runtime/roar-notification-routing.md",
+          "reason": "RoarConfig clamps strength 0..1 fallback .4, sharpness 0..8 fallback1, radius UV 0..2 fallback1, thickness .01..1 fallback .15, blur/refraction 0.. .5 fallback0, duration1..1200. ZOOM ordinal0, RING1, fallback ZOOM; easing fallback LINEAR. Timeline progress clamp((elapsed+partial)/d), radius=radius*growth.ease(p), intensity p/.1 antes .1, 1 até .66, depois 1-(p-.66)/.34; expired elapsed>=d. EASE_OUT_QUAD=t*(2-t)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/vfx-runtime/roar-notification-routing.md",
+          "reason": "Cliente segue source entity interpolada+bbHeight*.5 ou pos fixa; distância²<2.25→UV centro; senão projeção=modelView/projection, clip.w<=0 rejeita, UV clamp -1..2. Não hitbox, dano ou alvo de combate; audiência não prova visibilidade."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/vfx-runtime/roar-notification-routing.md",
+          "reason": "Sem mana, dano, cooldown, cast ou status. Parâmetros de shader não simulam impacto."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/vfx-runtime/roar-notification-routing.md",
+          "reason": "RoarEffect usa uma timeline, substitui anterior; process exige active, !failed, matrizes/camera e level; entity não encontrada pula render. PostChain shaders/roar.json, uniforms CenterX/Y, Style, Strength, Sharpness, Radius, Thickness, Blur, Refraction, Aspect, Intensity; resize, close inativo; failed=true em exceção de carga sem reset local. Sem persistência; QA tracking/relog/render. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/vfx-runtime/roar-notification-routing.md",
+          "reason": "Fontes oficiais do pin Ace relidas (classe concreta, handler, command, config, timeline, packet e effect conforme escopo); quatro fontes textuais SHA-256 confrontadas com manifesto nesta transação, hash desta ficha anterior confirmado. Reuso do inventário fixado e do registro production. Sem paridade binária ou QA física."
+        }
+      }
+    },
     "✅-aces-spell-utils/examples/example_dome.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
