@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 9/14.**
+**Fichas catalogadas (somente fichas detectadas): 10/14.**
 
-**Barra das fichas catalogadas:** `████████████░░░░░░░░ 64.3%`
+**Barra das fichas catalogadas:** `██████████████░░░░░░ 71.4%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 9/14.**
+**Homologadas para perks (somente fichas detectadas): 10/14.**
 
-**Barra dos contratos técnicos estáticos:** `████████████░░░░░░░░ 64.3%`
+**Barra dos contratos técnicos estáticos:** `██████████████░░░░░░ 71.4%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -22,7 +22,7 @@
 |---|---|---|---|---|---|
 | ✅ | Conveyance | [ficha/conveyance.md](conveyance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Equilibrium | [ficha/equilibrium.md](equilibrium.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Extension | [ficha/extension.md](extension.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Extension | [ficha/extension.md](extension.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Flowing | [ficha/flowing.md](flowing.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Frostwork | [ficha/frostwork.md](frostwork.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ignition | [ficha/ignition.md](ignition.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

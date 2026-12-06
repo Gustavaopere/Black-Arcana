@@ -26,33 +26,6 @@ jobs:
           test "$(wc -c < apokinetics.jar)" -eq 1323324
           echo '8af4fc7fb17f4d60ead9d0c098d0650d6fdefa68  apokinetics.jar' | sha1sum -c
           echo 'ca4f24cec8f5c9b5126989967498bb4857225a062f183e54000f17a4ca2a74fb  apokinetics.jar' | sha256sum -c
-      - name: Targeted missing recipe, socket, and utility evidence
-        shell: bash
-        run: |
-          set -euo pipefail
-          python3 - <<'PY'
-          import hashlib, json, re, subprocess, zipfile
-          from pathlib import Path
-          prefix='com/fishguy129/apokinetics/'
-          with zipfile.ZipFile('apokinetics.jar') as z:
-              names=sorted(z.namelist())
-              for n in names:
-                  if n.startswith('data/apokinetics/') and (('/recipe/' in n and n.endswith('.json')) or n.endswith('/cold_sources.json')):
-                      data=z.read(n)
-                      print('RESOURCE', n, hashlib.sha256(data).hexdigest(), json.dumps(json.loads(data), ensure_ascii=False), flush=True)
-              for n in names:
-                  if not n.startswith(prefix) or not n.endswith('.class'): continue
-                  p=n[len(prefix):]
-                  if p.startswith(('content/recipe/','content/item/ApokineticWrenchItem','content/locator/FactoryLocatorItem','content/locator/FactoryLocatorData','content/locator/FactoryLocatorEvents','content/locator/FactoryLocatorServerTracker','content/locator/FactoryLocatorTargets','content/scanner/FactoryScannerItem','content/scanner/FactoryScannerServer','content/socket/MachineGemGameplayEvents')):
-                      cls=n[:-6].replace('/','.')
-                      print('=== CLASS', cls, '===', flush=True)
-                      subprocess.run(['javap','-classpath','apokinetics.jar','-p','-s','-c',cls],check=True)
-                      if p.endswith('MachineGemGameplayEvents.class') or p.endswith('FactoryLocatorEvents.class'):
-                          out=subprocess.check_output(['javap','-classpath','apokinetics.jar','-p','-v',cls],text=True)
-                          print('=== ANNOTATIONS',cls,'===',flush=True)
-                          for line in out.splitlines():
-                              if 'SubscribeEvent' in line or 'EventBusSubscriber' in line: print(line)
-          PY
       - name: Acquire exact Create host and verify recorded physical digest
         shell: bash
         run: |
@@ -61,43 +34,55 @@ jobs:
             curl -fLsS --retry 2 --connect-timeout 20 --max-time 120 'https://mediafilez.forgecdn.net/files/7963/363/create-1.21.1-6.0.10.jar' -o create.jar
           echo '0e97e49837bed766e6f28a4c95b04885d6acc353  create.jar' | sha1sum -c
           sha256sum create.jar
-      - name: Inspect only relevant Create host consumers
+      - name: Acquire exact Apotheosis host
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fLsS --retry 2 --connect-timeout 20 --max-time 120 'https://www.cursemaven.com/curse/maven/apotheosis-313970/8826922/apotheosis-313970-8826922.jar' -o apotheosis.jar ||
+            curl -fLsS --retry 2 --connect-timeout 20 --max-time 120 'https://mediafilez.forgecdn.net/files/8826/922/Apotheosis-1.21.1-8.8.0.jar' -o apotheosis.jar
+          echo '1e4837fcaf24fe73dba1082656736d872690b303  apotheosis.jar' | sha1sum -c
+          sha256sum apotheosis.jar
+      - name: Inspect residual native settlement and fluid consumers
         shell: bash
         run: |
           set -euo pipefail
           python3 - <<'PY'
           import hashlib, re, subprocess, zipfile
           wanted={
-              'AirCurrent': ('rebuild','getFlowLimit','findAffectedHandlers','tickAffectedEntities','tickAffectedHandlers'),
-              'ArmItem': ('useOn','updateCustomBlockEntityTag'),
-              'ArmBlockEntity': ('getRange','initInteractionPoints','read','setInteractionPoints'),
-              'EjectorItem': ('useOn','updateCustomBlockEntityTag'),
-              'EjectorBlockEntity': ('setTarget','read','getMaxDistance','tick'),
-              'PulleyBlockEntity': ('assemble','getExtensionRange'),
-              'ElevatorPulleyBlockEntity': ('assemble','getExtensionRange'),
-              'MechanicalPistonBlock': ('maxAllowedPistonPoles',),
-              'PistonContraption': ('collectExtensions','addToInitialFrontier','assemble'),
-              'ChassisBlockEntity': ('getRange',),
-              'MechanicalPumpBlockEntity': ('getSpeed','tick','updatePressure','propagatePressure'),
-              'HosePulleyBlockEntity': ('getSpeed','tick','getMovementSpeed'),
-              'SpoutBlockEntity': ('tick','whenItemHeld'),
-              'ItemDrainBlockEntity': ('tick','itemMovementPerTick'),
-              'FanProcessing': ('applyProcessing','decrementProcessingTime'),
-              'BeltInventory': ('eject','tick'),
-              'BeltBlockEntity': ('getBeltMovementSpeed','getSpeed'),
-              'EntityLauncher': ('clamp',),
+              'PumpBlockEntity': ('tick','propagatePressure','updatePressure','onSpeedChanged','getSpeed'),
+              'MechanicalPumpBlockEntity': ('tick','propagatePressure','updatePressure','onSpeedChanged','getSpeed'),
+              'FluidTransportBehaviour': ('tick','getPressure','getNetwork','updatePressure'),
+              'FluidNetwork': ('tick','getFlowSpeed','getPressure'),
+              'HosePulleyBlockEntity': ('getMovementSpeed','getSpeed'),
+              'KineticBlockEntity': ('getSpeed','getTheoreticalSpeed','isSource'),
+              'BasinRecipe': ('apply','match'),
+              'BasinOperatingBlockEntity': ('applyBasinRecipe',),
+              'MillstoneBlockEntity': ('process',),
+              'SawBlockEntity': ('applyRecipe','process'),
+              'MechanicalPressBlockEntity': ('tryProcessInWorld','tryProcessInBasin','tryProcessOnBelt'),
+              'BeltDeployerCallbacks': ('activate',),
+              'CrushingWheelControllerBlockEntity': ('applyRecipe',),
+              'RecipeApplier': ('applyRecipeOn','applyRecipeOnItem'),
+              'ProcessingRecipe': ('rollResults',),
+              'FillingBySpout': ('fillItem',),
+              'GenericItemFilling': ('fillItem',),
           }
-          with zipfile.ZipFile('create.jar') as z:
-              for n in sorted(z.namelist()):
-                  if not n.startswith('com/simibubi/create/') or not n.endswith('.class'): continue
-                  name=n.rsplit('/',1)[-1][:-6]
-                  if name not in wanted: continue
-                  cls=n[:-6].replace('/','.')
-                  print('=== HOST',cls,hashlib.sha256(z.read(n)).hexdigest(),'===',flush=True)
-                  out=subprocess.check_output(['javap','-classpath','create.jar','-p','-s','-c',cls],text=True)
-                  keep=False
-                  for line in out.splitlines():
-                      if re.match(r'^  (public|private|protected|static|final|synchronized|native|abstract)\b',line):
-                          keep=any(re.search(r'\b'+re.escape(m)+r'\w*\(',line) for m in wanted[name])
-                      if keep: print(line)
+          for jar in ('create.jar','apotheosis.jar'):
+              with zipfile.ZipFile(jar) as z:
+                  for n in sorted(z.namelist()):
+                      if not n.endswith('.class'): continue
+                      name=n.rsplit('/',1)[-1][:-6]
+                      if jar=='create.jar' and name not in wanted: continue
+                      if jar=='apotheosis.jar' and not ('GemCase' in name and 'Screen' not in name and '$' not in name): continue
+                      cls=n[:-6].replace('/','.')
+                      print('=== HOST',cls,hashlib.sha256(z.read(n)).hexdigest(),'===',flush=True)
+                      out=subprocess.check_output(['javap','-classpath',jar,'-p','-s','-c',cls],text=True)
+                      if jar=='apotheosis.jar':
+                          print(out,flush=True)
+                          continue
+                      keep=False
+                      for line in out.splitlines():
+                          if re.match(r'^  (public|private|protected|static|final|synchronized|native|abstract)\b',line):
+                              keep=any(re.search(r'\b'+re.escape(m)+r'\w*\(',line) for m in wanted[name])
+                          if keep: print(line)
           PY
