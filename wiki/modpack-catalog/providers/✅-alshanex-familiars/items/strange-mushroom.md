@@ -1,6 +1,6 @@
 # Strange Mushroom
 
-**✅ Contrato técnico estático — Alshanex 5.1.**
+**⚠️ Contrato técnico parcial — Alshanex 5.1.**
 
 ## Identidade e proveniência
 
@@ -12,7 +12,7 @@ Interação do dono: C'=min(C+1,10); rejeita C≥10; shrink(1) após aplicação
 
 ## Aquisição
 
-Loot additional_mushroom_cow_loot: killed_by_player, uma rolagem; sem Looting 0,20; com nível L≥1, 0,25+0,05×(L−1). Vínculo efetivo do modificador ainda pendente.
+Loot additional_mushroom_cow_loot: killed_by_player, uma rolagem; sem Looting 0,20; com nível L≥1, 0,25+0,05×(L−1). Vínculo efetivo do modificador comprovado no replay abaixo.
 
 - `data/alshanex_familiars/loot_table/entities/additional_mushroom_cow_loot.json` SHA-256 `bafcdc4bbb8b18d8e7371e42b6b3ccc58dbb149486f8a975595350fa87bdc27a`.
 
@@ -26,4 +26,8 @@ Loot additional_mushroom_cow_loot: killed_by_player, uma rolagem; sem Looting 0,
 
 `data/alshanex_familiars/loot_modifiers/entity_loot/strange_mushroom_loot.json` SHA-256 `72453770b71f975485899e777ae98d0a57c2271be7fb5ac73cd8dfe0384a0a07` liga insert a minecraft:entities/mooshroom; `data/alshanex_familiars/loot_modifiers/entity_loot/items_from_shearing_bogged.json` SHA-256 `abc1475674002c709f5a6e74d600c2f156c7f102a640ef59dd22ff2faddda216` declara chance 1, lista unitária strange_mushroom e gate minecraft:shearing/bogged; ambas registradas globalmente. Consumidor de progressão: [enum](../EXACT-5.1-CONSUMABLE-PARAMETERS.md), ENRAGED ID 5, tier1; não atribuir dano diretamente ao item. [Vínculos](../EXACT-5.1-LOOT-BINDINGS.md).
 
-[Replay SHA-exato](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47685863463/job/146197109098) success. Contrato estático stock; não garante resultado físico. `NO_MUTATION`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `provider_universe_closed=false`.
+[Replay SHA-exato](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47685863463/job/146197109098) success. Contrato de consumo e aquisição stock comprovado; não garante resultado físico. `NO_MUTATION`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `provider_universe_closed=false`.
+
+## Reabertura justificada — efeito independente ainda não localizado
+
+A [documentação oficial de itens](https://wiki.pixeldreamstudios.net/mods/alshanex-familiars/items) descreve também chance de ativar Heartstop ao receber dano, consumindo stack de Enraged. O replay anterior certificou somente o consumo e o atributo ATTACK_DAMAGE; não demonstra o consumidor de dano, chance, duração, custo por ativação nem ordem de atualização do estado. A certificação anterior foi retirada por esta lacuna funcional material, preservando as evidências válidas. Não confundir descrição de versão não fixada com comportamento binário confirmado de 5.1. Próximo passo: localizar eventos/goals do provider e verificar a cadeia de dano no publisher pinado.

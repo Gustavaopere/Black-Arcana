@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 44/70.**
+**Fichas catalogadas (somente fichas detectadas): 47/70.**
 
-**Barra das fichas catalogadas:** `████████████░░░░░░░░ 62.9%`
+**Barra das fichas catalogadas:** `█████████████░░░░░░░ 67.1%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 44/70.**
+**Homologadas para perks (somente fichas detectadas): 47/70.**
 
-**Barra dos contratos técnicos estáticos:** `████████████░░░░░░░░ 62.9%`
+**Barra dos contratos técnicos estáticos:** `█████████████░░░░░░░ 67.1%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -23,9 +23,9 @@
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
 | ⚠️ | Archmage Trinket | [items/archmage-trinket.md](items/archmage-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Armor Plate Tier 1 | [items/armor-plate-tier-1.md](items/armor-plate-tier-1.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Armor Plate Tier 2 | [items/armor-plate-tier-2.md](items/armor-plate-tier-2.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Armor Plate Tier 3 | [items/armor-plate-tier-3.md](items/armor-plate-tier-3.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Armor Plate Tier 1 | [items/armor-plate-tier-1.md](items/armor-plate-tier-1.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Armor Plate Tier 2 | [items/armor-plate-tier-2.md](items/armor-plate-tier-2.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Armor Plate Tier 3 | [items/armor-plate-tier-3.md](items/armor-plate-tier-3.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Bard Trinket | [items/bard-trinket.md](items/bard-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Broken Shield | [items/broken-shield.md](items/broken-shield.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Cleric Trinket | [items/cleric-trinket.md](items/cleric-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -49,7 +49,7 @@
 | ✅ | Life Fruit Tier 3 | [items/life-fruit-tier-3.md](items/life-fruit-tier-3.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Mage Trinket | [items/mage-trinket.md](items/mage-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magic Power Tier 1 | [items/magic-power-tier-1.md](items/magic-power-tier-1.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Magic Resist Tier 1 | [items/magic-resist-tier-1.md](items/magic-resist-tier-1.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Magic Resist Tier 1 | [items/magic-resist-tier-1.md](items/magic-resist-tier-1.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Memory Fragment | [items/memory-fragment.md](items/memory-fragment.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Monocle | [items/monocle.md](items/monocle.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Mysterious Orb | [items/mysterious-orb.md](items/mysterious-orb.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -60,7 +60,7 @@
 | ✅ | Poison Vial | [items/poison-vial.md](items/poison-vial.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Scorcher Trinket | [items/scorcher-trinket.md](items/scorcher-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Statue Curio | [items/statue-curio.md](items/statue-curio.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Strange Mushroom | [items/strange-mushroom.md](items/strange-mushroom.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Strange Mushroom | [items/strange-mushroom.md](items/strange-mushroom.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Summoner Trinket | [items/summoner-trinket.md](items/summoner-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Tiny Totem | [items/tiny-totem.md](items/tiny-totem.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Archmage Shard | [rituals/archmage-shard.md](rituals/archmage-shard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -97,7 +97,7 @@
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ⚠️ | Items | 15/41 (36.6%) | 15 | [Abrir índice](items/INDEX.md) |
+| ⚠️ | Items | 18/41 (43.9%) | 18 | [Abrir índice](items/INDEX.md) |
 | ✅ | Rituals | 19/19 (100.0%) | 19 | [Abrir índice](rituals/INDEX.md) |
 | ✅ | Spells | 7/7 (100.0%) | 7 | [Abrir índice](spells/INDEX.md) |
 | ✅ | Systems | 3/3 (100.0%) | 3 | [Abrir índice](systems/INDEX.md) |
