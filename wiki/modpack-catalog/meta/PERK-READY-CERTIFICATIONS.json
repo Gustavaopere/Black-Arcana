@@ -20419,6 +20419,1140 @@
         }
       }
     },
+    "✅-apotheosis/tier-augments/ascent-armor-pierce.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/ascent-armor-pierce.md",
+          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/ascent-armor-pierce.md",
+          "reason": "Aplicação e remoção nativas do ajuste, consumidor demonstrado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/ascent-armor-pierce.md",
+          "reason": "Tier, target, ID, magnitude, operação e fórmula isolada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/ascent-armor-pierce.md",
+          "reason": "Seleção exata tier/target, dispatcher de player/Mob."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/ascent-armor-pierce.md",
+          "reason": "Ajuste passivo; N/A mana/cast, gates de tier."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/ascent-armor-pierce.md",
+          "reason": "Authority e lifecycle, IDs determinísticos, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+        }
+      }
+    },
+    "✅-apotheosis/tier-augments/ascent-armor.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/ascent-armor.md",
+          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/ascent-armor.md",
+          "reason": "Aplicação e remoção nativas do ajuste, consumidor demonstrado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/ascent-armor.md",
+          "reason": "Tier, target, ID, magnitude, operação e fórmula isolada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/ascent-armor.md",
+          "reason": "Seleção exata tier/target, dispatcher de player/Mob."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/ascent-armor.md",
+          "reason": "Ajuste passivo; N/A mana/cast, gates de tier."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/ascent-armor.md",
+          "reason": "Authority e lifecycle, IDs determinísticos, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+        }
+      }
+    },
+    "✅-apotheosis/tier-augments/ascent-experience.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/ascent-experience.md",
+          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/ascent-experience.md",
+          "reason": "Aplicação e remoção nativas do ajuste, consumidor demonstrado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/ascent-experience.md",
+          "reason": "Tier, target, ID, magnitude, operação e fórmula isolada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/ascent-experience.md",
+          "reason": "Seleção exata tier/target, dispatcher de player/Mob."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/ascent-experience.md",
+          "reason": "Ajuste passivo; N/A mana/cast, gates de tier."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/ascent-experience.md",
+          "reason": "Authority e lifecycle, IDs determinísticos, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+        }
+      }
+    },
+    "✅-apotheosis/tier-augments/ascent-luck.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/ascent-luck.md",
+          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/ascent-luck.md",
+          "reason": "Aplicação e remoção nativas do ajuste, consumidor demonstrado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/ascent-luck.md",
+          "reason": "Tier, target, ID, magnitude, operação e fórmula isolada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/ascent-luck.md",
+          "reason": "Seleção exata tier/target, dispatcher de player/Mob."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/ascent-luck.md",
+          "reason": "Ajuste passivo; N/A mana/cast, gates de tier."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/ascent-luck.md",
+          "reason": "Authority e lifecycle, IDs determinísticos, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+        }
+      }
+    },
+    "✅-apotheosis/tier-augments/ascent-max-eterna.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/ascent-max-eterna.md",
+          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/ascent-max-eterna.md",
+          "reason": "Aplicação e remoção nativas do ajuste, consumidor demonstrado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/ascent-max-eterna.md",
+          "reason": "Tier, target, ID, magnitude, operação e fórmula isolada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/ascent-max-eterna.md",
+          "reason": "Seleção exata tier/target, dispatcher de player/Mob."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/ascent-max-eterna.md",
+          "reason": "Ajuste passivo; N/A mana/cast, gates de tier."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/ascent-max-eterna.md",
+          "reason": "Authority e lifecycle, IDs determinísticos, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+        }
+      }
+    },
+    "✅-apotheosis/tier-augments/frontier-armor.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/frontier-armor.md",
+          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/frontier-armor.md",
+          "reason": "Aplicação e remoção nativas do ajuste, consumidor demonstrado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/frontier-armor.md",
+          "reason": "Tier, target, ID, magnitude, operação e fórmula isolada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/frontier-armor.md",
+          "reason": "Seleção exata tier/target, dispatcher de player/Mob."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/frontier-armor.md",
+          "reason": "Ajuste passivo; N/A mana/cast, gates de tier."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/frontier-armor.md",
+          "reason": "Authority e lifecycle, IDs determinísticos, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+        }
+      }
+    },
+    "✅-apotheosis/tier-augments/frontier-experience.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/frontier-experience.md",
+          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/frontier-experience.md",
+          "reason": "Aplicação e remoção nativas do ajuste, consumidor demonstrado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/frontier-experience.md",
+          "reason": "Tier, target, ID, magnitude, operação e fórmula isolada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/frontier-experience.md",
+          "reason": "Seleção exata tier/target, dispatcher de player/Mob."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/frontier-experience.md",
+          "reason": "Ajuste passivo; N/A mana/cast, gates de tier."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/frontier-experience.md",
+          "reason": "Authority e lifecycle, IDs determinísticos, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+        }
+      }
+    },
+    "✅-apotheosis/tier-augments/frontier-luck.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/frontier-luck.md",
+          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/frontier-luck.md",
+          "reason": "Aplicação e remoção nativas do ajuste, consumidor demonstrado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/frontier-luck.md",
+          "reason": "Tier, target, ID, magnitude, operação e fórmula isolada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/frontier-luck.md",
+          "reason": "Seleção exata tier/target, dispatcher de player/Mob."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/frontier-luck.md",
+          "reason": "Ajuste passivo; N/A mana/cast, gates de tier."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/frontier-luck.md",
+          "reason": "Authority e lifecycle, IDs determinísticos, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+        }
+      }
+    },
+    "✅-apotheosis/tier-augments/frontier-max-eterna.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/frontier-max-eterna.md",
+          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/frontier-max-eterna.md",
+          "reason": "Aplicação e remoção nativas do ajuste, consumidor demonstrado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/frontier-max-eterna.md",
+          "reason": "Tier, target, ID, magnitude, operação e fórmula isolada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/frontier-max-eterna.md",
+          "reason": "Seleção exata tier/target, dispatcher de player/Mob."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/frontier-max-eterna.md",
+          "reason": "Ajuste passivo; N/A mana/cast, gates de tier."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/frontier-max-eterna.md",
+          "reason": "Authority e lifecycle, IDs determinísticos, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+        }
+      }
+    },
+    "✅-apotheosis/tier-augments/haven-max-eterna.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/haven-max-eterna.md",
+          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/haven-max-eterna.md",
+          "reason": "Aplicação e remoção nativas do ajuste, consumidor demonstrado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/haven-max-eterna.md",
+          "reason": "Tier, target, ID, magnitude, operação e fórmula isolada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/haven-max-eterna.md",
+          "reason": "Seleção exata tier/target, dispatcher de player/Mob."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/haven-max-eterna.md",
+          "reason": "Ajuste passivo; N/A mana/cast, gates de tier."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/haven-max-eterna.md",
+          "reason": "Authority e lifecycle, IDs determinísticos, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+        }
+      }
+    },
+    "✅-apotheosis/tier-augments/pinnacle-armor-pierce.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-armor-pierce.md",
+          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-armor-pierce.md",
+          "reason": "Aplicação e remoção nativas do ajuste, consumidor demonstrado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-armor-pierce.md",
+          "reason": "Tier, target, ID, magnitude, operação e fórmula isolada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-armor-pierce.md",
+          "reason": "Seleção exata tier/target, dispatcher de player/Mob."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-armor-pierce.md",
+          "reason": "Ajuste passivo; N/A mana/cast, gates de tier."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-armor-pierce.md",
+          "reason": "Authority e lifecycle, IDs determinísticos, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+        }
+      }
+    },
+    "✅-apotheosis/tier-augments/pinnacle-armor-toughness.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-armor-toughness.md",
+          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-armor-toughness.md",
+          "reason": "Aplicação e remoção nativas do ajuste, consumidor demonstrado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-armor-toughness.md",
+          "reason": "Tier, target, ID, magnitude, operação e fórmula isolada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-armor-toughness.md",
+          "reason": "Seleção exata tier/target, dispatcher de player/Mob."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-armor-toughness.md",
+          "reason": "Ajuste passivo; N/A mana/cast, gates de tier."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-armor-toughness.md",
+          "reason": "Authority e lifecycle, IDs determinísticos, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+        }
+      }
+    },
+    "✅-apotheosis/tier-augments/pinnacle-armor.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-armor.md",
+          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-armor.md",
+          "reason": "Aplicação e remoção nativas do ajuste, consumidor demonstrado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-armor.md",
+          "reason": "Tier, target, ID, magnitude, operação e fórmula isolada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-armor.md",
+          "reason": "Seleção exata tier/target, dispatcher de player/Mob."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-armor.md",
+          "reason": "Ajuste passivo; N/A mana/cast, gates de tier."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-armor.md",
+          "reason": "Authority e lifecycle, IDs determinísticos, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+        }
+      }
+    },
+    "✅-apotheosis/tier-augments/pinnacle-experience.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-experience.md",
+          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-experience.md",
+          "reason": "Aplicação e remoção nativas do ajuste, consumidor demonstrado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-experience.md",
+          "reason": "Tier, target, ID, magnitude, operação e fórmula isolada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-experience.md",
+          "reason": "Seleção exata tier/target, dispatcher de player/Mob."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-experience.md",
+          "reason": "Ajuste passivo; N/A mana/cast, gates de tier."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-experience.md",
+          "reason": "Authority e lifecycle, IDs determinísticos, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+        }
+      }
+    },
+    "✅-apotheosis/tier-augments/pinnacle-luck.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-luck.md",
+          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-luck.md",
+          "reason": "Aplicação e remoção nativas do ajuste, consumidor demonstrado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-luck.md",
+          "reason": "Tier, target, ID, magnitude, operação e fórmula isolada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-luck.md",
+          "reason": "Seleção exata tier/target, dispatcher de player/Mob."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-luck.md",
+          "reason": "Ajuste passivo; N/A mana/cast, gates de tier."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-luck.md",
+          "reason": "Authority e lifecycle, IDs determinísticos, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+        }
+      }
+    },
+    "✅-apotheosis/tier-augments/pinnacle-magic-reduction.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-magic-reduction.md",
+          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-magic-reduction.md",
+          "reason": "Aplicação e remoção nativas do ajuste, consumidor demonstrado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-magic-reduction.md",
+          "reason": "Tier, target, ID, magnitude, operação e fórmula isolada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-magic-reduction.md",
+          "reason": "Seleção exata tier/target, dispatcher de player/Mob."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-magic-reduction.md",
+          "reason": "Ajuste passivo; N/A mana/cast, gates de tier."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-magic-reduction.md",
+          "reason": "Authority e lifecycle, IDs determinísticos, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+        }
+      }
+    },
+    "✅-apotheosis/tier-augments/pinnacle-physical-reduction.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-physical-reduction.md",
+          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-physical-reduction.md",
+          "reason": "Aplicação e remoção nativas do ajuste, consumidor demonstrado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-physical-reduction.md",
+          "reason": "Tier, target, ID, magnitude, operação e fórmula isolada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-physical-reduction.md",
+          "reason": "Seleção exata tier/target, dispatcher de player/Mob."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-physical-reduction.md",
+          "reason": "Ajuste passivo; N/A mana/cast, gates de tier."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-physical-reduction.md",
+          "reason": "Authority e lifecycle, IDs determinísticos, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+        }
+      }
+    },
+    "✅-apotheosis/tier-augments/pinnacle-prot-pierce.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-prot-pierce.md",
+          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-prot-pierce.md",
+          "reason": "Aplicação e remoção nativas do ajuste, consumidor demonstrado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-prot-pierce.md",
+          "reason": "Tier, target, ID, magnitude, operação e fórmula isolada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-prot-pierce.md",
+          "reason": "Seleção exata tier/target, dispatcher de player/Mob."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-prot-pierce.md",
+          "reason": "Ajuste passivo; N/A mana/cast, gates de tier."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-prot-pierce.md",
+          "reason": "Authority e lifecycle, IDs determinísticos, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+        }
+      }
+    },
+    "✅-apotheosis/tier-augments/summit-armor-pierce.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-armor-pierce.md",
+          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-armor-pierce.md",
+          "reason": "Aplicação e remoção nativas do ajuste, consumidor demonstrado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-armor-pierce.md",
+          "reason": "Tier, target, ID, magnitude, operação e fórmula isolada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-armor-pierce.md",
+          "reason": "Seleção exata tier/target, dispatcher de player/Mob."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-armor-pierce.md",
+          "reason": "Ajuste passivo; N/A mana/cast, gates de tier."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-armor-pierce.md",
+          "reason": "Authority e lifecycle, IDs determinísticos, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+        }
+      }
+    },
+    "✅-apotheosis/tier-augments/summit-armor-toughness.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-armor-toughness.md",
+          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-armor-toughness.md",
+          "reason": "Aplicação e remoção nativas do ajuste, consumidor demonstrado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-armor-toughness.md",
+          "reason": "Tier, target, ID, magnitude, operação e fórmula isolada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-armor-toughness.md",
+          "reason": "Seleção exata tier/target, dispatcher de player/Mob."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-armor-toughness.md",
+          "reason": "Ajuste passivo; N/A mana/cast, gates de tier."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-armor-toughness.md",
+          "reason": "Authority e lifecycle, IDs determinísticos, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+        }
+      }
+    },
+    "✅-apotheosis/tier-augments/summit-armor.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-armor.md",
+          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-armor.md",
+          "reason": "Aplicação e remoção nativas do ajuste, consumidor demonstrado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-armor.md",
+          "reason": "Tier, target, ID, magnitude, operação e fórmula isolada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-armor.md",
+          "reason": "Seleção exata tier/target, dispatcher de player/Mob."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-armor.md",
+          "reason": "Ajuste passivo; N/A mana/cast, gates de tier."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-armor.md",
+          "reason": "Authority e lifecycle, IDs determinísticos, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+        }
+      }
+    },
+    "✅-apotheosis/tier-augments/summit-experience.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-experience.md",
+          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-experience.md",
+          "reason": "Aplicação e remoção nativas do ajuste, consumidor demonstrado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-experience.md",
+          "reason": "Tier, target, ID, magnitude, operação e fórmula isolada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-experience.md",
+          "reason": "Seleção exata tier/target, dispatcher de player/Mob."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-experience.md",
+          "reason": "Ajuste passivo; N/A mana/cast, gates de tier."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-experience.md",
+          "reason": "Authority e lifecycle, IDs determinísticos, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+        }
+      }
+    },
+    "✅-apotheosis/tier-augments/summit-luck.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-luck.md",
+          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-luck.md",
+          "reason": "Aplicação e remoção nativas do ajuste, consumidor demonstrado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-luck.md",
+          "reason": "Tier, target, ID, magnitude, operação e fórmula isolada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-luck.md",
+          "reason": "Seleção exata tier/target, dispatcher de player/Mob."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-luck.md",
+          "reason": "Ajuste passivo; N/A mana/cast, gates de tier."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-luck.md",
+          "reason": "Authority e lifecycle, IDs determinísticos, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+        }
+      }
+    },
+    "✅-apotheosis/tier-augments/summit-magic-reduction.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-magic-reduction.md",
+          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-magic-reduction.md",
+          "reason": "Aplicação e remoção nativas do ajuste, consumidor demonstrado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-magic-reduction.md",
+          "reason": "Tier, target, ID, magnitude, operação e fórmula isolada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-magic-reduction.md",
+          "reason": "Seleção exata tier/target, dispatcher de player/Mob."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-magic-reduction.md",
+          "reason": "Ajuste passivo; N/A mana/cast, gates de tier."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-magic-reduction.md",
+          "reason": "Authority e lifecycle, IDs determinísticos, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+        }
+      }
+    },
+    "✅-apotheosis/tier-augments/summit-max-eterna.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-max-eterna.md",
+          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-max-eterna.md",
+          "reason": "Aplicação e remoção nativas do ajuste, consumidor demonstrado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-max-eterna.md",
+          "reason": "Tier, target, ID, magnitude, operação e fórmula isolada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-max-eterna.md",
+          "reason": "Seleção exata tier/target, dispatcher de player/Mob."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-max-eterna.md",
+          "reason": "Ajuste passivo; N/A mana/cast, gates de tier."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-max-eterna.md",
+          "reason": "Authority e lifecycle, IDs determinísticos, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+        }
+      }
+    },
+    "✅-apotheosis/tier-augments/summit-physical-reduction.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-physical-reduction.md",
+          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-physical-reduction.md",
+          "reason": "Aplicação e remoção nativas do ajuste, consumidor demonstrado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-physical-reduction.md",
+          "reason": "Tier, target, ID, magnitude, operação e fórmula isolada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-physical-reduction.md",
+          "reason": "Seleção exata tier/target, dispatcher de player/Mob."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-physical-reduction.md",
+          "reason": "Ajuste passivo; N/A mana/cast, gates de tier."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-physical-reduction.md",
+          "reason": "Authority e lifecycle, IDs determinísticos, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+        }
+      }
+    },
+    "✅-apotheosis/tier-augments/summit-prot-pierce.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-prot-pierce.md",
+          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-prot-pierce.md",
+          "reason": "Aplicação e remoção nativas do ajuste, consumidor demonstrado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-prot-pierce.md",
+          "reason": "Tier, target, ID, magnitude, operação e fórmula isolada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-prot-pierce.md",
+          "reason": "Seleção exata tier/target, dispatcher de player/Mob."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-prot-pierce.md",
+          "reason": "Ajuste passivo; N/A mana/cast, gates de tier."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-prot-pierce.md",
+          "reason": "Authority e lifecycle, IDs determinísticos, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+        }
+      }
+    },
     "✅-apotheosis/world-tiers/ascent.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
@@ -40912,9 +42046,9 @@
       "source": "EXACT-TECHNICAL-CONTRACTS-1.0.10.md"
     },
     "✅-apotheosis": {
-      "scope": "recorte stock histórico 8.8.0 (163), cinco afixos novos na 8.9.0, nove ações independentes de itens/progressão e nove rogue spawners (revisão 06/12/2026); não universo integral",
-      "total": 186,
-      "source": "EVIDENCE-8.9.0-ROGUE-SPAWNERS.md"
+      "scope": "recorte stock histórico 8.8.0 (163), cinco afixos novos na 8.9.0, nove ações de itens/progressão, nove rogue spawners e 27 tier augments individualizados (06/12/2026); não universo integral",
+      "total": 213,
+      "source": "EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md"
     }
   }
 }

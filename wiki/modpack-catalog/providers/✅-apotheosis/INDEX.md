@@ -4,19 +4,19 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 176/186.**
+**Fichas catalogadas (somente fichas detectadas): 203/213.**
 
-**Barra das fichas catalogadas:** `██████████████████░░ 94.6%`
+**Barra das fichas catalogadas:** `███████████████████░ 95.3%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 176/186.**
+**Homologadas para perks (somente fichas detectadas): 203/213.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████████░░ 94.6%`
+**Barra dos contratos técnicos estáticos:** `███████████████████░ 95.3%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Registro específico confirmado:** recorte stock histórico 8.8.0 (163), cinco afixos novos na 8.9.0, nove ações independentes de itens/progressão e nove rogue spawners (revisão 06/12/2026); não universo integral: 186 ([fonte](EVIDENCE-8.9.0-ROGUE-SPAWNERS.md)). Outros sistemas/objetos podem existir.
+**Registro específico confirmado:** recorte stock histórico 8.8.0 (163), cinco afixos novos na 8.9.0, nove ações de itens/progressão, nove rogue spawners e 27 tier augments individualizados (06/12/2026); não universo integral: 213 ([fonte](EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md)). Outros sistemas/objetos podem existir.
 
 **Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; universo integral ainda depende de validação.
 
@@ -203,6 +203,33 @@
 | ✅ | Swarm Fast Cave Spider | [rogue-spawners/swarm-fast-cave-spider.md](rogue-spawners/swarm-fast-cave-spider.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Swarm Silverfish | [rogue-spawners/swarm-silverfish.md](rogue-spawners/swarm-silverfish.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Swarm Spider | [rogue-spawners/swarm-spider.md](rogue-spawners/swarm-spider.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ascent Armor | [tier-augments/ascent-armor.md](tier-augments/ascent-armor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ascent Armor Pierce | [tier-augments/ascent-armor-pierce.md](tier-augments/ascent-armor-pierce.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ascent Experience | [tier-augments/ascent-experience.md](tier-augments/ascent-experience.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ascent Luck | [tier-augments/ascent-luck.md](tier-augments/ascent-luck.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ascent Max Eterna | [tier-augments/ascent-max-eterna.md](tier-augments/ascent-max-eterna.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Frontier Armor | [tier-augments/frontier-armor.md](tier-augments/frontier-armor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Frontier Experience | [tier-augments/frontier-experience.md](tier-augments/frontier-experience.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Frontier Luck | [tier-augments/frontier-luck.md](tier-augments/frontier-luck.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Frontier Max Eterna | [tier-augments/frontier-max-eterna.md](tier-augments/frontier-max-eterna.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Haven Max Eterna | [tier-augments/haven-max-eterna.md](tier-augments/haven-max-eterna.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Pinnacle Armor | [tier-augments/pinnacle-armor.md](tier-augments/pinnacle-armor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Pinnacle Armor Pierce | [tier-augments/pinnacle-armor-pierce.md](tier-augments/pinnacle-armor-pierce.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Pinnacle Armor Toughness | [tier-augments/pinnacle-armor-toughness.md](tier-augments/pinnacle-armor-toughness.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Pinnacle Experience | [tier-augments/pinnacle-experience.md](tier-augments/pinnacle-experience.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Pinnacle Luck | [tier-augments/pinnacle-luck.md](tier-augments/pinnacle-luck.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Pinnacle Magic Reduction | [tier-augments/pinnacle-magic-reduction.md](tier-augments/pinnacle-magic-reduction.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Pinnacle Physical Reduction | [tier-augments/pinnacle-physical-reduction.md](tier-augments/pinnacle-physical-reduction.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Pinnacle Prot Pierce | [tier-augments/pinnacle-prot-pierce.md](tier-augments/pinnacle-prot-pierce.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Summit Armor | [tier-augments/summit-armor.md](tier-augments/summit-armor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Summit Armor Pierce | [tier-augments/summit-armor-pierce.md](tier-augments/summit-armor-pierce.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Summit Armor Toughness | [tier-augments/summit-armor-toughness.md](tier-augments/summit-armor-toughness.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Summit Experience | [tier-augments/summit-experience.md](tier-augments/summit-experience.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Summit Luck | [tier-augments/summit-luck.md](tier-augments/summit-luck.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Summit Magic Reduction | [tier-augments/summit-magic-reduction.md](tier-augments/summit-magic-reduction.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Summit Max Eterna | [tier-augments/summit-max-eterna.md](tier-augments/summit-max-eterna.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Summit Physical Reduction | [tier-augments/summit-physical-reduction.md](tier-augments/summit-physical-reduction.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Summit Prot Pierce | [tier-augments/summit-prot-pierce.md](tier-augments/summit-prot-pierce.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ascent | [world-tiers/ascent.md](world-tiers/ascent.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Frontier | [world-tiers/frontier.md](world-tiers/frontier.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Haven | [world-tiers/haven.md](world-tiers/haven.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -221,6 +248,7 @@
 | ✅ | Items | 9/9 (100.0%) | 9 | [Abrir índice](items/INDEX.md) |
 | ✅ | Rarities | 5/5 (100.0%) | 5 | [Abrir índice](rarities/INDEX.md) |
 | ✅ | Rogue Spawners | 9/9 (100.0%) | 9 | [Abrir índice](rogue-spawners/INDEX.md) |
+| ✅ | Tier Augments | 27/27 (100.0%) | 27 | [Abrir índice](tier-augments/INDEX.md) |
 | ✅ | World Tiers | 5/5 (100.0%) | 5 | [Abrir índice](world-tiers/INDEX.md) |
 
 ## Critério do ✅
