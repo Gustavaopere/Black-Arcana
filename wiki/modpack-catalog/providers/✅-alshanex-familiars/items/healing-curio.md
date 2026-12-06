@@ -19,3 +19,9 @@ Atributo do portador: `MANA_REGEN +0,05 ADD_MULTIPLIED_BASE`. curioTick chama su
 - `lambda$healPets$0(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/Entity;)Z` code SHA-256 `796190db2698573e773345327470f9edc0eb467625bce228dc8fba025fc2c71b`; offsets 1, 4, 8, 13, 16, 20, 24, 27, 30, 31, 34.
 
 A autoridade de efeitos e atributo pertence ao host. Não atribuir Mastery por tick, equip ou aplicação de efeito sem contrato próprio; não homologar hook. [Replay 47596409251](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47596409251/job/145914310754). `NO_MUTATION`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`.
+
+## Consumidor do host e aquisição — evidência complementar
+
+MagicManager.regenPlayerMana(ServerPlayer,MagicData)Z lê MAX_MANA convertido para int e mana atual; se diferentes, calcula Δ=(float MAX_MANA convertido a int) × MANA_REGEN efetivo × 0,01F × MANA_REGEN_MULTIPLIER (config float), grava clamp(mana+Δ,0,maxMana), retorna true. Config declara default 1,0. Cadência do chamador não selada; não interpretar Δ como mana por tick. O anel debita 5 por pet elegível em seu relógio próprio.
+
+Loot stock observado: `data/alshanex_familiars/loot_table/archaeology/origin_island.json`; `data/alshanex_familiars/loot_table/chests/inserts/additional_priest_house_loot.json`. Não inferir ativação de inserts. [Localizadores e recursos](../EXACT-5.1-AUTHORITY-AND-TRINKETS.md). [Replay 47598001080](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47598001080/job/145919430437) success. Manter parcial enquanto lacuna material permanecer.

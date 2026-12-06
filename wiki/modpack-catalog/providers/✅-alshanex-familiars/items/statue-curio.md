@@ -19,3 +19,9 @@ Atributo do portador: `SPELL_RESIST +0,05 ADD_MULTIPLIED_BASE`. curioTick chama 
 - `lambda$addOakskin$0(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/Entity;)Z` code SHA-256 `2c47b8fe757175c540f296ad6e128e0cccacca1f200a9406b6ed78356b417960`; offsets 1, 4, 8, 13, 16, 20, 24, 27, 30, 31, 34.
 
 A autoridade de efeitos e atributo pertence ao host. Não atribuir Mastery por tick, equip ou aplicação de efeito sem contrato próprio; não homologar hook. [Replay 47596409251](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47596409251/job/145914310754). `NO_MUTATION`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`.
+
+## Consumidor do host e aquisição — evidência complementar
+
+OakskinEffect.reduceDamage lê effect/amplifier do alvo do evento e grava amount × (1−R). R=min(0,75F,(0,10F+0,05F×amplifier)×P), P=OAKSKIN_SPELL.getEntityPowerMultiplier(alvo), ou 1 se OakskinData.hasFromElixir. Amplifier 3 do anel dá coeficiente pré-multiplicador 0,25, não 25% invariável. OnEffectRemoved limpa OakskinData. Fonte de P e presença/ausência de attachment de elixir ainda precisam ser fechadas; não afirmar que este Curio escreve essa flag. A resistência mágica do portador é atributo separado.
+
+Loot stock observado: `data/alshanex_familiars/loot_table/archaeology/origin_island.json`. Não inferir ativação de inserts. [Localizadores e recursos](../EXACT-5.1-AUTHORITY-AND-TRINKETS.md). [Replay 47598001080](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47598001080/job/145919430437) success. Manter parcial enquanto lacuna material permanecer.

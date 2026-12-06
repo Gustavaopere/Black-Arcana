@@ -19,3 +19,9 @@ Atributo do portador: `MAX_MANA +50 ADD_VALUE`. curioTick chama superclass e em 
 - `lambda$addInvisibility$0(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/entity/Entity;)Z` code SHA-256 `2c0185562cf12f8d4b4ff3e1dfdbaaf782830712d107947c7e26e613a612478a`; offsets 1, 4, 8, 13, 16, 20, 24, 27, 30, 31, 34.
 
 A autoridade de efeitos e atributo pertence ao host. Não atribuir Mastery por tick, equip ou aplicação de efeito sem contrato próprio; não homologar hook. [Replay 47596409251](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47596409251/job/145914310754). `NO_MUTATION`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`.
+
+## Consumidor do host e aquisição — evidência complementar
+
+TrueInvisibilityEffect.onEffectAdded usa TargetingConditions.forCombat().ignoreLineOfSight(), seleciona Mob cujo target é o portador do efeito, AABB inflada em 40; limpa target, percorre goals e apaga ATTACK_TARGET do Brain. ServerPlayerEvents.onLivingChangeTarget cancela tentativa de adquirir alvo com TRUE_INVISIBILITY (@86–97). onDealDamage remove efeito do LivingEntity retornado por DamageSource.getEntity, não de qualquer vítima. Reaplicação pelo anel continua condicionada a HP. MAX_MANA +50 entra no limite de regenPlayerMana; não presume aumento imediato de mana atual. Falta fechar consumidor de render/visibilidade e lambda de stop de goals para distinguir invisibilidade visual e de aggro.
+
+Loot stock observado: nenhum resultado nos recursos selecionados; não prova ausência de aquisição. Não inferir ativação de inserts. [Localizadores e recursos](../EXACT-5.1-AUTHORITY-AND-TRINKETS.md). [Replay 47598001080](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47598001080/job/145919430437) success. Manter parcial enquanto lacuna material permanecer.
