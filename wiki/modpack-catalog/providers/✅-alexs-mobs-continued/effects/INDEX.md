@@ -2,25 +2,33 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
+**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 1/1.**
+**Fichas catalogadas (somente fichas detectadas): 4/9.**
 
-**Barra das fichas catalogadas:** `████████████████████ 100.0%`
+**Barra das fichas catalogadas:** `████████░░░░░░░░░░░░ 44.4%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 1/1.**
+**Homologadas para perks (somente fichas detectadas): 4/9.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
+**Barra dos contratos técnicos estáticos:** `████████░░░░░░░░░░░░ 44.4%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
+**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
+| ⚠️ | Bug Pheromones | [ficha/bug-pheromones.md](bug-pheromones.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Clinging | [ficha/clinging.md](clinging.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Exsanguination | [ficha/exsanguination.md](exsanguination.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Knockback Resistance | [ficha/knockback-resistance.md](knockback-resistance.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Oiled | [ficha/oiled.md](oiled.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Poison Resistance | [ficha/poison-resistance.md](poison-resistance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Soulsteal | [ficha/soulsteal.md](soulsteal.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Sunbird Blessing | [ficha/sunbird-blessing.md](sunbird-blessing.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Sunbird Curse | [ficha/sunbird-curse.md](sunbird-curse.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

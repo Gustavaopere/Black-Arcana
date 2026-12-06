@@ -39329,6 +39329,144 @@
           "reason": "CI 47009911632 job 143924769661 artifact 15675140022; closure.json SHA-256 4b8ae298c9244eb9838a464f5cb8665fe474e0a9d44e65291b4049c3229c81c0; ZIP SHA-256 1c9ba72f2e72372ae826ff48759c7a2aa761fbffb81c8a1468d67f4da161e9ed; recalculados."
         }
       }
+    },
+    "✅-alexs-mobs-continued/effects/oiled.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.3.0",
+      "artifact_sha1": "334e83466ebbe1f9261cbe0a313066142c283472",
+      "artifact_sha256": "6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898",
+      "artifact_size_bytes": 27476475,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato do efeito independente no publisher 2.3.0, não de toda a cadeia de aquisição ou do runtime implantado. Divergência da modlist 2.1.13 mantida.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/oiled.md",
+          "reason": "Registro AMEffectRegistry 112–123; factory lambda$static$5()MobEffect; classfile SHA-256 bcd5dd8013d75eb11d54e1d0fae7b58a008ddd914b786be97bbb54170720ef2b"
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/oiled.md",
+          "reason": "BENEFICIAL. shouldApplyEffectTickThisTick(II)Z retorna duration > 0. applyEffectTick(LivingEntity,I)Z @0–64 só altera alvo quando isInWaterRainOrBubble. Se !isShiftKeyDown, pede vY += 0.1; se shift, zera fallDistance, sem somar impulso. Após qualquer ramo, se !onGround, multiplica o vetor corrente por (1,0.9,1). Retorna true. Não é velocidade terminal nem garantia de flutuação."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/oiled.md",
+          "reason": "Para entidade fora do chão e sem shift, vY' = 0.9 × (vY + 0.1); com shift, vY' = 0.9 × vY e fallDistance=0. No chão, sem amortecimento; fora de água/chuva/bolhas, não há escrita. X/Z preservados. Amplifier não lido; sem dano, AOE ou seleção autônoma."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/oiled.md",
+          "reason": "Alvo/portador e filtros do callback comprovados na ficha, sem presumir outros consumidores."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/oiled.md",
+          "reason": "ItemFishOil.finishUsingItem(ItemStack,Level,LivingEntity)ItemStack chama super @4; quando AMConfig.fishOilMeme é true, @8–43 solicita OILED ao consumidor por 1200 ticks, amplifier 0, descarta resultado. O método aciona critério/estatística para ServerPlayer e retorna garrafa vazia se stack esvaziado. Valor implantado da config não verificado; não assumir gate habilitado. Não há custo próprio do status; custo/consumo de Fish Oil é do item/host."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/oiled.md",
+          "reason": "Parâmetros do callback e gate do produtor comprovados. Config implantada, aceitação da aplicação, ordem com física vanilla e resultado em multiplayer permanecem não testados. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
+          "reason": "CI 47588917226 job 145890435767 SUCCESS; artifact 15962321343; independent.json SHA-256 e8e176a3a2c93c816615a1257cba25022b1c1ee377201fbb33a4f8f6371f4d27; ZIP SHA-256 697cdb1a99c9516107608014d2d653e799659363730f731e3aa39d9f44d5b230; ambos conferidos localmente."
+        }
+      }
+    },
+    "✅-alexs-mobs-continued/effects/poison-resistance.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.3.0",
+      "artifact_sha1": "334e83466ebbe1f9261cbe0a313066142c283472",
+      "artifact_sha256": "6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898",
+      "artifact_size_bytes": 27476475,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato do efeito independente no publisher 2.3.0, não de toda a cadeia de aquisição ou do runtime implantado. Divergência da modlist 2.1.13 mantida.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/poison-resistance.md",
+          "reason": "Registro AMEffectRegistry 95–106; factory lambda$static$4()MobEffect; classfile SHA-256 84e1c728bccba5ddf9bcbd8180838e43b43eb8c4b806ee14a86790daec3962b2"
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/poison-resistance.md",
+          "reason": "BENEFICIAL, cor 5373871. shouldApplyEffectTickThisTick(II)Z permite callback com duration > 0. applyEffectTick(LivingEntity,I)Z @0–19 testa hasEffect(MobEffects.POISON); se verdadeiro pede removeEffect do mesmo holder, descarta booleano e retorna true. Não cancela diretamente aplicação futura nem dano de outros venenos; a proteção é remoção periódica, condicionada à ordem de ticks e aceitação host."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/poison-resistance.md",
+          "reason": "Sem magnitude escalada, dano, AOE, mana ou cooldown próprio. Amplifier não é lido. Alvo é somente o portador; nenhum caster ou atacante identificado no método. Não confundir com imunidade absoluta ou resistência a todo dano tóxico."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/poison-resistance.md",
+          "reason": "Alvo/portador e filtros do callback comprovados na ficha, sem presumir outros consumidores."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/poison-resistance.md",
+          "reason": "Registry de poções @449–477; factories $25/$26: alexsmobs:poison_resistance (3600 ticks amp 0), alexsmobs:long_poison_resistance (9600 amp 0). registerBrewingRecipes0 @269–320 usa POISON_BOTTLE + CENTIPEDE_LEG; @325–376 usa KOMODO_SPIT_BOTTLE + CENTIPEDE_LEG, ambos gerando base. @376–417 base + KOMODO_SPIT gera longa (não redstone). Rota anterior @208–264 POISON + RATTLESNAKE_RATTLE gera POISON_BOTTLE. Custos dos insumos e consumo pertencem à produção/host; sem custo do MobEffect."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/poison-resistance.md",
+          "reason": "Contrato da remoção do status vanilla fechado. Não extrapolar para outros efeitos, proteção entre callbacks, configuração de terceiros ou QA física. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
+          "reason": "CI 47588917226 job 145890435767 SUCCESS; artifact 15962321343; independent.json SHA-256 e8e176a3a2c93c816615a1257cba25022b1c1ee377201fbb33a4f8f6371f4d27; ZIP SHA-256 697cdb1a99c9516107608014d2d653e799659363730f731e3aa39d9f44d5b230; ambos conferidos localmente."
+        }
+      }
+    },
+    "✅-alexs-mobs-continued/effects/soulsteal.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.3.0",
+      "artifact_sha1": "334e83466ebbe1f9261cbe0a313066142c283472",
+      "artifact_sha256": "6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898",
+      "artifact_size_bytes": 27476475,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato do efeito independente no publisher 2.3.0, não de toda a cadeia de aquisição ou do runtime implantado. Divergência da modlist 2.1.13 mantida.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/soulsteal.md",
+          "reason": "Registro AMEffectRegistry 162–172; factory lambda$static$8()MobEffect; classfile SHA-256 cdfda43dc99b806069f456563d17d62c14a388d60c768b7d80970deae32b4107"
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/soulsteal.md",
+          "reason": "BENEFICIAL, cor 9698815. Tick próprio retorna true sem alteração, com predicado duration > 0. O efeito real está em ServerEvents.onLivingDamageEvent(LivingIncomingDamageEvent)V @80–229: resolve source.getEntity como LivingEntity; exige amount > 0, Soulsteal presente e getEffect não nulo; define n = amplifier + 1; exige health < maxHealth. ThreadLocalRandom.current().nextFloat() deve ser estritamente menor que 0.25f + 0.25f×n. Em caso positivo, solicita heal ao atacante."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/soulsteal.md",
+          "reason": "Cura pedida H = min((amount/2)×n, 2 + 2n), em pontos de vida. Amount é o valor atual do evento, não dano final aceito. Nível I (amp 0): chance nominal 50%, cura min(0.5×amount,4); nível II (amp 1): 75%, min(amount,6). Nível III (amp 2) limiar 1.0; não há clamp explícito do limiar, respeitar comparação float e range do RNG. Não há teste de hurt aceito no trecho; cura pode anteceder mitigação/cancelamento posterior. Sem raio ou custo próprio."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/soulsteal.md",
+          "reason": "Alvo/portador e filtros do callback comprovados na ficha, sem presumir outros consumidores."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/soulsteal.md",
+          "reason": "Poções alexsmobs:soulsteal, long_soulsteal, strong_soulsteal; registry @515–557 e factories $29/$30/$31: 3600 amp 0; 9600 amp 0; 1800 amp 1. Receitas @544–585 AWKWARD + SOUL_HEART; @588–621 base + REDSTONE; @624–657 base + GLOWSTONE_DUST. Targeting do proc: entidade causadora da fonte, não necessariamente atacante direto; nenhuma cura do alvo vítima e nenhum dano adicional próprio."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/soulsteal.md",
+          "reason": "Nível 2 do proc nativo fechado; cura efetiva, clamps do host, ordem entre mods, cancelamento e autoria de projéteis exigem QA, sem repetir proc em evento pós-dano. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
+          "reason": "CI 47588917226 job 145890435767 SUCCESS; artifact 15962321343; independent.json SHA-256 e8e176a3a2c93c816615a1257cba25022b1c1ee377201fbb33a4f8f6371f4d27; ZIP SHA-256 697cdb1a99c9516107608014d2d653e799659363730f731e3aa39d9f44d5b230; ambos conferidos localmente."
+        }
+      }
     }
   },
   "providers": {},
