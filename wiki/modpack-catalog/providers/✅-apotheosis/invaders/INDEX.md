@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 0/6.**
+**Fichas catalogadas (somente fichas detectadas): 0/11.**
 
 **Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/6.**
+**Homologadas para perks (somente fichas detectadas): 0/11.**
 
 **Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
 
@@ -26,6 +26,11 @@
 | ⚠️ | Breeze Overworld | [ficha/breeze-overworld.md](breeze-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Enderman Overworld | [ficha/enderman-overworld.md](enderman-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Enderman The End | [ficha/enderman-the-end.md](enderman-the-end.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Endermite The End | [ficha/endermite-the-end.md](endermite-the-end.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Evoker The End | [ficha/evoker-the-end.md](evoker-the-end.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Husk In Dry Overworld | [ficha/husk-in-dry-overworld.md](husk-in-dry-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Husk Overworld | [ficha/husk-overworld.md](husk-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Phantom The End | [ficha/phantom-the-end.md](phantom-the-end.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

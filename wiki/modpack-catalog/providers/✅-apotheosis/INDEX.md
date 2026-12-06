@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 134/143.**
+**Fichas catalogadas (somente fichas detectadas): 134/148.**
 
-**Barra das fichas catalogadas:** `██████████████████░░ 93.7%`
+**Barra das fichas catalogadas:** `██████████████████░░ 90.5%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 134/143.**
+**Homologadas para perks (somente fichas detectadas): 134/148.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████████░░ 93.7%`
+**Barra dos contratos técnicos estáticos:** `██████████████████░░ 90.5%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -155,6 +155,11 @@
 | ⚠️ | Breeze Overworld | [invaders/breeze-overworld.md](invaders/breeze-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Enderman Overworld | [invaders/enderman-overworld.md](invaders/enderman-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Enderman The End | [invaders/enderman-the-end.md](invaders/enderman-the-end.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Endermite The End | [invaders/endermite-the-end.md](invaders/endermite-the-end.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Evoker The End | [invaders/evoker-the-end.md](invaders/evoker-the-end.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Husk In Dry Overworld | [invaders/husk-in-dry-overworld.md](invaders/husk-in-dry-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Husk Overworld | [invaders/husk-overworld.md](invaders/husk-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Phantom The End | [invaders/phantom-the-end.md](invaders/phantom-the-end.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Common | [rarities/common.md](rarities/common.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Epic | [rarities/epic.md](rarities/epic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mythic | [rarities/mythic.md](rarities/mythic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -174,7 +179,7 @@
 | ✅ | Augmentations | 1/1 (100.0%) | 1 | [Abrir índice](augmentations/INDEX.md) |
 | ✅ | Elites | 4/4 (100.0%) | 4 | [Abrir índice](elites/INDEX.md) |
 | ⚠️ | Gems | 20/23 (87.0%) | 20 | [Abrir índice](gems/INDEX.md) |
-| ⚠️ | Invaders | 0/6 (0.0%) | 0 | [Abrir índice](invaders/INDEX.md) |
+| ⚠️ | Invaders | 0/11 (0.0%) | 0 | [Abrir índice](invaders/INDEX.md) |
 | ✅ | Rarities | 5/5 (100.0%) | 5 | [Abrir índice](rarities/INDEX.md) |
 | ✅ | World Tiers | 5/5 (100.0%) | 5 | [Abrir índice](world-tiers/INDEX.md) |
 
