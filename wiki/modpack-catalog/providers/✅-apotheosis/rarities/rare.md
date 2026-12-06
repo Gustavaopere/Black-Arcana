@@ -1,6 +1,10 @@
 # Rare — raridade
 
-**✅ Contrato técnico estático — perfil de geração stock, sem paridade binária comprovada**
+**✅ Contrato técnico estático — fonte da versão exata, sem nova paridade binária comprovada** · Apotheosis 8.9.0
+
+## Contrato vigente — 8.9.0
+
+[JSON stock da release](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/generated/resources/data/apotheosis/rarities/rare.json), blob Git `e717dce11087a0d6a586f4a9e851259c4216df1d`, idêntico ao histórico. JAR físico previamente observado: SHA-1 `2d8b59070a221bcc2e3ea08b3b48cbf034b77c71`; Minecraft 1.21.1 / NeoForge 21.1.250 / Java 21; AA 2.11.0, Placebo 9.9.4. Perfil Rare e override Shears idênticos; elegibilidade, pesos e custos próprios N/A permanecem, sem garantia de resultado do sorteio. [Dossiê diferencial](../GEMS-DIMENSIONAL-RARITIES-8.9.0.md). Os parâmetros e a cadeia abaixo são a prova histórica reutilizada, sujeita às ressalvas atuais acima; não constituem nova leitura binária. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
 
 ## Identidade e proveniência
 
