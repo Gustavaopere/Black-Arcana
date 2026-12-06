@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 0/27.**
+**Fichas catalogadas (somente fichas detectadas): 0/31.**
 
 **Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/27.**
+**Homologadas para perks (somente fichas detectadas): 0/31.**
 
 **Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
 
@@ -37,8 +37,12 @@
 | ⚠️ | Phantom The End | [ficha/phantom-the-end.md](phantom-the-end.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Piglin Brute The Nether | [ficha/piglin-brute-the-nether.md](piglin-brute-the-nether.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Piglin The Nether | [ficha/piglin-the-nether.md](piglin-the-nether.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Redcap Sapper Twilight | [ficha/redcap-sapper-twilight.md](redcap-sapper-twilight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Redcap Twilight | [ficha/redcap-twilight.md](redcap-twilight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Shulker The End | [ficha/shulker-the-end.md](shulker-the-end.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Skeleton Druid Twilight | [ficha/skeleton-druid-twilight.md](skeleton-druid-twilight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Skeleton Overworld | [ficha/skeleton-overworld.md](skeleton-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Skeleton Twilight | [ficha/skeleton-twilight.md](skeleton-twilight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Stray In Cold Overworld | [ficha/stray-in-cold-overworld.md](stray-in-cold-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Stray Overworld | [ficha/stray-overworld.md](stray-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Vindicator Overworld | [ficha/vindicator-overworld.md](vindicator-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |

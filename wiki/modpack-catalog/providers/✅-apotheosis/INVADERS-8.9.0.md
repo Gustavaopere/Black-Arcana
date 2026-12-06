@@ -52,3 +52,7 @@ Fonte oficial [8.9.0](https://github.com/Shadows-of-Fire/Apotheosis/tree/7dd7cec
 | [src/main/java/dev/shadowsoffire/apotheosis/mobs/types/Invader.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/main/java/dev/shadowsoffire/apotheosis/mobs/types/Invader.java) | 6f46c81c3a3fb517702fb5af2f69f34f5abd2f50 | 0ec3e90b6d59db937c62139c388231cecf41ea66 |
 
 [Índice de fichas](invaders/INDEX.md). Sem fechamento de ataques nativos, composição de equipamento e loot efetivos, nem versão Twilight Forest identificada. NO_MUTATION; NOT_VERIFIED; NOT_TESTED. Sem nova inspeção física. Reprodução por árvores Git não truncadas, caminho/blob e diff oficial.
+
+## Checkpoint de fichas
+
+31/31 perfis inventariados individualmente: 25 fichas novas na 8.9.0, seis anteriores mantidas, todas parciais. Não elevar o numerador de certificados. O roster stock conhecido agora possui ficha para cada uma das 168 identidades no recorte, sem prova de fechamento integral do provider.

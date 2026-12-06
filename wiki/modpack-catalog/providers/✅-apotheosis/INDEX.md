@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 134/164.**
+**Fichas catalogadas (somente fichas detectadas): 134/168.**
 
-**Barra das fichas catalogadas:** `████████████████░░░░ 81.7%`
+**Barra das fichas catalogadas:** `███████████████░░░░░ 79.8%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 134/164.**
+**Homologadas para perks (somente fichas detectadas): 134/168.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 81.7%`
+**Barra dos contratos técnicos estáticos:** `███████████████░░░░░ 79.8%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -166,8 +166,12 @@
 | ⚠️ | Phantom The End | [invaders/phantom-the-end.md](invaders/phantom-the-end.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Piglin Brute The Nether | [invaders/piglin-brute-the-nether.md](invaders/piglin-brute-the-nether.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Piglin The Nether | [invaders/piglin-the-nether.md](invaders/piglin-the-nether.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Redcap Sapper Twilight | [invaders/redcap-sapper-twilight.md](invaders/redcap-sapper-twilight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Redcap Twilight | [invaders/redcap-twilight.md](invaders/redcap-twilight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Shulker The End | [invaders/shulker-the-end.md](invaders/shulker-the-end.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Skeleton Druid Twilight | [invaders/skeleton-druid-twilight.md](invaders/skeleton-druid-twilight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Skeleton Overworld | [invaders/skeleton-overworld.md](invaders/skeleton-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Skeleton Twilight | [invaders/skeleton-twilight.md](invaders/skeleton-twilight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Stray In Cold Overworld | [invaders/stray-in-cold-overworld.md](invaders/stray-in-cold-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Stray Overworld | [invaders/stray-overworld.md](invaders/stray-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Vindicator Overworld | [invaders/vindicator-overworld.md](invaders/vindicator-overworld.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -195,7 +199,7 @@
 | ✅ | Augmentations | 1/1 (100.0%) | 1 | [Abrir índice](augmentations/INDEX.md) |
 | ✅ | Elites | 4/4 (100.0%) | 4 | [Abrir índice](elites/INDEX.md) |
 | ⚠️ | Gems | 20/23 (87.0%) | 20 | [Abrir índice](gems/INDEX.md) |
-| ⚠️ | Invaders | 0/27 (0.0%) | 0 | [Abrir índice](invaders/INDEX.md) |
+| ⚠️ | Invaders | 0/31 (0.0%) | 0 | [Abrir índice](invaders/INDEX.md) |
 | ✅ | Rarities | 5/5 (100.0%) | 5 | [Abrir índice](rarities/INDEX.md) |
 | ✅ | World Tiers | 5/5 (100.0%) | 5 | [Abrir índice](world-tiers/INDEX.md) |
 
