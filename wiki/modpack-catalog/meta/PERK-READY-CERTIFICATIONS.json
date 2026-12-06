@@ -40062,6 +40062,98 @@
           "reason": "CI 47598868027 (artifact 15967068079, ZIP SHA-256 e4f1b4e3fec8cd00d90f0b52b0413c1b0464927014c8313ebec5d15c40ce6532) e 47685366215/job 146195559160 SUCCESS (artifact 16003330039, ZIP SHA-256 432055a1c20d8f55283d50faa91d06533abd33703f7b74d911d7c34e902d52aa). Recalculados nesta sessão: remaining.json 72bceacf9317f80363812fe5a131b4de74ac1efcc325d155f361de781e0a46ee; old-independent.json 5a4c6bfa4b0e5c80105f90a333090cba8e02fadb1ebb57dba16b59798b6f7b0b; last-gaps.json f25fcb8029d911e42b20779623481c0dc8e1f4ddb20f8010830ac3f7fa2e9e9c. Reprodução: docs/qa/alexsmobs_230_differential.py --remaining-output, --old-independent-output e --last-gaps-output. Usar o objeto old (publisher 2.1.13), não apenas o hash de Code. Fronteira host: NeoForge 21.1.250, relatório `vanilla-boundaries.json` SHA-256 0bdc53a89ed63270fd75db044b47bbeabdc54d4fc61c0a3bf4e5c76151dfc28b, [artifact 15394443146](https://github.com/Gustavaopere/Black-Arcana/actions/runs/46451900094/artifacts/15394443146), ZIP SHA-256 4498f19dde98219597e2cdd8d2e46648024cd214d6f87e29a8d2e1f29cb1f015; `final-consumers.json` SHA-256 a03b06df24e8f4a8d196349b5e963eb809024a429da8de1b4d52bc725e5a47cd, [artifact 15535778983](https://github.com/Gustavaopere/Black-Arcana/actions/runs/46738286785/artifacts/15535778983), ZIP SHA-256 699ca7eb792363f8b785abc99d7652d328302704bfed0f6ee80a96fb1945d12a. Reutilização somente dos classfiles host, não dos contratos do outro provider. MobEffect overlay SHA-256 d9378f0c0b3e34dc81dfc9bc82f8c97743e052bca900ec5c332d075a76e2ee8e: addAttributeModifier(Holder,ResourceLocation,D,Operation) Code 0df4e314dbe67a83e3d2fe2cacb82da31fcb3bcb032ef5e73ec6400d9d09be5c cria AttributeTemplate e o insere no mapa. AttributeTemplate.create(I) Code b43553f6582db0a33bcbe7642ae08de27adb4dfe35d1f04bfaf2f4be00916ada, ramo sem curva @47–63 multiplica amount por (amplifier+1); addAttributeModifiers(AttributeMap,int) Code 7948e0a71fa756076442917320b7df5714a9d8cea49a15602733d423ac448 substitui modifier pelo ID se atributo presente. AttributeInstance.calculateValue() Code 5501cb230450ff3e46b08c64dc26553474911cdbaf31188316a9ee80cb1f9e35 agrega aditivos, multiplicadores de base/total e delega sanitizeValue. Não equivale a valor final de atributo em uma entidade concreta."
         }
       }
+    },
+    "✅-alexs-mobs-continued/effects/lava-vision.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "N2 do status lava-vision, produtores e consumidores nativos explicitados; 2.1.13 primário. Não certifica despacho físico, configuração ativa, hooks mutadores ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/lava-vision.md",
+          "reason": "AMEffectRegistry SHA-256 caa7c7ec0234e7f7321fdaf5bdfc557498a434662d5fccf2ed5dfe15b5bac6f1, <clinit> @44–55, factory $1; EffectLavaVision SHA-256 307f364c180db57a1d426e3abcf93ccab2704f8c93622c182e1e4ff85c9e22e1. BENEFICIAL, cor 16738816; applyEffectTick retorna true sem mutação, shouldApplyEffectTickThisTick duration>0."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/lava-vision.md",
+          "reason": "ClientEvents SHA-256 f54d164f81f7e1e2ff91e1d90167635f4a6a50f0b143a5f2d1bd09ad7e5c4587. onRenderWorldLastEvent Code 93ce6656f2f061bf9bc48574bc9e37d3ebc9d815597279b52d297e256ac261bc chama doWorldLastFrame somente em AFTER_SKY. doWorldLastFrame Code c1ba9a2ffdec2315a8991746d6b3033440848f74aa861732ebc732eac98401c0 @0–130: se !shadersCompat e transição false→true, guarda renderer anterior e instala LavaVisionFluidRenderer; true→false restaura somente se referência anterior não nula; ambas transições marcam chunks e atualizam previousLavaVision. updateAllChunks Code 029ebaf7b6ef5c9b4e1ea79f376e46c590499084a6d1917c6d22f98250b87e73, viewArea não nula, itera sections e chama setDirty(false). ClientProxy.clientInit Code b9a741e4d60f02774877fcf4e53f366c75b39499f5cc0fe1638abd87d90215fb @0–10 registra ClientEvents no NeoForge.EVENT_BUS."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/lava-vision.md",
+          "reason": "onFogDensity Code a5535a070e8ad26fb42a357cf6064c6620e7bbe0d6ffd236419dfa1b8e0599e4 @0–55, near=-8, far=50, cancel=true; sem dependência de amplifier. LavaVisionFluidRenderer SHA-256 b377b4d745dc6dc10f2ce2de199f75e3bd630399f522ee4e18dc34cb7640e34c, tesselate Code 1ad12e217c0680bed5f88426f0f510ef5fd6e8d2d467b98cb7e94379c93c7d11 (1195/1195 instruções): ramo FluidTags.LAVA, usa sprites e tint do host, RGB dividido por 255, AMConfig.lavaOpacity convertido a float @36–40; @1272 e demais chamadas vertexVanilla propagam alpha; vertexVanilla Code d70ff37902ac13cfd5d0d5d7c093c62baa7260daad4d66a77ebd5ffe6aba6c12 aplica setColor(R,G,B,A), UV e light. Outros fluidos delegados ao super @2281–2289; Exception capturada @2295. CommonConfig ctor Code d755b2b14f83001d4d4dd78fb8f9a313898d8915daaa1e568a42e530846e4cf8 @28–59: lavaVisionOpacity default 0.65, limites declarados 0.01..1, shadersCompat default false. AMConfig.<clinit> @799–810: lavaOpacity inicial 0.6499999761581421, shadersCompat false; bake @0–33 copia configuração. Não confundir valor default com ativo no pack."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/lava-vision.md",
+          "reason": "LocalPlayer.hasEffect; névoa só FogType.LAVA; onGetFluidRenderType Code d6ca227f29402571b4e093bc2abe4bb162f3292b4d1a03627128aca201f626c6 @26–61 exige fluidos exatos Fluids.LAVA ou FLOWING_LAVA, então RenderType.translucent e handled=true. Renderer usa tag FluidTags.LAVA, distinção de conjunto de alvos. Nenhum dano, cura, alteração física de fluido ou imunidade demonstrado; distância da névoa não é alcance de cast."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/lava-vision.md",
+          "reason": "AMEffectRegistry <clinit> @398–426 registra Potion lava_vision e long_lava_vision; factory $22 Code a702c128d76a61210314d54825d1d007dd1a8516b6d2040bd2975bd49b383e01 3600 ticks, $23 Code 48a048129e8de4c54a74238a5fc5ee45f77c7a43d15b89e07c84c38fc1519d86 9600 ticks, overload (Holder,I), amp0. registerBrewingRecipes0 Code a623cdb03fbf485290c4f8aa1219f164fe02e3f948d7030bfc3bd28f4b8a6e8e @116–169 LAVA_BOTTLE + BONE_SERPENT_TOOTH → LAVA_VISION_POTION; @172–205 poção + REDSTONE → LONG_LAVA_VISION_POTION. Custo declarativo de ingrediente, execução/consumo de brewing e poção pelo host; não mana nem custo por tick."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/lava-vision.md",
+          "reason": "Separar status do portador, fog, substituição client-side e recurso de poção. previousFluidRenderer e previousLavaVision pertencem ao ClientEvents, não ao MobEffectInstance; não presumir restauração durante alterações concorrentes de shaders/config. Contrato estático de chamadas e parâmetros, não garantia de postagem/aceitação do evento Citadel embutido, renderer instalado ou compatibilidade de GPU/mods. Sem hook mutador homologado, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/lava-vision.md",
+          "reason": "CI 47598868027 (artifact 15967068079, ZIP SHA-256 e4f1b4e3fec8cd00d90f0b52b0413c1b0464927014c8313ebec5d15c40ce6532) e 47685366215/job 146195559160 SUCCESS (artifact 16003330039, ZIP SHA-256 432055a1c20d8f55283d50faa91d06533abd33703f7b74d911d7c34e902d52aa). Recalculados nesta sessão: remaining.json 72bceacf9317f80363812fe5a131b4de74ac1efcc325d155f361de781e0a46ee; old-independent.json 5a4c6bfa4b0e5c80105f90a333090cba8e02fadb1ebb57dba16b59798b6f7b0b; last-gaps.json f25fcb8029d911e42b20779623481c0dc8e1f4ddb20f8010830ac3f7fa2e9e9c. Reprodução: docs/qa/alexsmobs_230_differential.py --remaining-output, --old-independent-output e --last-gaps-output. Usar o objeto old (publisher 2.1.13), não apenas o hash de Code."
+        }
+      }
+    },
+    "✅-alexs-mobs-continued/effects/power-down.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "N2 do status power-down, produtores e consumidores nativos explicitados; 2.1.13 primário. Não certifica despacho físico, configuração ativa, hooks mutadores ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/power-down.md",
+          "reason": "alexsmobs:power_down, AMEffectRegistry SHA-256 caa7c7ec0234e7f7321fdaf5bdfc557498a434662d5fccf2ed5dfe15b5bac6f1 <clinit> @313–324, factory $17 Code 22feb2c65c4cd5dcaed887e711258d4bea033fa79784f5671c95c2530275ef47; EffectPowerDown SHA-256 88bfbc0ba352a22bb314a3e33a77ae0006515c470a1e49cc76763898089d4394; NEUTRAL cor 0."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/power-down.md",
+          "reason": "applyEffectTick Code 5d008e60c5dfe17f293404947e1c2010f0271419b3e5c59c3439fd3cb4b8d8e8 @0–30 zera componente Y somente se vY>0 e fora de água/bolhas; @33–66 firstDuration==lastDuration solicita som APRIL_FOOLS_POWER_OUTAGE vol1.5 pitch1 e gameEvent ENTITY_ACTION, retorna true. shouldApplyEffectTickThisTick Code c46f6f79956aaf3ab31cf3cba5c98127d7825a5d2d9895ebbed0aff5329a2383 armazena duration, zera ambos a -1 se duration<=0 e preenche first se -1, retorna duration>0. getActiveTime=first−last. add/removeAttributeModifiers Code 4ff721a2f83fc6af142c701c6179d41e3156784fa3ea41788df50c78469c2c40 / 28101e6a5c3bdc1d5da338d486e2da54262cf500fa728536036a42d70f168d77 reinicializam ambos campos e delegam ao super. Campos da instância de efeito, não por portador."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/power-down.md",
+          "reason": "EffectPowerDown ctor Code 488c0931d1127ba1637916889dd346bddae75e0d9b1969730a9f889e9f129be2 @19–35 registra MOVEMENT_SPEED −1.0 ADD_MULTIPLIED_BASE, ID alexsmobs:power_down_speed. Host AttributeTemplate sem curva amount×(amplifier+1), nominal −1 no produtor amp0, não promessa de velocidade final zero. ClientEvents.onFogColor Code 41dd559c8b97a96b7c756f453f505b59ced488d1ae15190b8d66645bf6663c12 RGB=0; onFogDensity Code a5535a070e8ad26fb42a357cf6064c6620e7bbe0d6ffd236419dfa1b8e0599e4 @58–238 FogType.NONE, near−8, far=8+(1−t)*max(0,farOriginal−8), t=0.05*min(20,min(activeTime+partial,duration+partial)); cancel. onGetStarBrightness Code 69534c73ec55ff3d81bde0754e619da145e72ee2944a95c0967378e75ca3fff5 calcula interpolante mas escreve brightness=0 e handled=true @122–129. ServerEvents.onFOVUpdate Code 8ada386b013f8a4e845a871e52c66363c273bfb7f2f50665d6f8eed42f7cacd5 escreve FOV modifier=1 com Fear ou Power Down."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/power-down.md",
+          "reason": "EntityGrizzlyBear.registerGoals Code d7c7e60dcad925d46ae3f0d19e3f9cd433c927925535bcd77b75775a268b8f44 @60–73 registra goal prioridade3. GrizzlyBearAIAprilFools SHA-256 45b4e9611183edb0f8bfa4d734ee1eab17f11474b9b04d9804f0dff1864af1d9. canUse Code d96e86f9b6fde3ab91b624011f8d0dca107720c37e496fe4c60d323696eff775: adulto, AlexsMobs.isAprilFools(), runDelay pós-decremento (testa valor anterior <=0), nextInt(30)==0; redefine delay=400+nextInt(350), busca Player mais próximo a 13; lambda b79b38e13483504c67b7360ea677bcd2b392b2f7689c6ebe412e0a4d83474da1 exige LOS e ausência do status no Player. canContinue Code e943e8fe4e813e88ee8142b8f8c59e395c8cf82536b01f61f7f28196dc7feaa5 exige target!=null, distância<26. tick Code b70bff70ca2c805aec3ee2a949f95077f62ffaf8ae8dc1522c8f3d6a54dc2598 @48–67 dist<=6 e LOS; @229–288 flag<4 e powerOutTimer==0, solicita status no target com amp0, ambient=false, visible=false, showIcon=true, ignora retorno. start Code 36d269763d34e4284d02a15bb2564454a02a7fb7a628855c02be764c081eeda7 maxMusicBoxTime=100+nextInt(130); duração 2*(maxMusicBoxTime+100)=400..658 ticks. @289–332 incrementa timer, flag3 enquanto <60, flag4 e timer0 ao atingir 60. stop Code 60ae9a2b488159d9ec93c10545a4ea3d57d96a897bc338d5ceba969237d39ee2 limpa target/flag/timers, delay100..199."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/power-down.md",
+          "reason": "Sem débito de item/mana ou custo por callback; runDelay e powerOutTimer são gates do goal, não cooldown universal por jogador. Não duplicar addEffect nem equiparar a mecânica posterior de dano Freddy Bear a dano do status."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/power-down.md",
+          "reason": "AlexsMobs SHA-256 8601044e454d365bf8605c4dc8f94b7e1ab4dbf50b2b51b3cec36dc677279af6 ctor @267–311 usa Calendar.getInstance + Date, month+1==4 e DAY_OF_MONTH==1, grava isAprilFools no instante da construção; isAprilFools() Code af2c11f99db051b93142316b20c19c677cbd1fa03627237657650f0c436a96a5 retorna flag || AMConfig.superSecretSettings. CommonConfig ctor @5710–5725 default false; sem inferir configuração física ou data do servidor. Registro de ServerEvents no ctor @252–262; ClientProxy.clientInit @0–10 registra ClientEvents. Contrato estático do efeito, producer e handlers, sem prometer despacho físico, isolamento multiportador ou execução da AI. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/power-down.md",
+          "reason": "CI 47598868027 (artifact 15967068079, ZIP SHA-256 e4f1b4e3fec8cd00d90f0b52b0413c1b0464927014c8313ebec5d15c40ce6532) e 47685366215/job 146195559160 SUCCESS (artifact 16003330039, ZIP SHA-256 432055a1c20d8f55283d50faa91d06533abd33703f7b74d911d7c34e902d52aa). Recalculados nesta sessão: remaining.json 72bceacf9317f80363812fe5a131b4de74ac1efcc325d155f361de781e0a46ee; old-independent.json 5a4c6bfa4b0e5c80105f90a333090cba8e02fadb1ebb57dba16b59798b6f7b0b; last-gaps.json f25fcb8029d911e42b20779623481c0dc8e1f4ddb20f8010830ac3f7fa2e9e9c. Reprodução: docs/qa/alexsmobs_230_differential.py --remaining-output, --old-independent-output e --last-gaps-output. Usar o objeto old (publisher 2.1.13), não apenas o hash de Code. Fronteira host: NeoForge 21.1.250, relatório `vanilla-boundaries.json` SHA-256 0bdc53a89ed63270fd75db044b47bbeabdc54d4fc61c0a3bf4e5c76151dfc28b, [artifact 15394443146](https://github.com/Gustavaopere/Black-Arcana/actions/runs/46451900094/artifacts/15394443146), ZIP SHA-256 4498f19dde98219597e2cdd8d2e46648024cd214d6f87e29a8d2e1f29cb1f015; `final-consumers.json` SHA-256 a03b06df24e8f4a8d196349b5e963eb809024a429da8de1b4d52bc725e5a47cd, [artifact 15535778983](https://github.com/Gustavaopere/Black-Arcana/actions/runs/46738286785/artifacts/15535778983), ZIP SHA-256 699ca7eb792363f8b785abc99d7652d328302704bfed0f6ee80a96fb1945d12a. Reutilização somente dos classfiles host, não dos contratos do outro provider. MobEffect overlay SHA-256 d9378f0c0b3e34dc81dfc9bc82f8c97743e052bca900ec5c332d075a76e2ee8e: addAttributeModifier(Holder,ResourceLocation,D,Operation) Code 0df4e314dbe67a83e3d2fe2cacb82da31fcb3bcb032ef5e73ec6400d9d09be5c cria AttributeTemplate e o insere no mapa. AttributeTemplate.create(I) Code b43553f6582db0a33bcbe7642ae08de27adb4dfe35d1f04bfaf2f4be00916ada, ramo sem curva @47–63 multiplica amount por (amplifier+1); addAttributeModifiers(AttributeMap,int) Code 7948e0a71fa756076442917320b7df5714a9d8cea49a15602733d423ac448 substitui modifier pelo ID se atributo presente. AttributeInstance.calculateValue() Code 5501cb230450ff3e46b08c64dc26553474911cdbaf31188316a9ee80cb1f9e35 agrega aditivos, multiplicadores de base/total e delega sanitizeValue. Não equivale a valor final de atributo em uma entidade concreta."
+        }
+      }
     }
   },
   "providers": {},
