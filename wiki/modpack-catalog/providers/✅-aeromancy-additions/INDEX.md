@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 10/58.**
+**Homologadas para perks (somente fichas detectadas): 21/58.**
 
-**Barra dos contratos técnicos estáticos:** `███░░░░░░░░░░░░░░░░░ 17.2%`
+**Barra dos contratos técnicos estáticos:** `███████░░░░░░░░░░░░░ 36.2%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -24,18 +24,18 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ✅ | Aeromancy Magic Data | [attachments/aeromancy-magic-data.md](attachments/aeromancy-magic-data.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Wind Magic Resist | [attributes/wind-magic-resist.md](attributes/wind-magic-resist.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Wind Spell Power | [attributes/wind-spell-power.md](attributes/wind-spell-power.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Acquisition And Datagen | [data-contracts/acquisition-and-datagen.md](data-contracts/acquisition-and-datagen.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Asphyxiation Damage | [data-contracts/asphyxiation-damage.md](data-contracts/asphyxiation-damage.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Entity Type Tags | [data-contracts/entity-type-tags.md](data-contracts/entity-type-tags.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Item Tags | [data-contracts/item-tags.md](data-contracts/item-tags.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Sound Events | [data-contracts/sound-events.md](data-contracts/sound-events.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Unregistered Item Helpers | [data-contracts/unregistered-item-helpers.md](data-contracts/unregistered-item-helpers.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Upgrade Orb Wind Spell Power | [data-contracts/upgrade-orb-wind-spell-power.md](data-contracts/upgrade-orb-wind-spell-power.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Aeromancy Magic Data | [attachments/aeromancy-magic-data.md](attachments/aeromancy-magic-data.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wind Magic Resist | [attributes/wind-magic-resist.md](attributes/wind-magic-resist.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wind Spell Power | [attributes/wind-spell-power.md](attributes/wind-spell-power.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Acquisition And Datagen | [data-contracts/acquisition-and-datagen.md](data-contracts/acquisition-and-datagen.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Asphyxiation Damage | [data-contracts/asphyxiation-damage.md](data-contracts/asphyxiation-damage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Entity Type Tags | [data-contracts/entity-type-tags.md](data-contracts/entity-type-tags.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Item Tags | [data-contracts/item-tags.md](data-contracts/item-tags.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sound Events | [data-contracts/sound-events.md](data-contracts/sound-events.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Unregistered Item Helpers | [data-contracts/unregistered-item-helpers.md](data-contracts/unregistered-item-helpers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Upgrade Orb Wind Spell Power | [data-contracts/upgrade-orb-wind-spell-power.md](data-contracts/upgrade-orb-wind-spell-power.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Wind Jewelry Material | [data-contracts/wind-jewelry-material.md](data-contracts/wind-jewelry-material.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Wind Magic Damage | [data-contracts/wind-magic-damage.md](data-contracts/wind-magic-damage.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wind Magic Damage | [data-contracts/wind-magic-damage.md](data-contracts/wind-magic-damage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Airstepping | [effects/airstepping.md](effects/airstepping.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Breathless | [effects/breathless.md](effects/breathless.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Flight | [effects/flight.md](effects/flight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -87,9 +87,9 @@
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ✅ | Attachments | 1/1 (100.0%) | 0 | [Abrir índice](attachments/INDEX.md) |
-| ✅ | Attributes | 2/2 (100.0%) | 0 | [Abrir índice](attributes/INDEX.md) |
-| ✅ | Data Contracts | 9/9 (100.0%) | 0 | [Abrir índice](data-contracts/INDEX.md) |
+| ✅ | Attachments | 1/1 (100.0%) | 1 | [Abrir índice](attachments/INDEX.md) |
+| ✅ | Attributes | 2/2 (100.0%) | 2 | [Abrir índice](attributes/INDEX.md) |
+| ✅ | Data Contracts | 9/9 (100.0%) | 8 | [Abrir índice](data-contracts/INDEX.md) |
 | ✅ | Effects | 6/6 (100.0%) | 0 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Entities | 5/5 (100.0%) | 0 | [Abrir índice](entities/INDEX.md) |
 | ✅ | Items | 9/9 (100.0%) | 0 | [Abrir índice](items/INDEX.md) |
