@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 18/28.**
+**Homologadas para perks (somente fichas detectadas): 19/28.**
 
-**Barra dos contratos técnicos estáticos:** `████████████░░░░░░░░ 64.3%`
+**Barra dos contratos técnicos estáticos:** `█████████████░░░░░░░ 67.9%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -31,7 +31,7 @@
 | ✅ | Example Armor Helmet | [ficha/example_armor_helmet.md](example_armor_helmet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Armor Leggings | [ficha/example_armor_leggings.md](example_armor_leggings.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Armor Material | [ficha/example_armor_material.md](example_armor_material.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Example Chromatic Aberration | [ficha/example_chromatic_aberration.md](example_chromatic_aberration.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Example Chromatic Aberration | [ficha/example_chromatic_aberration.md](example_chromatic_aberration.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Curio | [ficha/example_curio.md](example_curio.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Dome | [ficha/example_dome.md](example_dome.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Gun | [ficha/example_gun.md](example_gun.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |

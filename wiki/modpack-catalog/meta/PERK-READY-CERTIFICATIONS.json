@@ -2,6 +2,138 @@
   "schema_version": 1,
   "definition": "COMPLETE_PERK_READY denotes complete scoped STATIC technical catalog of one object with version, targeting applicability and bounded evidence; it NEVER certifies a mutating hook, live gameplay, installed config or provider-wide 100%.",
   "objects": {
+    "✅-aces-spell-utils/examples/example_chromatic_aberration.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_chromatic_aberration.md",
+          "reason": "aces_spell_utils:example_chromatic_aberration; ExampleChromaticAberrationItem extends Item; ExampleItemRegistry registra new Item.Properties() em production, aba dev separada."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_chromatic_aberration.md",
+          "reason": "use(Level,Player,InteractionHand) chama ChromaticAberrationHandler.trigger(serverPlayer,0.8F,30) somente !level.isClientSide() e ServerPlayer. Retorna sidedSuccess(player.getItemInHand(hand), level.isClientSide()) em todos os ramos. Handler envia pacote único ao usuário; enqueueWork no cliente chama effect.trigger e timeline.start."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_chromatic_aberration.md",
+          "reason": "strength 0.8F, duração 30 ticks. Handler clamp 0..1 e duração >=1; timeline clamp 1..1200, elapsed=0, strength>=0 (NaN→0). t<15 mantém 0.8; t>=15 fade 0.8*(1-(t-15)/15), tick 30 desativa. Estado singleton substitui anterior; PostChain usa uniform Strength."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_chromatic_aberration.md",
+          "reason": "Tela do próprio ServerPlayer, sem alvo ofensivo, área, LOS ou projétil."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_chromatic_aberration.md",
+          "reason": "Sem mana, cooldown, shrink, dano ou cast local; resultado sidedSuccess não comprova render."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_chromatic_aberration.md",
+          "reason": "Trigger/strength/duração são pontos observáveis de apresentação, sem evento de hit/Mastery; QA shader/acessibilidade, cliente/dedicado e concorrência. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_chromatic_aberration.md",
+          "reason": "Sete fontes textuais Ace SHA-256 confrontadas com manifesto, hash da ficha anterior confirmado. ImpactFrameHandler, ImpactFrameTimeline, TriggerImpactFramePacket e registry reaproveitam prova do lote 16 (6b455370498a4d1ab8234c90eaf694d7dcf92b9e). Sem equivalência binária ou execução física."
+        }
+      }
+    },
+    "✅-aces-spell-utils/payloads/trigger_chromatic_aberration.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/trigger_chromatic_aberration.md",
+          "reason": "CustomPacketPayload.Type aces_spell_utils:trigger_chromatic_aberration; TriggerChromaticAberrationPacket, registrar optional versioned 4.0.0, playToClient."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/trigger_chromatic_aberration.md",
+          "reason": "Construtores (float,int) e (FriendlyByteBuf); write(FriendlyByteBuf) e read simétricos float strength e int durationTicks (não VarInt). handle(packet,IPayloadContext) enqueueWork chama ChromaticAberrationEffect.trigger. Producer ChromaticAberrationHandler.trigger overload ServerPlayer/Collection envia sendToPlayer por destinatário."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/trigger_chromatic_aberration.md",
+          "reason": "Payload sem clamps próprios. Producer strength 0..1, duration >=1; timeline duration 1..1200, NaN strength→0, max(0,strength) sem teto superior. Hold progress <0.5; restante strength*(1-clamp((progress-.5)/.5,0,1)); tick elapsed>=duration desativa."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/trigger_chromatic_aberration.md",
+          "reason": "Client destinatário explícito, nenhum alvo de combate, AOE, hitbox ou projétil."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/trigger_chromatic_aberration.md",
+          "reason": "Nenhum recurso, dano, mana, cast ou cooldown; durationTicks é apresentação."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/trigger_chromatic_aberration.md",
+          "reason": "Singleton timeline replace; PostChain shaders/chromatic_aberration.json; resize, close inativo, failed=true em exceção de ensureChain sem reset local. Handshake optional não garante entrega. Não equiparar emissão S2C a liquidação de gameplay. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/trigger_chromatic_aberration.md",
+          "reason": "Sete fontes textuais Ace SHA-256 confrontadas com manifesto, hash da ficha anterior confirmado. ImpactFrameHandler, ImpactFrameTimeline, TriggerImpactFramePacket e registry reaproveitam prova do lote 16 (6b455370498a4d1ab8234c90eaf694d7dcf92b9e). Sem equivalência binária ou execução física."
+        }
+      }
+    },
+    "✅-aces-spell-utils/payloads/trigger_impact_frame.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/trigger_impact_frame.md",
+          "reason": "CustomPacketPayload.Type aces_spell_utils:trigger_impact_frame; TriggerImpactFramePacket, registrar optional versioned 4.0.0, playToClient."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/trigger_impact_frame.md",
+          "reason": "Construtor (int,int,float,float,int,int,float) e (FriendlyByteBuf); write/read simétricos brightColor int, darkColor int, intensity float, threshold float, durationTicks int, flickerTicks int, aberrationStrength float. handle enqueueWork→ImpactFrameEffect.trigger→timeline.start. Producer ImpactFrameHandler envia sendToPlayer por destinatário."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/trigger_impact_frame.md",
+          "reason": "Producer defaults threshold .5, flicker 3, aberration 0; clamps floats 0..1 e ticks >=1. Decoder não clampa. Timeline trata NaN intensity/threshold/aberration como 0/.5/0; duração 1..1200; perPhase=clamp(flicker,1,max(1,duration/3)); inversão somente t∈[p,2p), intensidade plena até 3p, depois fade linear ou 0 se 3p>=duration. Aberration=currentIntensity/intensity*strength se intensity>0. RGB normalizados /255; tick encerra em elapsed>=duration."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/trigger_impact_frame.md",
+          "reason": "Cliente destinatário explícito, sem targeting ofensivo, raio/hitbox ou projétil."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/trigger_impact_frame.md",
+          "reason": "Sem cast, mana, cooldown, dano ou débito; tempo visual não é tempo de spell."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/trigger_impact_frame.md",
+          "reason": "Singleton timeline replace; shader chain shaders/impact_frame.json, uniforms RGB, Invert, Intensity, Threshold, Strength; resize e close quando inativo; failed=true em exceção de ensureChain sem reset local. Não inferir render ou hit confirmado pelo envio. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/trigger_impact_frame.md",
+          "reason": "Sete fontes textuais Ace SHA-256 confrontadas com manifesto, hash da ficha anterior confirmado. ImpactFrameHandler, ImpactFrameTimeline, TriggerImpactFramePacket e registry reaproveitam prova do lote 16 (6b455370498a4d1ab8234c90eaf694d7dcf92b9e). Sem equivalência binária ou execução física."
+        }
+      }
+    },
     "✅-aces-spell-utils/examples/example_impact_frame_blue.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",

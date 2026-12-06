@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 87/118.**
+**Homologadas para perks (somente fichas detectadas): 90/118.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████░░░░░░ 73.7%`
+**Barra dos contratos técnicos estáticos:** `███████████████░░░░░ 76.3%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -59,7 +59,7 @@
 | ✅ | Example Armor Helmet | [examples/example_armor_helmet.md](examples/example_armor_helmet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Armor Leggings | [examples/example_armor_leggings.md](examples/example_armor_leggings.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Armor Material | [examples/example_armor_material.md](examples/example_armor_material.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Example Chromatic Aberration | [examples/example_chromatic_aberration.md](examples/example_chromatic_aberration.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Example Chromatic Aberration | [examples/example_chromatic_aberration.md](examples/example_chromatic_aberration.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Curio | [examples/example_curio.md](examples/example_curio.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Dome | [examples/example_dome.md](examples/example_dome.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Gun | [examples/example_gun.md](examples/example_gun.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -85,9 +85,9 @@
 | ✅ | Trail | [particles/trail.md](particles/trail.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Add Shader Effect | [payloads/add_shader_effect.md](payloads/add_shader_effect.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Remove Shader Effect | [payloads/remove_shader_effect.md](payloads/remove_shader_effect.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Trigger Chromatic Aberration | [payloads/trigger_chromatic_aberration.md](payloads/trigger_chromatic_aberration.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Trigger Chromatic Aberration | [payloads/trigger_chromatic_aberration.md](payloads/trigger_chromatic_aberration.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Trigger Dome | [payloads/trigger_dome.md](payloads/trigger_dome.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Trigger Impact Frame | [payloads/trigger_impact_frame.md](payloads/trigger_impact_frame.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Trigger Impact Frame | [payloads/trigger_impact_frame.md](payloads/trigger_impact_frame.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Trigger Ribbon | [payloads/trigger_ribbon.md](payloads/trigger_ribbon.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Trigger Roar | [payloads/trigger_roar.md](payloads/trigger_roar.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Trigger Shake | [payloads/trigger_shake.md](payloads/trigger_shake.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -151,10 +151,10 @@
 | ✅ | Attributes | 19/19 (100.0%) | 18 | [Abrir índice](attributes/INDEX.md) |
 | ✅ | Config | 5/5 (100.0%) | 5 | [Abrir índice](config/INDEX.md) |
 | ✅ | Damage Types | 3/3 (100.0%) | 3 | [Abrir índice](damage-types/INDEX.md) |
-| ✅ | Examples | 28/28 (100.0%) | 18 | [Abrir índice](examples/INDEX.md) |
+| ✅ | Examples | 28/28 (100.0%) | 19 | [Abrir índice](examples/INDEX.md) |
 | ✅ | Mixins | 2/2 (100.0%) | 2 | [Abrir índice](mixins/INDEX.md) |
 | ✅ | Particles | 1/1 (100.0%) | 0 | [Abrir índice](particles/INDEX.md) |
-| ✅ | Payloads | 8/8 (100.0%) | 2 | [Abrir índice](payloads/INDEX.md) |
+| ✅ | Payloads | 8/8 (100.0%) | 4 | [Abrir índice](payloads/INDEX.md) |
 | ✅ | Rarities | 8/8 (100.0%) | 8 | [Abrir índice](rarities/INDEX.md) |
 | ✅ | Schools | 3/3 (100.0%) | 3 | [Abrir índice](schools/INDEX.md) |
 | ✅ | Systems | 21/21 (100.0%) | 13 | [Abrir índice](systems/INDEX.md) |
