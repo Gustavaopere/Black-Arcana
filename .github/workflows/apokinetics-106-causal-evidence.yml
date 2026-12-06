@@ -26,50 +26,78 @@ jobs:
           test "$(wc -c < apokinetics.jar)" -eq 1323324
           echo '8af4fc7fb17f4d60ead9d0c098d0650d6fdefa68  apokinetics.jar' | sha1sum -c
           echo 'ca4f24cec8f5c9b5126989967498bb4857225a062f183e54000f17a4ca2a74fb  apokinetics.jar' | sha256sum -c
-      - name: Resolve registry and consumer bindings missing from first pass
+      - name: Targeted missing recipe, socket, and utility evidence
+        shell: bash
         run: |
+          set -euo pipefail
           python3 - <<'PY'
-          import re, zipfile
+          import hashlib, json, re, subprocess, zipfile
           from pathlib import Path
           prefix='com/fishguy129/apokinetics/'
           with zipfile.ZipFile('apokinetics.jar') as z:
               names=sorted(z.namelist())
               for n in names:
-                  if n.endswith('mixins.json'):
-                      print('BINDINGS',n,z.read(n).decode())
-              sel=[]
+                  if n.startswith('data/apokinetics/') and (('/recipe/' in n and n.endswith('.json')) or n.endswith('/cold_sources.json')):
+                      data=z.read(n)
+                      print('RESOURCE', n, hashlib.sha256(data).hexdigest(), json.dumps(json.loads(data), ensure_ascii=False), flush=True)
               for n in names:
                   if not n.startswith(prefix) or not n.endswith('.class'): continue
                   p=n[len(prefix):]
-                  if p=='Apokinetics.class' or p.startswith(('registry/','content/frostwork/','content/momentum/')) or (p.startswith('mixin/') and not p.startswith('mixin/client/')):
-                      sel.append(n[:-6].replace('/','.'))
-              Path('consumers.txt').write_text('\n'.join(sel)+'\n')
-              print('CONSUMER_COUNT',len(sel))
+                  if p.startswith(('content/recipe/','content/item/ApokineticWrenchItem','content/locator/FactoryLocatorItem','content/locator/FactoryLocatorData','content/locator/FactoryLocatorEvents','content/locator/FactoryLocatorServerTracker','content/locator/FactoryLocatorTargets','content/scanner/FactoryScannerItem','content/scanner/FactoryScannerServer','content/socket/MachineGemGameplayEvents')):
+                      cls=n[:-6].replace('/','.')
+                      print('=== CLASS', cls, '===', flush=True)
+                      subprocess.run(['javap','-classpath','apokinetics.jar','-p','-s','-c',cls],check=True)
+                      if p.endswith('MachineGemGameplayEvents.class') or p.endswith('FactoryLocatorEvents.class'):
+                          out=subprocess.check_output(['javap','-classpath','apokinetics.jar','-p','-v',cls],text=True)
+                          print('=== ANNOTATIONS',cls,'===',flush=True)
+                          for line in out.splitlines():
+                              if 'SubscribeEvent' in line or 'EventBusSubscriber' in line: print(line)
           PY
-      - name: Consumer bodies and signatures
+      - name: Acquire exact Create host and verify recorded physical digest
+        shell: bash
         run: |
           set -euo pipefail
-          while IFS= read -r class; do
-            echo "=== CLASS $class ==="
-            javap -classpath apokinetics.jar -p -s -c "$class"
-          done < consumers.txt
-      - name: Binding annotations for gameplay consumers
+          curl -fLsS --retry 2 --connect-timeout 20 --max-time 120 'https://www.cursemaven.com/curse/maven/create-328085/7963363/create-328085-7963363.jar' -o create.jar ||
+            curl -fLsS --retry 2 --connect-timeout 20 --max-time 120 'https://mediafilez.forgecdn.net/files/7963/363/create-1.21.1-6.0.10.jar' -o create.jar
+          echo '0e97e49837bed766e6f28a4c95b04885d6acc353  create.jar' | sha1sum -c
+          sha256sum create.jar
+      - name: Inspect only relevant Create host consumers
+        shell: bash
         run: |
           set -euo pipefail
-          while IFS= read -r class; do
-            case "$class" in
-              *.mixin.*)
-                echo "=== BINDING $class ==="
-                javap -classpath apokinetics.jar -p -v "$class" | python3 -c 'import sys; lines=sys.stdin.readlines(); active=False
-          for line in lines:
-              if "RuntimeVisibleAnnotations:" in line or "RuntimeInvisibleAnnotations:" in line:
-                  active=True
-                  print(line,end="")
-              elif active:
-                  if line.strip() and not line.startswith("      ") and not line.startswith("  0:"):
-                      active=False
-                  else:
-                      print(line,end="")'
-                ;;
-            esac
-          done < consumers.txt
+          python3 - <<'PY'
+          import hashlib, re, subprocess, zipfile
+          wanted={
+              'AirCurrent': ('rebuild','getFlowLimit','findAffectedHandlers','tickAffectedEntities','tickAffectedHandlers'),
+              'ArmItem': ('useOn','updateCustomBlockEntityTag'),
+              'ArmBlockEntity': ('getRange','initInteractionPoints','read','setInteractionPoints'),
+              'EjectorItem': ('useOn','updateCustomBlockEntityTag'),
+              'EjectorBlockEntity': ('setTarget','read','getMaxDistance','tick'),
+              'PulleyBlockEntity': ('assemble','getExtensionRange'),
+              'ElevatorPulleyBlockEntity': ('assemble','getExtensionRange'),
+              'MechanicalPistonBlock': ('maxAllowedPistonPoles',),
+              'PistonContraption': ('collectExtensions','addToInitialFrontier','assemble'),
+              'ChassisBlockEntity': ('getRange',),
+              'MechanicalPumpBlockEntity': ('getSpeed','tick','updatePressure','propagatePressure'),
+              'HosePulleyBlockEntity': ('getSpeed','tick','getMovementSpeed'),
+              'SpoutBlockEntity': ('tick','whenItemHeld'),
+              'ItemDrainBlockEntity': ('tick','itemMovementPerTick'),
+              'FanProcessing': ('applyProcessing','decrementProcessingTime'),
+              'BeltInventory': ('eject','tick'),
+              'BeltBlockEntity': ('getBeltMovementSpeed','getSpeed'),
+              'EntityLauncher': ('clamp',),
+          }
+          with zipfile.ZipFile('create.jar') as z:
+              for n in sorted(z.namelist()):
+                  if not n.startswith('com/simibubi/create/') or not n.endswith('.class'): continue
+                  name=n.rsplit('/',1)[-1][:-6]
+                  if name not in wanted: continue
+                  cls=n[:-6].replace('/','.')
+                  print('=== HOST',cls,hashlib.sha256(z.read(n)).hexdigest(),'===',flush=True)
+                  out=subprocess.check_output(['javap','-classpath','create.jar','-p','-s','-c',cls],text=True)
+                  keep=False
+                  for line in out.splitlines():
+                      if re.match(r'^  (public|private|protected|static|final|synchronized|native|abstract)\b',line):
+                          keep=any(re.search(r'\b'+re.escape(m)+r'\w*\(',line) for m in wanted[name])
+                      if keep: print(line)
+          PY
