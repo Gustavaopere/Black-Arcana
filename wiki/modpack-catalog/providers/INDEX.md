@@ -20,7 +20,7 @@
 
 **Fichas com contrato técnico estático certificado: 1015/2681.**
 
-**Barra das fichas estáticas observadas:** `███████░░░░░░░░░░░░░ 37.8%`
+**Barra das fichas estáticas observadas:** `███████░░░░░░░░░░░░░ 37.9%`
 
 **Mods com escopo integral certificado: 1/164.**
 
