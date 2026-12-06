@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 0/118.**
+**Homologadas para perks (somente fichas detectadas): 8/118.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `█░░░░░░░░░░░░░░░░░░░ 6.8%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -91,14 +91,14 @@
 | ✅ | Trigger Ribbon | [payloads/trigger_ribbon.md](payloads/trigger_ribbon.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Trigger Roar | [payloads/trigger_roar.md](payloads/trigger_roar.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Trigger Shake | [payloads/trigger_shake.md](payloads/trigger_shake.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Accursed | [rarities/accursed.md](rarities/accursed.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Aquatic | [rarities/aquatic.md](rarities/aquatic.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Arid | [rarities/arid.md](rarities/arid.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Cosmic | [rarities/cosmic.md](rarities/cosmic.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Forbidden | [rarities/forbidden.md](rarities/forbidden.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Glacial | [rarities/glacial.md](rarities/glacial.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Sculk | [rarities/sculk.md](rarities/sculk.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Verdant | [rarities/verdant.md](rarities/verdant.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Accursed | [rarities/accursed.md](rarities/accursed.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Aquatic | [rarities/aquatic.md](rarities/aquatic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Arid | [rarities/arid.md](rarities/arid.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Cosmic | [rarities/cosmic.md](rarities/cosmic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Forbidden | [rarities/forbidden.md](rarities/forbidden.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Glacial | [rarities/glacial.md](rarities/glacial.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sculk | [rarities/sculk.md](rarities/sculk.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Verdant | [rarities/verdant.md](rarities/verdant.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Hydro | [schools/hydro.md](schools/hydro.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ritual | [schools/ritual.md](schools/ritual.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Technomancy | [schools/technomancy.md](schools/technomancy.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -155,7 +155,7 @@
 | ✅ | Mixins | 2/2 (100.0%) | 0 | [Abrir índice](mixins/INDEX.md) |
 | ✅ | Particles | 1/1 (100.0%) | 0 | [Abrir índice](particles/INDEX.md) |
 | ✅ | Payloads | 8/8 (100.0%) | 0 | [Abrir índice](payloads/INDEX.md) |
-| ✅ | Rarities | 8/8 (100.0%) | 0 | [Abrir índice](rarities/INDEX.md) |
+| ✅ | Rarities | 8/8 (100.0%) | 8 | [Abrir índice](rarities/INDEX.md) |
 | ✅ | Schools | 3/3 (100.0%) | 0 | [Abrir índice](schools/INDEX.md) |
 | ✅ | Systems | 21/21 (100.0%) | 0 | [Abrir índice](systems/INDEX.md) |
 | ✅ | Tags | 14/14 (100.0%) | 0 | [Abrir índice](tags/INDEX.md) |
