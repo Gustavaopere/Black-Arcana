@@ -238,6 +238,19 @@ def main():
     else:
         args.output.write_text(result, encoding='utf-8')
     print('PASS: Switcheroo publisher 5.1 aim, owner resolution, teleport lifecycle and familiar spellbook')
+    if args.verify:
+        # Reuse the verified publisher download; metadata only, no class bodies or assets.
+        # This inventory does not confer any certificate or alter the existing seal.
+        with zipfile.ZipFile(args.alshanex) as archive:
+            names = sorted(archive.namelist())
+        print('ALSHANEX_51_DISCOVERY_BEGIN')
+        for name in names:
+            if (name.startswith(BASE) and name.endswith('.class')
+                    and not any(part in name.lower().split('/') for part in ('client', 'renderer', 'render', 'model', 'models'))):
+                print('class ' + name)
+            elif name.startswith('data/alshanex_familiars/') and name.endswith('.json'):
+                print('resource ' + name)
+        print('ALSHANEX_51_DISCOVERY_END')
 
 
 if __name__ == '__main__':
