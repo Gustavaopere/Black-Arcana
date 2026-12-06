@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 73/118.**
+**Homologadas para perks (somente fichas detectadas): 78/118.**
 
-**Barra dos contratos técnicos estáticos:** `████████████░░░░░░░░ 61.9%`
+**Barra dos contratos técnicos estáticos:** `█████████████░░░░░░░ 66.1%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -60,24 +60,24 @@
 | ✅ | Example Armor Leggings | [examples/example_armor_leggings.md](examples/example_armor_leggings.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Armor Material | [examples/example_armor_material.md](examples/example_armor_material.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Chromatic Aberration | [examples/example_chromatic_aberration.md](examples/example_chromatic_aberration.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Example Curio | [examples/example_curio.md](examples/example_curio.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Example Curio | [examples/example_curio.md](examples/example_curio.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Dome | [examples/example_dome.md](examples/example_dome.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Gun | [examples/example_gun.md](examples/example_gun.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Example Imbue Curio | [examples/example_imbue_curio.md](examples/example_imbue_curio.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Example Imbue Staff | [examples/example_imbue_staff.md](examples/example_imbue_staff.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Example Imbue Curio | [examples/example_imbue_curio.md](examples/example_imbue_curio.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Example Imbue Staff | [examples/example_imbue_staff.md](examples/example_imbue_staff.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Impact Frame Blue | [examples/example_impact_frame_blue.md](examples/example_impact_frame_blue.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Impact Frame Green | [examples/example_impact_frame_green.md](examples/example_impact_frame_green.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Impact Frame Purple | [examples/example_impact_frame_purple.md](examples/example_impact_frame_purple.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Impact Frame Red | [examples/example_impact_frame_red.md](examples/example_impact_frame_red.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Impact Frame White | [examples/example_impact_frame_white.md](examples/example_impact_frame_white.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Impact Frame White Aberration | [examples/example_impact_frame_white_aberration.md](examples/example_impact_frame_white_aberration.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Example Loot Bag | [examples/example_loot_bag.md](examples/example_loot_bag.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Example Loot Bag | [examples/example_loot_bag.md](examples/example_loot_bag.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Passive Ability Spellbook | [examples/example_passive_ability_spellbook.md](examples/example_passive_ability_spellbook.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Ribbon | [examples/example_ribbon.md](examples/example_ribbon.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Roar | [examples/example_roar.md](examples/example_roar.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Roar Ring | [examples/example_roar_ring.md](examples/example_roar_ring.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Sheath | [examples/example_sheath.md](examples/example_sheath.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Example Staff | [examples/example_staff.md](examples/example_staff.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Example Staff | [examples/example_staff.md](examples/example_staff.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Trail | [examples/example_trail.md](examples/example_trail.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Unqiue Ability Spellbook | [examples/example_unqiue_ability_spellbook.md](examples/example_unqiue_ability_spellbook.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Living Entity Evasive Iframe | [mixins/living-entity-evasive-iframe.md](mixins/living-entity-evasive-iframe.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -151,7 +151,7 @@
 | ✅ | Attributes | 19/19 (100.0%) | 18 | [Abrir índice](attributes/INDEX.md) |
 | ✅ | Config | 5/5 (100.0%) | 5 | [Abrir índice](config/INDEX.md) |
 | ✅ | Damage Types | 3/3 (100.0%) | 3 | [Abrir índice](damage-types/INDEX.md) |
-| ✅ | Examples | 28/28 (100.0%) | 5 | [Abrir índice](examples/INDEX.md) |
+| ✅ | Examples | 28/28 (100.0%) | 10 | [Abrir índice](examples/INDEX.md) |
 | ✅ | Mixins | 2/2 (100.0%) | 2 | [Abrir índice](mixins/INDEX.md) |
 | ✅ | Particles | 1/1 (100.0%) | 0 | [Abrir índice](particles/INDEX.md) |
 | ✅ | Payloads | 8/8 (100.0%) | 2 | [Abrir índice](payloads/INDEX.md) |

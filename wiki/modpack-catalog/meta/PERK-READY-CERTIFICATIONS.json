@@ -2,6 +2,226 @@
   "schema_version": 1,
   "definition": "COMPLETE_PERK_READY denotes complete scoped STATIC technical catalog of one object with version, targeting applicability and bounded evidence; it NEVER certifies a mutating hook, live gameplay, installed config or provider-wide 100%.",
   "objects": {
+    "✅-aces-spell-utils/examples/example_curio.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_curio.md",
+          "reason": "ExamplePresetCurioItem extends PresetImbueCurio, registro aces_spell_utils:example_curio em production."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_curio.md",
+          "reason": "Construtor entrega Curios.NECKLACE_SLOT (host 3.16.4: necklace) e um SpellDataRegistryHolder de Raise Dead 10. Base inicializa recipiente ausente; componente existente preservado. Não há proc por equip."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_curio.md",
+          "reason": "Properties stack 1, fireResistant; create(1,true,true) via base, slot locked, preset RAISE_DEAD_SPELL nível 10. Host rejeita entradas repetidas/slot indisponível; um holder não registra spell nova."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_curio.md",
+          "reason": "Portador/stack no slot necklace; alvo, alcance, summon e duração do cast dependem de Raise Dead host, não desta classe."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_curio.md",
+          "reason": "Nenhum cast ou débito próprio; mana/cooldown do host, sem efeito automático ao equip."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_curio.md",
+          "reason": "Reuso de ../systems/imbue-curios.md; slot é identificador fornecido, admissibilidade depende Curios/tags; não duplicar cast ou unlock. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_curio.md",
+          "reason": "Classe concreta relida no pin Ace e SHA-256 conferido no manifesto; hash da ficha anterior confirmado. Registro production e classes-base certificados reaproveitados. Host Curios slot constant: https://github.com/iron431/Irons-Spells-n-Spellbooks/blob/3d6165c75f374e2924016201699f4aa1f573baea/src/main/java/io/redspace/ironsspellbooks/compat/Curios.java . Sem inferir execução física ou equivalência binária."
+        }
+      }
+    },
+    "✅-aces-spell-utils/examples/example_imbue_curio.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_imbue_curio.md",
+          "reason": "ExampleImbueCurioItem extends ImbueableCurioItem, registro aces_spell_utils:example_imbue_curio em production."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_imbue_curio.md",
+          "reason": "Construtor usa necklace, stack 1, fireResistant, ARID. Base cria recipiente vazio de um slot quando ausente. Override getAttributeModifiers(SlotContext,ResourceLocation,ItemStack) cria LinkedHashMultimap novo; usa id recebido em cada AttributeModifier, sem chamar super, sem condição local de slot/stack."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_imbue_curio.md",
+          "reason": "FIRE_SPELL_POWER 0.10 ADD_MULTIPLIED_BASE; SPELL_RES_PENETRATION 0.25 ADD_VALUE; ATTACK_SPEED 0.05 ADD_MULTIPLIED_BASE (double). Recipiente create(1,true,false), sem spell preset. Penetração é input, não 25% garantidos de dano."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_imbue_curio.md",
+          "reason": "Portador selecionado pelo sistema de equipamento Curios; nenhum alvo ofensivo ou geometria local."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_imbue_curio.md",
+          "reason": "Sem cast/dano/cooldown/custo no getter ou initializer. Eventual spell inserida usa custos do host."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_imbue_curio.md",
+          "reason": "Reuso de ../systems/imbue-curios.md e ../attributes/spell_res_penetration.md; não duplicar modifiers, não inferir stacking ou aplicação física. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_imbue_curio.md",
+          "reason": "Classe concreta relida no pin Ace e SHA-256 conferido no manifesto; hash da ficha anterior confirmado. Registro production e classes-base certificados reaproveitados. Host Curios slot constant: https://github.com/iron431/Irons-Spells-n-Spellbooks/blob/3d6165c75f374e2924016201699f4aa1f573baea/src/main/java/io/redspace/ironsspellbooks/compat/Curios.java . Sem inferir execução física ou equivalência binária."
+        }
+      }
+    },
+    "✅-aces-spell-utils/examples/example_imbue_staff.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_imbue_staff.md",
+          "reason": "ExampleImbueStaffItem extends ImbueableStaffItem, registro aces_spell_utils:example_imbue_staff em production."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_imbue_staff.md",
+          "reason": "Construtor fornece ItemPropertiesHelper.equipment(1).fireResistant().rarity(FORBIDDEN).attributes(ExtendedSwordItem.createAttributes(ASStaffTier.EXAMPLE_STAFF_TWO)); base inicializa recipiente ausente. Host ExtendedSwordItem.createAttributes cria ADD_VALUE damage/speed e additional attributes para EquipmentSlotGroup.MAINHAND."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_imbue_staff.md",
+          "reason": "ATTACK_DAMAGE 1.5F e ATTACK_SPEED -2.5F ADD_VALUE; SPELL_RESIST 0.15F, SPELL_POWER 0.1F, COOLDOWN_REDUCTION 0.10F ADD_MULTIPLIED_BASE; MANA_REND 0.10F ADD_VALUE. Host StaffItem isEnchantable=true, enchantmentValue=20, hasCustomRendering=false. Recipiente vazio create(1,true,false)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_imbue_staff.md",
+          "reason": "Mainhand para modifiers; stack para recipiente. Não define alvo, raio ou projétil de spell."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_imbue_staff.md",
+          "reason": "Sem cast próprio, mana/cooldown reais do host; COOLDOWN_REDUCTION é coeficiente de atributo não desconto garantido."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_imbue_staff.md",
+          "reason": "Reuso de ../systems/imbue-staves.md, ../attributes/mana_rend.md. Não duplicar modifiers/slots; condições do cast e settlement ficam no host. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_imbue_staff.md",
+          "reason": "Classe concreta relida no pin Ace e SHA-256 conferido no manifesto; hash da ficha anterior confirmado. Registro production e classes-base certificados reaproveitados. ASStaffTier SHA-256 conferido; host https://github.com/iron431/Irons-Spells-n-Spellbooks/blob/3d6165c75f374e2924016201699f4aa1f573baea/src/main/java/io/redspace/ironsspellbooks/api/item/weapons/ExtendedSwordItem.java e https://github.com/iron431/Irons-Spells-n-Spellbooks/blob/3d6165c75f374e2924016201699f4aa1f573baea/src/main/java/io/redspace/ironsspellbooks/item/weapons/StaffItem.java . Sem inferir execução física ou equivalência binária."
+        }
+      }
+    },
+    "✅-aces-spell-utils/examples/example_staff.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_staff.md",
+          "reason": "ExamplePresetStaffItem extends PresetImbueStaffItem, registro aces_spell_utils:example_staff em production."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_staff.md",
+          "reason": "Construtor fornece equipment(1).fireResistant().rarity(COSMIC).attributes(ExtendedSwordItem.createAttributes(ASStaffTier.EXAMPLE_STAFF)) e dois SpellDataRegistryHolder. Host factory atribui modifiers MAINHAND. Base resolve holders e inicializa recipiente ausente, sem substituir existente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_staff.md",
+          "reason": "ATTACK_DAMAGE 1.5F, ATTACK_SPEED -2.5F ADD_VALUE; ENDER_SPELL_POWER 0.15F, MANA_REGEN 0.1F, COOLDOWN_REDUCTION 0.10F ADD_MULTIPLIED_BASE; MANA_STEAL 0.10F ADD_VALUE. BLACK_HOLE_SPELL 6, STARFALL_SPELL 10, capacidade 2, wheel=true, mustEquip=false, slots locked; host StaffItem encantabilidade 20."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_staff.md",
+          "reason": "Mainhand para modifiers; stack para recipiente. Targeting e geometria das spells pertencem a Iron's."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_staff.md",
+          "reason": "Nenhum cast ou mana cost executado pelo construtor; não transformar mana steal ou cooldown reduction em resultado automático."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_staff.md",
+          "reason": "Reuso de ../systems/imbue-staves.md e ../attributes/mana_steal.md; presets não são unlock global; não duplicar cast ou bônus. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_staff.md",
+          "reason": "Classe concreta relida no pin Ace e SHA-256 conferido no manifesto; hash da ficha anterior confirmado. Registro production e classes-base certificados reaproveitados. ASStaffTier SHA-256 conferido; host https://github.com/iron431/Irons-Spells-n-Spellbooks/blob/3d6165c75f374e2924016201699f4aa1f573baea/src/main/java/io/redspace/ironsspellbooks/api/item/weapons/ExtendedSwordItem.java e https://github.com/iron431/Irons-Spells-n-Spellbooks/blob/3d6165c75f374e2924016201699f4aa1f573baea/src/main/java/io/redspace/ironsspellbooks/item/weapons/StaffItem.java . Sem inferir execução física ou equivalência binária."
+        }
+      }
+    },
+    "✅-aces-spell-utils/examples/example_loot_bag.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_loot_bag.md",
+          "reason": "ExampleLootBagItem extends LootBagItem, aces_spell_utils:example_loot_bag, registro production."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_loot_bag.md",
+          "reason": "Construtor passa lootTable estático ResourceLocation irons_spellbooks:entities/fire_boss, equipment(8), fireResistant e CinderousRarity. Base use consulta tabela reloadable no servidor, sorteia uma vez com contexto sintético do jogador e dropa resultado; sem partícula específica usa HAPPY_VILLAGER."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_loot_bag.md",
+          "reason": "Tabela STOCK host 3.16.4: 1 roll divine_soulshard com killed_by_player; 1 roll entre decrepit_scythe e betrayer_signet com killed_by_player e chance 0.50 sem enchant, 0.55 no nível 1 e +0.05 por nível acima; 2 rolls arcane_essence de 28–45 por roll com enchanted_count_increase looting 2–6; 1 roll cinder_essence 8–16. Não garantir resultados ou nível efetivo de looting; datapack substituível. Partícula 8, raio .55, altura .5, speed .1; som volume/pitch 1."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_loot_bag.md",
+          "reason": "Usuário e sua posição, não fire boss morto de fato. Sem área de dano ou cast."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_loot_bag.md",
+          "reason": "!creative reduz mainhand 1 fora da guarda servidor, independente de usedHand. Sem mana/cooldown/refund; risco offhand. Não confundir loot table nominal com entrega efetiva."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_loot_bag.md",
+          "reason": "Reuso de ../systems/loot-bag-helper.md; tabela/rolls são do host, não nova recompensa. Não duplicar loot ou Mastery; NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_loot_bag.md",
+          "reason": "Classe concreta relida no pin Ace e SHA-256 conferido no manifesto; hash da ficha anterior confirmado. Registro production e classes-base certificados reaproveitados. Tabela host stock consultada: https://github.com/iron431/Irons-Spells-n-Spellbooks/blob/3d6165c75f374e2924016201699f4aa1f573baea/src/main/resources/data/irons_spellbooks/loot_table/entities/fire_boss.json . Sem inferir execução física ou equivalência binária."
+        }
+      }
+    },
     "✅-aces-spell-utils/examples/example_armor_boots.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
