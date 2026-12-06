@@ -1,6 +1,6 @@
 # Blood Lord — gema
 
-**⚠️ Contrato técnico parcial — fonte da versão exata; lacuna funcional explicitada** · Apotheosis 8.8.0
+**✅ Contrato técnico estático — fonte 8.9.0; sem paridade binária**
 
 ## Identidade e proveniência
 
@@ -40,4 +40,8 @@ Referências de despacho: [AdventureEvents](https://github.com/Shadows-of-Fire/A
 
 Parâmetros observáveis: mapa de pureza/categoria e consumidores indicados; manter autoridade nativa, deduplicação e custos. `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY` / `NO_MUTATION` / `mutating_hook=NOT_VERIFIED` / `physical_qa=NOT_TESTED`. Reprodução: consultar revisão e blob do JSON, conferir mapa e seguir dispatch/consumidor no source fixado. Sem paridade binária, datapack ou configuração instalada confirmada.
 
-**Pendência de nível 2:** Recurso corrupted e tags na revisão/artefato exato Apothic Enchanting 1.6.2 ainda faltam. Contrato da solicitação de cura e modificadores comprovado; não declarar débito inevitável/transacional.
+**Lacuna histórica resolvida:** ver migração diferencial abaixo.
+
+## Migração 8.9.0 — 05/12/2026
+
+Apotheosis 8.9.0 SHA-1 `2d8b59070a221bcc2e3ea08b3b48cbf034b77c71`, SHA-256 `23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e` (identidade física anterior); fonte oficial `7dd7cec26830074f1745529eb8f1f533092733d0`; JSON e callbacks próprios invariantes por blob. [GEMS-NETHER-8.9.0.md](../../GEMS-NETHER-8.9.0.md) contém delta e consumidores. AE 1.6.2/1.6.4: corrupted tem scaling never/exhaustion 0.1, integra bypasses_armor e bypasses_effects, sem prova de bypass de toda mitigação. O custo de vida solicitado não é transacional; multiplicador de baseDamage e cooldown independem do sucesso do hurt. Cura e life steal com consumidores AA 2.11.0 delimitados. Parâmetros, targeting, custos e efeitos nas seções anteriores continuam stock. NO_MUTATION, PINNED_SOURCE_WITH_RELEASE_SHA_ONLY, NOT_VERIFIED, NOT_TESTED; sem releitura física.

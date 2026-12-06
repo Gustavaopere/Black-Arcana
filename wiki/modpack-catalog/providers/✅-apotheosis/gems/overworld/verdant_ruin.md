@@ -1,6 +1,10 @@
 # Verdant Ruin — gema
 
-**✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
+**✅ Contrato técnico estático — fonte da versão exata, sem nova paridade binária comprovada** · Apotheosis 8.9.0
+
+## Contrato vigente — 8.9.0
+
+[JSON stock da release](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/generated/resources/data/apotheosis/gems/overworld/verdant_ruin.json), blob Git `3f064623a048a7e4e8717bc3576eace920f6ebc6`, idêntico ao histórico. JAR físico previamente observado: SHA-1 `2d8b59070a221bcc2e3ea08b3b48cbf034b77c71`; Minecraft 1.21.1 / NeoForge 21.1.250 / Java 21; AA 2.11.0, Placebo 9.9.4. RadialBonus/RadialUtil e DamageReductionBonus permanecem; mineração radial conserva o recorte de blocos e os filtros anteriores. A redução mágica depende das tags do consumidor, não de qualquer dano descrito como mágico. Knockback resistance não pertence aos três toggles stock de botas. [Dossiê diferencial](../../GEMS-DIMENSIONAL-RARITIES-8.9.0.md). Os parâmetros e a cadeia abaixo são a prova histórica reutilizada, sujeita às ressalvas atuais acima; não constituem nova leitura binária. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
 
 ## Identidade e proveniência
 

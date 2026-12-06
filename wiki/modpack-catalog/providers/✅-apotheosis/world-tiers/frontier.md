@@ -1,6 +1,6 @@
 # Frontier — World Tier
 
-**⚠️ Contrato parcial — consumidor externo de max_eterna pendente**
+**✅ Contrato técnico estático — fonte pinada 8.9.0, sem paridade binária**
 
 ## Identidade e proveniência
 
@@ -21,7 +21,7 @@ Custos de mana, cooldown de cast, projétil, AOE e distância de spell: N/A, tra
 | [frontier/luck](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/generated/resources/data/apotheosis/tier_augments/frontier/luck.json) | players | 200 | `minecraft:generic.luck` | add_multiplied_total | 0.2 | `2f76f277aafdfe50ca2d21f59d294f5bcf47f2b1` |
 | [frontier/max_eterna](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/generated/resources/data/apotheosis/tier_augments/frontier/max_eterna.json) | players | 90 | `apothic_enchanting:max_eterna` | add_value | -55 | `57bc6b00c1c8fd5d790d5dbaa29c6012ee405f9a` |
 
-O JSON max_eterna carrega condicionalmente a presença de apothic_enchanting; aplica um ADD_VALUE negativo ao atributo, não um custo de mana. A liquidação final na mesa depende do consumidor do Apothic Enchanting 1.6.2 e de outros modificadores; não congelar valor absoluto de Eterna sem prova dessa fronteira. Experience multiplica o XP de bloco/mob em AttributeEvents, com cast para int; Luck multiplica o atributo agregado, portanto base zero permanece zero sem outros componentes. Armadura e penetração são modificadores de atributos usados pela mitigação normal, não dano adicional direto. Ver fórmulas e referências do [dossiê](../WORLD-TIERS-8.8.0.md) e [contratos de armadura](../ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md).
+O JSON max_eterna carrega condicionalmente a presença de apothic_enchanting; aplica um ADD_VALUE negativo ao atributo, não um custo de mana. A liquidação final depende do consumidor externo e dos demais modificadores; a prova diferencial abaixo resolve essa fronteira. Experience multiplica o XP de bloco/mob em AttributeEvents, com cast para int; Luck multiplica o atributo agregado, portanto base zero permanece zero sem outros componentes. Armadura e penetração são modificadores de atributos usados pela mitigação normal, não dano adicional direto. Ver fórmulas e referências do [dossiê](../WORLD-TIERS-8.8.0.md) e [contratos de armadura](../ARMOR-ATTRIBUTE-AFFIXES-8.8.0.md).
 
 ## Pesos de raridade
 
@@ -37,4 +37,8 @@ Pesos stock, não chances universais. A fórmula de TieredWeights é max(0, weig
 
 ## Interoperabilidade e validação
 
-Pontos observáveis: WorldTier.getTier/isUnlocked, map de pesos, seleção de TierAugmentRegistry e consumidores de atributos/attachments. Não autorizar mudança externa de tier, bypass de advancement, reroll global de mobs, nem duplicar modificadores. `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`; `NO_MUTATION`; hook `NOT_VERIFIED`; QA física `NOT_TESTED`. Reproduzir consultando enum, JSON de advancement, os 4 JSONs de ajuste listados, recursos de raridade e callsites com hashes no dossiê. Pendência material: localizar o consumidor de max_eterna na versão/artefato Apothic Enchanting 1.6.2 para fechar a restrição de Eterna, sem presumir valores finais.
+Pontos observáveis: WorldTier.getTier/isUnlocked, map de pesos, seleção de TierAugmentRegistry e consumidores de atributos/attachments. Não autorizar mudança externa de tier, bypass de advancement, reroll global de mobs, nem duplicar modificadores. `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`; `NO_MUTATION`; hook `NOT_VERIFIED`; QA física `NOT_TESTED`. Reproduzir consultando enum, JSON de advancement, os 4 JSONs de ajuste listados, recursos de raridade e callsites com hashes no dossiê. Lacuna histórica resolvida no complemento diferencial abaixo.
+
+## Migração diferencial 8.9.0 — 05/12/2026
+
+Identidade física previamente registrada: SHA-1 `2d8b59070a221bcc2e3ea08b3b48cbf034b77c71`, SHA-256 `23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e`. Fonte oficial `Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0`. A seção anterior preserva a proveniência 8.8.0. As tabelas stock, gates e cadeia relevante foram comparados por blobs e diffs oficiais; evidência reproduzível em [WORLD-TIERS-8.9.0.md](../WORLD-TIERS-8.9.0.md). Eterna pessoal = min(Eterna da mesa, MAX_ETERNA agregado); teto isolado neste tier = 45, sem outros modificadores. A ausência de ajuste em Pinnacle não fixa o valor agregado. O consumidor AE 1.6.2/1.6.4 conserva os seis blobs auditados. Fórmulas de XP e mitigação verificadas na fronteira AA 2.11.0; proteção shred tem limite 0.9, sem substituir prot_pierce. Sem nova leitura binária ou QA física; escopo stock, NO_MUTATION, hook NOT_VERIFIED, grau PINNED_SOURCE_WITH_RELEASE_SHA_ONLY.

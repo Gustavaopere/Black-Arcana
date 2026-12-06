@@ -1,5 +1,15 @@
 # Gardening
 
+## Contrato técnico estático — versão 8.9.0
+
+Registry ID: `apotheosis:shears/effect/gardening`; codec `apotheosis:stoneforming`. Artefato e revisão conforme [evidência compartilhada](../../../EVIDENCE-8.9.0-SHEARS-SHIELD-RELEASE-SOURCE.md); JAR físico observado anteriormente, não relido nesta sessão. SHA-256 do JSON: `ac65ebe00752e45d107606364d1b448e9585205ecc5ffce29ed4cf1cf73d705d` (igual às duas versões físicas registradas). Grau PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY, NO_MUTATION, hook NOT_VERIFIED, QA NOT_TESTED.
+
+StoneformingAffix: conjunto de candidatos de flores (tags small_flowers, tall_flowers e flowers); seleção e conversão pelo fluxo comum Shears. Exclusividade com Leafforming na seleção de afixos, não bloqueio global. Sem geração adicional de loot.
+
+Ver cadeia causal, condições, produtores/consumidores, limites de targeting, atribuição e persistência no dossiê acima. Tabelas históricas abaixo continuam aplicáveis aos recursos stock byte-idênticos; não se afirma equivalência integral do bytecode nem de datapacks alterados. Potenciais parâmetros de perks são apenas candidatos observáveis; sem hook mutador validado.
+
+## Registro histórico preservado — versão 8.8.0
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 ## Identidade e proveniência
