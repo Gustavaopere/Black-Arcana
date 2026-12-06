@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 7/32.**
+**Fichas catalogadas (somente fichas detectadas): 10/32.**
 
-**Barra das fichas catalogadas:** `████░░░░░░░░░░░░░░░░ 21.9%`
+**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 31.3%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 7/32.**
+**Homologadas para perks (somente fichas detectadas): 10/32.**
 
-**Barra dos contratos técnicos estáticos:** `████░░░░░░░░░░░░░░░░ 21.9%`
+**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 31.3%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -40,9 +40,9 @@
 | ⚠️ | Hunter Trinket | [ficha/hunter-trinket.md](hunter-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Illusionist Trinket | [ficha/illusionist-trinket.md](illusionist-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invisibility Curio | [ficha/invisibility-curio.md](invisibility-curio.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Life Fruit Tier 1 | [ficha/life-fruit-tier-1.md](life-fruit-tier-1.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Life Fruit Tier 2 | [ficha/life-fruit-tier-2.md](life-fruit-tier-2.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Life Fruit Tier 3 | [ficha/life-fruit-tier-3.md](life-fruit-tier-3.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Life Fruit Tier 1 | [ficha/life-fruit-tier-1.md](life-fruit-tier-1.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Life Fruit Tier 2 | [ficha/life-fruit-tier-2.md](life-fruit-tier-2.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Life Fruit Tier 3 | [ficha/life-fruit-tier-3.md](life-fruit-tier-3.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Mage Trinket | [ficha/mage-trinket.md](mage-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Magic Power Tier 1 | [ficha/magic-power-tier-1.md](magic-power-tier-1.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Magic Resist Tier 1 | [ficha/magic-resist-tier-1.md](magic-resist-tier-1.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |

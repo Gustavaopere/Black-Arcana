@@ -39308,6 +39308,138 @@
           "reason": "Exact stock recipe, class and typed factories and native station bytecode replay."
         }
       }
+    },
+    "✅-alshanex-familiars/items/life-fruit-tier-1.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/life-fruit-tier-1.md",
+          "reason": "Exact publisher item factory, component type HEALTH and tier, vanilla recipe identity."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/life-fruit-tier-1.md",
+          "reason": "Owner interaction, server-only settlement, update, attribute reapplication, heal to requested maximum and shrink."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/life-fruit-tier-1.md",
+          "reason": "Pinned enum tier bonus/limit and MAX_HEALTH ADD_MULTIPLIED_BASE C/100, rejection and clamp."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/life-fruit-tier-1.md",
+          "reason": "Native familiar interaction; resolved owner guard; no AOE or active cast."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/life-fruit-tier-1.md",
+          "reason": "One stack on successful native application and exact vanilla stock crafting inputs."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/life-fruit-tier-1.md",
+          "reason": "Native FamiliarsLib progression/NBT and attribute authority; no mutating hook certified."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/life-fruit-tier-1.md",
+          "reason": "Successful pinned replay 47682325633, exact enum and consumer method SHA locators."
+        }
+      }
+    },
+    "✅-alshanex-familiars/items/life-fruit-tier-2.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/life-fruit-tier-2.md",
+          "reason": "Exact publisher item factory, component type HEALTH and tier, vanilla recipe identity."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/life-fruit-tier-2.md",
+          "reason": "Owner interaction, server-only settlement, update, attribute reapplication, heal to requested maximum and shrink."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/life-fruit-tier-2.md",
+          "reason": "Pinned enum tier bonus/limit and MAX_HEALTH ADD_MULTIPLIED_BASE C/100, rejection and clamp."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/life-fruit-tier-2.md",
+          "reason": "Native familiar interaction; resolved owner guard; no AOE or active cast."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/life-fruit-tier-2.md",
+          "reason": "One stack on successful native application and exact vanilla stock crafting inputs."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/life-fruit-tier-2.md",
+          "reason": "Native FamiliarsLib progression/NBT and attribute authority; no mutating hook certified."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/life-fruit-tier-2.md",
+          "reason": "Successful pinned replay 47682325633, exact enum and consumer method SHA locators."
+        }
+      }
+    },
+    "✅-alshanex-familiars/items/life-fruit-tier-3.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/life-fruit-tier-3.md",
+          "reason": "Exact publisher item factory, component type HEALTH and tier, vanilla recipe identity."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/life-fruit-tier-3.md",
+          "reason": "Owner interaction, server-only settlement, update, attribute reapplication, heal to requested maximum and shrink."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/life-fruit-tier-3.md",
+          "reason": "Pinned enum tier bonus/limit and MAX_HEALTH ADD_MULTIPLIED_BASE C/100, rejection and clamp."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/life-fruit-tier-3.md",
+          "reason": "Native familiar interaction; resolved owner guard; no AOE or active cast."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/life-fruit-tier-3.md",
+          "reason": "One stack on successful native application and exact vanilla stock crafting inputs."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/life-fruit-tier-3.md",
+          "reason": "Native FamiliarsLib progression/NBT and attribute authority; no mutating hook certified."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/life-fruit-tier-3.md",
+          "reason": "Successful pinned replay 47682325633, exact enum and consumer method SHA locators."
+        }
+      }
     }
   },
   "providers": {},
