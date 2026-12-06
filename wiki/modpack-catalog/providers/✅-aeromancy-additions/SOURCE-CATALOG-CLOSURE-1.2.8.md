@@ -32,9 +32,13 @@ O publisher 8251034 foi verificado: 753884 bytes, SHA-1 acima e SHA-256 `b2dad35
 |---|---|
 | Catálogo da versão-fonte | **58/58**, fechado no universo e nos hashes declarados |
 | Raízes semânticas Aero | **10**, COUNTED_SOURCE_PINNED; acréscimo desta conclusão **0** |
-| Certificação estática individual para perks | **21/58** (10 spells SHA-exatos + 11 contratos de fonte/dados); os demais 37 aguardam certificação individual |
+| Certificação estática individual para perks | **31/58** (10 certificados históricos de spells + 21 contratos de fonte/dados); os demais 27 aguardam certificação individual |
 | Hook mutador / adapter executável | **NOT_VERIFIED**; setters e assinaturas isoladas não homologam mutações |
 | JAR instalado | **NOT_VERIFIED**; o checksum legado tem 35 caracteres, sem SHA-1 válido |
 | QA física | **NOT_TESTED**; boot, mixins, casting, PvP, proteção, multiplayer, save/reload e aquisição pendentes |
 
 O índice deve exibir ✅ na coluna **Catálogo** e manter os gates técnicos próprios. Nenhum provider passa a COMPLETE_PERK_READY; nenhum Stage, runtime, Enshrouded ou RPG Skill Tree é alterado por este fechamento.
+
+### Pendência material identificada na revisão
+
+O dossiê EXACT-1.2.8-SPELLS-BYTECODE-CONTRACTS registra Airstep como INSTANT, mana 10/30, power 10/30, cast time 60 e contador L; a fonte oficial fixada e a ficha source-pinned registram LONG, mana 60/10, power 30/10, cast time 30 e contador 1+L. Feather Fall também diverge quanto ao boolean do preCastTargetHelper; Flush requer distinguir level de radius no BFS. Não se presume que o dossiê ou a fonte isoladamente descrevam o corpo compilado. A certificação histórica não será promovida a fechamento do provider enquanto a discrepância não for resolvida com bytecode do publisher 8251034 ou evidência reproduzível equivalente. Magic Wind Charge permanece pendente para delimitar efeitos herdados de AbstractWindCharge; o material Jewelry permanece pendente para o consumidor de qualidade. O lote de efeitos e entidades é certificado apenas no escopo fonte fixada, não como paridade binária.

@@ -39429,6 +39429,476 @@
           "reason": "Revisão imutável e manifesto 205 arquivos/73 Java, publisher SHA-1 e SHA-256 com 119 recursos correspondentes; evidência source-scoped, sem equivalência de métodos ou QA física."
         }
       }
+    },
+    "✅-aeromancy-additions/effects/airstepping.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "1.2.8",
+      "artifact_sha1": "dee32c9fa84a9b3796e39846608f8f77591ea56f",
+      "artifact_sha256": "b2dad354467a2cf1a92519ba68c8e2c32807a976d7b235132d625b7f0f90eea8",
+      "artifact_size_bytes": 753884,
+      "source_revision": "snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato técnico estático da fonte fixada da release 1.2.8, sem prova de equivalência de métodos compilados ou identidade instalada; recursos publicados conforme crosswalk. Nenhuma mutação, configuração efetiva ou QA física homologada.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/effects/airstepping.md",
+          "reason": "Registro Airstepping no AASpells e produtor AirstepSpell."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/effects/airstepping.md",
+          "reason": "Marcador sem tick próprio; salto e recuperação são handlers do spell."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/effects/airstepping.md",
+          "reason": "Duração int(30P), amplifier L-1, contador 1+L; salto normalizado 0.5; queda recupera amplifier+2."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/effects/airstepping.md",
+          "reason": "Portador do efeito e contador; salto só no ar, saldo positivo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/effects/airstepping.md",
+          "reason": "Mana e cooldown no host Iron's; sem custo adicional autônomo do efeito."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/effects/airstepping.md",
+          "reason": "Attachment e eventos de salto/queda; não alterar estado por hook não verificado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/SOURCE-CONTRACTS-1.2.8.md",
+          "reason": "Fonte fixada, crosswalk individual e proveniência do publisher; sem equivalência binária ou QA física."
+        }
+      }
+    },
+    "✅-aeromancy-additions/effects/breathless.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "1.2.8",
+      "artifact_sha1": "dee32c9fa84a9b3796e39846608f8f77591ea56f",
+      "artifact_sha256": "b2dad354467a2cf1a92519ba68c8e2c32807a976d7b235132d625b7f0f90eea8",
+      "artifact_size_bytes": 753884,
+      "source_revision": "snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato técnico estático da fonte fixada da release 1.2.8, sem prova de equivalência de métodos compilados ou identidade instalada; recursos publicados conforme crosswalk. Nenhuma mutação, configuração efetiva ou QA física homologada.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/effects/breathless.md",
+          "reason": "Registro BreathlessEffect no AASpells e produtor AsphyxiateSpell."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/effects/breathless.md",
+          "reason": "Aplica dano de asfixia em ticks e modificadores de movimento e ataque."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/effects/breathless.md",
+          "reason": "1+0.2a, intervalo 6-a, duração renovada 10 ticks por janela; a=6 causa divisor zero."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/effects/breathless.md",
+          "reason": "Entidade portadora; imunidade de precast não equivale a imunidade do efeito."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/effects/breathless.md",
+          "reason": "Dano não efetua novo cast; liquidação mana/cooldown pertence ao spell e host."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/effects/breathless.md",
+          "reason": "MobEffect e DamageSource provider; sem atribuição de dano ao caster por inferência."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/SOURCE-CONTRACTS-1.2.8.md",
+          "reason": "Fonte fixada, crosswalk individual e proveniência do publisher; sem equivalência binária ou QA física."
+        }
+      }
+    },
+    "✅-aeromancy-additions/effects/flight.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "1.2.8",
+      "artifact_sha1": "dee32c9fa84a9b3796e39846608f8f77591ea56f",
+      "artifact_sha256": "b2dad354467a2cf1a92519ba68c8e2c32807a976d7b235132d625b7f0f90eea8",
+      "artifact_size_bytes": 753884,
+      "source_revision": "snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato técnico estático da fonte fixada da release 1.2.8, sem prova de equivalência de métodos compilados ou identidade instalada; recursos publicados conforme crosswalk. Nenhuma mutação, configuração efetiva ou QA física homologada.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/effects/flight.md",
+          "reason": "Registro FlightEffect e produtor FeatherFallSpell na revisão fixada."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/effects/flight.md",
+          "reason": "Modificadores de movimento/água e gravidade transitória reavaliada por peso; evento de natação."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/effects/flight.md",
+          "reason": "Peso 0/4/10/2 por item, W/4-0.08, revisão a cada 20 ticks; duração int(20P), amp 0."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/effects/flight.md",
+          "reason": "Até cinco entidades elegíveis no raio 3, fallback self; peso de todos slots."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/effects/flight.md",
+          "reason": "Sem custo autônomo do efeito; mana/cooldown tratados pelo cast host."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/effects/flight.md",
+          "reason": "Atributos e swim event; sem voo criativo e sem modificação de gravidade por hook presumido."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/SOURCE-CONTRACTS-1.2.8.md",
+          "reason": "Fonte fixada, crosswalk individual e proveniência do publisher; sem equivalência binária ou QA física."
+        }
+      }
+    },
+    "✅-aeromancy-additions/effects/stunned.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "1.2.8",
+      "artifact_sha1": "dee32c9fa84a9b3796e39846608f8f77591ea56f",
+      "artifact_sha256": "b2dad354467a2cf1a92519ba68c8e2c32807a976d7b235132d625b7f0f90eea8",
+      "artifact_size_bytes": 753884,
+      "source_revision": "snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato técnico estático da fonte fixada da release 1.2.8, sem prova de equivalência de métodos compilados ou identidade instalada; recursos publicados conforme crosswalk. Nenhuma mutação, configuração efetiva ou QA física homologada.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/effects/stunned.md",
+          "reason": "Registro StunEffect; ausência de produtor em spells ativos no inventário fixado."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/effects/stunned.md",
+          "reason": "Bloqueia Applicable enquanto atordoado; Added de jogador impõe metade de cooldown a spells sem cooldown."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/effects/stunned.md",
+          "reason": "Metade inteira do cooldown de cada spell selecionável; duração externa; sem imobilização definida."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/effects/stunned.md",
+          "reason": "Entidade portadora; caminho de cooldown somente Player, sync ServerPlayer."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/effects/stunned.md",
+          "reason": "Sem mana própria ou recast; operação de cooldown no host."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/effects/stunned.md",
+          "reason": "Evento NeoForge e seleção Iron's; não equivale a bloqueio de movimento ou dano."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/SOURCE-CONTRACTS-1.2.8.md",
+          "reason": "Fonte fixada, crosswalk individual e proveniência do publisher; sem equivalência binária ou QA física."
+        }
+      }
+    },
+    "✅-aeromancy-additions/effects/telelinked.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "1.2.8",
+      "artifact_sha1": "dee32c9fa84a9b3796e39846608f8f77591ea56f",
+      "artifact_sha256": "b2dad354467a2cf1a92519ba68c8e2c32807a976d7b235132d625b7f0f90eea8",
+      "artifact_size_bytes": 753884,
+      "source_revision": "snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato técnico estático da fonte fixada da release 1.2.8, sem prova de equivalência de métodos compilados ou identidade instalada; recursos publicados conforme crosswalk. Nenhuma mutação, configuração efetiva ou QA física homologada.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/effects/telelinked.md",
+          "reason": "Registro Telelinked; TelelinkSpell não registrado, handlers de teleporte comentados."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/effects/telelinked.md",
+          "reason": "Marcador passivo sem teleporte executável demonstrado no fluxo ativo."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/effects/telelinked.md",
+          "reason": "No produtor inativo, int((3LP+12)*20) e amplifier 0; não confundir com vínculo persistente."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/effects/telelinked.md",
+          "reason": "Portador do marcador; seleção hipotética do spell inativo não concede acesso ativo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/effects/telelinked.md",
+          "reason": "Sem spell ativo ou custo autônomo; não habilitar código inativo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/effects/telelinked.md",
+          "reason": "Não há consumidor de teleporte ativo na revisão; sem mutação ou ligação presumida."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/SOURCE-CONTRACTS-1.2.8.md",
+          "reason": "Fonte fixada, crosswalk individual e proveniência do publisher; sem equivalência binária ou QA física."
+        }
+      }
+    },
+    "✅-aeromancy-additions/effects/wind-shield.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "1.2.8",
+      "artifact_sha1": "dee32c9fa84a9b3796e39846608f8f77591ea56f",
+      "artifact_sha256": "b2dad354467a2cf1a92519ba68c8e2c32807a976d7b235132d625b7f0f90eea8",
+      "artifact_size_bytes": 753884,
+      "source_revision": "snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato técnico estático da fonte fixada da release 1.2.8, sem prova de equivalência de métodos compilados ou identidade instalada; recursos publicados conforme crosswalk. Nenhuma mutação, configuração efetiva ou QA física homologada.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/effects/wind-shield.md",
+          "reason": "Registro WindShieldEffect e produtor WindShieldSpell."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/effects/wind-shield.md",
+          "reason": "Deflexão por evento e atributo de dodge; ramo especial summoned breeze."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/effects/wind-shield.md",
+          "reason": "20*(10+5L+int sqrt(10P)); amp L-1; 0.3+a/10; dodge 0.03*(a+1)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/effects/wind-shield.md",
+          "reason": "Self; projétil filtrado por imunidade no ramo comum; fallback summoned breeze."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/effects/wind-shield.md",
+          "reason": "Custo/cooldown no cast Iron's; efeito não paga por deflexão."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/effects/wind-shield.md",
+          "reason": "ProjectileImpactEvent e IronsLib attribute; resultado final do dodge dependente de host."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/SOURCE-CONTRACTS-1.2.8.md",
+          "reason": "Fonte fixada, crosswalk individual e proveniência do publisher; sem equivalência binária ou QA física."
+        }
+      }
+    },
+    "✅-aeromancy-additions/entities/summoned-breeze.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "1.2.8",
+      "artifact_sha1": "dee32c9fa84a9b3796e39846608f8f77591ea56f",
+      "artifact_sha256": "b2dad354467a2cf1a92519ba68c8e2c32807a976d7b235132d625b7f0f90eea8",
+      "artifact_size_bytes": 753884,
+      "source_revision": "snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato técnico estático da fonte fixada da release 1.2.8, sem prova de equivalência de métodos compilados ou identidade instalada; recursos publicados conforme crosswalk. Nenhuma mutação, configuração efetiva ou QA física homologada.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/entities/summoned-breeze.md",
+          "reason": "EntityType SummonedBreeze registrado; produtor SummonBreezeSpell inativo."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/entities/summoned-breeze.md",
+          "reason": "IA de aproximação, strafe, disparo WindCharge, dono e imunidade de queda."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/entities/summoned-breeze.md",
+          "reason": "Follow 32, STEP_HEIGHT 1, interval 40, range nav 10; shot 0.75 e D=1."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/entities/summoned-breeze.md",
+          "reason": "Dono excluído; alvo vivo; LOS controla navegação, não disparo; owner helper do host."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/entities/summoned-breeze.md",
+          "reason": "Sem custo de criação ativo demonstrado; XP e TTL de produtor inativo não são custo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/entities/summoned-breeze.md",
+          "reason": "Summon e goal provider, helpers de dono Iron's; não inferir aquisição ou loot."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/SOURCE-CONTRACTS-1.2.8.md",
+          "reason": "Fonte fixada, crosswalk individual e proveniência do publisher; sem equivalência binária ou QA física."
+        }
+      }
+    },
+    "✅-aeromancy-additions/entities/tornado.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "1.2.8",
+      "artifact_sha1": "dee32c9fa84a9b3796e39846608f8f77591ea56f",
+      "artifact_sha256": "b2dad354467a2cf1a92519ba68c8e2c32807a976d7b235132d625b7f0f90eea8",
+      "artifact_size_bytes": 753884,
+      "source_revision": "snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato técnico estático da fonte fixada da release 1.2.8, sem prova de equivalência de métodos compilados ou identidade instalada; recursos publicados conforme crosswalk. Nenhuma mutação, configuração efetiva ou QA física homologada.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/entities/tornado.md",
+          "reason": "EntityType TornadoEntity registrado, produtor TornadoSpell inativo."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/entities/tornado.md",
+          "reason": "Aspira, impulsiona, aplica airborne e dano variante conforme tracking; descarte e NBT."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/entities/tornado.md",
+          "reason": "Cap tamanho 48; TTL >6400; scan max(int(S/2),2); dano 2 a cada 10 ticks no núcleo variante."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/entities/tornado.md",
+          "reason": "AABB expandida 1, raio largura, exclui owner/aliados/espectadores; resistência vertical e boss."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/entities/tornado.md",
+          "reason": "Sem custo ativo de invocação; não tratar variante como cast adicional."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/entities/tornado.md",
+          "reason": "Dano e movimentação locais, helpers de dano do host; sem antiMagic efetivo e sem ativar spell inativo."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/SOURCE-CONTRACTS-1.2.8.md",
+          "reason": "Fonte fixada, crosswalk individual e proveniência do publisher; sem equivalência binária ou QA física."
+        }
+      }
+    },
+    "✅-aeromancy-additions/entities/updraft-visual.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "1.2.8",
+      "artifact_sha1": "dee32c9fa84a9b3796e39846608f8f77591ea56f",
+      "artifact_sha256": "b2dad354467a2cf1a92519ba68c8e2c32807a976d7b235132d625b7f0f90eea8",
+      "artifact_size_bytes": 753884,
+      "source_revision": "snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato técnico estático da fonte fixada da release 1.2.8, sem prova de equivalência de métodos compilados ou identidade instalada; recursos publicados conforme crosswalk. Nenhuma mutação, configuração efetiva ou QA física homologada.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/entities/updraft-visual.md",
+          "reason": "EntityType UpdraftVisual registrado e criado por UpdraftSpell."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/entities/updraft-visual.md",
+          "reason": "Entidade visual mantém posição e descarta após idade >8; sem dano ou alvo próprio."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/entities/updraft-visual.md",
+          "reason": "Tick antes de spawn; posição restaurada; tracking 64 não representa área de efeito."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/entities/updraft-visual.md",
+          "reason": "Visual na posição do alvo; impulso e slow são do spell, não da entidade."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/entities/updraft-visual.md",
+          "reason": "Sem custo adicional ou efeito de combate; cast no host."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/entities/updraft-visual.md",
+          "reason": "Render e spawn não constituem nova raiz nem extensão de dano."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/SOURCE-CONTRACTS-1.2.8.md",
+          "reason": "Fonte fixada, crosswalk individual e proveniência do publisher; sem equivalência binária ou QA física."
+        }
+      }
+    },
+    "✅-aeromancy-additions/entities/wind-blade.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "1.2.8",
+      "artifact_sha1": "dee32c9fa84a9b3796e39846608f8f77591ea56f",
+      "artifact_sha256": "b2dad354467a2cf1a92519ba68c8e2c32807a976d7b235132d625b7f0f90eea8",
+      "artifact_size_bytes": 753884,
+      "source_revision": "snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato técnico estático da fonte fixada da release 1.2.8, sem prova de equivalência de métodos compilados ou identidade instalada; recursos publicados conforme crosswalk. Nenhuma mutação, configuração efetiva ou QA física homologada.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/entities/wind-blade.md",
+          "reason": "EntityType WindBladeProjectile registrado e criado por WindBladeSpell."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/entities/wind-blade.md",
+          "reason": "Movimento e colisão herdados; no hit local knockback a LivingEntity, tentativa de dano e descarte."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/entities/wind-blade.md",
+          "reason": "Velocidade 1.75, dano 0.5P, host EXPIRE_TIME 300 ticks, sem gravidade."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/entities/wind-blade.md",
+          "reason": "Host 3.16.3 exclui owner/aliados, raycast 0.3 e AABB 0.1; cancela impactos por evento."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/entities/wind-blade.md",
+          "reason": "Sem custo autônomo por projétil; spell host paga cast; sem ricochet/pierce adicional."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/entities/wind-blade.md",
+          "reason": "Host AbstractMagicProjectile e DamageSources; override descarta e não usa continuação de impacto."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/SOURCE-CONTRACTS-1.2.8.md",
+          "reason": "Fonte fixada, crosswalk individual e proveniência do publisher; sem equivalência binária ou QA física."
+        }
+      }
     }
   },
   "providers": {},

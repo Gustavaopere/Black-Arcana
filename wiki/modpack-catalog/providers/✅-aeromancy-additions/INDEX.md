@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 21/58.**
+**Homologadas para perks (somente fichas detectadas): 31/58.**
 
-**Barra dos contratos técnicos estáticos:** `███████░░░░░░░░░░░░░ 36.2%`
+**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░ 53.4%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -36,17 +36,17 @@
 | ✅ | Upgrade Orb Wind Spell Power | [data-contracts/upgrade-orb-wind-spell-power.md](data-contracts/upgrade-orb-wind-spell-power.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Wind Jewelry Material | [data-contracts/wind-jewelry-material.md](data-contracts/wind-jewelry-material.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Wind Magic Damage | [data-contracts/wind-magic-damage.md](data-contracts/wind-magic-damage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Airstepping | [effects/airstepping.md](effects/airstepping.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Breathless | [effects/breathless.md](effects/breathless.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Flight | [effects/flight.md](effects/flight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Stunned | [effects/stunned.md](effects/stunned.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Telelinked | [effects/telelinked.md](effects/telelinked.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Wind Shield | [effects/wind-shield.md](effects/wind-shield.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Airstepping | [effects/airstepping.md](effects/airstepping.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Breathless | [effects/breathless.md](effects/breathless.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Flight | [effects/flight.md](effects/flight.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Stunned | [effects/stunned.md](effects/stunned.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Telelinked | [effects/telelinked.md](effects/telelinked.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wind Shield | [effects/wind-shield.md](effects/wind-shield.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magic Wind Charge | [entities/magic-wind-charge.md](entities/magic-wind-charge.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Summoned Breeze | [entities/summoned-breeze.md](entities/summoned-breeze.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Tornado | [entities/tornado.md](entities/tornado.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Updraft Visual | [entities/updraft-visual.md](entities/updraft-visual.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Wind Blade | [entities/wind-blade.md](entities/wind-blade.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Summoned Breeze | [entities/summoned-breeze.md](entities/summoned-breeze.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Tornado | [entities/tornado.md](entities/tornado.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Updraft Visual | [entities/updraft-visual.md](entities/updraft-visual.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wind Blade | [entities/wind-blade.md](entities/wind-blade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Air Staff | [items/air-staff.md](items/air-staff.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Updraft Tome | [items/updraft-tome.md](items/updraft-tome.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Wind Rune | [items/wind-rune.md](items/wind-rune.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -90,8 +90,8 @@
 | ✅ | Attachments | 1/1 (100.0%) | 1 | [Abrir índice](attachments/INDEX.md) |
 | ✅ | Attributes | 2/2 (100.0%) | 2 | [Abrir índice](attributes/INDEX.md) |
 | ✅ | Data Contracts | 9/9 (100.0%) | 8 | [Abrir índice](data-contracts/INDEX.md) |
-| ✅ | Effects | 6/6 (100.0%) | 0 | [Abrir índice](effects/INDEX.md) |
-| ✅ | Entities | 5/5 (100.0%) | 0 | [Abrir índice](entities/INDEX.md) |
+| ✅ | Effects | 6/6 (100.0%) | 6 | [Abrir índice](effects/INDEX.md) |
+| ✅ | Entities | 5/5 (100.0%) | 4 | [Abrir índice](entities/INDEX.md) |
 | ✅ | Items | 9/9 (100.0%) | 0 | [Abrir índice](items/INDEX.md) |
 | ✅ | Mixins | 2/2 (100.0%) | 0 | [Abrir índice](mixins/INDEX.md) |
 | ✅ | Payloads | 4/4 (100.0%) | 0 | [Abrir índice](payloads/INDEX.md) |

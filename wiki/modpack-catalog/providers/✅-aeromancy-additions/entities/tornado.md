@@ -2,7 +2,7 @@
 
 - Registro: `aero_additions:tornado`, `EntityType<TornadoEntity>`, categoria `MISC`, builder **10×6**, tracking **64**. A entidade sobrescreve dimensões dinamicamente.
 - Ativação: entidade **REGISTERED** e renderer ativo; única magia produtora localizada `TornadoSpell` **NOT_REGISTERED**. A lógica pode rodar se entidade for criada externamente; não é uma 11ª magia ativa. Contribuição estrita de magias **0**.
-- Estado: `documentary=SOURCE_PINNED`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; identidade instalada **NOT_VERIFIED**; certificação **0**.
+- Estado: `documentary=SOURCE_PINNED`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; identidade instalada **NOT_VERIFIED**; certificação estática de fonte **concluída**.
 
 Source `snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c`, versão `1.2.8`. [Prova comum](../SOURCE-CONTRACTS-1.2.8.md) · [manifesto](../SOURCE-CATALOG-MANIFEST-1.2.8.json) · [limites](../SOURCE-CATALOG-CLOSURE-1.2.8.md). SHA-1 instalado histórico de 35 caracteres continua inválido/desconhecido. [Magia inativa](../systems/unregistered-spell-code.md).
 
@@ -53,3 +53,14 @@ QA: entidade criada externamente, client/server push, cache, dimensões e S extr
 - [AASpells.java — registro L108–112](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/AASpells.java#L108-L112); [spell comentado L74–78](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/AASpells.java#L74-L78).
 - [TornadoEntity.java — dados/tamanho L42–105](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/tornado/TornadoEntity.java#L42-L105); [NBT/antimagia L108–135](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/tornado/TornadoEntity.java#L108-L135); [dimensões/força/lifecycle L163–232](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/tornado/TornadoEntity.java#L163-L232); [dano/tipos/tracking L233–290](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/tornado/TornadoEntity.java#L233-L290).
 - [TornadoRenderer.java L17–58](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/tornado/TornadoRenderer.java#L17-L58); [TornadoModel.java L7–27](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/tornado/TornadoModel.java#L7-L27).
+
+## Certificação estática individual — fonte fixada 1.2.8
+
+- Identidade: EntityType TornadoEntity registrado, produtor TornadoSpell inativo.
+- Comportamento: Aspira, impulsiona, aplica airborne e dano variante conforme tracking; descarte e NBT.
+- Parâmetros: Cap tamanho 48; TTL >6400; scan max(int(S/2),2); dano 2 a cada 10 ticks no núcleo variante.
+- Targeting: AABB expandida 1, raio largura, exclui owner/aliados/espectadores; resistência vertical e boss.
+- Custos: Sem custo ativo de invocação; não tratar variante como cast adicional.
+- Integração: Dano e movimentação locais, helpers de dano do host; sem antiMagic efetivo e sem ativar spell inativo.
+
+`PINNED_SOURCE_WITH_RELEASE_SHA_ONLY` — revisão `ae282b32d25ad76ef8d01c637ec05566a767ae4c`, publisher 8251034, ficha confrontada com a fonte e vinculada ao manifesto. Não afirma equivalência dos corpos compilados. `NO_MUTATION`, `fail-closed`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `installed_artifact_identity=NOT_VERIFIED`.
