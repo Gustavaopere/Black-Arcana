@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 56/58.**
+**Homologadas para perks (somente fichas detectadas): 57/58.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████████░ 96.6%`
+**Barra dos contratos técnicos estáticos:** `███████████████████░ 98.3%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -34,7 +34,7 @@
 | ✅ | Sound Events | [data-contracts/sound-events.md](data-contracts/sound-events.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Unregistered Item Helpers | [data-contracts/unregistered-item-helpers.md](data-contracts/unregistered-item-helpers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Upgrade Orb Wind Spell Power | [data-contracts/upgrade-orb-wind-spell-power.md](data-contracts/upgrade-orb-wind-spell-power.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Wind Jewelry Material | [data-contracts/wind-jewelry-material.md](data-contracts/wind-jewelry-material.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wind Jewelry Material | [data-contracts/wind-jewelry-material.md](data-contracts/wind-jewelry-material.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Wind Magic Damage | [data-contracts/wind-magic-damage.md](data-contracts/wind-magic-damage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Airstepping | [effects/airstepping.md](effects/airstepping.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Breathless | [effects/breathless.md](effects/breathless.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -89,7 +89,7 @@
 |---|---|---:|---:|---|
 | ✅ | Attachments | 1/1 (100.0%) | 1 | [Abrir índice](attachments/INDEX.md) |
 | ✅ | Attributes | 2/2 (100.0%) | 2 | [Abrir índice](attributes/INDEX.md) |
-| ✅ | Data Contracts | 9/9 (100.0%) | 8 | [Abrir índice](data-contracts/INDEX.md) |
+| ✅ | Data Contracts | 9/9 (100.0%) | 9 | [Abrir índice](data-contracts/INDEX.md) |
 | ✅ | Effects | 6/6 (100.0%) | 6 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Entities | 5/5 (100.0%) | 4 | [Abrir índice](entities/INDEX.md) |
 | ✅ | Items | 9/9 (100.0%) | 9 | [Abrir índice](items/INDEX.md) |

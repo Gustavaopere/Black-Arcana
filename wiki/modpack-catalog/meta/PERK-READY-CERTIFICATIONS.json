@@ -41074,6 +41074,53 @@
           "reason": "Fonte fixada, crosswalk individual e proveniência do publisher; sem equivalência binária ou QA física."
         }
       }
+    },
+    "✅-aeromancy-additions/data-contracts/wind-jewelry-material.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "1.2.8",
+      "artifact_sha1": "dee32c9fa84a9b3796e39846608f8f77591ea56f",
+      "artifact_sha256": "b2dad354467a2cf1a92519ba68c8e2c32807a976d7b235132d625b7f0f90eea8",
+      "artifact_size_bytes": 753884,
+      "source_revision": "snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato técnico estático da fonte fixada da release 1.2.8, sem prova de equivalência de métodos compilados ou identidade instalada; recursos publicados conforme crosswalk. Nenhuma mutação, configuração efetiva ou QA física homologada.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/data-contracts/wind-jewelry-material.md",
+          "reason": "Material rune_wind, registry Jewelry, ingredient Wind Rune, tag de material."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/data-contracts/wind-jewelry-material.md",
+          "reason": "MaterialDefinition e JewelryData.getBonusFor resolvem parâmetros; overrides e bônus de pattern têm precedência documentada."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/data-contracts/wind-jewelry-material.md",
+          "reason": "Amount 0.05 × Q, Q = multiplicadores pattern/bonus × qualidade da parte designada ou 1; ADD_MULTIPLIED_TOTAL; colapso por atributo/operação soma amounts."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/data-contracts/wind-jewelry-material.md",
+          "reason": "Usuário de peça Jewelry com pattern válido e slot correspondente; sem target espacial."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/data-contracts/wind-jewelry-material.md",
+          "reason": "Sem mana/cooldown; custo de material por PartIngredient.materialCost do pattern, não definido pelo material isolado."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/data-contracts/wind-jewelry-material.md",
+          "reason": "Jewelry 2.0.2 bd3fae5579376472c04d9090e42a7a932d604333: getBonusFor, AttributeBonusType.modifier e CurioBaseItem; sem hook mutador."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/SOURCE-CONTRACTS-1.2.8.md",
+          "reason": "Fonte imutável Aero, crosswalk publisher e consumidor host fixado na ficha; sem equivalência binária ou QA física."
+        }
+      }
     }
   },
   "providers": {},
