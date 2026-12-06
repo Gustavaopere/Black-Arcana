@@ -296,12 +296,18 @@ def next_contract_discovery(args):
         'item/MysteriousOrb', 'datagen/loot/ConditionalAddModifier', 'datagen/loot/ModLootCodec',
         'util/familiars/AlshanexFamiliarGoals',
         'util/FamiliarsStaffTier', 'screen/MonocleOverlay', 'entity/misc/SoulEntity',
+        'event/ModEvents', 'event/ServerEvents', 'event/FamiliarsStunHandler', 'event/TunesCompatEvents',
+        'event/PlayerJoinHandler', 'util/familiars/AlshanexFamiliarGoals$ApplyBonemealGoal',
+        'util/familiars/AlshanexFamiliarGoals$CustomBreedGoal', 'util/familiars/AlshanexFamiliarGoals$DecoyGoal',
+        'util/familiars/AlshanexFamiliarGoals$ProtectiveSwapGoal', 'util/familiars/AlshanexFamiliarGoals$UndeadChaosGoal',
         'entity/misc/MemoryFragmentEntity', 'util/AFStructureTags', 'util/HelperMethods',
     }
     lib_names = {'event/FDamageSources', 'registry/AttributeRegistry',
                  'entity/AbstractSpellCastingPet', 'entity/AbstractTerrestrianSpellCastingPet',
                  'entity/AbstractFlyingSpellCastingPet', 'entity/AbstractFlyingMeleeSpellCastingPet',
                  'item/AbstractFamiliarTotem', 'item/AbstractMultiSelectionCurio',
+                 'event/FamiliarDeathEventHandler', 'util/CurioUtils', 'util/SelectedFamiliarsComponent',
+                 'util/familiars/FamiliarManager', 'block/entity/ShrinkingStationBlockEntity', 'recipe/FixedShrinkingRecipe',
                  'util/familiars/FamiliarAdvancementsHelper',
                  'util/familiars/FamiliarGoals$FlyingWizardAttackGoal',
                  'util/familiars/FamiliarGoals$FlyingSkirmisherAttackGoal',
@@ -315,7 +321,7 @@ def next_contract_discovery(args):
                   'capabilities/magic/SyncedSpellData', 'entity/mobs/goals/WizardAttackGoal', 'api/spells/SchoolType',
                   'entity/mobs/goals/WarlockAttackGoal', 'item/weapons/StaffItem', 'api/item/weapons/ExtendedSwordItem'}
     host_tokens = (b'COOLDOWN_REDUCTION', b'EVASION', b'TRUE_INVISIBILITY', b'OAKSKIN', b'MANA_REGEN', b'regenPlayerMana')
-    lib_tokens = (b'getFamiliarsResist', b'getTrinket', b'getFamiliarTrinket', b'createAttackGoal', b'getOriginalQualityValues', b'canFamiliarBlock', b'getIsBlocking', b'AbstractFamiliarTotem', b'ShrinkingRecipe')
+    lib_tokens = (b'getFamiliarsResist', b'getTrinket', b'getFamiliarTrinket', b'createAttackGoal', b'getOriginalQualityValues', b'canFamiliarBlock', b'getIsBlocking', b'AbstractFamiliarTotem', b'ShrinkingRecipe', b'getEnragedStacks', b'HEARTSTOP', b'SOUL_LINK', b'SELECTED_FAMILIARS')
     consumer_re = re.compile(r'(?i)(trinket|quality|createattackgoal|spellpower|spellresist|castspell|manaregen|mana_regen|evasion|oakskin|true_invisibility|trueinvisibility|regenplayermana|entitypowermultiplier|canfamiliarblock|getisblocking|abstractfamiliartotem|shrinkingrecipe)')
     for label, jar, prefix in (('provider', args.alshanex, BASE),
                                ('library', args.familiarslib, LIB_PREFIX),
@@ -351,7 +357,7 @@ def next_contract_discovery(args):
                     if not body:
                         continue
                     symbols = ' '.join(v[2] for v in body.values())
-                    if is_pet and name != 'getPreferredPowerAttribute' and not consumer_re.search(name + ' ' + symbols):
+                    if is_pet and name not in {'getPreferredPowerAttribute', 'registerGoals', 'prepareAttributes', 'mobInteract', 'tick', 'aiStep', 'hurt', 'die', 'customServerAiStep'} and not consumer_re.search(name + ' ' + symbols):
                         continue
                     if is_curio or is_trinket_base:
                         if re.search(r'(?i)(hover|tooltip|render|texture|animation|model)', name):
@@ -386,7 +392,7 @@ def next_contract_discovery(args):
                                 if cp and reader.pool[int(cp[1])][0] == 18:
                                     _, bi, _ = reader.resolve(int(cp[1]))
                                     bindings.append([off, reader.attributes['bootstrap_methods'][bi]])
-                        elif (op.startswith(('iconst_', 'lconst_', 'fconst_', 'dconst_', 'if'))
+                        elif (op.startswith(('iconst_', 'lconst_', 'fconst_', 'dconst_', 'if', 'fload', 'iload'))
                               or op in {'bipush','sipush','iadd','isub','imul','idiv','fadd','fsub',
                                         'fmul','fdiv','dadd','dsub','dmul','ddiv','i2d','i2f','d2i',
                                         'f2i','f2d','d2f','goto','checkcast','instanceof','irem',
@@ -410,7 +416,7 @@ def next_contract_discovery(args):
                 for path in paths:
                     if not path.endswith('.json'):
                         continue
-                    if path.startswith('data/alshanex_familiars/loot_modifiers/') or path == 'data/neoforge/loot_modifiers/global_loot_modifiers.json' or (path.startswith('data/alshanex_familiars/tags/') and ('structure' in path or 'spell' in path)):
+                    if path.startswith('data/alshanex_familiars/loot_modifiers/') or path == 'data/neoforge/loot_modifiers/global_loot_modifiers.json' or (path.startswith('data/alshanex_familiars/tags/') and ('structure' in path or 'spell' in path)) or (path.startswith('data/alshanex_familiars/advancement/') and ('anthropologist' in path or 'revival' in path)):
                         raw = archive.read(path)
                         print('ALSHANEX_51_RESOURCE ' + json.dumps({'path': path, 'sha256': hashlib.sha256(raw).hexdigest(), 'data': json.loads(raw, object_pairs_hook=unique_pairs)}, separators=(',', ':')))
                         continue
