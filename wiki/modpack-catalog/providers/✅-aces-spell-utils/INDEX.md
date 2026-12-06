@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 68/118.**
+**Homologadas para perks (somente fichas detectadas): 73/118.**
 
-**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 57.6%`
+**Barra dos contratos técnicos estáticos:** `████████████░░░░░░░░ 61.9%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -54,11 +54,11 @@
 | ✅ | Technomancy Magic | [damage-types/technomancy_magic.md](damage-types/technomancy_magic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Ap Magic Sword | [examples/example_ap_magic_sword.md](examples/example_ap_magic_sword.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Ap Sword | [examples/example_ap_sword.md](examples/example_ap_sword.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Example Armor Boots | [examples/example_armor_boots.md](examples/example_armor_boots.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Example Armor Chestplate | [examples/example_armor_chestplate.md](examples/example_armor_chestplate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Example Armor Helmet | [examples/example_armor_helmet.md](examples/example_armor_helmet.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Example Armor Leggings | [examples/example_armor_leggings.md](examples/example_armor_leggings.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Example Armor Material | [examples/example_armor_material.md](examples/example_armor_material.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Example Armor Boots | [examples/example_armor_boots.md](examples/example_armor_boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Example Armor Chestplate | [examples/example_armor_chestplate.md](examples/example_armor_chestplate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Example Armor Helmet | [examples/example_armor_helmet.md](examples/example_armor_helmet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Example Armor Leggings | [examples/example_armor_leggings.md](examples/example_armor_leggings.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Example Armor Material | [examples/example_armor_material.md](examples/example_armor_material.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Chromatic Aberration | [examples/example_chromatic_aberration.md](examples/example_chromatic_aberration.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Curio | [examples/example_curio.md](examples/example_curio.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Dome | [examples/example_dome.md](examples/example_dome.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -151,7 +151,7 @@
 | ✅ | Attributes | 19/19 (100.0%) | 18 | [Abrir índice](attributes/INDEX.md) |
 | ✅ | Config | 5/5 (100.0%) | 5 | [Abrir índice](config/INDEX.md) |
 | ✅ | Damage Types | 3/3 (100.0%) | 3 | [Abrir índice](damage-types/INDEX.md) |
-| ✅ | Examples | 28/28 (100.0%) | 0 | [Abrir índice](examples/INDEX.md) |
+| ✅ | Examples | 28/28 (100.0%) | 5 | [Abrir índice](examples/INDEX.md) |
 | ✅ | Mixins | 2/2 (100.0%) | 2 | [Abrir índice](mixins/INDEX.md) |
 | ✅ | Particles | 1/1 (100.0%) | 0 | [Abrir índice](particles/INDEX.md) |
 | ✅ | Payloads | 8/8 (100.0%) | 2 | [Abrir índice](payloads/INDEX.md) |

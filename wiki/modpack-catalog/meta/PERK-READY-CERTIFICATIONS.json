@@ -2,6 +2,226 @@
   "schema_version": 1,
   "definition": "COMPLETE_PERK_READY denotes complete scoped STATIC technical catalog of one object with version, targeting applicability and bounded evidence; it NEVER certifies a mutating hook, live gameplay, installed config or provider-wide 100%.",
   "objects": {
+    "✅-aces-spell-utils/examples/example_armor_boots.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_armor_boots.md",
+          "reason": "Item aces_spell_utils:example_armor_boots; ExampleItemRegistry factory ExampleWarlockArmorItem(ArmorItem.Type.BOOTS, Properties), registro production invocado por AcesSpellUtils. Material EXAMPLE_ARMOR; extends ImbuableExtendedGeoArmorItem."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_armor_boots.md",
+          "reason": "Factory chama ItemPropertiesHelper.equipment(1).fireResistant().durability(ArmorItem.Type.BOOTS.getDurability(40)); helper Iron's 3.16.4 equipment(1) retorna new Item.Properties().stacksTo(1). ExtendedGeoArmorItem.getDefaultAttributeModifiers() usa supplier memoizado e EquipmentSlotGroup.bySlot(type.getSlot()); schoolAttributesWithResistance fornece quatro AttributeContainer. initializeSpellContainer(ItemStack) não cria recipiente para esta peça porque o guard exige CHESTPLATE."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_armor_boots.md",
+          "reason": "Slot FEET; ARMOR 4, ARMOR_TOUGHNESS 3, KNOCKBACK_RESISTANCE 0.1F, ADD_VALUE; MAX_MANA 150 ADD_VALUE; ELDRITCH_SPELL_POWER 0.10F, SPELL_POWER 0.05F e MANA_REGEN 0.05F, ADD_MULTIPLIED_BASE. MANA_REGEN não é resistência. Durabilidade nominal 40 × 13 = 520, conforme documentação NeoForge 1.21.1; encantabilidade do material 25, reparo Iron's MITHRIL_INGOT, som ARMOR_EQUIP_NETHERITE. Modifiers são termos solicitados, não total garantido. Sem recipiente inicializado por esta base."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_armor_boots.md",
+          "reason": "Portador no slot FEET; nenhum inimigo, LOS, alcance, área ou projétil. Renderer client-only não altera hitbox."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_armor_boots.md",
+          "reason": "Sem cast, cooldown, mana cost ou dano próprio; max mana é capacidade. Durabilidade máxima solicitada, desgaste/reparo são host; não há custo autônomo de efeito."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_armor_boots.md",
+          "reason": "Composição e IDs de modifiers: ../systems/geo-armor-attribute-helper.md; layer: ../systems/emissive-geo-armor-rendering.md. Host controla equipamento, componentes e casting. Não duplicar bônus ou conceder Mastery por equip; verificar stacking/remoção, sync, durabilidade e render; NO_MUTATION, fail-closed."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_armor_boots.md",
+          "reason": "Quatro fontes Ace textuais relidas, SHA-256 conferidos com manifesto, hash da ficha anterior confirmado. Reuso dos contratos de GeoArmor e layer já certificados. Documentação NeoForge 1.21.1: https://github.com/neoforged/Documentation/blob/main/versioned_docs/version-1.21.1/items/tools.md . Host ItemPropertiesHelper: https://github.com/iron431/Irons-Spells-n-Spellbooks/blob/3d6165c75f374e2924016201699f4aa1f573baea/src/main/java/io/redspace/ironsspellbooks/util/ItemPropertiesHelper.java . Sem inferir equivalência binária ou execução física."
+        }
+      }
+    },
+    "✅-aces-spell-utils/examples/example_armor_chestplate.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_armor_chestplate.md",
+          "reason": "Item aces_spell_utils:example_armor_chestplate; ExampleItemRegistry factory ExampleWarlockArmorItem(ArmorItem.Type.CHESTPLATE, Properties), registro production invocado por AcesSpellUtils. Material EXAMPLE_ARMOR; extends ImbuableExtendedGeoArmorItem."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_armor_chestplate.md",
+          "reason": "Factory chama ItemPropertiesHelper.equipment(1).fireResistant().durability(ArmorItem.Type.CHESTPLATE.getDurability(40)); helper Iron's 3.16.4 equipment(1) retorna new Item.Properties().stacksTo(1). ExtendedGeoArmorItem.getDefaultAttributeModifiers() usa supplier memoizado e EquipmentSlotGroup.bySlot(type.getSlot()); schoolAttributesWithResistance fornece quatro AttributeContainer. initializeSpellContainer(ItemStack) exige peitoral e ausência de recipiente, cria componente ISpellContainer.create(1,true,true); preserva existente, não insere spell."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_armor_chestplate.md",
+          "reason": "Slot CHEST; ARMOR 9, ARMOR_TOUGHNESS 3, KNOCKBACK_RESISTANCE 0.1F, ADD_VALUE; MAX_MANA 150 ADD_VALUE; ELDRITCH_SPELL_POWER 0.10F, SPELL_POWER 0.05F e MANA_REGEN 0.05F, ADD_MULTIPLIED_BASE. MANA_REGEN não é resistência. Durabilidade nominal 40 × 16 = 640, conforme documentação NeoForge 1.21.1; encantabilidade do material 25, reparo Iron's MITHRIL_INGOT, som ARMOR_EQUIP_NETHERITE. Modifiers são termos solicitados, não total garantido. Recipiente capacidade 1, wheel=true, mustEquip=true."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_armor_chestplate.md",
+          "reason": "Portador no slot CHEST; nenhum inimigo, LOS, alcance, área ou projétil. Renderer client-only não altera hitbox."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_armor_chestplate.md",
+          "reason": "Sem cast, cooldown, mana cost ou dano próprio; max mana é capacidade. Durabilidade máxima solicitada, desgaste/reparo são host; não há custo autônomo de efeito."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_armor_chestplate.md",
+          "reason": "Composição e IDs de modifiers: ../systems/geo-armor-attribute-helper.md; layer: ../systems/emissive-geo-armor-rendering.md. Host controla equipamento, componentes e casting. Não duplicar bônus ou conceder Mastery por equip; verificar stacking/remoção, sync, durabilidade e render; NO_MUTATION, fail-closed."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_armor_chestplate.md",
+          "reason": "Quatro fontes Ace textuais relidas, SHA-256 conferidos com manifesto, hash da ficha anterior confirmado. Reuso dos contratos de GeoArmor e layer já certificados. Documentação NeoForge 1.21.1: https://github.com/neoforged/Documentation/blob/main/versioned_docs/version-1.21.1/items/tools.md . Host ItemPropertiesHelper: https://github.com/iron431/Irons-Spells-n-Spellbooks/blob/3d6165c75f374e2924016201699f4aa1f573baea/src/main/java/io/redspace/ironsspellbooks/util/ItemPropertiesHelper.java . Sem inferir equivalência binária ou execução física."
+        }
+      }
+    },
+    "✅-aces-spell-utils/examples/example_armor_helmet.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_armor_helmet.md",
+          "reason": "Item aces_spell_utils:example_armor_helmet; ExampleItemRegistry factory ExampleWarlockArmorItem(ArmorItem.Type.HELMET, Properties), registro production invocado por AcesSpellUtils. Material EXAMPLE_ARMOR; extends ImbuableExtendedGeoArmorItem."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_armor_helmet.md",
+          "reason": "Factory chama ItemPropertiesHelper.equipment(1).fireResistant().durability(ArmorItem.Type.HELMET.getDurability(40)); helper Iron's 3.16.4 equipment(1) retorna new Item.Properties().stacksTo(1). ExtendedGeoArmorItem.getDefaultAttributeModifiers() usa supplier memoizado e EquipmentSlotGroup.bySlot(type.getSlot()); schoolAttributesWithResistance fornece quatro AttributeContainer. initializeSpellContainer(ItemStack) não cria recipiente para esta peça porque o guard exige CHESTPLATE."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_armor_helmet.md",
+          "reason": "Slot HEAD; ARMOR 4, ARMOR_TOUGHNESS 3, KNOCKBACK_RESISTANCE 0.1F, ADD_VALUE; MAX_MANA 150 ADD_VALUE; ELDRITCH_SPELL_POWER 0.10F, SPELL_POWER 0.05F e MANA_REGEN 0.05F, ADD_MULTIPLIED_BASE. MANA_REGEN não é resistência. Durabilidade nominal 40 × 11 = 440, conforme documentação NeoForge 1.21.1; encantabilidade do material 25, reparo Iron's MITHRIL_INGOT, som ARMOR_EQUIP_NETHERITE. Modifiers são termos solicitados, não total garantido. Sem recipiente inicializado por esta base."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_armor_helmet.md",
+          "reason": "Portador no slot HEAD; nenhum inimigo, LOS, alcance, área ou projétil. Renderer client-only não altera hitbox."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_armor_helmet.md",
+          "reason": "Sem cast, cooldown, mana cost ou dano próprio; max mana é capacidade. Durabilidade máxima solicitada, desgaste/reparo são host; não há custo autônomo de efeito."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_armor_helmet.md",
+          "reason": "Composição e IDs de modifiers: ../systems/geo-armor-attribute-helper.md; layer: ../systems/emissive-geo-armor-rendering.md. Host controla equipamento, componentes e casting. Não duplicar bônus ou conceder Mastery por equip; verificar stacking/remoção, sync, durabilidade e render; NO_MUTATION, fail-closed."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_armor_helmet.md",
+          "reason": "Quatro fontes Ace textuais relidas, SHA-256 conferidos com manifesto, hash da ficha anterior confirmado. Reuso dos contratos de GeoArmor e layer já certificados. Documentação NeoForge 1.21.1: https://github.com/neoforged/Documentation/blob/main/versioned_docs/version-1.21.1/items/tools.md . Host ItemPropertiesHelper: https://github.com/iron431/Irons-Spells-n-Spellbooks/blob/3d6165c75f374e2924016201699f4aa1f573baea/src/main/java/io/redspace/ironsspellbooks/util/ItemPropertiesHelper.java . Sem inferir equivalência binária ou execução física."
+        }
+      }
+    },
+    "✅-aces-spell-utils/examples/example_armor_leggings.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_armor_leggings.md",
+          "reason": "Item aces_spell_utils:example_armor_leggings; ExampleItemRegistry factory ExampleWarlockArmorItem(ArmorItem.Type.LEGGINGS, Properties), registro production invocado por AcesSpellUtils. Material EXAMPLE_ARMOR; extends ImbuableExtendedGeoArmorItem."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_armor_leggings.md",
+          "reason": "Factory chama ItemPropertiesHelper.equipment(1).fireResistant().durability(ArmorItem.Type.LEGGINGS.getDurability(40)); helper Iron's 3.16.4 equipment(1) retorna new Item.Properties().stacksTo(1). ExtendedGeoArmorItem.getDefaultAttributeModifiers() usa supplier memoizado e EquipmentSlotGroup.bySlot(type.getSlot()); schoolAttributesWithResistance fornece quatro AttributeContainer. initializeSpellContainer(ItemStack) não cria recipiente para esta peça porque o guard exige CHESTPLATE."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_armor_leggings.md",
+          "reason": "Slot LEGS; ARMOR 7, ARMOR_TOUGHNESS 3, KNOCKBACK_RESISTANCE 0.1F, ADD_VALUE; MAX_MANA 150 ADD_VALUE; ELDRITCH_SPELL_POWER 0.10F, SPELL_POWER 0.05F e MANA_REGEN 0.05F, ADD_MULTIPLIED_BASE. MANA_REGEN não é resistência. Durabilidade nominal 40 × 15 = 600, conforme documentação NeoForge 1.21.1; encantabilidade do material 25, reparo Iron's MITHRIL_INGOT, som ARMOR_EQUIP_NETHERITE. Modifiers são termos solicitados, não total garantido. Sem recipiente inicializado por esta base."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_armor_leggings.md",
+          "reason": "Portador no slot LEGS; nenhum inimigo, LOS, alcance, área ou projétil. Renderer client-only não altera hitbox."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_armor_leggings.md",
+          "reason": "Sem cast, cooldown, mana cost ou dano próprio; max mana é capacidade. Durabilidade máxima solicitada, desgaste/reparo são host; não há custo autônomo de efeito."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_armor_leggings.md",
+          "reason": "Composição e IDs de modifiers: ../systems/geo-armor-attribute-helper.md; layer: ../systems/emissive-geo-armor-rendering.md. Host controla equipamento, componentes e casting. Não duplicar bônus ou conceder Mastery por equip; verificar stacking/remoção, sync, durabilidade e render; NO_MUTATION, fail-closed."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_armor_leggings.md",
+          "reason": "Quatro fontes Ace textuais relidas, SHA-256 conferidos com manifesto, hash da ficha anterior confirmado. Reuso dos contratos de GeoArmor e layer já certificados. Documentação NeoForge 1.21.1: https://github.com/neoforged/Documentation/blob/main/versioned_docs/version-1.21.1/items/tools.md . Host ItemPropertiesHelper: https://github.com/iron431/Irons-Spells-n-Spellbooks/blob/3d6165c75f374e2924016201699f4aa1f573baea/src/main/java/io/redspace/ironsspellbooks/util/ItemPropertiesHelper.java . Sem inferir equivalência binária ou execução física."
+        }
+      }
+    },
+    "✅-aces-spell-utils/examples/example_armor_material.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_armor_material.md",
+          "reason": "aces_spell_utils:example_armor, registry minecraft:armor_material; DeferredHolder EXAMPLE_ARMOR, ExampleArmorMaterialRegistry.register(IEventBus) chamado por AcesSpellUtils em production."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_armor_material.md",
+          "reason": "register(String,EnumMap,int,Holder<SoundEvent>,Supplier<Ingredient>,float,float) cria ArmorMaterial com Layer de resource ID do material. warlockArmorMap() chama makeArmorMap(4,9,7,4); mapa inclui HELMET,CHESTPLATE,LEGGINGS,BOOTS, não BODY. ExampleWarlockArmorItem usa holder em quatro factories concretas."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_armor_material.md",
+          "reason": "Defesa por tipo: 4/9/7/4 na ordem helmet/chestplate/leggings/boots; enchantmentValue 25, toughness 3, knockbackResistance 0.1F; reparo supplier Ingredient.of(ItemRegistry.MITHRIL_INGOT.get()), som ARMOR_EQUIP_NETHERITE, layer aces_spell_utils:example_armor. Não atribuir valor BODY nem declarar que supplier já executou."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_armor_material.md",
+          "reason": "Material não se equipa sozinho; consumidores aplicam no slot correspondente. Não define alvo ofensivo, AOE ou hitbox."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_armor_material.md",
+          "reason": "Material não define cast, mana cost, cooldown, dano ou duração; durabilidade das peças deriva de factories de Item, não do ArmorMaterial."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_armor_material.md",
+          "reason": "Material registrado compartilhado por peças, não item equipável ou cast. Fronteira registry/holder e getter de defesa; sem mutador homologado. Verificar material, reparo e stacking reais; NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_armor_material.md",
+          "reason": "Quatro fontes Ace textuais relidas, SHA-256 conferidos com manifesto, hash da ficha anterior confirmado. Reuso dos contratos de GeoArmor e layer já certificados. Documentação NeoForge 1.21.1: https://github.com/neoforged/Documentation/blob/main/versioned_docs/version-1.21.1/items/tools.md . Host ItemPropertiesHelper: https://github.com/iron431/Irons-Spells-n-Spellbooks/blob/3d6165c75f374e2924016201699f4aa1f573baea/src/main/java/io/redspace/ironsspellbooks/util/ItemPropertiesHelper.java . Sem inferir equivalência binária ou execução física."
+        }
+      }
+    },
     "✅-aces-spell-utils/systems/imbue-curios.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
