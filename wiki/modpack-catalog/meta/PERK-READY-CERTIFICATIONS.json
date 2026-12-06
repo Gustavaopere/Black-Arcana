@@ -39285,17 +39285,17 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "2.3.0",
-      "artifact_sha1": "334e83466ebbe1f9261cbe0a313066142c283472",
-      "artifact_sha256": "6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898",
-      "artifact_size_bytes": 27476475,
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
       "perk_certification": "NOT_CERTIFIED",
       "runtime_dispatch": "NOT_VERIFIED",
       "mutation": "NO_MUTATION",
       "provider_universe_closed": false,
-      "scope_note": "Efeito independente compartilhado, nao novo cast. Publisher 2.3.0 coincide com fingerprint local historico; classe identica no publisher 2.1.13 da modlist. Nao infere config, settlement ou QA.",
+      "scope_note": "Certificado N2 primário 2.1.13, versão da modlist; prova 2.3.0 preservada na ficha. Classfile idêntico, registry e bootstrap da factory confrontados no closure.json de ambos os JARs (artifact 15675140022). Quatro classes com referências diretas em cada publisher; Shark.tick Code ac1ed716cd43800caab29652cce5ac6a7ea718316e8e5ca71a63dbec4ed35507; onLivingAttack Code 0d1f8d92b4b1b4ba0edbd355a679cbfce276233f95385d11ce7572403a304126; AMCompat.hurt cinco instruções, projeção resolvida igual. Dois produtores e fórmula provados na ficha.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/exsanguination.md",
@@ -39322,8 +39322,8 @@
           "reason": "Registro e callbacks do provider; DOT sem owner explicito; lastDuration campo da instancia; NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
-          "reason": "CI 47009911632 job 143924769661 artifact 15675140022; closure.json SHA-256 4b8ae298c9244eb9838a464f5cb8665fe474e0a9d44e65291b4049c3229c81c0; ZIP SHA-256 1c9ba72f2e72372ae826ff48759c7a2aa761fbffb81c8a1468d67f4da161e9ed; recalculados."
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/exsanguination.md",
+          "reason": "CI 47596734222 job 145915367503 SUCCESS; artifact 15965670524 ZIP SHA-256 dc779351e07146a3322ef755ea1d792389939a97d9e1036d4c257e326f1aad58; remaining.json SHA-256 72bceacf9317f80363812fe5a131b4de74ac1efcc325d155f361de781e0a46ee; old-independent.json SHA-256 5a4c6bfa4b0e5c80105f90a333090cba8e02fadb1ebb57dba16b59798b6f7b0b. Comparação direta com independent.json 2.3.0 (artifact 15962321343). Classfile idêntico, registry e bootstrap da factory confrontados no closure.json de ambos os JARs (artifact 15675140022). Quatro classes com referências diretas em cada publisher; Shark.tick Code ac1ed716cd43800caab29652cce5ac6a7ea718316e8e5ca71a63dbec4ed35507; onLivingAttack Code 0d1f8d92b4b1b4ba0edbd355a679cbfce276233f95385d11ce7572403a304126; AMCompat.hurt cinco instruções, projeção resolvida igual. Dois produtores e fórmula provados na ficha."
         }
       }
     },
@@ -39331,17 +39331,17 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "2.3.0",
-      "artifact_sha1": "334e83466ebbe1f9261cbe0a313066142c283472",
-      "artifact_sha256": "6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898",
-      "artifact_size_bytes": 27476475,
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
       "perk_certification": "NOT_CERTIFIED",
       "runtime_dispatch": "NOT_VERIFIED",
       "mutation": "NO_MUTATION",
       "provider_universe_closed": false,
-      "scope_note": "Contrato do efeito independente no publisher 2.3.0, não de toda a cadeia de aquisição ou do runtime implantado. Divergência da modlist 2.1.13 mantida.",
+      "scope_note": "Certificado N2 primário 2.1.13, versão da modlist; prova 2.3.0 preservada na ficha. Classfile do efeito idêntico; producer ItemFishOil.finishUsingItem do 2.1.13 Code 231929a4985ee7128b73118cfd769b5667d905d67703f5718cc869c4292c329a. Leitura direta @8–43 confirma config fishOilMeme e 1200 ticks amp 0; @152 usa Player.drop(ItemStack,Z) no antigo em vez de AMCompat.drop no novo, na rota de entrega da garrafa. Superclass finishUsingItem, critério/estatística, retorno garrafa se vazio; stack não vazia e jogador sem instabuild: tenta Inventory.add, se falso drop. Não transportar essa diferença para a fórmula do status.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/oiled.md",
@@ -39368,8 +39368,8 @@
           "reason": "Parâmetros do callback e gate do produtor comprovados. Config implantada, aceitação da aplicação, ordem com física vanilla e resultado em multiplayer permanecem não testados. NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
-          "reason": "CI 47588917226 job 145890435767 SUCCESS; artifact 15962321343; independent.json SHA-256 e8e176a3a2c93c816615a1257cba25022b1c1ee377201fbb33a4f8f6371f4d27; ZIP SHA-256 697cdb1a99c9516107608014d2d653e799659363730f731e3aa39d9f44d5b230; ambos conferidos localmente."
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/oiled.md",
+          "reason": "CI 47596734222 job 145915367503 SUCCESS; artifact 15965670524 ZIP SHA-256 dc779351e07146a3322ef755ea1d792389939a97d9e1036d4c257e326f1aad58; remaining.json SHA-256 72bceacf9317f80363812fe5a131b4de74ac1efcc325d155f361de781e0a46ee; old-independent.json SHA-256 5a4c6bfa4b0e5c80105f90a333090cba8e02fadb1ebb57dba16b59798b6f7b0b. Comparação direta com independent.json 2.3.0 (artifact 15962321343). Classfile do efeito idêntico; producer ItemFishOil.finishUsingItem do 2.1.13 Code 231929a4985ee7128b73118cfd769b5667d905d67703f5718cc869c4292c329a. Leitura direta @8–43 confirma config fishOilMeme e 1200 ticks amp 0; @152 usa Player.drop(ItemStack,Z) no antigo em vez de AMCompat.drop no novo, na rota de entrega da garrafa. Superclass finishUsingItem, critério/estatística, retorno garrafa se vazio; stack não vazia e jogador sem instabuild: tenta Inventory.add, se falso drop. Não transportar essa diferença para a fórmula do status."
         }
       }
     },
@@ -39377,17 +39377,17 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "2.3.0",
-      "artifact_sha1": "334e83466ebbe1f9261cbe0a313066142c283472",
-      "artifact_sha256": "6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898",
-      "artifact_size_bytes": 27476475,
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
       "perk_certification": "NOT_CERTIFIED",
       "runtime_dispatch": "NOT_VERIFIED",
       "mutation": "NO_MUTATION",
       "provider_universe_closed": false,
-      "scope_note": "Contrato do efeito independente no publisher 2.3.0, não de toda a cadeia de aquisição ou do runtime implantado. Divergência da modlist 2.1.13 mantida.",
+      "scope_note": "Certificado N2 primário 2.1.13, versão da modlist; prova 2.3.0 preservada na ficha. Classfile do efeito idêntico. Projeções resolvidas e bootstraps de 44 métodos retidos de AMEffectRegistry iguais nos publishers; receitas, duração e amplifier diretamente confirmados no antigo. ProperBrewingRecipe.isInput do antigo Code 44b6776a250c5311b2f707419b344514cc9d1885ce6be7d4b8caef13d81ec99c: não nulo, isSameItem e isSameItemSameComponents.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/poison-resistance.md",
@@ -39414,8 +39414,8 @@
           "reason": "Contrato da remoção do status vanilla fechado. Não extrapolar para outros efeitos, proteção entre callbacks, configuração de terceiros ou QA física. NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
-          "reason": "CI 47588917226 job 145890435767 SUCCESS; artifact 15962321343; independent.json SHA-256 e8e176a3a2c93c816615a1257cba25022b1c1ee377201fbb33a4f8f6371f4d27; ZIP SHA-256 697cdb1a99c9516107608014d2d653e799659363730f731e3aa39d9f44d5b230; ambos conferidos localmente."
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/poison-resistance.md",
+          "reason": "CI 47596734222 job 145915367503 SUCCESS; artifact 15965670524 ZIP SHA-256 dc779351e07146a3322ef755ea1d792389939a97d9e1036d4c257e326f1aad58; remaining.json SHA-256 72bceacf9317f80363812fe5a131b4de74ac1efcc325d155f361de781e0a46ee; old-independent.json SHA-256 5a4c6bfa4b0e5c80105f90a333090cba8e02fadb1ebb57dba16b59798b6f7b0b. Comparação direta com independent.json 2.3.0 (artifact 15962321343). Classfile do efeito idêntico. Projeções resolvidas e bootstraps de 44 métodos retidos de AMEffectRegistry iguais nos publishers; receitas, duração e amplifier diretamente confirmados no antigo. ProperBrewingRecipe.isInput do antigo Code 44b6776a250c5311b2f707419b344514cc9d1885ce6be7d4b8caef13d81ec99c: não nulo, isSameItem e isSameItemSameComponents."
         }
       }
     },
@@ -39423,17 +39423,17 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "2.3.0",
-      "artifact_sha1": "334e83466ebbe1f9261cbe0a313066142c283472",
-      "artifact_sha256": "6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898",
-      "artifact_size_bytes": 27476475,
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
       "perk_certification": "NOT_CERTIFIED",
       "runtime_dispatch": "NOT_VERIFIED",
       "mutation": "NO_MUTATION",
       "provider_universe_closed": false,
-      "scope_note": "Contrato do efeito independente no publisher 2.3.0, não de toda a cadeia de aquisição ou do runtime implantado. Divergência da modlist 2.1.13 mantida.",
+      "scope_note": "Certificado N2 primário 2.1.13, versão da modlist; prova 2.3.0 preservada na ficha. Classfile do efeito idêntico. ServerEvents.onLivingDamageEvent Code bf6c9480377e4598381948b289a9c51137394f995af9bc34d2303926849c92c1 e projeções iguais. Registry, 44 métodos retidos e bootstraps iguais; recipes e três parâmetros diretamente confirmados no antigo. ProperBrewingRecipe.isInput antigo Code 44b6776a250c5311b2f707419b344514cc9d1885ce6be7d4b8caef13d81ec99c. Cura solicitada, não settlement garantido.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/soulsteal.md",
@@ -39460,8 +39460,8 @@
           "reason": "Nível 2 do proc nativo fechado; cura efetiva, clamps do host, ordem entre mods, cancelamento e autoria de projéteis exigem QA, sem repetir proc em evento pós-dano. NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
-          "reason": "CI 47588917226 job 145890435767 SUCCESS; artifact 15962321343; independent.json SHA-256 e8e176a3a2c93c816615a1257cba25022b1c1ee377201fbb33a4f8f6371f4d27; ZIP SHA-256 697cdb1a99c9516107608014d2d653e799659363730f731e3aa39d9f44d5b230; ambos conferidos localmente."
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/soulsteal.md",
+          "reason": "CI 47596734222 job 145915367503 SUCCESS; artifact 15965670524 ZIP SHA-256 dc779351e07146a3322ef755ea1d792389939a97d9e1036d4c257e326f1aad58; remaining.json SHA-256 72bceacf9317f80363812fe5a131b4de74ac1efcc325d155f361de781e0a46ee; old-independent.json SHA-256 5a4c6bfa4b0e5c80105f90a333090cba8e02fadb1ebb57dba16b59798b6f7b0b. Comparação direta com independent.json 2.3.0 (artifact 15962321343). Classfile do efeito idêntico. ServerEvents.onLivingDamageEvent Code bf6c9480377e4598381948b289a9c51137394f995af9bc34d2303926849c92c1 e projeções iguais. Registry, 44 métodos retidos e bootstraps iguais; recipes e três parâmetros diretamente confirmados no antigo. ProperBrewingRecipe.isInput antigo Code 44b6776a250c5311b2f707419b344514cc9d1885ce6be7d4b8caef13d81ec99c. Cura solicitada, não settlement garantido."
         }
       }
     },

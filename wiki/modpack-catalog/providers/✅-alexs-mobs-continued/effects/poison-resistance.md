@@ -1,6 +1,6 @@
 # Poison Resistance
 
-**✅ Contrato técnico estático certificado — publisher 2.3.0 — 05/12/2026.** Objeto independente MobEffect, não novo cast.
+**✅ Contrato técnico estático certificado — publishers 2.1.13 e 2.3.0 (provas separadas) — 05/12/2026.** Objeto independente MobEffect, não novo cast.
 
 ## Identidade e proveniência
 
@@ -31,3 +31,11 @@ applyEffectTick Code SHA-256 339d47aabc10174f8b2fcd66c0c40b4afe91719f86a77611638
 Contrato da remoção do status vanilla fechado. Não extrapolar para outros efeitos, proteção entre callbacks, configuração de terceiros ou QA física.
 
 static_technical_contract=COMPLETE; claim_scope=STATIC_TECHNICAL_CATALOG_ONLY; mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED; perk_certification=NOT_CERTIFIED; provider_universe_closed=false.
+
+## Reancoragem N2 no publisher 2.1.13 — 05/12/2026
+
+Publisher primário da modlist, alexsmobs-2.1.13-neoforge+1.21.1.jar, 27452738 bytes, SHA-1 `50ddafdf3d12b33331e4eecb4ab514ae451baadd`, SHA-256 `eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8`.
+
+Classfile do efeito idêntico. Projeções resolvidas e bootstraps de 44 métodos retidos de AMEffectRegistry iguais nos publishers; receitas, duração e amplifier diretamente confirmados no antigo. ProperBrewingRecipe.isInput do antigo Code 44b6776a250c5311b2f707419b344514cc9d1885ce6be7d4b8caef13d81ec99c: não nulo, isSameItem e isSameItemSameComponents.
+
+CI 47596734222 job 145915367503 SUCCESS; artifact 15965670524 ZIP SHA-256 dc779351e07146a3322ef755ea1d792389939a97d9e1036d4c257e326f1aad58; remaining.json SHA-256 72bceacf9317f80363812fe5a131b4de74ac1efcc325d155f361de781e0a46ee; old-independent.json SHA-256 5a4c6bfa4b0e5c80105f90a333090cba8e02fadb1ebb57dba16b59798b6f7b0b. Comparação direta com independent.json 2.3.0 (artifact 15962321343). O registro de 2.3.0 acima permanece histórico válido; a seleção do ledger agora é 2.1.13. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
