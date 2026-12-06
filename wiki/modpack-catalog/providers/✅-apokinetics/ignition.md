@@ -1,6 +1,6 @@
 # Ignition — Apokinetics 1.0.6
 
-**Estado:** ⚠️ contrato estático parcial, sem certificação.
+**Estado:** ✅ contrato técnico estático certificado (Nível 2; NO_MUTATION). Hooks mutadores não verificados; QA física não testada.
 
 ## Identidade e proveniência
 
@@ -19,7 +19,7 @@ Máquina compatível, socket ativo e gema correspondente. Valor B = bônus efeti
 
 Namespace de classes: `com.fishguy129.apokinetics`; os helpers de máquina citados ficam em `content.socket`, o config em `config.AKConfig`. Os offsets referem-se ao bytecode SHA-exato do job 145887135337. Authority da máquina e do consumo/produção permanece no provider/host Create; alterações futuras do RPG Skill Tree não estão autorizadas por esta ficha. Não atribuir o efeito automaticamente a jogador, Mastery ou perk de combate.
 
-## Lacunas para fechamento
+## Lacunas históricas (resolvidas pelas passagens abaixo)
 
 BlazeBurnerBlockEntityMixin, BlazeBurnerHandlerMixin, FanProcessingMixin, geradores e consumidores de fluido: fechar os bindings e a prevenção de dupla aplicação. Confirmar limites e defaults relevantes, consumidor final, estado/persistência e validação estática de toda a cadeia. `NO_MUTATION`; hook mutador não homologado; QA física não executada.
 
@@ -27,7 +27,7 @@ BlazeBurnerBlockEntityMixin, BlazeBurnerHandlerMixin, FanProcessingMixin, gerado
 
 [Job 145889777709](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47588713599/job/145889777709), blocos CLASS/BINDING do bytecode SHA-exato. `mixin.BlazeBurnerBlockEntityMixin.apokinetics$changeIgnitionBonus(DD)V` @0–24 retorna para creative, FuelType.NONE ou remainingBurnTime≤0. @25–55 escolhe multiplicador anterior armazenado quando finito e positivo, senão deriva do bônus anterior. @57–84 deriva multiplicador novo, aplica rescaleFuelTicks(remaining,antigo,novo), grava remainingBurnTime e apokinetics$appliedFuelMultiplier. A alteração de gema recalibra combustível restante, não concede sempre outro período inteiro. MachineSocketContainer.saveToBlockEntity captura Ignition pré/pós e invoca esse método quando BE implementa BlazeBurnerFuelExtension. BlazeBurnerHandlerMixin.apokinetics$extendEggFuel(BE,int,Operation)V @0–32 chama extendAdditionalFuel(I)I e passa o valor ao host; a rota precisa ser distinguida da inserção de combustível normal.
 
-FanProcessingMixin ajusta Integer.intValue()I na decrementProcessingTime de ItemEntity e em applyProcessing de TransportedItemStack, ambos usando adjustFanProcessingTime com tipo, stack e level. Contexto de fan em AirCurrentMixin guarda/restaura depth. Spout e ItemDrain descontam extra ticks respeitando piso (ver Flowing); KineticBlockEntityMixin.getSpeed RETURN usa adjustKineticSpeed. Ainda falta revisar os demais bindings de combustível (entrada regular, recarga, persistência/reload do multiplicador), geradores e consumo térmico antes de promover o contrato. Config compartilhada e slots documentados em evidência causal.
+FanProcessingMixin ajusta Integer.intValue()I na decrementProcessingTime de ItemEntity e em applyProcessing de TransportedItemStack, ambos usando adjustFanProcessingTime com tipo, stack e level. Contexto de fan em AirCurrentMixin guarda/restaura depth. Spout e ItemDrain descontam extra ticks respeitando piso (ver Flowing); KineticBlockEntityMixin.getSpeed RETURN usa adjustKineticSpeed. As rotas restantes são documentadas na terceira passagem. Config compartilhada e slots documentados em evidência causal.
 
 ## Combustível: inserção, fallback, persistência e reconciliação — terceira passagem
 

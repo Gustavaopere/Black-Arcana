@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 2/14.**
+**Fichas catalogadas (somente fichas detectadas): 4/14.**
 
-**Barra das fichas catalogadas:** `██░░░░░░░░░░░░░░░░░░ 14.3%`
+**Barra das fichas catalogadas:** `█████░░░░░░░░░░░░░░░ 28.6%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 2/14.**
+**Homologadas para perks (somente fichas detectadas): 4/14.**
 
-**Barra dos contratos técnicos estáticos:** `██░░░░░░░░░░░░░░░░░░ 14.3%`
+**Barra dos contratos técnicos estáticos:** `█████░░░░░░░░░░░░░░░ 28.6%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -25,8 +25,8 @@
 | ⚠️ | Extension | [ficha/extension.md](extension.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Flowing | [ficha/flowing.md](flowing.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Frostwork | [ficha/frostwork.md](frostwork.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ignition | [ficha/ignition.md](ignition.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Impact | [ficha/impact.md](impact.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ignition | [ficha/ignition.md](ignition.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Impact | [ficha/impact.md](impact.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Kinetic Pylon | [ficha/kinetic-pylon.md](kinetic-pylon.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Momentum | [ficha/momentum.md](momentum.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Precision | [ficha/precision.md](precision.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |

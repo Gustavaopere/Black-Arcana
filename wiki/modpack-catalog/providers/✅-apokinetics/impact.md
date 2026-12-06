@@ -1,6 +1,6 @@
 # Impact — Apokinetics 1.0.6
 
-**Estado:** ⚠️ contrato estático parcial, sem certificação.
+**Estado:** ✅ contrato técnico estático certificado (Nível 2; NO_MUTATION). Hooks mutadores não verificados; QA física não testada.
 
 ## Identidade e proveniência
 
@@ -19,7 +19,7 @@ Máquina compatível, socket ativo e gema correspondente. Valor B = bônus efeti
 
 Namespace de classes: `com.fishguy129.apokinetics`; os helpers de máquina citados ficam em `content.socket`, o config em `config.AKConfig`. Os offsets referem-se ao bytecode SHA-exato do job 145887135337. Authority da máquina e do consumo/produção permanece no provider/host Create; alterações futuras do RPG Skill Tree não estão autorizadas por esta ficha. Não atribuir o efeito automaticamente a jogador, Mastery ou perk de combate.
 
-## Lacunas para fechamento
+## Lacunas históricas (resolvidas pelas passagens abaixo)
 
 AirCurrentMixin, MechanicalPistonBlockEntityMixin, PistonContraptionMixin, ContraptionColliderMixin: fechar ponto de chamada e origem dos bônus em contraption. Confirmar limites e defaults relevantes, consumidor final, estado/persistência e validação estática de toda a cadeia. `NO_MUTATION`; hook mutador não homologado; QA física não executada.
 
@@ -27,7 +27,7 @@ AirCurrentMixin, MechanicalPistonBlockEntityMixin, PistonContraptionMixin, Contr
 
 [Job 145889777709](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47588713599/job/145889777709), blocos CLASS/BINDING do bytecode SHA-exato. `mixin.AirCurrentMixin.apokinetics$applyImpact(F)F` @1–5 aplica adjustFanAirSpeed ao resultado de IAirCurrentSource.getSpeed()F em tickAffectedEntities (require=0). O alvo permanece entidade afetada pelo fluxo do Create, e o helper altera velocidade do ar, não velocidade permanente da entidade. `MechanicalPistonBlockEntityMixin.apokinetics$assembleWithImpactForce(PistonContraption,Level,BlockPos,Operation)Z` envolve assemble do contraption; pushPistonForceContext @4, popPistonForceContext @42/52 em saída normal/excepcional. `PistonContraptionMixin` usa adjustPistonRangeLimit nos limites de polos (collectExtensions) e fronteira inicial (addToInitialFrontier); veja Extension para composição de bônus.
 
-`ContraptionColliderMixin.apokinetics$applyImpactCollisionPush(Vec3,Level,AbstractContraptionEntity,Vec3,Entity):Vec3` @4 chama adjustContraptionCollisionPush e modifica o retorno de handleDamageFromTrain(...):Vec3 (RETURN, require=0, remap=false). O efeito observado é vetor de push, não prova de aumento de dano do trem. Ainda deve ser fechado o caminho de origem de bônus das contraptions, pontos de aplicação de adjustPistonForceLimit e comportamento relevante dos consumidores de força. Não promover hook externo; limites do host continuam explícitos.
+`ContraptionColliderMixin.apokinetics$applyImpactCollisionPush(Vec3,Level,AbstractContraptionEntity,Vec3,Entity):Vec3` @4 chama adjustContraptionCollisionPush e modifica o retorno de handleDamageFromTrain(...):Vec3 (RETURN, require=0, remap=false). O efeito observado é vetor de push, não prova de aumento de dano do trem. A origem do bônus e os consumidores restantes são documentados na terceira passagem. Não promover hook externo; limites do host continuam explícitos.
 
 ## Origem da força, chassis e vetor de contato — terceira passagem
 

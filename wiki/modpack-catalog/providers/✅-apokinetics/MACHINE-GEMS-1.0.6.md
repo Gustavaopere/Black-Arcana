@@ -134,3 +134,7 @@ O job 145889777709 concluiu SUCCESS e confirmou registros, corpos de consumidore
 ### Fechamento estático individual
 
 Conveyance e Equilibrium têm settlement e consumidores confirmados e certificados estáticos individuais registrados (2/14 observadas). Nenhuma afirmação de fechamento integral, hook mutador ou QA física.
+
+### Terceira passagem — 06/12/2026
+
+Ignition e Impact: contratos estáticos individuais certificados após revisão dos consumidores, fórmulas, persistência e contexto. Frostwork: settlement multi/solo e integração Precision/Yielding aprofundados, ainda parcial. 4/14 fichas observadas certificadas. Universo integral aberto; nenhuma alteração de runtime/hook/QA.
