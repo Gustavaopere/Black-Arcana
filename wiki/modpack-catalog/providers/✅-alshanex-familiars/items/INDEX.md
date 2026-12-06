@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 33/42.**
+**Fichas catalogadas (somente fichas detectadas): 34/42.**
 
-**Barra das fichas catalogadas:** `███████████████░░░░░ 78.6%`
+**Barra das fichas catalogadas:** `████████████████░░░░ 81.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 33/42.**
+**Homologadas para perks (somente fichas detectadas): 34/42.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████░░░░░ 78.6%`
+**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 81.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -42,7 +42,7 @@
 | ✅ | Healing Curio | [ficha/healing-curio.md](healing-curio.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Hunter Trinket | [ficha/hunter-trinket.md](hunter-trinket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Illusionist Trinket | [ficha/illusionist-trinket.md](illusionist-trinket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Invisibility Curio | [ficha/invisibility-curio.md](invisibility-curio.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invisibility Curio | [ficha/invisibility-curio.md](invisibility-curio.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Life Fruit Tier 1 | [ficha/life-fruit-tier-1.md](life-fruit-tier-1.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Life Fruit Tier 2 | [ficha/life-fruit-tier-2.md](life-fruit-tier-2.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Life Fruit Tier 3 | [ficha/life-fruit-tier-3.md](life-fruit-tier-3.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

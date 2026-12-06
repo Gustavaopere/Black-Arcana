@@ -1,6 +1,6 @@
 # Illusionist — invisibilidade de emergência do invocador
 
-**⚠️ Contrato técnico parcial — Alshanex 5.1.**
+**✅ Contrato técnico estático — Alshanex 5.1.**
 
 ## Identidade
 
@@ -12,4 +12,8 @@ Passiva independente de `net/alshanex/alshanex_familiars/entity/IllusionistPetEn
 
 ## Consumidor, limites e integração
 
-[True Invisibility](../items/invisibility-curio.md) contém consumidores já localizados de cancelamento de alvo, limpeza de goals e remoção por dano causado. Falta fechar merge/refresh e autoridade visual para não prometer 500 ticks contínuos. Fonte binária distingue a passiva do familiar do efeito homônimo do equipamento. Perks devem observar o resultado, não o tick ou tentativa. NO_MUTATION; mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED; provider_universe_closed=false.
+[True Invisibility](../items/invisibility-curio.md) contém consumidores já localizados de cancelamento de alvo, limpeza de goals e remoção por dano causado. Autoridade visual demonstrada abaixo; merge/refresh é do host, não prometer 500 ticks contínuos. Fonte binária distingue a passiva do familiar do efeito homônimo do equipamento. Perks devem observar o resultado, não o tick ou tentativa. NO_MUTATION; mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED; provider_universe_closed=false.
+
+## Consumidores de visibilidade e renderização — replay 47708945519
+
+`io/redspace/ironsspellbooks/mixin/LivingEntityMixin.irons_spellbooks$updateInvisibilityStatus(Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfo;)V` — classe SHA-256 `67648f3142b8a913bdcf80cc492ee06018ff43df7bcea6cccbdfb033fee50088`; corpo `bb08f4f6137b39b384b48cec24cc489314c1215efae0888466e37be9e3388731`: @1 cast LivingEntity, @6–12 testa TRUE_INVISIBILITY, @16–17 chama setInvisible(true). O método não demonstra por si só a remoção do flag na expiração; segue autoridade do pipeline vanilla/host. `io/redspace/ironsspellbooks/player/ClientPlayerEvents.beforeLivingRender(Lnet/neoforged/neoforge/client/event/RenderLivingEvent$Pre;)V` — classe `48fcffdcde08ac4c64548f295350cc355943023f07e58067bc12bac085f2596a`, corpo `af488163d0655704546eadaa8c4881ec08a91e2b2c3ed57310120e8477858f0b`: @0–8 exige jogador local, @13–24 exige efeito na entidade renderizada, @29–32 exige isInvisibleTo(jogador), @36–37 cancela render. Não é transparência incondicional para todo observador; a visibilidade por equipe/espectador segue o host. [Replay SHA-exato aprovado](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47708945519/job/146269860523). A cadeia de aggro e dano já registrada continua válida. A duração pedida é exata; a aceitação, substituição, expiração e reativação são do host, não um aumento aditivo garantido. QA física e homologação de hook permanecem não realizadas. NO_MUTATION.

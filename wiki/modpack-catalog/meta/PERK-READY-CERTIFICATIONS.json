@@ -13114,6 +13114,50 @@
         }
       }
     },
+    "✅-alshanex-familiars/items/invisibility-curio.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/invisibility-curio.md",
+          "reason": "Identidade, receita stock, efeito de Curio, condição de equipamento, 5 ticks, AABB 20, HP ≤25%, True Invisibility 7 ticks, atributo MAX_MANA +50, consumidor de aggro e visual."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/invisibility-curio.md",
+          "reason": "Identidade, receita stock, efeito de Curio, condição de equipamento, 5 ticks, AABB 20, HP ≤25%, True Invisibility 7 ticks, atributo MAX_MANA +50, consumidor de aggro e visual."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/invisibility-curio.md",
+          "reason": "Identidade, receita stock, efeito de Curio, condição de equipamento, 5 ticks, AABB 20, HP ≤25%, True Invisibility 7 ticks, atributo MAX_MANA +50, consumidor de aggro e visual."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/invisibility-curio.md",
+          "reason": "Identidade, receita stock, efeito de Curio, condição de equipamento, 5 ticks, AABB 20, HP ≤25%, True Invisibility 7 ticks, atributo MAX_MANA +50, consumidor de aggro e visual."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/invisibility-curio.md",
+          "reason": "Identidade, receita stock, efeito de Curio, condição de equipamento, 5 ticks, AABB 20, HP ≤25%, True Invisibility 7 ticks, atributo MAX_MANA +50, consumidor de aggro e visual. Nenhum débito de mana/item explícito nesse callback."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/invisibility-curio.md",
+          "reason": "Identidade, receita stock, efeito de Curio, condição de equipamento, 5 ticks, AABB 20, HP ≤25%, True Invisibility 7 ticks, atributo MAX_MANA +50, consumidor de aggro e visual. Autoridade nativa, sem hook mutador."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/invisibility-curio.md",
+          "reason": "Replay SHA-exato 47708945519/job 146269860523 aprovado, localizadores individuais e hashes do provider/host."
+        }
+      }
+    },
     "✅-alshanex-familiars/items/life-fruit-tier-1.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
@@ -15112,6 +15156,50 @@
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/familiologist-familiar-survival.md",
           "reason": "Sonda e selo determinístico dos três JARs publisher, com instruções JVM e verificações de recursos e anotações."
+        }
+      }
+    },
+    "✅-alshanex-familiars/systems/illusionist-owner-invisibility.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/illusionist-owner-invisibility.md",
+          "reason": "Passiva independente de Illusionist: summoner, HP <25%, distância horizontal² <400, 5 ticks, duração 500 ou 500-D, consumidor de aggro, dano e visual."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/illusionist-owner-invisibility.md",
+          "reason": "Passiva independente de Illusionist: summoner, HP <25%, distância horizontal² <400, 5 ticks, duração 500 ou 500-D, consumidor de aggro, dano e visual."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/illusionist-owner-invisibility.md",
+          "reason": "Passiva independente de Illusionist: summoner, HP <25%, distância horizontal² <400, 5 ticks, duração 500 ou 500-D, consumidor de aggro, dano e visual."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/illusionist-owner-invisibility.md",
+          "reason": "Passiva independente de Illusionist: summoner, HP <25%, distância horizontal² <400, 5 ticks, duração 500 ou 500-D, consumidor de aggro, dano e visual."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/illusionist-owner-invisibility.md",
+          "reason": "Passiva independente de Illusionist: summoner, HP <25%, distância horizontal² <400, 5 ticks, duração 500 ou 500-D, consumidor de aggro, dano e visual. Nenhum débito de mana/item explícito nesse callback."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/illusionist-owner-invisibility.md",
+          "reason": "Passiva independente de Illusionist: summoner, HP <25%, distância horizontal² <400, 5 ticks, duração 500 ou 500-D, consumidor de aggro, dano e visual. Autoridade nativa, sem hook mutador."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/illusionist-owner-invisibility.md",
+          "reason": "Replay SHA-exato 47708945519/job 146269860523 aprovado, localizadores individuais e hashes do provider/host."
         }
       }
     },

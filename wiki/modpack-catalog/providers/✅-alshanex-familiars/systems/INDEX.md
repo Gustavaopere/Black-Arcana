@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 11/21.**
+**Fichas catalogadas (somente fichas detectadas): 12/21.**
 
-**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 52.4%`
+**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 57.1%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 11/21.**
+**Homologadas para perks (somente fichas detectadas): 12/21.**
 
-**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░ 52.4%`
+**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 57.1%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -32,7 +32,7 @@
 | ✅ | Familiologist Familiar Survival | [ficha/familiologist-familiar-survival.md](familiologist-familiar-survival.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Frostling Frost Protection | [ficha/frostling-frost-protection.md](frostling-frost-protection.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Illusionist Decoy | [ficha/illusionist-decoy.md](illusionist-decoy.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Illusionist Owner Invisibility | [ficha/illusionist-owner-invisibility.md](illusionist-owner-invisibility.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Illusionist Owner Invisibility | [ficha/illusionist-owner-invisibility.md](illusionist-owner-invisibility.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Necromancer Undead Chaos | [ficha/necromancer-undead-chaos.md](necromancer-undead-chaos.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Plague Poison Cleansing | [ficha/plague-poison-cleansing.md](plague-poison-cleansing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Plague Poison Retaliation | [ficha/plague-poison-retaliation.md](plague-poison-retaliation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
