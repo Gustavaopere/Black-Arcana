@@ -21,4 +21,16 @@ Namespace de classes: `com.fishguy129.apokinetics`; os helpers de máquina citad
 
 ## Lacunas para fechamento
 
-AirCurrentMixin, ArmBlockEntityMixin, EjectorBlockEntityMixin, PulleyBlockEntityMixin e PistonContraptionMixin: bindings e limites próprios do host pendentes. Confirmar limites e defaults relevantes, consumidor final, estado/persistência e validação estática de toda a cadeia. `NO_MUTATION`; hook mutador não homologado; QA física não executada. 
+AirCurrentMixin, ArmBlockEntityMixin, EjectorBlockEntityMixin, PulleyBlockEntityMixin e PistonContraptionMixin: bindings e limites próprios do host pendentes. Confirmar limites e defaults relevantes, consumidor final, estado/persistência e validação estática de toda a cadeia. `NO_MUTATION`; hook mutador não homologado; QA física não executada.
+
+## Consumidores, geometria e fronteiras — segunda passagem
+
+[Job 145889777709](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47588713599/job/145889777709), blocos CLASS/BINDING do bytecode SHA-exato. Classes no pacote `com.fishguy129.apokinetics.mixin`.
+
+- AirCurrentMixin.apokinetics$applyExtension(F)F @1–5: substitui resultado de IAirCurrentSource.getMaxDistance()F em rebuild (require=0), usando a fonte do fluxo; não aumenta indiscriminadamente todas as distâncias.
+- ArmBlockEntityMixin.apokinetics$applyExtensionToLoadedTargetRange(I)I @5: modifica o retorno de ArmBlockEntity.getRange()I durante initInteractionPoints (require=0), logo a validação dos pontos carregados recebe o alcance ajustado.
+- EjectorBlockEntityMixin.apokinetics$setExtendedTarget(I,I,CallbackInfo)V @0–11: antes do envio de dados em setTarget, aplica launcher.clamp(adjustedMaxDistance()); a base vem de CServer.kinetics.maxEjectorDistance. Em read, apokinetics$clampLoadedTargetWithExtension(I)I transforma argumento de EntityLauncher.clamp(I)V. O limite recarregado e o limite aplicado ao alvo usam o mesmo helper; não há novo projétil próprio.
+- PulleyBlockEntityMixin ajusta Integer.intValue()I em assemble e getExtensionRange; ElevatorPulleyBlockEntityMixin ajusta o mesmo retorno em assemble (require=0). Base de configuração do host é acrescida pelo helper, sem inventar valor instalado.
+- PistonContraptionMixin altera MechanicalPistonBlock.maxAllowedPistonPoles()I em collectExtensions e Integer.intValue()I em addToInitialFrontier; ambos invocam adjustPistonRangeLimit(I)I. MechanicalPistonBlockEntityMixin envolve PistonContraption.assemble(Level,BlockPos)Z, instala contexto com pushPistonForceContext @4 e restaura em saída normal/excepcional @42/52. Impact e Extension são compostos no mesmo limite, não multiplicadores independentes de spell.
+
+ArmItemMixin/EjectorItemMixin vinculam updateCustomBlockEntityTag HEAD para restauração de sockets antes da colocação; isso não é habilidade separada. Os bindings acima resolvem os pontos enumerados na lacuna anterior; ainda faltam confirmar a cadeia de restauração de sockets e os limites relevantes de validação dos alvos do host. QA e hook externo continuam não certificados.
