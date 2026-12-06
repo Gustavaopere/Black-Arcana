@@ -2,6 +2,270 @@
   "schema_version": 1,
   "definition": "COMPLETE_PERK_READY denotes complete scoped STATIC technical catalog of one object with version, targeting applicability and bounded evidence; it NEVER certifies a mutating hook, live gameplay, installed config or provider-wide 100%.",
   "objects": {
+    "✅-aces-spell-utils/examples/example_ribbon.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_ribbon.md",
+          "reason": "aces_spell_utils:example_ribbon; ExampleRibbonItem extends Item; registro production."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_ribbon.md",
+          "reason": "use(Level,Player,InteractionHand) em lado não cliente consulta RibbonHandler.isAttached(player): se true detach, senão attach com config abaixo; retorna sidedSuccess do stack da mão em ambos lados. Handler guarda UUID→(entity,config) em mapa servidor, envia tracking+self com entity ID e attach flag; cliente substitui ou remove entrada."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_ribbon.md",
+          "reason": "ColorRamp tail→head [0x2E1A66,0x66E0FF,0xFFFFFF], LINEAR; width=0.18*EASE_OUT_QUAD(t), alpha=t, t=índice/último, tail=0 head=1; length=24 amostras por tick, additive=true. Não comprimento em blocos. Renderer usa width como deslocamento lateral por lado, miter até 2; alpha round(255*t)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_ribbon.md",
+          "reason": "Fonte player, trilha de posições no cliente, não alvo ofensivo. Tracking+self e resend StartTracking; sem hitbox, dano, alcance de combate."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_ribbon.md",
+          "reason": "Sem mana, cast, cooldown, consumo ou duração fixa de buff; attach até detach/limpeza, histórico limitado a 24 amostras."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_ribbon.md",
+          "reason": "UUID e referência de entidade no servidor, id inteiro no cliente; salto >1024 blocos² limpa histórico; remover morto/ausente, pausa não amostra; sem persistência NBT. Não criar segundo cast ou Mastery. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_ribbon.md",
+          "reason": "Fontes oficiais do pin Ace relidas conforme escopo; três fontes textuais centrais SHA-256 confrontadas com manifesto nesta transação; hash desta ficha anterior confirmado. Reuso de inventário e registry production; Sem paridade binária ou QA física."
+        }
+      }
+    },
+    "✅-aces-spell-utils/payloads/trigger_ribbon.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/trigger_ribbon.md",
+          "reason": "aces_spell_utils:trigger_ribbon; TriggerRibbonPacket implements CustomPacketPayload, registrar optional 4.0.0 playToClient."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/trigger_ribbon.md",
+          "reason": "Codec simétrico entityId int, attach bool, color count VarInt, colors int[], color easing ordinal byte, width head/tail float + easing byte, alpha head/tail float + easing byte, length VarInt, additive bool. DecoderException se count<1 ou >8, inclusive detach. handle enqueueWork: attach→RibbonManager.attach(id,config), false→detach(id)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/trigger_ribbon.md",
+          "reason": "ColorRamp cópia até 8, vazio/null→branco, accessor clone; Easing inválido→LINEAR; Curve head/tail não finitos→0, t clamp0..1, tail+(head-tail)*ease(t). RibbonConfig length clamp2..128 amostras, width endpoints clamp0..4, default width .18→0, alpha default1→0; alpha final renderer clamp round(255*alpha) 0..255. Additive bool escolhe pass."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/trigger_ribbon.md",
+          "reason": "Entity id é fonte da trilha, audiência tracking+self ou resend para novo tracker. Cliente resolve entidade por id; sem alvo ofensivo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/trigger_ribbon.md",
+          "reason": "Sem mana, dano, cooldown, cast ou custos; length não duração de spell."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/trigger_ribbon.md",
+          "reason": "Attach substitui histórico por novo ActiveRibbon; detach remove imediatamente. Client tick pausa/limpa sem level, remove entidade ausente/morta. Não deduzir entrega ou aplicar perk em callback de apresentação. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/trigger_ribbon.md",
+          "reason": "Fontes oficiais do pin Ace relidas conforme escopo; três fontes textuais centrais SHA-256 confrontadas com manifesto nesta transação; hash desta ficha anterior confirmado. Reuso de inventário e registry production; Sem paridade binária ou QA física."
+        }
+      }
+    },
+    "✅-aces-spell-utils/vfx-runtime/ribbon-attachment-tracking.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/vfx-runtime/ribbon-attachment-tracking.md",
+          "reason": "RibbonHandler / TriggerRibbonPacket / RibbonManager / ActiveRibbon / RibbonRenderer e configs RibbonConfig, Curve, ColorRamp, Easing; estado visual server/client."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/vfx-runtime/ribbon-attachment-tracking.md",
+          "reason": "Attach rejeita null/removida/cliente, ATTACHED ConcurrentHashMap UUID→entity/config, put substitui e envia tracking+self. Detach rejeita null/cliente, remove por UUID e envia false se havia entrada; isAttached/resend exigem identidade da referência. ServerTickEvent.Post pruneDead remove !isAlive, sem packet de detach explícito; ServerStopping clear; StartTracking resend para ServerPlayer. Client attach id→new ActiveRibbon, detach remove."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/vfx-runtime/ribbon-attachment-tracking.md",
+          "reason": "Length 2..128 amostras, width endpoints 0..4, alpha default1→0, color ramp 1..8, copy in/out, interpolação RGB por canal round(a+f*(b-a)) clamp0..255. Curve(t)=tail+(head-tail)*ease(clamp(t,0,1)), EASE_OUT_QUAD=t*(2-t), easing inválido→LINEAR. Client sample por tick e reinicia se distância²>1024, remove mais antigos até length; renderer interpola cabeça, ignora direção degenerada <1e-6 e ponto perto da câmera d²<1e-12, miter=min(2,1/half) com fallback 2 se half<.5; width lateral por lado, quatro vértices por segmento válido, alpha clamp0..255, dois passes additive/não additive."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/vfx-runtime/ribbon-attachment-tracking.md",
+          "reason": "Entidade fonte e audiência tracking; geometria em posições da entidade e câmera, não colisão ou raio de combate."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/vfx-runtime/ribbon-attachment-tracking.md",
+          "reason": "Sem mana/cast/cooldown/dano ou duração fixa; estado até detach/death/clear, histórico visual limitado."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/vfx-runtime/ribbon-attachment-tracking.md",
+          "reason": "Mapas não persistem, cliente não amostra pausado, limpa se level null e remove entidade ausente/morta; não há comparação explícita de identidade do ClientLevel nesse manager. Atenção reutilização de ID/dimensão e remoção silenciosa; QA física pendente. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/vfx-runtime/ribbon-attachment-tracking.md",
+          "reason": "Fontes oficiais do pin Ace relidas conforme escopo; três fontes textuais centrais SHA-256 confrontadas com manifesto nesta transação; hash desta ficha anterior confirmado. Reuso de inventário e registry production; Sem paridade binária ou QA física."
+        }
+      }
+    },
+    "✅-aces-spell-utils/examples/example_trail.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_trail.md",
+          "reason": "aces_spell_utils:example_trail; ExampleTrailItem extends Item; registry production."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_trail.md",
+          "reason": "use(Level,Player,InteractionHand) !level.isClientSide(): toggle TrailHandler.isAttached(player), detach ou attach; retorna sidedSuccess da mão em ambos lados. Handler delega a TrailManager, UUID→ActiveTrail(entity,config,lastPos). ServerTickEvent.Post chama tick/emit; ServerStoppingEvent clear."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_trail.md",
+          "reason": "TrailParticleOptions.of(0x39FF6A,1.0F), density3 partículas/tick, yOffset1 bloco, spread .05, speed0. Densidade clamp1..16, spread/speed >=0. dist²>1024: reset sem emissão; dist²<1e-6: spawnParticles count3 em to+(0,1,0); senão três chamadas count1 em lerp(from,to,(i+1)/3)+(0,1,0). TrailParticle quadSize nominal .15, lifetime14..19 ticks, alpha 1-age/lifetime, tamanho *=.96 por tick."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_trail.md",
+          "reason": "Player fonte e posição do movimento, partículas de apresentação; host MagicManager.spawnParticles usa ServerLevel.sendParticles para cada player na lista do servidor, engine decide entrega. Sem alvo ofensivo/AOE."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_trail.md",
+          "reason": "Nenhum mana, cooldown, consumo ou dano local; duração da partícula não duração do attach. Persistência só em memória."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_trail.md",
+          "reason": "Toggle não prova que cliente renderizou. Attach dura até detach/entidade não viva/clear, não substitui hit/proc; não duplicar partículas ou Mastery. QA dimension/relog e performance; NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_trail.md",
+          "reason": "Fontes oficiais do pin Ace relidas conforme escopo; três fontes textuais centrais SHA-256 confrontadas com manifesto nesta transação; hash desta ficha anterior confirmado. Reuso de inventário e registry production; host MagicManager 3.16.4 consultado: https://github.com/iron431/Irons-Spells-n-Spellbooks/blob/3d6165c75f374e2924016201699f4aa1f573baea/src/main/java/io/redspace/ironsspellbooks/capabilities/magic/MagicManager.java#L125-L127. Sem paridade binária ou QA física."
+        }
+      }
+    },
+    "✅-aces-spell-utils/particles/trail.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/particles/trail.md",
+          "reason": "aces_spell_utils:trail registry minecraft:particle_type; ASParticleRegistry.TRAIL DeferredHolder ParticleType<TrailParticleOptions>(false); AcesSpellUtils client RegisterParticleProvidersEvent registerSpriteSet(ASParticleRegistry.TRAIL.get(),TrailParticle.Provider::new)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/particles/trail.md",
+          "reason": "TrailParticleOptions extends ScalableParticleOptionsBase; CODEC MapCodec color ExtraCodecs.VECTOR3F, scale SCALE; STREAM_CODEC Vector3f e float scale; of(int rgb,float scale) usa Vec3.fromRGB24(rgb).toVector3f. Provider.createParticle(options,level,x,y,z,xSpeed,ySpeed,zSpeed) cria TrailParticle e setParticleSpeed recebido."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/particles/trail.md",
+          "reason": "Constructor RGB options.getColor x/y/z, quadSize=getScale()*0.15F, lifetime=14+random.nextInt(6) (14..19 ticks), friction .92F, hasPhysics=false, sprite por idade. tick super, setSpriteFromAge, alpha=1-age/lifetime, quadSize*=.96. Render PARTICLE_SHEET_TRANSLUCENT. Scale efetiva depende do supertipo; não presumir ausência de clamp vanilla."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/particles/trail.md",
+          "reason": "Posição e velocidade recebidas do produtor; sem targeting, hitbox de gameplay ou projétil ofensivo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/particles/trail.md",
+          "reason": "Nenhum cast, mana, dano, cooldown ou custo; lifetime da partícula visual."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/particles/trail.md",
+          "reason": "Registry/codec/provider são pontos observáveis; TrailManager produtor documentado separadamente. Não tomar partícula como hit ou proof de execução servidor. QA decode, resource sprite, scale, shader/performance. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/particles/trail.md",
+          "reason": "Fontes oficiais do pin Ace relidas conforme escopo; três fontes textuais centrais SHA-256 confrontadas com manifesto nesta transação; hash desta ficha anterior confirmado. Reuso de inventário e registry production; Sem paridade binária ou QA física."
+        }
+      }
+    },
+    "✅-aces-spell-utils/vfx-runtime/trail-manager-tick-lifecycle.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/vfx-runtime/trail-manager-tick-lifecycle.md",
+          "reason": "TrailHandler, TrailManager, TrailConfig, ActiveTrail; superfície server-side de emissão de partículas de entidades."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/vfx-runtime/trail-manager-tick-lifecycle.md",
+          "reason": "Handler attach rejeita null/removida/cliente; detach rejeita null/cliente; isAttached exige servidor e TrailManager referência idêntica. Manager ConcurrentHashMap UUID→ActiveTrail(entity,config,lastPos inicial entity.position), attach put substitui, detach remove. ServerTickEvent.Post tick percorre, remove !isAlive, emit demais; ServerStopping clear."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/vfx-runtime/trail-manager-tick-lifecycle.md",
+          "reason": "Config density 1..16, spread/speed Math.max(0,value) sem guarda finitude explícita, yOffset sem clamp. emit dist²>1024 reset lastPos sem emissão; dist²<1e-6 uma chamada count=density em to+yOffset; demais i=0..density-1 at=from.lerp(to,(i+1.0)/density), cada chamada count1, offset xyz spread, speed e force=false; lastPos=to. Host MagicManager.spawnParticles itera server.getPlayerList().getPlayers(), chama ((ServerLevel)level).sendParticles; não afirmar entrega de todos."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/vfx-runtime/trail-manager-tick-lifecycle.md",
+          "reason": "Entidade fonte e segmento entre posições, sem hitbox, dano, busca de alvo ou LOS. Partícula/escala e densidade são VFX."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/vfx-runtime/trail-manager-tick-lifecycle.md",
+          "reason": "Sem mana, cast, cooldown ou custo de gameplay; attach sem duração fixa, até detach/morte/clear."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/vfx-runtime/trail-manager-tick-lifecycle.md",
+          "reason": "State in-memory, nenhuma persistência ou guarda explícita de troca de dimensão; reset por distância não prova cleanup de troca de level com mesma posição. Não usar emit como settlement de dano. QA side/dimension/relog, densidade e performance. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/vfx-runtime/trail-manager-tick-lifecycle.md",
+          "reason": "Fontes oficiais do pin Ace relidas conforme escopo; três fontes textuais centrais SHA-256 confrontadas com manifesto nesta transação; hash desta ficha anterior confirmado. Reuso de inventário e registry production; host MagicManager 3.16.4 consultado: https://github.com/iron431/Irons-Spells-n-Spellbooks/blob/3d6165c75f374e2924016201699f4aa1f573baea/src/main/java/io/redspace/ironsspellbooks/capabilities/magic/MagicManager.java#L125-L127. Sem paridade binária ou QA física."
+        }
+      }
+    },
     "✅-aces-spell-utils/examples/example_roar.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",

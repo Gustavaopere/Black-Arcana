@@ -14,13 +14,13 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 7/8.**
+**Homologadas para perks (somente fichas detectadas): 8/8.**
 
-**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 87.5%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ todas as fichas observadas certificadas.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
@@ -29,7 +29,7 @@
 | ✅ | Trigger Chromatic Aberration | [ficha/trigger_chromatic_aberration.md](trigger_chromatic_aberration.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Trigger Dome | [ficha/trigger_dome.md](trigger_dome.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Trigger Impact Frame | [ficha/trigger_impact_frame.md](trigger_impact_frame.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Trigger Ribbon | [ficha/trigger_ribbon.md](trigger_ribbon.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Trigger Ribbon | [ficha/trigger_ribbon.md](trigger_ribbon.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Trigger Roar | [ficha/trigger_roar.md](trigger_roar.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Trigger Shake | [ficha/trigger_shake.md](trigger_shake.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
