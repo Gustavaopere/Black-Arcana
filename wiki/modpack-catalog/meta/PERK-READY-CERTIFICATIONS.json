@@ -2,6 +2,182 @@
   "schema_version": 1,
   "definition": "COMPLETE_PERK_READY denotes complete scoped STATIC technical catalog of one object with version, targeting applicability and bounded evidence; it NEVER certifies a mutating hook, live gameplay, installed config or provider-wide 100%.",
   "objects": {
+    "✅-aces-spell-utils/examples/example_dome.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_dome.md",
+          "reason": "aces_spell_utils:example_dome; ExampleDomeItem extends Item, registry production com Item.Properties() e aba dev separada."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_dome.md",
+          "reason": "use(Level,Player,InteractionHand) em ServerLevel: flat=(look.x,0,look.z); centro=player.position()+ (flat.lengthSqr()<1e-6 ? (0,0,12) : normalize(flat)*12). Invoca DomeHandler.trigger(level,center,DomeConfig.of(0xFF2020,3F,200)); retorna sidedSuccess do stack da mão em qualquer lado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_dome.md",
+          "reason": "Radius 3 blocos, duração 200 ticks, settleAt .18 e EASE_OUT_QUAD: radius(t)=3*ease(clamp((age+partialTick)/36,0,1)); casca atinge 3 em 36 ticks, pulse entra nos 20 seguintes. Shell vermelho 0xFF2020, alpha decrescente; defaults de rim/pulse/warp em ../vfx-runtime/dome-shake-coordination.md. Envia dome em raio de audiência 256 blocos; cascata shake radius 9, magnitude 1.6 graus, hold min(12,max(1,200/3))=12 ticks, fade 10. Não confundir esses raios."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_dome.md",
+          "reason": "Centro de apresentação no plano horizontal, audiência via sendToPlayersNear no mesmo ServerLevel; shake atenua por distância do viewer. Sem seleção de inimigos, LOS, colisão ou AOE de gameplay."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_dome.md",
+          "reason": "Sem cast, mana, cooldown, shrink, dano ou mutação de mundo local. Duração de dome e shake é visual; retorno sidedSuccess não comprova recebimento."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_dome.md",
+          "reason": "DomeHandler/ShakeHandler e configs reais são pontos observáveis; managers de cliente limitam 32 instâncias, limpam em mudança de nível, pausam tick. Não conectar a AbstractDomainEntity nem WorldEffectPolicy sem efeito real; NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_dome.md",
+          "reason": "Cinco fontes textuais Ace SHA-256 confrontadas com manifesto; ShakeHandler, ShakeConfig, ActiveDome, ActiveShake e managers relidos no mesmo pin. Reuso do manifesto e evidência de configuração/render da ficha dome-shake-coordination. Hash da ficha anterior confirmado."
+        }
+      }
+    },
+    "✅-aces-spell-utils/payloads/trigger_dome.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/trigger_dome.md",
+          "reason": "aces_spell_utils:trigger_dome, TriggerDomePacket implements CustomPacketPayload; playToClient protocolo optional 4.0.0."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/trigger_dome.md",
+          "reason": "write/read: pos x,y,z doubles; radius float, duration VarInt, settleAt float, growth ordinal byte; shell count VarInt + colors ints, easing byte, alpha head/tail floats + easing byte, rimPower/crownFade floats; pulse amount/speed floats; warp strength float, rows VarInt, density/rate floats. readShell rejeita count fora de 1..ColorRamp.MAX_STOPS via DecoderException. Easing.byOrdinal resolve os ordinais; records reconstroem valores. handle enqueueWork→DomeManager.spawn(pos,config)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/trigger_dome.md",
+          "reason": "DomeConfig radius .5..128, não finito→8; duration 1..1200; settleAt .01..1, não finito→.18; growth null→EASE_OUT_QUAD, shell/pulse/warp null→defaults. ActiveDome radius=radius*growth.ease(clamp(progress/settleAt,0,1)), progress=clamp((age+partialTick)/duration,0,1); expired age>=duration; settled=clamp((progress-settleAt)/.1,0,1)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/trigger_dome.md",
+          "reason": "Centro Vec3 e destinatários de DomeHandler.sendToPlayersNear(level,null,center,256,...), sem alvo ofensivo. Não há validação de finitude da posição no próprio packet."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/trigger_dome.md",
+          "reason": "Nenhum dano, mana, cooldown ou cast. Duração e geometria só apresentação; cascade shake acontece no producer, não no handle do pacote."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/trigger_dome.md",
+          "reason": "DomeManager MAX_ACTIVE=32, FIFO remove anterior, clear em troca de ClientLevel e age congelada em pause; sem persistência. Não duplicar domínio ou efeito de câmera. QA codec/render e protocolo opcional. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/trigger_dome.md",
+          "reason": "Cinco fontes textuais Ace SHA-256 confrontadas com manifesto; ShakeHandler, ShakeConfig, ActiveDome, ActiveShake e managers relidos no mesmo pin. Reuso do manifesto e evidência de configuração/render da ficha dome-shake-coordination. Hash da ficha anterior confirmado."
+        }
+      }
+    },
+    "✅-aces-spell-utils/payloads/trigger_shake.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/trigger_shake.md",
+          "reason": "aces_spell_utils:trigger_shake; TriggerShakePacket implements CustomPacketPayload, playToClient optional 4.0.0."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/trigger_shake.md",
+          "reason": "Codec simétrico pos x/y/z double, radius/magnitude float, durationTicks/fadeTicks VarInt. Decode constrói ShakeConfig; handle enqueueWork→ShakeManager.spawn(pos,config). ShakeHandler envia sendToPlayersNear no ServerLevel, raio config.radius(); overload Entity rejeita null/removida/level não servidor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/trigger_shake.md",
+          "reason": "ShakeConfig radius 1..256, não finito→16; magnitude 0..20 graus, não finito→2; hold 0..1200, fade 1..1200, factory fade=8. ActiveShake elapsed=age+partialTick; hold magnitude, depois magnitude*(1-(elapsed-hold)/fade)^2 até tail<=0. Atenuação (1-clamp(distance/radius,0,1))^2; soma de instâncias limitada 12 graus. Expira age>hold+fade."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/trigger_shake.md",
+          "reason": "Epicentro Vec3, audiência por raio e viewer distance; raio é alcance de câmera, não dano/AOE de spell. Posição não validada por codec."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/trigger_shake.md",
+          "reason": "Sem mana/cooldown/dano/cast; hold+fade são duração de câmera."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/trigger_shake.md",
+          "reason": "ShakeManager MAX_ACTIVE 32, remove mais antiga, limpa ao trocar ClientLevel e não envelhece em pause. Sem persistência. Pode ser disparado por DomeHandler; não premiar Mastery por segundo payload. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/payloads/trigger_shake.md",
+          "reason": "Cinco fontes textuais Ace SHA-256 confrontadas com manifesto; ShakeHandler, ShakeConfig, ActiveDome, ActiveShake e managers relidos no mesmo pin. Reuso do manifesto e evidência de configuração/render da ficha dome-shake-coordination. Hash da ficha anterior confirmado."
+        }
+      }
+    },
+    "✅-aces-spell-utils/vfx-runtime/impact-aberration-visual-dispatch.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/vfx-runtime/impact-aberration-visual-dispatch.md",
+          "reason": "Duas famílias de apresentação ImpactFrameHandler/ImpactFrameEffect/ImpactFrameTimeline e ChromaticAberrationHandler/ChromaticAberrationEffect/ChromaticAberrationTimeline, payloads S2C distintos."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/vfx-runtime/impact-aberration-visual-dispatch.md",
+          "reason": "Handlers aceitam ServerPlayer ou Collection<ServerPlayer> e enviam individualmente. TriggerImpactFramePacket e TriggerChromaticAberrationPacket enqueueWork para respectivos Effect.trigger; cada effect tem uma timeline estática. Tick avança elapsed e fecha chain inativa; process somente se active && !failed, ensureChain cria/redimensiona PostChain, aplica uniforms, desliga blend/depth, resetTextureMatrix, process(partialTick) e main.bindWrite(true)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/vfx-runtime/impact-aberration-visual-dispatch.md",
+          "reason": "Impact producer defaults threshold .5, flicker 3, aberration 0; clamps floats 0..1, ticks>=1. Timeline d=clamp(duration,1,1200), p=clamp(flicker,1,max(1,d/3)); invert t>=p && t<2p; intensidade plena t<3p, fade até d (0 se 3p>=d); aberration strength*currentIntensity/intensity se intensity>0. Chromatic producer clamp strength 0..1, ticks>=1; timeline d 1..1200, strength max(0,s) sem teto (NaN→0), hold progress<.5 e fade linear após. Impact NaN→0/.5/0. RGB ints /255; shaders/impact_frame.json e shaders/chromatic_aberration.json."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/vfx-runtime/impact-aberration-visual-dispatch.md",
+          "reason": "Tela do destinatário, sem alvo ofensivo, LOS, geometria de combate ou entidade atingida."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/vfx-runtime/impact-aberration-visual-dispatch.md",
+          "reason": "Nenhum custo, mana, cast, cooldown ou dano; tick visual não liquida gameplay."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/vfx-runtime/impact-aberration-visual-dispatch.md",
+          "reason": "Cada trigger substitui estado anterior da mesma timeline, sem stack por caster. ensureChain IOException/RuntimeException marca failed=true, sem reset local; fechamento chain não limpa failed. Fronteira de apresentação, não hook de hit. QA shader, concorrência, lifecycle e acessibilidade; NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/vfx-runtime/impact-aberration-visual-dispatch.md",
+          "reason": "Reuso das fontes SHA-256 verificadas nos lotes 16 e 17, incluindo ambos os efeitos e timelines; hash desta ficha anterior confirmado."
+        }
+      }
+    },
     "✅-aces-spell-utils/examples/example_chromatic_aberration.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",

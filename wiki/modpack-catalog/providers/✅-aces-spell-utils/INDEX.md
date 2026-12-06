@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 90/118.**
+**Homologadas para perks (somente fichas detectadas): 94/118.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████░░░░░ 76.3%`
+**Barra dos contratos técnicos estáticos:** `███████████████░░░░░ 79.7%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -61,7 +61,7 @@
 | ✅ | Example Armor Material | [examples/example_armor_material.md](examples/example_armor_material.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Chromatic Aberration | [examples/example_chromatic_aberration.md](examples/example_chromatic_aberration.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Curio | [examples/example_curio.md](examples/example_curio.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Example Dome | [examples/example_dome.md](examples/example_dome.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Example Dome | [examples/example_dome.md](examples/example_dome.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Gun | [examples/example_gun.md](examples/example_gun.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Imbue Curio | [examples/example_imbue_curio.md](examples/example_imbue_curio.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Imbue Staff | [examples/example_imbue_staff.md](examples/example_imbue_staff.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -86,11 +86,11 @@
 | ✅ | Add Shader Effect | [payloads/add_shader_effect.md](payloads/add_shader_effect.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Remove Shader Effect | [payloads/remove_shader_effect.md](payloads/remove_shader_effect.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Trigger Chromatic Aberration | [payloads/trigger_chromatic_aberration.md](payloads/trigger_chromatic_aberration.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Trigger Dome | [payloads/trigger_dome.md](payloads/trigger_dome.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Trigger Dome | [payloads/trigger_dome.md](payloads/trigger_dome.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Trigger Impact Frame | [payloads/trigger_impact_frame.md](payloads/trigger_impact_frame.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Trigger Ribbon | [payloads/trigger_ribbon.md](payloads/trigger_ribbon.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Trigger Roar | [payloads/trigger_roar.md](payloads/trigger_roar.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Trigger Shake | [payloads/trigger_shake.md](payloads/trigger_shake.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Trigger Shake | [payloads/trigger_shake.md](payloads/trigger_shake.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Accursed | [rarities/accursed.md](rarities/accursed.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Aquatic | [rarities/aquatic.md](rarities/aquatic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Arid | [rarities/arid.md](rarities/arid.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -138,7 +138,7 @@
 | ✅ | Spell Slash Like Spell | [tags/spell-slash_like_spell.md](tags/spell-slash_like_spell.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Spell Stomp Like Spell | [tags/spell-stomp_like_spell.md](tags/spell-stomp_like_spell.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dome Shake Coordination | [vfx-runtime/dome-shake-coordination.md](vfx-runtime/dome-shake-coordination.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Impact Aberration Visual Dispatch | [vfx-runtime/impact-aberration-visual-dispatch.md](vfx-runtime/impact-aberration-visual-dispatch.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Impact Aberration Visual Dispatch | [vfx-runtime/impact-aberration-visual-dispatch.md](vfx-runtime/impact-aberration-visual-dispatch.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ribbon Attachment Tracking | [vfx-runtime/ribbon-attachment-tracking.md](vfx-runtime/ribbon-attachment-tracking.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Roar Notification Routing | [vfx-runtime/roar-notification-routing.md](vfx-runtime/roar-notification-routing.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Trail Manager Tick Lifecycle | [vfx-runtime/trail-manager-tick-lifecycle.md](vfx-runtime/trail-manager-tick-lifecycle.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -151,15 +151,15 @@
 | ✅ | Attributes | 19/19 (100.0%) | 18 | [Abrir índice](attributes/INDEX.md) |
 | ✅ | Config | 5/5 (100.0%) | 5 | [Abrir índice](config/INDEX.md) |
 | ✅ | Damage Types | 3/3 (100.0%) | 3 | [Abrir índice](damage-types/INDEX.md) |
-| ✅ | Examples | 28/28 (100.0%) | 19 | [Abrir índice](examples/INDEX.md) |
+| ✅ | Examples | 28/28 (100.0%) | 20 | [Abrir índice](examples/INDEX.md) |
 | ✅ | Mixins | 2/2 (100.0%) | 2 | [Abrir índice](mixins/INDEX.md) |
 | ✅ | Particles | 1/1 (100.0%) | 0 | [Abrir índice](particles/INDEX.md) |
-| ✅ | Payloads | 8/8 (100.0%) | 4 | [Abrir índice](payloads/INDEX.md) |
+| ✅ | Payloads | 8/8 (100.0%) | 6 | [Abrir índice](payloads/INDEX.md) |
 | ✅ | Rarities | 8/8 (100.0%) | 8 | [Abrir índice](rarities/INDEX.md) |
 | ✅ | Schools | 3/3 (100.0%) | 3 | [Abrir índice](schools/INDEX.md) |
 | ✅ | Systems | 21/21 (100.0%) | 13 | [Abrir índice](systems/INDEX.md) |
 | ✅ | Tags | 14/14 (100.0%) | 14 | [Abrir índice](tags/INDEX.md) |
-| ✅ | Vfx Runtime | 5/5 (100.0%) | 0 | [Abrir índice](vfx-runtime/INDEX.md) |
+| ✅ | Vfx Runtime | 5/5 (100.0%) | 1 | [Abrir índice](vfx-runtime/INDEX.md) |
 
 ## Critério do ✅
 

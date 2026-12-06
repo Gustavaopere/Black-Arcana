@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 19/28.**
+**Homologadas para perks (somente fichas detectadas): 20/28.**
 
-**Barra dos contratos técnicos estáticos:** `█████████████░░░░░░░ 67.9%`
+**Barra dos contratos técnicos estáticos:** `██████████████░░░░░░ 71.4%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -33,7 +33,7 @@
 | ✅ | Example Armor Material | [ficha/example_armor_material.md](example_armor_material.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Chromatic Aberration | [ficha/example_chromatic_aberration.md](example_chromatic_aberration.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Curio | [ficha/example_curio.md](example_curio.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Example Dome | [ficha/example_dome.md](example_dome.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Example Dome | [ficha/example_dome.md](example_dome.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Gun | [ficha/example_gun.md](example_gun.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Imbue Curio | [ficha/example_imbue_curio.md](example_imbue_curio.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Imbue Staff | [ficha/example_imbue_staff.md](example_imbue_staff.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
