@@ -289,6 +289,9 @@ def next_contract_discovery(args):
         'block/RitualAutomatorBlock', 'network/ServerboundSetAutomatorRecipePacket',
         'network/ServerboundAssignAutomatorFamiliarPacket', 'setup/PayloadHandler',
         'util/familiars/AlshanexFamiliarManager', 'util/TunesCompat', 'AlshanexFamiliarsMod',
+        'block/ScrollRerollStationBlock', 'block/entity/ScrollRerollStationBlockEntity',
+        'util/reroll/ArchmageRerollHelper', 'util/reroll/RerollStationActions', 'util/reroll/SpellFilter',
+        'network/ServerboundRerollAssignPacket', 'network/ServerboundRerollFilterPacket',
         'item/armor/FamiliarArmorItem', 'item/armor/FamiliarLinkedArmorItem',
         'item/consumables/BrokenShield', 'item/consumables/LifeGem', 'item/consumables/RustyHelmet',
         'item/consumables/StrangeMushroom', 'item/TinyTotem', 'item/PandoraBox', 'item/MonocleItem',
@@ -323,7 +326,7 @@ def next_contract_discovery(args):
                   'capabilities/magic/MagicManager', 'api/magic/MagicData',
                   'capabilities/magic/SyncedSpellData', 'entity/mobs/goals/WizardAttackGoal', 'api/spells/SchoolType',
                   'entity/mobs/goals/WarlockAttackGoal', 'entity/mobs/wizards/GenericAnimatedWarlockAttackGoal', 'entity/mobs/goals/WizardSupportGoal', 'entity/mobs/goals/FindSupportableTargetGoal', 'item/weapons/StaffItem', 'api/item/weapons/ExtendedSwordItem'}
-    host_tokens = (b'COOLDOWN_REDUCTION', b'EVASION', b'TRUE_INVISIBILITY', b'OAKSKIN', b'MANA_REGEN', b'regenPlayerMana', b'HEARTSTOP', b'ECHOING_STRIKES', b'SPIDER_ASPECT')
+    host_tokens = (b'COOLDOWN_REDUCTION', b'EVASION', b'TRUE_INVISIBILITY', b'OAKSKIN', b'MANA_REGEN', b'regenPlayerMana', b'HEARTSTOP', b'ECHOING_STRIKES', b'SPIDER_ASPECT', b'CHARGED')
     lib_tokens = (b'getFamiliarsResist', b'getTrinket', b'getFamiliarTrinket', b'createAttackGoal', b'getOriginalQualityValues', b'canFamiliarBlock', b'getIsBlocking', b'AbstractFamiliarTotem', b'ShrinkingRecipe', b'getEnragedStacks', b'HEARTSTOP', b'SOUL_LINK', b'SELECTED_FAMILIARS', b'BLUEBERRY', b'crystal_berry', b'memory_fragment', b'MEMORY_FRAGMENT', b'MYSTERIOUS_ORB', b'mysterious_orb', b'updateMultiSelectionCurio', b'findAndClearAllMultiSelectionCurio')
     consumer_re = re.compile(r'(?i)(trinket|quality|createattackgoal|spellpower|spellresist|castspell|manaregen|mana_regen|evasion|oakskin|true_invisibility|trueinvisibility|regenplayermana|entitypowermultiplier|canfamiliarblock|getisblocking|abstractfamiliartotem|shrinkingrecipe)')
     for label, jar, prefix in (('provider', args.alshanex, BASE),
@@ -342,7 +345,7 @@ def next_contract_discovery(args):
                 is_pet = label == 'provider' and re.fullmatch(r'entity/[^/$]+PetEntity', rel)
                 is_curio = label == 'provider' and re.fullmatch(r'item/curios/[^/$]+', rel)
                 is_trinket_base = label == 'library' and 'trinket' in rel.lower() and rel.startswith('item/')
-                is_host_effect = label == 'host' and bool(re.search(r'(?i)(evasion|oakskin|trueinvisibility|heartstop|echoingstrikes|spideraspect)', rel))
+                is_host_effect = label == 'host' and bool(re.search(r'(?i)(evasion|oakskin|trueinvisibility|heartstop|echoingstrikes|spideraspect|charged)', rel))
                 is_host_cooldown = (label == 'host' and not rel.startswith(('item/', 'datagen/'))
                                     and (is_host_effect or any(t in raw for t in host_tokens)))
                 is_lib_consumer = label == 'library' and any(t in raw for t in lib_tokens)

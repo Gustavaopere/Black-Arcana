@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 73/96.**
+**Fichas catalogadas (somente fichas detectadas): 73/98.**
 
-**Barra das fichas catalogadas:** `███████████████░░░░░ 76.0%`
+**Barra das fichas catalogadas:** `██████████████░░░░░░ 74.5%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 73/96.**
+**Homologadas para perks (somente fichas detectadas): 73/98.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████░░░░░ 76.0%`
+**Barra dos contratos técnicos estáticos:** `██████████████░░░░░░ 74.5%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -100,6 +100,7 @@
 | ✅ | Dragon Warrior Regeneration | [systems/dragon-warrior-regeneration.md](systems/dragon-warrior-regeneration.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Druid Bonemeal | [systems/druid-bonemeal.md](systems/druid-bonemeal.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Druid Breeding | [systems/druid-breeding.md](systems/druid-breeding.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Enderman Teleport Suppression | [systems/enderman-teleport-suppression.md](systems/enderman-teleport-suppression.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiologist Attribute Sharing | [systems/familiologist-attribute-sharing.md](systems/familiologist-attribute-sharing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiologist Familiar Survival | [systems/familiologist-familiar-survival.md](systems/familiologist-familiar-survival.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Frostling Frost Protection | [systems/frostling-frost-protection.md](systems/frostling-frost-protection.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -116,6 +117,7 @@
 | ✅ | Ritual Automator | [systems/ritual-automator.md](systems/ritual-automator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Scorcher Fire Resistance | [systems/scorcher-fire-resistance.md](systems/scorcher-fire-resistance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Scorcher Fire Retaliation | [systems/scorcher-fire-retaliation.md](systems/scorcher-fire-retaliation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Scroll Reroll Station Operation | [systems/scroll-reroll-station-operation.md](systems/scroll-reroll-station-operation.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Summoner Sculk Shrieker | [systems/summoner-sculk-shrieker.md](systems/summoner-sculk-shrieker.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Summoner Vision Protection | [systems/summoner-vision-protection.md](systems/summoner-vision-protection.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
@@ -126,7 +128,7 @@
 | ⚠️ | Items | 35/42 (83.3%) | 35 | [Abrir índice](items/INDEX.md) |
 | ✅ | Rituals | 19/19 (100.0%) | 19 | [Abrir índice](rituals/INDEX.md) |
 | ✅ | Spells | 7/7 (100.0%) | 7 | [Abrir índice](spells/INDEX.md) |
-| ⚠️ | Systems | 12/28 (42.9%) | 12 | [Abrir índice](systems/INDEX.md) |
+| ⚠️ | Systems | 12/30 (40.0%) | 12 | [Abrir índice](systems/INDEX.md) |
 
 ## Critério do ✅
 

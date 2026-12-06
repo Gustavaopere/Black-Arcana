@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 12/28.**
+**Fichas catalogadas (somente fichas detectadas): 12/30.**
 
-**Barra das fichas catalogadas:** `████████░░░░░░░░░░░░ 42.9%`
+**Barra das fichas catalogadas:** `████████░░░░░░░░░░░░ 40.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 12/28.**
+**Homologadas para perks (somente fichas detectadas): 12/30.**
 
-**Barra dos contratos técnicos estáticos:** `████████░░░░░░░░░░░░ 42.9%`
+**Barra dos contratos técnicos estáticos:** `████████░░░░░░░░░░░░ 40.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -30,6 +30,7 @@
 | ✅ | Dragon Warrior Regeneration | [ficha/dragon-warrior-regeneration.md](dragon-warrior-regeneration.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Druid Bonemeal | [ficha/druid-bonemeal.md](druid-bonemeal.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Druid Breeding | [ficha/druid-breeding.md](druid-breeding.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Enderman Teleport Suppression | [ficha/enderman-teleport-suppression.md](enderman-teleport-suppression.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiologist Attribute Sharing | [ficha/familiologist-attribute-sharing.md](familiologist-attribute-sharing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiologist Familiar Survival | [ficha/familiologist-familiar-survival.md](familiologist-familiar-survival.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Frostling Frost Protection | [ficha/frostling-frost-protection.md](frostling-frost-protection.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -46,6 +47,7 @@
 | ✅ | Ritual Automator | [ficha/ritual-automator.md](ritual-automator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Scorcher Fire Resistance | [ficha/scorcher-fire-resistance.md](scorcher-fire-resistance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Scorcher Fire Retaliation | [ficha/scorcher-fire-retaliation.md](scorcher-fire-retaliation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Scroll Reroll Station Operation | [ficha/scroll-reroll-station-operation.md](scroll-reroll-station-operation.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Summoner Sculk Shrieker | [ficha/summoner-sculk-shrieker.md](summoner-sculk-shrieker.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Summoner Vision Protection | [ficha/summoner-vision-protection.md](summoner-vision-protection.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
