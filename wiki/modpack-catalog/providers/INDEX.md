@@ -8,7 +8,7 @@
 
 **Fichas catalogadas (somente fichas detectadas): 1102/2715.**
 
-**Barra das fichas catalogadas:** `████████░░░░░░░░░░░░ 40.5%`
+**Barra das fichas catalogadas:** `████████░░░░░░░░░░░░ 40.6%`
 
 **Escopo:** pastas atuais de providers; a modlist pode conter outros mods/sistemas ainda não representados. Objetos ausentes do catálogo não são presumidos inexistentes.
 
