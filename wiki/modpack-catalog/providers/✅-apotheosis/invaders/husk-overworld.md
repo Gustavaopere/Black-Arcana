@@ -1,6 +1,14 @@
 # Husk Overworld — Invader
 
-**⚠️ Contrato técnico parcial — Apotheosis 8.9.0.**
+**✅ Contrato técnico estático — Apotheosis 8.9.0, fonte pinada e identidade física prévia, sem nova paridade binária comprovada.**
+
+## Contrato vigente — 8.9.0
+
+[JSON da release](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/generated/resources/data/apotheosis/apothic_invaders/overworld/husk.json), blob `f3ac28c6ecced81a81ba227d7e969d8bbad1e6ec`; JAR 8.9.0 previamente observado SHA-1 `2d8b59070a221bcc2e3ea08b3b48cbf034b77c71`, SHA-256 `23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e`. Minecraft 1.21.1 / NeoForge 21.1.250 / Java 21; AA 2.11.0, Placebo 9.9.4. Modlist publicada ainda declara 8.8.0; contrato da fonte 8.9.0, não verificação atual da instalação. [Dossiê de ataques nativos e gear melee](../INVADERS-MELEE-CASTERS-8.9.0.md), [cadeia compartilhada e loot](../INVADERS-RANGED-8.9.0.md), [geração](../INVADERS-8.9.0.md), [gear Pinnacle](../ELITES-8.9.0.md).
+
+Husk: melee base3, 20 ticks e visão; Hunger I condicional à mão principal vazia e hit bem-sucedido (140*(int)localDifficulty ticks); não queima ao sol e converte em Zombie sob água. Restrição Overworld e peso50/q.1 Frontier+, distinta da variante seca.
+
+Custo de mana/charges próprio N/A. O perfil não cria spell separado: geração, atributos, equipamento, status e ataques são consumidos pelo provider/host, com eventos e limites indicados no dossiê. Não simular dano ou alvo em paralelo. NO_MUTATION / fail-closed.
 
 ## Identidade e proveniência
 
@@ -70,6 +78,6 @@ Efeitos `[{"amplifier":1,"effect":"minecraft:fire_resistance"}]`; duração soli
 
 Invader.initBoss marca apoth.boss/apoth.boss.rarity, restaura vida, glow condicional, equipamento e appendBonusLoot. AutoAggro define target inicial se configurado; jogador de contexto não é owner de dano. Pontos observáveis: trySpawnInvader, createBoss/initBoss, RandomAttributeModifier.apply, modifyBossItem. NO_MUTATION.
 
-## Lacunas e validação
+## Validação e limites
 
-JSON oficial lido e comparado por blob com a versão anterior. Falta fechar consumidor de ataque/IA de `minecraft:husk`, alcance, dano, tipo, autoria, status, projétil e cooldown quando aplicáveis, gear/loot e atributos específicos. Não certificada. Sem QA física, hook NOT_VERIFIED, QA NOT_TESTED.
+JSON idêntico entre releases; consumidores e fronteiras do contrato 8.9.0 rastreados em fonte pinada. Não se certifica IA externa, configuração carregada, transferência de dados em conversões, dano efetivamente aceito ou hook mutador. `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY` / `STATIC_TECHNICAL_CATALOG_ONLY` / `NO_MUTATION` / `NOT_VERIFIED` / `NOT_TESTED`.

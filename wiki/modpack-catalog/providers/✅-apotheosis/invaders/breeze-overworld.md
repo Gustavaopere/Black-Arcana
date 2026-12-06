@@ -1,6 +1,14 @@
 # Breeze Overworld — Invader
 
-**⚠️ Contrato técnico parcial — Apotheosis 8.8.0.**
+**✅ Contrato técnico estático — Apotheosis 8.9.0, fonte pinada e identidade física prévia, sem nova paridade binária comprovada.**
+
+## Contrato vigente — 8.9.0
+
+[JSON da release](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/generated/resources/data/apotheosis/apothic_invaders/overworld/breeze.json), blob `3392752a0ba467ff66db55607dd2d7ff4ec3accb`; JAR 8.9.0 previamente observado SHA-1 `2d8b59070a221bcc2e3ea08b3b48cbf034b77c71`, SHA-256 `23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e`. Minecraft 1.21.1 / NeoForge 21.1.250 / Java 21; AA 2.11.0, Placebo 9.9.4. Modlist publicada ainda declara 8.8.0; contrato da fonte 8.9.0, não verificação atual da instalação. [Dossiê de ataques nativos e gear melee](../INVADERS-MELEE-CASTERS-8.9.0.md), [cadeia compartilhada e loot](../INVADERS-RANGED-8.9.0.md), [geração](../INVADERS-8.9.0.md), [gear Pinnacle](../ELITES-8.9.0.md).
+
+Breeze: WindCharge nativa, distância² estritamente entre 4 e 256, carga 15 ticks, recuperação 4, cooldown de término 10, velocidade .7 e divergência 5−4*difficultyId. Dano direto 1, multiplicador vivo PROJECTILE_DAMAGE isolado 3.25–5.15; explosão power 3, sem dano de explosão pelo comportamento stock, empurrão com alcance nominal 6 e exposição. COLD_DAMAGE 30–40 não é somado ao impacto do projétil. Owner Breeze; alvo e deflexão condicionados pelo host.
+
+Custo de mana/charges próprio N/A. O perfil não cria spell separado: geração, atributos, equipamento, status e ataques são consumidos pelo provider/host, com eventos e limites indicados no dossiê. Não simular dano ou alvo em paralelo. NO_MUTATION / fail-closed.
 
 ## Identidade e proveniência
 
@@ -31,8 +39,8 @@ Efeitos: `minecraft:fire_resistance` amplifier 1, chance 1, ambient true, visibl
 
 ## Autoria, persistência e interoperabilidade
 
-Invader.initBoss aplica modificadores permanentes com ID do perfil e índice, marca apoth.boss/apoth.boss.rarity, vida máxima, glow condicional, equipamento e bônus loot. Contexto de jogador não comprova owner de dano. AutoAggro define target inicial condicional. Dano, alcance, projétil, AOE, velocidade, cooldown de ataque e atribuição nativos ainda não comprovados para este perfil, exceto parâmetros de inicialização acima. Pontos observáveis: trySpawnInvader, getRandomItem, createBoss/initBoss, RandomAttributeModifier.apply, modifyBossItem. NO_MUTATION / fail-closed.
+Invader.initBoss aplica modificadores permanentes com ID do perfil e índice, marca apoth.boss/apoth.boss.rarity, vida máxima, glow condicional, equipamento e bônus loot. Contexto de jogador não comprova owner de dano. AutoAggro define target inicial condicional. Cadeia causal e limites dos ataques nativos constam no contrato vigente e no dossiê atual. Pontos observáveis: trySpawnInvader, getRandomItem, createBoss/initBoss, RandomAttributeModifier.apply, modifyBossItem. NO_MUTATION / fail-closed.
 
-## Validação e pendências
+## Validação e limites
 
-JSON confrontado com Invader/BossStats e geração na fonte pinada. Lacuna material: WindCharge, impacto/explosão/knockback, owner e consumidor cold_damage/projectile_damage. Pendências comuns no dossiê. Sem certificação nova; PINNED_SOURCE_WITH_RELEASE_SHA_ONLY; sem releitura física, hook NOT_VERIFIED, QA NOT_TESTED.
+JSON idêntico entre releases; consumidores e fronteiras do contrato 8.9.0 rastreados em fonte pinada. Não se certifica IA externa, configuração carregada, transferência de dados em conversões, dano efetivamente aceito ou hook mutador. `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY` / `STATIC_TECHNICAL_CATALOG_ONLY` / `NO_MUTATION` / `NOT_VERIFIED` / `NOT_TESTED`.
