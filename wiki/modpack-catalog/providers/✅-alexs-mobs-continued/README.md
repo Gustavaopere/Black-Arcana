@@ -1,6 +1,8 @@
-# Alex's Mobs Continued — 2.1.13
+# Alex's Mobs Continued — 2.1.13 / 2.3.0
 
-Status: `⚠️ HISTORICAL PUBLISHER SCOPE DOCUMENTED / SIBLING MAIN MODLIST ENTRY RECONFIRMED AT 2.1.13 / PHYSICAL ARTIFACT DIVERGENCE 2.3.0 REGISTERED / PHYSICAL RUNTIME QA NOT TESTED / 3 SUPERNATURAL ROOTS IN OBSERVED ARTIFACT / 3 OF 3 STATIC CONTRACTS CERTIFIED IN OBSERVED SCOPE / PROVIDER UNIVERSE NOT CLOSED / NO_MUTATION`
+Status: `⚠️ 18/38 STATIC CONTRACTS IN OBSERVED SCOPE / PUBLISHER 2.3.0 MATCHES HISTORICAL PHYSICAL FINGERPRINT / MODLIST 2.1.13 / PROVIDER UNIVERSE NOT CLOSED / NO_MUTATION`
+
+**Estado vigente da branch (05/12/2026):** 38 fichas observadas, 18 certificados: 8 primários 2.3.0 e 10 primários 2.1.13 (com prova 2.3.0 também retida nas fichas). 12 ações, 19 efeitos, 4 encantamentos, 2 tipos de dano e 1 poção própria de efeito vanilla. A modlist publicada seleciona 2.1.13: não transportar certificados entre versões sem prova. [Índice](INDEX.md) · [Evidência e continuidade](ARTIFACT-VERSION-DIVERGENCE-2.3.0.md). Universo aberto, sem hooks ou QA física homologados.
 
 ## Identidade registrada na modlist atual do sibling
 
@@ -139,3 +141,7 @@ O [mapa de operandos e decisões SHA-exatas](EXACT-CONTROL-OPERANDS-2.1.13.md) d
 ## Divergência de artefato físico (2026-11-29)
 
 A instalação local autorizada contém `alexsmobs-2.3.0-neoforge-1.21.1.jar` (SHA-1 `334e83466ebbe1f9261cbe0a313066142c283472`, SHA-256 `6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898`), enquanto a modlist do sibling registra 2.1.13. A divergência foi registrada em [ARTIFACT-VERSION-DIVERGENCE-2.3.0.md](ARTIFACT-VERSION-DIVERGENCE-2.3.0.md) com hashes, metadados e continuidade de offsets nos pontos auditados. As certificações permanecem ancoradas no artefato 2.1.13; valores de release do 2.3.0 não foram transportados para as fichas, nenhuma raiz adicional foi contada e o universo do provider não foi fechado.
+
+## Estado atual do recorte 2.3.0 — 05/12/2026
+
+[Índice atualizado](INDEX.md): 15/37 certificados estáticos observados (11 ações, 4 efeitos); 19/19 registros MobEffect com ficha, quatro encantamentos e dois tipos de dano documentados. Lacunas materiais mantidas nas 22 fichas parciais. O inventário anterior de três raízes sobrenaturais é histórico e não equivale ao recorte atual. [Evidência e continuidade](ARTIFACT-VERSION-DIVERGENCE-2.3.0.md). Universo aberto, sem merge parcial.

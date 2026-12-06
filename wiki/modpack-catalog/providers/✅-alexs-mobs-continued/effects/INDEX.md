@@ -1,0 +1,49 @@
+# Índice do catálogo — Alexs Mobs Continued / Effects
+
+> Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
+
+**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+
+**Fichas catalogadas (somente fichas detectadas): 6/19.**
+
+**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 31.6%`
+
+**Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
+
+**Homologadas para perks (somente fichas detectadas): 6/19.**
+
+**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 31.6%`
+
+**Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
+
+**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+
+| Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
+|---|---|---|---|---|---|
+| ✅ | Bug Pheromones | [ficha/bug-pheromones.md](bug-pheromones.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Clinging | [ficha/clinging.md](clinging.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Debilitating Sting | [ficha/debilitating-sting.md](debilitating-sting.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Earthquake | [ficha/earthquake.md](earthquake.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Ender Flu | [ficha/ender-flu.md](ender-flu.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Exsanguination | [ficha/exsanguination.md](exsanguination.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Fear | [ficha/fear.md](fear.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Fleet Footed | [ficha/fleet-footed.md](fleet-footed.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Knockback Resistance | [ficha/knockback-resistance.md](knockback-resistance.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Lava Vision | [ficha/lava-vision.md](lava-vision.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Mosquito Repellent | [ficha/mosquito-repellent.md](mosquito-repellent.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Oiled | [ficha/oiled.md](oiled.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Orcas Might | [ficha/orcas-might.md](orcas-might.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Poison Resistance | [ficha/poison-resistance.md](poison-resistance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Power Down | [ficha/power-down.md](power-down.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Soulsteal | [ficha/soulsteal.md](soulsteal.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sunbird Blessing | [ficha/sunbird-blessing.md](sunbird-blessing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Sunbird Curse | [ficha/sunbird-curse.md](sunbird-curse.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Tigers Blessing | [ficha/tigers-blessing.md](tigers-blessing.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+
+## Critério do ✅
+
+**Catálogo:** fichas cobertas por fechamento validado de fonte/artefato no manifesto alfabético, ou por certificado técnico individual. O ✅ de uma subpasta cobre apenas seu recorte; o provider exige prova de escopo fechado.
+
+**Contrato estático:** somente fichas individualmente auditadas no manifesto [PERK-READY-CERTIFICATIONS.json](../../../meta/PERK-READY-CERTIFICATIONS.json) recebem ✅ nessa coluna, exigindo identidade, comportamento, parâmetros, targeting, custos, boundary de integração e validação documentados. Hook inseguro ou desconhecido nunca é presumido. Hooks e QA exigem seus próprios estados verificados no certificado, sem promoção a partir do catálogo.
+
+Arquivos técnicos de apoio e inventários agregados continuam relevantes, mas não são contabilizados como objetos concluídos. O algoritmo deve ser revisado por provider antes de declarar universo fechado.
