@@ -14,28 +14,28 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 5/14.**
+**Homologadas para perks (somente fichas detectadas): 14/14.**
 
-**Barra dos contratos técnicos estáticos:** `███████░░░░░░░░░░░░░ 35.7%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
 | ✅ | Entity Type Boss Like Entities | [ficha/entity_type-boss_like_entities.md](entity_type-boss_like_entities.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Entity Type Mana Rend Whitelist | [ficha/entity_type-mana_rend_whitelist.md](entity_type-mana_rend_whitelist.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Entity Type Mana Steal Whitelist | [ficha/entity_type-mana_steal_whitelist.md](entity_type-mana_steal_whitelist.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Item Hydro Focus | [ficha/item-hydro_focus.md](item-hydro_focus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Item Hydro Runes | [ficha/item-hydro_runes.md](item-hydro_runes.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Item Hydro Upgrade Orbs | [ficha/item-hydro_upgrade_orbs.md](item-hydro_upgrade_orbs.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Item Ritual Focus | [ficha/item-ritual_focus.md](item-ritual_focus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Item Ritual Runes | [ficha/item-ritual_runes.md](item-ritual_runes.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Item Ritual Upgrade Orbs | [ficha/item-ritual_upgrade_orbs.md](item-ritual_upgrade_orbs.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Item Technomancy Focus | [ficha/item-technomancy_focus.md](item-technomancy_focus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Item Technomancy Runes | [ficha/item-technomancy_runes.md](item-technomancy_runes.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Item Technomancy Upgrade Orbs | [ficha/item-technomancy_upgrade_orbs.md](item-technomancy_upgrade_orbs.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Item Hydro Focus | [ficha/item-hydro_focus.md](item-hydro_focus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Item Hydro Runes | [ficha/item-hydro_runes.md](item-hydro_runes.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Item Hydro Upgrade Orbs | [ficha/item-hydro_upgrade_orbs.md](item-hydro_upgrade_orbs.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Item Ritual Focus | [ficha/item-ritual_focus.md](item-ritual_focus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Item Ritual Runes | [ficha/item-ritual_runes.md](item-ritual_runes.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Item Ritual Upgrade Orbs | [ficha/item-ritual_upgrade_orbs.md](item-ritual_upgrade_orbs.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Item Technomancy Focus | [ficha/item-technomancy_focus.md](item-technomancy_focus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Item Technomancy Runes | [ficha/item-technomancy_runes.md](item-technomancy_runes.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Item Technomancy Upgrade Orbs | [ficha/item-technomancy_upgrade_orbs.md](item-technomancy_upgrade_orbs.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Spell Slash Like Spell | [ficha/spell-slash_like_spell.md](spell-slash_like_spell.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Spell Stomp Like Spell | [ficha/spell-stomp_like_spell.md](spell-stomp_like_spell.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 

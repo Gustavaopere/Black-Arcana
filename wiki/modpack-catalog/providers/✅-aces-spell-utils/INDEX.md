@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 26/118.**
+**Homologadas para perks (somente fichas detectadas): 35/118.**
 
-**Barra dos contratos técnicos estáticos:** `████░░░░░░░░░░░░░░░░ 22.0%`
+**Barra dos contratos técnicos estáticos:** `█████░░░░░░░░░░░░░░░ 29.7%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -126,15 +126,15 @@
 | ✅ | Entity Type Boss Like Entities | [tags/entity_type-boss_like_entities.md](tags/entity_type-boss_like_entities.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Entity Type Mana Rend Whitelist | [tags/entity_type-mana_rend_whitelist.md](tags/entity_type-mana_rend_whitelist.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Entity Type Mana Steal Whitelist | [tags/entity_type-mana_steal_whitelist.md](tags/entity_type-mana_steal_whitelist.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Item Hydro Focus | [tags/item-hydro_focus.md](tags/item-hydro_focus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Item Hydro Runes | [tags/item-hydro_runes.md](tags/item-hydro_runes.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Item Hydro Upgrade Orbs | [tags/item-hydro_upgrade_orbs.md](tags/item-hydro_upgrade_orbs.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Item Ritual Focus | [tags/item-ritual_focus.md](tags/item-ritual_focus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Item Ritual Runes | [tags/item-ritual_runes.md](tags/item-ritual_runes.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Item Ritual Upgrade Orbs | [tags/item-ritual_upgrade_orbs.md](tags/item-ritual_upgrade_orbs.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Item Technomancy Focus | [tags/item-technomancy_focus.md](tags/item-technomancy_focus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Item Technomancy Runes | [tags/item-technomancy_runes.md](tags/item-technomancy_runes.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Item Technomancy Upgrade Orbs | [tags/item-technomancy_upgrade_orbs.md](tags/item-technomancy_upgrade_orbs.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Item Hydro Focus | [tags/item-hydro_focus.md](tags/item-hydro_focus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Item Hydro Runes | [tags/item-hydro_runes.md](tags/item-hydro_runes.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Item Hydro Upgrade Orbs | [tags/item-hydro_upgrade_orbs.md](tags/item-hydro_upgrade_orbs.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Item Ritual Focus | [tags/item-ritual_focus.md](tags/item-ritual_focus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Item Ritual Runes | [tags/item-ritual_runes.md](tags/item-ritual_runes.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Item Ritual Upgrade Orbs | [tags/item-ritual_upgrade_orbs.md](tags/item-ritual_upgrade_orbs.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Item Technomancy Focus | [tags/item-technomancy_focus.md](tags/item-technomancy_focus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Item Technomancy Runes | [tags/item-technomancy_runes.md](tags/item-technomancy_runes.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Item Technomancy Upgrade Orbs | [tags/item-technomancy_upgrade_orbs.md](tags/item-technomancy_upgrade_orbs.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Spell Slash Like Spell | [tags/spell-slash_like_spell.md](tags/spell-slash_like_spell.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Spell Stomp Like Spell | [tags/spell-stomp_like_spell.md](tags/spell-stomp_like_spell.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dome Shake Coordination | [vfx-runtime/dome-shake-coordination.md](vfx-runtime/dome-shake-coordination.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -158,7 +158,7 @@
 | ✅ | Rarities | 8/8 (100.0%) | 8 | [Abrir índice](rarities/INDEX.md) |
 | ✅ | Schools | 3/3 (100.0%) | 3 | [Abrir índice](schools/INDEX.md) |
 | ✅ | Systems | 21/21 (100.0%) | 2 | [Abrir índice](systems/INDEX.md) |
-| ✅ | Tags | 14/14 (100.0%) | 5 | [Abrir índice](tags/INDEX.md) |
+| ✅ | Tags | 14/14 (100.0%) | 14 | [Abrir índice](tags/INDEX.md) |
 | ✅ | Vfx Runtime | 5/5 (100.0%) | 0 | [Abrir índice](vfx-runtime/INDEX.md) |
 
 ## Critério do ✅
