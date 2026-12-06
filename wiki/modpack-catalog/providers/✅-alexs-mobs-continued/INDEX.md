@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 30/38.**
+**Fichas catalogadas (somente fichas detectadas): 32/38.**
 
-**Barra das fichas catalogadas:** `███████████████░░░░░ 78.9%`
+**Barra das fichas catalogadas:** `████████████████░░░░ 84.2%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 30/38.**
+**Homologadas para perks (somente fichas detectadas): 32/38.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████░░░░░ 78.9%`
+**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 84.2%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -38,9 +38,9 @@
 | ✅ | Clinging | [effects/clinging.md](effects/clinging.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Debilitating Sting | [effects/debilitating-sting.md](effects/debilitating-sting.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Earthquake | [effects/earthquake.md](effects/earthquake.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ender Flu | [effects/ender-flu.md](effects/ender-flu.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ender Flu | [effects/ender-flu.md](effects/ender-flu.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Exsanguination | [effects/exsanguination.md](effects/exsanguination.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Fear | [effects/fear.md](effects/fear.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Fear | [effects/fear.md](effects/fear.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Fleet Footed | [effects/fleet-footed.md](effects/fleet-footed.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Knockback Resistance | [effects/knockback-resistance.md](effects/knockback-resistance.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Lava Vision | [effects/lava-vision.md](effects/lava-vision.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -65,7 +65,7 @@
 |---|---|---:|---:|---|
 | ⚠️ | Actions | 11/12 (91.7%) | 11 | [Abrir índice](actions/INDEX.md) |
 | ✅ | Damage Types | 2/2 (100.0%) | 2 | [Abrir índice](damage-types/INDEX.md) |
-| ⚠️ | Effects | 14/19 (73.7%) | 14 | [Abrir índice](effects/INDEX.md) |
+| ⚠️ | Effects | 16/19 (84.2%) | 16 | [Abrir índice](effects/INDEX.md) |
 | ⚠️ | Enchantments | 3/4 (75.0%) | 3 | [Abrir índice](enchantments/INDEX.md) |
 | ⚠️ | Potions | 0/1 (0.0%) | 0 | [Abrir índice](potions/INDEX.md) |
 

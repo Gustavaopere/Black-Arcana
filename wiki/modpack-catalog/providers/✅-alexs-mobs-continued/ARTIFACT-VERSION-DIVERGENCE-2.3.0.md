@@ -262,3 +262,7 @@ Recorte branch 28/38 (28 primários 2.1.13), efeitos 12/19; global branch 922/27
 ## Checkpoint complementar 06/12/2026 — Lava Vision e Power Down
 
 30/38 contratos N2 observados, 14/19 efeitos, primários 2.1.13. Complementos de targeting/opacidade em Debilitating Sting e gates/initialização de spawn em Ender Flu, ambos ainda parciais. Reutilização do publisher e host já auditados; índices/ledger reconciliados, sem fechamento do universo. PR #1321, sem merge parcial, NO_MUTATION. Próximo: completar restante e ampliar inventário; CI deste novo HEAD deve ser verificada.
+
+## Checkpoint 06/12/2026 — Fear e Ender Flu
+
+Fechados dois contratos estáticos primários 2.1.13 por reuso de remaining.json, old-independent.json, last-gaps.json, old-consumers.json e host pinado. Censo tipado de ID e FOV de Fear; produtores, três rotas de remoção, parâmetros de spawn e apresentação de Ender Flu. Corrigida a disposição de quatro goals de Serpentfriend, ainda parcial. Branch 32/38 (16/19 efeitos), global branch 926/2716 estáticos e 1092/2716 catalogados. Main preservada em 621e41e954396080351f168cb91abb71cc40cc04. CI novo HEAD requerida. NO_MUTATION, universo aberto, sem merge parcial. PR #1321.

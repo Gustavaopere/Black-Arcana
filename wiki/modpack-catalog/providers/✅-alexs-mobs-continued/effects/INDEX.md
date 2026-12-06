@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 14/19.**
+**Fichas catalogadas (somente fichas detectadas): 16/19.**
 
-**Barra das fichas catalogadas:** `██████████████░░░░░░ 73.7%`
+**Barra das fichas catalogadas:** `████████████████░░░░ 84.2%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 14/19.**
+**Homologadas para perks (somente fichas detectadas): 16/19.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████░░░░░░ 73.7%`
+**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 84.2%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -24,9 +24,9 @@
 | ✅ | Clinging | [ficha/clinging.md](clinging.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Debilitating Sting | [ficha/debilitating-sting.md](debilitating-sting.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Earthquake | [ficha/earthquake.md](earthquake.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ender Flu | [ficha/ender-flu.md](ender-flu.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ender Flu | [ficha/ender-flu.md](ender-flu.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Exsanguination | [ficha/exsanguination.md](exsanguination.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Fear | [ficha/fear.md](fear.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Fear | [ficha/fear.md](fear.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Fleet Footed | [ficha/fleet-footed.md](fleet-footed.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Knockback Resistance | [ficha/knockback-resistance.md](knockback-resistance.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Lava Vision | [ficha/lava-vision.md](lava-vision.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
