@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 11/19.**
+**Fichas catalogadas (somente fichas detectadas): 12/19.**
 
 **Barra das fichas catalogadas:** `███████████░░░░░░░░░ 57.9%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 11/19.**
+**Homologadas para perks (somente fichas detectadas): 12/19.**
 
 **Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 57.9%`
 
@@ -32,7 +32,7 @@
 | ⚠️ | Lava Vision | [ficha/lava-vision.md](lava-vision.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mosquito Repellent | [ficha/mosquito-repellent.md](mosquito-repellent.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Oiled | [ficha/oiled.md](oiled.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Orcas Might | [ficha/orcas-might.md](orcas-might.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Orcas Might | [ficha/orcas-might.md](orcas-might.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Poison Resistance | [ficha/poison-resistance.md](poison-resistance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Power Down | [ficha/power-down.md](power-down.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Soulsteal | [ficha/soulsteal.md](soulsteal.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

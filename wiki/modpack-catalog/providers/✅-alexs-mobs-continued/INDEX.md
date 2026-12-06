@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 27/38.**
+**Fichas catalogadas (somente fichas detectadas): 28/38.**
 
-**Barra das fichas catalogadas:** `██████████████░░░░░░ 71.1%`
+**Barra das fichas catalogadas:** `███████████████░░░░░ 73.7%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 27/38.**
+**Homologadas para perks (somente fichas detectadas): 28/38.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████░░░░░░ 71.1%`
+**Barra dos contratos técnicos estáticos:** `███████████████░░░░░ 73.7%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -46,7 +46,7 @@
 | ⚠️ | Lava Vision | [effects/lava-vision.md](effects/lava-vision.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mosquito Repellent | [effects/mosquito-repellent.md](effects/mosquito-repellent.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Oiled | [effects/oiled.md](effects/oiled.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Orcas Might | [effects/orcas-might.md](effects/orcas-might.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Orcas Might | [effects/orcas-might.md](effects/orcas-might.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Poison Resistance | [effects/poison-resistance.md](effects/poison-resistance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Power Down | [effects/power-down.md](effects/power-down.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Soulsteal | [effects/soulsteal.md](effects/soulsteal.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -65,7 +65,7 @@
 |---|---|---:|---:|---|
 | ⚠️ | Actions | 11/12 (91.7%) | 11 | [Abrir índice](actions/INDEX.md) |
 | ✅ | Damage Types | 2/2 (100.0%) | 2 | [Abrir índice](damage-types/INDEX.md) |
-| ⚠️ | Effects | 11/19 (57.9%) | 11 | [Abrir índice](effects/INDEX.md) |
+| ⚠️ | Effects | 12/19 (63.2%) | 12 | [Abrir índice](effects/INDEX.md) |
 | ⚠️ | Enchantments | 3/4 (75.0%) | 3 | [Abrir índice](enchantments/INDEX.md) |
 | ⚠️ | Potions | 0/1 (0.0%) | 0 | [Abrir índice](potions/INDEX.md) |
 
