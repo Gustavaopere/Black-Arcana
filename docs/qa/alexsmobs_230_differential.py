@@ -405,13 +405,124 @@ def closure_pass(old, new, javap, output):
     print("CLOSURE_REPORT_BYTES",len(blob),"CLOSURE_REPORT_SHA256",digest(blob))
 
 
+
+# Additional independent objects discovered in the exact archive roster.
+# Full native methods are retained for the small effect/enchantment/damage
+# classes, plus methods with direct typed references. This does not establish
+# indirect call-graph closure or a certificate by itself.
+def independent_objects_pass(jar, javap, output):
+    identity = fingerprint(jar, "2.3.0")
+    require(not output.exists(), "independent output must be new")
+    with ZipFile(jar) as z:
+        names = z.namelist()
+        require(len(names) == len(set(names)) == PINS["2.3.0"][4], "ZIP roster drift")
+        paths = sorted(n for n in names if n.endswith(".class"))
+        require(len(paths) == PINS["2.3.0"][3], "class roster drift")
+        roots = {
+            p for p in paths if p.startswith(PREFIX) and (
+                p.startswith(PREFIX + "effect/")
+                or p.startswith(PREFIX + "enchantment/")
+                or p.startswith(PREFIX + "misc/AMDamageTypes")
+            )
+        }
+        require(sum(p.startswith(PREFIX + "effect/Effect") for p in roots) == 18,
+                "effect implementation roster drift")
+        owners = {p.removesuffix(".class") for p in roots}
+        # Exsanguination implementation and direct users already have a
+        # certified read-only proof. Registry is retained for all identities.
+        skip_owner = PREFIX + "effect/EffectExsanguination"
+        roots.remove(skip_owner + ".class")
+        owners.remove(skip_owner)
+        callers = {}
+        records = {}
+        for path in paths:
+            if not path.startswith(PREFIX):
+                continue
+            raw = z.read(path)
+            reader = ClassReader(raw)
+            require(reader.name + ".class" == path, "class name mismatch")
+            refs = []
+            for i, entry in enumerate(reader.pool):
+                if entry is None or entry[0] not in (9, 10, 11):
+                    continue
+                ref = reader.resolve(i)
+                if ref[1] not in owners:
+                    continue
+                if ref[1] == PREFIX + "effect/AMEffectRegistry" and ref[2][1] == "EXSANGUINATION":
+                    continue
+                refs.append({"index": i, "reference": ref})
+            if refs:
+                callers[path] = refs
+        require(len(callers) <= 200, "independent typed consumer roster exceeds bound")
+        for path in sorted(roots | set(callers)):
+            raw = z.read(path)
+            reader = ClassReader(raw)
+            refs = callers.get(path, [])
+            boots = reader.attributes.get("bootstrap_methods", [])
+            record = {"path": path, "class_sha256": digest(raw),
+                      "parent": reader.parent, "interfaces": reader.interfaces,
+                      "fields": reader.fields, "typed_calls": refs,
+                      "declared_methods": [{"name": m["name"], "descriptor": m["descriptor"],
+                                            "code_sha256": m.get("code_sha256")} for m in reader.methods],
+                      "methods": {}}
+            bodies = disassemble(jar, javap, reader.name) if any(
+                "code_sha256" in m for m in reader.methods) else {}
+            for key, body in sorted(bodies.items()):
+                if not body:
+                    continue
+                matched = any(
+                    ref["reference"][1] + "." + ref["reference"][2][1] in row[2]
+                    or ref["reference"][1] + '."' + ref["reference"][2][1] + '"' in row[2]
+                    for row in body.values() for ref in refs)
+                # Some javap references are local/unqualified; a root is
+                # fully retained, and missing consumer methods stay explicit.
+                if path not in roots and not matched:
+                    continue
+                method = summarize(reader, key, body)
+                ins = method.pop("instructions")
+                used = {int(m.group(1)) for row in ins
+                        if (m := re.match(r"InvokeDynamic #(\d+):", row["symbol"]))}
+                require(all(i < len(boots) for i in used), "bad bootstrap index")
+                method["rows"] = ins
+                method["retained_rows"] = len(ins)
+                method["bootstraps"] = {str(i): boots[i] for i in sorted(used)}
+                record["methods"][key[0] + key[1]] = method
+            records[path] = record
+        resources = {}
+        for path in sorted(names):
+            if not path.startswith("data/") or not path.endswith(".json"):
+                continue
+            if not any("/" + kind + "/" in path for kind in ("damage_type", "enchantment", "mob_effect", "potion")):
+                continue
+            raw = z.read(path)
+            if not path.startswith("data/alexsmobs/") and b"alexsmobs:" not in raw:
+                continue
+            resources[path] = {"sha256": digest(raw), "data": json.loads(raw)}
+    report = {"artifact": identity, "scope": "INDEPENDENT_EFFECT_ENCHANTMENT_DAMAGE_STATIC_DISCOVERY_ONLY",
+              "root_paths": sorted(roots), "typed_caller_paths": sorted(callers),
+              "records": records, "resources": resources,
+              "new_certificates": 0, "universe_closed": False,
+              "mutation": "NO_MUTATION", "physical_qa": "NOT_TESTED", "mutating_hook": "NOT_VERIFIED"}
+    blob = canonical(report).encode("utf8")
+    require(len(blob) < 24_000_000, "independent report exceeds bound")
+    output.parent.mkdir(parents=True, exist_ok=True)
+    with output.open("xb") as f:
+        f.write(blob)
+    print("INDEPENDENT_ROOTS", len(roots), "TYPED_CALLERS", len(callers),
+          "RESOURCES", len(resources), "REPORT_SHA256", digest(blob))
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     for name in ("old", "new", "javap", "output"):
         p.add_argument("--" + name, required=True, type=Path)
     p.add_argument("--consumer-output", type=Path)
     p.add_argument("--closure-output", type=Path)
+    p.add_argument("--independent-output", type=Path)
     args = p.parse_args()
+    if args.independent_output:
+        independent_objects_pass(args.new, args.javap, args.independent_output)
+        return
     if args.closure_output:
         closure_pass(args.old, args.new, args.javap, args.closure_output)
         return
