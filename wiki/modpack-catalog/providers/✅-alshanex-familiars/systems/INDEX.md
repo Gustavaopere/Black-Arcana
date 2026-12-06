@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 1/2.**
+**Fichas catalogadas (somente fichas detectadas): 1/3.**
 
-**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 50.0%`
+**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 33.3%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 1/2.**
+**Homologadas para perks (somente fichas detectadas): 1/3.**
 
-**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░ 50.0%`
+**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 33.3%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -20,6 +20,7 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
+| ⚠️ | Familiologist Attribute Sharing | [ficha/familiologist-attribute-sharing.md](familiologist-attribute-sharing.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiologist Familiar Survival | [ficha/familiologist-familiar-survival.md](familiologist-familiar-survival.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Ritual Automator | [ficha/ritual-automator.md](ritual-automator.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 

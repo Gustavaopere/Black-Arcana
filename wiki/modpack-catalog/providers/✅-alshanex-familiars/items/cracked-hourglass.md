@@ -1,6 +1,6 @@
 # Cracked Hourglass
 
-**⚠️ Contrato técnico parcial — Alshanex 5.1 · modulação do atordoamento SHA-exata; atributo de cooldown e sua obtenção ainda não fechados.**
+**⚠️ Contrato técnico parcial — Alshanex 5.1 · modulação do atordoamento SHA-exata; atributo de cooldown declarado SHA-exato; consumidor efetivo do host ainda não fechado.**
 
 ## 1. Identidade e proveniência
 
@@ -14,7 +14,7 @@ O handler de morte de familiar roda em HIGHEST no servidor. Exige vítima `Abstr
 
 Reduz pela metade o tempo de atordoamento aplicado após a prevenção da morte pela armadura. O handler restaura a vida, cancela o evento e solicita stun; o item não realiza uma ressurreição separada nem duplica o evento. O ciclo de stun, cura na expiração, bloqueio de ações e persistência são compartilhados com [Familiologist — sobrevivência](../systems/familiologist-familiar-survival.md).
 
-A [wiki do desenvolvedor](https://wiki.pixeldreamstudios.net/mods/alshanex-familiars/items#familiar-trinkets) também descreve redução de cooldown de 10%. O atributo, tipo de operação, escopo de equipamento e consumidor desse bônus não estão demonstrados pelo selo de sobrevivência. Não confundir com o contador de stun.
+A [wiki do desenvolvedor](https://wiki.pixeldreamstudios.net/mods/alshanex-familiars/items#familiar-trinkets) também descreve redução de cooldown de 10%. O replay 47588758355 confirmou `COOLDOWN_REDUCTION` +0,10 `ADD_MULTIPLIED_BASE` no slot FAMILIAR_TRINKET_SLOT, aplicado ao jogador equipado por `withAttributes`. O consumidor de cooldown efetivo do Iron’s 3.16.4 permanece pendente. Não confundir com o contador de stun.
 
 ## 4. Parâmetros e fórmulas
 
@@ -26,7 +26,7 @@ A receita `data/alshanex_familiars/recipe/alchemist_cauldron/cracked_hourglass.j
 
 - `net.alshanex.alshanex_familiars.registry.ItemRegistry.<clinit>()V`: @351–362 registra o nome e campo CRACKED_HOURGLASS; class SHA-256 `4d61d8304015270a67dcc555a2a41c291bf2fc15ba7a6652da9aa684672127e9`.
 - `net.alshanex.alshanex_familiars.event.FamiliarsStunHandler.onLivingDeath(Lnet/neoforged/neoforge/event/entity/living/LivingDeathEvent;)V`: @86 lê config, @111–122 item/consulta Curios, @131 divisão inteira, @139–151 vida/cancelamento/stun. Class SHA-256 `9e8e61530858f77e818c8dad30be0969384bc61772b623d3c7cead2d72b68a8e`.
-- `net.alshanex.familiarslib.util.CurioUtils` usa inventário Curios e predicado de identidade de item; os vínculos de lambda 0 e 9 são fixados no selo. A auditoria remota confirmou `CrackedHourglassItem extends CurioBaseItem` (class SHA-256 `1797c27c64f04c4faa28f1312f2ffe9ba63653d9018704c2bbf857bdbed6245e`), construtor `()V` com stack 1 e raridade EPIC (@1–14). O registro em @354 liga a factory `ItemRegistry.lambda$static$19()Lio/redspace/ironsspellbooks/item/curios/CurioBaseItem;`, não diretamente ao construtor. O corpo desta factory e seu modificador de cooldown ainda precisam de prova.
+- `net.alshanex.familiarslib.util.CurioUtils` usa inventário Curios e predicado de identidade de item; os vínculos de lambda 0 e 9 são fixados no selo. A auditoria remota confirmou `CrackedHourglassItem extends CurioBaseItem` (class SHA-256 `1797c27c64f04c4faa28f1312f2ffe9ba63653d9018704c2bbf857bdbed6245e`), construtor `()V` com stack 1 e raridade EPIC (@1–14). O registro em @354 liga a factory `ItemRegistry.lambda$static$19()Lio/redspace/ironsspellbooks/item/curios/CurioBaseItem;`, não diretamente ao construtor. O replay 47588758355 confirmou o corpo: @4 construtor; @7 slot; @20–29 atributo, magnitude e operação; @33 withAttributes(String, AttributeContainer[]) retorna CurioBaseItem. [Dossiê](../EXACT-5.1-EQUIPMENT-CONSUMERS.md#cracked-hourglass).
 
 ## 6. Autoria, estado e persistência
 
@@ -38,4 +38,4 @@ Uma futura perk de redução de stun deve preservar a ordem de aplicação e evi
 
 ## 8. Validação e pendências
 
-[Prova existente, PR #1357](https://github.com/Gustavaopere/Black-Arcana/pull/1357) · [Sonda](../../../../../docs/qa/alshanex_51_familiar_stun.py) · [Selo](../../../../../docs/qa/alshanex_51_familiar_stun.json). Reusar os três publishers 5.1 / FamiliarsLib 2.1 / Iron's 3.16.4 fixados no selo. Replay remoto Switcheroo executado com os três JARs pinados no [job 145889137370](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47588515021/job/145889137370), success, HEAD `1a67f478e6a4ef80e1c3e7419c2a617807322e67`. [Âncoras e receita](../EXACT-5.1-EQUIPMENT-DISCOVERY.json). Não houve download ou replay local. Para fechar o Nível 2, identificar factory do item, atributos e consumidor de cooldown, receita e aquisição. `NO_MUTATION`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `provider_universe_closed=false`. Não promover certificado.
+[Prova existente, PR #1357](https://github.com/Gustavaopere/Black-Arcana/pull/1357) · [Sonda](../../../../../docs/qa/alshanex_51_familiar_stun.py) · [Selo](../../../../../docs/qa/alshanex_51_familiar_stun.json). Reusar os três publishers 5.1 / FamiliarsLib 2.1 / Iron's 3.16.4 fixados no selo. Replay remoto Switcheroo executado com os três JARs pinados no [job 145889137370](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47588515021/job/145889137370), success, HEAD `1a67f478e6a4ef80e1c3e7419c2a617807322e67`. [Âncoras e receita](../EXACT-5.1-EQUIPMENT-DISCOVERY.json). Não houve download ou replay local. Para fechar o Nível 2, identificar o consumidor de cooldown no Iron’s 3.16.4, com base, operação, arredondamento e gates; aquisição alternativa por loot ainda não verificada. `NO_MUTATION`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `provider_universe_closed=false`. Não promover certificado.

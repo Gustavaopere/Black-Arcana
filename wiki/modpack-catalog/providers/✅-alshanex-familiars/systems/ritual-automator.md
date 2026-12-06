@@ -8,7 +8,7 @@ Bloco de automação de rituais. Classe `net.alshanex.alshanex_familiars.block.e
 
 ## 2. Ativação e condições
 
-A wiki do desenvolvedor descreve automação com Archmage. Na prova binária 5.1, a coleta compara o item central com o resultado declarado por item e componentes; consulta `RitualAutomatorQueue.isTargeted` antes da alteração do núcleo e da transferência. A limpeza também consulta o ingrediente central por `Ingredient.test`. Seleção, abastecimento, alocação do familiar, autoridade do pacote e destino da saída exigem prova própria.
+A wiki do desenvolvedor descreve automação com Archmage. Na prova binária 5.1, a coleta compara o item central com o resultado declarado por item e componentes; consulta `RitualAutomatorQueue.isTargeted` antes da alteração do núcleo e da transferência. A limpeza também consulta o ingrediente central por `Ingredient.test`. A nova prova 5.1 identifica a atribuição ao bloco, a fila do núcleo e o settlement de transferência. `assignFamiliar(ServerPlayer,UUID)Z` exige canUse, obtém snapshot pelo roster e verifica isArchmageSnapshot @48–57; desinvoca se entidade presente (@80–95), moveToHouse no SavedData com dimensão/posição (@99–118), remove do roster e registra owner, ownerName, assignedFamiliarId e snapshot (@128–186), marca mudança e sincroniza. `unassignFamiliar(ServerPlayer)Z` exige isOwner e capacidade de tame no roster (@28–50), moveToCarried e limpa atribuição/sincroniza (@81–125). `canUse(Player)Z` permite owner nulo ou UUID igual; `isOwner(ServerPlayer)Z` exige UUID não nulo e igual. A autorização do handler de rede (incluindo distância/menu) continua pendente.
 
 ## 3. Efeitos
 
@@ -16,7 +16,7 @@ A receita de duplicação de Identity Vessel monta saída com componente de tipo
 
 ## 4. Parâmetros e fórmulas
 
-Os 100 ticks do altar manual não demonstram a cadência do Automator 5.1. Distância, cooldown interno, busca do núcleo, quantidades, custo e tempo de voo: NÃO VERIFICADOS. Não é uma magia adicional; targeting e custo dependem de blocos, fila, itens e autorização, não mana presumida.
+Os 100 ticks do altar manual não demonstram a cadência do Automator 5.1. `tick(Level,BlockPos,BlockState)V` @2 processa voo; cliente segue clientTick, servidor atualiza portal e consulta validateAssignment a cada 100 unidades de gameTime. Exige familiar atribuído; contador cooldown positivo decrementa e retorna; recarrega 10 ao consultar (@47–67), portanto uma consulta a cada 11 ticks processados enquanto elegível. Exige recipe ID, lista de voo vazia, core válido, pelo menos quatro pedestais e capability de item handler no bloco abaixo (@71–194). `findCore()V` procura caixa X/Z ±10, Y ±5 e seleciona a menor distSqr estrita, não a primeira posição encontrada. `runTurn` registra/prune na fila, consulta titular do turno, resolve receita, chama coleta/limpeza, calcula necessidades, consulta inventários da equipe e canSupplyAll; abastecimento depende da permissão da fila e da receita selecionada. Quantidades, composição completa do gate de supply, tempo de voo e condições de avanço de turno ainda precisam de prova causal. Não é uma magia adicional; targeting e custo dependem de blocos, fila, itens e autorização, não mana presumida.
 
 ## 5. Grafo técnico
 
@@ -29,7 +29,7 @@ Métodos no [selo 5.1](../EXACT-5.1-RITUAL-ALTAR.json). Classes `network/Serverb
 
 ## 6. Estado e autoria
 
-O núcleo 5.1 serializa AutomatorQueue com os dados do ritual. Persistência de itens em trânsito e autoria de entrega não verificadas. A classe do Automator 4.0.3 tem hash diferente (`9d18980a7544a86d26c252048d343ceda123673021a64e59c825bfc239a9db76`) e os descritores mudaram; não transferir cadência, distâncias ou fallback de drop históricos. [Histórico](../EXACT-4.0.3-ARCHMAGE-RITUAL.md).
+`completeFlight(FlyingItem)V` @1–12 remete retrieval ao armazenamento/drop; supply só insere em estátua ou núcleo com slot vazio (@33–100), registra supplier (@114), caso falhe retorna ao armazenamento/drop (@126). `returnToStorageOrDrop(ItemStack)V` tenta insertItemStacked com simulate=false no inventário abaixo (@12–37); se houver resto ou capability ausente solicita drop em worldPosition Y+1 (@79/116). `processFlyingItems(Level)V` avança o relógio, chama completeFlight apenas no ramo servidor e remove chegados. `saveAdditional` registra RecipeId, FlyingItems via FlyingItem.save, PortalState, PortalTicks, Owner, OwnerName, AssignedFamiliar; `loadAdditional` reconstrói lista e campos e lê FamiliarSnapshot se presente. O núcleo serializa AutomatorQueue; persistência dos campos internos do FlyingItem e validação de owner/removal ainda não fechadas. Autoria de entrega não implica Mastery por jogador. A classe do Automator 4.0.3 tem hash diferente (`9d18980a7544a86d26c252048d343ceda123673021a64e59c825bfc239a9db76`) e os descritores mudaram; não transferir cadência, distâncias ou fallback de drop históricos. [Histórico](../EXACT-4.0.3-ARCHMAGE-RITUAL.md).
 
 ## 7. Interoperabilidade
 
@@ -37,4 +37,4 @@ Separar seleção, abastecimento, relógio do altar, saída, coleta e entrega. N
 
 ## 8. Validação e pendências
 
-Reprodução: `python3 docs/qa/alshanex_51_ritual_altar.py --alshanex alshanex.jar --irons irons.jar --familiarslib familiarslib.jar --verify`, pins no dossiê. O selo preserva `ritual_automator=NOT_CERTIFIED`. A descoberta 5.1 do primeiro HEAD deste PR passou em CI, sem reabrir os 19 rituais. Próximo: métodos seleção/assign/tick/supply/flight/settlement, fila, NBT e consumidores dos pacotes. `NO_MUTATION`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `provider_universe_closed=false`.
+Reprodução: `python3 docs/qa/alshanex_51_ritual_altar.py --alshanex alshanex.jar --irons irons.jar --familiarslib familiarslib.jar --verify`, pins no dossiê. O selo preserva `ritual_automator=NOT_CERTIFIED`. A descoberta 5.1 do primeiro HEAD deste PR passou em CI, sem reabrir os 19 rituais. A segunda prova [run 47588758355](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47588758355/job/145889922915) fechou assign/tick/busca/settlement e parte do NBT. [Âncoras](../EXACT-5.1-EQUIPMENT-CONSUMERS.md#ritual-automator). Próximo: pacotes de seleção/assign e seus gates, fila, computeNeeds/performSupply, FlyingItem e temporizadores. `NO_MUTATION`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `provider_universe_closed=false`.

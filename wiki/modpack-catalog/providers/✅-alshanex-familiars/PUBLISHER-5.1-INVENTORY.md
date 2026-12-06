@@ -52,6 +52,8 @@ As duas identidades de equipamento já comprovadas pelos selos de Switcheroo e s
 
 O [inventário binário 5.1](EXACT-5.1-DISCOVERY-ROSTER.md) confirma a superfície independente de automação. [Ritual Automator](systems/ritual-automator.md) individualiza os métodos de coleta e limpeza; rotas restantes abertas. Agora são 27 certificados / 30 observados, sem mudança no recorte de 26 magias/receitas.
 
+A segunda rodada de inspeção dos publishers (run 47588758355) fecha a transferência do Familiar Spellbook e amplia os contratos de Cracked Hourglass e Ritual Automator; detecta passiva independente [Familiologist Attribute Sharing](systems/familiologist-attribute-sharing.md). [Prova](EXACT-5.1-EQUIPMENT-CONSUMERS.md). Recorte anterior 27/30; novo 28/31 certificados, três parciais; universo integral aberto e 26 magias/receitas sem mudança.
+
 ## Progresso por versão
 
 | Contratos estáticos do recorte | Fichas | Progresso |
