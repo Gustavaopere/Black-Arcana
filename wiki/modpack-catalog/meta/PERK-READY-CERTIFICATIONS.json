@@ -13535,46 +13535,43 @@
     "✅-alexs-mobs-continued/actions/dimensional-carver-passage.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "2.3.0",
-      "artifact_sha1": "334e83466ebbe1f9261cbe0a313066142c283472",
-      "artifact_sha256": "6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898",
-      "artifact_size_bytes": 27476475,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
       "perk_certification": "NOT_CERTIFIED",
       "runtime_dispatch": "NOT_VERIFIED",
       "mutation": "NO_MUTATION",
       "provider_universe_closed": false,
-      "scope_note": "Contrato tecnico estatico nivel 2 no publisher 2.3.0 coincidente com fingerprint local anterior; modlist publicada 2.1.13. Certificados historicos preservados na ficha/selos quando aplicavel. Sem config implantada, mutacao, QA ou universo integral.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
-          "reason": "Raiz normal e portal/teleport queue revalidados; publisher 2.3.0."
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/EXACT-CARVER-EXECUTION-2.1.13.md",
+          "reason": "Exact artifact, Carver factory and portal entity registration; separate Shattered identity."
         },
         "behavior": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/dimensional-carver-passage.md",
-          "reason": "Uso continuado, portal e travessia conforme cadeia historica; onUseTick muda somente helper swing."
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/EXACT-CARVER-EXECUTION-2.1.13.md",
+          "reason": "Use and channel order, portal creation, lifecycle, sister linking, dimensional and in-level transfer."
         },
         "parameters": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/dimensional-carver-passage.md",
-          "reason": "Corpos normalizados de onPortalOpen/releaseUsing/releaseUsingImpl iguais; factory 0.5x0.5, item durabilidade 20, variante documentada."
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/EXACT-CARVER-EXECUTION-2.1.13.md",
+          "reason": "1.5-block clip; use 200 ticks, movement threshold three, cooldowns 40/200, portal life 1200, geometry and destinations."
         },
         "targeting": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/dimensional-carver-passage.md",
-          "reason": "AABB/destino e filtros historicos preservados no EntityVoidPortal byte-identico; nao confundir dimensao registrada com AABB."
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/EXACT-CARVER-EXECUTION-2.1.13.md",
+          "reason": "Explicit volume queries, eligibility filters, positional shifts and queue treatment per entity kind."
         },
         "costs": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/dimensional-carver-passage.md",
-          "reason": "Durabilidade e gates de uso nativos; aquisicao condicional, sem custo duplicado."
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/EXACT-CARVER-EXECUTION-2.1.13.md",
+          "reason": "Recipe, Void Worm loot prerequisites, durability 20 and one damage requested at completion."
         },
         "integration": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/dimensional-carver-passage.md",
-          "reason": "Provider controla portais e fila; NO_MUTATION; QA de mundo separada."
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/EXACT-CARVER-EXECUTION-2.1.13.md",
+          "reason": "Native queue and world policy boundaries documented, deployment reachability CONDITIONAL, mutating hook unverified."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
-          "reason": "Artifact 15673675883, ZIP e closure.json verificados, evidencia complementar aos tres lotes anteriores; comparacao e callbacks delimitados."
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/EXACT-CARVER-EXECUTION-2.1.13.md",
+          "reason": "Deterministic exact publisher replay of old lifecycle seal and added registry, item, portal, queue and data proof."
         }
       }
     },
@@ -13582,45 +13579,45 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "2.3.0",
-      "artifact_sha1": "334e83466ebbe1f9261cbe0a313066142c283472",
-      "artifact_sha256": "6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898",
-      "artifact_size_bytes": 27476475,
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
       "perk_certification": "NOT_CERTIFIED",
       "runtime_dispatch": "NOT_VERIFIED",
       "mutation": "NO_MUTATION",
       "provider_universe_closed": false,
-      "scope_note": "Contrato tecnico estatico nivel 2 no publisher 2.3.0 coincidente com fingerprint local anterior; modlist publicada 2.1.13. Certificados historicos preservados na ficha/selos quando aplicavel. Sem config implantada, mutacao, QA ou universo integral.",
+      "scope_note": "Contrato estatico SHA-exato da raiz Item Transmutation no publisher 2.1.13 registrado na modlist. Replay, atomicidade, sessao/mesa, config efetiva e QA fisica permanecem pendencias de nivel 3; divergencia fisica 2.3.0 registrada sem transporte de valores.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
-          "reason": "Menu, bloco e registros de mensagem verificados em publisher 2.3.0."
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/EXACT-2.1.13-ARTIFACT-AUDIT.md",
+          "reason": "Publisher 2.1.13 SHA-exato, owner table/menu e raiz de transmutacao delimitada no recorte observado."
         },
         "behavior": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/item-transmutation.md",
-          "reason": "Menu/Tile/Block/TransmutationData e handler byte-identicos; slots e callbacks verificados."
+          "path": "docs/qa/alexsmobs-213-transmutation-settlement-handoff.md",
+          "reason": "Ordem setCount, Slot.set, giveExperienceLevels e postTransmute apos guards, com reroll diferido documentationado."
         },
         "parameters": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/item-transmutation.md",
-          "reason": "Ratio/quantidade/XP e reroll historicos; default 3 niveis e limites comprovados."
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/EXACT-CONTROL-OPERANDS-2.1.13.md",
+          "reason": "clamp 0..2, ratio de max stack size, floor, max(1,n), XP por nivel e advancement de 1000 itens."
         },
         "targeting": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/item-transmutation.md",
-          "reason": "Input/menu/jogador e tres possibilidades; filtros de slot/blacklist e config documentados."
+          "path": "docs/qa/alexsmobs-213-transmutation-c2s-handoff.md",
+          "reason": "Intencao C2S com playerId/choice; guards de ID e tipo de menu antes do settlement sem prova de sessao ou replay."
         },
         "costs": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/item-transmutation.md",
-          "reason": "Debito XP, quantidades e custo do settlement historico preservados; config instalada desconhecida."
+          "path": "docs/qa/alexsmobs-213-transmutation-data-handoff.md",
+          "reason": "Custo de XP, pesos, amostragem, blacklist e estado persistido sob autoridade do provider; valores implantados nao capturados."
         },
         "integration": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/item-transmutation.md",
-          "reason": "Provider controla mesa e settlement; NO_MUTATION; replay/QA nao homologados."
+          "path": "docs/qa/alexsmobs-213-table-block-lifecycle-handoff.md",
+          "reason": "Bloco, menu, slots, stillValid e explosao condicional 3.0f pertencem ao provider; nenhum hook mutador homologado."
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
-          "reason": "Artifact 15673675883, ZIP e closure.json verificados, evidencia complementar aos tres lotes anteriores; comparacao e callbacks delimitados."
+          "reason": "Auditoria SHA-exata 2.1.13 reutilizada e continuidade de offsets verificada no JAR fisico 2.3.0, sem transporte de valores."
         }
       }
     },
@@ -13628,45 +13625,45 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "2.3.0",
-      "artifact_sha1": "334e83466ebbe1f9261cbe0a313066142c283472",
-      "artifact_sha256": "6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898",
-      "artifact_size_bytes": 27476475,
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
       "perk_certification": "NOT_CERTIFIED",
       "runtime_dispatch": "NOT_VERIFIED",
       "mutation": "NO_MUTATION",
       "provider_universe_closed": false,
-      "scope_note": "Contrato estatico da raiz Void Worm Summoning revalidado em publisher 2.3.0 coincidente com fingerprint local anterior. Certificado historico 2.1.13 preservado na ficha e selos originais; modlist publicada ainda 2.1.13. CONDITIONAL e +0 estrito; config implantada, hooks e QA nao inferidos.",
+      "scope_note": "Contrato estatico SHA-exato da raiz Void Worm Summoning no publisher 2.1.13; estado semantico CONDITIONAL e contribuicao estrita +0 preservados por gates de config/dimensao/profundidade nao capturados no pack.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
-          "reason": "Hashes dos dois JARs, ItemMysteriousWorm/EntityVoidWorm byte-identicos e factory VOID_WORM confirmada por bootstrap."
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/EXACT-2.1.13-ARTIFACT-AUDIT.md",
+          "reason": "Publisher 2.1.13 SHA-exato e owner Mysterious Worm/Void Worm delimitados como uma raiz condicional unica."
         },
         "behavior": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/void-worm-summoning.md",
-          "reason": "Gates de config/dimensao/profundidade/liveness, kill, configuracao do boss, advancement do owner e spawn server."
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/EXACT-CONTROL-OPERANDS-2.1.13.md",
+          "reason": "Gates de summon, consumo do item, inicializacao do boss, advancement e spawn no servidor documentados com offsets."
         },
         "parameters": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/void-worm-summoning.md",
-          "reason": "Y menor que -60, 25 a 39 segmentos, rotacao -90, maxHealth default 160, bake de configuracao e factory sized 3.4x3.0."
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/EXACT-CONTROL-OPERANDS-2.1.13.md",
+          "reason": "Y menor que -60, 25 a 39 segmentos, setXRot -90.0f, updatePostSummon e max health configurado pelo provider."
         },
         "targeting": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/void-worm-summoning.md",
-          "reason": "Dimensao default minecraft:the_end e profundidade; lista implantada desconhecida, sem alvo de ataque nesta raiz."
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/EXACT-ARTIFACT-PERK-QA-GATES-2.1.13.md",
+          "reason": "Gates de configuracao, dimensao e profundidade determinam onde o item pode invocar o boss; owner via UUID do item."
         },
         "costs": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/void-worm-summoning.md",
-          "reason": "Consumo da entidade-item, receita Capsid e recursos de aquisicao preservados; sem custo duplicado."
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/EXACT-ARTIFACT-PERK-QA-GATES-2.1.13.md",
+          "reason": "Aquiscao via Capsid e loot do provider documentada; consumo da entidade-item e nenhuma cobranca duplicada homologada."
         },
         "integration": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/void-worm-summoning.md",
-          "reason": "Authority do summon nativo, pontos de config e spawn observados; NO_MUTATION e hooks nao verificados."
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/EXACT-ARTIFACT-PERK-QA-GATES-2.1.13.md",
+          "reason": "Summon, portal e capsid permanecem sob autoridade do provider; nenhum hook mutador validado."
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/ARTIFACT-VERSION-DIVERGENCE-2.3.0.md",
-          "reason": "Projecao do gatilho identica, helpers kill/create preservados, factories/bootstrap e bake 2.3.0 do artifact 15667595818 com hashes verificados."
+          "reason": "Bytecode 2.1.13 selado e continuidade dos offsets de summon verificada no JAR fisico 2.3.0 sem transportar defaults."
         }
       }
     },

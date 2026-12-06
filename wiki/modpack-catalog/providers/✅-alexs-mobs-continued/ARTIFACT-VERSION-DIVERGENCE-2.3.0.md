@@ -212,3 +212,7 @@ CI anterior 49ecfaa0c01d0a12fc658c5d7f96cd437a9eb0ea: [47591802586](https://gith
 ## Fechamento de dois efeitos N2 — 05/12/2026
 
 CI 47596734222 job 145915367503 SUCCESS; artifact 15965670524 ZIP SHA-256 dc779351e07146a3322ef755ea1d792389939a97d9e1036d4c257e326f1aad58; remaining.json SHA-256 72bceacf9317f80363812fe5a131b4de74ac1efcc325d155f361de781e0a46ee; old-independent.json SHA-256 5a4c6bfa4b0e5c80105f90a333090cba8e02fadb1ebb57dba16b59798b6f7b0b. Comparado com independent.json 2.3.0 (artifact 15962321343). Index CI 47596733893 SUCCESS. Bug Pheromones e Sunbird Blessing: contratos N2 com produtor, consumidor, predicado/tag, área e periodicidade fechados. Ledger primário 2.1.13 para ambos, evidência 2.3.0 mantida nas fichas. 17/38 recorte; efeitos 6/19; 911/2716 estáticos e 1077/2716 catalogados na branch. Modlist permanece 2.1.13. Restantes exigem reancoragem quando a cadeia completa for provada; sem merge parcial.
+
+## Autoridade primária das três ações históricas — 05/12/2026
+
+Restaurados no ledger da branch os certificados 2.1.13 de Dimensional Carver Passage, Item Transmutation e Void Worm Summoning, existentes na main `22ad1820a85924e2f662bc6a9795dbd7ca7d4f67`. Provas independentes 2.3.0 permanecem nas fichas e no histórico do ledger de `320619802d8c2f03a4b82da8a74719bf88a9a25b`. Não há novo certificado contado: total permanece 17/38; 5 primários 2.1.13 e 12 primários 2.3.0. Sem reabertura de objetos certificados; troca de autoridade por divergência entre modlist documentada e fingerprint posterior. NO_MUTATION.

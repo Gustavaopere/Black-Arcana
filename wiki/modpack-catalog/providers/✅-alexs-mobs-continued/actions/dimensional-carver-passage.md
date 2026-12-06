@@ -1,6 +1,6 @@
 # Dimensional Carver — Void Portal / Dimensional Passage
 
-> **Estado vigente:** contrato revalidado em publisher 2.3.0 na última seção. O dossiê histórico 2.1.13 permanece abaixo, incluindo suas pendências intermediárias superadas.
+> **Estado histórico:** contrato revalidado em publisher 2.3.0 na última seção. O dossiê histórico 2.1.13 permanece abaixo, incluindo suas pendências intermediárias superadas.
 
 **Dossiê documental — 21/11/2026.** `technical_perk_dossier: 1`; objeto `ACTION`; identidade `alexsmobs:dimensional_carver`; tipo semântico: travessia dimensional deliberada. **Contrato técnico estático:** ✅ `STATIC_TECHNICAL_CATALOG_ONLY`, grau `SHA_EXACT_BINARY_BEHAVIOR`. **Alcançabilidade `CONDITIONAL`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; perk executável `NOT_CERTIFIED`; `NO_MUTATION`.** A certificação estática individual não altera a contagem semântica estrita nem homologa o provider integral ou um hook.
 
@@ -122,3 +122,7 @@ ItemDimensionalCarver 2.3.0 SHA-256 04325a97ea046cbc8af7dd6431e6b1f94211ee370b01
 Variante Shattered: a coleta anterior 15666579488 contém ItemShatteredDimensionalCarver SHA-256 094e7c82c82bf937b4fdd05ee480d541a8826394ce917422cd00d43ea3f263bc; onPortalOpen Code SHA-256 60bf1be75017ccade89939854abeba2d343b135345b779ba71f934c1814cedd7: @3 facing, @8 shattered=true, @15 lifespan=2000, @23 dimensão atual; DOWN → minBuildHeight+1, UP → maxBuildHeight−1, horizontal → posição relativa à direção oposta por int(min(distanceToBorder−5,1000000)). Esse caminho de variante não é nova raiz/cast; não extrapolar destruição de blocos para o item normal. QA de política de mundo e intervenção mutadora continuam separadas.
 
 Contrato histórico reancorado em 2.3.0, CONDITIONAL e contribuição semântica estrita preservadas. Configuração instalada e aceitação física de travessia/spawn/custos não inferidas; NO_MUTATION / NOT_VERIFIED / NOT_TESTED. [Proveniência](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md).
+
+## Autoridade vigente — seleção da modlist (05/12/2026)
+
+O certificado N2 original do publisher 2.1.13 registrado na main `22ad1820a85924e2f662bc6a9795dbd7ca7d4f67` é a autoridade primária do ledger. A revalidação 2.3.0 acima permanece prova separada, válida para seu artefato; não é substituição automática da versão documentada. Preservam-se os dois conjuntos de evidências. NO_MUTATION; sem reabertura da cadeia previamente certificada.

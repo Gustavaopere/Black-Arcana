@@ -1,6 +1,6 @@
 # Transmutation Table — Item Transmutation
 
-> **Estado vigente:** contrato revalidado em publisher 2.3.0 na última seção. O dossiê histórico 2.1.13 permanece abaixo, incluindo suas pendências intermediárias superadas.
+> **Estado histórico:** contrato revalidado em publisher 2.3.0 na última seção. O dossiê histórico 2.1.13 permanece abaixo, incluindo suas pendências intermediárias superadas.
 
 - Provider: **Alex's Mobs Continued** (`alexsmobs`)
 - Version: `2.1.13`
@@ -184,3 +184,7 @@ Publisher 2.3.0 SHA-1 334e83466ebbe1f9261cbe0a313066142c283472, SHA-256 6f97115d
 AMMenuRegistry SHA-256 2823b91a42fb2134f4dcb3fdb144f37c93667c192d729ea14828d9a6131e1a3b e MenuTransmutationTable$1/$2 são byte-idênticos. <clinit> @14–24 registra transmutation_table, bootstrap #1 → lambda$static$0()MenuType (Code SHA-256 307c39f0fb2942c683c82b101e4d781fed22f0bde734b72f6114ffa9bb0d4f67); factory @4 usa bootstrap #0 REF_newInvokeSpecial MenuTransmutationTable.<init>(I,Inventory)V, @9 DEFAULT_FLAGS. AMBlockRegistry 2.3.0 SHA-256 288cb05f1551f65be1c4e15af4c7d0bcd4473c89d36ec21efbee07065e5a0629: sequência @321–349 equivalente à antiga @308–336 (+13 offsets; mesmos símbolos/operandos), bootstrap #19 liga lambda$static$18()Block, Code SHA-256 d0630d9edc0a2d05b2b1a1bba4a683f31c479fdfc5598b9a734b763e298a0891, cria BlockTransmutationTable @0–4. registerBlockAndItem(String,Supplier,Item.Properties,Z)Supplier Code SHA-256 0c458c7e6c690744d239bc0dac45367b928daf488ed0393c0f71ff4e0a1f2806 igual nas versões; bootstrap #0 cria factory lambda$registerBlockAndItem$25, ramo true usa BlockItemAMRender, sem alterar a raiz. AMNeoNetwork classe byte-idêntica f57c8ca31569238bb73574c8c4493a884cfce33c895198c4d80d1f431d6c31b8; register @0–40 associa classe ao índice da lista e guarda write/read/handler, Code SHA-256 9729482d73464855a64bbb0d76a5b834648fdb695d4aed83ce63f35ca421ec33. AlexsMobs.registerMessage delega @4, código igual; setup @354–393 e handles #59–64 da transmutação confirmados. Core menu, tile, bloco, dados e mensagem C2S byte-idênticos, defaults/bake, slots, receita e loot tables já comprovados. A identidade do menu/ação, condições, cálculo de ratio/quantidade, XP, ordem de settlement e reroll do contrato histórico estão revalidados na fronteira estática.
 
 COUNTED_EXACT, sem duplicar ações para menu/mensagem/slots. Config efetiva, aceitação física, replay/atomicidade de integração e mutadores permanecem separados. NO_MUTATION / NOT_VERIFIED / NOT_TESTED. [Proveniência](../ARTIFACT-VERSION-DIVERGENCE-2.3.0.md).
+
+## Autoridade vigente — seleção da modlist (05/12/2026)
+
+O certificado N2 original do publisher 2.1.13 registrado na main `22ad1820a85924e2f662bc6a9795dbd7ca7d4f67` é a autoridade primária do ledger. A revalidação 2.3.0 acima permanece prova separada, válida para seu artefato; não é substituição automática da versão documentada. Preservam-se os dois conjuntos de evidências. NO_MUTATION; sem reabertura da cadeia previamente certificada.
