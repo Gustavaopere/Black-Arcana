@@ -32,3 +32,7 @@ Referências de despacho: [AdventureEvents](https://github.com/Shadows-of-Fire/A
 ## Integração, validação e limites
 
 Parâmetros observáveis: mapa de pureza/categoria e consumidores indicados; manter autoridade nativa, deduplicação e custos. `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY` / `NO_MUTATION` / `mutating_hook=NOT_VERIFIED` / `physical_qa=NOT_TESTED`. Reprodução: consultar revisão e blob do JSON, conferir mapa e seguir dispatch/consumidor no source fixado. Sem paridade binária, datapack ou configuração instalada confirmada.
+
+## Atualização 8.9.0 — contrato vigente
+
+A seção acima é histórica (8.8.0). Em 8.9.0, substituem-se exclusivamente os valores das duas primeiras linhas de parâmetros: prot_shred ADD_VALUE Normal/Flawless/Perfect = 0.25/0.35/0.45; armor_shred ADD_MULTIPLIED_BASE = -0.15/-0.30/-0.50. AA 2.11.0 limita PROT_SHRED a 0.90. Capacete, escudo, pesos, pureza mínima e unique permanecem; ver [comparação de fontes, blobs e consumidores](../../GEMS-LUNAR-MAGESLAYER-8.9.0.md). Fonte `7dd7cec26830074f1745529eb8f1f533092733d0`, SHA-1 release `2d8b59070a221bcc2e3ea08b3b48cbf034b77c71`; NO_MUTATION / NOT_TESTED; sem nova paridade binária.
