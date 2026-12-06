@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 3/4.**
+**Fichas catalogadas (somente fichas detectadas): 11/16.**
 
-**Barra das fichas catalogadas:** `███████████████░░░░░ 75.0%`
+**Barra das fichas catalogadas:** `█████████████░░░░░░░ 68.8%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 3/4.**
+**Homologadas para perks (somente fichas detectadas): 11/16.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████░░░░░ 75.0%`
+**Barra dos contratos técnicos estáticos:** `█████████████░░░░░░░ 68.8%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -20,10 +20,22 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
+| ✅ | Archmage Shulker Interception | [ficha/archmage-shulker-interception.md](archmage-shulker-interception.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Cleric Zombie Conversion | [ficha/cleric-zombie-conversion.md](cleric-zombie-conversion.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Dragon Warrior Breath Collection | [ficha/dragon-warrior-breath-collection.md](dragon-warrior-breath-collection.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Dragon Warrior Echoing Strikes | [ficha/dragon-warrior-echoing-strikes.md](dragon-warrior-echoing-strikes.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Dragon Warrior Regeneration | [ficha/dragon-warrior-regeneration.md](dragon-warrior-regeneration.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiologist Attribute Sharing | [ficha/familiologist-attribute-sharing.md](familiologist-attribute-sharing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiologist Familiar Survival | [ficha/familiologist-familiar-survival.md](familiologist-familiar-survival.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Frostling Frost Protection | [ficha/frostling-frost-protection.md](frostling-frost-protection.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Illusionist Owner Invisibility | [ficha/illusionist-owner-invisibility.md](illusionist-owner-invisibility.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Plague Poison Cleansing | [ficha/plague-poison-cleansing.md](plague-poison-cleansing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Plague Poison Retaliation | [ficha/plague-poison-retaliation.md](plague-poison-retaliation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Plague Spider Aspect | [ficha/plague-spider-aspect.md](plague-spider-aspect.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ritual Automator | [ficha/ritual-automator.md](ritual-automator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Scorcher Fire Resistance | [ficha/scorcher-fire-resistance.md](scorcher-fire-resistance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Scorcher Fire Retaliation | [ficha/scorcher-fire-retaliation.md](scorcher-fire-retaliation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Summoner Vision Protection | [ficha/summoner-vision-protection.md](summoner-vision-protection.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

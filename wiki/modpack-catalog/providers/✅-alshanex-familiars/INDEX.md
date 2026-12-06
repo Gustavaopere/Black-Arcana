@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 61/72.**
+**Fichas catalogadas (somente fichas detectadas): 69/84.**
 
-**Barra das fichas catalogadas:** `████████████████░░░░ 84.7%`
+**Barra das fichas catalogadas:** `████████████████░░░░ 82.1%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 61/72.**
+**Homologadas para perks (somente fichas detectadas): 69/84.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 84.7%`
+**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 82.1%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -90,10 +90,22 @@
 | ✅ | Megido | [spells/megido.md](spells/megido.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Summon Shadows | [spells/summon-shadows.md](spells/summon-shadows.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Switcheroo | [spells/switcheroo.md](spells/switcheroo.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Archmage Shulker Interception | [systems/archmage-shulker-interception.md](systems/archmage-shulker-interception.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Cleric Zombie Conversion | [systems/cleric-zombie-conversion.md](systems/cleric-zombie-conversion.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Dragon Warrior Breath Collection | [systems/dragon-warrior-breath-collection.md](systems/dragon-warrior-breath-collection.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Dragon Warrior Echoing Strikes | [systems/dragon-warrior-echoing-strikes.md](systems/dragon-warrior-echoing-strikes.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Dragon Warrior Regeneration | [systems/dragon-warrior-regeneration.md](systems/dragon-warrior-regeneration.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiologist Attribute Sharing | [systems/familiologist-attribute-sharing.md](systems/familiologist-attribute-sharing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiologist Familiar Survival | [systems/familiologist-familiar-survival.md](systems/familiologist-familiar-survival.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Frostling Frost Protection | [systems/frostling-frost-protection.md](systems/frostling-frost-protection.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Illusionist Owner Invisibility | [systems/illusionist-owner-invisibility.md](systems/illusionist-owner-invisibility.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Plague Poison Cleansing | [systems/plague-poison-cleansing.md](systems/plague-poison-cleansing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Plague Poison Retaliation | [systems/plague-poison-retaliation.md](systems/plague-poison-retaliation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Plague Spider Aspect | [systems/plague-spider-aspect.md](systems/plague-spider-aspect.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ritual Automator | [systems/ritual-automator.md](systems/ritual-automator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Scorcher Fire Resistance | [systems/scorcher-fire-resistance.md](systems/scorcher-fire-resistance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Scorcher Fire Retaliation | [systems/scorcher-fire-retaliation.md](systems/scorcher-fire-retaliation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Summoner Vision Protection | [systems/summoner-vision-protection.md](systems/summoner-vision-protection.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
@@ -102,7 +114,7 @@
 | ⚠️ | Items | 32/42 (76.2%) | 32 | [Abrir índice](items/INDEX.md) |
 | ✅ | Rituals | 19/19 (100.0%) | 19 | [Abrir índice](rituals/INDEX.md) |
 | ✅ | Spells | 7/7 (100.0%) | 7 | [Abrir índice](spells/INDEX.md) |
-| ⚠️ | Systems | 3/4 (75.0%) | 3 | [Abrir índice](systems/INDEX.md) |
+| ⚠️ | Systems | 11/16 (68.8%) | 11 | [Abrir índice](systems/INDEX.md) |
 
 ## Critério do ✅
 

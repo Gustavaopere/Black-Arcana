@@ -14847,6 +14847,141 @@
         }
       }
     },
+    "✅-alshanex-familiars/systems/archmage-shulker-interception.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/archmage-shulker-interception.md",
+          "reason": "Classe e método ArchmagePetEntity.tick identificados no replay SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/archmage-shulker-interception.md",
+          "reason": "Após super.tick, a cada 5 ticks de entidade, somente servidor (@5–20), consulta ShulkerBullet na AABB própria expandida em 10 blocos em cada eixo (@24–39). Se houver resultados, dispara animação interact e, para cada projétil, solicita 25 partículas POOF e remove com DISCARDED (@44–130). Não há filtro explícito por dono, alvo ou facção, nem limite de quantidade além da lista retornada."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/archmage-shulker-interception.md",
+          "reason": "Após super.tick, a cada 5 ticks de entidade, somente servidor (@5–20), consulta ShulkerBullet na AABB própria expandida em 10 blocos em cada eixo (@24–39). Se houver resultados, dispara animação interact e, para cada projétil, solicita 25 partículas POOF e remove com DISCARDED (@44–130). Não há filtro explícito por dono, alvo ou facção, nem limite de quantidade além da lista retornada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/archmage-shulker-interception.md",
+          "reason": "Após super.tick, a cada 5 ticks de entidade, somente servidor (@5–20), consulta ShulkerBullet na AABB própria expandida em 10 blocos em cada eixo (@24–39). Se houver resultados, dispara animação interact e, para cada projétil, solicita 25 partículas POOF e remove com DISCARDED (@44–130). Não há filtro explícito por dono, alvo ou facção, nem limite de quantidade além da lista retornada."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/archmage-shulker-interception.md",
+          "reason": "Intercepção automática, não é cast nem dano. Sem débito de mana, item ou cooldown independente nessa rotina. Autoridade de remoção pertence à entidade vanilla; não contabilizar remoção como kill ou Mastery. QA: projéteis de origens distintas, borda da AABB e tick de remoção."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/archmage-shulker-interception.md",
+          "reason": "Intercepção automática, não é cast nem dano. Sem débito de mana, item ou cooldown independente nessa rotina. Autoridade de remoção pertence à entidade vanilla; não contabilizar remoção como kill ou Mastery. QA: projéteis de origens distintas, borda da AABB e tick de remoção."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/archmage-shulker-interception.md",
+          "reason": "Replay 47708945519/job 146269860523 aprovado, hash de classe e corpo JVM documentados."
+        }
+      }
+    },
+    "✅-alshanex-familiars/systems/dragon-warrior-breath-collection.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/dragon-warrior-breath-collection.md",
+          "reason": "Classe e método DragonWarriorPetEntity.mobInteract identificados no replay SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/dragon-warrior-breath-collection.md",
+          "reason": "Interação com GLASS_BOTTLE (@2–13); servidor verifica breathCooldown > 0 e retorna FAIL se ativo (@17–33). Caso contrário reduz stack em 1, cria DRAGON_BREATH, tenta inserir no inventário e, se falhar, chama player.drop(stack,false). Grava cooldown 100 ticks e toca BOTTLE_FILL_DRAGONBREATH (@38–86). Retorna sidedSuccess; outros itens delegam ao super. Não há teste de identidade do dono nem exceção de criativo neste ramo."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/dragon-warrior-breath-collection.md",
+          "reason": "Interação com GLASS_BOTTLE (@2–13); servidor verifica breathCooldown > 0 e retorna FAIL se ativo (@17–33). Caso contrário reduz stack em 1, cria DRAGON_BREATH, tenta inserir no inventário e, se falhar, chama player.drop(stack,false). Grava cooldown 100 ticks e toca BOTTLE_FILL_DRAGONBREATH (@38–86). Retorna sidedSuccess; outros itens delegam ao super. Não há teste de identidade do dono nem exceção de criativo neste ramo."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/dragon-warrior-breath-collection.md",
+          "reason": "Interação com GLASS_BOTTLE (@2–13); servidor verifica breathCooldown > 0 e retorna FAIL se ativo (@17–33). Caso contrário reduz stack em 1, cria DRAGON_BREATH, tenta inserir no inventário e, se falhar, chama player.drop(stack,false). Grava cooldown 100 ticks e toca BOTTLE_FILL_DRAGONBREATH (@38–86). Retorna sidedSuccess; outros itens delegam ao super. Não há teste de identidade do dono nem exceção de criativo neste ramo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/dragon-warrior-breath-collection.md",
+          "reason": "Custo: uma garrafa; produto uma unidade de dragon breath; cooldown próprio da entidade. tick() decrementa contador positivo somente no servidor (@5–28); SHA-256 do corpo fd2104a0e19b1a53d69bdf9c09f72699c75e5ac83559aae24a58b5757378694b. Persistência do contador não demonstrada; não confundir com cooldown do jogador. QA: jogadores distintos, inventário cheio, criativo, unload. Sem mana explícita."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/dragon-warrior-breath-collection.md",
+          "reason": "Custo: uma garrafa; produto uma unidade de dragon breath; cooldown próprio da entidade. tick() decrementa contador positivo somente no servidor (@5–28); SHA-256 do corpo fd2104a0e19b1a53d69bdf9c09f72699c75e5ac83559aae24a58b5757378694b. Persistência do contador não demonstrada; não confundir com cooldown do jogador. QA: jogadores distintos, inventário cheio, criativo, unload. Sem mana explícita."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/dragon-warrior-breath-collection.md",
+          "reason": "Replay 47708945519/job 146269860523 aprovado, hash de classe e corpo JVM documentados."
+        }
+      }
+    },
+    "✅-alshanex-familiars/systems/dragon-warrior-regeneration.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/dragon-warrior-regeneration.md",
+          "reason": "Classe e método DragonWarriorPetEntity.tick identificados no replay SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/dragon-warrior-regeneration.md",
+          "reason": "Somente servidor e entidade viva (@32–45). Incrementa regenTimer em cada tick; se estiver em cama, não executa o ramo de cura. Fora da cama, quando contador >=60, zera contador e, se vida < máxima, chama heal(1.0F) (@50–93). O contador também cresce na cama; portanto não afirmar intervalo mínimo de 60 ticks após sair dela."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/dragon-warrior-regeneration.md",
+          "reason": "Somente servidor e entidade viva (@32–45). Incrementa regenTimer em cada tick; se estiver em cama, não executa o ramo de cura. Fora da cama, quando contador >=60, zera contador e, se vida < máxima, chama heal(1.0F) (@50–93). O contador também cresce na cama; portanto não afirmar intervalo mínimo de 60 ticks após sair dela."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/dragon-warrior-regeneration.md",
+          "reason": "Somente servidor e entidade viva (@32–45). Incrementa regenTimer em cada tick; se estiver em cama, não executa o ramo de cura. Fora da cama, quando contador >=60, zera contador e, se vida < máxima, chama heal(1.0F) (@50–93). O contador também cresce na cama; portanto não afirmar intervalo mínimo de 60 ticks após sair dela."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/dragon-warrior-regeneration.md",
+          "reason": "Alvo é o próprio familiar; 1 ponto de vida solicitado (meio coração), não dano nem cura do dono. Não há débito de mana, consumível ou requisito de trinket no ramo. Persistência não demonstrada. A aceitação da cura depende do host; QA: cama, vida máxima, unload, modificadores de cura."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/dragon-warrior-regeneration.md",
+          "reason": "Alvo é o próprio familiar; 1 ponto de vida solicitado (meio coração), não dano nem cura do dono. Não há débito de mana, consumível ou requisito de trinket no ramo. Persistência não demonstrada. A aceitação da cura depende do host; QA: cama, vida máxima, unload, modificadores de cura."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/dragon-warrior-regeneration.md",
+          "reason": "Replay 47708945519/job 146269860523 aprovado, hash de classe e corpo JVM documentados."
+        }
+      }
+    },
     "✅-alshanex-familiars/systems/familiologist-attribute-sharing.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
@@ -14936,6 +15071,96 @@
         }
       }
     },
+    "✅-alshanex-familiars/systems/plague-poison-cleansing.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/plague-poison-cleansing.md",
+          "reason": "Classe e método PlaguePetEntity.tick identificados no replay SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/plague-poison-cleansing.md",
+          "reason": "A cada 8 ticks (@5–11), se summoner resolvido com horizontalDistanceSqr <400 e POISON presente, solicita removeEffect(POISON) no dono (@15–61). Depois chama removeEffect(POISON) no próprio familiar sem esse gate (@63–69). Retornos descartados. Não há teste explícito de lado nessa rotina."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/plague-poison-cleansing.md",
+          "reason": "A cada 8 ticks (@5–11), se summoner resolvido com horizontalDistanceSqr <400 e POISON presente, solicita removeEffect(POISON) no dono (@15–61). Depois chama removeEffect(POISON) no próprio familiar sem esse gate (@63–69). Retornos descartados. Não há teste explícito de lado nessa rotina."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/plague-poison-cleansing.md",
+          "reason": "A cada 8 ticks (@5–11), se summoner resolvido com horizontalDistanceSqr <400 e POISON presente, solicita removeEffect(POISON) no dono (@15–61). Depois chama removeEffect(POISON) no próprio familiar sem esse gate (@63–69). Retornos descartados. Não há teste explícito de lado nessa rotina."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/plague-poison-cleansing.md",
+          "reason": "Raio horizontal estritamente inferior a 20 blocos, sem limite vertical explícito nesse cálculo. Sem mana ou item explícito. Não é imunidade absoluta entre ticks. Separado de Spider Aspect e da retaliação. Host decide remoção efetiva; QA: borda, reaplicação e imunidades."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/plague-poison-cleansing.md",
+          "reason": "Raio horizontal estritamente inferior a 20 blocos, sem limite vertical explícito nesse cálculo. Sem mana ou item explícito. Não é imunidade absoluta entre ticks. Separado de Spider Aspect e da retaliação. Host decide remoção efetiva; QA: borda, reaplicação e imunidades."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/plague-poison-cleansing.md",
+          "reason": "Replay 47708945519/job 146269860523 aprovado, hash de classe e corpo JVM documentados."
+        }
+      }
+    },
+    "✅-alshanex-familiars/systems/plague-poison-retaliation.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/plague-poison-retaliation.md",
+          "reason": "Classe e método ServerEvents.onDamageTaken identificados no replay SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/plague-poison-retaliation.md",
+          "reason": "Ramo @46–119 de LivingDamageEvent.Pre: vítima PlaguePetEntity, DamageSource.getEntity não nula e LivingEntity. Solicita POISON por 100 ticks, amplificador 2 (nível III), construtor de dois inteiros; retorno descartado. Dispara animação block. Não existe gate explícito de valor de dano, dono ou facção nesse ramo."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/plague-poison-retaliation.md",
+          "reason": "Ramo @46–119 de LivingDamageEvent.Pre: vítima PlaguePetEntity, DamageSource.getEntity não nula e LivingEntity. Solicita POISON por 100 ticks, amplificador 2 (nível III), construtor de dois inteiros; retorno descartado. Dispara animação block. Não existe gate explícito de valor de dano, dono ou facção nesse ramo."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/plague-poison-retaliation.md",
+          "reason": "Ramo @46–119 de LivingDamageEvent.Pre: vítima PlaguePetEntity, DamageSource.getEntity não nula e LivingEntity. Solicita POISON por 100 ticks, amplificador 2 (nível III), construtor de dois inteiros; retorno descartado. Dispara animação block. Não existe gate explícito de valor de dano, dono ou facção nesse ramo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/plague-poison-retaliation.md",
+          "reason": "Alvo é a entidade causadora da fonte, não necessariamente projétil direto. Sem consumo, mana, chance ou cooldown explícitos. Efeito vanilla decide aceitação, duração e dano; não atribuir kill antes de resultado. QA: fontes indiretas, imunidades e cancelamento posterior."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/plague-poison-retaliation.md",
+          "reason": "Alvo é a entidade causadora da fonte, não necessariamente projétil direto. Sem consumo, mana, chance ou cooldown explícitos. Efeito vanilla decide aceitação, duração e dano; não atribuir kill antes de resultado. QA: fontes indiretas, imunidades e cancelamento posterior."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/plague-poison-retaliation.md",
+          "reason": "Replay 47708945519/job 146269860523 aprovado, hash de classe e corpo JVM documentados."
+        }
+      }
+    },
     "✅-alshanex-familiars/systems/ritual-automator.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
@@ -14977,6 +15202,141 @@
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/ritual-automator.md",
           "reason": "Successful 47598001080 replay and prior altar/equipment evidence."
+        }
+      }
+    },
+    "✅-alshanex-familiars/systems/scorcher-fire-resistance.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/scorcher-fire-resistance.md",
+          "reason": "Classe e método ScorcherPetEntity.tick identificados no replay SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/scorcher-fire-resistance.md",
+          "reason": "A cada 5 ticks, summoner resolvido com horizontalDistanceSqr <400 recebe solicitação de FIRE_RESISTANCE com 500 ticks se ausente ou 500-D se presente com D<500; D>=500 pula aplicação. O próprio familiar recebe solicitação de 20 ticks. Amplificador 0, flags false/false/true, retorno descartado (@5–156). Não há gate explícito de lado no trecho."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/scorcher-fire-resistance.md",
+          "reason": "A cada 5 ticks, summoner resolvido com horizontalDistanceSqr <400 recebe solicitação de FIRE_RESISTANCE com 500 ticks se ausente ou 500-D se presente com D<500; D>=500 pula aplicação. O próprio familiar recebe solicitação de 20 ticks. Amplificador 0, flags false/false/true, retorno descartado (@5–156). Não há gate explícito de lado no trecho."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/scorcher-fire-resistance.md",
+          "reason": "A cada 5 ticks, summoner resolvido com horizontalDistanceSqr <400 recebe solicitação de FIRE_RESISTANCE com 500 ticks se ausente ou 500-D se presente com D<500; D>=500 pula aplicação. O próprio familiar recebe solicitação de 20 ticks. Amplificador 0, flags false/false/true, retorno descartado (@5–156). Não há gate explícito de lado no trecho."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/scorcher-fire-resistance.md",
+          "reason": "Sem mana ou consumível explícito; efeito vanilla de resistência a fogo, não resistência universal a dano. Não afirmar extensão aditiva: a duração efetiva depende do merge e aceitação do host. QA: duração e amplificadores preexistentes, raio horizontal, fontes de dano de fogo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/scorcher-fire-resistance.md",
+          "reason": "Sem mana ou consumível explícito; efeito vanilla de resistência a fogo, não resistência universal a dano. Não afirmar extensão aditiva: a duração efetiva depende do merge e aceitação do host. QA: duração e amplificadores preexistentes, raio horizontal, fontes de dano de fogo."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/scorcher-fire-resistance.md",
+          "reason": "Replay 47708945519/job 146269860523 aprovado, hash de classe e corpo JVM documentados."
+        }
+      }
+    },
+    "✅-alshanex-familiars/systems/scorcher-fire-retaliation.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/scorcher-fire-retaliation.md",
+          "reason": "Classe e método ServerEvents.onDamageTaken identificados no replay SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/scorcher-fire-retaliation.md",
+          "reason": "Ramo @1–43 de LivingDamageEvent.Pre: vítima ScorcherPetEntity, DamageSource.getEntity não nula e LivingEntity. Chama setRemainingFireTicks(100) na entidade causadora. Sem teste de dano positivo, facção ou dono nesse ramo."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/scorcher-fire-retaliation.md",
+          "reason": "Ramo @1–43 de LivingDamageEvent.Pre: vítima ScorcherPetEntity, DamageSource.getEntity não nula e LivingEntity. Chama setRemainingFireTicks(100) na entidade causadora. Sem teste de dano positivo, facção ou dono nesse ramo."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/scorcher-fire-retaliation.md",
+          "reason": "Ramo @1–43 de LivingDamageEvent.Pre: vítima ScorcherPetEntity, DamageSource.getEntity não nula e LivingEntity. Chama setRemainingFireTicks(100) na entidade causadora. Sem teste de dano positivo, facção ou dono nesse ramo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/scorcher-fire-retaliation.md",
+          "reason": "Solicita 100 ticks de fogo (5 segundos nominais), não soma 100 ao contador nem garante dano. Sem chance, custo, mana ou cooldown explícito. Host vanilla e outros eventos determinam dano/aceitação. QA: fogo anterior, imunidade, atacante indireto, evento cancelado."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/scorcher-fire-retaliation.md",
+          "reason": "Solicita 100 ticks de fogo (5 segundos nominais), não soma 100 ao contador nem garante dano. Sem chance, custo, mana ou cooldown explícito. Host vanilla e outros eventos determinam dano/aceitação. QA: fogo anterior, imunidade, atacante indireto, evento cancelado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/scorcher-fire-retaliation.md",
+          "reason": "Replay 47708945519/job 146269860523 aprovado, hash de classe e corpo JVM documentados."
+        }
+      }
+    },
+    "✅-alshanex-familiars/systems/summoner-vision-protection.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/summoner-vision-protection.md",
+          "reason": "Classe e método SummonerPetEntity.tick identificados no replay SHA-exato."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/summoner-vision-protection.md",
+          "reason": "Exige summoner não nulo, tickCount % 5 == 0 e horizontalDistanceSqr <400 (@5–34). Solicita NIGHT_VISION com 500 ticks se ausente ou 500-D se duração D<500; D>=500 pula aplicação. Amplificador 0, flags false/false/true. Em seguida, independentemente, testa BLINDNESS e DARKNESS e para cada efeito presente dispara animação e removeEffect (@136–203). Retornos descartados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/summoner-vision-protection.md",
+          "reason": "Exige summoner não nulo, tickCount % 5 == 0 e horizontalDistanceSqr <400 (@5–34). Solicita NIGHT_VISION com 500 ticks se ausente ou 500-D se duração D<500; D>=500 pula aplicação. Amplificador 0, flags false/false/true. Em seguida, independentemente, testa BLINDNESS e DARKNESS e para cada efeito presente dispara animação e removeEffect (@136–203). Retornos descartados."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/summoner-vision-protection.md",
+          "reason": "Exige summoner não nulo, tickCount % 5 == 0 e horizontalDistanceSqr <400 (@5–34). Solicita NIGHT_VISION com 500 ticks se ausente ou 500-D se duração D<500; D>=500 pula aplicação. Amplificador 0, flags false/false/true. Em seguida, independentemente, testa BLINDNESS e DARKNESS e para cada efeito presente dispara animação e removeEffect (@136–203). Retornos descartados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/summoner-vision-protection.md",
+          "reason": "Alvo exclusivamente dono resolvido no trecho. Sem mana, item ou cooldown explícito; raio horizontal <20. Host vanilla decide merge e remoção efetiva; não declarar imunidade contínua. QA: efeitos reaplicados, duração preexistente e borda."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/summoner-vision-protection.md",
+          "reason": "Alvo exclusivamente dono resolvido no trecho. Sem mana, item ou cooldown explícito; raio horizontal <20. Host vanilla decide merge e remoção efetiva; não declarar imunidade contínua. QA: efeitos reaplicados, duração preexistente e borda."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/summoner-vision-protection.md",
+          "reason": "Replay 47708945519/job 146269860523 aprovado, hash de classe e corpo JVM documentados."
         }
       }
     },
