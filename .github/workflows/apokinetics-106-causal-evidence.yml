@@ -26,68 +26,50 @@ jobs:
           test "$(wc -c < apokinetics.jar)" -eq 1323324
           echo '8af4fc7fb17f4d60ead9d0c098d0650d6fdefa68  apokinetics.jar' | sha1sum -c
           echo 'ca4f24cec8f5c9b5126989967498bb4857225a062f183e54000f17a4ca2a74fb  apokinetics.jar' | sha256sum -c
-      - name: Enumerate exact resources and bounded causal class candidates
+      - name: Resolve registry and consumer bindings missing from first pass
         run: |
           python3 - <<'PY'
-          import hashlib, re, zipfile
+          import re, zipfile
           from pathlib import Path
+          prefix='com/fishguy129/apokinetics/'
           with zipfile.ZipFile('apokinetics.jar') as z:
-              names = sorted(n for n in z.namelist() if not n.endswith('/'))
-              prefix = 'com/fishguy129/apokinetics/'
-              classes = [n for n in names if n.startswith(prefix) and n.endswith('.class')]
-              assert len(classes) == 273, len(classes)
-              for n in classes:
-                  print('CLASS', n, hashlib.sha256(z.read(n)).hexdigest())
+              names=sorted(z.namelist())
               for n in names:
-                  if n.startswith('data/apokinetics/') and n.endswith('.json'):
-                      print('DATA', n, hashlib.sha256(z.read(n)).hexdigest())
-                      if '/gems/' in n:
-                          print(z.read(n).decode('utf-8'))
-              groups = {'pylon': [], 'rotation': [], 'socket': [], 'consumer': []}
-              for n in classes:
-                  relative = n[len(prefix):]
-                  if relative.startswith('content/pylon/') and not re.search(r'(Screen|Menu|Renderer|BlockItem)', relative):
-                      groups['pylon'].append(n)
-                  elif relative.startswith('content/rotation/') or re.search(r'(ApokineticTable|GemCase|ApotheosisGemCompat|MachineGemBonus)', relative):
-                      groups['rotation'].append(n)
-                  elif relative.startswith('content/socket/') or relative == 'content/MachineGem.class':
-                      groups['socket'].append(n)
-                  elif re.search(r'(Crushing|Rupture|GemCooldown|MobEffect|Arrow|Leech|Config)', relative) and not re.search(r'(Screen|Renderer|client/)', relative):
-                      groups['consumer'].append(n)
-              for key, group in groups.items():
-                  assert group, key
-                  Path(key + '.txt').write_text('\n'.join(n[:-6].replace('/', '.') for n in group) + '\n')
-                  print('GROUP', key, len(group))
+                  if n.endswith('mixins.json'):
+                      print('BINDINGS',n,z.read(n).decode())
+              sel=[]
+              for n in names:
+                  if not n.startswith(prefix) or not n.endswith('.class'): continue
+                  p=n[len(prefix):]
+                  if p=='Apokinetics.class' or p.startswith(('registry/','content/frostwork/','content/momentum/')) or (p.startswith('mixin/') and not p.startswith('mixin/client/')):
+                      sel.append(n[:-6].replace('/','.'))
+              Path('consumers.txt').write_text('\n'.join(sel)+'\n')
+              print('CONSUMER_COUNT',len(sel))
           PY
-      - name: Pylon producer and consumer evidence
-        shell: bash
+      - name: Consumer bodies and signatures
         run: |
           set -euo pipefail
           while IFS= read -r class; do
             echo "=== CLASS $class ==="
             javap -classpath apokinetics.jar -p -s -c "$class"
-          done < pylon.txt
-      - name: Rotation producer and consumer evidence
-        shell: bash
+          done < consumers.txt
+      - name: Binding annotations for gameplay consumers
         run: |
           set -euo pipefail
           while IFS= read -r class; do
-            echo "=== CLASS $class ==="
-            javap -classpath apokinetics.jar -p -s -c "$class"
-          done < rotation.txt
-      - name: Socket and gem settlement evidence
-        shell: bash
-        run: |
-          set -euo pipefail
-          while IFS= read -r class; do
-            echo "=== CLASS $class ==="
-            javap -classpath apokinetics.jar -p -s -c "$class"
-          done < socket.txt
-      - name: Selected combat and configuration consumers
-        shell: bash
-        run: |
-          set -euo pipefail
-          while IFS= read -r class; do
-            echo "=== CLASS $class ==="
-            javap -classpath apokinetics.jar -p -s -c "$class"
-          done < consumer.txt
+            case "$class" in
+              *.mixin.*)
+                echo "=== BINDING $class ==="
+                javap -classpath apokinetics.jar -p -v "$class" | python3 -c 'import sys; lines=sys.stdin.readlines(); active=False
+          for line in lines:
+              if "RuntimeVisibleAnnotations:" in line or "RuntimeInvisibleAnnotations:" in line:
+                  active=True
+                  print(line,end="")
+              elif active:
+                  if line.strip() and not line.startswith("      ") and not line.startswith("  0:"):
+                      active=False
+                  else:
+                      print(line,end="")'
+                ;;
+            esac
+          done < consumers.txt
