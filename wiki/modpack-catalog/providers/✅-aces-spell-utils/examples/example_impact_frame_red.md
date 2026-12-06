@@ -1,6 +1,6 @@
 # example_impact_frame_red — objeto demonstrativo de Ace's Spell Utils 1.2.7.2
 
-**Registry ID:** `aces_spell_utils:example_impact_frame_red` · **Status:** ⚠️ source-pinned; não certificado como perk nem como spell próprio.
+**Registry ID:** `aces_spell_utils:example_impact_frame_red` · **Status:** ✅ contrato técnico estático source-pinned; hook e QA não homologados.
 
 ## Implementação e parâmetros específicos
 
@@ -12,6 +12,17 @@
 
 ## Evidência e QA
 
-Revisão `AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac`; instalado anotado `aces_spell_utils-1.2.7.2-1.21.1.jar`, SHA-1 `8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca`, source/JAR parity ainda não demonstrada. Iron's na dependência source **3.16.2** e no modpack **3.16.3**, compatibilidade host não comprovada. O Black Arcana não substitui código/contratos do addon; RPG Skill Tree só progressão/gates por contrato verificado. Testar registro e fluxo real em servidor, cliente, item context, recursos, sync e efeitos aplicáveis.
+Revisão `AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac`; instalado anotado `aces_spell_utils-1.2.7.2-1.21.1.jar`, SHA-1 `8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca`, source/JAR parity ainda não demonstrada. Iron's na dependência source **3.16.2** e no modpack **3.16.4**, compatibilidade host não comprovada. O Black Arcana não substitui código/contratos do addon; RPG Skill Tree só progressão/gates por contrato verificado. Testar registro e fluxo real em servidor, cliente, item context, recursos, sync e efeitos aplicáveis.
 
-`mutating_hook=NOT_VERIFIED` · `physical_qa=NOT_TESTED` · `COMPLETE_PERK_READY=false` · **+0 magias registradas**.
+`mutating_hook=NOT_VERIFIED` · `physical_qa=NOT_TESTED` · **+0 magias registradas**.
+
+## Contrato técnico estático — revisão 06/12/2026
+
+- **Identidade:** aces_spell_utils:example_impact_frame_red; ExampleItemRegistry registra ExampleImpactFrameItem(new Item.Properties(), 0xFF3B30); produção independente da aba dev.
+- **Causalidade:** use(Level,Player,InteractionHand) só chama ImpactFrameHandler.trigger se !level.isClientSide() e Player instanceof ServerPlayer; em todos os ramos retorna InteractionResultHolder.sidedSuccess(player.getItemInHand(hand), level.isClientSide()). Handler converte um destinatário em List.of e envia TriggerImpactFramePacket via PacketDistributor.sendToPlayer; codec simétrico e enqueueWork para ImpactFrameEffect.trigger.
+- **Parâmetros:** brightColor 0xFF3B30, darkColor 0x000000, intensity 0.55F, threshold DEFAULT_THRESHOLD=0.5F, duration 10 ticks, flicker 2 ticks por fase, aberrationStrength 0. Producer limita floats 0..1, duração/flicker >=1. Timeline start substitui estado anterior, elapsed=0, duração clamp 1..1200; três fases normal [0,2), invertida [2,4), normal [4,6), intensidade 0.55 até tick 6 e fade linear 0.55*(1-(t-6)/4) de 6 a 10; força aberration 0*currentIntensity/0.55. Tick 10 desativa. Parâmetros de apresentação, não dano.
+- **Targeting:** Somente tela do ServerPlayer usuário; mão indica stack retornado, não alvo ofensivo, sem raio/AABB, LOS ou projétil.
+- **Custos:** Sem shrink, cooldown, mana, dano, cast ou consumo local; retorno sidedSuccess não comprova render efetivo. Duração visual não é cooldown.
+- **Estado, autoria e integração:** API de trigger/cores e timeline cliente são pontos observáveis; último trigger substitui execução anterior, não pilha por caster. Não converter flash em hit ou Mastery; QA cliente, shader, acessibilidade, concorrência, protocolo. NO_MUTATION, fail-closed.
+- **Reprodução:** [ExampleImpactFrameItem.java](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/blob/a0b2f4c2fcfa938c8e47239279c77c2ef82647ac/src/main/java/net/acetheeldritchking/aces_spell_utils/items/example/items/misc/ExampleImpactFrameItem.java), [ImpactFrameHandler.java](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/blob/a0b2f4c2fcfa938c8e47239279c77c2ef82647ac/src/main/java/net/acetheeldritchking/aces_spell_utils/utils/ImpactFrameHandler.java), [ImpactFrameTimeline.java](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/blob/a0b2f4c2fcfa938c8e47239279c77c2ef82647ac/src/main/java/net/acetheeldritchking/aces_spell_utils/client/impactframe/ImpactFrameTimeline.java), [TriggerImpactFramePacket.java](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/blob/a0b2f4c2fcfa938c8e47239279c77c2ef82647ac/src/main/java/net/acetheeldritchking/aces_spell_utils/network/TriggerImpactFramePacket.java), [ExampleItemRegistry.java](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/blob/a0b2f4c2fcfa938c8e47239279c77c2ef82647ac/src/main/java/net/acetheeldritchking/aces_spell_utils/registries/ExampleItemRegistry.java). Cinco fontes textuais Ace SHA-256 confrontadas com manifesto, hash da ficha anterior confirmado. Reuso do dossiê de apresentação ../vfx-runtime/impact-aberration-visual-dispatch.md para limites do renderer; sem equivalência binária ou execução física.
+- **Proveniência:** Minecraft 1.21.1 / NeoForge 21.1.250 / Java 21; mod `aces_spell_utils`, release `1.2.7.2-1.21.1`, JAR `aces_spell_utils-1.2.7.2-1.21.1.jar`; SHA-1 `8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca`, SHA-256 publisher `da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be`. [Proveniência](../EVIDENCE-AND-PROVENANCE.md), [manifesto](../SOURCE-CATALOG-MANIFEST-1.2.7.2.json). Grau `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`; build Ace 3.16.2, host declarado 3.16.4. `NO_MUTATION`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`.

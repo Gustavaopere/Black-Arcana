@@ -2,6 +2,270 @@
   "schema_version": 1,
   "definition": "COMPLETE_PERK_READY denotes complete scoped STATIC technical catalog of one object with version, targeting applicability and bounded evidence; it NEVER certifies a mutating hook, live gameplay, installed config or provider-wide 100%.",
   "objects": {
+    "✅-aces-spell-utils/examples/example_impact_frame_blue.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_impact_frame_blue.md",
+          "reason": "aces_spell_utils:example_impact_frame_blue; ExampleItemRegistry registra ExampleImpactFrameItem(new Item.Properties(), 0x2E86FF); produção independente da aba dev."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_impact_frame_blue.md",
+          "reason": "use(Level,Player,InteractionHand) só chama ImpactFrameHandler.trigger se !level.isClientSide() e Player instanceof ServerPlayer; em todos os ramos retorna InteractionResultHolder.sidedSuccess(player.getItemInHand(hand), level.isClientSide()). Handler converte um destinatário em List.of e envia TriggerImpactFramePacket via PacketDistributor.sendToPlayer; codec simétrico e enqueueWork para ImpactFrameEffect.trigger."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_impact_frame_blue.md",
+          "reason": "brightColor 0x2E86FF, darkColor 0x000000, intensity 0.55F, threshold DEFAULT_THRESHOLD=0.5F, duration 10 ticks, flicker 2 ticks por fase, aberrationStrength 0. Producer limita floats 0..1, duração/flicker >=1. Timeline start substitui estado anterior, elapsed=0, duração clamp 1..1200; três fases normal [0,2), invertida [2,4), normal [4,6), intensidade 0.55 até tick 6 e fade linear 0.55*(1-(t-6)/4) de 6 a 10; força aberration 0*currentIntensity/0.55. Tick 10 desativa. Parâmetros de apresentação, não dano."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_impact_frame_blue.md",
+          "reason": "Somente tela do ServerPlayer usuário; mão indica stack retornado, não alvo ofensivo, sem raio/AABB, LOS ou projétil."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_impact_frame_blue.md",
+          "reason": "Sem shrink, cooldown, mana, dano, cast ou consumo local; retorno sidedSuccess não comprova render efetivo. Duração visual não é cooldown."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_impact_frame_blue.md",
+          "reason": "API de trigger/cores e timeline cliente são pontos observáveis; último trigger substitui execução anterior, não pilha por caster. Não converter flash em hit ou Mastery; QA cliente, shader, acessibilidade, concorrência, protocolo. NO_MUTATION, fail-closed."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_impact_frame_blue.md",
+          "reason": "Cinco fontes textuais Ace SHA-256 confrontadas com manifesto, hash da ficha anterior confirmado. Reuso do dossiê de apresentação ../vfx-runtime/impact-aberration-visual-dispatch.md para limites do renderer; sem equivalência binária ou execução física."
+        }
+      }
+    },
+    "✅-aces-spell-utils/examples/example_impact_frame_green.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_impact_frame_green.md",
+          "reason": "aces_spell_utils:example_impact_frame_green; ExampleItemRegistry registra ExampleImpactFrameItem(new Item.Properties(), 0x39FF6A); produção independente da aba dev."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_impact_frame_green.md",
+          "reason": "use(Level,Player,InteractionHand) só chama ImpactFrameHandler.trigger se !level.isClientSide() e Player instanceof ServerPlayer; em todos os ramos retorna InteractionResultHolder.sidedSuccess(player.getItemInHand(hand), level.isClientSide()). Handler converte um destinatário em List.of e envia TriggerImpactFramePacket via PacketDistributor.sendToPlayer; codec simétrico e enqueueWork para ImpactFrameEffect.trigger."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_impact_frame_green.md",
+          "reason": "brightColor 0x39FF6A, darkColor 0x000000, intensity 0.55F, threshold DEFAULT_THRESHOLD=0.5F, duration 10 ticks, flicker 2 ticks por fase, aberrationStrength 0. Producer limita floats 0..1, duração/flicker >=1. Timeline start substitui estado anterior, elapsed=0, duração clamp 1..1200; três fases normal [0,2), invertida [2,4), normal [4,6), intensidade 0.55 até tick 6 e fade linear 0.55*(1-(t-6)/4) de 6 a 10; força aberration 0*currentIntensity/0.55. Tick 10 desativa. Parâmetros de apresentação, não dano."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_impact_frame_green.md",
+          "reason": "Somente tela do ServerPlayer usuário; mão indica stack retornado, não alvo ofensivo, sem raio/AABB, LOS ou projétil."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_impact_frame_green.md",
+          "reason": "Sem shrink, cooldown, mana, dano, cast ou consumo local; retorno sidedSuccess não comprova render efetivo. Duração visual não é cooldown."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_impact_frame_green.md",
+          "reason": "API de trigger/cores e timeline cliente são pontos observáveis; último trigger substitui execução anterior, não pilha por caster. Não converter flash em hit ou Mastery; QA cliente, shader, acessibilidade, concorrência, protocolo. NO_MUTATION, fail-closed."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_impact_frame_green.md",
+          "reason": "Cinco fontes textuais Ace SHA-256 confrontadas com manifesto, hash da ficha anterior confirmado. Reuso do dossiê de apresentação ../vfx-runtime/impact-aberration-visual-dispatch.md para limites do renderer; sem equivalência binária ou execução física."
+        }
+      }
+    },
+    "✅-aces-spell-utils/examples/example_impact_frame_purple.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_impact_frame_purple.md",
+          "reason": "aces_spell_utils:example_impact_frame_purple; ExampleItemRegistry registra ExampleImpactFrameItem(new Item.Properties(), 0xB532FF); produção independente da aba dev."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_impact_frame_purple.md",
+          "reason": "use(Level,Player,InteractionHand) só chama ImpactFrameHandler.trigger se !level.isClientSide() e Player instanceof ServerPlayer; em todos os ramos retorna InteractionResultHolder.sidedSuccess(player.getItemInHand(hand), level.isClientSide()). Handler converte um destinatário em List.of e envia TriggerImpactFramePacket via PacketDistributor.sendToPlayer; codec simétrico e enqueueWork para ImpactFrameEffect.trigger."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_impact_frame_purple.md",
+          "reason": "brightColor 0xB532FF, darkColor 0x000000, intensity 0.55F, threshold DEFAULT_THRESHOLD=0.5F, duration 10 ticks, flicker 2 ticks por fase, aberrationStrength 0. Producer limita floats 0..1, duração/flicker >=1. Timeline start substitui estado anterior, elapsed=0, duração clamp 1..1200; três fases normal [0,2), invertida [2,4), normal [4,6), intensidade 0.55 até tick 6 e fade linear 0.55*(1-(t-6)/4) de 6 a 10; força aberration 0*currentIntensity/0.55. Tick 10 desativa. Parâmetros de apresentação, não dano."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_impact_frame_purple.md",
+          "reason": "Somente tela do ServerPlayer usuário; mão indica stack retornado, não alvo ofensivo, sem raio/AABB, LOS ou projétil."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_impact_frame_purple.md",
+          "reason": "Sem shrink, cooldown, mana, dano, cast ou consumo local; retorno sidedSuccess não comprova render efetivo. Duração visual não é cooldown."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_impact_frame_purple.md",
+          "reason": "API de trigger/cores e timeline cliente são pontos observáveis; último trigger substitui execução anterior, não pilha por caster. Não converter flash em hit ou Mastery; QA cliente, shader, acessibilidade, concorrência, protocolo. NO_MUTATION, fail-closed."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_impact_frame_purple.md",
+          "reason": "Cinco fontes textuais Ace SHA-256 confrontadas com manifesto, hash da ficha anterior confirmado. Reuso do dossiê de apresentação ../vfx-runtime/impact-aberration-visual-dispatch.md para limites do renderer; sem equivalência binária ou execução física."
+        }
+      }
+    },
+    "✅-aces-spell-utils/examples/example_impact_frame_red.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_impact_frame_red.md",
+          "reason": "aces_spell_utils:example_impact_frame_red; ExampleItemRegistry registra ExampleImpactFrameItem(new Item.Properties(), 0xFF3B30); produção independente da aba dev."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_impact_frame_red.md",
+          "reason": "use(Level,Player,InteractionHand) só chama ImpactFrameHandler.trigger se !level.isClientSide() e Player instanceof ServerPlayer; em todos os ramos retorna InteractionResultHolder.sidedSuccess(player.getItemInHand(hand), level.isClientSide()). Handler converte um destinatário em List.of e envia TriggerImpactFramePacket via PacketDistributor.sendToPlayer; codec simétrico e enqueueWork para ImpactFrameEffect.trigger."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_impact_frame_red.md",
+          "reason": "brightColor 0xFF3B30, darkColor 0x000000, intensity 0.55F, threshold DEFAULT_THRESHOLD=0.5F, duration 10 ticks, flicker 2 ticks por fase, aberrationStrength 0. Producer limita floats 0..1, duração/flicker >=1. Timeline start substitui estado anterior, elapsed=0, duração clamp 1..1200; três fases normal [0,2), invertida [2,4), normal [4,6), intensidade 0.55 até tick 6 e fade linear 0.55*(1-(t-6)/4) de 6 a 10; força aberration 0*currentIntensity/0.55. Tick 10 desativa. Parâmetros de apresentação, não dano."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_impact_frame_red.md",
+          "reason": "Somente tela do ServerPlayer usuário; mão indica stack retornado, não alvo ofensivo, sem raio/AABB, LOS ou projétil."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_impact_frame_red.md",
+          "reason": "Sem shrink, cooldown, mana, dano, cast ou consumo local; retorno sidedSuccess não comprova render efetivo. Duração visual não é cooldown."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_impact_frame_red.md",
+          "reason": "API de trigger/cores e timeline cliente são pontos observáveis; último trigger substitui execução anterior, não pilha por caster. Não converter flash em hit ou Mastery; QA cliente, shader, acessibilidade, concorrência, protocolo. NO_MUTATION, fail-closed."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_impact_frame_red.md",
+          "reason": "Cinco fontes textuais Ace SHA-256 confrontadas com manifesto, hash da ficha anterior confirmado. Reuso do dossiê de apresentação ../vfx-runtime/impact-aberration-visual-dispatch.md para limites do renderer; sem equivalência binária ou execução física."
+        }
+      }
+    },
+    "✅-aces-spell-utils/examples/example_impact_frame_white.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_impact_frame_white.md",
+          "reason": "aces_spell_utils:example_impact_frame_white; ExampleItemRegistry registra ExampleImpactFrameItem(new Item.Properties(), 0xFFFFFF); produção independente da aba dev."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_impact_frame_white.md",
+          "reason": "use(Level,Player,InteractionHand) só chama ImpactFrameHandler.trigger se !level.isClientSide() e Player instanceof ServerPlayer; em todos os ramos retorna InteractionResultHolder.sidedSuccess(player.getItemInHand(hand), level.isClientSide()). Handler converte um destinatário em List.of e envia TriggerImpactFramePacket via PacketDistributor.sendToPlayer; codec simétrico e enqueueWork para ImpactFrameEffect.trigger."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_impact_frame_white.md",
+          "reason": "brightColor 0xFFFFFF, darkColor 0x000000, intensity 0.55F, threshold DEFAULT_THRESHOLD=0.5F, duration 10 ticks, flicker 2 ticks por fase, aberrationStrength 0. Producer limita floats 0..1, duração/flicker >=1. Timeline start substitui estado anterior, elapsed=0, duração clamp 1..1200; três fases normal [0,2), invertida [2,4), normal [4,6), intensidade 0.55 até tick 6 e fade linear 0.55*(1-(t-6)/4) de 6 a 10; força aberration 0*currentIntensity/0.55. Tick 10 desativa. Parâmetros de apresentação, não dano."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_impact_frame_white.md",
+          "reason": "Somente tela do ServerPlayer usuário; mão indica stack retornado, não alvo ofensivo, sem raio/AABB, LOS ou projétil."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_impact_frame_white.md",
+          "reason": "Sem shrink, cooldown, mana, dano, cast ou consumo local; retorno sidedSuccess não comprova render efetivo. Duração visual não é cooldown."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_impact_frame_white.md",
+          "reason": "API de trigger/cores e timeline cliente são pontos observáveis; último trigger substitui execução anterior, não pilha por caster. Não converter flash em hit ou Mastery; QA cliente, shader, acessibilidade, concorrência, protocolo. NO_MUTATION, fail-closed."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_impact_frame_white.md",
+          "reason": "Cinco fontes textuais Ace SHA-256 confrontadas com manifesto, hash da ficha anterior confirmado. Reuso do dossiê de apresentação ../vfx-runtime/impact-aberration-visual-dispatch.md para limites do renderer; sem equivalência binária ou execução física."
+        }
+      }
+    },
+    "✅-aces-spell-utils/examples/example_impact_frame_white_aberration.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac",
+      "version": "1.2.7.2-1.21.1",
+      "artifact_sha1": "8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca",
+      "artifact_sha256": "da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da fonte oficial; linkage, equivalência binária e execução física não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_impact_frame_white_aberration.md",
+          "reason": "aces_spell_utils:example_impact_frame_white_aberration; ExampleItemRegistry registra ExampleImpactFrameItem(new Item.Properties(), 0xFFFFFF, 0.4F); produção independente da aba dev."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_impact_frame_white_aberration.md",
+          "reason": "use(Level,Player,InteractionHand) só chama ImpactFrameHandler.trigger se !level.isClientSide() e Player instanceof ServerPlayer; em todos os ramos retorna InteractionResultHolder.sidedSuccess(player.getItemInHand(hand), level.isClientSide()). Handler converte um destinatário em List.of e envia TriggerImpactFramePacket via PacketDistributor.sendToPlayer; codec simétrico e enqueueWork para ImpactFrameEffect.trigger."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_impact_frame_white_aberration.md",
+          "reason": "brightColor 0xFFFFFF, darkColor 0x000000, intensity 0.55F, threshold DEFAULT_THRESHOLD=0.5F, duration 10 ticks, flicker 2 ticks por fase, aberrationStrength 0.4F. Producer limita floats 0..1, duração/flicker >=1. Timeline start substitui estado anterior, elapsed=0, duração clamp 1..1200; três fases normal [0,2), invertida [2,4), normal [4,6), intensidade 0.55 até tick 6 e fade linear 0.55*(1-(t-6)/4) de 6 a 10; força aberration 0.4F*currentIntensity/0.55. Tick 10 desativa. Parâmetros de apresentação, não dano."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_impact_frame_white_aberration.md",
+          "reason": "Somente tela do ServerPlayer usuário; mão indica stack retornado, não alvo ofensivo, sem raio/AABB, LOS ou projétil."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_impact_frame_white_aberration.md",
+          "reason": "Sem shrink, cooldown, mana, dano, cast ou consumo local; retorno sidedSuccess não comprova render efetivo. Duração visual não é cooldown."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_impact_frame_white_aberration.md",
+          "reason": "API de trigger/cores e timeline cliente são pontos observáveis; último trigger substitui execução anterior, não pilha por caster. Não converter flash em hit ou Mastery; QA cliente, shader, acessibilidade, concorrência, protocolo. NO_MUTATION, fail-closed."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aces-spell-utils/examples/example_impact_frame_white_aberration.md",
+          "reason": "Cinco fontes textuais Ace SHA-256 confrontadas com manifesto, hash da ficha anterior confirmado. Reuso do dossiê de apresentação ../vfx-runtime/impact-aberration-visual-dispatch.md para limites do renderer; sem equivalência binária ou execução física."
+        }
+      }
+    },
     "✅-aces-spell-utils/examples/example_ap_sword.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",

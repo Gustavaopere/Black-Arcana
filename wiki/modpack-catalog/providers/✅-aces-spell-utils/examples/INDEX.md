@@ -14,9 +14,9 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 12/28.**
+**Homologadas para perks (somente fichas detectadas): 18/28.**
 
-**Barra dos contratos técnicos estáticos:** `████████░░░░░░░░░░░░ 42.9%`
+**Barra dos contratos técnicos estáticos:** `████████████░░░░░░░░ 64.3%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -37,12 +37,12 @@
 | ✅ | Example Gun | [ficha/example_gun.md](example_gun.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Imbue Curio | [ficha/example_imbue_curio.md](example_imbue_curio.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Imbue Staff | [ficha/example_imbue_staff.md](example_imbue_staff.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Example Impact Frame Blue | [ficha/example_impact_frame_blue.md](example_impact_frame_blue.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Example Impact Frame Green | [ficha/example_impact_frame_green.md](example_impact_frame_green.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Example Impact Frame Purple | [ficha/example_impact_frame_purple.md](example_impact_frame_purple.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Example Impact Frame Red | [ficha/example_impact_frame_red.md](example_impact_frame_red.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Example Impact Frame White | [ficha/example_impact_frame_white.md](example_impact_frame_white.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Example Impact Frame White Aberration | [ficha/example_impact_frame_white_aberration.md](example_impact_frame_white_aberration.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Example Impact Frame Blue | [ficha/example_impact_frame_blue.md](example_impact_frame_blue.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Example Impact Frame Green | [ficha/example_impact_frame_green.md](example_impact_frame_green.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Example Impact Frame Purple | [ficha/example_impact_frame_purple.md](example_impact_frame_purple.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Example Impact Frame Red | [ficha/example_impact_frame_red.md](example_impact_frame_red.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Example Impact Frame White | [ficha/example_impact_frame_white.md](example_impact_frame_white.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Example Impact Frame White Aberration | [ficha/example_impact_frame_white_aberration.md](example_impact_frame_white_aberration.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Loot Bag | [ficha/example_loot_bag.md](example_loot_bag.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Passive Ability Spellbook | [ficha/example_passive_ability_spellbook.md](example_passive_ability_spellbook.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Example Ribbon | [ficha/example_ribbon.md](example_ribbon.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
