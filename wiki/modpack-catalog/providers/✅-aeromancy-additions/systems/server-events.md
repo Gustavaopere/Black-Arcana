@@ -1,6 +1,6 @@
 # Integração de eventos — AAServerEvents
 
-**Contrato:** suporte de Aeromancy Additions `1.2.8`, source fixo `snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c`. Não é nova identidade de magia. `hooks=NOT_VERIFIED`; `physical_runtime=NOT_TESTED`; **0 certificações / +0 magias / +0 adapters aprovados**. O JAR oficial de publicação foi adquirido separadamente; isso não comprova paridade com o JAR instalado historicamente (SHA-1 histórico de 35 caracteres inválido). [Proveniência e limites](../SOURCE-CONTRACTS-1.2.8.md).
+**Contrato:** suporte de Aeromancy Additions `1.2.8`, source fixo `snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c`. Não é nova identidade de magia. `hooks=NOT_VERIFIED`; `physical_runtime=NOT_TESTED`; **contrato estático de fonte certificado / +0 magias / +0 adapters aprovados**. O JAR oficial de publicação foi adquirido separadamente; isso não comprova paridade com o JAR instalado historicamente (SHA-1 histórico de 35 caracteres inválido). [Proveniência e limites](../SOURCE-CONTRACTS-1.2.8.md).
 
 ## Registro, combate e movimentação
 
@@ -39,3 +39,14 @@ A direção do último caso é a implementada, mesmo sendo distinta do fluxo usu
 
 
 **Fonte imutável:** [Attributes e combate](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/AAServerEvents.java#L54-L89) · [Lifecycle e Flight](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/AAServerEvents.java#L92-L124) · [Handlers desativados](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/AAServerEvents.java#L125-L170) · [Telelink desativado](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/AAServerEvents.java#L172-L202) · [Chance delegada](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/wind_shield/WindShieldSpell.java#L51-L77).
+
+## Certificação estática individual — fonte fixada 1.2.8
+
+- Identidade: AAServerEvents/Game subscriber aero_additions; callbacks ativos verificados.
+- Comportamento: Atributos player e Breeze, deflexão, sync lifecycle, Flight swim SUCCESS.
+- Parâmetros: Deflexão 0.3+a/10 sem clamp; ramo Breeze determinístico se primeiro if não entrou.
+- Targeting: LivingEntity atingida; owner do summon; sync ServerPlayer, tracker para target.
+- Custos: N/A: evento não efetua cast, mana, XP ou cooldown.
+- Integração: Não supor gate universal de side pelo nome; owner/event binding físico não homologado.
+
+`PINNED_SOURCE_WITH_RELEASE_SHA_ONLY` — revisão `ae282b32d25ad76ef8d01c637ec05566a767ae4c`, publisher 8251034, ficha confrontada com a fonte e vinculada ao manifesto. Sem equivalência binária nem execução física; código inativo continua inativo. `NO_MUTATION`, `fail-closed`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `installed_artifact_identity=NOT_VERIFIED`.

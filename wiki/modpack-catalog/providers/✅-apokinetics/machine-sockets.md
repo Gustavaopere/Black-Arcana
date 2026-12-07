@@ -1,6 +1,6 @@
 # Machine Sockets — instalação e persistência de upgrades
 
-**Estado:** ⚠️ contrato estático parcial; evento de interação/ordem de drops ainda em verificação. NO_MUTATION.
+**Estado:** ✅ contrato técnico estático certificado; NO_MUTATION; hook mutador NOT_VERIFIED; QA físico NOT_TESTED.
 
 Provider Create: Apokinetics (`apokinetics`), 1.0.6, Minecraft 1.21.1 / NeoForge / Java 21. Modlist física #029: `apokinetics-1.0.6.jar`, SHA-1 `8af4fc7fb17f4d60ead9d0c098d0650d6fdefa68`, SHA-256 `ca4f24cec8f5c9b5126989967498bb4857225a062f183e54000f17a4ca2a74fb`, 1.323.324 bytes. [Proveniência e reprodução](EXACT-1.0.6-CAUSAL-EVIDENCE.md). Namespaces abreviados abaixo pertencem a `com.fishguy129.apokinetics` salvo indicação em contrário.
 
@@ -43,3 +43,11 @@ Jobs [145887135337](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47
 ## Prioridade de eventos — terceira passagem
 
 [job 146284445947](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47713510744/job/146284445947), SUCCESS. javap -v de MachineSocketEvents (SHA-256 de classe e1fcef8f98f3c427652fcada7ccabd5996f55f142a9bd10b33646d2d49674052): onRightClickBlock tem SubscribeEvent priority=HIGHEST; onBlockDrops tem SubscribeEvent sem atributo explícito de prioridade. Divergência com Shift de useOn permanece: handler prioritário não testa Shift e pode cancelar quando openSocketMenu consome a ação. Annotation não prova ordem de despacho e cancelamento frente a Item.useOn. Falta callsite NeoForge 21.1.250 para interação e encadeamento de drops frente ao getDrops envolvido; não afirmar conservação ou bug físico. Mantido parcial.
+
+## Fechamento da ordem de eventos do host — 06/12/2026
+
+[Job 146347561442](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47733344152/job/146347561442), SUCCESS. NeoForge 21.1.250 sources/userdev oficiais, SHA-1 verificados contra arquivos .sha1; SHA-256 respectivamente a2811d794544ec67dc3fa43b900158f058ea534881ba1c160373554384311a0d e deb6dd1e002aa85406e92501f49d5429cc8eaefe32fc353433e67030c32d8372. CommonHooks.java (SHA-256 1c01b3c4aabdfeb9b0bc74ddbe3f481bc1762ce8e5e4cfb550417fd7e0f0b929), linhas 822–826, posta RightClickBlock. ServerPlayerGameMode.java.patch (5fcd785e155f7c7d3541cd0cbd48a67520f6940d9599b655e0a1f5c41a099d8e) 103–143: evento precede spectator, uso de bloco, uso de item e cooldown nativo; cancelamento retorna cancellationResult imediatamente (110). Portanto no fluxo servidor patchado, se o handler HIGHEST consumir a ação, nem a rota direta useOn com Shift nem delegação para Wrench normal ocorre. A condição é o resultado de openSocketMenu; não garantir comportamento de outros mods ou mundo real.
+
+Block.java.patch (a14907a3a0eb2aad25eead9195e6e68871316d86c058c2406594eea8c865982d), 39–66: os três caminhos dropResources iniciam captura, chamam getDrops e popResource, finalizam captura e chamam CommonHooks.handleBlockDrops; guard de snapshot/gamerule em 74–75. CommonHooks.java 538–551 constrói e posta BlockDropsEvent; se não cancelado, adiciona entidades da lista, executa spawnAfterBreak sem drop nativo de XP e trata XP do evento. Assim wrapper getDrops -> saveToDrops precede onBlockDrops no caminho nativo. Se houver drop de máquina já marcado, moveSocketsToMachineDrop pode concluir e remover attachment. Sem drop correspondente, flag true e dados ainda presentes, saveToDrops pode acrescentar stacks de gemas antes de o handler acrescentar novas cópias e remover dados: dois produtores condicionais demonstrados, não confirmação de duplicação física. Flag false no fallback retorna @83, sem remoção desse ramo; true remove @194. Cancelamento posterior impede spawn da lista pelo host, sem rollback do attachment demonstrado. Não prometer conservação ou corrigir runtime fora do escopo.
+
+Ordem causal estática fechada; não implica compatibilidade física de Shift, drops ou segurança de runtime. QA NOT_TESTED, hook externo NOT_VERIFIED, NO_MUTATION.

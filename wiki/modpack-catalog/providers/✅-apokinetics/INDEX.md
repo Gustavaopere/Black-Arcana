@@ -2,21 +2,21 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 15/17.**
+**Fichas catalogadas (somente fichas detectadas): 17/17.**
 
-**Barra das fichas catalogadas:** `█████████████████░░░ 88.2%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
-**Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
+**Limite da prova do catálogo:** universo de 17 objetos fechado para o artefato SHA-exato 1.0.6; [evidência e fronteiras](EXACT-1.0.6-CAUSAL-EVIDENCE.md#fechamento-de-flowing-machine-sockets-e-universo-técnico--06122026). Não infere config implantada, hooks ou QA física.
 
-**Homologadas para perks (somente fichas detectadas): 15/17.**
+**Homologadas para perks (somente fichas detectadas): 17/17.**
 
-**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 88.2%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; universo integral ainda depende de validação.
+**Homologação integral para perks:** ✅ 100% certificado com escopo fechado.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
@@ -25,12 +25,12 @@
 | ✅ | Extension | [ficha/extension.md](extension.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Factory Locator | [ficha/factory-locator.md](factory-locator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Factory Scanner | [ficha/factory-scanner.md](factory-scanner.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Flowing | [ficha/flowing.md](flowing.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Flowing | [ficha/flowing.md](flowing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Frostwork | [ficha/frostwork.md](frostwork.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ignition | [ficha/ignition.md](ignition.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Impact | [ficha/impact.md](impact.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Kinetic Pylon | [ficha/kinetic-pylon.md](kinetic-pylon.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Machine Sockets | [ficha/machine-sockets.md](machine-sockets.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Machine Sockets | [ficha/machine-sockets.md](machine-sockets.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Momentum | [ficha/momentum.md](momentum.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Precision | [ficha/precision.md](precision.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rotation | [ficha/rotation.md](rotation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

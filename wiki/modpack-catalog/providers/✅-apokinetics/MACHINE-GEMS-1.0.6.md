@@ -150,3 +150,7 @@ Job 146198363326 SUCCESS; recursos, codec, consumidor Create e registro de event
 ### Sexta passagem e revisão de universo — 06/12/2026
 
 Extension já certificado (10/14 na revisão anterior). Evidência nativa de componentes, cooldowns e settlement justifica incluir [Factory Locator](factory-locator.md), [Factory Scanner](factory-scanner.md) e [Machine Sockets](machine-sockets.md). Recorte 14→17, **10/17 certificados**, sem alterar o total de 12 Machine Gems ou criar spell IDs. Wrench e Table são produtores; shard insumo. As novas fichas são parciais, com lacunas explícitas; ainda não fechar universo nem promover hooks/QA. Mesmo PR #1360.
+
+### Fechamento estático — 06/12/2026
+
+17/17 contratos individuais completos para o universo SHA-exato identificado; 12 gemas e 5 sistemas/ferramentas, zero spell IDs. Checkpoints anteriores permanecem históricos. [Prova de fechamento](EXACT-1.0.6-CAUSAL-EVIDENCE.md#fechamento-de-flowing-machine-sockets-e-universo-técnico--06122026), [índice](INDEX.md). Defaults e fórmulas estáticas registrados; config implantada não observada, NO_MUTATION, hook não verificado, QA física não executada.

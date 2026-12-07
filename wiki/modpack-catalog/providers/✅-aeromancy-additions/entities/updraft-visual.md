@@ -2,7 +2,7 @@
 
 - Registro: `aero_additions:updraft_visual`, `EntityType<UpdraftEntity>`, categoria `MISC`, tamanho **0.5×0.5**, tracking **64**.
 - Ativação: **REGISTERED**; produtor ativo: finalização de recast de [Updraft](../spells/updraft.md). Contribuição estrita de magias **0**.
-- Estado: `documentary=SOURCE_PINNED`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; identidade instalada **NOT_VERIFIED**; certificação **0**.
+- Estado: `documentary=SOURCE_PINNED`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; identidade instalada **NOT_VERIFIED**; certificação estática de fonte **concluída**.
 
 Source `snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c`, versão `1.2.8`. [Prova comum](../SOURCE-CONTRACTS-1.2.8.md) · [manifesto](../SOURCE-CATALOG-MANIFEST-1.2.8.json) · [limites](../SOURCE-CATALOG-CLOSURE-1.2.8.md). SHA-1 instalado histórico de 35 caracteres continua inválido/desconhecido.
 
@@ -31,3 +31,14 @@ QA: idade pré-spawn, vida no cliente dedicado, reload do visual, alvo descarreg
 - [UpdraftEntity.java — contrato completo L9–38](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/updraft/UpdraftEntity.java#L9-L38).
 - [UpdraftSpell.java — aplicação/visual L112–129](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/updraft/UpdraftSpell.java#L112-L129).
 - [UpdraftVisualRenderer.java — modelo/render L24–65](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/updraft/UpdraftVisualRenderer.java#L24-L65).
+
+## Certificação estática individual — fonte fixada 1.2.8
+
+- Identidade: EntityType UpdraftVisual registrado e criado por UpdraftSpell.
+- Comportamento: Entidade visual mantém posição e descarta após idade >8; sem dano ou alvo próprio.
+- Parâmetros: Tick antes de spawn; posição restaurada; tracking 64 não representa área de efeito.
+- Targeting: Visual na posição do alvo; impulso e slow são do spell, não da entidade.
+- Custos: Sem custo adicional ou efeito de combate; cast no host.
+- Integração: Render e spawn não constituem nova raiz nem extensão de dano.
+
+`PINNED_SOURCE_WITH_RELEASE_SHA_ONLY` — revisão `ae282b32d25ad76ef8d01c637ec05566a767ae4c`, publisher 8251034, ficha confrontada com a fonte e vinculada ao manifesto. Não afirma equivalência dos corpos compilados. `NO_MUTATION`, `fail-closed`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `installed_artifact_identity=NOT_VERIFIED`.

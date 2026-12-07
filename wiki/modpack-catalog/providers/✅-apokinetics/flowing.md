@@ -1,6 +1,6 @@
 # Flowing — Apokinetics 1.0.6
 
-**Estado:** ⚠️ contrato estático parcial, sem certificação.
+**Estado:** ✅ contrato técnico estático certificado; NO_MUTATION; hook mutador não verificado; QA física não testada.
 
 ## Identidade e proveniência
 
@@ -48,3 +48,9 @@ Job 146280055411 SUCCESS: KineticBlockEntity.isSource()Z @0–14 equivale a getG
 ## Corroboração pela fonte oficial do host
 
 Tag oficial Create mc1.21.1-6.0.10, commit [ac0c444d9828da3453ae8cc65338e8de063286fb](https://github.com/Creators-of-Create/Create/tree/ac0c444d9828da3453ae8cc65338e8de063286fb): PumpBlockEntity.distributePressureTo(Direction) sai se getSpeed=0; usa grafo de pipes carregados com alcance FluidPropagator.getPumpRange(), valida endpoints, DFS seleciona faces, pressão abs(getSpeed())/max(1,set.size()-1) por grupo de faces, addPressure no host. PumpFluidTransferBehaviour.tick() ajusta pressão da própria bomba para abs(getSpeed()) na direção pull e 0 na oposta. HosePulleyBlockEntity.getMovementSpeed() chama convertToLinear(getSpeed()), que em KineticBlockEntity é speed/512 (blocos/tick); cliente multiplica ServerSpeedProvider.get(). O tanque/capability do hose só executa enchimento/drenagem via handler, não por multiplicação de volume nessa fórmula. Fonte da versão do host, já corroborada em métodos adjacentes do binário; falta extrair corpos residuais para fechar a mesma cadeia SHA-exata. Probe limitado preparado no workflow do PR.
+
+## Fechamento SHA-exato do consumidor de fluidos — 06/12/2026
+
+[Job 146347561736](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47733344152/job/146347561736), SUCCESS, Create 6.0.10 SHA-1 0e97e49837bed766e6f28a4c95b04885d6acc353 / SHA-256 ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a. PumpBlockEntity.distributePressureTo(Direction)V @184 lê getPumpRange, @260/386 testa isLoaded, @726 abs(getSpeed), @777 max(1,set.size()-1), @905–906 divide e chama FluidTransportBehaviour.addPressure(Direction,Z,F). RPM zero retorna sem distribuição; grafo de pipes e endpoints válidos do host (capability na face, bomba em fluxo oposto ou extremidade aberta), DFS e direção determinam as faces. PumpFluidTransferBehaviour.tick @86 usa abs(getSpeed) no lado pull e zero no outro. updatePressureChange limpa pressureUpdate, propaga os dois lados, limpa pressão @80 e agenda atualização. FluidNetwork.tick (job 146280055411) @89–118 calcula limite inteiro max(1,pressure.get(true)/2), usa simulação e execução de drain/fill; pressão e capacidade do endpoint limitam a entrega, não há igualdade garantida entre bônus de RPM e volume real.
+
+HosePulleyBlockEntity.getMovementSpeed()F @4 chama convertToLinear(getSpeed()), @19 aplica ServerSpeedProvider no cliente; KineticBlockEntity.convertToLinear(F)F @1 carrega 512f e @4 divide (blocos/tick). O tick aplica limites geométricos descritos acima. HosePulleyFluidHandler.fill tem guards simulate @117/151, fill do tanque @175/209 e drain executado @192; os drains delegam ao drainInternal do host. A fronteira é o movimento e a pressão, não alteração de capacidade do tanque ou produção de fluido. Lacunas anteriores são checkpoints históricos superados. Não declarar mixin efetivamente aplicado em mundo, throughput medido, config implantada ou QA física. NO_MUTATION.

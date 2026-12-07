@@ -2,7 +2,7 @@
 
 - Registro: `aero_additions:wind_blade`, `EntityType<WindBladeProjectile>`, categoria `MISC`, tamanho **0.5×0.5**, tracking **64**.
 - Ativação: **REGISTERED**; produtor ativo: [Wind Blade](../spells/wind-blade.md). Compartilha path com a magia em registry diferente; contribuição estrita de magias **0**.
-- Estado: `documentary=SOURCE_PINNED`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; identidade instalada **NOT_VERIFIED**; certificação **0**.
+- Estado: `documentary=SOURCE_PINNED`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; identidade instalada **NOT_VERIFIED**; certificação estática de fonte **concluída**.
 
 Source `snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c`, versão `1.2.8`. [Prova comum](../SOURCE-CONTRACTS-1.2.8.md) · [manifesto](../SOURCE-CATALOG-MANIFEST-1.2.8.json) · [limites](../SOURCE-CATALOG-CLOSURE-1.2.8.md). O SHA-1 instalado histórico com 35 caracteres permanece inválido/desconhecido.
 
@@ -32,3 +32,18 @@ QA: superclass de hit, i-frames/cancelamento, knockback em aliado, reflexão e o
 - [WindBladeSpell.java — spawn L49–58](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/wind_blade/WindBladeSpell.java#L49-L58); [fórmula L69–71](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/wind_blade/WindBladeSpell.java#L69-L71).
 - [WindBladeProjectile.java — partículas L27–44](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/wind_blade/WindBladeProjectile.java#L27-L44); [velocidade/owner/sync/hit L46–85](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/wind_blade/WindBladeProjectile.java#L46-L85).
 - [WindBladeRenderer.java L18–47](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/wind_blade/WindBladeRenderer.java#L18-L47).
+
+## Delimitação causal do superclass no host 3.16.3
+
+No [AbstractMagicProjectile do commit e4056af90302d37eb1739f5ff05020b020e6e252](https://github.com/iron431/irons-spells-n-spellbooks/blob/e4056af90302d37eb1739f5ff05020b020e6e252/src/main/java/io/redspace/ironsspellbooks/entity/spells/AbstractMagicProjectile.java), `shoot` multiplica o vetor pela velocidade; `canHitEntity` exige superclass, alvo diferente do dono e ausência de aliança em ambos os sentidos. `tick` descarta após `tickCount > 300`, e `checkDespawn` descarta fora de chunk em entity-ticking range no servidor. `handleHitDetection` limita o trajeto pelo block clip (COLLIDER, NONE), coleta candidatos por AABB expandida na direção do movimento e inflada em 0.1, interseção com inflação 0.3, ordena hits por distância e consulta ProjectileImpactEvent antes do impacto em entidade. O loop encerra quando removido; o hit em bloco ainda pode ser chamado. O superclass simula impacto em bloco ao atingir shield; o override WindBlade continua sem checar remoção. O knockback local precede a tentativa de dano, é exclusivo de LivingEntity, e o dano é tentado para Entity. O descarte incondicional não usa consumeEntityImpact/pierceOrDiscard. AntiMagic do host gera partículas e descarta. NBT host: Damage float, Age int, ExplosionRadius/PierceLevel/RicochetLevel/homingTarget opcionais; spawn data transmite IDs de owner e homing, não Damage. São contratos da fonte host separada, não prova de binding binário instalado nem de dano aceito.
+
+## Certificação estática individual — fonte fixada 1.2.8
+
+- Identidade: EntityType WindBladeProjectile registrado e criado por WindBladeSpell.
+- Comportamento: Movimento e colisão herdados; no hit local knockback a LivingEntity, tentativa de dano e descarte.
+- Parâmetros: Velocidade 1.75, dano 0.5P, host EXPIRE_TIME 300 ticks, sem gravidade.
+- Targeting: Host 3.16.3 exclui owner/aliados, raycast 0.3 e AABB 0.1; cancela impactos por evento.
+- Custos: Sem custo autônomo por projétil; spell host paga cast; sem ricochet/pierce adicional.
+- Integração: Host AbstractMagicProjectile e DamageSources; override descarta e não usa continuação de impacto.
+
+`PINNED_SOURCE_WITH_RELEASE_SHA_ONLY` — revisão `ae282b32d25ad76ef8d01c637ec05566a767ae4c`, publisher 8251034, ficha confrontada com a fonte e vinculada ao manifesto. Não afirma equivalência dos corpos compilados. `NO_MUTATION`, `fail-closed`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `installed_artifact_identity=NOT_VERIFIED`.
