@@ -6,7 +6,7 @@
 
 **Barra dos providers catalogados:** `░░░░░░░░░░░░░░░░░░░░ 3.0%`
 
-**Fichas catalogadas (somente fichas detectadas): 1176/2789.**
+**Fichas catalogadas (somente fichas detectadas): 1179/2792.**
 
 **Barra das fichas catalogadas:** `████████░░░░░░░░░░░░ 42.2%`
 
@@ -18,9 +18,9 @@
 
 **Próximo na fila alfabética:** Alexs Caves Continued.
 
-**Fichas com contrato técnico estático certificado: 1058/2789.**
+**Fichas com contrato técnico estático certificado: 1061/2792.**
 
-**Barra das fichas estáticas observadas:** `███████░░░░░░░░░░░░░ 37.9%`
+**Barra das fichas estáticas observadas:** `███████░░░░░░░░░░░░░ 38.0%`
 
 **Mods com escopo integral certificado: 2/164.**
 
@@ -38,7 +38,7 @@
 | ⚠️ | Alexs Mobs Continued | 3/3 (100.0%) | 3 | ⚠️ | ⚠️ 0/3 verificados | ⚠️ 0/3 testados | [Ver fichas](✅-alexs-mobs-continued/INDEX.md) |
 | ⚠️ | Alshanex Familiars | 27/27 (100.0%) | 27 | ⚠️ | ⚠️ 0/27 verificados | ⚠️ 0/27 testados | [Ver fichas](✅-alshanex-familiars/INDEX.md) |
 | ⚠️ | Apokinetics | 0/3 (0.0%) | 0 | ⚠️ | ⚠️ 0/3 verificados | ⚠️ 0/3 testados | [Ver fichas](✅-apokinetics/INDEX.md) |
-| ⚠️ | Apotheosis | 239/249 (96.0%) | 239 | ⚠️ | ⚠️ 0/249 verificados | ⚠️ 0/249 testados | [Ver fichas](✅-apotheosis/INDEX.md) |
+| ⚠️ | Apotheosis | 242/252 (96.0%) | 242 | ⚠️ | ⚠️ 0/252 verificados | ⚠️ 0/252 testados | [Ver fichas](✅-apotheosis/INDEX.md) |
 | ✅ | Apotheotic Creation | 2/2 (100.0%) | 2 | ✅ | ⚠️ 0/2 verificados | ⚠️ 0/2 testados | [Ver fichas](✅-apotheotic-creation/INDEX.md) |
 | ⚠️ | Apothic Attributes | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-apothic-attributes/INDEX.md) |
 | ⚠️ | Apothic Compat | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-apothic-compat/INDEX.md) |

@@ -4,19 +4,19 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 239/249.**
+**Fichas catalogadas (somente fichas detectadas): 242/252.**
 
 **Barra das fichas catalogadas:** `███████████████████░ 96.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 239/249.**
+**Homologadas para perks (somente fichas detectadas): 242/252.**
 
 **Barra dos contratos técnicos estáticos:** `███████████████████░ 96.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Registro específico confirmado:** Recorte anterior 246 + finalização EVENT, preservação de HP e gem smashing; 10 Twilight parciais; não universo integral: 249 ([fonte](EVIDENCE-8.9.0-MOB-LIFECYCLE-GEM-SMASHING.md)). Outros sistemas/objetos podem existir.
+**Registro específico confirmado:** Recorte anterior 249 + armazenamento e upgrade Gem Case e AI crossbow; 10 Twilight parciais; não universo integral: 252 ([fonte](EVIDENCE-8.9.0-GEM-CASE-CROSSBOW.md)). Outros sistemas/objetos podem existir.
 
 **Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; universo integral ainda depende de validação.
 
@@ -216,7 +216,10 @@
 | ✅ | Reforge Item | [loot/reforge-item.md](loot/reforge-item.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Boss Finalization | [mechanics/boss-finalization.md](mechanics/boss-finalization.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Equipment Health Preservation | [mechanics/equipment-health-preservation.md](mechanics/equipment-health-preservation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gem Case Storage | [mechanics/gem-case-storage.md](mechanics/gem-case-storage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gem Case Upgrade | [mechanics/gem-case-upgrade.md](mechanics/gem-case-upgrade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gem Smashing | [mechanics/gem-smashing.md](mechanics/gem-smashing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Skeleton Crossbow | [mechanics/skeleton-crossbow.md](mechanics/skeleton-crossbow.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Common | [rarities/common.md](rarities/common.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Epic | [rarities/epic.md](rarities/epic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mythic | [rarities/mythic.md](rarities/mythic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -283,7 +286,7 @@
 | ⚠️ | Invaders | 23/31 (74.2%) | 23 | [Abrir índice](invaders/INDEX.md) |
 | ✅ | Items | 27/27 (100.0%) | 27 | [Abrir índice](items/INDEX.md) |
 | ✅ | Loot | 7/7 (100.0%) | 7 | [Abrir índice](loot/INDEX.md) |
-| ✅ | Mechanics | 3/3 (100.0%) | 3 | [Abrir índice](mechanics/INDEX.md) |
+| ✅ | Mechanics | 6/6 (100.0%) | 6 | [Abrir índice](mechanics/INDEX.md) |
 | ✅ | Rarities | 5/5 (100.0%) | 5 | [Abrir índice](rarities/INDEX.md) |
 | ✅ | Rogue Spawners | 9/9 (100.0%) | 9 | [Abrir índice](rogue-spawners/INDEX.md) |
 | ✅ | Tier Augments | 27/27 (100.0%) | 27 | [Abrir índice](tier-augments/INDEX.md) |

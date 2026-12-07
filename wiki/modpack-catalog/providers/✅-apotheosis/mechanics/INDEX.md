@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 3/3.**
+**Fichas catalogadas (somente fichas detectadas): 6/6.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 3/3.**
+**Homologadas para perks (somente fichas detectadas): 6/6.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -22,7 +22,10 @@
 |---|---|---|---|---|---|
 | ✅ | Boss Finalization | [ficha/boss-finalization.md](boss-finalization.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Equipment Health Preservation | [ficha/equipment-health-preservation.md](equipment-health-preservation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gem Case Storage | [ficha/gem-case-storage.md](gem-case-storage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gem Case Upgrade | [ficha/gem-case-upgrade.md](gem-case-upgrade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gem Smashing | [ficha/gem-smashing.md](gem-smashing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Skeleton Crossbow | [ficha/skeleton-crossbow.md](skeleton-crossbow.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 
