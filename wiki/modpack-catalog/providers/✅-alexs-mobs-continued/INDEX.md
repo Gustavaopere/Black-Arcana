@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 36/62.**
+**Fichas catalogadas (somente fichas detectadas): 37/62.**
 
-**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 58.1%`
+**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 59.7%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 36/62.**
+**Homologadas para perks (somente fichas detectadas): 37/62.**
 
-**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 58.1%`
+**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 59.7%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -52,7 +52,7 @@
 | ✅ | Exsanguination | [effects/exsanguination.md](effects/exsanguination.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Fear | [effects/fear.md](effects/fear.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Fleet Footed | [effects/fleet-footed.md](effects/fleet-footed.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Knockback Resistance | [effects/knockback-resistance.md](effects/knockback-resistance.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Knockback Resistance | [effects/knockback-resistance.md](effects/knockback-resistance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Lava Vision | [effects/lava-vision.md](effects/lava-vision.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mosquito Repellent | [effects/mosquito-repellent.md](effects/mosquito-repellent.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Oiled | [effects/oiled.md](effects/oiled.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -90,7 +90,7 @@
 | ⚠️ | Actions | 11/18 (61.1%) | 11 | [Abrir índice](actions/INDEX.md) |
 | ⚠️ | Blocks | 0/4 (0.0%) | 0 | [Abrir índice](blocks/INDEX.md) |
 | ✅ | Damage Types | 2/2 (100.0%) | 2 | [Abrir índice](damage-types/INDEX.md) |
-| ⚠️ | Effects | 18/19 (94.7%) | 18 | [Abrir índice](effects/INDEX.md) |
+| ✅ | Effects | 19/19 (100.0%) | 19 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Enchantments | 4/4 (100.0%) | 4 | [Abrir índice](enchantments/INDEX.md) |
 | ⚠️ | Entities | 0/5 (0.0%) | 0 | [Abrir índice](entities/INDEX.md) |
 | ⚠️ | Equipment | 0/8 (0.0%) | 0 | [Abrir índice](equipment/INDEX.md) |

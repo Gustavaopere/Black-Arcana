@@ -40430,6 +40430,52 @@
           "reason": "Artefato publisher 2.1.13 (27452738 bytes, SHA-1 50ddafdf3d12b33331e4eecb4ab514ae451baadd, SHA-256 eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8). CI 47598868027 artifact 15967068079: old-independent.json 5a4c6bfa4b0e5c80105f90a333090cba8e02fadb1ebb57dba16b59798b6f7b0b, remaining.json 72bceacf9317f80363812fe5a131b4de74ac1efcc325d155f361de781e0a46ee; CI 47713944491 job 146285763329 SUCCESS, artifact 16015359633: residual.json d1f6f06918fcf5a62c5a347d3a286ffcf82d40a339d63d827a7938eacc61f2cd. Reutilização dos arquivos e hashes recalculados. Tag oficial em Codx-org/AlexsMobsContinued@e0dda181b999b3df09c4a4f7fd41e55f1b621ed8, blob 2a64d2830eea6bcea3e8eef80c2825cae168d3ad, conteúdo UTF-8 LF sem newline terminal, 268 bytes, SHA-256 515ad14808242f8e6b0dac37733afef81dae259fd198283e0401f0d0d473be51, igual ao resource_hashes do JAR. Correspondência comprovada somente desse recurso, não do restante da versão-fonte. Reproduzir coletor existente --old-independent-output, --remaining-output, --residual-output e hash do blob."
         }
       }
+    },
+    "✅-alexs-mobs-continued/effects/knockback-resistance.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato N2 do MobEffect Knockback Resistance no publisher primário 2.1.13, incluindo fronteira host exata; não homologa hook, QA física, configuração implantada ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/knockback-resistance.md",
+          "reason": "Registry alexsmobs:knockback_resistance (MobEffect), AMEffectRegistry.<clinit> @27–38, factory lambda$static$0; classe EffectKnockbackResistance SHA-256 e8d4a8c714d88bef606ab44bf3a9a5ab19797bb22a0dd66bf1557c8c07c9bf1e, constructor Code 2247e62be3da85bf13e6f9db8652bb9a3de9c7e3d07915febc73cea54582324e no publisher 2.1.13; identificação primária e provas anteriores na ficha."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/knockback-resistance.md",
+          "reason": "Construtor ADD_VALUE +0.5 sobre Attributes.KNOCKBACK_RESISTANCE, modifier ID alexsmobs:knockback_resistance. AttributeTemplate.create(I) multiplica amount por amplifier+1; AttributeInstance agrega e sanitiza. PercentageAttribute estende RangedAttribute, não declara override de sanitizeValue; construtor (String,DDD) delega com scaleFactor 100, que é formatação. RangedAttribute.sanitizeValue clamp [0,1], NaN→min; efeito por si não implementa golpe ou dano."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/knockback-resistance.md",
+          "reason": "Modifier nominal 0.5*(amp+1); poções 3600t/amp0, 9600t/amp0, 1800t/amp1. S=strength do evento*(1-atributo sanitizado); S<=0 retorna. LivingEntity.knockback(DDD)V, Code ad171bbd7a4557c222725b75b5fbdd2cecd02c895eb0cf5e8fb36c1a8bc9d259: normalização horizontal e redução de velocidade; no chão vy'=min(0.4,vy/2+S). Valor final depende dos outros modifiers, não 50%/100% universal."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/knockback-resistance.md",
+          "reason": "Portador LivingEntity com atributo presente, aplicação e remoção geridas pelo host MobEffect; LivingEntity.knockback usa CommonHooks.onLivingKnockBack, evento cancelável e razões/força pós-evento. Não equivale a imunidade a todo deslocamento ou explosão."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/knockback-resistance.md",
+          "reason": "Não há custo próprio de mana, carga, cooldown ou dano do efeito; receitas de poção via STRENGTH + BEAR_FUR, base + REDSTONE ou GLOWSTONE_DUST; não duplicar consumo do produtor."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/knockback-resistance.md",
+          "reason": "Seam observável: magnitude/operation/ID no construtor; template por amplifier, agregação, sanitização e consumidor LivingEntity.knockback. Estado de efeito e atributo do portador pertence ao host; sem mutação homologada, QA física, config implantada ou domínio de todos os tipos de deslocamento. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/knockback-resistance.md",
+          "reason": "CI 47728885449, jobs 146333409508 e 146333409967 SUCCESS, artefatos 16021416851 e 16021141883. ZIP SHA-256 c11aa32bca5f0add3086bd5af458f69310eb27b445bb22955ad4d23e42ebb9c0 e 19b5a2926248e344b26b04b1a930cb8f85e48a11ed9bb3688c4c92aa93e894ab; interoperability.json SHA-256 8c4eeee1d60314aed97ac3f0ac859f01198d2d05a0931281be78b41aeb58f06b e host-final.json SHA-256 1ca49ccbda105f104b972bcc56690e857b47a91a6dd86e9ffdf201bc06fc436c. ZIPs e JSONs lidos e hashes recalculados. Host NeoForge 21.1.250 universal.jar SHA-256 1f9cc68fe9ec0416475d34ce76e95a696b9721d5d338168563dab0632c3d2956; server overlay SHA-256 1808fab692dc44b2d474295d1cdd9f1fe8a7dceab4f594210873646fafdf1359; SRG SHA-256 26ca9c40d7e1681190b428583c38816852218e78df3f8bdb60a59a78503aec71. Reproduzir o workflow .github/workflows/alexsmobs-230-differential.yml no HEAD 3cb4bbb921600ca89b19019ea0642e78218bea7f com os mesmos pins. Evidência primária anterior residual.json, old-independent.json, remaining.json e host-residual.json com hashes e localizadores já registrados na ficha."
+        }
+      }
     }
   },
   "providers": {},

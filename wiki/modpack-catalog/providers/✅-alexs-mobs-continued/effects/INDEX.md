@@ -2,21 +2,21 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 18/19.**
+**Fichas catalogadas (somente fichas detectadas): 19/19.**
 
-**Barra das fichas catalogadas:** `██████████████████░░ 94.7%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 18/19.**
+**Homologadas para perks (somente fichas detectadas): 19/19.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████████░░ 94.7%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
@@ -28,7 +28,7 @@
 | ✅ | Exsanguination | [ficha/exsanguination.md](exsanguination.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Fear | [ficha/fear.md](fear.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Fleet Footed | [ficha/fleet-footed.md](fleet-footed.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Knockback Resistance | [ficha/knockback-resistance.md](knockback-resistance.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Knockback Resistance | [ficha/knockback-resistance.md](knockback-resistance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Lava Vision | [ficha/lava-vision.md](lava-vision.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mosquito Repellent | [ficha/mosquito-repellent.md](mosquito-repellent.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Oiled | [ficha/oiled.md](oiled.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
