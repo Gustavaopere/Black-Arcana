@@ -1,6 +1,6 @@
 # Evidência — progressão de equipamento, 8.9.0
 
-Escopo: três ações independentes adicionadas ao recorte observado, de 174 a 177. Não fecha o universo. Identidade e divergência de versão: [dossiê anterior](EVIDENCE-8.9.0-ITEM-ACTIONS.md). Nenhum JAR local necessário para a leitura estática; não há nova prova de paridade binária. 
+Escopo: três ações independentes adicionadas ao recorte observado, de 174 a 177. Não fecha o universo. Identidade e divergência de versão: [dossiê anterior](EVIDENCE-8.9.0-ITEM-ACTIONS.md). Nenhum JAR local necessário para a leitura estática; não há nova prova de paridade binária.
 
 | Arquivo na revisão fixada | Blob SHA-1 |
 |---|---|
@@ -36,7 +36,7 @@ Escopo: três ações independentes adicionadas ao recorte observado, de 174 a 1
 | [socketing.json](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/generated/resources/data/apotheosis/recipe/socketing.json) | `f7e6ac3dd2a72ea005f84aae9862782cfbf92ff4` |
 | [unnaming.json](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/generated/resources/data/apotheosis/recipe/unnaming.json) | `2c08e75552e4c24204356f3bf31999f4986e8b05` |
 
-XP Placebo: f(0)=0; para k>30, f(k)=112+9(k−31); para 15<k≤30, f(k)=37+5(k−16); caso contrário f(k)=7+2(k−1). XPtotal(L)=soma de f(k), k=1..L. chargeExperience verifica saldo em pontos e retorna boolean; menus não verificam esse retorno. Não extrapolar cálculos de int para extremos de configuração. 
+XP Placebo: f(0)=0; para k>30, f(k)=112+9(k−31); para 15<k≤30, f(k)=37+5(k−16); caso contrário f(k)=7+2(k−1). XPtotal(L)=soma de f(k), k=1..L. chargeExperience verifica saldo em pontos e retorna boolean; menus não verificam esse retorno. Não extrapolar cálculos de int para extremos de configuração.
 
 Exclusão semântica justificada neste recorte: UnnamingRecipe exige AFFIX_NAME, sigil de unnaming e raridade vinculada; troca metadado de nome por formato translatable %2$s, cor da raridade e italic=false. Consumidor getHoverName; não altera nível, afixos, atributos, gema ou efeito. Transformação apenas visual, sem ficha de habilidade adicional. Revisar se futuro escopo incluir apresentação cosmética.
 
