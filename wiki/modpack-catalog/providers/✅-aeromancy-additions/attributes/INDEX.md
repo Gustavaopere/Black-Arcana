@@ -14,18 +14,18 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 0/2.**
+**Homologadas para perks (somente fichas detectadas): 2/2.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ✅ | Wind Magic Resist | [ficha/wind-magic-resist.md](wind-magic-resist.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Wind Spell Power | [ficha/wind-spell-power.md](wind-spell-power.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wind Magic Resist | [ficha/wind-magic-resist.md](wind-magic-resist.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wind Spell Power | [ficha/wind-spell-power.md](wind-spell-power.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

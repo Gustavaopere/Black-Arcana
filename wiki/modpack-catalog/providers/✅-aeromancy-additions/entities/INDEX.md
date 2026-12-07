@@ -14,21 +14,21 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 0/5.**
+**Homologadas para perks (somente fichas detectadas): 5/5.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ✅ | Magic Wind Charge | [ficha/magic-wind-charge.md](magic-wind-charge.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Summoned Breeze | [ficha/summoned-breeze.md](summoned-breeze.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Tornado | [ficha/tornado.md](tornado.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Updraft Visual | [ficha/updraft-visual.md](updraft-visual.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Wind Blade | [ficha/wind-blade.md](wind-blade.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Magic Wind Charge | [ficha/magic-wind-charge.md](magic-wind-charge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Summoned Breeze | [ficha/summoned-breeze.md](summoned-breeze.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Tornado | [ficha/tornado.md](tornado.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Updraft Visual | [ficha/updraft-visual.md](updraft-visual.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wind Blade | [ficha/wind-blade.md](wind-blade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

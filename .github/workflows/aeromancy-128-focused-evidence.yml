@@ -1,0 +1,111 @@
+name: Aeromancy 1.2.8 focused publisher and vanilla impact evidence
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/aeromancy-128-focused-evidence.yml'
+      - 'wiki/modpack-catalog/providers/✅-aeromancy-additions/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  focused_evidence:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Verify exact publisher and host downloads and inspect disputed methods
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import hashlib, os, pathlib, re, subprocess, urllib.request, zipfile
+          root = pathlib.Path(os.environ["RUNNER_TEMP"])
+          def fetch(name, urls, size, sha1, sha256):
+              path = root / name
+              for url in urls:
+                  try:
+                      req = urllib.request.Request(url, headers={"User-Agent": "Black-Arcana-static-contract-audit/1"})
+                      with urllib.request.urlopen(req, timeout=75) as response:
+                          data = response.read(size + 1)
+                      if len(data) != size or hashlib.sha1(data).hexdigest() != sha1 or hashlib.sha256(data).hexdigest() != sha256:
+                          print("REJECTED_ARTIFACT", url, len(data), flush=True)
+                          continue
+                      path.write_bytes(data)
+                      print("VERIFIED", url, size, sha1, sha256, flush=True)
+                      return path
+                  except Exception as exc:
+                      print("DOWNLOAD_ERROR", url, repr(exc)[:250], flush=True)
+              raise SystemExit("FAIL_CLOSED: missing SHA-exact artifact " + name)
+          aero = fetch("aero_additions-1.2.8.jar", [
+              "https://mediafilez.forgecdn.net/files/8251/034/aero_additions-1.2.8.jar",
+              "https://media.forgecdn.net/files/8251/034/aero_additions-1.2.8.jar",
+              "https://cursemaven.com/curse/maven/snackpirates-aeromancy-additions-1160104/8251034/snackpirates-aeromancy-additions-1160104-8251034.jar"
+          ], 753884, "dee32c9fa84a9b3796e39846608f8f77591ea56f", "b2dad354467a2cf1a92519ba68c8e2c32807a976d7b235132d625b7f0f90eea8")
+          host = fetch("minecraft-1.21.1-client.jar", ["https://piston-data.mojang.com/v1/objects/30c73b1c5da787909b2f73340419fdf13b9def88/client.jar"], 26836906, "30c73b1c5da787909b2f73340419fdf13b9def88", "499f6897d1837516680f3114072d8106e11c9adcd933fe5cf051b551089b0c99")
+          mappings = fetch("minecraft-1.21.1-client.txt", ["https://piston-data.mojang.com/v1/objects/2244b6f072256667bcd9a73df124d6c58de77992/client.txt"], 9598610, "2244b6f072256667bcd9a73df124d6c58de77992", "140c47931cccc8fc9e4c22d7603e2d714d1a953a146f51ea7397d95c955536ec")
+          def inspect(jar, cls, keep):
+              with zipfile.ZipFile(jar) as z:
+                  b = z.read(cls.replace(".", "/") + ".class")
+                  print("CLASS", cls, "SHA256", hashlib.sha256(b).hexdigest(), flush=True)
+              out = subprocess.run(["javap", "-p", "-s", "-c", "-classpath", str(jar), cls], text=True, capture_output=True, check=True, timeout=45).stdout
+              # Only the disputed method windows or constructor/default methods; no source or assets redistributed.
+              matched = set()
+              for block in re.split(r"(?=^  [^ \n][^\n]*\([^\n]*\)(?: throws [^\n]+)?;\s*$)", out, flags=re.M):
+                  first = block.splitlines()[0] if block else ""
+                  hits = {p for p in keep if re.search(p, first)}
+                  if hits:
+                      matched.update(hits)
+                      print("METHOD", first, flush=True)
+                      print("\n".join(block.splitlines()[1:]), flush=True)
+              missing = set(keep) - matched
+              if missing:
+                  raise SystemExit(f"FAIL_CLOSED: missing method windows in {cls}: {sorted(missing)}")
+          prefix = "com.snackpirate.aeromancy.spells."
+          for group, name, extra in [
+              ("airblast", "AirblastSpell", []),
+              ("airstep", "AirstepSpell", ["onCast\\(", "airstepJump\\(", "protectFall\\(", "getDuration\\("]),
+              ("asphyxiate", "AsphyxiateSpell", []),
+              ("dash", "DashSpell", []),
+              ("feather_fall", "FeatherFallSpell", ["checkPreCastConditions\\(", "onCast\\("]),
+              ("flush", "FlushSpell", ["onCast\\(", "removeWaterBreadthFirstSearch\\("]),
+              ("updraft", "UpdraftSpell", []),
+              ("wind_blade", "WindBladeSpell", ["onCast\\(", "getDamage\\("]),
+              ("wind_charge", "WindChargeSpell", []),
+              ("wind_shield", "WindShieldSpell", [])]:
+              inspect(aero, prefix + group + "." + name, [re.escape(name) + r"\(", "getCastType\\(", "getDefaultConfig\\("] + extra)
+          inspect(aero, prefix + "wind_charge.MagicWindCharge", ["onHitEntity\\(", "onHitBlock\\(", "onHit\\(", "explode\\("])
+          data = mappings.read_text(encoding="utf8")
+          # Metadata comments may interrupt indented mapping rows.
+          headers = list(re.finditer(r"^([\w.$]+) -> ([\w$]+):$", data, re.M))
+          required = {
+              "AbstractWindCharge": {"onHitEntity", "onHitBlock", "onHit", "explode", "tick", "canHitEntity"},
+              "WindCharge": {"tick", "deflect", "explode"},
+              "Projectile": {"onHit", "onHitEntity", "onHitBlock", "getOwner", "setOwner"},
+              "AbstractHurtingProjectile": {"tick", "getInertia", "getLiquidInertia"},
+          }
+          for simple, needed in required.items():
+              matches = [(i, m) for i, m in enumerate(headers)
+                         if m.group(1).endswith("." + simple) and ".entity.projectile." in m.group(1)]
+              if len(matches) != 1:
+                  raise SystemExit("FAIL_CLOSED: ambiguous mapping " + simple)
+              i, header = matches[0]
+              name, obf = header.groups()
+              body = data[header.end():headers[i+1].start() if i+1 < len(headers) else len(data)]
+              methods = needed | {"canHitEntity", "deflect", "getInertia", "getLiquidInertia", "getOwner", "setOwner", "makeBoundingBox", "hurt", "addAdditionalSaveData", "readAdditionalSaveData"}
+              rows = [(n, s.strip()) for s in body.splitlines() for n in methods
+                      if " -> " in s and re.search(r"\b" + n + r"\(", s)]
+              missing = needed - {n for n, _ in rows}
+              if missing:
+                  raise SystemExit(f"FAIL_CLOSED: missing official mapping for {name}: {sorted(missing)}")
+              print("HOST_MAPPING", name, obf, "\n".join(s for _, s in rows), flush=True)
+              names = {s.rsplit(" -> ", 1)[1] for _, s in rows}
+              inspect(host, obf, [r"\b" + re.escape(n) + r"\(" for n in sorted(names)])
+          print("STATIC_EVIDENCE_CAPTURED; NO_MUTATION; PHYSICAL_QA_NOT_TESTED", flush=True)
+          PY

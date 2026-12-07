@@ -14,22 +14,22 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 0/6.**
+**Homologadas para perks (somente fichas detectadas): 6/6.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ✅ | Airstepping | [ficha/airstepping.md](airstepping.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Breathless | [ficha/breathless.md](breathless.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Flight | [ficha/flight.md](flight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Stunned | [ficha/stunned.md](stunned.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Telelinked | [ficha/telelinked.md](telelinked.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Wind Shield | [ficha/wind-shield.md](wind-shield.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Airstepping | [ficha/airstepping.md](airstepping.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Breathless | [ficha/breathless.md](breathless.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Flight | [ficha/flight.md](flight.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Stunned | [ficha/stunned.md](stunned.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Telelinked | [ficha/telelinked.md](telelinked.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wind Shield | [ficha/wind-shield.md](wind-shield.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

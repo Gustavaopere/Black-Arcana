@@ -112,8 +112,9 @@ class DazingSweepCertificateTests(unittest.TestCase):
                       self.global_index)
         self.assertRegex(self.global_index,
             rf"Fichas catalogadas \(somente fichas detectadas\): [0-9]+/{len(global_cards)}")
-        self.assertIn("Providers com catálogo concluído: 4/164",
-                      self.global_index)
+        dirs, mods, cards = canonical.inventory()
+        _, rendered = canonical.validated_catalog_snapshot(dirs, mods, cards, self.ledger)
+        self.assertEqual(self.global_index, rendered[canonical.PROVIDERS / "INDEX.md"])
 
 if __name__ == "__main__":
     unittest.main()
