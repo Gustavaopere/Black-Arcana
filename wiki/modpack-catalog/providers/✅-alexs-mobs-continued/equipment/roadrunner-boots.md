@@ -1,6 +1,6 @@
 # Roadrunner Boots
 
-**Estado:** ⚠️ PARTIAL — identidade observada; N2 não certificado.
+**Estado:** ✅ contrato técnico estático N2 certificado — publisher 2.1.13; NO_MUTATION.
 
 ## Identidade e versão
 
@@ -37,3 +37,19 @@ Sem novo certificado neste complemento. NO_MUTATION.
 AMItemRegistry `$7` Code `5f234f4be4f6937563acc2632fc9f15098d20b00bdd276e095ab44b906c069f2` instancia ItemModArmor ROADRUNNER BOOTS. Consumidor de areia já registrado; ainda faltam inicializador SAND_SPEED_BONUS e getDownPos, material/atributos. Não estimar multiplicador.
 
 **Reprodução:** CI 47728885449, job 146333409508 SUCCESS, artifact 16021416851, `interoperability.json` SHA-256 `8c4eeee1d60314aed97ac3f0ac859f01198d2d05a0931281be78b41aeb58f06b`, ZIP SHA-256 `c11aa32bca5f0add3086bd5af458f69310eb27b445bb22955ad4d23e42ebb9c0`, conferidos; publisher 2.1.13 SHA-256 `eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8`. Não executar mutação; PARTIAL / NO_MUTATION.
+
+## Fechamento N2 — evidência complementar SHA-exata
+
+Os estados PARTIAL das seções anteriores são históricos e superados neste escopo. 
+
+- **identity:** Registro alexsmobs:roadrunner_boots; factory $7 Code 5f234f4be4f6937563acc2632fc9f15098d20b00bdd276e095ab44b906c069f2; ItemModArmor ROADRUNNER, BOOTS.
+- **behavior:** ServerEvents.onLivingUpdate @0–188: Player com MOVEMENT_SPEED, botas exatas em FEET ou modificador existente; testa BlockTags.SAND no getDownPos; addPermanentModifier se areia e ausente; remove por ID a cada tickCount%25==0 se sem botas ou sem areia e presente.
+- **parameters:** SAND_SPEED_MODIFIER alexsmobs:roadrunner_speed; ADD_VALUE +0.10000000149011612 (não percentual). <clinit> Code 4c6a0da6aca7282dd4336cc161f7b4f8ab8ed2b0fbfd9b598c10d805a8a590ed @18–57. getDownPos Code 4dc23c88c9823a0a054ffe117fd91a084e6320fbac1c4c01d88727ed086a4970 desce no máximo 3 posições vazias. Material @0–37: scalar18, defesa [3,3,3,3], enchantability20, toughness0, knockbackResistance0.
+- **targeting:** Player portador e atributo próprio; consulta tag resolvida pelo host/data pack. Cleanup não é imediato; gate inicial aceita modificador existente mesmo após desequipar.
+- **costs:** Receita F F/F F/SBS: 4 roadrunner_feather, 2 chiseled_sandstone, leather_boots; SHA 1a16e607b77045e31eb1fa6b4fa1b219591ed980bafbc6302021484a920b5966; Type.BOOTS.getDurability(18). Sem débito por tick/cooldown de uso no ramo.
+- **integration:** Observar atributo e ID nativo; não acumular modificadores duplicados nem substituir regra de remoção. Não alterar bloco/velocidade externamente. NO_MUTATION; hook/dispatch NOT_VERIFIED; QA NOT_TESTED.
+- **validation:** CI 47890804971/jobs 146880210628 (native) e 146880211227 (host), SUCCESS em a99c547f5705900ff2a629f631192102b716fd6b; artifact 16091644451, ZIP SHA-256 3e703a8869c8a81406c9aa807a9afb56322452810ee3339a4a33a77d02df0a26, interoperability-followup.json SHA-256 dec63a77e3488cca41279513b4635f1dfcfb4043230438a13fe08e578bd6aab7; host 16090294334 ZIP SHA-256 b5eeda1f8b13fdf595a13743af986b60199a25918e337033a1a08f15f50d5745, host-followup.json SHA-256 5acbedddb529a15a5edee21330509b1db1baa7f9817bba4e5c9966437ecc06b0, NeoForge 21.1.250. Hashes recalculados. Reutiliza registro e consumidores dos artifacts 16015359633,16003330039,16021416851 já vinculados na ficha. Reprodução: workflow alexsmobs-230-differential e coletor --old-consumer-output / --interoperability-followup-output.
+
+AMArmorMaterial class SHA c20bb5998f183acca4ead6699ec20c9d5d10da0468aa472454854d2535f67baa; ctor Code 8d2971a9563cd878f7c578a44511a32b3948a3d6d8458787378d060a2098a802; getDefenseForType Code b5eff3d2956124628fb7b13ff97688386252b666d943cfc17b2f4488fbc2a610 indexa array por ordinal; holder Code 5eec426e32866aee1e164840f71d01fdff266405fdc6c7dd4d1ce336cb0d3578. ItemModArmor class SHA 83ed22e327084287a415ee10478c4e77eaa92be400002dd784a36659af4db6bd, ctor Code efaa50886e939ab516b91f6b31a441191d56b6fe47f9aae2ee8a66ff8748a331 @0–24 usa holder e Type.getDurability(scalar), não AMArmorMaterial.getDurabilityForType. getDefaultAttributeModifiers Code ecc022e65acf77af02f9e993436c2b7f995bff84f113cd972816c20ec006bced @60–64 delega ArmorItem para CENTIPEDE/ROADRUNNER; MOOSE usa builder Code 167209d56e486b9ace389842c884ab64646a49f11d59e7db1046c542e3f83f18 @0–82,220–252. Valores finais de atributo/aceitação dependem de host, efeitos externos e estado; não inferir configuração implantada.
+
+A prova fecha o comportamento original; dispatch efetivo, custo físico, valores modificados externamente e compatibilidade com futuras perks permanecem QA/N3. Não declarar hook seguro.

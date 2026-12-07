@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 37/63.**
+**Fichas catalogadas (somente fichas detectadas): 40/63.**
 
-**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 58.7%`
+**Barra das fichas catalogadas:** `████████████░░░░░░░░ 63.5%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 37/63.**
+**Homologadas para perks (somente fichas detectadas): 40/63.**
 
-**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 58.7%`
+**Barra dos contratos técnicos estáticos:** `████████████░░░░░░░░ 63.5%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -73,11 +73,11 @@
 | ⚠️ | Mimicube | [entities/mimicube.md](entities/mimicube.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Rocky Roller | [entities/rocky-roller.md](entities/rocky-roller.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Skreecher | [entities/skreecher.md](entities/skreecher.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Antler Headdress | [equipment/antler-headdress.md](equipment/antler-headdress.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Cave Centipede Leggings | [equipment/cave-centipede-leggings.md](equipment/cave-centipede-leggings.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Antler Headdress | [equipment/antler-headdress.md](equipment/antler-headdress.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Cave Centipede Leggings | [equipment/cave-centipede-leggings.md](equipment/cave-centipede-leggings.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Flying Fish Boots | [equipment/flying-fish-boots.md](equipment/flying-fish-boots.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Froststalker Helmet | [equipment/froststalker-helmet.md](equipment/froststalker-helmet.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Roadrunner Boots | [equipment/roadrunner-boots.md](equipment/roadrunner-boots.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Roadrunner Boots | [equipment/roadrunner-boots.md](equipment/roadrunner-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Rock Shell Chestplate | [equipment/rock-shell-chestplate.md](equipment/rock-shell-chestplate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Tarantula Hawk Elytra | [equipment/tarantula-hawk-elytra.md](equipment/tarantula-hawk-elytra.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Unsettling Kimono | [equipment/unsettling-kimono.md](equipment/unsettling-kimono.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -94,7 +94,7 @@
 | ✅ | Effects | 19/19 (100.0%) | 19 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Enchantments | 4/4 (100.0%) | 4 | [Abrir índice](enchantments/INDEX.md) |
 | ⚠️ | Entities | 0/5 (0.0%) | 0 | [Abrir índice](entities/INDEX.md) |
-| ⚠️ | Equipment | 0/8 (0.0%) | 0 | [Abrir índice](equipment/INDEX.md) |
+| ⚠️ | Equipment | 3/8 (37.5%) | 3 | [Abrir índice](equipment/INDEX.md) |
 | ⚠️ | Items | 0/1 (0.0%) | 0 | [Abrir índice](items/INDEX.md) |
 | ✅ | Potions | 1/1 (100.0%) | 1 | [Abrir índice](potions/INDEX.md) |
 

@@ -1,8 +1,8 @@
 # Alex's Mobs Continued — 2.1.13 / 2.3.0
 
-Status: `⚠️ 37/63 STATIC CONTRACTS IN OBSERVED SCOPE / PUBLISHER 2.3.0 MATCHES HISTORICAL PHYSICAL FINGERPRINT / MODLIST 2.1.13 / PROVIDER UNIVERSE NOT CLOSED / NO_MUTATION`
+Status: `⚠️ 40/63 STATIC CONTRACTS IN OBSERVED SCOPE / PUBLISHER 2.3.0 MATCHES HISTORICAL PHYSICAL FINGERPRINT / MODLIST 2.1.13 / PROVIDER UNIVERSE NOT CLOSED / NO_MUTATION`
 
-**Estado vigente da branch (06/12/2026):** 63 fichas observadas, 37 certificados primários 2.1.13. Nesta sessão, Knockback Resistance certificado, 25 fichas anteriores PARTIAL aprofundadas e Pupfish Locator acrescentado com prova de registro e ramo PUPFISH; 26 fichas ainda parciais. As três raízes sobrenaturais estritas são métrica independente. [Índice](INDEX.md) · [Evidência e continuidade](ARTIFACT-VERSION-DIVERGENCE-2.3.0.md). Universo aberto, NO_MUTATION, sem hooks/QA física homologados.
+**Estado vigente da branch (07/12/2026):** 63 fichas observadas, 40 certificados primários 2.1.13; 23 parciais. Fechamento N2 de Antler Headdress, Cave Centipede Leggings e Roadrunner Boots; 7 fichas aprofundadas e main reconciliada. As três raízes sobrenaturais estritas são métrica independente. [Índice](INDEX.md) · [Evidência e continuidade](ARTIFACT-VERSION-DIVERGENCE-2.3.0.md). Universo aberto, NO_MUTATION.
 
 ## Identidade registrada na modlist atual do sibling
 

@@ -42818,6 +42818,144 @@
           "reason": "CI 47728885449, jobs 146333409508 e 146333409967 SUCCESS, artefatos 16021416851 e 16021141883. ZIP SHA-256 c11aa32bca5f0add3086bd5af458f69310eb27b445bb22955ad4d23e42ebb9c0 e 19b5a2926248e344b26b04b1a930cb8f85e48a11ed9bb3688c4c92aa93e894ab; interoperability.json SHA-256 8c4eeee1d60314aed97ac3f0ac859f01198d2d05a0931281be78b41aeb58f06b e host-final.json SHA-256 1ca49ccbda105f104b972bcc56690e857b47a91a6dd86e9ffdf201bc06fc436c. ZIPs e JSONs lidos e hashes recalculados. Host NeoForge 21.1.250 universal.jar SHA-256 1f9cc68fe9ec0416475d34ce76e95a696b9721d5d338168563dab0632c3d2956; server overlay SHA-256 1808fab692dc44b2d474295d1cdd9f1fe8a7dceab4f594210873646fafdf1359; SRG SHA-256 26ca9c40d7e1681190b428583c38816852218e78df3f8bdb60a59a78503aec71. Reproduzir o workflow .github/workflows/alexsmobs-230-differential.yml no HEAD 3cb4bbb921600ca89b19019ea0642e78218bea7f com os mesmos pins. Evidência primária anterior residual.json, old-independent.json, remaining.json e host-residual.json com hashes e localizadores já registrados na ficha."
         }
       }
+    },
+    "✅-alexs-mobs-continued/equipment/cave-centipede-leggings.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato N2 do equipamento e seus efeitos nativos comprovados; sem claim de QA física, hook mutador ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/cave-centipede-leggings.md",
+          "reason": "Registro alexsmobs:centipede_leggings; factory $32 Code 8953050e66cc95315842c71cc96f41c1f66781fbf5da8f46e9171cafcab8327a; ItemModArmor CENTIPEDE, LEGGINGS."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/cave-centipede-leggings.md",
+          "reason": "ServerEvents.onLivingUpdate(LivingEntity)V @505–621: exact LEGS, horizontalCollision, !isInWater; fallDistance=0, clamp X/Z e atribuição Y."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/cave-centipede-leggings.md",
+          "reason": "vy=0.1 salvo shift ou (apoio não scaffolding e isSuppressingSlidingDownLadder), quando 0; X/Z clamp ±0.15000000596046448. Material: scalar 20, defesa [6,6,6,6], enchantability 22, toughness 0.5, knockbackResistance 0; registro @81–124."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/cave-centipede-leggings.md",
+          "reason": "Portador LivingEntity, somente movimento próprio; não seleciona alvo externo. Sem guarda explícita de lado no ramo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/cave-centipede-leggings.md",
+          "reason": "Receita shaped SSS/S S/S S (7 centipede_leg), 1 resultado; SHA 85b627bffb19162df7e34db56d351ecc51111c662b3789ee616a84dd00804dec. Durabilidade Type.LEGGINGS.getDurability(20); sem débito por escalada, mana ou cooldown no ramo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/cave-centipede-leggings.md",
+          "reason": "Equipamento e colisão são condições; ponto observável antes do clamp/setDeltaMovement e reset fallDistance; manter proprietário e autoridade nativa. NO_MUTATION; hook/dispatch NOT_VERIFIED; QA NOT_TESTED."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/cave-centipede-leggings.md",
+          "reason": "CI 47890804971/jobs 146880210628 (native) e 146880211227 (host), SUCCESS em a99c547f5705900ff2a629f631192102b716fd6b; artifact 16091644451, ZIP SHA-256 3e703a8869c8a81406c9aa807a9afb56322452810ee3339a4a33a77d02df0a26, interoperability-followup.json SHA-256 dec63a77e3488cca41279513b4635f1dfcfb4043230438a13fe08e578bd6aab7; host 16090294334 ZIP SHA-256 b5eeda1f8b13fdf595a13743af986b60199a25918e337033a1a08f15f50d5745, host-followup.json SHA-256 5acbedddb529a15a5edee21330509b1db1baa7f9817bba4e5c9966437ecc06b0, NeoForge 21.1.250. Hashes recalculados. Reutiliza registro e consumidores dos artifacts 16015359633,16003330039,16021416851 já vinculados na ficha. Reprodução: workflow alexsmobs-230-differential e coletor --old-consumer-output / --interoperability-followup-output."
+        }
+      }
+    },
+    "✅-alexs-mobs-continued/equipment/roadrunner-boots.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato N2 do equipamento e seus efeitos nativos comprovados; sem claim de QA física, hook mutador ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/roadrunner-boots.md",
+          "reason": "Registro alexsmobs:roadrunner_boots; factory $7 Code 5f234f4be4f6937563acc2632fc9f15098d20b00bdd276e095ab44b906c069f2; ItemModArmor ROADRUNNER, BOOTS."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/roadrunner-boots.md",
+          "reason": "ServerEvents.onLivingUpdate @0–188: Player com MOVEMENT_SPEED, botas exatas em FEET ou modificador existente; testa BlockTags.SAND no getDownPos; addPermanentModifier se areia e ausente; remove por ID a cada tickCount%25==0 se sem botas ou sem areia e presente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/roadrunner-boots.md",
+          "reason": "SAND_SPEED_MODIFIER alexsmobs:roadrunner_speed; ADD_VALUE +0.10000000149011612 (não percentual). <clinit> Code 4c6a0da6aca7282dd4336cc161f7b4f8ab8ed2b0fbfd9b598c10d805a8a590ed @18–57. getDownPos Code 4dc23c88c9823a0a054ffe117fd91a084e6320fbac1c4c01d88727ed086a4970 desce no máximo 3 posições vazias. Material @0–37: scalar18, defesa [3,3,3,3], enchantability20, toughness0, knockbackResistance0."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/roadrunner-boots.md",
+          "reason": "Player portador e atributo próprio; consulta tag resolvida pelo host/data pack. Cleanup não é imediato; gate inicial aceita modificador existente mesmo após desequipar."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/roadrunner-boots.md",
+          "reason": "Receita F F/F F/SBS: 4 roadrunner_feather, 2 chiseled_sandstone, leather_boots; SHA 1a16e607b77045e31eb1fa6b4fa1b219591ed980bafbc6302021484a920b5966; Type.BOOTS.getDurability(18). Sem débito por tick/cooldown de uso no ramo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/roadrunner-boots.md",
+          "reason": "Observar atributo e ID nativo; não acumular modificadores duplicados nem substituir regra de remoção. Não alterar bloco/velocidade externamente. NO_MUTATION; hook/dispatch NOT_VERIFIED; QA NOT_TESTED."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/roadrunner-boots.md",
+          "reason": "CI 47890804971/jobs 146880210628 (native) e 146880211227 (host), SUCCESS em a99c547f5705900ff2a629f631192102b716fd6b; artifact 16091644451, ZIP SHA-256 3e703a8869c8a81406c9aa807a9afb56322452810ee3339a4a33a77d02df0a26, interoperability-followup.json SHA-256 dec63a77e3488cca41279513b4635f1dfcfb4043230438a13fe08e578bd6aab7; host 16090294334 ZIP SHA-256 b5eeda1f8b13fdf595a13743af986b60199a25918e337033a1a08f15f50d5745, host-followup.json SHA-256 5acbedddb529a15a5edee21330509b1db1baa7f9817bba4e5c9966437ecc06b0, NeoForge 21.1.250. Hashes recalculados. Reutiliza registro e consumidores dos artifacts 16015359633,16003330039,16021416851 já vinculados na ficha. Reprodução: workflow alexsmobs-230-differential e coletor --old-consumer-output / --interoperability-followup-output."
+        }
+      }
+    },
+    "✅-alexs-mobs-continued/equipment/antler-headdress.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato N2 do equipamento e seus efeitos nativos comprovados; sem claim de QA física, hook mutador ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/antler-headdress.md",
+          "reason": "Registro alexsmobs:moose_headgear; factory $35 Code 5918dcbc230c6b5310a434d734552df6684554ec1386ffeeb762be76185c09b3; ItemModArmor MOOSE HEAD."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/antler-headdress.md",
+          "reason": "ServerEvents.onPlayerAttackEntityEvent(AttackEntityEvent)V Code d3b868fe9f3e5dfc8facd0da51c849382ec6ec0e8f69dac545851acc48a21dc0 @0–75: alvo LivingEntity e MOOSE_HEADGEAR em HEAD; AMCompat.knockback delega LivingEntity.knockback (Code 7b8dd6676afa9a727331adcd560e768b2fb3ec27f61ea4a417653a3e7cb594c4)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/antler-headdress.md",
+          "reason": "Força solicitada 1.0, direção sin(yaw*0.017453292f), -cos(yaw*0.017453292f). Separadamente buildAMModifiers @220–252 adiciona ATTACK_KNOCKBACK +2 ADD_VALUE, ARMOR +3 e ARMOR_TOUGHNESS +0.5 (não soma automática da força do evento com o atributo). Material @127–166 scalar19, defesa [3,3,3,3], enchantability21, toughness0.5, knockbackResistance0."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/antler-headdress.md",
+          "reason": "Player atacante e alvo LivingEntity do AttackEntityEvent; tentativa, não prova de dano confirmado. Host aplica resistência e movimento; ver effects/knockback-resistance.md."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/antler-headdress.md",
+          "reason": "Receita AIA/S S (2 moose_antler, c:ingots/iron, 2 c:strings), SHA 7389eff07b2f19bbbf81f1d54b8122d9db37d94444ff6bf769d76fc8f2fed195; Type.HELMET.getDurability(19); nenhum mana, dano, consumo ou cooldown próprio no ramo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/antler-headdress.md",
+          "reason": "Pontos observáveis: builder de atributos e solicitação de knockback antes da delegação. Manter autoria do Player e autoridade do host; não reexecutar efeito nem presumir hit confirmado. NO_MUTATION; hook/dispatch NOT_VERIFIED; QA NOT_TESTED."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/antler-headdress.md",
+          "reason": "CI 47890804971/jobs 146880210628 (native) e 146880211227 (host), SUCCESS em a99c547f5705900ff2a629f631192102b716fd6b; artifact 16091644451, ZIP SHA-256 3e703a8869c8a81406c9aa807a9afb56322452810ee3339a4a33a77d02df0a26, interoperability-followup.json SHA-256 dec63a77e3488cca41279513b4635f1dfcfb4043230438a13fe08e578bd6aab7; host 16090294334 ZIP SHA-256 b5eeda1f8b13fdf595a13743af986b60199a25918e337033a1a08f15f50d5745, host-followup.json SHA-256 5acbedddb529a15a5edee21330509b1db1baa7f9817bba4e5c9966437ecc06b0, NeoForge 21.1.250. Hashes recalculados. Reutiliza registro e consumidores dos artifacts 16015359633,16003330039,16021416851 já vinculados na ficha. Reprodução: workflow alexsmobs-230-differential e coletor --old-consumer-output / --interoperability-followup-output."
+        }
+      }
     }
   },
   "providers": {
