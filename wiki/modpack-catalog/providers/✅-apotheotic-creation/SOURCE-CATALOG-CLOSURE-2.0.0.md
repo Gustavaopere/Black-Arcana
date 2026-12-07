@@ -7,7 +7,7 @@ A lacuna material da main após o PR histórico [#161](https://github.com/Gustav
 ## Universo comprovado da fonte oficial fixada
 
 Repositório `maxpowa/ApotheoticCreation`, commit `ed56ccf54e1be132c983c524597300e852098840`, tree `5c5d51ef69b5f0f50d398d7f0479b8ca83894f7d` reconsultada recursivamente: `truncated=false`. Único Java `src/main/java/us/maxpowa/apc/ApotheoticCreation.java` (blob `60513b00c0e24ee2d04af6594c9082ae9cfd4c0b`); recursos: metadata NeoForge, tradução Create e pack.mcmeta. As duas chamadas `RegisterEvent.register` na única classe de entrada, sob a mesma guarda de chave Create, registram exatamente dois tipos de atributo de item:
- 
+
 | ID | Ficha individual | Categoria |
 |---|---|---|
 | apotheoticcreation:affix | [affix.md](affix.md) | filtro de presença |

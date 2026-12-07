@@ -97,8 +97,9 @@ class DetonatingDeathStaticCardTests(unittest.TestCase):
                       self.mod_index)
         self.assertIn(f"Fichas com contrato técnico estático certificado: {global_count}/{len(global_cards)}",
                       self.global_index)
-        self.assertIn("Providers com catálogo concluído: 4/164",
-                      self.global_index)
+        dirs, mods, cards = canonical.inventory()
+        _, rendered = canonical.validated_catalog_snapshot(dirs, mods, cards, self.ledger)
+        self.assertEqual(self.global_index, rendered[canonical.PROVIDERS / "INDEX.md"])
         _, mods, cards = canonical.inventory()
         full_count = sum(canonical.mod_certified(mod, cards, self.ledger) for mod in mods)
         self.assertIn(f"Mods com escopo integral certificado: {full_count}/{len(mods)}.",
