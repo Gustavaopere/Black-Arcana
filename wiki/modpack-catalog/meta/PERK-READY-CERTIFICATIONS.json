@@ -20583,6 +20583,129 @@
         }
       }
     },
+    "✅-apotheosis/loot/affix-conversion.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato de loot stock da fonte release 8.9.0; modlist 8.8.0 divergente; sem nova paridade binária ou QA física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/loot/affix-conversion.md",
+          "reason": "Registro, ID, artefato e fonte release fixados."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/loot/affix-conversion.md",
+          "reason": "Fluxo do modificador global, gates, seleção e efeitos comprovados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/loot/affix-conversion.md",
+          "reason": "Chances stock, pesos, condições, ramos e limites documentados."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/loot/affix-conversion.md",
+          "reason": "Tabela de loot, contexto de jogador, filtros de item e pool."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/loot/affix-conversion.md",
+          "reason": "Sem custo de ativação, mana, duração ou cooldown; efeito em loot."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/loot/affix-conversion.md",
+          "reason": "Consumidores, componentes e fronteiras observáveis; NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-LOOT-DISTRIBUTION.md",
+          "reason": "Dossiê com blobs upstream, recursos stock e procedimento de reprodução; limites explícitos."
+        }
+      }
+    },
+    "✅-apotheosis/loot/affix-loot-injection.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato de loot stock da fonte release 8.9.0; modlist 8.8.0 divergente; sem nova paridade binária ou QA física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/loot/affix-loot-injection.md",
+          "reason": "Registro, ID, artefato e fonte release fixados."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/loot/affix-loot-injection.md",
+          "reason": "Fluxo do modificador global, gates, seleção e efeitos comprovados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/loot/affix-loot-injection.md",
+          "reason": "Chances stock, pesos, condições, ramos e limites documentados."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/loot/affix-loot-injection.md",
+          "reason": "Tabela de loot, contexto de jogador, filtros de item e pool."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/loot/affix-loot-injection.md",
+          "reason": "Sem custo de ativação, mana, duração ou cooldown; efeito em loot."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/loot/affix-loot-injection.md",
+          "reason": "Consumidores, componentes e fronteiras observáveis; NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-LOOT-DISTRIBUTION.md",
+          "reason": "Dossiê com blobs upstream, recursos stock e procedimento de reprodução; limites explícitos."
+        }
+      }
+    },
+    "✅-apotheosis/loot/gem-loot-injection.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato de loot stock da fonte release 8.9.0; modlist 8.8.0 divergente; sem nova paridade binária ou QA física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/loot/gem-loot-injection.md",
+          "reason": "Registro, ID, artefato e fonte release fixados."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/loot/gem-loot-injection.md",
+          "reason": "Fluxo do modificador global, gates, seleção e efeitos comprovados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/loot/gem-loot-injection.md",
+          "reason": "Chances stock, pesos, condições, ramos e limites documentados."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/loot/gem-loot-injection.md",
+          "reason": "Tabela de loot, contexto de jogador, filtros de item e pool."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/loot/gem-loot-injection.md",
+          "reason": "Sem custo de ativação, mana, duração ou cooldown; efeito em loot."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/loot/gem-loot-injection.md",
+          "reason": "Consumidores, componentes e fronteiras observáveis; NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-LOOT-DISTRIBUTION.md",
+          "reason": "Dossiê com blobs upstream, recursos stock e procedimento de reprodução; limites explícitos."
+        }
+      }
+    },
     "✅-apotheosis/rarities/common.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
@@ -42784,9 +42907,9 @@
       "source": "EXACT-TECHNICAL-CONTRACTS-1.0.10.md"
     },
     "✅-apotheosis": {
-      "scope": "Recorte anterior 230 + proteção independente de Spawner Chain; 5 Gateways opcionais separados, 10 Twilight parciais preservados; não universo integral",
-      "total": 231,
-      "source": "EVIDENCE-8.9.0-SPAWNER-CHAIN-OPTIONAL-GATEWAYS.md"
+      "scope": "Recorte anterior 231 + quatro raízes de distribuição de loot; 10 Twilight e um predicado host parciais; não universo integral",
+      "total": 235,
+      "source": "EVIDENCE-8.9.0-LOOT-DISTRIBUTION.md"
     }
   }
 }

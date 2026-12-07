@@ -4,19 +4,19 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 221/231.**
+**Fichas catalogadas (somente fichas detectadas): 224/235.**
 
-**Barra das fichas catalogadas:** `███████████████████░ 95.7%`
+**Barra das fichas catalogadas:** `███████████████████░ 95.3%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 221/231.**
+**Homologadas para perks (somente fichas detectadas): 224/235.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████████░ 95.7%`
+**Barra dos contratos técnicos estáticos:** `███████████████████░ 95.3%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Registro específico confirmado:** Recorte anterior 230 + proteção independente de Spawner Chain; 5 Gateways opcionais separados, 10 Twilight parciais preservados; não universo integral: 231 ([fonte](EVIDENCE-8.9.0-SPAWNER-CHAIN-OPTIONAL-GATEWAYS.md)). Outros sistemas/objetos podem existir.
+**Registro específico confirmado:** Recorte anterior 231 + quatro raízes de distribuição de loot; 10 Twilight e um predicado host parciais; não universo integral: 235 ([fonte](EVIDENCE-8.9.0-LOOT-DISTRIBUTION.md)). Outros sistemas/objetos podem existir.
 
 **Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; universo integral ainda depende de validação.
 
@@ -207,6 +207,10 @@
 | ✅ | Spawner Chain | [items/spawner-chain.md](items/spawner-chain.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Summit Spawner Upgrade Rune | [items/summit-spawner-upgrade-rune.md](items/summit-spawner-upgrade-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Youthful Spawner Rune | [items/youthful-spawner-rune.md](items/youthful-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Conversion | [loot/affix-conversion.md](loot/affix-conversion.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Loot Injection | [loot/affix-loot-injection.md](loot/affix-loot-injection.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gem Entity Drops | [loot/gem-entity-drops.md](loot/gem-entity-drops.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gem Loot Injection | [loot/gem-loot-injection.md](loot/gem-loot-injection.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Common | [rarities/common.md](rarities/common.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Epic | [rarities/epic.md](rarities/epic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mythic | [rarities/mythic.md](rarities/mythic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -263,6 +267,7 @@
 | ✅ | Elites | 4/4 (100.0%) | 4 | [Abrir índice](elites/INDEX.md) |
 | ⚠️ | Gems | 21/23 (91.3%) | 21 | [Abrir índice](gems/INDEX.md) |
 | ⚠️ | Invaders | 23/31 (74.2%) | 23 | [Abrir índice](invaders/INDEX.md) |
+| ⚠️ | Loot | 3/4 (75.0%) | 3 | [Abrir índice](loot/INDEX.md) |
 | ✅ | Items | 27/27 (100.0%) | 27 | [Abrir índice](items/INDEX.md) |
 | ✅ | Rarities | 5/5 (100.0%) | 5 | [Abrir índice](rarities/INDEX.md) |
 | ✅ | Rogue Spawners | 9/9 (100.0%) | 9 | [Abrir índice](rogue-spawners/INDEX.md) |

@@ -1,0 +1,27 @@
+# Gem Entity Drops
+
+**⚠️ Parcial — condição host pendente — escopo stock da fonte pinada.**
+
+## Identidade e proveniência
+
+Provider apotheosis. Resource ID `apotheosis:gem_entity_drops / apotheosis:gem_entity_drops_from_real_players`. Apotheosis 8.9.0, Minecraft 1.21.1 / NeoForge / Java 21. Fonte oficial fixada `Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0`; artefato físico anteriormente identificado por SHA-1 `2d8b59070a221bcc2e3ea08b3b48cbf034b77c71` e SHA-256 `23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e`. Modlist publicada ainda 8.8.0; sem nova equivalência binária, execução ou configuração instalada. Registro: modificadores globais NeoForge de loot; resource IDs acima distinguem instância de dados do codec. [Dossiê e blobs](../EVIDENCE-8.9.0-LOOT-DISTRIBUTION.md).
+
+## Ativação e efeitos
+
+`GemLootModifier.doApply(ObjectArrayList<ItemStack>,LootContext,GenContext)`. Dois modificadores stock registrados separadamente e em sequência: 0,005 condicionado a `minecraft:killed_by_player` e a THIS ser Monster; 0,04 condicionado a `apotheosis:killed_by_real_player` e ao mesmo predicado Monster. `MonsterPredicate.matches` verifica `instanceof Monster`; `KilledByRealPlayerCondition.test` exige ATTACKING_ENTITY Player que não seja FakePlayer. Não é teste genérico de entidade hostil, nem somente de último dano. Quando ambos os predicados são satisfeitos, são dois rolls separados, não uma chance única de 4,5%; ambos podem adicionar gema.
+
+## Parâmetros e condições
+
+Mesmo pipeline de pureza, pool, contexto e componentes do [loot de baús](gem-loot-injection.md). Chance codec [0,1], regex `.*`, nenhum pool explícito. O ramo de gema null não adiciona item. A fórmula de pureza e restrições estão no dossiê. A implementação host exata do predicado `minecraft:killed_by_player` não foi conferida nesta sessão; não inferir as condições de crédito temporal ou todo caso de overlap.
+
+## Alvos e custos
+
+THIS do loot deve ser Monster; o atacante real é o ATTACKING_ENTITY, sem FakePlayer. O outro ramo delega à condição vanilla. Não há consumo, mana, duração, projétil, AOE nem cooldown; não aplica dano, apenas recompensa de loot.
+
+## Consumidores, estado e interoperabilidade
+
+`MonsterPredicate`, `KilledByRealPlayerCondition`, `GenContext.findPlayer`, `GemLootModifier`, `GemRegistry`, `Purity.random` e `Gem.toStack`. Sem estado próprio; geração sob autoridade do host/provider. Pendente fechar o comportamento exato da condição vanilla na base 1.21.1 para certificar integralmente o ramo de 0,5%. Pontos conceituais de perks: pesos, chances e regras de elegibilidade; intervenção potencial apenas, não API homologada. Evitar duplicação de rolls, conversões ou drops e preservar authority de loot. `NO_MUTATION` e fail-closed.
+
+## Validação e limites
+
+[Dossiê](../EVIDENCE-8.9.0-LOOT-DISTRIBUTION.md) fixa código, recursos, ordem, hashes e parâmetros; `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`, `NOT_VERIFIED`, `NOT_TESTED`. Contrato incompleto até fechar a semântica do predicado vanilla na versão host.
