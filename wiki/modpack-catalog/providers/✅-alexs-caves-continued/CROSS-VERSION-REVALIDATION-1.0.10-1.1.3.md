@@ -16,7 +16,7 @@
 
 ## Resultado
 
-- UNCHANGED_BY_HASH: **121** (hashes referenciados na ficha idênticos entre 1.0.10 e 1.1.3; elegíveis para reancoragem/certificação estática complementar com evidência, sem promoção automática de QA física/hook).
+- UNCHANGED_BY_HASH: **121** na classificação de hashes referenciados da ficha/contrato 1.0.10 (base de triagem). Desses, 2 objetos com owner-class diff no bundle compartilhado (Occult Gem, Conversion Crucible) receberam prova causal bytecode 1.1.3 e foram registrados como CHANGED_CausalClassDiff + STATIC_CERTIFIED_1_1_3_CAUSAL_EQUIV no CERTIFICATION-1.1.3-PER-OBJECT.md; os 119 restantes permanecem certificados por evidência referenciada sem promoção de hook/QA/runtime.
 - CHANGED: **75** (revalidados causalmente por objeto nos dossiês Lot 2; sem delta funcional material comprovado no escopo do contrato).
 
 ## Estado de certificação 1.1.3 (atualização)
