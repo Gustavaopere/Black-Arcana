@@ -45466,6 +45466,170 @@
           "reason": "Segunda leitura propria com javap -p -c -s, javap -p -v e leitura direta de dreamless.mixins.json/neoforge.mods.toml no artefato SHA-exato confirmou alvo, override, required e divergencia de registro."
         }
       }
+    },
+    "✅-apotheosis/trades/affix-trade.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estático delimitado de negociação/spawn da fonte release 8.9.0; modlist 8.8.0 divergente; sem nova paridade binária ou QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/trades/affix-trade.md",
+          "reason": "Registro, identidade e revisão de fonte fixados."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/trades/affix-trade.md",
+          "reason": "Gatilho, guardas, efeitos e consumidores explícitos."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/trades/affix-trade.md",
+          "reason": "Parâmetros, fórmulas, guardas e valores stock delimitados na ficha."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/trades/affix-trade.md",
+          "reason": "Jogador de contexto, filtros e alvos descritos sem inferir comprador."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/trades/affix-trade.md",
+          "reason": "Custos de oferta ou ausência de custo próprio de spawn explicitados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/trades/affix-trade.md",
+          "reason": "Authority, estados, consumidores, limites e NO_MUTATION documentados."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-WANDERER-TRADES.md",
+          "reason": "Fontes, recursos, hashes e limites de reprodução no dossiê."
+        }
+      }
+    },
+    "✅-apotheosis/trades/automatic-affix-trade.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estático delimitado de negociação/spawn da fonte release 8.9.0; modlist 8.8.0 divergente; sem nova paridade binária ou QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/trades/automatic-affix-trade.md",
+          "reason": "Registro, identidade e revisão de fonte fixados."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/trades/automatic-affix-trade.md",
+          "reason": "Gatilho, guardas, efeitos e consumidores explícitos."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/trades/automatic-affix-trade.md",
+          "reason": "Parâmetros, fórmulas, guardas e valores stock delimitados na ficha."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/trades/automatic-affix-trade.md",
+          "reason": "Jogador de contexto, filtros e alvos descritos sem inferir comprador."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/trades/automatic-affix-trade.md",
+          "reason": "Custos de oferta ou ausência de custo próprio de spawn explicitados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/trades/automatic-affix-trade.md",
+          "reason": "Authority, estados, consumidores, limites e NO_MUTATION documentados."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-WANDERER-TRADES.md",
+          "reason": "Fontes, recursos, hashes e limites de reprodução no dossiê."
+        }
+      }
+    },
+    "✅-apotheosis/trades/tiered-trade.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estático delimitado de negociação/spawn da fonte release 8.9.0; modlist 8.8.0 divergente; sem nova paridade binária ou QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/trades/tiered-trade.md",
+          "reason": "Registro, identidade e revisão de fonte fixados."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/trades/tiered-trade.md",
+          "reason": "Gatilho, guardas, efeitos e consumidores explícitos."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/trades/tiered-trade.md",
+          "reason": "Parâmetros, fórmulas, guardas e valores stock delimitados na ficha."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/trades/tiered-trade.md",
+          "reason": "Jogador de contexto, filtros e alvos descritos sem inferir comprador."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/trades/tiered-trade.md",
+          "reason": "Custos de oferta ou ausência de custo próprio de spawn explicitados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/trades/tiered-trade.md",
+          "reason": "Authority, estados, consumidores, limites e NO_MUTATION documentados."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-WANDERER-TRADES.md",
+          "reason": "Fontes, recursos, hashes e limites de reprodução no dossiê."
+        }
+      }
+    },
+    "✅-apotheosis/trades/wandering-trader-spawn.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estático delimitado de negociação/spawn da fonte release 8.9.0; modlist 8.8.0 divergente; sem nova paridade binária ou QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/trades/wandering-trader-spawn.md",
+          "reason": "Registro, identidade e revisão de fonte fixados."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/trades/wandering-trader-spawn.md",
+          "reason": "Gatilho, guardas, efeitos e consumidores explícitos."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/trades/wandering-trader-spawn.md",
+          "reason": "Parâmetros, fórmulas, guardas e valores stock delimitados na ficha."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/trades/wandering-trader-spawn.md",
+          "reason": "Jogador de contexto, filtros e alvos descritos sem inferir comprador."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/trades/wandering-trader-spawn.md",
+          "reason": "Custos de oferta ou ausência de custo próprio de spawn explicitados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/trades/wandering-trader-spawn.md",
+          "reason": "Authority, estados, consumidores, limites e NO_MUTATION documentados."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-WANDERER-TRADES.md",
+          "reason": "Fontes, recursos, hashes e limites de reprodução no dossiê."
+        }
+      }
     }
   },
   "providers": {
@@ -45499,9 +45663,9 @@
       "source": "EXACT-TECHNICAL-CONTRACTS-1.0.10.md"
     },
     "✅-apotheosis": {
-      "scope": "Recorte anterior 238 + quatro raízes de worldgen e ativação/recompensa; 10 Twilight parciais; não universo integral",
-      "total": 242,
-      "source": "EVIDENCE-8.9.0-WORLDGEN-REWARDS.md"
+      "scope": "Recorte anterior 242 + três codecs de negociação e alteração independente de spawn; 10 Twilight parciais; não universo integral",
+      "total": 246,
+      "source": "EVIDENCE-8.9.0-WANDERER-TRADES.md"
     }
   }
 }

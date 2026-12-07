@@ -4,19 +4,19 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 232/242.**
+**Fichas catalogadas (somente fichas detectadas): 236/246.**
 
 **Barra das fichas catalogadas:** `███████████████████░ 95.9%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 232/242.**
+**Homologadas para perks (somente fichas detectadas): 236/246.**
 
 **Barra dos contratos técnicos estáticos:** `███████████████████░ 95.9%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Registro específico confirmado:** Recorte anterior 238 + quatro raízes de worldgen e ativação/recompensa; 10 Twilight parciais; não universo integral: 242 ([fonte](EVIDENCE-8.9.0-WORLDGEN-REWARDS.md)). Outros sistemas/objetos podem existir.
+**Registro específico confirmado:** Recorte anterior 242 + três codecs de negociação e alteração independente de spawn; 10 Twilight parciais; não universo integral: 246 ([fonte](EVIDENCE-8.9.0-WANDERER-TRADES.md)). Outros sistemas/objetos podem existir.
 
 **Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; universo integral ainda depende de validação.
 
@@ -255,6 +255,10 @@
 | ✅ | Summit Max Eterna | [tier-augments/summit-max-eterna.md](tier-augments/summit-max-eterna.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Summit Physical Reduction | [tier-augments/summit-physical-reduction.md](tier-augments/summit-physical-reduction.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Summit Prot Pierce | [tier-augments/summit-prot-pierce.md](tier-augments/summit-prot-pierce.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Trade | [trades/affix-trade.md](trades/affix-trade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Automatic Affix Trade | [trades/automatic-affix-trade.md](trades/automatic-affix-trade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Tiered Trade | [trades/tiered-trade.md](trades/tiered-trade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wandering Trader Spawn | [trades/wandering-trader-spawn.md](trades/wandering-trader-spawn.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ascent | [world-tiers/ascent.md](world-tiers/ascent.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Frontier | [world-tiers/frontier.md](world-tiers/frontier.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Haven | [world-tiers/haven.md](world-tiers/haven.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -279,6 +283,7 @@
 | ✅ | Rarities | 5/5 (100.0%) | 5 | [Abrir índice](rarities/INDEX.md) |
 | ✅ | Rogue Spawners | 9/9 (100.0%) | 9 | [Abrir índice](rogue-spawners/INDEX.md) |
 | ✅ | Tier Augments | 27/27 (100.0%) | 27 | [Abrir índice](tier-augments/INDEX.md) |
+| ✅ | Trades | 4/4 (100.0%) | 4 | [Abrir índice](trades/INDEX.md) |
 | ✅ | World Tiers | 5/5 (100.0%) | 5 | [Abrir índice](world-tiers/INDEX.md) |
 | ✅ | Worldgen | 4/4 (100.0%) | 4 | [Abrir índice](worldgen/INDEX.md) |
 
