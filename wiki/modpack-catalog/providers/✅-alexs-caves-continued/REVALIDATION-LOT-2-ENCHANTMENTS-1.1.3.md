@@ -1,15 +1,15 @@
 # Revalidation Report: Lot 2 Enchantments (1.0.10 → 1.1.3)
 
-**Provider:** Alex's Caves Continued (`alexscaves`)  
-**Scope:** Differential Causal Revalidation of 38 CHANGED Enchantments in Lot 2 (`1.0.10` sealed fichas vs `1.1.3` physical JAR `3e1eba33454e93e862c47b4f4cc21873fde54806bebd09f4e240f4b7670f443d`).  
-**Methodology:** Level 2 static contract verification comparing 1.0.10 JSON assets and class byte-hashes against 1.1.3 runtime manifests (`EVIDENCE-MANIFEST-1.1.3.json`).  
+**Provider:** Alex's Caves Continued (`alexscaves`)
+**Scope:** Differential Causal Revalidation of 38 CHANGED Enchantments in Lot 2 (`1.0.10` sealed fichas vs `1.1.3` physical JAR `3e1eba33454e93e862c47b4f4cc21873fde54806bebd09f4e240f4b7670f443d`).
+**Methodology:** Level 2 static contract verification comparing 1.0.10 JSON assets and class byte-hashes against 1.1.3 runtime manifests (`EVIDENCE-MANIFEST-1.1.3.json`).
 **Policy Compliance:** `NO_MUTATION`, `STATIC_TECHNICAL_CATALOG_ONLY`, `SHA_EXACT_BINARY_BEHAVIOR`, fail-closed. No runtime code changes, no new perks introduced.
 
 ---
 
 ## Executive Summary & Inventory Findings
 
-All 38 enchantment JSON files (`data/alexscaves/enchantment/*.json`) in version 1.1.3 were verified against their 1.0.10 baseline equivalents. 
+All 38 enchantment JSON files (`data/alexscaves/enchantment/*.json`) in version 1.1.3 were verified against their 1.0.10 baseline equivalents.
 
 1. **JSON Asset Integrity:** All 38 enchantment definition files are **byte-identical** (`SHA-256` exact match) between version 1.0.10 and version 1.1.3.
 2. **Registry & Supporting Classes:** `ACEnchantmentRegistry`, `ACLootEnchantments`, and associated weapon enchantment mixins maintain identical static registration keys, slot bindings, and invocation structures.
@@ -21,7 +21,7 @@ All 38 enchantment JSON files (`data/alexscaves/enchantment/*.json`) in version 
 
 | # | Object Name | Resource ID (lexscaves:) | 1.1.3 JSON SHA-256 (prefix) | Contrato definição/registro (1.0.10->1.1.3) |
 |---|---|---|---|---|
-| 1 | Arrow Inducting | `arrow_inducting` | `80d52e42318ad732` | JSON idêntico (SHA prefix acima) + key em ACEnchantmentRegistry; consumidor conforme ficha selada |
+| 1 | Arrow Inducting | `arrow_inducting` | `80d52e42318ad732` | JSON idêntico (SHA prefix acima) + key em ACEnchantmentRegistry; consumidor 1.1.3 comprovado em `CommonEvents.acLivingAttack` (javap -c -s, JAR 3e1eba...): gate `ACEnchantmentRegistry.ARROW_INDUCTING` + tipo != `SEEKING_ARROW`, instancia `SeekingArrowEntity`, copyPosition, setDeltaMovement(scale -0.4d), setYRot(+180), addFreshEntity, discard original |
 | 2 | Bonking | `bonking` | `f03c4e8c2f8b00b3` | JSON idêntico (SHA prefix acima) + key em ACEnchantmentRegistry; consumidor conforme ficha selada |
 | 3 | Bouncing Bolt | `bouncing_bolt` | `bc103328ad554dd9` | JSON idêntico (SHA prefix acima) + key em ACEnchantmentRegistry; consumidor conforme ficha selada |
 | 4 | Bouncy Ball | `bouncy_ball` | `003c602b45f66154` | JSON idêntico (SHA prefix acima) + key em ACEnchantmentRegistry; consumidor conforme ficha selada |
