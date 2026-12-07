@@ -2,7 +2,7 @@
 
 - Registro: `aero_additions:airstepping`, `MobEffect`, implementação `MagicMobEffect`, categoria `BENEFICIAL`, cor `0xd3ebea`.
 - Ativação: **REGISTERED**; produtor ativo: [Airstep](../spells/airstep.md). Contribuição estrita de magias **0**.
-- Estado: `documentary=SOURCE_PINNED`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; identidade instalada **NOT_VERIFIED**; certificação **0**.
+- Estado: `documentary=SOURCE_PINNED`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; identidade instalada **NOT_VERIFIED**; certificação estática de fonte **concluída**.
 
 Source `snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c`, versão `1.2.8`. [Prova comum](../SOURCE-CONTRACTS-1.2.8.md) · [manifesto](../SOURCE-CATALOG-MANIFEST-1.2.8.json) · [limites](../SOURCE-CATALOG-CLOSURE-1.2.8.md). SHA-1 instalado histórico de 35 caracteres não é identidade válida.
 
@@ -30,3 +30,14 @@ QA: efeito aplicado externamente sem contador, amplifiers extremos, recarga no f
 - [AASpells.java — marcador L168–172](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/AASpells.java#L168-L172).
 - [AirstepSpell.java — aplicação/queda L77–96](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/airstep/AirstepSpell.java#L77-L96); [salto/limpeza L98–131](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/airstep/AirstepSpell.java#L98-L131); [duração L139–145](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/airstep/AirstepSpell.java#L139-L145).
 - [AirstepCounterBar.java L13–26](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/airstep/AirstepCounterBar.java#L13-L26); [AAClientEvents.java — input L87–102](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/AAClientEvents.java#L87-L102); [ServerPacketListenerMixin.java L13–23](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/mixin/ServerPacketListenerMixin.java#L13-L23).
+
+## Certificação estática individual — fonte fixada 1.2.8
+
+- Identidade: Registro Airstepping no AASpells e produtor AirstepSpell.
+- Comportamento: Marcador sem tick próprio; salto e recuperação são handlers do spell.
+- Parâmetros: Duração int(30P), amplifier L-1, contador 1+L; salto normalizado 0.5; queda recupera amplifier+2.
+- Targeting: Portador do efeito e contador; salto só no ar, saldo positivo.
+- Custos: Mana e cooldown no host Iron's; sem custo adicional autônomo do efeito.
+- Integração: Attachment e eventos de salto/queda; não alterar estado por hook não verificado.
+
+`PINNED_SOURCE_WITH_RELEASE_SHA_ONLY` — revisão `ae282b32d25ad76ef8d01c637ec05566a767ae4c`, publisher 8251034, ficha confrontada com a fonte e vinculada ao manifesto. Não afirma equivalência dos corpos compilados. `NO_MUTATION`, `fail-closed`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `installed_artifact_identity=NOT_VERIFIED`.

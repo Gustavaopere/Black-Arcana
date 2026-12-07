@@ -2,7 +2,7 @@
 
 - Registro: `aero_additions:summoned_breeze`, `EntityType<SummonedBreeze>`, categoria `CREATURE`, tamanho **0.6×1.77**, tracking **64**.
 - Ativação: entidade **REGISTERED**, atributos e renderer ativos; produtor `SummonBreezeSpell` **NOT_REGISTERED**. Nenhuma das dez magias ativas cria este summon. A lógica é alcançável se a entidade existir por mecanismo externo; não demonstra aquisição normal. Contribuição estrita de magias **0**.
-- Estado: `documentary=SOURCE_PINNED`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; identidade instalada **NOT_VERIFIED**; certificação **0**.
+- Estado: `documentary=SOURCE_PINNED`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; identidade instalada **NOT_VERIFIED**; certificação estática de fonte **concluída**.
 
 Source `snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c`, versão `1.2.8`. [Prova comum](../SOURCE-CONTRACTS-1.2.8.md) · [manifesto](../SOURCE-CATALOG-MANIFEST-1.2.8.json) · [limites](../SOURCE-CATALOG-CLOSURE-1.2.8.md). SHA-1 instalado histórico de 35 caracteres permanece inválido/desconhecido. A magia inativa é analisada em [código não registrado](../systems/unregistered-spell-code.md).
 
@@ -38,3 +38,18 @@ QA: construtores/XP, owner ausente, limpar alvo, tiro através de barreiras, lif
 - [SummonedBreeze.java — construtores/AI L31–77](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/summon_breeze/SummonedBreeze.java#L31-L77); [proteção/lifecycle/tiro L79–123](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/summon_breeze/SummonedBreeze.java#L79-L123).
 - [SummonedBreezeGoals.java — estado/condições L13–64](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/summon_breeze/SummonedBreezeGoals.java#L13-L64); [tick e LongJump L66–145](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/summon_breeze/SummonedBreezeGoals.java#L66-L145).
 - [AAServerEvents.java — atributos L61–64](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/AAServerEvents.java#L61-L64); [deflexão L76–88](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/AAServerEvents.java#L76-L88); [AAClientEvents.java — renderer L45–52](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/AAClientEvents.java#L45-L52).
+
+## Precisão do goal de disparo
+
+A cada 20 ticks de strafe os dois sentidos são invertidos por testes independentes de probabilidade 0.3; distância² > 75 força avanço, < 25 força recuo, componentes de strafe ±0.5. `canContinueToUse` admite navegação em andamento mesmo quando a condição inicial não se mantém. Alvo morto é limpo diretamente no tick. O disparo não está condicionado ao bloco que governa LOS/distância para navegação. Fonte fixada: `SummonedBreezeGoals.java`, referenciada acima.
+
+## Certificação estática individual — fonte fixada 1.2.8
+
+- Identidade: EntityType SummonedBreeze registrado; produtor SummonBreezeSpell inativo.
+- Comportamento: IA de aproximação, strafe, disparo WindCharge, dono e imunidade de queda.
+- Parâmetros: Follow 32, STEP_HEIGHT 1, interval 40, range nav 10; shot 0.75 e D=1.
+- Targeting: Dono excluído; alvo vivo; LOS controla navegação, não disparo; owner helper do host.
+- Custos: Sem custo de criação ativo demonstrado; XP e TTL de produtor inativo não são custo.
+- Integração: Summon e goal provider, helpers de dono Iron's; não inferir aquisição ou loot.
+
+`PINNED_SOURCE_WITH_RELEASE_SHA_ONLY` — revisão `ae282b32d25ad76ef8d01c637ec05566a767ae4c`, publisher 8251034, ficha confrontada com a fonte e vinculada ao manifesto. Não afirma equivalência dos corpos compilados. `NO_MUTATION`, `fail-closed`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `installed_artifact_identity=NOT_VERIFIED`.

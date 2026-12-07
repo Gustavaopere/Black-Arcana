@@ -1,6 +1,6 @@
 # Payload S2C — aero_additions:dash_particles
 
-**Contrato:** suporte de Aeromancy Additions `1.2.8`, source fixo `snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c`. Não é nova identidade de magia. `hooks=NOT_VERIFIED`; `physical_runtime=NOT_TESTED`; **0 certificações / +0 magias / +0 adapters aprovados**. O JAR oficial de publicação foi adquirido separadamente; isso não comprova paridade com o JAR instalado historicamente (SHA-1 histórico de 35 caracteres inválido). [Proveniência e limites](../SOURCE-CONTRACTS-1.2.8.md).
+**Contrato:** suporte de Aeromancy Additions `1.2.8`, source fixo `snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c`. Não é nova identidade de magia. `hooks=NOT_VERIFIED`; `physical_runtime=NOT_TESTED`; **contrato estático de fonte certificado / +0 magias / +0 adapters aprovados**. O JAR oficial de publicação foi adquirido separadamente; isso não comprova paridade com o JAR instalado historicamente (SHA-1 histórico de 35 caracteres inválido). [Proveniência e limites](../SOURCE-CONTRACTS-1.2.8.md).
 
 ## Wire, produtor e efeito
 
@@ -22,3 +22,14 @@ Nenhum perk deve reenviar o pacote para reproduzir o dash. Packet delivery, part
 
 
 **Fonte imutável:** [Codec e handler](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/dash/DashParticlesPacket.java#L18-L69) · [Registro S2C](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/network/AAPayloadHandler.java#L14-L20) · [Produtor e estado separados](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/dash/DashSpell.java#L51-L85).
+
+## Certificação estática individual — fonte fixada 1.2.8
+
+- Identidade: DashParticlesPacket TYPE aero_additions:dash_particles registrado S2C.
+- Comportamento: Somente render de partículas enfileirado quando player local existe.
+- Parâmetros: Wire dois Vec3; 20 SPIT; x/z ±0.5, y ±1.2, impulso*0.2 e ruído documentado.
+- Targeting: Tracking/self; posição inicial e vetor impulso, não destino ou entidade.
+- Custos: N/A: partículas não movimentam, não causam dano nem debitam mana.
+- Integração: Não duplicar Dash por reenvio de payload; engine controla lifetime visual.
+
+`PINNED_SOURCE_WITH_RELEASE_SHA_ONLY` — revisão `ae282b32d25ad76ef8d01c637ec05566a767ae4c`, publisher 8251034, ficha confrontada com a fonte e vinculada ao manifesto. Contrato estático não afirma equivalência binária, binding físico, entrega de rede ou convergência de stores. `NO_MUTATION`, `fail-closed`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `installed_artifact_identity=NOT_VERIFIED`.

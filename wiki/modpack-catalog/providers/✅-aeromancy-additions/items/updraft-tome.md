@@ -22,4 +22,15 @@ Não há receita de Tome nos oito JSONs de receitas publicados. O caminho declar
 
 **Localizadores host distintos:** [UniqueSpellBook.java — Iron's 3.16.3](https://github.com/iron431/irons-spells-n-spellbooks/blob/e4056af90302d37eb1739f5ff05020b020e6e252/src/main/java/io/redspace/ironsspellbooks/item/UniqueSpellBook.java#L31-L39) · [UniqueSpellBook.java — Iron's 3.16.3](https://github.com/iron431/irons-spells-n-spellbooks/blob/e4056af90302d37eb1739f5ff05020b020e6e252/src/main/java/io/redspace/ironsspellbooks/item/UniqueSpellBook.java#L59-L69) · [CurioBaseItem.java — Iron's 3.16.3](https://github.com/iron431/irons-spells-n-spellbooks/blob/e4056af90302d37eb1739f5ff05020b020e6e252/src/main/java/io/redspace/ironsspellbooks/item/curios/CurioBaseItem.java#L42-L62) · [AttributeContainer.java — Iron's 3.16.3](https://github.com/iron431/irons-spells-n-spellbooks/blob/e4056af90302d37eb1739f5ff05020b020e6e252/src/main/java/io/redspace/ironsspellbooks/item/weapons/AttributeContainer.java#L10-L14) · [AbstractSpell.java — Iron's 3.16.3](https://github.com/iron431/irons-spells-n-spellbooks/blob/e4056af90302d37eb1739f5ff05020b020e6e252/src/main/java/io/redspace/ironsspellbooks/api/spells/AbstractSpell.java#L160-L166) · [AbstractSpell.java — Iron's 3.16.3](https://github.com/iron431/irons-spells-n-spellbooks/blob/e4056af90302d37eb1739f5ff05020b020e6e252/src/main/java/io/redspace/ironsspellbooks/api/spells/AbstractSpell.java#L227-L231).
 
-**Consumo e QA:** Black Arcana/RPG pode catalogar esta superfície; mudanças de perks precisam de consumidor real e validação causal. Hook/adaptação **`NOT_VERIFIED`**; execução cliente/servidor, configuração efetiva e composição no modpack **`NOT_TESTED`**; **0 certificados**. Valores descritos são contratos de fonte/dados publicados, sem homologação de gameplay.
+**Consumo e QA:** Black Arcana/RPG pode catalogar esta superfície; mudanças de perks precisam de consumidor real e validação causal. Hook/adaptação **`NOT_VERIFIED`**; execução cliente/servidor, configuração efetiva e composição no modpack **`NOT_TESTED`**; **contrato estático de fonte certificado**. Valores descritos são contratos de fonte/dados publicados, sem homologação de gameplay.
+
+## Certificação estática individual — fonte fixada 1.2.8
+
+- Identidade: AAItems UPDRAFT_TOME, UniqueSpellBook e loot modifier publicado.
+- Comportamento: Preset Updraft V bloqueado e sete slots adicionais; bônus Curios spellbook.
+- Parâmetros: 8 slots no host 3.16.3, +0.10 Wind ADD_MULTIPLIED_BASE e +200 Max Mana ADD_VALUE.
+- Targeting: Slot Curios spellbook; container mustEquip e spellWheel true; alvo de cast do spell separado.
+- Custos: Loot adicional Ominous Vault 2/9 condicional; Updraft V 160 vezes multiplicador de mana no host, não gratuito.
+- Integração: UniqueSpellBook e CurioBaseItem host fixado; loot e settlement condicionados ao host.
+
+`PINNED_SOURCE_WITH_RELEASE_SHA_ONLY` — revisão `ae282b32d25ad76ef8d01c637ec05566a767ae4c`, publisher 8251034, ficha confrontada com a fonte e vinculada ao manifesto. Contratos de host separados; não afirma equivalência dos corpos compilados. `NO_MUTATION`, `fail-closed`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `installed_artifact_identity=NOT_VERIFIED`.
