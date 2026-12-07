@@ -88,7 +88,12 @@ class EnergyEfficiencyStaticCardsTests(unittest.TestCase):
         self.assertIn("| ✅ | Energy Efficiency |",self.provider)
         self.assertIn("| ✅ | "+chr(96)+"alexscaves:energy_efficiency",self.cross)
         self.assertIn("Providers com catálogo concluído: 4/164",self.global_index)
-        self.assertIn("Mods com escopo integral certificado: 0/164",self.global_index)
+        _, mods, cards = canonical.inventory()
+        full_count = sum(canonical.mod_certified(mod, cards, self.ledger) for mod in mods)
+        self.assertIn(f"Mods com escopo integral certificado: {full_count}/{len(mods)}.",
+                      self.global_index)
+        self.assertEqual(canonical.mod_certified(P, cards, self.ledger),
+                         "100% certificado com escopo fechado" in self.provider)
 
 if __name__=="__main__":
     unittest.main()
