@@ -51977,6 +51977,88 @@
           "reason": "Fontes pinadas e reprodução; sem execução física."
         }
       }
+    },
+    "✅-apotheosis/mechanics/extra-gem-bonus-registry.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estático da fonte fixada; identidade física anterior, modlist divergente, sem nova prova binária ou QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/mechanics/extra-gem-bonus-registry.md",
+          "reason": "Release, identidade registrada, classes e escopo."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/mechanics/extra-gem-bonus-registry.md",
+          "reason": "Cadeia causal do produtor ao consumidor demonstrada na fonte."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/mechanics/extra-gem-bonus-registry.md",
+          "reason": "Codec, defaults, predicados, condições e limites."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/mechanics/extra-gem-bonus-registry.md",
+          "reason": "Alvo/contexto e gates de elegibilidade."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/mechanics/extra-gem-bonus-registry.md",
+          "reason": "Ausência de custo/cast próprio e autoridade do mecanismo consumidor."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/mechanics/extra-gem-bonus-registry.md",
+          "reason": "Fronteiras do comportamento original; NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-GEM-OVERLAYS-AND-GENERATION-GATES.md",
+          "reason": "Revisões, blobs e reprodução estática sem QA física."
+        }
+      }
+    },
+    "✅-apotheosis/mechanics/generation-constraint-gates.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Contrato estático da fonte fixada; identidade física anterior, modlist divergente, sem nova prova binária ou QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/mechanics/generation-constraint-gates.md",
+          "reason": "Release, identidade registrada, classes e escopo."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/mechanics/generation-constraint-gates.md",
+          "reason": "Cadeia causal do produtor ao consumidor demonstrada na fonte."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/mechanics/generation-constraint-gates.md",
+          "reason": "Codec, defaults, predicados, condições e limites."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/mechanics/generation-constraint-gates.md",
+          "reason": "Alvo/contexto e gates de elegibilidade."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/mechanics/generation-constraint-gates.md",
+          "reason": "Ausência de custo/cast próprio e autoridade do mecanismo consumidor."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/mechanics/generation-constraint-gates.md",
+          "reason": "Fronteiras do comportamento original; NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-GEM-OVERLAYS-AND-GENERATION-GATES.md",
+          "reason": "Revisões, blobs e reprodução estática sem QA física."
+        }
+      }
     }
   },
   "providers": {
@@ -52029,9 +52111,9 @@
       "source": "EXACT-TECHNICAL-CONTRACTS-1.0.10.md"
     },
     "✅-apotheosis": {
-      "scope": "Recorte anterior 252 + ampliação global de limites de atributos de defesa; 10 Twilight parciais; não universo integral",
-      "total": 253,
-      "source": "EVIDENCE-8.9.0-ATTRIBUTE-CAPS-AND-BOUNDARIES.md"
+      "scope": "Recorte anterior 253 + overlay de bônus de gemas e gate de contexto de geração; 10 Twilight parciais; não universo integral",
+      "total": 255,
+      "source": "EVIDENCE-8.9.0-GEM-OVERLAYS-AND-GENERATION-GATES.md"
     }
   }
 }
