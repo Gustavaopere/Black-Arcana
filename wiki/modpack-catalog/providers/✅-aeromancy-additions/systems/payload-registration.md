@@ -1,6 +1,6 @@
 # Rede — registro dos payloads
 
-**Contrato:** suporte de Aeromancy Additions `1.2.8`, source fixo `snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c`. Não é nova identidade de magia. `hooks=NOT_VERIFIED`; `physical_runtime=NOT_TESTED`; **0 certificações / +0 magias / +0 adapters aprovados**. O JAR oficial de publicação foi adquirido separadamente; isso não comprova paridade com o JAR instalado historicamente (SHA-1 histórico de 35 caracteres inválido). [Proveniência e limites](../SOURCE-CONTRACTS-1.2.8.md).
+**Contrato:** suporte de Aeromancy Additions `1.2.8`, source fixo `snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c`. Não é nova identidade de magia. `hooks=NOT_VERIFIED`; `physical_runtime=NOT_TESTED`; **contrato estático de fonte certificado / +0 magias / +0 adapters aprovados**. O JAR oficial de publicação foi adquirido separadamente; isso não comprova paridade com o JAR instalado historicamente (SHA-1 histórico de 35 caracteres inválido). [Proveniência e limites](../SOURCE-CONTRACTS-1.2.8.md).
 
 ## Rotas ativas
 
@@ -29,3 +29,14 @@ Perks não devem recriar/proxyar estes payloads. Validação de Airstep está no
 
 
 **Fonte imutável:** [AAPayloadHandler.java](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/network/AAPayloadHandler.java#L11-L21) · [IDs e handler Airstep](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/airstep/AirstepPacket.java#L10-L37) · [ID Dash](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/dash/DashParticlesPacket.java#L21-L25) · [ID sync player](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/network/AASyncPlayerDataPacket.java#L10-L33) · [Sync entidade não efetivo](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/network/AASyncEntityDataPacket.java#L12-L35).
+
+## Certificação estática individual — fonte fixada 1.2.8
+
+- Identidade: AAPayloadHandler.register no RegisterPayloadHandlersEvent.
+- Comportamento: Três rotas registradas e callbacks enfileirados; sync_entity_data excluído.
+- Parâmetros: Protocolo 1.0.0 optional; dois S2C, um C2S; codecs próprios.
+- Targeting: Direção declarada e destinatários dos produtores; C2S ctx.player.
+- Custos: N/A: registro não implementa mana, cooldown ou cast.
+- Integração: Compatibilidade executada não demonstrada; não criar/proxyar rotas por perk.
+
+`PINNED_SOURCE_WITH_RELEASE_SHA_ONLY` — revisão `ae282b32d25ad76ef8d01c637ec05566a767ae4c`, publisher 8251034, ficha confrontada com a fonte e vinculada ao manifesto. Contrato estático não afirma equivalência binária, binding físico, entrega de rede ou convergência de stores. `NO_MUTATION`, `fail-closed`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `installed_artifact_identity=NOT_VERIFIED`.

@@ -110,11 +110,11 @@ class FourArmorPerksTest(unittest.TestCase):
         self.assertIn(f"{a}/138.",self.ars)
         self.assertIn(f"{len(self.objects)}/{len(catalog_inventory()[2])}.",self.global_index)
         _, mods, cards = catalog_inventory()
-        closed_count = sum(mod_certified(mod, cards, self.data) for mod in mods)
-        self.assertIn(
-            f"Mods com escopo integral certificado: {closed_count}/{len(mods)}.",
-            self.global_index,
-        )
+        full_count = sum(mod_certified(mod, cards, self.data) for mod in mods)
+        self.assertIn(f"Mods com escopo integral certificado: {full_count}/{len(mods)}.",
+                      self.global_index)
+        self.assertEqual(mod_certified(ARS, cards, self.data),
+                         "100% certificado com escopo fechado" in self.ars)
         for slug in CASES:
             name = slug.replace("-", " ").title()
             self.assertIn(f"| ✅ | {name} |",self.perks)

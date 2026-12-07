@@ -139,11 +139,11 @@ class FamiliarStaticCatalogTest(unittest.TestCase):
         self.assertIn("6/6.", self.directory)
         self.assertIn("contratos técnicos estáticos", self.directory)
         _, mods, cards = catalog_inventory()
-        closed_count = sum(mod_certified(mod, cards, self.manifest) for mod in mods)
-        self.assertIn(
-            f"Mods com escopo integral certificado: {closed_count}/{len(mods)}.",
-            self.global_index,
-        )
+        full_count = sum(mod_certified(mod, cards, self.manifest) for mod in mods)
+        self.assertIn(f"Mods com escopo integral certificado: {full_count}/{len(mods)}.",
+                      self.global_index)
+        self.assertEqual(mod_certified(ARS, cards, self.manifest),
+                         "100% certificado com escopo fechado" in self.provider)
         fam_count = sum(k.startswith("✅-ars-nouveau/familiars/")
                         for k in self.objects)
         ars_count = sum(k.startswith("✅-ars-nouveau/")

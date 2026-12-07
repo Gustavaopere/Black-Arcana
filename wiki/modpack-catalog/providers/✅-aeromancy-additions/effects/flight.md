@@ -2,7 +2,7 @@
 
 - Registro: `aero_additions:flight`, `MobEffect`, classe `FlightEffect`, categoria `BENEFICIAL`, cor `0xd3ebea`.
 - Ativação: **REGISTERED** em `AASpells.MobEffects`; produtor ativo: [Feather Fall](../spells/feather-fall.md). Não é uma magia adicional; contribuição estrita **0**.
-- Estado: `documentary=SOURCE_PINNED`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; identidade instalada **NOT_VERIFIED**; certificação **0**.
+- Estado: `documentary=SOURCE_PINNED`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; identidade instalada **NOT_VERIFIED**; certificação estática de fonte **concluída**.
 
 Contrato estático do source `snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c`, versão `1.2.8`. [Prova comum](../SOURCE-CONTRACTS-1.2.8.md) · [manifesto](../SOURCE-CATALOG-MANIFEST-1.2.8.json) · [limites de fechamento](../SOURCE-CATALOG-CLOSURE-1.2.8.md). O SHA do publisher não prova o JAR instalado; seu SHA-1 histórico de 35 caracteres continua desconhecido/inválido.
 
@@ -34,3 +34,14 @@ QA restante: pesos/precedência de tags nas mãos e armadura, equipamento altera
 - [FlightEffect.java — pulso e remoção L25–54](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/feather_fall/FlightEffect.java#L25-L54); [peso L56–69](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/feather_fall/FlightEffect.java#L56-L69).
 - [FeatherFallSpell.java — seleção L65–96](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/feather_fall/FeatherFallSpell.java#L65-L96); [duração L104–106](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/feather_fall/FeatherFallSpell.java#L104-L106).
 - [AAServerEvents.java — natação L121–124](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/AAServerEvents.java#L121-L124).
+
+## Certificação estática individual — fonte fixada 1.2.8
+
+- Identidade: Registro FlightEffect e produtor FeatherFallSpell na revisão fixada.
+- Comportamento: Modificadores de movimento/água e gravidade transitória reavaliada por peso; evento de natação.
+- Parâmetros: Peso 0/4/10/2 por item, W/4-0.08, revisão a cada 20 ticks; duração int(20P), amp 0.
+- Targeting: Até cinco entidades elegíveis no raio 3, fallback self; peso de todos slots.
+- Custos: Sem custo autônomo do efeito; mana/cooldown tratados pelo cast host.
+- Integração: Atributos e swim event; sem voo criativo e sem modificação de gravidade por hook presumido.
+
+`PINNED_SOURCE_WITH_RELEASE_SHA_ONLY` — revisão `ae282b32d25ad76ef8d01c637ec05566a767ae4c`, publisher 8251034, ficha confrontada com a fonte e vinculada ao manifesto. Não afirma equivalência dos corpos compilados. `NO_MUTATION`, `fail-closed`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `installed_artifact_identity=NOT_VERIFIED`.
