@@ -302,3 +302,16 @@ A ficha [Straddleboard](actions/straddleboard.md) ganhou fórmulas de movimento,
 37/62 contratos estáticos primários 2.1.13 certificados na branch (19/19 efeitos observados, sem fechamento do universo integral). Global branch 931/2740 N2 observados e 1097/2740 catalogados; main 3 contratos históricos do provider. A classe PercentageAttribute universal exata não sobrescreve a sanitização herdada; o Rocket recebeu a prova dos acessores de componente e dispatch de impacto/deflexão, ainda PARTIAL por inicialização de dados e stack padrão. CI 47728885449, jobs 146333409508 e 146333409967 SUCCESS, artefatos 16021416851 e 16021141883. ZIP SHA-256 c11aa32bca5f0add3086bd5af458f69310eb27b445bb22955ad4d23e42ebb9c0 e 19b5a2926248e344b26b04b1a930cb8f85e48a11ed9bb3688c4c92aa93e894ab; interoperability.json SHA-256 8c4eeee1d60314aed97ac3f0ac859f01198d2d05a0931281be78b41aeb58f06b e host-final.json SHA-256 1ca49ccbda105f104b972bcc56690e857b47a91a6dd86e9ffdf201bc06fc436c. ZIPs e JSONs lidos e hashes recalculados. Host NeoForge 21.1.250 universal.jar SHA-256 1f9cc68fe9ec0416475d34ce76e95a696b9721d5d338168563dab0632c3d2956; server overlay SHA-256 1808fab692dc44b2d474295d1cdd9f1fe8a7dceab4f594210873646fafdf1359; SRG SHA-256 26ca9c40d7e1681190b428583c38816852218e78df3f8bdb60a59a78503aec71. Reproduzir o workflow .github/workflows/alexsmobs-230-differential.yml no HEAD 3cb4bbb921600ca89b19019ea0642e78218bea7f com os mesmos pins.
 
 NO_MUTATION. Base considerada main bbb2d2d99503dfd5dd4ac90088e62434b441f266, parent da branch 18f0b3c82257ff6d33a1a4fc168c9f5a257c144b. CI do novo HEAD requerida; não realizar merge parcial.
+
+### Lote de aprofundamento — 8 fichas PARTIAL
+
+- actions/echolocator.md
+- actions/endolocator.md
+- actions/falconry-glove.md
+- actions/ghostly-pickaxe.md
+- actions/skelewag-sword.md
+- blocks/banana-peel.md
+- equipment/tarantula-hawk-elytra.md
+- items/mimicream.md
+
+Projeções exatas do artifact 16021416851/CI 47728885449, hashes acima; material novo individualizado nas fichas. Mantidos 37/62 N2 certificados na branch; nenhuma promoção por evidência incompleta. Próximo lote: blocos, entidades e equipamentos remanescentes.
