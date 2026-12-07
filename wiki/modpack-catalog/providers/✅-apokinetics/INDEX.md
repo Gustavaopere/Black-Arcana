@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 12/17.**
+**Fichas catalogadas (somente fichas detectadas): 14/17.**
 
-**Barra das fichas catalogadas:** `██████████████░░░░░░ 70.6%`
+**Barra das fichas catalogadas:** `████████████████░░░░ 82.4%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 12/17.**
+**Homologadas para perks (somente fichas detectadas): 14/17.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████░░░░░░ 70.6%`
+**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 82.4%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -32,11 +32,11 @@
 | ✅ | Kinetic Pylon | [ficha/kinetic-pylon.md](kinetic-pylon.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Machine Sockets | [ficha/machine-sockets.md](machine-sockets.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Momentum | [ficha/momentum.md](momentum.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Precision | [ficha/precision.md](precision.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Precision | [ficha/precision.md](precision.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rotation | [ficha/rotation.md](rotation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rupture | [ficha/rupture.md](rupture.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Velocity | [ficha/velocity.md](velocity.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Yielding | [ficha/yielding.md](yielding.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Yielding | [ficha/yielding.md](yielding.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Revisão de universo — 06/12/2026
 

@@ -39464,6 +39464,98 @@
           "reason": "Segunda leitura propria com javap -p -c -s, javap -p -v e leitura direta de dreamless.mixins.json/neoforge.mods.toml no artefato SHA-exato confirmou alvo, override, required e divergencia de registro."
         }
       }
+    },
+    "✅-apokinetics/precision.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.6",
+      "artifact_sha1": "8af4fc7fb17f4d60ead9d0c098d0650d6fdefa68",
+      "artifact_sha256": "ca4f24cec8f5c9b5126989967498bb4857225a062f183e54000f17a4ca2a74fb",
+      "artifact_size_bytes": 1323324,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático individual, sem configuração implantada, QA, hook mutador ou fechamento integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apokinetics/precision.md",
+          "reason": "Enum, registry e JSON da versão SHA-exata."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apokinetics/precision.md",
+          "reason": "Preservação por unidade e por chamada; consumidores Basin, Deployer, Crusher, Press, Millstone, Saw e fluidos."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apokinetics/precision.md",
+          "reason": "Chance com diminishing returns, cap default 0.9, gates, rolagens e settlement."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apokinetics/precision.md",
+          "reason": "Socket compatível; guard de ingrediente, excludes remaining/damageable, contexto de BE/par."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apokinetics/precision.md",
+          "reason": "Passivo por socket; sem cast/mana, consumo/produção nativos documentados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apokinetics/precision.md",
+          "reason": "Bindings e consumidores host SHA-exatos; contexto transitório, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apokinetics/EXACT-1.0.6-CAUSAL-EVIDENCE.md",
+          "reason": "Jobs 145887135337, 145889777709, 146198363326, 146280055411 SUCCESS; bytecode e host."
+        }
+      }
+    },
+    "✅-apokinetics/yielding.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.0.6",
+      "artifact_sha1": "8af4fc7fb17f4d60ead9d0c098d0650d6fdefa68",
+      "artifact_sha256": "ca4f24cec8f5c9b5126989967498bb4857225a062f183e54000f17a4ca2a74fb",
+      "artifact_size_bytes": 1323324,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático individual, sem configuração implantada, QA, hook mutador ou fechamento integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apokinetics/yielding.md",
+          "reason": "Enum, registry e JSON da versão SHA-exata."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apokinetics/yielding.md",
+          "reason": "Bônus de output e drops, rollResults overload exato e consumidores host; restituição Precision separada."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apokinetics/yielding.md",
+          "reason": "Cópias esperadas aditivas, min/max, Bernoulli por unidade, risco overflow, limites de pilha."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apokinetics/yielding.md",
+          "reason": "Contexto de máquinas e par, filtros stackable/Fortune-like, restrições spout/drain."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apokinetics/yielding.md",
+          "reason": "Passivo por socket; sem cast/mana, consumo/produção nativos documentados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apokinetics/yielding.md",
+          "reason": "Bindings e consumidores host SHA-exatos; contexto transitório, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apokinetics/EXACT-1.0.6-CAUSAL-EVIDENCE.md",
+          "reason": "Jobs 145887135337, 145889777709, 146198363326, 146280055411 SUCCESS; bytecode e host."
+        }
+      }
     }
   },
   "providers": {},
