@@ -2,27 +2,41 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 0/3.**
+**Fichas catalogadas (somente fichas detectadas): 17/17.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
-**Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
+**Limite da prova do catálogo:** universo integral fechado pela evidência do certificado técnico estático do provider. Configuração implantada, hooks mutadores e QA físico não são presumidos.
 
-**Homologadas para perks (somente fichas detectadas): 0/3.**
+**Homologadas para perks (somente fichas detectadas): 17/17.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; universo integral ainda depende de validação.
+**Homologação integral para perks:** ✅ 100% certificado com escopo fechado.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Kinetic Pylon | [ficha/kinetic-pylon.md](kinetic-pylon.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Rotation | [ficha/rotation.md](rotation.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Rupture | [ficha/rupture.md](rupture.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Conveyance | [ficha/conveyance.md](conveyance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Equilibrium | [ficha/equilibrium.md](equilibrium.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Extension | [ficha/extension.md](extension.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Factory Locator | [ficha/factory-locator.md](factory-locator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Factory Scanner | [ficha/factory-scanner.md](factory-scanner.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Flowing | [ficha/flowing.md](flowing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Frostwork | [ficha/frostwork.md](frostwork.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ignition | [ficha/ignition.md](ignition.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Impact | [ficha/impact.md](impact.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Kinetic Pylon | [ficha/kinetic-pylon.md](kinetic-pylon.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Machine Sockets | [ficha/machine-sockets.md](machine-sockets.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Momentum | [ficha/momentum.md](momentum.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Precision | [ficha/precision.md](precision.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Rotation | [ficha/rotation.md](rotation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Rupture | [ficha/rupture.md](rupture.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Velocity | [ficha/velocity.md](velocity.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Yielding | [ficha/yielding.md](yielding.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

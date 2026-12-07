@@ -1,6 +1,6 @@
 # technomancy spell power — Ace's Spell Utils 1.2.7.2
 
-**Attribute ID:** `aces_spell_utils:technomancy_spell_power` · **família:** escola `aces_spell_utils:technomancy` · **status:** ⚠️ source-pinned, host/JAR runtime QA e perk-ready não homologados.
+**Attribute ID:** `aces_spell_utils:technomancy_spell_power` · **família:** escola `aces_spell_utils:technomancy` · **status:** ✅ contrato técnico estático source-pinned; QA e hook não homologados.
 
 ## Registro, parâmetros e autoridade
 
@@ -11,7 +11,7 @@
 
 ## Consumidor, efeito, targeting e geometria
 
-Este registro participa da descrição de `SchoolType`: valor de potência da escola acessado por consumidores Iron's que conheçam o SchoolType. Não possui consumidor independente em Ace que registre uma magia ou dispare dano, cura ou outro efeito por conta própria. A maneira exata pela qual Iron's 3.16.3 aplica potência/resistência exige leitura e teste do host atual.
+Este registro participa da descrição de `SchoolType`: valor de potência da escola acessado por consumidores Iron's que conheçam o SchoolType. Não possui consumidor independente em Ace que registre uma magia ou dispare dano, cura ou outro efeito por conta própria. A cadeia de consumo no source oficial Iron's 3.16.4 está explicitada na revisão abaixo; linkage e resultado físico permanecem não testados.
 
 **Targeting:** atributo da entidade que participa da resolução da escola; target, projétil, distância, área e seleção do alvo são definidos pelo consumidor Iron's e pela magia real de outro provider. **Não** assumir que a escola ou o atributo criam novo feitiço.
 
@@ -21,5 +21,18 @@ Este registro participa da descrição de `SchoolType`: valor de potência da es
 
 - Progressão do RPG Skill Tree poderia modificar um atributo sob contrato de versão real; não inserir segunda lógica de cálculo nem tomar posse do damage-source/casting do Iron's.
 - Fonte exata [`AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac`](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/commit/a0b2f4c2fcfa938c8e47239279c77c2ef82647ac), versão source `1.2.7.2-1.21.1`; JAR catalogado SHA-1 `8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca` **sem paridade binária confirmada nesta tranche**.
-- Build upstream vincula Iron's `3.16.2`; modpack informa `3.16.3`. `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`.
-- **QA:** assinatura do `SchoolType`, agregação de atributo no Iron's 3.16.3, efeitos de amplificação/resistência, sincronização, escala, teto e compatibilidade com outros atributos do modpack.
+- Build upstream vincula Iron's `3.16.2`; modpack informa `3.16.4`. `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`.
+- **QA:** assinatura do `SchoolType`, agregação de atributo no Iron's 3.16.4, efeitos de amplificação/resistência, sincronização, escala, teto e compatibilidade com outros atributos do modpack.
+
+## Contrato técnico estático — revisão 05/12/2026
+
+- **Identidade:** ASAttributeRegistry.TECHNOMANCY_MAGIC_POWER → aces_spell_utils:technomancy_spell_power; MagicPercentAttribute (subclass de PercentageAttribute), default 1.0, faixa -100..100, syncable=true; ASSchoolRegistry.TECHNOMANCY liga o holder à SchoolType aces_spell_utils:technomancy.
+- **Causalidade e consumidor:** SchoolType.getPowerFor(LivingEntity):double retorna atributo escolar se presente, senão 1. AbstractSpell.getSpellPower(int,Entity):float usa poder global e da escola se sourceEntity LivingEntity; do contrário ambos ficam 1. getEntityPowerMultiplier(LivingEntity):float aplica o mesmo produto sem parcela base/nível. Escola vem da config da spell do host.
+- **Parâmetros e fórmulas:** P=(float)((baseSpellPower+spellPowerPerLevel*(L-1))*globalPower*schoolPower*configPowerMultiplier); globalPower é convertido a float, schoolPower double; L é argumento recebido, não recalculado nesse método. getEntityPowerMultiplier retorna float(config*globalPower*schoolPower), ou config quando entidade nula. Ex.: G=1.2,S=1.5,C=1 → fator ~1.8. Sem clamp local de potência; consumer pode sobrescrever ou usar outras fórmulas.
+- **Targeting:** Atributo da entidade source LivingEntity, apenas para spell cuja escola resolvida usa holder TECHNOMANCY_MAGIC_POWER; não define targeting, alcance, geometria, quantidade ou tamanho de projéteis.
+- **Custos:** Sem mana, duração, cooldown, charges ou evento de cast próprios; não executa uma magia. Recursos e efeitos concretos pertencem ao consumidor.
+- **Estado e autoria:** Atributo por entidade com syncable=true; Ace adiciona todas as entradas aos tipos do evento sem has() local; diferentemente do AttributeRegistry do Iron's 3.16.4, que verifica e.has antes de add. Valores efetivos/modificadores e persistência pertencem ao sistema de atributos. Sem attachment ou cooldown próprio.
+- **Integração:** Ponto observável: holder, getPowerFor e getSpellPower/getEntityPowerMultiplier; evitar double scaling, não assumir que toda spell usa implementação base ou que potência altera mana/range. `NO_MUTATION`, fail-closed.
+- **Reprodução Ace:** revisão `a0b2f4c2fcfa938c8e47239279c77c2ef82647ac`, [ASAttributeRegistry.java](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/blob/a0b2f4c2fcfa938c8e47239279c77c2ef82647ac/src/main/java/net/acetheeldritchking/aces_spell_utils/registries/ASAttributeRegistry.java), [ASSchoolRegistry.java](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/blob/a0b2f4c2fcfa938c8e47239279c77c2ef82647ac/src/main/java/net/acetheeldritchking/aces_spell_utils/registries/ASSchoolRegistry.java). SHA-256 das fontes confrontados com [manifesto](../SOURCE-CATALOG-MANIFEST-1.2.7.2.json).
+- **Fronteira causal Iron's:** [commit oficial de bump 3.16.4, 19/11/2026](https://github.com/iron431/Irons-Spells-n-Spellbooks/commit/3d6165c75f374e2924016201699f4aa1f573baea); [gradle.properties](https://github.com/iron431/Irons-Spells-n-Spellbooks/blob/3d6165c75f374e2924016201699f4aa1f573baea/gradle.properties) declara mod_version=1.21.1-3.16.4. Corresponde à versão declarada #342 na modlist e release [9702219](https://www.curseforge.com/minecraft/mc-mods/irons-spells-n-spellbooks/files/9702219). Fontes imutáveis lidas nesta tranche: [SchoolType.java](https://github.com/iron431/Irons-Spells-n-Spellbooks/blob/3d6165c75f374e2924016201699f4aa1f573baea/src/main/java/io/redspace/ironsspellbooks/api/spells/SchoolType.java), [AbstractSpell.java](https://github.com/iron431/Irons-Spells-n-Spellbooks/blob/3d6165c75f374e2924016201699f4aa1f573baea/src/main/java/io/redspace/ironsspellbooks/api/spells/AbstractSpell.java), [AttributeRegistry.java](https://github.com/iron431/Irons-Spells-n-Spellbooks/blob/3d6165c75f374e2924016201699f4aa1f573baea/src/main/java/io/redspace/ironsspellbooks/api/registry/AttributeRegistry.java), [MagicPercentAttribute](https://github.com/iron431/Irons-Spells-n-Spellbooks/blob/3d6165c75f374e2924016201699f4aa1f573baea/src/main/java/io/redspace/ironsspellbooks/api/attribute/MagicPercentAttribute.java). Evidência da fonte do host, sem alegar equivalência classfile ou teste de linkage.
+- **Proveniência:** Minecraft 1.21.1 / NeoForge 21.1.250 / Java 21; mod `aces_spell_utils`, release `1.2.7.2-1.21.1`, JAR `aces_spell_utils-1.2.7.2-1.21.1.jar`, SHA-1 `8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca`, SHA-256 publisher `da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be` conforme [proveniência existente](../EVIDENCE-AND-PROVENANCE.md). Grau PINNED_SOURCE_WITH_RELEASE_SHA_ONLY; source Ace compila contra Iron's 3.16.2, pack 3.16.4. `physical_qa=NOT_TESTED`, `mutating_hook=NOT_VERIFIED`.
