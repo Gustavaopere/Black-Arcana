@@ -1,6 +1,6 @@
 # Payload C2S — aero_additions:airstep
 
-**Contrato:** suporte de Aeromancy Additions `1.2.8`, source fixo `snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c`. Não é nova identidade de magia. `hooks=NOT_VERIFIED`; `physical_runtime=NOT_TESTED`; **0 certificações / +0 magias / +0 adapters aprovados**. O JAR oficial de publicação foi adquirido separadamente; isso não comprova paridade com o JAR instalado historicamente (SHA-1 histórico de 35 caracteres inválido). [Proveniência e limites](../SOURCE-CONTRACTS-1.2.8.md).
+**Contrato:** suporte de Aeromancy Additions `1.2.8`, source fixo `snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c`. Não é nova identidade de magia. `hooks=NOT_VERIFIED`; `physical_runtime=NOT_TESTED`; **contrato estático de fonte certificado / +0 magias / +0 adapters aprovados**. O JAR oficial de publicação foi adquirido separadamente; isso não comprova paridade com o JAR instalado historicamente (SHA-1 histórico de 35 caracteres inválido). [Proveniência e limites](../SOURCE-CONTRACTS-1.2.8.md).
 
 ## Wire e consumidor
 
@@ -26,3 +26,14 @@ Com gate aprovado, cria `Vec3(deltaX,0,deltaZ)`, gira por `-atan2(look.z,look.x)
 
 
 **Fonte imutável:** [Codec e handler](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/airstep/AirstepPacket.java#L10-L37) · [Registro C2S](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/network/AAPayloadHandler.java#L14-L20) · [Produtor cliente](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/AAClientEvents.java#L82-L102) · [Gate e movimento](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/airstep/AirstepSpell.java#L98-L130) · [Decremento/sync](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/network/AeromancySpellData.java#L96-L108).
+
+## Certificação estática individual — fonte fixada 1.2.8
+
+- Identidade: AirstepPacket TYPE aero_additions:airstep registrado C2S.
+- Comportamento: Enfileira airstepJump com player da conexão; produtor cliente prevê salto.
+- Parâmetros: Wire dois int; direção normalizada x/z 0.5; Y jump strength + boost; gate saldo positivo.
+- Targeting: Somente ctx.player; effect ativo e airborne; demais checks do produtor não são checks C2S.
+- Custos: Uma carga por ação aceita, sem novo débito de mana; cast no Iron's.
+- Integração: Attachment é autoridade; sem rate limit local demonstrado nem adapter de rede aprovado.
+
+`PINNED_SOURCE_WITH_RELEASE_SHA_ONLY` — revisão `ae282b32d25ad76ef8d01c637ec05566a767ae4c`, publisher 8251034, ficha confrontada com a fonte e vinculada ao manifesto. Contrato estático não afirma equivalência binária, binding físico, entrega de rede ou convergência de stores. `NO_MUTATION`, `fail-closed`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `installed_artifact_identity=NOT_VERIFIED`.

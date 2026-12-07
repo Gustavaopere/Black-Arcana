@@ -26,4 +26,15 @@ Tags publicadas: `minecraft:{categoria de armadura do slot}`, `minecraft:enchant
 
 **Localizadores host distintos:** [ExtendedArmorItem.java — Iron's 3.16.3](https://github.com/iron431/irons-spells-n-spellbooks/blob/e4056af90302d37eb1739f5ff05020b020e6e252/src/main/java/io/redspace/ironsspellbooks/item/armor/ExtendedArmorItem.java#L35-L70) · [ImbuableChestplateArmorItem.java — Iron's 3.16.3](https://github.com/iron431/irons-spells-n-spellbooks/blob/e4056af90302d37eb1739f5ff05020b020e6e252/src/main/java/io/redspace/ironsspellbooks/item/armor/ImbuableChestplateArmorItem.java#L17-L28) · [ArmorMaterialRegistry.java — Iron's 3.16.3](https://github.com/iron431/irons-spells-n-spellbooks/blob/e4056af90302d37eb1739f5ff05020b020e6e252/src/main/java/io/redspace/ironsspellbooks/registries/ArmorMaterialRegistry.java#L54-L60) · [ArmorMaterialRegistry.java — Iron's 3.16.3](https://github.com/iron431/irons-spells-n-spellbooks/blob/e4056af90302d37eb1739f5ff05020b020e6e252/src/main/java/io/redspace/ironsspellbooks/registries/ArmorMaterialRegistry.java#L115-L126) · [AttributeContainer.java — Iron's 3.16.3](https://github.com/iron431/irons-spells-n-spellbooks/blob/e4056af90302d37eb1739f5ff05020b020e6e252/src/main/java/io/redspace/ironsspellbooks/item/weapons/AttributeContainer.java#L10-L14).
 
-**Consumo e QA:** Black Arcana/RPG pode catalogar esta superfície; mudanças de perks precisam de consumidor real e validação causal. Hook/adaptação **`NOT_VERIFIED`**; execução cliente/servidor, configuração efetiva e composição no modpack **`NOT_TESTED`**; **0 certificados**. Valores descritos são contratos de fonte/dados publicados, sem homologação de gameplay.
+**Consumo e QA:** Black Arcana/RPG pode catalogar esta superfície; mudanças de perks precisam de consumidor real e validação causal. Hook/adaptação **`NOT_VERIFIED`**; execução cliente/servidor, configuração efetiva e composição no modpack **`NOT_TESTED`**; **contrato estático de fonte certificado**. Valores descritos são contratos de fonte/dados publicados, sem homologação de gameplay.
+
+## Certificação estática individual — fonte fixada 1.2.8
+
+- Identidade: AAItems windmaker_boots, WindmakerRobeItem e material SCHOOL host.
+- Comportamento: Passivos da peça equipada e peso zero em Flight; sem container de imbuing inicializado no slot.
+- Parâmetros: Durability getDurability(37); host +3 Armor, +125 Mana, +0.10 Wind e +0.05 Spell Power, sem toughness positivo.
+- Targeting: Atributos exclusivamente no slot FEET; não concede Flight por vestir.
+- Custos: Smithing minecraft:windmaker_boots: 1 Wind Rune, 1 wizard_boots, addition vazia; sem cast gratuito.
+- Integração: SchoolAttributes, ImbuableChestplateArmorItem e renderer host; sem bônus de set extra Aero.
+
+`PINNED_SOURCE_WITH_RELEASE_SHA_ONLY` — revisão `ae282b32d25ad76ef8d01c637ec05566a767ae4c`, publisher 8251034, ficha confrontada com a fonte e vinculada ao manifesto. Contratos de host separados; não afirma equivalência dos corpos compilados. `NO_MUTATION`, `fail-closed`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `installed_artifact_identity=NOT_VERIFIED`.

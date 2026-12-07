@@ -2,7 +2,7 @@
 
 - Registro: `aero_additions:breathless`, `MobEffect`, classe `BreathlessEffect extends MagicMobEffect implements ISyncedMobEffect`, categoria `HARMFUL`, cor `0xd3ebea`.
 - Ativação: **REGISTERED** em `AASpells.MobEffects`; produtor ativo: [Asphyxiate](../spells/asphyxiate.md). Contribuição estrita de novas magias **0**.
-- Estado: `documentary=SOURCE_PINNED`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; identidade instalada **NOT_VERIFIED**; certificação **0**.
+- Estado: `documentary=SOURCE_PINNED`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; identidade instalada **NOT_VERIFIED**; certificação estática de fonte **concluída**.
 
 Source `snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c`, versão `1.2.8`. [Prova comum](../SOURCE-CONTRACTS-1.2.8.md) · [manifesto](../SOURCE-CATALOG-MANIFEST-1.2.8.json) · [limites](../SOURCE-CATALOG-CLOSURE-1.2.8.md). Identidade do publisher não sana o SHA-1 instalado histórico inválido de 35 caracteres.
 
@@ -36,3 +36,14 @@ QA: aplicações de 10 ticks, renovação perto dos divisores, i-frames, amplifi
 - [WindySwirlRenderer.java — cabeça L63–70 e leitura L139–144](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/wind_shield/WindySwirlRenderer.java#L63-L70); [AAOverlay.java L23–39](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/AAOverlay.java#L23-L39); [camada slim/wide L57–75](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/AAClientEvents.java#L57-L75).
 
 - [WindySwirlRenderer.java — leitura do efeito L142–144](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/wind_shield/WindySwirlRenderer.java#L142-L144).
+
+## Certificação estática individual — fonte fixada 1.2.8
+
+- Identidade: Registro BreathlessEffect no AASpells e produtor AsphyxiateSpell.
+- Comportamento: Aplica dano de asfixia em ticks e modificadores de movimento e ataque.
+- Parâmetros: 1+0.2a, intervalo 6-a, duração renovada 10 ticks por janela; a=6 causa divisor zero.
+- Targeting: Entidade portadora; imunidade de precast não equivale a imunidade do efeito.
+- Custos: Dano não efetua novo cast; liquidação mana/cooldown pertence ao spell e host.
+- Integração: MobEffect e DamageSource provider; sem atribuição de dano ao caster por inferência.
+
+`PINNED_SOURCE_WITH_RELEASE_SHA_ONLY` — revisão `ae282b32d25ad76ef8d01c637ec05566a767ae4c`, publisher 8251034, ficha confrontada com a fonte e vinculada ao manifesto. Não afirma equivalência dos corpos compilados. `NO_MUTATION`, `fail-closed`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `installed_artifact_identity=NOT_VERIFIED`.
