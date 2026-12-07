@@ -255,7 +255,8 @@ def cli():
     validate(official,report,material,discovery,manifest)
     n=negatives(official,report,material,discovery,manifest) if a.adversarial else 0
     if a.cards_root:
-        ledger,_=load(a.ledger,3000000)
+        # The global ledger grows independently of these three certificates.
+        ledger,_=load(a.ledger,20000000)
         validate_files(a.cards_root,ledger,manifest)
     print('PASS: 3 Primordial individual static 7-axis contracts, exact MC enum & publisher method bodies, adversarial rejected',n)
     print('LIMITS NO_MUTATION NOT_VERIFIED NOT_TESTED NOT_CERTIFIED no new magic roots')

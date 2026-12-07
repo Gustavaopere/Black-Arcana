@@ -39,9 +39,9 @@ Isso não certifica corpos de métodos, constantes, ordem de eventos, conjunto c
 | Gate | Estado / próximo requisito |
 |---|---|
 | Documentação da versão-fonte | Fechada no universo e nos hashes declarados; mudanças invalidam o fechamento até revisão. |
-| Certificação estática individual para perks | `0/118`; o ledger de certificações não é promovido por esta conclusão. |
+| Certificação estática individual para perks | `118/118` certificados no ciclo técnico #1358, conforme ledger `PERK-READY-CERTIFICATIONS.json` e índice; sem promoção de hooks ou QA física. |
 | Hook mutador / integração executável | `NOT_VERIFIED`; requer consumidor real, contrato de autoridade e proteção contra processamento duplicado. |
-| Compatibilidade de host | Fonte NeoForge `21.1.230` / Iron's `3.16.2`; BA compile/dev `21.1.248`; ledger físico `21.1.250` / Iron's `3.16.3`. Assinaturas, mixins e fluxo efetivos ainda precisam de validação. |
+| Compatibilidade de host | Fonte NeoForge `21.1.230` / Iron's `3.16.2`; BA compile/dev `21.1.248`; ledger físico `21.1.250` / Iron's `3.16.4`. Cadeias estáticas pertinentes foram delimitadas nas fichas; linkage e mixins transformados no ambiente real não foram homologados. |
 | QA física do provider | `NOT_TESTED`; servidor/cliente com Ace's e host reais, multiplayer, morte/clone, targeting, reload, VFX e valores de recurso precisam de casos observados. CI do Black Arcana não substitui esses testes. |
 
-O índice alfabético pode registrar este **fechamento documental da versão-fonte** e indicar Acolyte como próxima catalogação. Isso não resolve os gates acima nem altera `COMPLETE_PERK_READY`, Stage ou runtime de Black Arcana, Enshrouded ou RPG Skill Tree.
+O índice alfabético pode registrar este **fechamento documental da versão-fonte** e indicar Acolyte como próxima catalogação. O ciclo técnico #1358 complementou o fechamento documental com 118 contratos estáticos individuais, inclusive Evasive no host 21.1.250. O universo da versão-fonte está fechado e o inventário publisher corrobora a superfície de classes; não afirmar igualdade binária local, hook mutador, QA física, Stage ou alteração de runtime.
