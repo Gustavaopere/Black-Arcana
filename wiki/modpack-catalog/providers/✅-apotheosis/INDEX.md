@@ -4,19 +4,19 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 228/238.**
+**Fichas catalogadas (somente fichas detectadas): 232/242.**
 
-**Barra das fichas catalogadas:** `███████████████████░ 95.8%`
+**Barra das fichas catalogadas:** `███████████████████░ 95.9%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 228/238.**
+**Homologadas para perks (somente fichas detectadas): 232/242.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████████░ 95.8%`
+**Barra dos contratos técnicos estáticos:** `███████████████████░ 95.9%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Registro específico confirmado:** Recorte anterior 231 + sete raízes de distribuição, entradas e função de loot; 10 Twilight parciais; não universo integral: 238 ([fonte](EVIDENCE-8.9.0-LOOT-DISTRIBUTION.md)). Outros sistemas/objetos podem existir.
+**Registro específico confirmado:** Recorte anterior 238 + quatro raízes de worldgen e ativação/recompensa; 10 Twilight parciais; não universo integral: 242 ([fonte](EVIDENCE-8.9.0-WORLDGEN-REWARDS.md)). Outros sistemas/objetos podem existir.
 
 **Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; universo integral ainda depende de validação.
 
@@ -260,6 +260,10 @@
 | ✅ | Haven | [world-tiers/haven.md](world-tiers/haven.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Pinnacle | [world-tiers/pinnacle.md](world-tiers/pinnacle.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Summit | [world-tiers/summit.md](world-tiers/summit.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Boss Dungeon 2 | [worldgen/boss-dungeon-2.md](worldgen/boss-dungeon-2.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Boss Dungeon | [worldgen/boss-dungeon.md](worldgen/boss-dungeon.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Boss Spawner | [worldgen/boss-spawner.md](worldgen/boss-spawner.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Item Frame Gems | [worldgen/item-frame-gems.md](worldgen/item-frame-gems.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
@@ -276,6 +280,7 @@
 | ✅ | Rogue Spawners | 9/9 (100.0%) | 9 | [Abrir índice](rogue-spawners/INDEX.md) |
 | ✅ | Tier Augments | 27/27 (100.0%) | 27 | [Abrir índice](tier-augments/INDEX.md) |
 | ✅ | World Tiers | 5/5 (100.0%) | 5 | [Abrir índice](world-tiers/INDEX.md) |
+| ✅ | Worldgen | 4/4 (100.0%) | 4 | [Abrir índice](worldgen/INDEX.md) |
 
 ## Critério do ✅
 
