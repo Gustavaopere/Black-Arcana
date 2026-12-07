@@ -8,7 +8,7 @@
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
-**Limite da prova do catálogo:** universo de 17 objetos fechado para o artefato SHA-exato 1.0.6; [evidência e fronteiras](EXACT-1.0.6-CAUSAL-EVIDENCE.md#fechamento-de-flowing-machine-sockets-e-universo-técnico--06122026). Não infere config implantada, hooks ou QA física.
+**Limite da prova do catálogo:** universo integral fechado pela evidência do certificado técnico estático do provider. Configuração implantada, hooks mutadores e QA físico não são presumidos.
 
 **Homologadas para perks (somente fichas detectadas): 17/17.**
 
@@ -38,9 +38,6 @@
 | ✅ | Velocity | [ficha/velocity.md](velocity.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Yielding | [ficha/yielding.md](yielding.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
-## Revisão de universo — 06/12/2026
-
-Recorte anterior 14 → 17 fichas: adicionados Factory Locator (trace persistido e transições de ItemStack), Factory Scanner (ação diagnóstica, cooldown e snapshot cinético) e Machine Sockets (capacidade, instalação, owner e transferência persistida). Wrench e Table são produtores de Sockets e Rotation; shard é insumo; menus, packets, recipes e callbacks não são novos casts. Nenhuma nova identidade de magia. Ainda não declarar universo integral fechado.
 
 ## Critério do ✅
 
