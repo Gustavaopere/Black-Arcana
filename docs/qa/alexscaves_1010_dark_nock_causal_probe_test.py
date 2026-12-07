@@ -145,7 +145,9 @@ class DarkNockCausalProbeTests(unittest.TestCase):
         self.assertIn(f"Fichas catalogadas (somente fichas detectadas): {enchant_certified}/51",sub)
         self.assertIn(f"Fichas catalogadas (somente fichas detectadas): {alex_certified}/{len(provider_cards)}",prov)
         self.assertIn(f"Fichas com contrato técnico estático certificado: {global_certified}/{len(global_cards)}",global_index)
-        self.assertIn("Providers com catálogo concluído: 4/164",global_index)
+        dirs, mods, cards = canonical.inventory()
+        _, rendered = canonical.validated_catalog_snapshot(dirs, mods, cards, ledger)
+        self.assertEqual(global_index, rendered[canonical.PROVIDERS / "INDEX.md"])
 
 if __name__ == "__main__":
     unittest.main()
