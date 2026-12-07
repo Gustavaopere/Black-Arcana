@@ -17,3 +17,7 @@ O comportamento pertence ao provider/host original. Não implementar hook mutado
 ## Evidência reproduzível
 
 Publisher 5.1 CurseForge 9681347, SHA-256 `5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2`. Classe SHA-256 `137165ab7bea8d36a77a4672fa2c355123b64ccc2724635240604e9d77c8ce51`; corpo JVM SHA-256 `29fe2f0809c98e9eae0944bdda0f86dc00dc8ae1e9d793354868755fcda45a2e`. [Replay SHA-exato aprovado](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47708945519/job/146269860523) (`ALSHANEX_51_NEXT`, classe/método acima). A identidade da cópia instalada não foi verificada.
+
+## Consumidor host — replay 47891099803
+
+Iron's `SpiderAspectEffect.increaseDamage(LivingIncomingDamageEvent)V` code SHA-256 `6e256e0162c80d642b05d2fed77bacbcda0905c9e918442a04ff695358e75b2e`: source.getEntity é LivingEntity com SPIDER_ASPECT e vítima possui pelo menos um efeito cujo holder pertence à tag ModTags.AFFECTED_BY_SPIDER_ASPECT (lambda hash `59ae0f0be51f70a1fbc1c24500d7420814c39de7ca9d156e0039dedaf05f1351`). @64–89 setAmount(amount×(1+0,05×(amplifier+1))), amp 0 → 1,05 no evento, não dano final. Tag registrada @318–326 de ModTags.<clinit> com nome affected_by_spider_aspect. Falta conteúdo stock, anotação/registro do consumidor e semântica de merge; não inferir escalada ou imunidade. [Replay aprovado](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47891099803/job/146881264135).

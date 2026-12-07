@@ -17,3 +17,7 @@ Não confundir registro ou tentativa com execução aceita. Não atribuir proc o
 ## Evidência reproduzível
 
 [Replay SHA-exato 47708945519 / job 146269860523](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47708945519/job/146269860523), success. Conferir método, offsets e hashes na saída ALSHANEX_51_NEXT. Sonda ampliada no mesmo PR para consumidores ainda ausentes.
+
+## Consumidor do goal — replay 47891099803
+
+Binding @20 de registerGoals aponta AbstractSpellCastingPet.getSummoner. ApplyRandomEffectGoal.canUse()Z (`ebee8610f3b1f08f7dd796b643eaf7a67f0be1d4910c28b931bae3f812233622`) exige não stunned, alvo resolvido, canExecuteGoalsInHouse e distância horizontal²≤400; incrementa contador apenas após gates, retorna true se >=interval=600. start()V (`3b77bb10ec3e30680f5d705ee8b4d604b21472aee3a6d3d209de2d702ff552be`) zera, anima, resolve supplier, sorteia índice com ThreadLocalRandom.nextInt(size) e chama addEffect diretamente com instância da lista, sem cópia explícita ou verificação do boolean; lista unitária CHARGED. canContinueToUse repete gate e canUse. 600 avaliações elegíveis não é 600 ticks garantidos. Sem débito explícito. Falta factory registrada do CHARGED e seus modificadores/consumidores, além de comportamento host de atualização da instância. [Replay aprovado](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47891099803/job/146881264135).

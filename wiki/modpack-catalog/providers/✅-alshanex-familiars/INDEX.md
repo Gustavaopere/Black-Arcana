@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 83/98.**
+**Fichas catalogadas (somente fichas detectadas): 85/98.**
 
-**Barra das fichas catalogadas:** `████████████████░░░░ 84.7%`
+**Barra das fichas catalogadas:** `█████████████████░░░ 86.7%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 83/98.**
+**Homologadas para perks (somente fichas detectadas): 85/98.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 84.7%`
+**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 86.7%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -31,7 +31,7 @@
 | ✅ | Cleric Trinket | [items/cleric-trinket.md](items/cleric-trinket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cracked Hourglass | [items/cracked-hourglass.md](items/cracked-hourglass.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Crystal Berry | [items/crystal-berry.md](items/crystal-berry.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Dragon Warrior Trinket | [items/dragon-warrior-trinket.md](items/dragon-warrior-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Dragon Warrior Trinket | [items/dragon-warrior-trinket.md](items/dragon-warrior-trinket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Evasion Curio | [items/evasion-curio.md](items/evasion-curio.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiar Boots | [items/familiar-boots.md](items/familiar-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiar Chestplate | [items/familiar-chestplate.md](items/familiar-chestplate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -55,7 +55,7 @@
 | ✅ | Monocle | [items/monocle.md](items/monocle.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Mysterious Orb | [items/mysterious-orb.md](items/mysterious-orb.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Necromancer Trinket | [items/necromancer-trinket.md](items/necromancer-trinket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Pandora Box | [items/pandora-box.md](items/pandora-box.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Pandora Box | [items/pandora-box.md](items/pandora-box.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Pet Soul | [items/pet-soul.md](items/pet-soul.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Plague Trinket | [items/plague-trinket.md](items/plague-trinket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Poison Vial | [items/poison-vial.md](items/poison-vial.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -125,7 +125,7 @@
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ⚠️ | Items | 35/42 (83.3%) | 35 | [Abrir índice](items/INDEX.md) |
+| ⚠️ | Items | 37/42 (88.1%) | 37 | [Abrir índice](items/INDEX.md) |
 | ✅ | Rituals | 19/19 (100.0%) | 19 | [Abrir índice](rituals/INDEX.md) |
 | ✅ | Spells | 7/7 (100.0%) | 7 | [Abrir índice](spells/INDEX.md) |
 | ⚠️ | Systems | 22/30 (73.3%) | 22 | [Abrir índice](systems/INDEX.md) |

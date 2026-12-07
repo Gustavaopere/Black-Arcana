@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 35/42.**
+**Fichas catalogadas (somente fichas detectadas): 37/42.**
 
-**Barra das fichas catalogadas:** `████████████████░░░░ 83.3%`
+**Barra das fichas catalogadas:** `█████████████████░░░ 88.1%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 35/42.**
+**Homologadas para perks (somente fichas detectadas): 37/42.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 83.3%`
+**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 88.1%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -29,7 +29,7 @@
 | ✅ | Cleric Trinket | [ficha/cleric-trinket.md](cleric-trinket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cracked Hourglass | [ficha/cracked-hourglass.md](cracked-hourglass.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Crystal Berry | [ficha/crystal-berry.md](crystal-berry.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Dragon Warrior Trinket | [ficha/dragon-warrior-trinket.md](dragon-warrior-trinket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Dragon Warrior Trinket | [ficha/dragon-warrior-trinket.md](dragon-warrior-trinket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Evasion Curio | [ficha/evasion-curio.md](evasion-curio.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiar Boots | [ficha/familiar-boots.md](familiar-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiar Chestplate | [ficha/familiar-chestplate.md](familiar-chestplate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -53,7 +53,7 @@
 | ✅ | Monocle | [ficha/monocle.md](monocle.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Mysterious Orb | [ficha/mysterious-orb.md](mysterious-orb.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Necromancer Trinket | [ficha/necromancer-trinket.md](necromancer-trinket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Pandora Box | [ficha/pandora-box.md](pandora-box.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Pandora Box | [ficha/pandora-box.md](pandora-box.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Pet Soul | [ficha/pet-soul.md](pet-soul.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Plague Trinket | [ficha/plague-trinket.md](plague-trinket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Poison Vial | [ficha/poison-vial.md](poison-vial.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
