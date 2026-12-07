@@ -8,7 +8,7 @@
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
-**Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
+**Limite da prova do catálogo:** universo integral fechado pela evidência do certificado técnico estático do provider. Configuração implantada, hooks mutadores e QA físico não são presumidos.
 
 **Homologadas para perks (somente fichas detectadas): 72/72.**
 

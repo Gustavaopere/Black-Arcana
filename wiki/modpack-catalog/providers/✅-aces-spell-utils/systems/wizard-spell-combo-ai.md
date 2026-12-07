@@ -1,6 +1,6 @@
 # WizardSpellComboGoal — seleção de combos por IA
 
-**Provider:** Ace's Spell Utils `1.2.7.2-1.21.1` · **tipo:** família de API/runtime compartilhado · **estado:** ⚠️ ficha source-pinned, não perk-ready.
+**Provider:** Ace's Spell Utils `1.2.7.2-1.21.1` · **tipo:** família de API/runtime compartilhado · **estado:** ✅ contrato técnico estático source-pinned; sem homologar hook ou QA.
 
 ## Identidade técnica e fonte
 
@@ -26,10 +26,21 @@ Não há **um registro de `AbstractSpell` próprio** para esta família de helpe
 
 Não inferir todas as magias lançadas por bosses usando este goal; lista, qualidade, timings e checks dependem de quem constrói o Goal e da spell concreta. A chamada de início não prova cast aceito, hit ou crédito de Mastery.
 
-**Black Arcana** permanece autoridade sobre seus próprios casts, domains, rituais, Strain, Corruption e WorldEffectPolicy; **Iron's** permanece autoridade de recursos/casting host; **RPG Skill Tree** apenas de progressão/gates por contrato comprovado. Não duplicar execução de provider. O `build.gradle` do source fixa a dependência Iron's `3.16.2`; o pack informa `3.16.3`. Não há comprovação de compilação/teste desse conjunto de versões.
+**Black Arcana** permanece autoridade sobre seus próprios casts, domains, rituais, Strain, Corruption e WorldEffectPolicy; **Iron's** permanece autoridade de recursos/casting host; **RPG Skill Tree** apenas de progressão/gates por contrato comprovado. Não duplicar execução de provider. O `build.gradle` do source fixa a dependência Iron's `3.16.2`; o pack informa `3.16.4`. Não há comprovação de compilação/teste desse conjunto de versões.
 
-**Evidência/QA:** `source_pinned=true`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`. Faltam confronto com JAR instalado, contrato host 3.16.3, ordenação dos eventos, datapack/config e QA cliente/servidor. **+0 magias semânticas, +0 certificações estáticas.**
+**Evidência/QA:** `source_pinned=true`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`. Faltam confronto com JAR instalado, contrato host 3.16.4, ordenação dos eventos, datapack/config e QA cliente/servidor. **+0 magias semânticas, certificação estática delimitada no ledger.**
 
 [combo-constructor]: https://github.com/AceTheEldritchKing/Aces_Spell_Utils/blob/a0b2f4c2fcfa938c8e47239279c77c2ef82647ac/src/main/java/net/acetheeldritchking/aces_spell_utils/entity/mobs/goals/WizardSpellComboGoal.java#L13-L50
 [combo-admission]: https://github.com/AceTheEldritchKing/Aces_Spell_Utils/blob/a0b2f4c2fcfa938c8e47239279c77c2ef82647ac/src/main/java/net/acetheeldritchking/aces_spell_utils/entity/mobs/goals/WizardSpellComboGoal.java#L52-L86
 [combo-selection]: https://github.com/AceTheEldritchKing/Aces_Spell_Utils/blob/a0b2f4c2fcfa938c8e47239279c77c2ef82647ac/src/main/java/net/acetheeldritchking/aces_spell_utils/entity/mobs/goals/WizardSpellComboGoal.java#L88-L118
+
+## Contrato técnico estático — revisão 06/12/2026
+
+- **Identidade:** WizardSpellComboGoal extends Goal; constructor(IMagicEntity,List<AbstractSpell>,float,float,int,int), exige PathfinderMob ou IllegalStateException; flags MOVE, LOOK, TARGET. Não registra spell.
+- **Causalidade:** resetAttackTimer sorteia nextIntBetweenInclusive(min,max), firstSpell=0; captura tamanho via toArray().length, retém lista original. canUse lê mob.getTarget; se null ou isCasting retorna false sem decrement; se attackTime<=-5*(length-1) reseta, depois --; aceita <=0 e múltiplo de 5. canContinueToUse=false, requiresUpdateEveryTick=true. stop limpa target e se attackTime>0 define -length*5-1. tick target null retorna; distance²<400 olha alvo 45/45, se firstSpell<length pega lista, chama initiateCastSpell e incrementa índice/stop sem confirmação.
+- **Parâmetros:** attackRadius=20, interval=5 avaliações (não cooldown por tick garantido); nível max(1,(int)(spell.getMaxLevel()*lerp(randomFloat,minQuality,maxQuality))). Sem clamp superior; qualidade/intervalos/lista não validados; lista mutada pode divergir do length; fora de raio tick não avança índice.
+- **Targeting:** PathfinderMob e mob.getTarget; distância estrita <20, não LOS, vida ou hitbox local; cast e filtros reais pertencem a spell/IMagicEntity implementador.
+- **Custos:** Sem mana/cooldown/dano próprios, somente timer de seleção. IMagicEntity.initiateCastSpell(AbstractSpell,int):void, logo sem sucesso retornado. Não confundir tentativa com dano ou cast liquidado.
+- **Estado, autoria e integração:** API nativa Goal e parâmetros de construtor; consumidores concretos escolhem lista e qualidade. Reuso de animated-spellcasting-mobs para um implementador; nenhum comportamento universal de todos IMagicEntity. Não repetir cast ou conceder Mastery por tentativa, NO_MUTATION.
+- **Reprodução:** [WizardSpellComboGoal.java](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/blob/a0b2f4c2fcfa938c8e47239279c77c2ef82647ac/src/main/java/net/acetheeldritchking/aces_spell_utils/entity/mobs/goals/WizardSpellComboGoal.java). Fonte Ace imutável SHA-256 e hash anterior da ficha confrontados com manifesto. Host Iron's 3.16.4 consultado: https://github.com/iron431/Irons-Spells-n-Spellbooks/blob/3d6165c75f374e2924016201699f4aa1f573baea/src/main/java/io/redspace/ironsspellbooks/api/entity/IMagicEntity.java. Sem inferir equivalência binária, configuração instalada ou execução física.
+- **Proveniência:** Minecraft 1.21.1 / NeoForge 21.1.250 / Java 21; mod `aces_spell_utils`, release `1.2.7.2-1.21.1`, JAR `aces_spell_utils-1.2.7.2-1.21.1.jar`; SHA-1 `8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca`, SHA-256 publisher `da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be`. [Proveniência](../EVIDENCE-AND-PROVENANCE.md), [manifesto](../SOURCE-CATALOG-MANIFEST-1.2.7.2.json). Grau `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`; build Ace 3.16.2, host declarado 3.16.4. `NO_MUTATION`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`.
