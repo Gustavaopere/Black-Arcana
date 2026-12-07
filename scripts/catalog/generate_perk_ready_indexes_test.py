@@ -266,6 +266,24 @@ class GeneratorTests(unittest.TestCase):
             self.assertIn("| ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |", text)
         self.assertEqual([], checker.check(self.repo)["problems"])
 
+    def test_static_universe_closure_outside_alphabetical_prefix_has_consistent_boundary(self):
+        mod = self.root / "✅-sample"
+        card = self.leaf / "air-dash.md"
+        dirs, _, cards = checker.inventory()
+        alpha = {"completed_prefix": [], "next_provider": mod.name}
+        ledger = {"objects": {card.relative_to(self.root).as_posix(): {}},
+                  "providers": {mod.name: {"universe_closed": True, "evidence": "proof.md"}},
+                  "known_rosters": {}}
+        closed = generator.directory_index(mod, dirs, cards, ledger, alphabetical=alpha)
+        self.assertIn("universo integral fechado pela evidência", closed)
+        self.assertIn("✅ 100% certificado com escopo fechado", closed)
+        self.assertNotIn("continua não verificado", closed)
+        self.assertNotIn("Fila alfabética", closed)
+        ledger["providers"] = {}
+        opened = generator.directory_index(mod, dirs, cards, ledger, alphabetical=alpha)
+        self.assertIn("continua não verificado", opened)
+        self.assertIn("⚠️ NÃO HOMOLOGADO", opened)
+
     def test_metrics_are_separate_markdown_paragraphs(self):
         self.source_scope_fixture()
         self.render()
