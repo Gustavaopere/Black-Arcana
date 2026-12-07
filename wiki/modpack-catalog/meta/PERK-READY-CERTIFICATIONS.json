@@ -41121,9 +41121,64 @@
           "reason": "Fonte imutável Aero, crosswalk publisher e consumidor host fixado na ficha; sem equivalência binária ou QA física."
         }
       }
+    },
+    "✅-aeromancy-additions/entities/magic-wind-charge.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.2.8",
+      "artifact_sha1": "dee32c9fa84a9b3796e39846608f8f77591ea56f",
+      "artifact_sha256": "b2dad354467a2cf1a92519ba68c8e2c32807a976d7b235132d625b7f0f90eea8",
+      "artifact_size_bytes": 753884,
+      "source_revision": "snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Callbacks locais e métodos herdados do Minecraft 1.21.1 SHA-exatos no run 47713898319; wiring, produtores e dados auxiliares da fonte imutável. Sem inferir settlement físico, paridade integral ou identidade instalada.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/entities/magic-wind-charge.md",
+          "reason": "Registro e produtor no pin 1.2.8; classe MagicWindCharge SHA-exata e vínculo aos métodos do host."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/entities/magic-wind-charge.md",
+          "reason": "Cadeia server super e override: duas tentativas hurt e duas chamadas virtuais de explosão, com descarte."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/entities/magic-wind-charge.md",
+          "reason": "D=0.2 sqrt(P)/0.6324555; K=1.22D, raio 1.5, hit local/herdado 1.0, velocidade e AABB."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/entities/magic-wind-charge.md",
+          "reason": "Filtro AbstractWindCharge, End Crystal, owner e noPhysics; geometria AABB e raio separados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/entities/magic-wind-charge.md",
+          "reason": "Sem custo autônomo da entidade; mana, cooldown e aprendizado pertencem ao produtor/host."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/entities/magic-wind-charge.md",
+          "reason": "Dispatch virtual, Owner UUID/cache, lifecycle, NBT, deflexão e fronteira de settlement sem hook mutador."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-aeromancy-additions/entities/magic-wind-charge.md",
+          "reason": "Run 47713898319 job 146285623045: hashes e offsets dos callbacks publisher e classes vanilla."
+        }
+      }
     }
   },
-  "providers": {},
+  "providers": {
+    "✅-aeromancy-additions": {
+      "universe_closed": true,
+      "evidence": "wiki/modpack-catalog/providers/✅-aeromancy-additions/SOURCE-CATALOG-CLOSURE-1.2.8.md",
+      "version": "1.2.8",
+      "object_count": 58,
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY"
+    }
+  },
   "known_rosters": {
     "✅-alshanex-familiars": {
       "scope": "registros de magia e receitas do publisher 5.1",

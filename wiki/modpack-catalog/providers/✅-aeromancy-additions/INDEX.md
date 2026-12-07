@@ -14,13 +14,13 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 57/58.**
+**Homologadas para perks (somente fichas detectadas): 58/58.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████████░ 98.3%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; universo integral ainda depende de validação.
+**Homologação integral para perks:** ✅ 100% certificado com escopo fechado.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
@@ -42,7 +42,7 @@
 | ✅ | Stunned | [effects/stunned.md](effects/stunned.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Telelinked | [effects/telelinked.md](effects/telelinked.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Wind Shield | [effects/wind-shield.md](effects/wind-shield.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Magic Wind Charge | [entities/magic-wind-charge.md](entities/magic-wind-charge.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Magic Wind Charge | [entities/magic-wind-charge.md](entities/magic-wind-charge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Summoned Breeze | [entities/summoned-breeze.md](entities/summoned-breeze.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Tornado | [entities/tornado.md](entities/tornado.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Updraft Visual | [entities/updraft-visual.md](entities/updraft-visual.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -91,7 +91,7 @@
 | ✅ | Attributes | 2/2 (100.0%) | 2 | [Abrir índice](attributes/INDEX.md) |
 | ✅ | Data Contracts | 9/9 (100.0%) | 9 | [Abrir índice](data-contracts/INDEX.md) |
 | ✅ | Effects | 6/6 (100.0%) | 6 | [Abrir índice](effects/INDEX.md) |
-| ✅ | Entities | 5/5 (100.0%) | 4 | [Abrir índice](entities/INDEX.md) |
+| ✅ | Entities | 5/5 (100.0%) | 5 | [Abrir índice](entities/INDEX.md) |
 | ✅ | Items | 9/9 (100.0%) | 9 | [Abrir índice](items/INDEX.md) |
 | ✅ | Mixins | 2/2 (100.0%) | 2 | [Abrir índice](mixins/INDEX.md) |
 | ✅ | Payloads | 4/4 (100.0%) | 4 | [Abrir índice](payloads/INDEX.md) |
