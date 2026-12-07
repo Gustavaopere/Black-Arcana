@@ -900,12 +900,18 @@ def interoperability_followup_pass(old, javap, output):
         "armor": {
             "AMArmorMaterial": None, "ItemModArmor": None,
             "ServerEvents": {"<clinit>", "getDownPos", "onLivingTick", "onLivingUpdate"},
-            "EntityFroststalker": {"registerGoals", "lookForPlayerLeader", "startFollowing", "stopFollowing"},
+            "EntityFroststalker": {"registerGoals", "lookForPlayerLeader", "startFollowing", "stopFollowing",
+                                  "isFollower", "inRangeOfLeader", "pathToLeader", "tick"},
             "FroststalkerAIFollowLeader": None, "FroststalkerAIMelee": {"canUse", "canContinueToUse"},
             "CitadelEntityData": {"getOrCreateCitadelTag", "setCitadelTag"},
             "PropertiesMessage": None, "PropertiesMessage$Handler": None,
+            "AMPlatform": {"swimSpeed", "blockReach", "entityReach"},
+            "RockyChestplateUtil": None, "FlyingFishBootsUtil": None,
+            "ItemTarantulaHawkElytra": None,
         },
         "blocks_and_recipe": {
+            "AMBlockRegistry": {"lambda$static$0", "lambda$static$3", "lambda$static$19"},
+            "AMTileEntityRegistry": {"<clinit>", "lambda$static$4"},
             "BlockBananaPeel": None, "BlockCapsid": {"<init>", "newBlockEntity"},
             "TileEntityCapsid": {"<init>", "getMaxStackSize", "getContainerSize", "getItem", "removeItem", "canPlaceItem"},
             "CapsidRecipe": None, "CapsidRecipeManager": None, "MessageUpdateCapsid$Handler": None,
@@ -929,15 +935,17 @@ def interoperability_followup_pass(old, javap, output):
         },
         "entity_boundaries": {
             "EntitySandShot": None,
+            "EntityGust": {"<init>", "onImpact", "defineSynchedData", "getGustDir", "setGustDir"},
             "EntityGuster": {"bakeAttributes", "registerGoals", "addAdditionalSaveData", "readAdditionalSaveData"},
             "EntityGuster$MeleeGoal": None,
-            "EntityMimicOctopus": {"getStateForItem", "registerGoals", "getVisibilityPercent",
+            "EntityMimicOctopus": {"mobInteract", "tick", "getStateForItem", "registerGoals", "getVisibilityPercent",
                                   "hasGuardianLaser", "getGuardianLaser", "creeperExplode",
                                   "defineSynchedData", "addAdditionalSaveData", "readAdditionalSaveData",
                                   "isTargetBlocked", "setMimicState"},
             "EntityMimicOctopus$AIAttack": None, "EntityMimicOctopus$AIMimicNearbyMobs": None,
             "EntityMimicOctopus$AIFlee": None, "EntityMimicOctopus$MimicState": None,
-            "EntityMimicube": {"hurt", "isBlocking", "fireArrow", "attackEntityWithRangedAttackTrident",
+            "EntityMimicube": {"mimicStack", "setItemSlot", "tick", "doHurtTarget", "performRangedAttack", "setCombatTask",
+                               "hurt", "isBlocking", "fireArrow", "attackEntityWithRangedAttackTrident",
                                "getEquipmentDropChance", "shouldShoot", "bakeAttributes", "registerGoals"},
             "EntityRockyRoller": {"tick", "earthquake", "handleRoll", "launch", "hurt", "isInvulnerableTo",
                                  "canPassThrough", "collide", "bakeAttributes", "causeFallDamage", "defineSynchedData"},
@@ -947,11 +955,12 @@ def interoperability_followup_pass(old, javap, output):
     }
     evidence = {group: gap_snapshot(old, "2.1.13", javap, methods, set(), set())
                 for group, methods in groups.items()}
+    evidence["banana_consumers"] = gap_snapshot(old, "2.1.13", javap, {}, set(), {"BANANA_PEEL"})
     resource_names = ("banana_peel", "capsid", "gustmaker", "sculk_boomer", "echolocator",
                       "endolocator", "falconry_glove", "ghostly_pickaxe", "skelewag_sword",
                       "straddleboard", "centipede_leggings", "flying_fish_boots",
                       "froststalker_helmet", "roadrunner_boots", "rocky_chestplate",
-                      "moose_headgear", "unsettling_kimono", "tarantula_hawk_elytra",
+                      "moose_headgear", "unsettling_kimono", "kimono", "tarantula_hawk_elytra",
                       "mimicream", "ignores_kimono", "enderiophage_rocket", "pupfish_locator",
                       "skreechers_can_spawn_wardens", "mimic_octopus")
     with ZipFile(old) as archive:
@@ -984,16 +993,19 @@ def host_final_pass(server, srg, universal, javap, output, followup=False):
     }
     if followup:
         selectors = {
-            p+"entity/projectile/FireworkRocketEntity": {"<init>", "defineSynchedData", "tick"},
+            p+"entity/projectile/FireworkRocketEntity": {"<init>", "defineSynchedData", "tick", "getDefaultItem"},
             p+"entity/projectile/ProjectileUtil": {"getHitResultOnMoveVector", "getHitResult", "getEntityHitResult"},
             p+"entity/LivingEntity": {"isBlocking", "isDamageSourceBlocked", "hurtCurrentlyUsedShield",
                                      "updateFallFlying", "travel", "setPose"},
             p+"entity/player/Player": {"attack", "hurtCurrentlyUsedShield", "isBlocking"},
             p+"item/ItemStack": {"getDamageValue", "getMaxDamage", "isDamageableItem", "hurtAndBreak",
-                                "copy", "get", "getOrDefault"},
+                                "copy", "get", "getOrDefault", "canElytraFly", "elytraFlightTick"},
             p+"entity/player/Inventory": {"add", "getFreeSlot"},
             p+"entity/monster/warden/Warden": {"increaseAngerAt"},
             p+"item/ArmorItem": {"<init>", "use"},
+            p+"item/ArmorItem$Type": {"<clinit>", "getDurability", "getSlot"},
+            p+"entity/Entity": {"getBlockPosBelowThatAffectsMyMovement", "getBlockPosBelowThatAffectsMyMovement", "makeStuckInBlock"},
+            p+"level/block/state/BlockBehaviour$BlockStateBase": {"getCollisionShape", "entityInside", "getFriction"},
             "net/neoforged/neoforge/common/ItemAbilities": {"<clinit>"},
             "net/neoforged/neoforge/common/extensions/IItemExtension": {"canElytraFly", "elytraFlightTick", "damageItem"},
         }
