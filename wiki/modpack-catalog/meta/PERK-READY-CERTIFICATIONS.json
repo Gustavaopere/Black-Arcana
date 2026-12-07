@@ -41168,6 +41168,92 @@
           "reason": "Run 47713898319 job 146285623045: hashes e offsets dos callbacks publisher e classes vanilla."
         }
       }
+    },
+    "✅-apotheotic-creation/affix.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "maxpowa/ApotheoticCreation@ed56ccf54e1be132c983c524597300e852098840",
+      "version": "2.0.0",
+      "artifact_sha1": "6bbb91aea834941b47a6af3318b091f64e4375ab",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "perk_certification": "NOT_CERTIFIED",
+      "scope_note": "Contrato da fonte oficial fixada, SHA-1 físico histórico como proveniência; paridade binária e QA não comprovadas.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheotic-creation/SOURCE-CATALOG-CLOSURE-2.0.0.md",
+          "reason": "Modlist, dossiê SHA-1 histórico, release e revisão oficial imutável identificados; não implica paridade binária."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheotic-creation/affix.md",
+          "reason": "Presença da chave de holder no mapa; enumeração vinculada exclui paths socket e durable."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheotic-creation/affix.md",
+          "reason": "Holder único, predicado containsKey, cardinalidade após filtros, sem uso de potência."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheotic-creation/affix.md",
+          "reason": "ItemStack fornecido pelo host; nenhum alvo de entidade, geometria ou dano próprio."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheotic-creation/affix.md",
+          "reason": "Predicado de leitura e enumeração sem cast, cooldown, recurso ou consumo próprio."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheotic-creation/affix.md",
+          "reason": "Registro Create e codecs do valor; Apotheosis detém os dados; NO_MUTATION, sem hook homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheotic-creation/SOURCE-CATALOG-CLOSURE-2.0.0.md",
+          "reason": "Árvore recursiva completa e classe oficial fixada verificadas, comandos de reprodução e limites documentados."
+        }
+      }
+    },
+    "✅-apotheotic-creation/rarity.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "maxpowa/ApotheoticCreation@ed56ccf54e1be132c983c524597300e852098840",
+      "version": "2.0.0",
+      "artifact_sha1": "6bbb91aea834941b47a6af3318b091f64e4375ab",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "perk_certification": "NOT_CERTIFIED",
+      "scope_note": "Contrato da fonte oficial fixada, SHA-1 físico histórico como proveniência; paridade binária e QA não comprovadas.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheotic-creation/SOURCE-CATALOG-CLOSURE-2.0.0.md",
+          "reason": "Modlist, dossiê SHA-1 histórico, release e revisão oficial imutável identificados; não implica paridade binária."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheotic-creation/rarity.md",
+          "reason": "Holder vinculado e comparação por identidade de LootRarity; enumeração vazia ou unitária."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheotic-creation/rarity.md",
+          "reason": "Referência LootRarity, igualdade por identidade, cardinalidade zero ou um."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheotic-creation/rarity.md",
+          "reason": "ItemStack fornecido pelo host; nenhum alvo de entidade, geometria ou dano próprio."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheotic-creation/rarity.md",
+          "reason": "Predicado de leitura e enumeração sem cast, cooldown, recurso ou consumo próprio."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheotic-creation/rarity.md",
+          "reason": "Registro Create e codecs do valor; Apotheosis detém os dados; NO_MUTATION, sem hook homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheotic-creation/SOURCE-CATALOG-CLOSURE-2.0.0.md",
+          "reason": "Árvore recursiva completa e classe oficial fixada verificadas, comandos de reprodução e limites documentados."
+        }
+      }
     }
   },
   "providers": {
@@ -41176,6 +41262,13 @@
       "evidence": "wiki/modpack-catalog/providers/✅-aeromancy-additions/SOURCE-CATALOG-CLOSURE-1.2.8.md",
       "version": "1.2.8",
       "object_count": 58,
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY"
+    },
+    "✅-apotheotic-creation": {
+      "universe_closed": true,
+      "evidence": "wiki/modpack-catalog/providers/✅-apotheotic-creation/SOURCE-CATALOG-CLOSURE-2.0.0.md",
+      "version": "2.0.0",
+      "object_count": 2,
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY"
     }
   },
