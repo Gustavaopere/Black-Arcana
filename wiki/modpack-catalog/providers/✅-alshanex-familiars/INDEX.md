@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 93/98.**
+**Fichas catalogadas (somente fichas detectadas): 94/112.**
 
-**Barra das fichas catalogadas:** `██████████████████░░ 94.9%`
+**Barra das fichas catalogadas:** `████████████████░░░░ 83.9%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 93/98.**
+**Homologadas para perks (somente fichas detectadas): 94/112.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████████░░ 94.9%`
+**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 83.9%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -22,16 +22,21 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
+| ⚠️ | Archmage Shard (item legado) | [items/archmage-shard.md](items/archmage-shard.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Archmage Trinket | [items/archmage-trinket.md](items/archmage-trinket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Armor Plate Tier 1 | [items/armor-plate-tier-1.md](items/armor-plate-tier-1.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Armor Plate Tier 2 | [items/armor-plate-tier-2.md](items/armor-plate-tier-2.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Armor Plate Tier 3 | [items/armor-plate-tier-3.md](items/armor-plate-tier-3.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Bard Shard (item legado) | [items/bard-shard.md](items/bard-shard.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Bard Trinket | [items/bard-trinket.md](items/bard-trinket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Broken Shield | [items/broken-shield.md](items/broken-shield.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Cleric Shard (item legado) | [items/cleric-shard.md](items/cleric-shard.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cleric Trinket | [items/cleric-trinket.md](items/cleric-trinket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cracked Hourglass | [items/cracked-hourglass.md](items/cracked-hourglass.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Crystal Berry | [items/crystal-berry.md](items/crystal-berry.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Dragon Warrior Shard (item legado) | [items/dragon-warrior-shard.md](items/dragon-warrior-shard.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dragon Warrior Trinket | [items/dragon-warrior-trinket.md](items/dragon-warrior-trinket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Druid Shard (item legado) | [items/druid-shard.md](items/druid-shard.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Evasion Curio | [items/evasion-curio.md](items/evasion-curio.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiar Boots | [items/familiar-boots.md](items/familiar-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiar Chestplate | [items/familiar-chestplate.md](items/familiar-chestplate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -40,28 +45,36 @@
 | ✅ | Familiar Leggings | [items/familiar-leggings.md](items/familiar-leggings.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiar Spellbook | [items/familiar-spellbook.md](items/familiar-spellbook.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Forest Trinket | [items/forest-trinket.md](items/forest-trinket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Frostling Shard (item legado) | [items/frostling-shard.md](items/frostling-shard.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Frostling Trinket | [items/frostling-trinket.md](items/frostling-trinket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Healing Curio | [items/healing-curio.md](items/healing-curio.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Hunter Shard (item legado) | [items/hunter-shard.md](items/hunter-shard.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Hunter Trinket | [items/hunter-trinket.md](items/hunter-trinket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Illusionist Shard (item legado) | [items/illusionist-shard.md](items/illusionist-shard.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Illusionist Trinket | [items/illusionist-trinket.md](items/illusionist-trinket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invisibility Curio | [items/invisibility-curio.md](items/invisibility-curio.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Life Fruit Tier 1 | [items/life-fruit-tier-1.md](items/life-fruit-tier-1.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Life Fruit Tier 2 | [items/life-fruit-tier-2.md](items/life-fruit-tier-2.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Life Fruit Tier 3 | [items/life-fruit-tier-3.md](items/life-fruit-tier-3.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Lightning Mage Shard (item legado) | [items/lightning-mage-shard.md](items/lightning-mage-shard.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mage Trinket | [items/mage-trinket.md](items/mage-trinket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magic Power Tier 1 | [items/magic-power-tier-1.md](items/magic-power-tier-1.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magic Resist Tier 1 | [items/magic-resist-tier-1.md](items/magic-resist-tier-1.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Memory Fragment | [items/memory-fragment.md](items/memory-fragment.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Monocle | [items/monocle.md](items/monocle.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mysterious Orb | [items/mysterious-orb.md](items/mysterious-orb.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Necromancer Shard (item legado) | [items/necromancer-shard.md](items/necromancer-shard.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Necromancer Trinket | [items/necromancer-trinket.md](items/necromancer-trinket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Pandora Box | [items/pandora-box.md](items/pandora-box.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Pet Soul | [items/pet-soul.md](items/pet-soul.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Plague Shard (item legado) | [items/plague-shard.md](items/plague-shard.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Plague Trinket | [items/plague-trinket.md](items/plague-trinket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Poison Vial | [items/poison-vial.md](items/poison-vial.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Scorcher Shard (item legado) | [items/scorcher-shard.md](items/scorcher-shard.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Scorcher Trinket | [items/scorcher-trinket.md](items/scorcher-trinket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Statue Curio | [items/statue-curio.md](items/statue-curio.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Strange Mushroom | [items/strange-mushroom.md](items/strange-mushroom.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Summoner Shard (item legado) | [items/summoner-shard.md](items/summoner-shard.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Summoner Trinket | [items/summoner-trinket.md](items/summoner-trinket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Tiny Totem | [items/tiny-totem.md](items/tiny-totem.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Archmage Shard | [rituals/archmage-shard.md](rituals/archmage-shard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -104,6 +117,7 @@
 | ✅ | Familiologist Attribute Sharing | [systems/familiologist-attribute-sharing.md](systems/familiologist-attribute-sharing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiologist Familiar Survival | [systems/familiologist-familiar-survival.md](systems/familiologist-familiar-survival.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Frostling Frost Protection | [systems/frostling-frost-protection.md](systems/frostling-frost-protection.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Hunter Watcher | [systems/hunter-watcher.md](systems/hunter-watcher.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Illusionist Decoy | [systems/illusionist-decoy.md](systems/illusionist-decoy.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Illusionist Item Stealing | [systems/illusionist-item-stealing.md](systems/illusionist-item-stealing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Illusionist Owner Invisibility | [systems/illusionist-owner-invisibility.md](systems/illusionist-owner-invisibility.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -125,10 +139,10 @@
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ⚠️ | Items | 41/42 (97.6%) | 41 | [Abrir índice](items/INDEX.md) |
+| ⚠️ | Items | 41/55 (74.5%) | 41 | [Abrir índice](items/INDEX.md) |
 | ✅ | Rituals | 19/19 (100.0%) | 19 | [Abrir índice](rituals/INDEX.md) |
 | ✅ | Spells | 7/7 (100.0%) | 7 | [Abrir índice](spells/INDEX.md) |
-| ⚠️ | Systems | 26/30 (86.7%) | 26 | [Abrir índice](systems/INDEX.md) |
+| ⚠️ | Systems | 27/31 (87.1%) | 27 | [Abrir índice](systems/INDEX.md) |
 
 ## Critério do ✅
 

@@ -14,24 +14,24 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 0/8.**
+**Homologadas para perks (somente fichas detectadas): 8/8.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ✅ | Add Shader Effect | [ficha/add_shader_effect.md](add_shader_effect.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Remove Shader Effect | [ficha/remove_shader_effect.md](remove_shader_effect.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Trigger Chromatic Aberration | [ficha/trigger_chromatic_aberration.md](trigger_chromatic_aberration.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Trigger Dome | [ficha/trigger_dome.md](trigger_dome.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Trigger Impact Frame | [ficha/trigger_impact_frame.md](trigger_impact_frame.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Trigger Ribbon | [ficha/trigger_ribbon.md](trigger_ribbon.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Trigger Roar | [ficha/trigger_roar.md](trigger_roar.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Trigger Shake | [ficha/trigger_shake.md](trigger_shake.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Add Shader Effect | [ficha/add_shader_effect.md](add_shader_effect.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Remove Shader Effect | [ficha/remove_shader_effect.md](remove_shader_effect.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Trigger Chromatic Aberration | [ficha/trigger_chromatic_aberration.md](trigger_chromatic_aberration.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Trigger Dome | [ficha/trigger_dome.md](trigger_dome.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Trigger Impact Frame | [ficha/trigger_impact_frame.md](trigger_impact_frame.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Trigger Ribbon | [ficha/trigger_ribbon.md](trigger_ribbon.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Trigger Roar | [ficha/trigger_roar.md](trigger_roar.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Trigger Shake | [ficha/trigger_shake.md](trigger_shake.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

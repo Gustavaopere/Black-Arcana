@@ -1,6 +1,6 @@
 # mana_steal_whitelist — Ace's Spell Utils 1.2.7.2
 
-**Registry associado:** `minecraft:entity_type` · **tag:** `aces_spell_utils:mana_steal_whitelist` · **símbolo:** `ASTags.MANA_STEAL_WHITELIST` · **estado:** ⚠️ fonte pinada / membership condicionado.
+**Registry associado:** `minecraft:entity_type` · **tag:** `aces_spell_utils:mana_steal_whitelist` · **símbolo:** `ASTags.MANA_STEAL_WHITELIST` · **estado:** ✅ contrato estático source-pinned delimitado; binário/QA/host não homologados.
 
 ## Contrato e consumers
 
@@ -12,4 +12,15 @@
 
 ## Validação
 
-Source `AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac`; JAR catalogado `aces_spell_utils-1.2.7.2-1.21.1.jar`, SHA-1 `8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca`, sem bytecode parity. `build.gradle` depende de Iron's `3.16.2`, modpack usa `3.16.3`. Confirmar carregamento das tags, membros, datapacks e consumers em servidor dedicado. `physical_qa=NOT_TESTED`; `mutating_hook=NOT_VERIFIED`; `COMPLETE_PERK_READY=false`.
+Source `AceTheEldritchKing/Aces_Spell_Utils@a0b2f4c2fcfa938c8e47239279c77c2ef82647ac`; JAR catalogado `aces_spell_utils-1.2.7.2-1.21.1.jar`, SHA-1 `8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca`, sem bytecode parity. `build.gradle` depende de Iron's `3.16.2`, modpack usa `3.16.4`. Confirmar carregamento das tags, membros, datapacks e consumers em servidor dedicado. `physical_qa=NOT_TESTED`; `mutating_hook=NOT_VERIFIED`; `claim_scope=STATIC_TECHNICAL_CATALOG_ONLY`; `mutation=NO_MUTATION`.
+
+## Contrato técnico estático — revisão 05/12/2026
+
+- **Identidade:** Ace's Spell Utils / `aces_spell_utils`, Minecraft 1.21.1, NeoForge, Java 21; versão `1.2.7.2-1.21.1`, [modlist ordinal #003](https://github.com/Gustavaopere/neoforge-rpg-skilltree/blob/d487474675ac20a6fd11491c9e26fc1a031302e0/PROJECT-INSTRUCTIONS/modlist/modlist.md), JAR `aces_spell_utils-1.2.7.2-1.21.1.jar`, release [8789930](https://www.curseforge.com/minecraft/mc-mods/aces-spell-utils/files/8789930), SHA-1 `8cbcd535a0b19bef49504c0b5ecafcbcd1cb1cca`, SHA-256 `da3ec5f0201ff87d52df0d952b8ed379e77b8a5d98666558ec4bea0805fe97be` de proveniência conforme [evidência anterior](../EVIDENCE-AND-PROVENANCE.md). Host Iron's #342 3.16.4, dependência efetiva do source Ace 3.16.2; linkage não comprovado.
+- **Ativação e consumidor:** ASTags.MANA_STEAL_WHITELIST é TagKey<EntityType<?>>; manaStealEvent(LivingDamageEvent.Post) exige atacante ServerPlayer e directEntity != null. Se config manaStealWhitelist=true, aceita tipo da directEntity na tag OU directEntity.is(atacante); false pula apenas esse gate.
+- **Parâmetros:** replace=false; irons_spellbooks:magic_missile, irons_spellbooks:firebolt, irons_spellbooks:icicle, identidades EntityType. TOML contém 'blacklist' mas comportamento é whitelist, default true.
+- **Targeting:** Filtro testa entidade direta do dano; não testa spell ID, alvo ou causal entity como substituto. Atacante e vítima vêm do evento, directEntity nula sempre retorna.
+- **Custos e efeitos:** N/A custo, cooldown, range, duração próprios da tag; demais requisitos e fórmula estão nas fichas [atributo](../attributes/mana_steal.md) e config.
+- **Autoria, estado e persistência:** Tag sem estado individual/NBT; composição de datapack e configuração efetiva não observadas.
+- **Interoperabilidade:** Ponto observável TagKey e branch de filtro; não fazer segunda resolução nem ignorar a diferença entre fonte direta e causador. `NO_MUTATION`, fail-closed.
+- **Validação reproduzível:** fontes oficiais relidas no commit `a0b2f4c2fcfa938c8e47239279c77c2ef82647ac`: [ASTags.java](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/blob/a0b2f4c2fcfa938c8e47239279c77c2ef82647ac/src/main/java/net/acetheeldritchking/aces_spell_utils/utils/ASTags.java), [AcesSpellUtilsServerEvents.java](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/blob/a0b2f4c2fcfa938c8e47239279c77c2ef82647ac/src/main/java/net/acetheeldritchking/aces_spell_utils/events/AcesSpellUtilsServerEvents.java), [AcesSpellUtilsConfig.java](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/blob/a0b2f4c2fcfa938c8e47239279c77c2ef82647ac/src/main/java/net/acetheeldritchking/aces_spell_utils/utils/AcesSpellUtilsConfig.java), [mana_steal_whitelist.json](https://github.com/AceTheEldritchKing/Aces_Spell_Utils/blob/a0b2f4c2fcfa938c8e47239279c77c2ef82647ac/src/main/resources/data/aces_spell_utils/tags/entity_type/mana_steal_whitelist.json). Localizar os símbolos e condições acima; confrontar caminhos e hashes de origem no [manifesto](../SOURCE-CATALOG-MANIFEST-1.2.7.2.json). Grau `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`, SHA do JAR como proveniência da release; não se afirma equivalência de corpos binários, configuração/datapack instalado ou host. `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`.

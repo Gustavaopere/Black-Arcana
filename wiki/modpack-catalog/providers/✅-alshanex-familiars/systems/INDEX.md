@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 26/30.**
+**Fichas catalogadas (somente fichas detectadas): 27/31.**
 
-**Barra das fichas catalogadas:** `█████████████████░░░ 86.7%`
+**Barra das fichas catalogadas:** `█████████████████░░░ 87.1%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 26/30.**
+**Homologadas para perks (somente fichas detectadas): 27/31.**
 
-**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 86.7%`
+**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 87.1%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -34,6 +34,7 @@
 | ✅ | Familiologist Attribute Sharing | [ficha/familiologist-attribute-sharing.md](familiologist-attribute-sharing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiologist Familiar Survival | [ficha/familiologist-familiar-survival.md](familiologist-familiar-survival.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Frostling Frost Protection | [ficha/frostling-frost-protection.md](frostling-frost-protection.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Hunter Watcher | [ficha/hunter-watcher.md](hunter-watcher.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Illusionist Decoy | [ficha/illusionist-decoy.md](illusionist-decoy.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Illusionist Item Stealing | [ficha/illusionist-item-stealing.md](illusionist-item-stealing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Illusionist Owner Invisibility | [ficha/illusionist-owner-invisibility.md](illusionist-owner-invisibility.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

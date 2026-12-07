@@ -72,3 +72,7 @@ A prova 47588758355 também confirma a transformação de Druid por PoisonVial; 
 ## Ampliação comprovada — 06/12/2026
 
 A [sonda SHA-exata](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47685863463/job/146197109098) localizou duas identidades independentes adicionais: [Crystal Berry](items/crystal-berry.md) e [passiva de invisibilidade do invocador do Illusionist](systems/illusionist-owner-invisibility.md). Ambas parciais. O recorte observado sobe de 70 para 72 fichas, 57 certificadas na branch; não altera os 26 registros de magia/altar nem fecha universo integral. O inventário de classes aponta ApplyBonemealGoal, CustomBreedGoal, DecoyGoal, ProtectiveSwapGoal e UndeadChaosGoal; a relevância e o fechamento de cada ação aguardam replay delimitado, sem contagem arbitrária de classes como objetos.
+
+## Ampliação comprovada — 07/12/2026
+
+[Replay 47897813014/job 146905013251](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47897813014/job/146905013251) registra 13 IDs de shard legado distintos dos recursos de receita e prova Hunter Watcher como goal independente. As 13 fichas aguardam prova do consumidor 5.1; Hunter Watcher certificado. Recorte observado 94/112, antes 93/98. Ingredientes Life Gem, Rusty Helmet, Spider Fang e Familiar Tome não recebem ficha independente só por registro: falta prova de ação própria além de componente. Universo permanece aberto.
