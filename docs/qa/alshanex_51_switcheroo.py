@@ -280,6 +280,7 @@ def next_contract_discovery(args):
     import re
     from alexscaves_1010_armor_material_audit import ClassReader
     from alshanex_51_end_mayhem import disassemble, CP_OPERAND
+    from alexscaves_1010_action_contract_audit import class_metadata
 
     # Avoid broad decompilation: resolve only identified producer/consumer classes,
     # registry factories and the exact remaining host attribute reference.
@@ -358,6 +359,13 @@ def next_contract_discovery(args):
                 reader = ClassReader(raw)
                 require(reader.name == owner, 'contract discovery owner mismatch')
                 bodies = disassemble(args.javap, jar, owner)
+                if label == 'provider' and rel in {'event/ServerEvents', 'event/TunesCompatEvents', 'AlshanexFamiliarsMod'}:
+                    metadata = class_metadata(raw)
+                    print('ALSHANEX_51_EVENT_METADATA ' + json.dumps({
+                        'owner': owner, 'class_sha256': hashlib.sha256(raw).hexdigest(),
+                        'annotations': metadata['annotations'],
+                        'methods': [{k: m[k] for k in ('name', 'descriptor', 'annotations')} for m in metadata['methods'] if m['annotations']]},
+                        ensure_ascii=True, separators=(',', ':')))
                 for m in reader.methods:
                     name = m['name']
                     body = bodies.get((name, m['descriptor']))
@@ -399,11 +407,13 @@ def next_contract_discovery(args):
                                 if cp and reader.pool[int(cp[1])][0] == 18:
                                     _, bi, _ = reader.resolve(int(cp[1]))
                                     bindings.append([off, reader.attributes['bootstrap_methods'][bi]])
-                        elif (op.startswith(('iconst_', 'lconst_', 'fconst_', 'dconst_', 'if', 'fload', 'iload'))
+                        elif op in {'ldc', 'ldc_w'} and (cp := CP_OPERAND.fullmatch(arg)) and reader.pool[int(cp[1])][0] == 7:
+                            anchors.append([off, op, 'class ' + reader.resolve(int(cp[1]))])
+                        elif (op.startswith(('iconst_', 'lconst_', 'fconst_', 'dconst_', 'if', 'fload', 'iload', 'aload', 'astore'))
                               or op in {'bipush','sipush','iadd','isub','imul','idiv','fadd','fsub',
                                         'fmul','fdiv','dadd','dsub','dmul','ddiv','i2d','i2f','d2i',
                                         'f2i','f2d','d2f','goto','checkcast','instanceof','irem',
-                                        'lrem','frem','drem','iinc','dneg','ineg','pop','iastore','fastore','iaload','faload','newarray','anewarray','arraylength','tableswitch','lookupswitch'}
+                                        'lrem','frem','drem','iinc','dneg','ineg','pop','iastore','fastore','iaload','faload','newarray','anewarray','arraylength','tableswitch','lookupswitch','aconst_null'}
                               or (op.startswith('ldc') and re.match(r'(int|float|double|long|String|class) ', sym))):
                             anchors.append([off, op, sym if sym else arg])
                     print('ALSHANEX_51_NEXT ' + json.dumps({
