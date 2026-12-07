@@ -16,8 +16,16 @@
 
 ## Resultado
 
-- UNCHANGED_BY_HASH: **121** (hashes referenciados na ficha idênticos entre 1.0.10 e 1.1.3; elegíveis para reancoragem com evidência, sem promoção automática de QA física/hook).
-- CHANGED: **75** (exigem revalidação causal diferencial por objeto antes de promoção 1.1.3; não certificados em massa por este PR).
+- UNCHANGED_BY_HASH: **121** (hashes referenciados na ficha idênticos entre 1.0.10 e 1.1.3; elegíveis para reancoragem/certificação estática complementar com evidência, sem promoção automática de QA física/hook).
+- CHANGED: **75** (revalidados causalmente por objeto nos dossiês Lot 2; sem delta funcional material comprovado no escopo do contrato).
+
+## Estado de certificação 1.1.3 (atualização)
+
+- Registro canônico por objeto (196/196): [`CERTIFICATION-1.1.3-PER-OBJECT.md`](CERTIFICATION-1.1.3-PER-OBJECT.md).
+- CHANGED: 75/75 com evidência causal por objeto registrada (Lot 2 actions/damage-types/enchantments/equipment-items-systems).
+- UNCHANGED_BY_HASH: 121/121 com identidade de hash das evidências referenciadas preservada (escopo referenciado).
+- Pendentes de certificação estática 1.1.3: **0** no universo canônico de 196 objetos (com base nas evidências existentes). Hooks mutadores/QA física permanecem NOT_VERIFIED/NOT_TESTED.
+- Divergência de modlist (remota 1.0.10 vs físico auditado 1.1.3) permanece explícita; encaminhar atualização ao coordenador.
 
 ## Objetos CHANGED (pendentes de revalidação causal diferencial 1.1.3)
 

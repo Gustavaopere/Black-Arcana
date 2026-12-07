@@ -1,9 +1,9 @@
 # Alex's Caves 1.1.3 Differential Revalidation — Lot 2 (CHANGED Objects)
 
-**Status:** In progress
+**Status:** Causal revalidation evidence recorded for Lot 2 CHANGED objects; per-object 1.1.3 static certification recorded in `CERTIFICATION-1.1.3-PER-OBJECT.md` (complementary, no 1.0.10 seal changes).
 **Base SHA:** `fddd6387b` (origin/main, includes PR #1338 and Alshanex certifications)
 **Branch:** `catalog/opencode-alexscaves-113-lot2-causal`
-**Date:** 2026-12-04
+**Date:** 2026-12-04 (certification register updated 2026-12-07)
 
 ## Objectives
 
