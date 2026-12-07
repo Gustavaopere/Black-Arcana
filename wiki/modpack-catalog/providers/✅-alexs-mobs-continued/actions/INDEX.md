@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 11/19.**
+**Fichas catalogadas (somente fichas detectadas): 14/19.**
 
-**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 57.9%`
+**Barra das fichas catalogadas:** `██████████████░░░░░░ 73.7%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 11/19.**
+**Homologadas para perks (somente fichas detectadas): 14/19.**
 
-**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 57.9%`
+**Barra dos contratos técnicos estáticos:** `██████████████░░░░░░ 73.7%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -22,15 +22,15 @@
 |---|---|---|---|---|---|
 | ✅ | Blood Sprayer | [ficha/blood-sprayer.md](blood-sprayer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dimensional Carver Passage | [ficha/dimensional-carver-passage.md](dimensional-carver-passage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Echolocator | [ficha/echolocator.md](echolocator.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Echolocator | [ficha/echolocator.md](echolocator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Enderiophage Rocket | [ficha/enderiophage-rocket.md](enderiophage-rocket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Endolocator | [ficha/endolocator.md](endolocator.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Endolocator | [ficha/endolocator.md](endolocator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Falconry Glove | [ficha/falconry-glove.md](falconry-glove.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Ghostly Pickaxe | [ficha/ghostly-pickaxe.md](ghostly-pickaxe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Hemolymph Blaster | [ficha/hemolymph-blaster.md](hemolymph-blaster.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Item Transmutation | [ficha/item-transmutation.md](item-transmutation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Pocket Sand | [ficha/pocket-sand.md](pocket-sand.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Pupfish Locator | [ficha/pupfish-locator.md](pupfish-locator.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Pupfish Locator | [ficha/pupfish-locator.md](pupfish-locator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Shield Of The Deep | [ficha/shield-of-the-deep.md](shield-of-the-deep.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Skelewag Sword | [ficha/skelewag-sword.md](skelewag-sword.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Squid Grapple | [ficha/squid-grapple.md](squid-grapple.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

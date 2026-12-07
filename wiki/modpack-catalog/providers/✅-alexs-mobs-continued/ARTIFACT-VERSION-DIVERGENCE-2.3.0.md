@@ -346,3 +346,9 @@ O registro SHA-exato 2.1.13 (`AMItemRegistry.<clinit>` @2304–2315, bootstrap 2
 CI 47890804971/jobs 146880210628 (native) e 146880211227 (host), SUCCESS em a99c547f5705900ff2a629f631192102b716fd6b; artifact 16091644451, ZIP SHA-256 3e703a8869c8a81406c9aa807a9afb56322452810ee3339a4a33a77d02df0a26, interoperability-followup.json SHA-256 dec63a77e3488cca41279513b4635f1dfcfb4043230438a13fe08e578bd6aab7; host 16090294334 ZIP SHA-256 b5eeda1f8b13fdf595a13743af986b60199a25918e337033a1a08f15f50d5745, host-followup.json SHA-256 5acbedddb529a15a5edee21330509b1db1baa7f9817bba4e5c9966437ecc06b0, NeoForge 21.1.250. Hashes recalculados. Reutiliza registro e consumidores dos artifacts 16015359633,16003330039,16021416851 já vinculados na ficha. Reprodução: workflow alexsmobs-230-differential e coletor --old-consumer-output / --interoperability-followup-output.
 
 Certificados Antler Headdress, Cave Centipede Leggings e Roadrunner Boots; 40/63, 3/8 equipment; main 3 históricos, universo aberto. Sem hook ou QA física. Próximo: locators, Capsid/Mimicream e demais consumidores já coletados.
+
+## Checkpoint 07/12/2026 — localizadores N2
+
+CI 47890804971 jobs 146880210628/146880211227 SUCCESS em a99c547f5705900ff2a629f631192102b716fd6b; artifact 16091644451 ZIP SHA 3e703a8869c8a81406c9aa807a9afb56322452810ee3339a4a33a77d02df0a26, interoperability-followup.json SHA dec63a77e3488cca41279513b4635f1dfcfb4043230438a13fe08e578bd6aab7. Reutiliza artifact 16021416851, interoperability.json SHA 8c4eeee1d60314aed97ac3f0ac859f01198d2d05a0931281be78b41aeb58f06b. Hashes conferidos. Workflow alexsmobs-230-differential e coletor --interoperability-followup-output.
+
+Certificados Echolocator, Endolocator e Pupfish Locator; 43/63, 14/19 actions; main 3 históricos, universo aberto. Sem hook ou QA física. Próximo: Capsid/Mimicream e demais consumidores já coletados.
