@@ -323,3 +323,7 @@ Capsid, Gustmaker e Sculk Boomer aprofundados a partir de artifact 16021416851. 
 ### Lote de equipamentos
 
 Sete fichas aprofundadas com factories e consumidores do artifact 16021416851; nenhuma nova certificação nesta etapa. 37/62. Próxima coleta: AMArmorMaterial, helpers e tags/dispatch que fecham as fronteiras materiais.
+
+### Coleta focal subsequente
+
+A coleta anterior permanece reproduzível e seus artifacts imutáveis. Acrescentadas opções --interoperability-followup-output e --host-followup-output ao auditor existente para material/atributos, helpers, lifecycle/AI, receitas e fronteiras host exatas. Workflow existente passa a coletar essas dependências, sem novo workflow ou distribuição de JAR. CI ainda não verificada; não promover fichas a partir da mera solicitação de coleta. Mantidos 37/62.

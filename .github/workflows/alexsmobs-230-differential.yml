@@ -31,13 +31,13 @@ jobs:
           echo 'Fetch 2.3.0 via published Modrinth version coordinate W1GpuQLg'
           curl --fail --silent --show-error --location --retry 2 --max-time 180 'https://api.modrinth.com/maven/maven/modrinth/kYIaHHfw/W1GpuQLg/kYIaHHfw-W1GpuQLg.jar' -o build/alexsmobs-differential/new.jar
           echo '6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898  build/alexsmobs-differential/new.jar' | sha256sum -c -
-      - name: Collect focused new object contracts and exact Sunbird tag
-        run: python3 docs/qa/alexsmobs_230_differential.py --old build/alexsmobs-differential/old.jar --new build/alexsmobs-differential/new.jar --javap "$JAVA_HOME/bin/javap" --output build/alexsmobs-differential/report.json --interoperability-output build/alexsmobs-differential/interoperability.json
+      - name: Collect missing native boundaries of the observed objects
+        run: python3 docs/qa/alexsmobs_230_differential.py --old build/alexsmobs-differential/old.jar --new build/alexsmobs-differential/new.jar --javap "$JAVA_HOME/bin/javap" --output build/alexsmobs-differential/report.json --interoperability-followup-output build/alexsmobs-differential/interoperability-followup.json
       - uses: actions/upload-artifact@v7
         with:
           name: alexsmobs-230-differential-catalog-evidence
           path: |
-            build/alexsmobs-differential/interoperability.json
+            build/alexsmobs-differential/interoperability-followup.json
           if-no-files-found: error
           retention-days: 14
 
@@ -61,7 +61,7 @@ jobs:
           java -jar installer.jar --installServer > install.log 2>&1 || { tail -n 80 install.log; exit 1; }
           curl --fail --silent --show-error --location --retry 3 --max-time 180 "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.250/neoforge-21.1.250-universal.jar" -o universal.jar
           echo "1f9cc68fe9ec0416475d34ce76e95a696b9721d5d338168563dab0632c3d2956  universal.jar" | sha256sum -c -
-      - name: Project missing exact host boundaries of Knockback Resistance and Enderiophage Rocket
+      - name: Project remaining exact host boundaries of item and entity consumers
         shell: bash
         run: |
           set -euo pipefail
@@ -69,10 +69,10 @@ jobs:
             --host-server build/alexsmobs-host/libraries/net/neoforged/neoforge/21.1.250/neoforge-21.1.250-server.jar \
             --host-srg build/alexsmobs-host/libraries/net/minecraft/server/1.21.1-20240808.144430/server-1.21.1-20240808.144430-srg.jar \
             --host-universal build/alexsmobs-host/universal.jar \
-            --host-final-output build/alexsmobs-host/host-final.json
+            --host-followup-output build/alexsmobs-host/host-followup.json
       - uses: actions/upload-artifact@v7
         with:
           name: alexsmobs-213-exact-host-residual
-          path: build/alexsmobs-host/host-final.json
+          path: build/alexsmobs-host/host-followup.json
           if-no-files-found: error
           retention-days: 14

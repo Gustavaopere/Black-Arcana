@@ -893,7 +893,76 @@ def interoperability_pass(old, javap, output):
                     "new_certificates": 0, "mutation": "NO_MUTATION", "physical_qa": "NOT_TESTED"}, output)
 
 
-def host_final_pass(server, srg, universal, javap, output):
+# Follow-up to the already preserved interoperability.json. Collect only
+# missing native boundaries, material definitions, and exact data resources.
+def interoperability_followup_pass(old, javap, output):
+    groups = {
+        "armor": {
+            "AMArmorMaterial": None, "ItemModArmor": None,
+            "ServerEvents": {"<clinit>", "getDownPos", "onLivingTick", "onLivingUpdate"},
+            "EntityFroststalker": {"registerGoals", "lookForPlayerLeader", "startFollowing", "stopFollowing"},
+            "FroststalkerAIFollowLeader": None, "FroststalkerAIMelee": {"canUse", "canContinueToUse"},
+            "CitadelEntityData": {"getOrCreateCitadelTag", "setCitadelTag"},
+            "PropertiesMessage": None, "PropertiesMessage$Handler": None,
+        },
+        "blocks_and_recipe": {
+            "BlockBananaPeel": None, "BlockCapsid": {"<init>", "newBlockEntity"},
+            "TileEntityCapsid": {"<init>", "getMaxStackSize", "getContainerSize", "getItem", "removeItem", "canPlaceItem"},
+            "CapsidRecipe": None, "CapsidRecipeManager": None, "MessageUpdateCapsid$Handler": None,
+            "BlockGustmaker": {"<init>", "getStateForPlacement", "createBlockStateDefinition", "<clinit>"},
+            "BlockSculkBoomer": {"<init>", "newBlockEntity", "getStateForPlacement", "createBlockStateDefinition"},
+            "RecipeMimicreamRepair": None, "AMRecipeRegistry": {"<clinit>"},
+            "AMConfig": {"<clinit>"}, "CommonConfig": {"<init>"},
+        },
+        "action_boundaries": {
+            "AMCompat": {"knockback", "isUndead", "glider", "consume", "hurtAndBreak", "addCooldown",
+                         "getOrCreateTag", "setTag", "getList", "fromTag", "createTag", "getInt", "contains"},
+            "EntityCachalotEcho": None, "AMPointOfInterestRegistry": None,
+            "ItemFalconryGlove$1": None, "IFalconry": None,
+            "EntityBaldEagle": {"onLaunch", "getRidingFalcons", "getHandOffset", "getOwner", "tick"},
+            "EntityPotoo": {"onLaunch", "getRidingFalcons", "getHandOffset", "tick"},
+            "MessageSyncEntityPos$Handler": None,
+            "ItemStraddleboard": None, "EntityStraddleboard": None,
+        },
+        "entity_boundaries": {
+            "EntitySandShot": None,
+            "EntityGuster": {"bakeAttributes", "registerGoals", "addAdditionalSaveData", "readAdditionalSaveData"},
+            "EntityGuster$MeleeGoal": None,
+            "EntityMimicOctopus": {"getStateForItem", "registerGoals", "getVisibilityPercent",
+                                  "hasGuardianLaser", "getGuardianLaser", "creeperExplode",
+                                  "defineSynchedData", "addAdditionalSaveData", "readAdditionalSaveData",
+                                  "isTargetBlocked", "setMimicState"},
+            "EntityMimicOctopus$AIAttack": None, "EntityMimicOctopus$AIMimicNearbyMobs": None,
+            "EntityMimicOctopus$AIFlee": None, "EntityMimicOctopus$MimicState": None,
+            "EntityMimicube": {"hurt", "isBlocking", "fireArrow", "attackEntityWithRangedAttackTrident",
+                               "getEquipmentDropChance", "shouldShoot", "bakeAttributes", "registerGoals"},
+            "EntityRockyRoller": {"tick", "earthquake", "handleRoll", "launch", "hurt", "isInvulnerableTo",
+                                 "canPassThrough", "collide", "bakeAttributes", "causeFallDamage", "defineSynchedData"},
+            "EntitySkreecher": {"dampensVibrations", "addAdditionalSaveData", "readAdditionalSaveData",
+                               "getDefaultDimensions", "defineSynchedData", "bakeAttributes"},
+        },
+    }
+    evidence = {group: gap_snapshot(old, "2.1.13", javap, methods, set(), set())
+                for group, methods in groups.items()}
+    resource_names = ("banana_peel", "capsid", "gustmaker", "sculk_boomer", "echolocator",
+                      "endolocator", "falconry_glove", "ghostly_pickaxe", "skelewag_sword",
+                      "straddleboard", "centipede_leggings", "flying_fish_boots",
+                      "froststalker_helmet", "roadrunner_boots", "rocky_chestplate",
+                      "moose_headgear", "unsettling_kimono", "tarantula_hawk_elytra",
+                      "mimicream", "ignores_kimono", "enderiophage_rocket")
+    with ZipFile(old) as archive:
+        resources = {}
+        for path in sorted(archive.namelist()):
+            if (path.startswith("data/alexsmobs/") and path.endswith(".json")
+                    and any(name in path for name in resource_names)):
+                raw = archive.read(path)
+                resources[path] = {"sha256": digest(raw), "data": json.loads(raw)}
+    write_residual({"scope": "INTEROPERABILITY_REMAINING_NATIVE_BOUNDARIES",
+                    "groups": evidence, "resources": resources, "universe_closed": False,
+                    "new_certificates": 0, "mutation": "NO_MUTATION", "physical_qa": "NOT_TESTED"}, output)
+
+
+def host_final_pass(server, srg, universal, javap, output, followup=False):
     pins = [(server, 5675624, "1808fab692dc44b2d474295d1cdd9f1fe8a7dceab4f594210873646fafdf1359"),
             (srg, 14246609, "26ca9c40d7e1681190b428583c38816852218e78df3f8bdb60a59a78503aec71"),
             (universal, 3551255, "1f9cc68fe9ec0416475d34ce76e95a696b9721d5d338168563dab0632c3d2956")]
@@ -909,6 +978,21 @@ def host_final_pass(server, srg, universal, javap, output):
         p+"entity/projectile/Projectile": {"hitTargetOrDeflectSelf", "onHit", "canHitEntity", "deflect"},
         p+"item/component/Fireworks": {"<init>", "explosions", "flightDuration"},
     }
+    if followup:
+        selectors = {
+            p+"entity/projectile/FireworkRocketEntity": {"<init>", "defineSynchedData", "tick"},
+            p+"entity/projectile/ProjectileUtil": {"getHitResultOnMoveVector", "getHitResult", "getEntityHitResult"},
+            p+"entity/LivingEntity": {"isBlocking", "isDamageSourceBlocked", "hurtCurrentlyUsedShield",
+                                     "updateFallFlying", "travel", "setPose"},
+            p+"entity/player/Player": {"attack", "hurtCurrentlyUsedShield", "isBlocking"},
+            p+"item/ItemStack": {"getDamageValue", "getMaxDamage", "isDamageableItem", "hurtAndBreak",
+                                "copy", "get", "getOrDefault"},
+            p+"entity/player/Inventory": {"add", "getFreeSlot"},
+            p+"entity/monster/warden/Warden": {"increaseAngerAt"},
+            p+"item/ArmorItem": {"<init>", "use"},
+            "net/neoforged/neoforge/common/ItemAbilities": {"<clinit>"},
+            "net/neoforged/neoforge/common/extensions/IItemExtension": {"canElytraFly", "elytraFlightTick", "damageItem"},
+        }
     records = {}
     with ZipFile(server) as overlay, ZipFile(srg) as base, ZipFile(universal) as neo:
         for owner, selected in selectors.items():
@@ -949,9 +1033,18 @@ def main():
     p.add_argument("--host-server", type=Path)
     p.add_argument("--host-srg", type=Path)
     p.add_argument("--interoperability-output", type=Path)
+    p.add_argument("--interoperability-followup-output", type=Path)
+    p.add_argument("--host-followup-output", type=Path)
     p.add_argument("--host-final-output", type=Path)
     p.add_argument("--host-universal", type=Path)
     args = p.parse_args()
+    if args.interoperability_followup_output:
+        interoperability_followup_pass(args.old, args.javap, args.interoperability_followup_output)
+        return
+    if args.host_followup_output:
+        require(all(x is not None for x in (args.host_server,args.host_srg,args.host_universal)), "host paths required")
+        host_final_pass(args.host_server,args.host_srg,args.host_universal,args.javap,args.host_followup_output,followup=True)
+        return
     if args.interoperability_output:
         interoperability_pass(args.old, args.javap, args.interoperability_output)
         return
