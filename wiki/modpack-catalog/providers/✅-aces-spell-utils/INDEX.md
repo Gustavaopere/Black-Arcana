@@ -148,7 +148,7 @@
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
 | ✅ | Attachments | 1/1 (100.0%) | 1 | [Abrir índice](attachments/INDEX.md) |
-| ✅ | Attributes | 19/19 (100.0%) | 18 | [Abrir índice](attributes/INDEX.md) |
+| ✅ | Attributes | 19/19 (100.0%) | 19 | [Abrir índice](attributes/INDEX.md) |
 | ✅ | Config | 5/5 (100.0%) | 5 | [Abrir índice](config/INDEX.md) |
 | ✅ | Damage Types | 3/3 (100.0%) | 3 | [Abrir índice](damage-types/INDEX.md) |
 | ✅ | Examples | 28/28 (100.0%) | 28 | [Abrir índice](examples/INDEX.md) |

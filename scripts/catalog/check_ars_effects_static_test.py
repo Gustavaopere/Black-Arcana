@@ -11,7 +11,7 @@ import json
 import unittest
 from pathlib import Path
 
-from check_perk_ready_indexes import inventory as catalog_inventory
+from check_perk_ready_indexes import inventory as catalog_inventory, mod_certified
 
 REPO = Path(__file__).resolve().parents[2]
 ARS = REPO / "wiki/modpack-catalog/providers/✅-ars-nouveau"
@@ -118,8 +118,13 @@ CASES = {
 class StaticContractTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.cert = json.loads(MANIFEST.read_text(encoding="utf-8"))["objects"]
-        cls.candidate_count = len(catalog_inventory()[2])
+        cls.ledger = json.loads(MANIFEST.read_text(encoding="utf-8"))
+        cls.cert = cls.ledger["objects"]
+        _, cls.mods, cls.cards = catalog_inventory()
+        cls.candidate_count = len(cls.cards)
+        cls.closed_provider_count = sum(
+            mod_certified(mod, cls.cards, cls.ledger) for mod in cls.mods
+        )
         cls.index = (ARS / "glyphs/effects/INDEX.md").read_text(encoding="utf-8")
         cls.root_index = (REPO / "wiki/modpack-catalog/providers/INDEX.md").read_text(
             encoding="utf-8"
@@ -189,7 +194,16 @@ class StaticContractTests(unittest.TestCase):
             f"Fichas com contrato técnico estático certificado: {len(self.cert)}/{self.candidate_count}.",
             self.root_index,
         )
-        self.assertIn("Mods com escopo integral certificado: 0/164.", self.root_index)
+        # Global closure can advance independently of these historical Ars batches.
+        self.assertIn(
+            f"Mods com escopo integral certificado: {self.closed_provider_count}/{len(self.mods)}.",
+            self.root_index,
+        )
+        # These Effect dossiers alone are not evidence of a provider-wide closure.
+        if not self.ledger["providers"].get(ARS.name, {}).get("universe_closed"):
+            self.assertFalse(mod_certified(ARS, self.cards, self.ledger))
+            self.assertIn("Homologação integral para perks:** ⚠️",
+                          (ARS / "INDEX.md").read_text(encoding="utf8"))
         self.assertGreaterEqual(len(self.cert), 53)
 
     def test_dossier_avoids_unproved_runtime_claims(self):
@@ -473,7 +487,16 @@ class StaticContractTests(unittest.TestCase):
         self.assertIn(f"{ars_done}/138.", (ARS / "INDEX.md").read_text(
             encoding="utf8"))
         self.assertIn(f"{len(self.cert)}/{self.candidate_count}.", self.root_index)
-        self.assertIn("0/164.", self.root_index)
+        # Global closure can advance independently of these historical Ars batches.
+        self.assertIn(
+            f"Mods com escopo integral certificado: {self.closed_provider_count}/{len(self.mods)}.",
+            self.root_index,
+        )
+        # These Effect dossiers alone are not evidence of a provider-wide closure.
+        if not self.ledger["providers"].get(ARS.name, {}).get("universe_closed"):
+            self.assertFalse(mod_certified(ARS, self.cards, self.ledger))
+            self.assertIn("Homologação integral para perks:** ⚠️",
+                          (ARS / "INDEX.md").read_text(encoding="utf8"))
         for slug in ("exchange", "crush", "smelt", "craft"):
             name = slug.replace("-", " ").title()
             self.assertIn(f"| ✅ | {name} |", self.index)
@@ -570,7 +593,16 @@ class StaticContractTests(unittest.TestCase):
         self.assertIn(f"{ars_done}/138.", (ARS / "INDEX.md").read_text(
             encoding="utf8"))
         self.assertIn(f"{len(self.cert)}/{self.candidate_count}.", self.root_index)
-        self.assertIn("0/164.", self.root_index)
+        # Global closure can advance independently of these historical Ars batches.
+        self.assertIn(
+            f"Mods com escopo integral certificado: {self.closed_provider_count}/{len(self.mods)}.",
+            self.root_index,
+        )
+        # These Effect dossiers alone are not evidence of a provider-wide closure.
+        if not self.ledger["providers"].get(ARS.name, {}).get("universe_closed"):
+            self.assertFalse(mod_certified(ARS, self.cards, self.ledger))
+            self.assertIn("Homologação integral para perks:** ⚠️",
+                          (ARS / "INDEX.md").read_text(encoding="utf8"))
 
 
     def test_mageblock_tile_age_and_amplify_permanent_are_distinct(self):
