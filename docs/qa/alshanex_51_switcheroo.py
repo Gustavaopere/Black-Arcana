@@ -364,7 +364,7 @@ def next_contract_discovery(args):
                     if not body:
                         continue
                     symbols = ' '.join(v[2] for v in body.values())
-                    if is_pet and name not in {'getPreferredPowerAttribute', 'registerGoals', 'prepareAttributes', 'mobInteract', 'tick', 'aiStep', 'hurt', 'die', 'customServerAiStep', 'applyFrostWalkerEffect', 'playMusic', 'addAdditionalSaveData', 'readAdditionalSaveData'} and not name.startswith('lambda$tick
+                    if is_pet and name not in {'getPreferredPowerAttribute', 'registerGoals', 'prepareAttributes', 'mobInteract', 'tick', 'aiStep', 'hurt', 'die', 'customServerAiStep', 'applyFrostWalkerEffect', 'playMusic', 'addAdditionalSaveData', 'readAdditionalSaveData'} and not name.startswith('lambda$tick$') and not consumer_re.search(name + ' ' + symbols):
                         continue
                     if is_curio or is_trinket_base:
                         if re.search(r'(?i)(hover|tooltip|render|texture|animation|model)', name):
@@ -431,129 +431,6 @@ def next_contract_discovery(args):
                         continue
                     raw = archive.read(path)
                     if not re.search(rb'(?:trinket|healing_curio|statue_curio|invisibility_curio|evasion_curio|cracked_hourglass|poison_vial|broken_shield|life_gem|rusty_helmet|strange_mushroom|tiny_totem|pandora_box|monocle|familiar_idol|magic_power_tier_1|magic_resist_tier_1|armor_plate|life_fruit|memory_fragment|crystal_berry|mysterious_orb)', raw):
-                        continue
-                    print('ALSHANEX_51_LOOT ' + json.dumps({'path': path, 'sha256': hashlib.sha256(raw).hexdigest(),
-                        'data': json.loads(raw, object_pairs_hook=unique_pairs)}, separators=(',', ':')))
-
-
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    for name in ('alshanex', 'irons', 'familiarslib'):
-        parser.add_argument('--' + name, type=Path, required=True)
-    parser.add_argument('--javap', default='javap')
-    mode = parser.add_mutually_exclusive_group(required=True)
-    mode.add_argument('--verify', action='store_true')
-    mode.add_argument('--output', type=Path)
-    args = parser.parse_args()
-    current = {
-        'alshanex': audit_jar(args.alshanex, PUBLISHER, args.javap, BASE, PROVIDER_METHODS,
-                             (STATION_TAG, BOOK_RECIPE, BOOK_TAG, TRINKET_TAG, LANGUAGE)),
-        'irons': audit_jar(args.irons, IRONS, args.javap, IRON_PREFIX, IRON_SWITCHEROO, ()),
-        'familiarslib': audit_jar(args.familiarslib, LIBRARY, args.javap, LIB_PREFIX, LIB_METHODS, ()),
-    }
-    result = canonical({
-        'schema_version': 1, 'spell_id': ID, 'alshanex_version': '5.1', 'irons_version': '3.16.4',
-        'familiarslib_version': '2.1', 'artifact_identity': 'EXACT_PUBLISHER_ONLY',
-        'installed_artifact_identity': 'NOT_VERIFIED', 'claim_scope': 'STATIC_TECHNICAL_CATALOG_ONLY',
-        'mutating_hook': 'NOT_VERIFIED', 'physical_qa': 'NOT_TESTED', 'perk_certification': 'NOT_CERTIFIED',
-        'mutation': 'NO_MUTATION', 'provider_universe_closed': False, **current,
-        'provider_bytecode': scoped_bytecode(args.alshanex, args.javap, BASE, {}, PROVIDER_BINDINGS),
-        'host_bytecode': scoped_bytecode(args.irons, args.javap, IRON_PREFIX,
-                                         IRON_SWITCHEROO_OVERLOADS, IRON_SWITCHEROO_BINDINGS),
-        'library_bytecode': scoped_bytecode(args.familiarslib, args.javap, LIB_PREFIX, {}, LIB_BINDINGS),
-        'acquisition': acquisition(args.alshanex, current),
-    })
-    if args.verify:
-        require(result == SEAL.read_text(encoding='utf-8'), 'Switcheroo 5.1 seal drift')
-    else:
-        args.output.write_text(result, encoding='utf-8')
-    print('PASS: Switcheroo publisher 5.1 aim, owner resolution, teleport lifecycle and familiar spellbook')
-    if args.verify:
-        # Reuse the verified publisher download; metadata only, no class bodies or assets.
-        # This inventory does not confer any certificate or alter the existing seal.
-        with zipfile.ZipFile(args.alshanex) as archive:
-            names = sorted(archive.namelist())
-        print('ALSHANEX_51_DISCOVERY_BEGIN')
-        for name in names:
-            if (name.startswith(BASE) and name.endswith('.class')
-                    and not any(part in name.lower().split('/') for part in ('client', 'renderer', 'render', 'model', 'models'))):
-                print('class ' + name)
-            elif name.startswith('data/alshanex_familiars/') and name.endswith('.json'):
-                print('resource ' + name)
-        print('ALSHANEX_51_DISCOVERY_END')
-        equipment_discovery(args)
-        next_contract_discovery(args)
-
-
-if __name__ == '__main__':
-    main()
-) and not consumer_re.search(name + ' ' + symbols):
-                        continue
-                    if is_curio or is_trinket_base:
-                        if re.search(r'(?i)(hover|tooltip|render|texture|animation|model)', name):
-                            continue
-                    if label == 'library' and rel == 'entity/AbstractSpellCastingPet' and not re.match(
-                            r'^(get|set)(ArmorStacks|HealthStacks|EnragedStacks|IsBlocking|PreferredPowerAttribute)$', name) and not consumer_re.search(name + ' ' + symbols):
-                        continue
-                    if label == 'library' and rel.startswith('util/consumables/') and not re.match(
-                            r'^(get|set|apply|load|save|handle|can|update|<clinit>|<init>)', name):
-                        continue
-                    if label == 'host':
-                        if not (is_host_effect or rel in {'entity/mobs/goals/WizardAttackGoal','entity/mobs/goals/WarlockAttackGoal','api/spells/SchoolType','item/weapons/StaffItem','api/item/weapons/ExtendedSwordItem'} or (rel == 'capabilities/magic/MagicManager' and name == 'tick') or re.search(r'(?i)(cooldown|attribute|mana|evasion)', name)
-                                or consumer_re.search(name + ' ' + symbols)
-                                or 'COOLDOWN_REDUCTION' in symbols):
-                            continue
-                    if is_lib_consumer and not named and not ('getFamiliarsResist' in symbols or consumer_re.search(name + ' ' + symbols)):
-                        continue
-                    if label == 'provider' and rel in {'registry/EntityRegistry','registry/ArmorMaterialRegistry'} and name != '<clinit>' and not name.startswith('lambda$'):
-                        continue
-                    if label == 'provider' and rel == 'registry/ItemRegistry' and name != '<clinit>' and not name.startswith('lambda$static$'):
-                        continue
-                    if label == 'provider' and rel == 'util/familiars/AlshanexFamiliarManager' and not re.search(r'(?i)(automator|automation|lambda)', name):
-                        continue
-                    if label == 'provider' and rel == 'AlshanexFamiliarsMod' and name != 'isTunesNTomesInstalled':
-                        continue
-                    anchors, bindings = [], []
-                    for off, (op, arg, sym) in body.items():
-                        if op.startswith(('invoke', 'getfield', 'putfield', 'getstatic', 'putstatic')):
-                            anchors.append([off, op, sym])
-                            if op == 'invokedynamic':
-                                cp = CP_OPERAND.fullmatch(arg)
-                                if cp and reader.pool[int(cp[1])][0] == 18:
-                                    _, bi, _ = reader.resolve(int(cp[1]))
-                                    bindings.append([off, reader.attributes['bootstrap_methods'][bi]])
-                        elif (op.startswith(('iconst_', 'lconst_', 'fconst_', 'dconst_', 'if', 'fload', 'iload'))
-                              or op in {'bipush','sipush','iadd','isub','imul','idiv','fadd','fsub',
-                                        'fmul','fdiv','dadd','dsub','dmul','ddiv','i2d','i2f','d2i',
-                                        'f2i','f2d','d2f','goto','checkcast','instanceof','irem',
-                                        'lrem','frem','drem','iinc','dneg','ineg','pop','iastore','fastore','iaload','faload','newarray','anewarray','arraylength','tableswitch','lookupswitch'}
-                              or (op.startswith('ldc') and re.match(r'(int|float|double|long|String) ', sym))):
-                            anchors.append([off, op, sym if sym else arg])
-                    print('ALSHANEX_51_NEXT ' + json.dumps({
-                        'owner': owner, 'superclass': reader.parent, 'class_sha256': hashlib.sha256(raw).hexdigest(),
-                        'method': name, 'descriptor': m['descriptor'], 'code_sha256': m.get('code_sha256'),
-                        'anchors': anchors, 'bindings': bindings}, ensure_ascii=True, separators=(',', ':')))
-            if label == 'provider':
-                for path in paths:
-                    if not path.startswith('data/alshanex_familiars/recipe/') or not path.endswith('.json'):
-                        continue
-                    if '/ritual_recipes/' in path:
-                        continue
-                    raw = archive.read(path)
-                    print('ALSHANEX_51_NEXT_RECIPE ' + json.dumps({
-                        'path': path, 'sha256': hashlib.sha256(raw).hexdigest(),
-                        'data': json.loads(raw, object_pairs_hook=unique_pairs)}, separators=(',', ':')))
-                for path in paths:
-                    if not path.endswith('.json'):
-                        continue
-                    if path.startswith('data/alshanex_familiars/loot_modifiers/') or path == 'data/neoforge/loot_modifiers/global_loot_modifiers.json' or (path.startswith('data/alshanex_familiars/tags/') and ('structure' in path or 'spell' in path)) or (path.startswith('data/alshanex_familiars/advancement/') and ('anthropologist' in path or 'revival' in path)):
-                        raw = archive.read(path)
-                        print('ALSHANEX_51_RESOURCE ' + json.dumps({'path': path, 'sha256': hashlib.sha256(raw).hexdigest(), 'data': json.loads(raw, object_pairs_hook=unique_pairs)}, separators=(',', ':')))
-                        continue
-                    if not path.startswith('data/alshanex_familiars/loot_table/'):
-                        continue
-                    raw = archive.read(path)
-                    if not re.search(rb'(?:trinket|healing_curio|statue_curio|invisibility_curio|evasion_curio|cracked_hourglass|poison_vial|broken_shield|life_gem|rusty_helmet|strange_mushroom|tiny_totem|pandora_box|monocle|familiar_idol|magic_power_tier_1|magic_resist_tier_1|armor_plate|life_fruit)', raw):
                         continue
                     print('ALSHANEX_51_LOOT ' + json.dumps({'path': path, 'sha256': hashlib.sha256(raw).hexdigest(),
                         'data': json.loads(raw, object_pairs_hook=unique_pairs)}, separators=(',', ':')))

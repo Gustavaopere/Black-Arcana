@@ -13406,7 +13406,7 @@
         },
         "targeting": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/magic-power-tier-1.md",
-          "reason": "Familiar do dono."
+          "reason": "AbstractSpellCastingPet.mobInteract verifica vínculo de dono; alvo é familiar elegível, não o jogador."
         },
         "costs": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/magic-power-tier-1.md",
