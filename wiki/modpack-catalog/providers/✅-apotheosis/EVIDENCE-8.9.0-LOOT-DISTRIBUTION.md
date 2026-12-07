@@ -2,7 +2,7 @@
 
 ## Escopo e revisão
 
-Quatro raízes semânticas adicionais: conversão de loot existente, injeção de equipamento, injeção de gemas em tabelas e recompensa de gemas por morte (dois modificadores associados, um contrato). Recorte 231→235; quatro contratos estáticos após confirmação documental da condição vanilla; posteriormente 3 raízes adicionais de entrada/função de loot explícita (235→238). Não duplicar os sigilos de aprimoramento/reforja, as raridades/gemas/afixos ou o dispatcher code_hook. Não é universo integral. Prova por fonte release 7dd7cec26830074f1745529eb8f1f533092733d0 e identidade física prévia [8.9.0](EVIDENCE-8.9.0-PHYSICAL-DRIFT.md); modlist publicada e dossiê #030 indicam 8.8.0. Nenhum novo javap ou QA. Os 96 recursos de affix_loot_entries do inventário físico são parâmetros/pools de equipamentos, não 96 novas habilidades; a enumeração e eventuais efeitos independentes ainda devem ser triados.
+Quatro raízes semânticas adicionais: conversão de loot existente, injeção de equipamento, injeção de gemas em tabelas e recompensa de gemas por morte (dois modificadores associados, um contrato). Recorte 231→235; quatro contratos estáticos após confirmação documental da condição vanilla; posteriormente 3 raízes adicionais de entrada/função de loot explícita (235→238). Não duplicar os sigilos de aprimoramento/reforja, as raridades/gemas/afixos ou o dispatcher code_hook. Não é universo integral. Prova por fonte release 7dd7cec26830074f1745529eb8f1f533092733d0 e identidade física prévia [8.9.0](EVIDENCE-8.9.0-PHYSICAL-DRIFT.md); modlist publicada e dossiê #030 indicam 8.8.0. Nenhum novo javap ou QA. Os 96 recursos de affix_loot_entries são parâmetros/pools de equipamentos, não 96 novas habilidades. [Roster, grupos de pesos e consumidores stock](EVIDENCE-8.9.0-AFFIX-LOOT-POOLS.md) delimita 50 vanilla e 46 Twilight condicionais.
 
 ## Contexto, filtros e ordem
 
@@ -63,7 +63,7 @@ Fixar a revisão upstream acima, executar git show <revision>:<path> e git rev-p
 
 ## Próximas fronteiras
 
-Triar pool de 96 affix_loot_entries e eventuais rotas independentes de invocação. Não presumir equivalência de versão ou configs/datapacks ativos. NO_MUTATION, fail-closed, NOT_VERIFIED, NOT_TESTED.
+Pool de 96 affix_loot_entries triado como dados parametrizadores (ver dossiê específico); eventuais rotas independentes de invocação ainda devem ser triadas. Não presumir equivalência de versão ou configs/datapacks ativos. NO_MUTATION, fail-closed, NOT_VERIFIED, NOT_TESTED.
 
 ## Condição host e loot explícito — complemento
 

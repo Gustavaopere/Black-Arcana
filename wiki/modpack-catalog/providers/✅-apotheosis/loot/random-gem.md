@@ -21,4 +21,6 @@ Autoridade de loot do host/provider; não é cast, ataque, aura, projétil ou ri
 
 ## Validação e limites
 
+[Inventário de pools e consumidores stock](../EVIDENCE-8.9.0-AFFIX-LOOT-POOLS.md): recursos, pesos e referências de loot tables do provider. Instalação/overrides não presumidos.
+
 Fonte, blobs e cadeia de reprodução no [dossiê](../EVIDENCE-8.9.0-LOOT-DISTRIBUTION.md). `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`, `NOT_VERIFIED`, `NOT_TESTED`. Sem nova paridade binária, configuração instalada, QA física ou universo integral certificado.

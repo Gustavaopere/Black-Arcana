@@ -270,8 +270,8 @@
 | ✅ | Elites | 4/4 (100.0%) | 4 | [Abrir índice](elites/INDEX.md) |
 | ⚠️ | Gems | 21/23 (91.3%) | 21 | [Abrir índice](gems/INDEX.md) |
 | ⚠️ | Invaders | 23/31 (74.2%) | 23 | [Abrir índice](invaders/INDEX.md) |
-| ✅ | Loot | 7/7 (100.0%) | 7 | [Abrir índice](loot/INDEX.md) |
 | ✅ | Items | 27/27 (100.0%) | 27 | [Abrir índice](items/INDEX.md) |
+| ✅ | Loot | 7/7 (100.0%) | 7 | [Abrir índice](loot/INDEX.md) |
 | ✅ | Rarities | 5/5 (100.0%) | 5 | [Abrir índice](rarities/INDEX.md) |
 | ✅ | Rogue Spawners | 9/9 (100.0%) | 9 | [Abrir índice](rogue-spawners/INDEX.md) |
 | ✅ | Tier Augments | 27/27 (100.0%) | 27 | [Abrir índice](tier-augments/INDEX.md) |
