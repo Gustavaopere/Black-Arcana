@@ -315,3 +315,7 @@ NO_MUTATION. Base considerada main bbb2d2d99503dfd5dd4ac90088e62434b441f266, par
 - items/mimicream.md
 
 Projeções exatas do artifact 16021416851/CI 47728885449, hashes acima; material novo individualizado nas fichas. Mantidos 37/62 N2 certificados na branch; nenhuma promoção por evidência incompleta. Próximo lote: blocos, entidades e equipamentos remanescentes.
+
+### Lote de blocos
+
+Capsid, Gustmaker e Sculk Boomer aprofundados a partir de artifact 16021416851. Contratos parciais preservados; parâmetros, gates, consumidor e persistência registrados. Nenhum incremento artificial no ledger. 37/62.
