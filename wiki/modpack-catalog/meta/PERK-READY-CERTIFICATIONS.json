@@ -17684,6 +17684,51 @@
         }
       }
     },
+    "✅-alshanex-familiars/systems/frostling-frost-protection.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/frostling-frost-protection.md",
+          "reason": "Publisher SHA-exato; produtor FrostlingPetEntity.tick()V, tickCount % 8 == 0."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/frostling-frost-protection.md",
+          "reason": "A cada oito ticks, se summoner não nulo e horizontalDistanceSqr <400 (distância horizontal <20), remove CHILLED se presente, chama applyFrostWalkerEffect, seta frozen ticks=0 e isInPowderSnow=false. O pet também remove CHILLED, seta frozen ticks=0 e aplica Frost Walker; não chama setIsInPowderSnow no pet nesse corpo. `applyFrostWalkerEffect(LivingEntity)V`: exige onGround, percorre 5×5 posições sob blockPosition do alvo (x/z -2..2, y=-1), filtra closerToCenterThan(position,2.0), WATER com LiquidBlock.LEVEL=0, bloco acima vazio, FROSTED_ICE.canSurvive e Level.isUnobstructed com CollisionContext.empty. Solicita setBlockAndUpdate, ignora retorno, agenda tick de FROSTED_ICE com Mth.nextInt(random,60,120) @198–201. O delay é de atualização agendada, não promessa de derretimento exato."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/frostling-frost-protection.md",
+          "reason": "A cada oito ticks, se summoner não nulo e horizontalDistanceSqr <400 (distância horizontal <20), remove CHILLED se presente, chama applyFrostWalkerEffect, seta frozen ticks=0 e isInPowderSnow=false. O pet também remove CHILLED, seta frozen ticks=0 e aplica Frost Walker; não chama setIsInPowderSnow no pet nesse corpo. `applyFrostWalkerEffect(LivingEntity)V`: exige onGround, percorre 5×5 posições sob blockPosition do alvo (x/z -2..2, y=-1), filtra closerToCenterThan(position,2.0), WATER com LiquidBlock.LEVEL=0, bloco acima vazio, FROSTED_ICE.canSurvive e Level.isUnobstructed com CollisionContext.empty. Solicita setBlockAndUpdate, ignora retorno, agenda tick de FROSTED_ICE com Mth.nextInt(random,60,120) @198–201. O delay é de atualização agendada, não promessa de derretimento exato."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/frostling-frost-protection.md",
+          "reason": "A cada oito ticks, se summoner não nulo e horizontalDistanceSqr <400 (distância horizontal <20), remove CHILLED se presente, chama applyFrostWalkerEffect, seta frozen ticks=0 e isInPowderSnow=false. O pet também remove CHILLED, seta frozen ticks=0 e aplica Frost Walker; não chama setIsInPowderSnow no pet nesse corpo. `applyFrostWalkerEffect(LivingEntity)V`: exige onGround, percorre 5×5 posições sob blockPosition do alvo (x/z -2..2, y=-1), filtra closerToCenterThan(position,2.0), WATER com LiquidBlock.LEVEL=0, bloco acima vazio, FROSTED_ICE.canSurvive e Level.isUnobstructed com CollisionContext.empty. Solicita setBlockAndUpdate, ignora retorno, agenda tick de FROSTED_ICE com Mth.nextInt(random,60,120) @198–201. O delay é de atualização agendada, não promessa de derretimento exato."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/frostling-frost-protection.md",
+          "reason": "Nenhum débito de mana/item. Não há guarda explícita isClientSide nessa cadeia. A execução de mutação e sobrevivência do gelo é responsabilidade do level/vanilla; não assumir equivalência completa ao encantamento ou imunidade absoluta."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/frostling-frost-protection.md",
+          "reason": "Autoridade nativa do provider/host; NO_MUTATION, sem homologação física ou atribuição automática de Mastery."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/frostling-frost-protection.md",
+          "reason": "Replay 47891099803, job 146881264135, success; métodos, descritores, hashes, offsets e bindings identificados."
+        }
+      }
+    },
     "✅-alshanex-familiars/systems/illusionist-owner-invisibility.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
@@ -17725,6 +17770,51 @@
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/illusionist-owner-invisibility.md",
           "reason": "Replay SHA-exato 47708945519/job 146269860523 aprovado, localizadores individuais e hashes do provider/host."
+        }
+      }
+    },
+    "✅-alshanex-familiars/systems/mage-thunderstrike.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/mage-thunderstrike.md",
+          "reason": "Publisher SHA-exato; produtor MagePetEntity.registerGoals()V, prioridade 10."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/mage-thunderstrike.md",
+          "reason": "`canUse`: exige referência de creeper ainda nula, movimento habilitado, pet não imóvel e `canExecuteGoalsInHouse()`. Consulta Creeper na AABB do pet inflada em 15 blocos; predicado exclui powered; mínimo por `Entity.distanceTo` (bindings @68 e @90). `canContinueToUse`: alvo vivo, não powered e autorização de goals na casa. `start` navega ao alvo a velocidade 1; `stop` limpa a referência. Em `tick`, distância <8, look 10/10; se alvo ainda não powered e level é ServerLevel, anima interação, cria LIGHTNING_BOLT, marca visualOnly=true e damage=0, posiciona nas coordenadas do creeper, solicita addFreshEntity (retorno descartado) e chama `Creeper.thunderHit(ServerLevel,LightningBolt)` diretamente @156. Se distância >=8, retoma navegação a velocidade 1. Não é ataque de magia de raio contra inimigos genéricos: é a solicitação nativa de eletrificação do creeper."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/mage-thunderstrike.md",
+          "reason": "`canUse`: exige referência de creeper ainda nula, movimento habilitado, pet não imóvel e `canExecuteGoalsInHouse()`. Consulta Creeper na AABB do pet inflada em 15 blocos; predicado exclui powered; mínimo por `Entity.distanceTo` (bindings @68 e @90). `canContinueToUse`: alvo vivo, não powered e autorização de goals na casa. `start` navega ao alvo a velocidade 1; `stop` limpa a referência. Em `tick`, distância <8, look 10/10; se alvo ainda não powered e level é ServerLevel, anima interação, cria LIGHTNING_BOLT, marca visualOnly=true e damage=0, posiciona nas coordenadas do creeper, solicita addFreshEntity (retorno descartado) e chama `Creeper.thunderHit(ServerLevel,LightningBolt)` diretamente @156. Se distância >=8, retoma navegação a velocidade 1. Não é ataque de magia de raio contra inimigos genéricos: é a solicitação nativa de eletrificação do creeper."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/mage-thunderstrike.md",
+          "reason": "`canUse`: exige referência de creeper ainda nula, movimento habilitado, pet não imóvel e `canExecuteGoalsInHouse()`. Consulta Creeper na AABB do pet inflada em 15 blocos; predicado exclui powered; mínimo por `Entity.distanceTo` (bindings @68 e @90). `canContinueToUse`: alvo vivo, não powered e autorização de goals na casa. `start` navega ao alvo a velocidade 1; `stop` limpa a referência. Em `tick`, distância <8, look 10/10; se alvo ainda não powered e level é ServerLevel, anima interação, cria LIGHTNING_BOLT, marca visualOnly=true e damage=0, posiciona nas coordenadas do creeper, solicita addFreshEntity (retorno descartado) e chama `Creeper.thunderHit(ServerLevel,LightningBolt)` diretamente @156. Se distância >=8, retoma navegação a velocidade 1. Não é ataque de magia de raio contra inimigos genéricos: é a solicitação nativa de eletrificação do creeper."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/mage-thunderstrike.md",
+          "reason": "Não há débito de mana, consumível, sorteio ou cooldown explícito nesse goal. O resultado de thunderHit e spawn pertence ao vanilla; nenhuma garantia de sucesso físico."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/mage-thunderstrike.md",
+          "reason": "Autoridade nativa do provider/host; NO_MUTATION, sem homologação física ou atribuição automática de Mastery."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/mage-thunderstrike.md",
+          "reason": "Replay 47891099803, job 146881264135, success; métodos, descritores, hashes, offsets e bindings identificados."
         }
       }
     },
@@ -17770,6 +17860,51 @@
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/necromancer-undead-chaos.md",
           "reason": "Replay 47891099803/job 146881264135 concluído com sucesso; localizadores, parâmetros e hashes na ficha."
+        }
+      }
+    },
+    "✅-alshanex-familiars/systems/necromancer-witherify.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/necromancer-witherify.md",
+          "reason": "Publisher SHA-exato; produtor NecromancerPetEntity.registerGoals()V, prioridade 10."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/necromancer-witherify.md",
+          "reason": "`canUse`: referência skeleton nula, movimento habilitado, não imóvel, canExecuteGoalsInHouse; consulta Skeleton em AABB do pet inflada em 15, exclui SummonedSkeleton do Iron’s e seleciona mínimo por Entity.distanceTo (bindings @76, @95). `canContinueToUse`: skeleton vivo e autorização da casa. Navegação speed 1 em start e enquanto distância >=3. Em tick, distância <3: look 10/10, anima interação, instancia WitherSkeleton, copia XYZ do skeleton, chama finalizeSpawn com ServerLevel, dificuldade local em getOnPos, MOB_SUMMONED e SpawnGroupData nulo. Solicita addFreshEntity @143, ignora retorno; partículas eldritch e remove original com DISCARDED @217. Não copia atributos, equipamentos ou dono explicitamente no corpo; não é aplicação de debuff Wither. stop limpa referência."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/necromancer-witherify.md",
+          "reason": "`canUse`: referência skeleton nula, movimento habilitado, não imóvel, canExecuteGoalsInHouse; consulta Skeleton em AABB do pet inflada em 15, exclui SummonedSkeleton do Iron’s e seleciona mínimo por Entity.distanceTo (bindings @76, @95). `canContinueToUse`: skeleton vivo e autorização da casa. Navegação speed 1 em start e enquanto distância >=3. Em tick, distância <3: look 10/10, anima interação, instancia WitherSkeleton, copia XYZ do skeleton, chama finalizeSpawn com ServerLevel, dificuldade local em getOnPos, MOB_SUMMONED e SpawnGroupData nulo. Solicita addFreshEntity @143, ignora retorno; partículas eldritch e remove original com DISCARDED @217. Não copia atributos, equipamentos ou dono explicitamente no corpo; não é aplicação de debuff Wither. stop limpa referência."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/necromancer-witherify.md",
+          "reason": "`canUse`: referência skeleton nula, movimento habilitado, não imóvel, canExecuteGoalsInHouse; consulta Skeleton em AABB do pet inflada em 15, exclui SummonedSkeleton do Iron’s e seleciona mínimo por Entity.distanceTo (bindings @76, @95). `canContinueToUse`: skeleton vivo e autorização da casa. Navegação speed 1 em start e enquanto distância >=3. Em tick, distância <3: look 10/10, anima interação, instancia WitherSkeleton, copia XYZ do skeleton, chama finalizeSpawn com ServerLevel, dificuldade local em getOnPos, MOB_SUMMONED e SpawnGroupData nulo. Solicita addFreshEntity @143, ignora retorno; partículas eldritch e remove original com DISCARDED @217. Não copia atributos, equipamentos ou dono explicitamente no corpo; não é aplicação de debuff Wither. stop limpa referência."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/necromancer-witherify.md",
+          "reason": "Nenhum débito explícito de mana/item, chance ou cooldown. A chamada de spawn não é transação atômica com a remoção; não garantir preservação do original se spawn rejeitado. O corpo faz cast a ServerLevel, não guarda explícita instanceof."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/necromancer-witherify.md",
+          "reason": "Autoridade nativa do provider/host; NO_MUTATION, sem homologação física ou atribuição automática de Mastery."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/necromancer-witherify.md",
+          "reason": "Replay 47891099803, job 146881264135, success; métodos, descritores, hashes, offsets e bindings identificados."
         }
       }
     },
@@ -17994,6 +18129,51 @@
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/scorcher-fire-retaliation.md",
           "reason": "Replay 47708945519/job 146269860523 aprovado, hash de classe e corpo JVM documentados."
+        }
+      }
+    },
+    "✅-alshanex-familiars/systems/summoner-sculk-shrieker.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/summoner-sculk-shrieker.md",
+          "reason": "Publisher SHA-exato; produtor SummonerPetEntity.registerGoals()V, prioridade 3; binding @20 aponta AbstractSpellCastingPet.getSummoner()LivingEntity; radius=10."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/summoner-sculk-shrieker.md",
+          "reason": "Construtor armazena controlador, supplier e radius, flags vazias. canUse exige supplier não nulo, pet apto a executar goals na casa, não stunned, pet e alvo vivos; canContinueToUse repete canUse e gate da casa. tick obtém blockPosition do summoner e varre offsets x,y,z de -10 a +10 inclusivos (21³=9261 posições, cubo, não esfera). No level do controlador, filtra Blocks.SCULK_SHRIEKER com SHRIEKING=true. Anima pet e solicita partículas firefly (50, UPWARD, argumentos 0.5,0,0) no level do alvo; chama Level.setBlock com SHRIEKING=false e flags 3 @186. Retorno descartado. Não altera CAN_SUMMON, não prova cancelamento de tick agendado, Warden ou warning tracker vanilla."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/summoner-sculk-shrieker.md",
+          "reason": "Construtor armazena controlador, supplier e radius, flags vazias. canUse exige supplier não nulo, pet apto a executar goals na casa, não stunned, pet e alvo vivos; canContinueToUse repete canUse e gate da casa. tick obtém blockPosition do summoner e varre offsets x,y,z de -10 a +10 inclusivos (21³=9261 posições, cubo, não esfera). No level do controlador, filtra Blocks.SCULK_SHRIEKER com SHRIEKING=true. Anima pet e solicita partículas firefly (50, UPWARD, argumentos 0.5,0,0) no level do alvo; chama Level.setBlock com SHRIEKING=false e flags 3 @186. Retorno descartado. Não altera CAN_SUMMON, não prova cancelamento de tick agendado, Warden ou warning tracker vanilla."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/summoner-sculk-shrieker.md",
+          "reason": "Construtor armazena controlador, supplier e radius, flags vazias. canUse exige supplier não nulo, pet apto a executar goals na casa, não stunned, pet e alvo vivos; canContinueToUse repete canUse e gate da casa. tick obtém blockPosition do summoner e varre offsets x,y,z de -10 a +10 inclusivos (21³=9261 posições, cubo, não esfera). No level do controlador, filtra Blocks.SCULK_SHRIEKER com SHRIEKING=true. Anima pet e solicita partículas firefly (50, UPWARD, argumentos 0.5,0,0) no level do alvo; chama Level.setBlock com SHRIEKING=false e flags 3 @186. Retorno descartado. Não altera CAN_SUMMON, não prova cancelamento de tick agendado, Warden ou warning tracker vanilla."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/summoner-sculk-shrieker.md",
+          "reason": "Não há mana, item ou cooldown próprio no corpo. Cadência de tick do Goal depende do scheduler; sem garantia de execução a cada tick de mundo. Nenhum bypass de proteção demonstrado; não atribuir supressão efetiva de Warden à simples tentativa."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/summoner-sculk-shrieker.md",
+          "reason": "Autoridade nativa do provider/host; NO_MUTATION, sem homologação física ou atribuição automática de Mastery."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/summoner-sculk-shrieker.md",
+          "reason": "Replay 47891099803, job 146881264135, success; métodos, descritores, hashes, offsets e bindings identificados."
         }
       }
     },

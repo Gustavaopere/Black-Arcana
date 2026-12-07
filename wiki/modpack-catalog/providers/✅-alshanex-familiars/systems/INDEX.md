@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 18/30.**
+**Fichas catalogadas (somente fichas detectadas): 22/30.**
 
-**Barra das fichas catalogadas:** `████████████░░░░░░░░ 60.0%`
+**Barra das fichas catalogadas:** `██████████████░░░░░░ 73.3%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 18/30.**
+**Homologadas para perks (somente fichas detectadas): 22/30.**
 
-**Barra dos contratos técnicos estáticos:** `████████████░░░░░░░░ 60.0%`
+**Barra dos contratos técnicos estáticos:** `██████████████░░░░░░ 73.3%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -33,14 +33,14 @@
 | ✅ | Enderman Teleport Suppression | [ficha/enderman-teleport-suppression.md](enderman-teleport-suppression.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiologist Attribute Sharing | [ficha/familiologist-attribute-sharing.md](familiologist-attribute-sharing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiologist Familiar Survival | [ficha/familiologist-familiar-survival.md](familiologist-familiar-survival.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Frostling Frost Protection | [ficha/frostling-frost-protection.md](frostling-frost-protection.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Frostling Frost Protection | [ficha/frostling-frost-protection.md](frostling-frost-protection.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Illusionist Decoy | [ficha/illusionist-decoy.md](illusionist-decoy.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Illusionist Item Stealing | [ficha/illusionist-item-stealing.md](illusionist-item-stealing.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Illusionist Owner Invisibility | [ficha/illusionist-owner-invisibility.md](illusionist-owner-invisibility.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Mage Charged Support | [ficha/mage-charged-support.md](mage-charged-support.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Mage Thunderstrike | [ficha/mage-thunderstrike.md](mage-thunderstrike.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mage Thunderstrike | [ficha/mage-thunderstrike.md](mage-thunderstrike.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Necromancer Undead Chaos | [ficha/necromancer-undead-chaos.md](necromancer-undead-chaos.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Necromancer Witherify | [ficha/necromancer-witherify.md](necromancer-witherify.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Necromancer Witherify | [ficha/necromancer-witherify.md](necromancer-witherify.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Plague Poison Cleansing | [ficha/plague-poison-cleansing.md](plague-poison-cleansing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Plague Poison Retaliation | [ficha/plague-poison-retaliation.md](plague-poison-retaliation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Plague Spider Aspect | [ficha/plague-spider-aspect.md](plague-spider-aspect.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -48,7 +48,7 @@
 | ✅ | Scorcher Fire Resistance | [ficha/scorcher-fire-resistance.md](scorcher-fire-resistance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Scorcher Fire Retaliation | [ficha/scorcher-fire-retaliation.md](scorcher-fire-retaliation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Scroll Reroll Station Operation | [ficha/scroll-reroll-station-operation.md](scroll-reroll-station-operation.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Summoner Sculk Shrieker | [ficha/summoner-sculk-shrieker.md](summoner-sculk-shrieker.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Summoner Sculk Shrieker | [ficha/summoner-sculk-shrieker.md](summoner-sculk-shrieker.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Summoner Vision Protection | [ficha/summoner-vision-protection.md](summoner-vision-protection.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
