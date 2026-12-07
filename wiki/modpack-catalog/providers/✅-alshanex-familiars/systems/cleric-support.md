@@ -36,3 +36,7 @@ FindSupportableTargetGoal usa TargetingConditions.forNonCombat, alcance 2×follo
 | WizardSupportGoal.doSpellAction | `087fe125603e445257e31c27795f07baf0ba0faac379359b9f1bc385e6c5a713` |
 
 [Replay exato aprovado](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47891099803/job/146881264135). Pendentes: predicado do Cleric, Utils.shouldHealEntity, lifecycle de suporte no pet. Não promover ainda.
+
+## Predicado e setter — replay 47897813014
+
+`ClericPetEntity.lambda$registerGoals$1(LivingEntity)Z` (corpo SHA-256 `827b193a13719580f411cbc5df9db9d928845feb608261b9b939ed5a32f9874c`) exige HP×1,6f < maxHP e tipo VILLAGE_ALLIES ou Player. `clericSetGoal(ServerPlayer)V` (`2698af14acc0d764c053b01a05dff2acfd2078d4cbf852165b3e2517152e00f4`) delega setSupportTarget; setter (`09217fdd38cc8512bbb3c2edf810aecbc28b5a80a7bf7aac158548b6c244d18e`) grava campo, getter (`127667cab82349a12c66401673d91d6233d4440cf7181362f1c0dcf85270e872`) lê. Utils.shouldHealEntity(Entity,Entity)Z (`62f126892867ec4bbe2b4f57c2588a9d7079d1f1e64f1f981a47e4ac07b96bb0`) aplica gates de neutralidade/raiva, identidade, tags, aliança, equipe e categoria; não substituir por teste simples de distância. O tick específico do Cleric não prova tick de supportTargetSelector; falta consumidor herdado e recursos dessas tags. [Replay aprovado](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47897813014/job/146905013251).

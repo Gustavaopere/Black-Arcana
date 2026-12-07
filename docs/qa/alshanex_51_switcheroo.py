@@ -329,10 +329,12 @@ def next_contract_discovery(args):
                   'capabilities/magic/MagicManager', 'api/magic/MagicData', 'effect/MagicMobEffect', 'effect/EchoingStrikesData',
                   'entity/spells/echoing_strikes/EchoingSword', 'entity/spells/echoing_strikes/EchoingArrowProjectile',
                   'api/util/Utils', 'registries/MobEffectRegistry', 'util/ModTags',
+                  'entity/spells/AbstractMagicProjectile', 'entity/spells/magic_arrow/MagicArrowProjectile',
+                  'entity/mobs/abstract_spell_casting_mob/AbstractSpellCastingMob',
                   'capabilities/magic/SyncedSpellData', 'entity/mobs/goals/WizardAttackGoal', 'api/spells/SchoolType',
                   'entity/mobs/goals/WarlockAttackGoal', 'entity/mobs/wizards/GenericAnimatedWarlockAttackGoal', 'entity/mobs/goals/WizardSupportGoal', 'entity/mobs/goals/FindSupportableTargetGoal', 'item/weapons/StaffItem', 'api/item/weapons/ExtendedSwordItem'}
     host_tokens = (b'COOLDOWN_REDUCTION', b'EVASION', b'TRUE_INVISIBILITY', b'OAKSKIN', b'MANA_REGEN', b'regenPlayerMana', b'HEARTSTOP', b'ECHOING_STRIKES', b'SPIDER_ASPECT', b'CHARGED')
-    lib_tokens = (b'getFamiliarsResist', b'getTrinket', b'getFamiliarTrinket', b'createAttackGoal', b'getOriginalQualityValues', b'canFamiliarBlock', b'getIsBlocking', b'AbstractFamiliarTotem', b'ShrinkingRecipe', b'getEnragedStacks', b'HEARTSTOP', b'SOUL_LINK', b'SELECTED_FAMILIARS', b'BLUEBERRY', b'crystal_berry', b'memory_fragment', b'MEMORY_FRAGMENT', b'MYSTERIOUS_ORB', b'mysterious_orb', b'updateMultiSelectionCurio', b'findAndClearAllMultiSelectionCurio', b'BERRY', b'FRAGMENTS', b'tickCooldown', b'handleFamiliarSummonPackage')
+    lib_tokens = (b'getFamiliarsResist', b'getTrinket', b'getFamiliarTrinket', b'createAttackGoal', b'getOriginalQualityValues', b'canFamiliarBlock', b'getIsBlocking', b'AbstractFamiliarTotem', b'ShrinkingRecipe', b'getEnragedStacks', b'HEARTSTOP', b'SOUL_LINK', b'SELECTED_FAMILIARS', b'BLUEBERRY', b'crystal_berry', b'memory_fragment', b'MEMORY_FRAGMENT', b'MYSTERIOUS_ORB', b'mysterious_orb', b'updateMultiSelectionCurio', b'findAndClearAllMultiSelectionCurio', b'BERRY', b'FRAGMENTS', b'tickCooldown', b'handleFamiliarSummonPackage', b'supportTargetSelector', b'clericSetGoal', b'spawnFamiliar')
     consumer_re = re.compile(r'(?i)(trinket|quality|createattackgoal|spellpower|spellresist|castspell|manaregen|mana_regen|evasion|oakskin|true_invisibility|trueinvisibility|regenplayermana|entitypowermultiplier|canfamiliarblock|getisblocking|abstractfamiliartotem|shrinkingrecipe)')
     for label, jar, prefix in (('provider', args.alshanex, BASE),
                                ('library', args.familiarslib, LIB_PREFIX),
@@ -350,13 +352,14 @@ def next_contract_discovery(args):
                 is_pet = label == 'provider' and re.fullmatch(r'entity/[^/$]+PetEntity', rel)
                 is_curio = label == 'provider' and re.fullmatch(r'item/curios/[^/$]+', rel)
                 is_trinket_base = label == 'library' and 'trinket' in rel.lower() and rel.startswith('item/')
-                is_host_effect = label == 'host' and bool(re.search(r'(?i)(evasion|oakskin|trueinvisibility|heartstop|echoingstrikes|spideraspect|charged)', rel))
+                is_host_effect = label == 'host' and bool(re.search(r'(?i)(evasion|oakskin|trueinvisibility|heartstop|echoingstrikes|spideraspect|chargeeffect|charged)', rel))
                 is_host_cooldown = (label == 'host' and not rel.startswith(('item/', 'datagen/'))
                                     and (is_host_effect or any(t in raw for t in host_tokens)))
                 is_lib_consumer = label == 'library' and any(t in raw for t in lib_tokens)
                 is_item_origin = label == 'provider' and not rel.startswith('datagen/') and any(t in raw for t in (b'MEMORY_FRAGMENT', b'MYSTERIOUS_ORB', b'BLUEBERRY', b'memory_fragment', b'mysterious_orb', b'crystal_berry', b'tickCooldown'))
                 named = (label == 'provider' and rel in provider_names
-                         or label == 'library' and rel in lib_names
+                         or label == 'provider' and rel.startswith('item/shards/')
+                         or label == 'library' and (rel in lib_names or rel.endswith('/AbstractRuneItem'))
                          or label == 'host' and rel in host_names)
                 if not (named or is_pet or is_curio or is_trinket_base or is_host_cooldown or is_lib_consumer or is_item_origin):
                     continue
@@ -382,13 +385,13 @@ def next_contract_discovery(args):
                         if re.search(r'(?i)(hover|tooltip|render|texture|animation|model)', name):
                             continue
                     if label == 'library' and rel == 'entity/AbstractSpellCastingPet' and not re.match(
-                            r'^(get|set)(ArmorStacks|HealthStacks|EnragedStacks|IsBlocking|PreferredPowerAttribute)$', name) and not consumer_re.search(name + ' ' + symbols) and not any(t.decode() in symbols for t in lib_tokens) and name not in {'mobInteract', 'interactAt'} and not name.startswith('lambda$mobInteract$'):
+                            r'^(get|set)(ArmorStacks|HealthStacks|EnragedStacks|IsBlocking|PreferredPowerAttribute)$', name) and not consumer_re.search(name + ' ' + symbols) and not any(t.decode() in symbols for t in lib_tokens) and name not in {'mobInteract', 'interactAt', 'prepareAttributes', 'tick', 'aiStep', 'customServerAiStep'} and not name.startswith('lambda$mobInteract$'):
                         continue
                     if label == 'library' and rel.startswith('util/consumables/') and not re.match(
                             r'^(get|set|apply|load|save|handle|can|update|<clinit>|<init>)', name):
                         continue
                     if label == 'host':
-                        if not (is_host_effect or rel in {'entity/mobs/goals/WizardAttackGoal','entity/mobs/goals/WarlockAttackGoal','entity/mobs/wizards/GenericAnimatedWarlockAttackGoal','entity/mobs/goals/WizardSupportGoal','entity/mobs/goals/FindSupportableTargetGoal','api/spells/SchoolType','item/weapons/StaffItem','api/item/weapons/ExtendedSwordItem'} or rel in {'effect/MagicMobEffect', 'effect/EchoingStrikesData', 'entity/spells/echoing_strikes/EchoingSword', 'entity/spells/echoing_strikes/EchoingArrowProjectile', 'util/ModTags'} or (rel == 'api/util/Utils' and name == 'shouldHealEntity') or (rel == 'registries/MobEffectRegistry' and (name.startswith('lambda$') or name == '<clinit>')) or (rel == 'capabilities/magic/SyncedSpellData' and re.search(r'(?i)heartstop', name)) or (rel == 'capabilities/magic/MagicManager' and name == 'tick') or re.search(r'(?i)(cooldown|attribute|mana|evasion)', name)
+                        if not (is_host_effect or rel in {'entity/mobs/goals/WizardAttackGoal','entity/mobs/goals/WarlockAttackGoal','entity/mobs/wizards/GenericAnimatedWarlockAttackGoal','entity/mobs/goals/WizardSupportGoal','entity/mobs/goals/FindSupportableTargetGoal','api/spells/SchoolType','item/weapons/StaffItem','api/item/weapons/ExtendedSwordItem'} or rel in {'effect/MagicMobEffect', 'effect/EchoingStrikesData', 'entity/spells/echoing_strikes/EchoingSword', 'entity/spells/echoing_strikes/EchoingArrowProjectile', 'util/ModTags'} or (rel in {'entity/spells/AbstractMagicProjectile', 'entity/spells/magic_arrow/MagicArrowProjectile'} and re.search(r'(?i)(canHitEntity|tick|onHit|consumeEntityImpact|homing|die|travel)', name)) or 'supportTargetSelector' in symbols or (rel == 'api/util/Utils' and name == 'shouldHealEntity') or (rel == 'registries/MobEffectRegistry' and (name.startswith('lambda$') or name == '<clinit>')) or (rel == 'capabilities/magic/SyncedSpellData' and re.search(r'(?i)heartstop', name)) or (rel == 'capabilities/magic/MagicManager' and name == 'tick') or re.search(r'(?i)(cooldown|attribute|mana|evasion)', name)
                                 or consumer_re.search(name + ' ' + symbols)
                                 or any(t.decode() in symbols for t in host_tokens)):
                             continue
@@ -429,12 +432,12 @@ def next_contract_discovery(args):
             for path in paths:
                 if path.endswith('.class'):
                     raw = archive.read(path)
-                    matches = [token.decode() for token in (b'tickCooldown', b'MYSTERIOUS_ORB', b'mysterious_orb') if token in raw]
+                    matches = [token.decode() for token in (b'tickCooldown', b'MYSTERIOUS_ORB', b'mysterious_orb', b'supportTargetSelector', b'clericSetGoal') if token in raw]
                     if matches:
                         print('ALSHANEX_51_REFERENCE ' + json.dumps({'archive': label, 'path': path, 'sha256': hashlib.sha256(raw).hexdigest(), 'tokens': matches}, separators=(',', ':')))
                 elif path.startswith('data/') and path.endswith('.json'):
                     raw = archive.read(path)
-                    if path.rsplit('/', 1)[-1] in {'crystal_berry.json', 'fragments.json', 'illusionist_steals.json', 'affected_by_spider_aspect.json', 'bypass_evasion.json', 'heartstop.json', 'pandora_box.json'} or b'mysterious_orb' in raw:
+                    if path.rsplit('/', 1)[-1] in {'crystal_berry.json', 'fragments.json', 'illusionist_steals.json', 'affected_by_spider_aspect.json', 'bypass_evasion.json', 'heartstop.json', 'pandora_box.json', 'village_allies.json', 'always_heal.json', 'familiar_shards.json'} or b'mysterious_orb' in raw:
                         print('ALSHANEX_51_RESOURCE ' + json.dumps({'archive': label, 'path': path, 'sha256': hashlib.sha256(raw).hexdigest(), 'data': json.loads(raw, object_pairs_hook=unique_pairs)}, separators=(',', ':')))
             if label == 'provider':
                 for path in paths:
