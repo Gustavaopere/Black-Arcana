@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 35/38.**
+**Fichas catalogadas (somente fichas detectadas): 35/62.**
 
-**Barra das fichas catalogadas:** `██████████████████░░ 92.1%`
+**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 56.5%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 35/38.**
+**Homologadas para perks (somente fichas detectadas): 35/62.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████████░░ 92.1%`
+**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 56.5%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -22,16 +22,26 @@
 |---|---|---|---|---|---|
 | ✅ | Blood Sprayer | [actions/blood-sprayer.md](actions/blood-sprayer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dimensional Carver Passage | [actions/dimensional-carver-passage.md](actions/dimensional-carver-passage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Echolocator | [actions/echolocator.md](actions/echolocator.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Enderiophage Rocket | [actions/enderiophage-rocket.md](actions/enderiophage-rocket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Endolocator | [actions/endolocator.md](actions/endolocator.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Falconry Glove | [actions/falconry-glove.md](actions/falconry-glove.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Ghostly Pickaxe | [actions/ghostly-pickaxe.md](actions/ghostly-pickaxe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Hemolymph Blaster | [actions/hemolymph-blaster.md](actions/hemolymph-blaster.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Item Transmutation | [actions/item-transmutation.md](actions/item-transmutation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Pocket Sand | [actions/pocket-sand.md](actions/pocket-sand.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Shield Of The Deep | [actions/shield-of-the-deep.md](actions/shield-of-the-deep.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Skelewag Sword | [actions/skelewag-sword.md](actions/skelewag-sword.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Squid Grapple | [actions/squid-grapple.md](actions/squid-grapple.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Stink Ray | [actions/stink-ray.md](actions/stink-ray.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Straddleboard | [actions/straddleboard.md](actions/straddleboard.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Tendon Whip | [actions/tendon-whip.md](actions/tendon-whip.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Vine Lasso | [actions/vine-lasso.md](actions/vine-lasso.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Void Worm Summoning | [actions/void-worm-summoning.md](actions/void-worm-summoning.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Banana Peel | [blocks/banana-peel.md](blocks/banana-peel.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Capsid | [blocks/capsid.md](blocks/capsid.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gustmaker | [blocks/gustmaker.md](blocks/gustmaker.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Sculk Boomer | [blocks/sculk-boomer.md](blocks/sculk-boomer.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Farseer | [damage-types/farseer.md](damage-types/farseer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Freddy | [damage-types/freddy.md](damage-types/freddy.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Bug Pheromones | [effects/bug-pheromones.md](effects/bug-pheromones.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -57,16 +67,34 @@
 | ✅ | Lavawax | [enchantments/lavawax.md](enchantments/lavawax.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Serpentfriend | [enchantments/serpentfriend.md](enchantments/serpentfriend.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Straddle Jump | [enchantments/straddle-jump.md](enchantments/straddle-jump.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Guster | [entities/guster.md](entities/guster.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Mimic Octopus | [entities/mimic-octopus.md](entities/mimic-octopus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Mimicube | [entities/mimicube.md](entities/mimicube.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Rocky Roller | [entities/rocky-roller.md](entities/rocky-roller.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Skreecher | [entities/skreecher.md](entities/skreecher.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Antler Headdress | [equipment/antler-headdress.md](equipment/antler-headdress.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Cave Centipede Leggings | [equipment/cave-centipede-leggings.md](equipment/cave-centipede-leggings.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Flying Fish Boots | [equipment/flying-fish-boots.md](equipment/flying-fish-boots.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Froststalker Helmet | [equipment/froststalker-helmet.md](equipment/froststalker-helmet.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Roadrunner Boots | [equipment/roadrunner-boots.md](equipment/roadrunner-boots.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Rock Shell Chestplate | [equipment/rock-shell-chestplate.md](equipment/rock-shell-chestplate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Tarantula Hawk Elytra | [equipment/tarantula-hawk-elytra.md](equipment/tarantula-hawk-elytra.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Unsettling Kimono | [equipment/unsettling-kimono.md](equipment/unsettling-kimono.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Mimicream | [items/mimicream.md](items/mimicream.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Speed Iii | [potions/speed-iii.md](potions/speed-iii.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ⚠️ | Actions | 11/12 (91.7%) | 11 | [Abrir índice](actions/INDEX.md) |
+| ⚠️ | Actions | 11/18 (61.1%) | 11 | [Abrir índice](actions/INDEX.md) |
+| ⚠️ | Blocks | 0/4 (0.0%) | 0 | [Abrir índice](blocks/INDEX.md) |
 | ✅ | Damage Types | 2/2 (100.0%) | 2 | [Abrir índice](damage-types/INDEX.md) |
 | ⚠️ | Effects | 17/19 (89.5%) | 17 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Enchantments | 4/4 (100.0%) | 4 | [Abrir índice](enchantments/INDEX.md) |
+| ⚠️ | Entities | 0/5 (0.0%) | 0 | [Abrir índice](entities/INDEX.md) |
+| ⚠️ | Equipment | 0/8 (0.0%) | 0 | [Abrir índice](equipment/INDEX.md) |
+| ⚠️ | Items | 0/1 (0.0%) | 0 | [Abrir índice](items/INDEX.md) |
 | ✅ | Potions | 1/1 (100.0%) | 1 | [Abrir índice](potions/INDEX.md) |
 
 ## Critério do ✅
