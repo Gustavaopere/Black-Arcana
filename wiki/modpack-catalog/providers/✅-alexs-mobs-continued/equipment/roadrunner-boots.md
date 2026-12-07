@@ -31,3 +31,9 @@ Reutilização de old-consumers.json (artifact 16003330039, CI 47685366215/job 1
 onLivingUpdate @0–54 exige Player e existência de MOVEMENT_SPEED; @55–113 entra se FEET=ROADDRUNNER_BOOTS OU modifier SAND_SPEED_MODIFIER presente. Chama getDownPos(BlockPos,LevelAccessor)BlockPos, consulta BlockTags.SAND no bloco retornado. @113–135 se areia e modifier ausente, addPermanentModifier(SAND_SPEED_BONUS); @135–188 somente tickCount%25==0 remove pelo ID se item deixou slot OU não está na areia, e modifier presente. Observação: o ramo inicial permite consultar areia mesmo após desequipar se modifier ainda existir; não prometer cleanup imediato. Nenhum custo direto demonstrado. Falta valor/operação/ID do modifier, getDownPos e factory de armadura; manter PARTIAL.
 
 Sem novo certificado neste complemento. NO_MUTATION.
+
+### Vínculo da factory
+
+AMItemRegistry `$7` Code `5f234f4be4f6937563acc2632fc9f15098d20b00bdd276e095ab44b906c069f2` instancia ItemModArmor ROADRUNNER BOOTS. Consumidor de areia já registrado; ainda faltam inicializador SAND_SPEED_BONUS e getDownPos, material/atributos. Não estimar multiplicador.
+
+**Reprodução:** CI 47728885449, job 146333409508 SUCCESS, artifact 16021416851, `interoperability.json` SHA-256 `8c4eeee1d60314aed97ac3f0ac859f01198d2d05a0931281be78b41aeb58f06b`, ZIP SHA-256 `c11aa32bca5f0add3086bd5af458f69310eb27b445bb22955ad4d23e42ebb9c0`, conferidos; publisher 2.1.13 SHA-256 `eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8`. Não executar mutação; PARTIAL / NO_MUTATION.

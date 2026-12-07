@@ -319,3 +319,7 @@ Projeções exatas do artifact 16021416851/CI 47728885449, hashes acima; materia
 ### Lote de blocos
 
 Capsid, Gustmaker e Sculk Boomer aprofundados a partir de artifact 16021416851. Contratos parciais preservados; parâmetros, gates, consumidor e persistência registrados. Nenhum incremento artificial no ledger. 37/62.
+
+### Lote de equipamentos
+
+Sete fichas aprofundadas com factories e consumidores do artifact 16021416851; nenhuma nova certificação nesta etapa. 37/62. Próxima coleta: AMArmorMaterial, helpers e tags/dispatch que fecham as fronteiras materiais.
