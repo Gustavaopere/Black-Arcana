@@ -1,6 +1,6 @@
 # Dragon Warrior Protective Swap
 
-**Alshanex Familiars 5.1 · contrato técnico parcial.**
+**Alshanex Familiars 5.1 · contrato técnico estático certificado.**
 
 ## Identidade, ativação e comportamento
 
@@ -33,3 +33,7 @@ Publisher CurseForge 9681347, SHA-256 `5044b0c905e73d3c986e395fa0e8c68eff509b4ab
 | `AlshanexFamiliarGoals$ProtectiveSwapGoal.getRemainingCooldown()I` | `55c3aec14ab0022b0eee6c40b7da6cc9e9eefbc1127e154a35a5ad79427fd854` |
 
 Identidade física instalada não verificada.
+
+## Cooldown sem consumidor no stack stock — replay 47897813014
+
+A busca de referência literal tickCooldown em todas as classes dos três arquivos pinados em ALSHANEX_51_REFERENCE encontrou somente AlshanexFamiliarGoals$ProtectiveSwapGoal.class (SHA-256 44c11a6fde7f1daa80fa7737d100021e5951a30c6426642c52e574998444d364). O método existe, mas não há chamada simbólica externa observada; o próprio goal.tick()V é vazio. Não confundir cooldown de respiração de DragonWarriorPetEntity.tick com este timer. start grava cooldownTimer=200; canUse rejeita >0. No percurso nativo observado, uma instância que gravou o timer não dispõe de decremento agendado demonstrado: não declarar ciclo de 10 segundos; nova instância reinicia o timer pelo construtor. Código externo/reflexão não investigados nem pressupostos. Ponto candidato: decisão de alvo, teleporte e estado cooldown; NO_MUTATION. [Replay SHA-exato aprovado](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47897813014/job/146905013251) (saída ALSHANEX_51_NEXT/RESOURCE/REFERENCE/EVENT_METADATA). Contrato estático concluído com limitação funcional explícita.

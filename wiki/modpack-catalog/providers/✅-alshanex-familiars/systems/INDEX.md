@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 22/30.**
+**Fichas catalogadas (somente fichas detectadas): 26/30.**
 
-**Barra das fichas catalogadas:** `██████████████░░░░░░ 73.3%`
+**Barra das fichas catalogadas:** `█████████████████░░░ 86.7%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 22/30.**
+**Homologadas para perks (somente fichas detectadas): 26/30.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████░░░░░░ 73.3%`
+**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 86.7%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -26,7 +26,7 @@
 | ✅ | Cleric Zombie Conversion | [ficha/cleric-zombie-conversion.md](cleric-zombie-conversion.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dragon Warrior Breath Collection | [ficha/dragon-warrior-breath-collection.md](dragon-warrior-breath-collection.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Dragon Warrior Echoing Strikes | [ficha/dragon-warrior-echoing-strikes.md](dragon-warrior-echoing-strikes.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Dragon Warrior Protective Swap | [ficha/dragon-warrior-protective-swap.md](dragon-warrior-protective-swap.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Dragon Warrior Protective Swap | [ficha/dragon-warrior-protective-swap.md](dragon-warrior-protective-swap.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dragon Warrior Regeneration | [ficha/dragon-warrior-regeneration.md](dragon-warrior-regeneration.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Druid Bonemeal | [ficha/druid-bonemeal.md](druid-bonemeal.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Druid Breeding | [ficha/druid-breeding.md](druid-breeding.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -35,7 +35,7 @@
 | ✅ | Familiologist Familiar Survival | [ficha/familiologist-familiar-survival.md](familiologist-familiar-survival.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Frostling Frost Protection | [ficha/frostling-frost-protection.md](frostling-frost-protection.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Illusionist Decoy | [ficha/illusionist-decoy.md](illusionist-decoy.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Illusionist Item Stealing | [ficha/illusionist-item-stealing.md](illusionist-item-stealing.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Illusionist Item Stealing | [ficha/illusionist-item-stealing.md](illusionist-item-stealing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Illusionist Owner Invisibility | [ficha/illusionist-owner-invisibility.md](illusionist-owner-invisibility.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Mage Charged Support | [ficha/mage-charged-support.md](mage-charged-support.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mage Thunderstrike | [ficha/mage-thunderstrike.md](mage-thunderstrike.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -43,11 +43,11 @@
 | ✅ | Necromancer Witherify | [ficha/necromancer-witherify.md](necromancer-witherify.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Plague Poison Cleansing | [ficha/plague-poison-cleansing.md](plague-poison-cleansing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Plague Poison Retaliation | [ficha/plague-poison-retaliation.md](plague-poison-retaliation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Plague Spider Aspect | [ficha/plague-spider-aspect.md](plague-spider-aspect.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Plague Spider Aspect | [ficha/plague-spider-aspect.md](plague-spider-aspect.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ritual Automator | [ficha/ritual-automator.md](ritual-automator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Scorcher Fire Resistance | [ficha/scorcher-fire-resistance.md](scorcher-fire-resistance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Scorcher Fire Retaliation | [ficha/scorcher-fire-retaliation.md](scorcher-fire-retaliation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Scroll Reroll Station Operation | [ficha/scroll-reroll-station-operation.md](scroll-reroll-station-operation.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Scroll Reroll Station Operation | [ficha/scroll-reroll-station-operation.md](scroll-reroll-station-operation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Summoner Sculk Shrieker | [ficha/summoner-sculk-shrieker.md](summoner-sculk-shrieker.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Summoner Vision Protection | [ficha/summoner-vision-protection.md](summoner-vision-protection.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 

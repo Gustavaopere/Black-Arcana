@@ -17683,6 +17683,51 @@
         }
       }
     },
+    "✅-alshanex-familiars/systems/dragon-warrior-protective-swap.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/dragon-warrior-protective-swap.md",
+          "reason": "Ficha com ID, versão, publisher pinado, classe/registro."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/dragon-warrior-protective-swap.md",
+          "reason": "Goal troca posição/rotação do aliado ferido e do Dragon Warrior no servidor, atribui atacante como alvo; timer positivo impede nova ação na instância sem consumidor nativo observado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/dragon-warrior-protective-swap.md",
+          "reason": "AABB 24, melee <=4 blocos, recência <=60 ticks, cooldown armazenado 200; tick vazio, chamada tickCooldown ausente na busca literal do stack."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/dragon-warrior-protective-swap.md",
+          "reason": "Mesmo dono UUID, aliado vivo não sentado e não melee; atacante vivo distinto do dono/familiares aliados; filtros de movimento e casa."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/dragon-warrior-protective-swap.md",
+          "reason": "Sem mana/item explícito; cooldown armazenado, não declarar recuperação efetiva de 200 ticks."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/dragon-warrior-protective-swap.md",
+          "reason": "Produtor/consumidor e limites documentados; NO_MUTATION e fail-closed."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/dragon-warrior-protective-swap.md",
+          "reason": "Replay 47897813014/job 146905013251 success; hashes documentados na ficha."
+        }
+      }
+    },
     "✅-alshanex-familiars/systems/dragon-warrior-regeneration.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
@@ -17997,6 +18042,51 @@
         }
       }
     },
+    "✅-alshanex-familiars/systems/illusionist-item-stealing.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/illusionist-item-stealing.md",
+          "reason": "Ficha com ID, versão, publisher pinado, classe/registro."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/illusionist-item-stealing.md",
+          "reason": "Seleciona ItemEntity elegível mais próxima enquanto ninguém observa, olha por 20 chamadas de tick e descarta entidade sem inserir em inventário."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/illusionist-item-stealing.md",
+          "reason": "AABB inflada 3; observadores em AABB ±16; d²<4 ou dot>−0,1 com LOS; duração 20 chamadas."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/illusionist-item-stealing.md",
+          "reason": "Tag familiarslib:illusionist_steals stock gold_nugget e emerald; alvo vivo, familiar móvel e não observado."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/illusionist-item-stealing.md",
+          "reason": "Sem mana, item ou cooldown explícito; remove ItemEntity, não transfere inventário."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/illusionist-item-stealing.md",
+          "reason": "Produtor/consumidor e limites documentados; NO_MUTATION e fail-closed."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/illusionist-item-stealing.md",
+          "reason": "Replay 47897813014/job 146905013251 success; hashes documentados na ficha."
+        }
+      }
+    },
     "✅-alshanex-familiars/systems/illusionist-owner-invisibility.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
@@ -18266,6 +18356,51 @@
         }
       }
     },
+    "✅-alshanex-familiars/systems/plague-spider-aspect.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/plague-spider-aspect.md",
+          "reason": "Ficha com ID, versão, publisher pinado, classe/registro."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/plague-spider-aspect.md",
+          "reason": "Passiva solicita SPIDER_ASPECT ao dono/próprio familiar; listener multiplica amount de LivingIncomingDamageEvent para vítima com efeito marcado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/plague-spider-aspect.md",
+          "reason": "Cadência 8 ticks; horizontal d²<400; duração solicitada 500 ou 500−D, familiar 15, amp 0; multiplicador 1+0,05×(amp+1)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/plague-spider-aspect.md",
+          "reason": "Summoner próximo ou próprio familiar; atacante LivingEntity com efeito, vítima com efeito na tag stock minecraft:poison."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/plague-spider-aspect.md",
+          "reason": "Sem custo explícito; não garantir refresh aditivo nem dano final."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/plague-spider-aspect.md",
+          "reason": "Produtor/consumidor e limites documentados; NO_MUTATION e fail-closed."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/plague-spider-aspect.md",
+          "reason": "Replay 47897813014/job 146905013251 success; hashes documentados na ficha."
+        }
+      }
+    },
     "✅-alshanex-familiars/systems/ritual-automator.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
@@ -18397,6 +18532,51 @@
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/scorcher-fire-retaliation.md",
           "reason": "Replay 47708945519/job 146269860523 aprovado, hash de classe e corpo JVM documentados."
+        }
+      }
+    },
+    "✅-alshanex-familiars/systems/scroll-reroll-station-operation.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/scroll-reroll-station-operation.md",
+          "reason": "Ficha com ID, versão, publisher pinado, classe/registro."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/scroll-reroll-station-operation.md",
+          "reason": "Estação server-side com Archmage atribuído extrai scroll, rerolla mantendo raridade ou tenta elevar, repete até filtro/condição de saída, devolve ou dropa; estado NBT."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/scroll-reroll-station-operation.md",
+          "reason": "Cubo ±3, alcance jogador d²<=64, flight 20 ticks, reroll 40 ticks, cooldown 20/10, promoção 5% salvo LEGENDARY, pool uniforme, filtro 0..100 e 512 IDs/lista."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/scroll-reroll-station-operation.md",
+          "reason": "ServerPlayer proprietário/sem owner, BE carregada, snapshot Archmage no roster, scroll válido, input/output filters e raridades alcançáveis."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/scroll-reroll-station-operation.md",
+          "reason": "Extrai scroll real e substitui stack; sem mana/essência explícita; entrega simula espaço e tenta inserção, resto dropado."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/scroll-reroll-station-operation.md",
+          "reason": "Produtor/consumidor e limites documentados; NO_MUTATION e fail-closed."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/scroll-reroll-station-operation.md",
+          "reason": "Replay 47897813014/job 146905013251 success; hashes documentados na ficha."
         }
       }
     },
