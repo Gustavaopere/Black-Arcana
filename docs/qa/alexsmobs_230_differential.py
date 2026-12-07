@@ -918,6 +918,9 @@ def interoperability_followup_pass(old, javap, output):
             "AMCompat": {"knockback", "isUndead", "glider", "consume", "hurtAndBreak", "addCooldown",
                          "getOrCreateTag", "setTag", "getList", "fromTag", "createTag", "getInt", "contains"},
             "EntityCachalotEcho": None, "AMPointOfInterestRegistry": None,
+            "AMItemRegistry": {"lambda$static$119"},
+            "AMWorldData": {"get", "getPupfishChunk", "isInPupfishChunk", "setPupfishChunk"},
+            "MessageSetPupfishChunkOnClient": None, "MessageSetPupfishChunkOnClient$Handler": None,
             "ItemFalconryGlove$1": None, "IFalconry": None,
             "EntityBaldEagle": {"onLaunch", "getRidingFalcons", "getHandOffset", "getOwner", "tick"},
             "EntityPotoo": {"onLaunch", "getRidingFalcons", "getHandOffset", "tick"},
@@ -949,7 +952,8 @@ def interoperability_followup_pass(old, javap, output):
                       "straddleboard", "centipede_leggings", "flying_fish_boots",
                       "froststalker_helmet", "roadrunner_boots", "rocky_chestplate",
                       "moose_headgear", "unsettling_kimono", "tarantula_hawk_elytra",
-                      "mimicream", "ignores_kimono", "enderiophage_rocket")
+                      "mimicream", "ignores_kimono", "enderiophage_rocket", "pupfish_locator",
+                      "skreechers_can_spawn_wardens", "mimic_octopus")
     with ZipFile(old) as archive:
         resources = {}
         for path in sorted(archive.namelist()):
