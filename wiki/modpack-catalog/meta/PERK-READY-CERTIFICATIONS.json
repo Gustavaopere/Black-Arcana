@@ -40246,6 +40246,144 @@
           "reason": "CI 47598868027 (artifact 15967068079, ZIP SHA-256 e4f1b4e3fec8cd00d90f0b52b0413c1b0464927014c8313ebec5d15c40ce6532) e 47685366215/job 146195559160 SUCCESS (artifact 16003330039, ZIP SHA-256 432055a1c20d8f55283d50faa91d06533abd33703f7b74d911d7c34e902d52aa). Recalculados nesta sessão: remaining.json 72bceacf9317f80363812fe5a131b4de74ac1efcc325d155f361de781e0a46ee; old-independent.json 5a4c6bfa4b0e5c80105f90a333090cba8e02fadb1ebb57dba16b59798b6f7b0b; last-gaps.json f25fcb8029d911e42b20779623481c0dc8e1f4ddb20f8010830ac3f7fa2e9e9c. Reprodução: docs/qa/alexsmobs_230_differential.py --remaining-output, --old-independent-output e --last-gaps-output. Usar o objeto old (publisher 2.1.13), não apenas o hash de Code. old-consumers.json SHA-256 6e56efa56259039599dccd392d5619a23cfb0a7f9776c85d4e7fce2f9e9c; --old-consumer-output; prova primária retida."
         }
       }
+    },
+    "✅-alexs-mobs-continued/effects/debilitating-sting.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático do objeto nativo 2.1.13 e fronteiras causais delimitadas; sem execução física, hook mutador ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/debilitating-sting.md",
+          "reason": "alexsmobs:debilitating_sting; AMEffectRegistry.<clinit> @245–256 factory $13; EffectDebilitatingSting class 3bfe76655900657a5977a7bd65b27baeb23ae7a49a5d0d64a466e4a9fa284bbf, NEUTRAL cor 16774021, lastDuration=-1. PARALYSIS_MODIFIER inicializado por AMCompat.rl(alexsmobs,paralysis), <clinit> Code fb68993fdc42fbbcb5bdf755a7a5c420040cb43cede55f10cfb3d75f43aa2862."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/debilitating-sting.md",
+          "reason": "applyEffectTick(LivingEntity,I)Z Code cd1b50a94a7cf0905c5969a1543c6255d1e607909848e960ea00016f53a66bec. Não artrópode @0–65: remove modifier PARALYSIS_MODIFIER se atributo e modifier presentes; health>0.5*maxHealth pede 1 magic, sem dano terminal desse ramo. Artrópode @68–145: se teste de opacidade verdadeiro zera delta e seta noPhysics; setNoGravity(opaco), setJumping(false); Mob não passageiro com getMoveControl().getClass()!=MoveControl recebe delta=(0,-1,0), inclusive se opaco. @145–325 lastDuration==1 pede 30*(amp+1) magic, se amp>0 busca acima até bloco vazio ou Y>=256, cria UMA Tarantula Hawk, setBaby(true), posição (x vítima, float(Y)+0.1f, z vítima), server finalizeSpawn(BREEDING) e addFreshEntity; não condiciona criação a hurt aceito. Restaura noGravity/noPhysics a false nesse ramo terminal, não restauração do estado original."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/debilitating-sting.md",
+          "reason": "Construtor Code 4c376da165d97f23a4afe149bdb08760d91f0c8bd60920d9be70f8da619c223f, MOVEMENT_SPEED -1 ADD_MULTIPLIED_BASE, attrModId gera alexsmobs:paralysis, escala host sem curva -1*(amp+1). shouldApplyEffectTickThisTick Code 76bf1e1ff37cf30fbc70f5ca57a8f69224558f0312aad34afc7eb99290519490 grava duration e retorna duration>0. 2400 ticks artrópode, 600 não artrópode; amp1 quando bredBuryFlag, senão 0. Terminal 30/60 nominal para amps0/1, não garante morte ou dano final. Sem mana/cooldown próprio."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/debilitating-sting.md",
+          "reason": "AMCompat.isArthropod consulta EntityTypeTags.ARTHROPOD; teste de opacidade no olho detalhado acima. AIMelee.tick Code 43a19441fba8e635e3ff1669fff0ccc1cae04dcd16f3bc786e8b932e368457ca @8–86 distingue artrópode com status, !noPhysics e amp>0; @132–284 orbitCooldown>0 impede rota de ataque, @465–831 alvo não nulo e não enterramento elegível, distância < width+2.5; ATTACK_TICK=7 quando anterior 0 e attackProgress=0; quando attackProgress==5 pede doHurtTarget, ignora retorno, se bredBuryFlag e health<=1 pede heal5, então addEffect acima. @740–778 servidor + artrópode envia MessageTarantulaHawkSting com IDs de entidade. Handler.lambda$handle$0 Code ac19c9b176b1e9e65a315628b86a70385271d85d210f9ca11d76f3a6f43b7a37 resolve sender ou client player, level, hawk tipo TarantulaHawk e vítima LivingEntity artrópode, solicita 2400 amp0. Não supor autorização de direção/rede ou repetir aplicação."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/debilitating-sting.md",
+          "reason": "Sem débito de item, mana ou custo autônomo do MobEffect; dano/heal pedido pelo ataque nativo separado. A condição bredBuryFlag determina amplificação, não pagamento por cast. Sem duplicar ataque, aplicação ou spawn."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/debilitating-sting.md",
+          "reason": "ServerEvents.onEntityDespawnAttempt Code 3533d45aefb46d5791208fa419489cee46cfe879290ffd5e3b5d993d25648e2c @0–82 seta DENY se Mob com efeito não nulo e amp>0. Não significa imunidade a remoção geral. lastDuration campo da instância do efeito; sem isolamento por portador comprovado, cleanup terminal explícito somente; não presumir restauração em remoção antecipada. Atribuição do dano magic sem caster explícito no efeito. Parâmetros observáveis: duração, amp, dano solicitado, filtro, spawn e flags de física; não modificar nem replicar. NO_MUTATION; sem homologação de AI integral, rede ou runtime."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/debilitating-sting.md",
+          "reason": "CI 47713944491 no HEAD c479365f481684eea3c1b025b5ea512a9613e926: jobs 146285763329 e 146285763590 SUCCESS; artifact 16015359633 ZIP SHA-256 d3b6ba427c2f02ad9ad917ff24a2bc372b2faa88847212f69ca550761747df61, residual.json SHA-256 d1f6f06918fcf5a62c5a347d3a286ffcf82d40a339d63d827a7938eacc61f2cd; artifact 16016359009 ZIP SHA-256 19df3e951319902eb9b37b3952c069d6f0aa358aa57e5135aa55c6f549465f82, host-residual.json SHA-256 b1018baea1c466ad700fa2ef55177c405458ff6007af5ad2b38c37406ef6b7a6. ZIP e JSON recalculados. Reproduzir docs/qa/alexsmobs_230_differential.py --residual-output ou --host-residual-output com os pins registrados no workflow existente. Evidência anterior primária old-independent.json SHA-256 5a4c6bfa4b0e5c80105f90a333090cba8e02fadb1ebb57dba16b59798b6f7b0b; remaining.json 72bceacf9317f80363812fe5a131b4de74ac1efcc325d155f361de781e0a46ee."
+        }
+      }
+    },
+    "✅-alexs-mobs-continued/enchantments/serpentfriend.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático do objeto nativo 2.1.13 e fronteiras causais delimitadas; sem execução física, hook mutador ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/enchantments/serpentfriend.md",
+          "reason": "alexsmobs:serpentfriend, AMEnchantmentRegistry SHA-256 668a1ca58fafdfeb015d49ee21433d4c981efe22db5bfbc658fbe2bdced09bd4, <clinit> @16–21, STRADDLE_SERPENTFRIEND. JSON data/alexsmobs/enchantment/serpentfriend.json SHA-256 f2c4e41e14cc235549f36c6349d4aa62fb9753009b936b1c6d6e09d2d0b07454, tag #alexsmobs:straddleboard_enchantable replace=false, alexsmobs:straddleboard."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/enchantments/serpentfriend.md",
+          "reason": "shouldSerpentFriend()Z retorna getEnchant(key)>0; getEnchant consulta stack da board e AMCompat.enchantLevel, conforme prova anterior. EntityBoneSerpent.tick()V Code 6ebd3ae2a60461d1eddba8413083e784f3ed4dfe69a4ed68973b9bcc66cfbe79 @103–110 só servidor; @245–381 boardCheckCooldown<=0 seta 100+nextInt(150) e consulta EntityStraddleboard na AABB expandida (100,15,100), predicado STRADDLEBOARD_FRIENDLY, escolhe menor distanceTo, guarda boardToBoast (ou null). Caso contrário decrementa cooldown. @381–568 board não nula: se distância>200 limpa; se jumpCooldown==0, em lava ou água, dist<15, soma delta=(look.x*0.6,0.7f+nextFloat()*0.8f,look.y*0.6), para navegação e seta jumpCooldown=100+nextInt(300). Z usa look.y, não look.z. Dist>5 pede moveTo(board,1.5), senão stop. Não revalida predicado nessa janela após cache; não garante pacificação."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/enchantments/serpentfriend.md",
+          "reason": "max_level1, weight2, anvil_cost4, min_cost18, max_cost21 no nível1; slot mainhand; ausência de effects declarativos, consumidor nativo. Cadências e distâncias acima são valores nominais. Não é aura, invulnerabilidade, comando de domesticação ou custo por tick."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/enchantments/serpentfriend.md",
+          "reason": "NOT_RIDING_STRADDLEBOARD_FRIENDLY (lambda$static$0 Code 4348645897e868172911396bdf5c130dd62fa7cace3c3f6126ab8de35f89884d) retorna alive && (vehicle ausente OU não board OU !shouldSerpentFriend). registerGoals @148–254 quatro EntityAINearestTarget3D com predicado: Player e Villager condicionados a !neutralBoneSerpents; WitherSkeleton e SoulVulture fora do flag. HurtByTargetGoal separado. STRADDLEBOARD_FRIENDLY (lambda$static$1 Code 13fc6a1ae2d51dd1dbddbe5a0479b6e0381b096b6b65fc280f4ebdb3ce52245d) exige isVehicle && shouldSerpentFriend; seleciona board ocupada. Nenhum reset de alvo de combate ou imunidade demonstrado."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/enchantments/serpentfriend.md",
+          "reason": "Custos declarativos de encantamento do host; sem débito no predicado/consulta/boast. Não confundir custo de veículo ou operação de encantamento com custo autônomo de Serpentfriend."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/enchantments/serpentfriend.md",
+          "reason": "EntityBoneSerpent class SHA-256 0c5263570aea07805e6fde29627a3b4d1ffb17892b7cc307c902d8cc0a39e9e8. Estado em memória boardCheckCooldown, boardToBoast, jumpCooldown, do provider. Parâmetros observáveis na leitura de nível, predicados e comportamento de aproximação; não duplicar navegação, seleção ou movimento. Persistência do item por board/stack, sem afirmar persistência dos caches ou aceitação de AI. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/enchantments/serpentfriend.md",
+          "reason": "CI 47713944491 no HEAD c479365f481684eea3c1b025b5ea512a9613e926: jobs 146285763329 e 146285763590 SUCCESS; artifact 16015359633 ZIP SHA-256 d3b6ba427c2f02ad9ad917ff24a2bc372b2faa88847212f69ca550761747df61, residual.json SHA-256 d1f6f06918fcf5a62c5a347d3a286ffcf82d40a339d63d827a7938eacc61f2cd; artifact 16016359009 ZIP SHA-256 19df3e951319902eb9b37b3952c069d6f0aa358aa57e5135aa55c6f549465f82, host-residual.json SHA-256 b1018baea1c466ad700fa2ef55177c405458ff6007af5ad2b38c37406ef6b7a6. ZIP e JSON recalculados. Reproduzir docs/qa/alexsmobs_230_differential.py --residual-output ou --host-residual-output com os pins registrados no workflow existente. Evidência anterior primária old-independent.json SHA-256 5a4c6bfa4b0e5c80105f90a333090cba8e02fadb1ebb57dba16b59798b6f7b0b; remaining.json 72bceacf9317f80363812fe5a131b4de74ac1efcc325d155f361de781e0a46ee."
+        }
+      }
+    },
+    "✅-alexs-mobs-continued/potions/speed-iii.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático do objeto nativo 2.1.13 e fronteiras causais delimitadas; sem execução física, hook mutador ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/potions/speed-iii.md",
+          "reason": "alexsmobs:speed_iii, registry POTION; AMEffectRegistry 2.1.13 SHA-256 caa7c7ec0234e7f7321fdaf5bdfc557498a434662d5fccf2ed5dfe15b5bac6f1, <clinit> @429–443, factory $24 Code bfd71ef5b97b96dd656a3346d1344ce3b57b271db0db0cfd833b313adfab1545. Uma poção própria, efeito vanilla minecraft:speed."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/potions/speed-iii.md",
+          "reason": "Factory fornece MobEffects.MOVEMENT_SPEED, 2200 ticks, amp2. Host MobEffects.<clinit> Code 9a80a4e242dd9ce9a7522771c169b4ce8c1486aed1a8ea4d1b1b7a10ddf3793b @0–34 registra speed BENEFICIAL cor3402751 e modifier minecraft:effect.speed de MOVEMENT_SPEED, base 0.20000000298023224d ADD_MULTIPLIED_TOTAL. MobEffect.AttributeTemplate.create sem curva escala base*(amp+1); AttributeInstance.calculateValue multiplica fatores (1+amount) após aditivos/multiplicadores de base. Fator isolado 1.6000000089406967, não velocidade absoluta ou efeito garantido."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/potions/speed-iii.md",
+          "reason": "2200 ticks=110s nominais a 20 TPS, amp2 (III), amount nominal 0.6000000089406967d. Attributes.<clinit> Code 123b66eb8aeaa324076acefa5df822b5cdc6afca8c06e3b9537f56821e0c8763 @562–590 registra PercentageAttribute generic.movement_speed, args default0.7, min0, max1024, scale1000, syncable true. Não confundir escala de apresentação/default registry com velocidade do Player. O contrato prova modifier e composição, não limite efetivo sob subclass/transformações/config concorrente."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/potions/speed-iii.md",
+          "reason": "Poção padrão Items.POTION; payload único MobEffectInstance. Nenhuma seleção ou área própria; portador da entrega host. Duração/amplifier fornecidos, aplicação/combinação host; não garantir splash/lingering com mesma duração. Fronteiras host de consumo e brewing já provadas no dossiê compartilhado NeoForge 21.1.250."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/potions/speed-iii.md",
+          "reason": "STRONG_SWIFTNESS + alexsmobs:gazelle_horn → SPEED_III_POTION; registerBrewingRecipes0 Code a623cdb03fbf485290c4f8aa1219f164fe02e3f948d7030bfc3bd28f4b8a6e8e @420–461; ProperBrewingRecipe.isInput exige mesmo item e componentes. Ingrediente por ciclo, fuel e 400 ticks seguem host documentado acima; não mana/cooldown próprio."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/potions/speed-iii.md",
+          "reason": "MobEffects class SHA-256 b807b3b49d22d6a390477a08e46c8682ba36e335863b3824b0373c622977463e; Attributes class efb890ebb672cf92ae5c6eceaf33af530de1278c8cb1afb8f3bb9a62e756eefa. Reutilização host do relatório final-consumers.json SHA-256 a03b06df24e8f4a8d196349b5e963eb809024a429da8de1b4d52bc725e5a47cd: MobEffect.AttributeTemplate.create Code b43553f6582db0a33bcbe7642ae08de27adb4dfe35d1f04bfaf2f4be00916ada; AttributeInstance.calculateValue 5501cb230450ff3e46b08c64dc26553474911cdbaf31188316a9ee80cb1f9e35. Modifier, duração, amp e receita observáveis; não duplicar aplicação nem custos. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/potions/speed-iii.md",
+          "reason": "CI 47713944491 no HEAD c479365f481684eea3c1b025b5ea512a9613e926: jobs 146285763329 e 146285763590 SUCCESS; artifact 16015359633 ZIP SHA-256 d3b6ba427c2f02ad9ad917ff24a2bc372b2faa88847212f69ca550761747df61, residual.json SHA-256 d1f6f06918fcf5a62c5a347d3a286ffcf82d40a339d63d827a7938eacc61f2cd; artifact 16016359009 ZIP SHA-256 19df3e951319902eb9b37b3952c069d6f0aa358aa57e5135aa55c6f549465f82, host-residual.json SHA-256 b1018baea1c466ad700fa2ef55177c405458ff6007af5ad2b38c37406ef6b7a6. ZIP e JSON recalculados. Reproduzir docs/qa/alexsmobs_230_differential.py --residual-output ou --host-residual-output com os pins registrados no workflow existente. Evidência anterior primária old-independent.json SHA-256 5a4c6bfa4b0e5c80105f90a333090cba8e02fadb1ebb57dba16b59798b6f7b0b; remaining.json 72bceacf9317f80363812fe5a131b4de74ac1efcc325d155f361de781e0a46ee."
+        }
+      }
     }
   },
   "providers": {},

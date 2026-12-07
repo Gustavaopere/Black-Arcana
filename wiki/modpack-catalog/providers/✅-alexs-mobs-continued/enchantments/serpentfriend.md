@@ -1,6 +1,6 @@
 # Serpentfriend
 
-**⚠️ Contrato técnico estático parcial — publisher 2.3.0.** Encantamento independente, não novo cast.
+**✅ Contrato técnico estático N2 certificado — publisher primário 2.1.13.** Encantamento independente, não novo cast.
 
 ## Identidade e parâmetros declarativos
 
@@ -22,7 +22,7 @@ Publisher 2.3.0, Minecraft 1.21.1 / NeoForge / Java 21, alexsmobs-2.3.0-neoforge
 
 Provider/host mantêm lifecycle, estado, consumo e execução; parâmetros são observáveis para futura interoperabilidade, não hooks homologados. Não duplicar efeito/dano, não inferir aceitação, configuração efetiva ou custos externos. NO_MUTATION / fail-closed.
 
-static_technical_contract=PARTIAL; mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED; perk_certification=NOT_CERTIFIED; provider_universe_closed=false.
+static_technical_contract=COMPLETE_PERK_READY; mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED; perk_certification=NOT_CERTIFIED; provider_universe_closed=false.
 
 ## Complemento causal primário 2.1.13 — 06/12/2026 (ainda parcial)
 
@@ -37,3 +37,23 @@ EntityBoneSerpent SHA-256 0c5263570aea07805e6fde29627a3b4d1ffb17892b7cc307c902d8
 CI 47598868027 (artifact 15967068079, ZIP SHA-256 e4f1b4e3fec8cd00d90f0b52b0413c1b0464927014c8313ebec5d15c40ce6532) e 47685366215/job 146195559160 SUCCESS (artifact 16003330039, ZIP SHA-256 432055a1c20d8f55283d50faa91d06533abd33703f7b74d911d7c34e902d52aa). Recalculados nesta sessão: remaining.json 72bceacf9317f80363812fe5a131b4de74ac1efcc325d155f361de781e0a46ee; old-independent.json 5a4c6bfa4b0e5c80105f90a333090cba8e02fadb1ebb57dba16b59798b6f7b0b; last-gaps.json f25fcb8029d911e42b20779623481c0dc8e1f4ddb20f8010830ac3f7fa2e9e9c. Reprodução: docs/qa/alexsmobs_230_differential.py --remaining-output, --old-independent-output e --last-gaps-output. Usar o objeto old (publisher 2.1.13), não apenas o hash de Code.
 
 Lacuna residual: consumidor do segundo predicado STRADDLEBOARD_FRIENDLY além do bootstrap e outros efeitos sobre alvo já adquirido; manter PARTIAL, NO_MUTATION. Não confundir proteção de seleção de alvo com invulnerabilidade.
+
+## Fechamento N2 por evidência residual — 06/12/2026
+
+Publisher primário 2.1.13, alexsmobs-2.1.13-neoforge+1.21.1.jar, 27452738 bytes, SHA-1 50ddafdf3d12b33331e4eecb4ab514ae451baadd, SHA-256 eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8. Modlist documentada; sem nova confirmação física.
+
+**identity:** alexsmobs:serpentfriend, AMEnchantmentRegistry SHA-256 668a1ca58fafdfeb015d49ee21433d4c981efe22db5bfbc658fbe2bdced09bd4, <clinit> @16–21, STRADDLE_SERPENTFRIEND. JSON data/alexsmobs/enchantment/serpentfriend.json SHA-256 f2c4e41e14cc235549f36c6349d4aa62fb9753009b936b1c6d6e09d2d0b07454, tag #alexsmobs:straddleboard_enchantable replace=false, alexsmobs:straddleboard.
+
+**behavior:** shouldSerpentFriend()Z retorna getEnchant(key)>0; getEnchant consulta stack da board e AMCompat.enchantLevel, conforme prova anterior. EntityBoneSerpent.tick()V Code 6ebd3ae2a60461d1eddba8413083e784f3ed4dfe69a4ed68973b9bcc66cfbe79 @103–110 só servidor; @245–381 boardCheckCooldown<=0 seta 100+nextInt(150) e consulta EntityStraddleboard na AABB expandida (100,15,100), predicado STRADDLEBOARD_FRIENDLY, escolhe menor distanceTo, guarda boardToBoast (ou null). Caso contrário decrementa cooldown. @381–568 board não nula: se distância>200 limpa; se jumpCooldown==0, em lava ou água, dist<15, soma delta=(look.x*0.6,0.7f+nextFloat()*0.8f,look.y*0.6), para navegação e seta jumpCooldown=100+nextInt(300). Z usa look.y, não look.z. Dist>5 pede moveTo(board,1.5), senão stop. Não revalida predicado nessa janela após cache; não garante pacificação.
+
+**parameters:** max_level1, weight2, anvil_cost4, min_cost18, max_cost21 no nível1; slot mainhand; ausência de effects declarativos, consumidor nativo. Cadências e distâncias acima são valores nominais. Não é aura, invulnerabilidade, comando de domesticação ou custo por tick.
+
+**targeting:** NOT_RIDING_STRADDLEBOARD_FRIENDLY (lambda$static$0 Code 4348645897e868172911396bdf5c130dd62fa7cace3c3f6126ab8de35f89884d) retorna alive && (vehicle ausente OU não board OU !shouldSerpentFriend). registerGoals @148–254 quatro EntityAINearestTarget3D com predicado: Player e Villager condicionados a !neutralBoneSerpents; WitherSkeleton e SoulVulture fora do flag. HurtByTargetGoal separado. STRADDLEBOARD_FRIENDLY (lambda$static$1 Code 13fc6a1ae2d51dd1dbddbe5a0479b6e0381b096b6b65fc280f4ebdb3ce52245d) exige isVehicle && shouldSerpentFriend; seleciona board ocupada. Nenhum reset de alvo de combate ou imunidade demonstrado.
+
+**costs:** Custos declarativos de encantamento do host; sem débito no predicado/consulta/boast. Não confundir custo de veículo ou operação de encantamento com custo autônomo de Serpentfriend.
+
+**integration:** EntityBoneSerpent class SHA-256 0c5263570aea07805e6fde29627a3b4d1ffb17892b7cc307c902d8cc0a39e9e8. Estado em memória boardCheckCooldown, boardToBoast, jumpCooldown, do provider. Parâmetros observáveis na leitura de nível, predicados e comportamento de aproximação; não duplicar navegação, seleção ou movimento. Persistência do item por board/stack, sem afirmar persistência dos caches ou aceitação de AI. NO_MUTATION.
+
+CI 47713944491 no HEAD c479365f481684eea3c1b025b5ea512a9613e926: jobs 146285763329 e 146285763590 SUCCESS; artifact 16015359633 ZIP SHA-256 d3b6ba427c2f02ad9ad917ff24a2bc372b2faa88847212f69ca550761747df61, residual.json SHA-256 d1f6f06918fcf5a62c5a347d3a286ffcf82d40a339d63d827a7938eacc61f2cd; artifact 16016359009 ZIP SHA-256 19df3e951319902eb9b37b3952c069d6f0aa358aa57e5135aa55c6f549465f82, host-residual.json SHA-256 b1018baea1c466ad700fa2ef55177c405458ff6007af5ad2b38c37406ef6b7a6. ZIP e JSON recalculados. Reproduzir docs/qa/alexsmobs_230_differential.py --residual-output ou --host-residual-output com os pins registrados no workflow existente. Evidência anterior primária old-independent.json SHA-256 5a4c6bfa4b0e5c80105f90a333090cba8e02fadb1ebb57dba16b59798b6f7b0b; remaining.json 72bceacf9317f80363812fe5a131b4de74ac1efcc325d155f361de781e0a46ee.
+
+As lacunas históricas de versão e consumidores acima são superadas neste escopo estático. Não homologar hooks/QA ou universo integral.

@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 32/38.**
+**Fichas catalogadas (somente fichas detectadas): 35/38.**
 
-**Barra das fichas catalogadas:** `████████████████░░░░ 84.2%`
+**Barra das fichas catalogadas:** `██████████████████░░ 92.1%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 32/38.**
+**Homologadas para perks (somente fichas detectadas): 35/38.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 84.2%`
+**Barra dos contratos técnicos estáticos:** `██████████████████░░ 92.1%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -36,7 +36,7 @@
 | ✅ | Freddy | [damage-types/freddy.md](damage-types/freddy.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Bug Pheromones | [effects/bug-pheromones.md](effects/bug-pheromones.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Clinging | [effects/clinging.md](effects/clinging.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Debilitating Sting | [effects/debilitating-sting.md](effects/debilitating-sting.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Debilitating Sting | [effects/debilitating-sting.md](effects/debilitating-sting.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Earthquake | [effects/earthquake.md](effects/earthquake.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ender Flu | [effects/ender-flu.md](effects/ender-flu.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Exsanguination | [effects/exsanguination.md](effects/exsanguination.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -55,9 +55,9 @@
 | ✅ | Tigers Blessing | [effects/tigers-blessing.md](effects/tigers-blessing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Board Return | [enchantments/board-return.md](enchantments/board-return.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Lavawax | [enchantments/lavawax.md](enchantments/lavawax.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Serpentfriend | [enchantments/serpentfriend.md](enchantments/serpentfriend.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Serpentfriend | [enchantments/serpentfriend.md](enchantments/serpentfriend.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Straddle Jump | [enchantments/straddle-jump.md](enchantments/straddle-jump.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Speed Iii | [potions/speed-iii.md](potions/speed-iii.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Speed Iii | [potions/speed-iii.md](potions/speed-iii.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
@@ -65,9 +65,9 @@
 |---|---|---:|---:|---|
 | ⚠️ | Actions | 11/12 (91.7%) | 11 | [Abrir índice](actions/INDEX.md) |
 | ✅ | Damage Types | 2/2 (100.0%) | 2 | [Abrir índice](damage-types/INDEX.md) |
-| ⚠️ | Effects | 16/19 (84.2%) | 16 | [Abrir índice](effects/INDEX.md) |
-| ⚠️ | Enchantments | 3/4 (75.0%) | 3 | [Abrir índice](enchantments/INDEX.md) |
-| ⚠️ | Potions | 0/1 (0.0%) | 0 | [Abrir índice](potions/INDEX.md) |
+| ⚠️ | Effects | 17/19 (89.5%) | 17 | [Abrir índice](effects/INDEX.md) |
+| ✅ | Enchantments | 4/4 (100.0%) | 4 | [Abrir índice](enchantments/INDEX.md) |
+| ✅ | Potions | 1/1 (100.0%) | 1 | [Abrir índice](potions/INDEX.md) |
 
 ## Critério do ✅
 

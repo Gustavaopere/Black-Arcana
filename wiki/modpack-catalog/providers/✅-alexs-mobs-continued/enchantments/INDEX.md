@@ -2,27 +2,27 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ recorte de fichas observado certificado.
 
-**Fichas catalogadas (somente fichas detectadas): 3/4.**
+**Fichas catalogadas (somente fichas detectadas): 4/4.**
 
-**Barra das fichas catalogadas:** `███████████████░░░░░ 75.0%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 3/4.**
+**Homologadas para perks (somente fichas detectadas): 4/4.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████░░░░░ 75.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ recorte observado certificado.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
 | ✅ | Board Return | [ficha/board-return.md](board-return.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Lavawax | [ficha/lavawax.md](lavawax.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Serpentfriend | [ficha/serpentfriend.md](serpentfriend.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Serpentfriend | [ficha/serpentfriend.md](serpentfriend.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Straddle Jump | [ficha/straddle-jump.md](straddle-jump.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
