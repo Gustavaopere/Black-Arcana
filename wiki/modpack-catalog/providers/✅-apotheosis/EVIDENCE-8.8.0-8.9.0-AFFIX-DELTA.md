@@ -265,3 +265,7 @@ O checkpoint de 13 migrações acima permanece histórico. [Lote complementar de
 ### Continuidade — Shears e Shield
 
 Dez migrações restantes de afixos stock, sem novas identidades: [fonte pinada, hashes e cadeia causal](EVIDENCE-8.9.0-SHEARS-SHIELD-RELEASE-SOURCE.md). Grau PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY, distinto de SHA_EXACT_BINARY_BEHAVIOR. Modlist publicada ainda diverge da versão física anteriormente observada; nova inspeção física pendente.
+
+## Complemento de fonte — limites globais de atributos
+
+Os máximos vanilla 30 e 20 precedem as escritas de maxValue=200 e 100 no construtor de Apotheosis, confirmadas nas fontes 8.8.0 e 8.9.0. Ver [contrato individual](mechanics/armor-attribute-caps.md) e [dossiê](EVIDENCE-8.9.0-ATTRIBUTE-CAPS-AND-BOUNDARIES.md). Não reclassifica a prova física anterior.

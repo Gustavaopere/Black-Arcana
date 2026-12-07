@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 6/6.**
+**Fichas catalogadas (somente fichas detectadas): 7/7.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 6/6.**
+**Homologadas para perks (somente fichas detectadas): 7/7.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -20,6 +20,7 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
+| ✅ | Armor Attribute Caps | [ficha/armor-attribute-caps.md](armor-attribute-caps.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Boss Finalization | [ficha/boss-finalization.md](boss-finalization.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Equipment Health Preservation | [ficha/equipment-health-preservation.md](equipment-health-preservation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gem Case Storage | [ficha/gem-case-storage.md](gem-case-storage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
