@@ -291,3 +291,8 @@ O recorte anterior de 38 fichas não era universo fechado. A prova de 652 classe
 ## Complemento de continuidade — veículo
 
 A ficha [Straddleboard](actions/straddleboard.md) ganhou fórmulas de movimento, atrito, montagem, retirada, dano e persistência com reutilização de remaining.json já verificado; permanece PARTIAL. Os 24 novos objetos não receberam certificado por identidade/declaracão. Coleta focal de novos objetos e três fronteiras iniciais publicada em d13e6d9d1628f8a5a9d57ab777368176d9358321; outputs ainda não confirmados. Outros candidatos do dossiê (resgate Cosmaw, slow falling Sugar Glider, Rain Frog, Mungus, Terrapin, Mantis Shrimp, Elephant, Blue Jay/Raccoon etc.) exigem triagem por mecanismo independente, não contagem de toda fauna nem multiplicação de componentes. Universo continua aberto.
+
+
+## Checkpoint — fechamento Sunbird Curse por recurso idêntico
+
+36/62 contratos observados na branch, 18/19 efeitos. Sunbird Curse fechado após recuperar a tag de alvo oficial com SHA-256 idêntico ao recurso do publisher 2.1.13; ver ficha para limites e reprodução. Quatro equipamentos aprofundados por reutilização de old-consumers.json: Centipede Leggings, Roadrunner Boots, Flying Fish Boots e Rock Shell Chestplate. Não promover esses quatro sem suas fronteiras restantes. 930/2740 N2 globais observados na branch, main 0/164 integral, 3 contratos históricos deste provider. Sem mudança de denominador neste lote. CI anterior em fila, novo HEAD precisa passar gates. NO_MUTATION, universo aberto.

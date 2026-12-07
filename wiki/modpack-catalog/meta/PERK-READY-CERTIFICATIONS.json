@@ -40384,6 +40384,52 @@
           "reason": "CI 47713944491 no HEAD c479365f481684eea3c1b025b5ea512a9613e926: jobs 146285763329 e 146285763590 SUCCESS; artifact 16015359633 ZIP SHA-256 d3b6ba427c2f02ad9ad917ff24a2bc372b2faa88847212f69ca550761747df61, residual.json SHA-256 d1f6f06918fcf5a62c5a347d3a286ffcf82d40a339d63d827a7938eacc61f2cd; artifact 16016359009 ZIP SHA-256 19df3e951319902eb9b37b3952c069d6f0aa358aa57e5135aa55c6f549465f82, host-residual.json SHA-256 b1018baea1c466ad700fa2ef55177c405458ff6007af5ad2b38c37406ef6b7a6. ZIP e JSON recalculados. Reproduzir docs/qa/alexsmobs_230_differential.py --residual-output ou --host-residual-output com os pins registrados no workflow existente. Evidência anterior primária old-independent.json SHA-256 5a4c6bfa4b0e5c80105f90a333090cba8e02fadb1ebb57dba16b59798b6f7b0b; remaining.json 72bceacf9317f80363812fe5a131b4de74ac1efcc325d155f361de781e0a46ee."
         }
       }
+    },
+    "✅-alexs-mobs-continued/effects/sunbird-curse.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático N2 de Sunbird Curse 2.1.13, incluindo tag de targeting com equivalência SHA-exata; não certifica runtime, hooks, QA física ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/sunbird-curse.md",
+          "reason": "alexsmobs:sunbird_curse, registry MobEffect, AMEffectRegistry 2.1.13 class caa7c7ec0234e7f7321fdaf5bdfc557498a434662d5fccf2ed5dfe15b5bac6f1 <clinit> @78–89 factory lambda$static$3()MobEffect passa true ao EffectSunbird.<init>(Z)V; class adba89780bc224731e94844a8a48508438a5e05deed7d9f26250d21f265e78e2, HARMFUL, cor 16771769, descrição alexsmobs.potion.sunbird_curse, separado de Blessing."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/sunbird-curse.md",
+          "reason": "EffectSunbird.applyEffectTick(LivingEntity,I)Z Code d40061521345f963aa711f239a88553446fffd52ba04af74418ef32f10a886f4 @0–98: curse=true, se Player fallFlying chama stopFallFlying; depois se fora do chão e não (Player creative E abilities.flying) soma −0.20000000298023224 à componente Y do delta; sem dano direto, amplifier não lido. shouldApplyEffectTickThisTick(II)Z Code 48da22d507575dd3e0b196ed94fd77206c87e9fde11bede229c3370029b092ed duration>0. Não equivale a velocidade final ou dano de queda garantido."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/sunbird-curse.md",
+          "reason": "EntitySunbird.hurt(DamageSource,F)Z Code 8170fa556247e6a86eb7c48a52fd70875ff45049d72f57ca546b2d21df6fe24e após super.hurt true e source.getEntity LivingEntity solicita remoção Blessing e Curse 600t amp0; tick()V Code 4bfd7bd060d55cc80211c3eae4512d29e6647f327011f829828983de8a3311c9: servidor tickCount%100==0, !scorching e lista não vazia inicia scorching; progress sobe até20, desce até0; quando servidor, scorching e progress==20, fullScorchTime>30 desativa, senão fullScorchTime%5==0 consulta lista, solicita fogo4s e Curse200t amp0 apenas Phantom, incrementa contador; fora desse ramo zera fullScorchTime. Duração nominal 30s/10s a20 TPS. Fogo é ação do produtor, não dano interno do efeito."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/sunbird-curse.md",
+          "reason": "getScorchArea()AABB Code 01c13e4d8aef8206fc1d4a6239f8d64d8de619c87d46ed47cfa91bc9a8f31606 usa inflate(15,32,15); getScorchingMobs()List Code f65c8dc7d2d2301f24415795dc64a3b70611a8d4562986e503d759839357184e usa LivingEntity.class, AABB e SCORCH_PRED; EntitySunbird$1.apply(Entity)Z Code 0a70707627bf4a7e221549891ff02feefa36d51432e3e3d08e1ba067196b0ba2 exige alive e tag SUNBIRD_SCORCH_TARGETS. Recurso publisher SHA-exato replace=false contém #minecraft:skeletons, minecraft:zombie/husk/drowned/phantom/wither/warden, alexsmobs:soul_vulture/skelewag. Phantom consta diretamente; a composição da tag em jogo pode variar. Não confundir AABB com esfera ou os demais membros com portadores de Curse. O produtor por hurt não usa filtro de tag."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/sunbird-curse.md",
+          "reason": "Sem mana, custo de item, carga ou cooldown autônomo do MobEffect; cadência do produtor é estado do Sunbird, não do alvo. Não duplicar fogo, status ou remoção. A aplicação e substituição do efeito dependem do host."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/sunbird-curse.md",
+          "reason": "Pontos observáveis: parâmetros de MobEffectInstance em hurt/tick, classe predicado e tag, deltaY/stopFallFlying no efeito. Estado curse pertence à implementação do efeito; progress e fullScorchTime ao produtor. O alvo do status é o portador; sem caster/owner explícito no MobEffect. Não presumir aceitação, configuração implantada, duração efetiva ou alterações de tags por datapacks. NO_MUTATION / NOT_VERIFIED / NOT_TESTED; escopo N2 do status, não IA integral do mob."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/effects/sunbird-curse.md",
+          "reason": "Artefato publisher 2.1.13 (27452738 bytes, SHA-1 50ddafdf3d12b33331e4eecb4ab514ae451baadd, SHA-256 eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8). CI 47598868027 artifact 15967068079: old-independent.json 5a4c6bfa4b0e5c80105f90a333090cba8e02fadb1ebb57dba16b59798b6f7b0b, remaining.json 72bceacf9317f80363812fe5a131b4de74ac1efcc325d155f361de781e0a46ee; CI 47713944491 job 146285763329 SUCCESS, artifact 16015359633: residual.json d1f6f06918fcf5a62c5a347d3a286ffcf82d40a339d63d827a7938eacc61f2cd. Reutilização dos arquivos e hashes recalculados. Tag oficial em Codx-org/AlexsMobsContinued@e0dda181b999b3df09c4a4f7fd41e55f1b621ed8, blob 2a64d2830eea6bcea3e8eef80c2825cae168d3ad, conteúdo UTF-8 LF sem newline terminal, 268 bytes, SHA-256 515ad14808242f8e6b0dac37733afef81dae259fd198283e0401f0d0d473be51, igual ao resource_hashes do JAR. Correspondência comprovada somente desse recurso, não do restante da versão-fonte. Reproduzir coletor existente --old-independent-output, --remaining-output, --residual-output e hash do blob."
+        }
+      }
     }
   },
   "providers": {},

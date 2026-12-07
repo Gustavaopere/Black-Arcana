@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 17/19.**
+**Fichas catalogadas (somente fichas detectadas): 18/19.**
 
-**Barra das fichas catalogadas:** `█████████████████░░░ 89.5%`
+**Barra das fichas catalogadas:** `██████████████████░░ 94.7%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 17/19.**
+**Homologadas para perks (somente fichas detectadas): 18/19.**
 
-**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 89.5%`
+**Barra dos contratos técnicos estáticos:** `██████████████████░░ 94.7%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -37,7 +37,7 @@
 | ✅ | Power Down | [ficha/power-down.md](power-down.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Soulsteal | [ficha/soulsteal.md](soulsteal.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sunbird Blessing | [ficha/sunbird-blessing.md](sunbird-blessing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Sunbird Curse | [ficha/sunbird-curse.md](sunbird-curse.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sunbird Curse | [ficha/sunbird-curse.md](sunbird-curse.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Tigers Blessing | [ficha/tigers-blessing.md](tigers-blessing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅

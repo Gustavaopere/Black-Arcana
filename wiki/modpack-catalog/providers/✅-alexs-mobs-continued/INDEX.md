@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 35/62.**
+**Fichas catalogadas (somente fichas detectadas): 36/62.**
 
-**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 56.5%`
+**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 58.1%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 35/62.**
+**Homologadas para perks (somente fichas detectadas): 36/62.**
 
-**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 56.5%`
+**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 58.1%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -61,7 +61,7 @@
 | ✅ | Power Down | [effects/power-down.md](effects/power-down.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Soulsteal | [effects/soulsteal.md](effects/soulsteal.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sunbird Blessing | [effects/sunbird-blessing.md](effects/sunbird-blessing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Sunbird Curse | [effects/sunbird-curse.md](effects/sunbird-curse.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sunbird Curse | [effects/sunbird-curse.md](effects/sunbird-curse.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Tigers Blessing | [effects/tigers-blessing.md](effects/tigers-blessing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Board Return | [enchantments/board-return.md](enchantments/board-return.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Lavawax | [enchantments/lavawax.md](enchantments/lavawax.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -90,7 +90,7 @@
 | ⚠️ | Actions | 11/18 (61.1%) | 11 | [Abrir índice](actions/INDEX.md) |
 | ⚠️ | Blocks | 0/4 (0.0%) | 0 | [Abrir índice](blocks/INDEX.md) |
 | ✅ | Damage Types | 2/2 (100.0%) | 2 | [Abrir índice](damage-types/INDEX.md) |
-| ⚠️ | Effects | 17/19 (89.5%) | 17 | [Abrir índice](effects/INDEX.md) |
+| ⚠️ | Effects | 18/19 (94.7%) | 18 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Enchantments | 4/4 (100.0%) | 4 | [Abrir índice](enchantments/INDEX.md) |
 | ⚠️ | Entities | 0/5 (0.0%) | 0 | [Abrir índice](entities/INDEX.md) |
 | ⚠️ | Equipment | 0/8 (0.0%) | 0 | [Abrir índice](equipment/INDEX.md) |

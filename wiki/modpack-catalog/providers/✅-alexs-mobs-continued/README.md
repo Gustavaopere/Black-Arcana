@@ -1,8 +1,8 @@
 # Alex's Mobs Continued — 2.1.13 / 2.3.0
 
-Status: `⚠️ 35/62 STATIC CONTRACTS IN OBSERVED SCOPE / PUBLISHER 2.3.0 MATCHES HISTORICAL PHYSICAL FINGERPRINT / MODLIST 2.1.13 / PROVIDER UNIVERSE NOT CLOSED / NO_MUTATION`
+Status: `⚠️ 36/62 STATIC CONTRACTS IN OBSERVED SCOPE / PUBLISHER 2.3.0 MATCHES HISTORICAL PHYSICAL FINGERPRINT / MODLIST 2.1.13 / PROVIDER UNIVERSE NOT CLOSED / NO_MUTATION`
 
-**Estado vigente da branch (06/12/2026):** 62 fichas observadas, 35 certificados primários 2.1.13. Recorte inicial de 38: 35 certificados; expansão de 24 objetos relevantes (6 ações, 4 blocos, 8 equipamentos, 5 entidades com mecânicas especiais, 1 item). Novas fichas PARTIAL, nenhuma certificação presumida. A métrica histórica de três raízes estritas permanece independente. [Índice](INDEX.md) · [Evidência e continuidade](ARTIFACT-VERSION-DIVERGENCE-2.3.0.md). Universo aberto, NO_MUTATION, sem hooks/QA física homologados.
+**Estado vigente da branch (06/12/2026):** 62 fichas observadas, 36 certificados primários 2.1.13. Recorte inicial de 38: 36 certificados; expansão de 24 objetos relevantes (6 ações, 4 blocos, 8 equipamentos, 5 entidades com mecânicas especiais, 1 item). Novas fichas PARTIAL, nenhuma certificação presumida. A métrica histórica de três raízes estritas permanece independente. [Índice](INDEX.md) · [Evidência e continuidade](ARTIFACT-VERSION-DIVERGENCE-2.3.0.md). Universo aberto, NO_MUTATION, sem hooks/QA física homologados.
 
 ## Identidade registrada na modlist atual do sibling
 
