@@ -41254,6 +41254,1238 @@
           "reason": "Árvore recursiva completa e classe oficial fixada verificadas, comandos de reprodução e limites documentados."
         }
       }
+    },
+    "✅-apothic-attributes/attributes/armor-pierce.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Shadows-of-Fire/Apothic-Attributes@686361b2c7b0e76bf4158890bb8a2e42ef805622",
+      "version": "2.10.1",
+      "artifact_sha1": "6a6b84d09801621df5cc2c8a68f35bd93a6cda0f",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato de fonte oficial fixada; SHA-1 histórico como proveniência, sem prova binária/config física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/armor-pierce.md",
+          "reason": "Minecraft 1.21.1 / NeoForge / Java 21; Apothic Attributes 2.10.1, `ApothicAttributes-1.21.1-2.10.1.jar`; SHA-1 físico histórico `6a6b84d09801621df5cc2c8a68f35bd93a6cda0f` (proveniência, não releitura do binário). [Proveniência](../EVIDENCE-AND-PROVENANCE.md)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/armor-pierce.md",
+          "reason": "ALCombatRules.getDamageAfterArmor(LivingEntity, DamageSource, float, float, float): lê o atacante de src.getEntity(); depois de shred, se pierce > 0,001, subtrai pierce × (1−B) da armadura. B= min(toughness×0,02;0,6) por padrão; expressão custom de B é limitada a [0,1]. Se armadura efetiva X≤0, dano D × (1+negativeArmorFactor×−X), fator padrão 0,015. Caso X>0, D×A/(A+X), A=10 se D<20, senão 10+(D−20)/2; expressão de A/armadura configurável; com arma e ServerLevel, aplica EnchantmentHelper.modifyArmorEffectiveness e limita efetividade a [0,1]. Fonte que ignora armadura não entra nesse cálculo."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/armor-pierce.md",
+          "reason": "Registro RangedAttribute com base, mínimo e máximo: 0.0, 0.0, 1000.0; syncable true. Unidades conforme efeito descrito."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/armor-pierce.md",
+          "reason": "Atacante living causador e alvo living do dano; sem aquisição de alvo própria."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/armor-pierce.md",
+          "reason": "N/A: não é cast, não possui mana, cargas, custo ou cooldown próprios; gatilho do host ou do produtor original. Não introduzir cobrança adicional."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/armor-pierce.md",
+          "reason": "Boundary observável no consumidor fixado; Fonte oficial imutável, não equivalência binária nem configuração efetiva instalada. `NO_MUTATION`, hook `NOT_VERIFIED`, QA `NOT_TESTED`; fail-closed. Perks podem conceitualmente ler/alterar o parâmetro no boundary descrito, mas não reexecutar o efeito nem alterar runtime sem homologação independente."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/armor-pierce.md",
+          "reason": "Revisão imutável 686361b2c7b0e76bf4158890bb8a2e42ef805622; leitura do registro e consumidor api/ALCombatRules.java, com limite source-only."
+        }
+      }
+    },
+    "✅-apothic-attributes/attributes/armor-shred.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Shadows-of-Fire/Apothic-Attributes@686361b2c7b0e76bf4158890bb8a2e42ef805622",
+      "version": "2.10.1",
+      "artifact_sha1": "6a6b84d09801621df5cc2c8a68f35bd93a6cda0f",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato de fonte oficial fixada; SHA-1 histórico como proveniência, sem prova binária/config física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/armor-shred.md",
+          "reason": "Minecraft 1.21.1 / NeoForge / Java 21; Apothic Attributes 2.10.1, `ApothicAttributes-1.21.1-2.10.1.jar`; SHA-1 físico histórico `6a6b84d09801621df5cc2c8a68f35bd93a6cda0f` (proveniência, não releitura do binário). [Proveniência](../EVIDENCE-AND-PROVENANCE.md)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/armor-shred.md",
+          "reason": "ALCombatRules.getDamageAfterArmor(LivingEntity, DamageSource, float, float, float): se o causador é LivingEntity e S>0,001, armadura X inicial é multiplicada por 1−S×(1−B), antes de pierce. B=min(toughness×0,02;0,6) padrão, ou expressão limitada [0,1]. Valores acima de 1 podem tornar X negativo; X≤0 resulta em D×(1+negativeArmorFactor×−X), padrão 0,015. X>0: A/(A+X) como multiplicador residual, A=10 para D<20 ou 10+(D−20)/2; A/armadura configuráveis e efeito de encantamento ARMOR_EFFECTIVENESS limitado [0,1] se arma e ServerLevel. Não atua se dano ignora armadura."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/armor-shred.md",
+          "reason": "Registro PercentageAttribute com base, mínimo e máximo: 0.0, 0.0, 2.0; syncable true. Valores são fatores/frações adimensionais; 1 equivale a 100%."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/armor-shred.md",
+          "reason": "Atacante living causador e alvo living do dano."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/armor-shred.md",
+          "reason": "N/A: não é cast, não possui mana, cargas, custo ou cooldown próprios; gatilho do host ou do produtor original. Não introduzir cobrança adicional."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/armor-shred.md",
+          "reason": "Boundary observável no consumidor fixado; Fonte oficial imutável, não equivalência binária nem configuração efetiva instalada. `NO_MUTATION`, hook `NOT_VERIFIED`, QA `NOT_TESTED`; fail-closed. Perks podem conceitualmente ler/alterar o parâmetro no boundary descrito, mas não reexecutar o efeito nem alterar runtime sem homologação independente."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/armor-shred.md",
+          "reason": "Revisão imutável 686361b2c7b0e76bf4158890bb8a2e42ef805622; leitura do registro e consumidor api/ALCombatRules.java, com limite source-only."
+        }
+      }
+    },
+    "✅-apothic-attributes/attributes/arrow-damage.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Shadows-of-Fire/Apothic-Attributes@686361b2c7b0e76bf4158890bb8a2e42ef805622",
+      "version": "2.10.1",
+      "artifact_sha1": "6a6b84d09801621df5cc2c8a68f35bd93a6cda0f",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato de fonte oficial fixada; SHA-1 histórico como proveniência, sem prova binária/config física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/arrow-damage.md",
+          "reason": "Minecraft 1.21.1 / NeoForge / Java 21; Apothic Attributes 2.10.1, `ApothicAttributes-1.21.1-2.10.1.jar`; SHA-1 físico histórico `6a6b84d09801621df5cc2c8a68f35bd93a6cda0f` (proveniência, não releitura do binário). [Proveniência](../EVIDENCE-AND-PROVENANCE.md)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/arrow-damage.md",
+          "reason": "AttributeEvents.arrow(EntityJoinLevelEvent): apenas AbstractArrow no servidor sem NBT apothic_attributes.arrow.done; se owner LivingEntity, multiplica baseDamage por atributo e velocidade pelo arrow_velocity. Marca done mesmo sem owner. ThrownTridentMixin.apoth_getTridentDamage(float) substitui constante 8 do onHitEntity por 4×baseDamage; não equivale ao dano final de flecha/host. Projectile Damage pode multiplicar novamente em incoming damage; não duplicar."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/arrow-damage.md",
+          "reason": "Registro PercentageAttribute com base, mínimo e máximo: 1.0, 0.0, 10.0; syncable true. Valores são fatores/frações adimensionais; 1 equivale a 100%."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/arrow-damage.md",
+          "reason": "Projétil AbstractArrow e owner living no ingresso, não toda entidade Projectile."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/arrow-damage.md",
+          "reason": "N/A: não é cast, não possui mana, cargas, custo ou cooldown próprios; gatilho do host ou do produtor original. Não introduzir cobrança adicional."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/arrow-damage.md",
+          "reason": "Boundary observável no consumidor fixado; Fonte oficial imutável, não equivalência binária nem configuração efetiva instalada. `NO_MUTATION`, hook `NOT_VERIFIED`, QA `NOT_TESTED`; fail-closed. Perks podem conceitualmente ler/alterar o parâmetro no boundary descrito, mas não reexecutar o efeito nem alterar runtime sem homologação independente."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/arrow-damage.md",
+          "reason": "Revisão imutável 686361b2c7b0e76bf4158890bb8a2e42ef805622; leitura do registro e consumidor impl/AttributeEvents.java, com limite source-only."
+        }
+      }
+    },
+    "✅-apothic-attributes/attributes/arrow-velocity.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Shadows-of-Fire/Apothic-Attributes@686361b2c7b0e76bf4158890bb8a2e42ef805622",
+      "version": "2.10.1",
+      "artifact_sha1": "6a6b84d09801621df5cc2c8a68f35bd93a6cda0f",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato de fonte oficial fixada; SHA-1 histórico como proveniência, sem prova binária/config física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/arrow-velocity.md",
+          "reason": "Minecraft 1.21.1 / NeoForge / Java 21; Apothic Attributes 2.10.1, `ApothicAttributes-1.21.1-2.10.1.jar`; SHA-1 físico histórico `6a6b84d09801621df5cc2c8a68f35bd93a6cda0f` (proveniência, não releitura do binário). [Proveniência](../EVIDENCE-AND-PROVENANCE.md)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/arrow-velocity.md",
+          "reason": "AttributeEvents.arrow(EntityJoinLevelEvent): somente AbstractArrow no servidor sem apothic_attributes.arrow.done. Owner living: vetor de movimento × atributo, simultaneamente baseDamage × arrow_damage. NBT done é gravado mesmo sem owner; não reescala ao reingressar. Velocidade influencia dano vanilla da flecha; não é multiplicador independente de dano final."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/arrow-velocity.md",
+          "reason": "Registro PercentageAttribute com base, mínimo e máximo: 1.0, 0.0, 10.0; syncable true. Valores são fatores/frações adimensionais; 1 equivale a 100%."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/arrow-velocity.md",
+          "reason": "AbstractArrow e owner living no ingresso."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/arrow-velocity.md",
+          "reason": "N/A: não é cast, não possui mana, cargas, custo ou cooldown próprios; gatilho do host ou do produtor original. Não introduzir cobrança adicional."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/arrow-velocity.md",
+          "reason": "Boundary observável no consumidor fixado; Fonte oficial imutável, não equivalência binária nem configuração efetiva instalada. `NO_MUTATION`, hook `NOT_VERIFIED`, QA `NOT_TESTED`; fail-closed. Perks podem conceitualmente ler/alterar o parâmetro no boundary descrito, mas não reexecutar o efeito nem alterar runtime sem homologação independente."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/arrow-velocity.md",
+          "reason": "Revisão imutável 686361b2c7b0e76bf4158890bb8a2e42ef805622; leitura do registro e consumidor impl/AttributeEvents.java, com limite source-only."
+        }
+      }
+    },
+    "✅-apothic-attributes/attributes/cold-damage.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Shadows-of-Fire/Apothic-Attributes@686361b2c7b0e76bf4158890bb8a2e42ef805622",
+      "version": "2.10.1",
+      "artifact_sha1": "6a6b84d09801621df5cc2c8a68f35bd93a6cda0f",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato de fonte oficial fixada; SHA-1 histórico como proveniência, sem prova binária/config física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/cold-damage.md",
+          "reason": "Minecraft 1.21.1 / NeoForge / Java 21; Apothic Attributes 2.10.1, `ApothicAttributes-1.21.1-2.10.1.jar`; SHA-1 físico histórico `6a6b84d09801621df5cc2c8a68f35bd93a6cda0f` (proveniência, não releitura do binário). [Proveniência](../EVIDENCE-AND-PROVENANCE.md)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/cold-damage.md",
+          "reason": "AttributeEvents.meleeDamageAttributes(LivingIncomingDamageEvent), LOWEST, servidor, alvo vivo, directEntity LivingEntity, dano physical e não tag is_non_physical, guard noRecurse. Ordem current_hp → fire → cold. AuxDmgTracker.attackWith(LivingEntity,LivingEntity,ResourceKey,float,PostAttackEffect): dano bruto >0,001, força ≥0,55, alvo vivo; pedido d=força×atributo, sweep limita a min(d,1+ratio×d). Usa tipo cold_damage, atacante como causador; callback somente se hurt retorna true: slowness duração truncada min(150,15×d) ticks, amp=max(0,Mth.log2(round(d/5))). d é pedido, não delta HP. Estado por alvo/tipo: salva/restaura invulnerabilidade e lastHurt em finally, registra em sucesso, decrementa time por tick servidor. Se mata alvo, cancela ataque original e sinaliza PlayerMixin para continuidade pós-ataque."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/cold-damage.md",
+          "reason": "Registro RangedAttribute com base, mínimo e máximo: 0.0, 0.0, 1000.0; syncable true. Unidades conforme efeito descrito."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/cold-damage.md",
+          "reason": "Alvo do dano físico direto; sem AOE próprio. Fonte e força do atacante; jogador usa escala capturada no AttackEntityEvent (0,5F), demais 1."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/cold-damage.md",
+          "reason": "N/A: não é cast, não possui mana, cargas, custo ou cooldown próprios; gatilho do host ou do produtor original. Não introduzir cobrança adicional."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/cold-damage.md",
+          "reason": "Boundary observável no consumidor fixado; Fonte oficial imutável, não equivalência binária nem configuração efetiva instalada. `NO_MUTATION`, hook `NOT_VERIFIED`, QA `NOT_TESTED`; fail-closed. Perks podem conceitualmente ler/alterar o parâmetro no boundary descrito, mas não reexecutar o efeito nem alterar runtime sem homologação independente."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/cold-damage.md",
+          "reason": "Revisão imutável 686361b2c7b0e76bf4158890bb8a2e42ef805622; leitura do registro e consumidor impl/AttributeEvents.java, com limite source-only."
+        }
+      }
+    },
+    "✅-apothic-attributes/attributes/cooldown-reduction.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Shadows-of-Fire/Apothic-Attributes@686361b2c7b0e76bf4158890bb8a2e42ef805622",
+      "version": "2.10.1",
+      "artifact_sha1": "6a6b84d09801621df5cc2c8a68f35bd93a6cda0f",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato de fonte oficial fixada; SHA-1 histórico como proveniência, sem prova binária/config física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/cooldown-reduction.md",
+          "reason": "Minecraft 1.21.1 / NeoForge / Java 21; Apothic Attributes 2.10.1, `ApothicAttributes-1.21.1-2.10.1.jar`; SHA-1 físico histórico `6a6b84d09801621df5cc2c8a68f35bd93a6cda0f` (proveniência, não releitura do binário). [Proveniência](../EVIDENCE-AND-PROVENANCE.md)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/cooldown-reduction.md",
+          "reason": "AbilityCooldowns.applyCDR(LivingEntity,int): base≤0 retorna base; base positivo retorna max(1,round(base×(1−CDR))) com cast int. isOnCooldown compara last+efetivo≥gameTime inclusive; getRemaining=max(0,last+efetivo−gameTime), ausência -1 → 0/false. startCooldown grava gameTime por entidade e ResourceLocation; clear remove. Duração não é armazenada, então alteração de atributo/base modifica consulta posterior. CooldownTracker.CODEC persiste entries; copyOnDeath; prune remove timestamps com last+288000<gameTime no login. API exige servidor, não faz guarda explícita no método; há STREAM_CODEC mas existência não prova sync do attachment. Sem cooldown BA automático."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/cooldown-reduction.md",
+          "reason": "Registro PercentageAttribute com base, mínimo e máximo: 0.0, -10.0, 0.95; syncable true. Valores são fatores/frações adimensionais; 1 equivale a 100%."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/cooldown-reduction.md",
+          "reason": "Entidade living e ID escolhidos pelo chamador da API; não seleciona alvo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/cooldown-reduction.md",
+          "reason": "N/A: não é cast, não possui mana, cargas, custo ou cooldown próprios; gatilho do host ou do produtor original. Não introduzir cobrança adicional."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/cooldown-reduction.md",
+          "reason": "Boundary observável no consumidor fixado; Fonte oficial imutável, não equivalência binária nem configuração efetiva instalada. `NO_MUTATION`, hook `NOT_VERIFIED`, QA `NOT_TESTED`; fail-closed. Perks podem conceitualmente ler/alterar o parâmetro no boundary descrito, mas não reexecutar o efeito nem alterar runtime sem homologação independente."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/cooldown-reduction.md",
+          "reason": "Revisão imutável 686361b2c7b0e76bf4158890bb8a2e42ef805622; leitura do registro e consumidor api/AbilityCooldowns.java, com limite source-only."
+        }
+      }
+    },
+    "✅-apothic-attributes/attributes/crit-chance.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Shadows-of-Fire/Apothic-Attributes@686361b2c7b0e76bf4158890bb8a2e42ef805622",
+      "version": "2.10.1",
+      "artifact_sha1": "6a6b84d09801621df5cc2c8a68f35bd93a6cda0f",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato de fonte oficial fixada; SHA-1 histórico como proveniência, sem prova binária/config física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/crit-chance.md",
+          "reason": "Minecraft 1.21.1 / NeoForge / Java 21; Apothic Attributes 2.10.1, `ApothicAttributes-1.21.1-2.10.1.jar`; SHA-1 físico histórico `6a6b84d09801621df5cc2c8a68f35bd93a6cda0f` (proveniência, não releitura do binário). [Proveniência](../EVIDENCE-AND-PROVENANCE.md)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/crit-chance.md",
+          "reason": "AttributeEvents.apothCriticalStrike(LivingIncomingDamageEvent), HIGH: causador living, exclui tag cannot_critically_strike; usa RNG do alvo. Com C=chance, M=crit_damage e D=amount original, enquanto nextFloat≤C e M>1, decrementa C, soma D×(M−1), M×=0,85. Acúmulo aditivo sobre D original; chance 0 não é guarda explícita (comparação ≤). Ajusta amount; envia partícula apenas se aumentou dano e atacante no servidor. Não confundir crítico vanilla."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/crit-chance.md",
+          "reason": "Registro PercentageAttribute com base, mínimo e máximo: 0.05, 0.0, 10.0; syncable true. Valores são fatores/frações adimensionais; 1 equivale a 100%."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/crit-chance.md",
+          "reason": "Causador living e receptor living de LivingIncomingDamageEvent, não só melee."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/crit-chance.md",
+          "reason": "N/A: não é cast, não possui mana, cargas, custo ou cooldown próprios; gatilho do host ou do produtor original. Não introduzir cobrança adicional."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/crit-chance.md",
+          "reason": "Boundary observável no consumidor fixado; Fonte oficial imutável, não equivalência binária nem configuração efetiva instalada. `NO_MUTATION`, hook `NOT_VERIFIED`, QA `NOT_TESTED`; fail-closed. Perks podem conceitualmente ler/alterar o parâmetro no boundary descrito, mas não reexecutar o efeito nem alterar runtime sem homologação independente."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/crit-chance.md",
+          "reason": "Revisão imutável 686361b2c7b0e76bf4158890bb8a2e42ef805622; leitura do registro e consumidor impl/AttributeEvents.java, com limite source-only."
+        }
+      }
+    },
+    "✅-apothic-attributes/attributes/crit-damage.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Shadows-of-Fire/Apothic-Attributes@686361b2c7b0e76bf4158890bb8a2e42ef805622",
+      "version": "2.10.1",
+      "artifact_sha1": "6a6b84d09801621df5cc2c8a68f35bd93a6cda0f",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato de fonte oficial fixada; SHA-1 histórico como proveniência, sem prova binária/config física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/crit-damage.md",
+          "reason": "Minecraft 1.21.1 / NeoForge / Java 21; Apothic Attributes 2.10.1, `ApothicAttributes-1.21.1-2.10.1.jar`; SHA-1 físico histórico `6a6b84d09801621df5cc2c8a68f35bd93a6cda0f` (proveniência, não releitura do binário). [Proveniência](../EVIDENCE-AND-PROVENANCE.md)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/crit-damage.md",
+          "reason": "AttributeEvents.apothCriticalStrike(LivingIncomingDamageEvent), HIGH: causador living e tipo fora de cannot_critically_strike; para cada rolagem nextFloat≤C e M>1, soma D original×(M−1), C−=1, M×=0,85; resultado aditivo. vanillaCritDmg(CriticalHitEvent) HIGH: se isVanillaCritical, multiplier=max(multiplier anterior, atributo). Não é garantia de dano final; outros handlers e mitigação podem atuar."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/crit-damage.md",
+          "reason": "Registro PercentageAttribute com base, mínimo e máximo: 1.5, 1.0, 100.0; syncable true. Valores são fatores/frações adimensionais; 1 equivale a 100%."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/crit-damage.md",
+          "reason": "Causador living e receptor living; CriticalHitEvent usa jogador do evento."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/crit-damage.md",
+          "reason": "N/A: não é cast, não possui mana, cargas, custo ou cooldown próprios; gatilho do host ou do produtor original. Não introduzir cobrança adicional."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/crit-damage.md",
+          "reason": "Boundary observável no consumidor fixado; Fonte oficial imutável, não equivalência binária nem configuração efetiva instalada. `NO_MUTATION`, hook `NOT_VERIFIED`, QA `NOT_TESTED`; fail-closed. Perks podem conceitualmente ler/alterar o parâmetro no boundary descrito, mas não reexecutar o efeito nem alterar runtime sem homologação independente."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/crit-damage.md",
+          "reason": "Revisão imutável 686361b2c7b0e76bf4158890bb8a2e42ef805622; leitura do registro e consumidor impl/AttributeEvents.java, com limite source-only."
+        }
+      }
+    },
+    "✅-apothic-attributes/attributes/current-hp-damage.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Shadows-of-Fire/Apothic-Attributes@686361b2c7b0e76bf4158890bb8a2e42ef805622",
+      "version": "2.10.1",
+      "artifact_sha1": "6a6b84d09801621df5cc2c8a68f35bd93a6cda0f",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato de fonte oficial fixada; SHA-1 histórico como proveniência, sem prova binária/config física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/current-hp-damage.md",
+          "reason": "Minecraft 1.21.1 / NeoForge / Java 21; Apothic Attributes 2.10.1, `ApothicAttributes-1.21.1-2.10.1.jar`; SHA-1 físico histórico `6a6b84d09801621df5cc2c8a68f35bd93a6cda0f` (proveniência, não releitura do binário). [Proveniência](../EVIDENCE-AND-PROVENANCE.md)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/current-hp-damage.md",
+          "reason": "AttributeEvents.meleeDamageAttributes(LivingIncomingDamageEvent), LOWEST, servidor, alvo vivo, directEntity LivingEntity e dano físico (tag physical sem is_non_physical), guard noRecurse. Primeiro dos 3 auxiliares: bruto = atributo×target.getHealth(). AuxDmgTracker.attackWith: bruto >0,001, força ≥0,55, vivo; pedido força×bruto, sweep min(d,1+ratio×d). Dano current_hp_damage com atacante, tag physical e cannot_critically_strike; hurt determina sucesso, sem callback extra. Pode entrar no post lifesteal/overheal (dano físico). Tracker por alvo/tipo persiste invulTime/lastHurt, restaura originais em finally e decrementa time no servidor. Se matar, cancela dano original e sinaliza PlayerMixin para continuar pós-ataque."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/current-hp-damage.md",
+          "reason": "Registro PercentageAttribute com base, mínimo e máximo: 0.0, 0.0, 1.0; syncable true. Valores são fatores/frações adimensionais; 1 equivale a 100%."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/current-hp-damage.md",
+          "reason": "Alvo físico direto, sem AOE próprio. Força jogador capturada AttackEntityEvent(0,5F), outros 1."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/current-hp-damage.md",
+          "reason": "N/A: não é cast, não possui mana, cargas, custo ou cooldown próprios; gatilho do host ou do produtor original. Não introduzir cobrança adicional."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/current-hp-damage.md",
+          "reason": "Boundary observável no consumidor fixado; Fonte oficial imutável, não equivalência binária nem configuração efetiva instalada. `NO_MUTATION`, hook `NOT_VERIFIED`, QA `NOT_TESTED`; fail-closed. Perks podem conceitualmente ler/alterar o parâmetro no boundary descrito, mas não reexecutar o efeito nem alterar runtime sem homologação independente."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/current-hp-damage.md",
+          "reason": "Revisão imutável 686361b2c7b0e76bf4158890bb8a2e42ef805622; leitura do registro e consumidor impl/AttributeEvents.java, com limite source-only."
+        }
+      }
+    },
+    "✅-apothic-attributes/attributes/dodge-chance.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Shadows-of-Fire/Apothic-Attributes@686361b2c7b0e76bf4158890bb8a2e42ef805622",
+      "version": "2.10.1",
+      "artifact_sha1": "6a6b84d09801621df5cc2c8a68f35bd93a6cda0f",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato de fonte oficial fixada; SHA-1 histórico como proveniência, sem prova binária/config física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/dodge-chance.md",
+          "reason": "Minecraft 1.21.1 / NeoForge / Java 21; Apothic Attributes 2.10.1, `ApothicAttributes-1.21.1-2.10.1.jar`; SHA-1 físico histórico `6a6b84d09801621df5cc2c8a68f35bd93a6cda0f` (proveniência, não releitura do binário). [Proveniência](../EVIDENCE-AND-PROVENANCE.md)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/dodge-chance.md",
+          "reason": "AttributeEvents.dodge(LivingIncomingDamageEvent), HIGH, servidor: directEntity Player usa distância ao quadrado ≤ ENTITY_INTERACTION_RANGE²; Mob usa isWithinMeleeAttackRange. dodge(ProjectileImpactEvent), HIGH: EntityHitResult com LivingEntity, sem teste de distância nem guarda de lado explícita. isDodging(LivingEntity): RNG Java resemeado por tickCount+UUID.hashCode (base) e expressão base+0x9E3779B9+(base<<6)+(base>>2), compara nextFloat≤chance, correlaciona golpes no mesmo tick. Sucesso cancela evento, som volume 1 pitch 0,7+rand×0,3 e 6 LARGE_SMOKE no servidor; fixMCF9370 LOWEST receiveCanceled adiciona ID ao piercingIgnoreEntityIds de AbstractArrow com pierce>0. Cancelamento não garante compatibilidade com todos os mods."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/dodge-chance.md",
+          "reason": "Registro PercentageAttribute com base, mínimo e máximo: 0.0, 0.0, 1.0; syncable true. Valores são fatores/frações adimensionais; 1 equivale a 100%."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/dodge-chance.md",
+          "reason": "Alvo living; jogador/mob atacante direto dentro do alcance, ou projétil com EntityHitResult."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/dodge-chance.md",
+          "reason": "N/A: não é cast, não possui mana, cargas, custo ou cooldown próprios; gatilho do host ou do produtor original. Não introduzir cobrança adicional."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/dodge-chance.md",
+          "reason": "Boundary observável no consumidor fixado; Fonte oficial imutável, não equivalência binária nem configuração efetiva instalada. `NO_MUTATION`, hook `NOT_VERIFIED`, QA `NOT_TESTED`; fail-closed. Perks podem conceitualmente ler/alterar o parâmetro no boundary descrito, mas não reexecutar o efeito nem alterar runtime sem homologação independente."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/dodge-chance.md",
+          "reason": "Revisão imutável 686361b2c7b0e76bf4158890bb8a2e42ef805622; leitura do registro e consumidor impl/AttributeEvents.java, com limite source-only."
+        }
+      }
+    },
+    "✅-apothic-attributes/attributes/draw-speed.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Shadows-of-Fire/Apothic-Attributes@686361b2c7b0e76bf4158890bb8a2e42ef805622",
+      "version": "2.10.1",
+      "artifact_sha1": "6a6b84d09801621df5cc2c8a68f35bd93a6cda0f",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato de fonte oficial fixada; SHA-1 histórico como proveniência, sem prova binária/config física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/draw-speed.md",
+          "reason": "Minecraft 1.21.1 / NeoForge / Java 21; Apothic Attributes 2.10.1, `ApothicAttributes-1.21.1-2.10.1.jar`; SHA-1 físico histórico `6a6b84d09801621df5cc2c8a68f35bd93a6cda0f` (proveniência, não releitura do binário). [Proveniência](../EVIDENCE-AND-PROVENANCE.md)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/draw-speed.md",
+          "reason": "AttributeEvents.drawSpeed(LivingEntityUseItemEvent.Tick): somente Player com ProjectileWeaponItem ou TridentItem. t=atributo−1; se zero retorna. offset −1 (acelera) ou +1 (desacelera e torna t positivo). Enquanto t>1, soma offset à duração e decrementa t. Se t>0,5, aplica offset em tickCount par, reduz t em 0,5. Depois mod=floor(1/min(1,t)), aplica offset se tickCount % mod ==0. Não substitui por duração/base; depende de tickCount e discretização. Sem guarda de lado explícita no handler."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/draw-speed.md",
+          "reason": "Registro PercentageAttribute com base, mínimo e máximo: 1.0, 0.0, 4.0; syncable true. Valores são fatores/frações adimensionais; 1 equivale a 100%."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/draw-speed.md",
+          "reason": "Jogador que usa arma elegível; nenhuma seleção de alvo própria."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/draw-speed.md",
+          "reason": "N/A: não é cast, não possui mana, cargas, custo ou cooldown próprios; gatilho do host ou do produtor original. Não introduzir cobrança adicional."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/draw-speed.md",
+          "reason": "Boundary observável no consumidor fixado; Fonte oficial imutável, não equivalência binária nem configuração efetiva instalada. `NO_MUTATION`, hook `NOT_VERIFIED`, QA `NOT_TESTED`; fail-closed. Perks podem conceitualmente ler/alterar o parâmetro no boundary descrito, mas não reexecutar o efeito nem alterar runtime sem homologação independente."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/draw-speed.md",
+          "reason": "Revisão imutável 686361b2c7b0e76bf4158890bb8a2e42ef805622; leitura do registro e consumidor impl/AttributeEvents.java, com limite source-only."
+        }
+      }
+    },
+    "✅-apothic-attributes/attributes/elytra-flight.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Shadows-of-Fire/Apothic-Attributes@686361b2c7b0e76bf4158890bb8a2e42ef805622",
+      "version": "2.10.1",
+      "artifact_sha1": "6a6b84d09801621df5cc2c8a68f35bd93a6cda0f",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato de fonte oficial fixada; SHA-1 histórico como proveniência, sem prova binária/config física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/elytra-flight.md",
+          "reason": "Minecraft 1.21.1 / NeoForge / Java 21; Apothic Attributes 2.10.1, `ApothicAttributes-1.21.1-2.10.1.jar`; SHA-1 físico histórico `6a6b84d09801621df5cc2c8a68f35bd93a6cda0f` (proveniência, não releitura do binário). [Proveniência](../EVIDENCE-AND-PROVENANCE.md)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/elytra-flight.md",
+          "reason": "IItemExtensionMixin.canElytraFly(ItemStack,LivingEntity) e elytraFlightTick(ItemStack,LivingEntity,int) substituem defaults por valor do atributo >0. Override de item pode ignorar o default; não garante decolagem nem voo criativo. AttributeEvents.affixModifiers(ItemAttributeModifierEvent) LOW: ElytraItem sem qualquer modificador do atributo recebe +1 ADD_VALUE no grupo CHEST, ID elytra_item_flight. Sem custo próprio de durabilidade neste default; regras de item/host permanecem."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/elytra-flight.md",
+          "reason": "Registro BooleanAttribute com default: false; syncable true. Sem dimensão, valor booleano."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/elytra-flight.md",
+          "reason": "Entidade equipada e ItemStack consultado pelo host; sem alvo externo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/elytra-flight.md",
+          "reason": "N/A: não é cast, não possui mana, cargas, custo ou cooldown próprios; gatilho do host ou do produtor original. Não introduzir cobrança adicional."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/elytra-flight.md",
+          "reason": "Boundary observável no consumidor fixado; Fonte oficial imutável, não equivalência binária nem configuração efetiva instalada. `NO_MUTATION`, hook `NOT_VERIFIED`, QA `NOT_TESTED`; fail-closed. Perks podem conceitualmente ler/alterar o parâmetro no boundary descrito, mas não reexecutar o efeito nem alterar runtime sem homologação independente."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/elytra-flight.md",
+          "reason": "Revisão imutável 686361b2c7b0e76bf4158890bb8a2e42ef805622; leitura do registro e consumidor mixin/IItemExtensionMixin.java, com limite source-only."
+        }
+      }
+    },
+    "✅-apothic-attributes/attributes/experience-gained.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Shadows-of-Fire/Apothic-Attributes@686361b2c7b0e76bf4158890bb8a2e42ef805622",
+      "version": "2.10.1",
+      "artifact_sha1": "6a6b84d09801621df5cc2c8a68f35bd93a6cda0f",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato de fonte oficial fixada; SHA-1 histórico como proveniência, sem prova binária/config física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/experience-gained.md",
+          "reason": "Minecraft 1.21.1 / NeoForge / Java 21; Apothic Attributes 2.10.1, `ApothicAttributes-1.21.1-2.10.1.jar`; SHA-1 físico histórico `6a6b84d09801621df5cc2c8a68f35bd93a6cda0f` (proveniência, não releitura do binário). [Proveniência](../EVIDENCE-AND-PROVENANCE.md)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/experience-gained.md",
+          "reason": "AttributeEvents.blockBreak(BlockDropsEvent), HIGH: breaker living, droppedExperience=(int)(XP×atributo). mobXp(LivingExperienceDropEvent), HIGH: attackingPlayer não nulo, mesma truncagem. Não multiplica automaticamente XP de orbes já existentes, missões ou progressão RPG. KnowledgeEffect adiciona multiplicador total configurado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/experience-gained.md",
+          "reason": "Registro PercentageAttribute com base, mínimo e máximo: 1.0, 0.0, 1000.0; syncable true. Valores são fatores/frações adimensionais; 1 equivale a 100%."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/experience-gained.md",
+          "reason": "Breaker living ou jogador atacante atribuído pelo evento."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/experience-gained.md",
+          "reason": "N/A: não é cast, não possui mana, cargas, custo ou cooldown próprios; gatilho do host ou do produtor original. Não introduzir cobrança adicional."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/experience-gained.md",
+          "reason": "Boundary observável no consumidor fixado; Fonte oficial imutável, não equivalência binária nem configuração efetiva instalada. `NO_MUTATION`, hook `NOT_VERIFIED`, QA `NOT_TESTED`; fail-closed. Perks podem conceitualmente ler/alterar o parâmetro no boundary descrito, mas não reexecutar o efeito nem alterar runtime sem homologação independente."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/experience-gained.md",
+          "reason": "Revisão imutável 686361b2c7b0e76bf4158890bb8a2e42ef805622; leitura do registro e consumidor impl/AttributeEvents.java, com limite source-only."
+        }
+      }
+    },
+    "✅-apothic-attributes/attributes/fire-damage.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Shadows-of-Fire/Apothic-Attributes@686361b2c7b0e76bf4158890bb8a2e42ef805622",
+      "version": "2.10.1",
+      "artifact_sha1": "6a6b84d09801621df5cc2c8a68f35bd93a6cda0f",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato de fonte oficial fixada; SHA-1 histórico como proveniência, sem prova binária/config física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/fire-damage.md",
+          "reason": "Minecraft 1.21.1 / NeoForge / Java 21; Apothic Attributes 2.10.1, `ApothicAttributes-1.21.1-2.10.1.jar`; SHA-1 físico histórico `6a6b84d09801621df5cc2c8a68f35bd93a6cda0f` (proveniência, não releitura do binário). [Proveniência](../EVIDENCE-AND-PROVENANCE.md)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/fire-damage.md",
+          "reason": "AttributeEvents.meleeDamageAttributes(LivingIncomingDamageEvent), LOWEST, servidor, alvo vivo, directEntity living e dano físico, guard noRecurse. Ordem current_hp → fire → cold. AuxDmgTracker exige bruto >0,001, força ≥0,55, alvo vivo; pedido d=força×atributo, sweep min(d,1+ratio×d). Usa fire_damage com atacante como causador. Se hurt retorna true, soma (int)(10×d) aos ticks de fogo já restantes, não delta de HP. Tipo magic e bypass armor; não inferir tag is_fire. Tracker por alvo/tipo salva/restaura invulTime/lastHurt, persiste e decrementa time por tick servidor. Se matar, cancela ataque original e sinaliza PlayerMixin."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/fire-damage.md",
+          "reason": "Registro RangedAttribute com base, mínimo e máximo: 0.0, 0.0, 1000.0; syncable true. Unidades conforme efeito descrito."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/fire-damage.md",
+          "reason": "Alvo físico direto, sem AOE próprio. Força jogador capturada no AttackEntityEvent(0,5F); outros 1."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/fire-damage.md",
+          "reason": "N/A: não é cast, não possui mana, cargas, custo ou cooldown próprios; gatilho do host ou do produtor original. Não introduzir cobrança adicional."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/fire-damage.md",
+          "reason": "Boundary observável no consumidor fixado; Fonte oficial imutável, não equivalência binária nem configuração efetiva instalada. `NO_MUTATION`, hook `NOT_VERIFIED`, QA `NOT_TESTED`; fail-closed. Perks podem conceitualmente ler/alterar o parâmetro no boundary descrito, mas não reexecutar o efeito nem alterar runtime sem homologação independente."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/fire-damage.md",
+          "reason": "Revisão imutável 686361b2c7b0e76bf4158890bb8a2e42ef805622; leitura do registro e consumidor impl/AttributeEvents.java, com limite source-only."
+        }
+      }
+    },
+    "✅-apothic-attributes/attributes/healing-received.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Shadows-of-Fire/Apothic-Attributes@686361b2c7b0e76bf4158890bb8a2e42ef805622",
+      "version": "2.10.1",
+      "artifact_sha1": "6a6b84d09801621df5cc2c8a68f35bd93a6cda0f",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato de fonte oficial fixada; SHA-1 histórico como proveniência, sem prova binária/config física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/healing-received.md",
+          "reason": "Minecraft 1.21.1 / NeoForge / Java 21; Apothic Attributes 2.10.1, `ApothicAttributes-1.21.1-2.10.1.jar`; SHA-1 físico histórico `6a6b84d09801621df5cc2c8a68f35bd93a6cda0f` (proveniência, não releitura do binário). [Proveniência](../EVIDENCE-AND-PROVENANCE.md)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/healing-received.md",
+          "reason": "AttributeEvents.heal(LivingHealEvent), HIGH: amount novo = amount atual × valor do atributo do receptor; se amount≤0, cancela. Grievous e Vitality adicionam modificadores; aplica a cura que chega ao evento, não necessariamente toda mudança direta de HP. Não cria cura nem muda targeting."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/healing-received.md",
+          "reason": "Registro PercentageAttribute com base, mínimo e máximo: 1.0, 0.0, 1000.0; syncable true. Valores são fatores/frações adimensionais; 1 equivale a 100%."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/healing-received.md",
+          "reason": "Entidade living receptora do LivingHealEvent."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/healing-received.md",
+          "reason": "N/A: não é cast, não possui mana, cargas, custo ou cooldown próprios; gatilho do host ou do produtor original. Não introduzir cobrança adicional."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/healing-received.md",
+          "reason": "Boundary observável no consumidor fixado; Fonte oficial imutável, não equivalência binária nem configuração efetiva instalada. `NO_MUTATION`, hook `NOT_VERIFIED`, QA `NOT_TESTED`; fail-closed. Perks podem conceitualmente ler/alterar o parâmetro no boundary descrito, mas não reexecutar o efeito nem alterar runtime sem homologação independente."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/healing-received.md",
+          "reason": "Revisão imutável 686361b2c7b0e76bf4158890bb8a2e42ef805622; leitura do registro e consumidor impl/AttributeEvents.java, com limite source-only."
+        }
+      }
+    },
+    "✅-apothic-attributes/attributes/life-steal.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Shadows-of-Fire/Apothic-Attributes@686361b2c7b0e76bf4158890bb8a2e42ef805622",
+      "version": "2.10.1",
+      "artifact_sha1": "6a6b84d09801621df5cc2c8a68f35bd93a6cda0f",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato de fonte oficial fixada; SHA-1 histórico como proveniência, sem prova binária/config física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/life-steal.md",
+          "reason": "Minecraft 1.21.1 / NeoForge / Java 21; Apothic Attributes 2.10.1, `ApothicAttributes-1.21.1-2.10.1.jar`; SHA-1 físico histórico `6a6b84d09801621df5cc2c8a68f35bd93a6cda0f` (proveniência, não releitura do binário). [Proveniência](../EVIDENCE-AND-PROVENANCE.md)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/life-steal.md",
+          "reason": "AttributeEvents.recordPreDamageHealth(LivingDamageEvent.Pre), LOWEST: armazena HP anterior no attachment. lifeStealOverheal(LivingDamageEvent.Post): directEntity LivingEntity e src physical && !is_non_physical; d=min(getNewDamage(),HP anterior); se atributo >0,001, chama attacker.heal(d×atributo), que pode sofrer healing_received/cancelamento e limite de HP. Não usa dano bruto nem garante cura aceita. Aux current_hp_damage é físico e pode participar; guard recursivo de aux não é guard deste post."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/life-steal.md",
+          "reason": "Registro PercentageAttribute com base, mínimo e máximo: 0.0, 0.0, 10.0; syncable true. Valores são fatores/frações adimensionais; 1 equivale a 100%."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/life-steal.md",
+          "reason": "Atacante living direto cura a si próprio; vítima living fornece HP/dano."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/life-steal.md",
+          "reason": "N/A: não é cast, não possui mana, cargas, custo ou cooldown próprios; gatilho do host ou do produtor original. Não introduzir cobrança adicional."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/life-steal.md",
+          "reason": "Boundary observável no consumidor fixado; Fonte oficial imutável, não equivalência binária nem configuração efetiva instalada. `NO_MUTATION`, hook `NOT_VERIFIED`, QA `NOT_TESTED`; fail-closed. Perks podem conceitualmente ler/alterar o parâmetro no boundary descrito, mas não reexecutar o efeito nem alterar runtime sem homologação independente."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/life-steal.md",
+          "reason": "Revisão imutável 686361b2c7b0e76bf4158890bb8a2e42ef805622; leitura do registro e consumidor impl/AttributeEvents.java, com limite source-only."
+        }
+      }
+    },
+    "✅-apothic-attributes/attributes/mining-speed.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Shadows-of-Fire/Apothic-Attributes@686361b2c7b0e76bf4158890bb8a2e42ef805622",
+      "version": "2.10.1",
+      "artifact_sha1": "6a6b84d09801621df5cc2c8a68f35bd93a6cda0f",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato de fonte oficial fixada; SHA-1 histórico como proveniência, sem prova binária/config física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/mining-speed.md",
+          "reason": "Minecraft 1.21.1 / NeoForge / Java 21; Apothic Attributes 2.10.1, `ApothicAttributes-1.21.1-2.10.1.jar`; SHA-1 físico histórico `6a6b84d09801621df5cc2c8a68f35bd93a6cda0f` (proveniência, não releitura do binário). [Proveniência](../EVIDENCE-AND-PROVENANCE.md)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/mining-speed.md",
+          "reason": "AttributeEvents.breakSpd(BreakSpeed), HIGH: nova velocidade = velocidade do evento × mining_speed do jogador. Não quebra bloco por si, não altera drop, alcance ou tempo diretamente; zero zera a velocidade nesse callback, sujeito à resolução host/handlers."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/mining-speed.md",
+          "reason": "Registro PercentageAttribute com base, mínimo e máximo: 1.0, 0.0, 10.0; syncable true. Valores são fatores/frações adimensionais; 1 equivale a 100%."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/mining-speed.md",
+          "reason": "Jogador do BreakSpeed e bloco fornecido pelo evento."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/mining-speed.md",
+          "reason": "N/A: não é cast, não possui mana, cargas, custo ou cooldown próprios; gatilho do host ou do produtor original. Não introduzir cobrança adicional."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/mining-speed.md",
+          "reason": "Boundary observável no consumidor fixado; Fonte oficial imutável, não equivalência binária nem configuração efetiva instalada. `NO_MUTATION`, hook `NOT_VERIFIED`, QA `NOT_TESTED`; fail-closed. Perks podem conceitualmente ler/alterar o parâmetro no boundary descrito, mas não reexecutar o efeito nem alterar runtime sem homologação independente."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/mining-speed.md",
+          "reason": "Revisão imutável 686361b2c7b0e76bf4158890bb8a2e42ef805622; leitura do registro e consumidor impl/AttributeEvents.java, com limite source-only."
+        }
+      }
+    },
+    "✅-apothic-attributes/attributes/overheal.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Shadows-of-Fire/Apothic-Attributes@686361b2c7b0e76bf4158890bb8a2e42ef805622",
+      "version": "2.10.1",
+      "artifact_sha1": "6a6b84d09801621df5cc2c8a68f35bd93a6cda0f",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato de fonte oficial fixada; SHA-1 histórico como proveniência, sem prova binária/config física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/overheal.md",
+          "reason": "Minecraft 1.21.1 / NeoForge / Java 21; Apothic Attributes 2.10.1, `ApothicAttributes-1.21.1-2.10.1.jar`; SHA-1 físico histórico `6a6b84d09801621df5cc2c8a68f35bd93a6cda0f` (proveniência, não releitura do binário). [Proveniência](../EVIDENCE-AND-PROVENANCE.md)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/overheal.md",
+          "reason": "AttributeEvents.recordPreDamageHealth(LivingDamageEvent.Pre) LOWEST registra HP anterior. lifeStealOverheal(LivingDamageEvent.Post): directEntity living e src físico (physical && !is_non_physical), d=min(newDamage,HP anterior); se overheal>0 e absorção atual < maxHealth×0,5, chama LEInvoker.apoth_setInternalAbsorption(min(maxHealth×0,5, absorção+d×overheal)). Bypassa clamp usual de max absorption via LivingEntityMixin, não exige cura excedente; aplica depois do lifesteal. Não cria reserva BA."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/overheal.md",
+          "reason": "Registro PercentageAttribute com base, mínimo e máximo: 0.0, 0.0, 10.0; syncable true. Valores são fatores/frações adimensionais; 1 equivale a 100%."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/overheal.md",
+          "reason": "Atacante direto living recebe absorção; vítima living fornece dados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/overheal.md",
+          "reason": "N/A: não é cast, não possui mana, cargas, custo ou cooldown próprios; gatilho do host ou do produtor original. Não introduzir cobrança adicional."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/overheal.md",
+          "reason": "Boundary observável no consumidor fixado; Fonte oficial imutável, não equivalência binária nem configuração efetiva instalada. `NO_MUTATION`, hook `NOT_VERIFIED`, QA `NOT_TESTED`; fail-closed. Perks podem conceitualmente ler/alterar o parâmetro no boundary descrito, mas não reexecutar o efeito nem alterar runtime sem homologação independente."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/overheal.md",
+          "reason": "Revisão imutável 686361b2c7b0e76bf4158890bb8a2e42ef805622; leitura do registro e consumidor impl/AttributeEvents.java, com limite source-only."
+        }
+      }
+    },
+    "✅-apothic-attributes/attributes/projectile-damage.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Shadows-of-Fire/Apothic-Attributes@686361b2c7b0e76bf4158890bb8a2e42ef805622",
+      "version": "2.10.1",
+      "artifact_sha1": "6a6b84d09801621df5cc2c8a68f35bd93a6cda0f",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato de fonte oficial fixada; SHA-1 histórico como proveniência, sem prova binária/config física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/projectile-damage.md",
+          "reason": "Minecraft 1.21.1 / NeoForge / Java 21; Apothic Attributes 2.10.1, `ApothicAttributes-1.21.1-2.10.1.jar`; SHA-1 físico histórico `6a6b84d09801621df5cc2c8a68f35bd93a6cda0f` (proveniência, não releitura do binário). [Proveniência](../EVIDENCE-AND-PROVENANCE.md)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/projectile-damage.md",
+          "reason": "AttributeEvents.projDmg(LivingIncomingDamageEvent), HIGHEST: se src.directEntity instanceof Projectile e src.entity instanceof LivingEntity, amount atual × atributo do owner. Diferente de arrow_damage/velocity (spawn de AbstractArrow); pode compor com ambos e críticos. Sem guarda de lado explícita neste handler; dano final não garantido."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/projectile-damage.md",
+          "reason": "Registro PercentageAttribute com base, mínimo e máximo: 1.0, 0.0, 10.0; syncable true. Valores são fatores/frações adimensionais; 1 equivale a 100%."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/projectile-damage.md",
+          "reason": "Projétil direto, owner living e receptor living fornecido pelo evento."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/projectile-damage.md",
+          "reason": "N/A: não é cast, não possui mana, cargas, custo ou cooldown próprios; gatilho do host ou do produtor original. Não introduzir cobrança adicional."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/projectile-damage.md",
+          "reason": "Boundary observável no consumidor fixado; Fonte oficial imutável, não equivalência binária nem configuração efetiva instalada. `NO_MUTATION`, hook `NOT_VERIFIED`, QA `NOT_TESTED`; fail-closed. Perks podem conceitualmente ler/alterar o parâmetro no boundary descrito, mas não reexecutar o efeito nem alterar runtime sem homologação independente."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/projectile-damage.md",
+          "reason": "Revisão imutável 686361b2c7b0e76bf4158890bb8a2e42ef805622; leitura do registro e consumidor impl/AttributeEvents.java, com limite source-only."
+        }
+      }
+    },
+    "✅-apothic-attributes/attributes/prot-pierce.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Shadows-of-Fire/Apothic-Attributes@686361b2c7b0e76bf4158890bb8a2e42ef805622",
+      "version": "2.10.1",
+      "artifact_sha1": "6a6b84d09801621df5cc2c8a68f35bd93a6cda0f",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato de fonte oficial fixada; SHA-1 histórico como proveniência, sem prova binária/config física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/prot-pierce.md",
+          "reason": "Minecraft 1.21.1 / NeoForge / Java 21; Apothic Attributes 2.10.1, `ApothicAttributes-1.21.1-2.10.1.jar`; SHA-1 físico histórico `6a6b84d09801621df5cc2c8a68f35bd93a6cda0f` (proveniência, não releitura do binário). [Proveniência](../EVIDENCE-AND-PROVENANCE.md)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/prot-pierce.md",
+          "reason": "ALCombatRules.getDamageAfterProtection(LivingEntity,DamageSource,float,float): se causador living, aplica prot_shred >0,001 e depois subtrai pierce >0,001. P≤0 retorna amount; P>0, D×(1−min(0,025×P,0,85)) default, ou expressão configurável. Não aumenta dano por proteção negativa. LivingEntityMixin.apoth_applyProtPen redireciona CombatRules.getDamageAfterMagicAbsorb em getDamageAfterMagicAbsorb; sem entrada quando host não aplica proteção."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/prot-pierce.md",
+          "reason": "Registro RangedAttribute com base, mínimo e máximo: 0.0, 0.0, 34.0; syncable true. Unidades conforme efeito descrito."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/prot-pierce.md",
+          "reason": "Causador living e vítima living com pontos de proteção do host."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/prot-pierce.md",
+          "reason": "N/A: não é cast, não possui mana, cargas, custo ou cooldown próprios; gatilho do host ou do produtor original. Não introduzir cobrança adicional."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/prot-pierce.md",
+          "reason": "Boundary observável no consumidor fixado; Fonte oficial imutável, não equivalência binária nem configuração efetiva instalada. `NO_MUTATION`, hook `NOT_VERIFIED`, QA `NOT_TESTED`; fail-closed. Perks podem conceitualmente ler/alterar o parâmetro no boundary descrito, mas não reexecutar o efeito nem alterar runtime sem homologação independente."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/prot-pierce.md",
+          "reason": "Revisão imutável 686361b2c7b0e76bf4158890bb8a2e42ef805622; leitura do registro e consumidor api/ALCombatRules.java, com limite source-only."
+        }
+      }
+    },
+    "✅-apothic-attributes/attributes/prot-shred.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Shadows-of-Fire/Apothic-Attributes@686361b2c7b0e76bf4158890bb8a2e42ef805622",
+      "version": "2.10.1",
+      "artifact_sha1": "6a6b84d09801621df5cc2c8a68f35bd93a6cda0f",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato de fonte oficial fixada; SHA-1 histórico como proveniência, sem prova binária/config física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/prot-shred.md",
+          "reason": "Minecraft 1.21.1 / NeoForge / Java 21; Apothic Attributes 2.10.1, `ApothicAttributes-1.21.1-2.10.1.jar`; SHA-1 físico histórico `6a6b84d09801621df5cc2c8a68f35bd93a6cda0f` (proveniência, não releitura do binário). [Proveniência](../EVIDENCE-AND-PROVENANCE.md)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/prot-shred.md",
+          "reason": "ALCombatRules.getDamageAfterProtection(LivingEntity,DamageSource,float,float): se causador living e S>0,001, P×=(1−S) antes de pierce; P≤0 retorna D; P>0 usa D×(1−min(0,025×P,0,85)) default ou expressão configurável. LivingEntityMixin.apoth_applyProtPen redireciona cálculo de proteção vanilla. Não produz vulnerabilidade por proteção negativa."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/prot-shred.md",
+          "reason": "Registro PercentageAttribute com base, mínimo e máximo: 0.0, 0.0, 1.0; syncable true. Valores são fatores/frações adimensionais; 1 equivale a 100%."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/prot-shred.md",
+          "reason": "Causador living e vítima living com proteção aplicável."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/prot-shred.md",
+          "reason": "N/A: não é cast, não possui mana, cargas, custo ou cooldown próprios; gatilho do host ou do produtor original. Não introduzir cobrança adicional."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/prot-shred.md",
+          "reason": "Boundary observável no consumidor fixado; Fonte oficial imutável, não equivalência binária nem configuração efetiva instalada. `NO_MUTATION`, hook `NOT_VERIFIED`, QA `NOT_TESTED`; fail-closed. Perks podem conceitualmente ler/alterar o parâmetro no boundary descrito, mas não reexecutar o efeito nem alterar runtime sem homologação independente."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/attributes/prot-shred.md",
+          "reason": "Revisão imutável 686361b2c7b0e76bf4158890bb8a2e42ef805622; leitura do registro e consumidor api/ALCombatRules.java, com limite source-only."
+        }
+      }
+    },
+    "✅-apothic-attributes/effects/bleeding.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Shadows-of-Fire/Apothic-Attributes@686361b2c7b0e76bf4158890bb8a2e42ef805622",
+      "version": "2.10.1",
+      "artifact_sha1": "6a6b84d09801621df5cc2c8a68f35bd93a6cda0f",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato de fonte oficial fixada; SHA-1 histórico como proveniência, sem prova binária/config física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/bleeding.md",
+          "reason": "Minecraft 1.21.1 / NeoForge / Java 21; Apothic Attributes 2.10.1, `ApothicAttributes-1.21.1-2.10.1.jar`; SHA-1 físico histórico `6a6b84d09801621df5cc2c8a68f35bd93a6cda0f` (proveniência, não releitura do binário). [Proveniência](../EVIDENCE-AND-PROVENANCE.md)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/bleeding.md",
+          "reason": "BleedingEffect.shouldApplyEffectTickThisTick(int,int): duration%40==0; applyEffectTick(LivingEntity,int) chama hurt com tipo bleeding, lastAttacker como contexto, dano pedido 1+amplifier (nível = amp+1). Retorna true independentemente de hurt; tipo bypass armor. Não há stacking implementado nesta classe; duração e aplicação são do produtor da instância, não do efeito."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/bleeding.md",
+          "reason": "Amplificador zero-based e duração em ticks determinados pela instância do produtor; fórmulas e limites explicitados na seção 2."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/bleeding.md",
+          "reason": "Receptor LivingEntity da instância de MobEffect; sem aquisição de alvos ou AOE próprio."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/bleeding.md",
+          "reason": "N/A: não é cast, não possui mana, cargas, custo ou cooldown próprios; gatilho do host ou do produtor original. Não introduzir cobrança adicional."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/bleeding.md",
+          "reason": "Boundary observável no consumidor fixado; Fonte oficial imutável, não equivalência binária nem configuração efetiva instalada. `NO_MUTATION`, hook `NOT_VERIFIED`, QA `NOT_TESTED`; fail-closed. Perks podem conceitualmente ler/alterar o parâmetro no boundary descrito, mas não reexecutar o efeito nem alterar runtime sem homologação independente."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/bleeding.md",
+          "reason": "Revisão imutável 686361b2c7b0e76bf4158890bb8a2e42ef805622; leitura do registro e consumidor mob_effect/BleedingEffect.java, com limite source-only."
+        }
+      }
+    },
+    "✅-apothic-attributes/effects/detonation.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Shadows-of-Fire/Apothic-Attributes@686361b2c7b0e76bf4158890bb8a2e42ef805622",
+      "version": "2.10.1",
+      "artifact_sha1": "6a6b84d09801621df5cc2c8a68f35bd93a6cda0f",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato de fonte oficial fixada; SHA-1 histórico como proveniência, sem prova binária/config física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/detonation.md",
+          "reason": "Minecraft 1.21.1 / NeoForge / Java 21; Apothic Attributes 2.10.1, `ApothicAttributes-1.21.1-2.10.1.jar`; SHA-1 físico histórico `6a6b84d09801621df5cc2c8a68f35bd93a6cda0f` (proveniência, não releitura do binário). [Proveniência](../EVIDENCE-AND-PROVENANCE.md)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/detonation.md",
+          "reason": "DetonationEffect.shouldApplyEffectTickThisTick(int,int) exige duration==1; applyEffectTick(LivingEntity,int): se fireTicks>0, zera fireTicks e solicita hurt de (1+amp)×fireTicks/14F, sem atacante explícito. Usa BLEEDING literalmente, não DETONATION. Depois em ServerLevel emite 100 FLAME com dimensões do AABB, velocidade 0,25, som volume 1 pitch 1,2. Sem AOE de dano, sem callback de remoção precoce; fireTicks consumidos mesmo se hurt falhar; retorna true."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/detonation.md",
+          "reason": "Amplificador zero-based e duração em ticks determinados pela instância do produtor; fórmulas e limites explicitados na seção 2."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/detonation.md",
+          "reason": "Receptor LivingEntity da instância de MobEffect; sem aquisição de alvos ou AOE próprio."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/detonation.md",
+          "reason": "N/A: não é cast, não possui mana, cargas, custo ou cooldown próprios; gatilho do host ou do produtor original. Não introduzir cobrança adicional."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/detonation.md",
+          "reason": "Boundary observável no consumidor fixado; Fonte oficial imutável, não equivalência binária nem configuração efetiva instalada. `NO_MUTATION`, hook `NOT_VERIFIED`, QA `NOT_TESTED`; fail-closed. Perks podem conceitualmente ler/alterar o parâmetro no boundary descrito, mas não reexecutar o efeito nem alterar runtime sem homologação independente."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/detonation.md",
+          "reason": "Revisão imutável 686361b2c7b0e76bf4158890bb8a2e42ef805622; leitura do registro e consumidor mob_effect/DetonationEffect.java, com limite source-only."
+        }
+      }
+    },
+    "✅-apothic-attributes/effects/flying.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Shadows-of-Fire/Apothic-Attributes@686361b2c7b0e76bf4158890bb8a2e42ef805622",
+      "version": "2.10.1",
+      "artifact_sha1": "6a6b84d09801621df5cc2c8a68f35bd93a6cda0f",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato de fonte oficial fixada; SHA-1 histórico como proveniência, sem prova binária/config física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/flying.md",
+          "reason": "Minecraft 1.21.1 / NeoForge / Java 21; Apothic Attributes 2.10.1, `ApothicAttributes-1.21.1-2.10.1.jar`; SHA-1 físico histórico `6a6b84d09801621df5cc2c8a68f35bd93a6cda0f` (proveniência, não releitura do binário). [Proveniência](../EVIDENCE-AND-PROVENANCE.md)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/flying.md",
+          "reason": "FlyingEffect construtor registra CREATIVE_FLIGHT +1 ADD_VALUE com ID apothic_attributes:flying. addAttributeModifiers(AttributeMap,int) força amp 0; todos os níveis têm mesma magnitude. O efeito não implementa deslocamento, velocidade ou decolagem: modifica o atributo de permissão cuja aplicação é do NeoForge; duração é do produtor. Remoção pelo ciclo normal de MobEffect."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/flying.md",
+          "reason": "Amplificador zero-based e duração em ticks determinados pela instância do produtor; fórmulas e limites explicitados na seção 2."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/flying.md",
+          "reason": "Receptor LivingEntity da instância de MobEffect; sem aquisição de alvos ou AOE próprio."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/flying.md",
+          "reason": "N/A: não é cast, não possui mana, cargas, custo ou cooldown próprios; gatilho do host ou do produtor original. Não introduzir cobrança adicional."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/flying.md",
+          "reason": "Boundary observável no consumidor fixado; Fonte oficial imutável, não equivalência binária nem configuração efetiva instalada. `NO_MUTATION`, hook `NOT_VERIFIED`, QA `NOT_TESTED`; fail-closed. Perks podem conceitualmente ler/alterar o parâmetro no boundary descrito, mas não reexecutar o efeito nem alterar runtime sem homologação independente."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/flying.md",
+          "reason": "Revisão imutável 686361b2c7b0e76bf4158890bb8a2e42ef805622; leitura do registro e consumidor mob_effect/FlyingEffect.java, com limite source-only."
+        }
+      }
+    },
+    "✅-apothic-attributes/effects/grievous.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Shadows-of-Fire/Apothic-Attributes@686361b2c7b0e76bf4158890bb8a2e42ef805622",
+      "version": "2.10.1",
+      "artifact_sha1": "6a6b84d09801621df5cc2c8a68f35bd93a6cda0f",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato de fonte oficial fixada; SHA-1 histórico como proveniência, sem prova binária/config física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/grievous.md",
+          "reason": "Minecraft 1.21.1 / NeoForge / Java 21; Apothic Attributes 2.10.1, `ApothicAttributes-1.21.1-2.10.1.jar`; SHA-1 físico histórico `6a6b84d09801621df5cc2c8a68f35bd93a6cda0f` (proveniência, não releitura do binário). [Proveniência](../EVIDENCE-AND-PROVENANCE.md)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/grievous.md",
+          "reason": "GrievousEffect registra modifier apothic_attributes:grievous_wounds, healing_received ADD_VALUE −0,4 por nível (amp+1). Com base 1 e sem outros modificadores, nível I 0,6; II 0,2; III satura no mínimo 0 do atributo. AttributeEvents.heal(LivingHealEvent) multiplica cura pelo valor agregado, cancela se ≤0; não é subtração direta de HP. Duração do produtor."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/grievous.md",
+          "reason": "Amplificador zero-based e duração em ticks determinados pela instância do produtor; fórmulas e limites explicitados na seção 2."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/grievous.md",
+          "reason": "Receptor LivingEntity da instância de MobEffect; sem aquisição de alvos ou AOE próprio."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/grievous.md",
+          "reason": "N/A: não é cast, não possui mana, cargas, custo ou cooldown próprios; gatilho do host ou do produtor original. Não introduzir cobrança adicional."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/grievous.md",
+          "reason": "Boundary observável no consumidor fixado; Fonte oficial imutável, não equivalência binária nem configuração efetiva instalada. `NO_MUTATION`, hook `NOT_VERIFIED`, QA `NOT_TESTED`; fail-closed. Perks podem conceitualmente ler/alterar o parâmetro no boundary descrito, mas não reexecutar o efeito nem alterar runtime sem homologação independente."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/grievous.md",
+          "reason": "Revisão imutável 686361b2c7b0e76bf4158890bb8a2e42ef805622; leitura do registro e consumidor mob_effect/GrievousEffect.java, com limite source-only."
+        }
+      }
+    },
+    "✅-apothic-attributes/effects/knowledge.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Shadows-of-Fire/Apothic-Attributes@686361b2c7b0e76bf4158890bb8a2e42ef805622",
+      "version": "2.10.1",
+      "artifact_sha1": "6a6b84d09801621df5cc2c8a68f35bd93a6cda0f",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato de fonte oficial fixada; SHA-1 histórico como proveniência, sem prova binária/config física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/knowledge.md",
+          "reason": "Minecraft 1.21.1 / NeoForge / Java 21; Apothic Attributes 2.10.1, `ApothicAttributes-1.21.1-2.10.1.jar`; SHA-1 físico histórico `6a6b84d09801621df5cc2c8a68f35bd93a6cda0f` (proveniência, não releitura do binário). [Proveniência](../EVIDENCE-AND-PROVENANCE.md)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/knowledge.md",
+          "reason": "KnowledgeEffect registra modifier apothic_attributes:ancient_knowledge, EXPERIENCE_GAINED ADD_MULTIPLIED_TOTAL com magnitude K×(amp+1); K padrão 4,0, faixa config 1..1024. Com base 1, sem outros modificadores, fator 1+K×nível, limitado pela faixa do atributo [0,1000]. AttributeEvents.blockBreak/mobXp HIGH truncam (int)(XP×atributo); apenas breaker living / attackingPlayer não nulo. Config sincronizada ao cliente; efeito não concede XP diretamente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/knowledge.md",
+          "reason": "Amplificador zero-based e duração em ticks determinados pela instância do produtor; fórmulas e limites explicitados na seção 2."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/knowledge.md",
+          "reason": "Receptor LivingEntity da instância de MobEffect; sem aquisição de alvos ou AOE próprio."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/knowledge.md",
+          "reason": "N/A: não é cast, não possui mana, cargas, custo ou cooldown próprios; gatilho do host ou do produtor original. Não introduzir cobrança adicional."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/knowledge.md",
+          "reason": "Boundary observável no consumidor fixado; Fonte oficial imutável, não equivalência binária nem configuração efetiva instalada. `NO_MUTATION`, hook `NOT_VERIFIED`, QA `NOT_TESTED`; fail-closed. Perks podem conceitualmente ler/alterar o parâmetro no boundary descrito, mas não reexecutar o efeito nem alterar runtime sem homologação independente."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/knowledge.md",
+          "reason": "Revisão imutável 686361b2c7b0e76bf4158890bb8a2e42ef805622; leitura do registro e consumidor mob_effect/KnowledgeEffect.java, com limite source-only."
+        }
+      }
+    },
+    "✅-apothic-attributes/effects/sundering.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Shadows-of-Fire/Apothic-Attributes@686361b2c7b0e76bf4158890bb8a2e42ef805622",
+      "version": "2.10.1",
+      "artifact_sha1": "6a6b84d09801621df5cc2c8a68f35bd93a6cda0f",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato de fonte oficial fixada; SHA-1 histórico como proveniência, sem prova binária/config física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/sundering.md",
+          "reason": "Minecraft 1.21.1 / NeoForge / Java 21; Apothic Attributes 2.10.1, `ApothicAttributes-1.21.1-2.10.1.jar`; SHA-1 físico histórico `6a6b84d09801621df5cc2c8a68f35bd93a6cda0f` (proveniência, não releitura do binário). [Proveniência](../EVIDENCE-AND-PROVENANCE.md)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/sundering.md",
+          "reason": "SunderingEffect é marcador sem tick. LivingEntityMixin.apoth_sunderingHasEffect força entrada na condição vanilla; apoth_sunderingGetAmplifier retorna −1 se instância nula. apoth_sunderingApplyEffect(float value,float max,DamageSource,float damage): se efeito e !BYPASSES_RESISTANCE, value+=damage×(amp+1)×0,2F; se value≥damageContainers.peek().getNewDamage(), grava value diretamente no container; retorna Math.max(value,max). Portanto não confundir retorno com settlement NeoForge. Não afeta fonte bypass resistance no ramo de aumento; proteção posterior e outros handlers continuam."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/sundering.md",
+          "reason": "Amplificador zero-based e duração em ticks determinados pela instância do produtor; fórmulas e limites explicitados na seção 2."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/sundering.md",
+          "reason": "Receptor LivingEntity da instância de MobEffect; sem aquisição de alvos ou AOE próprio."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/sundering.md",
+          "reason": "N/A: não é cast, não possui mana, cargas, custo ou cooldown próprios; gatilho do host ou do produtor original. Não introduzir cobrança adicional."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/sundering.md",
+          "reason": "Boundary observável no consumidor fixado; Fonte oficial imutável, não equivalência binária nem configuração efetiva instalada. `NO_MUTATION`, hook `NOT_VERIFIED`, QA `NOT_TESTED`; fail-closed. Perks podem conceitualmente ler/alterar o parâmetro no boundary descrito, mas não reexecutar o efeito nem alterar runtime sem homologação independente."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/sundering.md",
+          "reason": "Revisão imutável 686361b2c7b0e76bf4158890bb8a2e42ef805622; leitura do registro e consumidor mob_effect/SunderingEffect.java, com limite source-only."
+        }
+      }
+    },
+    "✅-apothic-attributes/effects/vitality.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Shadows-of-Fire/Apothic-Attributes@686361b2c7b0e76bf4158890bb8a2e42ef805622",
+      "version": "2.10.1",
+      "artifact_sha1": "6a6b84d09801621df5cc2c8a68f35bd93a6cda0f",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato de fonte oficial fixada; SHA-1 histórico como proveniência, sem prova binária/config física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/vitality.md",
+          "reason": "Minecraft 1.21.1 / NeoForge / Java 21; Apothic Attributes 2.10.1, `ApothicAttributes-1.21.1-2.10.1.jar`; SHA-1 físico histórico `6a6b84d09801621df5cc2c8a68f35bd93a6cda0f` (proveniência, não releitura do binário). [Proveniência](../EVIDENCE-AND-PROVENANCE.md)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/vitality.md",
+          "reason": "VitalityEffect registra modifier apothic_attributes:bursting_vitality, healing_received ADD_VALUE +0,2 por nível (amp+1). Base 1 sem outros modificadores: nível I 1,2; II 1,4. AttributeEvents.heal(LivingHealEvent) multiplica amount pelo valor agregado, cancela se ≤0; não cura diretamente. Duração e produtor externos à classe."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/vitality.md",
+          "reason": "Amplificador zero-based e duração em ticks determinados pela instância do produtor; fórmulas e limites explicitados na seção 2."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/vitality.md",
+          "reason": "Receptor LivingEntity da instância de MobEffect; sem aquisição de alvos ou AOE próprio."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/vitality.md",
+          "reason": "N/A: não é cast, não possui mana, cargas, custo ou cooldown próprios; gatilho do host ou do produtor original. Não introduzir cobrança adicional."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/vitality.md",
+          "reason": "Boundary observável no consumidor fixado; Fonte oficial imutável, não equivalência binária nem configuração efetiva instalada. `NO_MUTATION`, hook `NOT_VERIFIED`, QA `NOT_TESTED`; fail-closed. Perks podem conceitualmente ler/alterar o parâmetro no boundary descrito, mas não reexecutar o efeito nem alterar runtime sem homologação independente."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/effects/vitality.md",
+          "reason": "Revisão imutável 686361b2c7b0e76bf4158890bb8a2e42ef805622; leitura do registro e consumidor mob_effect/VitalityEffect.java, com limite source-only."
+        }
+      }
     }
   },
   "providers": {

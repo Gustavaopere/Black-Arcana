@@ -1,0 +1,5 @@
+# Checkpoint Nível 2 — Apothic Attributes 2.10.1
+
+07/12/2026, ChatGPT, ciclo novo justificado por ausência de fichas individuais/certificados na main, PR histórico #149 integrado (inventário agregado preservado). Base 028037004b5d10618b32834dc529537f20369e5a. Modlist #034: ApothicAttributes-1.21.1-2.10.1.jar, 2.10.1, SHA-1 histórico 6a6b84d09801621df5cc2c8a68f35bd93a6cda0f; fonte Shadows-of-Fire/Apothic-Attributes@686361b2c7b0e76bf4158890bb8a2e42ef805622.
+
+Lote 1: 28/29 fichas observadas certificadas na branch; 22 atributos e 7 efeitos individualizados. Ghost Health parcial: consumidor/regeneração não verificados. Main antes do lote: 0 fichas. Universo integral não fechado: 31 poções, 37 mixes, 5 damage types, componentes/attachments e subsistemas independentes (cooldown, composição de modificadores, comportamento de mixins vanilla) ainda requerem delimitação e individualização/justificativa; os objetos auxiliares devem ser ligados às raízes em vez de duplicados. Próximo lote: poções e receitas, depois danos e subsistemas; investigar Ghost Health em toda a árvore de fonte. NO_MUTATION / NOT_VERIFIED / NOT_TESTED. CI remota pendente; sem merge parcial.
