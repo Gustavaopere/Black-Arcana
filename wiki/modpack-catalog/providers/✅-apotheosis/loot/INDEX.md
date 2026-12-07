@@ -16,6 +16,8 @@
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
+**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
 | ✅ | Affix Conversion | [ficha/affix-conversion.md](affix-conversion.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
