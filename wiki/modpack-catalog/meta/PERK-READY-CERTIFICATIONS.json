@@ -17280,6 +17280,96 @@
         }
       }
     },
+    "✅-alshanex-familiars/systems/bard-melody-transformation.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/bard-melody-transformation.md",
+          "reason": "Dispatcher e lambda do produtor identificados por classe, descritor e hash."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/bard-melody-transformation.md",
+          "reason": "Evento de cast transforma cada candidato elegível em Bard e solicita descarte do original."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/bard-melody-transformation.md",
+          "reason": "AABB ±4, distância horizontal² <16, partículas escala 2."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/bard-melody-transformation.md",
+          "reason": "LivingEntity query, AbstractSpellCastingPet com summoner não resolvido, Harp e escola Melody."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/bard-melody-transformation.md",
+          "reason": "Sem débito adicional de item ou mana no produtor; cast original é do host."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/bard-melody-transformation.md",
+          "reason": "Evento SubscribeEvent e addFreshEntity/remove são fronteiras observáveis; retorno descartado, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/bard-melody-transformation.md",
+          "reason": "Replay 47891099803/job 146881264135 concluído com sucesso; localizadores, parâmetros e hashes na ficha."
+        }
+      }
+    },
+    "✅-alshanex-familiars/systems/cleric-zombie-conversion.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/cleric-zombie-conversion.md",
+          "reason": "ClericPetEntity.tick e predicado lambda$tick$2 com assinatura e hashes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/cleric-zombie-conversion.md",
+          "reason": "Solicita slowness e conversão vanilla, separando resultado aceito de solicitação."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/cleric-zombie-conversion.md",
+          "reason": "tickCount módulo 40; AABB inflada 10; slow 400 ticks amp 5; conversão 400."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/cleric-zombie-conversion.md",
+          "reason": "ZombieVillager não convertendo mais próximo; summoner resolvido e UUID passado."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/cleric-zombie-conversion.md",
+          "reason": "Nenhum débito de mana, maçã ou item na chamada nativa."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/cleric-zombie-conversion.md",
+          "reason": "startConverting é fronteira vanilla observável; ausência de guarda explícita de lado; NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/cleric-zombie-conversion.md",
+          "reason": "Replay 47891099803/job 146881264135 concluído com sucesso; localizadores, parâmetros e hashes na ficha."
+        }
+      }
+    },
     "✅-alshanex-familiars/systems/dragon-warrior-breath-collection.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
@@ -17367,6 +17457,141 @@
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/dragon-warrior-regeneration.md",
           "reason": "Replay 47708945519/job 146269860523 aprovado, hash de classe e corpo JVM documentados."
+        }
+      }
+    },
+    "✅-alshanex-familiars/systems/druid-bonemeal.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/druid-bonemeal.md",
+          "reason": "DruidPetEntity.registerGoals e ApplyBonemealGoal com métodos e hashes exatos."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/druid-bonemeal.md",
+          "reason": "Percorre posições e solicita bonemeal por evento e contrato de bloco."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/druid-bonemeal.md",
+          "reason": "300 chamadas do goal; cubo de offsets −5..5; levelEvent 1505."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/druid-bonemeal.md",
+          "reason": "Player vivo, pet elegível, tags bee_growables/saplings e BonemealableBlock."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/druid-bonemeal.md",
+          "reason": "Stack local BONE_MEAL, sem consumo explícito de mana ou inventário."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/druid-bonemeal.md",
+          "reason": "Evento NeoForge, tag e performBonemeal são fronteiras; não contar retorno true como crescimento aceito."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/druid-bonemeal.md",
+          "reason": "Replay 47891099803/job 146881264135 concluído com sucesso; localizadores, parâmetros e hashes na ficha."
+        }
+      }
+    },
+    "✅-alshanex-familiars/systems/druid-breeding.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/druid-breeding.md",
+          "reason": "DruidPetEntity.registerGoals e CustomBreedGoal com métodos e hashes exatos."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/druid-breeding.md",
+          "reason": "Seleciona Animal apto, aproxima, solicita estado de reprodução com Player null."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/druid-breeding.md",
+          "reason": "AABB expandida 10; distância <2, speed 1, look 10/10."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/druid-breeding.md",
+          "reason": "Animal adulto apto e fora da tag DRUID_CANNOT_BREED stock vazia."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/druid-breeding.md",
+          "reason": "Sem mana, alimento do inventário ou cooldown explícito do provider."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/druid-breeding.md",
+          "reason": "Animal.setInLove(null) é fronteira vanilla; não creditar filhote a owner por presunção."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/druid-breeding.md",
+          "reason": "Replay 47891099803/job 146881264135 concluído com sucesso; localizadores, parâmetros e hashes na ficha."
+        }
+      }
+    },
+    "✅-alshanex-familiars/systems/enderman-teleport-suppression.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/enderman-teleport-suppression.md",
+          "reason": "ServerEvents.onEnderTeleport com descritor, hash e inscrição de evento."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/enderman-teleport-suppression.md",
+          "reason": "Cancela evento de teleporte de EnderMan quando query de DragonWarrior não vazio."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/enderman-teleport-suppression.md",
+          "reason": "AABB centrada no bloco, dimensão 20 por eixo, sem cooldown explícito."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/enderman-teleport-suppression.md",
+          "reason": "EnderMan e DragonWarriorPetEntity sem filtro explícito de owner no query."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/enderman-teleport-suppression.md",
+          "reason": "Nenhum débito de recurso explícito no handler de cancelamento."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/enderman-teleport-suppression.md",
+          "reason": "Evento NeoForge e setCanceled são fronteiras reais, não licença para mutation."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/enderman-teleport-suppression.md",
+          "reason": "Replay 47891099803/job 146881264135 concluído com sucesso; localizadores, parâmetros e hashes na ficha."
         }
       }
     },
@@ -17500,6 +17725,51 @@
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/illusionist-owner-invisibility.md",
           "reason": "Replay SHA-exato 47708945519/job 146269860523 aprovado, localizadores individuais e hashes do provider/host."
+        }
+      }
+    },
+    "✅-alshanex-familiars/systems/necromancer-undead-chaos.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/necromancer-undead-chaos.md",
+          "reason": "NecromancerPetEntity.registerGoals e UndeadChaosGoal com métodos JVM e hashes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/necromancer-undead-chaos.md",
+          "reason": "Seleciona undead elegíveis e atribui target aleatório da lista filtrada."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/necromancer-undead-chaos.md",
+          "reason": "100 avaliações de canUse; AABB inflada 10; sorteio uniforme por índice da lista."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/necromancer-undead-chaos.md",
+          "reason": "UNDEAD, blacklist stock e filtros de aliado, owner e IMagicSummon documentados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/necromancer-undead-chaos.md",
+          "reason": "Nenhum custo de mana ou item explícito no ramo original."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/necromancer-undead-chaos.md",
+          "reason": "setTarget é fronteira de IA; não contabilizar dano ou Mastery pelo redirecionamento."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/necromancer-undead-chaos.md",
+          "reason": "Replay 47891099803/job 146881264135 concluído com sucesso; localizadores, parâmetros e hashes na ficha."
         }
       }
     },

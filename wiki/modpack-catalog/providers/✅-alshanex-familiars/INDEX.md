@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 73/98.**
+**Fichas catalogadas (somente fichas detectadas): 79/98.**
 
-**Barra das fichas catalogadas:** `██████████████░░░░░░ 74.5%`
+**Barra das fichas catalogadas:** `████████████████░░░░ 80.6%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 73/98.**
+**Homologadas para perks (somente fichas detectadas): 79/98.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████░░░░░░ 74.5%`
+**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 80.6%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -91,16 +91,16 @@
 | ✅ | Summon Shadows | [spells/summon-shadows.md](spells/summon-shadows.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Switcheroo | [spells/switcheroo.md](spells/switcheroo.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Archmage Shulker Interception | [systems/archmage-shulker-interception.md](systems/archmage-shulker-interception.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Bard Melody Transformation | [systems/bard-melody-transformation.md](systems/bard-melody-transformation.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Bard Melody Transformation | [systems/bard-melody-transformation.md](systems/bard-melody-transformation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Cleric Support | [systems/cleric-support.md](systems/cleric-support.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Cleric Zombie Conversion | [systems/cleric-zombie-conversion.md](systems/cleric-zombie-conversion.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Cleric Zombie Conversion | [systems/cleric-zombie-conversion.md](systems/cleric-zombie-conversion.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dragon Warrior Breath Collection | [systems/dragon-warrior-breath-collection.md](systems/dragon-warrior-breath-collection.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Dragon Warrior Echoing Strikes | [systems/dragon-warrior-echoing-strikes.md](systems/dragon-warrior-echoing-strikes.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Dragon Warrior Protective Swap | [systems/dragon-warrior-protective-swap.md](systems/dragon-warrior-protective-swap.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dragon Warrior Regeneration | [systems/dragon-warrior-regeneration.md](systems/dragon-warrior-regeneration.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Druid Bonemeal | [systems/druid-bonemeal.md](systems/druid-bonemeal.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Druid Breeding | [systems/druid-breeding.md](systems/druid-breeding.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Enderman Teleport Suppression | [systems/enderman-teleport-suppression.md](systems/enderman-teleport-suppression.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Druid Bonemeal | [systems/druid-bonemeal.md](systems/druid-bonemeal.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Druid Breeding | [systems/druid-breeding.md](systems/druid-breeding.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Enderman Teleport Suppression | [systems/enderman-teleport-suppression.md](systems/enderman-teleport-suppression.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiologist Attribute Sharing | [systems/familiologist-attribute-sharing.md](systems/familiologist-attribute-sharing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiologist Familiar Survival | [systems/familiologist-familiar-survival.md](systems/familiologist-familiar-survival.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Frostling Frost Protection | [systems/frostling-frost-protection.md](systems/frostling-frost-protection.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -109,7 +109,7 @@
 | ✅ | Illusionist Owner Invisibility | [systems/illusionist-owner-invisibility.md](systems/illusionist-owner-invisibility.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Mage Charged Support | [systems/mage-charged-support.md](systems/mage-charged-support.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Mage Thunderstrike | [systems/mage-thunderstrike.md](systems/mage-thunderstrike.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Necromancer Undead Chaos | [systems/necromancer-undead-chaos.md](systems/necromancer-undead-chaos.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Necromancer Undead Chaos | [systems/necromancer-undead-chaos.md](systems/necromancer-undead-chaos.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Necromancer Witherify | [systems/necromancer-witherify.md](systems/necromancer-witherify.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Plague Poison Cleansing | [systems/plague-poison-cleansing.md](systems/plague-poison-cleansing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Plague Poison Retaliation | [systems/plague-poison-retaliation.md](systems/plague-poison-retaliation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -128,7 +128,7 @@
 | ⚠️ | Items | 35/42 (83.3%) | 35 | [Abrir índice](items/INDEX.md) |
 | ✅ | Rituals | 19/19 (100.0%) | 19 | [Abrir índice](rituals/INDEX.md) |
 | ✅ | Spells | 7/7 (100.0%) | 7 | [Abrir índice](spells/INDEX.md) |
-| ⚠️ | Systems | 12/30 (40.0%) | 12 | [Abrir índice](systems/INDEX.md) |
+| ⚠️ | Systems | 18/30 (60.0%) | 18 | [Abrir índice](systems/INDEX.md) |
 
 ## Critério do ✅
 

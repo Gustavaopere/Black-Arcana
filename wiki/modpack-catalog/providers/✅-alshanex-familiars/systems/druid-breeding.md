@@ -1,6 +1,6 @@
 # Druid Breeding
 
-**Alshanex Familiars 5.1 · contrato técnico parcial.**
+**✅ Contrato técnico estático — Alshanex Familiars 5.1.**
 
 ## Identidade, ativação e comportamento
 
@@ -8,7 +8,7 @@ registerGoals prioridade 8; MOVE/LOOK. canUse rejeita alvo já guardado, movimen
 
 ## Custos, limites e integração
 
-Sem mana, comida do inventário ou cooldown explícito. Falta conteúdo stock de data/alshanex_familiars/tags/entity_type/druid_cannot_breed.json e confirmação do argumento Player de setInLove (sonda omite aconst_null/aload). Não inferir autoria do filhote, XP ou Mastery.
+Sem mana, comida do inventário ou cooldown explícito. Tag stock e argumento Player resolvidos no fechamento abaixo. Não inferir autoria do filhote, XP ou Mastery.
 
 `NO_MUTATION` · `mutating_hook=NOT_VERIFIED` · `physical_qa=NOT_TESTED`. O provider permanece autoridade.
 
@@ -28,3 +28,9 @@ Publisher CurseForge 9681347, SHA-256 `5044b0c905e73d3c986e395fa0e8c68eff509b4ab
 | `AlshanexFamiliarGoals$CustomBreedGoal.lambda$canUse$0(Lnet/minecraft/world/entity/animal/Animal;)Z` | `f9e178ca10393493aefae22a05a53e1b64ddf03b797bd3bb07e3a93674093fcd` |
 
 Identidade física instalada não verificada.
+
+## Fechamento estático — publisher 5.1
+
+Recurso `data/alshanex_familiars/tags/entity_type/druid_cannot_breed.json`, SHA-256 `8e3500850dc06738085bc32a28367a66884b415b04cad6ad3e2e9e9d2e75cd6a`, `replace=false`, `values=[]`: não há exclusões stock nessa tag, mas datapacks podem adicionar. `CustomBreedGoal.tick()V` @65–70 carrega o Animal, @69 `aconst_null`, @70 `Animal.setInLove(Player)`; o argumento Player é explicitamente null, não owner nem caster. O provider solicita estado de reprodução, sem criar filhote diretamente; resultado e cooldown vanilla permanecem autoridade do Animal. Não creditar experiência ou Mastery a um jogador por presunção.
+
+[Replay SHA-exato 47891099803 / job 146881264135](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47891099803/job/146881264135), success. Reproduzir com `python3 docs/qa/alshanex_51_switcheroo.py --alshanex <publisher-5.1.jar> --irons <publisher-3.16.4.jar> --familiarslib <publisher-2.1.jar> --verify`; consultar `ALSHANEX_51_NEXT`, `ALSHANEX_51_RESOURCE` e `ALSHANEX_51_EVENT_METADATA`. Versão Minecraft 1.21.1, NeoForge, Java 21; modlist declarada, hash físico instalado não demonstrado. `NO_MUTATION`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `provider_universe_closed=false`.
