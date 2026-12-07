@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 14/19.**
+**Fichas catalogadas (somente fichas detectadas): 15/19.**
 
-**Barra das fichas catalogadas:** `██████████████░░░░░░ 73.7%`
+**Barra das fichas catalogadas:** `███████████████░░░░░ 78.9%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 14/19.**
+**Homologadas para perks (somente fichas detectadas): 15/19.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████░░░░░░ 73.7%`
+**Barra dos contratos técnicos estáticos:** `███████████████░░░░░ 78.9%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -32,7 +32,7 @@
 | ✅ | Pocket Sand | [ficha/pocket-sand.md](pocket-sand.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Pupfish Locator | [ficha/pupfish-locator.md](pupfish-locator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Shield Of The Deep | [ficha/shield-of-the-deep.md](shield-of-the-deep.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Skelewag Sword | [ficha/skelewag-sword.md](skelewag-sword.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Skelewag Sword | [ficha/skelewag-sword.md](skelewag-sword.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Squid Grapple | [ficha/squid-grapple.md](squid-grapple.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Stink Ray | [ficha/stink-ray.md](stink-ray.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Straddleboard | [ficha/straddleboard.md](straddleboard.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |

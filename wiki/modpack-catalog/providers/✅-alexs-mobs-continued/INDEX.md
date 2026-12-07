@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 45/63.**
+**Fichas catalogadas (somente fichas detectadas): 46/63.**
 
-**Barra das fichas catalogadas:** `██████████████░░░░░░ 71.4%`
+**Barra das fichas catalogadas:** `██████████████░░░░░░ 73.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 45/63.**
+**Homologadas para perks (somente fichas detectadas): 46/63.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████░░░░░░ 71.4%`
+**Barra dos contratos técnicos estáticos:** `██████████████░░░░░░ 73.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -32,7 +32,7 @@
 | ✅ | Pocket Sand | [actions/pocket-sand.md](actions/pocket-sand.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Pupfish Locator | [actions/pupfish-locator.md](actions/pupfish-locator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Shield Of The Deep | [actions/shield-of-the-deep.md](actions/shield-of-the-deep.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Skelewag Sword | [actions/skelewag-sword.md](actions/skelewag-sword.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Skelewag Sword | [actions/skelewag-sword.md](actions/skelewag-sword.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Squid Grapple | [actions/squid-grapple.md](actions/squid-grapple.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Stink Ray | [actions/stink-ray.md](actions/stink-ray.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Straddleboard | [actions/straddleboard.md](actions/straddleboard.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -88,7 +88,7 @@
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ⚠️ | Actions | 14/19 (73.7%) | 14 | [Abrir índice](actions/INDEX.md) |
+| ⚠️ | Actions | 15/19 (78.9%) | 15 | [Abrir índice](actions/INDEX.md) |
 | ⚠️ | Blocks | 1/4 (25.0%) | 1 | [Abrir índice](blocks/INDEX.md) |
 | ✅ | Damage Types | 2/2 (100.0%) | 2 | [Abrir índice](damage-types/INDEX.md) |
 | ✅ | Effects | 19/19 (100.0%) | 19 | [Abrir índice](effects/INDEX.md) |
