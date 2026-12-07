@@ -20,8 +20,8 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ✅ | Ascent Armor | [ficha/ascent-armor.md](ascent-armor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ascent Armor Pierce | [ficha/ascent-armor-pierce.md](ascent-armor-pierce.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ascent Armor | [ficha/ascent-armor.md](ascent-armor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ascent Experience | [ficha/ascent-experience.md](ascent-experience.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ascent Luck | [ficha/ascent-luck.md](ascent-luck.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ascent Max Eterna | [ficha/ascent-max-eterna.md](ascent-max-eterna.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -30,17 +30,17 @@
 | ✅ | Frontier Luck | [ficha/frontier-luck.md](frontier-luck.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Frontier Max Eterna | [ficha/frontier-max-eterna.md](frontier-max-eterna.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Haven Max Eterna | [ficha/haven-max-eterna.md](haven-max-eterna.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Pinnacle Armor | [ficha/pinnacle-armor.md](pinnacle-armor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Pinnacle Armor Pierce | [ficha/pinnacle-armor-pierce.md](pinnacle-armor-pierce.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Pinnacle Armor Toughness | [ficha/pinnacle-armor-toughness.md](pinnacle-armor-toughness.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Pinnacle Armor | [ficha/pinnacle-armor.md](pinnacle-armor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Pinnacle Experience | [ficha/pinnacle-experience.md](pinnacle-experience.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Pinnacle Luck | [ficha/pinnacle-luck.md](pinnacle-luck.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Pinnacle Magic Reduction | [ficha/pinnacle-magic-reduction.md](pinnacle-magic-reduction.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Pinnacle Physical Reduction | [ficha/pinnacle-physical-reduction.md](pinnacle-physical-reduction.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Pinnacle Prot Pierce | [ficha/pinnacle-prot-pierce.md](pinnacle-prot-pierce.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Summit Armor | [ficha/summit-armor.md](summit-armor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Summit Armor Pierce | [ficha/summit-armor-pierce.md](summit-armor-pierce.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Summit Armor Toughness | [ficha/summit-armor-toughness.md](summit-armor-toughness.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Summit Armor | [ficha/summit-armor.md](summit-armor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Summit Experience | [ficha/summit-experience.md](summit-experience.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Summit Luck | [ficha/summit-luck.md](summit-luck.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Summit Magic Reduction | [ficha/summit-magic-reduction.md](summit-magic-reduction.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

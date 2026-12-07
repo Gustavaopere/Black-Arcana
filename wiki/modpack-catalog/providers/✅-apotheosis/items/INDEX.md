@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 26/26.**
+**Fichas catalogadas (somente fichas detectadas): 27/27.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 26/26.**
+**Homologadas para perks (somente fichas detectadas): 27/27.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -44,6 +44,7 @@
 | ✅ | Silent Spawner Rune | [ficha/silent-spawner-rune.md](silent-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Socketing | [ficha/socketing.md](socketing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Spawn Range Spawner Rune | [ficha/spawn-range-spawner-rune.md](spawn-range-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Spawner Chain | [ficha/spawner-chain.md](spawner-chain.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Summit Spawner Upgrade Rune | [ficha/summit-spawner-upgrade-rune.md](summit-spawner-upgrade-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Youthful Spawner Rune | [ficha/youthful-spawner-rune.md](youthful-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 

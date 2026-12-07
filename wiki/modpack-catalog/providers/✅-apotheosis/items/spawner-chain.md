@@ -1,0 +1,19 @@
+# Spawner Chain — proteção de item e progressão
+
+**✅ Contrato técnico estático — escopo stock de fonte pinada Apotheosis 8.9.0.**
+
+## Identidade e proveniência
+
+Provider apotheosis, registry minecraft:item, ID `apotheosis:spawner_chain`, classe `dev.shadowsoffire.apotheosis.item.SpawnerChainItem` estende TooltipItem. Registro `Apoth.Items.SPAWNER_CHAIN`. Minecraft 1.21.1, NeoForge, Java 21. Fonte release 7dd7cec26830074f1745529eb8f1f533092733d0; JAR 8.9.0 identificado anteriormente por SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71 e SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e. Modlist publicada ainda 8.8.0, não reconciliada. [Dossiê e blobs](../EVIDENCE-8.9.0-SPAWNER-CHAIN-OPTIONAL-GATEWAYS.md).
+
+## Ativação, condições, efeitos e parâmetros
+
+`canBeHurtBy(ItemStack, DamageSource):boolean` é predicado de dano ao item, não ataque/cast. Retorna true somente se o superclass aceitar e a fonte não pertencer a DamageTypeTags.IS_FIRE nem IS_EXPLOSION. O contrato de IItemExtension documenta false como imunidade da entidade-item, e ItemStack.canBeHurtBy consulta esse predicado antes de FIRE_RESISTANT. Resultado não depende da magnitude de dano, nível, cooldown, alvo de combate ou owner. Não imuniza o jogador, não impede toda remoção, expiração, coleta ou perda por outras fontes. O item não altera os modificadores de spawner diretamente.
+
+## Produção, custo e estado
+
+O override stock apothic_spawners:gameplay/unstable_spawner declara 48–64 rolls uniformes do item, bonus_rolls 0. O consumidor pinado ApothSpawnerTile.detonateUnstable remove spawner, causa explosão e então solicita loot com origem no bloco; spawnUnstableLoot cria ItemEntity por stack não vazia com dispersão X/Z triangular de até 2 blocos em relação ao centro e Y de .5 a 1 bloco relativo à base. Velocidade horizontal em [-.2,.2), vertical [.2,.5). Sem owner atribuído nessa rota. A fonte da explosão é null; não atribuir dano ao portador. Sem garantia de drop em toda quebra; depende de detonação e loot table carregada. Craft 5 chains + 2 gem dust + 2 gem fused slate → 2 spawner runes quando apothic_spawners carregado; consumo posterior em [runas](../EVIDENCE-8.9.0-SPAWNER-RUNES.md). Sem mana, charges ou custo de ativação; nenhuma persistência customizada pela classe. O host mantém estado e lifecycle do item dropado.
+
+## Interoperabilidade e validação
+
+Fronteiras observáveis: predicado canBeHurtBy, ItemStack.canBeHurtBy, loot table override e consumidores de crafting; candidatos conceituais de perks incluem proteção de drops e rendimento de recursos. Não alterar explosão, loot ou pickup diretamente a partir deste contrato. [Fonte oficial](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/main/java/dev/shadowsoffire/apotheosis/item/SpawnerChainItem.java) blob 947f34720766df7e46500c5f5aa82a5da2d3d008; [dossiê](../EVIDENCE-8.9.0-SPAWNER-CHAIN-OPTIONAL-GATEWAYS.md) registra produtores, consumidores, dados, hashes e comandos. A prova de API/patch host é da linha 1.21.1 pinada, não nova inspeção binária do NeoForge físico anterior; configs/datapacks/QA não verificados. `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`, `STATIC_TECHNICAL_CATALOG_ONLY`, `NO_MUTATION`, `NOT_VERIFIED`, `NOT_TESTED`. Fail-closed.
