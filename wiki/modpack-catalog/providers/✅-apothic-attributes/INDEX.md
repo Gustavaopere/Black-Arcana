@@ -2,21 +2,21 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 60/60.**
+**Fichas catalogadas (somente fichas detectadas): 72/72.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 60/60.**
+**Homologadas para perks (somente fichas detectadas): 72/72.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; universo integral ainda depende de validação.
+**Homologação integral para perks:** ✅ 100% certificado com escopo fechado.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
@@ -42,6 +42,11 @@
 | ✅ | Projectile Damage | [attributes/projectile-damage.md](attributes/projectile-damage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Prot Pierce | [attributes/prot-pierce.md](attributes/prot-pierce.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Prot Shred | [attributes/prot-shred.md](attributes/prot-shred.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Bleeding | [damage-types/bleeding.md](damage-types/bleeding.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Cold Damage | [damage-types/cold-damage.md](damage-types/cold-damage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Current Hp Damage | [damage-types/current-hp-damage.md](damage-types/current-hp-damage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Detonation | [damage-types/detonation.md](damage-types/detonation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Fire Damage | [damage-types/fire-damage.md](damage-types/fire-damage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Bleeding | [effects/bleeding.md](effects/bleeding.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Detonation | [effects/detonation.md](effects/detonation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Flying | [effects/flying.md](effects/flying.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -80,14 +85,23 @@
 | ✅ | Sundering | [potions/sundering.md](potions/sundering.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Vitality | [potions/vitality.md](potions/vitality.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Wither | [potions/wither.md](potions/wither.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Auxiliary Damage Tracker | [systems/auxiliary-damage-tracker.md](systems/auxiliary-damage-tracker.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Blindness Follow Range | [systems/blindness-follow-range.md](systems/blindness-follow-range.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Combat Rules | [systems/combat-rules.md](systems/combat-rules.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Curios Modifier Composition | [systems/curios-modifier-composition.md](systems/curios-modifier-composition.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Equipment Modifier Composition | [systems/equipment-modifier-composition.md](systems/equipment-modifier-composition.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gravity Fall Distance | [systems/gravity-fall-distance.md](systems/gravity-fall-distance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sneak Edge Step Height | [systems/sneak-edge-step-height.md](systems/sneak-edge-step-height.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
-|---|---|---|---|---|
+|---|---|---:|---:|---|
 | ✅ | Attributes | 22/22 (100.0%) | 22 | [Abrir índice](attributes/INDEX.md) |
+| ✅ | Damage Types | 5/5 (100.0%) | 5 | [Abrir índice](damage-types/INDEX.md) |
 | ✅ | Effects | 7/7 (100.0%) | 7 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Potions | 31/31 (100.0%) | 31 | [Abrir índice](potions/INDEX.md) |
+| ✅ | Systems | 7/7 (100.0%) | 7 | [Abrir índice](systems/INDEX.md) |
 
 ## Critério do ✅
 

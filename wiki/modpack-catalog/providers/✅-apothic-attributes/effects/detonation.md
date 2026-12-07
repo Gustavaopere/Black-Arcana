@@ -8,11 +8,11 @@ Minecraft 1.21.1 / NeoForge / Java 21; Apothic Attributes 2.10.1, `ApothicAttrib
 
 ## 2. Ativação e condições
 
-Detonação ígnea prejudicial. DetonationEffect.shouldApplyEffectTickThisTick(int,int) exige duration==1; applyEffectTick(LivingEntity,int): se fireTicks>0, zera fireTicks e solicita hurt de (1+amp)×fireTicks/14F, sem atacante explícito. Usa BLEEDING literalmente, não DETONATION. Depois em ServerLevel emite 100 FLAME com dimensões do AABB, velocidade 0,25, som volume 1 pitch 1,2. Sem AOE de dano, sem callback de remoção precoce; fireTicks consumidos mesmo se hurt falhar; retorna true.
+Detonação ígnea prejudicial. DetonationEffect.shouldApplyEffectTickThisTick(int,int) exige duration==1; applyEffectTick(LivingEntity,int): se fireTicks>0, zera fireTicks e solicita hurt de (1+amp)×fireTicks/14F, sem atacante explícito. Usa BLEEDING literalmente, não DETONATION. Depois faz cast direto para ServerLevel (sem guarda de lado própria; pressupõe tick servidor do host) e emite 100 FLAME com dimensões do AABB, velocidade 0,25, som volume 1 pitch 1,2. Sem AOE de dano, sem callback de remoção precoce; fireTicks consumidos mesmo se hurt falhar; retorna true.
 
 ## 3. Efeitos primários e secundários
 
-DetonationEffect.shouldApplyEffectTickThisTick(int,int) exige duration==1; applyEffectTick(LivingEntity,int): se fireTicks>0, zera fireTicks e solicita hurt de (1+amp)×fireTicks/14F, sem atacante explícito. Usa BLEEDING literalmente, não DETONATION. Depois em ServerLevel emite 100 FLAME com dimensões do AABB, velocidade 0,25, som volume 1 pitch 1,2. Sem AOE de dano, sem callback de remoção precoce; fireTicks consumidos mesmo se hurt falhar; retorna true.
+DetonationEffect.shouldApplyEffectTickThisTick(int,int) exige duration==1; applyEffectTick(LivingEntity,int): se fireTicks>0, zera fireTicks e solicita hurt de (1+amp)×fireTicks/14F, sem atacante explícito. Usa BLEEDING literalmente, não DETONATION. Depois faz cast direto para ServerLevel (sem guarda de lado própria; pressupõe tick servidor do host) e emite 100 FLAME com dimensões do AABB, velocidade 0,25, som volume 1 pitch 1,2. Sem AOE de dano, sem callback de remoção precoce; fireTicks consumidos mesmo se hurt falhar; retorna true.
 
 ## 4. Parâmetros e fórmulas
 

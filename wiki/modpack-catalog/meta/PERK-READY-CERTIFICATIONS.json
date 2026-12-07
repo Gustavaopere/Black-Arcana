@@ -43894,6 +43894,534 @@
           "reason": "Censo integral das 50 classes Java e três ocorrências nominais documentadas, com comando de reprodução."
         }
       }
+    },
+    "✅-apothic-attributes/damage-types/bleeding.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Shadows-of-Fire/Apothic-Attributes@686361b2c7b0e76bf4158890bb8a2e42ef805622",
+      "version": "2.10.1",
+      "artifact_sha1": "6a6b84d09801621df5cc2c8a68f35bd93a6cda0f",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático de fonte fixada, com limites de proveniência e execução.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/damage-types/bleeding.md",
+          "reason": "Registro DamageType `apothic_attributes:bleeding`, distinto de efeito ou atributo homônimo."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/damage-types/bleeding.md",
+          "reason": "Bypasses armor; sem entrada nominal nos tags is_magic, is_physical ou cannot_critically_strike da fonte do provider. BleedingEffect usa entity.getLastAttacker(); DetonationEffect também usa este tipo sem atacante explícito. Bypasses armor; sem entrada nominal nos tags is_magic, is_physical ou cannot_critically_strike da fonte do provider. BleedingEffect usa entity.getLastAttacker(); DetonationEffect também usa este tipo sem atacante explícito."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/damage-types/bleeding.md",
+          "reason": "JSON exhaustion 0.1; scaling never; message_id apothic_attributes:bleeding. Bleeding: duração restante múltipla de 40 → hurt de 1+amp; Detonation: duração 1 e fireTicks>0 → zera fogo, hurt de (1+amp)×fireTicks/14; não confundir com tipo detonation."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/damage-types/bleeding.md",
+          "reason": "Receptor do efeito LivingEntity; não é AOE. Se lastAttacker living e não bloqueado por tags efetivos, crítico Apothic pode incidir; detonação sem atacante não tem esse contexto."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/damage-types/bleeding.md",
+          "reason": "Tipo de dano não constitui cast; sem mana, cooldown ou carga próprios. Exhaustion é parâmetro do DamageType no host, não custo de caster."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/damage-types/bleeding.md",
+          "reason": "NO_MUTATION; hook NOT_VERIFIED; QA NOT_TESTED. Não implementar mixin, duplicar efeito, alterar settlement ou presumir configuração física. A integração futura exige homologação separada."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/damage-types/bleeding.md",
+          "reason": "Fontes fixadas e callsites/registries descritos, sem execução física."
+        }
+      }
+    },
+    "✅-apothic-attributes/damage-types/cold-damage.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Shadows-of-Fire/Apothic-Attributes@686361b2c7b0e76bf4158890bb8a2e42ef805622",
+      "version": "2.10.1",
+      "artifact_sha1": "6a6b84d09801621df5cc2c8a68f35bd93a6cda0f",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático de fonte fixada, com limites de proveniência e execução.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/damage-types/cold-damage.md",
+          "reason": "Registro DamageType `apothic_attributes:cold_damage`, distinto de efeito ou atributo homônimo."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/damage-types/cold-damage.md",
+          "reason": "Bypasses armor, is_magic e portanto is_non_physical nos tags padrão; não marcado cannot_critically_strike. Produtor meleeDamageAttributes → AuxDmgTracker, após current_hp e fire. Bypasses armor, is_magic e portanto is_non_physical nos tags padrão; não marcado cannot_critically_strike. Produtor meleeDamageAttributes → AuxDmgTracker, após current_hp e fire."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/damage-types/cold-damage.md",
+          "reason": "JSON exhaustion 0.1; scaling when_caused_by_living_non_player; message_id apothic_attributes:cold_damage. Atributo cold_damage×força de ataque, sweep min(d,1+ratio×d); em hurt true, lentidão duração int(min(150,15×d)), amplificador max(0,log2(round(d/5))). Usa dano solicitado, não delta."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/damage-types/cold-damage.md",
+          "reason": "Atacante direto living de ataque físico, alvo living, guardas tracker; sem projétil/AOE próprio. Ver [atributo](../attributes/cold-damage.md)."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/damage-types/cold-damage.md",
+          "reason": "Tipo de dano não constitui cast; sem mana, cooldown ou carga próprios. Exhaustion é parâmetro do DamageType no host, não custo de caster."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/damage-types/cold-damage.md",
+          "reason": "NO_MUTATION; hook NOT_VERIFIED; QA NOT_TESTED. Não implementar mixin, duplicar efeito, alterar settlement ou presumir configuração física. A integração futura exige homologação separada."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/damage-types/cold-damage.md",
+          "reason": "Fontes fixadas e callsites/registries descritos, sem execução física."
+        }
+      }
+    },
+    "✅-apothic-attributes/damage-types/current-hp-damage.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Shadows-of-Fire/Apothic-Attributes@686361b2c7b0e76bf4158890bb8a2e42ef805622",
+      "version": "2.10.1",
+      "artifact_sha1": "6a6b84d09801621df5cc2c8a68f35bd93a6cda0f",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático de fonte fixada, com limites de proveniência e execução.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/damage-types/current-hp-damage.md",
+          "reason": "Registro DamageType `apothic_attributes:current_hp_damage`, distinto de efeito ou atributo homônimo."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/damage-types/current-hp-damage.md",
+          "reason": "is_physical, cannot_critically_strike; sem bypass armor nem is_magic declarado. Primeiro dano auxiliar no pipeline de ataque direto físico. is_physical, cannot_critically_strike; sem bypass armor nem is_magic declarado. Primeiro dano auxiliar no pipeline de ataque direto físico."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/damage-types/current-hp-damage.md",
+          "reason": "JSON exhaustion 0.3; scaling never; message_id apothic_attributes:current_hp_damage. Dano solicitado = atributo current_hp_damage×HP atual do alvo×força de ataque, com limite sweep do tracker; mitigação física do host ainda se aplica. Nenhum callback secundário específico."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/damage-types/current-hp-damage.md",
+          "reason": "Atacante direto living e receptor living; fonte contém atacante; dano físico pode participar dos consumidores físicos, mas noRecurse bloqueia nova cadeia auxiliar. Ver [atributo](../attributes/current-hp-damage.md)."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/damage-types/current-hp-damage.md",
+          "reason": "Tipo de dano não constitui cast; sem mana, cooldown ou carga próprios. Exhaustion é parâmetro do DamageType no host, não custo de caster."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/damage-types/current-hp-damage.md",
+          "reason": "NO_MUTATION; hook NOT_VERIFIED; QA NOT_TESTED. Não implementar mixin, duplicar efeito, alterar settlement ou presumir configuração física. A integração futura exige homologação separada."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/damage-types/current-hp-damage.md",
+          "reason": "Fontes fixadas e callsites/registries descritos, sem execução física."
+        }
+      }
+    },
+    "✅-apothic-attributes/damage-types/detonation.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Shadows-of-Fire/Apothic-Attributes@686361b2c7b0e76bf4158890bb8a2e42ef805622",
+      "version": "2.10.1",
+      "artifact_sha1": "6a6b84d09801621df5cc2c8a68f35bd93a6cda0f",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático de fonte fixada, com limites de proveniência e execução.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/damage-types/detonation.md",
+          "reason": "Registro DamageType `apothic_attributes:detonation`, distinto de efeito ou atributo homônimo."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/damage-types/detonation.md",
+          "reason": "Bypasses armor, is_magic e is_non_physical nos tags padrão. Chave e JSON existem, mas DetonationEffect usa BLEEDING, não DETONATION. Bypasses armor, is_magic e is_non_physical nos tags padrão. Chave e JSON existem, mas DetonationEffect usa BLEEDING, não DETONATION."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/damage-types/detonation.md",
+          "reason": "JSON exhaustion 0.2; scaling never; message_id apothic_attributes:detonation. Sem fórmula, ativação ou produtor nativo nominal identificado para esta chave; censo de árvore delimita o registro e a divergência. Não transferir fórmula da detonação de status para este tipo."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/damage-types/detonation.md",
+          "reason": "Sem alvo/caster nativo demonstrado; eventual consumidor externo pode criar DamageSource, não homologado. Ver [efeito](../effects/detonation.md) para o produtor real."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/damage-types/detonation.md",
+          "reason": "Tipo de dano não constitui cast; sem mana, cooldown ou carga próprios. Exhaustion é parâmetro do DamageType no host, não custo de caster."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/damage-types/detonation.md",
+          "reason": "NO_MUTATION; hook NOT_VERIFIED; QA NOT_TESTED. Não implementar mixin, duplicar efeito, alterar settlement ou presumir configuração física. A integração futura exige homologação separada."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/damage-types/detonation.md",
+          "reason": "Fontes fixadas e callsites/registries descritos, sem execução física."
+        }
+      }
+    },
+    "✅-apothic-attributes/damage-types/fire-damage.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Shadows-of-Fire/Apothic-Attributes@686361b2c7b0e76bf4158890bb8a2e42ef805622",
+      "version": "2.10.1",
+      "artifact_sha1": "6a6b84d09801621df5cc2c8a68f35bd93a6cda0f",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático de fonte fixada, com limites de proveniência e execução.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/damage-types/fire-damage.md",
+          "reason": "Registro DamageType `apothic_attributes:fire_damage`, distinto de efeito ou atributo homônimo."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/damage-types/fire-damage.md",
+          "reason": "Bypasses armor, is_magic e is_non_physical nos tags padrão; não marcado is_fire pelo provider (comentário ALObjects explica decisão sobre resistência ao fogo). Bypasses armor, is_magic e is_non_physical nos tags padrão; não marcado is_fire pelo provider (comentário ALObjects explica decisão sobre resistência ao fogo)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/damage-types/fire-damage.md",
+          "reason": "JSON exhaustion 0.1; scaling when_caused_by_living_non_player; message_id apothic_attributes:fire_damage. Atributo fire_damage×força de ataque, sweep min(d,1+ratio×d); após hurt true adiciona int(10×d) aos ticks de fogo existentes. Dano solicitado, não delta; fogo secundário distinto do DamageType."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/damage-types/fire-damage.md",
+          "reason": "Atacante direto living, alvo living, guardas tracker; fonte contém atacante; sem AOE/projétil próprio. Ver [atributo](../attributes/fire-damage.md)."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/damage-types/fire-damage.md",
+          "reason": "Tipo de dano não constitui cast; sem mana, cooldown ou carga próprios. Exhaustion é parâmetro do DamageType no host, não custo de caster."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/damage-types/fire-damage.md",
+          "reason": "NO_MUTATION; hook NOT_VERIFIED; QA NOT_TESTED. Não implementar mixin, duplicar efeito, alterar settlement ou presumir configuração física. A integração futura exige homologação separada."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/damage-types/fire-damage.md",
+          "reason": "Fontes fixadas e callsites/registries descritos, sem execução física."
+        }
+      }
+    },
+    "✅-apothic-attributes/systems/auxiliary-damage-tracker.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Shadows-of-Fire/Apothic-Attributes@686361b2c7b0e76bf4158890bb8a2e42ef805622",
+      "version": "2.10.1",
+      "artifact_sha1": "6a6b84d09801621df5cc2c8a68f35bd93a6cda0f",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático de fonte fixada, com limites de proveniência e execução.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/auxiliary-damage-tracker.md",
+          "reason": "Subsistema AuxDmgTracker; attachment apothic_attributes:aux_dmg_tracker e flag noRecurse, sem registry de spell."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/auxiliary-damage-tracker.md",
+          "reason": "AttributeEvents.meleeDamageAttributes LOWEST: servidor, alvo vivo, atacante direto living e fonte is_physical sem is_non_physical. noRecurse previne reentrada; ordem current HP → fire → cold. executeWith registra estado original e restaura no finally. Se dano base >0,001, força ≥0,55 e alvo vivo, setup restaura invulnerability/lastHurt específicos da chave; target.hurt com atacante; callback e record só se true. Se alvo morrer, cancela evento original e flag apoth.killed_by_aux_dmg mantém continuidade de Player.attack via WrapOperation. PlayerMixin marca sweep durante hurt e remove flag depois. noRecurse não está protegido por finally no método externo."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/auxiliary-damage-tracker.md",
+          "reason": "d=base×attackStrength; se flag sweep e atacante tem SWEEPING_DAMAGE_RATIO, min(d,1+ratio×d). Entry default (0,0), time e lastHurt não negativos; time decrementado em EntityTickEvent.Post servidor quando >0. Callback recebe d solicitado e delta de HP, distintos."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/auxiliary-damage-tracker.md",
+          "reason": "LivingIncomingDamageEvent → AuxDmgTracker.executeWith → attackWith → DamageSource + LivingEntity.hurt → callback → record → end. Atribuição atacante; sem busca de alvos própria. Ver fichas current-hp, fire, cold e life steal para efeitos relacionados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/auxiliary-damage-tracker.md",
+          "reason": "Sem cast/custo próprio; evita duplicação de settlement. Não reutilizar flag global ou fazer hurt adicional fora da cadeia homologada."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/auxiliary-damage-tracker.md",
+          "reason": "NO_MUTATION; hook NOT_VERIFIED; QA NOT_TESTED. Não implementar mixin, duplicar efeito, alterar settlement ou presumir configuração física. A integração futura exige homologação separada."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/auxiliary-damage-tracker.md",
+          "reason": "Fontes fixadas e callsites/registries descritos, sem execução física."
+        }
+      }
+    },
+    "✅-apothic-attributes/systems/combat-rules.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Shadows-of-Fire/Apothic-Attributes@686361b2c7b0e76bf4158890bb8a2e42ef805622",
+      "version": "2.10.1",
+      "artifact_sha1": "6a6b84d09801621df5cc2c8a68f35bd93a6cda0f",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático de fonte fixada, com limites de proveniência e execução.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/combat-rules.md",
+          "reason": "Subsistema de substituição de CombatRules, abrangendo fórmulas básicas mesmo sem bypass positivo."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/combat-rules.md",
+          "reason": "CombatRulesMixin @Overwrite getDamageAfterAbsorb e getDamageAfterMagicAbsorb; LivingEntityMixin redireciona proteção com contexto. Armadura somente quando host não a ignora, proteção conforme estágio host. Atacante LivingEntity: shred depois pierce, ambos apenas >0,001; toughness reduz bypass. Armadura negativa amplifica dano; proteção não positiva devolve dano. Sem atacante, fórmula de base ainda se aplica. Overwrite de proteção sem contexto calcula diretamente fator, sem pierce/shred."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/combat-rules.md",
+          "reason": "A=10 se d<20, senão 10+(d−20)/2; resistência bypass min(toughness×0,02,0,6), expressão custom clamp 0..1; armor>0 d×A/(A+armor); armor≤0 d+negativeArmorFactor×(−armor)×d (padrão 0,015, config 0..1); protection d×(1−min(0,025×points,0,85)). Com arma e ServerLevel, converte reduction para effectiveness, EnchantmentHelper.modifyArmorEffectiveness, clamp 0..1 e retorna fator inverso. ALConfig permite expressões de A, proteção, armor, toughness; inválidas na carga caem no padrão; não presumir clamp adicional nas demais expressões."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/combat-rules.md",
+          "reason": "CombatRulesMixin → ALCombatRules.getDamageAfterArmor/getDamageAfterProtection; LivingEntityMixin.apoth_applyProtPen; ALConfig.readConfigExpression. Alvo do dano host e atacante source.getEntity; sem targeting adicional. Atributos armor-pierce/shred, prot-pierce/shred vinculados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/combat-rules.md",
+          "reason": "Sem custo/cooldown próprio; não aplicar redução novamente no resultado já mitigado."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/combat-rules.md",
+          "reason": "NO_MUTATION; hook NOT_VERIFIED; QA NOT_TESTED. Não implementar mixin, duplicar efeito, alterar settlement ou presumir configuração física. A integração futura exige homologação separada."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/combat-rules.md",
+          "reason": "Fontes fixadas e callsites/registries descritos, sem execução física."
+        }
+      }
+    },
+    "✅-apothic-attributes/systems/equipment-modifier-composition.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Shadows-of-Fire/Apothic-Attributes@686361b2c7b0e76bf4158890bb8a2e42ef805622",
+      "version": "2.10.1",
+      "artifact_sha1": "6a6b84d09801621df5cc2c8a68f35bd93a6cda0f",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático de fonte fixada, com limites de proveniência e execução.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/equipment-modifier-composition.md",
+          "reason": "Subsistema bonus_attribute_modifiers (legado), bonus_stack_attribute_modifiers, registries entity_equipment_slot/entity_slot_group e StackAttributeModifiersEvent experimental."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/equipment-modifier-composition.md",
+          "reason": "ItemAttributeModifierEvent HIGH: bonusModifiers adiciona componente legado; stackAttrModifierCompat converte e.build() e publica StackAttributeModifiersEvent; se hasChanges, limpa e repovoa vanilla apenas grupos conversíveis. bonusStackModifiers HIGH adiciona componente novo no evento. Ambos handlers HIGH; não presumir ordem relativa além do código/priority. Pode executar no cliente e servidor. Novo codec: modifiers list + show_in_tooltip opcional true, alternativa lista; entry type, AttributeModifier MAP_CODEC, slot default ANY. withModifierAdded substitui entradas com mesmo (attribute,id) independente de slot. Event builder add recusa duplicado, replace troca entrada, remove/removeIf/clear; getModifiers view somente leitura; build preserva tooltip. fromVanilla converte via EquipmentSlotCompat e builder default true. hasChanges significa builder criado, não necessariamente alteração material. affixModifiers LOW adiciona modificador zero de alcance base mainhand quando arma tem base AD e não base reach; ElytraItem sem atributo Elytra Flight ganha +1 CHEST (ver ficha). AttributeHelper.modify usa addPermanentModifier se instância existe; três wrappers de operações e ID único, sem guarda server explícita."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/equipment-modifier-composition.md",
+          "reason": "7 slots vanilla: mainhand, offhand, head, chest, legs, feet, body. 11 grupos: any (todos registrados), any_vanilla (7), mainhand/offhand/head/chest/legs/feet/body (um cada), hand (duas mãos), armor (head,chest,legs,feet). toVanilla(ANY)→ANY, fromVanilla(ANY)→ANY_VANILLA; desconhecido null. EntitySlotGroup.test = HolderSet.contains; VanillaEquipmentSlot.getStacks = List.of(entity.getItemBySlot). Atributos: B=base+Σ ADD_VALUE; C=B+B×Σ ADD_MULTIPLIED_BASE; final clamp host(C×Π(1+ADD_MULTIPLIED_TOTAL))."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/equipment-modifier-composition.md",
+          "reason": "ALObjects.Components / BuiltInRegs → StackAttributeModifiers.Entry → ItemAttributeModifierEvent / StackAttributeModifiersEvent → EquipmentSlotCompat → host AttributeInstance. Curios condicional em ficha própria. Comando /apoth add_bonus_modifier <attribute> <op> <value> <slot> exige permissão 2, jogador, atributo/grupo válidos; usa main hand e float, id apothic_attributes:command_generated_ + random int, set componente novo, retorna 0. Não é perk autorizado."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/equipment-modifier-composition.md",
+          "reason": "Sem mana/cooldown; comando administrativo e equipamento não são cast. Não executar comandos ou mutar componentes/registries no catálogo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/equipment-modifier-composition.md",
+          "reason": "NO_MUTATION; hook NOT_VERIFIED; QA NOT_TESTED. Não implementar mixin, duplicar efeito, alterar settlement ou presumir configuração física. A integração futura exige homologação separada."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/equipment-modifier-composition.md",
+          "reason": "Fontes fixadas e callsites/registries descritos, sem execução física."
+        }
+      }
+    },
+    "✅-apothic-attributes/systems/curios-modifier-composition.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Shadows-of-Fire/Apothic-Attributes@686361b2c7b0e76bf4158890bb8a2e42ef805622",
+      "version": "2.10.1",
+      "artifact_sha1": "6a6b84d09801621df5cc2c8a68f35bd93a6cda0f",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático de fonte fixada, com limites de proveniência e execução.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/curios-modifier-composition.md",
+          "reason": "Integração nativa opcional CuriosCompat/CurioEquipmentSlot; não é bridge de Black Arcana."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/curios-modifier-composition.md",
+          "reason": "ApothicAttributes inicializa se ModList.isLoaded(curios); classe rejeita carga sem Curios. CurioAttributeModifierEvent HIGH: busca slot por identifier em cache/registry, só continua se CurioEquipmentSlot correspondente. Se grupo de mesmo ResourceLocation existe, converte modifiers originais; publica StackAttributeModifiersEvent. Se hasChanges, limpa originais apenas se grupo encontrado, e adiciona entradas cujo grupo contém slot. Se não mapeado, não há adaptação; múltiplos mods com mesmo curio type são ambíguos conforme comentário. ModifierSourceType prioridade 20, extrai atribuição de tooltip via Curios API; não é settlement separado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/curios-modifier-composition.md",
+          "reason": "getSlotForCurio synchronized computeIfAbsent; retorna primeiro slot CurioEquipmentSlot com curioType igual ou null. CurioEquipmentSlot.getStacks usa inventário/tipo ou lista vazia; iterator usa IntStream.rangeClosed(0,handler.getSlots()), inclui limite superior (risco de índice, não afirmar exceção sem host)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/curios-modifier-composition.md",
+          "reason": "CurioAttributeModifierEvent → CuriosCompat.stackAttrModifierCompat → StackAttributeModifiersEvent → e.addModifier; alvo slot/equipamento do living da SlotContext. Registries externos devem fornecer slot e grupo; provider não registra todos os tipos Curios."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/curios-modifier-composition.md",
+          "reason": "Sem mana/cooldown; optional boundary somente, não criar adaptador nem presumir que Curios instalado implica grupos registrados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/curios-modifier-composition.md",
+          "reason": "NO_MUTATION; hook NOT_VERIFIED; QA NOT_TESTED. Não implementar mixin, duplicar efeito, alterar settlement ou presumir configuração física. A integração futura exige homologação separada."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/curios-modifier-composition.md",
+          "reason": "Fontes fixadas e callsites/registries descritos, sem execução física."
+        }
+      }
+    },
+    "✅-apothic-attributes/systems/blindness-follow-range.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Shadows-of-Fire/Apothic-Attributes@686361b2c7b0e76bf4158890bb8a2e42ef805622",
+      "version": "2.10.1",
+      "artifact_sha1": "6a6b84d09801621df5cc2c8a68f35bd93a6cda0f",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático de fonte fixada, com limites de proveniência e execução.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/blindness-follow-range.md",
+          "reason": "Alteração nativa do MobEffect vanilla BLINDNESS e atualização de alcance de IA."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/blindness-follow-range.md",
+          "reason": "ApothicAttributes common setup adiciona modifier em MobEffects.BLINDNESS.value(); NearestAttackableTargetGoalMixin injeta HEAD de findTarget()V, atualizando targetConditions.range(getFollowDistance()). Blindness reduz FOLLOW_RANGE por modificador total; busca de alvo passa a usar distância atual, inclusive outras fontes de modificadores. Não altera seleção de tipo ou predicados; construtor cacheia predicado mas método só atualiza range."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/blindness-follow-range.md",
+          "reason": "ID apothic_attributes:blindness, −0,75 ADD_MULTIPLIED_TOTAL por nível pela curva default do host; nível I fator 0,25 antes de demais modificadores/clamp. Para níveis maiores não presumir alcance negativo efetivo."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/blindness-follow-range.md",
+          "reason": "MobEffect.addAttributeModifier → AttributeInstance FOLLOW_RANGE → TargetGoal.getFollowDistance → TargetingConditions.range no findTarget. Consumidor Mob/NearestAttackableTargetGoal; não é cegueira nova nem efeito jogador de visão."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/blindness-follow-range.md",
+          "reason": "Sem cast, mana, cooldown próprio; não duplicar cegueira nem manipular IA."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/blindness-follow-range.md",
+          "reason": "NO_MUTATION; hook NOT_VERIFIED; QA NOT_TESTED. Não implementar mixin, duplicar efeito, alterar settlement ou presumir configuração física. A integração futura exige homologação separada."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/blindness-follow-range.md",
+          "reason": "Fontes fixadas e callsites/registries descritos, sem execução física."
+        }
+      }
+    },
+    "✅-apothic-attributes/systems/gravity-fall-distance.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Shadows-of-Fire/Apothic-Attributes@686361b2c7b0e76bf4158890bb8a2e42ef805622",
+      "version": "2.10.1",
+      "artifact_sha1": "6a6b84d09801621df5cc2c8a68f35bd93a6cda0f",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático de fonte fixada, com limites de proveniência e execução.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/gravity-fall-distance.md",
+          "reason": "Alteração de acumulação de queda por atributo vanilla GRAVITY."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/gravity-fall-distance.md",
+          "reason": "EntityMixin @ModifyVariable HEAD checkFallDamage(DZLnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/core/BlockPos;)V argsOnly; apenas yMotion<0 e this LivingEntity. Ajusta argumento vertical para checkFallDamage; afeta acumulação e cálculo de queda do host, não altera velocidade física real. Se gravidade≤0,01, argumento 0; sem alegar imunidade a toda fonte de fall damage."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/gravity-fall-distance.md",
+          "reason": "yMotion' = yMotion×gravity/0,08 se elegível; gravity≤0,01 → 0; caso contrário argumento inalterado para yMotion≥0 ou não living."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/gravity-fall-distance.md",
+          "reason": "Entity.checkFallDamage → EntityMixin.apoth_checkFallDamageWithGravity(double) → LivingEntity.getAttributeValue(Attributes.GRAVITY) → host. Alvo próprio da movimentação."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/gravity-fall-distance.md",
+          "reason": "Sem cast/custo/cooldown; não reimplementar física nem inferir dano final."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/gravity-fall-distance.md",
+          "reason": "NO_MUTATION; hook NOT_VERIFIED; QA NOT_TESTED. Não implementar mixin, duplicar efeito, alterar settlement ou presumir configuração física. A integração futura exige homologação separada."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/gravity-fall-distance.md",
+          "reason": "Fontes fixadas e callsites/registries descritos, sem execução física."
+        }
+      }
+    },
+    "✅-apothic-attributes/systems/sneak-edge-step-height.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Shadows-of-Fire/Apothic-Attributes@686361b2c7b0e76bf4158890bb8a2e42ef805622",
+      "version": "2.10.1",
+      "artifact_sha1": "6a6b84d09801621df5cc2c8a68f35bd93a6cda0f",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático de fonte fixada, com limites de proveniência e execução.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/sneak-edge-step-height.md",
+          "reason": "Alteração do limite de descida ao agachar em Player.maybeBackOffFromEdge."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/sneak-edge-step-height.md",
+          "reason": "PlayerMixin @WrapOperation invocação maxUpStep()F em maybeBackOffFromEdge; condições de agachar e movimentação são do host. Limita altura de descida considerada nessa chamada, evitando avanço para desnível maior que limite; não redefine maxUpStep global nem movimento fora desse método."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/sneak-edge-step-height.md",
+          "reason": "retorno min(original.call(player),0,6F) em blocos; sem piso adicional."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/sneak-edge-step-height.md",
+          "reason": "Player.maybeBackOffFromEdge → apoth_dontFallOffACliff(Player,Operation<Float>) → maxUpStep original; alvo jogador próprio."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/sneak-edge-step-height.md",
+          "reason": "Sem cast, mana, cooldown ou reserva; não aplicar limite global em outros callsites."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/sneak-edge-step-height.md",
+          "reason": "NO_MUTATION; hook NOT_VERIFIED; QA NOT_TESTED. Não implementar mixin, duplicar efeito, alterar settlement ou presumir configuração física. A integração futura exige homologação separada."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-attributes/systems/sneak-edge-step-height.md",
+          "reason": "Fontes fixadas e callsites/registries descritos, sem execução física."
+        }
+      }
     }
   },
   "providers": {
@@ -43909,6 +44437,13 @@
       "evidence": "wiki/modpack-catalog/providers/✅-apotheotic-creation/SOURCE-CATALOG-CLOSURE-2.0.0.md",
       "version": "2.0.0",
       "object_count": 2,
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY"
+    },
+    "✅-apothic-attributes": {
+      "universe_closed": true,
+      "evidence": "wiki/modpack-catalog/providers/✅-apothic-attributes/SOURCE-CATALOG-CLOSURE-2.10.1.md",
+      "version": "2.10.1",
+      "object_count": 72,
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY"
     }
   },
