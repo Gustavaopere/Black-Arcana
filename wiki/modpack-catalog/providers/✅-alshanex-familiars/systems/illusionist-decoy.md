@@ -8,7 +8,7 @@ registerGoals prioridade 2, intervalo 200 chamadas de canUse. canUse incrementa 
 
 ## Custos, limites e integração
 
-Não há mana/consumível explícito. Falta ciclo de vida, alvo, atributos, dano e descarte de IllusionistDecoy, mais consumidor de visibilidade do Iron’s. Não declarar invulnerabilidade absoluta nem duplicar efeito com passiva do dono.
+Não há mana/consumível explícito. Ciclo de vida, alvo e dano recuperados abaixo. Faltam atributos do registro e consumidor de visibilidade do Iron’s. Não declarar invulnerabilidade absoluta nem duplicar efeito com passiva do dono.
 
 `NO_MUTATION` · `mutating_hook=NOT_VERIFIED` · `physical_qa=NOT_TESTED`. O provider permanece autoridade.
 
@@ -25,3 +25,7 @@ Publisher CurseForge 9681347, SHA-256 `5044b0c905e73d3c986e395fa0e8c68eff509b4ab
 | `AlshanexFamiliarGoals$DecoyGoal.start()V` | `5d028ce4467024477eba03192448060a24adb6ae4e7d492f739a6d4b1ef7249f` |
 
 Identidade física instalada não verificada.
+
+## Consumidor IllusionistDecoy — replay 47891099803 / job 146881264135
+
+`tick()V` (SHA-256 `45a3444ef0e87b3e90f5255b18326f6a6c4147c6941aef964b427113bc7bba00`): no servidor a cada age%10, se owner resolvido, consulta Mob em AABB inflada 10, exclui owner e AbstractSpellCastingPet e seta target para decoy. Descarta após age>200; incrementa age. Owner cache e UUID resolvido pelo ServerLevel; persistência Age, Owner, HatColor. `hurt(DamageSource,F)Z` (SHA-256 `0ea3b3fd728e4a77e284737cc06788e734094078cdff14e87e22fea838b14d85`): no servidor e owner resolvido, consulta entidades em raio 4, exclui owner e outros IllusionistDecoy, exige distância²<16 e LOS desde ponto obtido por raycast vertical 2, Fluid.NONE. Dano solicitado = (1−distância²/16)×10×((owner.maxHP−owner.HP)/2), sem clamp observado, zero se HP cheio; DamageSources.applyDamage com fonte FIREBALL e owner do decoy. Se SPELL_GREIFING, cria Explosion radius 2, fire=true, DESTROY; publica ExplosionEvent.Start e somente se não cancelado explode/finalize(false). O dano direto precede este gate de explosão. Partículas/som e discard; delega retorno a super.hurt. Não garantir dano final, kill ou aprovação de spawn. [Replay exato aprovado](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47891099803/job/146881264135). Registro de atributos e TRUE_INVISIBILITY ainda pendentes; NO_MUTATION.
