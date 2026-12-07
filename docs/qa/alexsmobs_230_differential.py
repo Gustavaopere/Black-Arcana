@@ -836,6 +836,103 @@ def host_residual_pass(server, srg, javap, output):
                     "physical_qa": "NOT_TESTED", "new_certificates": 0}, output)
 
 
+# Focused successor to residual.json: only the newly inventoried mechanics,
+# and the remaining exact tag/host consumers. Earlier evidence stays immutable.
+def interoperability_pass(old, javap, output):
+    groups = {
+        "blocks": (
+            {"BlockBananaPeel": {"entityInside"},
+             "BlockCapsid": {"useItemOn", "amUse", "onRemove", "getTicker"},
+             "TileEntityCapsid": {"commonTick", "tick", "setItem", "saveAdditional", "loadAdditional"},
+             "BlockGustmaker": {"neighborChanged", "tick", "tickGustmaker", "getDispensePosition"},
+             "EntityGust": None,
+             "BlockSculkBoomer": {"neighborChanged", "getListener", "getTicker", "updateState"},
+             "TileEntitySculkBoomer": None,
+             "AMTagRegistry": {"<clinit>"}},
+            {"tickGustmaker", "handleGameEvent"}, {"SUNBIRD_SCORCH_TARGETS"}),
+        "equipment": (
+            {"AMItemRegistry": {"lambda$static$"+str(i) for i in (7,32,35,38,62,76,77,83,87,98,108,126,131,136,139)},
+             "ItemModArmor": {"<init>", "inventoryTick", "onArmorTick"},
+             "FlyingFishBootsUtil": None, "RockyChestplateUtil": None,
+             "ItemTarantulaHawkElytra": {"use", "canElytraFly", "elytraFlightTick", "isUsable"}},
+            {"tickFlyingFishBoots", "tickRockyRolling", "rollFor"},
+            {"ROADRUNNER_BOOTS", "CENTIPEDE_LEGGINGS", "MOOSE_HEADGEAR", "FROSTSTALKER_HELMET",
+             "ROCKY_CHESTPLATE", "FLYING_FISH_BOOTS", "UNSETTLING_KIMONO"}),
+        "actions": (
+            {"ItemEcholocator": None, "EntityCachalotEcho": {"tick", "onHitBlock", "onEntityHit", "setShooter", "getShooter"},
+             "ItemFalconryGlove": {"onLeftClick", "<init>"}, "ItemGhostlyPickaxe": None,
+             "ItemSkelewagSword": None, "ItemStraddleboard": {"use"},
+             "EntityStraddleboard": {"tick", "tickMovement", "interact", "hurt", "addAdditionalSaveData", "readAdditionalSaveData"}},
+            {"onLeftClick", "shouldStoreInGhost", "putItemInGhostInventoryOrDrop"},
+            {"FALCONRY_GLOVE", "MIMICREAM"}),
+        "entities": (
+            {"EntityGuster": {"aiStep", "spit", "setLiftedEntity", "getLiftedEntity", "hurt"},
+             "EntityMimicOctopus": {"mobInteract", "tick", "mimicEnvironment", "isActiveCamo", "setUpgraded"},
+             "EntityMimicube": {"mimicStack", "setItemSlot", "setCombatTask", "doHurtTarget", "performRangedAttack", "tick"},
+             "EntityRockyRoller": {"isTarget", "isMoving", "rollFor", "registerGoals"},
+             "EntityRockyRoller$AIMelee": None, "EntityRockyRoller$AIRollIdle": None,
+             "EntitySkreecher": {"registerGoals", "tick", "hurt", "angerAllNearbyWardens", "getNearbyWardens"},
+             "EntitySkreecher$FollowTargetGoal": None},
+            set(), set()),
+    }
+    evidence = {}
+    for group, (methods, calls, fields) in groups.items():
+        evidence[group] = gap_snapshot(old, "2.1.13", javap, methods, calls, fields)
+    with ZipFile(old) as archive:
+        resources = {}
+        for path in sorted(archive.namelist()):
+            if (path.startswith("data/alexsmobs/") and path.endswith(".json") and
+                    ("capsid_recipes/" in path or "mimicream" in path or "sunbird_scorch_targets" in path)):
+                raw = archive.read(path)
+                resources[path] = {"sha256": digest(raw), "data": json.loads(raw)}
+        tag = "data/alexsmobs/tags/entity_type/sunbird_scorch_targets.json"
+        require(tag in resources, "missing exact Sunbird target tag")
+        require(resources[tag]["sha256"] == "515ad14808242f8e6b0dac37733afef81dae259fd198283e0401f0d0d473be51", "Sunbird tag drift")
+    write_residual({"scope": "INTEROPERABILITY_NEW_OBJECTS_AND_SUNBIRD_TAG",
+                    "groups": evidence, "resources": resources, "universe_closed": False,
+                    "new_certificates": 0, "mutation": "NO_MUTATION", "physical_qa": "NOT_TESTED"}, output)
+
+
+def host_final_pass(server, srg, universal, javap, output):
+    pins = [(server, 5675624, "1808fab692dc44b2d474295d1cdd9f1fe8a7dceab4f594210873646fafdf1359"),
+            (srg, 14246609, "26ca9c40d7e1681190b428583c38816852218e78df3f8bdb60a59a78503aec71"),
+            (universal, 3551255, "1f9cc68fe9ec0416475d34ce76e95a696b9721d5d338168563dab0632c3d2956")]
+    identity = {}
+    for path, size, sha in pins:
+        raw = path.read_bytes()
+        require(len(raw) == size and digest(raw) == sha, "host artifact drift " + path.name)
+        identity[path.name] = {"size_bytes": size, "sha256": sha}
+    p = "net/minecraft/world/"
+    selectors = {
+        "net/neoforged/neoforge/common/PercentageAttribute": None,
+        p+"entity/projectile/FireworkRocketEntity": {"getExplosions", "isShotAtAngle", "getItem"},
+        p+"entity/projectile/Projectile": {"hitTargetOrDeflectSelf", "onHit", "canHitEntity", "deflect"},
+        p+"item/component/Fireworks": {"<init>", "explosions", "flightDuration"},
+    }
+    records = {}
+    with ZipFile(server) as overlay, ZipFile(srg) as base, ZipFile(universal) as neo:
+        for owner, selected in selectors.items():
+            path = owner+".class"
+            sources = [(label, z) for label,z in (("overlay",overlay),("universal",neo),("srg",base)) if path in z.namelist()]
+            require(bool(sources), "host class absent " + owner)
+            label, source = sources[0]
+            raw = source.read(path)
+            rd = ClassReader(raw)
+            methods = {}
+            for key, body in disassemble(str(server)+":"+str(universal)+":"+str(srg), javap, owner).items():
+                if body and (selected is None or key[0] in selected or key[0].startswith("lambda$tick$")):
+                    methods[key[0]+key[1]] = summarize(rd, key, body)
+            records[owner] = {"source": label, "class_sha256": digest(raw),
+                              "parent": rd.parent, "interfaces": rd.interfaces,
+                              "declared_methods": rd.methods, "fields": rd.fields,
+                              "bootstrap_methods": rd.attributes.get("bootstrap_methods", []),
+                              "methods": methods,
+                              "selected_missing": sorted(set(selected or ()) - {m["name"] for m in rd.methods})}
+    write_residual({"scope": "HOST_FINAL_BOUNDARY_DISCOVERY_ONLY", "neoforge": "21.1.250",
+                    "artifact": identity, "records": records, "mutation": "NO_MUTATION",
+                    "physical_qa": "NOT_TESTED", "new_certificates": 0}, output)
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     for name in ("old", "new", "javap", "output"):
@@ -851,7 +948,17 @@ def main():
     p.add_argument("--host-residual-output", type=Path)
     p.add_argument("--host-server", type=Path)
     p.add_argument("--host-srg", type=Path)
+    p.add_argument("--interoperability-output", type=Path)
+    p.add_argument("--host-final-output", type=Path)
+    p.add_argument("--host-universal", type=Path)
     args = p.parse_args()
+    if args.interoperability_output:
+        interoperability_pass(args.old, args.javap, args.interoperability_output)
+        return
+    if args.host_final_output:
+        require(all(x is not None for x in (args.host_server,args.host_srg,args.host_universal)), "host paths required")
+        host_final_pass(args.host_server,args.host_srg,args.host_universal,args.javap,args.host_final_output)
+        return
     if args.residual_output:
         residual_pass(args.old, args.javap, args.residual_output)
         return
