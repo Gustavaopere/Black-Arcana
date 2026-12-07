@@ -1,6 +1,6 @@
 # Gem Entity Drops
 
-**⚠️ Parcial — condição host pendente — escopo stock da fonte pinada.**
+**✅ Contrato técnico estático — escopo stock da fonte pinada.**
 
 ## Identidade e proveniência
 
@@ -12,7 +12,7 @@ Provider apotheosis. Resource ID `apotheosis:gem_entity_drops / apotheosis:gem_e
 
 ## Parâmetros e condições
 
-Mesmo pipeline de pureza, pool, contexto e componentes do [loot de baús](gem-loot-injection.md). Chance codec [0,1], regex `.*`, nenhum pool explícito. O ramo de gema null não adiciona item. A fórmula de pureza e restrições estão no dossiê. A implementação host exata do predicado `minecraft:killed_by_player` não foi conferida nesta sessão; não inferir as condições de crédito temporal ou todo caso de overlap.
+Mesmo pipeline de pureza, pool, contexto e componentes do [loot de baús](gem-loot-injection.md). Chance codec [0,1], regex `.*`, nenhum pool explícito. O ramo de gema null não adiciona item. A fórmula de pureza e restrições estão no dossiê. O predicado vanilla exige presença do parâmetro de crédito `LootContextParams.LAST_DAMAGE_PLAYER` (ID `minecraft:last_damage_player`); sem esse parâmetro falha. Pode admitir morte indireta creditada a jogador, ao contrário do predicado real-player do provider. A janela temporal de atribuição do host não é fixada pelo provider e não foi inspecionada em bytecode.
 
 ## Alvos e custos
 
@@ -20,8 +20,8 @@ THIS do loot deve ser Monster; o atacante real é o ATTACKING_ENTITY, sem FakePl
 
 ## Consumidores, estado e interoperabilidade
 
-`MonsterPredicate`, `KilledByRealPlayerCondition`, `GenContext.findPlayer`, `GemLootModifier`, `GemRegistry`, `Purity.random` e `Gem.toStack`. Sem estado próprio; geração sob autoridade do host/provider. Pendente fechar o comportamento exato da condição vanilla na base 1.21.1 para certificar integralmente o ramo de 0,5%. Pontos conceituais de perks: pesos, chances e regras de elegibilidade; intervenção potencial apenas, não API homologada. Evitar duplicação de rolls, conversões ou drops e preservar authority de loot. `NO_MUTATION` e fail-closed.
+`MonsterPredicate`, `KilledByRealPlayerCondition`, `GenContext.findPlayer`, `GemLootModifier`, `GemRegistry`, `Purity.random` e `Gem.toStack`. Sem estado próprio; geração sob autoridade do host/provider. Pontos conceituais de perks: pesos, chances e regras de elegibilidade; intervenção potencial apenas, não API homologada. Evitar duplicação de rolls, conversões ou drops e preservar authority de loot. `NO_MUTATION` e fail-closed.
 
 ## Validação e limites
 
-[Dossiê](../EVIDENCE-8.9.0-LOOT-DISTRIBUTION.md) fixa código, recursos, ordem, hashes e parâmetros; `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`, `NOT_VERIFIED`, `NOT_TESTED`. Contrato incompleto até fechar a semântica do predicado vanilla na versão host.
+[Dossiê](../EVIDENCE-8.9.0-LOOT-DISTRIBUTION.md) fixa código, recursos, ordem, hashes e parâmetros; `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`, `NOT_VERIFIED`, `NOT_TESTED`. Contrato restrito à condição de presença documentada na API host 1.21.1, sem nova inspeção do binário host ou teste físico.

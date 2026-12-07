@@ -2,7 +2,7 @@
 
 ## Escopo e revisão
 
-Quatro raízes semânticas adicionais: conversão de loot existente, injeção de equipamento, injeção de gemas em tabelas e recompensa de gemas por morte (dois modificadores associados, um contrato). Recorte 231→235; 3 novos certificados estáticos e uma ficha parcial por dependência do predicado vanilla. Não duplicar os sigilos de aprimoramento/reforja, as raridades/gemas/afixos ou o dispatcher code_hook. Não é universo integral. Prova por fonte release 7dd7cec26830074f1745529eb8f1f533092733d0 e identidade física prévia [8.9.0](EVIDENCE-8.9.0-PHYSICAL-DRIFT.md); modlist publicada e dossiê #030 indicam 8.8.0. Nenhum novo javap ou QA. Os 96 recursos de affix_loot_entries do inventário físico são parâmetros/pools de equipamentos, não 96 novas habilidades; a enumeração e eventuais efeitos independentes ainda devem ser triados.
+Quatro raízes semânticas adicionais: conversão de loot existente, injeção de equipamento, injeção de gemas em tabelas e recompensa de gemas por morte (dois modificadores associados, um contrato). Recorte 231→235; quatro contratos estáticos após confirmação documental da condição vanilla; posteriormente 3 raízes adicionais de entrada/função de loot explícita (235→238). Não duplicar os sigilos de aprimoramento/reforja, as raridades/gemas/afixos ou o dispatcher code_hook. Não é universo integral. Prova por fonte release 7dd7cec26830074f1745529eb8f1f533092733d0 e identidade física prévia [8.9.0](EVIDENCE-8.9.0-PHYSICAL-DRIFT.md); modlist publicada e dossiê #030 indicam 8.8.0. Nenhum novo javap ou QA. Os 96 recursos de affix_loot_entries do inventário físico são parâmetros/pools de equipamentos, não 96 novas habilidades; a enumeração e eventuais efeitos independentes ainda devem ser triados.
 
 ## Contexto, filtros e ordem
 
@@ -63,4 +63,18 @@ Fixar a revisão upstream acima, executar git show <revision>:<path> e git rev-p
 
 ## Próximas fronteiras
 
-Fechar condição minecraft:killed_by_player exata do host; triagem de loot pool types e loot function reforge_item (registrados, não confundir com cliques de mesas), pool de 96 affix_loot_entries e eventuais rotas independentes de invocação. Não presumir equivalência de versão ou configs/datapacks ativos. NO_MUTATION, fail-closed, NOT_VERIFIED, NOT_TESTED.
+Triar pool de 96 affix_loot_entries e eventuais rotas independentes de invocação. Não presumir equivalência de versão ou configs/datapacks ativos. NO_MUTATION, fail-closed, NOT_VERIFIED, NOT_TESTED.
+
+## Condição host e loot explícito — complemento
+
+A [documentação NeoForge 1.21.1 de condições](https://docs.neoforged.net/docs/1.21.1/resources/server/loottables/lootconditions/#minecraftkilled_by_player) descreve a condição killed_by_player como exigência da presença do parâmetro de crédito de jogador; a [tabela de parâmetros na mesma versão](https://docs.neoforged.net/docs/1.21.1/resources/server/loottables/#loot-parameters) identifica o ID correto minecraft:last_damage_player e o campo LootContextParams.LAST_DAMAGE_PLAYER (a página de condições inverte a ordem das palavras no ID). A [assinatura Javadoc 1.21.1](https://lexxie.dev/neoforge/1.21.1/net/minecraft/world/level/storage/loot/predicates/LootItemKilledByPlayerCondition.html) confirma classe e método test(LootContext). Não se afirma janela temporal exata nem inspeção física host. O contrato de Apotheosis usa a presença desse contexto, não exige dano final direto para o ramo de 0,5%.
+
+Apoth.LootPoolEntries registra random_affix_item e random_gem; Apoth.LootFunctions registra reforge_item. São três entradas funcionais distintas de datapack, não cópias de sigilos ou de modificadores globais. O registry comprova disponibilidade, não uso por tabelas instaladas. Peso/quality, condições, rolls e funções herdadas pertencem ao host, sem valores fixos próprios. As fichas distinguem seleções com pool explícito do filtro global, efeitos de holders ausentes, retorno vazio e possível null sem guarda.
+
+| Caminho de classe relativo à mesma fonte | Blob SHA-1 |
+|---|---|
+| [loot/entry/ContextualLootPoolEntry.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/main/java/dev/shadowsoffire/apotheosis/loot/entry/ContextualLootPoolEntry.java) | 01927d10d2e08398b5aa77f837a434f122f06334 |
+| [loot/entry/AffixLootPoolEntry.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/main/java/dev/shadowsoffire/apotheosis/loot/entry/AffixLootPoolEntry.java) | b45f6de3d21c4044146c8025434c97f6c8f70e01 |
+| [loot/entry/GemLootPoolEntry.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/main/java/dev/shadowsoffire/apotheosis/loot/entry/GemLootPoolEntry.java) | 2cdf7aa42af89214629a8f4e66cceca1540d1db5 |
+| [loot/functions/ReforgeItemFunction.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/main/java/dev/shadowsoffire/apotheosis/loot/functions/ReforgeItemFunction.java) | e853ee316b33e62d472ff2439e36e106df8dbaf7 |
+| [loot/functions/ContextualLootFunction.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/main/java/dev/shadowsoffire/apotheosis/loot/functions/ContextualLootFunction.java) | 96c353b0a0cabeb7e1c79ffa6732d483c5ff3e98 |
