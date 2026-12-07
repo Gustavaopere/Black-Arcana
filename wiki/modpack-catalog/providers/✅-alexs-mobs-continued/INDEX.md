@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 46/63.**
+**Fichas catalogadas (somente fichas detectadas): 47/63.**
 
-**Barra das fichas catalogadas:** `██████████████░░░░░░ 73.0%`
+**Barra das fichas catalogadas:** `██████████████░░░░░░ 74.6%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 46/63.**
+**Homologadas para perks (somente fichas detectadas): 47/63.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████░░░░░░ 73.0%`
+**Barra dos contratos técnicos estáticos:** `██████████████░░░░░░ 74.6%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -42,7 +42,7 @@
 | ⚠️ | Banana Peel | [blocks/banana-peel.md](blocks/banana-peel.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Capsid | [blocks/capsid.md](blocks/capsid.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gustmaker | [blocks/gustmaker.md](blocks/gustmaker.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Sculk Boomer | [blocks/sculk-boomer.md](blocks/sculk-boomer.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sculk Boomer | [blocks/sculk-boomer.md](blocks/sculk-boomer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Farseer | [damage-types/farseer.md](damage-types/farseer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Freddy | [damage-types/freddy.md](damage-types/freddy.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Bug Pheromones | [effects/bug-pheromones.md](effects/bug-pheromones.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -89,7 +89,7 @@
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
 | ⚠️ | Actions | 15/19 (78.9%) | 15 | [Abrir índice](actions/INDEX.md) |
-| ⚠️ | Blocks | 1/4 (25.0%) | 1 | [Abrir índice](blocks/INDEX.md) |
+| ⚠️ | Blocks | 2/4 (50.0%) | 2 | [Abrir índice](blocks/INDEX.md) |
 | ✅ | Damage Types | 2/2 (100.0%) | 2 | [Abrir índice](damage-types/INDEX.md) |
 | ✅ | Effects | 19/19 (100.0%) | 19 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Enchantments | 4/4 (100.0%) | 4 | [Abrir índice](enchantments/INDEX.md) |
