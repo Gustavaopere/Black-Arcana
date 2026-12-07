@@ -292,6 +292,12 @@ def directory_index(folder: Path, dirs: list[Path], cards: list[Path],
                 f"**Barra do catálogo {qualifier}:** {TICK}{catalog_bar}{TICK}", "",
                 "**Limite da prova do catálogo:** " + boundary, ""
             ]
+    elif folder == mod and qa.mod_certified(mod, cards, ledger):
+        rows += [
+            "**Limite da prova do catálogo:** universo integral fechado pela evidência "
+            "do certificado técnico estático do provider. Configuração implantada, "
+            "hooks mutadores e QA físico não são presumidos.", ""
+        ]
     else:
         rows += [
             "**Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos "
