@@ -1,6 +1,6 @@
 # Mysterious Orb
 
-**⚠️ Contrato técnico parcial — Alshanex 5.1.**
+**✅ Contrato técnico estático certificado — Alshanex 5.1.**
 
 ## Identidade
 
@@ -28,3 +28,7 @@ O recurso `data/alshanex_familiars/advancement/alshanex_familiars/anthropologist
 ## Disponibilidade no menu criativo
 
 `AFCreativeTab.lambda$static$1(ItemDisplayParameters,Output)V` (corpo SHA-256 `00bdd5a671aa21669332f804fe6ced05e4ea0c0de0752feb87a3435e03055c82`), @75–96: somente se `ItemRegistry.MYSTERIOUS_ORB` não null, resolve holder e chama `Output.accept(ItemLike)`. [Replay exato](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47891099803/job/146881264135). Não é prova de aquisição em sobrevivência. A wiki pública do provider [Items](https://wiki.pixeldreamstudios.net/mods/alshanex-familiars/items) menciona ausência de receita padrão e possibilidade de receita customizada; não está versionada, portanto apenas corroboração, não prova do publisher 5.1. A busca integral de referências nos três arquivos exatos ainda precisa de replay.
+
+## Fechamento da disponibilidade stock — replay 47897813014
+
+Factory lambda$static$22()Item, corpo f5683f01341b46b9c228d50db18dddffa7d84822ca0eb4da8bebebd4ebe138dc, @11–21 define stack 1, RARE. Registro somente quando isTunesNTomesInstalled; senão holder null. Busca dos nomes literais MYSTERIOUS_ORB/mysterious_orb em todas as classes dos três publishers pinados: somente AFCreativeTab e ItemRegistry, já analisados. Busca dos JSON data/ por mysterious_orb: nenhum resultado; nenhum loot/recipe selecionado contém a identidade. Advancement não concede reward. Não há rota stock de sobrevivência identificada nesses artefatos; menu criativo condicional comprovado. Comandos/receitas externas/datapacks podem conceder o item. Ausência de rota não invalida o contrato de uso. Integração candidata: ação condicional consome um orb e tenta inserir harp/trinket; não presumir sucesso de Inventory.add. [Replay SHA-exato aprovado](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47897813014/job/146905013251) (saída ALSHANEX_51_NEXT/RESOURCE/REFERENCE/EVENT_METADATA). Contrato estático concluído, condicionado à dependência opcional.

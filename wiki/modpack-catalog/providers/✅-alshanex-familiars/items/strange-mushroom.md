@@ -1,6 +1,6 @@
 # Strange Mushroom
 
-**⚠️ Contrato técnico parcial — Alshanex 5.1.**
+**✅ Contrato técnico estático certificado — Alshanex 5.1.**
 
 ## Identidade e proveniência
 
@@ -39,3 +39,7 @@ A [documentação oficial de itens](https://wiki.pixeldreamstudios.net/mods/alsh
 ## Consumidor Heartstop no host — replay 47891099803
 
 Iron's 3.16.4 `ServerPlayerEvents.onBeforeDamageTaken(LivingDamageEvent$Pre)V`, class SHA-256 `06bfa4980ac3ec0c6d147d897514c4c289a1619be37ef510b30551e1f4310af8`, code `37501ec305f5c56da1255241a11f1a0bb7d8cf97a2e2a199eed9a8770d3990fb`: @6/13 exige IMagicEntity ou ServerPlayer, @25–31 HEARTSTOP presente; @39–46 passa 0,5×getOriginalDamage() a SyncedSpellData.addHeartstopDamage; @51 setNewDamage(0). `HeartstopEffect.onEffectRemoved(LivingEntity,I)V` class SHA-256 `9b2d41940f484dc33f7a628c6b0fc0b05a065bb8f6ddd024ba97c353ba0bf03d`, code `593f352d09e4c8d5c28a1121846bc59db84032227a3c0b784bf79a0743c62439`: tickCount>60 solicita hurt(HEARTSTOP, getHeartstopAccumulatedDamage()), caso contrário kill(); depois zera acumulador. applyEffectTick (`908c56d90d7869259d0160b25551060c52cc3ad711c5ea343327220ecff2448b`) tem feedback cardíaco client-side Player. A anotação SubscribeEvent do produtor Alshanex está verificada. Falta selar os métodos do acumulador, registro/ordem do listener host e o lifecycle de merge/remoção. Não afirmar imunidade ou metade do dano final. [Replay aprovado](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47891099803/job/146881264135).
+
+## Acumulador e ordem de eventos — replay 47897813014
+
+SyncedSpellData.addHeartstopDamage(F)V (corpo 4b7c4b43004b2ce39583ba534e8554773f6658de5904b60284b33d81a509cedc) soma float ao campo heartStopAccumulatedDamage e doSync, sem clamp explícito; getHeartstopAccumulatedDamage()F (bb23e3f13f386b7d33e8a569e675917e4cc0f6cd19965d33d68a74742313654f) lê o campo; setHeartstopAccumulatedDamage(F)V (59c65f624f80fe05515d423e0809cad13cb89bfcabf1e82dedd500b42aae2a47) sobrescreve e sincroniza. Metadados confirmam EventBusSubscriber em ambos produtores, SubscribeEvent sem parâmetros explícitos em onDamageTaken e onBeforeDamageTaken; ambos LivingDamageEvent.Pre. Não garantir ordem relativa de subscribers de mesma prioridade ou interceptação do primeiro impacto disparador. Duração solicitada 100 ticks, aceitação/refresh/removal seguem lifecycle host/vanilla; callback de remoção e consequência comprovados, sem promessa de duração cumulativa ou dano final. Ponto candidato: evento de dano, decremento de stack e acumulador; NO_MUTATION, não duplicar dano diferido. [Replay SHA-exato aprovado](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47897813014/job/146905013251) (saída ALSHANEX_51_NEXT/RESOURCE/REFERENCE/EVENT_METADATA). Contrato estático concluído.

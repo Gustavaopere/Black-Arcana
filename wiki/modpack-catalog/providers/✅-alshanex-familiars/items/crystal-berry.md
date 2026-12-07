@@ -1,6 +1,6 @@
 # Crystal Berry
 
-**⚠️ Contrato técnico parcial — Alshanex 5.1.**
+**✅ Contrato técnico estático certificado — Alshanex 5.1.**
 
 ## Identidade e proveniência
 
@@ -19,3 +19,7 @@ Os quatro recursos stock `data/alshanex_familiars/recipe/familiar_{boots,chestpl
 ## Alimento e interação por tag — replay 47891099803
 
 `FoodRegistry.<clinit>()V` da FamiliarsLib: class SHA-256 `279f93d31e061399964fc03eb15868a88190bb88b5d49b1c714e1e40c0d6b790`, code SHA-256 `f527b512a629a9c6d3bcfdb749aeb552efca19481b6cbaaa446d33f16bc9a181`: nutrition(2), saturationModifier(0.2f), fast(), build, BLUEBERRY. `AbstractSpellCastingPet.mobInteract(Player,InteractionHand)InteractionResult` (`3cd6bfacdca443920480297d3d693d23483a6f959810b001ff9e19a60ad3edf7`) @283–310 lado servidor e owner UUID igual; após integração de consumíveis retornar PASS, @369 consulta ModTags.BERRY, @380 shrink(1), @386 resolve FRAGMENTS via registry.getTag e Optional.map/or/map/orElse(EMPTY), @459 cria ItemEntity na posição do pet e @462 solicita addFreshEntity (boolean descartado). @467–482 heal(4) se HP abaixo do máximo, EAT e sidedSuccess. ModTags.<clinit> @45/53 BERRY = familiarslib:crystal_berry, @65/73 FRAGMENTS = familiarslib:fragments. A sonda ainda precisa selar os recursos de tag e as lambdas $3,$4,$5 (seleção/fallback/stack), não assumir recompensa invariável. [Replay aprovado](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47891099803/job/146881264135).
+
+## Fechamento da alimentação — replay 47897813014
+
+FamiliarsLib 2.1 fornece data/familiarslib/tags/item/crystal_berry.json (SHA-256 6b604120590af60a29b31a164fefbec69284696a4f5af52f902ff6f4c4997350) com crystal_berry de Alshanex, required=false, replace=false; fragments.json (SHA-256 28aece4d788d1e86756ca51ac5c46a522d4e109a752678c1845f4fc0cce392ea) contém memory_fragment sob as mesmas flags. AbstractSpellCastingPet.lambda$mobInteract$3(HolderSet.Named)Item (corpo 9d959a43734e7ec81258798e4c3a96e329d9a6c8744aac1ab86ea47ff3cf1adb) toma iterator.next().value(), sem verificar vazio; $4()Optional (8d6ea360b4ddef5b62439df97e00ae06844f703bc8e50382178c42c67a6d4adc) retorna Optional.empty; $5(Item)ItemStack (3f050e3b2ad92ee740fb45c5a2d0cd748e474d60322fa7374e05ffa121feee31) constrói stack count 1. Tag ausente segue fallback EMPTY; tag presente vazia pode falhar em next() após shrink; não prometer atomicidade. Com tags stock resolvidas, solicita um Memory Fragment, além de heal(4) do familiar ferido. Não há chance adicional/cooldown explícito neste ramo. Consumo humano segue Item/FoodProperties (nutrition 2, saturationModifier 0,2, fast; sem efeito customizado observado). Integração candidata: interação autorizada, consumo, spawn e cura aceitos; não duplicar entrega. [Replay SHA-exato aprovado](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47897813014/job/146905013251) (saída ALSHANEX_51_NEXT/RESOURCE/REFERENCE/EVENT_METADATA). Contrato estático concluído; QA física e identidade local não verificadas.

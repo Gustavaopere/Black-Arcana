@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 37/42.**
+**Fichas catalogadas (somente fichas detectadas): 41/42.**
 
-**Barra das fichas catalogadas:** `█████████████████░░░ 88.1%`
+**Barra das fichas catalogadas:** `███████████████████░ 97.6%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 37/42.**
+**Homologadas para perks (somente fichas detectadas): 41/42.**
 
-**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 88.1%`
+**Barra dos contratos técnicos estáticos:** `███████████████████░ 97.6%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -28,7 +28,7 @@
 | ✅ | Broken Shield | [ficha/broken-shield.md](broken-shield.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cleric Trinket | [ficha/cleric-trinket.md](cleric-trinket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cracked Hourglass | [ficha/cracked-hourglass.md](cracked-hourglass.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Crystal Berry | [ficha/crystal-berry.md](crystal-berry.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Crystal Berry | [ficha/crystal-berry.md](crystal-berry.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dragon Warrior Trinket | [ficha/dragon-warrior-trinket.md](dragon-warrior-trinket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Evasion Curio | [ficha/evasion-curio.md](evasion-curio.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiar Boots | [ficha/familiar-boots.md](familiar-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -49,9 +49,9 @@
 | ✅ | Mage Trinket | [ficha/mage-trinket.md](mage-trinket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magic Power Tier 1 | [ficha/magic-power-tier-1.md](magic-power-tier-1.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magic Resist Tier 1 | [ficha/magic-resist-tier-1.md](magic-resist-tier-1.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Memory Fragment | [ficha/memory-fragment.md](memory-fragment.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Memory Fragment | [ficha/memory-fragment.md](memory-fragment.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Monocle | [ficha/monocle.md](monocle.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Mysterious Orb | [ficha/mysterious-orb.md](mysterious-orb.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mysterious Orb | [ficha/mysterious-orb.md](mysterious-orb.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Necromancer Trinket | [ficha/necromancer-trinket.md](necromancer-trinket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Pandora Box | [ficha/pandora-box.md](pandora-box.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Pet Soul | [ficha/pet-soul.md](pet-soul.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -59,7 +59,7 @@
 | ✅ | Poison Vial | [ficha/poison-vial.md](poison-vial.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Scorcher Trinket | [ficha/scorcher-trinket.md](scorcher-trinket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Statue Curio | [ficha/statue-curio.md](statue-curio.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Strange Mushroom | [ficha/strange-mushroom.md](strange-mushroom.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Strange Mushroom | [ficha/strange-mushroom.md](strange-mushroom.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Summoner Trinket | [ficha/summoner-trinket.md](summoner-trinket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Tiny Totem | [ficha/tiny-totem.md](tiny-totem.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 

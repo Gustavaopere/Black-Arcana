@@ -1,6 +1,6 @@
 # Memory Fragment
 
-**⚠️ Contrato técnico parcial — Alshanex 5.1.**
+**✅ Contrato técnico estático certificado — Alshanex 5.1.**
 
 ## Identidade
 
@@ -27,3 +27,7 @@ use inicia uso, verifica ServerLevel @13–16 e procura estrutura pela tag AFStr
 ## Produtor localizado — replay 47891099803
 
 `AbstractSpellCastingPet.mobInteract(Player,InteractionHand)InteractionResult` (`3cd6bfacdca443920480297d3d693d23483a6f959810b001ff9e19a60ad3edf7`) ramo servidor/owner @283–310, após integração de consumível PASS: @369 BERRY, @380 shrink(1), @386 ModTags.FRAGMENTS, @389 registry.getTag, @394/402/414 bindings lambda$mobInteract$3,$4,$5, Optional.map/or/map e fallback ItemStack.EMPTY, @459–462 ItemEntity/addFreshEntity sem conferir retorno. Consulta tags familiarslib:crystal_berry e familiarslib:fragments. [Crystal Berry](crystal-berry.md). Falta fechar conteúdo stock e funções de seleção/fallback; não afirmar drop garantido. [Replay SHA-exato aprovado](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47891099803/job/146881264135).
+
+## Fechamento da aquisição — replay 47897813014
+
+Tags stock e lambdas do produtor seladas em [Crystal Berry](crystal-berry.md): FRAGMENTS contém alshanex_familiars:memory_fragment (required=false, replace=false), SHA-256 28aece4d788d1e86756ca51ac5c46a522d4e109a752678c1845f4fc0cce392ea. Produtor seleciona primeira entrada, não sorteia, cria stack count 1 e solicita addFreshEntity na posição do familiar; não garante entrega se tags alteradas/ausentes/vazias ou spawn rejeitado. Localização, trajetória e descarte demonstrados acima. Integração: observar consumo e resultado de busca/spawn, não conceder crédito por mera tentativa. [Replay SHA-exato aprovado](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47897813014/job/146905013251) (saída ALSHANEX_51_NEXT/RESOURCE/REFERENCE/EVENT_METADATA). Contrato estático concluído no escopo stock.
