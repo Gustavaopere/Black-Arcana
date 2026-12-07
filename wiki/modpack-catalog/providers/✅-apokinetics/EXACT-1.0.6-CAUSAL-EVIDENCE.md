@@ -286,3 +286,7 @@ A distinção causal das ferramentas está comprovada nos jobs 145887135337, 145
 ## Fechamento Precision/Yielding — 06/12/2026
 
 Job 146280055411 SUCCESS, Create 6.0.10 SHA-256 ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a. Reconciliados BasinRecipe.apply, ProcessingRecipe.rollResults, RecipeApplier.applyRecipeOn, BeltDeployerCallbacks.activate, CrushingWheelControllerBlockEntity.applyRecipe. Defaults e gates de AKConfig confirmados em 145887135337; wrappers e annotations em 145889777709. Fichas Precision e Yielding certificadas individualmente; 14/17 observadas. Flowing: PumpBlockEntity identificado, pressão final e velocidade de movimento herdada ainda exigem corpo. Sem QA física ou promoção de hook. Mesmo PR #1360.
+
+## Fechamento Locator e prova residual host — 06/12/2026
+
+Factory Locator: 146198363326 (targets, seleção, fresh drops, fallback, limpeza) + 146284445947 (network) fecham o contrato estático. 15/17 fichas observadas, não é fechamento integral. Flowing: fonte oficial Create commit ac0c444d9828da3453ae8cc65338e8de063286fb confirma consumidores residuais; prova binária limitada e patch oficial NeoForge 21.1.250 para Sockets solicitados no workflow existente, sem novo PR.

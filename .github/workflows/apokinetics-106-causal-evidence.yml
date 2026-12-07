@@ -9,7 +9,7 @@ on:
 permissions:
   contents: read
 jobs:
-  exact_publisher:
+  create_residual:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
@@ -17,46 +17,74 @@ jobs:
         with:
           distribution: temurin
           java-version: '21'
-      - name: Acquire and verify exact publisher artifact
+      - name: Verify exact Create host and inspect residual fluid consumers
         shell: bash
         run: |
           set -euo pipefail
-          curl -fLsS --retry 2 --connect-timeout 20 --max-time 120 'https://www.cursemaven.com/curse/maven/apokinetics-1606442/8790422/apokinetics-1606442-8790422.jar' -o apokinetics.jar ||
-            curl -fLsS --retry 2 --connect-timeout 20 --max-time 120 'https://cdn.modrinth.com/data/jRFvnLpf/versions/En6Zf987/apokinetics-1.0.6.jar' -o apokinetics.jar
-          test "$(wc -c < apokinetics.jar)" -eq 1323324
-          echo '8af4fc7fb17f4d60ead9d0c098d0650d6fdefa68  apokinetics.jar' | sha1sum -c
-          echo 'ca4f24cec8f5c9b5126989967498bb4857225a062f183e54000f17a4ca2a74fb  apokinetics.jar' | sha256sum -c
-      - name: Inspect only residual locator and scanner packet boundaries and socket events
-        shell: bash
-        run: |
-          set -euo pipefail
+          curl -fLsS --retry 2 --connect-timeout 20 --max-time 120 'https://www.cursemaven.com/curse/maven/create-328085/7963363/create-328085-7963363.jar' -o create.jar ||
+            curl -fLsS --retry 2 --connect-timeout 20 --max-time 120 'https://mediafilez.forgecdn.net/files/7963/363/create-1.21.1-6.0.10.jar' -o create.jar
+          echo '0e97e49837bed766e6f28a4c95b04885d6acc353  create.jar' | sha1sum -c
+          echo 'ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a  create.jar' | sha256sum -c
           python3 - <<'PY'
-          import hashlib, re, subprocess, zipfile
-          prefix='com/fishguy129/apokinetics/'
-          with zipfile.ZipFile('apokinetics.jar') as z:
+          import hashlib,re,subprocess,zipfile
+          targets = {
+              'PumpBlockEntity': ('distributePressureTo(', 'lambda$tick', 'hasReachedValidEndpoint(', 'updatePressureChange('),
+              'PumpBlockEntity$PumpFluidTransferBehaviour': ('tick(',),
+              'HosePulleyBlockEntity': ('getMovementSpeed(',),
+              'KineticBlockEntity': ('convertToLinear(',),
+              'FluidPropagator': ('getPumpRange(',),
+              'HosePulleyFluidHandler': ('fill(', 'drain(',),
+          }
+          with zipfile.ZipFile('create.jar') as z:
               for n in sorted(z.namelist()):
-                  if not n.startswith(prefix) or not n.endswith('.class'): continue
-                  p=n[len(prefix):]
-                  network=p.startswith('network/') and ('Factory' in p or 'AKNetwork' in p)
-                  event=p=='content/socket/MachineSocketEvents.class'
-                  client=p=='client/FactoryLocatorClient.class'
-                  snapshot=p=='content/scanner/FactoryScannerSnapshot.class'
-                  if not (network or event or client or snapshot): continue
+                  if not n.endswith('.class'): continue
+                  base=n.rsplit('/',1)[-1][:-6]
+                  if base not in targets: continue
                   cls=n[:-6].replace('/','.')
-                  print('=== CLASS',cls,hashlib.sha256(z.read(n)).hexdigest(),'===',flush=True)
-                  if event:
-                      out=subprocess.check_output(['javap','-classpath','apokinetics.jar','-p','-v',cls],text=True)
-                      for line in out.splitlines():
-                          if 'SubscribeEvent' in line or 'priority=' in line or 'receiveCanceled=' in line or 'public static void on' in line:
-                              print(line,flush=True)
-                  else:
-                      out=subprocess.check_output(['javap','-classpath','apokinetics.jar','-p','-s','-c',cls],text=True)
-                      if client:
-                          keep=False
-                          for line in out.splitlines():
-                              if re.match(r'^  (public|private|protected|static|final|synchronized|native|abstract)\b',line):
-                                  keep=any(k in line for k in ('tryToggleHoveredItem(', 'toggleTracking(', 'send', 'sync', 'stopTracking(', 'handle'))
-                              if keep: print(line)
-                      else:
-                          print(out,flush=True)
+                  print('=== HOST',cls,hashlib.sha256(z.read(n)).hexdigest(),'===',flush=True)
+                  out=subprocess.check_output(['javap','-classpath','create.jar','-p','-s','-c',cls],text=True)
+                  keep=False
+                  for line in out.splitlines():
+                      if re.match(r'^  (public|private|protected|static|final|synchronized|native|abstract)\b',line):
+                          keep=any(k in line for k in targets[base])
+                      if keep: print(line)
+          PY
+  neoforge_residual:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Verify official NeoForge 21.1.250 source and userdev patches
+        shell: bash
+        run: |
+          set -euo pipefail
+          base='https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.250/neoforge-21.1.250'
+          for classifier in sources userdev; do
+            curl -fLsS --retry 2 --connect-timeout 20 --max-time 120 "$base-$classifier.jar" -o "$classifier.jar"
+            expected=$(curl -fLsS --retry 2 --connect-timeout 20 --max-time 60 "$base-$classifier.jar.sha1" | tr -d '\r\n' | cut -d ' ' -f 1)
+            test ${#expected} -eq 40
+            echo "$expected  $classifier.jar" | sha1sum -c
+            sha256sum "$classifier.jar"
+          done
+          python3 - <<'PY'
+          import hashlib,zipfile,re
+          def show(name,data,needles,window):
+              print('===',name,hashlib.sha256(data).hexdigest(),'===',flush=True)
+              lines=data.decode('utf-8').splitlines()
+              selected=set()
+              for i,line in enumerate(lines):
+                  if any(k in line for k in needles):
+                      selected.update(range(max(0,i-window),min(len(lines),i+window+1)))
+              for i in sorted(selected): print(f'{i+1}: {lines[i]}')
+              assert selected, name
+          with zipfile.ZipFile('sources.jar') as z:
+              n=next(n for n in z.namelist() if n.endswith('/CommonHooks.java'))
+              show(n,z.read(n),('onRightClickBlock(', 'handleBlockDrops(', 'BlockDropsEvent(', 'getDrops('),40)
+          with zipfile.ZipFile('userdev.jar') as z:
+              for suffix,needles in [
+                  ('/ServerPlayerGameMode.java.patch',('onRightClickBlock','getCancellationResult','handleBlockDrops','dropResources')),
+                  ('/Block.java.patch',('handleBlockDrops','getDrops(','dropResources(')),
+              ]:
+                  names=[n for n in z.namelist() if n.endswith(suffix)]
+                  assert names,suffix
+                  for n in names: show(n,z.read(n),needles,35)
           PY

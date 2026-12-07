@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 14/17.**
+**Fichas catalogadas (somente fichas detectadas): 15/17.**
 
-**Barra das fichas catalogadas:** `████████████████░░░░ 82.4%`
+**Barra das fichas catalogadas:** `█████████████████░░░ 88.2%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 14/17.**
+**Homologadas para perks (somente fichas detectadas): 15/17.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 82.4%`
+**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 88.2%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -23,7 +23,7 @@
 | ✅ | Conveyance | [ficha/conveyance.md](conveyance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Equilibrium | [ficha/equilibrium.md](equilibrium.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Extension | [ficha/extension.md](extension.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Factory Locator | [ficha/factory-locator.md](factory-locator.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Factory Locator | [ficha/factory-locator.md](factory-locator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Factory Scanner | [ficha/factory-scanner.md](factory-scanner.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Flowing | [ficha/flowing.md](flowing.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Frostwork | [ficha/frostwork.md](frostwork.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
