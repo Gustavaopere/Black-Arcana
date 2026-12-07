@@ -10,7 +10,7 @@ import json
 import unittest
 from pathlib import Path
 
-from check_perk_ready_indexes import inventory as catalog_inventory
+from check_perk_ready_indexes import inventory as catalog_inventory, mod_certified
 
 REPO = Path(__file__).resolve().parents[2]
 ARS = REPO / "wiki/modpack-catalog/providers/✅-ars-nouveau"
@@ -138,7 +138,12 @@ class FamiliarStaticCatalogTest(unittest.TestCase):
     def test_indexes_count_certificates_without_closing_provider(self):
         self.assertIn("6/6.", self.directory)
         self.assertIn("contratos técnicos estáticos", self.directory)
-        self.assertIn("0/164.", self.global_index)
+        _, mods, cards = catalog_inventory()
+        closed_count = sum(mod_certified(mod, cards, self.manifest) for mod in mods)
+        self.assertIn(
+            f"Mods com escopo integral certificado: {closed_count}/{len(mods)}.",
+            self.global_index,
+        )
         fam_count = sum(k.startswith("✅-ars-nouveau/familiars/")
                         for k in self.objects)
         ars_count = sum(k.startswith("✅-ars-nouveau/")
