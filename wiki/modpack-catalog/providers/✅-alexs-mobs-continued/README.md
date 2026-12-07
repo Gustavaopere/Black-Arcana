@@ -1,8 +1,8 @@
 # Alex's Mobs Continued — 2.1.13 / 2.3.0
 
-Status: `⚠️ 43/63 STATIC CONTRACTS IN OBSERVED SCOPE / PUBLISHER 2.3.0 MATCHES HISTORICAL PHYSICAL FINGERPRINT / MODLIST 2.1.13 / PROVIDER UNIVERSE NOT CLOSED / NO_MUTATION`
+Status: `⚠️ 45/63 STATIC CONTRACTS IN OBSERVED SCOPE / PUBLISHER 2.3.0 MATCHES HISTORICAL PHYSICAL FINGERPRINT / MODLIST 2.1.13 / PROVIDER UNIVERSE NOT CLOSED / NO_MUTATION`
 
-**Estado vigente da branch (07/12/2026):** 63 fichas observadas, 43 certificados primários 2.1.13; 20 parciais. Fechamento N2 de Antler Headdress, Cave Centipede Leggings e Roadrunner Boots, Echolocator, Endolocator e Pupfish Locator; 7 fichas aprofundadas e main reconciliada. As três raízes sobrenaturais estritas são métrica independente. [Índice](INDEX.md) · [Evidência e continuidade](ARTIFACT-VERSION-DIVERGENCE-2.3.0.md). Universo aberto, NO_MUTATION.
+**Estado vigente da branch (07/12/2026):** 63 fichas observadas, 45 certificados primários 2.1.13; 18 parciais. Fechamento N2 de Antler Headdress, Cave Centipede Leggings e Roadrunner Boots, Echolocator, Endolocator e Pupfish Locator, Capsid e Mimicream; 7 fichas aprofundadas e main reconciliada. As três raízes sobrenaturais estritas são métrica independente. [Índice](INDEX.md) · [Evidência e continuidade](ARTIFACT-VERSION-DIVERGENCE-2.3.0.md). Universo aberto, NO_MUTATION.
 
 ## Identidade registrada na modlist atual do sibling
 

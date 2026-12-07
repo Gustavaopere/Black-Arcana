@@ -352,3 +352,9 @@ Certificados Antler Headdress, Cave Centipede Leggings e Roadrunner Boots; 40/63
 CI 47890804971 jobs 146880210628/146880211227 SUCCESS em a99c547f5705900ff2a629f631192102b716fd6b; artifact 16091644451 ZIP SHA 3e703a8869c8a81406c9aa807a9afb56322452810ee3339a4a33a77d02df0a26, interoperability-followup.json SHA dec63a77e3488cca41279513b4635f1dfcfb4043230438a13fe08e578bd6aab7. Reutiliza artifact 16021416851, interoperability.json SHA 8c4eeee1d60314aed97ac3f0ac859f01198d2d05a0931281be78b41aeb58f06b. Hashes conferidos. Workflow alexsmobs-230-differential e coletor --interoperability-followup-output.
 
 Certificados Echolocator, Endolocator e Pupfish Locator; 43/63, 14/19 actions; main 3 históricos, universo aberto. Sem hook ou QA física. Próximo: Capsid/Mimicream e demais consumidores já coletados.
+
+## Checkpoint 07/12/2026 — processamento e receita N2
+
+CI 47890804971 jobs 146880210628/146880211227 SUCCESS em a99c547f5705900ff2a629f631192102b716fd6b; artifact 16091644451 ZIP SHA 3e703a8869c8a81406c9aa807a9afb56322452810ee3339a4a33a77d02df0a26, interoperability-followup.json SHA dec63a77e3488cca41279513b4635f1dfcfb4043230438a13fe08e578bd6aab7; 16021416851 interoperability.json SHA 8c4eeee1d60314aed97ac3f0ac859f01198d2d05a0931281be78b41aeb58f06b; 16015359633 residual.json SHA d1f6f06918fcf5a62c5a347d3a286ffcf82d40a339d63d827a7938eacc61f2cd. Reproduzir workflow alexsmobs-230-differential, --interoperability-followup-output; hashes recalculados. Loot source https://github.com/Codx-org/AlexsMobsContinued/tree/e0dda181b999b3df09c4a4f7fd41e55f1b621ed8/src/main/resources/data/alexsmobs/loot_tables/entities : somente equivalência dos bytes dos recursos individuais comprovada, não do source integral.
+
+Certificados Capsid e Mimicream; 45/63, 1/4 blocks e 1/1 items. Stock 2.1.13; sem homologar atomicidade/segurança de handlers e crafting, hook ou QA física. Universo aberto. Main 3 históricos.
