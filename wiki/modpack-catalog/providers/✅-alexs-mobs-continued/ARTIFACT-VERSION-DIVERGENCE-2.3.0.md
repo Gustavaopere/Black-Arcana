@@ -327,3 +327,7 @@ Sete fichas aprofundadas com factories e consumidores do artifact 16021416851; n
 ### Coleta focal subsequente
 
 A coleta anterior permanece reproduzível e seus artifacts imutáveis. Acrescentadas opções --interoperability-followup-output e --host-followup-output ao auditor existente para material/atributos, helpers, lifecycle/AI, receitas e fronteiras host exatas. Workflow existente passa a coletar essas dependências, sem novo workflow ou distribuição de JAR. CI ainda não verificada; não promover fichas a partir da mera solicitação de coleta. Mantidos 37/62.
+
+### Lote de entidades e veículo
+
+Seis fichas receberam cadeia causal parcial a partir do artifact 16021416851; todas as 25 fichas restantes do recorte receberam aprofundamento nesta sessão (inclusive Enderiophage Rocket no primeiro commit). 37/62 N2 certificados. Nenhum novo objeto contado. Aguardando evidência focal do workflow no commit 541f75d73ba807a2ebb01c9f4a8c52cde30312ba; preservar limites de cada ficha.
