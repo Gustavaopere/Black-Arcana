@@ -196,7 +196,8 @@ def adversarial(pub,off,mat,prior,cert):
 def validate_card_and_ledger(cardpath,ledgerpath):
     card=Path(cardpath).read_text(encoding='utf8')
     require('CERTIFIED_STATIC_7_AXES' in card and 'NO_MUTATION' in card and 'BOOTS=3' in card and '66' in card and 'EXACT-RAINBOUNCE-BOOTS-STATIC-1.0.10.md' in card,'card lacks distinct seven-axis seal')
-    ledger,_=load(ledgerpath,3000000)
+    # The global ledger grows independently of this individual certificate.
+    ledger,_=load(ledgerpath,20000000)
     k='✅-alexs-caves-continued/items/rainbounce-boots.md'
     cert=ledger['objects'].get(k)
     require(cert and cert['status']=='COMPLETE_PERK_READY' and cert['claim_scope']=='STATIC_TECHNICAL_CATALOG_ONLY' and cert['evidence_grade']=='SHA_EXACT_BINARY_BEHAVIOR','not in ledger')

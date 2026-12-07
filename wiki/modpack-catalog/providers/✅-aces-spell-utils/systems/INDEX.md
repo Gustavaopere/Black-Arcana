@@ -14,37 +14,37 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 0/21.**
+**Homologadas para perks (somente fichas detectadas): 21/21.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ✅ | Active Passive Swords | [ficha/active-passive-swords.md](active-passive-swords.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Animated Spellcasting Mobs | [ficha/animated-spellcasting-mobs.md](animated-spellcasting-mobs.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Asutils Casting Unlock Helpers | [ficha/asutils-casting-unlock-helpers.md](asutils-casting-unlock-helpers.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Boss Phases Music | [ficha/boss-phases-music.md](boss-phases-music.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Domain Entity Runtime | [ficha/domain-entity-runtime.md](domain-entity-runtime.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Emissive Geo Armor Rendering | [ficha/emissive-geo-armor-rendering.md](emissive-geo-armor-rendering.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Geo Armor Attribute Helper | [ficha/geo-armor-attribute-helper.md](geo-armor-attribute-helper.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Imbue Curios | [ficha/imbue-curios.md](imbue-curios.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Imbue Staves | [ficha/imbue-staves.md](imbue-staves.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Keep Inventory Companion | [ficha/keep-inventory-companion.md](keep-inventory-companion.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Loot Bag Helper | [ficha/loot-bag-helper.md](loot-bag-helper.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Mace Casting Family | [ficha/mace-casting-family.md](mace-casting-family.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Magic Gun Casting | [ficha/magic-gun-casting.md](magic-gun-casting.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Passive Ability Spellbooks | [ficha/passive-ability-spellbooks.md](passive-ability-spellbooks.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Passive Cooldown Curios | [ficha/passive-cooldown-curios.md](passive-cooldown-curios.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Roar Command Visual Triggers | [ficha/roar-command-visual-triggers.md](roar-command-visual-triggers.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Spell Animation Holders | [ficha/spell-animation-holders.md](spell-animation-holders.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Summon Spell Helper | [ficha/summon-spell-helper.md](summon-spell-helper.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Unused Summon Template | [ficha/unused-summon-template.md](unused-summon-template.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Vfx Client Payloads | [ficha/vfx-client-payloads.md](vfx-client-payloads.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Wizard Spell Combo Ai | [ficha/wizard-spell-combo-ai.md](wizard-spell-combo-ai.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Active Passive Swords | [ficha/active-passive-swords.md](active-passive-swords.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Animated Spellcasting Mobs | [ficha/animated-spellcasting-mobs.md](animated-spellcasting-mobs.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Asutils Casting Unlock Helpers | [ficha/asutils-casting-unlock-helpers.md](asutils-casting-unlock-helpers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Boss Phases Music | [ficha/boss-phases-music.md](boss-phases-music.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Domain Entity Runtime | [ficha/domain-entity-runtime.md](domain-entity-runtime.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Emissive Geo Armor Rendering | [ficha/emissive-geo-armor-rendering.md](emissive-geo-armor-rendering.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Geo Armor Attribute Helper | [ficha/geo-armor-attribute-helper.md](geo-armor-attribute-helper.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Imbue Curios | [ficha/imbue-curios.md](imbue-curios.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Imbue Staves | [ficha/imbue-staves.md](imbue-staves.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Keep Inventory Companion | [ficha/keep-inventory-companion.md](keep-inventory-companion.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Loot Bag Helper | [ficha/loot-bag-helper.md](loot-bag-helper.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mace Casting Family | [ficha/mace-casting-family.md](mace-casting-family.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Magic Gun Casting | [ficha/magic-gun-casting.md](magic-gun-casting.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Passive Ability Spellbooks | [ficha/passive-ability-spellbooks.md](passive-ability-spellbooks.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Passive Cooldown Curios | [ficha/passive-cooldown-curios.md](passive-cooldown-curios.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Roar Command Visual Triggers | [ficha/roar-command-visual-triggers.md](roar-command-visual-triggers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Spell Animation Holders | [ficha/spell-animation-holders.md](spell-animation-holders.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Summon Spell Helper | [ficha/summon-spell-helper.md](summon-spell-helper.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Unused Summon Template | [ficha/unused-summon-template.md](unused-summon-template.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Vfx Client Payloads | [ficha/vfx-client-payloads.md](vfx-client-payloads.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wizard Spell Combo Ai | [ficha/wizard-spell-combo-ai.md](wizard-spell-combo-ai.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 
