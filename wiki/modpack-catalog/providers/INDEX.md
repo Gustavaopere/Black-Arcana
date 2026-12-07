@@ -2,13 +2,13 @@
 
 > ✅ na coluna Catálogo indica documentação comprovada no escopo informado. Contratos estáticos, hooks mutadores e QA físico têm estados separados; prefixos ✅ antigos não constituem prova.
 
-**Providers com catálogo concluído: 4/164.**
+**Providers com catálogo concluído: 5/164.**
 
-**Barra dos providers catalogados:** `░░░░░░░░░░░░░░░░░░░░ 2.4%`
+**Barra dos providers catalogados:** `░░░░░░░░░░░░░░░░░░░░ 3.0%`
 
-**Fichas catalogadas (somente fichas detectadas): 1097/2741.**
+**Fichas catalogadas (somente fichas detectadas): 1099/2743.**
 
-**Barra das fichas catalogadas:** `████████░░░░░░░░░░░░ 40.0%`
+**Barra das fichas catalogadas:** `████████░░░░░░░░░░░░ 40.1%`
 
 **Escopo:** pastas atuais de providers; a modlist pode conter outros mods/sistemas ainda não representados. Objetos ausentes do catálogo não são presumidos inexistentes.
 
@@ -18,13 +18,13 @@
 
 **Próximo na fila alfabética:** Alexs Caves Continued.
 
-**Fichas com contrato técnico estático certificado: 931/2741.**
+**Fichas com contrato técnico estático certificado: 981/2743.**
 
-**Barra das fichas estáticas observadas:** `██████░░░░░░░░░░░░░░ 34.0%`
+**Barra das fichas estáticas observadas:** `███████░░░░░░░░░░░░░ 35.8%`
 
-**Mods com escopo integral certificado: 0/164.**
+**Mods com escopo integral certificado: 2/164.**
 
-**Progresso global confirmado (homologação integral para perks):** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Progresso global confirmado (homologação integral para perks):** `░░░░░░░░░░░░░░░░░░░░ 1.2%`
 
 **Limite da homologação:** catálogo concluído não certifica contratos de perks, hooks mutadores nem QA físico. Os contadores técnicos acima continuam independentes.
 
@@ -33,13 +33,13 @@
 | ✅ | A Good Place — ✅ escopo semântico encerrado (0 ações mágicas) | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-a-good-place/INDEX.md) |
 | ✅ | Aces Spell Utils — ✅ catálogo da versão-fonte documentado | 118/118 (100.0%) | 0 | ⚠️ | ⚠️ 0/118 verificados | ⚠️ 0/118 testados | [Ver fichas](✅-aces-spell-utils/INDEX.md) |
 | ✅ | Acolyte — ✅ catálogo do artefato publisher documentado | 74/74 (100.0%) | 74 | ⚠️ | ⚠️ 0/74 verificados | ⚠️ 0/74 testados | [Ver fichas](✅-acolyte/INDEX.md) |
-| ✅ | Aeromancy Additions — ✅ catálogo da versão-fonte documentado | 58/58 (100.0%) | 10 | ⚠️ | ⚠️ 0/58 verificados | ⚠️ 0/58 testados | [Ver fichas](✅-aeromancy-additions/INDEX.md) |
+| ✅ | Aeromancy Additions — ✅ catálogo da versão-fonte documentado | 58/58 (100.0%) | 58 | ✅ | ⚠️ 0/58 verificados | ⚠️ 0/58 testados | [Ver fichas](✅-aeromancy-additions/INDEX.md) |
 | ⚠️ | Alexs Caves Continued — 🟡 próximo na fila | 196/196 (100.0%) | 196 | ⚠️ | ⚠️ 0/196 verificados | ⚠️ 0/196 testados | [Ver fichas](✅-alexs-caves-continued/INDEX.md) |
 | ⚠️ | Alexs Mobs Continued | 37/63 (58.7%) | 37 | ⚠️ | ⚠️ 0/63 verificados | ⚠️ 0/63 testados | [Ver fichas](✅-alexs-mobs-continued/INDEX.md) |
 | ⚠️ | Alshanex Familiars | 27/27 (100.0%) | 27 | ⚠️ | ⚠️ 0/27 verificados | ⚠️ 0/27 testados | [Ver fichas](✅-alshanex-familiars/INDEX.md) |
 | ⚠️ | Apokinetics | 0/3 (0.0%) | 0 | ⚠️ | ⚠️ 0/3 verificados | ⚠️ 0/3 testados | [Ver fichas](✅-apokinetics/INDEX.md) |
 | ⚠️ | Apotheosis | 128/143 (89.5%) | 128 | ⚠️ | ⚠️ 0/143 verificados | ⚠️ 0/143 testados | [Ver fichas](✅-apotheosis/INDEX.md) |
-| ⚠️ | Apotheotic Creation | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-apotheotic-creation/INDEX.md) |
+| ✅ | Apotheotic Creation | 2/2 (100.0%) | 2 | ✅ | ⚠️ 0/2 verificados | ⚠️ 0/2 testados | [Ver fichas](✅-apotheotic-creation/INDEX.md) |
 | ⚠️ | Apothic Attributes | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-apothic-attributes/INDEX.md) |
 | ⚠️ | Apothic Compat | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-apothic-compat/INDEX.md) |
 | ⚠️ | Apothic Compats | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-apothic-compats/INDEX.md) |
@@ -121,7 +121,7 @@
 | ⚠️ | Grapplemod Skybound | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-grapplemod-skybound/INDEX.md) |
 | ⚠️ | Gtbcs Geomancy Plus | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-gtbcs-geomancy-plus/INDEX.md) |
 | ⚠️ | Gtbcs Spelllib | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-gtbcs-spelllib/INDEX.md) |
-| ⚠️ | Hazen N Stuff | 0/38 (0.0%) | 0 | ⚠️ | ⚠️ 0/63 verificados | ⚠️ 0/63 testados | [Ver fichas](✅-hazen-n-stuff/INDEX.md) |
+| ⚠️ | Hazen N Stuff | 0/38 (0.0%) | 0 | ⚠️ | ⚠️ 0/38 verificados | ⚠️ 0/38 testados | [Ver fichas](✅-hazen-n-stuff/INDEX.md) |
 | ⚠️ | Hazentouvelib | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-hazentouvelib/INDEX.md) |
 | ⚠️ | Hexalia | 0/43 (0.0%) | 0 | ⚠️ | ⚠️ 0/43 verificados | ⚠️ 0/43 testados | [Ver fichas](✅-hexalia/INDEX.md) |
 | ⚠️ | Ice And Fire Ce | 0/9 (0.0%) | 0 | ⚠️ | ⚠️ 0/9 verificados | ⚠️ 0/9 testados | [Ver fichas](✅-ice-and-fire-ce/INDEX.md) |

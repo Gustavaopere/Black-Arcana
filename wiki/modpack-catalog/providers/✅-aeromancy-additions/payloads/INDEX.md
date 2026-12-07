@@ -14,20 +14,20 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 0/4.**
+**Homologadas para perks (somente fichas detectadas): 4/4.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ✅ | Airstep | [ficha/airstep.md](airstep.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Dash Particles | [ficha/dash-particles.md](dash-particles.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Sync Entity Data | [ficha/sync-entity-data.md](sync-entity-data.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Sync Magic Data | [ficha/sync-magic-data.md](sync-magic-data.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Airstep | [ficha/airstep.md](airstep.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Dash Particles | [ficha/dash-particles.md](dash-particles.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sync Entity Data | [ficha/sync-entity-data.md](sync-entity-data.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sync Magic Data | [ficha/sync-magic-data.md](sync-magic-data.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 
