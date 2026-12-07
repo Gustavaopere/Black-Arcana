@@ -2,21 +2,21 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 21/22.**
+**Fichas catalogadas (somente fichas detectadas): 22/22.**
 
-**Barra das fichas catalogadas:** `███████████████████░ 95.5%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 21/22.**
+**Homologadas para perks (somente fichas detectadas): 22/22.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████████░ 95.5%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
@@ -34,7 +34,7 @@
 | ✅ | Elytra Flight | [ficha/elytra-flight.md](elytra-flight.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Experience Gained | [ficha/experience-gained.md](experience-gained.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Fire Damage | [ficha/fire-damage.md](fire-damage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ghost Health | [ficha/ghost-health.md](ghost-health.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ghost Health | [ficha/ghost-health.md](ghost-health.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Healing Received | [ficha/healing-received.md](healing-received.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Life Steal | [ficha/life-steal.md](life-steal.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mining Speed | [ficha/mining-speed.md](mining-speed.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

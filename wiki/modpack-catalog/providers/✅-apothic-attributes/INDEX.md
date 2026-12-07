@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 28/29.**
+**Fichas catalogadas (somente fichas detectadas): 60/60.**
 
-**Barra das fichas catalogadas:** `███████████████████░ 96.6%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 28/29.**
+**Homologadas para perks (somente fichas detectadas): 60/60.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████████░ 96.6%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -34,7 +34,7 @@
 | ✅ | Elytra Flight | [attributes/elytra-flight.md](attributes/elytra-flight.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Experience Gained | [attributes/experience-gained.md](attributes/experience-gained.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Fire Damage | [attributes/fire-damage.md](attributes/fire-damage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ghost Health | [attributes/ghost-health.md](attributes/ghost-health.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ghost Health | [attributes/ghost-health.md](attributes/ghost-health.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Healing Received | [attributes/healing-received.md](attributes/healing-received.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Life Steal | [attributes/life-steal.md](attributes/life-steal.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mining Speed | [attributes/mining-speed.md](attributes/mining-speed.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -49,13 +49,45 @@
 | ✅ | Knowledge | [effects/knowledge.md](effects/knowledge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sundering | [effects/sundering.md](effects/sundering.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Vitality | [effects/vitality.md](effects/vitality.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Absorption | [potions/absorption.md](potions/absorption.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Extra Long Flying | [potions/extra-long-flying.md](potions/extra-long-flying.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Fatigue | [potions/fatigue.md](potions/fatigue.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Flying | [potions/flying.md](potions/flying.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Grievous | [potions/grievous.md](potions/grievous.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Haste | [potions/haste.md](potions/haste.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Knowledge | [potions/knowledge.md](potions/knowledge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Levitation | [potions/levitation.md](potions/levitation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Long Absorption | [potions/long-absorption.md](potions/long-absorption.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Long Fatigue | [potions/long-fatigue.md](potions/long-fatigue.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Long Flying | [potions/long-flying.md](potions/long-flying.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Long Grievous | [potions/long-grievous.md](potions/long-grievous.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Long Haste | [potions/long-haste.md](potions/long-haste.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Long Knowledge | [potions/long-knowledge.md](potions/long-knowledge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Long Resistance | [potions/long-resistance.md](potions/long-resistance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Long Sundering | [potions/long-sundering.md](potions/long-sundering.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Long Vitality | [potions/long-vitality.md](potions/long-vitality.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Long Wither | [potions/long-wither.md](potions/long-wither.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Resistance | [potions/resistance.md](potions/resistance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Strong Absorption | [potions/strong-absorption.md](potions/strong-absorption.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Strong Fatigue | [potions/strong-fatigue.md](potions/strong-fatigue.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Strong Grievous | [potions/strong-grievous.md](potions/strong-grievous.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Strong Haste | [potions/strong-haste.md](potions/strong-haste.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Strong Knowledge | [potions/strong-knowledge.md](potions/strong-knowledge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Strong Resistance | [potions/strong-resistance.md](potions/strong-resistance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Strong Sundering | [potions/strong-sundering.md](potions/strong-sundering.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Strong Vitality | [potions/strong-vitality.md](potions/strong-vitality.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Strong Wither | [potions/strong-wither.md](potions/strong-wither.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sundering | [potions/sundering.md](potions/sundering.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Vitality | [potions/vitality.md](potions/vitality.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wither | [potions/wither.md](potions/wither.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
-|---|---|---:|---:|---|
-| ⚠️ | Attributes | 21/22 (95.5%) | 21 | [Abrir índice](attributes/INDEX.md) |
+|---|---|---|---|---|
+| ✅ | Attributes | 22/22 (100.0%) | 22 | [Abrir índice](attributes/INDEX.md) |
 | ✅ | Effects | 7/7 (100.0%) | 7 | [Abrir índice](effects/INDEX.md) |
+| ✅ | Potions | 31/31 (100.0%) | 31 | [Abrir índice](potions/INDEX.md) |
 
 ## Critério do ✅
 
