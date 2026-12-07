@@ -331,3 +331,8 @@ A coleta anterior permanece reproduzível e seus artifacts imutáveis. Acrescent
 ### Lote de entidades e veículo
 
 Seis fichas receberam cadeia causal parcial a partir do artifact 16021416851; todas as 25 fichas restantes do recorte receberam aprofundamento nesta sessão (inclusive Enderiophage Rocket no primeiro commit). 37/62 N2 certificados. Nenhum novo objeto contado. Aguardando evidência focal do workflow no commit 541f75d73ba807a2ebb01c9f4a8c52cde30312ba; preservar limites de cada ficha.
+
+
+### Revisão do denominador observado — Pupfish Locator
+
+O registro SHA-exato 2.1.13 (`AMItemRegistry.<clinit>` @2304–2315, bootstrap 214 -> `lambda$static$119`) comprova um item distinto `alexsmobs:pupfish_locator`; `ItemEcholocator.use` @201–272 e `getNearbyPortals` @94–177 comprovam o modo PUPFISH, com vínculo factory ainda pendente. Ficha individual [actions/pupfish-locator.md](actions/pupfish-locator.md). O recorte passa de 62 a 63, com 37 N2; não é uma nova magia estrita. A coleta residual deve projetar factory, AMWorldData e mensagem/handler antes de certificação. Índices reconciliados, sem alterar ledger de certificados.
