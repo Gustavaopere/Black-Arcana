@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 57/63.**
+**Fichas catalogadas (somente fichas detectadas): 58/66.**
 
-**Barra das fichas catalogadas:** `██████████████████░░ 90.5%`
+**Barra das fichas catalogadas:** `█████████████████░░░ 87.9%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 57/63.**
+**Homologadas para perks (somente fichas detectadas): 58/66.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████████░░ 90.5%`
+**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 87.9%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -31,6 +31,7 @@
 | ✅ | Item Transmutation | [actions/item-transmutation.md](actions/item-transmutation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Pocket Sand | [actions/pocket-sand.md](actions/pocket-sand.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Pupfish Locator | [actions/pupfish-locator.md](actions/pupfish-locator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Shark Tooth Arrow | [actions/shark-tooth-arrow.md](actions/shark-tooth-arrow.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Shield Of The Deep | [actions/shield-of-the-deep.md](actions/shield-of-the-deep.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Skelewag Sword | [actions/skelewag-sword.md](actions/skelewag-sword.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Squid Grapple | [actions/squid-grapple.md](actions/squid-grapple.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -40,9 +41,11 @@
 | ✅ | Vine Lasso | [actions/vine-lasso.md](actions/vine-lasso.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Void Worm Summoning | [actions/void-worm-summoning.md](actions/void-worm-summoning.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Banana Peel | [blocks/banana-peel.md](blocks/banana-peel.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Banana Slug Slime | [blocks/banana-slug-slime.md](blocks/banana-slug-slime.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Capsid | [blocks/capsid.md](blocks/capsid.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gustmaker | [blocks/gustmaker.md](blocks/gustmaker.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sculk Boomer | [blocks/sculk-boomer.md](blocks/sculk-boomer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Skunk Spray | [blocks/skunk-spray.md](blocks/skunk-spray.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Farseer | [damage-types/farseer.md](damage-types/farseer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Freddy | [damage-types/freddy.md](damage-types/freddy.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Bug Pheromones | [effects/bug-pheromones.md](effects/bug-pheromones.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -79,7 +82,7 @@
 | ✅ | Froststalker Helmet | [equipment/froststalker-helmet.md](equipment/froststalker-helmet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Roadrunner Boots | [equipment/roadrunner-boots.md](equipment/roadrunner-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Rock Shell Chestplate | [equipment/rock-shell-chestplate.md](equipment/rock-shell-chestplate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Tarantula Hawk Elytra | [equipment/tarantula-hawk-elytra.md](equipment/tarantula-hawk-elytra.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Tarantula Hawk Elytra | [equipment/tarantula-hawk-elytra.md](equipment/tarantula-hawk-elytra.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Unsettling Kimono | [equipment/unsettling-kimono.md](equipment/unsettling-kimono.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mimicream | [items/mimicream.md](items/mimicream.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Speed Iii | [potions/speed-iii.md](potions/speed-iii.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -88,13 +91,13 @@
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ⚠️ | Actions | 17/19 (89.5%) | 17 | [Abrir índice](actions/INDEX.md) |
-| ✅ | Blocks | 4/4 (100.0%) | 4 | [Abrir índice](blocks/INDEX.md) |
+| ⚠️ | Actions | 17/20 (85.0%) | 17 | [Abrir índice](actions/INDEX.md) |
+| ✅ | Blocks | 4/6 (66.7%) | 4 | [Abrir índice](blocks/INDEX.md) |
 | ✅ | Damage Types | 2/2 (100.0%) | 2 | [Abrir índice](damage-types/INDEX.md) |
 | ✅ | Effects | 19/19 (100.0%) | 19 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Enchantments | 4/4 (100.0%) | 4 | [Abrir índice](enchantments/INDEX.md) |
 | ⚠️ | Entities | 3/5 (60.0%) | 3 | [Abrir índice](entities/INDEX.md) |
-| ⚠️ | Equipment | 6/8 (75.0%) | 6 | [Abrir índice](equipment/INDEX.md) |
+| ⚠️ | Equipment | 7/8 (87.5%) | 7 | [Abrir índice](equipment/INDEX.md) |
 | ✅ | Items | 1/1 (100.0%) | 1 | [Abrir índice](items/INDEX.md) |
 | ✅ | Potions | 1/1 (100.0%) | 1 | [Abrir índice](potions/INDEX.md) |
 

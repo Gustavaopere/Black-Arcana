@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 17/19.**
+**Fichas catalogadas (somente fichas detectadas): 17/20.**
 
-**Barra das fichas catalogadas:** `█████████████████░░░ 89.5%`
+**Barra das fichas catalogadas:** `█████████████████░░░ 85.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 17/19.**
+**Homologadas para perks (somente fichas detectadas): 17/20.**
 
-**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 89.5%`
+**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 85.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -31,6 +31,7 @@
 | ✅ | Item Transmutation | [ficha/item-transmutation.md](item-transmutation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Pocket Sand | [ficha/pocket-sand.md](pocket-sand.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Pupfish Locator | [ficha/pupfish-locator.md](pupfish-locator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Shark Tooth Arrow | [ficha/shark-tooth-arrow.md](shark-tooth-arrow.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Shield Of The Deep | [ficha/shield-of-the-deep.md](shield-of-the-deep.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Skelewag Sword | [ficha/skelewag-sword.md](skelewag-sword.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Squid Grapple | [ficha/squid-grapple.md](squid-grapple.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

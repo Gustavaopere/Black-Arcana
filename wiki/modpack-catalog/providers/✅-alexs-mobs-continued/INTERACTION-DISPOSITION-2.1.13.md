@@ -60,3 +60,8 @@ The exact artifact audit found **26 item classes** and **11 block classes** with
 - all remaining interaction classes: **EXCLUDED**.
 
 Method presence is not counted mechanically. Projectiles, weapons, locators, consumables, pet/colony setup, vehicles, equipment, generic block control and automatic processing remain outside the semantic-magic numerator unless they establish a discrete supernatural player action.
+
+
+## Revisão do escopo amplo N2 (07/12/2026)
+
+A disposição de 37 classes acima encerra apenas o recorte semântico de ações sobrenaturais; não pode excluir por si só mecânicas de combate, mobilidade e mundo úteis a perks. O artefato histórico 11202548934 foi recuperado e teve ZIP SHA-256 recalculado igual a e134c3ba8552fad8c0f174cf2dcd23eb112294a46506bdd1f8bceec6c5e8d31d. Três objetos independentes anteriormente ausentes do catálogo amplo passam de candidatos a fichas PARTIAL: [Shark Tooth Arrow](actions/shark-tooth-arrow.md), [Banana Slug Slime](blocks/banana-slug-slime.md), [Skunk Spray](blocks/skunk-spray.md) (inclui Stink Bottle como produtor, não segunda raiz). Denominador observado 63→66; nenhum desses novos objetos recebe certificado automaticamente. Fish Oil é produtor já documentado de [Oiled](effects/oiled.md); não duplicar apenas por ser consumível. Shattered Dimensional Carver tem variante documentada na ficha do portal. Bear Dust/Maraca usam game event, som, cooldown e estatística; verificar consumidores externos relevantes antes de decidir inclusão, sem tratar feedback como poder. Rainbow Jelly, Pigshoes, End Pirate Anchor e outras criaturas/equipamentos permanecem candidatos a triagem funcional; não somar candidatos não comprovados. Universo amplo permanece aberto; census exato foi solicitado no mesmo coletor do provider.

@@ -1,8 +1,8 @@
 # Alex's Mobs Continued — 2.1.13 / 2.3.0
 
-Status: `⚠️ 57/63 STATIC CONTRACTS IN OBSERVED SCOPE / PUBLISHER 2.3.0 MATCHES HISTORICAL PHYSICAL FINGERPRINT / MODLIST 2.1.13 / PROVIDER UNIVERSE NOT CLOSED / NO_MUTATION`
+Status: `⚠️ 58/66 STATIC CONTRACTS IN OBSERVED SCOPE / PUBLISHER 2.3.0 MATCHES HISTORICAL PHYSICAL FINGERPRINT / MODLIST 2.1.13 / PROVIDER UNIVERSE NOT CLOSED / NO_MUTATION`
 
-**Estado vigente da branch (07/12/2026):** 63 fichas observadas, 57 certificados primários 2.1.13; 6 parciais. Certificado adicional Rocky Roller; seis fichas parciais aprofundadas por evidência SHA-exata. Fechamento de Enderiophage Rocket, incluindo componente de explosão stock do host, após coleta SHA-exata. As três raízes sobrenaturais estritas são métrica independente. [Índice](INDEX.md) · [Evidência e continuidade](ARTIFACT-VERSION-DIVERGENCE-2.3.0.md). Universo aberto, NO_MUTATION.
+**Estado vigente da branch (07/12/2026):** 66 fichas observadas, 58 certificados primários 2.1.13; 8 parciais. Denominador 63→66 por Shark Tooth Arrow, Banana Slug Slime e Skunk Spray, identificados no artefato histórico exato; Tarantula Hawk Elytra certificada. Certificado adicional Rocky Roller; seis fichas parciais aprofundadas por evidência SHA-exata. Fechamento de Enderiophage Rocket, incluindo componente de explosão stock do host, após coleta SHA-exata. As três raízes sobrenaturais estritas são métrica independente. [Índice](INDEX.md) · [Evidência e continuidade](ARTIFACT-VERSION-DIVERGENCE-2.3.0.md). Universo aberto, NO_MUTATION.
 
 ## Identidade registrada na modlist atual do sibling
 

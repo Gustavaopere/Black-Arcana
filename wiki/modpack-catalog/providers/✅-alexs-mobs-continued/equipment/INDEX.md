@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 6/8.**
+**Fichas catalogadas (somente fichas detectadas): 7/8.**
 
-**Barra das fichas catalogadas:** `███████████████░░░░░ 75.0%`
+**Barra das fichas catalogadas:** `█████████████████░░░ 87.5%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 6/8.**
+**Homologadas para perks (somente fichas detectadas): 7/8.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████░░░░░ 75.0%`
+**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 87.5%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -26,7 +26,7 @@
 | ✅ | Froststalker Helmet | [ficha/froststalker-helmet.md](froststalker-helmet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Roadrunner Boots | [ficha/roadrunner-boots.md](roadrunner-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Rock Shell Chestplate | [ficha/rock-shell-chestplate.md](rock-shell-chestplate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Tarantula Hawk Elytra | [ficha/tarantula-hawk-elytra.md](tarantula-hawk-elytra.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Tarantula Hawk Elytra | [ficha/tarantula-hawk-elytra.md](tarantula-hawk-elytra.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Unsettling Kimono | [ficha/unsettling-kimono.md](unsettling-kimono.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅

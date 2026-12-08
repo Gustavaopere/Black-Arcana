@@ -980,6 +980,11 @@ def interoperability_followup_pass(old, javap, output):
             "MessageSyncEntityPos$Handler": None, "MessageMosquitoDismount$Handler": None,
             "ItemStraddleboard": None, "EntityStraddleboard": None,
         },
+        "new_observed_roots": {
+            "ItemModArrow": None, "EntitySharkToothArrow": None,
+            "BlockBananaSlugSlime": None, "BlockSkunkSpray": None,
+            "ItemStinkBottle": None, "BlockEndPirateAnchor": {"entityInside", "climbChain", "isLadder", "isScaffolding"},
+        },
         "entity_boundaries": {
             "EntitySandShot": None,
             "EntityGust": {"<init>", "onImpact", "defineSynchedData", "getGustDir", "setGustDir"},
@@ -1015,7 +1020,7 @@ def interoperability_followup_pass(old, javap, output):
                       "froststalker_helmet", "roadrunner_boots", "rocky_chestplate",
                       "moose_headgear", "unsettling_kimono", "kimono", "tarantula_hawk_elytra",
                       "mimicream", "ignores_kimono", "enderiophage_rocket", "pupfish_locator",
-                      "skreechers_can_spawn_wardens", "mimic_octopus")
+                      "skreechers_can_spawn_wardens", "mimic_octopus", "shark_tooth_arrow", "banana_slug_slime", "skunk_spray", "stink_bottle")
     with ZipFile(old) as archive:
         resources = {}
         for path in sorted(archive.namelist()):

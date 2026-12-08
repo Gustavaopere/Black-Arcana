@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 4/4.**
+**Fichas catalogadas (somente fichas detectadas): 4/6.**
 
-**Barra das fichas catalogadas:** `████████████████████ 100.0%`
+**Barra das fichas catalogadas:** `█████████████░░░░░░░ 66.7%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 4/4.**
+**Homologadas para perks (somente fichas detectadas): 4/6.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
+**Barra dos contratos técnicos estáticos:** `█████████████░░░░░░░ 66.7%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -21,9 +21,11 @@
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
 | ✅ | Banana Peel | [ficha/banana-peel.md](banana-peel.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Banana Slug Slime | [ficha/banana-slug-slime.md](banana-slug-slime.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Capsid | [ficha/capsid.md](capsid.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gustmaker | [ficha/gustmaker.md](gustmaker.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sculk Boomer | [ficha/sculk-boomer.md](sculk-boomer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Skunk Spray | [ficha/skunk-spray.md](skunk-spray.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 
