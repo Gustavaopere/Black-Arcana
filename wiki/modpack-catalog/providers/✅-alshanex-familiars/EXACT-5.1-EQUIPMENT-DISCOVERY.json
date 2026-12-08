@@ -1,0 +1,2482 @@
+{
+  "schema_version": 1,
+  "claim_scope": "STATIC_DISCOVERY_ONLY",
+  "publisher_version": "5.1",
+  "source_head": "1a67f478e6a4ef80e1c3e7419c2a617807322e67",
+  "workflow_run": 47588515021,
+  "job": 145889137370,
+  "conclusion": "success",
+  "publisher_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+  "method_anchors": [
+    {
+      "owner": "net/alshanex/alshanex_familiars/event/FamiliarArmorBonusHandler",
+      "superclass": "java/lang/Object",
+      "class_sha256": "258fcb0daddbb61f34ad0e63ed033e9bae4ad107f83c4521c36e6486e575e6c0",
+      "method": "<init>",
+      "descriptor": "()V",
+      "code_sha256": "d6f7264189858f154b120ac2e9b76f4b4dae9ddb629e4ec627af7810207e1a24",
+      "anchors": [
+        [
+          1,
+          "invokespecial",
+          "Method java/lang/Object.\"<init>\":()V"
+        ]
+      ],
+      "bindings": []
+    },
+    {
+      "owner": "net/alshanex/alshanex_familiars/event/FamiliarArmorBonusHandler",
+      "superclass": "java/lang/Object",
+      "class_sha256": "258fcb0daddbb61f34ad0e63ed033e9bae4ad107f83c4521c36e6486e575e6c0",
+      "method": "getKnownAttributes",
+      "descriptor": "()Ljava/util/Map;",
+      "code_sha256": "e29327d4a71c4672a058ee3e1336eccf50f5810669aa8a37df0457a9c1ea4535",
+      "anchors": [
+        [
+          0,
+          "getstatic",
+          "Field knownAttributes:Ljava/util/Map;"
+        ],
+        [
+          3,
+          "ifnonnull",
+          "12"
+        ],
+        [
+          6,
+          "invokestatic",
+          "Method buildKnownAttributesMap:()Ljava/util/Map;"
+        ],
+        [
+          9,
+          "putstatic",
+          "Field knownAttributes:Ljava/util/Map;"
+        ],
+        [
+          12,
+          "getstatic",
+          "Field knownAttributes:Ljava/util/Map;"
+        ]
+      ],
+      "bindings": []
+    },
+    {
+      "owner": "net/alshanex/alshanex_familiars/event/FamiliarArmorBonusHandler",
+      "superclass": "java/lang/Object",
+      "class_sha256": "258fcb0daddbb61f34ad0e63ed033e9bae4ad107f83c4521c36e6486e575e6c0",
+      "method": "buildKnownAttributesMap",
+      "descriptor": "()Ljava/util/Map;",
+      "code_sha256": "b64d58d33e4cf2842429e48a033ccd6bc549f6edc05aabb04a8648357d3ca161",
+      "anchors": [
+        [
+          4,
+          "invokespecial",
+          "Method java/util/LinkedHashMap.\"<init>\":()V"
+        ],
+        [
+          9,
+          "getstatic",
+          "Field io/redspace/ironsspellbooks/api/registry/AttributeRegistry.SPELL_POWER:Lnet/neoforged/neoforge/registries/DeferredHolder;"
+        ],
+        [
+          14,
+          "invokestatic",
+          "Method modifierId:(Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;"
+        ],
+        [
+          17,
+          "invokeinterface",
+          "InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        ],
+        [
+          24,
+          "getstatic",
+          "Field io/redspace/ironsspellbooks/api/registry/AttributeRegistry.SPELL_RESIST:Lnet/neoforged/neoforge/registries/DeferredHolder;"
+        ],
+        [
+          29,
+          "invokestatic",
+          "Method modifierId:(Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;"
+        ],
+        [
+          32,
+          "invokeinterface",
+          "InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        ],
+        [
+          38,
+          "getstatic",
+          "Field io/redspace/ironsspellbooks/api/registry/SchoolRegistry.REGISTRY:Lnet/minecraft/core/Registry;"
+        ],
+        [
+          41,
+          "invokeinterface",
+          "InterfaceMethod net/minecraft/core/Registry.iterator:()Ljava/util/Iterator;"
+        ],
+        [
+          48,
+          "invokeinterface",
+          "InterfaceMethod java/util/Iterator.hasNext:()Z"
+        ],
+        [
+          53,
+          "ifeq",
+          "145"
+        ],
+        [
+          57,
+          "invokeinterface",
+          "InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;"
+        ],
+        [
+          62,
+          "checkcast",
+          "class io/redspace/ironsspellbooks/api/spells/SchoolType"
+        ],
+        [
+          67,
+          "invokevirtual",
+          "Method io/redspace/ironsspellbooks/api/spells/SchoolType.getId:()Lnet/minecraft/resources/ResourceLocation;"
+        ],
+        [
+          70,
+          "invokevirtual",
+          "Method net/minecraft/resources/ResourceLocation.getPath:()Ljava/lang/String;"
+        ],
+        [
+          75,
+          "checkcast",
+          "class net/alshanex/familiarslib/mixin/SchoolTypeAccessor"
+        ],
+        [
+          78,
+          "invokeinterface",
+          "InterfaceMethod net/alshanex/familiarslib/mixin/SchoolTypeAccessor.getPowerAttribute:()Lnet/minecraft/core/Holder;"
+        ],
+        [
+          86,
+          "checkcast",
+          "class net/alshanex/familiarslib/mixin/SchoolTypeAccessor"
+        ],
+        [
+          89,
+          "invokeinterface",
+          "InterfaceMethod net/alshanex/familiarslib/mixin/SchoolTypeAccessor.getResistanceAttribute:()Lnet/minecraft/core/Holder;"
+        ],
+        [
+          98,
+          "ifnull",
+          "119"
+        ],
+        [
+          110,
+          "invokestatic",
+          "Method modifierId:(Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;"
+        ],
+        [
+          113,
+          "invokeinterface",
+          "InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        ],
+        [
+          121,
+          "ifnull",
+          "142"
+        ],
+        [
+          133,
+          "invokestatic",
+          "Method modifierId:(Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;"
+        ],
+        [
+          136,
+          "invokeinterface",
+          "InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        ],
+        [
+          142,
+          "goto",
+          "47"
+        ],
+        [
+          146,
+          "invokestatic",
+          "Method java/util/Collections.unmodifiableMap:(Ljava/util/Map;)Ljava/util/Map;"
+        ]
+      ],
+      "bindings": [
+        [
+          105,
+          {
+            "handle": {
+              "reference_kind": 6,
+              "reference": [
+                10,
+                "java/lang/invoke/StringConcatFactory",
+                [
+                  12,
+                  "makeConcatWithConstants",
+                  "(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;"
+                ]
+              ]
+            },
+            "arguments": [
+              "shared_\u0001_spell_power"
+            ]
+          }
+        ],
+        [
+          128,
+          {
+            "handle": {
+              "reference_kind": 6,
+              "reference": [
+                10,
+                "java/lang/invoke/StringConcatFactory",
+                [
+                  12,
+                  "makeConcatWithConstants",
+                  "(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;"
+                ]
+              ]
+            },
+            "arguments": [
+              "shared_\u0001_magic_resist"
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "owner": "net/alshanex/alshanex_familiars/event/FamiliarArmorBonusHandler",
+      "superclass": "java/lang/Object",
+      "class_sha256": "258fcb0daddbb61f34ad0e63ed033e9bae4ad107f83c4521c36e6486e575e6c0",
+      "method": "modifierId",
+      "descriptor": "(Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;",
+      "code_sha256": "adf16a50d37ff4c9a1be43fb8e551916d9439303102f90d35fc1e517f7555ac7",
+      "anchors": [
+        [
+          3,
+          "invokestatic",
+          "Method net/minecraft/resources/ResourceLocation.fromNamespaceAndPath:(Ljava/lang/String;Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;"
+        ]
+      ],
+      "bindings": []
+    },
+    {
+      "owner": "net/alshanex/alshanex_familiars/event/FamiliarArmorBonusHandler",
+      "superclass": "java/lang/Object",
+      "class_sha256": "258fcb0daddbb61f34ad0e63ed033e9bae4ad107f83c4521c36e6486e575e6c0",
+      "method": "init",
+      "descriptor": "(Lnet/alshanex/familiarslib/util/armor_sets/ArmorSetDefinition;)V",
+      "code_sha256": "afbb0e342a8006d461c62c9672b94aa476beb8e3842b4feafb8e4e938d84de86",
+      "anchors": [
+        [
+          1,
+          "putstatic",
+          "Field familiarArmorSet:Lnet/alshanex/familiarslib/util/armor_sets/ArmorSetDefinition;"
+        ]
+      ],
+      "bindings": []
+    },
+    {
+      "owner": "net/alshanex/alshanex_familiars/event/FamiliarArmorBonusHandler",
+      "superclass": "java/lang/Object",
+      "class_sha256": "258fcb0daddbb61f34ad0e63ed033e9bae4ad107f83c4521c36e6486e575e6c0",
+      "method": "init",
+      "descriptor": "(Lnet/alshanex/familiarslib/util/armor_sets/ArmorSetDefinition;D)V",
+      "code_sha256": "895bd71733233def3d41c63fdcf18dee601f21157ac59a81a9862290f0063125",
+      "anchors": [
+        [
+          1,
+          "putstatic",
+          "Field familiarArmorSet:Lnet/alshanex/familiarslib/util/armor_sets/ArmorSetDefinition;"
+        ],
+        [
+          5,
+          "putstatic",
+          "Field totalMagicBonus:D"
+        ]
+      ],
+      "bindings": []
+    },
+    {
+      "owner": "net/alshanex/alshanex_familiars/event/FamiliarArmorBonusHandler",
+      "superclass": "java/lang/Object",
+      "class_sha256": "258fcb0daddbb61f34ad0e63ed033e9bae4ad107f83c4521c36e6486e575e6c0",
+      "method": "onPlayerTick",
+      "descriptor": "(Lnet/neoforged/neoforge/event/tick/PlayerTickEvent$Post;)V",
+      "code_sha256": "fb803d0bf7b87e3cf73078116532e723004c10b2ff2fa23176f995ba14015a56",
+      "anchors": [
+        [
+          1,
+          "invokevirtual",
+          "Method net/neoforged/neoforge/event/tick/PlayerTickEvent$Post.getEntity:()Lnet/minecraft/world/entity/player/Player;"
+        ],
+        [
+          6,
+          "instanceof",
+          "class net/minecraft/server/level/ServerPlayer"
+        ],
+        [
+          9,
+          "ifeq",
+          "20"
+        ],
+        [
+          13,
+          "checkcast",
+          "class net/minecraft/server/level/ServerPlayer"
+        ],
+        [
+          17,
+          "goto",
+          "21"
+        ],
+        [
+          22,
+          "getfield",
+          "Field net/minecraft/server/level/ServerPlayer.tickCount:I"
+        ],
+        [
+          25,
+          "bipush",
+          "20"
+        ],
+        [
+          28,
+          "ifeq",
+          "32"
+        ],
+        [
+          32,
+          "getstatic",
+          "Field familiarArmorSet:Lnet/alshanex/familiarslib/util/armor_sets/ArmorSetDefinition;"
+        ],
+        [
+          35,
+          "ifnonnull",
+          "39"
+        ],
+        [
+          39,
+          "getstatic",
+          "Field familiarArmorSet:Lnet/alshanex/familiarslib/util/armor_sets/ArmorSetDefinition;"
+        ],
+        [
+          43,
+          "invokevirtual",
+          "Method net/alshanex/familiarslib/util/armor_sets/ArmorSetDefinition.isFullSetEquipped:(Lnet/minecraft/world/entity/player/Player;)Z"
+        ],
+        [
+          46,
+          "ifne",
+          "54"
+        ],
+        [
+          50,
+          "invokestatic",
+          "Method clearAllModifiers:(Lnet/minecraft/server/level/ServerPlayer;)V"
+        ],
+        [
+          55,
+          "invokestatic",
+          "Method getPlayerFamiliarData:(Lnet/minecraft/server/level/ServerPlayer;)Lnet/alshanex/familiarslib/data/PlayerFamiliarData;"
+        ],
+        [
+          60,
+          "ifnonnull",
+          "68"
+        ],
+        [
+          64,
+          "invokestatic",
+          "Method clearAllModifiers:(Lnet/minecraft/server/level/ServerPlayer;)V"
+        ],
+        [
+          69,
+          "invokevirtual",
+          "Method net/alshanex/familiarslib/data/PlayerFamiliarData.getSummonedFamiliarIds:()Ljava/util/Set;"
+        ],
+        [
+          75,
+          "invokestatic",
+          "Method resolveFamiliars:(Lnet/minecraft/server/level/ServerPlayer;Ljava/util/Set;)Ljava/util/List;"
+        ],
+        [
+          82,
+          "invokeinterface",
+          "InterfaceMethod java/util/List.size:()I"
+        ],
+        [
+          91,
+          "ifne",
+          "99"
+        ],
+        [
+          95,
+          "invokestatic",
+          "Method clearAllModifiers:(Lnet/minecraft/server/level/ServerPlayer;)V"
+        ],
+        [
+          103,
+          "invokespecial",
+          "Method java/util/HashSet.\"<init>\":()V"
+        ],
+        [
+          110,
+          "invokestatic",
+          "Method computeDamageReduction:(I)D"
+        ],
+        [
+          116,
+          "getstatic",
+          "Field net/alshanex/familiarslib/registry/AttributeRegistry.FAMILIAR_RESIST:Lnet/neoforged/neoforge/registries/DeferredHolder;"
+        ],
+        [
+          119,
+          "getstatic",
+          "Field FAMILIAR_DAMAGE_REDUCTION_ID:Lnet/minecraft/resources/ResourceLocation;"
+        ],
+        [
+          124,
+          "getstatic",
+          "Field net/minecraft/world/entity/ai/attributes/AttributeModifier$Operation.ADD_MULTIPLIED_BASE:Lnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;"
+        ],
+        [
+          127,
+          "invokestatic",
+          "Method applyModifier:(Lnet/minecraft/server/level/ServerPlayer;Lnet/neoforged/neoforge/registries/DeferredHolder;Lnet/minecraft/resources/ResourceLocation;DLnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;)V"
+        ],
+        [
+          132,
+          "getstatic",
+          "Field FAMILIAR_DAMAGE_REDUCTION_ID:Lnet/minecraft/resources/ResourceLocation;"
+        ],
+        [
+          135,
+          "invokeinterface",
+          "InterfaceMethod java/util/Set.add:(Ljava/lang/Object;)Z"
+        ],
+        [
+          143,
+          "invokestatic",
+          "Method collectPreferredAttributes:(Ljava/util/List;)Ljava/util/Map;"
+        ],
+        [
+          150,
+          "invokeinterface",
+          "InterfaceMethod java/util/Map.values:()Ljava/util/Collection;"
+        ],
+        [
+          155,
+          "invokeinterface",
+          "InterfaceMethod java/util/Collection.stream:()Ljava/util/stream/Stream;"
+        ],
+        [
+          165,
+          "invokeinterface",
+          "InterfaceMethod java/util/stream/Stream.mapToInt:(Ljava/util/function/ToIntFunction;)Ljava/util/stream/IntStream;"
+        ],
+        [
+          170,
+          "invokeinterface",
+          "InterfaceMethod java/util/stream/IntStream.sum:()I"
+        ],
+        [
+          175,
+          "bipush",
+          "10"
+        ],
+        [
+          177,
+          "invokestatic",
+          "Method java/lang/Math.min:(II)I"
+        ],
+        [
+          184,
+          "ifle",
+          "356"
+        ],
+        [
+          187,
+          "getstatic",
+          "Field totalMagicBonus:D"
+        ],
+        [
+          192,
+          "i2d",
+          ""
+        ],
+        [
+          193,
+          "ddiv",
+          ""
+        ],
+        [
+          196,
+          "invokestatic",
+          "Method getKnownAttributes:()Ljava/util/Map;"
+        ],
+        [
+          203,
+          "invokeinterface",
+          "InterfaceMethod java/util/Map.entrySet:()Ljava/util/Set;"
+        ],
+        [
+          208,
+          "invokeinterface",
+          "InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;"
+        ],
+        [
+          217,
+          "invokeinterface",
+          "InterfaceMethod java/util/Iterator.hasNext:()Z"
+        ],
+        [
+          222,
+          "ifeq",
+          "356"
+        ],
+        [
+          227,
+          "invokeinterface",
+          "InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;"
+        ],
+        [
+          232,
+          "checkcast",
+          "class java/util/Map$Entry"
+        ],
+        [
+          239,
+          "invokeinterface",
+          "InterfaceMethod java/util/Map$Entry.getKey:()Ljava/lang/Object;"
+        ],
+        [
+          244,
+          "checkcast",
+          "class net/minecraft/core/Holder"
+        ],
+        [
+          251,
+          "invokeinterface",
+          "InterfaceMethod java/util/Map$Entry.getValue:()Ljava/lang/Object;"
+        ],
+        [
+          256,
+          "checkcast",
+          "class java/lang/Integer"
+        ],
+        [
+          259,
+          "invokevirtual",
+          "Method java/lang/Integer.intValue:()I"
+        ],
+        [
+          264,
+          "invokestatic",
+          "Method java/lang/Math.min:(II)I"
+        ],
+        [
+          273,
+          "i2d",
+          ""
+        ],
+        [
+          274,
+          "dmul",
+          ""
+        ],
+        [
+          281,
+          "invokeinterface",
+          "InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;"
+        ],
+        [
+          286,
+          "checkcast",
+          "class net/minecraft/resources/ResourceLocation"
+        ],
+        [
+          293,
+          "ifnonnull",
+          "330"
+        ],
+        [
+          298,
+          "invokeinterface",
+          "InterfaceMethod net/minecraft/core/Holder.unwrapKey:()Ljava/util/Optional;"
+        ],
+        [
+          308,
+          "invokevirtual",
+          "Method java/util/Optional.map:(Ljava/util/function/Function;)Ljava/util/Optional;"
+        ],
+        [
+          314,
+          "invokevirtual",
+          "Method java/util/Optional.orElse:(Ljava/lang/Object;)Ljava/lang/Object;"
+        ],
+        [
+          317,
+          "checkcast",
+          "class java/lang/String"
+        ],
+        [
+          325,
+          "invokestatic",
+          "Method modifierId:(Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;"
+        ],
+        [
+          337,
+          "getstatic",
+          "Field net/minecraft/world/entity/ai/attributes/AttributeModifier$Operation.ADD_MULTIPLIED_BASE:Lnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;"
+        ],
+        [
+          340,
+          "invokestatic",
+          "Method applyModifier:(Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/core/Holder;Lnet/minecraft/resources/ResourceLocation;DLnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;)V"
+        ],
+        [
+          347,
+          "invokeinterface",
+          "InterfaceMethod java/util/Set.add:(Ljava/lang/Object;)Z"
+        ],
+        [
+          353,
+          "goto",
+          "215"
+        ],
+        [
+          356,
+          "getstatic",
+          "Field appliedModifiers:Ljava/util/Map;"
+        ],
+        [
+          360,
+          "invokevirtual",
+          "Method net/minecraft/server/level/ServerPlayer.getUUID:()Ljava/util/UUID;"
+        ],
+        [
+          363,
+          "invokestatic",
+          "Method java/util/Collections.emptySet:()Ljava/util/Set;"
+        ],
+        [
+          366,
+          "invokeinterface",
+          "InterfaceMethod java/util/Map.getOrDefault:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        ],
+        [
+          371,
+          "checkcast",
+          "class java/util/Set"
+        ],
+        [
+          378,
+          "invokeinterface",
+          "InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;"
+        ],
+        [
+          387,
+          "invokeinterface",
+          "InterfaceMethod java/util/Iterator.hasNext:()Z"
+        ],
+        [
+          392,
+          "ifeq",
+          "428"
+        ],
+        [
+          397,
+          "invokeinterface",
+          "InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;"
+        ],
+        [
+          402,
+          "checkcast",
+          "class net/minecraft/resources/ResourceLocation"
+        ],
+        [
+          411,
+          "invokeinterface",
+          "InterfaceMethod java/util/Set.contains:(Ljava/lang/Object;)Z"
+        ],
+        [
+          416,
+          "ifne",
+          "425"
+        ],
+        [
+          422,
+          "invokestatic",
+          "Method removeModifierFromAll:(Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/resources/ResourceLocation;)V"
+        ],
+        [
+          425,
+          "goto",
+          "385"
+        ],
+        [
+          428,
+          "getstatic",
+          "Field appliedModifiers:Ljava/util/Map;"
+        ],
+        [
+          432,
+          "invokevirtual",
+          "Method net/minecraft/server/level/ServerPlayer.getUUID:()Ljava/util/UUID;"
+        ],
+        [
+          437,
+          "invokeinterface",
+          "InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        ]
+      ],
+      "bindings": [
+        [
+          160,
+          {
+            "handle": {
+              "reference_kind": 6,
+              "reference": [
+                10,
+                "java/lang/invoke/LambdaMetafactory",
+                [
+                  12,
+                  "metafactory",
+                  "(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;"
+                ]
+              ]
+            },
+            "arguments": [
+              "(Ljava/lang/Object;)I",
+              {
+                "reference_kind": 5,
+                "reference": [
+                  10,
+                  "java/lang/Integer",
+                  [
+                    12,
+                    "intValue",
+                    "()I"
+                  ]
+                ]
+              },
+              "(Ljava/lang/Integer;)I"
+            ]
+          }
+        ],
+        [
+          303,
+          {
+            "handle": {
+              "reference_kind": 6,
+              "reference": [
+                10,
+                "java/lang/invoke/LambdaMetafactory",
+                [
+                  12,
+                  "metafactory",
+                  "(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;"
+                ]
+              ]
+            },
+            "arguments": [
+              "(Ljava/lang/Object;)Ljava/lang/Object;",
+              {
+                "reference_kind": 6,
+                "reference": [
+                  10,
+                  "net/alshanex/alshanex_familiars/event/FamiliarArmorBonusHandler",
+                  [
+                    12,
+                    "lambda$onPlayerTick$0",
+                    "(Lnet/minecraft/resources/ResourceKey;)Ljava/lang/String;"
+                  ]
+                ]
+              },
+              "(Lnet/minecraft/resources/ResourceKey;)Ljava/lang/String;"
+            ]
+          }
+        ],
+        [
+          320,
+          {
+            "handle": {
+              "reference_kind": 6,
+              "reference": [
+                10,
+                "java/lang/invoke/StringConcatFactory",
+                [
+                  12,
+                  "makeConcatWithConstants",
+                  "(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;"
+                ]
+              ]
+            },
+            "arguments": [
+              "familiar_armor_magic_\u0001"
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "owner": "net/alshanex/alshanex_familiars/event/FamiliarArmorBonusHandler",
+      "superclass": "java/lang/Object",
+      "class_sha256": "258fcb0daddbb61f34ad0e63ed033e9bae4ad107f83c4521c36e6486e575e6c0",
+      "method": "onPlayerLogout",
+      "descriptor": "(Lnet/neoforged/neoforge/event/entity/player/PlayerEvent$PlayerLoggedOutEvent;)V",
+      "code_sha256": "5463942284a7f8178f24f20f578ba6fade439ed44b026472545df23bfde20ee5",
+      "anchors": [
+        [
+          1,
+          "invokevirtual",
+          "Method net/neoforged/neoforge/event/entity/player/PlayerEvent$PlayerLoggedOutEvent.getEntity:()Lnet/minecraft/world/entity/player/Player;"
+        ],
+        [
+          6,
+          "instanceof",
+          "class net/minecraft/server/level/ServerPlayer"
+        ],
+        [
+          9,
+          "ifeq",
+          "34"
+        ],
+        [
+          13,
+          "checkcast",
+          "class net/minecraft/server/level/ServerPlayer"
+        ],
+        [
+          18,
+          "invokestatic",
+          "Method clearAllModifiers:(Lnet/minecraft/server/level/ServerPlayer;)V"
+        ],
+        [
+          21,
+          "getstatic",
+          "Field appliedModifiers:Ljava/util/Map;"
+        ],
+        [
+          25,
+          "invokevirtual",
+          "Method net/minecraft/server/level/ServerPlayer.getUUID:()Ljava/util/UUID;"
+        ],
+        [
+          28,
+          "invokeinterface",
+          "InterfaceMethod java/util/Map.remove:(Ljava/lang/Object;)Ljava/lang/Object;"
+        ]
+      ],
+      "bindings": []
+    },
+    {
+      "owner": "net/alshanex/alshanex_familiars/event/FamiliarArmorBonusHandler",
+      "superclass": "java/lang/Object",
+      "class_sha256": "258fcb0daddbb61f34ad0e63ed033e9bae4ad107f83c4521c36e6486e575e6c0",
+      "method": "onPlayerClone",
+      "descriptor": "(Lnet/neoforged/neoforge/event/entity/player/PlayerEvent$Clone;)V",
+      "code_sha256": "9658d90d9662ee2ed1955b64bd8c42685d4deeb69cd801255c2f3e6a53472afd",
+      "anchors": [
+        [
+          0,
+          "getstatic",
+          "Field appliedModifiers:Ljava/util/Map;"
+        ],
+        [
+          4,
+          "invokevirtual",
+          "Method net/neoforged/neoforge/event/entity/player/PlayerEvent$Clone.getOriginal:()Lnet/minecraft/world/entity/player/Player;"
+        ],
+        [
+          7,
+          "invokevirtual",
+          "Method net/minecraft/world/entity/player/Player.getUUID:()Ljava/util/UUID;"
+        ],
+        [
+          10,
+          "invokeinterface",
+          "InterfaceMethod java/util/Map.remove:(Ljava/lang/Object;)Ljava/lang/Object;"
+        ]
+      ],
+      "bindings": []
+    },
+    {
+      "owner": "net/alshanex/alshanex_familiars/event/FamiliarArmorBonusHandler",
+      "superclass": "java/lang/Object",
+      "class_sha256": "258fcb0daddbb61f34ad0e63ed033e9bae4ad107f83c4521c36e6486e575e6c0",
+      "method": "getPlayerFamiliarData",
+      "descriptor": "(Lnet/minecraft/server/level/ServerPlayer;)Lnet/alshanex/familiarslib/data/PlayerFamiliarData;",
+      "code_sha256": "b8e1c8d2f603bbbdb89caa1e80c9a4298426bc8e93de93722b98cc460e3b1c71",
+      "anchors": [
+        [
+          1,
+          "getstatic",
+          "Field net/alshanex/familiarslib/registry/AttachmentRegistry.PLAYER_FAMILIAR_DATA:Ljava/util/function/Supplier;"
+        ],
+        [
+          4,
+          "invokevirtual",
+          "Method net/minecraft/server/level/ServerPlayer.getData:(Ljava/util/function/Supplier;)Ljava/lang/Object;"
+        ],
+        [
+          7,
+          "checkcast",
+          "class net/alshanex/familiarslib/data/PlayerFamiliarData"
+        ]
+      ],
+      "bindings": []
+    },
+    {
+      "owner": "net/alshanex/alshanex_familiars/event/FamiliarArmorBonusHandler",
+      "superclass": "java/lang/Object",
+      "class_sha256": "258fcb0daddbb61f34ad0e63ed033e9bae4ad107f83c4521c36e6486e575e6c0",
+      "method": "computeDamageReduction",
+      "descriptor": "(I)D",
+      "code_sha256": "f1a8cf875fd94b23592c81817451922f14b3d0b8eef0790664c7c43c9a5eee97",
+      "anchors": [
+        [
+          1,
+          "ifgt",
+          "6"
+        ],
+        [
+          4,
+          "dconst_0",
+          ""
+        ],
+        [
+          7,
+          "iconst_1",
+          ""
+        ],
+        [
+          8,
+          "if_icmpne",
+          "15"
+        ],
+        [
+          11,
+          "ldc2_w",
+          "double 0.5d"
+        ],
+        [
+          16,
+          "bipush",
+          "10"
+        ],
+        [
+          18,
+          "if_icmplt",
+          "25"
+        ],
+        [
+          21,
+          "ldc2_w",
+          "double 0.05d"
+        ],
+        [
+          26,
+          "i2d",
+          ""
+        ],
+        [
+          27,
+          "invokestatic",
+          "Method java/lang/Math.log:(D)D"
+        ],
+        [
+          30,
+          "ldc2_w",
+          "double 10.0d"
+        ],
+        [
+          33,
+          "invokestatic",
+          "Method java/lang/Math.log:(D)D"
+        ],
+        [
+          36,
+          "ddiv",
+          ""
+        ],
+        [
+          38,
+          "ldc2_w",
+          "double 0.5d"
+        ],
+        [
+          41,
+          "ldc2_w",
+          "double 0.45d"
+        ],
+        [
+          45,
+          "dmul",
+          ""
+        ],
+        [
+          46,
+          "dsub",
+          ""
+        ],
+        [
+          48,
+          "ldc2_w",
+          "double 0.05d"
+        ],
+        [
+          51,
+          "ldc2_w",
+          "double 0.5d"
+        ],
+        [
+          55,
+          "invokestatic",
+          "Method java/lang/Math.min:(DD)D"
+        ],
+        [
+          58,
+          "invokestatic",
+          "Method java/lang/Math.max:(DD)D"
+        ]
+      ],
+      "bindings": []
+    },
+    {
+      "owner": "net/alshanex/alshanex_familiars/event/FamiliarArmorBonusHandler",
+      "superclass": "java/lang/Object",
+      "class_sha256": "258fcb0daddbb61f34ad0e63ed033e9bae4ad107f83c4521c36e6486e575e6c0",
+      "method": "resolveFamiliars",
+      "descriptor": "(Lnet/minecraft/server/level/ServerPlayer;Ljava/util/Set;)Ljava/util/List;",
+      "code_sha256": "aed6b946b2b038b91885aed7e120940cfd5d46a3ebdc429dffce708bcea0f4ea",
+      "anchors": [
+        [
+          1,
+          "invokeinterface",
+          "InterfaceMethod java/util/Set.isEmpty:()Z"
+        ],
+        [
+          6,
+          "ifeq",
+          "13"
+        ],
+        [
+          9,
+          "invokestatic",
+          "Method java/util/Collections.emptyList:()Ljava/util/List;"
+        ],
+        [
+          14,
+          "invokevirtual",
+          "Method net/minecraft/server/level/ServerPlayer.level:()Lnet/minecraft/world/level/Level;"
+        ],
+        [
+          19,
+          "instanceof",
+          "class net/minecraft/server/level/ServerLevel"
+        ],
+        [
+          22,
+          "ifeq",
+          "33"
+        ],
+        [
+          26,
+          "checkcast",
+          "class net/minecraft/server/level/ServerLevel"
+        ],
+        [
+          30,
+          "goto",
+          "37"
+        ],
+        [
+          33,
+          "invokestatic",
+          "Method java/util/Collections.emptyList:()Ljava/util/List;"
+        ],
+        [
+          41,
+          "invokespecial",
+          "Method java/util/ArrayList.\"<init>\":()V"
+        ],
+        [
+          46,
+          "invokeinterface",
+          "InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;"
+        ],
+        [
+          55,
+          "invokeinterface",
+          "InterfaceMethod java/util/Iterator.hasNext:()Z"
+        ],
+        [
+          60,
+          "ifeq",
+          "118"
+        ],
+        [
+          65,
+          "invokeinterface",
+          "InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;"
+        ],
+        [
+          70,
+          "checkcast",
+          "class java/util/UUID"
+        ],
+        [
+          78,
+          "invokevirtual",
+          "Method net/minecraft/server/level/ServerLevel.getEntity:(Ljava/util/UUID;)Lnet/minecraft/world/entity/Entity;"
+        ],
+        [
+          85,
+          "instanceof",
+          "class net/alshanex/familiarslib/entity/AbstractSpellCastingPet"
+        ],
+        [
+          88,
+          "ifeq",
+          "115"
+        ],
+        [
+          93,
+          "checkcast",
+          "class net/alshanex/familiarslib/entity/AbstractSpellCastingPet"
+        ],
+        [
+          100,
+          "invokevirtual",
+          "Method net/alshanex/familiarslib/entity/AbstractSpellCastingPet.isAlive:()Z"
+        ],
+        [
+          103,
+          "ifeq",
+          "115"
+        ],
+        [
+          109,
+          "invokeinterface",
+          "InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z"
+        ],
+        [
+          115,
+          "goto",
+          "53"
+        ]
+      ],
+      "bindings": []
+    },
+    {
+      "owner": "net/alshanex/alshanex_familiars/event/FamiliarArmorBonusHandler",
+      "superclass": "java/lang/Object",
+      "class_sha256": "258fcb0daddbb61f34ad0e63ed033e9bae4ad107f83c4521c36e6486e575e6c0",
+      "method": "collectPreferredAttributes",
+      "descriptor": "(Ljava/util/List;)Ljava/util/Map;",
+      "code_sha256": "f8fdef8154f9cd57e3d27b2a74949fb56cbcfd89127ad0910589c4d5bc2e7ce4",
+      "anchors": [
+        [
+          1,
+          "invokeinterface",
+          "InterfaceMethod java/util/List.stream:()Ljava/util/stream/Stream;"
+        ],
+        [
+          11,
+          "invokeinterface",
+          "InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;"
+        ],
+        [
+          16,
+          "invokedynamic",
+          "InvokeDynamic #6:get:()Ljava/util/function/Supplier;"
+        ],
+        [
+          21,
+          "invokestatic",
+          "Method java/util/stream/Collectors.toCollection:(Ljava/util/function/Supplier;)Ljava/util/stream/Collector;"
+        ],
+        [
+          24,
+          "invokeinterface",
+          "InterfaceMethod java/util/stream/Stream.collect:(Ljava/util/stream/Collector;)Ljava/lang/Object;"
+        ],
+        [
+          29,
+          "checkcast",
+          "class java/util/List"
+        ],
+        [
+          34,
+          "invokeinterface",
+          "InterfaceMethod java/util/List.size:()I"
+        ],
+        [
+          39,
+          "bipush",
+          "10"
+        ],
+        [
+          41,
+          "if_icmple",
+          "58"
+        ],
+        [
+          45,
+          "invokestatic",
+          "Method java/util/Collections.shuffle:(Ljava/util/List;)V"
+        ],
+        [
+          49,
+          "iconst_0",
+          ""
+        ],
+        [
+          50,
+          "bipush",
+          "10"
+        ],
+        [
+          52,
+          "invokeinterface",
+          "InterfaceMethod java/util/List.subList:(II)Ljava/util/List;"
+        ],
+        [
+          62,
+          "invokespecial",
+          "Method java/util/HashMap.\"<init>\":()V"
+        ],
+        [
+          67,
+          "invokeinterface",
+          "InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;"
+        ],
+        [
+          74,
+          "invokeinterface",
+          "InterfaceMethod java/util/Iterator.hasNext:()Z"
+        ],
+        [
+          79,
+          "ifeq",
+          "126"
+        ],
+        [
+          83,
+          "invokeinterface",
+          "InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;"
+        ],
+        [
+          88,
+          "checkcast",
+          "class net/alshanex/familiarslib/entity/AbstractSpellCastingPet"
+        ],
+        [
+          95,
+          "invokevirtual",
+          "Method net/alshanex/familiarslib/entity/AbstractSpellCastingPet.getPreferredPowerAttribute:()Lnet/minecraft/core/Holder;"
+        ],
+        [
+          102,
+          "ifnull",
+          "123"
+        ],
+        [
+          108,
+          "iconst_1",
+          ""
+        ],
+        [
+          109,
+          "invokestatic",
+          "Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;"
+        ],
+        [
+          117,
+          "invokeinterface",
+          "InterfaceMethod java/util/Map.merge:(Ljava/lang/Object;Ljava/lang/Object;Ljava/util/function/BiFunction;)Ljava/lang/Object;"
+        ],
+        [
+          123,
+          "goto",
+          "73"
+        ]
+      ],
+      "bindings": [
+        [
+          6,
+          {
+            "handle": {
+              "reference_kind": 6,
+              "reference": [
+                10,
+                "java/lang/invoke/LambdaMetafactory",
+                [
+                  12,
+                  "metafactory",
+                  "(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;"
+                ]
+              ]
+            },
+            "arguments": [
+              "(Ljava/lang/Object;)Z",
+              {
+                "reference_kind": 6,
+                "reference": [
+                  10,
+                  "net/alshanex/alshanex_familiars/event/FamiliarArmorBonusHandler",
+                  [
+                    12,
+                    "lambda$collectPreferredAttributes$1",
+                    "(Lnet/alshanex/familiarslib/entity/AbstractSpellCastingPet;)Z"
+                  ]
+                ]
+              },
+              "(Lnet/alshanex/familiarslib/entity/AbstractSpellCastingPet;)Z"
+            ]
+          }
+        ],
+        [
+          16,
+          {
+            "handle": {
+              "reference_kind": 6,
+              "reference": [
+                10,
+                "java/lang/invoke/LambdaMetafactory",
+                [
+                  12,
+                  "metafactory",
+                  "(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;"
+                ]
+              ]
+            },
+            "arguments": [
+              "()Ljava/lang/Object;",
+              {
+                "reference_kind": 8,
+                "reference": [
+                  10,
+                  "java/util/ArrayList",
+                  [
+                    12,
+                    "<init>",
+                    "()V"
+                  ]
+                ]
+              },
+              "()Ljava/util/ArrayList;"
+            ]
+          }
+        ],
+        [
+          112,
+          {
+            "handle": {
+              "reference_kind": 6,
+              "reference": [
+                10,
+                "java/lang/invoke/LambdaMetafactory",
+                [
+                  12,
+                  "metafactory",
+                  "(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;"
+                ]
+              ]
+            },
+            "arguments": [
+              "(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;",
+              {
+                "reference_kind": 6,
+                "reference": [
+                  10,
+                  "java/lang/Integer",
+                  [
+                    12,
+                    "sum",
+                    "(II)I"
+                  ]
+                ]
+              },
+              "(Ljava/lang/Integer;Ljava/lang/Integer;)Ljava/lang/Integer;"
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "owner": "net/alshanex/alshanex_familiars/event/FamiliarArmorBonusHandler",
+      "superclass": "java/lang/Object",
+      "class_sha256": "258fcb0daddbb61f34ad0e63ed033e9bae4ad107f83c4521c36e6486e575e6c0",
+      "method": "applyModifier",
+      "descriptor": "(Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/core/Holder;Lnet/minecraft/resources/ResourceLocation;DLnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;)V",
+      "code_sha256": "c143b0a7ed502804c9bcbc8d843a162672b504d92bf3599c700b8e6680de1d15",
+      "anchors": [
+        [
+          2,
+          "invokevirtual",
+          "Method net/minecraft/server/level/ServerPlayer.getAttribute:(Lnet/minecraft/core/Holder;)Lnet/minecraft/world/entity/ai/attributes/AttributeInstance;"
+        ],
+        [
+          9,
+          "ifnonnull",
+          "13"
+        ],
+        [
+          16,
+          "invokevirtual",
+          "Method net/minecraft/world/entity/ai/attributes/AttributeInstance.removeModifier:(Lnet/minecraft/resources/ResourceLocation;)Z"
+        ],
+        [
+          30,
+          "invokespecial",
+          "Method net/minecraft/world/entity/ai/attributes/AttributeModifier.\"<init>\":(Lnet/minecraft/resources/ResourceLocation;DLnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;)V"
+        ],
+        [
+          33,
+          "invokevirtual",
+          "Method net/minecraft/world/entity/ai/attributes/AttributeInstance.addTransientModifier:(Lnet/minecraft/world/entity/ai/attributes/AttributeModifier;)V"
+        ]
+      ],
+      "bindings": []
+    },
+    {
+      "owner": "net/alshanex/alshanex_familiars/event/FamiliarArmorBonusHandler",
+      "superclass": "java/lang/Object",
+      "class_sha256": "258fcb0daddbb61f34ad0e63ed033e9bae4ad107f83c4521c36e6486e575e6c0",
+      "method": "applyModifier",
+      "descriptor": "(Lnet/minecraft/server/level/ServerPlayer;Lnet/neoforged/neoforge/registries/DeferredHolder;Lnet/minecraft/resources/ResourceLocation;DLnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;)V",
+      "code_sha256": "c143b0a7ed502804c9bcbc8d843a162672b504d92bf3599c700b8e6680de1d15",
+      "anchors": [
+        [
+          2,
+          "invokevirtual",
+          "Method net/minecraft/server/level/ServerPlayer.getAttribute:(Lnet/minecraft/core/Holder;)Lnet/minecraft/world/entity/ai/attributes/AttributeInstance;"
+        ],
+        [
+          9,
+          "ifnonnull",
+          "13"
+        ],
+        [
+          16,
+          "invokevirtual",
+          "Method net/minecraft/world/entity/ai/attributes/AttributeInstance.removeModifier:(Lnet/minecraft/resources/ResourceLocation;)Z"
+        ],
+        [
+          30,
+          "invokespecial",
+          "Method net/minecraft/world/entity/ai/attributes/AttributeModifier.\"<init>\":(Lnet/minecraft/resources/ResourceLocation;DLnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;)V"
+        ],
+        [
+          33,
+          "invokevirtual",
+          "Method net/minecraft/world/entity/ai/attributes/AttributeInstance.addTransientModifier:(Lnet/minecraft/world/entity/ai/attributes/AttributeModifier;)V"
+        ]
+      ],
+      "bindings": []
+    },
+    {
+      "owner": "net/alshanex/alshanex_familiars/event/FamiliarArmorBonusHandler",
+      "superclass": "java/lang/Object",
+      "class_sha256": "258fcb0daddbb61f34ad0e63ed033e9bae4ad107f83c4521c36e6486e575e6c0",
+      "method": "removeModifierFromAll",
+      "descriptor": "(Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/resources/ResourceLocation;)V",
+      "code_sha256": "a591585382df79bddab4b58acd4b64c4a230c258d6c491e76bed0aaaadde266e",
+      "anchors": [
+        [
+          1,
+          "getstatic",
+          "Field net/alshanex/familiarslib/registry/AttributeRegistry.FAMILIAR_RESIST:Lnet/neoforged/neoforge/registries/DeferredHolder;"
+        ],
+        [
+          5,
+          "invokestatic",
+          "Method removeIfPresent:(Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/core/Holder;Lnet/minecraft/resources/ResourceLocation;)V"
+        ],
+        [
+          9,
+          "getstatic",
+          "Field net/alshanex/familiarslib/registry/AttributeRegistry.FAMILIAR_DAMAGE:Lnet/neoforged/neoforge/registries/DeferredHolder;"
+        ],
+        [
+          13,
+          "invokestatic",
+          "Method removeIfPresent:(Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/core/Holder;Lnet/minecraft/resources/ResourceLocation;)V"
+        ],
+        [
+          16,
+          "invokestatic",
+          "Method getKnownAttributes:()Ljava/util/Map;"
+        ],
+        [
+          19,
+          "invokeinterface",
+          "InterfaceMethod java/util/Map.keySet:()Ljava/util/Set;"
+        ],
+        [
+          24,
+          "invokeinterface",
+          "InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;"
+        ],
+        [
+          31,
+          "invokeinterface",
+          "InterfaceMethod java/util/Iterator.hasNext:()Z"
+        ],
+        [
+          36,
+          "ifeq",
+          "58"
+        ],
+        [
+          40,
+          "invokeinterface",
+          "InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;"
+        ],
+        [
+          45,
+          "checkcast",
+          "class net/minecraft/core/Holder"
+        ],
+        [
+          52,
+          "invokestatic",
+          "Method removeIfPresent:(Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/core/Holder;Lnet/minecraft/resources/ResourceLocation;)V"
+        ],
+        [
+          55,
+          "goto",
+          "30"
+        ]
+      ],
+      "bindings": []
+    },
+    {
+      "owner": "net/alshanex/alshanex_familiars/event/FamiliarArmorBonusHandler",
+      "superclass": "java/lang/Object",
+      "class_sha256": "258fcb0daddbb61f34ad0e63ed033e9bae4ad107f83c4521c36e6486e575e6c0",
+      "method": "removeIfPresent",
+      "descriptor": "(Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/core/Holder;Lnet/minecraft/resources/ResourceLocation;)V",
+      "code_sha256": "8b022b94ce1f0da30d04c51ca9f233f2471725bad9b1903caf1e8d135487fb13",
+      "anchors": [
+        [
+          2,
+          "invokevirtual",
+          "Method net/minecraft/server/level/ServerPlayer.getAttribute:(Lnet/minecraft/core/Holder;)Lnet/minecraft/world/entity/ai/attributes/AttributeInstance;"
+        ],
+        [
+          7,
+          "ifnull",
+          "16"
+        ],
+        [
+          12,
+          "invokevirtual",
+          "Method net/minecraft/world/entity/ai/attributes/AttributeInstance.removeModifier:(Lnet/minecraft/resources/ResourceLocation;)Z"
+        ]
+      ],
+      "bindings": []
+    },
+    {
+      "owner": "net/alshanex/alshanex_familiars/event/FamiliarArmorBonusHandler",
+      "superclass": "java/lang/Object",
+      "class_sha256": "258fcb0daddbb61f34ad0e63ed033e9bae4ad107f83c4521c36e6486e575e6c0",
+      "method": "clearAllModifiers",
+      "descriptor": "(Lnet/minecraft/server/level/ServerPlayer;)V",
+      "code_sha256": "423e5664bd5fef242c83014e567f7dde9203b8fc4a60568e788cc80c9cbde834",
+      "anchors": [
+        [
+          0,
+          "getstatic",
+          "Field appliedModifiers:Ljava/util/Map;"
+        ],
+        [
+          4,
+          "invokevirtual",
+          "Method net/minecraft/server/level/ServerPlayer.getUUID:()Ljava/util/UUID;"
+        ],
+        [
+          7,
+          "invokeinterface",
+          "InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;"
+        ],
+        [
+          12,
+          "checkcast",
+          "class java/util/Set"
+        ],
+        [
+          17,
+          "ifnull",
+          "29"
+        ],
+        [
+          21,
+          "invokeinterface",
+          "InterfaceMethod java/util/Set.isEmpty:()Z"
+        ],
+        [
+          26,
+          "ifeq",
+          "30"
+        ],
+        [
+          31,
+          "invokeinterface",
+          "InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;"
+        ],
+        [
+          38,
+          "invokeinterface",
+          "InterfaceMethod java/util/Iterator.hasNext:()Z"
+        ],
+        [
+          43,
+          "ifeq",
+          "64"
+        ],
+        [
+          47,
+          "invokeinterface",
+          "InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;"
+        ],
+        [
+          52,
+          "checkcast",
+          "class net/minecraft/resources/ResourceLocation"
+        ],
+        [
+          58,
+          "invokestatic",
+          "Method removeModifierFromAll:(Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/resources/ResourceLocation;)V"
+        ],
+        [
+          61,
+          "goto",
+          "37"
+        ],
+        [
+          65,
+          "invokeinterface",
+          "InterfaceMethod java/util/Set.clear:()V"
+        ]
+      ],
+      "bindings": []
+    },
+    {
+      "owner": "net/alshanex/alshanex_familiars/event/FamiliarArmorBonusHandler",
+      "superclass": "java/lang/Object",
+      "class_sha256": "258fcb0daddbb61f34ad0e63ed033e9bae4ad107f83c4521c36e6486e575e6c0",
+      "method": "lambda$collectPreferredAttributes$1",
+      "descriptor": "(Lnet/alshanex/familiarslib/entity/AbstractSpellCastingPet;)Z",
+      "code_sha256": "f83e1d595d5c4346f08fd38e79cce4726f85e8c2712f8cb0728f27bc07c74e20",
+      "anchors": [
+        [
+          1,
+          "invokevirtual",
+          "Method net/alshanex/familiarslib/entity/AbstractSpellCastingPet.getPreferredPowerAttribute:()Lnet/minecraft/core/Holder;"
+        ],
+        [
+          4,
+          "ifnull",
+          "11"
+        ],
+        [
+          7,
+          "iconst_1",
+          ""
+        ],
+        [
+          8,
+          "goto",
+          "12"
+        ],
+        [
+          11,
+          "iconst_0",
+          ""
+        ]
+      ],
+      "bindings": []
+    },
+    {
+      "owner": "net/alshanex/alshanex_familiars/event/FamiliarArmorBonusHandler",
+      "superclass": "java/lang/Object",
+      "class_sha256": "258fcb0daddbb61f34ad0e63ed033e9bae4ad107f83c4521c36e6486e575e6c0",
+      "method": "lambda$onPlayerTick$0",
+      "descriptor": "(Lnet/minecraft/resources/ResourceKey;)Ljava/lang/String;",
+      "code_sha256": "fdc9b2efb4cb3f92e12272fd771420f7e79c7dbc8de1b2a544bfbc709ed8fd72",
+      "anchors": [
+        [
+          1,
+          "invokevirtual",
+          "Method net/minecraft/resources/ResourceKey.location:()Lnet/minecraft/resources/ResourceLocation;"
+        ],
+        [
+          4,
+          "invokevirtual",
+          "Method net/minecraft/resources/ResourceLocation.getPath:()Ljava/lang/String;"
+        ],
+        [
+          13,
+          "invokevirtual",
+          "Method java/lang/String.replace:(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;"
+        ]
+      ],
+      "bindings": []
+    },
+    {
+      "owner": "net/alshanex/alshanex_familiars/event/FamiliarArmorBonusHandler",
+      "superclass": "java/lang/Object",
+      "class_sha256": "258fcb0daddbb61f34ad0e63ed033e9bae4ad107f83c4521c36e6486e575e6c0",
+      "method": "<clinit>",
+      "descriptor": "()V",
+      "code_sha256": "a607560e5f24aa9faf8817935d674ecb2a29e65dd71e0c569ad7058fe301da63",
+      "anchors": [
+        [
+          5,
+          "invokestatic",
+          "Method net/minecraft/resources/ResourceLocation.fromNamespaceAndPath:(Ljava/lang/String;Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;"
+        ],
+        [
+          8,
+          "putstatic",
+          "Field FAMILIAR_DAMAGE_REDUCTION_ID:Lnet/minecraft/resources/ResourceLocation;"
+        ],
+        [
+          11,
+          "ldc2_w",
+          "double 0.25d"
+        ],
+        [
+          14,
+          "putstatic",
+          "Field totalMagicBonus:D"
+        ],
+        [
+          21,
+          "invokespecial",
+          "Method java/util/HashMap.\"<init>\":()V"
+        ],
+        [
+          24,
+          "putstatic",
+          "Field appliedModifiers:Ljava/util/Map;"
+        ]
+      ],
+      "bindings": []
+    },
+    {
+      "owner": "net/alshanex/alshanex_familiars/item/curios/CrackedHourglassItem",
+      "superclass": "io/redspace/ironsspellbooks/item/curios/CurioBaseItem",
+      "class_sha256": "1797c27c64f04c4faa28f1312f2ffe9ba63653d9018704c2bbf857bdbed6245e",
+      "method": "<init>",
+      "descriptor": "()V",
+      "code_sha256": "d9a0d4c529dad72e84c0109ddc6b45ce7f02551692d00fdae557b1c7037933ea",
+      "anchors": [
+        [
+          1,
+          "invokestatic",
+          "Method io/redspace/ironsspellbooks/util/ItemPropertiesHelper.equipment:()Lnet/minecraft/world/item/Item$Properties;"
+        ],
+        [
+          4,
+          "iconst_1",
+          ""
+        ],
+        [
+          5,
+          "invokevirtual",
+          "Method net/minecraft/world/item/Item$Properties.stacksTo:(I)Lnet/minecraft/world/item/Item$Properties;"
+        ],
+        [
+          8,
+          "getstatic",
+          "Field net/minecraft/world/item/Rarity.EPIC:Lnet/minecraft/world/item/Rarity;"
+        ],
+        [
+          11,
+          "invokevirtual",
+          "Method net/minecraft/world/item/Item$Properties.rarity:(Lnet/minecraft/world/item/Rarity;)Lnet/minecraft/world/item/Item$Properties;"
+        ],
+        [
+          14,
+          "invokespecial",
+          "Method io/redspace/ironsspellbooks/item/curios/CurioBaseItem.\"<init>\":(Lnet/minecraft/world/item/Item$Properties;)V"
+        ]
+      ],
+      "bindings": []
+    },
+    {
+      "owner": "net/alshanex/alshanex_familiars/item/curios/CrackedHourglassItem",
+      "superclass": "io/redspace/ironsspellbooks/item/curios/CurioBaseItem",
+      "class_sha256": "1797c27c64f04c4faa28f1312f2ffe9ba63653d9018704c2bbf857bdbed6245e",
+      "method": "appendHoverText",
+      "descriptor": "(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/item/Item$TooltipContext;Ljava/util/List;Lnet/minecraft/world/item/TooltipFlag;)V",
+      "code_sha256": "70c2a1d667b2144be766af7e6326f606e0cb87009d84c8156b31743d3a68ad77",
+      "anchors": [
+        [
+          6,
+          "invokespecial",
+          "Method io/redspace/ironsspellbooks/item/curios/CurioBaseItem.appendHoverText:(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/item/Item$TooltipContext;Ljava/util/List;Lnet/minecraft/world/item/TooltipFlag;)V"
+        ],
+        [
+          12,
+          "invokestatic",
+          "InterfaceMethod net/minecraft/network/chat/Component.translatable:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;"
+        ],
+        [
+          15,
+          "getstatic",
+          "Field net/minecraft/ChatFormatting.WHITE:Lnet/minecraft/ChatFormatting;"
+        ],
+        [
+          18,
+          "invokevirtual",
+          "Method net/minecraft/network/chat/MutableComponent.withStyle:(Lnet/minecraft/ChatFormatting;)Lnet/minecraft/network/chat/MutableComponent;"
+        ],
+        [
+          21,
+          "invokeinterface",
+          "InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z"
+        ]
+      ],
+      "bindings": []
+    },
+    {
+      "owner": "net/alshanex/alshanex_familiars/item/curios/FamiliarSpellbook",
+      "superclass": "net/alshanex/familiarslib/item/AbstractFamiliarSpellbookItem",
+      "class_sha256": "9544ca914f9aa49f9000e07c9305e7051d7724cebf6d2dd85e773777556276c0",
+      "method": "<init>",
+      "descriptor": "()V",
+      "code_sha256": "4f7034c6a13db3d792666bef9598b7a5caa463adb81cfe1ed3ce44ec56d4a028",
+      "anchors": [
+        [
+          1,
+          "iconst_1",
+          ""
+        ],
+        [
+          6,
+          "iconst_0",
+          ""
+        ],
+        [
+          11,
+          "getstatic",
+          "Field net/alshanex/alshanex_familiars/registry/PetSpellRegistry.FAMILIAR_SWAP:Ljava/util/function/Supplier;"
+        ],
+        [
+          14,
+          "iconst_5",
+          ""
+        ],
+        [
+          15,
+          "invokespecial",
+          "Method io/redspace/ironsspellbooks/api/registry/SpellDataRegistryHolder.\"<init>\":(Ljava/util/function/Supplier;I)V"
+        ],
+        [
+          19,
+          "invokestatic",
+          "Method io/redspace/ironsspellbooks/api/registry/SpellDataRegistryHolder.of:([Lio/redspace/ironsspellbooks/api/registry/SpellDataRegistryHolder;)[Lio/redspace/ironsspellbooks/api/registry/SpellDataRegistryHolder;"
+        ],
+        [
+          22,
+          "bipush",
+          "9"
+        ],
+        [
+          24,
+          "invokespecial",
+          "Method net/alshanex/familiarslib/item/AbstractFamiliarSpellbookItem.\"<init>\":([Lio/redspace/ironsspellbooks/api/registry/SpellDataRegistryHolder;I)V"
+        ]
+      ],
+      "bindings": []
+    },
+    {
+      "owner": "net/alshanex/alshanex_familiars/registry/ItemRegistry",
+      "superclass": "java/lang/Object",
+      "class_sha256": "4d61d8304015270a67dcc555a2a41c291bf2fc15ba7a6652da9aa684672127e9",
+      "method": "<clinit>",
+      "descriptor": "()V",
+      "code_sha256": "91f1269174b4fdd9e47f0c159660ea52b687520625b4a3ac09c2ec3721b9c0c4",
+      "anchors": [
+        [
+          345,
+          "putstatic",
+          "Field EVASION_CURIO:Ljava/util/function/Supplier;"
+        ],
+        [
+          348,
+          "getstatic",
+          "Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister;"
+        ],
+        [
+          354,
+          "invokedynamic",
+          "InvokeDynamic #19:get:()Ljava/util/function/Supplier;"
+        ],
+        [
+          359,
+          "invokevirtual",
+          "Method net/neoforged/neoforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredHolder;"
+        ],
+        [
+          362,
+          "putstatic",
+          "Field CRACKED_HOURGLASS:Ljava/util/function/Supplier;"
+        ],
+        [
+          365,
+          "getstatic",
+          "Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister;"
+        ],
+        [
+          371,
+          "invokedynamic",
+          "InvokeDynamic #20:get:()Ljava/util/function/Supplier;"
+        ],
+        [
+          376,
+          "invokevirtual",
+          "Method net/neoforged/neoforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredHolder;"
+        ],
+        [
+          379,
+          "putstatic",
+          "Field FAMILIAR_SPELLBOOK:Lnet/neoforged/neoforge/registries/DeferredHolder;"
+        ],
+        [
+          382,
+          "getstatic",
+          "Field ITEMS:Lnet/neoforged/neoforge/registries/DeferredRegister;"
+        ],
+        [
+          388,
+          "invokedynamic",
+          "InvokeDynamic #21:get:()Ljava/util/function/Supplier;"
+        ],
+        [
+          393,
+          "invokevirtual",
+          "Method net/neoforged/neoforge/registries/DeferredRegister.register:(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/neoforged/neoforge/registries/DeferredHolder;"
+        ],
+        [
+          396,
+          "putstatic",
+          "Field BROKEN_SHIELD:Lnet/neoforged/neoforge/registries/DeferredHolder;"
+        ]
+      ],
+      "bindings": [
+        [
+          354,
+          {
+            "handle": {
+              "reference_kind": 6,
+              "reference": [
+                10,
+                "java/lang/invoke/LambdaMetafactory",
+                [
+                  12,
+                  "metafactory",
+                  "(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;"
+                ]
+              ]
+            },
+            "arguments": [
+              "()Ljava/lang/Object;",
+              {
+                "reference_kind": 6,
+                "reference": [
+                  10,
+                  "net/alshanex/alshanex_familiars/registry/ItemRegistry",
+                  [
+                    12,
+                    "lambda$static$19",
+                    "()Lio/redspace/ironsspellbooks/item/curios/CurioBaseItem;"
+                  ]
+                ]
+              },
+              "()Lio/redspace/ironsspellbooks/item/curios/CurioBaseItem;"
+            ]
+          }
+        ],
+        [
+          371,
+          {
+            "handle": {
+              "reference_kind": 6,
+              "reference": [
+                10,
+                "java/lang/invoke/LambdaMetafactory",
+                [
+                  12,
+                  "metafactory",
+                  "(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;"
+                ]
+              ]
+            },
+            "arguments": [
+              "()Ljava/lang/Object;",
+              {
+                "reference_kind": 8,
+                "reference": [
+                  10,
+                  "net/alshanex/alshanex_familiars/item/curios/FamiliarSpellbook",
+                  [
+                    12,
+                    "<init>",
+                    "()V"
+                  ]
+                ]
+              },
+              "()Lnet/minecraft/world/item/Item;"
+            ]
+          }
+        ],
+        [
+          388,
+          {
+            "handle": {
+              "reference_kind": 6,
+              "reference": [
+                10,
+                "java/lang/invoke/LambdaMetafactory",
+                [
+                  12,
+                  "metafactory",
+                  "(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;"
+                ]
+              ]
+            },
+            "arguments": [
+              "()Ljava/lang/Object;",
+              {
+                "reference_kind": 8,
+                "reference": [
+                  10,
+                  "net/alshanex/alshanex_familiars/item/consumables/BrokenShield",
+                  [
+                    12,
+                    "<init>",
+                    "()V"
+                  ]
+                ]
+              },
+              "()Lnet/minecraft/world/item/Item;"
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "owner": "net/alshanex/familiarslib/event/FamiliarAttributesEventHandler",
+      "superclass": "java/lang/Object",
+      "class_sha256": "34935d375ec006a3e949b872845c5fe0ae464981732243e50068fa892b870da5",
+      "method": "onCurioEquip",
+      "descriptor": "(Ltop/theillusivec4/curios/api/event/CurioChangeEvent;)V",
+      "code_sha256": "f93248ce5e96a7dc8be71ef5c0929ac99ecec0ebeaa5a09adf5cb7ba93539d31",
+      "anchors": [
+        [
+          1,
+          "invokevirtual",
+          "Method top/theillusivec4/curios/api/event/CurioChangeEvent.getEntity:()Lnet/minecraft/world/entity/LivingEntity;"
+        ],
+        [
+          6,
+          "instanceof",
+          "class net/minecraft/server/level/ServerPlayer"
+        ],
+        [
+          9,
+          "ifeq",
+          "35"
+        ],
+        [
+          13,
+          "checkcast",
+          "class net/minecraft/server/level/ServerPlayer"
+        ],
+        [
+          18,
+          "invokevirtual",
+          "Method top/theillusivec4/curios/api/event/CurioChangeEvent.getTo:()Lnet/minecraft/world/item/ItemStack;"
+        ],
+        [
+          21,
+          "invokevirtual",
+          "Method net/minecraft/world/item/ItemStack.getItem:()Lnet/minecraft/world/item/Item;"
+        ],
+        [
+          24,
+          "instanceof",
+          "class net/alshanex/familiarslib/item/AbstractFamiliarSpellbookItem"
+        ],
+        [
+          27,
+          "ifeq",
+          "35"
+        ],
+        [
+          31,
+          "iconst_1",
+          ""
+        ],
+        [
+          32,
+          "invokestatic",
+          "Method net/alshanex/familiarslib/util/familiars/FamiliarAttributesHelper.handleSpellbookEquipChange:(Lnet/minecraft/server/level/ServerPlayer;Z)V"
+        ]
+      ],
+      "bindings": []
+    },
+    {
+      "owner": "net/alshanex/familiarslib/event/FamiliarAttributesEventHandler",
+      "superclass": "java/lang/Object",
+      "class_sha256": "34935d375ec006a3e949b872845c5fe0ae464981732243e50068fa892b870da5",
+      "method": "onCurioUnequip",
+      "descriptor": "(Ltop/theillusivec4/curios/api/event/CurioChangeEvent;)V",
+      "code_sha256": "f5d8a4ace5b5a3b889c01c5fa4cf7e8a0ac3959fd8627055ce05d9daa4f874b8",
+      "anchors": [
+        [
+          1,
+          "invokevirtual",
+          "Method top/theillusivec4/curios/api/event/CurioChangeEvent.getEntity:()Lnet/minecraft/world/entity/LivingEntity;"
+        ],
+        [
+          6,
+          "instanceof",
+          "class net/minecraft/server/level/ServerPlayer"
+        ],
+        [
+          9,
+          "ifeq",
+          "35"
+        ],
+        [
+          13,
+          "checkcast",
+          "class net/minecraft/server/level/ServerPlayer"
+        ],
+        [
+          18,
+          "invokevirtual",
+          "Method top/theillusivec4/curios/api/event/CurioChangeEvent.getFrom:()Lnet/minecraft/world/item/ItemStack;"
+        ],
+        [
+          21,
+          "invokevirtual",
+          "Method net/minecraft/world/item/ItemStack.getItem:()Lnet/minecraft/world/item/Item;"
+        ],
+        [
+          24,
+          "instanceof",
+          "class net/alshanex/familiarslib/item/AbstractFamiliarSpellbookItem"
+        ],
+        [
+          27,
+          "ifeq",
+          "35"
+        ],
+        [
+          31,
+          "iconst_0",
+          ""
+        ],
+        [
+          32,
+          "invokestatic",
+          "Method net/alshanex/familiarslib/util/familiars/FamiliarAttributesHelper.handleSpellbookEquipChange:(Lnet/minecraft/server/level/ServerPlayer;Z)V"
+        ]
+      ],
+      "bindings": []
+    },
+    {
+      "owner": "net/alshanex/familiarslib/item/AbstractFamiliarSpellbookItem",
+      "superclass": "io/redspace/ironsspellbooks/item/UniqueSpellBook",
+      "class_sha256": "a614e06659979e2c4d7173858010673ddb549dc495dba60604cf95940732a6b1",
+      "method": "<init>",
+      "descriptor": "([Lio/redspace/ironsspellbooks/api/registry/SpellDataRegistryHolder;I)V",
+      "code_sha256": "8ac68f3051c368bd51e5d9d6a663b5350f682c44eeeb3e8b429e199b66952eba",
+      "anchors": [
+        [
+          3,
+          "invokespecial",
+          "Method io/redspace/ironsspellbooks/item/UniqueSpellBook.\"<init>\":([Lio/redspace/ironsspellbooks/api/registry/SpellDataRegistryHolder;I)V"
+        ],
+        [
+          8,
+          "invokevirtual",
+          "Method getSpellbookAttributes:()[Lio/redspace/ironsspellbooks/item/weapons/AttributeContainer;"
+        ],
+        [
+          11,
+          "invokevirtual",
+          "Method withSpellbookAttributes:([Lio/redspace/ironsspellbooks/item/weapons/AttributeContainer;)Lio/redspace/ironsspellbooks/item/curios/CurioBaseItem;"
+        ]
+      ],
+      "bindings": []
+    },
+    {
+      "owner": "net/alshanex/familiarslib/item/AbstractFamiliarSpellbookItem",
+      "superclass": "io/redspace/ironsspellbooks/item/UniqueSpellBook",
+      "class_sha256": "a614e06659979e2c4d7173858010673ddb549dc495dba60604cf95940732a6b1",
+      "method": "getSpellbookAttributes",
+      "descriptor": "()[Lio/redspace/ironsspellbooks/item/weapons/AttributeContainer;",
+      "code_sha256": "1971303523cfe08980557df85588c1d70fb3a65e0100294a2b9fa59e0f892783",
+      "anchors": [
+        [
+          0,
+          "iconst_3",
+          ""
+        ],
+        [
+          5,
+          "iconst_0",
+          ""
+        ],
+        [
+          10,
+          "getstatic",
+          "Field io/redspace/ironsspellbooks/api/registry/AttributeRegistry.MAX_MANA:Lnet/neoforged/neoforge/registries/DeferredHolder;"
+        ],
+        [
+          13,
+          "ldc2_w",
+          "double 200.0d"
+        ],
+        [
+          16,
+          "getstatic",
+          "Field net/minecraft/world/entity/ai/attributes/AttributeModifier$Operation.ADD_VALUE:Lnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;"
+        ],
+        [
+          19,
+          "invokespecial",
+          "Method io/redspace/ironsspellbooks/item/weapons/AttributeContainer.\"<init>\":(Lnet/minecraft/core/Holder;DLnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;)V"
+        ],
+        [
+          24,
+          "iconst_1",
+          ""
+        ],
+        [
+          29,
+          "getstatic",
+          "Field io/redspace/ironsspellbooks/api/registry/AttributeRegistry.CAST_TIME_REDUCTION:Lnet/neoforged/neoforge/registries/DeferredHolder;"
+        ],
+        [
+          32,
+          "ldc2_w",
+          "double 0.12d"
+        ],
+        [
+          35,
+          "getstatic",
+          "Field net/minecraft/world/entity/ai/attributes/AttributeModifier$Operation.ADD_MULTIPLIED_BASE:Lnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;"
+        ],
+        [
+          38,
+          "invokespecial",
+          "Method io/redspace/ironsspellbooks/item/weapons/AttributeContainer.\"<init>\":(Lnet/minecraft/core/Holder;DLnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;)V"
+        ],
+        [
+          43,
+          "iconst_2",
+          ""
+        ],
+        [
+          48,
+          "getstatic",
+          "Field io/redspace/ironsspellbooks/api/registry/AttributeRegistry.SPELL_POWER:Lnet/neoforged/neoforge/registries/DeferredHolder;"
+        ],
+        [
+          51,
+          "ldc2_w",
+          "double 0.08d"
+        ],
+        [
+          54,
+          "getstatic",
+          "Field net/minecraft/world/entity/ai/attributes/AttributeModifier$Operation.ADD_MULTIPLIED_BASE:Lnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;"
+        ],
+        [
+          57,
+          "invokespecial",
+          "Method io/redspace/ironsspellbooks/item/weapons/AttributeContainer.\"<init>\":(Lnet/minecraft/core/Holder;DLnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;)V"
+        ]
+      ],
+      "bindings": []
+    },
+    {
+      "owner": "net/alshanex/familiarslib/item/AbstractFamiliarSpellbookItem",
+      "superclass": "io/redspace/ironsspellbooks/item/UniqueSpellBook",
+      "class_sha256": "a614e06659979e2c4d7173858010673ddb549dc495dba60604cf95940732a6b1",
+      "method": "appendHoverText",
+      "descriptor": "(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/item/Item$TooltipContext;Ljava/util/List;Lnet/minecraft/world/item/TooltipFlag;)V",
+      "code_sha256": "3063cfdafa2c2ab42985874a9dfc437c3f02fbd37ee8bf61cccde72fcdc28e77",
+      "anchors": [
+        [
+          6,
+          "invokespecial",
+          "Method io/redspace/ironsspellbooks/item/UniqueSpellBook.appendHoverText:(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/item/Item$TooltipContext;Ljava/util/List;Lnet/minecraft/world/item/TooltipFlag;)V"
+        ],
+        [
+          10,
+          "getstatic",
+          "Field DESCRIPTION:Lnet/minecraft/network/chat/Component;"
+        ],
+        [
+          13,
+          "invokeinterface",
+          "InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z"
+        ]
+      ],
+      "bindings": []
+    },
+    {
+      "owner": "net/alshanex/familiarslib/item/AbstractFamiliarSpellbookItem",
+      "superclass": "io/redspace/ironsspellbooks/item/UniqueSpellBook",
+      "class_sha256": "a614e06659979e2c4d7173858010673ddb549dc495dba60604cf95940732a6b1",
+      "method": "initializeSpellContainer",
+      "descriptor": "(Lnet/minecraft/world/item/ItemStack;)V",
+      "code_sha256": "a06663ae60d30805455e0e4d221f9ccd4984fad21c600fa9afbcfd58f8cb9096",
+      "anchors": [
+        [
+          1,
+          "ifnonnull",
+          "5"
+        ],
+        [
+          7,
+          "invokespecial",
+          "Method io/redspace/ironsspellbooks/item/UniqueSpellBook.initializeSpellContainer:(Lnet/minecraft/world/item/ItemStack;)V"
+        ]
+      ],
+      "bindings": []
+    },
+    {
+      "owner": "net/alshanex/familiarslib/item/AbstractFamiliarSpellbookItem",
+      "superclass": "io/redspace/ironsspellbooks/item/UniqueSpellBook",
+      "class_sha256": "a614e06659979e2c4d7173858010673ddb549dc495dba60604cf95940732a6b1",
+      "method": "<clinit>",
+      "descriptor": "()V",
+      "code_sha256": "752739155f7c3b1cf5779d57267b21b06a627335496ab9aecb8929463b068e62",
+      "anchors": [
+        [
+          2,
+          "invokestatic",
+          "InterfaceMethod net/minecraft/network/chat/Component.translatable:(Ljava/lang/String;)Lnet/minecraft/network/chat/MutableComponent;"
+        ],
+        [
+          5,
+          "iconst_2",
+          ""
+        ],
+        [
+          10,
+          "iconst_0",
+          ""
+        ],
+        [
+          11,
+          "getstatic",
+          "Field net/minecraft/ChatFormatting.GRAY:Lnet/minecraft/ChatFormatting;"
+        ],
+        [
+          16,
+          "iconst_1",
+          ""
+        ],
+        [
+          17,
+          "getstatic",
+          "Field net/minecraft/ChatFormatting.ITALIC:Lnet/minecraft/ChatFormatting;"
+        ],
+        [
+          21,
+          "invokevirtual",
+          "Method net/minecraft/network/chat/MutableComponent.withStyle:([Lnet/minecraft/ChatFormatting;)Lnet/minecraft/network/chat/MutableComponent;"
+        ],
+        [
+          24,
+          "putstatic",
+          "Field DESCRIPTION:Lnet/minecraft/network/chat/Component;"
+        ]
+      ],
+      "bindings": []
+    },
+    {
+      "owner": "net/alshanex/familiarslib/util/CurioUtils",
+      "superclass": "java/lang/Object",
+      "class_sha256": "71d50c176d7283c4736c6c230072b72702b0cd89816ee55475ee8a20c99190e6",
+      "method": "lambda$isWearingFamiliarSpellbook$2",
+      "descriptor": "(Lnet/minecraft/world/item/ItemStack;)Z",
+      "code_sha256": "02ebadbedb71c72f26735d555abed66b1a208e962b0199fb4b7e7b40924b4385",
+      "anchors": [
+        [
+          1,
+          "ifnull",
+          "18"
+        ],
+        [
+          5,
+          "invokevirtual",
+          "Method net/minecraft/world/item/ItemStack.getItem:()Lnet/minecraft/world/item/Item;"
+        ],
+        [
+          8,
+          "instanceof",
+          "class net/alshanex/familiarslib/item/AbstractFamiliarSpellbookItem"
+        ],
+        [
+          11,
+          "ifeq",
+          "18"
+        ],
+        [
+          14,
+          "iconst_1",
+          ""
+        ],
+        [
+          15,
+          "goto",
+          "19"
+        ],
+        [
+          18,
+          "iconst_0",
+          ""
+        ]
+      ],
+      "bindings": []
+    }
+  ],
+  "recipe": {
+    "path": "data/alshanex_familiars/recipe/alchemist_cauldron/cracked_hourglass.json",
+    "sha256": "646f5ddf5ef8b2762a43d3c18d93cc8bacfe9ddab9ecf30c8a50196b46c738f1",
+    "data": {
+      "type": "irons_spellbooks:alchemist_cauldron_brew",
+      "base_fluid": {
+        "amount": 250,
+        "id": "irons_spellbooks:timeless_slurry"
+      },
+      "byproduct": {
+        "id": "alshanex_familiars:cracked_hourglass"
+      },
+      "input": {
+        "item": "minecraft:clock"
+      },
+      "results": []
+    }
+  },
+  "provider_universe_closed": false
+}
