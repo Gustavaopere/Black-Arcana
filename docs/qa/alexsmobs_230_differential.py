@@ -944,6 +944,15 @@ def interoperability_followup_pass(old, javap, output):
     # Retain prior immutable runs; this tranche follows only still-open causal
     # boundaries and a bounded set of newly observed gameplay candidates.
     groups = {
+        "remaining_material_gaps": {
+            "EntityMungus": {"explode", "shouldFollowMushroom", "isMushroomTarget", "hasLineOfSightMushroom"},
+            "EntityMimicOctopus": {"getPositionDown", "registerGoals"},
+            "EntityMimicOctopus$AIMimicNearbyMobs$1": None,
+            "MantisShrimpAIBreakBlocks$BlockSorter": None,
+            "EntitySorter": None,
+            "AMCompat": {"knockback"},
+            "AMBlockPos": {"fromCoords"},
+        },
         "final_native_gaps": {
             "AlexsMobs": {"<init>", "<clinit>", "isAprilFools"},
             "EntityBlueJay": {"<clinit>", "lambda$static$0", "getLastFeeder", "getRaccoon", "setRaccoon", "setRaccoonUUID", "isAlliedTo"},
@@ -1020,7 +1029,7 @@ def interoperability_followup_pass(old, javap, output):
     }
     evidence = {group: gap_snapshot(old, "2.1.13", javap, methods, set(), set())
                 for group, methods in groups.items()}
-    evidence["candidate_gameplay_producers"] = gap_snapshot(old, "2.1.13", javap, {}, {"amTickLeash", "spinFor", "setRaccoonUUID", "highlightMonsters"}, {"lastLauncher"})
+    evidence["candidate_gameplay_producers"] = gap_snapshot(old, "2.1.13", javap, {}, {"amTickLeash", "spinFor", "setRaccoonUUID", "setRaccoon", "highlightMonsters"}, {"lastLauncher"})
     evidence["residual_producers"] = gap_snapshot(old, "2.1.13", javap, {}, {"setDanceTime", "onSpawnFromFly"}, {"harassedTime", "BISON_UPGRADE", "VOID_WORM_BEAK"})
     evidence["eagle_control_consumers"] = gap_snapshot(old, "2.1.13", javap, {}, {"directFromPlayer", "shouldHoodedReturn"}, set())
     evidence["spiked_shell_consumers"] = gap_snapshot(old, "2.1.13", javap, {}, set(), {"SPIKED_TURTLE_SHELL"})
@@ -1068,8 +1077,9 @@ def host_final_pass(server, srg, universal, javap, output, followup=False):
             p+"entity/projectile/ThrownTrident": {"onHitEntity", "<init>"},
             p+"entity/projectile/ProjectileUtil": {"getMobArrow"},
             p+"entity/monster/Monster": {"getProjectile", "performRangedAttack"},
-            p+"entity/Mob": {"getProjectile"},
-            p+"entity/LivingEntity": {"getProjectile"},
+            p+"entity/Mob": {"getProjectile", "canBeLeashed", "checkAndHandleImportantInteractions", "interact", "dropLeash"},
+            p+"entity/Leashable": None,
+            p+"entity/LivingEntity": {"getProjectile", "knockback"},
             p+"entity/AreaEffectCloud": {"<init>", "tick", "setDuration", "getDuration"},
             p+"level/Explosion": {"<init>", "explode", "makeDamageCalculator", "getSeenPercent"},
             p+"level/ExplosionDamageCalculator": {"shouldDamageEntity", "getEntityDamageAmount", "getKnockbackMultiplier"},
