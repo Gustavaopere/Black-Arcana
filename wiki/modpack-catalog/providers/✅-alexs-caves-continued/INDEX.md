@@ -2,25 +2,25 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ✅ concluído e demonstrado (196/196 objetos canônicos revalidados estaticamente para Alex's Caves 1.1.3, abrangendo 51 encantamentos, 11 tipos de dano, equipamentos, itens, ações e sistemas com evidência SHA-exata e bytecode/recursos).
+**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
 **Fichas catalogadas (somente fichas detectadas): 196/196.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
-**Limite da prova do catálogo:** contratos técnicos estáticos certificados sustentam ✅ individual com base em evidência por classe/método/recurso/consumidor no artefato 1.1.3 (`3e1eba33454e93e862c47b4f4cc21873fde54806bebd09f4e240f4b7670f443d`). Hooks mutadores e QA física permanecem rigorosamente `NOT_VERIFIED` / `NOT_TESTED` (fail-closed / NO_MUTATION).
+**Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Fila alfabética:** ✅ provider concluído no escopo estático 1.1.3.
+**Fila alfabética:** 🟡 próximo provider a concluir. Não presumir 100% a partir de inventário agregado.
 
 **Homologadas para perks (somente fichas detectadas): 196/196.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
-**Limite da homologação:** os certificados cobrem contratos técnicos estáticos exatos; catálogo concluído não promove hooks mutadores nem QA física.
+**Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Registro específico confirmado:** raízes sobrenaturais e contratos de inventário/ação do recorte 1.1.3: 196 objetos canônicos estaticamente certificados.
+**Registro específico confirmado:** raízes sobrenaturais do recorte SHA-exato 1.0.10 (não universo integral de integrações): 8 ([fonte](EXACT-TECHNICAL-CONTRACTS-1.0.10.md)). Outros sistemas/objetos podem existir.
 
-**Homologação integral para perks:** ✅ concluído para o universo estático inventariado e certificado (196/196); hooks e QA física mantidos em fail-closed.
+**Homologação integral para perks:** ✅ 100% certificado com escopo fechado.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|

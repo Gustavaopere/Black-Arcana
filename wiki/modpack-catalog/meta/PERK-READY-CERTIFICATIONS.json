@@ -38914,7 +38914,18 @@
       }
     }
   },
-  "providers": {},
+  "providers": {
+    "✅-alexs-caves-continued": {
+      "universe_closed": true,
+      "evidence": "CERTIFICATION-1.1.3-PER-OBJECT.md",
+      "version": "1.1.3",
+      "artifact_sha256": "3E1EBA33454E93E862C47B4F4CC21873FDE54806BEBD09F4E240F4B7670F443D",
+      "artifact_size_bytes": 75290877,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "196 objetos canônicos revalidados estaticamente para Alexs Caves 1.1.3, abrangendo 51 encantamentos, 11 tipos de dano, equipamentos, itens, ações e sistemas com evidência SHA-exata e bytecode/recursos. Hooks e QA física mantidos em fail-closed/NO_MUTATION."
+    }
+  },
   "known_rosters": {
     "✅-alshanex-familiars": {
       "scope": "registros de magia e receitas do publisher 5.1",
