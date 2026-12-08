@@ -113,3 +113,7 @@ Censo 85→97, certificados 83→84 (Tusklin). As fichas abaixo identificam corp
 - [Laviathan](entities/laviathan.md) — PARTIAL.
 - [Void Worm](entities/void-worm.md) — PARTIAL.
 - [Warped Mosco](entities/warped-mosco.md) — PARTIAL.
+
+### Revisão de censo amplo — Mudskipper
+
+A coleta SHA-exata do ataque de lama (AI próprio, projétil nativo com dano aleatório e lentidão) prova raiz independente de gameplay no recorte amplo. Incluída [ficha Mudskipper](entities/mudskipper.md) PARTIAL; 97→98 objetos observados. MudBall permanece componente. Cosmic Cod passa a N2 estático do teleporte defensivo, sem encerrar universo. Contagem de três raízes estritas inalterada. CI [48167984243](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48167984243) SUCCESS no HEAD `e188cf63aa60eb5ef496e09ab75d255a4e5d1815`. Provider artifact 16219049512, ZIP SHA-256 `a1788148dc3aaa6a8b3737efd6958d3b6eb15f18cdf470d10906a7e6bcd7343d`, interoperability-followup.json `8d3a07ed5d394974100d85cc3dcce8f7aae1d38f92a6faa79ac7ce008a187692`; host 16221321058 ZIP `33c44b2c4699cb1c80fc700b952bbdf33323aec4545ff7420f4194dafd91ad4c`, host-followup.json `38077b6f71b6fd6909b971ce22281adcb62727f69504e40cda1ef07626cc7d90`. Digests Actions e hashes locais conferidos; publisher 2.1.13 exato, host NeoForge 21.1.250.

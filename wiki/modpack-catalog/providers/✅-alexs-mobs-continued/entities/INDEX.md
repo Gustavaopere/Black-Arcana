@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 18/31.**
+**Fichas catalogadas (somente fichas detectadas): 19/32.**
 
-**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 58.1%`
+**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 59.4%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 18/31.**
+**Homologadas para perks (somente fichas detectadas): 19/32.**
 
-**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 58.1%`
+**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 59.4%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -25,7 +25,7 @@
 | ⚠️ | Bunfungus | [ficha/bunfungus.md](bunfungus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Catfish | [ficha/catfish.md](catfish.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cosmaw | [ficha/cosmaw.md](cosmaw.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Cosmic Cod | [ficha/cosmic-cod.md](cosmic-cod.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Cosmic Cod | [ficha/cosmic-cod.md](cosmic-cod.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Crimson Mosquito | [ficha/crimson-mosquito.md](crimson-mosquito.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Crocodile | [ficha/crocodile.md](crocodile.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Elephant | [ficha/elephant.md](elephant.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -40,6 +40,7 @@
 | ✅ | Mantis Shrimp | [ficha/mantis-shrimp.md](mantis-shrimp.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mimic Octopus | [ficha/mimic-octopus.md](mimic-octopus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mimicube | [ficha/mimicube.md](mimicube.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Mudskipper | [ficha/mudskipper.md](mudskipper.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mungus | [ficha/mungus.md](mungus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rain Frog | [ficha/rain-frog.md](rain-frog.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rocky Roller | [ficha/rocky-roller.md](rocky-roller.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
