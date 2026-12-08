@@ -16,7 +16,7 @@
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Registro específico confirmado:** Recorte anterior 259 + três templates de upgrade material; 10 Twilight parciais; não universo integral: 262 ([fonte](EVIDENCE-8.9.0-SIZED-SMITHING-UPGRADES.md)). Outros sistemas/objetos podem existir.
+**Registro específico confirmado:** 262 fichas rastreadas; 199 perfis de registries mapeados 1:1 e 63 ações/sistemas; 10 Twilight parciais; versões e universo integral ainda não reconciliados: 262 ([fonte](EVIDENCE-8.8.0-8.9.0-ROSTER-RECONCILIATION.md)). Outros sistemas/objetos podem existir.
 
 **Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; universo integral ainda depende de validação.
 
