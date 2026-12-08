@@ -287,3 +287,7 @@ Recuperação direta do [manifesto histórico imutável](https://github.com/Gust
 ## Complemento — worldgen e rogue spawners na versão declarada
 
 [Worldgen](EVIDENCE-8.9.0-WORLDGEN-REWARDS.md#complemento-880--fronteira-causal-de-worldgen-e-spawner) confirma 30/30 recursos e nove Java blobs iguais, com NPE potencial de Invader.initBoss na 8.8.0 antes de finalização e após consumo do bloco no caminho Boss Spawner. [Rogue spawners](EVIDENCE-8.9.0-ROGUE-SPAWNERS.md#complemento-880--perfis-e-dependência-efetivamente-declarada) confirma 9/9 perfis e invariância dos consumidores relevantes, com Spawners 1.4.0 declarado. Nenhuma mudança de certificado/contagem.
+
+## Complemento — versão declarada dos Invaders
+
+[Reconciliação causal 8.8.0](INVADERS-8.8.0.md#complemento-causal--versão-declarada-880-dos-invaders) documenta 31/31 JSONs, 15/16 Java blobs, diferença de rules nulo, quatro gear sets históricos lidos diretamente, seis suportes Placebo iguais e fronteiras AA 2.10.1. A modlist atual d1de8f878c48240b12764cde34a7679d51fa5cbc mantém #030 8.8.0 e #033 explicitamente registra upgrade bloqueado e 8.8.0 físico. Priorizar 8.8.0 como versão declarada sem apagar a evidência 8.9.0; não recontar objetos.

@@ -81,3 +81,7 @@ Invader.initBoss aplica modificadores permanentes com ID do perfil e índice, ma
 ## Validação e limites
 
 JSON idêntico entre as releases; contrato da versão 8.9.0 e cadeia causal delimitados pelo dossiê atual. Não se certifica IA de terceiros, configuração carregada, dano efetivamente aceito ou hook mutador. `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY` / `STATIC_TECHNICAL_CATALOG_ONLY` / `NO_MUTATION` / `NOT_VERIFIED` / `NOT_TESTED`.
+
+## Complemento de fonte da versão declarada 8.8.0
+
+JSON stock idêntico; a [reconciliação causal histórica](../INVADERS-8.8.0.md#complemento-causal--versão-declarada-880-dos-invaders) documenta regras nulas na inicialização, gear sets Pinnacle, cap prot_shred e tracking overheal na AA 2.10.1. Aplicar somente aos ramos pertinentes ao perfil. Não transportar pool novo ou correções 8.9.0 à versão declarada. O certificado 8.9.0 é preservado; não se alega nova inspeção binária nem QA/hook.
