@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 110/112.**
+**Fichas catalogadas (somente fichas detectadas): 112/112.**
 
-**Barra das fichas catalogadas:** `███████████████████░ 98.2%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 110/112.**
+**Homologadas para perks (somente fichas detectadas): 112/112.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████████░ 98.2%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -37,7 +37,7 @@
 | ✅ | Dragon Warrior Shard | [items/dragon-warrior-shard.md](items/dragon-warrior-shard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dragon Warrior Trinket | [items/dragon-warrior-trinket.md](items/dragon-warrior-trinket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Druid Shard | [items/druid-shard.md](items/druid-shard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Evasion Curio | [items/evasion-curio.md](items/evasion-curio.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Evasion Curio | [items/evasion-curio.md](items/evasion-curio.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiar Boots | [items/familiar-boots.md](items/familiar-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiar Chestplate | [items/familiar-chestplate.md](items/familiar-chestplate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiar Helmet | [items/familiar-helmet.md](items/familiar-helmet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -121,7 +121,7 @@
 | ✅ | Illusionist Decoy | [systems/illusionist-decoy.md](systems/illusionist-decoy.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Illusionist Item Stealing | [systems/illusionist-item-stealing.md](systems/illusionist-item-stealing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Illusionist Owner Invisibility | [systems/illusionist-owner-invisibility.md](systems/illusionist-owner-invisibility.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Mage Charged Support | [systems/mage-charged-support.md](systems/mage-charged-support.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mage Charged Support | [systems/mage-charged-support.md](systems/mage-charged-support.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mage Thunderstrike | [systems/mage-thunderstrike.md](systems/mage-thunderstrike.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Necromancer Undead Chaos | [systems/necromancer-undead-chaos.md](systems/necromancer-undead-chaos.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Necromancer Witherify | [systems/necromancer-witherify.md](systems/necromancer-witherify.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -139,10 +139,10 @@
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ⚠️ | Items | 54/55 (98.2%) | 54 | [Abrir índice](items/INDEX.md) |
+| ✅ | Items | 55/55 (100.0%) | 55 | [Abrir índice](items/INDEX.md) |
 | ✅ | Rituals | 19/19 (100.0%) | 19 | [Abrir índice](rituals/INDEX.md) |
 | ✅ | Spells | 7/7 (100.0%) | 7 | [Abrir índice](spells/INDEX.md) |
-| ⚠️ | Systems | 29/31 (93.5%) | 29 | [Abrir índice](systems/INDEX.md) |
+| ✅ | Systems | 31/31 (100.0%) | 31 | [Abrir índice](systems/INDEX.md) |
 
 ## Critério do ✅
 

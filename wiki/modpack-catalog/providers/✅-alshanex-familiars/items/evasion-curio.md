@@ -1,6 +1,6 @@
 # Heart of Ender
 
-**⚠️ Contrato parcial — Alshanex 5.1.**
+**✅ Contrato técnico estático certificado — Alshanex 5.1.**
 
 ## Identidade
 
@@ -43,3 +43,9 @@ A tag `data/irons_spellbooks/tags/damage_type/bypass_evasion.json`, SHA-256 `fab
 ## Complemento — refresh do host 21.1.250
 
 LivingEntity.addEffect(MobEffectInstance,Entity)Z (`1392f459d6eb4e5745b7d971b0deb43948af52984e7ef440909748ffe4c6c5be`) insere instância e chama onEffectAdded @55–81 somente se ausente; update existente @87–103; incoming.onEffectStarted @105–107 mesmo se update false. MobEffectInstance.update (`3a78f4d49785b4657224cc5410bac4642e29b844a26ddfc37a36641a42dde3bf`) com amp igual e duração finita aumenta apenas se nova maior. Assim, refresh amp2 abaixo de 100 ticks leva a 100, sem chamar novamente o onEffectAdded específico que inicializa contador. Falta verificar hierarquia CustomDescriptionMobEffect/onEffectStarted para excluir outro caminho de reset; mantém parcial. [Replay aprovado](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47962920814/job/147129596875), [evidência extraída](../EXACT-5.1-ENGINE-EFFECT-LIFECYCLE.json). Artefato de desenvolvimento NeoForge 21.1.250 gerado para Minecraft 1.21.1; não equivale a verificar a cópia instalada.
+
+## Fechamento — dispatch de refresh e contador (47967685831)
+
+No host Iron's 3.16.4, a hierarquia observada é EvasionEffect → CustomDescriptionMobEffect → MagicMobEffect → MobEffect. Os dois primeiros não sobrescrevem onEffectStarted; MagicMobEffect.onEffectStarted(LivingEntity,I)V, corpo SHA-256 `566936eb3880c62655290af3738b670afaf28223e3c4407ae5ba4f8863e74dcc`, delega @3 ao MobEffect.onEffectStarted, corpo `149488d869cbef080602a371ab0d39d97af103fb726aaeb02ccd36c06f494e5d`, retorno sem ação. Assim o callback @107 de LivingEntity.addEffect não reinicializa o contador, mesmo quando admitido sem mudança de duração. A inicialização ocorre no onEffectAdded específico quando a instância entra no mapa. Para amp2 finito e sem outras aplicações/interferências, a renovação estende a duração até 100 se inferior, sem repor os três usos potenciais; após remoção/expiração, uma nova inserção admitida reinicializa a 2. O cancelamento da expiração por terceiros e efeitos ocultos seguem o host; não inferir garantia de teleporte ou esquiva física. A evidência anterior da aquisição, targeting, custos e consumidor está preservada; as pendências históricas de refresh e loot estão resolvidas.
+
+[Publisher replay 47967685831/job 147145506254](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47967685831/job/147145506254) e [engine job 147145505661](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47967685831/job/147145505661), ambos success. Publisher e motor conforme os hashes e versões já indicados; identidade instalada não verificada, NO_MUTATION, fail-closed, sem QA física.

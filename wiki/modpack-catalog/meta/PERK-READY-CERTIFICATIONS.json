@@ -54091,6 +54091,96 @@
           "reason": "Replays 47708945519, 47891099803, 47897813014, 47916229905 e 47962920814; hashes e offsets; identidade instalada não verificada."
         }
       }
+    },
+    "✅-alshanex-familiars/items/evasion-curio.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/evasion-curio.md",
+          "reason": "ItemRegistry, EvasionCurio, host EvasionEffect e hierarquia SHA-exata."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/evasion-curio.md",
+          "reason": "Gates, contador e refresh sem reposição; dano/impacto, teleporte solicitado e loot."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/evasion-curio.md",
+          "reason": "AABB 20; HP ≤25%; a cada 100 ticks; amp2 duração100; três usos sem nova inserção; CDR +15% base."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/evasion-curio.md",
+          "reason": "Pet do portador, filtros de dano e de colisão/teleporte."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/evasion-curio.md",
+          "reason": "Sem mana no callback; contador decresce; loot e equip delimitados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/evasion-curio.md",
+          "reason": "Authority Curios/Iron's/engine, sem duplicar aplicação ou homologar hook."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/evasion-curio.md",
+          "reason": "Replays 47596409251, 47598001080, 47682325633, 47708945519, 47897813014, 47962920814, 47967685831; identidade instalada não verificada."
+        }
+      }
+    },
+    "✅-alshanex-familiars/systems/mage-charged-support.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/mage-charged-support.md",
+          "reason": "MagePetEntity.registerGoals, ApplyRandomEffectGoal, CHARGED factory e engine SHA-exatos."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/mage-charged-support.md",
+          "reason": "Supplier, gates, lista unitária reutilizada, lifecycle e decremento exatos; expiração e reaplicação zero."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/mage-charged-support.md",
+          "reason": "600 avaliações elegíveis, amp1, 200 ticks iniciais, três multiplicadores +0,10000000149011612; D−1."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/mage-charged-support.md",
+          "reason": "Summoner resolvido, distância horizontal²≤400 e gates de stun/house."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/mage-charged-support.md",
+          "reason": "Sem débito explícito; contador do goal zerado em start."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/mage-charged-support.md",
+          "reason": "Authority goal/host/engine, sem novo cast ou hook mutador."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/mage-charged-support.md",
+          "reason": "Replays 47708945519, 47891099803, 47897813014, 47916229905, 47962920814, 47967685831; identidade instalada não verificada."
+        }
+      }
     }
   },
   "providers": {
