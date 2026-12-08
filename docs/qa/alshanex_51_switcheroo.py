@@ -389,19 +389,21 @@ def next_contract_discovery(args):
                         'annotations': metadata['annotations'],
                         'methods': [{k: m[k] for k in ('name', 'descriptor', 'annotations')} for m in metadata['methods'] if m['annotations']]},
                         ensure_ascii=True, separators=(',', ':')))
+                if is_pet or (label == 'provider' and rel in {'event/ServerEvents', 'event/ModEvents', 'event/TunesCompatEvents', 'event/FamiliarsStunHandler', 'setup/CommonSetup', 'util/familiars/AlshanexFamiliarManager'}):
+                    print('ALSHANEX_51_SCOPE_CLASS ' + json.dumps({'owner': owner, 'class_sha256': hashlib.sha256(raw).hexdigest(), 'methods': [[m['name'], m['descriptor']] for m in reader.methods]}, separators=(',', ':')))
                 for m in reader.methods:
                     name = m['name']
                     body = bodies.get((name, m['descriptor']))
                     if not body:
                         continue
                     symbols = ' '.join(v[2] for v in body.values())
-                    if is_pet and not (rel == 'entity/HunterPetEntity' and name in {'<init>', 'isHunterPet', 'getFamiliarType', 'getFamiliarId'}) and name not in {'getPreferredPowerAttribute', 'registerGoals', 'prepareAttributes', 'mobInteract', 'tick', 'aiStep', 'hurt', 'die', 'customServerAiStep', 'applyFrostWalkerEffect', 'playMusic', 'addAdditionalSaveData', 'readAdditionalSaveData'} and not name.startswith(('lambda$tick$', 'lambda$registerGoals$')) and rel != 'entity/ClericPetEntity' and 'tickCooldown' not in symbols and not consumer_re.search(name + ' ' + symbols):
+                    if is_pet and not (rel == 'entity/HunterPetEntity' and name in {'<init>', 'isHunterPet', 'getFamiliarType', 'getFamiliarId'}) and name not in {'getPreferredPowerAttribute', 'registerGoals', 'prepareAttributes', 'mobInteract', 'tick', 'aiStep', 'hurt', 'die', 'customServerAiStep', 'applyFrostWalkerEffect', 'playMusic', 'stopMusic', 'stopMinecraftAmbientMusic', 'isFood', 'isSitItem', 'setRandomImpostor', 'addAdditionalSaveData', 'readAdditionalSaveData'} and not name.startswith(('lambda$tick$', 'lambda$registerGoals$')) and rel != 'entity/ClericPetEntity' and 'tickCooldown' not in symbols and not consumer_re.search(name + ' ' + symbols):
                         continue
                     if is_curio or is_trinket_base:
                         if re.search(r'(?i)(hover|tooltip|render|texture|animation|model)', name):
                             continue
                     if label == 'library' and rel == 'entity/AbstractSpellCastingPet' and not re.match(
-                            r'^(get|set)(ArmorStacks|HealthStacks|EnragedStacks|IsBlocking|PreferredPowerAttribute)$', name) and not consumer_re.search(name + ' ' + symbols) and not any(t.decode() in symbols for t in lib_tokens) and name not in {'mobInteract', 'interactAt', 'prepareAttributes', 'tick', 'aiStep', 'customServerAiStep', 'getSummoner', 'getOwnerUUID', 'getOwner', 'isHunterPet', 'getFamiliarType', 'getFamiliarId'} and not name.startswith('lambda$mobInteract$'):
+                            r'^(get|set)(ArmorStacks|HealthStacks|EnragedStacks|IsBlocking|PreferredPowerAttribute)$', name) and not consumer_re.search(name + ' ' + symbols) and not any(t.decode() in symbols for t in lib_tokens) and name not in {'mobInteract', 'interactAt', 'prepareAttributes', 'tick', 'aiStep', 'customServerAiStep', 'getSummoner', 'getOwnerUUID', 'getOwner', 'isHunterPet', 'getFamiliarType', 'getFamiliarId', 'isFood', 'isSitItem', 'setRandomImpostor', 'getIsImpostor', 'setIsImpostor'} and not name.startswith('lambda$mobInteract$'):
                         continue
                     if label == 'library' and rel == 'util/familiars/FamiliarHelper' and not re.search(r'(?i)(loot|drop)', name):
                         continue
@@ -460,6 +462,8 @@ def next_contract_discovery(args):
                         print('ALSHANEX_51_REFERENCE ' + json.dumps({'archive': label, 'path': path, 'sha256': hashlib.sha256(raw).hexdigest(), 'tokens': matches}, separators=(',', ':')))
                 elif path.startswith('data/') and path.endswith('.json'):
                     raw = archive.read(path)
+                    if label in {'provider', 'library'} and (any(token in raw for token in (b'spider_fang', b'familiar_food', b'familiar_tome', b'plague_food')) or 'food' in path.lower()):
+                        print('ALSHANEX_51_SCOPE_RESOURCE ' + json.dumps({'archive': label, 'path': path, 'sha256': hashlib.sha256(raw).hexdigest(), 'data': json.loads(raw, object_pairs_hook=unique_pairs)}, separators=(',', ':')))
                     if path.rsplit('/', 1)[-1] in {'crystal_berry.json', 'fragments.json', 'illusionist_steals.json', 'hunter_cannot_mark.json', 'affected_by_spider_aspect.json', 'bypass_evasion.json', 'heartstop.json', 'pandora_box.json', 'village_allies.json', 'always_heal.json', 'familiar_shards.json'} or b'mysterious_orb' in raw:
                         print('ALSHANEX_51_RESOURCE ' + json.dumps({'archive': label, 'path': path, 'sha256': hashlib.sha256(raw).hexdigest(), 'data': json.loads(raw, object_pairs_hook=unique_pairs)}, separators=(',', ':')))
             if label == 'provider':
@@ -509,7 +513,8 @@ def engine_contract_discovery(jar, javap):
         'net/minecraft/world/entity/ai/attributes/AttributeInstance': {'calculateValue'},
         'net/minecraft/world/entity/projectile/Projectile': {'canHitEntity'},
         'net/minecraft/world/entity/ai/goal/AvoidEntityGoal': None,
-        'net/minecraft/world/entity/ai/targeting/TargetingConditions': {'forCombat', 'forNonCombat', 'range', 'selector', 'test'},
+        'net/minecraft/world/entity/ai/targeting/TargetingConditions': {'<init>', 'forCombat', 'forNonCombat', 'range', 'selector', 'test'},
+        'net/minecraft/world/entity/Mob': {'mobInteract'},
     }
     required = {
         'net/minecraft/world/entity/LivingEntity': {'addEffect', 'onEffectAdded', 'onEffectUpdated', 'tickEffects'},
@@ -518,7 +523,8 @@ def engine_contract_discovery(jar, javap):
         'net/minecraft/world/entity/ai/attributes/AttributeInstance': {'calculateValue'},
         'net/minecraft/world/entity/projectile/Projectile': {'canHitEntity'},
         'net/minecraft/world/entity/ai/goal/AvoidEntityGoal': {'<init>', 'canUse', 'canContinueToUse', 'start', 'stop', 'tick'},
-        'net/minecraft/world/entity/ai/targeting/TargetingConditions': {'test'},
+        'net/minecraft/world/entity/ai/targeting/TargetingConditions': {'<init>', 'test'},
+        'net/minecraft/world/entity/Mob': {'mobInteract'},
     }
     with jar.open('rb') as stream:
         artifact_sha = hashlib.file_digest(stream, 'sha256').hexdigest()
