@@ -1,5 +1,7 @@
 # Gem Case Storage
 
+> **Autoridade ativa — Apotheosis 8.8.0 (modlist #030).** Certificado estático de fonte pinada, SHA-1 histórico `1e4837fcaf24fe73dba1082656736d872690b303`, sem nova equivalência binária. 8.8.0: materiais de upgrade em SimpleContainer temporário de seis slots por menu, devolvidos/limpos em removed; não persistem em upgrade_materials NBT nem acompanham o bloco. Aplicar a reconciliação ao final; a descrição 8.9.0 é histórica. [Reconciliação e consumidores](../EVIDENCE-8.8.0-8.9.0-ROSTER-RECONCILIATION.md). NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
 **✅ Contrato técnico estático — depósito, retirada e persistência de gemas.**
 
 ## Identidade e variantes

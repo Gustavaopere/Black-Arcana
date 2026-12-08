@@ -1,6 +1,8 @@
 # Potion Charm — item/mecânica
 
-**✅ Contrato técnico estático — Apotheosis 8.9.0, fonte pinada, escopo stock.**
+> **Autoridade ativa — Apotheosis 8.8.0 (modlist #030).** Certificado estático de fonte pinada, SHA-1 histórico `1e4837fcaf24fe73dba1082656736d872690b303`, sem nova equivalência binária. Usar a seção Contrato da versão declarada 8.8.0 ao final e os parâmetros compartilhados nela explicitamente validados; a descrição da 8.9.0 abaixo é histórica. [Reconciliação e consumidores](../EVIDENCE-8.8.0-8.9.0-ROSTER-RECONCILIATION.md). NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
+**Histórico — contrato técnico estático da 8.9.0, fonte pinada, escopo stock.**
 
 ## Identidade e proveniência
 

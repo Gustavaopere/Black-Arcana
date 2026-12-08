@@ -1,5 +1,7 @@
 # Gem Case Upgrade
 
+> **Autoridade ativa — Apotheosis 8.8.0 (modlist #030).** Certificado estático de fonte pinada, SHA-1 histórico `1e4837fcaf24fe73dba1082656736d872690b303`, sem nova equivalência binária. 8.8.0: seis slots de materiais temporários no menu, sem InternalItemHandler nem upgrade_materials persistente; escolha gulosa e débito -2/+1 conforme reconciliação ao final. A implementação 8.9.0 abaixo é histórica. [Reconciliação e consumidores](../EVIDENCE-8.8.0-8.9.0-ROSTER-RECONCILIATION.md). NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
 **✅ Contrato técnico estático — upgrade de pureza usando contadores persistentes.**
 
 ## Identidade
