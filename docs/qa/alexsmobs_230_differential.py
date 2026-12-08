@@ -964,7 +964,11 @@ def interoperability_followup_pass(old, javap, output):
         # Candidate bodies only, not proof of closed scope.
         "additional_gameplay_candidates": {
             "EntityAnaconda": {"registerGoals", "doHurtTarget", "canAttack", "feed", "mobInteract", "addAdditionalSaveData", "readAdditionalSaveData"},
-            "AnacondaAIMelee": None,
+            "EntityAnaconda$AIMelee": None,
+            "EntityAnaconda$1": None,
+            "EntityAnacondaPart": {"hurt", "tick", "addAdditionalSaveData", "readAdditionalSaveData"},
+            "EntityCosmicCod$AISwimIdle": None,
+            "CosmicCodAIFollowLeader": None,
             "EntityBunfungus": {"tick", "launch", "mobInteract", "transformsIn", "defendsMungusAgainst"},
             "EntityCosmicCod": {"addAdditionalSaveData", "readAdditionalSaveData", "saveToBucketTag", "loadFromBucketTag", "registerGoals", "createAndSetLeader", "resetBaitballCooldown"},
             "EntityCrimsonMosquito": {"rideTick", "tick", "spit", "mobInteract", "isNonMungusWarpedTrigger"},
@@ -1085,6 +1089,7 @@ def interoperability_followup_pass(old, javap, output):
     evidence = {group: gap_snapshot(old, "2.1.13", javap, methods, set(), set())
                 for group, methods in groups.items()
                 if group in {"open_contract_boundaries", "additional_gameplay_candidates"}}
+    evidence["entity_contract_producers"] = gap_snapshot(old, "2.1.13", javap, {}, {"setStrangling", "collectEquipmentChanges", "feed", "spit"}, {"teleportIn"})
     evidence["open_contract_consumers"] = gap_snapshot(old, "2.1.13", javap, {}, {"bondWithBlueJays", "getLaunchStrength", "getMaxRidingTime"}, {"PIGSHOES"})
     evidence["census_candidate_consumers"] = gap_snapshot(old, "2.1.13", javap, {}, {"swallowEntity", "setRainbowType", "getRainbowType", "setupShooting"}, {"PIGSHOES"})
     evidence["candidate_gameplay_producers"] = gap_snapshot(old, "2.1.13", javap, {}, {"amTickLeash", "spinFor", "setRaccoonUUID", "setRaccoon", "highlightMonsters"}, {"lastLauncher"})
@@ -1135,11 +1140,11 @@ def host_final_pass(server, srg, universal, javap, output, followup=False):
             p+"entity/projectile/ThrownTrident": {"onHitEntity", "<init>"},
             p+"entity/projectile/ProjectileUtil": {"getMobArrow"},
             p+"entity/monster/Monster": {"getProjectile", "performRangedAttack"},
-            p+"entity/Mob": {"getProjectile", "canBeLeashed", "checkAndHandleImportantInteractions", "interact", "dropLeash", "tick", "serverAiStep", "readAdditionalSaveData", "addAdditionalSaveData"},
+            p+"entity/Mob": {"doHurtTarget", "getProjectile", "canBeLeashed", "checkAndHandleImportantInteractions", "interact", "dropLeash", "tick", "serverAiStep", "readAdditionalSaveData", "addAdditionalSaveData"},
             p+"item/LeadItem": {"interactLivingEntity"},
             p+"SimpleContainer": {"addItem", "canAddItem", "addItemToExistingStacks", "moveItemToEmptySlots", "moveItemsBetweenStacks"},
             p+"entity/Leashable": None,
-            p+"entity/LivingEntity": {"getProjectile", "knockback"},
+            p+"entity/LivingEntity": {"getProjectile", "knockback", "collectEquipmentChanges", "detectEquipmentUpdates", "teleportTo"},
             p+"entity/AreaEffectCloud": {"<init>", "tick", "setDuration", "getDuration"},
             p+"level/Explosion": {"<init>", "explode", "makeDamageCalculator", "getSeenPercent"},
             p+"level/ExplosionDamageCalculator": {"shouldDamageEntity", "getEntityDamageAmount", "getKnockbackMultiplier"},
@@ -1148,10 +1153,10 @@ def host_final_pass(server, srg, universal, javap, output, followup=False):
             "net/neoforged/neoforge/common/extensions/IBlockStateExtension": {"canHarvestBlock"},
             "net/neoforged/neoforge/common/extensions/IBlockExtension": {"canHarvestBlock"},
             "net/neoforged/neoforge/common/CommonHooks": {"getProjectile", "doPlayerHarvestCheck", "firePlayerHarvestCheck"},
-            "net/neoforged/neoforge/event/EventHooks": {"doPlayerHarvestCheck", "firePlayerHarvestCheck", "getEntitySizeForge"},
+            "net/neoforged/neoforge/event/EventHooks": {"doPlayerHarvestCheck", "firePlayerHarvestCheck", "getEntitySizeForge", "onEnderTeleport"},
             p+"item/ItemStack": {"mineBlock"},
             p+"entity/player/Player": {"<clinit>", "updatePlayerPose", "getDefaultDimensions", "setForcedPose", "getForcedPose", "getProjectile"},
-            p+"entity/Entity": {"refreshDimensions", "setPose", "tick", "baseTick"},
+            p+"entity/Entity": {"refreshDimensions", "setPose", "tick", "baseTick", "teleportTo"},
             p+"entity/EntityDimensions": {"<init>", "scalable", "fixed", "withEyeHeight"},
         }
     records = {}
