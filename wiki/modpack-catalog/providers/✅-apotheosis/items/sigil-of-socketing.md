@@ -25,3 +25,9 @@ Components.SOCKETS persistente Codec.intRange(0,16) e network VarInt; SOCKETED_G
 - [socket/SocketedGems.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/main/java/dev/shadowsoffire/apotheosis/socket/SocketedGems.java) — blob `86db132aeaa8a1bc0a6916463e211a2b0b62fe25`
 
 [Dossiê de recipes, consumers host, revisões, inventário e reprodução](../EVIDENCE-8.9.0-ITEM-ACTIONS.md). Reuso de evidência estática, sem nova execução física, sem alegação de igualdade de configs/datapacks ou paridade binária. `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY` / `STATIC_TECHNICAL_CATALOG_ONLY` / `NO_MUTATION` / `NOT_VERIFIED` / `NOT_TESTED`. Fail-closed.
+
+## Versão declarada 8.8.0 — contrato estático ativo
+
+AddSocketsRecipe, SocketHelper, ApothSmithingRecipe, SocketedGems invariantes; receita stock idêntica, registro item e ADD_SOCKETS confirmado em Apoth.java 8.8.0. Gate de categoria tem prova própria 8.8.0. Efeitos posteriores seguem gemas/afixos dessa versão.
+
+[Comparação de árvores e checkpoint](../EVIDENCE-8.8.0-8.9.0-ROSTER-RECONCILIATION.md). Fonte `e825cd9dcb9a6fff5e163659812ff32390e343a6`, SHA-1 `1e4837fcaf24fe73dba1082656736d872690b303`. Evidência `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`, histórico 8.9.0 preservado; sem QA física, NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

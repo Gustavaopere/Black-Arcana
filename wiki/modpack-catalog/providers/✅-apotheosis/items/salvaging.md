@@ -36,3 +36,9 @@ ApothRecipeProvider.addAffixSalvaging/addGemSalvaging/addOtherSalvaging; Salvagi
 ## Validação
 
 Fonte pinada, datagen integral dos 28 registros gerados, amostras JSON e integração condicional lida; tabela de caminhos/blobs em [EVIDENCE-8.9.0-GEM-CUTTING-SALVAGING.md](../EVIDENCE-8.9.0-GEM-CUTTING-SALVAGING.md). Variações de receitas agrupadas por ação comum, sem inflar universo com 29 fichas de mesma semântica. QA física não realizada; configuração/data carregados no pack permanecem não verificados.
+
+## Versão declarada 8.8.0 — contrato estático ativo
+
+141/141 receitas geradas iguais, incluindo 28 de salvaging; classes de menu, tile, recipe e ingredientes invariantes. Receita condicional compressed_iron_armor 8.8.0 confirmada blob 5fb83bf516d1617d6aa62a98f6e4fbab87e3b7f2. Registro da mesa e serializer SALVAGING confirmado; condição pneumaticcraft não presumida.
+
+[Comparação de árvores e checkpoint](../EVIDENCE-8.8.0-8.9.0-ROSTER-RECONCILIATION.md). Fonte `e825cd9dcb9a6fff5e163659812ff32390e343a6`, SHA-1 `1e4837fcaf24fe73dba1082656736d872690b303`. Evidência `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`, histórico 8.9.0 preservado; sem QA física, NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

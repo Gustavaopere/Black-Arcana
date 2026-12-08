@@ -17,3 +17,9 @@ Uma unidade de base e uma gema na retirada nativa do resultado, não na prévia.
 
 ## Validação
 [SocketingRecipe](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/main/java/dev/shadowsoffire/apotheosis/socket/SocketingRecipe.java), [SocketHelper](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/main/java/dev/shadowsoffire/apotheosis/socket/SocketHelper.java), [Gem](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/main/java/dev/shadowsoffire/apotheosis/socket/gem/Gem.java), [receita JSON](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/generated/resources/data/apotheosis/recipe/socketing.json). [Dossiê](../EVIDENCE-8.9.0-ITEM-PROGRESSION.md) e [contrato dos eventos/host](../EVIDENCE-8.9.0-ITEM-ACTIONS.md).
+
+## Versão declarada 8.8.0 — contrato estático ativo
+
+SocketingRecipe, SocketHelper, Gem, GemInstance, SocketedGems e eventos invariantes; receita stock igual e serializer SOCKETING confirmado. Gate de categoria 8.8.0 certificado; usar bônus 8.8.0, sem prometer equivalência de efeitos novos 8.9.0.
+
+[Comparação de árvores e checkpoint](../EVIDENCE-8.8.0-8.9.0-ROSTER-RECONCILIATION.md). Fonte `e825cd9dcb9a6fff5e163659812ff32390e343a6`, SHA-1 `1e4837fcaf24fe73dba1082656736d872690b303`. Evidência `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`, histórico 8.9.0 preservado; sem QA física, NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

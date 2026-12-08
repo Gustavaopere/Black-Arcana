@@ -30,3 +30,9 @@ Produtor: ApothRecipeProvider.addPurityUpgrade; cinco JSONs stock no dossiê. Co
 ## Validação
 
 Leitura de fonte pinada e cinco JSONs, tabela de blobs e limites em [EVIDENCE-8.9.0-GEM-CUTTING-SALVAGING.md](../EVIDENCE-8.9.0-GEM-CUTTING-SALVAGING.md). Sem teste físico; não inferir comportamento de datapack customizado ou de 8.8.0 a partir desta ficha.
+
+## Versão declarada 8.8.0 — contrato estático ativo
+
+141/141 receitas geradas iguais (inclui cinco gem_cutting); classes de cutting, Purity, GemItem e UnsocketedGem invariantes na comparação de árvores. Apoth.java 8.8.0 registra GEM_CUTTING, PURITY_UPGRADE e mesa. Fórmula e custos da ficha mantidos; efeitos da gema dependem dos perfis 8.8.0.
+
+[Comparação de árvores e checkpoint](../EVIDENCE-8.8.0-8.9.0-ROSTER-RECONCILIATION.md). Fonte `e825cd9dcb9a6fff5e163659812ff32390e343a6`, SHA-1 `1e4837fcaf24fe73dba1082656736d872690b303`. Evidência `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`, histórico 8.9.0 preservado; sem QA física, NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

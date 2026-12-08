@@ -17,3 +17,9 @@ Um item do slot de entrada; resultado do slot escolhido. Não seleciona entidade
 
 ## Validação
 [Menu](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/main/java/dev/shadowsoffire/apotheosis/affix/reforging/ReforgingMenu.java), [receita](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/main/java/dev/shadowsoffire/apotheosis/affix/reforging/ReforgingRecipe.java), [tile](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/main/java/dev/shadowsoffire/apotheosis/affix/reforging/ReforgingTableTile.java), [LootRule](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/main/java/dev/shadowsoffire/apotheosis/loot/LootRule.java), [recursos stock](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/generated/resources/data/apotheosis/recipe/reforging/). [Dossiê](../EVIDENCE-8.9.0-ITEM-PROGRESSION.md).
+
+## Versão declarada 8.8.0 — contrato estático ativo
+
+ReforgingMenu, ReforgingRecipe, ReforgingTableTile, LootController, LootRule e ApothMiscUtil invariantes; cinco receitas iguais. Diff AffixHelper restrito a Malice; Placebo 9.9.2 EnchantmentUtils blob f9510c23212d7eaf934421a252a40c67932ff393 igual ao 9.9.4. Nome/resultado de sorteio não prometem identidade de versão: pools e NameHelper podem divergir.
+
+[Comparação de árvores e checkpoint](../EVIDENCE-8.8.0-8.9.0-ROSTER-RECONCILIATION.md). Fonte `e825cd9dcb9a6fff5e163659812ff32390e343a6`, SHA-1 `1e4837fcaf24fe73dba1082656736d872690b303`. Evidência `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`, histórico 8.9.0 preservado; sem QA física, NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

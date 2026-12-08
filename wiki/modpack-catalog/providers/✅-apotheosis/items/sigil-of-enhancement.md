@@ -20,3 +20,9 @@ Upgrade: 2 sigils e requisito de nível 225; reroll: 1 sigil e nível 175. Consu
 
 ## Validação
 Fonte pinada: [AugmentingMenu](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/main/java/dev/shadowsoffire/apotheosis/affix/augmenting/AugmentingMenu.java), [AdventureConfig](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/main/java/dev/shadowsoffire/apotheosis/AdventureConfig.java), [LootController](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/main/java/dev/shadowsoffire/apotheosis/loot/LootController.java), [Placebo EnchantmentUtils](https://github.com/Shadows-of-Fire/Placebo/blob/c3646b6bfd8473bdf2318dbdf5a8cdbf24d811b2/src/main/java/dev/shadowsoffire/placebo/util/EnchantmentUtils.java). Blobs, fórmulas e limites no [dossiê](../EVIDENCE-8.9.0-ITEM-PROGRESSION.md).
+
+## Versão declarada 8.8.0 — contrato estático ativo
+
+AugmentingMenu, AdventureConfig, LootController e ItemAffixes invariantes no diff completo; AffixHelper comparado diretamente (50ac0fa→63ccb55): mudanças restritas a Malice e RNG dessa ação, não applyAffix/setAffixes. Placebo 9.9.2 EnchantmentUtils blob f9510c23212d7eaf934421a252a40c67932ff393 idêntico ao 9.9.4. Pools elegíveis são os 8.8.0; custos stock, não config efetiva.
+
+[Comparação de árvores e checkpoint](../EVIDENCE-8.8.0-8.9.0-ROSTER-RECONCILIATION.md). Fonte `e825cd9dcb9a6fff5e163659812ff32390e343a6`, SHA-1 `1e4837fcaf24fe73dba1082656736d872690b303`. Evidência `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`, histórico 8.9.0 preservado; sem QA física, NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

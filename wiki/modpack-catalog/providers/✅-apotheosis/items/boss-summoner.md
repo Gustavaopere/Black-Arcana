@@ -27,3 +27,9 @@ Fronteiras observáveis: useOn, GenContext, InvaderRegistry, createBoss, setTarg
 - [mobs/types/Invader.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/main/java/dev/shadowsoffire/apotheosis/mobs/types/Invader.java) — blob `0ec3e90b6d59db937c62139c388231cecf41ea66`
 
 [Dossiê de recipes, consumers host, revisões, inventário e reprodução](../EVIDENCE-8.9.0-ITEM-ACTIONS.md). Reuso de evidência estática, sem nova execução física, sem alegação de igualdade de configs/datapacks ou paridade binária. `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY` / `STATIC_TECHNICAL_CATALOG_ONLY` / `NO_MUTATION` / `NOT_VERIFIED` / `NOT_TESTED`. Fail-closed.
+
+## Versão declarada 8.8.0 — contrato estático ativo
+
+Registro BOSS_SUMMONER confirmado em Apoth.java 8.8.0; BossSummonerItem e GenContext/InvaderRegistry iguais. Invader.java 8.8.0 blob 6f46c81c3a3fb517702fb5af2f69f34f5abd2f50: initBoss chama rules.cursed() sem guarda de null; se rules ausente no ramo guaranteed, falha antes de marcar boss, setTarget, inserção e shrink do Summoner. Não confundir com Boss Spawner, que já consumiu o bloco. Seleção e equipamentos seguem pools 8.8.0, não os novos registros 8.9.0.
+
+[Comparação de árvores e checkpoint](../EVIDENCE-8.8.0-8.9.0-ROSTER-RECONCILIATION.md). Fonte `e825cd9dcb9a6fff5e163659812ff32390e343a6`, SHA-1 `1e4837fcaf24fe73dba1082656736d872690b303`. Evidência `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`, histórico 8.9.0 preservado; sem QA física, NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

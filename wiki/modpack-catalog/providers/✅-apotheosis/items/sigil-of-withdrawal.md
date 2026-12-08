@@ -25,3 +25,9 @@ Jogador da mesa recebe gems; sem autoria de dano. Sockets e gemas têm component
 - [socket/SocketedGems.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/main/java/dev/shadowsoffire/apotheosis/socket/SocketedGems.java) — blob `86db132aeaa8a1bc0a6916463e211a2b0b62fe25`
 
 [Dossiê de recipes, consumers host, revisões, inventário e reprodução](../EVIDENCE-8.9.0-ITEM-ACTIONS.md). Reuso de evidência estática, sem nova execução física, sem alegação de igualdade de configs/datapacks ou paridade binária. `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY` / `STATIC_TECHNICAL_CATALOG_ONLY` / `NO_MUTATION` / `NOT_VERIFIED` / `NOT_TESTED`. Fail-closed.
+
+## Versão declarada 8.8.0 — contrato estático ativo
+
+WithdrawalRecipe, SocketHelper, GemInstance, SocketedGems e SmithingMenuMixin invariantes; receita widthdrawal idêntica e registros confirmados. Contratos de categoria e gemas 8.8.0 preservam gate/retirada, sem pressupor paridade dos bônus.
+
+[Comparação de árvores e checkpoint](../EVIDENCE-8.8.0-8.9.0-ROSTER-RECONCILIATION.md). Fonte `e825cd9dcb9a6fff5e163659812ff32390e343a6`, SHA-1 `1e4837fcaf24fe73dba1082656736d872690b303`. Evidência `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`, histórico 8.9.0 preservado; sem QA física, NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

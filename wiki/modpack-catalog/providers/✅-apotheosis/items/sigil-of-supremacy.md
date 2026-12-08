@@ -25,3 +25,9 @@ Jogador opera smithing; nenhum owner de ataque novo. SupremacyRecipe.matches/ass
 - [affix/Affix.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/main/java/dev/shadowsoffire/apotheosis/affix/Affix.java) — blob `b0dc35dd2df590eb4516b315990f9ac6ff241922`
 
 [Dossiê de recipes, consumers host, revisões, inventário e reprodução](../EVIDENCE-8.9.0-ITEM-ACTIONS.md). Reuso de evidência estática, sem nova execução física, sem alegação de igualdade de configs/datapacks ou paridade binária. `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY` / `STATIC_TECHNICAL_CATALOG_ONLY` / `NO_MUTATION` / `NOT_VERIFIED` / `NOT_TESTED`. Fail-closed.
+
+## Versão declarada 8.8.0 — contrato estático ativo
+
+SupremacyRecipe e ItemAffixes invariantes; receita stock igual, registro confirmado. Comparação direta AffixHelper 50ac0fa→63ccb55 mostra alterações apenas Malice, não applySupremacy: mínimo 1.5, cap 2, sem reset ou seed Malice.
+
+[Comparação de árvores e checkpoint](../EVIDENCE-8.8.0-8.9.0-ROSTER-RECONCILIATION.md). Fonte `e825cd9dcb9a6fff5e163659812ff32390e343a6`, SHA-1 `1e4837fcaf24fe73dba1082656736d872690b303`. Evidência `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`, histórico 8.9.0 preservado; sem QA física, NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

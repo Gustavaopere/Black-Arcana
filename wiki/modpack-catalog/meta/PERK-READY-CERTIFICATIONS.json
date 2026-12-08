@@ -51584,16 +51584,16 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Ação independente do item stock 8.9.0, fonte release e consumidores fixados; modlist publicada 8.8.0; SHA físico prévio, sem paridade binária nova.",
+      "scope_note": "Contrato estático stock da versão declarada 8.8.0; histórico 8.9.0 em baef61e, não paridade binária.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/boss-summoner.md",
-          "reason": "Item registrado, fonte e revisão release, hash previamente documentado."
+          "reason": "Modlist 8.8.0, SHA-1 oficial, fonte e825cd9 e registros confirmados."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/boss-summoner.md",
@@ -51617,7 +51617,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-ITEM-ACTIONS.md",
-          "reason": "Dossiê de fontes, recursos, blobs e consumidores pinados; limite explícito."
+          "reason": "Registro BOSS_SUMMONER confirmado em Apoth.java 8.8.0; BossSummonerItem e GenContext/InvaderRegistry iguais. Invader.java 8.8.0 blob 6f46c81c3a3fb517702fb5af2f69f34f5abd2f50: initBoss chama rules.cursed() sem guarda de null; se rules ausente no ramo guaranteed, falha antes de marcar boss, setTarget, inserção e shrink do Summoner. Não confundir com Boss Spawner, que já consumiu o bloco. Seleção e equipamentos seguem pools 8.8.0, não os novos registros 8.9.0."
         }
       }
     },
@@ -51748,16 +51748,16 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Ação de inventário/progressão stock 8.9.0; receitas parametrizam o contrato; modlist 8.8.0; sem nova paridade binária.",
+      "scope_note": "Contrato estático stock da versão declarada 8.8.0; histórico 8.9.0 em baef61e, não paridade binária.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/gem-purity-upgrade.md",
-          "reason": "Contrato de gem-purity-upgrade: identity demonstrado por fonte pinada, parâmetros e fronteiras nativas."
+          "reason": "Modlist 8.8.0, SHA-1 oficial, fonte e825cd9 e registros confirmados."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/gem-purity-upgrade.md",
@@ -51781,7 +51781,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-GEM-CUTTING-SALVAGING.md",
-          "reason": "Dossiê pinado com datagen, consumidores, blobs e limites; QA física não realizada."
+          "reason": "141/141 receitas geradas iguais (inclui cinco gem_cutting); classes de cutting, Purity, GemItem e UnsocketedGem invariantes na comparação de árvores. Apoth.java 8.8.0 registra GEM_CUTTING, PURITY_UPGRADE e mesa. Fórmula e custos da ficha mantidos; efeitos da gema dependem dos perfis 8.8.0."
         }
       }
     },
@@ -52117,16 +52117,16 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Ação de inventário/progressão stock 8.9.0; receitas parametrizam o contrato; modlist 8.8.0; sem nova paridade binária.",
+      "scope_note": "Contrato estático stock da versão declarada 8.8.0; histórico 8.9.0 em baef61e, não paridade binária.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/salvaging.md",
-          "reason": "Contrato de salvaging: identity demonstrado por fonte pinada, parâmetros e fronteiras nativas."
+          "reason": "Modlist 8.8.0, SHA-1 oficial, fonte e825cd9 e registros confirmados."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/salvaging.md",
@@ -52150,7 +52150,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-GEM-CUTTING-SALVAGING.md",
-          "reason": "Dossiê pinado com datagen, consumidores, blobs e limites; QA física não realizada."
+          "reason": "141/141 receitas geradas iguais, incluindo 28 de salvaging; classes de menu, tile, recipe e ingredientes invariantes. Receita condicional compressed_iron_armor 8.8.0 confirmada blob 5fb83bf516d1617d6aa62a98f6e4fbab87e3b7f2. Registro da mesa e serializer SALVAGING confirmado; condição pneumaticcraft não presumida."
         }
       }
     },
@@ -52158,16 +52158,16 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Ação independente de progressão stock 8.9.0; fonte/consumidores pinados; modlist publicada 8.8.0; sem nova paridade binária.",
+      "scope_note": "Contrato estático stock da versão declarada 8.8.0; histórico 8.9.0 em baef61e, não paridade binária.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/sigil-of-enhancement.md",
-          "reason": "Item registrado, fonte e revisão release, hash previamente documentado."
+          "reason": "Modlist 8.8.0, SHA-1 oficial, fonte e825cd9 e registros confirmados."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/sigil-of-enhancement.md",
@@ -52191,7 +52191,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-ITEM-PROGRESSION.md",
-          "reason": "Dossiê pinado com blobs, receitas, fórmulas e limites de authority; QA física não realizada."
+          "reason": "AugmentingMenu, AdventureConfig, LootController e ItemAffixes invariantes no diff completo; AffixHelper comparado diretamente (50ac0fa→63ccb55): mudanças restritas a Malice e RNG dessa ação, não applyAffix/setAffixes. Placebo 9.9.2 EnchantmentUtils blob f9510c23212d7eaf934421a252a40c67932ff393 idêntico ao 9.9.4. Pools elegíveis são os 8.8.0; custos stock, não config efetiva."
         }
       }
     },
@@ -52240,16 +52240,16 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Ação independente de progressão stock 8.9.0; fonte/consumidores pinados; modlist publicada 8.8.0; sem nova paridade binária.",
+      "scope_note": "Contrato estático stock da versão declarada 8.8.0; histórico 8.9.0 em baef61e, não paridade binária.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/sigil-of-rebirth.md",
-          "reason": "Item registrado, fonte e revisão release, hash previamente documentado."
+          "reason": "Modlist 8.8.0, SHA-1 oficial, fonte e825cd9 e registros confirmados."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/sigil-of-rebirth.md",
@@ -52273,7 +52273,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-ITEM-PROGRESSION.md",
-          "reason": "Dossiê pinado com blobs, receitas, fórmulas e limites de authority; QA física não realizada."
+          "reason": "ReforgingMenu, ReforgingRecipe, ReforgingTableTile, LootController, LootRule e ApothMiscUtil invariantes; cinco receitas iguais. Diff AffixHelper restrito a Malice; Placebo 9.9.2 EnchantmentUtils blob f9510c23212d7eaf934421a252a40c67932ff393 igual ao 9.9.4. Nome/resultado de sorteio não prometem identidade de versão: pools e NameHelper podem divergir."
         }
       }
     },
@@ -52281,16 +52281,16 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Ação independente do item stock 8.9.0, fonte release e consumidores fixados; modlist publicada 8.8.0; SHA físico prévio, sem paridade binária nova.",
+      "scope_note": "Contrato estático stock da versão declarada 8.8.0; histórico 8.9.0 em baef61e, não paridade binária.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/sigil-of-socketing.md",
-          "reason": "Item registrado, fonte e revisão release, hash previamente documentado."
+          "reason": "Modlist 8.8.0, SHA-1 oficial, fonte e825cd9 e registros confirmados."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/sigil-of-socketing.md",
@@ -52314,7 +52314,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-ITEM-ACTIONS.md",
-          "reason": "Dossiê de fontes, recursos, blobs e consumidores pinados; limite explícito."
+          "reason": "AddSocketsRecipe, SocketHelper, ApothSmithingRecipe, SocketedGems invariantes; receita stock idêntica, registro item e ADD_SOCKETS confirmado em Apoth.java 8.8.0. Gate de categoria tem prova própria 8.8.0. Efeitos posteriores seguem gemas/afixos dessa versão."
         }
       }
     },
@@ -52322,16 +52322,16 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Ação independente do item stock 8.9.0, fonte release e consumidores fixados; modlist publicada 8.8.0; SHA físico prévio, sem paridade binária nova.",
+      "scope_note": "Contrato estático stock da versão declarada 8.8.0; histórico 8.9.0 em baef61e, não paridade binária.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/sigil-of-supremacy.md",
-          "reason": "Item registrado, fonte e revisão release, hash previamente documentado."
+          "reason": "Modlist 8.8.0, SHA-1 oficial, fonte e825cd9 e registros confirmados."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/sigil-of-supremacy.md",
@@ -52355,7 +52355,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-ITEM-ACTIONS.md",
-          "reason": "Dossiê de fontes, recursos, blobs e consumidores pinados; limite explícito."
+          "reason": "SupremacyRecipe e ItemAffixes invariantes; receita stock igual, registro confirmado. Comparação direta AffixHelper 50ac0fa→63ccb55 mostra alterações apenas Malice, não applySupremacy: mínimo 1.5, cap 2, sem reset ou seed Malice."
         }
       }
     },
@@ -52363,16 +52363,16 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Ação independente do item stock 8.9.0, fonte release e consumidores fixados; modlist publicada 8.8.0; SHA físico prévio, sem paridade binária nova.",
+      "scope_note": "Contrato estático stock da versão declarada 8.8.0; histórico 8.9.0 em baef61e, não paridade binária.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/sigil-of-withdrawal.md",
-          "reason": "Item registrado, fonte e revisão release, hash previamente documentado."
+          "reason": "Modlist 8.8.0, SHA-1 oficial, fonte e825cd9 e registros confirmados."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/sigil-of-withdrawal.md",
@@ -52396,7 +52396,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-ITEM-ACTIONS.md",
-          "reason": "Dossiê de fontes, recursos, blobs e consumidores pinados; limite explícito."
+          "reason": "WithdrawalRecipe, SocketHelper, GemInstance, SocketedGems e SmithingMenuMixin invariantes; receita widthdrawal idêntica e registros confirmados. Contratos de categoria e gemas 8.8.0 preservam gate/retirada, sem pressupor paridade dos bônus."
         }
       }
     },
@@ -52445,16 +52445,16 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Ação independente de progressão stock 8.9.0; fonte/consumidores pinados; modlist publicada 8.8.0; sem nova paridade binária.",
+      "scope_note": "Contrato estático stock da versão declarada 8.8.0; histórico 8.9.0 em baef61e, não paridade binária.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/socketing.md",
-          "reason": "Item registrado, fonte e revisão release, hash previamente documentado."
+          "reason": "Modlist 8.8.0, SHA-1 oficial, fonte e825cd9 e registros confirmados."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/socketing.md",
@@ -52478,7 +52478,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-ITEM-PROGRESSION.md",
-          "reason": "Dossiê pinado com blobs, receitas, fórmulas e limites de authority; QA física não realizada."
+          "reason": "SocketingRecipe, SocketHelper, Gem, GemInstance, SocketedGems e eventos invariantes; receita stock igual e serializer SOCKETING confirmado. Gate de categoria 8.8.0 certificado; usar bônus 8.8.0, sem prometer equivalência de efeitos novos 8.9.0."
         }
       }
     },
