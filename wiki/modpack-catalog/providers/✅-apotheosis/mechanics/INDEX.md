@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 10/10.**
+**Fichas catalogadas (somente fichas detectadas): 13/13.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 10/10.**
+**Homologadas para perks (somente fichas detectadas): 13/13.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -22,12 +22,15 @@
 |---|---|---|---|---|---|
 | ✅ | Armor Attribute Caps | [ficha/armor-attribute-caps.md](armor-attribute-caps.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Boss Finalization | [ficha/boss-finalization.md](boss-finalization.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Boss Suffocation Protection | [ficha/boss-suffocation-protection.md](boss-suffocation-protection.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Elite Passenger Cloud Cleanup | [ficha/elite-passenger-cloud-cleanup.md](elite-passenger-cloud-cleanup.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Equipment Health Preservation | [ficha/equipment-health-preservation.md](equipment-health-preservation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Extra Gem Bonus Registry | [ficha/extra-gem-bonus-registry.md](extra-gem-bonus-registry.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gem Case Storage | [ficha/gem-case-storage.md](gem-case-storage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gem Case Upgrade | [ficha/gem-case-upgrade.md](gem-case-upgrade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gem Smashing | [ficha/gem-smashing.md](gem-smashing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Generation Constraint Gates | [ficha/generation-constraint-gates.md](generation-constraint-gates.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Golem Boss Despawn | [ficha/golem-boss-despawn.md](golem-boss-despawn.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Loot Category Resolution | [ficha/loot-category-resolution.md](loot-category-resolution.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Skeleton Crossbow | [ficha/skeleton-crossbow.md](skeleton-crossbow.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
