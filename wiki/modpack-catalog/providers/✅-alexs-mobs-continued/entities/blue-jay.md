@@ -1,0 +1,15 @@
+# Blue Jay
+
+**Estado:** ⚠️ PARTIAL — raiz mecânica observada, contrato N2 ainda não certificado.
+
+## Identidade e versão
+
+Publisher Alex's Mobs Continued 2.1.13, Minecraft 1.21.1, NeoForge, mod ID alexsmobs, SHA-1 `50ddafdf3d12b33331e4eecb4ab514ae451baadd`, SHA-256 `eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8`, 27452738 bytes. AMEntityRegistry.<clinit> Code `a7bee0e33ceb17057ad4a411137d1df89fa6b915719a0dfc0950a5e6d6e695e7`. Registro `alexsmobs:blue_jay`, @1936–1947, bootstrap #307. Classe EntityBlueJay SHA-256 `d9152831f7640c01f236fe4ec27937574f75ebf1a41dd1bc003db3a9753d709f`.
+
+## Comportamento, parâmetros, targeting, custos e estado
+
+**Mecânica:** alerta/highlight de monstros e associação temporária com raccoon. `mobInteract(Player,InteractionHand)InteractionResult` Code e7a435dc42ad983c1280918f90aaa998e2404a83405cb2b322353a20a4c821ca: somente se super não consome ação, stack em BLUE_JAY_TEAMING_FOODS e feedTime<=0 → heal(3), usePlayerItem, limpa RaccoonUUID, stopRiding, setLastFeeder(player), feedTime=1200, SUCCESS. Caso contrário BLUE_JAY_ALERT_FOODS e singTime<=0 → heal(3), singTime=40, usePlayerItem, SUCCESS. tick()V 6bc7eccc910c74758c400a8edeaea53f71783423529e4bc1a331dcd868e2521b @446–475 decrementa feedTime e limpa feeder ao chegar0; @500–584 resolve raccoon, desmonta se alvo próprio vivo; se alvo do raccoon vivo e canAttack, adota-o quando não tem alvo próprio vivo. @584–765 decrementa singTime, som por prevSingTime%15==0, partícula no cliente a cada 5 restantes; @765–812 se prevSingTime<getSingTime e servidor, blueTime=1200, BLUE_VISUAL_FLAG=true, chama highlightMonsters()Z (retorno descartado); blueTime decrementa inclusive no tick de ativação e flag limpa ao zerar. Não afirmar Glowing, raio ou duração dos efeitos sem corpo highlightMonsters. Save/read 8f6b4cbb23a2a08ba5ac8f901a360da8073c5a4f80e9fcc7949fa2128c903975 / 45a15abff7460d941e9bcbed2ca150b07f1b2b37fd5cc5be98dcc6a1eaaa0024 registram Flying, BlueTime, FeederUUID, RaccoonUUID, não feedTime/singTime nesses métodos. Custos observados são usePlayerItem (liquidação host não verificada), sem mana. Falta highlightMonsters, tags, produtores de associação e targeting, factory; boundary: interação, highlight, timers e vínculo.
+
+## Validação e integração
+
+[CI 47965172053](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47965172053) SUCCESS no HEAD `ffed02f00b3e8591e4f05ff3dce6bc245c1ff690`, artifact 16124658983, ZIP SHA-256 `390694f6dc26ec72d6549fba5c66064cac8f74f87c55f197808a5a505f212d05`, interoperability-followup.json SHA-256 `2d0b8112e972260e410324b4ff14d7efa9aaec7386c3edec3d6ed430820728c4`, ambos recalculados. Grupos candidate_gameplay_roots e registry_census; reproduzir `docs/qa/alexsmobs_230_differential.py --interoperability-followup-output` no HEAD citado. Modlist sibling main d1de8f878c48240b12764cde34a7679d51fa5cbc registra #21 2.1.13; sem inspeção física atual. Autoridade permanece do provider, `NO_MUTATION`, hook `NOT_VERIFIED`, QA `NOT_TESTED`. Não adicionar ao ledger N2 antes do fechamento material; objeto amplo, não nova magia estrita.

@@ -978,6 +978,18 @@ def interoperability_followup_pass(old, javap, output):
             "EntitySeaBear": {"bakeAttributes", "registerGoals", "isMobSafe", "tick", "doHurtTarget", "addAdditionalSaveData", "readAdditionalSaveData"},
             "EntitySeaBear$AttackAI": None, "EntitySeaBear$AvoidCircleAI": None,
         },
+        "candidate_gameplay_followup": {
+            "EntityBlueJay": {"highlightMonsters", "onGetItem", "registerGoals", "getRaccoon", "setRaccoonUUID", "setSingTime", "getSingTime"},
+            "EntityCosmaw$AIPickupOwner": None,
+            "EntityCosmaw": {"onBelowWorld", "canTargetItem", "onGetItem", "mobInteract", "causeFallDamage", "checkFallDamage"},
+            "EntityMantisShrimp": {"punch", "aiStep", "mobInteract", "hurt", "bakeAttributes"},
+            "MantisShrimpAIFryRice": None, "MantisShrimpAIBreakBlocks": None,
+            "EntityMungus": {"explode", "initBiomeData", "getChunkBiomes", "setChunkBiomes", "onGetItem", "mobInteract", "aiStep", "hurt", "disableExplosion"},
+            "MessageMungusBiomeChange": None,
+            "EntitySpectre": {"handleLeashAtDistance", "registerGoals", "checkFallDamage", "causeFallDamage"},
+            "EntitySugarGlider": {"clearGrantedSlowFalling", "stopRiding", "mobInteract", "rideTick", "onGetItem"},
+            "EntityTerrapin": {"spinFor", "handleSpin", "copySpinDelta", "collideDirectionAndSound", "mobInteract", "push", "saveToBucketTag", "loadFromBucketTag"},
+        },
         "candidate_gameplay_roots": {
             "EntityBlueJay": {"mobInteract", "tick", "setFeedTime", "getFeedTime", "getLastFeeder", "setLastFeeder", "addAdditionalSaveData", "readAdditionalSaveData"},
             "EntityCosmaw": {"tick", "mobInteract", "positionRider", "registerGoals", "addAdditionalSaveData", "readAdditionalSaveData"},
@@ -993,6 +1005,7 @@ def interoperability_followup_pass(old, javap, output):
     }
     evidence = {group: gap_snapshot(old, "2.1.13", javap, methods, set(), set())
                 for group, methods in groups.items()}
+    evidence["candidate_gameplay_producers"] = gap_snapshot(old, "2.1.13", javap, {}, {"amTickLeash", "spinFor", "setRaccoonUUID", "highlightMonsters"}, {"lastLauncher"})
     evidence["residual_producers"] = gap_snapshot(old, "2.1.13", javap, {}, {"setDanceTime", "onSpawnFromFly"}, {"harassedTime", "BISON_UPGRADE", "VOID_WORM_BEAK"})
     evidence["eagle_control_consumers"] = gap_snapshot(old, "2.1.13", javap, {}, {"directFromPlayer", "shouldHoodedReturn"}, set())
     evidence["spiked_shell_consumers"] = gap_snapshot(old, "2.1.13", javap, {}, set(), {"SPIKED_TURTLE_SHELL"})
