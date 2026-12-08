@@ -37791,17 +37791,17 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
       "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Perfil stock 8.9.0; fonte oficial, identidade física anterior, comparação diferencial e AE 1.6.4. Sem paridade binária ou configuração instalada.",
+      "scope_note": "Contrato estático stock 8.8.0; identidade e parâmetros individuais, ciclo WorldTier/registry e consumidores AA 2.10.1/AE 1.6.2 demonstrados por fontes específicas e comparação de blobs. Certificado 8.9.0 preservado em baef61e45ac83de5efe0289244a148b29e91f49a. Não afirma paridade binária, datapack efetivo ou QA.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/world-tiers/pinnacle.md",
-          "reason": "Enum, identidade stock, versão e proveniência física anterior delimitada."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Versão 8.8.0, hash histórico, fonte pinada e tabela de blobs stock invariantes; ID individual na ficha."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/world-tiers/pinnacle.md",
@@ -37824,8 +37824,8 @@
           "reason": "Pontos observáveis, fronteiras e política NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/WORLD-TIERS-8.9.0.md",
-          "reason": "Comparação oficial de blobs/diffs, consumidor Eterna e dependências com proveniência."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Cadeia causal histórica e comparação dos recursos, registro, lifecycle, atributos, reduções e consumidor Max Eterna da versão declarada."
         }
       }
     },
@@ -53233,17 +53233,17 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
       "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "scope_note": "Contrato estático stock 8.8.0; identidade e parâmetros individuais, ciclo WorldTier/registry e consumidores AA 2.10.1/AE 1.6.2 demonstrados por fontes específicas e comparação de blobs. Certificado 8.9.0 preservado em baef61e45ac83de5efe0289244a148b29e91f49a. Não afirma paridade binária, datapack efetivo ou QA.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/ascent-armor-pierce.md",
-          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Versão 8.8.0, hash histórico, fonte pinada e tabela de blobs stock invariantes; ID individual na ficha."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/ascent-armor-pierce.md",
@@ -53267,7 +53267,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
-          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+          "reason": "Cadeia causal histórica e comparação dos recursos, registro, lifecycle, atributos, reduções e consumidor Max Eterna da versão declarada."
         }
       }
     },
@@ -53275,17 +53275,17 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
       "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "scope_note": "Contrato estático stock 8.8.0; identidade e parâmetros individuais, ciclo WorldTier/registry e consumidores AA 2.10.1/AE 1.6.2 demonstrados por fontes específicas e comparação de blobs. Certificado 8.9.0 preservado em baef61e45ac83de5efe0289244a148b29e91f49a. Não afirma paridade binária, datapack efetivo ou QA.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/ascent-armor.md",
-          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Versão 8.8.0, hash histórico, fonte pinada e tabela de blobs stock invariantes; ID individual na ficha."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/ascent-armor.md",
@@ -53309,7 +53309,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
-          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+          "reason": "Cadeia causal histórica e comparação dos recursos, registro, lifecycle, atributos, reduções e consumidor Max Eterna da versão declarada."
         }
       }
     },
@@ -53317,17 +53317,17 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
       "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "scope_note": "Contrato estático stock 8.8.0; identidade e parâmetros individuais, ciclo WorldTier/registry e consumidores AA 2.10.1/AE 1.6.2 demonstrados por fontes específicas e comparação de blobs. Certificado 8.9.0 preservado em baef61e45ac83de5efe0289244a148b29e91f49a. Não afirma paridade binária, datapack efetivo ou QA.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/ascent-experience.md",
-          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Versão 8.8.0, hash histórico, fonte pinada e tabela de blobs stock invariantes; ID individual na ficha."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/ascent-experience.md",
@@ -53351,7 +53351,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
-          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+          "reason": "Cadeia causal histórica e comparação dos recursos, registro, lifecycle, atributos, reduções e consumidor Max Eterna da versão declarada."
         }
       }
     },
@@ -53359,17 +53359,17 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
       "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "scope_note": "Contrato estático stock 8.8.0; identidade e parâmetros individuais, ciclo WorldTier/registry e consumidores AA 2.10.1/AE 1.6.2 demonstrados por fontes específicas e comparação de blobs. Certificado 8.9.0 preservado em baef61e45ac83de5efe0289244a148b29e91f49a. Não afirma paridade binária, datapack efetivo ou QA.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/ascent-luck.md",
-          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Versão 8.8.0, hash histórico, fonte pinada e tabela de blobs stock invariantes; ID individual na ficha."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/ascent-luck.md",
@@ -53393,7 +53393,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
-          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+          "reason": "Cadeia causal histórica e comparação dos recursos, registro, lifecycle, atributos, reduções e consumidor Max Eterna da versão declarada."
         }
       }
     },
@@ -53401,17 +53401,17 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
       "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "scope_note": "Contrato estático stock 8.8.0; identidade e parâmetros individuais, ciclo WorldTier/registry e consumidores AA 2.10.1/AE 1.6.2 demonstrados por fontes específicas e comparação de blobs. Certificado 8.9.0 preservado em baef61e45ac83de5efe0289244a148b29e91f49a. Não afirma paridade binária, datapack efetivo ou QA.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/ascent-max-eterna.md",
-          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Versão 8.8.0, hash histórico, fonte pinada e tabela de blobs stock invariantes; ID individual na ficha."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/ascent-max-eterna.md",
@@ -53435,7 +53435,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
-          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+          "reason": "Cadeia causal histórica e comparação dos recursos, registro, lifecycle, atributos, reduções e consumidor Max Eterna da versão declarada."
         }
       }
     },
@@ -53443,17 +53443,17 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
       "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "scope_note": "Contrato estático stock 8.8.0; identidade e parâmetros individuais, ciclo WorldTier/registry e consumidores AA 2.10.1/AE 1.6.2 demonstrados por fontes específicas e comparação de blobs. Certificado 8.9.0 preservado em baef61e45ac83de5efe0289244a148b29e91f49a. Não afirma paridade binária, datapack efetivo ou QA.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/frontier-armor.md",
-          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Versão 8.8.0, hash histórico, fonte pinada e tabela de blobs stock invariantes; ID individual na ficha."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/frontier-armor.md",
@@ -53477,7 +53477,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
-          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+          "reason": "Cadeia causal histórica e comparação dos recursos, registro, lifecycle, atributos, reduções e consumidor Max Eterna da versão declarada."
         }
       }
     },
@@ -53485,17 +53485,17 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
       "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "scope_note": "Contrato estático stock 8.8.0; identidade e parâmetros individuais, ciclo WorldTier/registry e consumidores AA 2.10.1/AE 1.6.2 demonstrados por fontes específicas e comparação de blobs. Certificado 8.9.0 preservado em baef61e45ac83de5efe0289244a148b29e91f49a. Não afirma paridade binária, datapack efetivo ou QA.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/frontier-experience.md",
-          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Versão 8.8.0, hash histórico, fonte pinada e tabela de blobs stock invariantes; ID individual na ficha."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/frontier-experience.md",
@@ -53519,7 +53519,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
-          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+          "reason": "Cadeia causal histórica e comparação dos recursos, registro, lifecycle, atributos, reduções e consumidor Max Eterna da versão declarada."
         }
       }
     },
@@ -53527,17 +53527,17 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
       "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "scope_note": "Contrato estático stock 8.8.0; identidade e parâmetros individuais, ciclo WorldTier/registry e consumidores AA 2.10.1/AE 1.6.2 demonstrados por fontes específicas e comparação de blobs. Certificado 8.9.0 preservado em baef61e45ac83de5efe0289244a148b29e91f49a. Não afirma paridade binária, datapack efetivo ou QA.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/frontier-luck.md",
-          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Versão 8.8.0, hash histórico, fonte pinada e tabela de blobs stock invariantes; ID individual na ficha."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/frontier-luck.md",
@@ -53561,7 +53561,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
-          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+          "reason": "Cadeia causal histórica e comparação dos recursos, registro, lifecycle, atributos, reduções e consumidor Max Eterna da versão declarada."
         }
       }
     },
@@ -53569,17 +53569,17 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
       "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "scope_note": "Contrato estático stock 8.8.0; identidade e parâmetros individuais, ciclo WorldTier/registry e consumidores AA 2.10.1/AE 1.6.2 demonstrados por fontes específicas e comparação de blobs. Certificado 8.9.0 preservado em baef61e45ac83de5efe0289244a148b29e91f49a. Não afirma paridade binária, datapack efetivo ou QA.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/frontier-max-eterna.md",
-          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Versão 8.8.0, hash histórico, fonte pinada e tabela de blobs stock invariantes; ID individual na ficha."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/frontier-max-eterna.md",
@@ -53603,7 +53603,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
-          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+          "reason": "Cadeia causal histórica e comparação dos recursos, registro, lifecycle, atributos, reduções e consumidor Max Eterna da versão declarada."
         }
       }
     },
@@ -53611,17 +53611,17 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
       "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "scope_note": "Contrato estático stock 8.8.0; identidade e parâmetros individuais, ciclo WorldTier/registry e consumidores AA 2.10.1/AE 1.6.2 demonstrados por fontes específicas e comparação de blobs. Certificado 8.9.0 preservado em baef61e45ac83de5efe0289244a148b29e91f49a. Não afirma paridade binária, datapack efetivo ou QA.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/haven-max-eterna.md",
-          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Versão 8.8.0, hash histórico, fonte pinada e tabela de blobs stock invariantes; ID individual na ficha."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/haven-max-eterna.md",
@@ -53645,7 +53645,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
-          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+          "reason": "Cadeia causal histórica e comparação dos recursos, registro, lifecycle, atributos, reduções e consumidor Max Eterna da versão declarada."
         }
       }
     },
@@ -53653,17 +53653,17 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
       "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "scope_note": "Contrato estático stock 8.8.0; identidade e parâmetros individuais, ciclo WorldTier/registry e consumidores AA 2.10.1/AE 1.6.2 demonstrados por fontes específicas e comparação de blobs. Certificado 8.9.0 preservado em baef61e45ac83de5efe0289244a148b29e91f49a. Não afirma paridade binária, datapack efetivo ou QA.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-armor-pierce.md",
-          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Versão 8.8.0, hash histórico, fonte pinada e tabela de blobs stock invariantes; ID individual na ficha."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-armor-pierce.md",
@@ -53687,7 +53687,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
-          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+          "reason": "Cadeia causal histórica e comparação dos recursos, registro, lifecycle, atributos, reduções e consumidor Max Eterna da versão declarada."
         }
       }
     },
@@ -53695,17 +53695,17 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
       "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "scope_note": "Contrato estático stock 8.8.0; identidade e parâmetros individuais, ciclo WorldTier/registry e consumidores AA 2.10.1/AE 1.6.2 demonstrados por fontes específicas e comparação de blobs. Certificado 8.9.0 preservado em baef61e45ac83de5efe0289244a148b29e91f49a. Não afirma paridade binária, datapack efetivo ou QA.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-armor-toughness.md",
-          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Versão 8.8.0, hash histórico, fonte pinada e tabela de blobs stock invariantes; ID individual na ficha."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-armor-toughness.md",
@@ -53729,7 +53729,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
-          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+          "reason": "Cadeia causal histórica e comparação dos recursos, registro, lifecycle, atributos, reduções e consumidor Max Eterna da versão declarada."
         }
       }
     },
@@ -53737,17 +53737,17 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
       "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "scope_note": "Contrato estático stock 8.8.0; identidade e parâmetros individuais, ciclo WorldTier/registry e consumidores AA 2.10.1/AE 1.6.2 demonstrados por fontes específicas e comparação de blobs. Certificado 8.9.0 preservado em baef61e45ac83de5efe0289244a148b29e91f49a. Não afirma paridade binária, datapack efetivo ou QA.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-armor.md",
-          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Versão 8.8.0, hash histórico, fonte pinada e tabela de blobs stock invariantes; ID individual na ficha."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-armor.md",
@@ -53771,7 +53771,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
-          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+          "reason": "Cadeia causal histórica e comparação dos recursos, registro, lifecycle, atributos, reduções e consumidor Max Eterna da versão declarada."
         }
       }
     },
@@ -53779,17 +53779,17 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
       "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "scope_note": "Contrato estático stock 8.8.0; identidade e parâmetros individuais, ciclo WorldTier/registry e consumidores AA 2.10.1/AE 1.6.2 demonstrados por fontes específicas e comparação de blobs. Certificado 8.9.0 preservado em baef61e45ac83de5efe0289244a148b29e91f49a. Não afirma paridade binária, datapack efetivo ou QA.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-experience.md",
-          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Versão 8.8.0, hash histórico, fonte pinada e tabela de blobs stock invariantes; ID individual na ficha."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-experience.md",
@@ -53813,7 +53813,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
-          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+          "reason": "Cadeia causal histórica e comparação dos recursos, registro, lifecycle, atributos, reduções e consumidor Max Eterna da versão declarada."
         }
       }
     },
@@ -53821,17 +53821,17 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
       "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "scope_note": "Contrato estático stock 8.8.0; identidade e parâmetros individuais, ciclo WorldTier/registry e consumidores AA 2.10.1/AE 1.6.2 demonstrados por fontes específicas e comparação de blobs. Certificado 8.9.0 preservado em baef61e45ac83de5efe0289244a148b29e91f49a. Não afirma paridade binária, datapack efetivo ou QA.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-luck.md",
-          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Versão 8.8.0, hash histórico, fonte pinada e tabela de blobs stock invariantes; ID individual na ficha."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-luck.md",
@@ -53855,7 +53855,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
-          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+          "reason": "Cadeia causal histórica e comparação dos recursos, registro, lifecycle, atributos, reduções e consumidor Max Eterna da versão declarada."
         }
       }
     },
@@ -53863,17 +53863,17 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
       "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "scope_note": "Contrato estático stock 8.8.0; identidade e parâmetros individuais, ciclo WorldTier/registry e consumidores AA 2.10.1/AE 1.6.2 demonstrados por fontes específicas e comparação de blobs. Certificado 8.9.0 preservado em baef61e45ac83de5efe0289244a148b29e91f49a. Não afirma paridade binária, datapack efetivo ou QA.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-magic-reduction.md",
-          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Versão 8.8.0, hash histórico, fonte pinada e tabela de blobs stock invariantes; ID individual na ficha."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-magic-reduction.md",
@@ -53897,7 +53897,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
-          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+          "reason": "Cadeia causal histórica e comparação dos recursos, registro, lifecycle, atributos, reduções e consumidor Max Eterna da versão declarada."
         }
       }
     },
@@ -53905,17 +53905,17 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
       "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "scope_note": "Contrato estático stock 8.8.0; identidade e parâmetros individuais, ciclo WorldTier/registry e consumidores AA 2.10.1/AE 1.6.2 demonstrados por fontes específicas e comparação de blobs. Certificado 8.9.0 preservado em baef61e45ac83de5efe0289244a148b29e91f49a. Não afirma paridade binária, datapack efetivo ou QA.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-physical-reduction.md",
-          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Versão 8.8.0, hash histórico, fonte pinada e tabela de blobs stock invariantes; ID individual na ficha."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-physical-reduction.md",
@@ -53939,7 +53939,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
-          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+          "reason": "Cadeia causal histórica e comparação dos recursos, registro, lifecycle, atributos, reduções e consumidor Max Eterna da versão declarada."
         }
       }
     },
@@ -53947,17 +53947,17 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
       "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "scope_note": "Contrato estático stock 8.8.0; identidade e parâmetros individuais, ciclo WorldTier/registry e consumidores AA 2.10.1/AE 1.6.2 demonstrados por fontes específicas e comparação de blobs. Certificado 8.9.0 preservado em baef61e45ac83de5efe0289244a148b29e91f49a. Não afirma paridade binária, datapack efetivo ou QA.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-prot-pierce.md",
-          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Versão 8.8.0, hash histórico, fonte pinada e tabela de blobs stock invariantes; ID individual na ficha."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/pinnacle-prot-pierce.md",
@@ -53981,7 +53981,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
-          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+          "reason": "Cadeia causal histórica e comparação dos recursos, registro, lifecycle, atributos, reduções e consumidor Max Eterna da versão declarada."
         }
       }
     },
@@ -53989,17 +53989,17 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
       "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "scope_note": "Contrato estático stock 8.8.0; identidade e parâmetros individuais, ciclo WorldTier/registry e consumidores AA 2.10.1/AE 1.6.2 demonstrados por fontes específicas e comparação de blobs. Certificado 8.9.0 preservado em baef61e45ac83de5efe0289244a148b29e91f49a. Não afirma paridade binária, datapack efetivo ou QA.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-armor-pierce.md",
-          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Versão 8.8.0, hash histórico, fonte pinada e tabela de blobs stock invariantes; ID individual na ficha."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-armor-pierce.md",
@@ -54023,7 +54023,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
-          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+          "reason": "Cadeia causal histórica e comparação dos recursos, registro, lifecycle, atributos, reduções e consumidor Max Eterna da versão declarada."
         }
       }
     },
@@ -54031,17 +54031,17 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
       "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "scope_note": "Contrato estático stock 8.8.0; identidade e parâmetros individuais, ciclo WorldTier/registry e consumidores AA 2.10.1/AE 1.6.2 demonstrados por fontes específicas e comparação de blobs. Certificado 8.9.0 preservado em baef61e45ac83de5efe0289244a148b29e91f49a. Não afirma paridade binária, datapack efetivo ou QA.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-armor-toughness.md",
-          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Versão 8.8.0, hash histórico, fonte pinada e tabela de blobs stock invariantes; ID individual na ficha."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-armor-toughness.md",
@@ -54065,7 +54065,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
-          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+          "reason": "Cadeia causal histórica e comparação dos recursos, registro, lifecycle, atributos, reduções e consumidor Max Eterna da versão declarada."
         }
       }
     },
@@ -54073,17 +54073,17 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
       "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "scope_note": "Contrato estático stock 8.8.0; identidade e parâmetros individuais, ciclo WorldTier/registry e consumidores AA 2.10.1/AE 1.6.2 demonstrados por fontes específicas e comparação de blobs. Certificado 8.9.0 preservado em baef61e45ac83de5efe0289244a148b29e91f49a. Não afirma paridade binária, datapack efetivo ou QA.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-armor.md",
-          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Versão 8.8.0, hash histórico, fonte pinada e tabela de blobs stock invariantes; ID individual na ficha."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-armor.md",
@@ -54107,7 +54107,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
-          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+          "reason": "Cadeia causal histórica e comparação dos recursos, registro, lifecycle, atributos, reduções e consumidor Max Eterna da versão declarada."
         }
       }
     },
@@ -54115,17 +54115,17 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
       "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "scope_note": "Contrato estático stock 8.8.0; identidade e parâmetros individuais, ciclo WorldTier/registry e consumidores AA 2.10.1/AE 1.6.2 demonstrados por fontes específicas e comparação de blobs. Certificado 8.9.0 preservado em baef61e45ac83de5efe0289244a148b29e91f49a. Não afirma paridade binária, datapack efetivo ou QA.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-experience.md",
-          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Versão 8.8.0, hash histórico, fonte pinada e tabela de blobs stock invariantes; ID individual na ficha."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-experience.md",
@@ -54149,7 +54149,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
-          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+          "reason": "Cadeia causal histórica e comparação dos recursos, registro, lifecycle, atributos, reduções e consumidor Max Eterna da versão declarada."
         }
       }
     },
@@ -54157,17 +54157,17 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
       "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "scope_note": "Contrato estático stock 8.8.0; identidade e parâmetros individuais, ciclo WorldTier/registry e consumidores AA 2.10.1/AE 1.6.2 demonstrados por fontes específicas e comparação de blobs. Certificado 8.9.0 preservado em baef61e45ac83de5efe0289244a148b29e91f49a. Não afirma paridade binária, datapack efetivo ou QA.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-luck.md",
-          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Versão 8.8.0, hash histórico, fonte pinada e tabela de blobs stock invariantes; ID individual na ficha."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-luck.md",
@@ -54191,7 +54191,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
-          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+          "reason": "Cadeia causal histórica e comparação dos recursos, registro, lifecycle, atributos, reduções e consumidor Max Eterna da versão declarada."
         }
       }
     },
@@ -54199,17 +54199,17 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
       "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "scope_note": "Contrato estático stock 8.8.0; identidade e parâmetros individuais, ciclo WorldTier/registry e consumidores AA 2.10.1/AE 1.6.2 demonstrados por fontes específicas e comparação de blobs. Certificado 8.9.0 preservado em baef61e45ac83de5efe0289244a148b29e91f49a. Não afirma paridade binária, datapack efetivo ou QA.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-magic-reduction.md",
-          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Versão 8.8.0, hash histórico, fonte pinada e tabela de blobs stock invariantes; ID individual na ficha."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-magic-reduction.md",
@@ -54233,7 +54233,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
-          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+          "reason": "Cadeia causal histórica e comparação dos recursos, registro, lifecycle, atributos, reduções e consumidor Max Eterna da versão declarada."
         }
       }
     },
@@ -54241,17 +54241,17 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
       "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "scope_note": "Contrato estático stock 8.8.0; identidade e parâmetros individuais, ciclo WorldTier/registry e consumidores AA 2.10.1/AE 1.6.2 demonstrados por fontes específicas e comparação de blobs. Certificado 8.9.0 preservado em baef61e45ac83de5efe0289244a148b29e91f49a. Não afirma paridade binária, datapack efetivo ou QA.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-max-eterna.md",
-          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Versão 8.8.0, hash histórico, fonte pinada e tabela de blobs stock invariantes; ID individual na ficha."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-max-eterna.md",
@@ -54275,7 +54275,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
-          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+          "reason": "Cadeia causal histórica e comparação dos recursos, registro, lifecycle, atributos, reduções e consumidor Max Eterna da versão declarada."
         }
       }
     },
@@ -54283,17 +54283,17 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
       "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "scope_note": "Contrato estático stock 8.8.0; identidade e parâmetros individuais, ciclo WorldTier/registry e consumidores AA 2.10.1/AE 1.6.2 demonstrados por fontes específicas e comparação de blobs. Certificado 8.9.0 preservado em baef61e45ac83de5efe0289244a148b29e91f49a. Não afirma paridade binária, datapack efetivo ou QA.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-physical-reduction.md",
-          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Versão 8.8.0, hash histórico, fonte pinada e tabela de blobs stock invariantes; ID individual na ficha."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-physical-reduction.md",
@@ -54317,7 +54317,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
-          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+          "reason": "Cadeia causal histórica e comparação dos recursos, registro, lifecycle, atributos, reduções e consumidor Max Eterna da versão declarada."
         }
       }
     },
@@ -54325,17 +54325,17 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
       "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Ajuste stock independente do registry tier_augments 8.9.0, individualizado a partir da prova diferencial existente; sem nova equivalência binária.",
+      "scope_note": "Contrato estático stock 8.8.0; identidade e parâmetros individuais, ciclo WorldTier/registry e consumidores AA 2.10.1/AE 1.6.2 demonstrados por fontes específicas e comparação de blobs. Certificado 8.9.0 preservado em baef61e45ac83de5efe0289244a148b29e91f49a. Não afirma paridade binária, datapack efetivo ou QA.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-prot-pierce.md",
-          "reason": "Recurso individual e blob igual nas fontes 8.8/8.9."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Versão 8.8.0, hash histórico, fonte pinada e tabela de blobs stock invariantes; ID individual na ficha."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/tier-augments/summit-prot-pierce.md",
@@ -54359,7 +54359,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
-          "reason": "Prova diferencial reutilizada e tabela de rastreabilidade."
+          "reason": "Cadeia causal histórica e comparação dos recursos, registro, lifecycle, atributos, reduções e consumidor Max Eterna da versão declarada."
         }
       }
     },
@@ -54367,17 +54367,17 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
       "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Perfil stock 8.9.0; fonte oficial, identidade física anterior, comparação diferencial e AE 1.6.4. Sem paridade binária ou configuração instalada.",
+      "scope_note": "Contrato estático stock 8.8.0; identidade e parâmetros individuais, ciclo WorldTier/registry e consumidores AA 2.10.1/AE 1.6.2 demonstrados por fontes específicas e comparação de blobs. Certificado 8.9.0 preservado em baef61e45ac83de5efe0289244a148b29e91f49a. Não afirma paridade binária, datapack efetivo ou QA.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/world-tiers/ascent.md",
-          "reason": "Enum, identidade stock, versão e proveniência física anterior delimitada."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Versão 8.8.0, hash histórico, fonte pinada e tabela de blobs stock invariantes; ID individual na ficha."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/world-tiers/ascent.md",
@@ -54400,8 +54400,8 @@
           "reason": "Pontos observáveis, fronteiras e política NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/WORLD-TIERS-8.9.0.md",
-          "reason": "Comparação oficial de blobs/diffs, consumidor Eterna e dependências com proveniência."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Cadeia causal histórica e comparação dos recursos, registro, lifecycle, atributos, reduções e consumidor Max Eterna da versão declarada."
         }
       }
     },
@@ -54409,17 +54409,17 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
       "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Perfil stock 8.9.0; fonte oficial, identidade física anterior, comparação diferencial e AE 1.6.4. Sem paridade binária ou configuração instalada.",
+      "scope_note": "Contrato estático stock 8.8.0; identidade e parâmetros individuais, ciclo WorldTier/registry e consumidores AA 2.10.1/AE 1.6.2 demonstrados por fontes específicas e comparação de blobs. Certificado 8.9.0 preservado em baef61e45ac83de5efe0289244a148b29e91f49a. Não afirma paridade binária, datapack efetivo ou QA.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/world-tiers/frontier.md",
-          "reason": "Enum, identidade stock, versão e proveniência física anterior delimitada."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Versão 8.8.0, hash histórico, fonte pinada e tabela de blobs stock invariantes; ID individual na ficha."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/world-tiers/frontier.md",
@@ -54442,8 +54442,8 @@
           "reason": "Pontos observáveis, fronteiras e política NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/WORLD-TIERS-8.9.0.md",
-          "reason": "Comparação oficial de blobs/diffs, consumidor Eterna e dependências com proveniência."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Cadeia causal histórica e comparação dos recursos, registro, lifecycle, atributos, reduções e consumidor Max Eterna da versão declarada."
         }
       }
     },
@@ -54451,17 +54451,17 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
       "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Perfil stock 8.9.0; fonte oficial, identidade física anterior, comparação diferencial e AE 1.6.4. Sem paridade binária ou configuração instalada.",
+      "scope_note": "Contrato estático stock 8.8.0; identidade e parâmetros individuais, ciclo WorldTier/registry e consumidores AA 2.10.1/AE 1.6.2 demonstrados por fontes específicas e comparação de blobs. Certificado 8.9.0 preservado em baef61e45ac83de5efe0289244a148b29e91f49a. Não afirma paridade binária, datapack efetivo ou QA.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/world-tiers/haven.md",
-          "reason": "Enum, identidade stock, versão e proveniência física anterior delimitada."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Versão 8.8.0, hash histórico, fonte pinada e tabela de blobs stock invariantes; ID individual na ficha."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/world-tiers/haven.md",
@@ -54484,8 +54484,8 @@
           "reason": "Pontos observáveis, fronteiras e política NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/WORLD-TIERS-8.9.0.md",
-          "reason": "Comparação oficial de blobs/diffs, consumidor Eterna e dependências com proveniência."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Cadeia causal histórica e comparação dos recursos, registro, lifecycle, atributos, reduções e consumidor Max Eterna da versão declarada."
         }
       }
     },
@@ -54493,17 +54493,17 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
       "artifact_sha256": "23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Perfil stock 8.9.0; fonte oficial, identidade física anterior, comparação diferencial e AE 1.6.4. Sem paridade binária ou configuração instalada.",
+      "scope_note": "Contrato estático stock 8.8.0; identidade e parâmetros individuais, ciclo WorldTier/registry e consumidores AA 2.10.1/AE 1.6.2 demonstrados por fontes específicas e comparação de blobs. Certificado 8.9.0 preservado em baef61e45ac83de5efe0289244a148b29e91f49a. Não afirma paridade binária, datapack efetivo ou QA.",
       "evidence": {
         "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/world-tiers/summit.md",
-          "reason": "Enum, identidade stock, versão e proveniência física anterior delimitada."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Versão 8.8.0, hash histórico, fonte pinada e tabela de blobs stock invariantes; ID individual na ficha."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/world-tiers/summit.md",
@@ -54526,8 +54526,8 @@
           "reason": "Pontos observáveis, fronteiras e política NO_MUTATION."
         },
         "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-apotheosis/WORLD-TIERS-8.9.0.md",
-          "reason": "Comparação oficial de blobs/diffs, consumidor Eterna e dependências com proveniência."
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md",
+          "reason": "Cadeia causal histórica e comparação dos recursos, registro, lifecycle, atributos, reduções e consumidor Max Eterna da versão declarada."
         }
       }
     },
