@@ -20,3 +20,7 @@ Item legado distinto do ritual de altar homônimo, quando existente. Herda `net/
 - `AbstractRuneItem.useOn(Lnet/minecraft/world/item/context/UseOnContext;)Lnet/minecraft/world/InteractionResult;` corpo SHA-256 `03eda6248758c20d41fbe2b347ec6095137219dfcdfd3b0d3dded9b1f6a297df`.
 - `AbstractRuneItem.triggerShardAdvancement(Lnet/minecraft/server/level/ServerPlayer;)V` corpo SHA-256 `e8b9607db76017a8facffb1d60489f53ff01f8432a3145218383e832b1f77b16`; classe SHA-256 `a247755448ed2a54950c782c8c61a6f5dec4d629b50f762c22f20fb5fb354014`.
 - [Replay SHA-exato aprovado](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47916229905/job/146966757200), linhas ALSHANEX_51_NEXT, classe, método, offsets e hashes acima. [Guia do desenvolvedor](https://wiki.pixeldreamstudios.net/mods/alshanex-familiars/items) corrobora o uso legado; não substitui prova do JAR. Boundary observável: custo, seleção de tipo e chamada addFreshEntity; não duplicar spawn ou premiar Mastery pelo retorno SUCCESS. `NO_MUTATION`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `perk_certification=NOT_CERTIFIED`.
+
+## Atributos-base do tipo invocado
+
+[Builder registrado, valores explícitos e hash 5.1](../PUBLISHER-5.1-INVENTORY.md#reconciliação-de-registros-e-atributos--replay-47967685831), replay publisher 47967685831. Não confundir atributos-base com valores persistidos ou modificados pelo roster.

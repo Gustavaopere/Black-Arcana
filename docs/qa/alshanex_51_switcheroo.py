@@ -293,6 +293,9 @@ def next_contract_discovery(args):
         'block/entity/ArchmageStatueEntity', 'block/entity/ClericStatueEntity',
         'block/entity/DruidStatueEntity', 'block/entity/HunterStatueEntity', 'block/entity/FamiliarStatueEntity',
         'block/SculptureBlock', 'block/SculptureFillerBlock', 'block/entity/SculptureBlockEntity',
+        'util/sculpture/SculpturePlacement', 'util/sculpture/SculptureSizing', 'util/sculpture/SculptureZone',
+        'mixin/ScareCreeperMixin', 'mixin/ScareEndermanMixin', 'mixin/ScareVexMixin',
+        'mixin/ScareWitchMixin', 'mixin/CleanseSpellMixin', 'mixin/FrozenLivingEntityMixin', 'Config',
         'entity/SculptorFamiliar', 'block/SculptureStationBlock', 'block/entity/SculptureStationBlockEntity',
         'network/ServerboundSculptPacket', 'network/ServerboundSculptureAssignPacket',
         'network/ServerboundSculptureShowPhotoPacket',
@@ -377,7 +380,7 @@ def next_contract_discovery(args):
                 reader = ClassReader(raw)
                 require(reader.name == owner, 'contract discovery owner mismatch')
                 bodies = disassemble(args.javap, jar, owner)
-                if (label == 'provider' and rel in {'event/ServerEvents', 'event/TunesCompatEvents', 'AlshanexFamiliarsMod'}) or (label == 'host' and (is_host_effect or rel in {'player/ServerPlayerEvents', 'effect/MagicMobEffect'})):
+                if (label == 'provider' and (rel.startswith('mixin/') or rel in {'event/ServerEvents', 'event/TunesCompatEvents', 'AlshanexFamiliarsMod', 'util/sculpture/SculptureZone'})) or (label == 'host' and (is_host_effect or rel in {'player/ServerPlayerEvents', 'effect/MagicMobEffect'})):
                     metadata = class_metadata(raw)
                     print('ALSHANEX_51_EVENT_METADATA ' + json.dumps({
                         'owner': owner, 'class_sha256': hashlib.sha256(raw).hexdigest(),
@@ -438,6 +441,11 @@ def next_contract_discovery(args):
                         'owner': owner, 'superclass': reader.parent, 'class_sha256': hashlib.sha256(raw).hexdigest(),
                         'method': name, 'descriptor': m['descriptor'], 'code_sha256': m.get('code_sha256'),
                         'anchors': anchors, 'bindings': bindings}, ensure_ascii=True, separators=(',', ':')))
+            if label == 'provider':
+                for path in paths:
+                    if path.endswith('.mixins.json') or path.endswith('neoforge.mods.toml'):
+                        raw = archive.read(path)
+                        print('ALSHANEX_51_CONFIG ' + json.dumps({'path': path, 'sha256': hashlib.sha256(raw).hexdigest(), 'text': raw.decode('utf-8')}, ensure_ascii=True, separators=(',', ':')))
             # Search exact symbols throughout each pinned archive, including classes
             # outside the selected disassembly scope. Presence is not proof of a call.
             for path in paths:
