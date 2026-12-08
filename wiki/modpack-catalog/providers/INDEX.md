@@ -2,13 +2,13 @@
 
 > ✅ na coluna Catálogo indica documentação comprovada no escopo informado. Contratos estáticos, hooks mutadores e QA físico têm estados separados; prefixos ✅ antigos não constituem prova.
 
-**Providers com catálogo concluído: 6/164.**
+**Providers com catálogo concluído: 7/164.**
 
-**Barra dos providers catalogados:** `░░░░░░░░░░░░░░░░░░░░ 3.7%`
+**Barra dos providers catalogados:** `░░░░░░░░░░░░░░░░░░░░ 4.3%`
 
-**Fichas catalogadas (somente fichas detectadas): 1134/2757.**
+**Fichas catalogadas (somente fichas detectadas): 1206/2829.**
 
-**Barra das fichas catalogadas:** `████████░░░░░░░░░░░░ 41.1%`
+**Barra das fichas catalogadas:** `████████░░░░░░░░░░░░ 42.6%`
 
 **Escopo:** pastas atuais de providers; a modlist pode conter outros mods/sistemas ainda não representados. Objetos ausentes do catálogo não são presumidos inexistentes.
 
@@ -18,13 +18,13 @@
 
 **Próximo na fila alfabética:** Alexs Caves Continued.
 
-**Fichas com contrato técnico estático certificado: 1134/2757.**
+**Fichas com contrato técnico estático certificado: 1206/2829.**
 
-**Barra das fichas estáticas observadas:** `████████░░░░░░░░░░░░ 41.1%`
+**Barra das fichas estáticas observadas:** `████████░░░░░░░░░░░░ 42.6%`
 
-**Mods com escopo integral certificado: 4/164.**
+**Mods com escopo integral certificado: 5/164.**
 
-**Progresso global confirmado (homologação integral para perks):** `░░░░░░░░░░░░░░░░░░░░ 2.4%`
+**Progresso global confirmado (homologação integral para perks):** `░░░░░░░░░░░░░░░░░░░░ 3.0%`
 
 **Limite da homologação:** catálogo concluído não certifica contratos de perks, hooks mutadores nem QA físico. Os contadores técnicos acima continuam independentes.
 
@@ -40,7 +40,7 @@
 | ✅ | Apokinetics | 17/17 (100.0%) | 17 | ✅ | ⚠️ 0/17 verificados | ⚠️ 0/17 testados | [Ver fichas](✅-apokinetics/INDEX.md) |
 | ⚠️ | Apotheosis | 128/143 (89.5%) | 128 | ⚠️ | ⚠️ 0/143 verificados | ⚠️ 0/143 testados | [Ver fichas](✅-apotheosis/INDEX.md) |
 | ✅ | Apotheotic Creation | 2/2 (100.0%) | 2 | ✅ | ⚠️ 0/2 verificados | ⚠️ 0/2 testados | [Ver fichas](✅-apotheotic-creation/INDEX.md) |
-| ⚠️ | Apothic Attributes | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-apothic-attributes/INDEX.md) |
+| ✅ | Apothic Attributes | 72/72 (100.0%) | 72 | ✅ | ⚠️ 0/72 verificados | ⚠️ 0/72 testados | [Ver fichas](✅-apothic-attributes/INDEX.md) |
 | ⚠️ | Apothic Compat | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-apothic-compat/INDEX.md) |
 | ⚠️ | Apothic Compats | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-apothic-compats/INDEX.md) |
 | ⚠️ | Apothic Enchanting | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-apothic-enchanting/INDEX.md) |
