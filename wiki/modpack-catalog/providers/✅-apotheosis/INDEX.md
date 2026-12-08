@@ -4,19 +4,19 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 245/255.**
+**Fichas catalogadas (somente fichas detectadas): 246/256.**
 
 **Barra das fichas catalogadas:** `███████████████████░ 96.1%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 245/255.**
+**Homologadas para perks (somente fichas detectadas): 246/256.**
 
 **Barra dos contratos técnicos estáticos:** `███████████████████░ 96.1%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Registro específico confirmado:** Recorte anterior 252 + ampliação global de limites de atributos de defesa; 10 Twilight parciais; não universo integral: 253 ([fonte](EVIDENCE-8.9.0-ATTRIBUTE-CAPS-AND-BOUNDARIES.md)). Outros sistemas/objetos podem existir.
+**Registro específico confirmado:** Recorte anterior 255 + resolução de categorias de loot; 10 Twilight parciais; não universo integral: 256 ([fonte](EVIDENCE-8.9.0-LOOT-CATEGORIES-AND-TWILIGHT-BOUNDARIES.md)). Outros sistemas/objetos podem existir.
 
 **Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; universo integral ainda depende de validação.
 
@@ -222,6 +222,7 @@
 | ✅ | Gem Case Upgrade | [mechanics/gem-case-upgrade.md](mechanics/gem-case-upgrade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gem Smashing | [mechanics/gem-smashing.md](mechanics/gem-smashing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Generation Constraint Gates | [mechanics/generation-constraint-gates.md](mechanics/generation-constraint-gates.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Loot Category Resolution | [mechanics/loot-category-resolution.md](mechanics/loot-category-resolution.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Skeleton Crossbow | [mechanics/skeleton-crossbow.md](mechanics/skeleton-crossbow.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Common | [rarities/common.md](rarities/common.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Epic | [rarities/epic.md](rarities/epic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -289,7 +290,7 @@
 | ⚠️ | Invaders | 23/31 (74.2%) | 23 | [Abrir índice](invaders/INDEX.md) |
 | ✅ | Items | 27/27 (100.0%) | 27 | [Abrir índice](items/INDEX.md) |
 | ✅ | Loot | 7/7 (100.0%) | 7 | [Abrir índice](loot/INDEX.md) |
-| ✅ | Mechanics | 9/9 (100.0%) | 9 | [Abrir índice](mechanics/INDEX.md) |
+| ✅ | Mechanics | 10/10 (100.0%) | 10 | [Abrir índice](mechanics/INDEX.md) |
 | ✅ | Rarities | 5/5 (100.0%) | 5 | [Abrir índice](rarities/INDEX.md) |
 | ✅ | Rogue Spawners | 9/9 (100.0%) | 9 | [Abrir índice](rogue-spawners/INDEX.md) |
 | ✅ | Tier Augments | 27/27 (100.0%) | 27 | [Abrir índice](tier-augments/INDEX.md) |

@@ -52059,6 +52059,47 @@
           "reason": "Revisões, blobs e reprodução estática sem QA física."
         }
       }
+    },
+    "✅-apotheosis/mechanics/loot-category-resolution.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "version": "8.9.0",
+      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
+      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Resolução estática fonte 8.9.0, mesmo código relevante 8.8.0; modlist divergente; sem QA física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/mechanics/loot-category-resolution.md",
+          "reason": "Identidade do registry, versão, hash e revisões fixadas."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/mechanics/loot-category-resolution.md",
+          "reason": "Predicados stock, precedência do data map e consumidor nativo."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/mechanics/loot-category-resolution.md",
+          "reason": "Prioridades, critérios de slot, fórmula sequencial e defaults."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/mechanics/loot-category-resolution.md",
+          "reason": "Classificação por stack e holder, filtro de categoria e slot."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/mechanics/loot-category-resolution.md",
+          "reason": "N/A: classificação passiva, nenhum custo de uso próprio."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/mechanics/loot-category-resolution.md",
+          "reason": "Autoridade dos registries e consumidores, limites de intervenção."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-LOOT-CATEGORIES-AND-TWILIGHT-BOUNDARIES.md",
+          "reason": "Comparação de blobs e código-fonte com referência host auxiliar."
+        }
+      }
     }
   },
   "providers": {
@@ -52111,9 +52152,9 @@
       "source": "EXACT-TECHNICAL-CONTRACTS-1.0.10.md"
     },
     "✅-apotheosis": {
-      "scope": "Recorte anterior 253 + overlay de bônus de gemas e gate de contexto de geração; 10 Twilight parciais; não universo integral",
-      "total": 255,
-      "source": "EVIDENCE-8.9.0-GEM-OVERLAYS-AND-GENERATION-GATES.md"
+      "scope": "Recorte anterior 255 + resolução de categorias de loot; 10 Twilight parciais; não universo integral",
+      "total": 256,
+      "source": "EVIDENCE-8.9.0-LOOT-CATEGORIES-AND-TWILIGHT-BOUNDARIES.md"
     }
   }
 }

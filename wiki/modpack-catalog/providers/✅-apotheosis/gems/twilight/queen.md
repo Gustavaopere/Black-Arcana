@@ -38,3 +38,7 @@ Referências de despacho: [AdventureEvents](https://github.com/Shadows-of-Fire/A
 Parâmetros observáveis: mapa de pureza/categoria e consumidores indicados; manter autoridade nativa, deduplicação e custos. `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY` / `NO_MUTATION` / `mutating_hook=NOT_VERIFIED` / `physical_qa=NOT_TESTED`. Reprodução: consultar revisão e blob do JSON, conferir mapa e seguir dispatch/consumidor no source fixado. Sem paridade binária, datapack ou configuração instalada confirmada.
 
 **Pendência de nível 2:** Faltam versão/artefato Twilight Forest, consumidor de escudos e Frosted e conteúdo da tag cannot_be_duplicated. Produtor e serialização do frio comprovados.
+
+## Complemento de evidência — 07/12/2026
+
+Fonte 8.8.0 e 8.9.0: JSON Queen f646a64d349249760a40b29bd172151950c9afb6 e FrozenDropsBonus.java df11573184498b9704809f89ac1c8f35b3976ba3 iguais. Tag stock recuperada (98b6e41b88c031c29ac333b75381932e237a4f41): replace=false, valor opcional occultism:soul_shattered. Composição efetiva externa não verificada. Limiar real >=0.55 do corpo, não 75% do comentário. Resolve a lacuna de conteúdo stock da tag, não o contrato completo de Twilight. A seção de pendência histórica acima fica atualizada apenas nesse ponto. Escudos e Frosted ainda dependem de versão/presença e consumidor externo comprovados; manter ⚠️. [Dossiê](../../EVIDENCE-8.9.0-LOOT-CATEGORIES-AND-TWILIGHT-BOUNDARIES.md).

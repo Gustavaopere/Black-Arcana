@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 9/9.**
+**Fichas catalogadas (somente fichas detectadas): 10/10.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 9/9.**
+**Homologadas para perks (somente fichas detectadas): 10/10.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -28,6 +28,7 @@
 | ✅ | Gem Case Upgrade | [ficha/gem-case-upgrade.md](gem-case-upgrade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gem Smashing | [ficha/gem-smashing.md](gem-smashing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Generation Constraint Gates | [ficha/generation-constraint-gates.md](generation-constraint-gates.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Loot Category Resolution | [ficha/loot-category-resolution.md](loot-category-resolution.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Skeleton Crossbow | [ficha/skeleton-crossbow.md](skeleton-crossbow.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅

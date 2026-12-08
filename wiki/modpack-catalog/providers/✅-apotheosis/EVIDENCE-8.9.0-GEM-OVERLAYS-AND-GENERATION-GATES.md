@@ -28,3 +28,7 @@ Dossiê publicado de modlist: `PROJECT-INSTRUCTIONS/modlist/Adventure and RPG + 
 Dois contratos compartilhados independentes: overlay de bônus por categoria, e gate de geração que recebe contexto nativo. Não contabilizar registros externos não identificados, callbacks ou novos casts. Exemplos dedutivos: overlay de categoria já ocupada é rejeitado antes de append; overlay em categoria livre fica elegível quando supports(purity), mantendo unique; stages ["x"] com ctx.stages vazio rejeita, stages vazio passa se os demais filtros passam. Não foram executados testes no jogo, datapacks ou nova leitura do JAR. A fonte permite reproduzir as deduções. `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED`.
 
 Recorte anterior 253 + dois mecanismos documentados = 255; dez fichas Twilight permanecem condicionais/parciais, gateways externos não promovidos. Não é universo integral fechado.
+
+## Complemento de comparação com a versão declarada 8.8.0
+
+Na fonte oficial e825cd9dcb9a6fff5e163659812ff32390e343a6, os blobs ExtraGemBonusRegistry, Gem, GemRegistry, Constraints, GenContext, TieredDynamicRegistry e GameStagesCompat são idênticos aos da tabela 8.9.0 acima. Comparação direta dos blobs Git nesta sessão. Isso confirma a igualdade desses corpos na fonte, não identidade de binário ou de dependências/loader; não promover automaticamente os certificados históricos. Modlist permanece 8.8.0. NO_MUTATION.
