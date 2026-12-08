@@ -38,4 +38,4 @@ Spawner de bloco; alvos de spawn são tipos do potencial, ativação pelo jogado
 
 ## Versão declarada 8.8.0 — complemento de fonte
 
-Recurso do perfil e consumidores relevantes mantêm os blobs; Apothic Spawners 1.4.0 é a dependência declarada. O delta da compat acrescenta chave Capturing, sem alterar a aplicação dos presets. Ver [prova diferencial](../EVIDENCE-8.9.0-ROGUE-SPAWNERS.md#complemento-880--perfis-e-dependência-efetivamente-declarada). Não transfere certificado nem afirma equivalência do runtime instalado.
+Recurso do perfil e consumidores relevantes mantêm os blobs; Apothic Spawners 1.4.0 é a dependência declarada. O delta da compat acrescenta chave Capturing, sem alterar a aplicação dos presets. Ver [prova diferencial](../EVIDENCE-8.9.0-ROGUE-SPAWNERS.md#complemento-880--perfis-e-dependência-efetivamente-declarada). Certificado ativo 8.8.0: fonte `e825cd9dcb9a6fff5e163659812ff32390e343a6`, SHA-1 `1e4837fcaf24fe73dba1082656736d872690b303`; prova específica de fonte, não transferência automática de certificado. NO_MUTATION / NOT_VERIFIED / NOT_TESTED; não prova equivalência binária ou configuração instalada.

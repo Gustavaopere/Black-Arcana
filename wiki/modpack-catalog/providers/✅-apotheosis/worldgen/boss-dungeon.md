@@ -21,4 +21,4 @@ Não é conjuração do jogador; custos, mana, cooldown de perk, dano ou status 
 
 ## Versão declarada 8.8.0 — complemento de fonte
 
-Algoritmo Feature e parâmetros de recursos iguais, incluindo blacklist/placements. A entidade não é criada neste callback. Ver [prova diferencial](../EVIDENCE-8.9.0-WORLDGEN-REWARDS.md#complemento-880--fronteira-causal-de-worldgen-e-spawner). Não transfere certificado nem promove QA/hook.
+Algoritmo Feature e parâmetros de recursos iguais, incluindo blacklist/placements. A entidade não é criada neste callback. Ver [prova diferencial](../EVIDENCE-8.9.0-WORLDGEN-REWARDS.md#complemento-880--fronteira-causal-de-worldgen-e-spawner). Certificado ativo 8.8.0: fonte `e825cd9dcb9a6fff5e163659812ff32390e343a6`, SHA-1 `1e4837fcaf24fe73dba1082656736d872690b303`; prova específica de fonte, não transferência automática de certificado. NO_MUTATION / NOT_VERIFIED / NOT_TESTED; não prova equivalência binária ou configuração instalada.
