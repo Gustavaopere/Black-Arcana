@@ -1,6 +1,6 @@
 # Sugar Glider
 
-**Estado:** ⚠️ PARTIAL — raiz mecânica observada, contrato N2 ainda não certificado.
+**Estado:** ✅ contrato técnico estático N2 certificado — publisher 2.1.13; NO_MUTATION.
 
 ## Identidade e versão
 
@@ -13,3 +13,18 @@ Publisher Alex's Mobs Continued 2.1.13, Minecraft 1.21.1, NeoForge, mod ID alexs
 ## Validação e integração
 
 [CI 47965172053](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47965172053) SUCCESS no HEAD `ffed02f00b3e8591e4f05ff3dce6bc245c1ff690`, artifact 16124658983, ZIP SHA-256 `390694f6dc26ec72d6549fba5c66064cac8f74f87c55f197808a5a505f212d05`, interoperability-followup.json SHA-256 `2d0b8112e972260e410324b4ff14d7efa9aaec7386c3edec3d6ed430820728c4`, ambos recalculados. Grupos candidate_gameplay_roots e registry_census; reproduzir `docs/qa/alexsmobs_230_differential.py --interoperability-followup-output` no HEAD citado. Modlist sibling main d1de8f878c48240b12764cde34a7679d51fa5cbc registra #21 2.1.13; sem inspeção física atual. Autoridade permanece do provider, `NO_MUTATION`, hook `NOT_VERIFIED`, QA `NOT_TESTED`. Não adicionar ao ledger N2 antes do fechamento material; objeto amplo, não nova magia estrita.
+
+## Fechamento causal N2 — 08/12/2026
+
+As lacunas históricas anteriores deste recorte foram resolvidas pelas evidências abaixo; gates físicos permanecem separados.
+
+- **identity:** alexsmobs:sugar_glider, AMEntityRegistry.<clinit> @1766–1777; EntitySugarGlider class e3adefdeca1b4afb08b7aec7f300cb0b2301e978bf29fa48c5fc5fe864990a4c. Efeito vanilla SLOW_FALLING, fonte renovadora própria.
+- **behavior:** mobInteract Code 847188cb19c05222302a81cddaa8b44763beceb490dde78780c7ea6d1a82c0f3 @20–110 não tame e tag SUGAR_GLIDER_TAMEABLES → usePlayerItem, EAT/som, nextInt(2)==0 tame(player) e evento7, senão evento6, SUCCESS. @183–265 interação de item e super não SUCCESS, tame, owner, !isFood, shift e passageiros do player vazios → startRiding(player), retorno ignorado, rideCooldown=20, SUCCESS. Fora deste ramo, comando 0..2 e sentado no 2.
+- **parameters:** rideTick Code 8ad024c4ff3d968e0960ed2dbae4fd71d9db6b62a6fadf46213ca71e76d750b2: tame + veículo LivingEntity owner, zero delta próprio e tick; ainda passageiro e veículo Player → solicita Slow Falling 100t, amp0, ambient=true, visible=false, retorno descartado; posicionamento cabeça. tick Code 6c7e6da52042ac44e90b546d799f7f08e097059a5c61f9e551f1da85f82bf9a4 @1158–1175 decrementa rideCooldown positivo. Desmonta em morte ou shift quando cooldown==0.
+- **targeting:** Somente Player veículo/dono recebe pedido de efeito. clearGrantedSlowFalling(Entity)V Code fdd3c979d9a4027b8f8dc52fb9dad038b687ad650d1b62bc22208507af59c368: qualquer LivingEntity passada com Slow Falling ambient=true, visible=false, amp0 → removeEffect, sem verificar autoria, duração ou origem. stopRiding()V Code 7870061c8ca9ea53962458f14631ac46ccbad9aea9cedd4e619220d238e4839c chama limpeza do veículo antes de super.
+- **costs:** Tame via usePlayerItem de sweet_berries, 50% por tentativa elegível; cura tame com INSECT_ITEMS e HP<max, usePlayerItem e heal(5), HP cheio PASS. Tag stock verificada por hash, não valor efetivo datapack. Sem item por montagem ou renovação; sem mana. Save/read adicional de AttachFace, SugarGliderCommand, SugarGliderSitting, não rideCooldown.
+- **integration:** Boundary de aplicação/remoção de efeito e montagem, risco de remover Slow Falling de outro provider com mesma tríade de flags; não presumir ownership de instância. Sem side guard próprio nos corpos relevantes, sem efeito aceito garantido, NO_MUTATION.
+
+Tags publisher replace=false: item/sugar_glider_tameables.json SHA-256 ae3162044ecb9c9489342f0964237ac8d9e76cb9873a858774a7ad1d712228ec (minecraft:sweet_berries); item/insect_items.json SHA-256 1e66cf31fdd8a6b8abd35575e8e13cd172f1d8e845b72feb1932012864ce1566 (alexsmobs:maggot, mosquito_larva, leafcutter_ant_pupa). Conteúdo oficial recuperado em Codx-org/AlexsMobsContinued@e0dda181b999b3df09c4a4f7fd41e55f1b621ed8/src/main/resources/data/alexsmobs/tags/items, blobs 2824cd82129edec79b7caf0a81e2527b9d0f3288 e 770150c7b3a3b050ef7d7dfccc50261f125a0ff9, SHA-256 dos bytes coincide com registry_census.data_paths. Prova apenas dos recursos, não equivalência do source inteiro.
+
+**Validação:** CI 47973045177 SUCCESS no HEAD f855efaf5daa46dc718434d707e0dc36e65ebcbd; artifact 16128994328 ZIP SHA-256 db2c2e2e7c7aa8aa1c44e42e503477dfe525c5a0e095be374e4771cd62a1ed7e / interoperability-followup.json 05e84d3767c660ad809e7284fc25de4f91f83ce4561028a42e1ceb67f8538378; host 16129412078 ZIP 1f55714aa8a5e71ee453c99d8377b136ab0670d7d3a00c34a42e1d737b6609f7 / host-followup.json 3ea9889b02153465df1545d440f98e754274f0396ec31f050b624d211badbb1f. Hashes recalculados. Reproduzir docs/qa/alexsmobs_230_differential.py --interoperability-followup-output / --host-followup-output no HEAD indicado. Modlist sibling main d22d60a2fde0d3535769e8797bf95d12edd1ff9f reconfirma #21 2.1.13 e #001 NeoForge 21.1.250. Sem nova inspeção física.

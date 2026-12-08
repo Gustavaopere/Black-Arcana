@@ -4,24 +4,24 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 10/11.**
+**Fichas catalogadas (somente fichas detectadas): 11/11.**
 
-**Barra das fichas catalogadas:** `██████████████████░░ 90.9%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 10/11.**
+**Homologadas para perks (somente fichas detectadas): 11/11.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████████░░ 90.9%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ todas as fichas observadas têm contrato estático certificado.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
 | ✅ | Antler Headdress | [ficha/antler-headdress.md](antler-headdress.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Bison Fur Boots | [ficha/bison-fur-boots.md](bison-fur-boots.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Bison Fur Boots | [ficha/bison-fur-boots.md](bison-fur-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cave Centipede Leggings | [ficha/cave-centipede-leggings.md](cave-centipede-leggings.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Flying Fish Boots | [ficha/flying-fish-boots.md](flying-fish-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Frontiersman Cap | [ficha/frontiersman-cap.md](frontiersman-cap.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

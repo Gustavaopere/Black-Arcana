@@ -53340,6 +53340,144 @@
           "reason": "CI 47965172053 artifact 16124658983 ZIP 390694f6dc26ec72d6549fba5c66064cac8f74f87c55f197808a5a505f212d05 JSON 2d0b8112e972260e410324b4ff14d7efa9aaec7386c3edec3d6ed430820728c4; CI 47958176159 artifact 16122608189 ZIP 24816380e75dab51e3859ab8f9959170af95eddd25bde85cf00ca2f24bd31c42 JSON 58bb2313840424cf05f6dbe55acd652557460fbcf60f93e2cf9ad67cbe770cc8; CI 36949047824 artifact 11202548934 ZIP e134c3ba8552fad8c0f174cf2dcd23eb112294a46506bdd1f8bceec6c5e8d31d, javap-semantic-seams.txt d823c5f5820255f63afd81478f89a403b2016e7945a06de32d4d6ea868e18609, hashes.txt confirma publisher 2.1.13 SHA exato. ZIP/JSON/texto recalculados. Reproduzir collector --interoperability-followup-output nos HEADs de coleta e javap -p -c -s AMBlockRegistry; conferir métodos e offsets da ficha."
         }
       }
+    },
+    "✅-alexs-mobs-continued/equipment/bison-fur-boots.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático da receita de upgrade e resposta à powder snow. Liquidação genérica de crafting e despacho físico não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/bison-fur-boots.md",
+          "reason": "Não há item ID próprio: recipe alexsmobs:bison_upgrade; AMRecipeRegistry.<clinit> Code 636e03deed87059953757bdc6f91cdd926593cf610c7ff970a714d282df95e05 @27–40 registro com bootstrap #3, supplier BISON_UPGRADE; RecipeBisonUpgrade.getSerializer devolve o mesmo supplier; bloco alexsmobs:bison_fur_block @222 do AMBlockRegistry."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/bison-fur-boots.md",
+          "reason": "ServerEvents.onLivingUpdate(LivingEntity)V Code 293b65fb2b1451ce836cfc32df767e70570585669da95b6659f52efa36536207 @345–390 verifica FEET, stack não vazia, hasTag, contains BisonFur e getBoolean true. @393–505 aplica duas ramificações independentes."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/bison-fur-boots.md",
+          "reason": "BlockPos=(int)x,(int)(AABB.minY−0.10000000149011612),(int)z, truncamento JVM; se bloco POWDER_SNOW: onGround=true, ticksFrozen=0, setPos(x,max(y,(double)((float)blockY+1f)),z). Se isInPowderSnow, onGround=true e soma 0.10000000149011612 ao deltaY, inclusive após ramo anterior. Sem proteção universal contra freezing."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/bison-fur-boots.md",
+          "reason": "LivingEntity com stack FEET BisonFur=true, não depende de Player. AMCompat.equipmentSlotFor usa Equipable.get(stack) e getEquipmentSlot, fallback MAINHAND; hasTag exige CUSTOM_DATA não nulo e não vazio; getTag devolve cópia ou null. Nenhum alvo secundário."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/bison-fur-boots.md",
+          "reason": "RecipeBisonUpgrade.createBoots(CraftingInput)ItemStack Code 716de724038a54c4f6222d2a8e8525802e38a266251a93367cdeb271a6905826: exatamente um slot BISON_FUR_BLOCK, último stack não vazio FEET sem tag ou com BisonFur=false; copia stack e count, grava boolean em CUSTOM_DATA via setTag. Outros slots não rejeitados por esse método. matches usa resultado não vazio; assemble delega; área de crafting>=2. Sem custo por tick. Não confundir quantidade do slot com débito efetivo host."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/bison-fur-boots.md",
+          "reason": "Boundary observável recipe/result, CUSTOM_DATA e consumidor onLivingUpdate; persistência por componente de stack, sem contador adicional. Não reproduzir upgrade, dano ou movimento. Side dispatch/resultado físico de crafting não homologados. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/bison-fur-boots.md",
+          "reason": "CI 47973045177 SUCCESS no HEAD f855efaf5daa46dc718434d707e0dc36e65ebcbd; artifact 16128994328 ZIP SHA-256 db2c2e2e7c7aa8aa1c44e42e503477dfe525c5a0e095be374e4771cd62a1ed7e / interoperability-followup.json 05e84d3767c660ad809e7284fc25de4f91f83ce4561028a42e1ceb67f8538378; host 16129412078 ZIP 1f55714aa8a5e71ee453c99d8377b136ab0670d7d3a00c34a42e1d737b6609f7 / host-followup.json 3ea9889b02153465df1545d440f98e754274f0396ec31f050b624d211badbb1f. Hashes recalculados. Reproduzir docs/qa/alexsmobs_230_differential.py --interoperability-followup-output / --host-followup-output no HEAD indicado. Modlist sibling main d22d60a2fde0d3535769e8797bf95d12edd1ff9f reconfirma #21 2.1.13 e #001 NeoForge 21.1.250. Sem nova inspeção física."
+        }
+      }
+    },
+    "✅-alexs-mobs-continued/entities/fly.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático da conversão Nether, não de toda IA da mosca ou do mosquito.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/fly.md",
+          "reason": "alexsmobs:fly AMEntityRegistry.<clinit> @117–128; saída alexsmobs:crimson_mosquito @202–213; EntityFly e EntityCrimsonMosquito, registro e casts concretos comprovados."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/fly.md",
+          "reason": "EntityFly.tick()V Code db2bb98dbfce169c0051771c62d8f30b2553a629c7bd8d76696e7b122dbef667 @46–168: isInNether, config, setNoDespawn(true), incrementa, se >300 cria mosquito, copyPosition, finalizeSpawn CONVERSION só !client, addFreshEntity retorno descartado, onSpawnFromFly e remove(DISCARDED). Nenhuma guarda de lado abrangendo todas as chamadas."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/fly.md",
+          "reason": "isInNether()Z Code 25e458070765e68c8e31b60d6e2b711a76ba8e7ca8381e54795b30a51cab1317 exige Level.NETHER por identidade e !isNoAi. conversionTime inicia 0 no construtor e dispara na 301ª chamada elegível, não precisa ser consecutiva (sem reset no ramo falso). CommonConfig flyTransformation default true @470–482; AMConfig.bake @3720–3735 copia BooleanValue; valor efetivo não inferido."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/fly.md",
+          "reason": "A própria EntityFly; posição copiada para entidade criada, não jogador/caster nem raio de busca. onSpawnFromFly()V Code 6a837ec0ab2d04a4acc5f7599404bdccdf7d2a31f853e831d295ec7df6183312 seta prevMosquitoScale=.2f, shrink=false, mosquitoScale=.2f, fromFly=true; quatro partículas, sem efeito de status ou dano explícito."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/fly.md",
+          "reason": "Sem mana, cooldown do player, item, XP ou charges; conversão substitui a entidade original mediante pedidos não transacionais de spawn/removal. NoFlyDespawn persistido em NBT; conversionTime não salvo nas rotinas adicionais e inicia 0 na construção."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/fly.md",
+          "reason": "Boundary dimensão/config, contador, solicitação de spawn, estado do mosquito e descarte; não inferir spawn aceito nem duplicar conversão. Comportamento subsequente do mosquito independente. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/fly.md",
+          "reason": "CI 47973045177 SUCCESS no HEAD f855efaf5daa46dc718434d707e0dc36e65ebcbd; artifact 16128994328 ZIP SHA-256 db2c2e2e7c7aa8aa1c44e42e503477dfe525c5a0e095be374e4771cd62a1ed7e / interoperability-followup.json 05e84d3767c660ad809e7284fc25de4f91f83ce4561028a42e1ceb67f8538378; host 16129412078 ZIP 1f55714aa8a5e71ee453c99d8377b136ab0670d7d3a00c34a42e1d737b6609f7 / host-followup.json 3ea9889b02153465df1545d440f98e754274f0396ec31f050b624d211badbb1f. Hashes recalculados. Reproduzir docs/qa/alexsmobs_230_differential.py --interoperability-followup-output / --host-followup-output no HEAD indicado. Modlist sibling main d22d60a2fde0d3535769e8797bf95d12edd1ff9f reconfirma #21 2.1.13 e #001 NeoForge 21.1.250. Sem nova inspeção física."
+        }
+      }
+    },
+    "✅-alexs-mobs-continued/entities/sugar-glider.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático da montagem de cabeça e renovação/remoção de Slow Falling, não IA inteira.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/sugar-glider.md",
+          "reason": "alexsmobs:sugar_glider, AMEntityRegistry.<clinit> @1766–1777; EntitySugarGlider class e3adefdeca1b4afb08b7aec7f300cb0b2301e978bf29fa48c5fc5fe864990a4c. Efeito vanilla SLOW_FALLING, fonte renovadora própria."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/sugar-glider.md",
+          "reason": "mobInteract Code 847188cb19c05222302a81cddaa8b44763beceb490dde78780c7ea6d1a82c0f3 @20–110 não tame e tag SUGAR_GLIDER_TAMEABLES → usePlayerItem, EAT/som, nextInt(2)==0 tame(player) e evento7, senão evento6, SUCCESS. @183–265 interação de item e super não SUCCESS, tame, owner, !isFood, shift e passageiros do player vazios → startRiding(player), retorno ignorado, rideCooldown=20, SUCCESS. Fora deste ramo, comando 0..2 e sentado no 2."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/sugar-glider.md",
+          "reason": "rideTick Code 8ad024c4ff3d968e0960ed2dbae4fd71d9db6b62a6fadf46213ca71e76d750b2: tame + veículo LivingEntity owner, zero delta próprio e tick; ainda passageiro e veículo Player → solicita Slow Falling 100t, amp0, ambient=true, visible=false, retorno descartado; posicionamento cabeça. tick Code 6c7e6da52042ac44e90b546d799f7f08e097059a5c61f9e551f1da85f82bf9a4 @1158–1175 decrementa rideCooldown positivo. Desmonta em morte ou shift quando cooldown==0."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/sugar-glider.md",
+          "reason": "Somente Player veículo/dono recebe pedido de efeito. clearGrantedSlowFalling(Entity)V Code fdd3c979d9a4027b8f8dc52fb9dad038b687ad650d1b62bc22208507af59c368: qualquer LivingEntity passada com Slow Falling ambient=true, visible=false, amp0 → removeEffect, sem verificar autoria, duração ou origem. stopRiding()V Code 7870061c8ca9ea53962458f14631ac46ccbad9aea9cedd4e619220d238e4839c chama limpeza do veículo antes de super."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/sugar-glider.md",
+          "reason": "Tame via usePlayerItem de sweet_berries, 50% por tentativa elegível; cura tame com INSECT_ITEMS e HP<max, usePlayerItem e heal(5), HP cheio PASS. Tag stock verificada por hash, não valor efetivo datapack. Sem item por montagem ou renovação; sem mana. Save/read adicional de AttachFace, SugarGliderCommand, SugarGliderSitting, não rideCooldown."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/sugar-glider.md",
+          "reason": "Boundary de aplicação/remoção de efeito e montagem, risco de remover Slow Falling de outro provider com mesma tríade de flags; não presumir ownership de instância. Sem side guard próprio nos corpos relevantes, sem efeito aceito garantido, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/sugar-glider.md",
+          "reason": "CI 47973045177 SUCCESS no HEAD f855efaf5daa46dc718434d707e0dc36e65ebcbd; artifact 16128994328 ZIP SHA-256 db2c2e2e7c7aa8aa1c44e42e503477dfe525c5a0e095be374e4771cd62a1ed7e / interoperability-followup.json 05e84d3767c660ad809e7284fc25de4f91f83ce4561028a42e1ceb67f8538378; host 16129412078 ZIP 1f55714aa8a5e71ee453c99d8377b136ab0670d7d3a00c34a42e1d737b6609f7 / host-followup.json 3ea9889b02153465df1545d440f98e754274f0396ec31f050b624d211badbb1f. Hashes recalculados. Reproduzir docs/qa/alexsmobs_230_differential.py --interoperability-followup-output / --host-followup-output no HEAD indicado. Modlist sibling main d22d60a2fde0d3535769e8797bf95d12edd1ff9f reconfirma #21 2.1.13 e #001 NeoForge 21.1.250. Sem nova inspeção física."
+        }
+      }
     }
   },
   "providers": {

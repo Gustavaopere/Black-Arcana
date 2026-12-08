@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 67/81.**
+**Fichas catalogadas (somente fichas detectadas): 70/81.**
 
-**Barra das fichas catalogadas:** `████████████████░░░░ 82.7%`
+**Barra das fichas catalogadas:** `█████████████████░░░ 86.4%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 67/81.**
+**Homologadas para perks (somente fichas detectadas): 70/81.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 82.7%`
+**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 86.4%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -75,7 +75,7 @@
 | ✅ | Straddle Jump | [enchantments/straddle-jump.md](enchantments/straddle-jump.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Blue Jay | [entities/blue-jay.md](entities/blue-jay.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Cosmaw | [entities/cosmaw.md](entities/cosmaw.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Fly | [entities/fly.md](entities/fly.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Fly | [entities/fly.md](entities/fly.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Guster | [entities/guster.md](entities/guster.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Mantis Shrimp | [entities/mantis-shrimp.md](entities/mantis-shrimp.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Mimic Octopus | [entities/mimic-octopus.md](entities/mimic-octopus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -86,10 +86,10 @@
 | ⚠️ | Sea Bear | [entities/sea-bear.md](entities/sea-bear.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Skreecher | [entities/skreecher.md](entities/skreecher.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Spectre | [entities/spectre.md](entities/spectre.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Sugar Glider | [entities/sugar-glider.md](entities/sugar-glider.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sugar Glider | [entities/sugar-glider.md](entities/sugar-glider.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Terrapin | [entities/terrapin.md](entities/terrapin.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Antler Headdress | [equipment/antler-headdress.md](equipment/antler-headdress.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Bison Fur Boots | [equipment/bison-fur-boots.md](equipment/bison-fur-boots.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Bison Fur Boots | [equipment/bison-fur-boots.md](equipment/bison-fur-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cave Centipede Leggings | [equipment/cave-centipede-leggings.md](equipment/cave-centipede-leggings.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Flying Fish Boots | [equipment/flying-fish-boots.md](equipment/flying-fish-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Frontiersman Cap | [equipment/frontiersman-cap.md](equipment/frontiersman-cap.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -111,8 +111,8 @@
 | ✅ | Damage Types | 2/2 (100.0%) | 2 | [Abrir índice](damage-types/INDEX.md) |
 | ✅ | Effects | 19/19 (100.0%) | 19 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Enchantments | 4/4 (100.0%) | 4 | [Abrir índice](enchantments/INDEX.md) |
-| ⚠️ | Entities | 4/15 (26.7%) | 4 | [Abrir índice](entities/INDEX.md) |
-| ⚠️ | Equipment | 10/11 (90.9%) | 10 | [Abrir índice](equipment/INDEX.md) |
+| ⚠️ | Entities | 6/15 (40.0%) | 6 | [Abrir índice](entities/INDEX.md) |
+| ✅ | Equipment | 11/11 (100.0%) | 11 | [Abrir índice](equipment/INDEX.md) |
 | ✅ | Items | 1/1 (100.0%) | 1 | [Abrir índice](items/INDEX.md) |
 | ✅ | Potions | 1/1 (100.0%) | 1 | [Abrir índice](potions/INDEX.md) |
 
