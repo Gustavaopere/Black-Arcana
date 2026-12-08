@@ -217,9 +217,8 @@
 ## Resumo
 
 - Total objetos canônicos: **196**
-- Classificação cross-version CHANGED (75) com equivalência causal material estática comprovada no 1.1.3: **75**
-- UNCHANGED_BY_HASH cross-version mas com divergência material de classe compartilhada resolvida por prova causal 1.1.3 (Occult Gem): **1** (contado como STATIC_CERTIFIED_1_1_3_CAUSAL_EQUIV)
-- UNCHANGED_BY_HASH por evidência referenciada (sem divergência causal material comprovada no escopo): **120**
+- STATIC_CERTIFIED_1_1_3_CAUSAL_EQUIV (revalidado no 1.1.3 com evidência causal): **77**
+- STATIC_CERTIFIED_1_1_3_UNCHANGED_BY_REFERENCED_EVIDENCE (sem divergência causal material): **119**
 - Pendentes de certificação causal 1.1.3: **0**
 - Hooks mutadores homologados: **0** (NOT_VERIFIED). QA física: **0** (NOT_TESTED).
 
