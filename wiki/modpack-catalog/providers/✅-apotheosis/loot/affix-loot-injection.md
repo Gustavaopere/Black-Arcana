@@ -27,3 +27,7 @@ Uma tabela de loot compatível e um stack candidato; sem custo, mana, dano diret
 [Inventário de pools e consumidores stock](../EVIDENCE-8.9.0-AFFIX-LOOT-POOLS.md): recursos, pesos e referências de loot tables do provider. Instalação/overrides não presumidos.
 
 [Dossiê](../EVIDENCE-8.9.0-LOOT-DISTRIBUTION.md) fixa código, recursos, ordem, hashes e parâmetros; `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`, `NOT_VERIFIED`, `NOT_TESTED`. Contrato estático restrito a regras stock, não confirmação de overrides de terceiros ou QA física.
+
+## Versão declarada 8.8.0 — complemento de fonte
+
+O pool stock de entradas e a rota têm fonte igual; o universo de afixos e os datapacks efetivos podem mudar o resultado. Ver [prova diferencial](../EVIDENCE-8.9.0-LOOT-DISTRIBUTION.md#complemento-diferencial-da-versão-declarada-880). Não transfere certificado, não resolve identidade física instalada e não promove QA/hook.

@@ -25,3 +25,7 @@ THIS do loot deve ser Monster; o atacante real é o ATTACKING_ENTITY, sem FakePl
 ## Validação e limites
 
 [Dossiê](../EVIDENCE-8.9.0-LOOT-DISTRIBUTION.md) fixa código, recursos, ordem, hashes e parâmetros; `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`, `NOT_VERIFIED`, `NOT_TESTED`. Contrato restrito à condição de presença documentada na API host 1.21.1, sem nova inspeção do binário host ou teste físico.
+
+## Versão declarada 8.8.0 — complemento de fonte
+
+Os dois modificadores stock e a condição de crédito de jogador têm fonte igual; não igualar a distribuição final de gemas. Ver [prova diferencial](../EVIDENCE-8.9.0-LOOT-DISTRIBUTION.md#complemento-diferencial-da-versão-declarada-880). Não transfere certificado, não resolve identidade física instalada e não promove QA/hook.

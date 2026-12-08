@@ -275,3 +275,7 @@ Recuperação direta do [manifesto histórico imutável](https://github.com/Gust
 ## Complemento — comércio e limites de sync da dependência declarada
 
 [Evidência diferencial dos quatro contratos de comércio](EVIDENCE-8.9.0-WANDERER-TRADES.md#complemento-diferencial--versão-declarada-880--placebo-992): 36 recursos gerados e 37 Java blobs em loot/tiers/trades idênticos; comparação dos registros, mixin de spawn e fronteira Placebo 9.9.2/9.9.4. O registry de definições wanderer_trades é não sincronizado nas duas versões; não extrapolar para os demais registries. A diferença de validação de holders e sync opcional impede declarar equivalência global. Nenhum numerador ou certificado alterado.
+
+## Complemento — rotas de loot da versão declarada
+
+[Evidência diferencial das sete rotas de loot](EVIDENCE-8.9.0-LOOT-DISTRIBUTION.md#complemento-diferencial-da-versão-declarada-880): 124/124 JSONs iguais, registros de codecs presentes na 8.8.0, classes de geração e sete suportes invariantes; diferenças dos codecs de afixos/gemas e flags de sync delimitadas. Não igualar distribuição final, não transferir certificados, não altera contagens.

@@ -25,3 +25,7 @@ Loot table e stacks existentes, sem alvo de entidade, AOE, duração, dano imedi
 ## Validação e limites
 
 [Dossiê](../EVIDENCE-8.9.0-LOOT-DISTRIBUTION.md) fixa código, recursos, ordem, hashes e parâmetros; `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`, `NOT_VERIFIED`, `NOT_TESTED`. Contrato estático restrito a regras stock, não confirmação de overrides de terceiros ou QA física.
+
+## Versão declarada 8.8.0 — complemento de fonte
+
+O codec de conversão e a ordem global têm fonte igual; os afixos disponíveis diferem entre releases. Ver [prova diferencial](../EVIDENCE-8.9.0-LOOT-DISTRIBUTION.md#complemento-diferencial-da-versão-declarada-880). Não transfere certificado, não resolve identidade física instalada e não promove QA/hook.

@@ -22,3 +22,7 @@ Autoridade de loot do host/provider; não é cast, ataque, aura, projétil ou ri
 ## Validação e limites
 
 Fonte, blobs e cadeia de reprodução no [dossiê](../EVIDENCE-8.9.0-LOOT-DISTRIBUTION.md). `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`, `NOT_VERIFIED`, `NOT_TESTED`. Sem nova paridade binária, configuração instalada, QA física ou universo integral certificado.
+
+## Versão declarada 8.8.0 — complemento de fonte
+
+A função de loot mantém fonte e ID; a composição final dos afixos continua dependente da versão e dos dados carregados. Ver [prova diferencial](../EVIDENCE-8.9.0-LOOT-DISTRIBUTION.md#complemento-diferencial-da-versão-declarada-880). Não transfere certificado, não resolve identidade física instalada e não promove QA/hook.
