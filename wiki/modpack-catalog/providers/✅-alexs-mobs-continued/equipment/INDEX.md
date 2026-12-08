@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 9/11.**
+**Fichas catalogadas (somente fichas detectadas): 10/11.**
 
-**Barra das fichas catalogadas:** `████████████████░░░░ 81.8%`
+**Barra das fichas catalogadas:** `██████████████████░░ 90.9%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 9/11.**
+**Homologadas para perks (somente fichas detectadas): 10/11.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 81.8%`
+**Barra dos contratos técnicos estáticos:** `██████████████████░░ 90.9%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -28,7 +28,7 @@
 | ✅ | Froststalker Helmet | [ficha/froststalker-helmet.md](froststalker-helmet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Roadrunner Boots | [ficha/roadrunner-boots.md](roadrunner-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rock Shell Chestplate | [ficha/rock-shell-chestplate.md](rock-shell-chestplate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Spiked Turtle Shell | [ficha/spiked-turtle-shell.md](spiked-turtle-shell.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Spiked Turtle Shell | [ficha/spiked-turtle-shell.md](spiked-turtle-shell.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Tarantula Hawk Elytra | [ficha/tarantula-hawk-elytra.md](tarantula-hawk-elytra.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Unsettling Kimono | [ficha/unsettling-kimono.md](unsettling-kimono.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 

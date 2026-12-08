@@ -2,21 +2,21 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 19/20.**
+**Fichas catalogadas (somente fichas detectadas): 20/20.**
 
-**Barra das fichas catalogadas:** `███████████████████░ 95.0%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 19/20.**
+**Homologadas para perks (somente fichas detectadas): 20/20.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████████░ 95.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
@@ -25,7 +25,7 @@
 | ✅ | Echolocator | [ficha/echolocator.md](echolocator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Enderiophage Rocket | [ficha/enderiophage-rocket.md](enderiophage-rocket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Endolocator | [ficha/endolocator.md](endolocator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Falconry Glove | [ficha/falconry-glove.md](falconry-glove.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Falconry Glove | [ficha/falconry-glove.md](falconry-glove.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ghostly Pickaxe | [ficha/ghostly-pickaxe.md](ghostly-pickaxe.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Hemolymph Blaster | [ficha/hemolymph-blaster.md](hemolymph-blaster.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Item Transmutation | [ficha/item-transmutation.md](item-transmutation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
