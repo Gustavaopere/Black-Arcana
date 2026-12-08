@@ -64,7 +64,7 @@ class HeavySlamContract(unittest.TestCase):
             self.assertEqual(x['mutating_hook'],'NOT_VERIFIED');self.assertEqual(x['physical_qa'],'NOT_TESTED')
         self.assertFalse(d['provider_universe_closed'])
         self.assertEqual(set(cert['evidence']),{'identity','behavior','parameters','targeting','costs','integration','validation'})
-        self.assertEqual({v['path'] for v in cert['evidence'].values()},{str((P/CARD).relative_to(ROOT))})
+        self.assertEqual({v['path'] for v in cert['evidence'].values()},{(P/CARD).relative_to(ROOT).as_posix()})
         cards=list((P/'enchantments').glob('*.md'));cards=[p for p in cards if p.name not in ('INDEX.md','README.md')]
         certified=[k for k in ledger['objects'] if k.startswith(P.name+'/enchantments/')]
         self.assertIn(P.name+'/'+CARD,certified)

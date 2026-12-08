@@ -137,7 +137,7 @@ class LastingMoraleContract(unittest.TestCase):
             "identity", "behavior", "parameters", "targeting", "costs", "integration", "validation",
         })
         self.assertEqual({e["path"] for e in certificate["evidence"].values()},
-                         {str((PROVIDER / CARD).relative_to(ROOT))})
+                         {(PROVIDER / CARD).relative_to(ROOT).as_posix()})
         crosswalk = (PROVIDER / "ENCHANTMENT-PERK-CROSSWALK-1.0.10.md").read_text()
         self.assertIn("| ✅ | `alexscaves:lasting_morale`", crosswalk)
 

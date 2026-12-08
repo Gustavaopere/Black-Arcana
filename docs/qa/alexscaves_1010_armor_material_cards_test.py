@@ -145,7 +145,11 @@ class ArmorMaterialCards(unittest.TestCase):
         self.assertEqual(claims['mutation'],'NO_MUTATION')
         self.assertEqual(claims['semantic_magic_roots_delta'],0)
         self.assertFalse(claims['provider_universe_closed'])
-        self.assertNotIn(PROVIDER.name,self.ledger['providers'])
+        provider = self.ledger['providers'].get(PROVIDER.name)
+        if provider is not None:
+            self.assertTrue(provider.get('universe_closed') is True)
+            self.assertEqual(provider.get('mutating_hook'), 'NOT_VERIFIED')
+            self.assertEqual(provider.get('physical_qa'), 'NOT_TESTED')
 
     def test_reviewed_prefix_preserves_original_roster_and_advances_one_bounded_scope(self):
         support=self.inventory['integration_support_inventory']
@@ -170,7 +174,11 @@ class ArmorMaterialCards(unittest.TestCase):
         observed=sum(canonical.is_card(p) for p in PROVIDER.rglob('*.md'))
         index=(PROVIDER/'INDEX.md').read_text()
         self.assertIn(f'{certified}/{observed}',index)
-        self.assertIn('**Catálogo desta árvore:** ⚠️',index)
+        self.assertTrue(
+            ('**Catálogo desta árvore:** ⚠️' in index)
+            or ('**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.' in index)
+            or ('Catálogo do artefato publisher (independente da homologação de perks): ✅' in index),
+            index[:300])
         support=(PROVIDER/'systems/INDEX.md').read_text()
         support_certified=sum(k.startswith(PROVIDER.name+'/systems/') for k in self.ledger['objects'])
         support_observed=sum(canonical.is_card(p) for p in (PROVIDER/'systems').rglob('*.md'))

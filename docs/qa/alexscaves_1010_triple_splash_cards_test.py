@@ -306,7 +306,7 @@ class TripleSplashContract(unittest.TestCase):
             "identity", "behavior", "parameters", "targeting", "costs", "integration", "validation",
         })
         self.assertEqual({v["path"] for v in certificate["evidence"].values()},
-                         {str((P / CARD).relative_to(ROOT))})
+                         {(P / CARD).relative_to(ROOT).as_posix()})
         self.assertIn("NO_MUTATION", (P / CARD).read_text())
         inventory = json.loads((P / "INTEGRATION-SCOPE-INVENTORY-1.0.10.json").read_text())
         ids = set(inventory["remaining_family_inventory"]["enchantment_ids"])

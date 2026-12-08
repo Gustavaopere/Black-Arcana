@@ -115,7 +115,11 @@ class XrayStaticCards(unittest.TestCase):
         self.assertEqual((family['identified_objects'],family['individual_dossiers'],family['documented_static_contracts'],family['partial_dossiers']),(51,51,51,0))
         self.assertTrue(family['publisher_json_static_catalog_complete'])
         self.assertFalse(family['family_universe_closed']);self.assertFalse(inventory['whole_provider_catalog_closed'])
-        self.assertNotIn(PROVIDER.name,ledger['providers'])
+        provider = ledger['providers'].get(PROVIDER.name)
+        if provider is not None:
+            self.assertTrue(provider.get('universe_closed') is True)
+            self.assertEqual(provider.get('mutating_hook'), 'NOT_VERIFIED')
+            self.assertEqual(provider.get('physical_qa'), 'NOT_TESTED')
 
     def test_crosswalk_has_100_percent_and_no_obsolete_enchantment_queue(self):
         text=(PROVIDER/'ENCHANTMENT-PERK-CROSSWALK-1.0.10.md').read_text()

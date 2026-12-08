@@ -112,7 +112,7 @@ class SatedBladeContract(unittest.TestCase):
         self.assertEqual(set(c["evidence"]), {
             "identity", "behavior", "parameters", "targeting", "costs", "integration", "validation",
         })
-        self.assertEqual({v["path"] for v in c["evidence"].values()}, {str((P / CARD).relative_to(ROOT))})
+        self.assertEqual({v["path"] for v in c["evidence"].values()}, {(P / CARD).relative_to(ROOT).as_posix()})
         crosswalk = (P / "ENCHANTMENT-PERK-CROSSWALK-1.0.10.md").read_text()
         self.assertIn("| ✅ | `alexscaves:sated_blade`", crosswalk)
         inventory = json.loads((P / "INTEGRATION-SCOPE-INVENTORY-1.0.10.json").read_text())

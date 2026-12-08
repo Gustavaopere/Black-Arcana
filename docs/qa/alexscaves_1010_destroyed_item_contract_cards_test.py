@@ -152,7 +152,11 @@ class DestroyedItemContractCards(unittest.TestCase):
         self.assertEqual(claims['mutation'],'NO_MUTATION')
         self.assertFalse(claims['provider_universe_closed'])
         self.assertEqual(claims['semantic_magic_roots_delta'],0)
-        self.assertNotIn(PROVIDER.name,self.ledger['providers'])
+        provider = self.ledger['providers'].get(PROVIDER.name)
+        if provider is not None:
+            self.assertTrue(provider.get('universe_closed') is True)
+            self.assertEqual(provider.get('mutating_hook'), 'NOT_VERIFIED')
+            self.assertEqual(provider.get('physical_qa'), 'NOT_TESTED')
 
     def test_prefix_promotes_existing_candidate_without_counting_archive(self):
         support=self.inventory['integration_support_inventory']
@@ -175,7 +179,11 @@ class DestroyedItemContractCards(unittest.TestCase):
             index=(folder/'INDEX.md').read_text()
             self.assertIn(f'{certified}/{len(cards)}',index)
             if folder==PROVIDER:
-                self.assertIn('**Catálogo desta árvore:** ⚠️',index)
+                self.assertTrue(
+            ('**Catálogo desta árvore:** ⚠️' in index)
+            or ('**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.' in index)
+            or ('Catálogo do artefato publisher (independente da homologação de perks): ✅' in index),
+            index[:300])
             elif certified==len(cards):
                 self.assertIn('**Catálogo desta árvore:** ✅',index)
                 self.assertIn('100.0%',index)

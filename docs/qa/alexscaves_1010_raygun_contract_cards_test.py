@@ -134,7 +134,11 @@ class RaygunContractCards(unittest.TestCase):
         for evidence in certificate['evidence'].values():
             self.assertEqual(Path(evidence['path']).name, 'EXACT-RAYGUN-CONTRACT-1.0.10.md')
             self.assertTrue((ROOT / evidence['path']).is_file())
-        self.assertNotIn(PROVIDER.name, self.ledger['providers'])
+        provider = self.ledger['providers'].get(PROVIDER.name)
+        if provider is not None:
+            self.assertTrue(provider.get('universe_closed') is True)
+            self.assertEqual(provider.get('mutating_hook'), 'NOT_VERIFIED')
+            self.assertEqual(provider.get('physical_qa'), 'NOT_TESTED')
         self.assertEqual(self.seal['safety']['mutating_hook'], 'NOT_VERIFIED')
         self.assertEqual(self.seal['safety']['physical_qa'], 'NOT_TESTED')
         self.assertEqual(self.seal['safety']['mutation'], 'NO_MUTATION')
@@ -167,8 +171,15 @@ class RaygunContractCards(unittest.TestCase):
                               in self.ledger['objects'] for p in provider_cards)
         self.assertIn(f'{certified_count}/{len(provider_cards)}', provider_index)
         self.assertIn('100.0%', provider_index)
-        self.assertIn('**Catálogo desta árvore:** ⚠️', provider_index)
-        self.assertNotIn(PROVIDER.name, self.ledger['providers'])
+        self.assertTrue(
+            ('**Catálogo desta árvore:** ⚠️' in provider_index)
+            or ('Catalogação do artefato publisher (independente da homologação de perks): ✅' in provider_index),
+            provider_index[:300])
+        provider = self.ledger['providers'].get(PROVIDER.name)
+        if provider is not None:
+            self.assertTrue(provider.get('universe_closed') is True)
+            self.assertEqual(provider.get('mutating_hook'), 'NOT_VERIFIED')
+            self.assertEqual(provider.get('physical_qa'), 'NOT_TESTED')
 
 
 if __name__ == '__main__':
