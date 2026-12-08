@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 67/80.**
+**Fichas catalogadas (somente fichas detectadas): 67/81.**
 
-**Barra das fichas catalogadas:** `████████████████░░░░ 83.8%`
+**Barra das fichas catalogadas:** `████████████████░░░░ 82.7%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 67/80.**
+**Homologadas para perks (somente fichas detectadas): 67/81.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 83.8%`
+**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 82.7%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -29,6 +29,7 @@
 | ✅ | Ghostly Pickaxe | [actions/ghostly-pickaxe.md](actions/ghostly-pickaxe.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Hemolymph Blaster | [actions/hemolymph-blaster.md](actions/hemolymph-blaster.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Item Transmutation | [actions/item-transmutation.md](actions/item-transmutation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Leafcutter Ant Pupa | [actions/leafcutter-ant-pupa.md](actions/leafcutter-ant-pupa.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Pocket Sand | [actions/pocket-sand.md](actions/pocket-sand.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Pupfish Locator | [actions/pupfish-locator.md](actions/pupfish-locator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Shark Tooth Arrow | [actions/shark-tooth-arrow.md](actions/shark-tooth-arrow.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -105,7 +106,7 @@
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ✅ | Actions | 20/20 (100.0%) | 20 | [Abrir índice](actions/INDEX.md) |
+| ⚠️ | Actions | 20/21 (95.2%) | 20 | [Abrir índice](actions/INDEX.md) |
 | ⚠️ | Blocks | 6/7 (85.7%) | 6 | [Abrir índice](blocks/INDEX.md) |
 | ✅ | Damage Types | 2/2 (100.0%) | 2 | [Abrir índice](damage-types/INDEX.md) |
 | ✅ | Effects | 19/19 (100.0%) | 19 | [Abrir índice](effects/INDEX.md) |
