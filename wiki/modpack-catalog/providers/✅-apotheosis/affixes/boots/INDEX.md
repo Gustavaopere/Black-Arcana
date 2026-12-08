@@ -20,9 +20,9 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ✅ | Steadfast | [ability/steadfast.md](ability/steadfast.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Surefooted | [ability/surefooted.md](ability/surefooted.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Unhurried | [ability/unhurried.md](ability/unhurried.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Steadfast | [ability/steadfast.md](ability/steadfast.md) | ✅ certificado (histórico 8.9.0) | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Surefooted | [ability/surefooted.md](ability/surefooted.md) | ✅ certificado (histórico 8.9.0) | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Unhurried | [ability/unhurried.md](ability/unhurried.md) | ✅ certificado (histórico 8.9.0) | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
