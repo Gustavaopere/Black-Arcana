@@ -368,7 +368,7 @@ def next_contract_discovery(args):
                 is_pet = label == 'provider' and re.fullmatch(r'entity/[^/$]+PetEntity', rel)
                 is_curio = label == 'provider' and re.fullmatch(r'item/curios/[^/$]+', rel)
                 is_trinket_base = label == 'library' and 'trinket' in rel.lower() and rel.startswith('item/')
-                is_host_effect = label == 'host' and bool(re.search(r'(?i)(evasion|oakskin|trueinvisibility|heartstop|echoingstrikes|spideraspect|chargeeffect|charged)', rel))
+                is_host_effect = label == 'host' and bool(re.search(r'(?i)(evasion|oakskin|trueinvisibility|heartstop|echoingstrikes|spideraspect|chargeeffect|charged|abyssalshroud)', rel))
                 is_host_cooldown = (label == 'host' and not rel.startswith(('item/', 'datagen/'))
                                     and (is_host_effect or any(t in raw for t in host_tokens)))
                 is_lib_consumer = label == 'library' and any(t in raw for t in lib_tokens)
@@ -382,6 +382,8 @@ def next_contract_discovery(args):
                 reader = ClassReader(raw)
                 require(reader.name == owner, 'contract discovery owner mismatch')
                 bodies = disassemble(args.javap, jar, owner)
+                if (label == 'host' and rel == 'entity/mobs/abstract_spell_casting_mob/AbstractSpellCastingMob') or (label == 'library' and rel in {'entity/AbstractSpellCastingPet', 'entity/AbstractFlyingSpellCastingPet', 'entity/AbstractFlyingMeleeSpellCastingPet'}):
+                    print('ALSHANEX_51_SCOPE_HIERARCHY ' + json.dumps({'owner': owner, 'class_sha256': hashlib.sha256(raw).hexdigest(), 'superclass': reader.parent, 'interfaces': reader.interfaces}, separators=(',', ':')))
                 if (label == 'provider' and (rel.startswith('mixin/') or rel in {'event/ServerEvents', 'event/TunesCompatEvents', 'AlshanexFamiliarsMod', 'util/sculpture/SculptureZone'})) or (label == 'host' and (is_host_effect or rel in {'player/ServerPlayerEvents', 'effect/MagicMobEffect'})):
                     metadata = class_metadata(raw)
                     print('ALSHANEX_51_EVENT_METADATA ' + json.dumps({
@@ -411,7 +413,7 @@ def next_contract_discovery(args):
                             r'^(get|set|apply|load|save|handle|can|update|<clinit>|<init>)', name):
                         continue
                     if label == 'host':
-                        if not (is_host_effect or rel in {'spells/holy/CleanseSpell', 'api/spells/CastSource'} or (rel == 'entity/mobs/abstract_spell_casting_mob/AbstractSpellCastingMob' and name == 'mobInteract') or rel in {'entity/mobs/goals/WizardAttackGoal','entity/mobs/goals/WarlockAttackGoal','entity/mobs/wizards/GenericAnimatedWarlockAttackGoal','entity/mobs/goals/WizardSupportGoal','entity/mobs/goals/FindSupportableTargetGoal','api/spells/SchoolType','item/weapons/StaffItem','api/item/weapons/ExtendedSwordItem'} or rel in {'effect/MagicMobEffect', 'effect/CustomDescriptionMobEffect', 'effect/EchoingStrikesData', 'entity/spells/echoing_strikes/EchoingSword', 'entity/spells/echoing_strikes/EchoingArrowProjectile', 'util/ModTags'} or (rel in {'entity/spells/AbstractMagicProjectile', 'entity/spells/magic_arrow/MagicArrowProjectile'} and re.search(r'(?i)(canHitEntity|tick|onHit|consumeEntityImpact|homing|die|travel)', name)) or 'supportTargetSelector' in symbols or (rel == 'api/util/Utils' and name == 'shouldHealEntity') or (rel == 'registries/MobEffectRegistry' and (name.startswith('lambda$') or name == '<clinit>')) or (rel == 'capabilities/magic/SyncedSpellData' and re.search(r'(?i)heartstop', name)) or (rel == 'capabilities/magic/MagicManager' and name == 'tick') or re.search(r'(?i)(cooldown|attribute|mana|evasion)', name)
+                        if not (is_host_effect or rel in {'spells/holy/CleanseSpell', 'api/spells/CastSource'} or (rel == 'entity/mobs/abstract_spell_casting_mob/AbstractSpellCastingMob' and name == 'mobInteract') or rel in {'entity/mobs/goals/WizardAttackGoal','entity/mobs/goals/WarlockAttackGoal','entity/mobs/wizards/GenericAnimatedWarlockAttackGoal','entity/mobs/goals/WizardSupportGoal','entity/mobs/goals/FindSupportableTargetGoal','api/spells/SchoolType','item/weapons/StaffItem','api/item/weapons/ExtendedSwordItem'} or rel in {'effect/MagicMobEffect', 'effect/CustomDescriptionMobEffect', 'effect/EchoingStrikesData', 'entity/spells/echoing_strikes/EchoingSword', 'entity/spells/echoing_strikes/EchoingArrowProjectile', 'util/ModTags'} or (rel in {'entity/spells/AbstractMagicProjectile', 'entity/spells/magic_arrow/MagicArrowProjectile'} and re.search(r'(?i)(canHitEntity|tick|onHit|consumeEntityImpact|homing|die|travel)', name)) or 'supportTargetSelector' in symbols or (rel == 'api/util/Utils' and name in {'shouldHealEntity', 'moveToRelativeGroundLevel'}) or (rel == 'registries/MobEffectRegistry' and (name.startswith('lambda$') or name == '<clinit>')) or (rel == 'capabilities/magic/SyncedSpellData' and re.search(r'(?i)heartstop', name)) or (rel == 'capabilities/magic/MagicManager' and name == 'tick') or re.search(r'(?i)(cooldown|attribute|mana|evasion)', name)
                                 or consumer_re.search(name + ' ' + symbols)
                                 or any(t.decode() in symbols for t in host_tokens)):
                             continue

@@ -24,3 +24,7 @@ Publisher 5.1, CurseForge 9681347, SHA-256 `5044b0c905e73d3c986e395fa0e8c68eff50
 |---|---|
 | `tick()V` | `c73e8c8dd3bc266da5bd87ef27724ca0be964ee0f3efbdf14825bae4ee98b717` |
 | `applyFrostWalkerEffect(Lnet/minecraft/world/entity/LivingEntity;)V` | `0d096ab1866316639cc9aaa72c4917e64ba57e67bdcfdda67cc9896a65c9f62f` |
+
+## Complemento de imunidade ao congelamento
+
+`FrostlingPetEntity.canFreeze()Z` retorna false constante @0–1, Code SHA-256 42ca1f85243342bd41983ab86f2235408fa46ded7466d4525196f66b9dbb5f3e. É condição própria do pet, distinta da limpeza periódica de frozen ticks/CHILLED do dono. Não declara imunidade a toda magia Ice ou dano tag freeze; não confundir condição de congelamento com dano aceito. [Replay 48102643856/job 147605795650](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48102643856/job/147605795650), SUCCESS, mesmo class SHA-256. NO_MUTATION.

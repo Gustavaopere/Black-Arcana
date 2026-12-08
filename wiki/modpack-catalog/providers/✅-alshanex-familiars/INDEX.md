@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 115/115.**
+**Fichas catalogadas (somente fichas detectadas): 115/116.**
 
-**Barra das fichas catalogadas:** `████████████████████ 100.0%`
+**Barra das fichas catalogadas:** `███████████████████░ 99.1%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 115/115.**
+**Homologadas para perks (somente fichas detectadas): 115/116.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
+**Barra dos contratos técnicos estáticos:** `███████████████████░ 99.1%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -108,6 +108,7 @@
 | ✅ | Cleric Cleanse Transformation | [systems/cleric-cleanse-transformation.md](systems/cleric-cleanse-transformation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cleric Support | [systems/cleric-support.md](systems/cleric-support.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cleric Zombie Conversion | [systems/cleric-zombie-conversion.md](systems/cleric-zombie-conversion.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Dragon Warrior Abyssal Shroud | [systems/dragon-warrior-abyssal-shroud.md](systems/dragon-warrior-abyssal-shroud.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dragon Warrior Breath Collection | [systems/dragon-warrior-breath-collection.md](systems/dragon-warrior-breath-collection.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dragon Warrior Echoing Strikes | [systems/dragon-warrior-echoing-strikes.md](systems/dragon-warrior-echoing-strikes.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dragon Warrior Protective Swap | [systems/dragon-warrior-protective-swap.md](systems/dragon-warrior-protective-swap.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -145,7 +146,7 @@
 | ✅ | Items | 55/55 (100.0%) | 55 | [Abrir índice](items/INDEX.md) |
 | ✅ | Rituals | 19/19 (100.0%) | 19 | [Abrir índice](rituals/INDEX.md) |
 | ✅ | Spells | 7/7 (100.0%) | 7 | [Abrir índice](spells/INDEX.md) |
-| ✅ | Systems | 34/34 (100.0%) | 34 | [Abrir índice](systems/INDEX.md) |
+| ⚠️ | Systems | 34/35 (97.1%) | 34 | [Abrir índice](systems/INDEX.md) |
 
 ## Critério do ✅
 
