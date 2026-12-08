@@ -294,6 +294,7 @@ def next_contract_discovery(args):
         'block/entity/DruidStatueEntity', 'block/entity/HunterStatueEntity', 'block/entity/FamiliarStatueEntity',
         'block/SculptureBlock', 'block/SculptureFillerBlock', 'block/entity/SculptureBlockEntity',
         'util/sculpture/SculpturePlacement', 'util/sculpture/SculptureSizing', 'util/sculpture/SculptureZone',
+        'util/sculpture/SculptureStationIndex',
         'mixin/ScareCreeperMixin', 'mixin/ScareEndermanMixin', 'mixin/ScareVexMixin',
         'mixin/ScareWitchMixin', 'mixin/CleanseSpellMixin', 'mixin/FrozenLivingEntityMixin', 'Config',
         'entity/SculptorFamiliar', 'block/SculptureStationBlock', 'block/entity/SculptureStationBlockEntity',
@@ -339,7 +340,7 @@ def next_contract_discovery(args):
                  'util/consumables/FamiliarConsumableSystem$ConsumableType',
                  'util/consumables/FamiliarConsumableSystem$ConsumableData',
                  'util/consumables/FamiliarConsumableComponent'}
-    host_names = {'item/curios/CurioBaseItem', 'api/spells/AbstractSpell',
+    host_names = {'item/curios/CurioBaseItem', 'api/spells/AbstractSpell', 'spells/holy/CleanseSpell',
                   'capabilities/magic/MagicManager', 'api/magic/MagicData', 'effect/MagicMobEffect', 'effect/CustomDescriptionMobEffect', 'effect/EchoingStrikesData',
                   'entity/spells/echoing_strikes/EchoingSword', 'entity/spells/echoing_strikes/EchoingArrowProjectile',
                   'api/util/Utils', 'registries/MobEffectRegistry', 'util/ModTags',
@@ -399,13 +400,13 @@ def next_contract_discovery(args):
                         if re.search(r'(?i)(hover|tooltip|render|texture|animation|model)', name):
                             continue
                     if label == 'library' and rel == 'entity/AbstractSpellCastingPet' and not re.match(
-                            r'^(get|set)(ArmorStacks|HealthStacks|EnragedStacks|IsBlocking|PreferredPowerAttribute)$', name) and not consumer_re.search(name + ' ' + symbols) and not any(t.decode() in symbols for t in lib_tokens) and name not in {'mobInteract', 'interactAt', 'prepareAttributes', 'tick', 'aiStep', 'customServerAiStep'} and not name.startswith('lambda$mobInteract$'):
+                            r'^(get|set)(ArmorStacks|HealthStacks|EnragedStacks|IsBlocking|PreferredPowerAttribute)$', name) and not consumer_re.search(name + ' ' + symbols) and not any(t.decode() in symbols for t in lib_tokens) and name not in {'mobInteract', 'interactAt', 'prepareAttributes', 'tick', 'aiStep', 'customServerAiStep', 'getSummoner', 'getOwnerUUID', 'getOwner'} and not name.startswith('lambda$mobInteract$'):
                         continue
                     if label == 'library' and rel.startswith('util/consumables/') and not re.match(
                             r'^(get|set|apply|load|save|handle|can|update|<clinit>|<init>)', name):
                         continue
                     if label == 'host':
-                        if not (is_host_effect or rel in {'entity/mobs/goals/WizardAttackGoal','entity/mobs/goals/WarlockAttackGoal','entity/mobs/wizards/GenericAnimatedWarlockAttackGoal','entity/mobs/goals/WizardSupportGoal','entity/mobs/goals/FindSupportableTargetGoal','api/spells/SchoolType','item/weapons/StaffItem','api/item/weapons/ExtendedSwordItem'} or rel in {'effect/MagicMobEffect', 'effect/CustomDescriptionMobEffect', 'effect/EchoingStrikesData', 'entity/spells/echoing_strikes/EchoingSword', 'entity/spells/echoing_strikes/EchoingArrowProjectile', 'util/ModTags'} or (rel in {'entity/spells/AbstractMagicProjectile', 'entity/spells/magic_arrow/MagicArrowProjectile'} and re.search(r'(?i)(canHitEntity|tick|onHit|consumeEntityImpact|homing|die|travel)', name)) or 'supportTargetSelector' in symbols or (rel == 'api/util/Utils' and name == 'shouldHealEntity') or (rel == 'registries/MobEffectRegistry' and (name.startswith('lambda$') or name == '<clinit>')) or (rel == 'capabilities/magic/SyncedSpellData' and re.search(r'(?i)heartstop', name)) or (rel == 'capabilities/magic/MagicManager' and name == 'tick') or re.search(r'(?i)(cooldown|attribute|mana|evasion)', name)
+                        if not (is_host_effect or rel == 'spells/holy/CleanseSpell' or rel in {'entity/mobs/goals/WizardAttackGoal','entity/mobs/goals/WarlockAttackGoal','entity/mobs/wizards/GenericAnimatedWarlockAttackGoal','entity/mobs/goals/WizardSupportGoal','entity/mobs/goals/FindSupportableTargetGoal','api/spells/SchoolType','item/weapons/StaffItem','api/item/weapons/ExtendedSwordItem'} or rel in {'effect/MagicMobEffect', 'effect/CustomDescriptionMobEffect', 'effect/EchoingStrikesData', 'entity/spells/echoing_strikes/EchoingSword', 'entity/spells/echoing_strikes/EchoingArrowProjectile', 'util/ModTags'} or (rel in {'entity/spells/AbstractMagicProjectile', 'entity/spells/magic_arrow/MagicArrowProjectile'} and re.search(r'(?i)(canHitEntity|tick|onHit|consumeEntityImpact|homing|die|travel)', name)) or 'supportTargetSelector' in symbols or (rel == 'api/util/Utils' and name == 'shouldHealEntity') or (rel == 'registries/MobEffectRegistry' and (name.startswith('lambda$') or name == '<clinit>')) or (rel == 'capabilities/magic/SyncedSpellData' and re.search(r'(?i)heartstop', name)) or (rel == 'capabilities/magic/MagicManager' and name == 'tick') or re.search(r'(?i)(cooldown|attribute|mana|evasion)', name)
                                 or consumer_re.search(name + ' ' + symbols)
                                 or any(t.decode() in symbols for t in host_tokens)):
                             continue
