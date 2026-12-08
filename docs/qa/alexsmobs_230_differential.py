@@ -640,6 +640,8 @@ def gap_snapshot(jar, version, javap, gap_methods=None, call_names=None, field_n
                         m = re.match(r"InvokeDynamic #(\d+):",row["symbol"])
                         if (m and int(m.group(1)) in factory_boots) or "GAZELLE_HORN:" in row["symbol"]:
                             hits.update(range(max(0,i-9),min(len(ins),i+10)))
+                        if "TARANTULA_HAWK_ELYTRA:" in row["symbol"]:
+                            hits.update(range(max(0,i-48),min(len(ins),i+12)))
                     ins = [ins[i] for i in sorted(hits)]
                 used = {int(m.group(1)) for row in ins
                         if (m:=re.match(r"InvokeDynamic #(\d+):",row["symbol"]))}
@@ -890,14 +892,59 @@ def interoperability_pass(old, javap, output):
         require(resources[tag]["sha256"] == "515ad14808242f8e6b0dac37733afef81dae259fd198283e0401f0d0d473be51", "Sunbird tag drift")
     write_residual({"scope": "INTEROPERABILITY_NEW_OBJECTS_AND_SUNBIRD_TAG",
                     "groups": evidence, "resources": resources, "universe_closed": False,
+                    "registry_census": catalog_registry_census(old, javap),
                     "new_certificates": 0, "mutation": "NO_MUTATION", "physical_qa": "NOT_TESTED"}, output)
 
 
 # Follow-up to the already preserved interoperability.json. Collect only
 # missing native boundaries, material definitions, and exact data resources.
+def catalog_registry_census(jar, javap):
+    """Identity inventory only; no inferred relevance or certificate."""
+    identity = fingerprint(jar, "2.1.13")
+    with ZipFile(jar) as z:
+        paths = sorted(z.namelist())
+        require(len(paths) == len(set(paths)) == PINS["2.1.13"][4], "ZIP roster drift")
+        roots = {}
+        for path in paths:
+            if not path.startswith(PREFIX) or not path.endswith(".class"):
+                continue
+            rel = path[len(PREFIX):]
+            if not rel.startswith(("item/", "block/", "entity/", "effect/", "enchantment/")) or "$" in rel:
+                continue
+            raw = z.read(path)
+            rd = ClassReader(raw)
+            roots[rel] = {"class_sha256": digest(raw), "parent": rd.parent, "interfaces": rd.interfaces,
+                          "methods": [{"name": m["name"], "descriptor": m["descriptor"],
+                                       "code_sha256": m.get("code_sha256")} for m in rd.methods]}
+        registries = {}
+        for name in ("AMItemRegistry", "AMEntityRegistry", "AMBlockRegistry"):
+            matches = [p for p in paths if p.startswith(PREFIX) and p.endswith("/"+name+".class")]
+            require(len(matches) == 1, "registry roster " + name)
+            raw = z.read(matches[0])
+            rd = ClassReader(raw)
+            body = disassemble(jar, javap, rd.name).get(("<clinit>", "()V"))
+            require(bool(body), "registry initializer absent " + name)
+            report = summarize(rd, ("<clinit>", "()V"), body)
+            rows = report["instructions"]
+            chosen = [row for row in rows if row["opcode"] in ("ldc", "ldc_w", "putstatic", "invokedynamic")
+                      or (row["opcode"].startswith("invoke") and "reg" in row["symbol"].lower())]
+            boots = rd.attributes.get("bootstrap_methods", [])
+            used = {int(m.group(1)) for row in chosen
+                    if (m := re.match(r"InvokeDynamic #(\d+):", row["symbol"]))}
+            require(all(i < len(boots) for i in used), "registry bootstrap")
+            registries[name] = {"path": matches[0], "class_sha256": digest(raw),
+                                "code_sha256": report["declaration"]["code_sha256"],
+                                "rows": chosen, "bootstraps": {str(i): boots[i] for i in sorted(used)}}
+        return {"artifact": identity, "classes": roots, "registries": registries,
+                "data_paths": {p: digest(z.read(p)) for p in paths
+                               if p.startswith("data/alexsmobs/") and not p.endswith("/")},
+                "scope": "DISCOVERY_ONLY_NO_UNIVERSE_CLOSURE"}
+
+
 def interoperability_followup_pass(old, javap, output):
     groups = {
         "armor": {
+            "AMItemRegistry": {"<clinit>", "lambda$static$87"},
             "AMArmorMaterial": None, "ItemModArmor": None,
             "ServerEvents": {"<clinit>", "getDownPos", "onLivingTick", "onLivingUpdate"},
             "EntityFroststalker": {"registerGoals", "lookForPlayerLeader", "startFollowing", "stopFollowing",
@@ -929,8 +976,8 @@ def interoperability_followup_pass(old, javap, output):
             "AMWorldData": {"get", "getPupfishChunk", "isInPupfishChunk", "setPupfishChunk"},
             "MessageSetPupfishChunkOnClient": None, "MessageSetPupfishChunkOnClient$Handler": None,
             "ItemFalconryGlove$1": None, "IFalconry": None,
-            "EntityBaldEagle": {"onLaunch", "getRidingFalcons", "getHandOffset", "getOwner", "tick"},
-            "EntityPotoo": {"onLaunch", "getRidingFalcons", "getHandOffset", "tick"},
+            "EntityBaldEagle": {"onLaunch", "getRidingFalcons", "getHandOffset", "getOwner", "tick", "mobInteract", "rideTick", "directFromPlayer", "canFalconryAttack", "shouldHoodedReturn", "doHurtTarget", "remove", "isAlliedTo", "addAdditionalSaveData", "readAdditionalSaveData"},
+            "EntityPotoo": {"onLaunch", "getRidingFalcons", "getHandOffset", "tick", "mobInteract", "rideTick"},
             "MessageSyncEntityPos$Handler": None, "MessageMosquitoDismount$Handler": None,
             "ItemStraddleboard": None, "EntityStraddleboard": None,
         },
@@ -942,7 +989,7 @@ def interoperability_followup_pass(old, javap, output):
             "EntityMimicOctopus": {"mobInteract", "tick", "getStateForItem", "registerGoals", "getVisibilityPercent",
                                   "hasGuardianLaser", "getGuardianLaser", "creeperExplode",
                                   "defineSynchedData", "addAdditionalSaveData", "readAdditionalSaveData",
-                                  "isTargetBlocked", "setMimicState"},
+                                  "isTargetBlocked", "setMimicState", "getMimicState", "isActiveCamo", "mimicEnvironment", "getMimickedBlock", "setMimickedBlock", "bakeAttributes", "getCommand", "setCommand", "isAlliedTo"},
             "EntityMimicOctopus$AIAttack": None, "EntityMimicOctopus$AIMimicNearbyMobs": None,
             "EntityMimicOctopus$AIFlee": None, "EntityMimicOctopus$MimicState": None,
             "EntityMimicube": {"mimicStack", "setItemSlot", "tick", "doHurtTarget", "performRangedAttack", "setCombatTask",
@@ -1001,12 +1048,17 @@ def host_final_pass(server, srg, universal, javap, output, followup=False):
     if followup:
         selectors = {
             p+"entity/projectile/FireworkRocketEntity": {"<init>", "defineSynchedData", "tick", "getDefaultItem"},
-            p+"entity/projectile/ProjectileUtil": {"getHitResultOnMoveVector", "getHitResult", "getEntityHitResult"},
+            p+"entity/projectile/ProjectileUtil": {"getHitResultOnMoveVector", "getHitResult", "getEntityHitResult", "getMobArrow"},
+            p+"entity/projectile/AbstractArrow": {"onHitEntity", "getBaseDamage", "setBaseDamage"},
+            p+"entity/projectile/ThrownTrident": {"onHitEntity", "<init>"},
+            p+"level/Explosion": {"<init>", "explode", "finalizeExplosion"},
+            "net/minecraft/server/level/ServerPlayerGameMode": {"destroyBlock"},
+            "net/neoforged/neoforge/common/CommonHooks": {"doPlayerHarvestCheck", "firePlayerHarvestCheck"},
             p+"entity/LivingEntity": {"isBlocking", "isDamageSourceBlocked", "hurtCurrentlyUsedShield",
-                                     "updateFallFlying", "travel", "setPose"},
-            p+"entity/player/Player": {"attack", "hurtCurrentlyUsedShield", "isBlocking", "addItem"},
+                                     "updateFallFlying", "travel", "setPose", "getProjectile", "getDefaultDimensions"},
+            p+"entity/player/Player": {"attack", "hurtCurrentlyUsedShield", "isBlocking", "addItem", "getDimensions", "getDefaultDimensions", "tryToStartFallFlying", "startFallFlying", "getProjectile"},
             p+"SimpleContainer": {"addItem", "removeItem", "createTag", "fromTag",
-                                  "moveItemToOccupiedSlotsWithSameType", "moveItemToEmptySlots", "lambda$fromTag$0"},
+                                  "moveItemToOccupiedSlotsWithSameType", "moveItemToEmptySlots", "moveItemsBetweenStacks", "lambda$fromTag$0"},
             p+"ContainerHelper": {"removeItem"},
             p+"item/Items": {"<clinit>"},
             "net/neoforged/neoforge/common/extensions/IItemStackExtension": {"canElytraFly", "elytraFlightTick"},
@@ -1014,9 +1066,9 @@ def host_final_pass(server, srg, universal, javap, output, followup=False):
                                 "copy", "get", "getOrDefault", "canElytraFly", "elytraFlightTick"},
             p+"entity/player/Inventory": {"add", "getFreeSlot"},
             p+"entity/monster/warden/Warden": {"increaseAngerAt", "canTargetEntity"},
-            p+"item/ArmorItem": {"<init>", "use"},
+            p+"item/ArmorItem": {"<init>", "use", "getDefaultAttributeModifiers", "lambda$new$0"},
             p+"item/ArmorItem$Type": {"<clinit>", "getDurability", "getSlot"},
-            p+"entity/Entity": {"getBlockPosBelowThatAffectsMyMovement", "makeStuckInBlock"},
+            p+"entity/Entity": {"getBlockPosBelowThatAffectsMyMovement", "makeStuckInBlock", "refreshDimensions", "getDimensions", "setPose"},
             p+"level/block/state/BlockBehaviour$BlockStateBase": {"getCollisionShape", "entityInside", "getFriction"},
             "net/neoforged/neoforge/common/ItemAbilities": {"<clinit>"},
             "net/neoforged/neoforge/common/extensions/IItemExtension": {"canElytraFly", "elytraFlightTick", "damageItem"},
