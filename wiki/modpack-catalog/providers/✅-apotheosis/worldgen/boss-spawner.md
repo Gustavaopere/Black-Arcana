@@ -18,3 +18,7 @@ Ao jogador elegível, substitui bloco por AIR antes de sortear invader. `GenCont
 ## Interoperabilidade e validação
 
 Não é conjuração do jogador; custos, mana, cooldown de perk, dano ou status próprios: não aplicáveis. Authority do servidor/provider e host; intervenção conceitual em parâmetros de geração/ativação, não API mutadora homologada. Não duplicar spawn nem loot. `NO_MUTATION`, fail-closed, `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`, `NOT_VERIFIED`, `NOT_TESTED`. Sem nova inspeção binária, confirmação de overrides ou execução. Reproduzir pelas classes e recursos fixados no [dossiê](../EVIDENCE-8.9.0-WORLDGEN-REWARDS.md).
+
+## Versão declarada 8.8.0 — complemento de fonte
+
+O tile e sua ativação mantêm o mesmo corpo. Na 8.8.0 Invader.initBoss pode lançar NPE se rules nulo no ramo de slot garantido; bloco já consumido, sem rollback demonstrado. A 8.9.0 corrige este acesso. Ver [prova diferencial](../EVIDENCE-8.9.0-WORLDGEN-REWARDS.md#complemento-880--fronteira-causal-de-worldgen-e-spawner). Não transfere certificado nem promove QA/hook.

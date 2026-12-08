@@ -18,3 +18,7 @@ Codec purities Set opcional default vazio (todas); processor list stock chipped/
 ## Interoperabilidade e validação
 
 Não é conjuração do jogador; custos, mana, cooldown de perk, dano ou status próprios: não aplicáveis. Authority do servidor/provider e host; intervenção conceitual em parâmetros de geração/ativação, não API mutadora homologada. Não duplicar spawn nem loot. `NO_MUTATION`, fail-closed, `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`, `NOT_VERIFIED`, `NOT_TESTED`. Sem nova inspeção binária, confirmação de overrides ou execução. Reproduzir pelas classes e recursos fixados no [dossiê](../EVIDENCE-8.9.0-WORLDGEN-REWARDS.md).
+
+## Versão declarada 8.8.0 — complemento de fonte
+
+O processor e seus recursos têm blobs iguais; não igualar o resultado de gemas porque dois perfis mudam entre releases. Ver [prova diferencial](../EVIDENCE-8.9.0-WORLDGEN-REWARDS.md#complemento-880--fronteira-causal-de-worldgen-e-spawner). Não transfere certificado nem promove QA/hook.

@@ -283,3 +283,7 @@ Recuperação direta do [manifesto histórico imutável](https://github.com/Gust
 ## Aplicabilidade condicional na modlist atual
 
 [Gate Twilight e loader Placebo/NeoForge](EVIDENCE-8.9.0-LOOT-CATEGORIES-AND-TWILIGHT-BOUNDARIES.md#prova-estática-do-gate-de-carregamento-880-e-890) demonstram 10/10 condições stock lidas diretamente e avaliadas antes do registro; ramo negativo aplicável à composição declarada se a lista e os recursos forem efetivos. [Gate Gateways](EVIDENCE-8.9.0-SPAWNER-CHAIN-OPTIONAL-GATEWAYS.md#delimitação-do-gate-de-host-ausente--versão-declarada) distingue registro condicional de compat de condições JSON (cinco recursos de perfil sem condições de topo). Modlist nova mantém as versões históricas, sem ambas dependências. Não alterar contagens/certificados nem afirmar ausência em runtime.
+
+## Complemento — worldgen e rogue spawners na versão declarada
+
+[Worldgen](EVIDENCE-8.9.0-WORLDGEN-REWARDS.md#complemento-880--fronteira-causal-de-worldgen-e-spawner) confirma 30/30 recursos e nove Java blobs iguais, com NPE potencial de Invader.initBoss na 8.8.0 antes de finalização e após consumo do bloco no caminho Boss Spawner. [Rogue spawners](EVIDENCE-8.9.0-ROGUE-SPAWNERS.md#complemento-880--perfis-e-dependência-efetivamente-declarada) confirma 9/9 perfis e invariância dos consumidores relevantes, com Spawners 1.4.0 declarado. Nenhuma mudança de certificado/contagem.
