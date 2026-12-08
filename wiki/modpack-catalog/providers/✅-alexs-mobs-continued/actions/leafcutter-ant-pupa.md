@@ -17,3 +17,9 @@ A colônia pertence ao hive do provider; não atribuir ants a player/caster. A l
 ## Validação
 
 Artefato histórico 11202548934, ZIP SHA-256 e134c3ba8552fad8c0f174cf2dcd23eb112294a46506bdd1f8bceec6c5e8d31d, javap-all-item-bytecode.txt SHA-256 16261dfe7463a42a9c3d98cdecbca16fb3129cf46db8b3198e006c760f500a07, hashes.txt registra publisher SHA exato; confrontado com registry_census do artifact 16124658983, JSON SHA-256 2d0b8112e972260e410324b4ff14d7efa9aaec7386c3edec3d6ed430820728c4. Reproduzir javap -p -c -s com JAR SHA-exato para ItemLeafcutterPupa, AMItemRegistry e TileEntityLeafcutterAnthill.tryEnterHive, config/tags; concluir apenas quando liquidação nativa do hive comprovada.
+
+## Complemento causal — 08/12/2026
+
+Tag publisher data/alexsmobs/tags/block/leafcutter_pupa_usable_on.json SHA-256 249a3ee633a902bbcc5d32e92cc06a4368cb1a58974a34bcb3b073d4654a76a3: replace=false, referência #alexsmobs:am_spawns. Conteúdo do recurso oficial com correspondência hash individual (blob 51ba604a8370fb2116784af19226170f10e2881f). Falta expansão stock am_spawns e tryEnterHive/Ant/serialização; não inferir sucesso de armazenamento das entidades.
+
+**Proveniência:** CI [47973045177](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47973045177) SUCCESS, artifact 16128994328, publisher 2.1.13 SHA-256 `eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8`, ZIP `db2c2e2e7c7aa8aa1c44e42e503477dfe525c5a0e095be374e4771cd62a1ed7e`, interoperability-followup.json `05e84d3767c660ad809e7284fc25de4f91f83ce4561028a42e1ceb67f8538378`, hashes recalculados. Grupos candidate_gameplay_followup, candidate_gameplay_roots e residual_contracts; reprodução `docs/qa/alexsmobs_230_differential.py --interoperability-followup-output`. Estado PARTIAL preservado, `NO_MUTATION`, hook `NOT_VERIFIED`, QA `NOT_TESTED`.

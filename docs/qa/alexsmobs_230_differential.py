@@ -944,6 +944,21 @@ def interoperability_followup_pass(old, javap, output):
     # Retain prior immutable runs; this tranche follows only still-open causal
     # boundaries and a bounded set of newly observed gameplay candidates.
     groups = {
+        "final_native_gaps": {
+            "AlexsMobs": {"<init>", "<clinit>", "isAprilFools"},
+            "EntityBlueJay": {"<clinit>", "lambda$static$0", "getLastFeeder", "getRaccoon", "setRaccoon", "setRaccoonUUID", "isAlliedTo"},
+            "EntityBlueJay$AIFollowFeederOrRaccoon": None,
+            "EntityCosmaw": {"getCosmawGround", "tick", "positionRider", "mobInteract", "canTargetItem", "onGetItem"},
+            "TileEntityLeafcutterAnthill": None,
+            "TileEntityLeafcutterAnthill$Ant": None,
+            "MessageStartDancing": None,
+            "MessageStartDancing$Handler": None,
+            "AMCompat$Rule": None,
+            "AMCompat$1": None,
+            "EntityMungus": {"getBiomeKeyFromShroom", "getMushroomBlockstate", "lambda$explode$0", "initBiomeData", "isReverting", "mobInteract", "aiStep", "onSheared"},
+            "EntityMungus$AITargetMushrooms": None,
+            "MessageMungusBiomeChange$Handler": None,
+        },
         "residual_contracts": {
             "AMBlockRegistry": {"lambda$static$9"},
             "AMTileEntityRegistry": None,
@@ -1017,7 +1032,7 @@ def interoperability_followup_pass(old, javap, output):
                       "froststalker_helmet", "roadrunner_boots", "rocky_chestplate",
                       "moose_headgear", "unsettling_kimono", "kimono", "tarantula_hawk_elytra",
                       "mimicream", "ignores_kimono", "enderiophage_rocket", "pupfish_locator",
-                      "skreechers_can_spawn_wardens", "mimic_octopus", "shark_tooth_arrow", "banana_slug_slime", "skunk_spray", "stink_bottle", "bison_upgrade", "spiked_turtle_shell", "sombrero", "sea_bear", "crystalized_banana_slug_mucus", "falconry_hood", "mungus", "mungal_spores", "void_worm_beak")
+                      "skreechers_can_spawn_wardens", "mimic_octopus", "shark_tooth_arrow", "banana_slug_slime", "skunk_spray", "stink_bottle", "bison_upgrade", "spiked_turtle_shell", "sombrero", "sea_bear", "crystalized_banana_slug_mucus", "falconry_hood", "mungus", "mungal_spores", "void_worm_beak", "blue_jay", "cosmaw", "leafcutter_pupa", "am_spawns", "shrimp_rice", "mantis_shrimp", "sand_circle", "soul_heart")
     with ZipFile(old) as archive:
         resources = {}
         for path in sorted(archive.namelist()):
