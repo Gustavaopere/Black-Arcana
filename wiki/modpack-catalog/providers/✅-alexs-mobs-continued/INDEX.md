@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 58/66.**
+**Fichas catalogadas (somente fichas detectadas): 59/70.**
 
-**Barra das fichas catalogadas:** `█████████████████░░░ 87.9%`
+**Barra das fichas catalogadas:** `████████████████░░░░ 84.3%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 58/66.**
+**Homologadas para perks (somente fichas detectadas): 59/70.**
 
-**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 87.9%`
+**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 84.3%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -75,13 +75,17 @@
 | ⚠️ | Mimic Octopus | [entities/mimic-octopus.md](entities/mimic-octopus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Mimicube | [entities/mimicube.md](entities/mimicube.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rocky Roller | [entities/rocky-roller.md](entities/rocky-roller.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Sea Bear | [entities/sea-bear.md](entities/sea-bear.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Skreecher | [entities/skreecher.md](entities/skreecher.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Antler Headdress | [equipment/antler-headdress.md](equipment/antler-headdress.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Bison Fur Boots | [equipment/bison-fur-boots.md](equipment/bison-fur-boots.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cave Centipede Leggings | [equipment/cave-centipede-leggings.md](equipment/cave-centipede-leggings.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Flying Fish Boots | [equipment/flying-fish-boots.md](equipment/flying-fish-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Frontiersman Cap | [equipment/frontiersman-cap.md](equipment/frontiersman-cap.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Froststalker Helmet | [equipment/froststalker-helmet.md](equipment/froststalker-helmet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Roadrunner Boots | [equipment/roadrunner-boots.md](equipment/roadrunner-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Rock Shell Chestplate | [equipment/rock-shell-chestplate.md](equipment/rock-shell-chestplate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Spiked Turtle Shell | [equipment/spiked-turtle-shell.md](equipment/spiked-turtle-shell.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Tarantula Hawk Elytra | [equipment/tarantula-hawk-elytra.md](equipment/tarantula-hawk-elytra.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Unsettling Kimono | [equipment/unsettling-kimono.md](equipment/unsettling-kimono.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mimicream | [items/mimicream.md](items/mimicream.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -96,8 +100,8 @@
 | ✅ | Damage Types | 2/2 (100.0%) | 2 | [Abrir índice](damage-types/INDEX.md) |
 | ✅ | Effects | 19/19 (100.0%) | 19 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Enchantments | 4/4 (100.0%) | 4 | [Abrir índice](enchantments/INDEX.md) |
-| ⚠️ | Entities | 3/5 (60.0%) | 3 | [Abrir índice](entities/INDEX.md) |
-| ⚠️ | Equipment | 7/8 (87.5%) | 7 | [Abrir índice](equipment/INDEX.md) |
+| ⚠️ | Entities | 3/6 (50.0%) | 3 | [Abrir índice](entities/INDEX.md) |
+| ⚠️ | Equipment | 8/11 (72.7%) | 8 | [Abrir índice](equipment/INDEX.md) |
 | ✅ | Items | 1/1 (100.0%) | 1 | [Abrir índice](items/INDEX.md) |
 | ✅ | Potions | 1/1 (100.0%) | 1 | [Abrir índice](potions/INDEX.md) |
 
