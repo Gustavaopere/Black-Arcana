@@ -47,7 +47,7 @@
 | ✅ | Silent Spawner Rune | [ficha/silent-spawner-rune.md](silent-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Socketing | [ficha/socketing.md](socketing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Spawn Range Spawner Rune | [ficha/spawn-range-spawner-rune.md](spawn-range-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Spawner Chain | [ficha/spawner-chain.md](spawner-chain.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Spawner Chain | [ficha/spawner-chain.md](spawner-chain.md) | ✅ certificado (histórico 8.9.0) | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Summit Spawner Upgrade Rune | [ficha/summit-spawner-upgrade-rune.md](summit-spawner-upgrade-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Youthful Spawner Rune | [ficha/youthful-spawner-rune.md](youthful-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 

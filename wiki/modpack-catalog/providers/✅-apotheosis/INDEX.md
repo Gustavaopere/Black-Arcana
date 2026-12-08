@@ -2,13 +2,13 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
 **Fichas catalogadas (somente fichas detectadas): 252/262.**
 
 **Barra das fichas catalogadas:** `███████████████████░ 96.2%`
 
-**Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
+**Limite da prova do catálogo:** universo da versão e composição declaradas fechado por [evidência](SOURCE-CATALOG-CLOSURE-8.8.0.md); fichas históricas e condicionais preservadas não são certificações da versão ativa. Configuração implantada, hooks mutadores e QA físico não são presumidos.
 
 **Homologadas para perks (somente fichas detectadas): 252/262.**
 
@@ -16,9 +16,9 @@
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Registro específico confirmado:** 262 fichas multiversão preservadas: 246 contratos 8.8.0 aplicáveis no recorte identificado, 10 condicionais Twilight não habilitados pela modlist e 6 exclusivos históricos 8.9.0; 5 perfis Gateways opcionais fora deste conjunto; fechamento integral ainda não certificado: 262 ([fonte](EVIDENCE-8.8.0-8.9.0-ROSTER-RECONCILIATION.md)). Outros sistemas/objetos podem existir.
+**Registro específico confirmado:** 262 fichas multiversão preservadas: 246 contratos 8.8.0 no escopo declarado, 10 condicionais Twilight não aplicáveis à modlist pinada e 6 efeitos exclusivos históricos 8.9.0; 5 perfis Gateways opcionais fora deste conjunto: 262 ([fonte](EVIDENCE-8.8.0-8.9.0-ROSTER-RECONCILIATION.md)). Contagem multiversão, não denominador aplicável.
 
-**Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; universo integral ainda depende de validação.
+**Homologação integral para perks:** ✅ 100% do escopo declarado 8.8.0 (246/246); 16 fichas preservadas fora do denominador aplicável.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
@@ -49,9 +49,9 @@
 | ✅ | Bursting | [affixes/armor/mob_effect/bursting.md](affixes/armor/mob_effect/bursting.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Nimble | [affixes/armor/mob_effect/nimble.md](affixes/armor/mob_effect/nimble.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Revitalizing | [affixes/armor/mob_effect/revitalizing.md](affixes/armor/mob_effect/revitalizing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Steadfast | [affixes/boots/ability/steadfast.md](affixes/boots/ability/steadfast.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Surefooted | [affixes/boots/ability/surefooted.md](affixes/boots/ability/surefooted.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Unhurried | [affixes/boots/ability/unhurried.md](affixes/boots/ability/unhurried.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Steadfast | [affixes/boots/ability/steadfast.md](affixes/boots/ability/steadfast.md) | ✅ certificado (histórico 8.9.0) | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Surefooted | [affixes/boots/ability/surefooted.md](affixes/boots/ability/surefooted.md) | ✅ certificado (histórico 8.9.0) | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Unhurried | [affixes/boots/ability/unhurried.md](affixes/boots/ability/unhurried.md) | ✅ certificado (histórico 8.9.0) | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Enlightened | [affixes/breaker/ability/enlightened.md](affixes/breaker/ability/enlightened.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sandforming | [affixes/breaker/ability/sandforming.md](affixes/breaker/ability/sandforming.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Stoneforming | [affixes/breaker/ability/stoneforming.md](affixes/breaker/ability/stoneforming.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -118,8 +118,8 @@
 | ✅ | Withering | [affixes/shield/mob_effect/withering.md](affixes/shield/mob_effect/withering.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Psychic | [affixes/shield/psychic.md](affixes/shield/psychic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Retreating | [affixes/shield/retreating.md](affixes/shield/retreating.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Nullifying | [affixes/weapon/attribute/nullifying.md](affixes/weapon/attribute/nullifying.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Runebreaking | [affixes/weapon/attribute/runebreaking.md](affixes/weapon/attribute/runebreaking.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Nullifying | [affixes/weapon/attribute/nullifying.md](affixes/weapon/attribute/nullifying.md) | ✅ certificado (histórico 8.9.0) | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Runebreaking | [affixes/weapon/attribute/runebreaking.md](affixes/weapon/attribute/runebreaking.md) | ✅ certificado (histórico 8.9.0) | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Shredding | [affixes/weapon/attribute/shredding.md](affixes/weapon/attribute/shredding.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Random Affix Items | [augmentations/random_affix_items.md](augmentations/random_affix_items.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Craig | [elites/craig.md](elites/craig.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -147,31 +147,31 @@
 | ✅ | Blood Lord | [gems/the_nether/blood_lord.md](gems/the_nether/blood_lord.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Inferno | [gems/the_nether/inferno.md](gems/the_nether/inferno.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Molten Breach | [gems/the_nether/molten_breach.md](gems/the_nether/molten_breach.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Forest | [gems/twilight/forest.md](gems/twilight/forest.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Queen | [gems/twilight/queen.md](gems/twilight/queen.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Forest | [gems/twilight/forest.md](gems/twilight/forest.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Queen | [gems/twilight/queen.md](gems/twilight/queen.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Blaze The Nether | [invaders/blaze-the-nether.md](invaders/blaze-the-nether.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Bogged In Wet Overworld | [invaders/bogged-in-wet-overworld.md](invaders/bogged-in-wet-overworld.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Bogged Overworld | [invaders/bogged-overworld.md](invaders/bogged-overworld.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Breeze Overworld | [invaders/breeze-overworld.md](invaders/breeze-overworld.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Carminite Golem Twilight | [invaders/carminite-golem-twilight.md](invaders/carminite-golem-twilight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Carminite Golem Twilight | [invaders/carminite-golem-twilight.md](invaders/carminite-golem-twilight.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Enderman Overworld | [invaders/enderman-overworld.md](invaders/enderman-overworld.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Enderman The End | [invaders/enderman-the-end.md](invaders/enderman-the-end.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Endermite The End | [invaders/endermite-the-end.md](invaders/endermite-the-end.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Evoker The End | [invaders/evoker-the-end.md](invaders/evoker-the-end.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Goblin Knight Twilight | [invaders/goblin-knight-twilight.md](invaders/goblin-knight-twilight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Helmet Crab Twilight | [invaders/helmet-crab-twilight.md](invaders/helmet-crab-twilight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Goblin Knight Twilight | [invaders/goblin-knight-twilight.md](invaders/goblin-knight-twilight.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Helmet Crab Twilight | [invaders/helmet-crab-twilight.md](invaders/helmet-crab-twilight.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Husk In Dry Overworld | [invaders/husk-in-dry-overworld.md](invaders/husk-in-dry-overworld.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Husk Overworld | [invaders/husk-overworld.md](invaders/husk-overworld.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Kobold Twilight | [invaders/kobold-twilight.md](invaders/kobold-twilight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Kobold Twilight | [invaders/kobold-twilight.md](invaders/kobold-twilight.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Phantom The End | [invaders/phantom-the-end.md](invaders/phantom-the-end.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Piglin Brute The Nether | [invaders/piglin-brute-the-nether.md](invaders/piglin-brute-the-nether.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Piglin The Nether | [invaders/piglin-the-nether.md](invaders/piglin-the-nether.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Redcap Sapper Twilight | [invaders/redcap-sapper-twilight.md](invaders/redcap-sapper-twilight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Redcap Twilight | [invaders/redcap-twilight.md](invaders/redcap-twilight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Redcap Sapper Twilight | [invaders/redcap-sapper-twilight.md](invaders/redcap-sapper-twilight.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Redcap Twilight | [invaders/redcap-twilight.md](invaders/redcap-twilight.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Shulker The End | [invaders/shulker-the-end.md](invaders/shulker-the-end.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Skeleton Druid Twilight | [invaders/skeleton-druid-twilight.md](invaders/skeleton-druid-twilight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Skeleton Druid Twilight | [invaders/skeleton-druid-twilight.md](invaders/skeleton-druid-twilight.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Skeleton Overworld | [invaders/skeleton-overworld.md](invaders/skeleton-overworld.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Skeleton Twilight | [invaders/skeleton-twilight.md](invaders/skeleton-twilight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Skeleton Twilight | [invaders/skeleton-twilight.md](invaders/skeleton-twilight.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Stray In Cold Overworld | [invaders/stray-in-cold-overworld.md](invaders/stray-in-cold-overworld.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Stray Overworld | [invaders/stray-overworld.md](invaders/stray-overworld.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Vindicator Overworld | [invaders/vindicator-overworld.md](invaders/vindicator-overworld.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -207,7 +207,7 @@
 | ✅ | Silent Spawner Rune | [items/silent-spawner-rune.md](items/silent-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Socketing | [items/socketing.md](items/socketing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Spawn Range Spawner Rune | [items/spawn-range-spawner-rune.md](items/spawn-range-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Spawner Chain | [items/spawner-chain.md](items/spawner-chain.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Spawner Chain | [items/spawner-chain.md](items/spawner-chain.md) | ✅ certificado (histórico 8.9.0) | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Summit Spawner Upgrade Rune | [items/summit-spawner-upgrade-rune.md](items/summit-spawner-upgrade-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Youthful Spawner Rune | [items/youthful-spawner-rune.md](items/youthful-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Conversion | [loot/affix-conversion.md](loot/affix-conversion.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

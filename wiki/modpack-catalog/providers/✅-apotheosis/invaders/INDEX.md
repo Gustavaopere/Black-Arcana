@@ -24,25 +24,25 @@
 | ✅ | Bogged In Wet Overworld | [ficha/bogged-in-wet-overworld.md](bogged-in-wet-overworld.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Bogged Overworld | [ficha/bogged-overworld.md](bogged-overworld.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Breeze Overworld | [ficha/breeze-overworld.md](breeze-overworld.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Carminite Golem Twilight | [ficha/carminite-golem-twilight.md](carminite-golem-twilight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Carminite Golem Twilight | [ficha/carminite-golem-twilight.md](carminite-golem-twilight.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Enderman Overworld | [ficha/enderman-overworld.md](enderman-overworld.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Enderman The End | [ficha/enderman-the-end.md](enderman-the-end.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Endermite The End | [ficha/endermite-the-end.md](endermite-the-end.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Evoker The End | [ficha/evoker-the-end.md](evoker-the-end.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Goblin Knight Twilight | [ficha/goblin-knight-twilight.md](goblin-knight-twilight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Helmet Crab Twilight | [ficha/helmet-crab-twilight.md](helmet-crab-twilight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Goblin Knight Twilight | [ficha/goblin-knight-twilight.md](goblin-knight-twilight.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Helmet Crab Twilight | [ficha/helmet-crab-twilight.md](helmet-crab-twilight.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Husk In Dry Overworld | [ficha/husk-in-dry-overworld.md](husk-in-dry-overworld.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Husk Overworld | [ficha/husk-overworld.md](husk-overworld.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Kobold Twilight | [ficha/kobold-twilight.md](kobold-twilight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Kobold Twilight | [ficha/kobold-twilight.md](kobold-twilight.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Phantom The End | [ficha/phantom-the-end.md](phantom-the-end.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Piglin Brute The Nether | [ficha/piglin-brute-the-nether.md](piglin-brute-the-nether.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Piglin The Nether | [ficha/piglin-the-nether.md](piglin-the-nether.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Redcap Sapper Twilight | [ficha/redcap-sapper-twilight.md](redcap-sapper-twilight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Redcap Twilight | [ficha/redcap-twilight.md](redcap-twilight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Redcap Sapper Twilight | [ficha/redcap-sapper-twilight.md](redcap-sapper-twilight.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Redcap Twilight | [ficha/redcap-twilight.md](redcap-twilight.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Shulker The End | [ficha/shulker-the-end.md](shulker-the-end.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Skeleton Druid Twilight | [ficha/skeleton-druid-twilight.md](skeleton-druid-twilight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Skeleton Druid Twilight | [ficha/skeleton-druid-twilight.md](skeleton-druid-twilight.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Skeleton Overworld | [ficha/skeleton-overworld.md](skeleton-overworld.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Skeleton Twilight | [ficha/skeleton-twilight.md](skeleton-twilight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Skeleton Twilight | [ficha/skeleton-twilight.md](skeleton-twilight.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Stray In Cold Overworld | [ficha/stray-in-cold-overworld.md](stray-in-cold-overworld.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Stray Overworld | [ficha/stray-overworld.md](stray-overworld.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Vindicator Overworld | [ficha/vindicator-overworld.md](vindicator-overworld.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

@@ -41,8 +41,8 @@
 | ✅ | Blood Lord | [the_nether/blood_lord.md](the_nether/blood_lord.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Inferno | [the_nether/inferno.md](the_nether/inferno.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Molten Breach | [the_nether/molten_breach.md](the_nether/molten_breach.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Forest | [twilight/forest.md](twilight/forest.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Queen | [twilight/queen.md](twilight/queen.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Forest | [twilight/forest.md](twilight/forest.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Queen | [twilight/queen.md](twilight/queen.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
