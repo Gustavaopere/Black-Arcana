@@ -952,8 +952,10 @@ def interoperability_followup_pass(old, javap, output):
             "EntityCatfish": {"isFood", "getMouthVec", "canSeeBlock", "dropEquipment"},
             "EntityFlutter$FlyAwayFromTarget": None,
             "EntityMobProjectile": {"tick", "onEntityHit", "onHitBlock", "onImpact", "canHitEntity", "isSameTeam", "getShooter", "setShooter", "addAdditionalSaveData", "readAdditionalSaveData", "checkLeftOwner"},
-            "EntityKangaroo": {"collectEquipmentChanges", "tick", "mobInteract", "initKangarooInventory", "addAdditionalSaveData", "readAdditionalSaveData", "bakeAttributes"},
-            "AMCompat": {"attackDamageOf", "armorOf", "hurtAndBreak", "getInt", "saveInto", "loadItem", "saveAdditionalTo", "readAdditionalFrom"},
+            "EntityKangaroo": {"collectEquipmentChanges", "openGUI", "getItemInHand", "getArmorInSlot", "getItemBySlot", "dropEquipment", "isFood"},
+            "EntityKangaroo$1": None,
+            "EntityKangaroo$3": None,
+            "AMCompat": {"attackDamageOf", "armorOf", "lambda$attackDamageOf$0", "lambda$armorOf$1", "removeItemModifiers", "addItemModifiers", "lambda$removeItemModifiers$2", "lambda$addItemModifiers$3", "doHurtTarget", "hurtAndBreak"},
             "AMPlatform": {"attackReachSqr"},
             "EntityMimicOctopus$EntitySorter": None,
             "EntityTusklin": {"tick", "tickRidden", "doHurtTarget", "knockbackTarget", "positionRider", "getControllingPassenger", "getRiddenInput", "getRiddenSpeed", "mobInteract", "addAdditionalSaveData", "readAdditionalSaveData", "getLaunchStrength", "getMaxRidingTime", "dropEquipment", "registerGoals"},
@@ -961,9 +963,10 @@ def interoperability_followup_pass(old, javap, output):
         },
         # Candidate bodies only, not proof of closed scope.
         "additional_gameplay_candidates": {
-            "EntityAnaconda": {"tick", "setStrangling", "feed", "canAttack", "mobInteract"},
+            "EntityAnaconda": {"registerGoals", "doHurtTarget", "canAttack", "feed", "mobInteract", "addAdditionalSaveData", "readAdditionalSaveData"},
+            "AnacondaAIMelee": None,
             "EntityBunfungus": {"tick", "launch", "mobInteract", "transformsIn", "defendsMungusAgainst"},
-            "EntityCosmicCod": {"hurt", "teleport", "tick", "createAndSetLeader", "resetBaitballCooldown"},
+            "EntityCosmicCod": {"addAdditionalSaveData", "readAdditionalSaveData", "saveToBucketTag", "loadFromBucketTag", "registerGoals", "createAndSetLeader", "resetBaitballCooldown"},
             "EntityCrimsonMosquito": {"rideTick", "tick", "spit", "mobInteract", "isNonMungusWarpedTrigger"},
             "EntityCrocodile": {"tick", "doHurtTarget", "positionRider", "damageShieldFor", "hurt"},
             "EntityElephant": {"tick", "aiStep", "launch", "triggerCharge", "tickRidden", "mobInteract"},
@@ -971,7 +974,10 @@ def interoperability_followup_pass(old, javap, output):
             "EntityFarseer": {"tick", "calculateLaserHit", "canUseLaser", "isTargetBlocked"},
             "EntityGiantSquid": {"tick", "tickCaptured", "getGrabbedEntity", "mobInteract", "hurt", "spawnInk"},
             "EntityLaviathan": {"tick", "tickRidden", "mobInteract", "breakBlock", "getClosestOpenSeat", "getRiderPosition"},
-            "EntityMudskipper": {"tick", "registerGoals", "mobInteract"},
+            "EntityMudskipper": {"tick", "registerGoals", "mobInteract", "addAdditionalSaveData", "readAdditionalSaveData"},
+            "MudskipperAIAttack": None,
+            "EntityMudBall": None,
+            "EntityMosquitoSpit": None,
             "EntityVoidWorm": {"tick", "createPortal", "createStuckPortal", "createPortalRandomDestination", "wormAttack", "spit", "launch", "breakBlock"},
             "EntityWarpedMosco": {"tick", "launch", "spit", "knockbackRidiculous", "getRandomAttack"},
         },
@@ -1093,7 +1099,7 @@ def interoperability_followup_pass(old, javap, output):
                       "froststalker_helmet", "roadrunner_boots", "rocky_chestplate",
                       "moose_headgear", "unsettling_kimono", "kimono", "tarantula_hawk_elytra",
                       "mimicream", "ignores_kimono", "enderiophage_rocket", "pupfish_locator",
-                      "skreechers_can_spawn_wardens", "mimic_octopus", "shark_tooth_arrow", "banana_slug_slime", "skunk_spray", "stink_bottle", "bison_upgrade", "spiked_turtle_shell", "sombrero", "sea_bear", "crystalized_banana_slug_mucus", "falconry_hood", "mungus", "mungal_spores", "void_worm_beak", "blue_jay", "cosmaw", "leafcutter_pupa", "am_spawns", "shrimp_rice", "mantis_shrimp", "sand_circle", "soul_heart", "catfish", "flutter", "kangaroo", "rainbow_jelly", "pigshoes", "emu_egg", "cockroach_ootheca", "end_pirate_anchor")
+                      "skreechers_can_spawn_wardens", "mimic_octopus", "shark_tooth_arrow", "banana_slug_slime", "skunk_spray", "stink_bottle", "bison_upgrade", "spiked_turtle_shell", "sombrero", "sea_bear", "crystalized_banana_slug_mucus", "falconry_hood", "mungus", "mungal_spores", "void_worm_beak", "blue_jay", "cosmaw", "leafcutter_pupa", "am_spawns", "shrimp_rice", "mantis_shrimp", "sand_circle", "soul_heart", "catfish", "flutter", "kangaroo", "tusklin", "anaconda", "bunfungus", "cosmic_cod", "crimson_mosquito", "crocodile", "elephant", "enderiophage", "farseer", "giant_squid", "laviathan", "mudskipper", "void_worm", "warped_mosco", "rainbow_jelly", "pigshoes", "emu_egg", "cockroach_ootheca", "end_pirate_anchor")
     with ZipFile(old) as archive:
         resources = {}
         for path in sorted(archive.namelist()):
