@@ -17,3 +17,7 @@ findSpawnPositionNear(LevelReader,BlockPos,int,CallbackInfoReturnable<BlockPos>)
 ## Interoperabilidade e validação
 
 Pontos observáveis: constantes de chance e tempo, configuração e seleção de posição, sem novo hook homologado. Não disparar spawns concorrentes; authority host/provider server. Ver [dossiê](../EVIDENCE-8.9.0-WANDERER-TRADES.md) para fontes e hashes. `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`, `NO_MUTATION`, fail-closed, `NOT_VERIFIED`, `NOT_TESTED`. Sem execução dos mixins, nova prova binária ou configuração física.
+
+## Versão declarada 8.8.0 — complemento de fonte
+
+O corpo do mixin, a configuração e sua presença no arquivo obrigatório de mixins mantêm fonte. Não significa que o mixin foi executado em ambas as instalações. Ver [comparação pinada com Placebo 9.9.2](../EVIDENCE-8.9.0-WANDERER-TRADES.md#complemento-diferencial--versão-declarada-880--placebo-992). A divergência de instalação permanece; este complemento não transfere certificado nem promove QA/hook.

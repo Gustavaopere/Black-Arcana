@@ -17,3 +17,7 @@ Codec: input_1:ItemCost obrigatório; input_2:Optional<ItemCost>; rarities:Set<L
 ## Authority, persistência e interoperabilidade
 
 A oferta é construída no servidor e guardada pelo comerciante; jogador de contexto pode diferir do comprador. Aquisição usa MerchantOffer e não cast, mana, cooldown de perk, dano ou status próprio. A venda é distinta da criação da oferta. Ver preço, seleção, persistência e evento de trade no [dossiê](../EVIDENCE-8.9.0-WANDERER-TRADES.md). Não duplicar geração, pagamento nem entrega. Parâmetros candidatos: seleção, tier, raridade, custos e elegibilidade, sem autorização de mutação. `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`, `NO_MUTATION`, fail-closed, `NOT_VERIFIED`, `NOT_TESTED`. Sem nova paridade binária, QA física ou confirmação de overrides.
+
+## Versão declarada 8.8.0 — complemento de fonte
+
+O codec e os registros têm a mesma fonte nas duas releases; a igualdade não garante o mesmo equipamento gerado por outros pools/afixos. Ver [comparação pinada com Placebo 9.9.2](../EVIDENCE-8.9.0-WANDERER-TRADES.md#complemento-diferencial--versão-declarada-880--placebo-992). A divergência de instalação permanece; este complemento não transfere certificado nem promove QA/hook.
