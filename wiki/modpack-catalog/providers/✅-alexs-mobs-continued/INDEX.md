@@ -92,7 +92,7 @@
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
 | ⚠️ | Actions | 17/20 (85.0%) | 17 | [Abrir índice](actions/INDEX.md) |
-| ✅ | Blocks | 4/6 (66.7%) | 4 | [Abrir índice](blocks/INDEX.md) |
+| ⚠️ | Blocks | 4/6 (66.7%) | 4 | [Abrir índice](blocks/INDEX.md) |
 | ✅ | Damage Types | 2/2 (100.0%) | 2 | [Abrir índice](damage-types/INDEX.md) |
 | ✅ | Effects | 19/19 (100.0%) | 19 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Enchantments | 4/4 (100.0%) | 4 | [Abrir índice](enchantments/INDEX.md) |
