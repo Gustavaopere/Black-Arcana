@@ -19,3 +19,7 @@ Alvo do overlay é a definição da gema identificada por holder. Gem.isValidIn:
 ## Integração e validação
 
 Authority registry/loader e resolução de categoria/pureza; não modificar map em runtime, não duplicar bônus em perks nem prometer compatibilidade quando categoria conflita. Extensão documental de datapack; hook mutador externo não homologado. `NO_MUTATION / NOT_VERIFIED / NOT_TESTED`. [Dossiê e reprodução](../EVIDENCE-8.9.0-GEM-OVERLAYS-AND-GENERATION-GATES.md).
+
+## Versão declarada 8.8.0 — contrato estático ativo
+
+Sete blobs iguais no dossiê EVIDENCE-8.9.0-GEM-OVERLAYS-AND-GENERATION-GATES.md; registry e consumidores Placebo 9.9.2 delimitados no dossiê de distribuição/condições; nenhum overlay externo presumido. Fonte `e825cd9dcb9a6fff5e163659812ff32390e343a6`, SHA-1 `1e4837fcaf24fe73dba1082656736d872690b303`. Prova `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`; histórico 8.9.0 preservado em `baef61e`. Não promove equivalência binária, hook mutador nem QA física. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

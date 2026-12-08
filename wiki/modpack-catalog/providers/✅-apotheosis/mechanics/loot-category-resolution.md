@@ -33,3 +33,7 @@ Resultado único LootCategory para a stack, não soma de categorias. AffixHelper
 ## Estado, integração e validação
 
 Registry e data map sincronizados; lista de categorias reconstruída no bake, classificação consulta stack e mapa a cada chamada (cache somente TODO). Não reclassificar pela string de tooltip ou presumir uma categoria por tipo Java isolado. Pontos observáveis: forItem, data map e getSlots; não homologar mutação de registry ou alterar categorias na aplicação de perks. [Dossiê](../EVIDENCE-8.9.0-LOOT-CATEGORIES-AND-TWILIGHT-BOUNDARIES.md) com revisões, blobs e reprodução. PINNED_SOURCE_WITH_RELEASE_SHA_ONLY / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
+## Versão declarada 8.8.0 — contrato estático ativo
+
+EVIDENCE-8.9.0-LOOT-CATEGORIES-AND-TWILIGHT-BOUNDARIES.md: código, recursos stock e consumidor de resolução iguais; condições e reload Placebo 9.9.2 examinados. Fonte `e825cd9dcb9a6fff5e163659812ff32390e343a6`, SHA-1 `1e4837fcaf24fe73dba1082656736d872690b303`. Prova `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`; histórico 8.9.0 preservado em `baef61e`. Não promove equivalência binária, hook mutador nem QA física. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

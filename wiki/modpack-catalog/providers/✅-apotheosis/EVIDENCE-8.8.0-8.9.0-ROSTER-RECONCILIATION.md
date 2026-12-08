@@ -476,3 +476,12 @@ Dez ações ([items/ascent-spawner-upgrade-rune.md](items/ascent-spawner-upgrade
 ## Certificação ativa — runas de spawner 8.8.0, lote final
 
 Cinco ações restantes ([items/redstone-control-spawner-rune.md](items/redstone-control-spawner-rune.md), [items/silent-spawner-rune.md](items/silent-spawner-rune.md), [items/spawn-range-spawner-rune.md](items/spawn-range-spawner-rune.md), [items/summit-spawner-upgrade-rune.md](items/summit-spawner-upgrade-rune.md), [items/youthful-spawner-rune.md](items/youthful-spawner-rune.md)) reconciliadas com a mesma [prova de registros, receitas e consumidor](EVIDENCE-8.9.0-SPAWNER-RUNES.md). 15/15 runas stock têm contrato ativo na 8.8.0 condicionadas à dependência declarada; nenhum hook homologado. Ativos 222 (8.8.0), 30 (8.9.0). NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
+## Certificação ativa — Malice, overlays e gates 8.8.0
+
+- [items/sigil-of-malice.md](items/sigil-of-malice.md): MaliceRecipe e AffixHelper 8.8.0 lidos; seção de contraste delimita escolha de dois índices distintos, níveis 2/0 e inexistência da exceção 8.9.0.
+- [mechanics/extra-gem-bonus-registry.md](mechanics/extra-gem-bonus-registry.md): Sete blobs iguais no dossiê EVIDENCE-8.9.0-GEM-OVERLAYS-AND-GENERATION-GATES.md; registry e consumidores Placebo 9.9.2 delimitados no dossiê de distribuição/condições; nenhum overlay externo presumido.
+- [mechanics/generation-constraint-gates.md](mechanics/generation-constraint-gates.md): Constraints, GenContext, TieredDynamicRegistry e GameStagesCompat com corpos iguais no dossiê EVIDENCE-8.9.0-GEM-OVERLAYS-AND-GENERATION-GATES.md; gate de estágio permanece stub; condições de reload Placebo 9.9.2 delimitadas.
+- [mechanics/loot-category-resolution.md](mechanics/loot-category-resolution.md): EVIDENCE-8.9.0-LOOT-CATEGORIES-AND-TWILIGHT-BOUNDARIES.md: código, recursos stock e consumidor de resolução iguais; condições e reload Placebo 9.9.2 examinados.
+
+Ativos 226 (8.8.0), 26 (8.9.0). Histórico preservado em baef61e. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

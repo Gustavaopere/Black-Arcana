@@ -21,3 +21,7 @@ GemRegistry.getRandomItem(ctx) chama Constraints.eval(ctx); TieredDynamicRegistr
 ## Integração e validação
 
 Perks não devem assumir GameStages funcional por presença do compat ou contornar predicados com overload de pool. Authority do contexto e filtro nativos; sem escrita de stages, alteração de loot ou hook externo. `NO_MUTATION / NOT_VERIFIED / NOT_TESTED`. [Dossiê e reprodução](../EVIDENCE-8.9.0-GEM-OVERLAYS-AND-GENERATION-GATES.md).
+
+## Versão declarada 8.8.0 — contrato estático ativo
+
+Constraints, GenContext, TieredDynamicRegistry e GameStagesCompat com corpos iguais no dossiê EVIDENCE-8.9.0-GEM-OVERLAYS-AND-GENERATION-GATES.md; gate de estágio permanece stub; condições de reload Placebo 9.9.2 delimitadas. Fonte `e825cd9dcb9a6fff5e163659812ff32390e343a6`, SHA-1 `1e4837fcaf24fe73dba1082656736d872690b303`. Prova `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`; histórico 8.9.0 preservado em `baef61e`. Não promove equivalência binária, hook mutador nem QA física. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
