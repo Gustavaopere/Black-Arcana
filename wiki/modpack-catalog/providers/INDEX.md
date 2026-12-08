@@ -6,7 +6,7 @@
 
 **Barra dos providers catalogados:** `░░░░░░░░░░░░░░░░░░░░ 4.3%`
 
-**Fichas catalogadas (somente fichas detectadas): 1239/2854.**
+**Fichas catalogadas (somente fichas detectadas): 1239/2856.**
 
 **Barra das fichas catalogadas:** `████████░░░░░░░░░░░░ 43.4%`
 
@@ -18,7 +18,7 @@
 
 **Próximo na fila alfabética:** Alexs Caves Continued.
 
-**Fichas com contrato técnico estático certificado: 1239/2854.**
+**Fichas com contrato técnico estático certificado: 1239/2856.**
 
 **Barra das fichas estáticas observadas:** `████████░░░░░░░░░░░░ 43.4%`
 
@@ -36,7 +36,7 @@
 | ✅ | Aeromancy Additions — ✅ catálogo da versão-fonte documentado | 58/58 (100.0%) | 58 | ✅ | ⚠️ 0/58 verificados | ⚠️ 0/58 testados | [Ver fichas](✅-aeromancy-additions/INDEX.md) |
 | ⚠️ | Alexs Caves Continued — 🟡 próximo na fila | 196/196 (100.0%) | 196 | ⚠️ | ⚠️ 0/196 verificados | ⚠️ 0/196 testados | [Ver fichas](✅-alexs-caves-continued/INDEX.md) |
 | ⚠️ | Alexs Mobs Continued | 3/3 (100.0%) | 3 | ⚠️ | ⚠️ 0/3 verificados | ⚠️ 0/3 testados | [Ver fichas](✅-alexs-mobs-continued/INDEX.md) |
-| ⚠️ | Alshanex Familiars | 112/112 (100.0%) | 112 | ⚠️ | ⚠️ 0/112 verificados | ⚠️ 0/112 testados | [Ver fichas](✅-alshanex-familiars/INDEX.md) |
+| ⚠️ | Alshanex Familiars | 112/114 (98.2%) | 112 | ⚠️ | ⚠️ 0/114 verificados | ⚠️ 0/114 testados | [Ver fichas](✅-alshanex-familiars/INDEX.md) |
 | ✅ | Apokinetics | 17/17 (100.0%) | 17 | ✅ | ⚠️ 0/17 verificados | ⚠️ 0/17 testados | [Ver fichas](✅-apokinetics/INDEX.md) |
 | ⚠️ | Apotheosis | 128/143 (89.5%) | 128 | ⚠️ | ⚠️ 0/143 verificados | ⚠️ 0/143 testados | [Ver fichas](✅-apotheosis/INDEX.md) |
 | ✅ | Apotheotic Creation | 2/2 (100.0%) | 2 | ✅ | ⚠️ 0/2 verificados | ⚠️ 0/2 testados | [Ver fichas](✅-apotheotic-creation/INDEX.md) |

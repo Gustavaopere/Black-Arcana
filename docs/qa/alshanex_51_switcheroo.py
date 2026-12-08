@@ -504,6 +504,8 @@ def engine_contract_discovery(jar, javap):
             'onEffectStarted', 'onEffectAdded'},
         'net/minecraft/world/entity/ai/attributes/AttributeInstance': {'calculateValue'},
         'net/minecraft/world/entity/projectile/Projectile': {'canHitEntity'},
+        'net/minecraft/world/entity/ai/goal/AvoidEntityGoal': None,
+        'net/minecraft/world/entity/ai/targeting/TargetingConditions': {'forCombat', 'forNonCombat', 'range', 'selector', 'test'},
     }
     required = {
         'net/minecraft/world/entity/LivingEntity': {'addEffect', 'onEffectAdded', 'onEffectUpdated', 'tickEffects'},
@@ -511,6 +513,8 @@ def engine_contract_discovery(jar, javap):
         'net/minecraft/world/effect/MobEffect': {'addAttributeModifiers', 'removeAttributeModifiers'},
         'net/minecraft/world/entity/ai/attributes/AttributeInstance': {'calculateValue'},
         'net/minecraft/world/entity/projectile/Projectile': {'canHitEntity'},
+        'net/minecraft/world/entity/ai/goal/AvoidEntityGoal': {'<init>', 'canUse', 'canContinueToUse', 'start', 'stop', 'tick'},
+        'net/minecraft/world/entity/ai/targeting/TargetingConditions': {'test'},
     }
     with jar.open('rb') as stream:
         artifact_sha = hashlib.file_digest(stream, 'sha256').hexdigest()
