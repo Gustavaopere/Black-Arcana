@@ -52788,6 +52788,52 @@
           "reason": "CI 47918608043 em 9983081318997e2204aa4949ca704208eb137bb5, jobs 146975207595/146975206938 SUCCESS; artifact 16103377590 ZIP bad9c659ac0093dc8bf0ca85b47e70400bb2af7f554fb30e5e444c9a06e44418, interoperability-followup.json SHA-256 89a86501f1e246c94eb11ca1bbfeae2f80e71aa09a1b52898d7e60890020f52b; host artifact 16104243280 ZIP 0c2ac50ccb03d7af4e7df628613c5b7b0c290ccf687284f3bd90451adf7c17ce, host-followup.json SHA-256 85379e98f3231c94b4e4fe21c4202e2c00b553cce2c694f1197880f655851394. Hashes conferidos; reproduzir auditor docs/qa/alexsmobs_230_differential.py --interoperability-followup-output / --host-followup-output; publisher 2.1.13, NeoForge 21.1.250. Evidências anteriores vinculadas na ficha permanecem aplicáveis. Sem QA física."
         }
       }
+    },
+    "✅-alexs-mobs-continued/actions/enderiophage-rocket.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "N2 estático da ação de foguete 2.1.13 e fronteira stock do host, não configuração implantada, QA, mutação ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/enderiophage-rocket.md",
+          "reason": "alexsmobs:enderiophage_rocket item e entidade; AMItemRegistry.<clinit> @1758–1769 factory $80; AMEntityRegistry.<clinit> @1018–1029 factory $59, MISC sized(0.5,0.5), fireImmune; receita SHA 0d3e5814e0d979a58badf8074b6e345d82cfb4ad75d846747ea2bee0e0097aff."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/enderiophage-rocket.md",
+          "reason": "ItemEnderiophageRocket.use exige fallFlying e servidor; useOn usa face de bloco; ambos solicitam spawn e shrink. EntityEnderiophageRocket.tick delega ao FireworkRocketEntity.tick; impacto/deflexão, descarte e evento nativos do host. Classes e Code SHA nas seções primárias da ficha."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/enderiophage-rocket.md",
+          "reason": "Lifetime 18+nextInt(14), v inicial (0.001*Gaussian,0.05,0.001*Gaussian); em voo attached v'=0.5v+0.85look; não attached aceleração XZ*1.15 (salvo colisão) Y+0.04. Items.<clinit> Code e608c0a4cdb75e348009ed3072bdbda788a05d0611ac7c61c2f9f42404d93f66 @19290–19304 FIREWORKS Fireworks(1,List.of()); n=0 stock. D=5+2n se n>0; distância e atenuação demonstradas na ficha."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/enderiophage-rocket.md",
+          "reason": "Player/entidade passados aos construtores; owner e attached ID distintos; ProjectileUtil segmento posição→posição+delta, bloco COLLIDER/NONE e menor hit de entidade com filtro host, margem 0.3f; owner/veículo/deflection condicionais. Dano eventual a LivingEntity em AABB.inflate(5), distância²<=25 e raios de visibilidade; atribuição fireworks(rocket,owner)."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/enderiophage-rocket.md",
+          "reason": "Receita 1 capsid, 2 end_stone, 2 c:nuggets/iron →3. Solicita shrink(1) fora de instabuild/creative, não condiciona ao retorno de addFreshEntity. Sem mana, durabilidade ou cooldown próprio declarados. Não confundir consumo solicitado com settlement garantido."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/enderiophage-rocket.md",
+          "reason": "N2 delimitado à ação e comportamento host stock. Dados sincronizados e NBT Life/LifeTime/FireworksItem/ShotAtAngle documentados, incluindo override getItem distinto do stack sincronizado. Parâmetros observáveis: vetor, lifetime, consumo, targeting e componente. NO_MUTATION, hook/dispatch NOT_VERIFIED, QA NOT_TESTED."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/enderiophage-rocket.md",
+          "reason": "CI [47954261456](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47954261456) no HEAD `480dabbd09aace386169acf0d141bde3c3cad0a1`, jobs 147100069365 e 147100069925 SUCCESS. Artifact provider 16119989835, ZIP SHA-256 `0a3275c218a63dcb1fb837392f1f20e854bce6c4c2f517e7fb4ead4220437e23`, interoperability-followup.json SHA-256 `c2ba55a34c271805c3146e9b585a2f2c0894b3cf98093d20151ef1dcd5f32c9f`; host artifact 16121505312, ZIP SHA-256 `7bc0325c54f64a885c56b47a29359f96a3bf19c361e3db41d34ba501b31c5ff8`, host-followup.json SHA-256 `7ae911aee9a75715ac74ff58e01de4510f00905d675de9bacf9dd3a25218a6a0`. ZIP e JSON conferidos nesta sessão; publisher 2.1.13, NeoForge 21.1.250. Reproduzir workflow existente com --interoperability-followup-output e --host-followup-output."
+        }
+      }
     }
   },
   "providers": {

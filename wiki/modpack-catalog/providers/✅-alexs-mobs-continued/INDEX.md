@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 55/63.**
+**Fichas catalogadas (somente fichas detectadas): 56/63.**
 
-**Barra das fichas catalogadas:** `█████████████████░░░ 87.3%`
+**Barra das fichas catalogadas:** `█████████████████░░░ 88.9%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 55/63.**
+**Homologadas para perks (somente fichas detectadas): 56/63.**
 
-**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 87.3%`
+**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 88.9%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -23,7 +23,7 @@
 | ✅ | Blood Sprayer | [actions/blood-sprayer.md](actions/blood-sprayer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dimensional Carver Passage | [actions/dimensional-carver-passage.md](actions/dimensional-carver-passage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Echolocator | [actions/echolocator.md](actions/echolocator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Enderiophage Rocket | [actions/enderiophage-rocket.md](actions/enderiophage-rocket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Enderiophage Rocket | [actions/enderiophage-rocket.md](actions/enderiophage-rocket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Endolocator | [actions/endolocator.md](actions/endolocator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Falconry Glove | [actions/falconry-glove.md](actions/falconry-glove.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Ghostly Pickaxe | [actions/ghostly-pickaxe.md](actions/ghostly-pickaxe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -88,7 +88,7 @@
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ⚠️ | Actions | 16/19 (84.2%) | 16 | [Abrir índice](actions/INDEX.md) |
+| ⚠️ | Actions | 17/19 (89.5%) | 17 | [Abrir índice](actions/INDEX.md) |
 | ✅ | Blocks | 4/4 (100.0%) | 4 | [Abrir índice](blocks/INDEX.md) |
 | ✅ | Damage Types | 2/2 (100.0%) | 2 | [Abrir índice](damage-types/INDEX.md) |
 | ✅ | Effects | 19/19 (100.0%) | 19 | [Abrir índice](effects/INDEX.md) |

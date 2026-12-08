@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 16/19.**
+**Fichas catalogadas (somente fichas detectadas): 17/19.**
 
-**Barra das fichas catalogadas:** `████████████████░░░░ 84.2%`
+**Barra das fichas catalogadas:** `█████████████████░░░ 89.5%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 16/19.**
+**Homologadas para perks (somente fichas detectadas): 17/19.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 84.2%`
+**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 89.5%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -23,7 +23,7 @@
 | ✅ | Blood Sprayer | [ficha/blood-sprayer.md](blood-sprayer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dimensional Carver Passage | [ficha/dimensional-carver-passage.md](dimensional-carver-passage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Echolocator | [ficha/echolocator.md](echolocator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Enderiophage Rocket | [ficha/enderiophage-rocket.md](enderiophage-rocket.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Enderiophage Rocket | [ficha/enderiophage-rocket.md](enderiophage-rocket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Endolocator | [ficha/endolocator.md](endolocator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Falconry Glove | [ficha/falconry-glove.md](falconry-glove.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Ghostly Pickaxe | [ficha/ghostly-pickaxe.md](ghostly-pickaxe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
