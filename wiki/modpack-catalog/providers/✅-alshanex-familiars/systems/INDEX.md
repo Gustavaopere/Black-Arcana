@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 29/31.**
+**Fichas catalogadas (somente fichas detectadas): 30/31.**
 
-**Barra das fichas catalogadas:** `██████████████████░░ 93.5%`
+**Barra das fichas catalogadas:** `███████████████████░ 96.8%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 29/31.**
+**Homologadas para perks (somente fichas detectadas): 30/31.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████████░░ 93.5%`
+**Barra dos contratos técnicos estáticos:** `███████████████████░ 96.8%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -25,7 +25,7 @@
 | ✅ | Cleric Support | [ficha/cleric-support.md](cleric-support.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cleric Zombie Conversion | [ficha/cleric-zombie-conversion.md](cleric-zombie-conversion.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dragon Warrior Breath Collection | [ficha/dragon-warrior-breath-collection.md](dragon-warrior-breath-collection.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Dragon Warrior Echoing Strikes | [ficha/dragon-warrior-echoing-strikes.md](dragon-warrior-echoing-strikes.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Dragon Warrior Echoing Strikes | [ficha/dragon-warrior-echoing-strikes.md](dragon-warrior-echoing-strikes.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dragon Warrior Protective Swap | [ficha/dragon-warrior-protective-swap.md](dragon-warrior-protective-swap.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dragon Warrior Regeneration | [ficha/dragon-warrior-regeneration.md](dragon-warrior-regeneration.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Druid Bonemeal | [ficha/druid-bonemeal.md](druid-bonemeal.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

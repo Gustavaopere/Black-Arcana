@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 109/112.**
+**Fichas catalogadas (somente fichas detectadas): 110/112.**
 
-**Barra das fichas catalogadas:** `███████████████████░ 97.3%`
+**Barra das fichas catalogadas:** `███████████████████░ 98.2%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 109/112.**
+**Homologadas para perks (somente fichas detectadas): 110/112.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████████░ 97.3%`
+**Barra dos contratos técnicos estáticos:** `███████████████████░ 98.2%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -108,7 +108,7 @@
 | ✅ | Cleric Support | [systems/cleric-support.md](systems/cleric-support.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cleric Zombie Conversion | [systems/cleric-zombie-conversion.md](systems/cleric-zombie-conversion.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dragon Warrior Breath Collection | [systems/dragon-warrior-breath-collection.md](systems/dragon-warrior-breath-collection.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Dragon Warrior Echoing Strikes | [systems/dragon-warrior-echoing-strikes.md](systems/dragon-warrior-echoing-strikes.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Dragon Warrior Echoing Strikes | [systems/dragon-warrior-echoing-strikes.md](systems/dragon-warrior-echoing-strikes.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dragon Warrior Protective Swap | [systems/dragon-warrior-protective-swap.md](systems/dragon-warrior-protective-swap.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dragon Warrior Regeneration | [systems/dragon-warrior-regeneration.md](systems/dragon-warrior-regeneration.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Druid Bonemeal | [systems/druid-bonemeal.md](systems/druid-bonemeal.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

@@ -1,6 +1,6 @@
 # Dragon Warrior Echoing Strikes
 
-**Alshanex Familiars 5.1 · mecânica nativa independente · contrato técnico parcial**
+**Alshanex Familiars 5.1 · mecânica nativa independente · contrato técnico estático certificado**
 
 ## Identidade e comportamento
 
@@ -10,7 +10,7 @@ A cada 5 ticks (@97–102), consulta ECHOING_STRIKES próprio. Ausente: solicita
 
 ## Parâmetros, custos, targeting e integração
 
-Sem mana ou item explícito. A duração solicitada não é garantia de renovação cumulativa. Falta consumidor do efeito do Iron’s, fórmula de dano adicional e semântica de merge; não promover a contrato completo.
+Sem mana ou item explícito. A duração solicitada não é garantia de renovação cumulativa. Consumidor, fórmula de dano adicional e semântica de merge comprovados nos replays abaixo.
 
 O comportamento pertence ao provider/host original. Não implementar hook mutador, não atribuir Mastery automaticamente. `NO_MUTATION` · `mutating_hook=NOT_VERIFIED` · `physical_qa=NOT_TESTED`.
 
@@ -41,4 +41,10 @@ EchoingSword.performHit()V (ddff53440030a7dc19728dd2028decb42f92f51abf3090028ba7
 - EchoingArrowProjectile.tick (`2efebcb0fbef021efff28e20fac5a8e7df6e0be48bae54e8c23a83d831da2867`): após tick do pai, antes do tick 15 zera movimento e guarda o último centro do alvo resolvido. No tick 15, se lastHomingPosition nulo, descarta no servidor; senão retira invisibilidade, stopEntityHoming, velocidade inicial = normalize(lastHomingPosition − position)×2. handleHitDetection e travel só delegam ao pai a partir do tick 15 (corpos `f6643bd3e01e35c96626b99b8cd19563827aac56bac9901f4452493495fcd498`, `4460089b08f8cceb3bdabfa6441844ef686c480999ea6e00ea98774e07795cbf`).
 - Ambos shouldBeSaved()Z retornam false (`42ca1f85243342bd41983ab86f2235408fa46ded7466d4525196f66b9dbb5f3e`). Não garantir persistência dos ecos.
 
-[Replay aprovado](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47916229905/job/146966757200). A lacuna central remanescente é o merge/refresh vanilla/NeoForge, especialmente interação com onEffectStarted e contador de hits; não presumir que cada tentativa de addEffect recarregue o contador. NO_MUTATION, permanece parcial.
+[Replay aprovado](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47916229905/job/146966757200). A lacuna central remanescente é o merge/refresh vanilla/NeoForge, especialmente interação com onEffectStarted e contador de hits; não presumir que cada tentativa de addEffect recarregue o contador. NO_MUTATION; lacuna histórica resolvida na seção seguinte.
+
+## Merge, refresh e contador — replay 47962920814
+
+LivingEntity.addEffect(MobEffectInstance,Entity)Z (SHA-256 de corpo `1392f459d6eb4e5745b7d971b0deb43948af52984e7ef440909748ffe4c6c5be`): @3 CommonHooks.canMobEffectBeApplied; false encerra. @31–50 evento Added; @55–81 insere a mesma instância e executa callbacks Added quando ausente; @87–103 atualiza instância existente e notifica update se true; @105–107 chama incoming.onEffectStarted mesmo se update false. MobEffectInstance.onEffectStarted (`39bb63a08f7a317a89088de09333f64b2f2767f80f126079c38155ede59c7190`) delega ao efeito @17. EchoingStrikesEffect inicializa hitCount=1 nesse callback: toda tentativa admitida pelo gate recarrega o contador, mesmo sem refresh de duração. MobEffectInstance.update (`3a78f4d49785b4657224cc5410bac4642e29b844a26ddfc37a36641a42dde3bf`) substitui amplificador maior e preserva efeito anterior oculto quando pertinente; com amp igual e duração finita, @93–122 só aumenta duração se nova maior que atual. Para amp 0 finito: D<250 resulta em 500−D; 250≤D<500 não aumenta D; D≥500 não solicita. Não é soma cumulativa. Outros amplificadores, duração infinita e efeitos ocultos seguem as regras do host; não generalizar a fórmula restrita.
+
+Projectile.canHitEntity(Entity)Z (`e8c2bcfa74ee76c5cf11183e0261c2d5ec98a3212453fa8f01e7501b4783eb6b`) consulta canBeHitByProjectile e exclui passageiro no mesmo veículo do dono enquanto leftOwner false. O filtro do projétil mágico adiciona exclusão de dono/aliados conforme evidência anterior. Contrato estático, não dano efetivo nem QA físico. [Replay aprovado](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47962920814/job/147129596875), [evidência extraída](../EXACT-5.1-ENGINE-EFFECT-LIFECYCLE.json). Artefato de desenvolvimento NeoForge 21.1.250 gerado para Minecraft 1.21.1; não equivale a verificar a cópia instalada.

@@ -337,7 +337,7 @@ def next_contract_discovery(args):
                  'util/consumables/FamiliarConsumableSystem$ConsumableData',
                  'util/consumables/FamiliarConsumableComponent'}
     host_names = {'item/curios/CurioBaseItem', 'api/spells/AbstractSpell',
-                  'capabilities/magic/MagicManager', 'api/magic/MagicData', 'effect/MagicMobEffect', 'effect/EchoingStrikesData',
+                  'capabilities/magic/MagicManager', 'api/magic/MagicData', 'effect/MagicMobEffect', 'effect/CustomDescriptionMobEffect', 'effect/EchoingStrikesData',
                   'entity/spells/echoing_strikes/EchoingSword', 'entity/spells/echoing_strikes/EchoingArrowProjectile',
                   'api/util/Utils', 'registries/MobEffectRegistry', 'util/ModTags',
                   'entity/spells/AbstractMagicProjectile', 'entity/spells/magic_arrow/MagicArrowProjectile',
@@ -402,7 +402,7 @@ def next_contract_discovery(args):
                             r'^(get|set|apply|load|save|handle|can|update|<clinit>|<init>)', name):
                         continue
                     if label == 'host':
-                        if not (is_host_effect or rel in {'entity/mobs/goals/WizardAttackGoal','entity/mobs/goals/WarlockAttackGoal','entity/mobs/wizards/GenericAnimatedWarlockAttackGoal','entity/mobs/goals/WizardSupportGoal','entity/mobs/goals/FindSupportableTargetGoal','api/spells/SchoolType','item/weapons/StaffItem','api/item/weapons/ExtendedSwordItem'} or rel in {'effect/MagicMobEffect', 'effect/EchoingStrikesData', 'entity/spells/echoing_strikes/EchoingSword', 'entity/spells/echoing_strikes/EchoingArrowProjectile', 'util/ModTags'} or (rel in {'entity/spells/AbstractMagicProjectile', 'entity/spells/magic_arrow/MagicArrowProjectile'} and re.search(r'(?i)(canHitEntity|tick|onHit|consumeEntityImpact|homing|die|travel)', name)) or 'supportTargetSelector' in symbols or (rel == 'api/util/Utils' and name == 'shouldHealEntity') or (rel == 'registries/MobEffectRegistry' and (name.startswith('lambda$') or name == '<clinit>')) or (rel == 'capabilities/magic/SyncedSpellData' and re.search(r'(?i)heartstop', name)) or (rel == 'capabilities/magic/MagicManager' and name == 'tick') or re.search(r'(?i)(cooldown|attribute|mana|evasion)', name)
+                        if not (is_host_effect or rel in {'entity/mobs/goals/WizardAttackGoal','entity/mobs/goals/WarlockAttackGoal','entity/mobs/wizards/GenericAnimatedWarlockAttackGoal','entity/mobs/goals/WizardSupportGoal','entity/mobs/goals/FindSupportableTargetGoal','api/spells/SchoolType','item/weapons/StaffItem','api/item/weapons/ExtendedSwordItem'} or rel in {'effect/MagicMobEffect', 'effect/CustomDescriptionMobEffect', 'effect/EchoingStrikesData', 'entity/spells/echoing_strikes/EchoingSword', 'entity/spells/echoing_strikes/EchoingArrowProjectile', 'util/ModTags'} or (rel in {'entity/spells/AbstractMagicProjectile', 'entity/spells/magic_arrow/MagicArrowProjectile'} and re.search(r'(?i)(canHitEntity|tick|onHit|consumeEntityImpact|homing|die|travel)', name)) or 'supportTargetSelector' in symbols or (rel == 'api/util/Utils' and name == 'shouldHealEntity') or (rel == 'registries/MobEffectRegistry' and (name.startswith('lambda$') or name == '<clinit>')) or (rel == 'capabilities/magic/SyncedSpellData' and re.search(r'(?i)heartstop', name)) or (rel == 'capabilities/magic/MagicManager' and name == 'tick') or re.search(r'(?i)(cooldown|attribute|mana|evasion)', name)
                                 or consumer_re.search(name + ' ' + symbols)
                                 or any(t.decode() in symbols for t in host_tokens)):
                             continue
@@ -489,7 +489,7 @@ def engine_contract_discovery(jar, javap):
             'removeEffect', 'removeEffectNoUpdate', 'tickEffects'},
         'net/minecraft/world/effect/MobEffectInstance': {
             '<init>', 'update', 'setDetailsFrom', 'tick', 'tickDownDuration',
-            'isShorterDurationThan', 'hasRemainingDuration', 'onEffectAdded', 'onEffectStarted'},
+            'isShorterDurationThan', 'hasRemainingDuration', 'onEffectAdded', 'onEffectStarted', 'mapDuration', 'isInfiniteDuration'},
         'net/minecraft/world/effect/MobEffect': {
             'addAttributeModifiers', 'removeAttributeModifiers', 'createAttributeModifiers',
             'addAttributeModifier', 'applyEffectTick', 'shouldApplyEffectTickThisTick',
@@ -522,7 +522,7 @@ def engine_contract_discovery(jar, javap):
             found = set()
             for method in reader.methods:
                 name, descriptor = method['name'], method['descriptor']
-                if names is not None and name not in names:
+                if names is not None and name not in names and not (owner.endswith('/MobEffectInstance') and name.startswith('lambda$')):
                     continue
                 body = bodies.get((name, descriptor))
                 if not body:
@@ -530,11 +530,19 @@ def engine_contract_discovery(jar, javap):
                 found.add(name)
                 anchors = [[offset, op, sym if sym else arg]
                            for offset, (op, arg, sym) in body.items()]
+                bindings = []
+                from alshanex_51_end_mayhem import CP_OPERAND
+                for offset, (opcode, operand, _) in body.items():
+                    if opcode == 'invokedynamic':
+                        cp = CP_OPERAND.fullmatch(operand)
+                        if cp and reader.pool[int(cp[1])][0] == 18:
+                            _, index, _ = reader.resolve(int(cp[1]))
+                            bindings.append([offset, reader.attributes['bootstrap_methods'][index]])
                 print('ALSHANEX_51_ENGINE ' + json.dumps({
                     'owner': owner, 'superclass': reader.parent,
                     'class_sha256': hashlib.sha256(raw).hexdigest(),
                     'method': name, 'descriptor': descriptor,
-                    'code_sha256': method.get('code_sha256'), 'anchors': anchors,
+                    'code_sha256': method.get('code_sha256'), 'anchors': anchors, 'bindings': bindings,
                 }, ensure_ascii=True, separators=(',', ':')))
             require(required.get(owner, set()).issubset(found), 'missing engine methods: ' + owner)
     print('PASS: scoped engine effect lifecycle and attribute bytecode extracted; semantic review required')
