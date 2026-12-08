@@ -931,7 +931,7 @@ def interoperability_followup_pass(old, javap, output):
             "ItemFalconryGlove$1": None, "IFalconry": None,
             "EntityBaldEagle": {"onLaunch", "getRidingFalcons", "getHandOffset", "getOwner", "tick"},
             "EntityPotoo": {"onLaunch", "getRidingFalcons", "getHandOffset", "tick"},
-            "MessageSyncEntityPos$Handler": None,
+            "MessageSyncEntityPos$Handler": None, "MessageMosquitoDismount$Handler": None,
             "ItemStraddleboard": None, "EntityStraddleboard": None,
         },
         "entity_boundaries": {
@@ -948,6 +948,8 @@ def interoperability_followup_pass(old, javap, output):
             "EntityMimicube": {"mimicStack", "setItemSlot", "tick", "doHurtTarget", "performRangedAttack", "setCombatTask",
                                "hurt", "isBlocking", "fireArrow", "attackEntityWithRangedAttackTrident",
                                "getEquipmentDropChance", "shouldShoot", "bakeAttributes", "registerGoals"},
+            "EntityRockyRoller$AIMelee": None, "EntityRockyRoller$AIRollIdle": None,
+            "MimiCubeAIRangedAttack": None,
             "EntityRockyRoller": {"tick", "earthquake", "handleRoll", "launch", "hurt", "isInvulnerableTo",
                                  "canPassThrough", "collide", "bakeAttributes", "causeFallDamage", "defineSynchedData", "isHangingDripstone", "addAdditionalSaveData", "readAdditionalSaveData"},
             "EntitySkreecher": {"dampensVibrations", "addAdditionalSaveData", "readAdditionalSaveData",
@@ -957,6 +959,10 @@ def interoperability_followup_pass(old, javap, output):
     evidence = {group: gap_snapshot(old, "2.1.13", javap, methods, set(), set())
                 for group, methods in groups.items()}
     evidence["banana_consumers"] = gap_snapshot(old, "2.1.13", javap, {}, set(), {"BANANA_PEEL"})
+    evidence["rocky_rolling_consumers"] = gap_snapshot(old, "2.1.13", javap, {},
+                                                       {"isRockyRolling", "tickRockyRolling", "rollFor"}, set())
+    evidence["mimicube_multiplier_consumers"] = gap_snapshot(old, "2.1.13", javap, {}, set(),
+                                                              {"mimicubeDamageMultiplier"})
     resource_names = ("banana_peel", "capsid", "gustmaker", "sculk_boomer", "echolocator",
                       "endolocator", "falconry_glove", "ghostly_pickaxe", "skelewag_sword", "skelewag",
                       "straddleboard", "centipede_leggings", "flying_fish_boots",
@@ -999,7 +1005,11 @@ def host_final_pass(server, srg, universal, javap, output, followup=False):
             p+"entity/LivingEntity": {"isBlocking", "isDamageSourceBlocked", "hurtCurrentlyUsedShield",
                                      "updateFallFlying", "travel", "setPose"},
             p+"entity/player/Player": {"attack", "hurtCurrentlyUsedShield", "isBlocking", "addItem"},
-            p+"SimpleContainer": {"addItem", "removeItem", "createTag", "fromTag"},
+            p+"SimpleContainer": {"addItem", "removeItem", "createTag", "fromTag",
+                                  "moveItemToOccupiedSlotsWithSameType", "moveItemToEmptySlots", "lambda$fromTag$0"},
+            p+"ContainerHelper": {"removeItem"},
+            p+"item/Items": {"<clinit>"},
+            "net/neoforged/neoforge/common/extensions/IItemStackExtension": {"canElytraFly", "elytraFlightTick"},
             p+"item/ItemStack": {"getDamageValue", "getMaxDamage", "isDamageableItem", "hurtAndBreak",
                                 "copy", "get", "getOrDefault", "canElytraFly", "elytraFlightTick"},
             p+"entity/player/Inventory": {"add", "getFreeSlot"},
