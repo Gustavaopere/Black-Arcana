@@ -1,5 +1,7 @@
 # Extra Gem Bonus Registry
 
+> **Autoridade ativa — Apotheosis 8.8.0 (modlist #030).** Aplicar o complemento 8.8.0 e a fronteira de Placebo 9.9.2, sem presumir overlays de addons efetivamente carregados. [Reconciliação e consumidores](../EVIDENCE-8.8.0-8.9.0-ROSTER-RECONCILIATION.md). Grau PINNED_SOURCE_WITH_RELEASE_SHA_ONLY, sem nova equivalência binária, NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
 **✅ Contrato técnico estático — extensão de categorias de bônus de gemas existentes.**
 
 ## Identidade e proveniência

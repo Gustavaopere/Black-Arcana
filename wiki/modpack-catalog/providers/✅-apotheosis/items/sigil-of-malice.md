@@ -1,5 +1,7 @@
 # Sigil of Malice — item/mecânica
 
+> **Autoridade ativa — Apotheosis 8.8.0 (modlist #030).** Aplicar a reconciliação 8.8.0, especialmente seleção de afixo, reset obrigatório e RNG; não importar a rota 8.9.0. [Reconciliação e consumidores](../EVIDENCE-8.8.0-8.9.0-ROSTER-RECONCILIATION.md). Grau PINNED_SOURCE_WITH_RELEASE_SHA_ONLY, sem nova equivalência binária, NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
 **✅ Contrato técnico estático — Apotheosis 8.9.0, fonte pinada, escopo stock.**
 
 ## Identidade e proveniência
