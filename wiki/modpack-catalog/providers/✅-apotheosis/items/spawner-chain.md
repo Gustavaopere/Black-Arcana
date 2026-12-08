@@ -1,6 +1,6 @@
 # Spawner Chain — proteção de item e progressão
 
-> **Histórico — não aplicável à versão 8.8.0 declarada.** HISTÓRICO 8.9.0 — objeto exclusivo da versão posterior, ausente na 8.8.0 declarada pela modlist. Não utilizar como contrato ativo 8.8.0.
+> **Histórico — não aplicável à versão 8.8.0 declarada.** HISTÓRICO 8.9.0 — **a proteção adicional contra fogo/explosão**, e não a identidade do item, é exclusiva da versão posterior. O ID existe na 8.8.0 declarada como `TooltipItem`; não utilizar o contrato de proteção como ativo nessa versão.
 
 **✅ Contrato técnico estático — escopo stock de fonte pinada Apotheosis 8.9.0.**
 
@@ -23,3 +23,5 @@ Fronteiras observáveis: predicado canBeHurtBy, ItemStack.canBeHurtBy, loot tabl
 ## Contraste de versão — 8.8.0 declarada na modlist
 
 [Apoth.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/Apoth.java) (blob `7a26c869e82ba1376746dffa7c5a4822d19fd3f2`) registra o mesmo ID `spawner_chain` com TooltipItem::new, enquanto o blob 8.9.0 `8d769dc50cccffe83e668564c94b743c0dbbdd35` usa SpawnerChainItem::new. A classe específica só existe na árvore 8.9.0. Portanto a imunidade adicional a fogo/explosão pelo override de SpawnerChainItem.canBeHurtBy é exclusiva da rota 8.9.0; não afirmar que exista na 8.8.0 ou que toda fonte de proteção externa seja ausente. Identidade do item não é identidade do comportamento. A fonte 8.8.0 comprova esta fronteira de registro, não a totalidade dos consumidores do drop/craft. Sem transferência de certificado, nova inspeção binária ou QA. NO_MUTATION.
+
+A revisão dirigida de 08/12/2026 confirmou também [TooltipItem.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/item/TooltipItem.java), blob `871a0a9200dd90b69df3cd259afd41a612dbed7f`: a classe base só acrescenta descrição ao tooltip; a subclasse GlowyTooltipItem só altera isFoil. O registro 8.8.0 usa a classe base, não a subclasse. Não há override próprio de canBeHurtBy. A inexistência da classe específica 8.9.0 não prova inexistência do item 8.8.0. O papel de insumo das runas e sua rota de loot permanecem componentes do subsistema de progressão; nenhuma nova identidade semântica ou certificação foi adicionada por esta correção.
