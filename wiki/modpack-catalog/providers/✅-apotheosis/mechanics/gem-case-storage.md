@@ -19,3 +19,9 @@ Tile grava NBT gems por resource ID e pureza (contagens positivas) e upgrade_mat
 ## Authority e validação
 
 Não executar a ação por fora do produtor nativo. `NO_MUTATION` / `NOT_VERIFIED` / `NOT_TESTED`. Prova estática pinada e limites no [dossiê](../EVIDENCE-8.9.0-GEM-CASE-CROSSBOW.md); não nova paridade binária, execução de menu ou QA física.
+
+## Contraste de versão — 8.8.0 declarada na modlist
+
+[GemCaseMenu.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/socket/gem/storage/GemCaseMenu.java) (blob `72147dd18d78df2ee285386b54d92be82fb91500`) cria dois SimpleContainer próprios do menu: ioInv de 2 slots e upgradeMatInv de 6 slots. O segundo chama onChanged ao mudar, e removed(Player) chama clearContainer para ambos (além de retirar o listener no servidor). [GemCaseTile.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/main/java/dev/shadowsoffire/apotheosis/socket/gem/storage/GemCaseTile.java) (blob `65cdd60b455ccfc1b6aea06f2642ffb7cd3e9353`) grava e lê saveGemData/loadGemData em saveAdditional/loadAdditional, sem persistir upgrade_materials. Assim, a persistência de materiais no bloco descrita na ficha 8.9.0 não existe nesta implementação 8.8.0. Não interpretar a limpeza do container como destruição garantida; o destino concreto é definido pelo clearContainer do host. A fronteira de autoridade do material de upgrade muda de menu temporário para tile persistente. Ver [Gem Case Upgrade](gem-case-upgrade.md).
+
+Evidência diferencial de fonte pinada; não promove a certificação para outro JAR/stack. NO_MUTATION.

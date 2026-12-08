@@ -259,3 +259,9 @@ Mapeamento de nomes de recursos para fichas por path, normalização underscore/
 
 ## Reprodução e estado de encerramento
 Usar GitHub tree API GET /repos/Shadows-of-Fire/Apotheosis/git/trees/{revision}?recursive=1 e árvore do HEAD de catálogo; conferir truncated=false, comparar os blobs por path, enumerar as famílias sob a base indicada e verificar os vínculos ao ledger. O mapa não comprova todos os datapacks nem igualdade física. O recorte está rastreado, mas o universo instalado permanece não fechado por divergência de versões e dez condicionais sem versão instalada demonstrada. Nenhuma alteração de certificados anteriores; manter PR #1356 aberto, NO_MUTATION / NOT_VERIFIED / NOT_TESTED, sem merge parcial.
+
+## Complemento de reconciliação — deltas causais na versão declarada
+
+Modlist e dossiê relidos na main `d487474675ac20a6fd11491c9e26fc1a031302e0`: blob índice `333c985699cd54cf0a7b622ff4d531f144507d73`, #030 Apotheosis 8.8.0, #001 NeoForge 21.1.250; dossiê blob `ea82780c430d257ca4f9e331d5ddd4e491516f2c`. Não foi encontrada linha top-level para Twilight Forest/Gateways na modlist. Isso sustenta a não inclusão automática de dependências opcionais, não prova ausência em runtime ou em distribuição embutida.
+
+A leitura dos corpos da release 8.8.0 permitiu explicitar diferenças materiais nas fichas existentes: [Sigil of Malice](items/sigil-of-malice.md) (seleção, reset sempre obrigatório e RNG), [Gem Case Storage](mechanics/gem-case-storage.md) (materiais temporários do menu), [Gem Case Upgrade](mechanics/gem-case-upgrade.md) (assinatura Container e remoções, não handler persistente) e [Spawner Chain](items/spawner-chain.md) (classe de registro, imunidade adicional somente em 8.9.0). Os links nas fichas apontam para blobs das duas releases. Nenhuma identidade, contagem, certificado ou status anterior foi alterado. Não confundir este complemento de fonte com certificação binária da 8.8.0 ou com solução da divergência instalada.
