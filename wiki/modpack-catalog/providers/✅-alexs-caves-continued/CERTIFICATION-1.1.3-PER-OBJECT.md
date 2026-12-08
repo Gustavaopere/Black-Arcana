@@ -6,7 +6,7 @@
 - **Base de evidência:** `CROSS-VERSION-REVALIDATION-1.0.10-1.1.3.md`, `EVIDENCE-MANIFEST-1.1.3.json`, dossiês Lot 2 (`REVALIDATION-LOT-2-*.md`), contratos/evidências 1.0.10 citados nas fichas.
 - **Política:** NO_MUTATION / fail-closed. Certificação registra contrato técnico estático 1.1.3 por objeto quando a evidência é suficiente; não certifica hook mutador, QA física, integração runtime nem equivalência binária total. Identidade de registro/owner/assinatura não é promovida a equivalência comportamental sem prova causal. Divergência de hash material exige prova causal por objeto.
 - **Divergência explícita (modlist):** a modlist remota `Gustavaopere/neoforge-rpg-skilltree` ainda documenta Alex's Caves 1.0.10; o artefato físico auditado é 1.1.3. Atualização de modlist encaminhada ao coordenador (fora deste repo).
-- **Contagem:** 196 objetos canônicos = 121 UNCHANGED_BY_HASH + 75 CHANGED (cross-version). Arquivos extras no diretório (INDEX.md por pasta, cards auxiliares históricos) não são objetos semânticos e não entram no denominador.
+- **Contagem:** 196 objetos canônicos = 119 UNCHANGED_BY_REFERENCED_EVIDENCE (1.1.3) + 77 CHANGED (cross-version/causal equiv). Arquivos extras no diretório (INDEX.md por pasta, cards auxiliares históricos) não são objetos semânticos e não entram no denominador.
 
 ## Estados usados
 - `STATIC_CERTIFIED_1_1_3_CAUSAL_EQUIV`: contrato causal material do objeto revalidado no 1.1.3 com evidência por classe/método/recurso/consumidor; sem delta funcional material comprovado no escopo do contrato.
