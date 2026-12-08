@@ -50203,6 +50203,636 @@
           "reason": "Replay 47897813014/job 146905013251 aprovado, hashes na ficha."
         }
       }
+    },
+    "✅-alshanex-familiars/items/archmage-shard.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/archmage-shard.md",
+          "reason": "Registro individual e classe SHA-exata 5.1; item distinto da receita."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/archmage-shard.md",
+          "reason": "useOn solicita spawn da entidade específica, advancement para ServerPlayer e SUCCESS; resultado addFreshEntity descartado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/archmage-shard.md",
+          "reason": "EPIC, pilha 16, uma entidade, centro do bloco + (0,1,0), yaw; setIsImpostor(false)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/archmage-shard.md",
+          "reason": "Posição clicada e yaw do Player; sem gate explícito de colisão, lado ou dono no item."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/archmage-shard.md",
+          "reason": "shrink(1) antes de spawn, sem rollback, mana ou cooldown explícito."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/archmage-shard.md",
+          "reason": "Boundary nativo de item/spawn, não prova de vínculo; NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/archmage-shard.md",
+          "reason": "Replay 47916229905/job 146966757200 success, hashes individuais na ficha."
+        }
+      }
+    },
+    "✅-alshanex-familiars/items/bard-shard.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/bard-shard.md",
+          "reason": "Registro individual e classe SHA-exata 5.1; condicional Tunes N' Tomes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/bard-shard.md",
+          "reason": "useOn solicita spawn da entidade específica, advancement para ServerPlayer e SUCCESS; resultado addFreshEntity descartado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/bard-shard.md",
+          "reason": "EPIC, pilha 16, uma entidade, centro do bloco + (0,1,0), yaw; setIsImpostor(false)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/bard-shard.md",
+          "reason": "Posição clicada e yaw do Player; sem gate explícito de colisão, lado ou dono no item."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/bard-shard.md",
+          "reason": "shrink(1) antes de spawn, sem rollback, mana ou cooldown explícito."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/bard-shard.md",
+          "reason": "Boundary nativo de item/spawn, não prova de vínculo; NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/bard-shard.md",
+          "reason": "Replay 47916229905/job 146966757200 success, hashes individuais na ficha."
+        }
+      }
+    },
+    "✅-alshanex-familiars/items/cleric-shard.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/cleric-shard.md",
+          "reason": "Registro individual e classe SHA-exata 5.1; item distinto da receita."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/cleric-shard.md",
+          "reason": "useOn solicita spawn da entidade específica, advancement para ServerPlayer e SUCCESS; resultado addFreshEntity descartado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/cleric-shard.md",
+          "reason": "EPIC, pilha 16, uma entidade, centro do bloco + (0,1,0), yaw; setIsImpostor(false)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/cleric-shard.md",
+          "reason": "Posição clicada e yaw do Player; sem gate explícito de colisão, lado ou dono no item."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/cleric-shard.md",
+          "reason": "shrink(1) antes de spawn, sem rollback, mana ou cooldown explícito."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/cleric-shard.md",
+          "reason": "Boundary nativo de item/spawn, não prova de vínculo; NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/cleric-shard.md",
+          "reason": "Replay 47916229905/job 146966757200 success, hashes individuais na ficha."
+        }
+      }
+    },
+    "✅-alshanex-familiars/items/dragon-warrior-shard.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/dragon-warrior-shard.md",
+          "reason": "Registro individual e classe SHA-exata 5.1; item distinto da receita."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/dragon-warrior-shard.md",
+          "reason": "useOn solicita spawn da entidade específica, advancement para ServerPlayer e SUCCESS; resultado addFreshEntity descartado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/dragon-warrior-shard.md",
+          "reason": "EPIC, pilha 16, uma entidade, centro do bloco + (0,1,0), yaw; setIsImpostor(false)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/dragon-warrior-shard.md",
+          "reason": "Posição clicada e yaw do Player; sem gate explícito de colisão, lado ou dono no item."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/dragon-warrior-shard.md",
+          "reason": "shrink(1) antes de spawn, sem rollback, mana ou cooldown explícito."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/dragon-warrior-shard.md",
+          "reason": "Boundary nativo de item/spawn, não prova de vínculo; NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/dragon-warrior-shard.md",
+          "reason": "Replay 47916229905/job 146966757200 success, hashes individuais na ficha."
+        }
+      }
+    },
+    "✅-alshanex-familiars/items/druid-shard.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/druid-shard.md",
+          "reason": "Registro individual e classe SHA-exata 5.1; item distinto da receita."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/druid-shard.md",
+          "reason": "useOn solicita spawn da entidade específica, advancement para ServerPlayer e SUCCESS; resultado addFreshEntity descartado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/druid-shard.md",
+          "reason": "EPIC, pilha 16, uma entidade, centro do bloco + (0,1,0), yaw; setIsImpostor(false)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/druid-shard.md",
+          "reason": "Posição clicada e yaw do Player; sem gate explícito de colisão, lado ou dono no item."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/druid-shard.md",
+          "reason": "shrink(1) antes de spawn, sem rollback, mana ou cooldown explícito."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/druid-shard.md",
+          "reason": "Boundary nativo de item/spawn, não prova de vínculo; NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/druid-shard.md",
+          "reason": "Replay 47916229905/job 146966757200 success, hashes individuais na ficha."
+        }
+      }
+    },
+    "✅-alshanex-familiars/items/frostling-shard.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/frostling-shard.md",
+          "reason": "Registro individual e classe SHA-exata 5.1; item distinto da receita."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/frostling-shard.md",
+          "reason": "useOn solicita spawn da entidade específica, advancement para ServerPlayer e SUCCESS; resultado addFreshEntity descartado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/frostling-shard.md",
+          "reason": "EPIC, pilha 16, uma entidade, centro do bloco + (0,1,0), yaw; setIsImpostor(false)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/frostling-shard.md",
+          "reason": "Posição clicada e yaw do Player; sem gate explícito de colisão, lado ou dono no item."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/frostling-shard.md",
+          "reason": "shrink(1) antes de spawn, sem rollback, mana ou cooldown explícito."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/frostling-shard.md",
+          "reason": "Boundary nativo de item/spawn, não prova de vínculo; NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/frostling-shard.md",
+          "reason": "Replay 47916229905/job 146966757200 success, hashes individuais na ficha."
+        }
+      }
+    },
+    "✅-alshanex-familiars/items/hunter-shard.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/hunter-shard.md",
+          "reason": "Registro individual e classe SHA-exata 5.1; item distinto da receita."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/hunter-shard.md",
+          "reason": "useOn solicita spawn da entidade específica, advancement para ServerPlayer e SUCCESS; resultado addFreshEntity descartado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/hunter-shard.md",
+          "reason": "EPIC, pilha 16, uma entidade, centro do bloco + (0,1,0), yaw; setIsImpostor(false)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/hunter-shard.md",
+          "reason": "Posição clicada e yaw do Player; sem gate explícito de colisão, lado ou dono no item."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/hunter-shard.md",
+          "reason": "shrink(1) antes de spawn, sem rollback, mana ou cooldown explícito."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/hunter-shard.md",
+          "reason": "Boundary nativo de item/spawn, não prova de vínculo; NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/hunter-shard.md",
+          "reason": "Replay 47916229905/job 146966757200 success, hashes individuais na ficha."
+        }
+      }
+    },
+    "✅-alshanex-familiars/items/illusionist-shard.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/illusionist-shard.md",
+          "reason": "Registro individual e classe SHA-exata 5.1; item distinto da receita."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/illusionist-shard.md",
+          "reason": "useOn solicita spawn da entidade específica, advancement para ServerPlayer e SUCCESS; resultado addFreshEntity descartado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/illusionist-shard.md",
+          "reason": "EPIC, pilha 16, uma entidade, centro do bloco + (0,1,0), yaw; sem setter de impostor."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/illusionist-shard.md",
+          "reason": "Posição clicada e yaw do Player; sem gate explícito de colisão, lado ou dono no item."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/illusionist-shard.md",
+          "reason": "shrink(1) antes de spawn, sem rollback, mana ou cooldown explícito."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/illusionist-shard.md",
+          "reason": "Boundary nativo de item/spawn, não prova de vínculo; NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/illusionist-shard.md",
+          "reason": "Replay 47916229905/job 146966757200 success, hashes individuais na ficha."
+        }
+      }
+    },
+    "✅-alshanex-familiars/items/lightning-mage-shard.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/lightning-mage-shard.md",
+          "reason": "Registro individual e classe SHA-exata 5.1; item distinto da receita."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/lightning-mage-shard.md",
+          "reason": "useOn solicita spawn da entidade específica, advancement para ServerPlayer e SUCCESS; resultado addFreshEntity descartado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/lightning-mage-shard.md",
+          "reason": "EPIC, pilha 16, uma entidade, centro do bloco + (0,1,0), yaw; setIsImpostor(false)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/lightning-mage-shard.md",
+          "reason": "Posição clicada e yaw do Player; sem gate explícito de colisão, lado ou dono no item."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/lightning-mage-shard.md",
+          "reason": "shrink(1) antes de spawn, sem rollback, mana ou cooldown explícito."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/lightning-mage-shard.md",
+          "reason": "Boundary nativo de item/spawn, não prova de vínculo; NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/lightning-mage-shard.md",
+          "reason": "Replay 47916229905/job 146966757200 success, hashes individuais na ficha."
+        }
+      }
+    },
+    "✅-alshanex-familiars/items/necromancer-shard.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/necromancer-shard.md",
+          "reason": "Registro individual e classe SHA-exata 5.1; item distinto da receita."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/necromancer-shard.md",
+          "reason": "useOn solicita spawn da entidade específica, advancement para ServerPlayer e SUCCESS; resultado addFreshEntity descartado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/necromancer-shard.md",
+          "reason": "EPIC, pilha 16, uma entidade, centro do bloco + (0,1,0), yaw; setIsImpostor(false)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/necromancer-shard.md",
+          "reason": "Posição clicada e yaw do Player; sem gate explícito de colisão, lado ou dono no item."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/necromancer-shard.md",
+          "reason": "shrink(1) antes de spawn, sem rollback, mana ou cooldown explícito."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/necromancer-shard.md",
+          "reason": "Boundary nativo de item/spawn, não prova de vínculo; NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/necromancer-shard.md",
+          "reason": "Replay 47916229905/job 146966757200 success, hashes individuais na ficha."
+        }
+      }
+    },
+    "✅-alshanex-familiars/items/plague-shard.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/plague-shard.md",
+          "reason": "Registro individual e classe SHA-exata 5.1; item distinto da receita."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/plague-shard.md",
+          "reason": "useOn solicita spawn da entidade específica, advancement para ServerPlayer e SUCCESS; resultado addFreshEntity descartado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/plague-shard.md",
+          "reason": "EPIC, pilha 16, uma entidade, centro do bloco + (0,1,0), yaw; setIsImpostor(false)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/plague-shard.md",
+          "reason": "Posição clicada e yaw do Player; sem gate explícito de colisão, lado ou dono no item."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/plague-shard.md",
+          "reason": "shrink(1) antes de spawn, sem rollback, mana ou cooldown explícito."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/plague-shard.md",
+          "reason": "Boundary nativo de item/spawn, não prova de vínculo; NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/plague-shard.md",
+          "reason": "Replay 47916229905/job 146966757200 success, hashes individuais na ficha."
+        }
+      }
+    },
+    "✅-alshanex-familiars/items/scorcher-shard.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/scorcher-shard.md",
+          "reason": "Registro individual e classe SHA-exata 5.1; item distinto da receita."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/scorcher-shard.md",
+          "reason": "useOn solicita spawn da entidade específica, advancement para ServerPlayer e SUCCESS; resultado addFreshEntity descartado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/scorcher-shard.md",
+          "reason": "EPIC, pilha 16, uma entidade, centro do bloco + (0,1,0), yaw; setIsImpostor(false)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/scorcher-shard.md",
+          "reason": "Posição clicada e yaw do Player; sem gate explícito de colisão, lado ou dono no item."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/scorcher-shard.md",
+          "reason": "shrink(1) antes de spawn, sem rollback, mana ou cooldown explícito."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/scorcher-shard.md",
+          "reason": "Boundary nativo de item/spawn, não prova de vínculo; NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/scorcher-shard.md",
+          "reason": "Replay 47916229905/job 146966757200 success, hashes individuais na ficha."
+        }
+      }
+    },
+    "✅-alshanex-familiars/items/summoner-shard.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/summoner-shard.md",
+          "reason": "Registro individual e classe SHA-exata 5.1; item distinto da receita."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/summoner-shard.md",
+          "reason": "useOn solicita spawn da entidade específica, advancement para ServerPlayer e SUCCESS; resultado addFreshEntity descartado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/summoner-shard.md",
+          "reason": "EPIC, pilha 16, uma entidade, centro do bloco + (0,1,0), yaw; setIsImpostor(false)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/summoner-shard.md",
+          "reason": "Posição clicada e yaw do Player; sem gate explícito de colisão, lado ou dono no item."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/summoner-shard.md",
+          "reason": "shrink(1) antes de spawn, sem rollback, mana ou cooldown explícito."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/summoner-shard.md",
+          "reason": "Boundary nativo de item/spawn, não prova de vínculo; NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/items/summoner-shard.md",
+          "reason": "Replay 47916229905/job 146966757200 success, hashes individuais na ficha."
+        }
+      }
+    },
+    "✅-alshanex-familiars/systems/illusionist-decoy.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/illusionist-decoy.md",
+          "reason": "EntityRegistry DECOY, factory MISC 0,6×0,6, tracking 64; publisher 5.1."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/illusionist-decoy.md",
+          "reason": "DecoyGoal cria clone, efeitos solicitados; tick redireciona alvo, hurt calcula dano, gate de explosão e descarte."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/illusionist-decoy.md",
+          "reason": "200 avaliações, 100 ticks efeitos, age>200, AABB 10, raio 4 e fórmula documentada; bases 3/0/50/24/0,25."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/illusionist-decoy.md",
+          "reason": "HP ≤ metade, house gate; filtros Mob, owner, pet/clone, LOS e distância²."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/illusionist-decoy.md",
+          "reason": "Sem mana ou item explícito; cooldown em avaliações, não ticks garantidos."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/illusionist-decoy.md",
+          "reason": "Provider/host authority; explosão condicionada ao evento; não prometer dano aceito; NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/illusionist-decoy.md",
+          "reason": "Replays 47708945519, 47891099803, 47897813014 e 47916229905 success, hashes na ficha."
+        }
+      }
     }
   },
   "providers": {
