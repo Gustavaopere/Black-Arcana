@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 7/15.**
+**Fichas catalogadas (somente fichas detectadas): 9/15.**
 
-**Barra das fichas catalogadas:** `█████████░░░░░░░░░░░ 46.7%`
+**Barra das fichas catalogadas:** `████████████░░░░░░░░ 60.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 7/15.**
+**Homologadas para perks (somente fichas detectadas): 9/15.**
 
-**Barra dos contratos técnicos estáticos:** `█████████░░░░░░░░░░░ 46.7%`
+**Barra dos contratos técnicos estáticos:** `████████████░░░░░░░░ 60.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -21,14 +21,14 @@
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
 | ⚠️ | Blue Jay | [ficha/blue-jay.md](blue-jay.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Cosmaw | [ficha/cosmaw.md](cosmaw.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Cosmaw | [ficha/cosmaw.md](cosmaw.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Fly | [ficha/fly.md](fly.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Guster | [ficha/guster.md](guster.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Mantis Shrimp | [ficha/mantis-shrimp.md](mantis-shrimp.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Mimic Octopus | [ficha/mimic-octopus.md](mimic-octopus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mimicube | [ficha/mimicube.md](mimicube.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Mungus | [ficha/mungus.md](mungus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Rain Frog | [ficha/rain-frog.md](rain-frog.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Rain Frog | [ficha/rain-frog.md](rain-frog.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rocky Roller | [ficha/rocky-roller.md](rocky-roller.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Sea Bear | [ficha/sea-bear.md](sea-bear.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Skreecher | [ficha/skreecher.md](skreecher.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 72/81.**
+**Fichas catalogadas (somente fichas detectadas): 75/81.**
 
-**Barra das fichas catalogadas:** `█████████████████░░░ 88.9%`
+**Barra das fichas catalogadas:** `██████████████████░░ 92.6%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 72/81.**
+**Homologadas para perks (somente fichas detectadas): 75/81.**
 
-**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 88.9%`
+**Barra dos contratos técnicos estáticos:** `██████████████████░░ 92.6%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -29,7 +29,7 @@
 | ✅ | Ghostly Pickaxe | [actions/ghostly-pickaxe.md](actions/ghostly-pickaxe.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Hemolymph Blaster | [actions/hemolymph-blaster.md](actions/hemolymph-blaster.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Item Transmutation | [actions/item-transmutation.md](actions/item-transmutation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Leafcutter Ant Pupa | [actions/leafcutter-ant-pupa.md](actions/leafcutter-ant-pupa.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Leafcutter Ant Pupa | [actions/leafcutter-ant-pupa.md](actions/leafcutter-ant-pupa.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Pocket Sand | [actions/pocket-sand.md](actions/pocket-sand.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Pupfish Locator | [actions/pupfish-locator.md](actions/pupfish-locator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Shark Tooth Arrow | [actions/shark-tooth-arrow.md](actions/shark-tooth-arrow.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -74,14 +74,14 @@
 | ✅ | Serpentfriend | [enchantments/serpentfriend.md](enchantments/serpentfriend.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Straddle Jump | [enchantments/straddle-jump.md](enchantments/straddle-jump.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Blue Jay | [entities/blue-jay.md](entities/blue-jay.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Cosmaw | [entities/cosmaw.md](entities/cosmaw.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Cosmaw | [entities/cosmaw.md](entities/cosmaw.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Fly | [entities/fly.md](entities/fly.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Guster | [entities/guster.md](entities/guster.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Mantis Shrimp | [entities/mantis-shrimp.md](entities/mantis-shrimp.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Mimic Octopus | [entities/mimic-octopus.md](entities/mimic-octopus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mimicube | [entities/mimicube.md](entities/mimicube.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Mungus | [entities/mungus.md](entities/mungus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Rain Frog | [entities/rain-frog.md](entities/rain-frog.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Rain Frog | [entities/rain-frog.md](entities/rain-frog.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rocky Roller | [entities/rocky-roller.md](entities/rocky-roller.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Sea Bear | [entities/sea-bear.md](entities/sea-bear.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Skreecher | [entities/skreecher.md](entities/skreecher.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -106,12 +106,12 @@
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ⚠️ | Actions | 20/21 (95.2%) | 20 | [Abrir índice](actions/INDEX.md) |
+| ✅ | Actions | 21/21 (100.0%) | 21 | [Abrir índice](actions/INDEX.md) |
 | ✅ | Blocks | 7/7 (100.0%) | 7 | [Abrir índice](blocks/INDEX.md) |
 | ✅ | Damage Types | 2/2 (100.0%) | 2 | [Abrir índice](damage-types/INDEX.md) |
 | ✅ | Effects | 19/19 (100.0%) | 19 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Enchantments | 4/4 (100.0%) | 4 | [Abrir índice](enchantments/INDEX.md) |
-| ⚠️ | Entities | 7/15 (46.7%) | 7 | [Abrir índice](entities/INDEX.md) |
+| ⚠️ | Entities | 9/15 (60.0%) | 9 | [Abrir índice](entities/INDEX.md) |
 | ✅ | Equipment | 11/11 (100.0%) | 11 | [Abrir índice](equipment/INDEX.md) |
 | ✅ | Items | 1/1 (100.0%) | 1 | [Abrir índice](items/INDEX.md) |
 | ✅ | Potions | 1/1 (100.0%) | 1 | [Abrir índice](potions/INDEX.md) |
