@@ -19862,6 +19862,52 @@
         }
       }
     },
+    "✅-alexs-mobs-continued/actions/ghostly-pickaxe.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato N2 estático de Ghostly Pickaxe; sem QA, hook ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/ghostly-pickaxe.md",
+          "reason": "alexsmobs:ghostly_pickaxe; registry @2542–2553 factory $136; ItemGhostlyPickaxe class 1733e94f0987f7b0d911c5489be54d5abb9bd9baac550db199797d8f520f77bf."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/ghostly-pickaxe.md",
+          "reason": "IBlockStateExtension.canHarvestBlock Code 21a045453f89b6d0e9eb5136a4ca7b339d1f93ae4b6232ee11e07dd5b1181d83 delega ao Block; IBlockExtension.canHarvestBlock Code a9c9a52ae7227dd83b74c191917681c60bc6f0fee959c211291e6ce0f61bc896 usa EventHooks.doPlayerHarvestCheck Code 652279c6e9f8dd4c978b48c60e0226c7e7a5406befc0fed7b7adac62aa8b6519: calcula hasCorrectToolForDrops, posta HarvestCheck, lê canHarvest. ServerEvents solicita false sob gates anteriores. ServerPlayerGameMode.destroyBlock chama mineBlock antes de removeBlock; playerDestroy somente se canHarvest e remoção verdadeira. ItemStack.mineBlock Code d340f229881d8992d8ffaf32a7cf7ce561d3c83b0c42cb805c357237e831b3c5 despacha Item.mineBlock e registra ITEM_USED se true. Caminho stock conecta supressão solicitada à mineração própria; listeners/overrides podem alterar resultado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/ghostly-pickaxe.md",
+          "reason": "9 slots, retorno a cada 3 ticks; velocidade20 em MINEABLE_WITH_PICKAXE senão1; maxDamage700; exaustão0.005. Pedido removeItem usa count da picareta. AMCompat.getOrCreateTag Code ae718a810d2860d2caca10c4596255440ea4cbc2dfc957429922dc25d95978c5 copia CUSTOM_DATA ou cria compound; setTag e3376526e50ad25f99a95ec94a3d8448a6e19cf3960a6168a2278b82c13a188f grava CustomData.of ou remove componente. Merge e descarte de sobra descritos acima."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/ghostly-pickaxe.md",
+          "reason": "Player sem slot vazio, não sem espaço agregável; bloco/BE/loot host. isHolding e mainhand podem divergir."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/ghostly-pickaxe.md",
+          "reason": "Desgaste do super, reparo phantom membrane, exaustão e armazenamento. Não garante conservação de loot."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/ghostly-pickaxe.md",
+          "reason": "Observar HarvestCheck, mineBlock, CustomData Items, capacidade e retorno; não replicar drops, XP ou descarte. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/ghostly-pickaxe.md",
+          "reason": "CI [47965172053](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47965172053) SUCCESS no HEAD ffed02f00b3e8591e4f05ff3dce6bc245c1ff690. Artifact 16124658983 ZIP SHA-256 390694f6dc26ec72d6549fba5c66064cac8f74f87c55f197808a5a505f212d05, interoperability-followup.json SHA-256 2d0b8112e972260e410324b4ff14d7efa9aaec7386c3edec3d6ed430820728c4; host artifact 16123709821 ZIP 7adb442bae2adf0265a5489fd587fac0a64d968faec7efe092bfc60a7f2ccd0b, host-followup.json SHA-256 06db7ed7d8ce2b754ca72e3dc8ccea45c2d371af711fff32cf5a01ea471c72c1. ZIP/JSON hashes recalculados. Publisher 2.1.13 SHA-256 eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8; NeoForge 21.1.250. Reprodução --interoperability-followup-output / --host-followup-output no HEAD citado; evidências anteriores na ficha preservadas."
+        }
+      }
+    },
     "✅-alexs-mobs-continued/actions/hemolymph-blaster.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
@@ -20043,6 +20089,52 @@
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/pupfish-locator.md",
           "reason": "CI 47890804971 jobs 146880210628/146880211227 SUCCESS em a99c547f5705900ff2a629f631192102b716fd6b; artifact 16091644451 ZIP SHA 3e703a8869c8a81406c9aa807a9afb56322452810ee3339a4a33a77d02df0a26, interoperability-followup.json SHA dec63a77e3488cca41279513b4635f1dfcfb4043230438a13fe08e578bd6aab7. Reutiliza artifact 16021416851, interoperability.json SHA 8c4eeee1d60314aed97ac3f0ac859f01198d2d05a0931281be78b41aeb58f06b. Hashes conferidos. Workflow alexsmobs-230-differential e coletor --interoperability-followup-output."
+        }
+      }
+    },
+    "✅-alexs-mobs-continued/actions/shark-tooth-arrow.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato N2 estático de Shark Tooth Arrow; sem QA, hook ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/shark-tooth-arrow.md",
+          "reason": "alexsmobs:shark_tooth_arrow item/entity; EntitySharkToothArrow class 78e9f3724e04ff1129cd4c029e39404139c8937aa062fbdb53f41954fd3eb97c; factory e receita acima."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/shark-tooth-arrow.md",
+          "reason": "AbstractArrow.onHitEntity Code c39610ad844df8bb5e099b7c86df5eaa91c30b3887f4946048af3b6f24212292 @292–397 chama doPostHurtEffects virtual após hurt inicial true, alvo LivingEntity e não Enderman. Em falha restaura fogo, tenta deflexão reversa e escala delta0.2; servidor |v|²<1e-7 solicita pickup drop se permitido e descarta. Sucesso não piercing descarta; piercing limitado a pierceLevel+1."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/shark-tooth-arrow.md",
+          "reason": "Dano inicial ceil(clamp(float(|v|)*baseDamage ajustado por encantamento,0,2147483647)); crítico soma nextInt(dano/2+2) saturado INT_MAX. Native solicita7 adicionais sob filtro; shield desgaste 1+floor(float(baseDamage)) se >=3 e canShieldBlock. isInWater override false, não universaliza física."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/shark-tooth-arrow.md",
+          "reason": "AMCompat.isAquatic Code ebb82a1563cb54969f3f61a7c3f7f6d30e1472ff3d205f2010bea621434184b8 testa EntityTypeTags.AQUATIC; isUndead f934760cdf1b0ffe5f01b9e2ba007f7770419155a35021d8d7b605dca7ddc5cf testa UNDEAD. OR aquatic/Drowned/(!undead && canBreatheUnderwater). Fonte arrow(self,owner ou self), Player pode receber desgaste. Tags efetivas host/datapack."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/shark-tooth-arrow.md",
+          "reason": "1 shark tooth + rod + kelp →6; cópia count1; lançamento/consumo host, sem cooldown próprio."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/shark-tooth-arrow.md",
+          "reason": "Observar factory, post-hurt, tags, baseDamage, desgaste. Não duplicar hurt ou durabilidade; não garantir bypass de escudo/imunidade. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/shark-tooth-arrow.md",
+          "reason": "CI [47965172053](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47965172053) SUCCESS no HEAD ffed02f00b3e8591e4f05ff3dce6bc245c1ff690. Artifact 16124658983 ZIP SHA-256 390694f6dc26ec72d6549fba5c66064cac8f74f87c55f197808a5a505f212d05, interoperability-followup.json SHA-256 2d0b8112e972260e410324b4ff14d7efa9aaec7386c3edec3d6ed430820728c4; host artifact 16123709821 ZIP 7adb442bae2adf0265a5489fd587fac0a64d968faec7efe092bfc60a7f2ccd0b, host-followup.json SHA-256 06db7ed7d8ce2b754ca72e3dc8ccea45c2d371af711fff32cf5a01ea471c72c1. ZIP/JSON hashes recalculados. Publisher 2.1.13 SHA-256 eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8; NeoForge 21.1.250. Reprodução --interoperability-followup-output / --host-followup-output no HEAD citado; evidências anteriores na ficha preservadas."
         }
       }
     },
@@ -20457,6 +20549,52 @@
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/banana-peel.md",
           "reason": "CI 47918608043 em 9983081318997e2204aa4949ca704208eb137bb5, jobs 146975207595 e 146975206938 SUCCESS; artifact 16103377590 ZIP SHA-256 bad9c659ac0093dc8bf0ca85b47e70400bb2af7f554fb30e5e444c9a06e44418, interoperability-followup.json SHA-256 89a86501f1e246c94eb11ca1bbfeae2f80e71aa09a1b52898d7e60890020f52b; artifact 16104243280 ZIP 0c2ac50ccb03d7af4e7df628613c5b7b0c290ccf687284f3bd90451adf7c17ce, host-followup.json SHA-256 85379e98f3231c94b4e4fe21c4202e2c00b553cce2c694f1197880f655851394. ZIP e JSON recalculados. Reproduzir docs/qa/alexsmobs_230_differential.py --interoperability-followup-output / --host-followup-output no HEAD indicado; publisher 2.1.13 e host NeoForge 21.1.250 fixados. Evidências anteriores na ficha preservadas; instalação física atual e config efetiva não inferidas."
+        }
+      }
+    },
+    "✅-alexs-mobs-continued/blocks/banana-slug-slime.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato N2 estático de Banana Slug Slime; sem QA, hook ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/banana-slug-slime.md",
+          "reason": "alexsmobs:banana_slug_slime_block; BlockBananaSlugSlime class 128d925aed3ee98f73aeb57a7910de8a028ec48c787f8aa95b550ca0ed652d4c; produto alexsmobs:crystalized_banana_slug_mucus, BlockCrystalizedMucus class 29409ac757f3f878546e1ec0c0b94faf3636c8b4d327ab51ae5679ca909645b4; produto integra mesma cadeia."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/banana-slug-slime.md",
+          "reason": "AMPlatform.pickupBlock Code ab46a537402d298e749161f55b58e238eba4256086eff17be93e79f33581858e chama BucketPickup.pickupBlock com Player null. Mucus default PERSISTENT=false DISTANCE=7; getStateForPlacement Code 8aa2a6312004e0d6b0d8fe43345c89ff090d73fc1684084c0f62c6250730f63a seta PERSISTENT=true e recalcula distância. getDistanceAt 3da6943761d7a23159891418133326f1050887fffd231cb098ca0b961a751ed8: slime0, mucus seu DISTANCE, demais7; updateDistance eb1026ce712f291e47eb54ad40ac98a010b709023b08bc6aea88df2099662997 min(7,1+min vizinhos seis direções). updateShape 0c4d8f9e1f93fdd4738581a083b2f2d0db3661454b1514d727710482c506003a agenda tick1 se distância vizinho+1 !=1 OU difere do estado atual. tick recalcula, setBlock flags3; randomTick 8509f8cf141d60529a20f50344e34c5cf325decac40972d0ff3d680046dd0223 se !PERSISTENT && DISTANCE==7 solicita dropResources e removeBlock(true). Não restaura água explicitamente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/banana-slug-slime.md",
+          "reason": "Box(1,1,1,15,15,15), delta×0.8, stick ao mesmo bloco; BFS seis direções, depth<6 enfileira, limite >64 conferido após vizinhos, não cap de únicos. Mucus distância1..7, decaimento aleatório sem duração fixa."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/banana-slug-slime.md",
+          "reason": "Origem colocado/atualizado, fluido não vazio e tipo por identidade conforme BFS; BucketPickup, SimpleWaterloggedBlock e LiquidBlock distintos. Sem caster/owner; host determina aceitação."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/banana-slug-slime.md",
+          "reason": "9 slime ↔1 bloco; sem mana/cooldown. Mucus loot SHA 3e176d7cbed661d4004c1932dd89f46a94a9a5337a853e280583b8e2feb8324c exige Silk Touch>=1."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/banana-slug-slime.md",
+          "reason": "Observar BFS, DISTANCE/PERSISTENT e velocidade; não repetir alterações nem simular restauração. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/banana-slug-slime.md",
+          "reason": "CI [47965172053](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47965172053) SUCCESS no HEAD ffed02f00b3e8591e4f05ff3dce6bc245c1ff690. Artifact 16124658983 ZIP SHA-256 390694f6dc26ec72d6549fba5c66064cac8f74f87c55f197808a5a505f212d05, interoperability-followup.json SHA-256 2d0b8112e972260e410324b4ff14d7efa9aaec7386c3edec3d6ed430820728c4; host artifact 16123709821 ZIP 7adb442bae2adf0265a5489fd587fac0a64d968faec7efe092bfc60a7f2ccd0b, host-followup.json SHA-256 06db7ed7d8ce2b754ca72e3dc8ccea45c2d371af711fff32cf5a01ea471c72c1. ZIP/JSON hashes recalculados. Publisher 2.1.13 SHA-256 eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8; NeoForge 21.1.250. Reprodução --interoperability-followup-output / --host-followup-output no HEAD citado; evidências anteriores na ficha preservadas."
         }
       }
     },

@@ -1,6 +1,6 @@
 # Ghostly Pickaxe
 
-**Estado:** ⚠️ PARTIAL — identidade observada; N2 não certificado.
+**Estado:** ✅ contrato técnico estático N2 certificado — publisher 2.1.13; NO_MUTATION.
 
 ## Identidade e versão
 
@@ -62,3 +62,16 @@ SimpleContainer.moveItemToOccupiedSlotsWithSameType Code `ae14b785654a761d038974
 - ServerPlayerGameMode.destroyBlock Code 6be0b6e7b1c76e7efc137cc22527de8814781acdfacfc264bf793bf40550d040 @139–166: obtém stack mainhand e cópia, canHarvestBlock; @171–184 mineBlock antecede removeBlock @193 (recebe predicado de colheita). @198–225 playerDestroy somente se canHarvest e removeBlock verdadeiros; ramo creative anterior. Falta ligação exata do predicado host ao evento HarvestCheck e despacho ItemStack.mineBlock; manter PARTIAL, sem garantia de não duplicação.
 
 **Reprodução:** CI [47958176159](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47958176159), SUCCESS no HEAD c8f39c78911596980193cb7613661e11af091e64; artifact 16122608189, ZIP SHA-256 24816380e75dab51e3859ab8f9959170af95eddd25bde85cf00ca2f24bd31c42, interoperability-followup.json SHA-256 58bb2313840424cf05f6dbe55acd652557460fbcf60f93e2cf9ad67cbe770cc8; host 16123428326, ZIP SHA-256 603ae9fe7aa55c39d1e483a425f00da0a24deb8786f694d2171716d2a437460f, host-followup.json SHA-256 d900775a8de16c2c13f7b7cb256972d7a2b7bd08a559e04e9a196f385e1cb917. ZIP e JSON recalculados; publisher 2.1.13 SHA-256 eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8, host NeoForge 21.1.250. Reprodução --interoperability-followup-output / --host-followup-output. Estado PARTIAL, NO_MUTATION; hook NOT_VERIFIED, QA NOT_TESTED.
+
+
+## Fechamento N2 — comportamento nativo e fronteiras exatas
+
+Estados PARTIAL anteriores são históricos; QA e hook independentes.
+
+- **identity:** alexsmobs:ghostly_pickaxe; registry @2542–2553 factory $136; ItemGhostlyPickaxe class 1733e94f0987f7b0d911c5489be54d5abb9bd9baac550db199797d8f520f77bf.
+- **behavior:** IBlockStateExtension.canHarvestBlock Code 21a045453f89b6d0e9eb5136a4ca7b339d1f93ae4b6232ee11e07dd5b1181d83 delega ao Block; IBlockExtension.canHarvestBlock Code a9c9a52ae7227dd83b74c191917681c60bc6f0fee959c211291e6ce0f61bc896 usa EventHooks.doPlayerHarvestCheck Code 652279c6e9f8dd4c978b48c60e0226c7e7a5406befc0fed7b7adac62aa8b6519: calcula hasCorrectToolForDrops, posta HarvestCheck, lê canHarvest. ServerEvents solicita false sob gates anteriores. ServerPlayerGameMode.destroyBlock chama mineBlock antes de removeBlock; playerDestroy somente se canHarvest e remoção verdadeira. ItemStack.mineBlock Code d340f229881d8992d8ffaf32a7cf7ce561d3c83b0c42cb805c357237e831b3c5 despacha Item.mineBlock e registra ITEM_USED se true. Caminho stock conecta supressão solicitada à mineração própria; listeners/overrides podem alterar resultado.
+- **parameters:** 9 slots, retorno a cada 3 ticks; velocidade20 em MINEABLE_WITH_PICKAXE senão1; maxDamage700; exaustão0.005. Pedido removeItem usa count da picareta. AMCompat.getOrCreateTag Code ae718a810d2860d2caca10c4596255440ea4cbc2dfc957429922dc25d95978c5 copia CUSTOM_DATA ou cria compound; setTag e3376526e50ad25f99a95ec94a3d8448a6e19cf3960a6168a2278b82c13a188f grava CustomData.of ou remove componente. Merge e descarte de sobra descritos acima.
+- **targeting:** Player sem slot vazio, não sem espaço agregável; bloco/BE/loot host. isHolding e mainhand podem divergir.
+- **costs:** Desgaste do super, reparo phantom membrane, exaustão e armazenamento. Não garante conservação de loot.
+- **integration:** Observar HarvestCheck, mineBlock, CustomData Items, capacidade e retorno; não replicar drops, XP ou descarte. NO_MUTATION.
+- **validation:** CI [47965172053](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47965172053) SUCCESS no HEAD ffed02f00b3e8591e4f05ff3dce6bc245c1ff690. Artifact 16124658983 ZIP SHA-256 390694f6dc26ec72d6549fba5c66064cac8f74f87c55f197808a5a505f212d05, interoperability-followup.json SHA-256 2d0b8112e972260e410324b4ff14d7efa9aaec7386c3edec3d6ed430820728c4; host artifact 16123709821 ZIP 7adb442bae2adf0265a5489fd587fac0a64d968faec7efe092bfc60a7f2ccd0b, host-followup.json SHA-256 06db7ed7d8ce2b754ca72e3dc8ccea45c2d371af711fff32cf5a01ea471c72c1. ZIP/JSON hashes recalculados. Publisher 2.1.13 SHA-256 eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8; NeoForge 21.1.250. Reprodução --interoperability-followup-output / --host-followup-output no HEAD citado; evidências anteriores na ficha preservadas.
