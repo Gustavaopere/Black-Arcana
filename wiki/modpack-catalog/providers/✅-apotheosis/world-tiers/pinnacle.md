@@ -1,6 +1,6 @@
 # Pinnacle — World Tier
 
-**✅ Contrato técnico estático — fonte pinada 8.9.0, sem paridade binária**
+**✅ Contrato técnico estático — fontes pinadas 8.8.0 e 8.9.0, sem paridade binária**
 
 ## Identidade e proveniência
 
@@ -46,3 +46,7 @@ Pontos observáveis: WorldTier.getTier/isUnlocked, map de pesos, seleção de Ti
 ## Migração diferencial 8.9.0 — 05/12/2026
 
 Identidade física previamente registrada: SHA-1 `2d8b59070a221bcc2e3ea08b3b48cbf034b77c71`, SHA-256 `23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e`. Fonte oficial `Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0`. A seção anterior preserva a proveniência 8.8.0. As tabelas stock, gates e cadeia relevante foram comparados por blobs e diffs oficiais; evidência reproduzível em [WORLD-TIERS-8.9.0.md](../WORLD-TIERS-8.9.0.md). Eterna pessoal = min(Eterna da mesa, MAX_ETERNA agregado); teto isolado neste tier = 100, sem outros modificadores. A ausência de ajuste em Pinnacle não fixa o valor agregado. O consumidor AE 1.6.2/1.6.4 conserva os seis blobs auditados. Fórmulas de XP e mitigação verificadas na fronteira AA 2.11.0; proteção shred tem limite 0.9, sem substituir prot_pierce. Sem nova leitura binária ou QA física; escopo stock, NO_MUTATION, hook NOT_VERIFIED, grau PINNED_SOURCE_WITH_RELEASE_SHA_ONLY.
+
+## Contrato da versão declarada 8.8.0
+
+Apotheosis-1.21.1-8.8.0.jar, SHA-1 histórico `1e4837fcaf24fe73dba1082656736d872690b303`, fonte `Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6`. Os parâmetros, gates e pesos históricos acima são os da versão declarada; a lacuna histórica de AE 1.6.2 está resolvida na prova de fonte pinada. [Evidência de versão e consumidores AA 2.10.1/AE 1.6.2](../EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md#versão-declarada-880--contrato-causal-dos-27-recursos); não transportar cap PROT_SHRED 0.90 nem novos ramos de 8.9.0. Grau PINNED_SOURCE_WITH_RELEASE_SHA_ONLY, sem nova inspeção binária ou QA. NO_MUTATION / fail-closed.
