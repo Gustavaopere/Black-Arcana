@@ -52834,6 +52834,52 @@
           "reason": "CI [47954261456](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47954261456) no HEAD `480dabbd09aace386169acf0d141bde3c3cad0a1`, jobs 147100069365 e 147100069925 SUCCESS. Artifact provider 16119989835, ZIP SHA-256 `0a3275c218a63dcb1fb837392f1f20e854bce6c4c2f517e7fb4ead4220437e23`, interoperability-followup.json SHA-256 `c2ba55a34c271805c3146e9b585a2f2c0894b3cf98093d20151ef1dcd5f32c9f`; host artifact 16121505312, ZIP SHA-256 `7bc0325c54f64a885c56b47a29359f96a3bf19c361e3db41d34ba501b31c5ff8`, host-followup.json SHA-256 `7ae911aee9a75715ac74ff58e01de4510f00905d675de9bacf9dd3a25218a6a0`. ZIP e JSON conferidos nesta sessão; publisher 2.1.13, NeoForge 21.1.250. Reproduzir workflow existente com --interoperability-followup-output e --host-followup-output."
         }
       }
+    },
+    "✅-alexs-mobs-continued/entities/rocky-roller.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Rolagem ofensiva/idle, lançamento, reação e terremoto nativos do Rocky Roller no publisher 2.1.13; não certifica universo, hooks ou QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/rocky-roller.md",
+          "reason": "Registry @1392–1403 e class SHA, publisher 2.1.13."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/rocky-roller.md",
+          "reason": "AIMelee/AIRollIdle, rollFor/handleRoll, tick, earthquake e launch: produtores, ramos, reação e efeitos solicitados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/rocky-roller.md",
+          "reason": "Duração nominal 30–69/30–59 ticks, cooldown 10+nextInt(10), impulso, dano e fórmulas de área/lançamento, atributos e condições ambientais."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/rocky-roller.md",
+          "reason": "Alvo vivo, identidade, distância, colisão, seleção de LivingEntity e ambiente; filtros no corpo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/rocky-roller.md",
+          "reason": "Cooldown e gates AI; ausência de custo próprio de jogador no recorte."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/rocky-roller.md",
+          "reason": "Estado sincronizado, campos, limites de persistência, autoridade provider/host, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/rocky-roller.md",
+          "reason": "CI 47954261456 SUCCESS, artifacts 16119989835/16121505312 SHA-256 conferidos; evidência precedente vinculada na ficha."
+        }
+      }
     }
   },
   "providers": {

@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 56/63.**
+**Fichas catalogadas (somente fichas detectadas): 57/63.**
 
-**Barra das fichas catalogadas:** `█████████████████░░░ 88.9%`
+**Barra das fichas catalogadas:** `██████████████████░░ 90.5%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 56/63.**
+**Homologadas para perks (somente fichas detectadas): 57/63.**
 
-**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 88.9%`
+**Barra dos contratos técnicos estáticos:** `██████████████████░░ 90.5%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -71,7 +71,7 @@
 | ✅ | Guster | [entities/guster.md](entities/guster.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Mimic Octopus | [entities/mimic-octopus.md](entities/mimic-octopus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Mimicube | [entities/mimicube.md](entities/mimicube.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Rocky Roller | [entities/rocky-roller.md](entities/rocky-roller.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Rocky Roller | [entities/rocky-roller.md](entities/rocky-roller.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Skreecher | [entities/skreecher.md](entities/skreecher.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Antler Headdress | [equipment/antler-headdress.md](equipment/antler-headdress.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cave Centipede Leggings | [equipment/cave-centipede-leggings.md](equipment/cave-centipede-leggings.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -93,7 +93,7 @@
 | ✅ | Damage Types | 2/2 (100.0%) | 2 | [Abrir índice](damage-types/INDEX.md) |
 | ✅ | Effects | 19/19 (100.0%) | 19 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Enchantments | 4/4 (100.0%) | 4 | [Abrir índice](enchantments/INDEX.md) |
-| ⚠️ | Entities | 2/5 (40.0%) | 2 | [Abrir índice](entities/INDEX.md) |
+| ⚠️ | Entities | 3/5 (60.0%) | 3 | [Abrir índice](entities/INDEX.md) |
 | ⚠️ | Equipment | 6/8 (75.0%) | 6 | [Abrir índice](equipment/INDEX.md) |
 | ✅ | Items | 1/1 (100.0%) | 1 | [Abrir índice](items/INDEX.md) |
 | ✅ | Potions | 1/1 (100.0%) | 1 | [Abrir índice](potions/INDEX.md) |
