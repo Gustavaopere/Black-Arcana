@@ -8,7 +8,7 @@
 
 **Fichas catalogadas (somente fichas detectadas): 1229/2851.**
 
-**Barra das fichas catalogadas:** `█████████░░░░░░░░░░░ 43.1%`
+**Barra das fichas catalogadas:** `████████░░░░░░░░░░░░ 43.1%`
 
 **Escopo:** pastas atuais de providers; a modlist pode conter outros mods/sistemas ainda não representados. Objetos ausentes do catálogo não são presumidos inexistentes.
 
@@ -20,7 +20,7 @@
 
 **Fichas com contrato técnico estático certificado: 1229/2851.**
 
-**Barra das fichas estáticas observadas:** `█████████░░░░░░░░░░░ 43.1%`
+**Barra das fichas estáticas observadas:** `████████░░░░░░░░░░░░ 43.1%`
 
 **Mods com escopo integral certificado: 5/164.**
 

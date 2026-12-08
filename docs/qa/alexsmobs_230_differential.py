@@ -946,6 +946,35 @@ def interoperability_followup_pass(old, javap, output):
     groups = {
         # Candidate-only: exact census identified these independently useful
         # surfaces, but neither registration nor signature proves behavior.
+        "open_contract_boundaries": {
+            "EntityRaccoon": {"bondWithBlueJays", "mobInteract", "onGetItem", "onEatItem", "postWashItem"},
+            "EntityCatfish$TargetFoodGoal": None,
+            "EntityCatfish": {"isFood", "getMouthVec", "canSeeBlock", "dropEquipment"},
+            "EntityFlutter$FlyAwayFromTarget": None,
+            "EntityMobProjectile": {"tick", "onEntityHit", "onHitBlock", "onImpact", "canHitEntity", "isSameTeam", "getShooter", "setShooter", "addAdditionalSaveData", "readAdditionalSaveData", "checkLeftOwner"},
+            "EntityKangaroo": {"collectEquipmentChanges", "tick", "mobInteract", "initKangarooInventory", "addAdditionalSaveData", "readAdditionalSaveData", "bakeAttributes"},
+            "AMCompat": {"attackDamageOf", "armorOf", "hurtAndBreak", "getInt", "saveInto", "loadItem", "saveAdditionalTo", "readAdditionalFrom"},
+            "AMPlatform": {"attackReachSqr"},
+            "EntityMimicOctopus$EntitySorter": None,
+            "EntityTusklin": {"tick", "tickRidden", "doHurtTarget", "knockbackTarget", "positionRider", "getControllingPassenger", "getRiddenInput", "getRiddenSpeed", "mobInteract", "addAdditionalSaveData", "readAdditionalSaveData", "getLaunchStrength", "getMaxRidingTime", "dropEquipment", "registerGoals"},
+            "BlockEndPirateAnchor": {"placeAnchor", "removeAnchor", "setPlacedBy", "neighborChanged", "canSurviveAnchor", "getDrops", "entityInside", "climbChain"},
+        },
+        # Candidate bodies only, not proof of closed scope.
+        "additional_gameplay_candidates": {
+            "EntityAnaconda": {"tick", "setStrangling", "feed", "canAttack", "mobInteract"},
+            "EntityBunfungus": {"tick", "launch", "mobInteract", "transformsIn", "defendsMungusAgainst"},
+            "EntityCosmicCod": {"hurt", "teleport", "tick", "createAndSetLeader", "resetBaitballCooldown"},
+            "EntityCrimsonMosquito": {"rideTick", "tick", "spit", "mobInteract", "isNonMungusWarpedTrigger"},
+            "EntityCrocodile": {"tick", "doHurtTarget", "positionRider", "damageShieldFor", "hurt"},
+            "EntityElephant": {"tick", "aiStep", "launch", "triggerCharge", "tickRidden", "mobInteract"},
+            "EntityEnderiophage": {"rideTick", "onSpawnFromEffect", "tick", "hurt"},
+            "EntityFarseer": {"tick", "calculateLaserHit", "canUseLaser", "isTargetBlocked"},
+            "EntityGiantSquid": {"tick", "tickCaptured", "getGrabbedEntity", "mobInteract", "hurt", "spawnInk"},
+            "EntityLaviathan": {"tick", "tickRidden", "mobInteract", "breakBlock", "getClosestOpenSeat", "getRiderPosition"},
+            "EntityMudskipper": {"tick", "registerGoals", "mobInteract"},
+            "EntityVoidWorm": {"tick", "createPortal", "createStuckPortal", "createPortalRandomDestination", "wormAttack", "spit", "launch", "breakBlock"},
+            "EntityWarpedMosco": {"tick", "launch", "spit", "knockbackRidiculous", "getRandomAttack"},
+        },
         "census_candidate_contracts": {
             "EntityCatfish": {"registerGoals", "swallowEntity", "canSpit", "spit", "tick", "aiStep", "hurt", "mobInteract",
                               "pickUpItem", "isFull", "initCatfishInventory", "saveToBucketTag", "loadFromBucketTag",
@@ -1048,7 +1077,9 @@ def interoperability_followup_pass(old, javap, output):
         },
     }
     evidence = {group: gap_snapshot(old, "2.1.13", javap, methods, set(), set())
-                for group, methods in groups.items()}
+                for group, methods in groups.items()
+                if group in {"open_contract_boundaries", "additional_gameplay_candidates"}}
+    evidence["open_contract_consumers"] = gap_snapshot(old, "2.1.13", javap, {}, {"bondWithBlueJays", "getLaunchStrength", "getMaxRidingTime"}, {"PIGSHOES"})
     evidence["census_candidate_consumers"] = gap_snapshot(old, "2.1.13", javap, {}, {"swallowEntity", "setRainbowType", "getRainbowType", "setupShooting"}, {"PIGSHOES"})
     evidence["candidate_gameplay_producers"] = gap_snapshot(old, "2.1.13", javap, {}, {"amTickLeash", "spinFor", "setRaccoonUUID", "setRaccoon", "highlightMonsters"}, {"lastLauncher"})
     evidence["residual_producers"] = gap_snapshot(old, "2.1.13", javap, {}, {"setDanceTime", "onSpawnFromFly"}, {"harassedTime", "BISON_UPGRADE", "VOID_WORM_BEAK"})
@@ -1098,7 +1129,9 @@ def host_final_pass(server, srg, universal, javap, output, followup=False):
             p+"entity/projectile/ThrownTrident": {"onHitEntity", "<init>"},
             p+"entity/projectile/ProjectileUtil": {"getMobArrow"},
             p+"entity/monster/Monster": {"getProjectile", "performRangedAttack"},
-            p+"entity/Mob": {"getProjectile", "canBeLeashed", "checkAndHandleImportantInteractions", "interact", "dropLeash"},
+            p+"entity/Mob": {"getProjectile", "canBeLeashed", "checkAndHandleImportantInteractions", "interact", "dropLeash", "tick", "serverAiStep", "readAdditionalSaveData", "addAdditionalSaveData"},
+            p+"item/LeadItem": {"interactLivingEntity"},
+            p+"SimpleContainer": {"addItem", "canAddItem", "addItemToExistingStacks", "moveItemToEmptySlots", "moveItemsBetweenStacks"},
             p+"entity/Leashable": None,
             p+"entity/LivingEntity": {"getProjectile", "knockback"},
             p+"entity/AreaEffectCloud": {"<init>", "tick", "setDuration", "getDuration"},
@@ -1112,7 +1145,7 @@ def host_final_pass(server, srg, universal, javap, output, followup=False):
             "net/neoforged/neoforge/event/EventHooks": {"doPlayerHarvestCheck", "firePlayerHarvestCheck", "getEntitySizeForge"},
             p+"item/ItemStack": {"mineBlock"},
             p+"entity/player/Player": {"<clinit>", "updatePlayerPose", "getDefaultDimensions", "setForcedPose", "getForcedPose", "getProjectile"},
-            p+"entity/Entity": {"refreshDimensions", "setPose"},
+            p+"entity/Entity": {"refreshDimensions", "setPose", "tick", "baseTick"},
             p+"entity/EntityDimensions": {"<init>", "scalable", "fixed", "withEyeHeight"},
         }
     records = {}
