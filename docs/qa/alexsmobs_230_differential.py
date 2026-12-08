@@ -944,6 +944,20 @@ def interoperability_followup_pass(old, javap, output):
     # Retain prior immutable runs; this tranche follows only still-open causal
     # boundaries and a bounded set of newly observed gameplay candidates.
     groups = {
+        "residual_contracts": {
+            "AMBlockRegistry": {"lambda$static$9"},
+            "AMTileEntityRegistry": None,
+            "AMCompat": {"hasTag", "getTag", "equipmentSlotFor", "getBoolean", "gameRule", "selector"},
+            "AlexsMobs": {"<clinit>", "isAprilFools"},
+            "EntitySeaBear": None,
+            "EntitySkunk": None,
+            "EntityMimicOctopus": {"tick", "mobInteract", "mimicEnvironment", "setMimicState", "getMimicState", "setMimickedBlock", "getMimickedBlock"},
+            "EntityMimicOctopus$AIMimicNearbyMobs": None,
+            "EntityMimicOctopus$AIAttack": None,
+            "EntityFly": {"isInNether", "tick", "<init>"},
+            "EntityCrimsonMosquito": {"onSpawnFromFly"},
+            "EntityRainFrog": None,
+        },
         "falconry_dispatch": {
             "MessageUpdateEagleControls": None, "MessageUpdateEagleControls$Handler": None,
             "MessageMosquitoMountPlayer": None, "MessageMosquitoMountPlayer$Handler": None,
@@ -979,6 +993,7 @@ def interoperability_followup_pass(old, javap, output):
     }
     evidence = {group: gap_snapshot(old, "2.1.13", javap, methods, set(), set())
                 for group, methods in groups.items()}
+    evidence["residual_producers"] = gap_snapshot(old, "2.1.13", javap, {}, {"setDanceTime", "onSpawnFromFly"}, {"harassedTime", "BISON_UPGRADE", "VOID_WORM_BEAK"})
     evidence["eagle_control_consumers"] = gap_snapshot(old, "2.1.13", javap, {}, {"directFromPlayer", "shouldHoodedReturn"}, set())
     evidence["spiked_shell_consumers"] = gap_snapshot(old, "2.1.13", javap, {}, set(), {"SPIKED_TURTLE_SHELL"})
     evidence["environment_consumers"] = gap_snapshot(old, "2.1.13", javap, {}, set(), {"SKUNK_SPRAY", "CRYSTALIZED_BANANA_SLUG_MUCUS"})
@@ -1027,6 +1042,7 @@ def host_final_pass(server, srg, universal, javap, output, followup=False):
             p+"entity/monster/Monster": {"getProjectile", "performRangedAttack"},
             p+"entity/Mob": {"getProjectile"},
             p+"entity/LivingEntity": {"getProjectile"},
+            p+"entity/AreaEffectCloud": {"<init>", "tick", "setDuration", "getDuration"},
             p+"level/Explosion": {"<init>", "explode", "makeDamageCalculator", "getSeenPercent"},
             p+"level/ExplosionDamageCalculator": {"shouldDamageEntity", "getEntityDamageAmount", "getKnockbackMultiplier"},
             p+"level/EntityBasedExplosionDamageCalculator": None,

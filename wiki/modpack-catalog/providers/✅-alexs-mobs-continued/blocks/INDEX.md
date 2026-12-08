@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 5/6.**
+**Fichas catalogadas (somente fichas detectadas): 5/7.**
 
-**Barra das fichas catalogadas:** `████████████████░░░░ 83.3%`
+**Barra das fichas catalogadas:** `██████████████░░░░░░ 71.4%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 5/6.**
+**Homologadas para perks (somente fichas detectadas): 5/7.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 83.3%`
+**Barra dos contratos técnicos estáticos:** `██████████████░░░░░░ 71.4%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -26,6 +26,7 @@
 | ✅ | Gustmaker | [ficha/gustmaker.md](gustmaker.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sculk Boomer | [ficha/sculk-boomer.md](sculk-boomer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Skunk Spray | [ficha/skunk-spray.md](skunk-spray.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Void Worm Beak | [ficha/void-worm-beak.md](void-worm-beak.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

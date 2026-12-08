@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 66/70.**
+**Fichas catalogadas (somente fichas detectadas): 66/73.**
 
-**Barra das fichas catalogadas:** `██████████████████░░ 94.3%`
+**Barra das fichas catalogadas:** `██████████████████░░ 90.4%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 66/70.**
+**Homologadas para perks (somente fichas detectadas): 66/73.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████████░░ 94.3%`
+**Barra dos contratos técnicos estáticos:** `██████████████████░░ 90.4%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -46,6 +46,7 @@
 | ✅ | Gustmaker | [blocks/gustmaker.md](blocks/gustmaker.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sculk Boomer | [blocks/sculk-boomer.md](blocks/sculk-boomer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Skunk Spray | [blocks/skunk-spray.md](blocks/skunk-spray.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Void Worm Beak | [blocks/void-worm-beak.md](blocks/void-worm-beak.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Farseer | [damage-types/farseer.md](damage-types/farseer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Freddy | [damage-types/freddy.md](damage-types/freddy.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Bug Pheromones | [effects/bug-pheromones.md](effects/bug-pheromones.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -71,9 +72,11 @@
 | ✅ | Lavawax | [enchantments/lavawax.md](enchantments/lavawax.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Serpentfriend | [enchantments/serpentfriend.md](enchantments/serpentfriend.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Straddle Jump | [enchantments/straddle-jump.md](enchantments/straddle-jump.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Fly | [entities/fly.md](entities/fly.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Guster | [entities/guster.md](entities/guster.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Mimic Octopus | [entities/mimic-octopus.md](entities/mimic-octopus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mimicube | [entities/mimicube.md](entities/mimicube.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Rain Frog | [entities/rain-frog.md](entities/rain-frog.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rocky Roller | [entities/rocky-roller.md](entities/rocky-roller.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Sea Bear | [entities/sea-bear.md](entities/sea-bear.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Skreecher | [entities/skreecher.md](entities/skreecher.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -96,11 +99,11 @@
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
 | ✅ | Actions | 20/20 (100.0%) | 20 | [Abrir índice](actions/INDEX.md) |
-| ⚠️ | Blocks | 5/6 (83.3%) | 5 | [Abrir índice](blocks/INDEX.md) |
+| ⚠️ | Blocks | 5/7 (71.4%) | 5 | [Abrir índice](blocks/INDEX.md) |
 | ✅ | Damage Types | 2/2 (100.0%) | 2 | [Abrir índice](damage-types/INDEX.md) |
 | ✅ | Effects | 19/19 (100.0%) | 19 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Enchantments | 4/4 (100.0%) | 4 | [Abrir índice](enchantments/INDEX.md) |
-| ⚠️ | Entities | 4/6 (66.7%) | 4 | [Abrir índice](entities/INDEX.md) |
+| ⚠️ | Entities | 4/8 (50.0%) | 4 | [Abrir índice](entities/INDEX.md) |
 | ⚠️ | Equipment | 10/11 (90.9%) | 10 | [Abrir índice](equipment/INDEX.md) |
 | ✅ | Items | 1/1 (100.0%) | 1 | [Abrir índice](items/INDEX.md) |
 | ✅ | Potions | 1/1 (100.0%) | 1 | [Abrir índice](potions/INDEX.md) |
