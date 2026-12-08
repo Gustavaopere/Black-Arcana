@@ -892,7 +892,6 @@ def interoperability_pass(old, javap, output):
         require(resources[tag]["sha256"] == "515ad14808242f8e6b0dac37733afef81dae259fd198283e0401f0d0d473be51", "Sunbird tag drift")
     write_residual({"scope": "INTEROPERABILITY_NEW_OBJECTS_AND_SUNBIRD_TAG",
                     "groups": evidence, "resources": resources, "universe_closed": False,
-                    "registry_census": catalog_registry_census(old, javap),
                     "new_certificates": 0, "mutation": "NO_MUTATION", "physical_qa": "NOT_TESTED"}, output)
 
 
@@ -1026,6 +1025,7 @@ def interoperability_followup_pass(old, javap, output):
                 resources[path] = {"sha256": digest(raw), "data": json.loads(raw)}
     write_residual({"scope": "INTEROPERABILITY_REMAINING_NATIVE_BOUNDARIES",
                     "groups": evidence, "resources": resources, "universe_closed": False,
+                    "registry_census": catalog_registry_census(old, javap),
                     "new_certificates": 0, "mutation": "NO_MUTATION", "physical_qa": "NOT_TESTED"}, output)
 
 
