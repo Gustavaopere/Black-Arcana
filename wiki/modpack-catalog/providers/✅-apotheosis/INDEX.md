@@ -4,19 +4,19 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 249/259.**
+**Fichas catalogadas (somente fichas detectadas): 252/262.**
 
-**Barra das fichas catalogadas:** `███████████████████░ 96.1%`
+**Barra das fichas catalogadas:** `███████████████████░ 96.2%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 249/259.**
+**Homologadas para perks (somente fichas detectadas): 252/262.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████████░ 96.1%`
+**Barra dos contratos técnicos estáticos:** `███████████████████░ 96.2%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Registro específico confirmado:** Recorte anterior 256 + proteção contra sufocamento, despawn de golem e cleanup de nuvem de elite; 10 Twilight parciais; não universo integral: 259 ([fonte](EVIDENCE-8.9.0-BOSS-PROTECTION-DESPAWN-CLOUDS.md)). Outros sistemas/objetos podem existir.
+**Registro específico confirmado:** Recorte anterior 259 + três templates de upgrade material; 10 Twilight parciais; não universo integral: 262 ([fonte](EVIDENCE-8.9.0-SIZED-SMITHING-UPGRADES.md)). Outros sistemas/objetos podem existir.
 
 **Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; universo integral ainda depende de validação.
 
@@ -183,13 +183,16 @@
 | ✅ | Ascent Spawner Upgrade Rune | [items/ascent-spawner-upgrade-rune.md](items/ascent-spawner-upgrade-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Boss Summoner | [items/boss-summoner.md](items/boss-summoner.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Burning Spawner Rune | [items/burning-spawner-rune.md](items/burning-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Diamond Upgrade Smithing Template | [items/diamond-upgrade-smithing-template.md](items/diamond-upgrade-smithing-template.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Echoing Spawner Rune | [items/echoing-spawner-rune.md](items/echoing-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Frontier Spawner Upgrade Rune | [items/frontier-spawner-upgrade-rune.md](items/frontier-spawner-upgrade-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gem Purity Upgrade | [items/gem-purity-upgrade.md](items/gem-purity-upgrade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gold Upgrade Smithing Template | [items/gold-upgrade-smithing-template.md](items/gold-upgrade-smithing-template.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ignore Conditions Spawner Rune | [items/ignore-conditions-spawner-rune.md](items/ignore-conditions-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ignore Light Spawner Rune | [items/ignore-light-spawner-rune.md](items/ignore-light-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ignore Players Spawner Rune | [items/ignore-players-spawner-rune.md](items/ignore-players-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Initial Health Spawner Rune | [items/initial-health-spawner-rune.md](items/initial-health-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Iron Upgrade Smithing Template | [items/iron-upgrade-smithing-template.md](items/iron-upgrade-smithing-template.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | No Ai Spawner Rune | [items/no-ai-spawner-rune.md](items/no-ai-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Pinnacle Spawner Upgrade Rune | [items/pinnacle-spawner-upgrade-rune.md](items/pinnacle-spawner-upgrade-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Potion Charm | [items/potion-charm.md](items/potion-charm.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -291,7 +294,7 @@
 | ✅ | Elites | 4/4 (100.0%) | 4 | [Abrir índice](elites/INDEX.md) |
 | ⚠️ | Gems | 21/23 (91.3%) | 21 | [Abrir índice](gems/INDEX.md) |
 | ⚠️ | Invaders | 23/31 (74.2%) | 23 | [Abrir índice](invaders/INDEX.md) |
-| ✅ | Items | 27/27 (100.0%) | 27 | [Abrir índice](items/INDEX.md) |
+| ✅ | Items | 30/30 (100.0%) | 30 | [Abrir índice](items/INDEX.md) |
 | ✅ | Loot | 7/7 (100.0%) | 7 | [Abrir índice](loot/INDEX.md) |
 | ✅ | Mechanics | 13/13 (100.0%) | 13 | [Abrir índice](mechanics/INDEX.md) |
 | ✅ | Rarities | 5/5 (100.0%) | 5 | [Abrir índice](rarities/INDEX.md) |

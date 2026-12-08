@@ -1,0 +1,27 @@
+# Evidência — upgrade material por ferraria, 8.9.0
+
+## Escopo e identidade
+Release oficial `7dd7cec26830074f1745529eb8f1f533092733d0`, SHA-1 físico previamente registrado `2d8b59070a221bcc2e3ea08b3b48cbf034b77c71`; modlist 8.8.0 ainda divergente. Três itens independentes registrados, 27 receitas (nove por template), não 27 novos objetos semânticos. Sem nova leitura física. Autoridade nativa; NO_MUTATION, NOT_VERIFIED, NOT_TESTED.
+
+## Cadeia reproduzível
+- [Apoth.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/main/java/dev/shadowsoffire/apotheosis/Apoth.java), blob 8d769dc50cccffe83e668564c94b743c0dbbdd35: três registros e serializer.
+- [ApothRecipeProvider.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/main/java/dev/shadowsoffire/apotheosis/data/ApothRecipeProvider.java), blob 4a16a9faab45dceb0b4e9495489c234d69804e45: 27 chamadas addSizedUpgrade, três receitas de templates, helper constrói SizedUpgradeRecipe com SizedIngredient.of(tag,4), saída default.
+- [SizedUpgradeRecipe.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/main/java/dev/shadowsoffire/apotheosis/util/SizedUpgradeRecipe.java), blob b0f47981f16cc7947ce8a4d3b69c6b1e52457cb6: matches com SizedIngredient, onCraft reduz count-1, serializer.
+- [ApothSmithingRecipe.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/main/java/dev/shadowsoffire/apotheosis/util/ApothSmithingRecipe.java), blob 927fdbbfea238af95fd7b8ddf5003352bfed3818: slots 0/1/2.
+- [SmithingMenuMixin.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/main/java/dev/shadowsoffire/apotheosis/mixin/SmithingMenuMixin.java), blob 4de80f0a6016901c9eaabb86a9488d3fedb9410d: injeção HEAD de onTake, callback quando receita implementa ReactiveSmithingRecipe.
+- [NeoForge SizedIngredient](https://github.com/neoforged/NeoForge/blob/327897179428559b4dd7fd29ef3f9f83aa40452f/src/main/java/net/neoforged/neoforge/common/crafting/SizedIngredient.java), blob a7128865577676fb3cfb1b189fccd5b4aff1d598: count positivo, test de ingrediente e quantidade.
+- Referência de fonte host vanilla 1.21.1 deobfuscada (não binário NeoForge instalado): [SmithingTransformRecipe](https://github.com/Soumeh/1.21.1-Deobfuscated/blob/414d16968de22d168f6b636a9e8d1f80401161d7/minecraft/src/net/minecraft/recipe/SmithingTransformRecipe.java), blob a036d2128193e17c9a29f23c88dbaff2f79f0d8c: copyComponentsToNewStack e applyUnvalidatedChanges; [SmithingScreenHandler](https://github.com/Soumeh/1.21.1-Deobfuscated/blob/414d16968de22d168f6b636a9e8d1f80401161d7/minecraft/src/net/minecraft/screen/SmithingScreenHandler.java), blob 5fe67899e0b83dfee02f6e54c1a1be5fe2dad645: decrementStack(0/1/2) uma vez após onTakeOutput. Nomes Yarn/Mojang distintos; cadeia estática, não aprovação de execução.
+
+## Recursos
+- Diamond: template JSON blob 267cbd1f754d3d787636201374e67d3bb43fa43f; exemplo sword blob 4f837afe1c0898de29d8a9ccddb981b00d3339e5; tag c:gems/diamond; ingrediente de template luminous_crystal_shard.
+- Gold: template JSON blob 05063be2fedb47fed14ba5b33a89b9b4b7c3f5ea; exemplo sword blob e8953b7be2eeecd61879bb7c5be3f1a051d7fce6; tag c:ingots/gold; ingrediente de template timeworn_fabric.
+- Iron: template JSON blob d2022255ff502da6a3fa6f9e8d16c1febdcd0b9b; exemplo sword blob b0f43aabb8431863e4fc579c97723b8d7d71f16a; tag c:ingots/iron; ingrediente de template mysterious_scrap_metal.
+Todos os sufixos registrados: sword, pickaxe, axe, shovel, hoe, helmet, chestplate, leggings, boots. A primeira etapa usa stone para ferramentas e chainmail para armaduras; segunda iron → golden; terceira golden → diamond. Consumo 3 unidades no callback e 1 no fluxo host para count=4. O caso de count insuficiente é rejeitado pelo SizedIngredient; não declarar atomicidade frente a alterações externas no inventário.
+
+## Delimitações adicionais
+O JSON [raven_enchanting_table](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/generated/resources/data/apotheosis/recipe/raven_enchanting_table.json), blob 8e14e9b8abefd89519645c69ceb1c70834dd3e33, condiciona a receita ao mod apothic_enchanting; usa Royalty perfect, 2 god_fused_pearl, 3 obsidians e 1 apothic_enchanting_table para produzir apothic_enchanting:raven_enchanting_table. Receita de obtenção de objeto de outro provider, não efeito independente de Apotheosis; não recatalogar o consumidor externo aqui.
+
+Twilight Forest: gradle.properties upstream 8.8.0/8.9.0 fixa twilightFileId=5983260, [arquivo publisher](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest/files/5983260) identifica twilightforest-1.21.1-4.6.2941-universal.jar (NeoForge, 11/12/2024). Isso comprova dependência de build, não instalação. Modlist publicada não contém Twilight Forest. Download do artefato bloqueado; fonte candidata TeamTwilight/twilightforest@20fc3ea9a3b2dd65a949fb7637d06607bc956119 tem mod_version=4.6 e CIRevision variável, sem vínculo comprovado ao build 2941. Não promover as dez fichas condicionais nem presumir equivalência binária. Gateways continua condicionado à instalação/versão externa (build pin 5.1.0), cinco registros inventariados separadamente.
+
+## Resultado
+262 fichas observadas, 252 contratos estáticos, dez Twilight parciais. O denominador cresce por três itens de progressão comprovados. Sem fechamento integral ou merge parcial.

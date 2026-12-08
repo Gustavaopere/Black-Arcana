@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 27/27.**
+**Fichas catalogadas (somente fichas detectadas): 30/30.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 27/27.**
+**Homologadas para perks (somente fichas detectadas): 30/30.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -23,13 +23,16 @@
 | ✅ | Ascent Spawner Upgrade Rune | [ficha/ascent-spawner-upgrade-rune.md](ascent-spawner-upgrade-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Boss Summoner | [ficha/boss-summoner.md](boss-summoner.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Burning Spawner Rune | [ficha/burning-spawner-rune.md](burning-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Diamond Upgrade Smithing Template | [ficha/diamond-upgrade-smithing-template.md](diamond-upgrade-smithing-template.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Echoing Spawner Rune | [ficha/echoing-spawner-rune.md](echoing-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Frontier Spawner Upgrade Rune | [ficha/frontier-spawner-upgrade-rune.md](frontier-spawner-upgrade-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gem Purity Upgrade | [ficha/gem-purity-upgrade.md](gem-purity-upgrade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gold Upgrade Smithing Template | [ficha/gold-upgrade-smithing-template.md](gold-upgrade-smithing-template.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ignore Conditions Spawner Rune | [ficha/ignore-conditions-spawner-rune.md](ignore-conditions-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ignore Light Spawner Rune | [ficha/ignore-light-spawner-rune.md](ignore-light-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ignore Players Spawner Rune | [ficha/ignore-players-spawner-rune.md](ignore-players-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Initial Health Spawner Rune | [ficha/initial-health-spawner-rune.md](initial-health-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Iron Upgrade Smithing Template | [ficha/iron-upgrade-smithing-template.md](iron-upgrade-smithing-template.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | No Ai Spawner Rune | [ficha/no-ai-spawner-rune.md](no-ai-spawner-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Pinnacle Spawner Upgrade Rune | [ficha/pinnacle-spawner-upgrade-rune.md](pinnacle-spawner-upgrade-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Potion Charm | [ficha/potion-charm.md](potion-charm.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
