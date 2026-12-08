@@ -1,6 +1,6 @@
 # Straddleboard
 
-**Estado:** ⚠️ PARTIAL — identidade observada; N2 não certificado.
+**Estado:** ✅ contrato técnico estático N2 certificado — publisher 2.1.13; NO_MUTATION.
 
 ## Identidade e versão
 
@@ -59,3 +59,15 @@ ItemStraddleboard.use Code `edb1868ee5d89f7e229cdfd2299794f38847c18e8657ff1a39b8
 
 
 **Evidência complementar:** [CI 47890804971](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47890804971), jobs 146880210628/146880211227, artifacts 16091644451 e 16090294334. SHA-256 JSON do provider `dec63a77e3488cca41279513b4635f1dfcfb4043230438a13fe08e578bd6aab7`; JSON host `5acbedddb529a15a5edee21330509b1db1baa7f9817bba4e5c9966437ecc06b0`. Publisher e NeoForge fixados na coleta; hashes recalculados. PARTIAL / NO_MUTATION.
+
+## Fechamento N2 — evidência causal SHA-exata (07/12/2026)
+
+Estados PARTIAL anteriores são históricos no escopo fechado.
+
+- **identity:** alexsmobs:straddleboard item e entidade, AMItemRegistry.<clinit> @1506–1517 factory $62, AMEntityRegistry.<clinit> @831–842. EntityStraddleboard(Level,DDD)V Code 6bcb886c5ac9ae1dd40bdffb1efd66cf818d6e35b88540d9f09c4f9ad21e0d1d resolve AMEntityRegistry.STRADDLEBOARD, posição e delta ZERO. Classes SHA na ficha.
+- **behavior:** ItemStraddleboard.use edb1868ee5d89f7e229cdfd2299794f38847c18e8657ff1a39b8b5a466cd28d3: ray Fluid.ANY, MISS/pass, obstrução do olho e colisão da caixa do board, solicita spawn servidor e débito. interact 92fa91e9419b425031f085c4539ff042d5f75cfbfe375c5a6f5e447a984e67a7 solicita startRiding, secondaryUse PASS. getControllingPlayer ddedcfd916a46b4500de8c7ded22726aef869c046b35c06cf2cc5e5719a3498a primeiro Player da lista ou null; getControllingPassenger delega. Tick controla movimento, atrito, ejeção e descarte; remoção e Board Return descritos na ficha do encantamento. Não presumir garantia de entrega.
+- **parameters:** tickMovement d376ad7b7a0330dc06e8baf970ab4f5247aa7ea0db12acd010cb6033bd1a86c5: XZ=0.97500002384*v anterior + min(boardForwards,1)*direção yaw; Y 0 sobre lava, 0.1f dentro, -1 fora +2*min(jumpFor/5,1) se positivo. isOnLava f4b4fe3130b701000704dbbad58d5e096718542db10211b59e099ae5a670f07a exige lava em getOnPos e ausência de lava em floor(x,y+0.40000000596,z). handleStartJump 57004b6e4cdbb111dca297fbe0e4f9a863a3e2cbe30858132b960016e961ba36, hasImpulse=true, gate canJump e jumpFor=5+trunc(input*(0.075f+0.05f*level)). Não atribuir limite de input sem host. tick usa riderForward*0.115f (negativo vira zero), yaw até 6°/tick, atrito 0.05f chão/água, 0.98f restante. getDimensions 6d219614604508a72160f8b86f92dead8dc6fa97a2ea246ff48305aa6b77dd70 delega dimensões do EntityType e usa altura como eyeHeight.
+- **targeting:** Controlador é primeiro Player passageiro, não owner persistente. canVehicleCollide 31aad6c73e1dec56ad869d395f494e6705226d426129be86ad210ca3f4ea3e26 exige canBeCollidedWith ou pushable e não mesmo veículo. Tick expulsa nas condições da ficha, pede hurt(generic,100) se passageiro dentro de parede. Estado sincronizado defineSynchedData 208c32d94c24f0f5b352ccb665be895f0370b073e2140827d57169e5c63ed2b4: TIME_SINCE_HIT=0, ITEMSTACK=novo board, DEFAULT_COLOR=true, COLOR=0, BOARD_ROT=0f, REMOVE_SOON=false. NBT BoardStack/Color/IsDefColor. shouldBeSaved 52922f91ab9b9bceaf159434e160c9c82e3880462c929f4e6213e1ee1b2b42b3 = !isRemoveLogic.
+- **costs:** Receita SHA 4e44d8ebbe063103c7b90a444776f77af55ad22873d52b49aea56143a3f3e55a: 4 straddlite + 3 c:ingots/netherite → 1. Colocação shrink(1) se !instabuild, retorno/drop nativo condicionado, sem mana; removeIn=5 após atualização de REMOVE_SOON. Não repetir settlement nem equiparar custo de encantamento a cast.
+- **integration:** N2 do veículo stock, callbacks de entrada, parâmetros de movimento, criação, remoção e dados. Host de input/montaria e colisão física mantém autoridade, não implementar bridge. Ver fichas Board Return, Lavawax, Serpentfriend, Straddle Jump; não contar novamente. NO_MUTATION.
+- **validation:** CI 47918608043 em 9983081318997e2204aa4949ca704208eb137bb5, jobs 146975207595/146975206938 SUCCESS; artifact 16103377590 ZIP bad9c659ac0093dc8bf0ca85b47e70400bb2af7f554fb30e5e444c9a06e44418, interoperability-followup.json SHA-256 89a86501f1e246c94eb11ca1bbfeae2f80e71aa09a1b52898d7e60890020f52b; host artifact 16104243280 ZIP 0c2ac50ccb03d7af4e7df628613c5b7b0c290ccf687284f3bd90451adf7c17ce, host-followup.json SHA-256 85379e98f3231c94b4e4fe21c4202e2c00b553cce2c694f1197880f655851394. Hashes conferidos; reproduzir auditor docs/qa/alexsmobs_230_differential.py --interoperability-followup-output / --host-followup-output; publisher 2.1.13, NeoForge 21.1.250. Evidências anteriores vinculadas na ficha permanecem aplicáveis. Sem QA física.

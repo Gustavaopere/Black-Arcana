@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 0/5.**
+**Fichas catalogadas (somente fichas detectadas): 2/5.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `████████░░░░░░░░░░░░ 40.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/5.**
+**Homologadas para perks (somente fichas detectadas): 2/5.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████░░░░░░░░░░░░ 40.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -20,11 +20,11 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Guster | [ficha/guster.md](guster.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Guster | [ficha/guster.md](guster.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Mimic Octopus | [ficha/mimic-octopus.md](mimic-octopus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Mimicube | [ficha/mimicube.md](mimicube.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Rocky Roller | [ficha/rocky-roller.md](rocky-roller.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Skreecher | [ficha/skreecher.md](skreecher.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Skreecher | [ficha/skreecher.md](skreecher.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

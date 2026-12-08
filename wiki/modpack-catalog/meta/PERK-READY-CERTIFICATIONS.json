@@ -49371,7 +49371,7 @@
         },
         "parameters": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/froststalker-helmet.md",
-          "reason": "pathToLeader Code 0451198ca967fcb42e180ebaa9e4a577f809807fe784a0307301413dd62f147c: se follower, speed 1, Player 1.3, distância>24 do Player speed 1.399999976158142 e standFor(20); se distância>6 e navegação isDone pede moveTo(leader,speed). Timer/alcances anteriores preservados. Material fator 9, defesa [3,3,3,3], toughness 0.5, encantabilidade15, knockback0. ItemModArmor ctor efaa50886e939ab516b91f6b31a441191d56b6fe47f9aae2ee8a66ff8748a331 e host ArmorItem.Type.getDurability 64d873df9f8a7c9f229241c6d6a2f1951f528f249abf63c1d6ed7333e29d2ca7, HELMET base11 →99 durabilidade declarada; getDefenseForType b5eff3d2956124628fb7b13ff97688386252b666d943cfc17b2f4488fbc2a610 indexa ordinal, HEAD=3. buildAMModifiers 167209d56e486b9ace389842c884ab64646a49f11d59e7db1046c542e3f83f18 ADD_VALUE ARMOR +3, toughness +0.5."
+          "reason": "pathToLeader Code 0451198ca967fcb42e180ebaa9e4a577f809807fe784a0307301413dd62f147c: se follower, speed 1, Player 1.3, distância>24 do Player speed 1.399999976158142 e standFor(20); se distância>6 e navegação isDone pede moveTo(leader,speed). Timer/alcances anteriores preservados. Material fator 9, defesa [3,3,3,3], toughness 0.5, encantabilidade15, knockback0. ItemModArmor ctor efaa50886e939ab516b91f6b31a441191d56b6fe47f9aae2ee8a66ff8748a331 e host ArmorItem.Type.getDurability 64d873df9f8a7c9f229241c6d6a2f1951f528f249abf63c1d6ed7333e29d2ca7, HELMET base11 →99 durabilidade declarada; getDefenseForType b5eff3d2956124628fb7b13ff97688386252b666d943cfc17b2f4488fbc2a610 indexa ordinal, HEAD=3.  Correção de dispatch: ItemModArmor.getDefaultAttributeModifiers Code ecc022e65acf77af02f9e993436c2b7f995bff84f113cd972816c20ec006bced não seleciona buildAMModifiers para FROSTSTALKER; delega ArmorItem.getDefaultAttributeModifiers. AMArmorMaterial.holder Code 5eec426e32866aee1e164840f71d01fdff266405fdc6c7dd4d1ce336cb0d3578 constrói ArmorMaterial com EnumMap por ordinal, encantabilidade, toughness e knockback; 3 defesa e 0.5 toughness são valores do material entregue ao host, não atribuir o dispatch ao buildAMModifiers. Sem alterar prova de liderança."
         },
         "targeting": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/froststalker-helmet.md",
@@ -49417,7 +49417,7 @@
         },
         "parameters": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/unsettling-kimono.md",
-          "reason": "ItemModArmor.buildAMModifiers Code 167209d56e486b9ace389842c884ab64646a49f11d59e7db1046c542e3f83f18 @255–317: +2 ADD_VALUE BLOCK_INTERACTION_RANGE e +2 ENTITY_INTERACTION_RANGE se holders presentes, AMPlatform.blockReach 52e5e73c15d3971ee3ed64ef939ce9e7efb87f4bab98190acb05047ed5ce4b44 e entityReach eafae05074b8f5de6566cb435266b964aac402c7015750cc974d621ec8a3da8f retornam exatamente esses Attributes. Grupo CHEST, não alcance efetivo garantido. Material fator8, defesa[3,3,3,3], toughness0, encantabilidade15, knockback0. ItemModArmor ctor efaa50886e939ab516b91f6b31a441191d56b6fe47f9aae2ee8a66ff8748a331 × host ArmorItem.Type CHESTPLATE base16, getDurability 64d873df9f8a7c9f229241c6d6a2f1951f528f249abf63c1d6ed7333e29d2ca7 →128 durabilidade declarada; ARMOR +3, toughness0."
+          "reason": "ItemModArmor.buildAMModifiers Code 167209d56e486b9ace389842c884ab64646a49f11d59e7db1046c542e3f83f18 @255–317: +2 ADD_VALUE BLOCK_INTERACTION_RANGE e +2 ENTITY_INTERACTION_RANGE se holders presentes, AMPlatform.blockReach 52e5e73c15d3971ee3ed64ef939ce9e7efb87f4bab98190acb05047ed5ce4b44 e entityReach eafae05074b8f5de6566cb435266b964aac402c7015750cc974d621ec8a3da8f retornam exatamente esses Attributes. Grupo CHEST, não alcance efetivo garantido. Material fator8, defesa[3,3,3,3], toughness0, encantabilidade15, knockback0. ItemModArmor ctor efaa50886e939ab516b91f6b31a441191d56b6fe47f9aae2ee8a66ff8748a331 × host ArmorItem.Type CHESTPLATE base16, getDurability 64d873df9f8a7c9f229241c6d6a2f1951f528f249abf63c1d6ed7333e29d2ca7 →128 durabilidade declarada; ARMOR +3, toughness0. ItemModArmor.getDefaultAttributeModifiers Code ecc022e65acf77af02f9e993436c2b7f995bff84f113cd972816c20ec006bced @30–59 seleciona buildAMModifiers para KIMONO, memoiza amModifiers e retorna; portanto os modificadores específicos de alcance são realmente produzidos pelo callback nativo."
         },
         "targeting": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/unsettling-kimono.md",
@@ -49434,6 +49434,190 @@
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/unsettling-kimono.md",
           "reason": "CI 47918608043 em 9983081318997e2204aa4949ca704208eb137bb5, jobs 146975207595 e 146975206938 SUCCESS; artifact 16103377590 ZIP SHA-256 bad9c659ac0093dc8bf0ca85b47e70400bb2af7f554fb30e5e444c9a06e44418, interoperability-followup.json SHA-256 89a86501f1e246c94eb11ca1bbfeae2f80e71aa09a1b52898d7e60890020f52b; artifact 16104243280 ZIP 0c2ac50ccb03d7af4e7df628613c5b7b0c290ccf687284f3bd90451adf7c17ce, host-followup.json SHA-256 85379e98f3231c94b4e4fe21c4202e2c00b553cce2c694f1197880f655851394. ZIP e JSON recalculados. Reproduzir docs/qa/alexsmobs_230_differential.py --interoperability-followup-output / --host-followup-output no HEAD indicado; publisher 2.1.13 e host NeoForge 21.1.250 fixados. Evidências anteriores na ficha preservadas; instalação física atual e config efetiva não inferidas."
+        }
+      }
+    },
+    "✅-alexs-mobs-continued/actions/straddleboard.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "N2 estático de comportamento stock; sem homologar mutação, config efetiva, QA ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/straddleboard.md",
+          "reason": "alexsmobs:straddleboard item e entidade, AMItemRegistry.<clinit> @1506–1517 factory $62, AMEntityRegistry.<clinit> @831–842. EntityStraddleboard(Level,DDD)V Code 6bcb886c5ac9ae1dd40bdffb1efd66cf818d6e35b88540d9f09c4f9ad21e0d1d resolve AMEntityRegistry.STRADDLEBOARD, posição e delta ZERO. Classes SHA na ficha."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/straddleboard.md",
+          "reason": "ItemStraddleboard.use edb1868ee5d89f7e229cdfd2299794f38847c18e8657ff1a39b8b5a466cd28d3: ray Fluid.ANY, MISS/pass, obstrução do olho e colisão da caixa do board, solicita spawn servidor e débito. interact 92fa91e9419b425031f085c4539ff042d5f75cfbfe375c5a6f5e447a984e67a7 solicita startRiding, secondaryUse PASS. getControllingPlayer ddedcfd916a46b4500de8c7ded22726aef869c046b35c06cf2cc5e5719a3498a primeiro Player da lista ou null; getControllingPassenger delega. Tick controla movimento, atrito, ejeção e descarte; remoção e Board Return descritos na ficha do encantamento. Não presumir garantia de entrega."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/straddleboard.md",
+          "reason": "tickMovement d376ad7b7a0330dc06e8baf970ab4f5247aa7ea0db12acd010cb6033bd1a86c5: XZ=0.97500002384*v anterior + min(boardForwards,1)*direção yaw; Y 0 sobre lava, 0.1f dentro, -1 fora +2*min(jumpFor/5,1) se positivo. isOnLava f4b4fe3130b701000704dbbad58d5e096718542db10211b59e099ae5a670f07a exige lava em getOnPos e ausência de lava em floor(x,y+0.40000000596,z). handleStartJump 57004b6e4cdbb111dca297fbe0e4f9a863a3e2cbe30858132b960016e961ba36, hasImpulse=true, gate canJump e jumpFor=5+trunc(input*(0.075f+0.05f*level)). Não atribuir limite de input sem host. tick usa riderForward*0.115f (negativo vira zero), yaw até 6°/tick, atrito 0.05f chão/água, 0.98f restante. getDimensions 6d219614604508a72160f8b86f92dead8dc6fa97a2ea246ff48305aa6b77dd70 delega dimensões do EntityType e usa altura como eyeHeight."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/straddleboard.md",
+          "reason": "Controlador é primeiro Player passageiro, não owner persistente. canVehicleCollide 31aad6c73e1dec56ad869d395f494e6705226d426129be86ad210ca3f4ea3e26 exige canBeCollidedWith ou pushable e não mesmo veículo. Tick expulsa nas condições da ficha, pede hurt(generic,100) se passageiro dentro de parede. Estado sincronizado defineSynchedData 208c32d94c24f0f5b352ccb665be895f0370b073e2140827d57169e5c63ed2b4: TIME_SINCE_HIT=0, ITEMSTACK=novo board, DEFAULT_COLOR=true, COLOR=0, BOARD_ROT=0f, REMOVE_SOON=false. NBT BoardStack/Color/IsDefColor. shouldBeSaved 52922f91ab9b9bceaf159434e160c9c82e3880462c929f4e6213e1ee1b2b42b3 = !isRemoveLogic."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/straddleboard.md",
+          "reason": "Receita SHA 4e44d8ebbe063103c7b90a444776f77af55ad22873d52b49aea56143a3f3e55a: 4 straddlite + 3 c:ingots/netherite → 1. Colocação shrink(1) se !instabuild, retorno/drop nativo condicionado, sem mana; removeIn=5 após atualização de REMOVE_SOON. Não repetir settlement nem equiparar custo de encantamento a cast."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/straddleboard.md",
+          "reason": "N2 do veículo stock, callbacks de entrada, parâmetros de movimento, criação, remoção e dados. Host de input/montaria e colisão física mantém autoridade, não implementar bridge. Ver fichas Board Return, Lavawax, Serpentfriend, Straddle Jump; não contar novamente. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/straddleboard.md",
+          "reason": "CI 47918608043 em 9983081318997e2204aa4949ca704208eb137bb5, jobs 146975207595/146975206938 SUCCESS; artifact 16103377590 ZIP bad9c659ac0093dc8bf0ca85b47e70400bb2af7f554fb30e5e444c9a06e44418, interoperability-followup.json SHA-256 89a86501f1e246c94eb11ca1bbfeae2f80e71aa09a1b52898d7e60890020f52b; host artifact 16104243280 ZIP 0c2ac50ccb03d7af4e7df628613c5b7b0c290ccf687284f3bd90451adf7c17ce, host-followup.json SHA-256 85379e98f3231c94b4e4fe21c4202e2c00b553cce2c694f1197880f655851394. Hashes conferidos; reproduzir auditor docs/qa/alexsmobs_230_differential.py --interoperability-followup-output / --host-followup-output; publisher 2.1.13, NeoForge 21.1.250. Evidências anteriores vinculadas na ficha permanecem aplicáveis. Sem QA física."
+        }
+      }
+    },
+    "✅-alexs-mobs-continued/entities/guster.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "N2 estático de comportamento stock; sem homologar mutação, config efetiva, QA ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/guster.md",
+          "reason": "alexsmobs:guster, AMEntityRegistry.<clinit> @712–723, EntityGuster SHA 35ec958f86900ca2ea064850089e042654cc60260348421c7cb19387d2723b22; EntitySandShot compartilhado com Pocket Sand, autoria distinta."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/guster.md",
+          "reason": "aiStep e spit conforme ficha. doPush(Entity)V Code ad271973db7d6be73b0f73e2f6b33fdabf699fa3e11c647519d20b256fb358c1: se getLiftedEntity()==null, liftingTime>=0 e outro não Guster, grava ID e maxLiftTime=30+nextInt(30). Não chama push genérico nesse corpo. hasLiftedEntity()Z 185632c34d25eb6053b3b413460e0c0827f85f80914bf87965fae975fe18ef57 testa LIFT_ENTITY !=0. aiStep libera em t>maxLiftTime, cooldown negativo; não presumir submissão de alvo imune."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/guster.md",
+          "reason": "Fórmulas da ficha: k=clamp(1−KNOCKBACK_RESISTANCE,0,1), r=1+0.05t ou item 0.2+0.025t; a=−0.25t; delta posicional x/z e vy=0.1k. maxLiftTime 30–59, liberação t>max, intervalo tiro 40+nextInt(40), speed1 inaccuracy10, correção vertical 0.35×distância horizontal, hit SandShot solicita 2.5 mobProjectile sem cegueira para shooter Guster. Bases HP16, follow32, attack1, move0.2; não dano de ataque final."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/guster.md",
+          "reason": "registerGoals Code 0b0ba2decaab2b5fe33f328158745debc2bfdfba652de6b3b7ed16dd8afb6792: MeleeGoal prioridade0, WanderRanged prioridade1; target HurtByTarget prioridade1, NearestAttackableTarget Player prioridade2 e AbstractVillager prioridade3, ambos construtor boolean true. Captura adicional por proximidade/itens e doPush; não confundir alvo escolhido com dano aceito. ID sincronizado e Variant persistida; shot UUID/LeftOwner conforme ficha."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/guster.md",
+          "reason": "Mecânica autônoma de mob, sem mana, cast de Player ou item cobrado no spit/levantamento. Contadores de lifting e shooting são custos temporais; não importar custo de Pocket Sand. Projétil próprio do mob com owner e condição de hit documentados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/guster.md",
+          "reason": "Observáveis: LIFT_ENTITY, liftingTime/maxLiftTime, resistência, raio, vetor e spit; não duplicar dano, controle ou alterar AI. Contrato do comportamento stock, não de todas as metas genéricas/compatibilidade; NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/guster.md",
+          "reason": "CI 47918608043 em 9983081318997e2204aa4949ca704208eb137bb5, jobs 146975207595/146975206938 SUCCESS; artifact 16103377590 ZIP bad9c659ac0093dc8bf0ca85b47e70400bb2af7f554fb30e5e444c9a06e44418, interoperability-followup.json SHA-256 89a86501f1e246c94eb11ca1bbfeae2f80e71aa09a1b52898d7e60890020f52b; host artifact 16104243280 ZIP 0c2ac50ccb03d7af4e7df628613c5b7b0c290ccf687284f3bd90451adf7c17ce, host-followup.json SHA-256 85379e98f3231c94b4e4fe21c4202e2c00b553cce2c694f1197880f655851394. Hashes conferidos; reproduzir auditor docs/qa/alexsmobs_230_differential.py --interoperability-followup-output / --host-followup-output; publisher 2.1.13, NeoForge 21.1.250. Evidências anteriores vinculadas na ficha permanecem aplicáveis. Sem QA física."
+        }
+      }
+    },
+    "✅-alexs-mobs-continued/entities/skreecher.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "N2 estático de comportamento stock; sem homologar mutação, config efetiva, QA ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/skreecher.md",
+          "reason": "alexsmobs:skreecher, AMEntityRegistry.<clinit> @1800–1811, EntitySkreecher class bdad505f313db79ac91e8391de0fb49ca1624c3495970e1e65d8cf8661065a57."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/skreecher.md",
+          "reason": "Tick, FollowTargetGoal e hurt conforme ficha: clapping quando perto do alvo e cooldown zero, som/evento e provocação, tentativa condicional única de spawn Warden no ramo; hurt desliga clapping/clinging antes de super. setClapping(Z)V b60854f06819beb646acc6a2d25716cb6dcbc9d69128068a94b6e4adc24aefdb grava accessor e se false zera clapTick; isClapping 1f16c0af4119fb9f730b67356badbc1101b753c6d08836769561723b0fd7f863 lê accessor. ctor 693e404a75da0815ff90f6642ade88f6dfa644245406acc2e0712c6f051d09f7 zera clapTick, clingCooldown e hasGroundSize, switchNavigator(false)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/skreecher.md",
+          "reason": "Clapping, vivo e cooldown<=0, clapTick%8==0 provoca Wardens; senão %15==0 som. Tentativa clapTick>=100, config default true, flag de tentativa antes dos demais gates. Busca AABB x/z±35, Y de y+(clinging?5:25) a -64, não esfera. Solicita increaseAngerAt(this,100,false) nos visíveis; spawn solicita attackTarget=this, increaseAngerAt(this,79,false). Hurt cooldown 200+nextInt(200). HP2, attack1, speed0.20000000298, follow64; dampensVibrations true."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/skreecher.md",
+          "reason": "Host Warden.canTargetEntity Code 6cae53fc2cee9ba239ff4c494b51850d380556b351a6eee5a5864569f982f0f2: LivingEntity no mesmo Level, NO_CREATIVE_OR_SPECTATOR, não aliado, não ARMOR_STAND/WARDEN, !invulnerable e !deadOrDying, AABB dentro worldborder. increaseAngerAt tem gate !isNoAi e esse predicado; valores pedidos não garantem aggro ou transferência ao Player. Spawn exige ausência de Warden na busca, chão/bioma tag stock deep_dark e servidor; config/datapack implantado não inferido."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/skreecher.md",
+          "reason": "Sem mana ou débito do jogador; custo temporal e flag de tentativa por entidade. NBT Clinging, CeilDist, SummonedWarden=hasAttemptedWardenSpawning e ClingCooldown, não clapTick explícito; tentativa persistida não prova sucesso. Config e tag comprovadas na ficha."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/skreecher.md",
+          "reason": "Pontos observáveis: clapTick, cooldown, clinging, gate config/bioma, anger requests, criação/flag de tentativa. Não duplicar spawn, provocação, nem transferir autoria ao jogador. N2 do efeito nativo, não garantia de spawn/aceitação física ou homologação de hooks. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/skreecher.md",
+          "reason": "CI 47918608043 em 9983081318997e2204aa4949ca704208eb137bb5, jobs 146975207595/146975206938 SUCCESS; artifact 16103377590 ZIP bad9c659ac0093dc8bf0ca85b47e70400bb2af7f554fb30e5e444c9a06e44418, interoperability-followup.json SHA-256 89a86501f1e246c94eb11ca1bbfeae2f80e71aa09a1b52898d7e60890020f52b; host artifact 16104243280 ZIP 0c2ac50ccb03d7af4e7df628613c5b7b0c290ccf687284f3bd90451adf7c17ce, host-followup.json SHA-256 85379e98f3231c94b4e4fe21c4202e2c00b553cce2c694f1197880f655851394. Hashes conferidos; reproduzir auditor docs/qa/alexsmobs_230_differential.py --interoperability-followup-output / --host-followup-output; publisher 2.1.13, NeoForge 21.1.250. Evidências anteriores vinculadas na ficha permanecem aplicáveis. Sem QA física."
+        }
+      }
+    },
+    "✅-alexs-mobs-continued/equipment/flying-fish-boots.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "N2 estático de comportamento stock; sem homologar mutação, config efetiva, QA ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/flying-fish-boots.md",
+          "reason": "alexsmobs:flying_fish_boots, AMItemRegistry.<clinit> @2402–2413 factory $126 f3410b31ff2fb43a5b080512f1a58525a310fd3ffbf51cca3878ec68445d70c0, ItemModArmor FLYING_FISH_MATERIAL BOOTS; slot FEET."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/flying-fish-boots.md",
+          "reason": "ServerEvents.onLivingUpdate @1013–1024 chama util se isWearing; tickFlyingFishBoots Code 0480779321e4fafa57c11e2652cf798213b7be6b40dacb0ae76fae4c59fb9456: condição boost<=15, água/bolha, !onGround, fluidHeight(WATER)<0.4000000059604645, jumping, não Player com Abilities.flying. Contador=35, impulso XZ e Y substituído conforme fórmula; desaceleração vertical/pose fora de água/chão; decremento todo callback com contador positivo. Sem guarda de lado explícita no util."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/flying-fish-boots.md",
+          "reason": "Impulso (0,0,0.5+randomFloat*1.2) rotacionado por -pitch e -headYaw×0.017453292f, soma XZ ao delta original, Y novo 0.3d+randomFloat*0.3f; se vy<0 no ar multiplica 0.75, setPose FALL_FLYING não equivale a flag host de elytra. AMPlatform.swimSpeed e41eb41a6a81f8cb73298d9f1dbcce415094c16cb3902a91fab16b06aa8f904e retorna NeoForgeMod.SWIM_SPEED; ItemModArmor.getDefaultAttributeModifiers ecc022e65acf77af02f9e993436c2b7f995bff84f113cd972816c20ec006bced seleciona buildAMModifiers para FLYING_FISH, +0.5 ADD_VALUE no slot, ARMOR +1, toughness0. Fator durabilidade9×BOOTS base13=117 declarada, ctor efaa50886e939ab516b91f6b31a441191d56b6fe47f9aae2ee8a66ff8748a331 e host getDurability 64d873df9f8a7c9f229241c6d6a2f1951f528f249abf63c1d6ed7333e29d2ca7; encantabilidade8."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/flying-fish-boots.md",
+          "reason": "Portador LivingEntity com item exato FEET, sem alvo externo ou AOE. Tag Citadel FlyingFishBoostAlexsMobs default0; setBoostTicks escreve e solicita PropertiesMessage(CitadelPatreonConfig,tag,id) pelo lado. CitadelEntityData e handler documentados; ausência de validação de identidade explícita não homologa rota ou segurança. Persistência final do compound depende de Citadel, não afirmar contador salvo após reload."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/flying-fish-boots.md",
+          "reason": "Receita 2 flying_fish + 2 c:strings SHA 6ab807acac509fe58abeb3753a4c64f536340242430a48e0249b33a37f25bf74, sem consumo/desgaste próprio no util, contador e gate de fluido/jump. Não equiparar duração do contador a voo físico, nem durabilidade a mana."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/flying-fish-boots.md",
+          "reason": "Observáveis: gate, contador, vetor, pose, holder de swimSpeed. Provider conserva autoridade sobre movimento e estado; não replicar impulsos, tag completa ou mensagens. Persistência/rede efetiva e física não homologadas, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/flying-fish-boots.md",
+          "reason": "CI 47918608043 em 9983081318997e2204aa4949ca704208eb137bb5, jobs 146975207595/146975206938 SUCCESS; artifact 16103377590 ZIP bad9c659ac0093dc8bf0ca85b47e70400bb2af7f554fb30e5e444c9a06e44418, interoperability-followup.json SHA-256 89a86501f1e246c94eb11ca1bbfeae2f80e71aa09a1b52898d7e60890020f52b; host artifact 16104243280 ZIP 0c2ac50ccb03d7af4e7df628613c5b7b0c290ccf687284f3bd90451adf7c17ce, host-followup.json SHA-256 85379e98f3231c94b4e4fe21c4202e2c00b553cce2c694f1197880f655851394. Hashes conferidos; reproduzir auditor docs/qa/alexsmobs_230_differential.py --interoperability-followup-output / --host-followup-output; publisher 2.1.13, NeoForge 21.1.250. Evidências anteriores vinculadas na ficha permanecem aplicáveis. Sem QA física."
         }
       }
     }
