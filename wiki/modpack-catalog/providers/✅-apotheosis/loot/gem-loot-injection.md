@@ -28,4 +28,4 @@ Uma tabela compatível, contexto com jogador, uma gema por roll aceito com sele�
 
 ## Versão declarada 8.8.0 — complemento de fonte
 
-O modificador, pesos de pureza e registro têm fonte igual; Lunar/Mageslayer e dados carregados podem mudar a recompensa. Ver [prova diferencial](../EVIDENCE-8.9.0-LOOT-DISTRIBUTION.md#complemento-diferencial-da-versão-declarada-880). Não transfere certificado, não resolve identidade física instalada e não promove QA/hook.
+O modificador, pesos de pureza e registro têm fonte igual; Lunar/Mageslayer e dados carregados podem mudar a recompensa. Ver [prova diferencial](../EVIDENCE-8.9.0-LOOT-DISTRIBUTION.md#complemento-diferencial-da-versão-declarada-880). Certificado ativo 8.8.0: fonte `e825cd9dcb9a6fff5e163659812ff32390e343a6`, SHA-1 `1e4837fcaf24fe73dba1082656736d872690b303`; prova específica de fonte, não transferência automática. Diferenças de pool, codecs e sync Placebo delimitadas no dossiê. Não comprova identidade binária instalada ou QA/hook.
