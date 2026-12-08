@@ -53478,6 +53478,98 @@
           "reason": "CI 47973045177 SUCCESS no HEAD f855efaf5daa46dc718434d707e0dc36e65ebcbd; artifact 16128994328 ZIP SHA-256 db2c2e2e7c7aa8aa1c44e42e503477dfe525c5a0e095be374e4771cd62a1ed7e / interoperability-followup.json 05e84d3767c660ad809e7284fc25de4f91f83ce4561028a42e1ceb67f8538378; host 16129412078 ZIP 1f55714aa8a5e71ee453c99d8377b136ab0670d7d3a00c34a42e1d737b6609f7 / host-followup.json 3ea9889b02153465df1545d440f98e754274f0396ec31f050b624d211badbb1f. Hashes recalculados. Reproduzir docs/qa/alexsmobs_230_differential.py --interoperability-followup-output / --host-followup-output no HEAD indicado. Modlist sibling main d22d60a2fde0d3535769e8797bf95d12edd1ff9f reconfirma #21 2.1.13 e #001 NeoForge 21.1.250. Sem nova inspeção física."
         }
       }
+    },
+    "✅-alexs-mobs-continued/blocks/skunk-spray.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático do spray defensivo, depósito, garrafa e cloud; não homologa liquidação física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/skunk-spray.md",
+          "reason": "alexsmobs:skunk_spray e alexsmobs:stink_bottle (registros e ItemStinkBottle documentados acima); produtor EntitySkunk/SprayGoal."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/skunk-spray.md",
+          "reason": "registerGoals Code 16e4a2e60d5e2e863af449b9b9c2ece8b66644ee0d15bfefadfac556df1cd594: SprayGoal e PanicGoal anônimo prioridade1, AvoidEntityGoal anônimo prioridade3 LivingEntity, SKUNK_FEARS, distância10, velocidades1.3/1.1 e NO_CREATIVE_OR_SPECTATOR. EntitySkunk$1.tick 4340bd4a62c1a8979139680e9d74d0dff8324a7de7081756ed7c861aea6d74d0 soma10 a harassment; $2.tick 3ccfb000f3983f59b5fdecbc61467f6636b7208a731326bd3d90e5be0223798e copia posição toAvoid se não nulo e soma4. EntitySkunk.tick @144–255 servidor, harassedTime>200, cooldown=0, !baby → zera harassment, cooldown200+nextInt(200), sprayTime60+nextInt(60); valores positivos de harassment/cooldown decrementam no mesmo callback. SprayGoal.canUse exige sprayTime>0; stop zera actualSprayTime. Cloud ao terminar spray se efeitos ativos."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/skunk-spray.md",
+          "reason": "SprayGoal.tick e10790b4884f3a5f1813f45bb9723ad1e3cf1fa1bdea0293466d1d057d052a1c: yaw=atan2(skunkZ−targetZ,skunkX−targetX)*57.2957763671875−90 (corrige sinal histórico); nav para. sprayProgress>=5, evento48, actualSprayTime>10 e nextInt(2)==0: ray5, offsets pitch/yaw nextFloat*20−10, COLLIDER/NONE. Resultado não nulo, sem teste explícito Type.MISS; posição relativa à face e face oposta, se ar/replaceable e estado colocado SKUNK_SPRAY não nulo, pede setBlockAndUpdate. actualSprayTime++ só com progress>=5. Depósito AGE0..3, nextInt(8)==0 envelhece seis vizinhos e self, vizinhos sobreviventes agendados Mth.nextInt(50,100); outro ramo agenda self; AIR ao envelhecer AGE3."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/skunk-spray.md",
+          "reason": "SprayAt prioritário, senão lastHurtByMob, senão posição traseira. AABB de eye a eye+ray*(hitDistance/5)+(0,1.5,0), inflate1, LivingEntity exceto EntitySkunk; solicita CONFUSION300t e cópia de efeitos ativos, avanço ServerPlayer. Cloud traseira (0,.4000000059604645,−2.5) rotacionada, R=2.5, radiusOnUse−.25, wait20, duration300 (host default600/2), radiusPerTick float−2.5/300. Host tick após wait a cada5 ticks busca LivingEntity AABB, isAffectedByPotions e efeito aplicável, XZ²<=R², victims delay20, instantâneo fator .5 ou cópia normal; descarta em wait+duration=320 ou radius<.5. Sem owner explícito, nem garantia de efeito aceito."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/skunk-spray.md",
+          "reason": "Sem mana/item para spray natural. BlockSkunkSpray.useItemOn glass bottle e face existente: remove face ou AIR se última, entrega stink bottle via addItem/drop, shrink1 fora creative. ItemStinkBottle.place delega e se consumesAction pede devolução de glass bottle; stack max16. AGE/WATERLOGGED/face blockstates; loot normal vazio; sem save/read próprio de harassment/spray declarado."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/skunk-spray.md",
+          "reason": "Boundary AI, cooldown, ray/AABB/efeitos, estados de depósito e troca de garrafas; não duplicar cloud, efeitos ou alterações de mundo. NO_MUTATION, resultado host condicionado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/skunk-spray.md",
+          "reason": "CI 47973045177 SUCCESS em f855efaf5daa46dc718434d707e0dc36e65ebcbd; artifact 16128994328 ZIP SHA-256 db2c2e2e7c7aa8aa1c44e42e503477dfe525c5a0e095be374e4771cd62a1ed7e / interoperability-followup.json 05e84d3767c660ad809e7284fc25de4f91f83ce4561028a42e1ceb67f8538378; host 16129412078 ZIP 1f55714aa8a5e71ee453c99d8377b136ab0670d7d3a00c34a42e1d737b6609f7 / host-followup.json 3ea9889b02153465df1545d440f98e754274f0396ec31f050b624d211badbb1f. Hashes recalculados. Reprodução docs/qa/alexsmobs_230_differential.py --interoperability-followup-output / --host-followup-output no HEAD citado; publisher 2.1.13, host NeoForge 21.1.250; sem inspeção física atual."
+        }
+      }
+    },
+    "✅-alexs-mobs-continued/entities/terrapin.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático do casco, lançamento por jogador, movimento, colisão e dano de rolagem.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/terrapin.md",
+          "reason": "alexsmobs:terrapin AMEntityRegistry.<clinit> @1477–1488, EntityTerrapin SHA-256 5c1989445b82b4b98fb304533decf9a18e8609ffde08485c294f5f843664fa13."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/terrapin.md",
+          "reason": "tick 7ceb67b8f2b9c1513b5df1b84772c1183ff1d8f90fec45c9cd6bde35237a2a2d @457–712 servidor !isInWater, consulta Player AABB própria inflate(0,.15000000596046448,0), jumping ou !onGround e playerY>eyeY do Terrapin. Se !retreated soma40+nextInt(40) a hideInShellTimer; se retreated e !spinning grava lastLauncher=player, n=100+nextInt(100), hideInShellTimer=n, yaw=playerYHeadRot, spinFor(n). @736–776 decrementa timer positivo e seta retreated se timer>0 e !spinning."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/terrapin.md",
+          "reason": "spinFor(I)V 1cda2639d88e0fd477a143d730696d41766043c1e1a3041d362879dfc7e2a563 grava maxRollTime e spinning=true. handleSpin ae4448e1485a408eb4de3238fe5723cdf0513293db8079c9c6554f3f035e861c seta retreated, counter++; servidor se counter>maxRollTime desliga, hide=10+nextInt(30), counter=0; counter==1 copySpinDelta(yaw,delta), demais X/Z spinDelta e Y corrente. copySpinDelta eb4c25e2ddeb248b3266980ab15a9437d2607935b38581c5fab2b9b06b8c20d6: θ=yaw*.017453292f, speed=.3f baby ou .5f adulto, spinDelta=(vx−sinθ*speed,0,vz+cosθ*speed). Em horizontalCollision/cooldown0: cooldown10, eixo X→yaw−180, senão180−yaw, soma nextInt(40)−20; copySpinDelta(yaw,ZERO), caso cooldown!=0 maxRollTime−=30. Cooldown decrementado no mesmo callback."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/terrapin.md",
+          "reason": "tick @181–325 após handleSpin, vivo, counter>5, !baby, LivingEntity AABB.inflate(.30000001192092896), exclui isAlliedTo e EntityTerrapin; pede hurt(mobAttack(lastLauncher!=null?lastLauncher:this),4f+nextFloat()*4f), ignora booleano. Sem exclusão explícita do lançador, aliado é da tartaruga; sem dedup local ou side guard desse trecho. collideDirectionAndSound b79a04c2600a329cb98108865bd51f624ed024488893be1d1dd8d2c31cf2df96 usa ProjectileUtil.getHitResultOnMoveVector, BlockHitResult→direction, senão DOWN."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/terrapin.md",
+          "reason": "Sem item/mana por lançamento. Construtor ae51db47342f9e89f21633460908f55ea934882dfb3d89c35b44902e508ce3a8 inicializa spinCounter0, maxRollTime50, hideInShellTimer0, changeSpinAngleCooldown0, lastLauncher=null. NBT adicional não salva esses campos; bucket TerrapinData via saveAdditionalTo/readAdditionalFrom. Não presumir persistência de rolagem/lançador. mobInteract TERRAPIN_BREEDABLES→setPersistenceRequired, bucketMobPickup e super, não gatilho direto."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/terrapin.md",
+          "reason": "Boundary tick de lançamento, duração/direção de giro, atribuição do DamageSource e pedido hurt. Não duplicar hits nem afirmar HP aceito; NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/terrapin.md",
+          "reason": "CI 47973045177 SUCCESS em f855efaf5daa46dc718434d707e0dc36e65ebcbd; artifact 16128994328 ZIP SHA-256 db2c2e2e7c7aa8aa1c44e42e503477dfe525c5a0e095be374e4771cd62a1ed7e / interoperability-followup.json 05e84d3767c660ad809e7284fc25de4f91f83ce4561028a42e1ceb67f8538378; host 16129412078 ZIP 1f55714aa8a5e71ee453c99d8377b136ab0670d7d3a00c34a42e1d737b6609f7 / host-followup.json 3ea9889b02153465df1545d440f98e754274f0396ec31f050b624d211badbb1f. Hashes recalculados. Reprodução docs/qa/alexsmobs_230_differential.py --interoperability-followup-output / --host-followup-output no HEAD citado; publisher 2.1.13, host NeoForge 21.1.250; sem inspeção física atual."
+        }
+      }
     }
   },
   "providers": {

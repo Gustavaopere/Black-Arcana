@@ -40,7 +40,7 @@ AMItemRegistry `$32` Code `8953050e66cc95315842c71cc96f41c1f66781fbf5da8f46e9171
 
 ## Fechamento N2 — evidência complementar SHA-exata
 
-Os estados PARTIAL das seções anteriores são históricos e superados neste escopo. 
+Os estados PARTIAL das seções anteriores são históricos e superados neste escopo.
 
 - **identity:** Registro alexsmobs:centipede_leggings; factory $32 Code 8953050e66cc95315842c71cc96f41c1f66781fbf5da8f46e9171cafcab8327a; ItemModArmor CENTIPEDE, LEGGINGS.
 - **behavior:** ServerEvents.onLivingUpdate(LivingEntity)V @505–621: exact LEGS, horizontalCollision, !isInWater; fallDistance=0, clamp X/Z e atribuição Y.

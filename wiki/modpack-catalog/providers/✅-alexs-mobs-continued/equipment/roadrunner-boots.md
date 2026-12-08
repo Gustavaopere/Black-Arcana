@@ -40,7 +40,7 @@ AMItemRegistry `$7` Code `5f234f4be4f6937563acc2632fc9f15098d20b00bdd276e095ab44
 
 ## Fechamento N2 — evidência complementar SHA-exata
 
-Os estados PARTIAL das seções anteriores são históricos e superados neste escopo. 
+Os estados PARTIAL das seções anteriores são históricos e superados neste escopo.
 
 - **identity:** Registro alexsmobs:roadrunner_boots; factory $7 Code 5f234f4be4f6937563acc2632fc9f15098d20b00bdd276e095ab44b906c069f2; ItemModArmor ROADRUNNER, BOOTS.
 - **behavior:** ServerEvents.onLivingUpdate @0–188: Player com MOVEMENT_SPEED, botas exatas em FEET ou modificador existente; testa BlockTags.SAND no getDownPos; addPermanentModifier se areia e ausente; remove por ID a cada tickCount%25==0 se sem botas ou sem areia e presente.

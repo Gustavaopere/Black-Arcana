@@ -31,7 +31,7 @@ Factory `$35` Code `5918dcbc230c6b5310a434d734552df6684554ec1386ffeeb762be76185c
 
 ## Fechamento N2 — evidência complementar SHA-exata
 
-Os estados PARTIAL das seções anteriores são históricos e superados neste escopo. 
+Os estados PARTIAL das seções anteriores são históricos e superados neste escopo.
 
 - **identity:** Registro alexsmobs:moose_headgear; factory $35 Code 5918dcbc230c6b5310a434d734552df6684554ec1386ffeeb762be76185c09b3; ItemModArmor MOOSE HEAD.
 - **behavior:** ServerEvents.onPlayerAttackEntityEvent(AttackEntityEvent)V Code d3b868fe9f3e5dfc8facd0da51c849382ec6ec0e8f69dac545851acc48a21dc0 @0–75: alvo LivingEntity e MOOSE_HEADGEAR em HEAD; AMCompat.knockback delega LivingEntity.knockback (Code 7b8dd6676afa9a727331adcd560e768b2fb3ec27f61ea4a417653a3e7cb594c4).
