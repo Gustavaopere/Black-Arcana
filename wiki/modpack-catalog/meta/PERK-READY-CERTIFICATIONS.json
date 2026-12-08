@@ -52076,16 +52076,16 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Receita stock 8.9.0, dependência Apothic Spawners 1.4.0 pinada; modlist Apotheosis 8.8.0 divergente; não prova paridade binária.",
+      "scope_note": "Contrato estático da ação de runa 8.8.0 condicionado a Apothic Spawners 1.4.0 declarado; receitas e registros comparados, consumidor pinado. Sem QA, override ou paridade binária.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/redstone-control-spawner-rune.md",
-          "reason": "Item registrado, fonte e revisão release, hash previamente documentado."
+          "reason": "Registro de item confirmado em Apoth.java 8.8.0; receita stock idêntica por blob nas duas releases."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/redstone-control-spawner-rune.md",
@@ -52109,7 +52109,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-SPAWNER-RUNES.md",
-          "reason": "Dossiê pinado com blobs, receitas, fórmulas e limites de authority; QA física não realizada."
+          "reason": "Comparação prévia de 141/141 JSONs de recipe, registro relido, consumidor da mesma dependência Spawners 1.4.0 fixado no dossiê."
         }
       }
     },
@@ -52404,16 +52404,16 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Receita stock 8.9.0, dependência Apothic Spawners 1.4.0 pinada; modlist Apotheosis 8.8.0 divergente; não prova paridade binária.",
+      "scope_note": "Contrato estático da ação de runa 8.8.0 condicionado a Apothic Spawners 1.4.0 declarado; receitas e registros comparados, consumidor pinado. Sem QA, override ou paridade binária.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/silent-spawner-rune.md",
-          "reason": "Item registrado, fonte e revisão release, hash previamente documentado."
+          "reason": "Registro de item confirmado em Apoth.java 8.8.0; receita stock idêntica por blob nas duas releases."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/silent-spawner-rune.md",
@@ -52437,7 +52437,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-SPAWNER-RUNES.md",
-          "reason": "Dossiê pinado com blobs, receitas, fórmulas e limites de authority; QA física não realizada."
+          "reason": "Comparação prévia de 141/141 JSONs de recipe, registro relido, consumidor da mesma dependência Spawners 1.4.0 fixado no dossiê."
         }
       }
     },
@@ -52486,16 +52486,16 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Receita stock 8.9.0, dependência Apothic Spawners 1.4.0 pinada; modlist Apotheosis 8.8.0 divergente; não prova paridade binária.",
+      "scope_note": "Contrato estático da ação de runa 8.8.0 condicionado a Apothic Spawners 1.4.0 declarado; receitas e registros comparados, consumidor pinado. Sem QA, override ou paridade binária.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/spawn-range-spawner-rune.md",
-          "reason": "Item registrado, fonte e revisão release, hash previamente documentado."
+          "reason": "Registro de item confirmado em Apoth.java 8.8.0; receita stock idêntica por blob nas duas releases."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/spawn-range-spawner-rune.md",
@@ -52519,7 +52519,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-SPAWNER-RUNES.md",
-          "reason": "Dossiê pinado com blobs, receitas, fórmulas e limites de authority; QA física não realizada."
+          "reason": "Comparação prévia de 141/141 JSONs de recipe, registro relido, consumidor da mesma dependência Spawners 1.4.0 fixado no dossiê."
         }
       }
     },
@@ -52568,16 +52568,16 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Receita stock 8.9.0, dependência Apothic Spawners 1.4.0 pinada; modlist Apotheosis 8.8.0 divergente; não prova paridade binária.",
+      "scope_note": "Contrato estático da ação de runa 8.8.0 condicionado a Apothic Spawners 1.4.0 declarado; receitas e registros comparados, consumidor pinado. Sem QA, override ou paridade binária.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/summit-spawner-upgrade-rune.md",
-          "reason": "Item registrado, fonte e revisão release, hash previamente documentado."
+          "reason": "Registro de item confirmado em Apoth.java 8.8.0; receita stock idêntica por blob nas duas releases."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/summit-spawner-upgrade-rune.md",
@@ -52601,7 +52601,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-SPAWNER-RUNES.md",
-          "reason": "Dossiê pinado com blobs, receitas, fórmulas e limites de authority; QA física não realizada."
+          "reason": "Comparação prévia de 141/141 JSONs de recipe, registro relido, consumidor da mesma dependência Spawners 1.4.0 fixado no dossiê."
         }
       }
     },
@@ -52609,16 +52609,16 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Receita stock 8.9.0, dependência Apothic Spawners 1.4.0 pinada; modlist Apotheosis 8.8.0 divergente; não prova paridade binária.",
+      "scope_note": "Contrato estático da ação de runa 8.8.0 condicionado a Apothic Spawners 1.4.0 declarado; receitas e registros comparados, consumidor pinado. Sem QA, override ou paridade binária.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/youthful-spawner-rune.md",
-          "reason": "Item registrado, fonte e revisão release, hash previamente documentado."
+          "reason": "Registro de item confirmado em Apoth.java 8.8.0; receita stock idêntica por blob nas duas releases."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/youthful-spawner-rune.md",
@@ -52642,7 +52642,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-SPAWNER-RUNES.md",
-          "reason": "Dossiê pinado com blobs, receitas, fórmulas e limites de authority; QA física não realizada."
+          "reason": "Comparação prévia de 141/141 JSONs de recipe, registro relido, consumidor da mesma dependência Spawners 1.4.0 fixado no dossiê."
         }
       }
     },
