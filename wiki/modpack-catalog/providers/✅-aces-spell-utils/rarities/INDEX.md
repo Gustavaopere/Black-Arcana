@@ -14,24 +14,24 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 0/8.**
+**Homologadas para perks (somente fichas detectadas): 8/8.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ✅ | Accursed | [ficha/accursed.md](accursed.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Aquatic | [ficha/aquatic.md](aquatic.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Arid | [ficha/arid.md](arid.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Cosmic | [ficha/cosmic.md](cosmic.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Forbidden | [ficha/forbidden.md](forbidden.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Glacial | [ficha/glacial.md](glacial.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Sculk | [ficha/sculk.md](sculk.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Verdant | [ficha/verdant.md](verdant.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Accursed | [ficha/accursed.md](accursed.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Aquatic | [ficha/aquatic.md](aquatic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Arid | [ficha/arid.md](arid.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Cosmic | [ficha/cosmic.md](cosmic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Forbidden | [ficha/forbidden.md](forbidden.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Glacial | [ficha/glacial.md](glacial.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sculk | [ficha/sculk.md](sculk.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Verdant | [ficha/verdant.md](verdant.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

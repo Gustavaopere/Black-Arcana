@@ -109,8 +109,15 @@ class DoubleStabStaticCertificateTests(unittest.TestCase):
         self.assertIn("Fichas catalogadas (somente fichas detectadas): "+str(mod_count)+"/"+str(len(provider_cards)),self.provider)
         self.assertIn("Fichas catalogadas (somente fichas detectadas): "+str(enchant_count)+"/51",self.enchants)
         self.assertIn("Fichas com contrato técnico estático certificado: "+str(all_count)+"/"+str(len(global_cards)),self.global_index)
-        self.assertIn("Providers com catálogo concluído: 4/164",self.global_index)
-        self.assertIn("Mods com escopo integral certificado: 0/164",self.global_index)
+        dirs, mods, cards = canonical.inventory()
+        _, rendered = canonical.validated_catalog_snapshot(dirs, mods, cards, self.ledger)
+        self.assertEqual(self.global_index, rendered[canonical.PROVIDERS / "INDEX.md"])
+        _, mods, cards = canonical.inventory()
+        full_count = sum(canonical.mod_certified(mod, cards, self.ledger) for mod in mods)
+        self.assertIn(f"Mods com escopo integral certificado: {full_count}/{len(mods)}.",
+                      self.global_index)
+        self.assertEqual(canonical.mod_certified(P, cards, self.ledger),
+                         "100% certificado com escopo fechado" in self.provider)
 
 if __name__=="__main__":
     unittest.main()

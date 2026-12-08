@@ -31,10 +31,11 @@ Per-object 1.1.3 states: **77** STATIC_CERTIFIED_1_1_3_CAUSAL_EQUIV + **119** ST
 
 ## Grounded semantic closure (resources/registries/evidence)
 
-- Enchantments: 51/51 enchantment JSON resources in data/alexscaves/enchantment/*.json have corresponding canonical cards (independent manifest/index comparison reused; no reinvestigation).
-- Damage types: 11/11 damage type JSON resources in data/alexscaves/damage_type/*.json have corresponding canonical cards (independent manifest/index comparison reused). data/alexscaves/tags/damage_type/deep_one_ignores.json is a **damage-type tag**, not a 12th damage type object.
-- Actions/effects/equipment/items/potions/systems: covered by the canonical 1.0.10 index and per-object 1.1.3 revalidation/certification records (CROSS-VERSION-REVALIDATION-1.0.10-1.1.3.md, REVALIDATION-LOT-*.md, EVIDENCE-MANIFEST-1.1.3.json, and referenced 1.0.10 exact contracts). No new object was promoted without evidence.
-- Conversion Crucible historical seal preserved: ctions/conversion-crucible-biome-conversion.md retains the 1.0.10 exact-evidence contract and adds a 1.1.3 causal revalidation addendum (owner-class diff resolved by bytecode proof).
+- Enchantments: **51/51** enchantment JSON resources in data/alexscaves/enchantment/*.json have corresponding canonical cards (independent manifest/index comparison reused; no reinvestigation).
+- Damage types: **11/11** damage type JSON resources in data/alexscaves/damage_type/*.json have corresponding canonical cards (independent manifest/index comparison reused). data/alexscaves/tags/damage_type/deep_one_ignores.json is a **damage-type tag** (1 tag file), not a 12th damage type object.
+- Other resource/registry surface (inventory-only, not promoted to semantic objects): data/alexscaves/recipes 497 JSONs, loot_table 407, dvancement 146, 	ags 174 total, ssets/.../models/item 574, ssets/.../blockstates 354, class files 1564 (outer 1192) — inventoried in ARTIFACT-CATALOG-MANIFEST-1.1.3.json; these are not treated as separate canonical semantic objects without per-object contract evidence.
+- Actions/effects/equipment/items/potions/systems (8/8/9/81/12/16): covered by the canonical 1.0.10 index and per-object 1.1.3 revalidation/certification records (CROSS-VERSION-REVALIDATION-1.0.10-1.1.3.md, REVALIDATION-LOT-*.md, EVIDENCE-MANIFEST-1.1.3.json, and referenced 1.0.10 exact contracts). No new object was promoted without evidence.
+- Conversion Crucible historical seal preserved: ctions/conversion-crucible-biome-conversion.md remains the 1.0.10 exact-evidence sealed ficha (unchanged historical seal). The 1.1.3 causal owner-class revalidation is recorded in complementary evidence (CERTIFICATION-1.1.3-PER-OBJECT.md row + REVALIDATION-LOT-1-UNCHANGED-TRIAGE-1.1.3.md / EVIDENCE-MANIFEST-1.1.3.json), preserving traceability without mutating the 1.0.10 seal.
 
 ## Inclusions / exclusions
 

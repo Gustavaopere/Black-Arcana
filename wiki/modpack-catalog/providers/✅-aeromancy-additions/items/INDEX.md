@@ -14,25 +14,25 @@
 
 **Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
-**Homologadas para perks (somente fichas detectadas): 0/9.**
+**Homologadas para perks (somente fichas detectadas): 9/9.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ✅ | Air Staff | [ficha/air-staff.md](air-staff.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Updraft Tome | [ficha/updraft-tome.md](updraft-tome.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Wind Rune | [ficha/wind-rune.md](wind-rune.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Wind Sword | [ficha/wind-sword.md](wind-sword.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Wind Upgrade Orb | [ficha/wind-upgrade-orb.md](wind-upgrade-orb.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Windmaker Boots | [ficha/windmaker-boots.md](windmaker-boots.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Windmaker Headpiece | [ficha/windmaker-headpiece.md](windmaker-headpiece.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Windmaker Leggings | [ficha/windmaker-leggings.md](windmaker-leggings.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Windmaker Robes | [ficha/windmaker-robes.md](windmaker-robes.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Air Staff | [ficha/air-staff.md](air-staff.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Updraft Tome | [ficha/updraft-tome.md](updraft-tome.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wind Rune | [ficha/wind-rune.md](wind-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wind Sword | [ficha/wind-sword.md](wind-sword.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wind Upgrade Orb | [ficha/wind-upgrade-orb.md](wind-upgrade-orb.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Windmaker Boots | [ficha/windmaker-boots.md](windmaker-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Windmaker Headpiece | [ficha/windmaker-headpiece.md](windmaker-headpiece.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Windmaker Leggings | [ficha/windmaker-leggings.md](windmaker-leggings.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Windmaker Robes | [ficha/windmaker-robes.md](windmaker-robes.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

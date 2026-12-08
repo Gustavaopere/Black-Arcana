@@ -18,4 +18,15 @@ O tipo publicado aplica **+0.05 ao atributo `aero_additions:wind_spell_power`**,
 
 **Localizadores:** [AAItems.java](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/item/AAItems.java#L49-L51) · [AAUpgradeOrbs.java](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/data/AAUpgradeOrbs.java#L12-L19) · [wind_spell_power.json](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/generated/resources/data/aero_additions/irons_spellbooks/upgrade_orb_type/wind_spell_power.json#L1-L9) · [AARecipes.java](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/data/AARecipes.java#L88-L95) · [wind_upgrade_orb.json](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/generated/resources/data/aero_additions/recipe/wind_upgrade_orb.json#L1-L21) · [wind_upgrade_orb.json](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/generated/resources/data/aero_additions/advancement/recipes/misc/wind_upgrade_orb.json#L1-L32).
 
-**Consumo e QA:** Black Arcana/RPG pode catalogar esta superfície; mudanças de perks precisam de consumidor real e validação causal. Hook/adaptação **`NOT_VERIFIED`**; execução cliente/servidor, configuração efetiva e composição no modpack **`NOT_TESTED`**; **0 certificados**. Valores descritos são contratos de fonte/dados publicados, sem homologação de gameplay.
+**Consumo e QA:** Black Arcana/RPG pode catalogar esta superfície; mudanças de perks precisam de consumidor real e validação causal. Hook/adaptação **`NOT_VERIFIED`**; execução cliente/servidor, configuração efetiva e composição no modpack **`NOT_TESTED`**; **contrato estático de fonte certificado**. Valores descritos são contratos de fonte/dados publicados, sem homologação de gameplay.
+
+## Certificação estática individual — fonte fixada 1.2.8
+
+- Identidade: AAItems WIND_UPGRADE_ORB e tipo de componente UpgradeOrbType.
+- Comportamento: Item material de upgrade; não concede bônus em inventário.
+- Parâmetros: Pilha 64 UNCOMMON; 0.05 ADD_MULTIPLIED_BASE no tipo de upgrade associado.
+- Targeting: Alvo elegível, slots e bancada pertencem ao host; sem aplicação autônoma.
+- Custos: 8 Wind Runes + Upgrade Orb; consumo de aplicação pelo host.
+- Integração: Registry de tipo distinto do atributo e do item; sem inferir aplicação ilimitada.
+
+`PINNED_SOURCE_WITH_RELEASE_SHA_ONLY` — revisão `ae282b32d25ad76ef8d01c637ec05566a767ae4c`, publisher 8251034, ficha confrontada com a fonte e vinculada ao manifesto. Contratos de host separados; não afirma equivalência dos corpos compilados. `NO_MUTATION`, `fail-closed`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `installed_artifact_identity=NOT_VERIFIED`.

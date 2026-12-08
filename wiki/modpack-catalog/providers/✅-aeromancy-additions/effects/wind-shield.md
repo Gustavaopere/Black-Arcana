@@ -2,7 +2,7 @@
 
 - Registro: `aero_additions:wind_shield`, `MobEffect`, classe `WindShieldEffect extends MagicMobEffect implements ISyncedMobEffect`, categoria `BENEFICIAL`, cor `0xd3ebea`.
 - Ativação: **REGISTERED**; produtor ativo: [Wind Shield](../spells/wind-shield.md). Mesmo path em registries diferentes identifica magia e efeito distintos. Contribuição estrita de novas magias **0**.
-- Estado: `documentary=SOURCE_PINNED`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; identidade instalada **NOT_VERIFIED**; certificação **0**.
+- Estado: `documentary=SOURCE_PINNED`; `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; identidade instalada **NOT_VERIFIED**; certificação estática de fonte **concluída**.
 
 Source `snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c`, versão `1.2.8`. [Prova comum](../SOURCE-CONTRACTS-1.2.8.md) · [manifesto](../SOURCE-CATALOG-MANIFEST-1.2.8.json) · [limites](../SOURCE-CATALOG-CLOSURE-1.2.8.md). Publisher não identifica o JAR instalado cujo SHA-1 histórico possui 35 caracteres inválidos.
 
@@ -36,3 +36,14 @@ QA: dodge final com outros modificadores, amplifiers externos, sequência dos ra
 - [WindShieldSpell.java — aplicação/fórmulas L56–73](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/wind_shield/WindShieldSpell.java#L56-L73).
 - [AAServerEvents.java — ramos completos L68–90](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/AAServerEvents.java#L68-L90).
 - [WindShieldEffect.java L8–27](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/wind_shield/WindShieldEffect.java#L8-L27); [WindySwirlRenderer.java L49–70](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/wind_shield/WindySwirlRenderer.java#L49-L70); [leitura do efeito L139–144](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/wind_shield/WindySwirlRenderer.java#L139-L144).
+
+## Certificação estática individual — fonte fixada 1.2.8
+
+- Identidade: Registro WindShieldEffect e produtor WindShieldSpell.
+- Comportamento: Deflexão por evento e atributo de dodge; ramo especial summoned breeze.
+- Parâmetros: 20*(10+5L+int sqrt(10P)); amp L-1; 0.3+a/10; dodge 0.03*(a+1).
+- Targeting: Self; projétil filtrado por imunidade no ramo comum; fallback summoned breeze.
+- Custos: Custo/cooldown no cast Iron's; efeito não paga por deflexão.
+- Integração: ProjectileImpactEvent e IronsLib attribute; resultado final do dodge dependente de host.
+
+`PINNED_SOURCE_WITH_RELEASE_SHA_ONLY` — revisão `ae282b32d25ad76ef8d01c637ec05566a767ae4c`, publisher 8251034, ficha confrontada com a fonte e vinculada ao manifesto. Não afirma equivalência dos corpos compilados. `NO_MUTATION`, `fail-closed`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `installed_artifact_identity=NOT_VERIFIED`.

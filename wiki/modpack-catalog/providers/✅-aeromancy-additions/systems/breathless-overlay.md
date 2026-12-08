@@ -1,6 +1,6 @@
 # HUD — overlay de Breathless
 
-**Contrato:** suporte de Aeromancy Additions `1.2.8`, source fixo `snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c`. Não é nova identidade de magia. `hooks=NOT_VERIFIED`; `physical_runtime=NOT_TESTED`; **0 certificações / +0 magias / +0 adapters aprovados**. O JAR oficial de publicação foi adquirido separadamente; isso não comprova paridade com o JAR instalado historicamente (SHA-1 histórico de 35 caracteres inválido). [Proveniência e limites](../SOURCE-CONTRACTS-1.2.8.md).
+**Contrato:** suporte de Aeromancy Additions `1.2.8`, source fixo `snackerpirater/aero-additions@ae282b32d25ad76ef8d01c637ec05566a767ae4c`. Não é nova identidade de magia. `hooks=NOT_VERIFIED`; `physical_runtime=NOT_TESTED`; **contrato estático de fonte certificado / +0 magias / +0 adapters aprovados**. O JAR oficial de publicação foi adquirido separadamente; isso não comprova paridade com o JAR instalado historicamente (SHA-1 histórico de 35 caracteres inválido). [Proveniência e limites](../SOURCE-CONTRACTS-1.2.8.md).
 
 ## Registro e efeito visual
 
@@ -22,3 +22,14 @@ Não usar render como callback de progressão/perk. Nenhum controle de intensida
 
 
 **Fonte imutável:** [AAOverlay.java](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/AAOverlay.java#L19-L55) · [Registro](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/AAClientEvents.java#L77-L80) · [MobEffect separado](https://github.com/snackerpirater/aero-additions/blob/ae282b32d25ad76ef8d01c637ec05566a767ae4c/src/main/java/com/snackpirate/aeromancy/spells/asphyxiate/BreathlessEffect.java#L13-L38).
+
+## Certificação estática individual — fonte fixada 1.2.8
+
+- Identidade: AAOverlay LayeredDraw.Layer registrado como screen_effects acima de todas as camadas.
+- Comportamento: Overlay aditivo condicionado ao MobEffect BREATHLESS; sem aplicar status ou dano.
+- Parâmetros: ticks+=delta; RGB .35, alpha .1; offset 80*ticks/ticks, textura 2x tela.
+- Targeting: Player local não espectador, GUI visível; overlay cobre tela.
+- Custos: N/A: render não liquida mana, duração ou custo.
+- Integração: RenderSystem restaura profundidade, cor e blend; não ligar progressão ao render.
+
+`PINNED_SOURCE_WITH_RELEASE_SHA_ONLY` — revisão `ae282b32d25ad76ef8d01c637ec05566a767ae4c`, publisher 8251034, ficha confrontada com a fonte e vinculada ao manifesto. Sem equivalência binária nem execução física; código inativo continua inativo. `NO_MUTATION`, `fail-closed`, `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, `installed_artifact_identity=NOT_VERIFIED`.

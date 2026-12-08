@@ -13,12 +13,6 @@ One provider-owned lifecycle selects a biome, accepts offerings, starts a timed 
 
 The owning implementation is `server.block.ConversionCrucibleBlock` plus `server.block.blockentity.ConversionCrucibleBlockEntity`; `server.item.BiomeTreatItem` supplies the bound target. Despite the inherited name `CaveBiome`, the inspected binding and conversion paths do not limit selection to Alex's Caves biomes. [B1, C1–C6]
 
-## 1.1.3 causal revalidation (owner-class diff)
-
-- Physical 1.1.3 artifact (`alexscaves-1.1.3-neoforge+1.21.1.jar`, SHA-256 `3E1EBA33454E93E862C47B4F4CC21873FDE54806BEBD09F4E240F4B7670F443D`, per `EVIDENCE-MANIFEST-1.1.3.json`): `ConversionCrucibleBlockEntity.class` hash differs from 1.0.10 (`REVALIDATION-LOT-1-UNCHANGED-TRIAGE-1.1.3.md` shared diff bundle), so this object is not promoted by hash-only identity.
-- `javap -private -c -s/-c` on 1.1.3 `com.github.alexmodguy.alexscaves.server.block.blockentity.ConversionCrucibleBlockEntity` confirms the same contract-relevant surface/flow observed in 1.0.10 evidence: tick + witch-mode gate + setFilledLevel/consumeItem/rerollWantedItem/convertBiome/recursivelySpreadBiomeBlocks/save/load; `getConversionAreaWidth()` returns `10.0f`; reroll uses `nextInt(2)` and fill/final gates; consume respects witch cap 6/10 and `SPLASH_PARTICLES_10`; convert uses `BoundingBox` + `fillBiomesFromNoise` + `resendBiomesForChunks`; spread checks `UNMOVEABLE` tag and uses `nextInt(3)` for downward descent.
-- Classification: `CHANGED_CausalClassDiff` / `STATIC_CERTIFIED_1_1_3_CAUSAL_EQUIV` (static causal proof for the documented contract). Limits unchanged: `mutating_hook=NOT_VERIFIED`, `physical_qa=NOT_TESTED`, no runtime mutation/promotion.
-
 ## Evidence and certification ceiling
 
 All exact values below come from `javap -p -c -s` inspection of publisher file **8856293**, `alexscaves` **1.0.10**, and bundled JSON. Artifact: 75,279,314 bytes; SHA-1 `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570`; SHA-256 `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`. Offsets are local to the named method in this binary. See the shared [exact technical contract proof root](../EXACT-TECHNICAL-CONTRACTS-1.0.10.md).

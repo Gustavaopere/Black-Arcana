@@ -18,7 +18,7 @@
   "scope_note": "Frozen publisher artifact documentation for Alexs Caves 1.1.3. 196 canonical object cards cover the static catalog scope (51 enchantments, 11 damage types, 8 actions, 8 effects, 9 equipment, 81 items, 12 potions, 16 systems). Cross-version revalidation from 1.0.10 sealed baseline; 77 CAUSAL_EQUIV + 119 UNCHANGED_BY_REFERENCED_EVIDENCE. Hooks/QA remain NOT_VERIFIED/NOT_TESTED. No runtime mutation.",
   "cards": {
     "✅-alexs-caves-continued/actions/cloak-darkness-incarnate.md": "0feb29140d3adb962743ed21884e7f49652e0f2d16ac9459df266bdc0e9726b2",
-    "✅-alexs-caves-continued/actions/conversion-crucible-biome-conversion.md": "8aadc81166e1fc6a0cdd4b1427a5da88fde88605f8ffe2b60ca2b7b9f33a51e2",
+    "✅-alexs-caves-continued/actions/conversion-crucible-biome-conversion.md": "ed58aa9482653b1c3191dd19590e107e363721c7671b2330c3996540af299b89",
     "✅-alexs-caves-continued/actions/magic-conch-summon-deep-ones.md": "175297c6f8c8ade21548936d268d86b20085d21d9e6d05121a8d8f09eaf19e64",
     "✅-alexs-caves-continued/actions/occult-gem-beholder-observation.md": "bb337af7e8dfc2b6d841c3c0949e6d41a574bdc16af489455d5197c8b1862c7a",
     "✅-alexs-caves-continued/actions/sea-staff-water-bolt.md": "e3daba00c05f639cb3e90895a23f769976780e44fc8da9c6d889c5d9b3abfec9",
