@@ -2,7 +2,7 @@
 
 **26 identidades neste recorte** · **7 magias próprias e 19 receitas de altar** · **26/26 contratos estáticos na 5.1 · 7/7 magias · 19/19 receitas · 100% no recorte stock**
 
-O recorte usa o JAR publisher 1171602/9681347, SHA-1 `063a3422929d55ff2d96f5a3b4822ef3d933ac8e`, na versão declarada pela modlist. A cópia instalada segue com identidade física pendente. O escopo global do provider continua em aberto. [Auditoria e hashes](EXACT-5.1-FIRE-FIST.md) · [Índice geral do mod](INDEX.md)
+O recorte usa o JAR publisher 1171602/9681347, SHA-1 `063a3422929d55ff2d96f5a3b4822ef3d933ac8e`, na versão declarada pela modlist. A cópia instalada segue com identidade física pendente. O escopo global do provider está delimitado no [fechamento 5.1](PUBLISHER-5.1-CATALOG-CLOSURE.md); os estados de descoberta abaixo são históricos. [Auditoria e hashes](EXACT-5.1-FIRE-FIST.md) · [Índice geral do mod](INDEX.md)
 
 O registry inicializa sete classes de magia e mantém o conjunto de IDs observado na 4.0.3. As sete classes e o registry têm os mesmos bytes nessa comparação. O status das fichas depende também dos consumidores. A execução pelo familiar usa a identidade da magia que ele invoca.
 
@@ -122,3 +122,7 @@ O recorte agora contém 112/112 contratos individuais certificados; universo int
 ## Continuidade — dois contratos independentes encontrados
 
 O replay 47972031659 comprova quatro variantes de fuga de familiares e transformação de Necromancer em Cleric no callback de Cleanse; o recorte de 112 foi ampliado para 114 (112 certificados, 2 parciais). Ver [Familiar Threat Avoidance](systems/familiar-threat-avoidance.md) e [Cleric Cleanse Transformation](systems/cleric-cleanse-transformation.md). FrozenLivingEntityMixin é consumidor de dimensões da estátua de Ice Chamber/Ice Age, não terceira ação independente; prova na [ficha Ice Chamber](spells/ice-chamber.md). Escultura: parâmetros de geometria, escala e reserva na [ficha da estação](rituals/sculpture-workstation.md); próximo replay inclui SculptureStationIndex para o caminho indexado da reserva. Não alterar os 26 registros de magia/receita, não promover universe_closed. Próxima prova: host CleanseSpell, resolução de summoner, AvoidEntityGoal e TargetingConditions no artefato dev 21.1.250. Auditor existente ampliado, sem novo workflow ou código de gameplay.
+
+## Fechamento integral estático — 08/12/2026
+
+[Roster de descoberta](EXACT-5.1-DISCOVERY-ROSTER.md) e [prova de fechamento](PUBLISHER-5.1-CATALOG-CLOSURE.md) reconciliam registros, famílias, consumidores, mixins, eventos e exclusões. 116/116 contratos estáticos (55 itens, 19 rituais, 7 magias, 35 sistemas); 26 identidades de magia/altar são subconjunto. CI final e merge independentes; sem mutação ou QA física.

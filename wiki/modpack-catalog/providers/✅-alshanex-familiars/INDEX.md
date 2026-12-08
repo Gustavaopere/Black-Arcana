@@ -2,23 +2,23 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 115/116.**
+**Fichas catalogadas (somente fichas detectadas): 116/116.**
 
-**Barra das fichas catalogadas:** `███████████████████░ 99.1%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
-**Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
+**Limite da prova do catálogo:** universo integral fechado pela evidência do certificado técnico estático do provider. Configuração implantada, hooks mutadores e QA físico não são presumidos.
 
-**Homologadas para perks (somente fichas detectadas): 115/116.**
+**Homologadas para perks (somente fichas detectadas): 116/116.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████████░ 99.1%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
 **Registro específico confirmado:** registros de magia e receitas do publisher 5.1: 26 ([fonte](PUBLISHER-5.1-INVENTORY.md)). Outros sistemas/objetos podem existir.
 
-**Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; universo integral ainda depende de validação.
+**Homologação integral para perks:** ✅ 100% certificado com escopo fechado.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
@@ -108,7 +108,7 @@
 | ✅ | Cleric Cleanse Transformation | [systems/cleric-cleanse-transformation.md](systems/cleric-cleanse-transformation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cleric Support | [systems/cleric-support.md](systems/cleric-support.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cleric Zombie Conversion | [systems/cleric-zombie-conversion.md](systems/cleric-zombie-conversion.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Dragon Warrior Abyssal Shroud | [systems/dragon-warrior-abyssal-shroud.md](systems/dragon-warrior-abyssal-shroud.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Dragon Warrior Abyssal Shroud | [systems/dragon-warrior-abyssal-shroud.md](systems/dragon-warrior-abyssal-shroud.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dragon Warrior Breath Collection | [systems/dragon-warrior-breath-collection.md](systems/dragon-warrior-breath-collection.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dragon Warrior Echoing Strikes | [systems/dragon-warrior-echoing-strikes.md](systems/dragon-warrior-echoing-strikes.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dragon Warrior Protective Swap | [systems/dragon-warrior-protective-swap.md](systems/dragon-warrior-protective-swap.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -146,7 +146,7 @@
 | ✅ | Items | 55/55 (100.0%) | 55 | [Abrir índice](items/INDEX.md) |
 | ✅ | Rituals | 19/19 (100.0%) | 19 | [Abrir índice](rituals/INDEX.md) |
 | ✅ | Spells | 7/7 (100.0%) | 7 | [Abrir índice](spells/INDEX.md) |
-| ⚠️ | Systems | 34/35 (97.1%) | 34 | [Abrir índice](systems/INDEX.md) |
+| ✅ | Systems | 35/35 (100.0%) | 35 | [Abrir índice](systems/INDEX.md) |
 
 ## Critério do ✅
 
