@@ -21932,6 +21932,52 @@
         }
       }
     },
+    "✅-alexs-mobs-continued/entities/mimicube.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato N2 estático de Mimicube; sem QA, hook ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/mimicube.md",
+          "reason": "alexsmobs:mimicube; EntityMimicube class ab4e08be20955531f44b12858830d106ecf0096efa373caeedde90030e2f6922; registro @457–468."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/mimicube.md",
+          "reason": "Monster.getProjectile Code cb37df410cc10de9df1a93d3122fe6522265a31e9143a596b93512c22c97cf92: ProjectileWeaponItem usa supportedHeldProjectiles/getHeldProjectile, vazio cria Items.ARROW; CommonHooks.getProjectile Code b75e8364723ccaa3c378d174da12ec061a17286c1df902c2dad761dd877dec27 posta LivingGetProjectileEvent e retorna stack do evento. Native fireArrow usa factory host; tridente novo vanilla sem copiar componentes equipados. AbstractArrow.onHitEntity Code c39610ad844df8bb5e099b7c86df5eaa91c30b3887f4946048af3b6f24212292 solicita arrow com owner, dano inicial por velocidade/base e crítico; pós-hurt condicionado. ThrownTrident.onHitEntity Code 30f27802aeba2602ee61200c6130292eabb9cfe9fdd1cc4adbdbd2ac1c03b896 @5–83 base8, ajuste de encantamento no ServerLevel, dealtDamage=true, hurt(trident(self,owner ou self),valor); pós-hurt somente sucesso, retorno precoce Enderman; @157–174 delta multiplicado por(-0.01,-0.1,-0.01)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/mimicube.md",
+          "reason": "AbstractArrow.setBaseDamageFromMob Code 2896de74a20dbf6623e705ac63293295e696bbc04d9095f4a01dc9d318f6450c: base=(float)(charge*2)+random.triangle(difficultyId*0.11,0.57425). Dano inicial ceil(clamp(float(|v|)*base ajustado por encantamento,0,INT_MAX)); multiplicador nativo m∈[0,100], default1, evento setAmount((float)(amount*m)) quando source.getEntity instanceof Mimicube. HP30, melee2, follow32, speed0.45 nominal; timings, velocidade e imprecisão descritos acima."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/mimicube.md",
+          "reason": "Hurt copia stacks não vazios de agressor LivingEntity antes de aceitação; alvo melee atual dist<2.3 no ATTACK_TICK==2; ranged goal e guarda por habilidade de item; critérios host. Atribuição ao owner do projétil, não aplicar multiplicador a source sem esse tipo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/mimicube.md",
+          "reason": "Cópia não consome original, damageValue=maxDamage quando damageable, chance própria de drop de equipamento0; comida shrink1/heal5 após 100 ticks. Nenhum débito próprio de munição demonstrado no ranged nativo; loot e settlement host independentes."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/mimicube.md",
+          "reason": "Observar imitação, slot/estado, cooldown, baseDamage, source e multiplicador; não duplicar cópia, dano ou cura. NO_MUTATION; eventos externos podem alterar resultado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/mimicube.md",
+          "reason": "CI [47965172053](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47965172053) SUCCESS no HEAD ffed02f00b3e8591e4f05ff3dce6bc245c1ff690. Artifact 16124658983 ZIP SHA-256 390694f6dc26ec72d6549fba5c66064cac8f74f87c55f197808a5a505f212d05, interoperability-followup.json SHA-256 2d0b8112e972260e410324b4ff14d7efa9aaec7386c3edec3d6ed430820728c4; host artifact 16123709821 ZIP 7adb442bae2adf0265a5489fd587fac0a64d968faec7efe092bfc60a7f2ccd0b, host-followup.json SHA-256 06db7ed7d8ce2b754ca72e3dc8ccea45c2d371af711fff32cf5a01ea471c72c1. ZIP/JSON hashes recalculados. Publisher 2.1.13 SHA-256 eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8; NeoForge 21.1.250. Reprodução --interoperability-followup-output / --host-followup-output no HEAD citado; evidências anteriores na ficha preservadas."
+        }
+      }
+    },
     "✅-alexs-mobs-continued/entities/rocky-roller.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
@@ -22297,6 +22343,52 @@
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/roadrunner-boots.md",
           "reason": "CI 47890804971/jobs 146880210628 (native) e 146880211227 (host), SUCCESS em a99c547f5705900ff2a629f631192102b716fd6b; artifact 16091644451, ZIP SHA-256 3e703a8869c8a81406c9aa807a9afb56322452810ee3339a4a33a77d02df0a26, interoperability-followup.json SHA-256 dec63a77e3488cca41279513b4635f1dfcfb4043230438a13fe08e578bd6aab7; host 16090294334 ZIP SHA-256 b5eeda1f8b13fdf595a13743af986b60199a25918e337033a1a08f15f50d5745, host-followup.json SHA-256 5acbedddb529a15a5edee21330509b1db1baa7f9817bba4e5c9966437ecc06b0, NeoForge 21.1.250. Hashes recalculados. Reutiliza registro e consumidores dos artifacts 16015359633,16003330039,16021416851 já vinculados na ficha. Reprodução: workflow alexsmobs-230-differential e coletor --old-consumer-output / --interoperability-followup-output."
+        }
+      }
+    },
+    "✅-alexs-mobs-continued/equipment/rock-shell-chestplate.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato N2 estático de Rock Shell Chestplate; sem QA, hook ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/rock-shell-chestplate.md",
+          "reason": "alexsmobs:rocky_chestplate; factory $108 ItemModArmor ROCKY; RockyChestplateUtil class a77834a4bfa0ec2421736dd043d3130330e9b534485eecb65bfe56accc0380f1."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/rock-shell-chestplate.md",
+          "reason": "Player.setForcedPose Code 06bc22e421370f6d11c5022b7c059f2450a755856ecfda6dd92f317b3da08b19 escreve campo; updatePlayerPose Code b7b8a57944fd0e01024c192c5a2b8319e0049e3547719850bb08874a45d9e220 @0–15 se forcedPose não nulo chama setPose e retorna antes dos gates vanilla de fit. Player.<clinit> Code 8020b8e7c036b1a996c6bffcec7424d68a5a6caf9dec472ff07051a626bc3d9e @102–120 define SWIMMING scalable(0.6f,0.6f), eyeHeight0.4f; valores nominais antes de atributos/eventos. LivingEntityMixin class ec82f7d773b13c59c1b89e5a12c882da31cfe9663631083f84f5137c9f5437bd registra CompoundTag sincronizado (Code 158497ab4bb5d05df13af9480bc009745a3dada10a65aaec82463eae0403432f), getter/setter 0c7ce70697d8734803884a87a6f35a4997ffc68385fb3e27e734fd5684e8f788/9a12f5f03d99f75282b9e88a47f9acf43d5e27eefe53c333cd0e6bc8a3a4e797; callbacks read/write CitadelData e887a498da519d7f10448317e22dea658558cbd0abcdce32c02c87341863d012/bb9100111dec4e0aae7c2d5f83febc0803286caf5930f43d074d1ac146f89e34. Estado armazenado por compound, não promessa de despacho runtime ou cleanup físico."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/rock-shell-chestplate.md",
+          "reason": "rollFor30, timestamp, d>=20 OR abs(d)>100; sprint pode manter contador1. AABB inflate1, 2+randomFloat mobAttack, movimento e queda conforme ficha. Nominal SWIMMING 0.6×0.6 eye0.4, evento de dimensão host pode modificar. Material defesa5 toughness0.5 durabilidade nominal320."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/rock-shell-chestplate.md",
+          "reason": "Portador no chest, sprint/!shift/!passenger e gates de voo, LivingEntity em AABB, exclui self e alianças recíprocas; servidor pede hurt, sem dedup. Damage source portador."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/rock-shell-chestplate.md",
+          "reason": "8 rocky shells; nenhum débito de fome específico no utilitário/censo provado, custos vanilla de sprint não excluídos. Cooldown e estado próprios; sem mana."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/rock-shell-chestplate.md",
+          "reason": "Observar contador/timestamp, pose, vetor e dano; não duplicar rolagem, manipular forcedPose ou mensagens. Não inferir segurança de PropertiesMessage. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/rock-shell-chestplate.md",
+          "reason": "CI [47965172053](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47965172053) SUCCESS no HEAD ffed02f00b3e8591e4f05ff3dce6bc245c1ff690. Artifact 16124658983 ZIP SHA-256 390694f6dc26ec72d6549fba5c66064cac8f74f87c55f197808a5a505f212d05, interoperability-followup.json SHA-256 2d0b8112e972260e410324b4ff14d7efa9aaec7386c3edec3d6ed430820728c4; host artifact 16123709821 ZIP 7adb442bae2adf0265a5489fd587fac0a64d968faec7efe092bfc60a7f2ccd0b, host-followup.json SHA-256 06db7ed7d8ce2b754ca72e3dc8ccea45c2d371af711fff32cf5a01ea471c72c1. ZIP/JSON hashes recalculados. Publisher 2.1.13 SHA-256 eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8; NeoForge 21.1.250. Reprodução --interoperability-followup-output / --host-followup-output no HEAD citado; evidências anteriores na ficha preservadas."
         }
       }
     },

@@ -1,6 +1,6 @@
 # Rock Shell Chestplate
 
-**Estado:** ⚠️ PARTIAL — identidade observada; N2 não certificado.
+**Estado:** ✅ contrato técnico estático N2 certificado — publisher 2.1.13; NO_MUTATION.
 
 ## Identidade e versão
 
@@ -64,3 +64,16 @@ ArmorItem$Type.<clinit> host Code `cf1119d399347f5cc4b26e2e98ad654463d80aa453713
 - Host Entity.refreshDimensions Code 6213e7021049892eeb66f76bdd0ec87988d4d2655a84ce9d2a8baef821d6f4aa @0–41 obtém pose/dimensões, EventHooks.getEntitySizeForge, armazena dimensões e eyeHeight, reapplyPosition; ramo servidor, não firstTick, física, largura/altura<=4 e expansão pode corrigir posição de não Player. Player.getDefaultDimensions Code e1171191407f865cde0821df0bf84fe7de9c0815f8482dcaeb1d3e2e4c32400b usa mapa POSES com fallback STANDING_DIMENSIONS. Faltam valores efetivos de SWIMMING, updatePlayerPose/forced pose e implementação de ICitadelDataEntity em LivingEntityMixin para lifecycle; não declarar dimensões finais ou persistência de rolamento.
 
 **Reprodução:** CI [47958176159](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47958176159), SUCCESS no HEAD c8f39c78911596980193cb7613661e11af091e64; artifact 16122608189, ZIP SHA-256 24816380e75dab51e3859ab8f9959170af95eddd25bde85cf00ca2f24bd31c42, interoperability-followup.json SHA-256 58bb2313840424cf05f6dbe55acd652557460fbcf60f93e2cf9ad67cbe770cc8; host 16123428326, ZIP SHA-256 603ae9fe7aa55c39d1e483a425f00da0a24deb8786f694d2171716d2a437460f, host-followup.json SHA-256 d900775a8de16c2c13f7b7cb256972d7a2b7bd08a559e04e9a196f385e1cb917. ZIP e JSON recalculados; publisher 2.1.13 SHA-256 eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8, host NeoForge 21.1.250. Reprodução --interoperability-followup-output / --host-followup-output. Estado PARTIAL, NO_MUTATION; hook NOT_VERIFIED, QA NOT_TESTED.
+
+
+## Fechamento N2 — comportamento nativo e fronteiras exatas
+
+Estados PARTIAL anteriores são históricos; QA e hook independentes.
+
+- **identity:** alexsmobs:rocky_chestplate; factory $108 ItemModArmor ROCKY; RockyChestplateUtil class a77834a4bfa0ec2421736dd043d3130330e9b534485eecb65bfe56accc0380f1.
+- **behavior:** Player.setForcedPose Code 06bc22e421370f6d11c5022b7c059f2450a755856ecfda6dd92f317b3da08b19 escreve campo; updatePlayerPose Code b7b8a57944fd0e01024c192c5a2b8319e0049e3547719850bb08874a45d9e220 @0–15 se forcedPose não nulo chama setPose e retorna antes dos gates vanilla de fit. Player.<clinit> Code 8020b8e7c036b1a996c6bffcec7424d68a5a6caf9dec472ff07051a626bc3d9e @102–120 define SWIMMING scalable(0.6f,0.6f), eyeHeight0.4f; valores nominais antes de atributos/eventos. LivingEntityMixin class ec82f7d773b13c59c1b89e5a12c882da31cfe9663631083f84f5137c9f5437bd registra CompoundTag sincronizado (Code 158497ab4bb5d05df13af9480bc009745a3dada10a65aaec82463eae0403432f), getter/setter 0c7ce70697d8734803884a87a6f35a4997ffc68385fb3e27e734fd5684e8f788/9a12f5f03d99f75282b9e88a47f9acf43d5e27eefe53c333cd0e6bc8a3a4e797; callbacks read/write CitadelData e887a498da519d7f10448317e22dea658558cbd0abcdce32c02c87341863d012/bb9100111dec4e0aae7c2d5f83febc0803286caf5930f43d074d1ac146f89e34. Estado armazenado por compound, não promessa de despacho runtime ou cleanup físico.
+- **parameters:** rollFor30, timestamp, d>=20 OR abs(d)>100; sprint pode manter contador1. AABB inflate1, 2+randomFloat mobAttack, movimento e queda conforme ficha. Nominal SWIMMING 0.6×0.6 eye0.4, evento de dimensão host pode modificar. Material defesa5 toughness0.5 durabilidade nominal320.
+- **targeting:** Portador no chest, sprint/!shift/!passenger e gates de voo, LivingEntity em AABB, exclui self e alianças recíprocas; servidor pede hurt, sem dedup. Damage source portador.
+- **costs:** 8 rocky shells; nenhum débito de fome específico no utilitário/censo provado, custos vanilla de sprint não excluídos. Cooldown e estado próprios; sem mana.
+- **integration:** Observar contador/timestamp, pose, vetor e dano; não duplicar rolagem, manipular forcedPose ou mensagens. Não inferir segurança de PropertiesMessage. NO_MUTATION.
+- **validation:** CI [47965172053](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47965172053) SUCCESS no HEAD ffed02f00b3e8591e4f05ff3dce6bc245c1ff690. Artifact 16124658983 ZIP SHA-256 390694f6dc26ec72d6549fba5c66064cac8f74f87c55f197808a5a505f212d05, interoperability-followup.json SHA-256 2d0b8112e972260e410324b4ff14d7efa9aaec7386c3edec3d6ed430820728c4; host artifact 16123709821 ZIP 7adb442bae2adf0265a5489fd587fac0a64d968faec7efe092bfc60a7f2ccd0b, host-followup.json SHA-256 06db7ed7d8ce2b754ca72e3dc8ccea45c2d371af711fff32cf5a01ea471c72c1. ZIP/JSON hashes recalculados. Publisher 2.1.13 SHA-256 eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8; NeoForge 21.1.250. Reprodução --interoperability-followup-output / --host-followup-output no HEAD citado; evidências anteriores na ficha preservadas.

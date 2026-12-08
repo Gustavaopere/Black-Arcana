@@ -1,6 +1,6 @@
 # Mimicube
 
-**Estado:** ⚠️ PARTIAL — identidade observada; N2 não certificado.
+**Estado:** ✅ contrato técnico estático N2 certificado — publisher 2.1.13; NO_MUTATION.
 
 ## Identidade e versão
 
@@ -56,3 +56,16 @@ CommonConfig.<init> Code `d755b2b14f83001d4d4dd78fb8f9a313898d8915daaa1e568a42e5
 - Host LivingEntity.getProjectile Code 7fb0a871721e2a2092239cb59f3428112e855e4f7fdf0f659d5cb8baa8806e72 delega CommonHooks.getProjectile(this,weapon,EMPTY), mas herança efetiva do Monster ainda deve ser fechada. ProjectileUtil.getMobArrow Code e360acdf02bb732f910cd4460f35ca084d66353b316c59b24c6f611f75d401c9 seleciona ArrowItem ou Items.ARROW, createArrow(level,stack,shooter,weapon), setBaseDamageFromMob(charge). Falta cadeia de munição efetiva, setBaseDamageFromMob e impacto; multiplicador nativo já comprovado acima não representa dano final.
 
 **Reprodução:** CI [47958176159](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47958176159), SUCCESS no HEAD c8f39c78911596980193cb7613661e11af091e64; artifact 16122608189, ZIP SHA-256 24816380e75dab51e3859ab8f9959170af95eddd25bde85cf00ca2f24bd31c42, interoperability-followup.json SHA-256 58bb2313840424cf05f6dbe55acd652557460fbcf60f93e2cf9ad67cbe770cc8; host 16123428326, ZIP SHA-256 603ae9fe7aa55c39d1e483a425f00da0a24deb8786f694d2171716d2a437460f, host-followup.json SHA-256 d900775a8de16c2c13f7b7cb256972d7a2b7bd08a559e04e9a196f385e1cb917. ZIP e JSON recalculados; publisher 2.1.13 SHA-256 eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8, host NeoForge 21.1.250. Reprodução --interoperability-followup-output / --host-followup-output. Estado PARTIAL, NO_MUTATION; hook NOT_VERIFIED, QA NOT_TESTED.
+
+
+## Fechamento N2 — comportamento nativo e fronteiras exatas
+
+Estados PARTIAL anteriores são históricos; QA e hook independentes.
+
+- **identity:** alexsmobs:mimicube; EntityMimicube class ab4e08be20955531f44b12858830d106ecf0096efa373caeedde90030e2f6922; registro @457–468.
+- **behavior:** Monster.getProjectile Code cb37df410cc10de9df1a93d3122fe6522265a31e9143a596b93512c22c97cf92: ProjectileWeaponItem usa supportedHeldProjectiles/getHeldProjectile, vazio cria Items.ARROW; CommonHooks.getProjectile Code b75e8364723ccaa3c378d174da12ec061a17286c1df902c2dad761dd877dec27 posta LivingGetProjectileEvent e retorna stack do evento. Native fireArrow usa factory host; tridente novo vanilla sem copiar componentes equipados. AbstractArrow.onHitEntity Code c39610ad844df8bb5e099b7c86df5eaa91c30b3887f4946048af3b6f24212292 solicita arrow com owner, dano inicial por velocidade/base e crítico; pós-hurt condicionado. ThrownTrident.onHitEntity Code 30f27802aeba2602ee61200c6130292eabb9cfe9fdd1cc4adbdbd2ac1c03b896 @5–83 base8, ajuste de encantamento no ServerLevel, dealtDamage=true, hurt(trident(self,owner ou self),valor); pós-hurt somente sucesso, retorno precoce Enderman; @157–174 delta multiplicado por(-0.01,-0.1,-0.01).
+- **parameters:** AbstractArrow.setBaseDamageFromMob Code 2896de74a20dbf6623e705ac63293295e696bbc04d9095f4a01dc9d318f6450c: base=(float)(charge*2)+random.triangle(difficultyId*0.11,0.57425). Dano inicial ceil(clamp(float(|v|)*base ajustado por encantamento,0,INT_MAX)); multiplicador nativo m∈[0,100], default1, evento setAmount((float)(amount*m)) quando source.getEntity instanceof Mimicube. HP30, melee2, follow32, speed0.45 nominal; timings, velocidade e imprecisão descritos acima.
+- **targeting:** Hurt copia stacks não vazios de agressor LivingEntity antes de aceitação; alvo melee atual dist<2.3 no ATTACK_TICK==2; ranged goal e guarda por habilidade de item; critérios host. Atribuição ao owner do projétil, não aplicar multiplicador a source sem esse tipo.
+- **costs:** Cópia não consome original, damageValue=maxDamage quando damageable, chance própria de drop de equipamento0; comida shrink1/heal5 após 100 ticks. Nenhum débito próprio de munição demonstrado no ranged nativo; loot e settlement host independentes.
+- **integration:** Observar imitação, slot/estado, cooldown, baseDamage, source e multiplicador; não duplicar cópia, dano ou cura. NO_MUTATION; eventos externos podem alterar resultado.
+- **validation:** CI [47965172053](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47965172053) SUCCESS no HEAD ffed02f00b3e8591e4f05ff3dce6bc245c1ff690. Artifact 16124658983 ZIP SHA-256 390694f6dc26ec72d6549fba5c66064cac8f74f87c55f197808a5a505f212d05, interoperability-followup.json SHA-256 2d0b8112e972260e410324b4ff14d7efa9aaec7386c3edec3d6ed430820728c4; host artifact 16123709821 ZIP 7adb442bae2adf0265a5489fd587fac0a64d968faec7efe092bfc60a7f2ccd0b, host-followup.json SHA-256 06db7ed7d8ce2b754ca72e3dc8ccea45c2d371af711fff32cf5a01ea471c72c1. ZIP/JSON hashes recalculados. Publisher 2.1.13 SHA-256 eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8; NeoForge 21.1.250. Reprodução --interoperability-followup-output / --host-followup-output no HEAD citado; evidências anteriores na ficha preservadas.

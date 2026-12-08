@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 8/11.**
+**Fichas catalogadas (somente fichas detectadas): 9/11.**
 
-**Barra das fichas catalogadas:** `██████████████░░░░░░ 72.7%`
+**Barra das fichas catalogadas:** `████████████████░░░░ 81.8%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 8/11.**
+**Homologadas para perks (somente fichas detectadas): 9/11.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████░░░░░░ 72.7%`
+**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 81.8%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -27,7 +27,7 @@
 | ✅ | Frontiersman Cap | [ficha/frontiersman-cap.md](frontiersman-cap.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Froststalker Helmet | [ficha/froststalker-helmet.md](froststalker-helmet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Roadrunner Boots | [ficha/roadrunner-boots.md](roadrunner-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Rock Shell Chestplate | [ficha/rock-shell-chestplate.md](rock-shell-chestplate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Rock Shell Chestplate | [ficha/rock-shell-chestplate.md](rock-shell-chestplate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Spiked Turtle Shell | [ficha/spiked-turtle-shell.md](spiked-turtle-shell.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Tarantula Hawk Elytra | [ficha/tarantula-hawk-elytra.md](tarantula-hawk-elytra.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Unsettling Kimono | [ficha/unsettling-kimono.md](unsettling-kimono.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
