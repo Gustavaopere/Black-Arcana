@@ -53294,6 +53294,52 @@
           "reason": "Segunda leitura propria com javap -p -c -s, javap -p -v e leitura direta de dreamless.mixins.json/neoforge.mods.toml no artefato SHA-exato confirmou alvo, override, required e divergencia de registro."
         }
       }
+    },
+    "✅-alexs-mobs-continued/blocks/void-worm-beak.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da armadilha, registry/ticker, targeting, parâmetros, custos e estado. Sem afirmar dispatch físico, mutação ou QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/void-worm-beak.md",
+          "reason": "AMBlockRegistry.<clinit> @166–177 registra alexsmobs:void_worm_beak, bootstrap #10→lambda$static$9; javap-semantic-seams.txt @7807–7812 confirma new BlockVoidWormBeak.<init>. AMTileEntityRegistry.<clinit> Code 19212617907b4ded52f8c99e6547d2acb45e2a20f92df9e9131be8a7d6c6d02e @46–56 registra void_worm_beak_te, bootstrap #8→lambda$static$2, supplier VOID_WORM_BEAK. newBlockEntity instancia TileEntityVoidWormBeak; construtor e getTicker usam exatamente esse supplier; bootstrap do ticker #0→commonTick→tick. Sem homologar binding físico do builder ou execução de callback."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/void-worm-beak.md",
+          "reason": "BlockVoidWormBeak construtor noCollission, FACING=NORTH, POWERED=false; placement usa clickedFace/hasNeighborSignal; neighborChanged e randomTick server-side chamam updateState, setBlock flags3 se sinal mudou e notifica abaixo. getTicker/commonTick delega tick."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/void-worm-beak.md",
+          "reason": "TileEntityVoidWormBeak.tick Code 4f0a62ae4e16bd64092b34bdf51da9381307441ee215bfaaee269a4e54d3106f, 142/142 instruções. Progress +1 até5 se ligado, −1 até0 se desligado; progress>=5, servidor, ticksExisted%5==0 solicita 5f generic a cada candidato, retorno ignorado. ticksExisted++ ao final de todo callback."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/void-worm-beak.md",
+          "reason": "LivingEntity em AABB centrada em float(x/y/z)+.5, meio lado .5, nenhuma orientação FACING nem filtro owner/aliado explícito. DamageSources.generic do alvo; não atribuir caster nem hit aceito."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/void-worm-beak.md",
+          "reason": "Receita shapeless 2 void_worm_mandible→beak (SHA 481b63a69af7b2f58be0e1d1222135149f4b164c1cc8069ad1213b448acaaac7), loot self e83dec6f62ba8cc96ed44399ca4f44dce17d83e0a2eae30fbe81c470ffe380ab. Sem custo por mordida, mana ou player cooldown; campos chompProgress/prevChompProgress/ticksExisted transitórios, sem save/load próprio declarado."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/void-worm-beak.md",
+          "reason": "Boundary observável POWERED, tick e pedido hurt; provider conserva autoridade, no mutation, não duplicar dano. Não homologar builder/dispatch físico, configuração efetiva nem efeito liquidado. Objeto independente de Void Worm Summoning."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/void-worm-beak.md",
+          "reason": "CI 47965172053 artifact 16124658983 ZIP 390694f6dc26ec72d6549fba5c66064cac8f74f87c55f197808a5a505f212d05 JSON 2d0b8112e972260e410324b4ff14d7efa9aaec7386c3edec3d6ed430820728c4; CI 47958176159 artifact 16122608189 ZIP 24816380e75dab51e3859ab8f9959170af95eddd25bde85cf00ca2f24bd31c42 JSON 58bb2313840424cf05f6dbe55acd652557460fbcf60f93e2cf9ad67cbe770cc8; CI 36949047824 artifact 11202548934 ZIP e134c3ba8552fad8c0f174cf2dcd23eb112294a46506bdd1f8bceec6c5e8d31d, javap-semantic-seams.txt d823c5f5820255f63afd81478f89a403b2016e7945a06de32d4d6ea868e18609, hashes.txt confirma publisher 2.1.13 SHA exato. ZIP/JSON/texto recalculados. Reproduzir collector --interoperability-followup-output nos HEADs de coleta e javap -p -c -s AMBlockRegistry; conferir métodos e offsets da ficha."
+        }
+      }
     }
   },
   "providers": {
