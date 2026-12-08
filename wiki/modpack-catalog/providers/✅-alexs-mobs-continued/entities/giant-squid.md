@@ -17,3 +17,11 @@ Não inferir dano final, consumo adicional, mana/XP, garantia de sucesso ou conf
 Pendências materiais: Produtor/saídas, tickCaptured, targeting; não contar tinta visual separadamente. Pontos observados pertencem à autoridade do provider/host, não constituem hooks homologados. NO_MUTATION, fail-closed, hook NOT_VERIFIED, QA NOT_TESTED. Identidade e corpo causal sustentam inclusão no recorte amplo, não nova magia estrita.
 
 Evidência: CI [48105125568](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48105125568) SUCCESS, HEAD 8c1c5466aa5eefd5486d04886e886d84cf6ab5fa; artifact 16188131615 ZIP SHA-256 `8331ea89d9a61e354d173d3e6b4f9d6caedadd16d1f4344291cea8d1f4220823`, interoperability-followup.json SHA-256 `cde7fad4309ac412204decac9e9527695b46f5793930dda36deed018db2f3079`. Hashes recalculados; reprodução docs/qa/alexsmobs_230_differential.py --interoperability-followup-output, grupos open_contract_boundaries/open_contract_consumers.
+
+### Complemento causal — reação a dano e fuga da baleia
+
+`hurt(DamageSource,F)Z` Code `e10ff903633d14cb8a9d12e7dc26fffcf1d5a328d648db6f38e7fdfea3d04ccf` @0–42: executa WaterAnimal.hurt antes dos demais gates; retorna true exclusivamente no ramo com super true, lastHurtByMob não nulo, !isCaptured e nextBoolean true, que chama spawnInk. Nos demais ramos retorna false, inclusive se o dano do host já foi aceito. Não usar o retorno dessa override como equivalência à ausência de dano.
+
+`tickCaptured(EntityCachalotWhale)Z` Code `101786914f4a9cd74c87db63c7868dc31a58f210bc9aed78f58a16426d86c60a` @0–116: define resetCapturedStateIn=25. Se nextInt(13)==0, chama spawnInk, pede dano mobAttack de 4+nextInt(4) (4–7) à baleia com autoria da lula; ignora o retorno de hurt. Se, nesse ramo, nextFloat<=0.3f, limpa captured, e com outro nextFloat<0.2f solicita spawnAtLocation(LOST_TENTACLE); retorna true. Demais ramos setCaptured(true), setSquidPitch(0) e false. São probabilidades por chamada elegível, não por segundo. Frequência/autoridade do caller baleia e liberação da outra mecânica de agarrar ainda não demonstradas. Tinta não é status comprovado.
+
+Fonte do complemento: mesmo artifact 16188131615, grupos `additional_gameplay_candidates` ou `open_contract_boundaries`, ZIP e JSON SHA-256 conferidos novamente nesta sessão; nenhum novo certificado, nenhuma mutação runtime.
