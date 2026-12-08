@@ -2,27 +2,27 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 2/4.**
+**Fichas catalogadas (somente fichas detectadas): 4/4.**
 
-**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 50.0%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 2/4.**
+**Homologadas para perks (somente fichas detectadas): 4/4.**
 
-**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░ 50.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Banana Peel | [ficha/banana-peel.md](banana-peel.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Banana Peel | [ficha/banana-peel.md](banana-peel.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Capsid | [ficha/capsid.md](capsid.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gustmaker | [ficha/gustmaker.md](gustmaker.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gustmaker | [ficha/gustmaker.md](gustmaker.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sculk Boomer | [ficha/sculk-boomer.md](sculk-boomer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅

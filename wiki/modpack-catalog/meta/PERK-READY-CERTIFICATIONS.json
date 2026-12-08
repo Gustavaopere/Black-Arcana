@@ -49252,6 +49252,190 @@
           "reason": "Publisher 2.1.13 e host exato; artifact 16021416851 (CI 47728885449 job 146333409508 SUCCESS) interoperability.json SHA 8c4eeee1d60314aed97ac3f0ac859f01198d2d05a0931281be78b41aeb58f06b ZIP c11aa32bca5f0add3086bd5af458f69310eb27b445bb22955ad4d23e42ebb9c0; residual artifact 16015359633 (CI 47713944491 SUCCESS) JSON d1f6f06918fcf5a62c5a347d3a286ffcf82d40a339d63d827a7938eacc61f2cd; follow-up artifact 16091644451 (CI 47890804971 SUCCESS) JSON dec63a77e3488cca41279513b4635f1dfcfb4043230438a13fe08e578bd6aab7. Reproduzir docs/qa/alexsmobs_230_differential.py --interoperability-followup-output; hashes recalculados. Não prova igualdade física atual do modpack, config efetiva ou QA."
         }
       }
+    },
+    "✅-alexs-mobs-continued/blocks/banana-peel.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato técnico estático do objeto stock; limites de host, config e QA explicitados, sem fechar universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/banana-peel.md",
+          "reason": "alexsmobs:banana_peel; AMBlockRegistry.<clinit> @35–45; factory lambda$static$0 Code ede8923028b02f9e454b8aa2f58fddf0b22d52d1538a9be93eb356a2864f07a8 instancia BlockBananaPeel. Class 25e3446634451d56653b713283bdaf791d197e0662834cccf7af36660be68d59."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/banana-peel.md",
+          "reason": "entityInside Code 149488d869cbef080602a371ab0d39d97af103fb726aaeb02ccd36c06f494e5d é no-op; host BlockStateBase.entityInside Code 6943e66c566313273ff2ef06553f0da333fef24b634c5dd4428105e8c17fa75a despacha virtualmente ao bloco. Censo tipado do publisher (banana_consumers) encontra apenas AMBlockRegistry.<clinit>, EntityCapuchinMonkey.onGetItem, ServerEvents.onWanderingTradeSetup e AMItemRegistry.initDispenser referindo BANANA_PEEL. Nenhum aplica efeito de escorregamento por esse campo. Não declarar inexistência de interação externa ou genérica."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/banana-peel.md",
+          "reason": "Propriedades declaradas e shapes na seção anterior, friction=1, strength=0.2; getCollisionShape override retorna shape 16×9×16 em unidades de 1/16; host overload com contexto Code 11c3abb24b183364a860c46f0cfc1c3fce2a290715c53c3a77fce2ea8c733ea1 delega ao bloco, overload sem contexto e2e49d0fdfaa5c30c47922db37917c295844c192953859055257a1970fee9ab9 usa cache quando presente, senão contexto vazio. Não confundir noCollission declarado com o retorno override. AMItemRegistry.initDispenser Code 23498f06d8578f5bbfe8c6fa5a2fe5adf80514d2d40936141d8246e1590fe8ed @361–384 insere asItem em COMPOSTABLES com valor 1f."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/banana-peel.md",
+          "reason": "A colocação exige suporte rígido conforme mayPlaceOn. entityInside não seleciona alvos, não solicita dano, impulso nem remoção; alcance, AOE, caster, cooldown e duração de efeito ativo N/A neste callback. Censo limitado a referências tipadas, não é demonstração de todo o runtime modificado."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/banana-peel.md",
+          "reason": "EntityCapuchinMonkey.onGetItem Code 046b1228a6bf08e597f008bd2fe34569112aced2282b54c5fb15a11ac8aa6069 @29–77, stack na tag BANANAS e nextInt(4)==0 solicita spawnAtLocation de 1 peel (25% condicional). Loot do próprio bloco SHA 7c3a9026d50b6eb9ba71bbf93831e7f19072c334ca58e015f56271cde165ae19. ServerEvents.onWanderingTradeSetup Code 5e81e58bc32774099d69c601b4c73a7539c91f38b31669892f9e521fe5b0a1b4 sob config wanderingTraderOffers adiciona ao rare pool ItemsForEmeraldsTrade(Block,1,2,1,1) @329–357; não interpretar parâmetros do construtor sem seu corpo. Sem mana/consumo por escorregamento demonstrado."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/banana-peel.md",
+          "reason": "Contrato de bloco stock, não de armadilha ativa; pontos observáveis: propriedades de atrito/shape, produtor de drop e registro de compostagem. Não criar perk sobre callback vazio presumindo dano; NO_MUTATION. Interações físicas genéricas, trades efetivos e datapacks não homologados."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/banana-peel.md",
+          "reason": "CI 47918608043 em 9983081318997e2204aa4949ca704208eb137bb5, jobs 146975207595 e 146975206938 SUCCESS; artifact 16103377590 ZIP SHA-256 bad9c659ac0093dc8bf0ca85b47e70400bb2af7f554fb30e5e444c9a06e44418, interoperability-followup.json SHA-256 89a86501f1e246c94eb11ca1bbfeae2f80e71aa09a1b52898d7e60890020f52b; artifact 16104243280 ZIP 0c2ac50ccb03d7af4e7df628613c5b7b0c290ccf687284f3bd90451adf7c17ce, host-followup.json SHA-256 85379e98f3231c94b4e4fe21c4202e2c00b553cce2c694f1197880f655851394. ZIP e JSON recalculados. Reproduzir docs/qa/alexsmobs_230_differential.py --interoperability-followup-output / --host-followup-output no HEAD indicado; publisher 2.1.13 e host NeoForge 21.1.250 fixados. Evidências anteriores na ficha preservadas; instalação física atual e config efetiva não inferidas."
+        }
+      }
+    },
+    "✅-alexs-mobs-continued/blocks/gustmaker.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato técnico estático do objeto stock; limites de host, config e QA explicitados, sem fechar universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/gustmaker.md",
+          "reason": "alexsmobs:gustmaker; AMBlockRegistry.<clinit> @74–84, factory $3 Code 621abfae729096d5eeef6b8fe49dddc2d06ac6875edc2eafb14296bb9745a58b. AMEntityRegistry factory $43 Code 487f682fa4a09fcd76fd5ac859275f3e5267b6989a6ba6ed37f7ad1b38f9fe87, MISC, 0.8×0.8 blocos, fireImmune, ID alexsmobs:gust. EntityGust construtores conforme ficha."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/gustmaker.md",
+          "reason": "tickGustmaker Code d249e6e1fe7eba200f451e8b0e9120cccf5bdf91540ac16f79edf45f2716a7dc, OR de sinais e TRIGGERED, criação condicionada a posição carregada, spawn servidor, agendamentos solicitados de 20 ticks e reset; entidade tick Code 094859cc7d494c57c1ae78e0a034725feedad5605077ea0894daa6e09d15a8c7. Usar a correção de movimento da seção anterior: SUBSTITUIÇÃO do delta do alvo pelo delta do gust + componente vertical, não adição ao delta original. Sem hurt explícito. Descarte por água/altura/tickCount>300, colisões após tickCount>4, fusão entre gusts."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/gustmaker.md",
+          "reason": "Vetor inicial 0.1×normal FACING; posição de emissão (x+0.5+0.7 stepX, y+0.15+0.7 stepY,z+0.5+0.7 stepZ), Code 6e33579fc2a9ce0bc474ba56f64c1ad94bdd8633a12ff9dcfde3ada0af8884a3. defineSynchedData Code b13e5b64e7b64e11cfa3719001072d79cdeb05c8accb27a88406f16a53b82745 defaults VERTICAL false, XYZ 0f; setGustDir(FFF)V a07702a16eb19a5f1554c674d346722fc9b7918f6e7e1f73feeb4b7f386c1dfd escreve os três floats; getGustDir(I)F 782f20152895e852b4243aaf13416dd7c5d6465df9789db9a8be9f3ea2767345 seleciona Z para 2, Y para 1, X caso contrário. delta interno Y = direçãoY−0.05999999865889549, referência empurrada recebe delta+(0,0.063,0), entidades na caixa delta+(0,0.068,0); conforme seção anterior. Não prometer periodicidade física fixa: scheduleTick é solicitação ao host."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/gustmaker.md",
+          "reason": "canHitEntity exclui spectator no caminho de impacto; pushedEntity é liberada a distância>2, consulta AABB própria inflada 0.1 para movimento, sem owner/caster explícito no caminho de produção. onImpact despacha ENTITY/BLOCK; fusão de gusts e descarte por água documentados. Persistência escreve VerticalTornado e GustDirX/Y/Z, load lê GustDirX nos três campos; não pressupor correção física desse estado."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/gustmaker.md",
+          "reason": "Receita 7 cut_sandstone, 1 guster_eye, 1 redstone →1 (SHA 125b2424da6317053808e307524367b0a53cd680f4f670e0b472243fe01ac44d), loot próprio SHA c9a8580100f0fa9377796095219d0a672b69e07622043cdb18be99e2011c91e7. Sem consumo de item por disparo ou mana; gate redstone/estado. Força do bloco 1.5."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/gustmaker.md",
+          "reason": "Pontos observáveis: FACING/TRIGGERED, calendário solicitado, criação do gust, vetor sincronizado, seleção e escrita de movimento. Não duplicar spawn/impulso, nem implementar física/colisão genérica do host; preserva bug de leitura NBT como observação, não patch. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/gustmaker.md",
+          "reason": "CI 47918608043 em 9983081318997e2204aa4949ca704208eb137bb5, jobs 146975207595 e 146975206938 SUCCESS; artifact 16103377590 ZIP SHA-256 bad9c659ac0093dc8bf0ca85b47e70400bb2af7f554fb30e5e444c9a06e44418, interoperability-followup.json SHA-256 89a86501f1e246c94eb11ca1bbfeae2f80e71aa09a1b52898d7e60890020f52b; artifact 16104243280 ZIP 0c2ac50ccb03d7af4e7df628613c5b7b0c290ccf687284f3bd90451adf7c17ce, host-followup.json SHA-256 85379e98f3231c94b4e4fe21c4202e2c00b553cce2c694f1197880f655851394. ZIP e JSON recalculados. Reproduzir docs/qa/alexsmobs_230_differential.py --interoperability-followup-output / --host-followup-output no HEAD indicado; publisher 2.1.13 e host NeoForge 21.1.250 fixados. Evidências anteriores na ficha preservadas; instalação física atual e config efetiva não inferidas."
+        }
+      }
+    },
+    "✅-alexs-mobs-continued/equipment/froststalker-helmet.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato técnico estático do objeto stock; limites de host, config e QA explicitados, sem fechar universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/froststalker-helmet.md",
+          "reason": "alexsmobs:froststalker_helmet, AMItemRegistry.<clinit> @2010–2021 factory $98 c015fc5ac3569d5ce10194d9f0231bf574405077566f6cc9477b263183179b73, ItemModArmor FROSTSTALKER HELMET; slot HEAD."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/froststalker-helmet.md",
+          "reason": "Predicados de liderança e goals conforme seções anteriores. isFollower()Z Code 71c0e2024b020b43b82e9fd486e7e643eb54e428a3ea778b7de388ad4c2a5148 requer leader !=null e isValidLeader; inRangeOfLeader Code 2255dc28dffcf0bb513b5e36a9768cc95677120ef588f0b8035f90a95b842ab1 distância<=60. Goal canContinueToUse Code 6f17390a515ee4553be85c1ea5b1ce2275231a4ea1012862f5d940dddd724e4a requer ambos; stop ab5860cb84cd2ab07291deec87d57015b5deac2e74ab0e8abb6feba441485556 chama stopFollowing."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/froststalker-helmet.md",
+          "reason": "pathToLeader Code 0451198ca967fcb42e180ebaa9e4a577f809807fe784a0307301413dd62f147c: se follower, speed 1, Player 1.3, distância>24 do Player speed 1.399999976158142 e standFor(20); se distância>6 e navegação isDone pede moveTo(leader,speed). Timer/alcances anteriores preservados. Material fator 9, defesa [3,3,3,3], toughness 0.5, encantabilidade15, knockback0. ItemModArmor ctor efaa50886e939ab516b91f6b31a441191d56b6fe47f9aae2ee8a66ff8748a331 e host ArmorItem.Type.getDurability 64d873df9f8a7c9f229241c6d6a2f1951f528f249abf63c1d6ed7333e29d2ca7, HELMET base11 →99 durabilidade declarada; getDefenseForType b5eff3d2956124628fb7b13ff97688386252b666d943cfc17b2f4488fbc2a610 indexa ordinal, HEAD=3. buildAMModifiers 167209d56e486b9ace389842c884ab64646a49f11d59e7db1046c542e3f83f18 ADD_VALUE ARMOR +3, toughness +0.5."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/froststalker-helmet.md",
+          "reason": "Player candidato usa helmet no HEAD; isValidLeader recusa candidato que é lastHurtByMob; predicado de busca não equivale a toda a validação de líder. Goal de alvo Player com !helmet e HurtByTargetGoal coexistem; não é imunidade a ataques, nem tame/owner persistente. Leader referência runtime e follower count, sem promessa de persistência."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/froststalker-helmet.md",
+          "reason": "Receita 1 froststalker_horn + 5 packed_ice →1 SHA ef008805dcce14d668c33b45c9a5e0fa05e74726e91a00fc09cdb5d6c5ab6295. Nenhum custo específico de pacificação, mana ou cooldown de uso; durabilidade de equipamento distinta da liderança."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/froststalker-helmet.md",
+          "reason": "Pontos observáveis: equipamento HEAD, predicados, escolha de liderança, targeting, intervalos de navegação e atributos. Não substituir AI do provider, não duplicar followers e não prometer proteção universal; NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/froststalker-helmet.md",
+          "reason": "CI 47918608043 em 9983081318997e2204aa4949ca704208eb137bb5, jobs 146975207595 e 146975206938 SUCCESS; artifact 16103377590 ZIP SHA-256 bad9c659ac0093dc8bf0ca85b47e70400bb2af7f554fb30e5e444c9a06e44418, interoperability-followup.json SHA-256 89a86501f1e246c94eb11ca1bbfeae2f80e71aa09a1b52898d7e60890020f52b; artifact 16104243280 ZIP 0c2ac50ccb03d7af4e7df628613c5b7b0c290ccf687284f3bd90451adf7c17ce, host-followup.json SHA-256 85379e98f3231c94b4e4fe21c4202e2c00b553cce2c694f1197880f655851394. ZIP e JSON recalculados. Reproduzir docs/qa/alexsmobs_230_differential.py --interoperability-followup-output / --host-followup-output no HEAD indicado; publisher 2.1.13 e host NeoForge 21.1.250 fixados. Evidências anteriores na ficha preservadas; instalação física atual e config efetiva não inferidas."
+        }
+      }
+    },
+    "✅-alexs-mobs-continued/equipment/unsettling-kimono.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato técnico estático do objeto stock; limites de host, config e QA explicitados, sem fechar universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/unsettling-kimono.md",
+          "reason": "alexsmobs:unsettling_kimono, AMItemRegistry.<clinit> @2584–2595 factory $139 Code 2c4dea68ccaf61fc5d296a3f6a30b4d23b10c86446b115408ffa334b1c55b713, ItemModArmor CHEST/KIMONO."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/unsettling-kimono.md",
+          "reason": "ServerEvents.onLivingSetTargetEvent Code 9e49088cfc6e1a03008161ebd2a5bde352774dc5d483093c4f7dcb5b05b6095c @75–145 cancela pedido de novo alvo para Mob undead, não ignores_kimono, candidato com item CHEST e distinto de lastHurtByMob. AMCompat.isUndead f934760cdf1b0ffe5f01b9e2ba007f7770419155a35021d8d7b605dca7ddc5cf testa EntityTypeTags.UNDEAD. Não cancela dano nem garante neutralidade de alvo existente."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/unsettling-kimono.md",
+          "reason": "ItemModArmor.buildAMModifiers Code 167209d56e486b9ace389842c884ab64646a49f11d59e7db1046c542e3f83f18 @255–317: +2 ADD_VALUE BLOCK_INTERACTION_RANGE e +2 ENTITY_INTERACTION_RANGE se holders presentes, AMPlatform.blockReach 52e5e73c15d3971ee3ed64ef939ce9e7efb87f4bab98190acb05047ed5ce4b44 e entityReach eafae05074b8f5de6566cb435266b964aac402c7015750cc974d621ec8a3da8f retornam exatamente esses Attributes. Grupo CHEST, não alcance efetivo garantido. Material fator8, defesa[3,3,3,3], toughness0, encantabilidade15, knockback0. ItemModArmor ctor efaa50886e939ab516b91f6b31a441191d56b6fe47f9aae2ee8a66ff8748a331 × host ArmorItem.Type CHESTPLATE base16, getDurability 64d873df9f8a7c9f229241c6d6a2f1951f528f249abf63c1d6ed7333e29d2ca7 →128 durabilidade declarada; ARMOR +3, toughness0."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/unsettling-kimono.md",
+          "reason": "Tag stock ignores_kimono SHA 0a6d46eed2772ed5c684ab60df2c1eaa2ae463ededfc86eccd33a821fbcfcafb: wither, murmur, murmur_head, replace=false. Gate de undead e exceção de agressor conforme ficha. Nenhum AOE, caster, alvo remoto ou timer próprio; datapacks podem mudar as tags."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/unsettling-kimono.md",
+          "reason": "Reparo declarado tag repairs/kimono SHA 5f0db7a1715b2ee29414f38e46dbc3c591a9e7c1c3ca2ccd873b9e8282018971 contém #minecraft:wool. Aquisição quantitativa não comprovada na coleta focal, não interfere na ação passiva com item já equipado. Sem mana, desgaste por veto ou cooldown próprio; custo de equipamento padrão separado."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/unsettling-kimono.md",
+          "reason": "Pontos observáveis: evento de mudança de alvo, tags, equipamento e atributos de alcance. Veto é pedido ao evento do host, não garantia de ordem relativa a outros mods nem hook mutador homologado. Não duplicar cancelamento, buffs ou alcance; NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/unsettling-kimono.md",
+          "reason": "CI 47918608043 em 9983081318997e2204aa4949ca704208eb137bb5, jobs 146975207595 e 146975206938 SUCCESS; artifact 16103377590 ZIP SHA-256 bad9c659ac0093dc8bf0ca85b47e70400bb2af7f554fb30e5e444c9a06e44418, interoperability-followup.json SHA-256 89a86501f1e246c94eb11ca1bbfeae2f80e71aa09a1b52898d7e60890020f52b; artifact 16104243280 ZIP 0c2ac50ccb03d7af4e7df628613c5b7b0c290ccf687284f3bd90451adf7c17ce, host-followup.json SHA-256 85379e98f3231c94b4e4fe21c4202e2c00b553cce2c694f1197880f655851394. ZIP e JSON recalculados. Reproduzir docs/qa/alexsmobs_230_differential.py --interoperability-followup-output / --host-followup-output no HEAD indicado; publisher 2.1.13 e host NeoForge 21.1.250 fixados. Evidências anteriores na ficha preservadas; instalação física atual e config efetiva não inferidas."
+        }
+      }
     }
   },
   "providers": {
