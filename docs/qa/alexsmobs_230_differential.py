@@ -944,6 +944,26 @@ def interoperability_followup_pass(old, javap, output):
     # Retain prior immutable runs; this tranche follows only still-open causal
     # boundaries and a bounded set of newly observed gameplay candidates.
     groups = {
+        # Candidate-only: exact census identified these independently useful
+        # surfaces, but neither registration nor signature proves behavior.
+        "census_candidate_contracts": {
+            "EntityCatfish": {"registerGoals", "swallowEntity", "canSpit", "spit", "tick", "aiStep", "hurt", "mobInteract",
+                              "pickUpItem", "isFull", "initCatfishInventory", "saveToBucketTag", "loadFromBucketTag",
+                              "addAdditionalSaveData", "readAdditionalSaveData", "setSwallowedEntityType", "setSwallowedData",
+                              "setHasSwallowedEntity", "getCatfishSize", "getDimsForCatfish", "finalizeSpawn"},
+            "ItemModFishBucket": {"spawnFish"},
+            "EntityFlutter": {"registerGoals", "spit", "setupShooting", "tick", "mobInteract", "getFishBucket",
+                              "hasEatenFlower", "canEatFlower", "addAdditionalSaveData", "readAdditionalSaveData"},
+            "EntityPollenBall": {"doBehavior", "getDamage"},
+            "EntityKangaroo": {"registerGoals", "mobInteract", "resetKangarooSlots", "getDamageForItem", "getProtectionForItem",
+                               "getItemBySlot", "getArmorInSlot", "getItemInHand", "doHurtTarget", "hurt", "damageItem",
+                               "tick", "containerChanged", "addAdditionalSaveData", "readAdditionalSaveData"},
+            "KangarooAIMelee": {"canUse", "tick", "amCheckAndPerformAttack"},
+            "RainbowUtil": {"setRainbowType", "getRainbowType", "getRainbowTypeFromStack"},
+            "EntityEmuEgg": {"onHit"},
+            "EntityCockroachEgg": {"onHit"},
+            "BlockEndPirateAnchor": {"entityInside", "climbChain", "isLadder", "isScaffolding"},
+        },
         "remaining_material_gaps": {
             "EntityMungus": {"explode", "shouldFollowMushroom", "isMushroomTarget", "hasLineOfSightMushroom"},
             "EntityMimicOctopus": {"getPositionDown", "registerGoals"},
@@ -1029,6 +1049,7 @@ def interoperability_followup_pass(old, javap, output):
     }
     evidence = {group: gap_snapshot(old, "2.1.13", javap, methods, set(), set())
                 for group, methods in groups.items()}
+    evidence["census_candidate_consumers"] = gap_snapshot(old, "2.1.13", javap, {}, {"swallowEntity", "setRainbowType", "getRainbowType", "setupShooting"}, {"PIGSHOES"})
     evidence["candidate_gameplay_producers"] = gap_snapshot(old, "2.1.13", javap, {}, {"amTickLeash", "spinFor", "setRaccoonUUID", "setRaccoon", "highlightMonsters"}, {"lastLauncher"})
     evidence["residual_producers"] = gap_snapshot(old, "2.1.13", javap, {}, {"setDanceTime", "onSpawnFromFly"}, {"harassedTime", "BISON_UPGRADE", "VOID_WORM_BEAK"})
     evidence["eagle_control_consumers"] = gap_snapshot(old, "2.1.13", javap, {}, {"directFromPlayer", "shouldHoodedReturn"}, set())
@@ -1041,7 +1062,7 @@ def interoperability_followup_pass(old, javap, output):
                       "froststalker_helmet", "roadrunner_boots", "rocky_chestplate",
                       "moose_headgear", "unsettling_kimono", "kimono", "tarantula_hawk_elytra",
                       "mimicream", "ignores_kimono", "enderiophage_rocket", "pupfish_locator",
-                      "skreechers_can_spawn_wardens", "mimic_octopus", "shark_tooth_arrow", "banana_slug_slime", "skunk_spray", "stink_bottle", "bison_upgrade", "spiked_turtle_shell", "sombrero", "sea_bear", "crystalized_banana_slug_mucus", "falconry_hood", "mungus", "mungal_spores", "void_worm_beak", "blue_jay", "cosmaw", "leafcutter_pupa", "am_spawns", "shrimp_rice", "mantis_shrimp", "sand_circle", "soul_heart")
+                      "skreechers_can_spawn_wardens", "mimic_octopus", "shark_tooth_arrow", "banana_slug_slime", "skunk_spray", "stink_bottle", "bison_upgrade", "spiked_turtle_shell", "sombrero", "sea_bear", "crystalized_banana_slug_mucus", "falconry_hood", "mungus", "mungal_spores", "void_worm_beak", "blue_jay", "cosmaw", "leafcutter_pupa", "am_spawns", "shrimp_rice", "mantis_shrimp", "sand_circle", "soul_heart", "catfish", "flutter", "kangaroo", "rainbow_jelly", "pigshoes", "emu_egg", "cockroach_ootheca", "end_pirate_anchor")
     with ZipFile(old) as archive:
         resources = {}
         for path in sorted(archive.namelist()):
