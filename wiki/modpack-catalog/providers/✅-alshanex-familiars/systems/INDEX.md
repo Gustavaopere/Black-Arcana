@@ -2,27 +2,27 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 31/34.**
+**Fichas catalogadas (somente fichas detectadas): 34/34.**
 
-**Barra das fichas catalogadas:** `██████████████████░░ 91.2%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 31/34.**
+**Homologadas para perks (somente fichas detectadas): 34/34.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████████░░ 91.2%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
 | ✅ | Archmage Shulker Interception | [ficha/archmage-shulker-interception.md](archmage-shulker-interception.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Bard Melody Transformation | [ficha/bard-melody-transformation.md](bard-melody-transformation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Cleric Cleanse Transformation | [ficha/cleric-cleanse-transformation.md](cleric-cleanse-transformation.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Cleric Cleanse Transformation | [ficha/cleric-cleanse-transformation.md](cleric-cleanse-transformation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cleric Support | [ficha/cleric-support.md](cleric-support.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cleric Zombie Conversion | [ficha/cleric-zombie-conversion.md](cleric-zombie-conversion.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dragon Warrior Breath Collection | [ficha/dragon-warrior-breath-collection.md](dragon-warrior-breath-collection.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -32,11 +32,11 @@
 | ✅ | Druid Bonemeal | [ficha/druid-bonemeal.md](druid-bonemeal.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Druid Breeding | [ficha/druid-breeding.md](druid-breeding.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Enderman Teleport Suppression | [ficha/enderman-teleport-suppression.md](enderman-teleport-suppression.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Familiar Threat Avoidance | [ficha/familiar-threat-avoidance.md](familiar-threat-avoidance.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Familiar Threat Avoidance | [ficha/familiar-threat-avoidance.md](familiar-threat-avoidance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiologist Attribute Sharing | [ficha/familiologist-attribute-sharing.md](familiologist-attribute-sharing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiologist Familiar Survival | [ficha/familiologist-familiar-survival.md](familiologist-familiar-survival.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Frostling Frost Protection | [ficha/frostling-frost-protection.md](frostling-frost-protection.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Hunter Smelling Loot | [ficha/hunter-smelling-loot.md](hunter-smelling-loot.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Hunter Smelling Loot | [ficha/hunter-smelling-loot.md](hunter-smelling-loot.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Hunter Watcher | [ficha/hunter-watcher.md](hunter-watcher.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Illusionist Decoy | [ficha/illusionist-decoy.md](illusionist-decoy.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Illusionist Item Stealing | [ficha/illusionist-item-stealing.md](illusionist-item-stealing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

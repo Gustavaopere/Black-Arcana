@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 112/115.**
+**Fichas catalogadas (somente fichas detectadas): 115/115.**
 
-**Barra das fichas catalogadas:** `███████████████████░ 97.4%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 112/115.**
+**Homologadas para perks (somente fichas detectadas): 115/115.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████████░ 97.4%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -105,7 +105,7 @@
 | ✅ | Switcheroo | [spells/switcheroo.md](spells/switcheroo.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Archmage Shulker Interception | [systems/archmage-shulker-interception.md](systems/archmage-shulker-interception.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Bard Melody Transformation | [systems/bard-melody-transformation.md](systems/bard-melody-transformation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Cleric Cleanse Transformation | [systems/cleric-cleanse-transformation.md](systems/cleric-cleanse-transformation.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Cleric Cleanse Transformation | [systems/cleric-cleanse-transformation.md](systems/cleric-cleanse-transformation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cleric Support | [systems/cleric-support.md](systems/cleric-support.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cleric Zombie Conversion | [systems/cleric-zombie-conversion.md](systems/cleric-zombie-conversion.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dragon Warrior Breath Collection | [systems/dragon-warrior-breath-collection.md](systems/dragon-warrior-breath-collection.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -115,11 +115,11 @@
 | ✅ | Druid Bonemeal | [systems/druid-bonemeal.md](systems/druid-bonemeal.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Druid Breeding | [systems/druid-breeding.md](systems/druid-breeding.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Enderman Teleport Suppression | [systems/enderman-teleport-suppression.md](systems/enderman-teleport-suppression.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Familiar Threat Avoidance | [systems/familiar-threat-avoidance.md](systems/familiar-threat-avoidance.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Familiar Threat Avoidance | [systems/familiar-threat-avoidance.md](systems/familiar-threat-avoidance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiologist Attribute Sharing | [systems/familiologist-attribute-sharing.md](systems/familiologist-attribute-sharing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiologist Familiar Survival | [systems/familiologist-familiar-survival.md](systems/familiologist-familiar-survival.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Frostling Frost Protection | [systems/frostling-frost-protection.md](systems/frostling-frost-protection.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Hunter Smelling Loot | [systems/hunter-smelling-loot.md](systems/hunter-smelling-loot.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Hunter Smelling Loot | [systems/hunter-smelling-loot.md](systems/hunter-smelling-loot.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Hunter Watcher | [systems/hunter-watcher.md](systems/hunter-watcher.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Illusionist Decoy | [systems/illusionist-decoy.md](systems/illusionist-decoy.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Illusionist Item Stealing | [systems/illusionist-item-stealing.md](systems/illusionist-item-stealing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -145,7 +145,7 @@
 | ✅ | Items | 55/55 (100.0%) | 55 | [Abrir índice](items/INDEX.md) |
 | ✅ | Rituals | 19/19 (100.0%) | 19 | [Abrir índice](rituals/INDEX.md) |
 | ✅ | Spells | 7/7 (100.0%) | 7 | [Abrir índice](spells/INDEX.md) |
-| ⚠️ | Systems | 31/34 (91.2%) | 31 | [Abrir índice](systems/INDEX.md) |
+| ✅ | Systems | 34/34 (100.0%) | 34 | [Abrir índice](systems/INDEX.md) |
 
 ## Critério do ✅
 

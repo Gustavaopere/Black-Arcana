@@ -54181,6 +54181,141 @@
           "reason": "Replays 47708945519, 47891099803, 47897813014, 47916229905, 47962920814, 47967685831; identidade instalada não verificada."
         }
       }
+    },
+    "✅-alshanex-familiars/systems/cleric-cleanse-transformation.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/cleric-cleanse-transformation.md",
+          "reason": "Mixin CleanseSpellMixin TAIL, host CleanseSpell exato; classe, descritores e hashes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/cleric-cleanse-transformation.md",
+          "reason": "Substituição Necromancer→Cleric quando summoner resolvido nulo; spawn pedido antes de discard, sem rollback."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/cleric-cleanse-transformation.md",
+          "reason": "AABB 6×6×6, host 100 mana base/60 ticks/60 s cooldown default; partícula escala 2."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/cleric-cleanse-transformation.md",
+          "reason": "Tipo Necromancer e retorno getSummoner nulo, não UUID vazio; consulta própria sem filtro shouldHealEntity."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/cleric-cleanse-transformation.md",
+          "reason": "Sem débito adicional; pipeline host castSpell e CastSource comprovados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/cleric-cleanse-transformation.md",
+          "reason": "Autoridade host e transformação provider-native; não duplicar spawn, não mutar."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/cleric-cleanse-transformation.md",
+          "reason": "Replays 47972031659 e 47978802747; selo Switcheroo OwnerHelper, hashes e limites na ficha."
+        }
+      }
+    },
+    "✅-alshanex-familiars/systems/familiar-threat-avoidance.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/familiar-threat-avoidance.md",
+          "reason": "Quatro mixins registerGoals TAIL e construtor AvoidEntityGoal; hashes exatos."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/familiar-threat-avoidance.md",
+          "reason": "Nearest elegível, busca destino afastado, path não nulo, início/continuação/tick/stop."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/familiar-threat-avoidance.md",
+          "reason": "Prioridade 0, R6/10, AABB R,3,R, busca 16/7, velocidades 1.0/1.2 com distância²<49."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/familiar-threat-avoidance.md",
+          "reason": "Tipo evitado, TargetingConditions forCombat e predicados, range e LOS condicionais da engine."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/familiar-threat-avoidance.md",
+          "reason": "Sem mana/item/cooldown explícito, não é cast."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/familiar-threat-avoidance.md",
+          "reason": "Authority engine de IA e navegação; não presumir sucesso ou hook."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/familiar-threat-avoidance.md",
+          "reason": "Replay 47972031659 e 47978802747/job 147182790653; engine gerada identificada."
+        }
+      }
+    },
+    "✅-alshanex-familiars/systems/hunter-smelling-loot.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/hunter-smelling-loot.md",
+          "reason": "HunterPetEntity.isHunterPet true e base false, mobInteract herdado; hashes publisher e biblioteca."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/hunter-smelling-loot.md",
+          "reason": "Uma rolagem de loot por candidato, anyMatch identidade de item; solicita Glowing."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/hunter-smelling-loot.md",
+          "reason": "AABB inflada 20, 200 ticks amp0, ambient=false visible=true, resultado addEffect ignorado."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/hunter-smelling-loot.md",
+          "reason": "Owner UUID, servidor, precedência de interações e tag hunter_cannot_mark stock vazia."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/hunter-smelling-loot.md",
+          "reason": "Sem custo explícito no ramo, retorno de interação genérica delegado."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/hunter-smelling-loot.md",
+          "reason": "Autoridade biblioteca/engine/loot; não é geração de loot/cast, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/hunter-smelling-loot.md",
+          "reason": "Replay 47972031659 e 47978802747/job 147182790030, tag e hashes na ficha."
+        }
+      }
     }
   },
   "providers": {
