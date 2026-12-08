@@ -20,8 +20,8 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ✅ | Nullifying | [attribute/nullifying.md](attribute/nullifying.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Runebreaking | [attribute/runebreaking.md](attribute/runebreaking.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Nullifying | [attribute/nullifying.md](attribute/nullifying.md) | ✅ certificado (histórico 8.9.0) | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Runebreaking | [attribute/runebreaking.md](attribute/runebreaking.md) | ✅ certificado (histórico 8.9.0) | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Shredding | [attribute/shredding.md](attribute/shredding.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas

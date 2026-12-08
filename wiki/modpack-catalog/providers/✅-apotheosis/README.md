@@ -1,5 +1,7 @@
 # Apotheosis 8.8.0 provider record
 
+> **Registro operacional atual:** a modlist vigente declara 8.8.0. Consultar o [índice atual](INDEX.md) e a [reconciliação de versões](EVIDENCE-8.8.0-8.9.0-ROSTER-RECONCILIATION.md), que distinguem contratos 8.8.0, históricos 8.9.0 e objetos condicionais. A cobertura Phase 2AV abaixo é histórica; não representa fechamento Nível 2 nem o estado atual da fila.
+
 ## Catalog disposition
 
 Phase 2AV treats installed `apotheosis` 8.8.0 as one Adventure/RPG provider component, candidate **#50**.

@@ -12,6 +12,8 @@ AffixHelper.getAffixesImpl -> AdventureEvents.affixModifiers -> AffixInstance.ad
 
 Produtor e consumidores físicos já inspecionados nos dossiês citados, sem nova leitura do JAR nesta sessão; bytes de recurso da fonte pinada comparados aos hashes SHA-256 de membros físicos anteriormente registrados. [Dossiê físico reutilizado](../../../EVIDENCE-8.9.0-SHIELD-ATTRIBUTES-REUSE.md), [delta de recursos e produtores](../../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md), [composição e mitigação](../../../EVIDENCE-8.9.0-MELEE-COMBAT-ATTRIBUTES.md). Parâmetros tabelados históricos válidos pelos bytes idênticos; não transferir automaticamente certificação para outras mecânicas. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Datapacks/configuração efetiva/coexistência e QA física não verificados.
 
+**Limites globais:** os intervalos vanilla acima precedem a alteração de Apotheosis. O construtor das releases 8.8.0 e 8.9.0 solicita maxValue=200 para ARMOR e 100 para ARMOR_TOUGHNESS. Ver [contrato de limites](../../../mechanics/armor-attribute-caps.md); sem alegar execução física ou ausência de outros escritores.
+
 ## Registro histórico preservado — versão 8.8.0
 
 Em divergência prevalece a seção atual.

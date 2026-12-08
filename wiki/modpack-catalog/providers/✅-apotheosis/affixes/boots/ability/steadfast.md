@@ -1,5 +1,7 @@
 # Steadfast
 
+> **Histórico — não aplicável à versão 8.8.0 declarada.** HISTÓRICO 8.9.0 — objeto exclusivo da versão posterior, ausente na 8.8.0 declarada pela modlist. Não utilizar como contrato ativo 8.8.0.
+
 **✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
 
 ## Identidade e proveniência

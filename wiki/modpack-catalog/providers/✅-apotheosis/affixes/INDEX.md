@@ -47,9 +47,9 @@
 | ✅ | Bursting | [armor/mob_effect/bursting.md](armor/mob_effect/bursting.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Nimble | [armor/mob_effect/nimble.md](armor/mob_effect/nimble.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Revitalizing | [armor/mob_effect/revitalizing.md](armor/mob_effect/revitalizing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Steadfast | [boots/ability/steadfast.md](boots/ability/steadfast.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Surefooted | [boots/ability/surefooted.md](boots/ability/surefooted.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Unhurried | [boots/ability/unhurried.md](boots/ability/unhurried.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Steadfast | [boots/ability/steadfast.md](boots/ability/steadfast.md) | ✅ certificado (histórico 8.9.0) | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Surefooted | [boots/ability/surefooted.md](boots/ability/surefooted.md) | ✅ certificado (histórico 8.9.0) | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Unhurried | [boots/ability/unhurried.md](boots/ability/unhurried.md) | ✅ certificado (histórico 8.9.0) | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Enlightened | [breaker/ability/enlightened.md](breaker/ability/enlightened.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sandforming | [breaker/ability/sandforming.md](breaker/ability/sandforming.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Stoneforming | [breaker/ability/stoneforming.md](breaker/ability/stoneforming.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -116,8 +116,8 @@
 | ✅ | Withering | [shield/mob_effect/withering.md](shield/mob_effect/withering.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Psychic | [shield/psychic.md](shield/psychic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Retreating | [shield/retreating.md](shield/retreating.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Nullifying | [weapon/attribute/nullifying.md](weapon/attribute/nullifying.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Runebreaking | [weapon/attribute/runebreaking.md](weapon/attribute/runebreaking.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Nullifying | [weapon/attribute/nullifying.md](weapon/attribute/nullifying.md) | ✅ certificado (histórico 8.9.0) | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Runebreaking | [weapon/attribute/runebreaking.md](weapon/attribute/runebreaking.md) | ✅ certificado (histórico 8.9.0) | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Shredding | [weapon/attribute/shredding.md](weapon/attribute/shredding.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas

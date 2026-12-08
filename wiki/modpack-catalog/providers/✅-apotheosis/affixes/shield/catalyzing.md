@@ -1,5 +1,15 @@
 # Catalyzing
 
+## Contrato técnico estático — versão 8.9.0
+
+Registry ID: `apotheosis:shield/catalyzing`; codec `apotheosis:catalyzing`. Artefato e revisão conforme [evidência compartilhada](../../EVIDENCE-8.9.0-SHEARS-SHIELD-RELEASE-SOURCE.md); JAR físico observado anteriormente, não relido nesta sessão. SHA-256 do JSON: `d646b4dad976b8712b3ba8cbed17a582e702a0ee987938813a7f0b71535df919` (igual às duas versões físicas registradas). Grau PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY, NO_MUTATION, hook NOT_VERIFIED, QA NOT_TESTED.
+
+CatalyzingAffix: exige tag de explosão na fonte; Strength no defensor. Duração Epic 200–400 ticks (passo 20), Mythic 300–600 (passo 20). Amplificador bruto 1+(int)(ln(amount)/ln(3)); cast Java trunca para zero, amount=0 produz MIN_INT+1 antes do tratamento nativo. Strength modifica atributo de ataque, não determina dano final. Não altera amount; sem cooldown próprio.
+
+Ver cadeia causal, condições, produtores/consumidores, limites de targeting, atribuição e persistência no dossiê acima. Tabelas históricas abaixo continuam aplicáveis aos recursos stock byte-idênticos; não se afirma equivalência integral do bytecode nem de datapacks alterados. Potenciais parâmetros de perks são apenas candidatos observáveis; sem hook mutador validado.
+
+## Registro histórico preservado — versão 8.8.0
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 ## Identidade e proveniência

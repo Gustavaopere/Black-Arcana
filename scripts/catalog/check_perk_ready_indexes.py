@@ -158,6 +158,11 @@ def read_ledger(path=None):
         if item.get("universe_closed"):
             if not isinstance(item.get("evidence"), str) or not item["evidence"].strip():
                 raise CatalogIndexError("provider universe cannot close without evidence: " + mod)
+        if "applicable_scope" in item:
+            folder = PROVIDERS / mod
+            cards = [p for p in folder.rglob("*.md") if is_card(p)]
+            if not mod_certified(folder, cards, doc):
+                raise CatalogIndexError("invalid scoped provider closure: " + mod)
     return doc
 
 def is_card(path: Path) -> bool:
@@ -191,9 +196,72 @@ def in_tree(path: Path, folder: Path) -> bool:
     return (path.anchor == folder.anchor
             and path.parts[:len(folder_parts)] == folder_parts)
 
+def scoped_mod_certified(mod, cards, ledger, info):
+    """Close only an explicitly partitioned, pinned composition; never certify exclusions."""
+    scope = info.get("applicable_scope")
+    if not isinstance(scope, dict) or set(scope) != {
+            "modlist_revision", "modlist_blob", "applicable_cards", "excluded_cards"}:
+        return False
+    version, artifact, source = (info.get(k) for k in ("version", "artifact_sha1", "source_revision"))
+    modlist, blob = scope["modlist_revision"], scope["modlist_blob"]
+    revision_pattern = r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+@[0-9a-f]{40}"
+    if (info.get("claim_scope") != "STATIC_TECHNICAL_CATALOG_ONLY"
+            or not isinstance(version, str) or not version.strip()
+            or any(not isinstance(v, str) or not re.fullmatch(r"[0-9a-f]{40}", v)
+                   for v in (artifact, blob))
+            or any(not isinstance(v, str) or not re.fullmatch(revision_pattern, v)
+                   for v in (source, modlist))):
+        return False
+    active, excluded = scope["applicable_cards"], scope["excluded_cards"]
+    if (not isinstance(active, list) or not active
+            or not all(isinstance(p, str) for p in active)
+            or not isinstance(excluded, dict) or not excluded
+            or len(active) != len(set(active)) or set(active) & set(excluded)
+            or type(info.get("object_count")) is not int or info["object_count"] != len(active)
+            or set(active) | set(excluded) != {p.relative_to(mod).as_posix() for p in cards}):
+        return False
+    locator = info.get("evidence")
+    if (not isinstance(locator, str) or not locator.endswith(".md")
+            or any(p in {"", ".", ".."} for p in locator.split("/"))
+            or ":" in locator or "\\" in locator):
+        return False
+    proof_path = (REPO / locator).resolve()
+    if not proof_path.is_relative_to(mod.resolve()) or not proof_path.is_file():
+        return False
+    proof = proof_path.read_text(encoding="utf8")
+    if not all(token in proof for token in (version, artifact, source, modlist, blob, info["claim_scope"])):
+        return False
+    for rel in active:
+        cert = ledger["objects"].get((mod / rel).relative_to(PROVIDERS).as_posix(), {})
+        if (cert.get("status") != "COMPLETE_PERK_READY" or cert.get("version") != version
+                or cert.get("artifact_sha1") != artifact or cert.get("source_revision") != source):
+            return False
+    for rel, exclusion in excluded.items():
+        if not isinstance(exclusion, dict) or set(exclusion) != {"state", "reason"}:
+            return False
+        state, reason = exclusion["state"], exclusion["reason"]
+        if (not isinstance(reason, str) or len(reason.strip()) < 18
+                or any(c in reason for c in "|\n\r")
+                or f"| `{rel}` | {state} | {reason} |" not in proof):
+            return False
+        cert = ledger["objects"].get((mod / rel).relative_to(PROVIDERS).as_posix())
+        if state == "OPTIONAL_DEPENDENCY_ABSENT":
+            if cert is not None:
+                return False
+        elif state == "HISTORICAL_ONLY":
+            if (not cert or cert.get("status") != "COMPLETE_PERK_READY"
+                    or cert.get("version") == version or cert.get("artifact_sha1") == artifact):
+                return False
+        else:
+            return False
+    return True
+
 def mod_certified(mod, cards, ledger):
     these = [p for p in cards if in_tree(p, mod)]
     info = ledger["providers"].get(mod.name, {})
+    if "applicable_scope" in info:
+        return (info.get("universe_closed") is True
+                and scoped_mod_certified(mod, these, ledger, info))
     return bool(these and all(certified(p, ledger) for p in these)
                 and info.get("universe_closed") is True and info.get("evidence"))
 
@@ -218,8 +286,16 @@ def observed_catalog_count(cards, ledger, closed):
 
 def card_states(card, ledger, closed):
     certificate = ledger["objects"].get(card.relative_to(PROVIDERS).as_posix(), {})
+    rel = card.relative_to(PROVIDERS)
+    scope = ledger["providers"].get(rel.parts[0], {}).get("applicable_scope", {})
+    exclusion = scope.get("excluded_cards", {}).get(Path(*rel.parts[1:]).as_posix(), {})
+    static = "✅ certificado" if certified(card, ledger) else "⚠️ pendente"
+    if exclusion.get("state") == "HISTORICAL_ONLY":
+        static = f"✅ certificado (histórico {certificate['version']})"
+    elif exclusion.get("state") == "OPTIONAL_DEPENDENCY_ABSENT":
+        static = "⚠️ condicional fora do escopo declarado"
     return ("✅" if cataloged(card, ledger, closed) else "⚠️",
-            "✅ certificado" if certified(card, ledger) else "⚠️ pendente",
+            static,
             "✅ verificado" if certificate.get("mutating_hook") == "VERIFIED_CONTRACT" else "⚠️ não verificado",
             "✅ testado" if certificate.get("physical_qa") == "PHYSICALLY_VERIFIED" else "⚠️ não testado")
 

@@ -393,6 +393,88 @@ class IndexTests(unittest.TestCase):
         with self.assertRaisesRegex(c.CatalogIndexError, "cannot close"):
             c.check(self.root)
 
+    def test_exact_scope_preserves_exclusions_and_fails_closed(self):
+        conditional_card = self.sub / "conditional.md"
+        historical_card = self.sub / "historical.md"
+        for card in (conditional_card, historical_card):
+            card.write_text("# fixture\n", encoding="utf8")
+        evidence = self.mod / "SOURCE-CLOSURE.md"
+        cert = self.full_synthetic_certificate()
+        version, artifact, source = (cert[k] for k in ("version", "artifact_sha1", "source_revision"))
+        modlist, blob = "example/pack@" + "c" * 40, "d" * 40
+        conditional = "Optional dependency absent in the pinned modlist"
+        historical = "Effect introduced in the later release only"
+        proof = "\n".join((version, artifact, source, modlist, blob,
+            "STATIC_TECHNICAL_CATALOG_ONLY",
+            f"| `spells/conditional.md` | OPTIONAL_DEPENDENCY_ABSENT | {conditional} |",
+            f"| `spells/historical.md` | HISTORICAL_ONLY | {historical} |"))
+        evidence.write_text(proof, encoding="utf8")
+        old = dict(cert, version="2.0", artifact_sha1="e" * 40)
+        scope = {"modlist_revision": modlist, "modlist_blob": blob,
+                 "applicable_cards": ["spells/fire-bolt.md"], "excluded_cards": {
+                     "spells/conditional.md": {"state": "OPTIONAL_DEPENDENCY_ABSENT", "reason": conditional},
+                     "spells/historical.md": {"state": "HISTORICAL_ONLY", "reason": historical}}}
+        info = {"universe_closed": True, "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+                "evidence": evidence.relative_to(self.root).as_posix(), "version": version,
+                "artifact_sha1": artifact, "source_revision": source, "object_count": 1,
+                "applicable_scope": scope}
+        self.ledger["objects"] = {"✅-example/spells/fire-bolt.md": cert,
+                                  "✅-example/spells/historical.md": old}
+        self.ledger["providers"] = {"✅-example": info}
+        self.save_manifest()
+        with patch.object(c, "REPO", self.root), patch.object(c, "PROVIDERS", self.mods), \
+                patch.object(generator, "ROOT", self.mods):
+            dirs, mods, cards = c.inventory()
+            self.assertTrue(c.mod_certified(self.mod, cards, self.ledger))
+            self.assertEqual("⚠️ condicional fora do escopo declarado",
+                             c.card_states(conditional_card, self.ledger, {})[1])
+            self.assertEqual("✅ certificado (histórico 2.0)",
+                             c.card_states(historical_card, self.ledger, {})[1])
+            alpha = generator.alphabetical_scope(mods, cards)
+            for folder in dirs:
+                (folder / "INDEX.md").write_text(generator.directory_index(
+                    folder, dirs, cards, self.ledger, alphabetical=alpha), encoding="utf8")
+            (self.mods / "INDEX.md").write_text(generator.global_index(
+                mods, cards, self.ledger, alphabetical=alpha), encoding="utf8")
+            self.assertIn("100% do escopo declarado test-1.0 (1/1)",
+                          (self.mod / "INDEX.md").read_text(encoding="utf8"))
+        result = c.check(self.root)
+        self.assertEqual([], result["problems"])
+        self.assertEqual((2, 3, 1), (result["certified_cards"], result["candidate_cards"],
+                                     result["certified_providers"]))
+        new_card = self.sub / "new.md"
+        new_card.write_text("# New object\n", encoding="utf8")
+        with self.assertRaisesRegex(c.CatalogIndexError, "invalid scoped provider closure"):
+            c.check(self.root)
+        new_card.unlink()
+        scope["applicable_cards"].append("spells/conditional.md")
+        self.save_manifest()
+        with self.assertRaisesRegex(c.CatalogIndexError, "invalid scoped provider closure"):
+            c.check(self.root)
+        scope["applicable_cards"].pop()
+        cert["version"] = "wrong"
+        self.save_manifest()
+        with self.assertRaisesRegex(c.CatalogIndexError, "invalid scoped provider closure"):
+            c.check(self.root)
+        cert["version"] = version
+        self.save_manifest()
+        evidence.write_text(proof.replace(conditional, "unproved"), encoding="utf8")
+        with self.assertRaisesRegex(c.CatalogIndexError, "invalid scoped provider closure"):
+            c.check(self.root)
+        evidence.write_text(proof, encoding="utf8")
+        self.ledger["objects"]["✅-example/spells/conditional.md"] = dict(cert)
+        self.save_manifest()
+        with self.assertRaisesRegex(c.CatalogIndexError, "invalid scoped provider closure"):
+            c.check(self.root)
+        del self.ledger["objects"]["✅-example/spells/conditional.md"]
+        old["version"] = version
+        self.save_manifest()
+        with self.assertRaisesRegex(c.CatalogIndexError, "invalid scoped provider closure"):
+            c.check(self.root)
+        old["version"] = "2.0"
+        self.save_manifest()
+        self.assertEqual([], c.check(self.root)["problems"])
+
     def test_duplicate_manifest_keys_rejected(self):
         self.manifest.write_text('{"schema_version":1,"objects":{},"objects":{},"providers":{}}', encoding="utf8")
         with self.assertRaisesRegex(c.CatalogIndexError, "duplicate JSON key"):

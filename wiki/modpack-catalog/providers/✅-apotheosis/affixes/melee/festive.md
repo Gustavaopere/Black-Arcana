@@ -1,8 +1,10 @@
 # Festive
 
-**✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
+> **Autoridade ativa — Apotheosis 8.8.0 (modlist #030).** Certificado estático de fonte pinada, SHA-1 histórico `1e4837fcaf24fe73dba1082656736d872690b303`, sem nova equivalência binária. Usar o contrato 8.8.0 em Identidade e evidência, Comportamento e targeting, Parâmetros por raridade e Integração e validação. A disassembly 8.9.0 é evidência histórica, não offsets certificados do JAR 8.8.0. [Reconciliação e consumidores](../../EVIDENCE-8.8.0-8.9.0-ROSTER-RECONCILIATION.md). NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
 
-## Atualização diferencial da versão instalada (05/12/2026)
+**Histórico — contrato técnico estático da 8.9.0, JAR físico anteriormente auditado.**
+
+## Histórico diferencial da versão 8.9.0 (05/12/2026)
 
 Registry apotheosis:affix, ID apotheosis:melee/festive, codec apotheosis:festive. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; MC 1.21.1 / NeoForge 21.1.250 / Java 21. Recurso data/apotheosis/affixes/melee/festive.json; SHA-256 atual 1b58741c8bd4f7227b1aa2a08e6c8ba9364f4b5c1e03a7fdf844c759f2047a6b, histórico 1b58741c8bd4f7227b1aa2a08e6c8ba9364f4b5c1e03a7fdf844c759f2047a6b; JSON semanticamente igual. Definição stock: {"categories": ["apotheosis:melee_weapon", "apotheosis:trident"], "definition": {"affix_type": "basic_effect", "exclusive_set": [], "weights": {"quality": 0.1, "weight": 25}}, "type": "apotheosis:festive", "values": {"apotheosis:epic": {"chance": {"max": 0.05, "min": 0.02, "step": 0.005}, "rolls": 20}, "apotheosis:mythic": {"chance": {"max": 0.06, "min": 0.03, "step": 0.005}, "rolls": 20}}}.
 
@@ -10,9 +12,9 @@ Epic/Mythic basic_effect, LivingDropsEvent LOW, source.getEntity Player e mão p
 
 Produtores, consumidores, condições, fórmulas, autoria, estado, targeting e limites no [dossiê físico](../../EVIDENCE-8.9.0-MELEE-POSTATTACK-LOOT-EFFECTS.md) e [delta compartilhado](../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). AFFIXES/RARITY persistem na stack. Sem cast ou mana próprios; cooldown e efeitos conforme acima, custos nativos permanecem. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Datapacks externos, coexistência e QA física não verificados.
 
-## Registro histórico preservado — versão 8.8.0
+## Contrato ativo — versão declarada 8.8.0
 
-As seções seguintes mantêm a evidência histórica de fonte pinada. Em divergência prevalece a seção atual.
+As seções seguintes registram a evidência de fonte pinada da versão declarada. Em divergência prevalece o contrato 8.8.0.
 
 
 ## Identidade e evidência

@@ -1,6 +1,10 @@
 # Undead Knight — Elite
 
-**✅ Contrato técnico estático certificado — Apotheosis 8.8.0 (escopo stock da fonte pinada).**
+**✅ Contrato técnico estático — fonte da versão exata, sem nova paridade binária comprovada** · Apotheosis 8.9.0
+
+## Contrato vigente — 8.9.0
+
+[JSON stock](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/generated/resources/data/apotheosis/apothic_elites/overworld/undead_knight.json), blob `679c0c7df4d6e51b2885449129942f604512f071`, igual ao histórico. JAR físico previamente observado: SHA-1 `2d8b59070a221bcc2e3ea08b3b48cbf034b77c71`; Minecraft 1.21.1 / NeoForge 21.1.250 / Java 21. Pinnacle ranged altera pool; não garantir ataque de besta. A combustão solar do cavalo e o NBT de montaria conservam os consumidores anteriores. [Dossiê atual](../ELITES-8.9.0.md) substitui a tabela histórica de equipamentos Pinnacle e delimita as dependências opcionais; demais parâmetros e cadeia histórica abaixo preservados. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
 
 ## Identidade e proveniência
 

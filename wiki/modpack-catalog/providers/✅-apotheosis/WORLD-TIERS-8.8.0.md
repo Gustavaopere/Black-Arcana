@@ -77,3 +77,7 @@ GenContext.forPlayerAtPos usa tier/luck do player, dimensão e bioma na posiçã
 ## Bloqueios e validação
 
 Os quatro perfis com max_eterna permanecem parciais: foi localizado o [artefato publisher Apothic Enchanting 1.6.2](https://www.curseforge.com/minecraft/mc-mods/apothic-enchanting/files/8797650) e a [publicação com sources](https://modrinth.com/mod/apothic-enchanting/version/2vH7csNR), mas tentativa de download no ambiente falhou por DNS (não houve leitura/hash novo); SHA-1 histórico de modlist 2623af251d3ddeae1d8e710afa76afe753834bab. A mesma limitação bloqueia Blood Lord/Inferno; não usar revisão 26.1.2 como prova de 1.21.1. Forest/Queen continuam condicionadas a Twilight Forest sem versão na modlist. Royalty conserva suas lacunas. Sem alteração de runtime, gates, integração ou QA; NO_MUTATION/fail-closed. Reproduzir com links fixados e recursos/hashes das fichas. Validação dirigida de índices/ledger; checker integral e CI do novo HEAD pendentes.
+
+## Complemento — resolução estática dos consumidores de Eterna
+
+A pendência histórica dos quatro max_eterna acima foi resolvida no grau de fonte pinada: AE 1.6.2 commit 00fbcf00a2f42701645daf8906e54f67ec65a5dc, consumidor e fórmula documentados em [dossiê de individualização](EVIDENCE-8.9.0-TIER-AUGMENT-OBJECTS.md#versão-declarada-880--contrato-causal-dos-27-recursos) e [prova diferencial](WORLD-TIERS-8.9.0.md). Não houve nova inspeção binária; os estados antigos são snapshots históricos. Os cinco perfis e os 27 ajustes individuais têm cadeia causal stock recuperada para 8.8.0; hooks e QA separados.

@@ -269,7 +269,17 @@ def directory_index(folder: Path, dirs: list[Path], cards: list[Path],
         f"**Barra das fichas catalogadas:** {TICK}{catalog_bar}{TICK}", "",
     ]
     item = closed.get(mod.name)
-    if item:
+    info = ledger["providers"].get(mod.name, {})
+    scope = info.get("applicable_scope")
+    if folder == mod and scope and qa.mod_certified(mod, cards, ledger):
+        proof = Path(info["evidence"]).relative_to(mod.relative_to(qa.REPO)).as_posix()
+        rows += [
+            "**Limite da prova do catálogo:** universo da versão e composição declaradas "
+            f"fechado por [evidência]({proof}); fichas históricas e condicionais preservadas "
+            "não são certificações da versão ativa. Configuração implantada, hooks mutadores "
+            "e QA físico não são presumidos.", ""
+        ]
+    elif item:
         proof = "../" * (len(parts) - 1) + Path(item["evidence"]).relative_to(mod.name).as_posix()
         if item["state"] == "NONMAGICAL_SCOPE_CLOSED":
             rows += [
@@ -320,10 +330,16 @@ def directory_index(folder: Path, dirs: list[Path], cards: list[Path],
         if known:
             rows += [
                 f'**Registro específico confirmado:** {known["scope"]}: {known["total"]} '
-                f'([fonte]({known["source"]})). Outros sistemas/objetos podem existir.', ""
+                f'([fonte]({known["source"]})). '
+                + ("Contagem multiversão, não denominador aplicável." if scope else
+                   "Outros sistemas/objetos podem existir."), ""
             ]
         rows += [
-            ("**Homologação integral para perks:** ✅ 100% certificado com escopo fechado."
+            (f"**Homologação integral para perks:** ✅ 100% do escopo declarado {info['version']} "
+             f"({info['object_count']}/{info['object_count']}); "
+             f"{len(scope['excluded_cards'])} fichas preservadas fora do denominador aplicável."
+             if scope and qa.mod_certified(mod, cards, ledger) else
+             "**Homologação integral para perks:** ✅ 100% certificado com escopo fechado."
              if qa.mod_certified(mod, cards, ledger) else
              "**Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; "
              "universo integral ainda depende de validação."), ""
@@ -442,6 +458,9 @@ def global_index(mods: list[Path], cards: list[Path], ledger: dict, *,
                         " — ✅ catálogo do artefato publisher documentado")
         elif mod.name == next_mod:
             display += " — 🟡 próximo na fila"
+        info = ledger["providers"].get(mod.name, {})
+        if strict and info.get("applicable_scope"):
+            display += f" — escopo declarado {info['version']}"
         hook = qa.runtime_summary(selected, ledger, "mutating_hook", universe_closed=strict)
         physical = qa.runtime_summary(selected, ledger, "physical_qa", universe_closed=strict)
         rows.append(f"| {state} | {display} | "

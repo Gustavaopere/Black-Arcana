@@ -1,5 +1,7 @@
 # Lunar — gema
 
+> **Autoridade ativa — Apotheosis 8.8.0 (modlist #030).** A versão 8.8.0 mantém cold_damage também no tridente; anti_gravity_arrow no arco/tridente é delta histórico 8.9.0. [Reconciliação e consumidores](../../EVIDENCE-8.8.0-8.9.0-ROSTER-RECONCILIATION.md). Grau PINNED_SOURCE_WITH_RELEASE_SHA_ONLY, sem nova equivalência binária, NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 ## Identidade e proveniência
@@ -33,3 +35,7 @@ Atributos passivos no portador conforme grupo de slots. Dano, cura, alcance, est
 ## Validação
 
 Reproduzir pela revisão, blob e mapa de pureza/categorias; seguir consumidores e dispatch. Configuração efetiva, extras de datapack, JAR e QA não verificados. PINNED_SOURCE_WITH_RELEASE_SHA_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
+## Histórico comparativo — contrato 8.9.0
+
+A seção acima é o contrato ativo (8.8.0). Para a versão 8.9.0, ver [proveniência, callbacks e evidências](../../GEMS-LUNAR-MAGESLAYER-8.9.0.md). Os mapas numéricos históricos de cold_damage, gravity e swim_speed permanecem, mas cold_damage agora é apenas melee_weapon, não trident. Bow/trident recebem anti_gravity_arrow a partir de Flawless, sem escala de potência. No AbstractArrow, o disparo desativa gravidade e grava gameTime; impacto restaura gravidade, e tick servidor restaura quando speed² < 0.0001 ou elapsed >= 600 ticks. Se já tem gravidade, limpa marker. Não aumenta velocidade nem altera dano, não garante alcance e não possui cooldown/mana próprio. Inserção e munição são custos nativos. Estado, owner, snapshot, precedência e risco de sobrescrever noGravity de terceiros: dossiê. Fonte fixada `7dd7cec26830074f1745529eb8f1f533092733d0`, SHA-1 da release `2d8b59070a221bcc2e3ea08b3b48cbf034b77c71`; sem nova paridade binária, NO_MUTATION / NOT_TESTED.
