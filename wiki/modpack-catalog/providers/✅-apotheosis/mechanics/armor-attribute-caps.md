@@ -21,3 +21,9 @@ Definição compartilhada no registry em execução, não componente NBT individ
 ## Validação
 
 [Fontes fixadas, hashes e reprodução](../EVIDENCE-8.9.0-ATTRIBUTE-CAPS-AND-BOUNDARIES.md). PINNED_SOURCE_WITH_RELEASE_SHA_ONLY / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Certifica operação explícita na fonte e cadeia estática, não execução física nem nova equivalência binária.
+
+## Versão declarada 8.8.0 — contrato estático ativo
+
+Apotheosis.java 8.8.0 a91bf132 mantém as duas chamadas reflection maxValue; delta 8.9.0 só adiciona payload. AA 2.10.1 oficial 686361b2c7b0e76bf4158890bb8a2e42ef805622, ALCombatRules a80c270603d127ce4cbb69918328eee593a201e9 igual à 2.11.0. Fórmulas e caps de 200/100 preservados; não inferir execução ou ordem de outros mods.
+
+[Comparação de árvores e checkpoint](../EVIDENCE-8.8.0-8.9.0-ROSTER-RECONCILIATION.md). Fonte `e825cd9dcb9a6fff5e163659812ff32390e343a6`, SHA-1 `1e4837fcaf24fe73dba1082656736d872690b303`. Evidência `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`, histórico 8.9.0 preservado; sem QA física, NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

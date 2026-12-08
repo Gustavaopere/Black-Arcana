@@ -32,3 +32,9 @@ Componentes persistentes do stack; efeito no portador nativo. Duração, thresho
 - [AdventureConfig.java](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/main/java/dev/shadowsoffire/apotheosis/AdventureConfig.java) — blob `374372e46c77188ce86dfb0f00201d32f8d89083`
 
 [Dossiê de recipes, consumers host, revisões, inventário e reprodução](../EVIDENCE-8.9.0-ITEM-ACTIONS.md). Reuso de evidência estática, sem nova execução física, sem alegação de igualdade de configs/datapacks ou paridade binária. `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY` / `STATIC_TECHNICAL_CATALOG_ONLY` / `NO_MUTATION` / `NOT_VERIFIED` / `NOT_TESTED`. Fail-closed.
+
+## Versão declarada 8.8.0 — contrato estático ativo
+
+PotionCharmItem, PotionCharmRecipe, CharmInfusionRecipe, ApothicEnchantingCompat e AdventureConfig invariantes. Registro de item/component/serializer confirmado em Apoth.java 8.8.0. Três tags (extended_charm_duration 05a1dd9a, blacklist a956ec08, curios charm 734bed78) conferidas com mesmos hashes. AE 1.6.2 commit 00fbcf00a2f42701645daf8906e54f67ec65a5dc tem InfusionRecipe 39ff43bf, ApothEnchantmentMenu 7b3796a0 e MiscUtil 213fb957 iguais a AE 1.6.4; Placebo 9.9.2 EnchantmentUtils f9510c23 igual. Custos, duração, gates e fórmula documentados mantidos; chamada Curios e config efetiva não comprovadas.
+
+[Comparação de árvores e checkpoint](../EVIDENCE-8.8.0-8.9.0-ROSTER-RECONCILIATION.md). Fonte `e825cd9dcb9a6fff5e163659812ff32390e343a6`, SHA-1 `1e4837fcaf24fe73dba1082656736d872690b303`. Evidência `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`, histórico 8.9.0 preservado; sem QA física, NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

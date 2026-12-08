@@ -17,3 +17,9 @@ Listener LivingDeathEvent @SubscribeEvent(receiveCanceled=true), prioridade defa
 ## Authority e validação
 
 Manter decisão de morte no host, não chamar die/discard paralelamente, não presumir limpeza global de nuvens. Identidade do jogador de inicialização não equivale a autoria de dano. Marker persistente, sem inventar estado de rede adicional. [Dossiê](../EVIDENCE-8.9.0-BOSS-PROTECTION-DESPAWN-CLOUDS.md). PINNED_SOURCE_WITH_RELEASE_SHA_ONLY / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
+## Versão declarada 8.8.0 — contrato estático ativo
+
+AdventureEvents 8.8.0 a932667f, removeCloudsOnDeath inalterado; ApothMobEvents e Elite invariantes, marker string/boolean e passageiros diretos preservados. Registro listener confirmado em Apotheosis.java; nenhum novo cast.
+
+[Comparação de árvores e checkpoint](../EVIDENCE-8.8.0-8.9.0-ROSTER-RECONCILIATION.md). Fonte `e825cd9dcb9a6fff5e163659812ff32390e343a6`, SHA-1 `1e4837fcaf24fe73dba1082656736d872690b303`. Evidência `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`, histórico 8.9.0 preservado; sem QA física, NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

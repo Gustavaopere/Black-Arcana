@@ -17,3 +17,9 @@ Patch NeoForge Entity.isInvulnerableTo(DamageSource):boolean calcula invulnerabi
 ## Integração e validação
 
 Consultar tipo de dano e marker, não reproduzir listener nem tornar toda a entidade invulnerável. Authority da consulta permanece host e provider; sem hook mutador homologado. [Dossiê](../EVIDENCE-8.9.0-BOSS-PROTECTION-DESPAWN-CLOUDS.md). PINNED_SOURCE_WITH_RELEASE_SHA_ONLY / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
+## Versão declarada 8.8.0 — contrato estático ativo
+
+AdventureEvents 8.8.0 a932667f, listener preventBossSuffocate inalterado (comparação e dossiê de três listeners); Apotheosis.java registra listener. Invader.initBoss 8.8.0 pode falhar antes do marker se rules nulo; proteção exige presença de apoth.boss, não garante que todo spawn chegou a marcar.
+
+[Comparação de árvores e checkpoint](../EVIDENCE-8.8.0-8.9.0-ROSTER-RECONCILIATION.md). Fonte `e825cd9dcb9a6fff5e163659812ff32390e343a6`, SHA-1 `1e4837fcaf24fe73dba1082656736d872690b303`. Evidência `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`, histórico 8.9.0 preservado; sem QA física, NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

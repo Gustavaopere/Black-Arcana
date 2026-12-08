@@ -19,3 +19,9 @@ Goal selector, método de ataque, arma e contexto server são produtores/consumi
 ## Authority e validação
 
 Não executar a ação por fora do produtor nativo. `NO_MUTATION` / `NOT_VERIFIED` / `NOT_TESTED`. Prova estática pinada e limites no [dossiê](../EVIDENCE-8.9.0-GEM-CASE-CROSSBOW.md); não nova paridade binária, execução de menu ou QA física.
+
+## Versão declarada 8.8.0 — contrato estático ativo
+
+AbstractSkeletonMixin 44c689a2 e SkeletonModelMixin 33ebc96b invariantes na comparação de árvores; mixins common/client explicitamente registrados em JSON 8.8.0 b8b992e6. Cadeia host 1.21.1/NeoForge 21.1.250 da ficha mantém goal, timing e parâmetros; ausência dos bônus novos 8.9.0 não altera o contrato nativo da AI.
+
+[Comparação de árvores e checkpoint](../EVIDENCE-8.8.0-8.9.0-ROSTER-RECONCILIATION.md). Fonte `e825cd9dcb9a6fff5e163659812ff32390e343a6`, SHA-1 `1e4837fcaf24fe73dba1082656736d872690b303`. Evidência `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`, histórico 8.9.0 preservado; sem QA física, NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

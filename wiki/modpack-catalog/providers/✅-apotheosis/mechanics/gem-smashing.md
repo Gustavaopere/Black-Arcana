@@ -17,3 +17,9 @@ Evento externo de landing e entidade de item existente são produtores/consumido
 ## Authority e limites
 
 Contrato estático do comportamento nativo; não criar chamada paralela nem duplicar efeito. `NO_MUTATION`, fail-closed, `NOT_VERIFIED`, `NOT_TESTED`. Sem nova inspeção binária ou QA física. Reprodução e fontes em [dossiê](../EVIDENCE-8.9.0-MOB-LIFECYCLE-GEM-SMASHING.md).
+
+## Versão declarada 8.8.0 — contrato estático ativo
+
+AdventureEvents 8.8.0 a932667f comparado ao 8.9.0 43efeef6: adições de anti-gravity arrow e toggles, gemSmashing inalterado. Apoth.java 8.8.0 confirma GEM/GEM_DUST. Placebo 9.9.2 d0ca04e61ff805461fbc957e38f3f3741e18cdae: AnvilLandEvent a1d41423 e AnvilBlockMixin 1dbd3aae iguais a 9.9.4. Mesma rota host e conversão 1:1.
+
+[Comparação de árvores e checkpoint](../EVIDENCE-8.8.0-8.9.0-ROSTER-RECONCILIATION.md). Fonte `e825cd9dcb9a6fff5e163659812ff32390e343a6`, SHA-1 `1e4837fcaf24fe73dba1082656736d872690b303`. Evidência `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`, histórico 8.9.0 preservado; sem QA física, NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

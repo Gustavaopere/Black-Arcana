@@ -52035,16 +52035,16 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Ação independente do item stock 8.9.0, fonte release e consumidores fixados; modlist publicada 8.8.0; SHA físico prévio, sem paridade binária nova.",
+      "scope_note": "Contrato estático stock da versão declarada 8.8.0; histórico 8.9.0 em baef61e, não paridade binária.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/potion-charm.md",
-          "reason": "Item registrado, fonte e revisão release, hash previamente documentado."
+          "reason": "Modlist 8.8.0, SHA-1 oficial, fonte e825cd9 e registros/mixins comprovados."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/potion-charm.md",
@@ -52068,7 +52068,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-ITEM-ACTIONS.md",
-          "reason": "Dossiê de fontes, recursos, blobs e consumidores pinados; limite explícito."
+          "reason": "PotionCharmItem, PotionCharmRecipe, CharmInfusionRecipe, ApothicEnchantingCompat e AdventureConfig invariantes. Registro de item/component/serializer confirmado em Apoth.java 8.8.0. Três tags (extended_charm_duration 05a1dd9a, blacklist a956ec08, curios charm 734bed78) conferidas com mesmos hashes. AE 1.6.2 commit 00fbcf00a2f42701645daf8906e54f67ec65a5dc tem InfusionRecipe 39ff43bf, ApothEnchantmentMenu 7b3796a0 e MiscUtil 213fb957 iguais a AE 1.6.4; Placebo 9.9.2 EnchantmentUtils f9510c23 igual. Custos, duração, gates e fórmula documentados mantidos; chamada Curios e config efetiva não comprovadas."
         }
       }
     },
@@ -54936,16 +54936,16 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato estático de lifecycle/ação nativa na fonte release 8.9.0; modlist 8.8.0 divergente; sem nova paridade binária ou QA.",
+      "scope_note": "Contrato estático stock da versão declarada 8.8.0; histórico 8.9.0 em baef61e, não paridade binária.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/mechanics/boss-finalization.md",
-          "reason": "Identidade, versão e revisão fixadas na ficha."
+          "reason": "Modlist 8.8.0, SHA-1 oficial, fonte e825cd9 e registros/mixins comprovados."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/mechanics/boss-finalization.md",
@@ -54969,7 +54969,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-MOB-LIFECYCLE-GEM-SMASHING.md",
-          "reason": "Fontes pinadas, blobs e reprodução no dossiê."
+          "reason": "EndDragonFightMixin, WitherSkullBlockMixin, ApothMobEvents e MHFMixinLivingEntity invariantes na árvore; mixins 8.8.0 b8b992e6 explicitamente incluem os dois callsites; Apotheosis.java a91bf132 mantém listeners, delta só registra AttributeTogglesPayload 8.9.0. Mesmo host NeoForge 21.1.250. EVENT não entra no ramo NATURAL; consumidores de tier/elites 8.8.0."
         }
       }
     },
@@ -54977,16 +54977,16 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato estático de lifecycle/ação nativa na fonte release 8.9.0; modlist 8.8.0 divergente; sem nova paridade binária ou QA.",
+      "scope_note": "Contrato estático stock da versão declarada 8.8.0; histórico 8.9.0 em baef61e, não paridade binária.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/mechanics/equipment-health-preservation.md",
-          "reason": "Identidade, versão e revisão fixadas na ficha."
+          "reason": "Modlist 8.8.0, SHA-1 oficial, fonte e825cd9 e registros/mixins comprovados."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/mechanics/equipment-health-preservation.md",
@@ -55010,7 +55010,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-MOB-LIFECYCLE-GEM-SMASHING.md",
-          "reason": "Fontes pinadas, blobs e reprodução no dossiê."
+          "reason": "LivingEntityMixin 8.8.0 blob 015a97beb28b7afc34d3afb2680d1a94f351b493 comparado a f23648b8: adição 8.9.0 limitada à injeção getAttributeValue para Player/AttributeToggles e imports; HEAD/TAIL da proporção não alterados. MHFMixinLivingEntity invariante; ambos registrados no mixin JSON 8.8.0 b8b992e6. Não importar supressão de atributo 8.9.0."
         }
       }
     },
@@ -55018,16 +55018,16 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato estático de lifecycle/ação nativa na fonte release 8.9.0; modlist 8.8.0 divergente; sem nova paridade binária ou QA.",
+      "scope_note": "Contrato estático stock da versão declarada 8.8.0; histórico 8.9.0 em baef61e, não paridade binária.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/mechanics/gem-smashing.md",
-          "reason": "Identidade, versão e revisão fixadas na ficha."
+          "reason": "Modlist 8.8.0, SHA-1 oficial, fonte e825cd9 e registros/mixins comprovados."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/mechanics/gem-smashing.md",
@@ -55051,7 +55051,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-MOB-LIFECYCLE-GEM-SMASHING.md",
-          "reason": "Fontes pinadas, blobs e reprodução no dossiê."
+          "reason": "AdventureEvents 8.8.0 a932667f comparado ao 8.9.0 43efeef6: adições de anti-gravity arrow e toggles, gemSmashing inalterado. Apoth.java 8.8.0 confirma GEM/GEM_DUST. Placebo 9.9.2 d0ca04e61ff805461fbc957e38f3f3741e18cdae: AnvilLandEvent a1d41423 e AnvilBlockMixin 1dbd3aae iguais a 9.9.4. Mesma rota host e conversão 1:1."
         }
       }
     },
@@ -55059,16 +55059,16 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato estático de armazenamento, upgrade ou AI da fonte release 8.9.0; modlist 8.8.0 divergente; sem nova paridade binária ou QA.",
+      "scope_note": "Contrato estático stock da versão declarada 8.8.0; histórico 8.9.0 em baef61e, não paridade binária.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/mechanics/gem-case-storage.md",
-          "reason": "Identidade, versão e revisão fixadas na ficha."
+          "reason": "Modlist 8.8.0, SHA-1 oficial, fonte e825cd9 e registros/mixins comprovados."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/mechanics/gem-case-storage.md",
@@ -55092,7 +55092,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-GEM-CASE-CROSSBOW.md",
-          "reason": "Fontes pinadas, blobs e reprodução no dossiê."
+          "reason": "Comparação direta GemCaseMenu 72147dd1→6c7407e8, GemCaseTile 65cdd60b→b0a10d4e e GemUpgradeMatch 084921b3→56cecf76: alterações de armazenamento restritas aos materiais de upgrade; contadores, slots de gemas, deposit/extract, filtro e capacidade iguais. 8.8.0 tem SimpleContainer de 6 materiais por menu, devolvido/limpo em removed; não persistido, não compartilhado entre menus, não segue o bloco ao quebrar. Não importar upgrade_materials NBT 8.9.0. Apoth.java confirma Short.MAX_VALUE/Integer.MAX_VALUE e blocos/menu. Receita condicional ender_gem_case e2490f61 igual. Serializer externo de infusão não certificado como efeito adicional."
         }
       }
     },
@@ -55100,16 +55100,16 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato estático de armazenamento, upgrade ou AI da fonte release 8.9.0; modlist 8.8.0 divergente; sem nova paridade binária ou QA.",
+      "scope_note": "Contrato estático stock da versão declarada 8.8.0; histórico 8.9.0 em baef61e, não paridade binária.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/mechanics/gem-case-upgrade.md",
-          "reason": "Identidade, versão e revisão fixadas na ficha."
+          "reason": "Modlist 8.8.0, SHA-1 oficial, fonte e825cd9 e registros/mixins comprovados."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/mechanics/gem-case-upgrade.md",
@@ -55133,7 +55133,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-GEM-CASE-CROSSBOW.md",
-          "reason": "Fontes pinadas, blobs e reprodução no dossiê."
+          "reason": "Comparação direta GemCaseMenu 72147dd1, GemCaseTile 65cdd60b e GemUpgradeMatch 084921b3 confirma Container temporário de seis slots, escolha gulosa, debit -2/+1 antes de removeItem e setChanged, sem InternalItemHandler ou upgrade_materials persistente em 8.8.0. Placebo 9.9.2 ButtonClickPayload 1165c7624ec215f51b102f88eb7c9fbf51318a8d usa VAR_INT e dispatch ao IButtonContainer do menu atual, sem validar identidade da receita nessa camada. Botão/purezas e receitas cutting mantidos; não prometer composição concorrente ou validação externa."
         }
       }
     },
@@ -55141,16 +55141,16 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato estático de armazenamento, upgrade ou AI da fonte release 8.9.0; modlist 8.8.0 divergente; sem nova paridade binária ou QA.",
+      "scope_note": "Contrato estático stock da versão declarada 8.8.0; histórico 8.9.0 em baef61e, não paridade binária.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/mechanics/skeleton-crossbow.md",
-          "reason": "Identidade, versão e revisão fixadas na ficha."
+          "reason": "Modlist 8.8.0, SHA-1 oficial, fonte e825cd9 e registros/mixins comprovados."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/mechanics/skeleton-crossbow.md",
@@ -55174,7 +55174,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-GEM-CASE-CROSSBOW.md",
-          "reason": "Fontes pinadas, blobs e reprodução no dossiê."
+          "reason": "AbstractSkeletonMixin 44c689a2 e SkeletonModelMixin 33ebc96b invariantes na comparação de árvores; mixins common/client explicitamente registrados em JSON 8.8.0 b8b992e6. Cadeia host 1.21.1/NeoForge 21.1.250 da ficha mantém goal, timing e parâmetros; ausência dos bônus novos 8.9.0 não altera o contrato nativo da AI."
         }
       }
     },
@@ -55182,16 +55182,16 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato estático da fonte 8.9.0; modlist 8.8.0 divergente; sem nova paridade binária.",
+      "scope_note": "Contrato estático stock da versão declarada 8.8.0; histórico 8.9.0 em baef61e, não paridade binária.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/mechanics/armor-attribute-caps.md",
-          "reason": "Identidade e fonte versionada, hash anterior."
+          "reason": "Modlist 8.8.0, SHA-1 oficial, fonte e825cd9 e registros/mixins comprovados."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/mechanics/armor-attribute-caps.md",
@@ -55215,7 +55215,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-ATTRIBUTE-CAPS-AND-BOUNDARIES.md",
-          "reason": "Fontes pinadas e reprodução; sem execução física."
+          "reason": "Apotheosis.java 8.8.0 a91bf132 mantém as duas chamadas reflection maxValue; delta 8.9.0 só adiciona payload. AA 2.10.1 oficial 686361b2c7b0e76bf4158890bb8a2e42ef805622, ALCombatRules a80c270603d127ce4cbb69918328eee593a201e9 igual à 2.11.0. Fórmulas e caps de 200/100 preservados; não inferir execução ou ordem de outros mods."
         }
       }
     },
@@ -55346,16 +55346,16 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato de fonte 8.9.0, identidade física anterior; modlist 8.8.0 divergente e sem nova prova binária.",
+      "scope_note": "Contrato estático stock da versão declarada 8.8.0; histórico 8.9.0 em baef61e, não paridade binária.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/mechanics/boss-suffocation-protection.md",
-          "reason": "Versão da fonte, JAR previamente registrado, classes e markers."
+          "reason": "Modlist 8.8.0, SHA-1 oficial, fonte e825cd9 e registros/mixins comprovados."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/mechanics/boss-suffocation-protection.md",
@@ -55379,7 +55379,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-BOSS-PROTECTION-DESPAWN-CLOUDS.md",
-          "reason": "Revisões, blobs, exemplos dedutivos e limites do dossiê."
+          "reason": "AdventureEvents 8.8.0 a932667f, listener preventBossSuffocate inalterado (comparação e dossiê de três listeners); Apotheosis.java registra listener. Invader.initBoss 8.8.0 pode falhar antes do marker se rules nulo; proteção exige presença de apoth.boss, não garante que todo spawn chegou a marcar."
         }
       }
     },
@@ -55387,16 +55387,16 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato de fonte 8.9.0, identidade física anterior; modlist 8.8.0 divergente e sem nova prova binária.",
+      "scope_note": "Contrato estático stock da versão declarada 8.8.0; histórico 8.9.0 em baef61e, não paridade binária.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/mechanics/elite-passenger-cloud-cleanup.md",
-          "reason": "Versão da fonte, JAR previamente registrado, classes e markers."
+          "reason": "Modlist 8.8.0, SHA-1 oficial, fonte e825cd9 e registros/mixins comprovados."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/mechanics/elite-passenger-cloud-cleanup.md",
@@ -55420,7 +55420,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-BOSS-PROTECTION-DESPAWN-CLOUDS.md",
-          "reason": "Revisões, blobs, exemplos dedutivos e limites do dossiê."
+          "reason": "AdventureEvents 8.8.0 a932667f, removeCloudsOnDeath inalterado; ApothMobEvents e Elite invariantes, marker string/boolean e passageiros diretos preservados. Registro listener confirmado em Apotheosis.java; nenhum novo cast."
         }
       }
     },
@@ -55428,16 +55428,16 @@
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
-      "version": "8.9.0",
-      "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
-      "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
+      "version": "8.8.0",
+      "artifact_sha1": "1e4837fcaf24fe73dba1082656736d872690b303",
+      "source_revision": "Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato de fonte 8.9.0, identidade física anterior; modlist 8.8.0 divergente e sem nova prova binária.",
+      "scope_note": "Contrato estático stock da versão declarada 8.8.0; histórico 8.9.0 em baef61e, não paridade binária.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/mechanics/golem-boss-despawn.md",
-          "reason": "Versão da fonte, JAR previamente registrado, classes e markers."
+          "reason": "Modlist 8.8.0, SHA-1 oficial, fonte e825cd9 e registros/mixins comprovados."
         },
         "behavior": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/mechanics/golem-boss-despawn.md",
@@ -55461,7 +55461,7 @@
         },
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/EVIDENCE-8.9.0-BOSS-PROTECTION-DESPAWN-CLOUDS.md",
-          "reason": "Revisões, blobs, exemplos dedutivos e limites do dossiê."
+          "reason": "AdventureEvents 8.8.0 a932667f, despawn inalterado; mesmo registro de listener e host 21.1.250. Marker boolean depende de initBoss bem-sucedido, não presume spawn/loot; gate >12000 e distância quadrática mantidos."
         }
       }
     },

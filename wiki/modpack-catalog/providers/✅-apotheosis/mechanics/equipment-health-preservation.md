@@ -19,3 +19,9 @@ Interoperabilidade por alteração nativa do máximo e leitura de HP; não subst
 ## Authority e limites
 
 Contrato estático do comportamento nativo; não criar chamada paralela nem duplicar efeito. `NO_MUTATION`, fail-closed, `NOT_VERIFIED`, `NOT_TESTED`. Sem nova inspeção binária ou QA física. Reprodução e fontes em [dossiê](../EVIDENCE-8.9.0-MOB-LIFECYCLE-GEM-SMASHING.md).
+
+## Versão declarada 8.8.0 — contrato estático ativo
+
+LivingEntityMixin 8.8.0 blob 015a97beb28b7afc34d3afb2680d1a94f351b493 comparado a f23648b8: adição 8.9.0 limitada à injeção getAttributeValue para Player/AttributeToggles e imports; HEAD/TAIL da proporção não alterados. MHFMixinLivingEntity invariante; ambos registrados no mixin JSON 8.8.0 b8b992e6. Não importar supressão de atributo 8.9.0.
+
+[Comparação de árvores e checkpoint](../EVIDENCE-8.8.0-8.9.0-ROSTER-RECONCILIATION.md). Fonte `e825cd9dcb9a6fff5e163659812ff32390e343a6`, SHA-1 `1e4837fcaf24fe73dba1082656736d872690b303`. Evidência `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`, histórico 8.9.0 preservado; sem QA física, NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
