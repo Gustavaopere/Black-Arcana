@@ -38537,7 +38537,7 @@
       "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato stock de cinco novos afixos do JAR físico; sem equivalência de versões, datapacks ou execução física.",
+      "scope_note": "HISTÓRICO 8.9.0 — objeto exclusivo da versão posterior, ausente na 8.8.0 declarada pela modlist. Não utilizar como contrato ativo 8.8.0. Contrato stock de cinco novos afixos do JAR físico; sem equivalência de versões, datapacks ou execução física.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/boots/ability/steadfast.md",
@@ -38577,7 +38577,7 @@
       "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato stock de cinco novos afixos do JAR físico; sem equivalência de versões, datapacks ou execução física.",
+      "scope_note": "HISTÓRICO 8.9.0 — objeto exclusivo da versão posterior, ausente na 8.8.0 declarada pela modlist. Não utilizar como contrato ativo 8.8.0. Contrato stock de cinco novos afixos do JAR físico; sem equivalência de versões, datapacks ou execução física.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/boots/ability/surefooted.md",
@@ -38617,7 +38617,7 @@
       "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato stock de cinco novos afixos do JAR físico; sem equivalência de versões, datapacks ou execução física.",
+      "scope_note": "HISTÓRICO 8.9.0 — objeto exclusivo da versão posterior, ausente na 8.8.0 declarada pela modlist. Não utilizar como contrato ativo 8.8.0. Contrato stock de cinco novos afixos do JAR físico; sem equivalência de versões, datapacks ou execução física.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/boots/ability/unhurried.md",
@@ -38657,7 +38657,7 @@
       "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato stock de cinco novos afixos do JAR físico; sem equivalência de versões, datapacks ou execução física.",
+      "scope_note": "HISTÓRICO 8.9.0 — objeto exclusivo da versão posterior, ausente na 8.8.0 declarada pela modlist. Não utilizar como contrato ativo 8.8.0. Contrato stock de cinco novos afixos do JAR físico; sem equivalência de versões, datapacks ou execução física.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/weapon/attribute/nullifying.md",
@@ -38697,7 +38697,7 @@
       "artifact_sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Contrato stock de cinco novos afixos do JAR físico; sem equivalência de versões, datapacks ou execução física.",
+      "scope_note": "HISTÓRICO 8.9.0 — objeto exclusivo da versão posterior, ausente na 8.8.0 declarada pela modlist. Não utilizar como contrato ativo 8.8.0. Contrato stock de cinco novos afixos do JAR físico; sem equivalência de versões, datapacks ou execução física.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/affixes/weapon/attribute/runebreaking.md",
@@ -52532,7 +52532,7 @@
       "source_revision": "Shadows-of-Fire/Apotheosis@7dd7cec26830074f1745529eb8f1f533092733d0",
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Predicado de proteção do item e cadeia stock de loot/craft 8.9.0; modlist 8.8.0 divergente; release e API/patch host 1.21.1 pinados; sem nova paridade binária ou QA.",
+      "scope_note": "HISTÓRICO 8.9.0 — objeto exclusivo da versão posterior, ausente na 8.8.0 declarada pela modlist. Não utilizar como contrato ativo 8.8.0. Predicado de proteção do item e cadeia stock de loot/craft 8.9.0; modlist 8.8.0 divergente; release e API/patch host 1.21.1 pinados; sem nova paridade binária ou QA.",
       "evidence": {
         "identity": {
           "path": "wiki/modpack-catalog/providers/✅-apotheosis/items/spawner-chain.md",
@@ -55646,7 +55646,7 @@
       "source": "EXACT-TECHNICAL-CONTRACTS-1.0.10.md"
     },
     "✅-apotheosis": {
-      "scope": "262 fichas rastreadas; 199 perfis de registries mapeados 1:1 e 63 ações/sistemas; 10 Twilight parciais; versões e universo integral ainda não reconciliados",
+      "scope": "262 fichas multiversão preservadas: 246 contratos 8.8.0 aplicáveis no recorte identificado, 10 condicionais Twilight não habilitados pela modlist e 6 exclusivos históricos 8.9.0; 5 perfis Gateways opcionais fora deste conjunto; fechamento integral ainda não certificado",
       "total": 262,
       "source": "EVIDENCE-8.8.0-8.9.0-ROSTER-RECONCILIATION.md"
     }

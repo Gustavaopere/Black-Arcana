@@ -16,7 +16,7 @@
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Registro específico confirmado:** 262 fichas rastreadas; 199 perfis de registries mapeados 1:1 e 63 ações/sistemas; 10 Twilight parciais; versões e universo integral ainda não reconciliados: 262 ([fonte](EVIDENCE-8.8.0-8.9.0-ROSTER-RECONCILIATION.md)). Outros sistemas/objetos podem existir.
+**Registro específico confirmado:** 262 fichas multiversão preservadas: 246 contratos 8.8.0 aplicáveis no recorte identificado, 10 condicionais Twilight não habilitados pela modlist e 6 exclusivos históricos 8.9.0; 5 perfis Gateways opcionais fora deste conjunto; fechamento integral ainda não certificado: 262 ([fonte](EVIDENCE-8.8.0-8.9.0-ROSTER-RECONCILIATION.md)). Outros sistemas/objetos podem existir.
 
 **Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; universo integral ainda depende de validação.
 

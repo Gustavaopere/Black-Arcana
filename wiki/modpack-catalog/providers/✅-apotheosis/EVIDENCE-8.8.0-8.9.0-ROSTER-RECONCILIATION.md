@@ -515,3 +515,22 @@ Ativos 235 (8.8.0), 17 (8.9.0); histórico baef61e. NO_MUTATION / NOT_VERIFIED /
 - [mechanics/golem-boss-despawn.md](mechanics/golem-boss-despawn.md): AdventureEvents 8.8.0 a932667f, despawn inalterado; mesmo registro de listener e host 21.1.250. Marker boolean depende de initBoss bem-sucedido, não presume spawn/loot; gate >12000 e distância quadrática mantidos.
 
 Ativos 246 (8.8.0), 6 (8.9.0 exclusivos); histórico baef61e. NO_MUTATION / NOT_VERIFIED / NOT_TESTED. O recorte misto 262 ainda inclui 10 condicionais e 6 exclusivos 8.9.0, não é universo total fechado da versão declarada.
+
+## Delimitação do recorte 8.8.0 — 08/12/2026
+
+A modlist vigente (blob `15bf19431be467532d97acd3d44ed5d567b44f36`) declara Apotheosis 8.8.0 e bloqueia o upgrade. A fonte oficial desta release é `e825cd9dcb9a6fff5e163659812ff32390e343a6`; a evidência física anterior da 8.9.0 não substitui a identidade declarada. Após 66 reconciliações individuais no PR #1356, o manifesto contém 246 contratos da versão 8.8.0 e seis contratos históricos da 8.9.0. A contagem multiversão permanece 252/262.
+
+| Recorte das fichas rastreadas | Quantidade | Tratamento |
+|---|---:|---|
+| Perfis stock registrados na 8.8.0 (inclui condicionais) | 194 | 94 afixos, 23 gemas, 31 invaders, 4 elites, 1 augmentation, 5 raridades, 27 tier augments, 9 rogue spawners |
+| Ações e sistemas da 8.8.0 | 62 | Contratos estáticos ativos no recorte |
+| Total de candidatos da 8.8.0 | 256 | 246 certificados + 10 Twilight condicionais |
+| Twilight Forest | 10 | 2 gemas e 8 invaders; gate mod_loaded; dependência ausente na modlist vigente; fichas parciais mantidas |
+| Exclusivos da 8.9.0 | 6 | Histórico certificado, não aplicável à 8.8.0 |
+| Total multiversão | 262 | Preservação integral das fichas; sem dupla contagem |
+
+Exclusivos históricos: [steadfast.md](affixes/boots/ability/steadfast.md), [surefooted.md](affixes/boots/ability/surefooted.md), [unhurried.md](affixes/boots/ability/unhurried.md), [nullifying.md](affixes/weapon/attribute/nullifying.md), [runebreaking.md](affixes/weapon/attribute/runebreaking.md), [spawner-chain.md](items/spawner-chain.md). A prova de ausência da classe Spawner Chain e dos cinco registros de afixos consta da comparação de árvores acima. Os 5 perfis Gateways continuam documentados separadamente no dossiê condicional: host não listado, nenhum contrato ativo presumido. Não somar recursos de configuração (gear sets, loot tables e variantes) novamente como objetos independentes.
+
+Revisão de fronteiras: em AdventureEvents.java na fonte pinada, stackedOnOther delega a SocketHelper.socketGemInItem e consome uma gema após sucesso (rota de Socketing); recordColdDamage acumula dano COLD_DAMAGE para o consumidor de loot congelado; deathMark chama FestiveAffix; modifyIncomingDamageTags delega a MagicalArrowAffix; clone conserva a seed de reforja; syncRadialState e sendWorldTierDataOnJoin sincronizam estados existentes; equip dispara advancement. MobMixin consome o attachment de loot dos invaders; BlacklistModifier restringe a geração; CuriosCompat não ativa os registros comentados. Essas fronteiras não justificam duplicar fichas. Não se afirma uma prova exaustiva de inexistência de outras mecânicas.
+
+**Gate de fechamento:** o checker atual exige certificação de toda ficha detectada e universe_closed verdadeiro; não representa não aplicabilidade por versão/dependência. Não mover ou apagar fichas parciais para obter aprovação, não converter condicionais sem consumidor comprovado e não enfraquecer o gate. A ausência de Twilight/Gateways na modlist delimita o recorte aplicável, não certifica a semântica de uma instalação que os inclua. O provider permanece aberto até representação adequada deste recorte, comprovação integral de cobertura e aprovação dos gates. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
