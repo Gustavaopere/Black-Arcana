@@ -20,4 +20,4 @@ A oferta é construída no servidor e guardada pelo comerciante; jogador de cont
 
 ## Versão declarada 8.8.0 — complemento de fonte
 
-O codec e os registros têm a mesma fonte nas duas releases; a igualdade não garante o mesmo equipamento gerado por outros pools/afixos. Ver [comparação pinada com Placebo 9.9.2](../EVIDENCE-8.9.0-WANDERER-TRADES.md#complemento-diferencial--versão-declarada-880--placebo-992). A divergência de instalação permanece; este complemento não transfere certificado nem promove QA/hook.
+O codec e os registros têm a mesma fonte nas duas releases; a igualdade não garante o mesmo equipamento gerado por outros pools/afixos. Ver [comparação pinada com Placebo 9.9.2](../EVIDENCE-8.9.0-WANDERER-TRADES.md#complemento-diferencial--versão-declarada-880--placebo-992). A divergência de instalação permanece; o certificado ativo 8.8.0 usa a evidência específica acima, sem transferência automática da prova 8.9.0 ou promoção de QA/hook.
