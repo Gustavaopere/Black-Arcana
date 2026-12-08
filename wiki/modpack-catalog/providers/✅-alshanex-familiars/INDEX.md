@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 112/114.**
+**Fichas catalogadas (somente fichas detectadas): 112/115.**
 
-**Barra das fichas catalogadas:** `███████████████████░ 98.2%`
+**Barra das fichas catalogadas:** `███████████████████░ 97.4%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 112/114.**
+**Homologadas para perks (somente fichas detectadas): 112/115.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████████░ 98.2%`
+**Barra dos contratos técnicos estáticos:** `███████████████████░ 97.4%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -119,6 +119,7 @@
 | ✅ | Familiologist Attribute Sharing | [systems/familiologist-attribute-sharing.md](systems/familiologist-attribute-sharing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Familiologist Familiar Survival | [systems/familiologist-familiar-survival.md](systems/familiologist-familiar-survival.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Frostling Frost Protection | [systems/frostling-frost-protection.md](systems/frostling-frost-protection.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Hunter Smelling Loot | [systems/hunter-smelling-loot.md](systems/hunter-smelling-loot.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Hunter Watcher | [systems/hunter-watcher.md](systems/hunter-watcher.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Illusionist Decoy | [systems/illusionist-decoy.md](systems/illusionist-decoy.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Illusionist Item Stealing | [systems/illusionist-item-stealing.md](systems/illusionist-item-stealing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -144,7 +145,7 @@
 | ✅ | Items | 55/55 (100.0%) | 55 | [Abrir índice](items/INDEX.md) |
 | ✅ | Rituals | 19/19 (100.0%) | 19 | [Abrir índice](rituals/INDEX.md) |
 | ✅ | Spells | 7/7 (100.0%) | 7 | [Abrir índice](spells/INDEX.md) |
-| ⚠️ | Systems | 31/33 (93.9%) | 31 | [Abrir índice](systems/INDEX.md) |
+| ⚠️ | Systems | 31/34 (91.2%) | 31 | [Abrir índice](systems/INDEX.md) |
 
 ## Critério do ✅
 
