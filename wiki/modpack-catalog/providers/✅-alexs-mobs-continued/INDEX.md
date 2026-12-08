@@ -10,6 +10,8 @@
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
+**Fila alfabética:** 🟡 próximo provider a concluir. Não presumir 100% a partir de inventário agregado.
+
 **Homologadas para perks (somente fichas detectadas): 3/3.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`

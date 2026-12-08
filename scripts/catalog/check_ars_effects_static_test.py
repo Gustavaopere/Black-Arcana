@@ -189,7 +189,7 @@ class StaticContractTests(unittest.TestCase):
             f"Fichas com contrato técnico estático certificado: {len(self.cert)}/{self.candidate_count}.",
             self.root_index,
         )
-        self.assertIn("Mods com escopo integral certificado: 0/164.", self.root_index)
+        self.assertIn("Mods com escopo integral certificado: 1/164.", self.root_index)
         self.assertGreaterEqual(len(self.cert), 53)
 
     def test_dossier_avoids_unproved_runtime_claims(self):
@@ -473,7 +473,7 @@ class StaticContractTests(unittest.TestCase):
         self.assertIn(f"{ars_done}/138.", (ARS / "INDEX.md").read_text(
             encoding="utf8"))
         self.assertIn(f"{len(self.cert)}/{self.candidate_count}.", self.root_index)
-        self.assertIn("0/164.", self.root_index)
+        self.assertIn("1/164.", self.root_index)
         for slug in ("exchange", "crush", "smelt", "craft"):
             name = slug.replace("-", " ").title()
             self.assertIn(f"| ✅ | {name} |", self.index)
@@ -570,7 +570,7 @@ class StaticContractTests(unittest.TestCase):
         self.assertIn(f"{ars_done}/138.", (ARS / "INDEX.md").read_text(
             encoding="utf8"))
         self.assertIn(f"{len(self.cert)}/{self.candidate_count}.", self.root_index)
-        self.assertIn("0/164.", self.root_index)
+        self.assertIn("1/164.", self.root_index)
 
 
     def test_mageblock_tile_age_and_amplify_permanent_are_distinct(self):

@@ -12,11 +12,11 @@
 
 **Escopo:** pastas atuais de providers; a modlist pode conter outros mods/sistemas ainda não representados. Objetos ausentes do catálogo não são presumidos inexistentes.
 
-**Revisão alfabética do catálogo semântico:** 4/164 providers com escopo explicitamente encerrado: 1 sem ações mágicas próprias e 2 com catálogo da versão-fonte documentado e 1 com catálogo do artefato publisher documentado. Esse contador NÃO equivale a providers perk-ready.
+**Revisão alfabética do catálogo semântico:** 5/164 providers com escopo explicitamente encerrado: 1 sem ações mágicas próprias e 2 com catálogo da versão-fonte documentado e 2 com catálogo do artefato publisher documentado. Esse contador NÃO equivale a providers perk-ready.
 
-**Barra da revisão alfabética:** `░░░░░░░░░░░░░░░░░░░░ 2.4%`
+**Barra da revisão alfabética:** `░░░░░░░░░░░░░░░░░░░░ 3.0%`
 
-**Próximo na fila alfabética:** Alexs Caves Continued.
+**Próximo na fila alfabética:** Alexs Mobs Continued.
 
 **Fichas com contrato técnico estático certificado: 897/2681.**
 
@@ -34,8 +34,8 @@
 | ✅ | Aces Spell Utils — ✅ catálogo da versão-fonte documentado | 118/118 (100.0%) | 0 | ⚠️ | ⚠️ 0/118 verificados | ⚠️ 0/118 testados | [Ver fichas](✅-aces-spell-utils/INDEX.md) |
 | ✅ | Acolyte — ✅ catálogo do artefato publisher documentado | 74/74 (100.0%) | 74 | ⚠️ | ⚠️ 0/74 verificados | ⚠️ 0/74 testados | [Ver fichas](✅-acolyte/INDEX.md) |
 | ✅ | Aeromancy Additions — ✅ catálogo da versão-fonte documentado | 58/58 (100.0%) | 10 | ⚠️ | ⚠️ 0/58 verificados | ⚠️ 0/58 testados | [Ver fichas](✅-aeromancy-additions/INDEX.md) |
-| ✅ | Alexs Caves Continued — 🟡 próximo na fila | 196/196 (100.0%) | 196 | ✅ | ⚠️ 0/196 verificados | ⚠️ 0/196 testados | [Ver fichas](✅-alexs-caves-continued/INDEX.md) |
-| ⚠️ | Alexs Mobs Continued | 3/3 (100.0%) | 3 | ⚠️ | ⚠️ 0/3 verificados | ⚠️ 0/3 testados | [Ver fichas](✅-alexs-mobs-continued/INDEX.md) |
+| ✅ | Alexs Caves Continued — ✅ catálogo do artefato publisher documentado | 196/196 (100.0%) | 196 | ✅ | ⚠️ 0/196 verificados | ⚠️ 0/196 testados | [Ver fichas](✅-alexs-caves-continued/INDEX.md) |
+| ⚠️ | Alexs Mobs Continued — 🟡 próximo na fila | 3/3 (100.0%) | 3 | ⚠️ | ⚠️ 0/3 verificados | ⚠️ 0/3 testados | [Ver fichas](✅-alexs-mobs-continued/INDEX.md) |
 | ⚠️ | Alshanex Familiars | 27/27 (100.0%) | 27 | ⚠️ | ⚠️ 0/27 verificados | ⚠️ 0/27 testados | [Ver fichas](✅-alshanex-familiars/INDEX.md) |
 | ⚠️ | Apokinetics | 0/3 (0.0%) | 0 | ⚠️ | ⚠️ 0/3 verificados | ⚠️ 0/3 testados | [Ver fichas](✅-apokinetics/INDEX.md) |
 | ⚠️ | Apotheosis | 128/143 (89.5%) | 128 | ⚠️ | ⚠️ 0/143 verificados | ⚠️ 0/143 testados | [Ver fichas](✅-apotheosis/INDEX.md) |

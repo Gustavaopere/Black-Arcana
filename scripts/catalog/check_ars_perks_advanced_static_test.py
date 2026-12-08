@@ -109,7 +109,7 @@ class FourArmorPerksTest(unittest.TestCase):
         self.assertIn(f"{n}/20.",self.perks)
         self.assertIn(f"{a}/138.",self.ars)
         self.assertIn(f"{len(self.objects)}/{len(catalog_inventory()[2])}.",self.global_index)
-        self.assertIn("0/164.",self.global_index)
+        self.assertIn("1/164.",self.global_index)
         for slug in CASES:
             name = slug.replace("-", " ").title()
             self.assertIn(f"| ✅ | {name} |",self.perks)

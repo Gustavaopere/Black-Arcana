@@ -138,7 +138,7 @@ class FamiliarStaticCatalogTest(unittest.TestCase):
     def test_indexes_count_certificates_without_closing_provider(self):
         self.assertIn("6/6.", self.directory)
         self.assertIn("contratos técnicos estáticos", self.directory)
-        self.assertIn("0/164.", self.global_index)
+        self.assertIn("1/164.", self.global_index)
         fam_count = sum(k.startswith("✅-ars-nouveau/familiars/")
                         for k in self.objects)
         ars_count = sum(k.startswith("✅-ars-nouveau/")
