@@ -73,3 +73,7 @@ Invader.initBoss marca apoth.boss/apoth.boss.rarity, restaura vida, glow condici
 ## Lacunas e validação
 
 JSON oficial lido, blob confrontado com inventário diferencial. Falta fechar consumidor de ataque/IA de `twilightforest:kobold`, alcance, dano, tipo, autoria, status, projétil e cooldown quando aplicáveis, gear/loot e atributos específicos. A versão e presença de Twilight Forest não foram identificadas na modlist consultada; condição declarativa não prova disponibilidade. Não certificada. Sem QA física, hook NOT_VERIFIED, QA NOT_TESTED.
+
+## Aplicabilidade na composição declarada
+
+Condição stock idêntica em 8.8.0 e 8.9.0: neoforge:mod_loaded twilightforest; o loader Placebo/NeoForge avalia antes da desserialização/registro. Modlist 4b358bedd83b987235e887a6c39a3ea44ba33834 não declara Twilight Forest. Logo, se a composição carregada e o recurso stock corresponderem à lista, esta ficha descreve um perfil inativo. Ver [prova causal do gate](../EVIDENCE-8.9.0-LOOT-CATEGORIES-AND-TWILIGHT-BOUNDARIES.md#prova-estática-do-gate-de-carregamento-880-e-890). O ramo ativo não é certificado sem versão do host; nenhuma alteração de status/ledger.

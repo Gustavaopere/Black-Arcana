@@ -279,3 +279,7 @@ Recuperação direta do [manifesto histórico imutável](https://github.com/Gust
 ## Complemento — rotas de loot da versão declarada
 
 [Evidência diferencial das sete rotas de loot](EVIDENCE-8.9.0-LOOT-DISTRIBUTION.md#complemento-diferencial-da-versão-declarada-880): 124/124 JSONs iguais, registros de codecs presentes na 8.8.0, classes de geração e sete suportes invariantes; diferenças dos codecs de afixos/gemas e flags de sync delimitadas. Não igualar distribuição final, não transferir certificados, não altera contagens.
+
+## Aplicabilidade condicional na modlist atual
+
+[Gate Twilight e loader Placebo/NeoForge](EVIDENCE-8.9.0-LOOT-CATEGORIES-AND-TWILIGHT-BOUNDARIES.md#prova-estática-do-gate-de-carregamento-880-e-890) demonstram 10/10 condições stock lidas diretamente e avaliadas antes do registro; ramo negativo aplicável à composição declarada se a lista e os recursos forem efetivos. [Gate Gateways](EVIDENCE-8.9.0-SPAWNER-CHAIN-OPTIONAL-GATEWAYS.md#delimitação-do-gate-de-host-ausente--versão-declarada) distingue registro condicional de compat de condições JSON (cinco recursos de perfil sem condições de topo). Modlist nova mantém as versões históricas, sem ambas dependências. Não alterar contagens/certificados nem afirmar ausência em runtime.
