@@ -20046,6 +20046,52 @@
         }
       }
     },
+    "✅-alexs-mobs-continued/actions/leafcutter-ant-pupa.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato de fundação de colônia e armazenamento/liberação inicial; não ecologia geral da colônia.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/leafcutter-ant-pupa.md",
+          "reason": "alexsmobs:leafcutter_ant_pupa ItemLeafcutterPupa.useOn, AMItemRegistry @1744–1755, dois blocos LEAFCUTTER_ANTHILL e LEAFCUTTER_ANT_CHAMBER, entidade LEAFCUTTER_ANT, TileEntityLeafcutterAnthill e Ant; identidades/código acima."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/leafcutter-ant-pupa.md",
+          "reason": "useOn @0–258 exige tag em clickedPos e below, falha PASS. Servidor solicita setBlock flags11 em ambos; se tile anthill, cria min(3,config) entidades com setQueen(i==0), tryEnterHive(ant,false,100). tryEnterHive(EntityLeafcutterAnt,ZI)V f4811b46d5b26b6aa203f57e965582406825f6ebf8d85e302c9cc7c7adc3d2a9: somente ants.size<config, stopRiding/ejectPassengers, AMCompat.saveEntity(ant,tag) bool descartado; false pula todo ramo de folha/repopulação, adiciona Ant(tag,100,200,isQueen), evento/som se level não nulo, remove(DISCARDED). Não há spawn inicial de entidades vivas nem confirmação de alteração de bloco."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/leafcutter-ant-pupa.md",
+          "reason": "AMConfig.<clinit> @1040–1042 default leafcutterAntColonySize=10; CommonConfig.<init> @719–739 usa esse default, faixa 2..100000; config efetivo não inferido. n=min(3,config). Tag LEAFCUTTER_PUPA_USABLE_ON SHA249a3ee633a902bbcc5d32e92cc06a4368cb1a58974a34bcb3b073d4654a76a3 referencia #alexsmobs:am_spawns SHA a0bd0a970d6e71efed0b02c9969c08df7e0e25b527306979973a07c1df3ca1aa (base_stone_overworld, dirt, #c:sands, #c:gravels, terracotta, minecraft:mud; todos os demais são tags). tickAnts ffb1a2f79d89fc124d9d66f8f935397755a8f395f7a3ef42682bfa267211607e: ticksInHive>minOccupationTicks e !queen → tenta liberar; incremento depois do teste, primeira tentativa normal na 102ª chamada desde 100, remove entrada só se addAntToWorld retornar true. serverTick delega tickAnts (4836a1939727b46e7b823d45562575fc86200ea29ce7f634d34c6522987ebcf3)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/leafcutter-ant-pupa.md",
+          "reason": "Dois blocos, sem caster/owner de ants. addAntToWorld 60529b17bb3ea0dd5b55ea032032a60ec0f5465b2de047bfd40cee4630d5e1fe remove Passengers/Leash/UUID do tag, bloqueia saída se suporte acima não vazio exceto EMERGENCY, loadEntityAndExecute 707a631e5b2bbc3ca7b1ed4379ae862a3d42d999eb8b4837b9f6e8a55b1d82ae; loadEntityUnchecked 0d486ccd6d08caaeea6a5123281e6c216c0df8f068f7f5face49ecbf7e370d88 cria LEAFCUTTER_ANT e carrega NBT, loadEntity 66e80818b7132c23c7421b49bf61080ebb35d861843ccff0756f35ea5942bfb2 captura exceção com Optional.empty. Se ant, setLeaf(false), moveTo(hiveX+.5,hiveY+1,hiveZ+.5), queen countdown400; retorna addFreshEntity. Queen não liberada pelo tick normal, sem inferir condições de emergência."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/leafcutter-ant-pupa.md",
+          "reason": "Player presente e !creative shrink1 no ramo aceito de tags mesmo se tile ausente/falha de setBlock; sem mana, cooldown ou XP. SaveAdditional efac4bb61e0d91dc4e815fa0e59a3395597b416af4e021eee26d612cf9aac013 grava Ants e LeafFeedings, loadAdditional 063099a3b491370c8312581f9c9acd61d454b5ffb5f3058bfa20ad00799db8ec recompõe EntityData, Queen, TicksInHive, MinOccupationTicks; inicialização e release não são transação de mundo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/leafcutter-ant-pupa.md",
+          "reason": "Boundary uso de item e custo, limites/tags, lista de ants, NBT e retorno de spawn; não duplicar colônia, débito ou release. Não promover world safety de perk futura; NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/leafcutter-ant-pupa.md",
+          "reason": "CI 47979244081 SUCCESS no HEAD 593a909ac2d3853bf9cedc5625c3e9d227db4683, artifact 16133531857 ZIP SHA-256 4725cc2a8ff1b664a5361ad3144bda95793d19f8ff1dc98671cab60472c00817, interoperability-followup.json SHA-256 e7983acfb3a3b1c8049fc7ceae1e4bb2ce51a40b321dfe837e66d69cd97a4fb8; ambos recalculados. Publisher 2.1.13 SHA-256 eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8. Reproduzir docs/qa/alexsmobs_230_differential.py --interoperability-followup-output, grupos final_native_gaps, candidate_gameplay_followup, candidate_gameplay_roots, residual_contracts, registry_census e resources. Modlist #21 2.1.13 e #001 NeoForge 21.1.250 reconfirmadas em main do sibling; sem inspeção física atual."
+        }
+      }
+    },
     "✅-alexs-mobs-continued/actions/pocket-sand.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
@@ -20779,6 +20825,98 @@
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/sculk-boomer.md",
           "reason": "Publisher 2.1.13 e host exato; artifact 16021416851 (CI 47728885449 job 146333409508 SUCCESS) interoperability.json SHA 8c4eeee1d60314aed97ac3f0ac859f01198d2d05a0931281be78b41aeb58f06b ZIP c11aa32bca5f0add3086bd5af458f69310eb27b445bb22955ad4d23e42ebb9c0; residual artifact 16015359633 (CI 47713944491 SUCCESS) JSON d1f6f06918fcf5a62c5a347d3a286ffcf82d40a339d63d827a7938eacc61f2cd; follow-up artifact 16091644451 (CI 47890804971 SUCCESS) JSON dec63a77e3488cca41279513b4635f1dfcfb4043230438a13fe08e578bd6aab7. Reproduzir docs/qa/alexsmobs_230_differential.py --interoperability-followup-output; hashes recalculados. Não prova igualdade física atual do modpack, config efetiva ou QA."
+        }
+      }
+    },
+    "✅-alexs-mobs-continued/blocks/skunk-spray.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático do spray defensivo, depósito, garrafa e cloud; não homologa liquidação física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/skunk-spray.md",
+          "reason": "alexsmobs:skunk_spray e alexsmobs:stink_bottle (registros e ItemStinkBottle documentados acima); produtor EntitySkunk/SprayGoal."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/skunk-spray.md",
+          "reason": "registerGoals Code 16e4a2e60d5e2e863af449b9b9c2ece8b66644ee0d15bfefadfac556df1cd594: SprayGoal e PanicGoal anônimo prioridade1, AvoidEntityGoal anônimo prioridade3 LivingEntity, SKUNK_FEARS, distância10, velocidades1.3/1.1 e NO_CREATIVE_OR_SPECTATOR. EntitySkunk$1.tick 4340bd4a62c1a8979139680e9d74d0dff8324a7de7081756ed7c861aea6d74d0 soma10 a harassment; $2.tick 3ccfb000f3983f59b5fdecbc61467f6636b7208a731326bd3d90e5be0223798e copia posição toAvoid se não nulo e soma4. EntitySkunk.tick @144–255 servidor, harassedTime>200, cooldown=0, !baby → zera harassment, cooldown200+nextInt(200), sprayTime60+nextInt(60); valores positivos de harassment/cooldown decrementam no mesmo callback. SprayGoal.canUse exige sprayTime>0; stop zera actualSprayTime. Cloud ao terminar spray se efeitos ativos."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/skunk-spray.md",
+          "reason": "SprayGoal.tick e10790b4884f3a5f1813f45bb9723ad1e3cf1fa1bdea0293466d1d057d052a1c: yaw=atan2(skunkZ−targetZ,skunkX−targetX)*57.2957763671875−90 (corrige sinal histórico); nav para. sprayProgress>=5, evento48, actualSprayTime>10 e nextInt(2)==0: ray5, offsets pitch/yaw nextFloat*20−10, COLLIDER/NONE. Resultado não nulo, sem teste explícito Type.MISS; posição relativa à face e face oposta, se ar/replaceable e estado colocado SKUNK_SPRAY não nulo, pede setBlockAndUpdate. actualSprayTime++ só com progress>=5. Depósito AGE0..3, nextInt(8)==0 envelhece seis vizinhos e self, vizinhos sobreviventes agendados Mth.nextInt(50,100); outro ramo agenda self; AIR ao envelhecer AGE3."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/skunk-spray.md",
+          "reason": "SprayAt prioritário, senão lastHurtByMob, senão posição traseira. AABB de eye a eye+ray*(hitDistance/5)+(0,1.5,0), inflate1, LivingEntity exceto EntitySkunk; solicita CONFUSION300t e cópia de efeitos ativos, avanço ServerPlayer. Cloud traseira (0,.4000000059604645,−2.5) rotacionada, R=2.5, radiusOnUse−.25, wait20, duration300 (host default600/2), radiusPerTick float−2.5/300. Host tick após wait a cada5 ticks busca LivingEntity AABB, isAffectedByPotions e efeito aplicável, XZ²<=R², victims delay20, instantâneo fator .5 ou cópia normal; descarta em wait+duration=320 ou radius<.5. Sem owner explícito, nem garantia de efeito aceito."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/skunk-spray.md",
+          "reason": "Sem mana/item para spray natural. BlockSkunkSpray.useItemOn glass bottle e face existente: remove face ou AIR se última, entrega stink bottle via addItem/drop, shrink1 fora creative. ItemStinkBottle.place delega e se consumesAction pede devolução de glass bottle; stack max16. AGE/WATERLOGGED/face blockstates; loot normal vazio; sem save/read próprio de harassment/spray declarado."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/skunk-spray.md",
+          "reason": "Boundary AI, cooldown, ray/AABB/efeitos, estados de depósito e troca de garrafas; não duplicar cloud, efeitos ou alterações de mundo. NO_MUTATION, resultado host condicionado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/skunk-spray.md",
+          "reason": "CI 47973045177 SUCCESS em f855efaf5daa46dc718434d707e0dc36e65ebcbd; artifact 16128994328 ZIP SHA-256 db2c2e2e7c7aa8aa1c44e42e503477dfe525c5a0e095be374e4771cd62a1ed7e / interoperability-followup.json 05e84d3767c660ad809e7284fc25de4f91f83ce4561028a42e1ceb67f8538378; host 16129412078 ZIP 1f55714aa8a5e71ee453c99d8377b136ab0670d7d3a00c34a42e1d737b6609f7 / host-followup.json 3ea9889b02153465df1545d440f98e754274f0396ec31f050b624d211badbb1f. Hashes recalculados. Reprodução docs/qa/alexsmobs_230_differential.py --interoperability-followup-output / --host-followup-output no HEAD citado; publisher 2.1.13, host NeoForge 21.1.250; sem inspeção física atual."
+        }
+      }
+    },
+    "✅-alexs-mobs-continued/blocks/void-worm-beak.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático delimitado da armadilha, registry/ticker, targeting, parâmetros, custos e estado. Sem afirmar dispatch físico, mutação ou QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/void-worm-beak.md",
+          "reason": "AMBlockRegistry.<clinit> @166–177 registra alexsmobs:void_worm_beak, bootstrap #10→lambda$static$9; javap-semantic-seams.txt @7807–7812 confirma new BlockVoidWormBeak.<init>. AMTileEntityRegistry.<clinit> Code 19212617907b4ded52f8c99e6547d2acb45e2a20f92df9e9131be8a7d6c6d02e @46–56 registra void_worm_beak_te, bootstrap #8→lambda$static$2, supplier VOID_WORM_BEAK. newBlockEntity instancia TileEntityVoidWormBeak; construtor e getTicker usam exatamente esse supplier; bootstrap do ticker #0→commonTick→tick. Sem homologar binding físico do builder ou execução de callback."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/void-worm-beak.md",
+          "reason": "BlockVoidWormBeak construtor noCollission, FACING=NORTH, POWERED=false; placement usa clickedFace/hasNeighborSignal; neighborChanged e randomTick server-side chamam updateState, setBlock flags3 se sinal mudou e notifica abaixo. getTicker/commonTick delega tick."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/void-worm-beak.md",
+          "reason": "TileEntityVoidWormBeak.tick Code 4f0a62ae4e16bd64092b34bdf51da9381307441ee215bfaaee269a4e54d3106f, 142/142 instruções. Progress +1 até5 se ligado, −1 até0 se desligado; progress>=5, servidor, ticksExisted%5==0 solicita 5f generic a cada candidato, retorno ignorado. ticksExisted++ ao final de todo callback."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/void-worm-beak.md",
+          "reason": "LivingEntity em AABB centrada em float(x/y/z)+.5, meio lado .5, nenhuma orientação FACING nem filtro owner/aliado explícito. DamageSources.generic do alvo; não atribuir caster nem hit aceito."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/void-worm-beak.md",
+          "reason": "Receita shapeless 2 void_worm_mandible→beak (SHA 481b63a69af7b2f58be0e1d1222135149f4b164c1cc8069ad1213b448acaaac7), loot self e83dec6f62ba8cc96ed44399ca4f44dce17d83e0a2eae30fbe81c470ffe380ab. Sem custo por mordida, mana ou player cooldown; campos chompProgress/prevChompProgress/ticksExisted transitórios, sem save/load próprio declarado."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/void-worm-beak.md",
+          "reason": "Boundary observável POWERED, tick e pedido hurt; provider conserva autoridade, no mutation, não duplicar dano. Não homologar builder/dispatch físico, configuração efetiva nem efeito liquidado. Objeto independente de Void Worm Summoning."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/void-worm-beak.md",
+          "reason": "CI 47965172053 artifact 16124658983 ZIP 390694f6dc26ec72d6549fba5c66064cac8f74f87c55f197808a5a505f212d05 JSON 2d0b8112e972260e410324b4ff14d7efa9aaec7386c3edec3d6ed430820728c4; CI 47958176159 artifact 16122608189 ZIP 24816380e75dab51e3859ab8f9959170af95eddd25bde85cf00ca2f24bd31c42 JSON 58bb2313840424cf05f6dbe55acd652557460fbcf60f93e2cf9ad67cbe770cc8; CI 36949047824 artifact 11202548934 ZIP e134c3ba8552fad8c0f174cf2dcd23eb112294a46506bdd1f8bceec6c5e8d31d, javap-semantic-seams.txt d823c5f5820255f63afd81478f89a403b2016e7945a06de32d4d6ea868e18609, hashes.txt confirma publisher 2.1.13 SHA exato. ZIP/JSON/texto recalculados. Reproduzir collector --interoperability-followup-output nos HEADs de coleta e javap -p -c -s AMBlockRegistry; conferir métodos e offsets da ficha."
         }
       }
     },
@@ -21932,6 +22070,98 @@
         }
       }
     },
+    "✅-alexs-mobs-continued/entities/cosmaw.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato de resgate e transporte de dono; não toda IA genérica ou garantia de salvamento.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/cosmaw.md",
+          "reason": "alexsmobs:cosmaw, EntityCosmaw, registro @1273–1284, goal AIPickupOwner em registerGoals; classe e métodos identificados acima."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/cosmaw.md",
+          "reason": "AIPickupOwner.canUse e0b1a3a6c1ce00ac0eecbc7a22a9d362fb02bd9d46d5ad50cf9f3da783cacf61: tame, owner presente, !sitting, owner !passenger, !onGround, fallDistance>4. tick afb8fca3fd739806deda2978504b4a922137f3d79530693d225dfbc16debf752: owner presente e (!fallFlying ou Y<-30); d<3 ou Y<=-50 → fallDistance=0, owner.startRiding(cosmaw), bool ignorado; senão d>100 ou Y<=-20 → reposiciona Cosmaw em owner(x,y-1,z); senão navega speed=1+min(d*.30000001192092896,3). onBelowWorld()V vazio (149488d869cbef080602a371ab0d39d97af103fb726aaeb02ccd36c06f494e5d), não atribuir imunidade ao dono."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/cosmaw.md",
+          "reason": "getCosmawGround(BlockPos)BlockPos 87f313232a2890067c59e62ce2f652add6d36e208321bcf8c1b0513966ac8ea8 inicia em X/Z do argumento e int(selfY), sobe enquanto Y<256 e fluido não vazio, desce enquanto Y>1 e bloco vazio; não testa superfície sólida segura. tick 8f15c3d51cea9a2f93a0eb1a594e0aecdf8351f1f592c26b1d291274256e1344 @621–660 servidor a cada100t ou se lastSafeTpPosition nula, guarda resultado se Y>1. Se vehicle e posição guardada, d² ao centro; speed .8f ou 3f se Y<-40. Se verticalCollision e d²>14, stuckRot muda +90 graus (1/50), move para offsets X=-2*sin(pi+theta), Y+2, Z=-2*cos(theta), theta=stuckRot*.017453292f. Senão se safeY>selfY+2.299999952316284 sobe2, caso contrário mira safe(x,y+2,z). Se d²<7 e chão atual Y>1, ejectPassengers. Sem posição guardada, getDeltaMovement().add(0,.75,0) quando Y<0 ou .10000000149011612 quando 0<=Y<80, mas descarta Vec3 retornado, sem setDeltaMovement; não alegar impulso efetivo."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/cosmaw.md",
+          "reason": "Somente owner na seleção do goal, não todo jogador. positionRider 2f45239ba8d1a96414692c1b3c071c588135f25a7079218ba04d92a454d08bc6 exige hasPassenger; X/Z do veículo, Y=selfY−f+.30000001192092896−.75*bbHeight, f=float(sin(float(walkPosition*.7f))*walkSpeed*.0625*1.600000023841858−float(walkSpeed*.0625f*1.6f)). Liberação ejectPassengers afeta passageiros presentes, não exclusivamente dono. Sem promessa de landing seguro ou proteção final de HP."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/cosmaw.md",
+          "reason": "canTargetItem 0ada2c8d0e7daac63e9af9f2548f9092c50bb821b0b34504716259e6bea66ca6 usa COSMAW_FOODSTUFFS (tags breedables/tameables, ambos cosmic_cod). mobInteract @23–89 com alimento e mão do animal vazia: copia count1, shrink1 sem guarda creative própria, grava UUID do player se tameable. onGetItem equipa cópia count1 e salva UUID do lançador não tame; tick @386–603 mão não vazia, heldItemTime>30 e canTargetItem, heal4, se tameable/UUID presente/!tame, nextFloat()<.3f → setTame(true), command1, ownerUUID, avanço se ServerPlayer; evento7/6. Pedido de remainder se presente, shrink1. Comando owner adulto 0..2, senta no2. Sem recurso por resgate; save/read Command e CosmawSitting, não lastSafeTpPosition ou fishThrowerID nesses corpos."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/cosmaw.md",
+          "reason": "Pontos observáveis seleção de owner e queda, pedido de mount, retorno ao solo e ejectPassengers; não duplicar transporte nem deduzir sucesso. NO_MUTATION. Resgate não equivale à homologação de prevenção de dano."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/cosmaw.md",
+          "reason": "CI 47979244081 SUCCESS no HEAD 593a909ac2d3853bf9cedc5625c3e9d227db4683, artifact 16133531857 ZIP SHA-256 4725cc2a8ff1b664a5361ad3144bda95793d19f8ff1dc98671cab60472c00817, interoperability-followup.json SHA-256 e7983acfb3a3b1c8049fc7ceae1e4bb2ce51a40b321dfe837e66d69cd97a4fb8; ambos recalculados. Publisher 2.1.13 SHA-256 eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8. Reproduzir docs/qa/alexsmobs_230_differential.py --interoperability-followup-output, grupos final_native_gaps, candidate_gameplay_followup, candidate_gameplay_roots, residual_contracts, registry_census e resources. Modlist #21 2.1.13 e #001 NeoForge 21.1.250 reconfirmadas em main do sibling; sem inspeção física atual."
+        }
+      }
+    },
+    "✅-alexs-mobs-continued/entities/fly.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático da conversão Nether, não de toda IA da mosca ou do mosquito.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/fly.md",
+          "reason": "alexsmobs:fly AMEntityRegistry.<clinit> @117–128; saída alexsmobs:crimson_mosquito @202–213; EntityFly e EntityCrimsonMosquito, registro e casts concretos comprovados."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/fly.md",
+          "reason": "EntityFly.tick()V Code db2bb98dbfce169c0051771c62d8f30b2553a629c7bd8d76696e7b122dbef667 @46–168: isInNether, config, setNoDespawn(true), incrementa, se >300 cria mosquito, copyPosition, finalizeSpawn CONVERSION só !client, addFreshEntity retorno descartado, onSpawnFromFly e remove(DISCARDED). Nenhuma guarda de lado abrangendo todas as chamadas."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/fly.md",
+          "reason": "isInNether()Z Code 25e458070765e68c8e31b60d6e2b711a76ba8e7ca8381e54795b30a51cab1317 exige Level.NETHER por identidade e !isNoAi. conversionTime inicia 0 no construtor e dispara na 301ª chamada elegível, não precisa ser consecutiva (sem reset no ramo falso). CommonConfig flyTransformation default true @470–482; AMConfig.bake @3720–3735 copia BooleanValue; valor efetivo não inferido."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/fly.md",
+          "reason": "A própria EntityFly; posição copiada para entidade criada, não jogador/caster nem raio de busca. onSpawnFromFly()V Code 6a837ec0ab2d04a4acc5f7599404bdccdf7d2a31f853e831d295ec7df6183312 seta prevMosquitoScale=.2f, shrink=false, mosquitoScale=.2f, fromFly=true; quatro partículas, sem efeito de status ou dano explícito."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/fly.md",
+          "reason": "Sem mana, cooldown do player, item, XP ou charges; conversão substitui a entidade original mediante pedidos não transacionais de spawn/removal. NoFlyDespawn persistido em NBT; conversionTime não salvo nas rotinas adicionais e inicia 0 na construção."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/fly.md",
+          "reason": "Boundary dimensão/config, contador, solicitação de spawn, estado do mosquito e descarte; não inferir spawn aceito nem duplicar conversão. Comportamento subsequente do mosquito independente. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/fly.md",
+          "reason": "CI 47973045177 SUCCESS no HEAD f855efaf5daa46dc718434d707e0dc36e65ebcbd; artifact 16128994328 ZIP SHA-256 db2c2e2e7c7aa8aa1c44e42e503477dfe525c5a0e095be374e4771cd62a1ed7e / interoperability-followup.json 05e84d3767c660ad809e7284fc25de4f91f83ce4561028a42e1ceb67f8538378; host 16129412078 ZIP 1f55714aa8a5e71ee453c99d8377b136ab0670d7d3a00c34a42e1d737b6609f7 / host-followup.json 3ea9889b02153465df1545d440f98e754274f0396ec31f050b624d211badbb1f. Hashes recalculados. Reproduzir docs/qa/alexsmobs_230_differential.py --interoperability-followup-output / --host-followup-output no HEAD indicado. Modlist sibling main d22d60a2fde0d3535769e8797bf95d12edd1ff9f reconfirma #21 2.1.13 e #001 NeoForge 21.1.250. Sem nova inspeção física."
+        }
+      }
+    },
     "✅-alexs-mobs-continued/entities/guster.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
@@ -21975,6 +22205,52 @@
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/guster.md",
           "reason": "CI 47918608043 em 9983081318997e2204aa4949ca704208eb137bb5, jobs 146975207595/146975206938 SUCCESS; artifact 16103377590 ZIP bad9c659ac0093dc8bf0ca85b47e70400bb2af7f554fb30e5e444c9a06e44418, interoperability-followup.json SHA-256 89a86501f1e246c94eb11ca1bbfeae2f80e71aa09a1b52898d7e60890020f52b; host artifact 16104243280 ZIP 0c2ac50ccb03d7af4e7df628613c5b7b0c290ccf687284f3bd90451adf7c17ce, host-followup.json SHA-256 85379e98f3231c94b4e4fe21c4202e2c00b553cce2c694f1197880f655851394. Hashes conferidos; reproduzir auditor docs/qa/alexsmobs_230_differential.py --interoperability-followup-output / --host-followup-output; publisher 2.1.13, NeoForge 21.1.250. Evidências anteriores vinculadas na ficha permanecem aplicáveis. Sem QA física."
+        }
+      }
+    },
+    "✅-alexs-mobs-continued/entities/mantis-shrimp.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Native Mantis Shrimp scoped behavior; not strict magic; publisher identity only, not current installed binary.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/mantis-shrimp.md",
+          "reason": "Registry, publisher SHA-exato e classe individual na ficha."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/mantis-shrimp.md",
+          "reason": "Punch, AI de trabalho e conversão de arroz com os corpos do goal, comparador e consumidor host de knockback."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/mantis-shrimp.md",
+          "reason": "PUNCH_TICK 4/2, distância <2.8, pedido de knockback 1.7, fórmulas host/alvo e incremento vertical próprio; busca ±16; cooldown de busca 100..299, cozinha >200 ticks."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/mantis-shrimp.md",
+          "reason": "Alvo vivo e distância, condições AbstractFish/tame, sorteio de domesticação, bloco correspondente ao item, linha de visão, command3, forno/campfire e tags."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/mantis-shrimp.md",
+          "reason": "Uso de alimento, stack de trabalho e conversão, nenhum débito de mana; consumo de combustível não presumido."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/mantis-shrimp.md",
+          "reason": "Pontos nativos e fronteiras host documentados; NO_MUTATION, sem hook ou QA física."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/mantis-shrimp.md",
+          "reason": "CI [48070535757](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48070535757) SUCCESS no HEAD `a223f212b966b27e61783628215b529405a2568b`. Artifact 16172952872, ZIP SHA-256 `40a5be6ed4a4556ef3e8fd57e7ec654bdc5184519ae81454f60ce2b5cc7bdfda`, interoperability-followup.json SHA-256 `3429026ff96b8d3fb1395c23be7c184605ffadb75f1dc3762216b17ededa98d5`; host artifact 16173267999 ZIP SHA-256 `b49778ca0303bc73378ab2fac63878d343c7e3da6c7165b85db5de2fef80a7a8`, host-followup.json SHA-256 `f67ede3ebcf19d1627b93b9f1cd95054916cba47bcb5998927115fa5d27466ea`. Ambos ZIPs e JSON recalculados nesta sessão, ZIPs conferem com digest Actions. Publisher 2.1.13 SHA-256 `eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8`, host NeoForge 21.1.250. Reproduzir `docs/qa/alexsmobs_230_differential.py --interoperability-followup-output` e `--host-followup-output` no HEAD citado. NO_MUTATION, hook NOT_VERIFIED, QA NOT_TESTED."
         }
       }
     },
@@ -22024,6 +22300,98 @@
         }
       }
     },
+    "✅-alexs-mobs-continued/entities/mungus.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Native Mungus scoped behavior; not strict magic; publisher identity only, not current installed binary.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/mungus.md",
+          "reason": "Registry, publisher SHA-exato e classe individual na ficha."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/mungus.md",
+          "reason": "Transformação/reversão de bioma e blocos, beam de crescimento e suas condições, persistência e consumidor da mensagem."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/mungus.md",
+          "reason": "Config 0..2, count>=5, deathTime19, swell, raio float 9*.333+.5 e probabilidade por dist², 64 quart cells, beam>200 e cooldown -1200, 15 tentativas."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/mungus.md",
+          "reason": "Identidade mushroomState, ray COLLIDER/NONE, seleção por searchLength20, tags de bloco e condições de bioma/reversão."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/mungus.md",
+          "reason": "Alimentação e contagem de mushrooms, uma unidade de count ao liquidar beam, sem mana/XP; custos de futuras perks N/A."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/mungus.md",
+          "reason": "Pontos nativos e fronteiras host documentados; NO_MUTATION, sem hook ou QA física."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/mungus.md",
+          "reason": "CI [48070535757](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48070535757) SUCCESS no HEAD `a223f212b966b27e61783628215b529405a2568b`. Artifact 16172952872, ZIP SHA-256 `40a5be6ed4a4556ef3e8fd57e7ec654bdc5184519ae81454f60ce2b5cc7bdfda`, interoperability-followup.json SHA-256 `3429026ff96b8d3fb1395c23be7c184605ffadb75f1dc3762216b17ededa98d5`; host artifact 16173267999 ZIP SHA-256 `b49778ca0303bc73378ab2fac63878d343c7e3da6c7165b85db5de2fef80a7a8`, host-followup.json SHA-256 `f67ede3ebcf19d1627b93b9f1cd95054916cba47bcb5998927115fa5d27466ea`. Ambos ZIPs e JSON recalculados nesta sessão, ZIPs conferem com digest Actions. Publisher 2.1.13 SHA-256 `eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8`, host NeoForge 21.1.250. Reproduzir `docs/qa/alexsmobs_230_differential.py --interoperability-followup-output` e `--host-followup-output` no HEAD citado. NO_MUTATION, hook NOT_VERIFIED, QA NOT_TESTED."
+        }
+      }
+    },
+    "✅-alexs-mobs-continued/entities/rain-frog.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato de dança e alteração climática, não homologação de segurança do pacote nem IA genérica.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/rain-frog.md",
+          "reason": "alexsmobs:rain_frog, EntityRainFrog @1681–1692; IDancingMob, MessageStartDancing/Handler e AMCompat.Rule.WEATHER_CYCLE."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/rain-frog.md",
+          "reason": "setRecordPlayingNearby envia MessageStartDancing(id,flag,BlockPos) ao servidor. Handler.handle c60abde133a9e56a2acfa74242dbefcfac48b2f371d23c4e00df728012650c56 marca handled e enqueueWork. lambda$handle$0 2a6733fa6d80c22d36aadcba1f8ae0dec8e7b85a279bc46f1986173cf24a219e resolve sender ou player do proxy no cliente, se player e level presentes resolve entityID no level, exige IDancingMob, chama setDancing(flag) e setJukeboxPos(pos se true, null caso false); sem validação local de distância/autoria/jukebox no handler. Não homologar autorização C2S. setDancing true e cooldown==0 → 240+nextInt(200), senão 0."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/rain-frog.md",
+          "reason": "tick 1c24006eb2a10f25e302ae0389f3654560edb601ba78f6daeb4e635e72e4b277 @298–352 desenterra, decrementa danceTime, dispara changeWeather se restante==1, cooldown<=0 e gamerule. AMCompat$Rule.<clinit> 73887dc3bd84710afed50bac05a108b687adfdc67da3add597488fd11eb3fc7b ordinal WEATHER_CYCLE=5; AMCompat.gameRule 7e72dba01e3f3b93f348c43a7f393e479b7a4fba455ed48979e438977e530861 switch 0..5, caso 5 @119–129 RULE_WEATHER_CYCLE. changeWeather 6e676206cf99b985202e56831fa4f365d0e1db0876c59814334bcb33f33e56bf: t=24000+1200*nextInt(10), 24000..34800; chuva atual→modo0, sem chuva→nextInt(1)+1=1; modo2 inalcançável. ServerLevel.setWeatherParameters(t,0,false,false) se 0, (0,t,true,false) se 1. weatherCooldown=t+24000, decrementado no mesmo tick (47999..58799 após esse callback)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/rain-frog.md",
+          "reason": "Mundo/ServerLevel do sapo, sem raio de mudança de clima ou caster de dano. tick @369–428 depois da alteração potencial cancela jukeboxing, danceTime e pos quando pos nula, !closerToCenterThan(position,15) ou bloco não JUKEBOX; não verifica disco tocando nesse teste. Ordem importa: checagem posterior ao possível efeito. Não inferir bloqueio de pacote inválido pelo teste posterior."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/rain-frog.md",
+          "reason": "Sem item consumido, mana, HP ou XP pelo produtor/alteração climática; requisito de jukebox e cooldown; música é gatilho, não débito de disco. Save/read 469f8a4ab8ffd81fff672e5e3f8ed4cf33b8e5088bde99eeccb784753407ef32 / dfd84f4e844ee50666ab62baef432c083584258fab797f881fe63c206e08675d persistem Disturbed, Variant e WeatherCooldown, não danceTime nem posição da jukebox. Interação de pá é ramo distinto, não custo climático."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/rain-frog.md",
+          "reason": "Boundary handler→IDancingMob→danceTime→gamerule→ServerLevel.setWeatherParameters; risco de mensagem sem checagem local de autorização; não reproduzir pacote nem mutar clima. NO_MUTATION, QA NOT_TESTED; contrato estático não equivale a aprovação de rede."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/rain-frog.md",
+          "reason": "CI 47979244081 SUCCESS no HEAD 593a909ac2d3853bf9cedc5625c3e9d227db4683, artifact 16133531857 ZIP SHA-256 4725cc2a8ff1b664a5361ad3144bda95793d19f8ff1dc98671cab60472c00817, interoperability-followup.json SHA-256 e7983acfb3a3b1c8049fc7ceae1e4bb2ce51a40b321dfe837e66d69cd97a4fb8; ambos recalculados. Publisher 2.1.13 SHA-256 eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8. Reproduzir docs/qa/alexsmobs_230_differential.py --interoperability-followup-output, grupos final_native_gaps, candidate_gameplay_followup, candidate_gameplay_roots, residual_contracts, registry_census e resources. Modlist #21 2.1.13 e #001 NeoForge 21.1.250 reconfirmadas em main do sibling; sem inspeção física atual."
+        }
+      }
+    },
     "✅-alexs-mobs-continued/entities/rocky-roller.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
@@ -22067,6 +22435,52 @@
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/rocky-roller.md",
           "reason": "CI 47954261456 SUCCESS, artifacts 16119989835/16121505312 SHA-256 conferidos; evidência precedente vinculada na ficha."
+        }
+      }
+    },
+    "✅-alexs-mobs-continued/entities/sea-bear.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Sea Bear conditional native behavior, not strict magic; publisher identity only, not current installed binary",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/sea-bear.md",
+          "reason": "Registry alexsmobs:sea_bear, publisher SHA exact, factory and entity class in ficha."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/sea-bear.md",
+          "reason": "ServerEvents.onLivingUpdate, calendar/config gate, attack and avoidance AI, position/spawn flow and lifetime in ficha."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/sea-bear.md",
+          "reason": "1/245 callback, AABB32, 15 offsets, HP200, attack requested6, animation17/25, point cooldown100..199, distances6/3.5."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/sea-bear.md",
+          "reason": "Sombrero wearer, water/side, protected creative or circle, setTarget and LOS conditions."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/sea-bear.md",
+          "reason": "No item debit, durability, mana or XP in activation path; stock sombrero loot and circle boundary documented."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/sea-bear.md",
+          "reason": "Native entry, target setter and attack request are observation candidates only; no hook/runtime or physical QA certification."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/sea-bear.md",
+          "reason": "CI 47979244081 SUCCESS, HEAD 593a909ac2d3853bf9cedc5625c3e9d227db4683, artifact 16133531857; ZIP SHA-256 4725cc2a8ff1b664a5361ad3144bda95793d19f8ff1dc98671cab60472c00817; interoperability-followup.json SHA-256 e7983acfb3a3b1c8049fc7ceae1e4bb2ce51a40b321dfe837e66d69cd97a4fb8, recalculados; docs/qa/alexsmobs_230_differential.py --interoperability-followup-output. Reutiliza old-consumers e followups SHA-exatos citados na ficha."
         }
       }
     },
@@ -22116,6 +22530,98 @@
         }
       }
     },
+    "✅-alexs-mobs-continued/entities/sugar-glider.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático da montagem de cabeça e renovação/remoção de Slow Falling, não IA inteira.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/sugar-glider.md",
+          "reason": "alexsmobs:sugar_glider, AMEntityRegistry.<clinit> @1766–1777; EntitySugarGlider class e3adefdeca1b4afb08b7aec7f300cb0b2301e978bf29fa48c5fc5fe864990a4c. Efeito vanilla SLOW_FALLING, fonte renovadora própria."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/sugar-glider.md",
+          "reason": "mobInteract Code 847188cb19c05222302a81cddaa8b44763beceb490dde78780c7ea6d1a82c0f3 @20–110 não tame e tag SUGAR_GLIDER_TAMEABLES → usePlayerItem, EAT/som, nextInt(2)==0 tame(player) e evento7, senão evento6, SUCCESS. @183–265 interação de item e super não SUCCESS, tame, owner, !isFood, shift e passageiros do player vazios → startRiding(player), retorno ignorado, rideCooldown=20, SUCCESS. Fora deste ramo, comando 0..2 e sentado no 2."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/sugar-glider.md",
+          "reason": "rideTick Code 8ad024c4ff3d968e0960ed2dbae4fd71d9db6b62a6fadf46213ca71e76d750b2: tame + veículo LivingEntity owner, zero delta próprio e tick; ainda passageiro e veículo Player → solicita Slow Falling 100t, amp0, ambient=true, visible=false, retorno descartado; posicionamento cabeça. tick Code 6c7e6da52042ac44e90b546d799f7f08e097059a5c61f9e551f1da85f82bf9a4 @1158–1175 decrementa rideCooldown positivo. Desmonta em morte ou shift quando cooldown==0."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/sugar-glider.md",
+          "reason": "Somente Player veículo/dono recebe pedido de efeito. clearGrantedSlowFalling(Entity)V Code fdd3c979d9a4027b8f8dc52fb9dad038b687ad650d1b62bc22208507af59c368: qualquer LivingEntity passada com Slow Falling ambient=true, visible=false, amp0 → removeEffect, sem verificar autoria, duração ou origem. stopRiding()V Code 7870061c8ca9ea53962458f14631ac46ccbad9aea9cedd4e619220d238e4839c chama limpeza do veículo antes de super."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/sugar-glider.md",
+          "reason": "Tame via usePlayerItem de sweet_berries, 50% por tentativa elegível; cura tame com INSECT_ITEMS e HP<max, usePlayerItem e heal(5), HP cheio PASS. Tag stock verificada por hash, não valor efetivo datapack. Sem item por montagem ou renovação; sem mana. Save/read adicional de AttachFace, SugarGliderCommand, SugarGliderSitting, não rideCooldown."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/sugar-glider.md",
+          "reason": "Boundary de aplicação/remoção de efeito e montagem, risco de remover Slow Falling de outro provider com mesma tríade de flags; não presumir ownership de instância. Sem side guard próprio nos corpos relevantes, sem efeito aceito garantido, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/sugar-glider.md",
+          "reason": "CI 47973045177 SUCCESS no HEAD f855efaf5daa46dc718434d707e0dc36e65ebcbd; artifact 16128994328 ZIP SHA-256 db2c2e2e7c7aa8aa1c44e42e503477dfe525c5a0e095be374e4771cd62a1ed7e / interoperability-followup.json 05e84d3767c660ad809e7284fc25de4f91f83ce4561028a42e1ceb67f8538378; host 16129412078 ZIP 1f55714aa8a5e71ee453c99d8377b136ab0670d7d3a00c34a42e1d737b6609f7 / host-followup.json 3ea9889b02153465df1545d440f98e754274f0396ec31f050b624d211badbb1f. Hashes recalculados. Reproduzir docs/qa/alexsmobs_230_differential.py --interoperability-followup-output / --host-followup-output no HEAD indicado. Modlist sibling main d22d60a2fde0d3535769e8797bf95d12edd1ff9f reconfirma #21 2.1.13 e #001 NeoForge 21.1.250. Sem nova inspeção física."
+        }
+      }
+    },
+    "✅-alexs-mobs-continued/entities/terrapin.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático do casco, lançamento por jogador, movimento, colisão e dano de rolagem.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/terrapin.md",
+          "reason": "alexsmobs:terrapin AMEntityRegistry.<clinit> @1477–1488, EntityTerrapin SHA-256 5c1989445b82b4b98fb304533decf9a18e8609ffde08485c294f5f843664fa13."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/terrapin.md",
+          "reason": "tick 7ceb67b8f2b9c1513b5df1b84772c1183ff1d8f90fec45c9cd6bde35237a2a2d @457–712 servidor !isInWater, consulta Player AABB própria inflate(0,.15000000596046448,0), jumping ou !onGround e playerY>eyeY do Terrapin. Se !retreated soma40+nextInt(40) a hideInShellTimer; se retreated e !spinning grava lastLauncher=player, n=100+nextInt(100), hideInShellTimer=n, yaw=playerYHeadRot, spinFor(n). @736–776 decrementa timer positivo e seta retreated se timer>0 e !spinning."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/terrapin.md",
+          "reason": "spinFor(I)V 1cda2639d88e0fd477a143d730696d41766043c1e1a3041d362879dfc7e2a563 grava maxRollTime e spinning=true. handleSpin ae4448e1485a408eb4de3238fe5723cdf0513293db8079c9c6554f3f035e861c seta retreated, counter++; servidor se counter>maxRollTime desliga, hide=10+nextInt(30), counter=0; counter==1 copySpinDelta(yaw,delta), demais X/Z spinDelta e Y corrente. copySpinDelta eb4c25e2ddeb248b3266980ab15a9437d2607935b38581c5fab2b9b06b8c20d6: θ=yaw*.017453292f, speed=.3f baby ou .5f adulto, spinDelta=(vx−sinθ*speed,0,vz+cosθ*speed). Em horizontalCollision/cooldown0: cooldown10, eixo X→yaw−180, senão180−yaw, soma nextInt(40)−20; copySpinDelta(yaw,ZERO), caso cooldown!=0 maxRollTime−=30. Cooldown decrementado no mesmo callback."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/terrapin.md",
+          "reason": "tick @181–325 após handleSpin, vivo, counter>5, !baby, LivingEntity AABB.inflate(.30000001192092896), exclui isAlliedTo e EntityTerrapin; pede hurt(mobAttack(lastLauncher!=null?lastLauncher:this),4f+nextFloat()*4f), ignora booleano. Sem exclusão explícita do lançador, aliado é da tartaruga; sem dedup local ou side guard desse trecho. collideDirectionAndSound b79a04c2600a329cb98108865bd51f624ed024488893be1d1dd8d2c31cf2df96 usa ProjectileUtil.getHitResultOnMoveVector, BlockHitResult→direction, senão DOWN."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/terrapin.md",
+          "reason": "Sem item/mana por lançamento. Construtor ae51db47342f9e89f21633460908f55ea934882dfb3d89c35b44902e508ce3a8 inicializa spinCounter0, maxRollTime50, hideInShellTimer0, changeSpinAngleCooldown0, lastLauncher=null. NBT adicional não salva esses campos; bucket TerrapinData via saveAdditionalTo/readAdditionalFrom. Não presumir persistência de rolagem/lançador. mobInteract TERRAPIN_BREEDABLES→setPersistenceRequired, bucketMobPickup e super, não gatilho direto."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/terrapin.md",
+          "reason": "Boundary tick de lançamento, duração/direção de giro, atribuição do DamageSource e pedido hurt. Não duplicar hits nem afirmar HP aceito; NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/terrapin.md",
+          "reason": "CI 47973045177 SUCCESS em f855efaf5daa46dc718434d707e0dc36e65ebcbd; artifact 16128994328 ZIP SHA-256 db2c2e2e7c7aa8aa1c44e42e503477dfe525c5a0e095be374e4771cd62a1ed7e / interoperability-followup.json 05e84d3767c660ad809e7284fc25de4f91f83ce4561028a42e1ceb67f8538378; host 16129412078 ZIP 1f55714aa8a5e71ee453c99d8377b136ab0670d7d3a00c34a42e1d737b6609f7 / host-followup.json 3ea9889b02153465df1545d440f98e754274f0396ec31f050b624d211badbb1f. Hashes recalculados. Reprodução docs/qa/alexsmobs_230_differential.py --interoperability-followup-output / --host-followup-output no HEAD citado; publisher 2.1.13, host NeoForge 21.1.250; sem inspeção física atual."
+        }
+      }
+    },
     "✅-alexs-mobs-continued/equipment/antler-headdress.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
@@ -22159,6 +22665,52 @@
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/antler-headdress.md",
           "reason": "CI 47890804971/jobs 146880210628 (native) e 146880211227 (host), SUCCESS em a99c547f5705900ff2a629f631192102b716fd6b; artifact 16091644451, ZIP SHA-256 3e703a8869c8a81406c9aa807a9afb56322452810ee3339a4a33a77d02df0a26, interoperability-followup.json SHA-256 dec63a77e3488cca41279513b4635f1dfcfb4043230438a13fe08e578bd6aab7; host 16090294334 ZIP SHA-256 b5eeda1f8b13fdf595a13743af986b60199a25918e337033a1a08f15f50d5745, host-followup.json SHA-256 5acbedddb529a15a5edee21330509b1db1baa7f9817bba4e5c9966437ecc06b0, NeoForge 21.1.250. Hashes recalculados. Reutiliza registro e consumidores dos artifacts 16015359633,16003330039,16021416851 já vinculados na ficha. Reprodução: workflow alexsmobs-230-differential e coletor --old-consumer-output / --interoperability-followup-output."
+        }
+      }
+    },
+    "✅-alexs-mobs-continued/equipment/bison-fur-boots.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato estático da receita de upgrade e resposta à powder snow. Liquidação genérica de crafting e despacho físico não homologados.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/bison-fur-boots.md",
+          "reason": "Não há item ID próprio: recipe alexsmobs:bison_upgrade; AMRecipeRegistry.<clinit> Code 636e03deed87059953757bdc6f91cdd926593cf610c7ff970a714d282df95e05 @27–40 registro com bootstrap #3, supplier BISON_UPGRADE; RecipeBisonUpgrade.getSerializer devolve o mesmo supplier; bloco alexsmobs:bison_fur_block @222 do AMBlockRegistry."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/bison-fur-boots.md",
+          "reason": "ServerEvents.onLivingUpdate(LivingEntity)V Code 293b65fb2b1451ce836cfc32df767e70570585669da95b6659f52efa36536207 @345–390 verifica FEET, stack não vazia, hasTag, contains BisonFur e getBoolean true. @393–505 aplica duas ramificações independentes."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/bison-fur-boots.md",
+          "reason": "BlockPos=(int)x,(int)(AABB.minY−0.10000000149011612),(int)z, truncamento JVM; se bloco POWDER_SNOW: onGround=true, ticksFrozen=0, setPos(x,max(y,(double)((float)blockY+1f)),z). Se isInPowderSnow, onGround=true e soma 0.10000000149011612 ao deltaY, inclusive após ramo anterior. Sem proteção universal contra freezing."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/bison-fur-boots.md",
+          "reason": "LivingEntity com stack FEET BisonFur=true, não depende de Player. AMCompat.equipmentSlotFor usa Equipable.get(stack) e getEquipmentSlot, fallback MAINHAND; hasTag exige CUSTOM_DATA não nulo e não vazio; getTag devolve cópia ou null. Nenhum alvo secundário."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/bison-fur-boots.md",
+          "reason": "RecipeBisonUpgrade.createBoots(CraftingInput)ItemStack Code 716de724038a54c4f6222d2a8e8525802e38a266251a93367cdeb271a6905826: exatamente um slot BISON_FUR_BLOCK, último stack não vazio FEET sem tag ou com BisonFur=false; copia stack e count, grava boolean em CUSTOM_DATA via setTag. Outros slots não rejeitados por esse método. matches usa resultado não vazio; assemble delega; área de crafting>=2. Sem custo por tick. Não confundir quantidade do slot com débito efetivo host."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/bison-fur-boots.md",
+          "reason": "Boundary observável recipe/result, CUSTOM_DATA e consumidor onLivingUpdate; persistência por componente de stack, sem contador adicional. Não reproduzir upgrade, dano ou movimento. Side dispatch/resultado físico de crafting não homologados. NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/bison-fur-boots.md",
+          "reason": "CI 47973045177 SUCCESS no HEAD f855efaf5daa46dc718434d707e0dc36e65ebcbd; artifact 16128994328 ZIP SHA-256 db2c2e2e7c7aa8aa1c44e42e503477dfe525c5a0e095be374e4771cd62a1ed7e / interoperability-followup.json 05e84d3767c660ad809e7284fc25de4f91f83ce4561028a42e1ceb67f8538378; host 16129412078 ZIP 1f55714aa8a5e71ee453c99d8377b136ab0670d7d3a00c34a42e1d737b6609f7 / host-followup.json 3ea9889b02153465df1545d440f98e754274f0396ec31f050b624d211badbb1f. Hashes recalculados. Reproduzir docs/qa/alexsmobs_230_differential.py --interoperability-followup-output / --host-followup-output no HEAD indicado. Modlist sibling main d22d60a2fde0d3535769e8797bf95d12edd1ff9f reconfirma #21 2.1.13 e #001 NeoForge 21.1.250. Sem nova inspeção física."
         }
       }
     },
@@ -53292,466 +53844,6 @@
         "validation": {
           "path": "wiki/modpack-catalog/providers/✅-dreamless-spells/EXACT-1.1.9-BYTECODE-SPELL-CONTRACTS.md",
           "reason": "Segunda leitura propria com javap -p -c -s, javap -p -v e leitura direta de dreamless.mixins.json/neoforge.mods.toml no artefato SHA-exato confirmou alvo, override, required e divergencia de registro."
-        }
-      }
-    },
-    "✅-alexs-mobs-continued/blocks/void-worm-beak.md": {
-      "status": "COMPLETE_PERK_READY",
-      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
-      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "2.1.13",
-      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
-      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
-      "artifact_size_bytes": 27452738,
-      "mutating_hook": "NOT_VERIFIED",
-      "physical_qa": "NOT_TESTED",
-      "perk_certification": "NOT_CERTIFIED",
-      "runtime_dispatch": "NOT_VERIFIED",
-      "mutation": "NO_MUTATION",
-      "provider_universe_closed": false,
-      "scope_note": "Contrato estático delimitado da armadilha, registry/ticker, targeting, parâmetros, custos e estado. Sem afirmar dispatch físico, mutação ou QA.",
-      "evidence": {
-        "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/void-worm-beak.md",
-          "reason": "AMBlockRegistry.<clinit> @166–177 registra alexsmobs:void_worm_beak, bootstrap #10→lambda$static$9; javap-semantic-seams.txt @7807–7812 confirma new BlockVoidWormBeak.<init>. AMTileEntityRegistry.<clinit> Code 19212617907b4ded52f8c99e6547d2acb45e2a20f92df9e9131be8a7d6c6d02e @46–56 registra void_worm_beak_te, bootstrap #8→lambda$static$2, supplier VOID_WORM_BEAK. newBlockEntity instancia TileEntityVoidWormBeak; construtor e getTicker usam exatamente esse supplier; bootstrap do ticker #0→commonTick→tick. Sem homologar binding físico do builder ou execução de callback."
-        },
-        "behavior": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/void-worm-beak.md",
-          "reason": "BlockVoidWormBeak construtor noCollission, FACING=NORTH, POWERED=false; placement usa clickedFace/hasNeighborSignal; neighborChanged e randomTick server-side chamam updateState, setBlock flags3 se sinal mudou e notifica abaixo. getTicker/commonTick delega tick."
-        },
-        "parameters": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/void-worm-beak.md",
-          "reason": "TileEntityVoidWormBeak.tick Code 4f0a62ae4e16bd64092b34bdf51da9381307441ee215bfaaee269a4e54d3106f, 142/142 instruções. Progress +1 até5 se ligado, −1 até0 se desligado; progress>=5, servidor, ticksExisted%5==0 solicita 5f generic a cada candidato, retorno ignorado. ticksExisted++ ao final de todo callback."
-        },
-        "targeting": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/void-worm-beak.md",
-          "reason": "LivingEntity em AABB centrada em float(x/y/z)+.5, meio lado .5, nenhuma orientação FACING nem filtro owner/aliado explícito. DamageSources.generic do alvo; não atribuir caster nem hit aceito."
-        },
-        "costs": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/void-worm-beak.md",
-          "reason": "Receita shapeless 2 void_worm_mandible→beak (SHA 481b63a69af7b2f58be0e1d1222135149f4b164c1cc8069ad1213b448acaaac7), loot self e83dec6f62ba8cc96ed44399ca4f44dce17d83e0a2eae30fbe81c470ffe380ab. Sem custo por mordida, mana ou player cooldown; campos chompProgress/prevChompProgress/ticksExisted transitórios, sem save/load próprio declarado."
-        },
-        "integration": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/void-worm-beak.md",
-          "reason": "Boundary observável POWERED, tick e pedido hurt; provider conserva autoridade, no mutation, não duplicar dano. Não homologar builder/dispatch físico, configuração efetiva nem efeito liquidado. Objeto independente de Void Worm Summoning."
-        },
-        "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/void-worm-beak.md",
-          "reason": "CI 47965172053 artifact 16124658983 ZIP 390694f6dc26ec72d6549fba5c66064cac8f74f87c55f197808a5a505f212d05 JSON 2d0b8112e972260e410324b4ff14d7efa9aaec7386c3edec3d6ed430820728c4; CI 47958176159 artifact 16122608189 ZIP 24816380e75dab51e3859ab8f9959170af95eddd25bde85cf00ca2f24bd31c42 JSON 58bb2313840424cf05f6dbe55acd652557460fbcf60f93e2cf9ad67cbe770cc8; CI 36949047824 artifact 11202548934 ZIP e134c3ba8552fad8c0f174cf2dcd23eb112294a46506bdd1f8bceec6c5e8d31d, javap-semantic-seams.txt d823c5f5820255f63afd81478f89a403b2016e7945a06de32d4d6ea868e18609, hashes.txt confirma publisher 2.1.13 SHA exato. ZIP/JSON/texto recalculados. Reproduzir collector --interoperability-followup-output nos HEADs de coleta e javap -p -c -s AMBlockRegistry; conferir métodos e offsets da ficha."
-        }
-      }
-    },
-    "✅-alexs-mobs-continued/equipment/bison-fur-boots.md": {
-      "status": "COMPLETE_PERK_READY",
-      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
-      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "2.1.13",
-      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
-      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
-      "artifact_size_bytes": 27452738,
-      "mutating_hook": "NOT_VERIFIED",
-      "physical_qa": "NOT_TESTED",
-      "perk_certification": "NOT_CERTIFIED",
-      "runtime_dispatch": "NOT_VERIFIED",
-      "mutation": "NO_MUTATION",
-      "provider_universe_closed": false,
-      "scope_note": "Contrato estático da receita de upgrade e resposta à powder snow. Liquidação genérica de crafting e despacho físico não homologados.",
-      "evidence": {
-        "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/bison-fur-boots.md",
-          "reason": "Não há item ID próprio: recipe alexsmobs:bison_upgrade; AMRecipeRegistry.<clinit> Code 636e03deed87059953757bdc6f91cdd926593cf610c7ff970a714d282df95e05 @27–40 registro com bootstrap #3, supplier BISON_UPGRADE; RecipeBisonUpgrade.getSerializer devolve o mesmo supplier; bloco alexsmobs:bison_fur_block @222 do AMBlockRegistry."
-        },
-        "behavior": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/bison-fur-boots.md",
-          "reason": "ServerEvents.onLivingUpdate(LivingEntity)V Code 293b65fb2b1451ce836cfc32df767e70570585669da95b6659f52efa36536207 @345–390 verifica FEET, stack não vazia, hasTag, contains BisonFur e getBoolean true. @393–505 aplica duas ramificações independentes."
-        },
-        "parameters": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/bison-fur-boots.md",
-          "reason": "BlockPos=(int)x,(int)(AABB.minY−0.10000000149011612),(int)z, truncamento JVM; se bloco POWDER_SNOW: onGround=true, ticksFrozen=0, setPos(x,max(y,(double)((float)blockY+1f)),z). Se isInPowderSnow, onGround=true e soma 0.10000000149011612 ao deltaY, inclusive após ramo anterior. Sem proteção universal contra freezing."
-        },
-        "targeting": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/bison-fur-boots.md",
-          "reason": "LivingEntity com stack FEET BisonFur=true, não depende de Player. AMCompat.equipmentSlotFor usa Equipable.get(stack) e getEquipmentSlot, fallback MAINHAND; hasTag exige CUSTOM_DATA não nulo e não vazio; getTag devolve cópia ou null. Nenhum alvo secundário."
-        },
-        "costs": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/bison-fur-boots.md",
-          "reason": "RecipeBisonUpgrade.createBoots(CraftingInput)ItemStack Code 716de724038a54c4f6222d2a8e8525802e38a266251a93367cdeb271a6905826: exatamente um slot BISON_FUR_BLOCK, último stack não vazio FEET sem tag ou com BisonFur=false; copia stack e count, grava boolean em CUSTOM_DATA via setTag. Outros slots não rejeitados por esse método. matches usa resultado não vazio; assemble delega; área de crafting>=2. Sem custo por tick. Não confundir quantidade do slot com débito efetivo host."
-        },
-        "integration": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/bison-fur-boots.md",
-          "reason": "Boundary observável recipe/result, CUSTOM_DATA e consumidor onLivingUpdate; persistência por componente de stack, sem contador adicional. Não reproduzir upgrade, dano ou movimento. Side dispatch/resultado físico de crafting não homologados. NO_MUTATION."
-        },
-        "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/bison-fur-boots.md",
-          "reason": "CI 47973045177 SUCCESS no HEAD f855efaf5daa46dc718434d707e0dc36e65ebcbd; artifact 16128994328 ZIP SHA-256 db2c2e2e7c7aa8aa1c44e42e503477dfe525c5a0e095be374e4771cd62a1ed7e / interoperability-followup.json 05e84d3767c660ad809e7284fc25de4f91f83ce4561028a42e1ceb67f8538378; host 16129412078 ZIP 1f55714aa8a5e71ee453c99d8377b136ab0670d7d3a00c34a42e1d737b6609f7 / host-followup.json 3ea9889b02153465df1545d440f98e754274f0396ec31f050b624d211badbb1f. Hashes recalculados. Reproduzir docs/qa/alexsmobs_230_differential.py --interoperability-followup-output / --host-followup-output no HEAD indicado. Modlist sibling main d22d60a2fde0d3535769e8797bf95d12edd1ff9f reconfirma #21 2.1.13 e #001 NeoForge 21.1.250. Sem nova inspeção física."
-        }
-      }
-    },
-    "✅-alexs-mobs-continued/entities/fly.md": {
-      "status": "COMPLETE_PERK_READY",
-      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
-      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "2.1.13",
-      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
-      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
-      "artifact_size_bytes": 27452738,
-      "mutating_hook": "NOT_VERIFIED",
-      "physical_qa": "NOT_TESTED",
-      "perk_certification": "NOT_CERTIFIED",
-      "runtime_dispatch": "NOT_VERIFIED",
-      "mutation": "NO_MUTATION",
-      "provider_universe_closed": false,
-      "scope_note": "Contrato estático da conversão Nether, não de toda IA da mosca ou do mosquito.",
-      "evidence": {
-        "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/fly.md",
-          "reason": "alexsmobs:fly AMEntityRegistry.<clinit> @117–128; saída alexsmobs:crimson_mosquito @202–213; EntityFly e EntityCrimsonMosquito, registro e casts concretos comprovados."
-        },
-        "behavior": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/fly.md",
-          "reason": "EntityFly.tick()V Code db2bb98dbfce169c0051771c62d8f30b2553a629c7bd8d76696e7b122dbef667 @46–168: isInNether, config, setNoDespawn(true), incrementa, se >300 cria mosquito, copyPosition, finalizeSpawn CONVERSION só !client, addFreshEntity retorno descartado, onSpawnFromFly e remove(DISCARDED). Nenhuma guarda de lado abrangendo todas as chamadas."
-        },
-        "parameters": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/fly.md",
-          "reason": "isInNether()Z Code 25e458070765e68c8e31b60d6e2b711a76ba8e7ca8381e54795b30a51cab1317 exige Level.NETHER por identidade e !isNoAi. conversionTime inicia 0 no construtor e dispara na 301ª chamada elegível, não precisa ser consecutiva (sem reset no ramo falso). CommonConfig flyTransformation default true @470–482; AMConfig.bake @3720–3735 copia BooleanValue; valor efetivo não inferido."
-        },
-        "targeting": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/fly.md",
-          "reason": "A própria EntityFly; posição copiada para entidade criada, não jogador/caster nem raio de busca. onSpawnFromFly()V Code 6a837ec0ab2d04a4acc5f7599404bdccdf7d2a31f853e831d295ec7df6183312 seta prevMosquitoScale=.2f, shrink=false, mosquitoScale=.2f, fromFly=true; quatro partículas, sem efeito de status ou dano explícito."
-        },
-        "costs": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/fly.md",
-          "reason": "Sem mana, cooldown do player, item, XP ou charges; conversão substitui a entidade original mediante pedidos não transacionais de spawn/removal. NoFlyDespawn persistido em NBT; conversionTime não salvo nas rotinas adicionais e inicia 0 na construção."
-        },
-        "integration": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/fly.md",
-          "reason": "Boundary dimensão/config, contador, solicitação de spawn, estado do mosquito e descarte; não inferir spawn aceito nem duplicar conversão. Comportamento subsequente do mosquito independente. NO_MUTATION."
-        },
-        "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/fly.md",
-          "reason": "CI 47973045177 SUCCESS no HEAD f855efaf5daa46dc718434d707e0dc36e65ebcbd; artifact 16128994328 ZIP SHA-256 db2c2e2e7c7aa8aa1c44e42e503477dfe525c5a0e095be374e4771cd62a1ed7e / interoperability-followup.json 05e84d3767c660ad809e7284fc25de4f91f83ce4561028a42e1ceb67f8538378; host 16129412078 ZIP 1f55714aa8a5e71ee453c99d8377b136ab0670d7d3a00c34a42e1d737b6609f7 / host-followup.json 3ea9889b02153465df1545d440f98e754274f0396ec31f050b624d211badbb1f. Hashes recalculados. Reproduzir docs/qa/alexsmobs_230_differential.py --interoperability-followup-output / --host-followup-output no HEAD indicado. Modlist sibling main d22d60a2fde0d3535769e8797bf95d12edd1ff9f reconfirma #21 2.1.13 e #001 NeoForge 21.1.250. Sem nova inspeção física."
-        }
-      }
-    },
-    "✅-alexs-mobs-continued/entities/sugar-glider.md": {
-      "status": "COMPLETE_PERK_READY",
-      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
-      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "2.1.13",
-      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
-      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
-      "artifact_size_bytes": 27452738,
-      "mutating_hook": "NOT_VERIFIED",
-      "physical_qa": "NOT_TESTED",
-      "perk_certification": "NOT_CERTIFIED",
-      "runtime_dispatch": "NOT_VERIFIED",
-      "mutation": "NO_MUTATION",
-      "provider_universe_closed": false,
-      "scope_note": "Contrato estático da montagem de cabeça e renovação/remoção de Slow Falling, não IA inteira.",
-      "evidence": {
-        "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/sugar-glider.md",
-          "reason": "alexsmobs:sugar_glider, AMEntityRegistry.<clinit> @1766–1777; EntitySugarGlider class e3adefdeca1b4afb08b7aec7f300cb0b2301e978bf29fa48c5fc5fe864990a4c. Efeito vanilla SLOW_FALLING, fonte renovadora própria."
-        },
-        "behavior": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/sugar-glider.md",
-          "reason": "mobInteract Code 847188cb19c05222302a81cddaa8b44763beceb490dde78780c7ea6d1a82c0f3 @20–110 não tame e tag SUGAR_GLIDER_TAMEABLES → usePlayerItem, EAT/som, nextInt(2)==0 tame(player) e evento7, senão evento6, SUCCESS. @183–265 interação de item e super não SUCCESS, tame, owner, !isFood, shift e passageiros do player vazios → startRiding(player), retorno ignorado, rideCooldown=20, SUCCESS. Fora deste ramo, comando 0..2 e sentado no 2."
-        },
-        "parameters": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/sugar-glider.md",
-          "reason": "rideTick Code 8ad024c4ff3d968e0960ed2dbae4fd71d9db6b62a6fadf46213ca71e76d750b2: tame + veículo LivingEntity owner, zero delta próprio e tick; ainda passageiro e veículo Player → solicita Slow Falling 100t, amp0, ambient=true, visible=false, retorno descartado; posicionamento cabeça. tick Code 6c7e6da52042ac44e90b546d799f7f08e097059a5c61f9e551f1da85f82bf9a4 @1158–1175 decrementa rideCooldown positivo. Desmonta em morte ou shift quando cooldown==0."
-        },
-        "targeting": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/sugar-glider.md",
-          "reason": "Somente Player veículo/dono recebe pedido de efeito. clearGrantedSlowFalling(Entity)V Code fdd3c979d9a4027b8f8dc52fb9dad038b687ad650d1b62bc22208507af59c368: qualquer LivingEntity passada com Slow Falling ambient=true, visible=false, amp0 → removeEffect, sem verificar autoria, duração ou origem. stopRiding()V Code 7870061c8ca9ea53962458f14631ac46ccbad9aea9cedd4e619220d238e4839c chama limpeza do veículo antes de super."
-        },
-        "costs": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/sugar-glider.md",
-          "reason": "Tame via usePlayerItem de sweet_berries, 50% por tentativa elegível; cura tame com INSECT_ITEMS e HP<max, usePlayerItem e heal(5), HP cheio PASS. Tag stock verificada por hash, não valor efetivo datapack. Sem item por montagem ou renovação; sem mana. Save/read adicional de AttachFace, SugarGliderCommand, SugarGliderSitting, não rideCooldown."
-        },
-        "integration": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/sugar-glider.md",
-          "reason": "Boundary de aplicação/remoção de efeito e montagem, risco de remover Slow Falling de outro provider com mesma tríade de flags; não presumir ownership de instância. Sem side guard próprio nos corpos relevantes, sem efeito aceito garantido, NO_MUTATION."
-        },
-        "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/sugar-glider.md",
-          "reason": "CI 47973045177 SUCCESS no HEAD f855efaf5daa46dc718434d707e0dc36e65ebcbd; artifact 16128994328 ZIP SHA-256 db2c2e2e7c7aa8aa1c44e42e503477dfe525c5a0e095be374e4771cd62a1ed7e / interoperability-followup.json 05e84d3767c660ad809e7284fc25de4f91f83ce4561028a42e1ceb67f8538378; host 16129412078 ZIP 1f55714aa8a5e71ee453c99d8377b136ab0670d7d3a00c34a42e1d737b6609f7 / host-followup.json 3ea9889b02153465df1545d440f98e754274f0396ec31f050b624d211badbb1f. Hashes recalculados. Reproduzir docs/qa/alexsmobs_230_differential.py --interoperability-followup-output / --host-followup-output no HEAD indicado. Modlist sibling main d22d60a2fde0d3535769e8797bf95d12edd1ff9f reconfirma #21 2.1.13 e #001 NeoForge 21.1.250. Sem nova inspeção física."
-        }
-      }
-    },
-    "✅-alexs-mobs-continued/blocks/skunk-spray.md": {
-      "status": "COMPLETE_PERK_READY",
-      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
-      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "2.1.13",
-      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
-      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
-      "artifact_size_bytes": 27452738,
-      "mutating_hook": "NOT_VERIFIED",
-      "physical_qa": "NOT_TESTED",
-      "perk_certification": "NOT_CERTIFIED",
-      "runtime_dispatch": "NOT_VERIFIED",
-      "mutation": "NO_MUTATION",
-      "provider_universe_closed": false,
-      "scope_note": "Contrato estático do spray defensivo, depósito, garrafa e cloud; não homologa liquidação física.",
-      "evidence": {
-        "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/skunk-spray.md",
-          "reason": "alexsmobs:skunk_spray e alexsmobs:stink_bottle (registros e ItemStinkBottle documentados acima); produtor EntitySkunk/SprayGoal."
-        },
-        "behavior": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/skunk-spray.md",
-          "reason": "registerGoals Code 16e4a2e60d5e2e863af449b9b9c2ece8b66644ee0d15bfefadfac556df1cd594: SprayGoal e PanicGoal anônimo prioridade1, AvoidEntityGoal anônimo prioridade3 LivingEntity, SKUNK_FEARS, distância10, velocidades1.3/1.1 e NO_CREATIVE_OR_SPECTATOR. EntitySkunk$1.tick 4340bd4a62c1a8979139680e9d74d0dff8324a7de7081756ed7c861aea6d74d0 soma10 a harassment; $2.tick 3ccfb000f3983f59b5fdecbc61467f6636b7208a731326bd3d90e5be0223798e copia posição toAvoid se não nulo e soma4. EntitySkunk.tick @144–255 servidor, harassedTime>200, cooldown=0, !baby → zera harassment, cooldown200+nextInt(200), sprayTime60+nextInt(60); valores positivos de harassment/cooldown decrementam no mesmo callback. SprayGoal.canUse exige sprayTime>0; stop zera actualSprayTime. Cloud ao terminar spray se efeitos ativos."
-        },
-        "parameters": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/skunk-spray.md",
-          "reason": "SprayGoal.tick e10790b4884f3a5f1813f45bb9723ad1e3cf1fa1bdea0293466d1d057d052a1c: yaw=atan2(skunkZ−targetZ,skunkX−targetX)*57.2957763671875−90 (corrige sinal histórico); nav para. sprayProgress>=5, evento48, actualSprayTime>10 e nextInt(2)==0: ray5, offsets pitch/yaw nextFloat*20−10, COLLIDER/NONE. Resultado não nulo, sem teste explícito Type.MISS; posição relativa à face e face oposta, se ar/replaceable e estado colocado SKUNK_SPRAY não nulo, pede setBlockAndUpdate. actualSprayTime++ só com progress>=5. Depósito AGE0..3, nextInt(8)==0 envelhece seis vizinhos e self, vizinhos sobreviventes agendados Mth.nextInt(50,100); outro ramo agenda self; AIR ao envelhecer AGE3."
-        },
-        "targeting": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/skunk-spray.md",
-          "reason": "SprayAt prioritário, senão lastHurtByMob, senão posição traseira. AABB de eye a eye+ray*(hitDistance/5)+(0,1.5,0), inflate1, LivingEntity exceto EntitySkunk; solicita CONFUSION300t e cópia de efeitos ativos, avanço ServerPlayer. Cloud traseira (0,.4000000059604645,−2.5) rotacionada, R=2.5, radiusOnUse−.25, wait20, duration300 (host default600/2), radiusPerTick float−2.5/300. Host tick após wait a cada5 ticks busca LivingEntity AABB, isAffectedByPotions e efeito aplicável, XZ²<=R², victims delay20, instantâneo fator .5 ou cópia normal; descarta em wait+duration=320 ou radius<.5. Sem owner explícito, nem garantia de efeito aceito."
-        },
-        "costs": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/skunk-spray.md",
-          "reason": "Sem mana/item para spray natural. BlockSkunkSpray.useItemOn glass bottle e face existente: remove face ou AIR se última, entrega stink bottle via addItem/drop, shrink1 fora creative. ItemStinkBottle.place delega e se consumesAction pede devolução de glass bottle; stack max16. AGE/WATERLOGGED/face blockstates; loot normal vazio; sem save/read próprio de harassment/spray declarado."
-        },
-        "integration": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/skunk-spray.md",
-          "reason": "Boundary AI, cooldown, ray/AABB/efeitos, estados de depósito e troca de garrafas; não duplicar cloud, efeitos ou alterações de mundo. NO_MUTATION, resultado host condicionado."
-        },
-        "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/blocks/skunk-spray.md",
-          "reason": "CI 47973045177 SUCCESS em f855efaf5daa46dc718434d707e0dc36e65ebcbd; artifact 16128994328 ZIP SHA-256 db2c2e2e7c7aa8aa1c44e42e503477dfe525c5a0e095be374e4771cd62a1ed7e / interoperability-followup.json 05e84d3767c660ad809e7284fc25de4f91f83ce4561028a42e1ceb67f8538378; host 16129412078 ZIP 1f55714aa8a5e71ee453c99d8377b136ab0670d7d3a00c34a42e1d737b6609f7 / host-followup.json 3ea9889b02153465df1545d440f98e754274f0396ec31f050b624d211badbb1f. Hashes recalculados. Reprodução docs/qa/alexsmobs_230_differential.py --interoperability-followup-output / --host-followup-output no HEAD citado; publisher 2.1.13, host NeoForge 21.1.250; sem inspeção física atual."
-        }
-      }
-    },
-    "✅-alexs-mobs-continued/entities/terrapin.md": {
-      "status": "COMPLETE_PERK_READY",
-      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
-      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "2.1.13",
-      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
-      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
-      "artifact_size_bytes": 27452738,
-      "mutating_hook": "NOT_VERIFIED",
-      "physical_qa": "NOT_TESTED",
-      "perk_certification": "NOT_CERTIFIED",
-      "runtime_dispatch": "NOT_VERIFIED",
-      "mutation": "NO_MUTATION",
-      "provider_universe_closed": false,
-      "scope_note": "Contrato estático do casco, lançamento por jogador, movimento, colisão e dano de rolagem.",
-      "evidence": {
-        "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/terrapin.md",
-          "reason": "alexsmobs:terrapin AMEntityRegistry.<clinit> @1477–1488, EntityTerrapin SHA-256 5c1989445b82b4b98fb304533decf9a18e8609ffde08485c294f5f843664fa13."
-        },
-        "behavior": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/terrapin.md",
-          "reason": "tick 7ceb67b8f2b9c1513b5df1b84772c1183ff1d8f90fec45c9cd6bde35237a2a2d @457–712 servidor !isInWater, consulta Player AABB própria inflate(0,.15000000596046448,0), jumping ou !onGround e playerY>eyeY do Terrapin. Se !retreated soma40+nextInt(40) a hideInShellTimer; se retreated e !spinning grava lastLauncher=player, n=100+nextInt(100), hideInShellTimer=n, yaw=playerYHeadRot, spinFor(n). @736–776 decrementa timer positivo e seta retreated se timer>0 e !spinning."
-        },
-        "parameters": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/terrapin.md",
-          "reason": "spinFor(I)V 1cda2639d88e0fd477a143d730696d41766043c1e1a3041d362879dfc7e2a563 grava maxRollTime e spinning=true. handleSpin ae4448e1485a408eb4de3238fe5723cdf0513293db8079c9c6554f3f035e861c seta retreated, counter++; servidor se counter>maxRollTime desliga, hide=10+nextInt(30), counter=0; counter==1 copySpinDelta(yaw,delta), demais X/Z spinDelta e Y corrente. copySpinDelta eb4c25e2ddeb248b3266980ab15a9437d2607935b38581c5fab2b9b06b8c20d6: θ=yaw*.017453292f, speed=.3f baby ou .5f adulto, spinDelta=(vx−sinθ*speed,0,vz+cosθ*speed). Em horizontalCollision/cooldown0: cooldown10, eixo X→yaw−180, senão180−yaw, soma nextInt(40)−20; copySpinDelta(yaw,ZERO), caso cooldown!=0 maxRollTime−=30. Cooldown decrementado no mesmo callback."
-        },
-        "targeting": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/terrapin.md",
-          "reason": "tick @181–325 após handleSpin, vivo, counter>5, !baby, LivingEntity AABB.inflate(.30000001192092896), exclui isAlliedTo e EntityTerrapin; pede hurt(mobAttack(lastLauncher!=null?lastLauncher:this),4f+nextFloat()*4f), ignora booleano. Sem exclusão explícita do lançador, aliado é da tartaruga; sem dedup local ou side guard desse trecho. collideDirectionAndSound b79a04c2600a329cb98108865bd51f624ed024488893be1d1dd8d2c31cf2df96 usa ProjectileUtil.getHitResultOnMoveVector, BlockHitResult→direction, senão DOWN."
-        },
-        "costs": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/terrapin.md",
-          "reason": "Sem item/mana por lançamento. Construtor ae51db47342f9e89f21633460908f55ea934882dfb3d89c35b44902e508ce3a8 inicializa spinCounter0, maxRollTime50, hideInShellTimer0, changeSpinAngleCooldown0, lastLauncher=null. NBT adicional não salva esses campos; bucket TerrapinData via saveAdditionalTo/readAdditionalFrom. Não presumir persistência de rolagem/lançador. mobInteract TERRAPIN_BREEDABLES→setPersistenceRequired, bucketMobPickup e super, não gatilho direto."
-        },
-        "integration": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/terrapin.md",
-          "reason": "Boundary tick de lançamento, duração/direção de giro, atribuição do DamageSource e pedido hurt. Não duplicar hits nem afirmar HP aceito; NO_MUTATION."
-        },
-        "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/terrapin.md",
-          "reason": "CI 47973045177 SUCCESS em f855efaf5daa46dc718434d707e0dc36e65ebcbd; artifact 16128994328 ZIP SHA-256 db2c2e2e7c7aa8aa1c44e42e503477dfe525c5a0e095be374e4771cd62a1ed7e / interoperability-followup.json 05e84d3767c660ad809e7284fc25de4f91f83ce4561028a42e1ceb67f8538378; host 16129412078 ZIP 1f55714aa8a5e71ee453c99d8377b136ab0670d7d3a00c34a42e1d737b6609f7 / host-followup.json 3ea9889b02153465df1545d440f98e754274f0396ec31f050b624d211badbb1f. Hashes recalculados. Reprodução docs/qa/alexsmobs_230_differential.py --interoperability-followup-output / --host-followup-output no HEAD citado; publisher 2.1.13, host NeoForge 21.1.250; sem inspeção física atual."
-        }
-      }
-    },
-    "✅-alexs-mobs-continued/entities/cosmaw.md": {
-      "status": "COMPLETE_PERK_READY",
-      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
-      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "2.1.13",
-      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
-      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
-      "artifact_size_bytes": 27452738,
-      "mutating_hook": "NOT_VERIFIED",
-      "physical_qa": "NOT_TESTED",
-      "perk_certification": "NOT_CERTIFIED",
-      "runtime_dispatch": "NOT_VERIFIED",
-      "mutation": "NO_MUTATION",
-      "provider_universe_closed": false,
-      "scope_note": "Contrato de resgate e transporte de dono; não toda IA genérica ou garantia de salvamento.",
-      "evidence": {
-        "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/cosmaw.md",
-          "reason": "alexsmobs:cosmaw, EntityCosmaw, registro @1273–1284, goal AIPickupOwner em registerGoals; classe e métodos identificados acima."
-        },
-        "behavior": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/cosmaw.md",
-          "reason": "AIPickupOwner.canUse e0b1a3a6c1ce00ac0eecbc7a22a9d362fb02bd9d46d5ad50cf9f3da783cacf61: tame, owner presente, !sitting, owner !passenger, !onGround, fallDistance>4. tick afb8fca3fd739806deda2978504b4a922137f3d79530693d225dfbc16debf752: owner presente e (!fallFlying ou Y<-30); d<3 ou Y<=-50 → fallDistance=0, owner.startRiding(cosmaw), bool ignorado; senão d>100 ou Y<=-20 → reposiciona Cosmaw em owner(x,y-1,z); senão navega speed=1+min(d*.30000001192092896,3). onBelowWorld()V vazio (149488d869cbef080602a371ab0d39d97af103fb726aaeb02ccd36c06f494e5d), não atribuir imunidade ao dono."
-        },
-        "parameters": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/cosmaw.md",
-          "reason": "getCosmawGround(BlockPos)BlockPos 87f313232a2890067c59e62ce2f652add6d36e208321bcf8c1b0513966ac8ea8 inicia em X/Z do argumento e int(selfY), sobe enquanto Y<256 e fluido não vazio, desce enquanto Y>1 e bloco vazio; não testa superfície sólida segura. tick 8f15c3d51cea9a2f93a0eb1a594e0aecdf8351f1f592c26b1d291274256e1344 @621–660 servidor a cada100t ou se lastSafeTpPosition nula, guarda resultado se Y>1. Se vehicle e posição guardada, d² ao centro; speed .8f ou 3f se Y<-40. Se verticalCollision e d²>14, stuckRot muda +90 graus (1/50), move para offsets X=-2*sin(pi+theta), Y+2, Z=-2*cos(theta), theta=stuckRot*.017453292f. Senão se safeY>selfY+2.299999952316284 sobe2, caso contrário mira safe(x,y+2,z). Se d²<7 e chão atual Y>1, ejectPassengers. Sem posição guardada, getDeltaMovement().add(0,.75,0) quando Y<0 ou .10000000149011612 quando 0<=Y<80, mas descarta Vec3 retornado, sem setDeltaMovement; não alegar impulso efetivo."
-        },
-        "targeting": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/cosmaw.md",
-          "reason": "Somente owner na seleção do goal, não todo jogador. positionRider 2f45239ba8d1a96414692c1b3c071c588135f25a7079218ba04d92a454d08bc6 exige hasPassenger; X/Z do veículo, Y=selfY−f+.30000001192092896−.75*bbHeight, f=float(sin(float(walkPosition*.7f))*walkSpeed*.0625*1.600000023841858−float(walkSpeed*.0625f*1.6f)). Liberação ejectPassengers afeta passageiros presentes, não exclusivamente dono. Sem promessa de landing seguro ou proteção final de HP."
-        },
-        "costs": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/cosmaw.md",
-          "reason": "canTargetItem 0ada2c8d0e7daac63e9af9f2548f9092c50bb821b0b34504716259e6bea66ca6 usa COSMAW_FOODSTUFFS (tags breedables/tameables, ambos cosmic_cod). mobInteract @23–89 com alimento e mão do animal vazia: copia count1, shrink1 sem guarda creative própria, grava UUID do player se tameable. onGetItem equipa cópia count1 e salva UUID do lançador não tame; tick @386–603 mão não vazia, heldItemTime>30 e canTargetItem, heal4, se tameable/UUID presente/!tame, nextFloat()<.3f → setTame(true), command1, ownerUUID, avanço se ServerPlayer; evento7/6. Pedido de remainder se presente, shrink1. Comando owner adulto 0..2, senta no2. Sem recurso por resgate; save/read Command e CosmawSitting, não lastSafeTpPosition ou fishThrowerID nesses corpos."
-        },
-        "integration": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/cosmaw.md",
-          "reason": "Pontos observáveis seleção de owner e queda, pedido de mount, retorno ao solo e ejectPassengers; não duplicar transporte nem deduzir sucesso. NO_MUTATION. Resgate não equivale à homologação de prevenção de dano."
-        },
-        "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/cosmaw.md",
-          "reason": "CI 47979244081 SUCCESS no HEAD 593a909ac2d3853bf9cedc5625c3e9d227db4683, artifact 16133531857 ZIP SHA-256 4725cc2a8ff1b664a5361ad3144bda95793d19f8ff1dc98671cab60472c00817, interoperability-followup.json SHA-256 e7983acfb3a3b1c8049fc7ceae1e4bb2ce51a40b321dfe837e66d69cd97a4fb8; ambos recalculados. Publisher 2.1.13 SHA-256 eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8. Reproduzir docs/qa/alexsmobs_230_differential.py --interoperability-followup-output, grupos final_native_gaps, candidate_gameplay_followup, candidate_gameplay_roots, residual_contracts, registry_census e resources. Modlist #21 2.1.13 e #001 NeoForge 21.1.250 reconfirmadas em main do sibling; sem inspeção física atual."
-        }
-      }
-    },
-    "✅-alexs-mobs-continued/actions/leafcutter-ant-pupa.md": {
-      "status": "COMPLETE_PERK_READY",
-      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
-      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "2.1.13",
-      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
-      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
-      "artifact_size_bytes": 27452738,
-      "mutating_hook": "NOT_VERIFIED",
-      "physical_qa": "NOT_TESTED",
-      "perk_certification": "NOT_CERTIFIED",
-      "runtime_dispatch": "NOT_VERIFIED",
-      "mutation": "NO_MUTATION",
-      "provider_universe_closed": false,
-      "scope_note": "Contrato de fundação de colônia e armazenamento/liberação inicial; não ecologia geral da colônia.",
-      "evidence": {
-        "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/leafcutter-ant-pupa.md",
-          "reason": "alexsmobs:leafcutter_ant_pupa ItemLeafcutterPupa.useOn, AMItemRegistry @1744–1755, dois blocos LEAFCUTTER_ANTHILL e LEAFCUTTER_ANT_CHAMBER, entidade LEAFCUTTER_ANT, TileEntityLeafcutterAnthill e Ant; identidades/código acima."
-        },
-        "behavior": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/leafcutter-ant-pupa.md",
-          "reason": "useOn @0–258 exige tag em clickedPos e below, falha PASS. Servidor solicita setBlock flags11 em ambos; se tile anthill, cria min(3,config) entidades com setQueen(i==0), tryEnterHive(ant,false,100). tryEnterHive(EntityLeafcutterAnt,ZI)V f4811b46d5b26b6aa203f57e965582406825f6ebf8d85e302c9cc7c7adc3d2a9: somente ants.size<config, stopRiding/ejectPassengers, AMCompat.saveEntity(ant,tag) bool descartado; false pula todo ramo de folha/repopulação, adiciona Ant(tag,100,200,isQueen), evento/som se level não nulo, remove(DISCARDED). Não há spawn inicial de entidades vivas nem confirmação de alteração de bloco."
-        },
-        "parameters": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/leafcutter-ant-pupa.md",
-          "reason": "AMConfig.<clinit> @1040–1042 default leafcutterAntColonySize=10; CommonConfig.<init> @719–739 usa esse default, faixa 2..100000; config efetivo não inferido. n=min(3,config). Tag LEAFCUTTER_PUPA_USABLE_ON SHA249a3ee633a902bbcc5d32e92cc06a4368cb1a58974a34bcb3b073d4654a76a3 referencia #alexsmobs:am_spawns SHA a0bd0a970d6e71efed0b02c9969c08df7e0e25b527306979973a07c1df3ca1aa (base_stone_overworld, dirt, #c:sands, #c:gravels, terracotta, minecraft:mud; todos os demais são tags). tickAnts ffb1a2f79d89fc124d9d66f8f935397755a8f395f7a3ef42682bfa267211607e: ticksInHive>minOccupationTicks e !queen → tenta liberar; incremento depois do teste, primeira tentativa normal na 102ª chamada desde 100, remove entrada só se addAntToWorld retornar true. serverTick delega tickAnts (4836a1939727b46e7b823d45562575fc86200ea29ce7f634d34c6522987ebcf3)."
-        },
-        "targeting": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/leafcutter-ant-pupa.md",
-          "reason": "Dois blocos, sem caster/owner de ants. addAntToWorld 60529b17bb3ea0dd5b55ea032032a60ec0f5465b2de047bfd40cee4630d5e1fe remove Passengers/Leash/UUID do tag, bloqueia saída se suporte acima não vazio exceto EMERGENCY, loadEntityAndExecute 707a631e5b2bbc3ca7b1ed4379ae862a3d42d999eb8b4837b9f6e8a55b1d82ae; loadEntityUnchecked 0d486ccd6d08caaeea6a5123281e6c216c0df8f068f7f5face49ecbf7e370d88 cria LEAFCUTTER_ANT e carrega NBT, loadEntity 66e80818b7132c23c7421b49bf61080ebb35d861843ccff0756f35ea5942bfb2 captura exceção com Optional.empty. Se ant, setLeaf(false), moveTo(hiveX+.5,hiveY+1,hiveZ+.5), queen countdown400; retorna addFreshEntity. Queen não liberada pelo tick normal, sem inferir condições de emergência."
-        },
-        "costs": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/leafcutter-ant-pupa.md",
-          "reason": "Player presente e !creative shrink1 no ramo aceito de tags mesmo se tile ausente/falha de setBlock; sem mana, cooldown ou XP. SaveAdditional efac4bb61e0d91dc4e815fa0e59a3395597b416af4e021eee26d612cf9aac013 grava Ants e LeafFeedings, loadAdditional 063099a3b491370c8312581f9c9acd61d454b5ffb5f3058bfa20ad00799db8ec recompõe EntityData, Queen, TicksInHive, MinOccupationTicks; inicialização e release não são transação de mundo."
-        },
-        "integration": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/leafcutter-ant-pupa.md",
-          "reason": "Boundary uso de item e custo, limites/tags, lista de ants, NBT e retorno de spawn; não duplicar colônia, débito ou release. Não promover world safety de perk futura; NO_MUTATION."
-        },
-        "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/actions/leafcutter-ant-pupa.md",
-          "reason": "CI 47979244081 SUCCESS no HEAD 593a909ac2d3853bf9cedc5625c3e9d227db4683, artifact 16133531857 ZIP SHA-256 4725cc2a8ff1b664a5361ad3144bda95793d19f8ff1dc98671cab60472c00817, interoperability-followup.json SHA-256 e7983acfb3a3b1c8049fc7ceae1e4bb2ce51a40b321dfe837e66d69cd97a4fb8; ambos recalculados. Publisher 2.1.13 SHA-256 eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8. Reproduzir docs/qa/alexsmobs_230_differential.py --interoperability-followup-output, grupos final_native_gaps, candidate_gameplay_followup, candidate_gameplay_roots, residual_contracts, registry_census e resources. Modlist #21 2.1.13 e #001 NeoForge 21.1.250 reconfirmadas em main do sibling; sem inspeção física atual."
-        }
-      }
-    },
-    "✅-alexs-mobs-continued/entities/rain-frog.md": {
-      "status": "COMPLETE_PERK_READY",
-      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
-      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "2.1.13",
-      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
-      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
-      "artifact_size_bytes": 27452738,
-      "mutating_hook": "NOT_VERIFIED",
-      "physical_qa": "NOT_TESTED",
-      "perk_certification": "NOT_CERTIFIED",
-      "runtime_dispatch": "NOT_VERIFIED",
-      "mutation": "NO_MUTATION",
-      "provider_universe_closed": false,
-      "scope_note": "Contrato de dança e alteração climática, não homologação de segurança do pacote nem IA genérica.",
-      "evidence": {
-        "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/rain-frog.md",
-          "reason": "alexsmobs:rain_frog, EntityRainFrog @1681–1692; IDancingMob, MessageStartDancing/Handler e AMCompat.Rule.WEATHER_CYCLE."
-        },
-        "behavior": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/rain-frog.md",
-          "reason": "setRecordPlayingNearby envia MessageStartDancing(id,flag,BlockPos) ao servidor. Handler.handle c60abde133a9e56a2acfa74242dbefcfac48b2f371d23c4e00df728012650c56 marca handled e enqueueWork. lambda$handle$0 2a6733fa6d80c22d36aadcba1f8ae0dec8e7b85a279bc46f1986173cf24a219e resolve sender ou player do proxy no cliente, se player e level presentes resolve entityID no level, exige IDancingMob, chama setDancing(flag) e setJukeboxPos(pos se true, null caso false); sem validação local de distância/autoria/jukebox no handler. Não homologar autorização C2S. setDancing true e cooldown==0 → 240+nextInt(200), senão 0."
-        },
-        "parameters": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/rain-frog.md",
-          "reason": "tick 1c24006eb2a10f25e302ae0389f3654560edb601ba78f6daeb4e635e72e4b277 @298–352 desenterra, decrementa danceTime, dispara changeWeather se restante==1, cooldown<=0 e gamerule. AMCompat$Rule.<clinit> 73887dc3bd84710afed50bac05a108b687adfdc67da3add597488fd11eb3fc7b ordinal WEATHER_CYCLE=5; AMCompat.gameRule 7e72dba01e3f3b93f348c43a7f393e479b7a4fba455ed48979e438977e530861 switch 0..5, caso 5 @119–129 RULE_WEATHER_CYCLE. changeWeather 6e676206cf99b985202e56831fa4f365d0e1db0876c59814334bcb33f33e56bf: t=24000+1200*nextInt(10), 24000..34800; chuva atual→modo0, sem chuva→nextInt(1)+1=1; modo2 inalcançável. ServerLevel.setWeatherParameters(t,0,false,false) se 0, (0,t,true,false) se 1. weatherCooldown=t+24000, decrementado no mesmo tick (47999..58799 após esse callback)."
-        },
-        "targeting": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/rain-frog.md",
-          "reason": "Mundo/ServerLevel do sapo, sem raio de mudança de clima ou caster de dano. tick @369–428 depois da alteração potencial cancela jukeboxing, danceTime e pos quando pos nula, !closerToCenterThan(position,15) ou bloco não JUKEBOX; não verifica disco tocando nesse teste. Ordem importa: checagem posterior ao possível efeito. Não inferir bloqueio de pacote inválido pelo teste posterior."
-        },
-        "costs": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/rain-frog.md",
-          "reason": "Sem item consumido, mana, HP ou XP pelo produtor/alteração climática; requisito de jukebox e cooldown; música é gatilho, não débito de disco. Save/read 469f8a4ab8ffd81fff672e5e3f8ed4cf33b8e5088bde99eeccb784753407ef32 / dfd84f4e844ee50666ab62baef432c083584258fab797f881fe63c206e08675d persistem Disturbed, Variant e WeatherCooldown, não danceTime nem posição da jukebox. Interação de pá é ramo distinto, não custo climático."
-        },
-        "integration": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/rain-frog.md",
-          "reason": "Boundary handler→IDancingMob→danceTime→gamerule→ServerLevel.setWeatherParameters; risco de mensagem sem checagem local de autorização; não reproduzir pacote nem mutar clima. NO_MUTATION, QA NOT_TESTED; contrato estático não equivale a aprovação de rede."
-        },
-        "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/rain-frog.md",
-          "reason": "CI 47979244081 SUCCESS no HEAD 593a909ac2d3853bf9cedc5625c3e9d227db4683, artifact 16133531857 ZIP SHA-256 4725cc2a8ff1b664a5361ad3144bda95793d19f8ff1dc98671cab60472c00817, interoperability-followup.json SHA-256 e7983acfb3a3b1c8049fc7ceae1e4bb2ce51a40b321dfe837e66d69cd97a4fb8; ambos recalculados. Publisher 2.1.13 SHA-256 eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8. Reproduzir docs/qa/alexsmobs_230_differential.py --interoperability-followup-output, grupos final_native_gaps, candidate_gameplay_followup, candidate_gameplay_roots, residual_contracts, registry_census e resources. Modlist #21 2.1.13 e #001 NeoForge 21.1.250 reconfirmadas em main do sibling; sem inspeção física atual."
-        }
-      }
-    },
-    "✅-alexs-mobs-continued/entities/sea-bear.md": {
-      "status": "COMPLETE_PERK_READY",
-      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
-      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
-      "version": "2.1.13",
-      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
-      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
-      "artifact_size_bytes": 27452738,
-      "mutating_hook": "NOT_VERIFIED",
-      "physical_qa": "NOT_TESTED",
-      "perk_certification": "NOT_CERTIFIED",
-      "runtime_dispatch": "NOT_VERIFIED",
-      "mutation": "NO_MUTATION",
-      "provider_universe_closed": false,
-      "scope_note": "Sea Bear conditional native behavior, not strict magic; publisher identity only, not current installed binary",
-      "evidence": {
-        "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/sea-bear.md",
-          "reason": "Registry alexsmobs:sea_bear, publisher SHA exact, factory and entity class in ficha."
-        },
-        "behavior": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/sea-bear.md",
-          "reason": "ServerEvents.onLivingUpdate, calendar/config gate, attack and avoidance AI, position/spawn flow and lifetime in ficha."
-        },
-        "parameters": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/sea-bear.md",
-          "reason": "1/245 callback, AABB32, 15 offsets, HP200, attack requested6, animation17/25, point cooldown100..199, distances6/3.5."
-        },
-        "targeting": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/sea-bear.md",
-          "reason": "Sombrero wearer, water/side, protected creative or circle, setTarget and LOS conditions."
-        },
-        "costs": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/sea-bear.md",
-          "reason": "No item debit, durability, mana or XP in activation path; stock sombrero loot and circle boundary documented."
-        },
-        "integration": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/sea-bear.md",
-          "reason": "Native entry, target setter and attack request are observation candidates only; no hook/runtime or physical QA certification."
-        },
-        "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/sea-bear.md",
-          "reason": "CI 47979244081 SUCCESS, HEAD 593a909ac2d3853bf9cedc5625c3e9d227db4683, artifact 16133531857; ZIP SHA-256 4725cc2a8ff1b664a5361ad3144bda95793d19f8ff1dc98671cab60472c00817; interoperability-followup.json SHA-256 e7983acfb3a3b1c8049fc7ceae1e4bb2ce51a40b321dfe837e66d69cd97a4fb8, recalculados; docs/qa/alexsmobs_230_differential.py --interoperability-followup-output. Reutiliza old-consumers e followups SHA-exatos citados na ficha."
         }
       }
     }

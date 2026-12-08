@@ -1,0 +1,15 @@
+# Kangaroo
+
+**Estado:** ⚠️ PARTIAL — raiz independente observada; N2 não certificado.
+
+## Identidade e proveniência
+
+Publisher Alex's Mobs Continued 2.1.13, Minecraft 1.21.1, NeoForge, Java 21; JAR alexsmobs-2.1.13-neoforge+1.21.1.jar, SHA-1 `50ddafdf3d12b33331e4eecb4ab514ae451baadd`, SHA-256 `eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8`, 27452738 bytes. Registro alexsmobs:kangaroo, AMEntityRegistry.<clinit> @933–944 bootstrap #248; EntityKangaroo SHA-256 07c38ab3ec6b5ca550e0ec1f893d5f89dc8b6a3e641e3be6526b664b59320073. AMEntityRegistry.<clinit> Code a7bee0e33ceb17057ad4a411137d1df89fa6b915719a0dfc0950a5e6d6e695e7. Modlist #21 registra 2.1.13, divergência física histórica 2.3.0 separada; não afirmar inspeção física atual.
+
+## Comportamento, parâmetros, targeting, estado e custos
+
+Raiz de combate equipado do pet. getDamageForItem(ItemStack)D Code 0aafa75f00886ba367d2e9a99c6d09e14a6afb48bec3c579aae78ac56afe40ec delega AMCompat.attackDamageOf(stack, MAINHAND); getProtectionForItem(ItemStack,EquipmentSlot)D f41ff4cc3cfdd18f7fd6e3326392cbb46c8aa8b2b1180684b91556ecd8ba43e1 delega armorOf. resetKangarooSlots()V 7130082b319c9233eb973510ca9d79b4b086acc7be433fc1c42577971606e55d: servidor percorre inventário, índices iniciais −1 e scores0; escolhe maior damage>0 por comparação estrita; para adulto aceita primeira peça canEquip HEAD se sem seleção, pode substituir por armor head de score estritamente maior e positivo; chest exige armadura e slot CHEST com maior score positivo; não aplicar heurística de player aos scores. Ao fim grava SWORD_INDEX/CHEST_INDEX/HELMET_INDEX e updateClientInventory. Falta conferir consumidores de atributos, ataque, desgaste, fórmula AMCompat e guarda de comando/tame; inventário e seleção são propriedades próprias da criatura, não perks equipados pelo jogador. Custo de equipamento e dano efetivo ainda parciais.
+
+## Interoperabilidade e validação
+
+Autoridade do provider e host, pontos observáveis nos métodos acima, não são hooks mutadores homologados. Prova de identidade e comportamento parcial sustenta inclusão no recorte amplo, não uma magia estrita. Sem transferência de autoridade, NO_MUTATION e fail-closed. CI [48070535757](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48070535757) SUCCESS no HEAD `a223f212b966b27e61783628215b529405a2568b`. Artifact 16172952872, ZIP SHA-256 `40a5be6ed4a4556ef3e8fd57e7ec654bdc5184519ae81454f60ce2b5cc7bdfda`, interoperability-followup.json SHA-256 `3429026ff96b8d3fb1395c23be7c184605ffadb75f1dc3762216b17ededa98d5`; host artifact 16173267999 ZIP SHA-256 `b49778ca0303bc73378ab2fac63878d343c7e3da6c7165b85db5de2fef80a7a8`, host-followup.json SHA-256 `f67ede3ebcf19d1627b93b9f1cd95054916cba47bcb5998927115fa5d27466ea`. Ambos ZIPs e JSON recalculados nesta sessão, ZIPs conferem com digest Actions. Publisher 2.1.13 SHA-256 `eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8`, host NeoForge 21.1.250. Reproduzir `docs/qa/alexsmobs_230_differential.py --interoperability-followup-output` e `--host-followup-output` no HEAD citado. NO_MUTATION, hook NOT_VERIFIED, QA NOT_TESTED.
