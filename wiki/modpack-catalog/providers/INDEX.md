@@ -2,13 +2,13 @@
 
 > ✅ na coluna Catálogo indica documentação comprovada no escopo informado. Contratos estáticos, hooks mutadores e QA físico têm estados separados; prefixos ✅ antigos não constituem prova.
 
-**Providers com catálogo concluído: 7/164.**
+**Providers com catálogo concluído: 8/164.**
 
-**Barra dos providers catalogados:** `░░░░░░░░░░░░░░░░░░░░ 4.3%`
+**Barra dos providers catalogados:** `░░░░░░░░░░░░░░░░░░░░ 4.9%`
 
-**Fichas catalogadas (somente fichas detectadas): 1234/2851.**
+**Fichas catalogadas (somente fichas detectadas): 1324/2952.**
 
-**Barra das fichas catalogadas:** `████████░░░░░░░░░░░░ 43.3%`
+**Barra das fichas catalogadas:** `████████░░░░░░░░░░░░ 44.9%`
 
 **Escopo:** pastas atuais de providers; a modlist pode conter outros mods/sistemas ainda não representados. Objetos ausentes do catálogo não são presumidos inexistentes.
 
@@ -18,13 +18,13 @@
 
 **Próximo na fila alfabética:** Alexs Caves Continued.
 
-**Fichas com contrato técnico estático certificado: 1234/2851.**
+**Fichas com contrato técnico estático certificado: 1324/2952.**
 
-**Barra das fichas estáticas observadas:** `████████░░░░░░░░░░░░ 43.3%`
+**Barra das fichas estáticas observadas:** `████████░░░░░░░░░░░░ 44.9%`
 
-**Mods com escopo integral certificado: 5/164.**
+**Mods com escopo integral certificado: 6/164.**
 
-**Progresso global confirmado (homologação integral para perks):** `░░░░░░░░░░░░░░░░░░░░ 3.0%`
+**Progresso global confirmado (homologação integral para perks):** `░░░░░░░░░░░░░░░░░░░░ 3.7%`
 
 **Limite da homologação:** catálogo concluído não certifica contratos de perks, hooks mutadores nem QA físico. Os contadores técnicos acima continuam independentes.
 
@@ -35,8 +35,8 @@
 | ✅ | Acolyte — ✅ catálogo do artefato publisher documentado | 74/74 (100.0%) | 74 | ⚠️ | ⚠️ 0/74 verificados | ⚠️ 0/74 testados | [Ver fichas](✅-acolyte/INDEX.md) |
 | ✅ | Aeromancy Additions — ✅ catálogo da versão-fonte documentado | 58/58 (100.0%) | 58 | ✅ | ⚠️ 0/58 verificados | ⚠️ 0/58 testados | [Ver fichas](✅-aeromancy-additions/INDEX.md) |
 | ⚠️ | Alexs Caves Continued — 🟡 próximo na fila | 196/196 (100.0%) | 196 | ⚠️ | ⚠️ 0/196 verificados | ⚠️ 0/196 testados | [Ver fichas](✅-alexs-caves-continued/INDEX.md) |
-| ⚠️ | Alexs Mobs Continued | 83/85 (97.6%) | 83 | ⚠️ | ⚠️ 0/85 verificados | ⚠️ 0/85 testados | [Ver fichas](✅-alexs-mobs-continued/INDEX.md) |
-| ⚠️ | Alshanex Familiars | 27/27 (100.0%) | 27 | ⚠️ | ⚠️ 0/27 verificados | ⚠️ 0/27 testados | [Ver fichas](✅-alshanex-familiars/INDEX.md) |
+| ⚠️ | Alexs Mobs Continued | 84/97 (86.6%) | 84 | ⚠️ | ⚠️ 0/97 verificados | ⚠️ 0/97 testados | [Ver fichas](✅-alexs-mobs-continued/INDEX.md) |
+| ✅ | Alshanex Familiars | 116/116 (100.0%) | 116 | ✅ | ⚠️ 0/116 verificados | ⚠️ 0/116 testados | [Ver fichas](✅-alshanex-familiars/INDEX.md) |
 | ✅ | Apokinetics | 17/17 (100.0%) | 17 | ✅ | ⚠️ 0/17 verificados | ⚠️ 0/17 testados | [Ver fichas](✅-apokinetics/INDEX.md) |
 | ⚠️ | Apotheosis | 128/143 (89.5%) | 128 | ⚠️ | ⚠️ 0/143 verificados | ⚠️ 0/143 testados | [Ver fichas](✅-apotheosis/INDEX.md) |
 | ✅ | Apotheotic Creation | 2/2 (100.0%) | 2 | ✅ | ⚠️ 0/2 verificados | ⚠️ 0/2 testados | [Ver fichas](✅-apotheotic-creation/INDEX.md) |

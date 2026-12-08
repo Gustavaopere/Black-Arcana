@@ -206,15 +206,387 @@ def acquisition(jar, current):
             'spellbook_recipe': recipe, 'spellbook_slot_tag_contains': BOOK_ID}
 
 
+def equipment_discovery(args):
+    """Bounded symbolic anchors for remaining equipment contracts, after pinned replay."""
+    import hashlib
+    import re
+    from alexscaves_1010_armor_material_audit import ClassReader
+    from alshanex_51_end_mayhem import disassemble, CP_OPERAND
+    tokens = (b'FAMILIAR_SPELLBOOK', b'AbstractFamiliarSpellbookItem', b'CRACKED_HOURGLASS', b'FamiliarAttributesHelper', b'FAMILIAR_RESIST')
+    direct_classes = {BASE + suffix for suffix in (
+        'item/curios/CrackedHourglassItem', 'item/curios/FamiliarSpellbook',
+        'event/FamiliarArmorBonusHandler', 'item/armor/FamiliarArmorItem',
+        'item/armor/FamiliarLinkedArmorItem')}
+    for label, jar, prefix in (('provider', args.alshanex, BASE), ('library', args.familiarslib, LIB_PREFIX)):
+        with zipfile.ZipFile(jar) as archive:
+            for path in sorted(archive.namelist()):
+                if not path.startswith(prefix) or not path.endswith('.class'):
+                    continue
+                owner = path[:-6]
+                if re.search(r'(?i)(/client/|/screen/|renderer|model)', owner):
+                    continue
+                raw = archive.read(path)
+                direct = (owner in direct_classes or owner.endswith(('/AbstractFamiliarSpellbookItem',
+                          '/FamiliarAttributesHelper', '/FamiliarAttributesEventHandler', '/CurioUtils',
+                          '/AFArmorSets', '/RitualAutomatorBlockEntity', '/RitualAutomatorQueue'))
+                          or owner.endswith('/FamiliarAttributesHelper$1'))
+                if not direct and not any(token in raw for token in tokens):
+                    continue
+                reader = ClassReader(raw)
+                require(reader.name == owner, 'discovery owner mismatch')
+                bodies = disassemble(args.javap, jar, owner)
+                for m in reader.methods:
+                    body = bodies.get((m['name'], m['descriptor']))
+                    if not body:
+                        continue
+                    matches = [off for off, (_, _, sym) in body.items()
+                               if any(t.decode() in sym for t in tokens)]
+                    if not direct and not matches and not (owner.endswith('/ItemRegistry') and m['name'] == 'lambda$static$19'):
+                        continue
+                    anchors, bindings = [], []
+                    for off, (op, arg, sym) in body.items():
+                        if owner.endswith('/ItemRegistry') and m['name'] == '<clinit>' and not any(
+                                abs(off-hit) <= 18 for hit in matches):
+                            continue
+                        if op.startswith(('invoke', 'getfield', 'putfield', 'getstatic', 'putstatic')):
+                            anchors.append([off, op, sym])
+                            if op == 'invokedynamic':
+                                cp = CP_OPERAND.fullmatch(arg)
+                                if cp and reader.pool[int(cp[1])][0] == 18:
+                                    _, bi, _ = reader.resolve(int(cp[1]))
+                                    bindings.append([off, reader.attributes['bootstrap_methods'][bi]])
+                        elif (op.startswith(('iconst_', 'lconst_', 'fconst_', 'dconst_', 'if', 'fload', 'iload'))
+                              or op in {'bipush','sipush','iadd','isub','imul','idiv','fadd','fsub','fmul','fdiv',
+                                        'dadd','dsub','dmul','ddiv','i2d','i2f','d2i','f2i','f2d','d2f',
+                                        'goto','checkcast','instanceof','irem','frem','drem','iinc','dneg','ineg'}
+                              or (op.startswith('ldc') and re.match(r'(int|float|double|long|String) ', sym))):
+                            anchors.append([off, op, sym if sym else arg])
+                    print('ALSHANEX_51_EQUIPMENT ' + json.dumps({
+                        'owner': owner, 'superclass': reader.parent,
+                        'class_sha256': hashlib.sha256(raw).hexdigest(), 'method': m['name'],
+                        'descriptor': m['descriptor'], 'code_sha256': m.get('code_sha256'),
+                        'anchors': anchors, 'bindings': bindings}, ensure_ascii=True, separators=(',', ':')))
+            if label == 'provider':
+                recipe = 'data/alshanex_familiars/recipe/alchemist_cauldron/cracked_hourglass.json'
+                raw = archive.read(recipe)
+                print('ALSHANEX_51_RECIPE ' + json.dumps({
+                    'path': recipe, 'sha256': hashlib.sha256(raw).hexdigest(),
+                    'data': json.loads(raw, object_pairs_hook=unique_pairs)}, separators=(',', ':')))
+
+
+def next_contract_discovery(args):
+    """Scoped metadata for unresolved item, pet and automation contracts after the pinned replay."""
+    import hashlib
+    import re
+    from alexscaves_1010_armor_material_audit import ClassReader
+    from alshanex_51_end_mayhem import disassemble, CP_OPERAND
+    from alexscaves_1010_action_contract_audit import class_metadata
+
+    # Avoid broad decompilation: resolve only identified producer/consumer classes,
+    # registry factories and the exact remaining host attribute reference.
+    provider_names = {
+        # Final universe candidates: prove the block/item wrappers and distinct actions.
+        'registry/BlockRegistry', 'registry/BlockEntityRegistry', 'registry/EffectRegistry',
+        'registry/DataComponentRegistry', 'registry/AFAttachmentRegistry',
+        'item/FamiliarGuideItem', 'item/sculpture/FamiliarSculptureItem', 'item/sculpture/SculptureData',
+        'block/ArchmageStatue', 'block/ClericStatue', 'block/DruidStatue', 'block/HunterStatue',
+        'block/entity/ArchmageStatueEntity', 'block/entity/ClericStatueEntity',
+        'block/entity/DruidStatueEntity', 'block/entity/HunterStatueEntity', 'block/entity/FamiliarStatueEntity',
+        'block/SculptureBlock', 'block/SculptureFillerBlock', 'block/entity/SculptureBlockEntity',
+        'util/sculpture/SculpturePlacement', 'util/sculpture/SculptureSizing', 'util/sculpture/SculptureZone',
+        'util/sculpture/SculptureStationIndex',
+        'mixin/ScareCreeperMixin', 'mixin/ScareEndermanMixin', 'mixin/ScareVexMixin',
+        'mixin/ScareWitchMixin', 'mixin/CleanseSpellMixin', 'mixin/FrozenLivingEntityMixin', 'Config',
+        'entity/SculptorFamiliar', 'block/SculptureStationBlock', 'block/entity/SculptureStationBlockEntity',
+        'network/ServerboundSculptPacket', 'network/ServerboundSculptureAssignPacket',
+        'network/ServerboundSculptureShowPhotoPacket',
+        'registry/ItemRegistry', 'registry/EntityRegistry', 'registry/ArmorMaterialRegistry',
+        'item/consumables/PoisonVial', 'util/rituals/FlyingItem',
+        'block/RitualAutomatorBlock', 'network/ServerboundSetAutomatorRecipePacket',
+        'network/ServerboundAssignAutomatorFamiliarPacket', 'setup/PayloadHandler',
+        'util/familiars/AlshanexFamiliarManager', 'util/TunesCompat', 'AlshanexFamiliarsMod',
+        'block/ScrollRerollStationBlock', 'block/entity/ScrollRerollStationBlockEntity',
+        'util/reroll/ArchmageRerollHelper', 'util/reroll/RerollStationActions', 'util/reroll/SpellFilter',
+        'util/reroll/ScrollFlight', 'setup/CommonSetup',
+        'network/ServerboundRerollAssignPacket', 'network/ServerboundRerollFilterPacket',
+        'item/armor/FamiliarArmorItem', 'item/armor/FamiliarLinkedArmorItem',
+        'item/consumables/BrokenShield', 'item/consumables/LifeGem', 'item/consumables/RustyHelmet',
+        'item/consumables/StrangeMushroom', 'item/TinyTotem', 'item/PandoraBox', 'item/MonocleItem',
+        'item/familiar_idol/FamiliarIdolStaff', 'item/BottledSoul', 'item/MemoryFragment',
+        'item/MysteriousOrb', 'datagen/loot/ConditionalAddModifier', 'datagen/loot/ModLootCodec',
+        'util/familiars/AlshanexFamiliarGoals',
+        'util/FamiliarsStaffTier', 'screen/MonocleOverlay', 'entity/misc/SoulEntity',
+        'event/ModEvents', 'event/ServerEvents', 'event/FamiliarsStunHandler', 'event/TunesCompatEvents',
+        'event/PlayerJoinHandler', 'util/familiars/AlshanexFamiliarGoals$ApplyBonemealGoal',
+        'util/familiars/AlshanexFamiliarGoals$CustomBreedGoal', 'util/familiars/AlshanexFamiliarGoals$DecoyGoal',
+        'util/familiars/AlshanexFamiliarGoals$ProtectiveSwapGoal', 'util/familiars/AlshanexFamiliarGoals$UndeadChaosGoal',
+        'entity/misc/MemoryFragmentEntity', 'entity/misc/IllusionistDecoy', 'util/AFStructureTags', 'util/HelperMethods', 'util/AlshanexFamiliarsTags',
+    }
+    lib_names = {'event/FDamageSources', 'registry/AttributeRegistry',
+                 'entity/AbstractSpellCastingPet', 'entity/AbstractTerrestrianSpellCastingPet',
+                 'entity/AbstractFlyingSpellCastingPet', 'entity/AbstractFlyingMeleeSpellCastingPet',
+                 'item/AbstractFamiliarTotem', 'item/AbstractMultiSelectionCurio',
+                 'event/FamiliarDeathEventHandler', 'util/CurioUtils', 'util/SelectedFamiliarsComponent', 'registry/FoodRegistry',
+                 'util/familiars/FamiliarGoals$ApplyRandomEffectGoal', 'util/familiars/FamiliarGoals$ThunderstrikeGoal',
+                 'util/familiars/FamiliarGoals$StealItemsWhenNotWatchedGoal', 'util/familiars/FamiliarGoals$WitherifyGoal',
+                 'util/familiars/FamiliarGoals$DisableSculkShriekerGoal', 'util/familiars/FamiliarGoals$TargetAttackerOfPlayersGoal',
+                 'util/familiars/FamiliarManager', 'block/entity/ShrinkingStationBlockEntity', 'recipe/FixedShrinkingRecipe',
+                 'util/familiars/FamiliarAdvancementsHelper', 'util/ModTags', 'util/HelperMethods',
+                  'util/familiars/FamiliarHelper',
+                 'network/UpdateMultiSelectionCurioPacket',
+                 'util/familiars/FamiliarGoals$FlyingWizardAttackGoal',
+                 'util/familiars/FamiliarGoals$FlyingSkirmisherAttackGoal',
+                 'util/consumables/FamiliarConsumableSystem',
+                 'util/consumables/FamiliarConsumableIntegration',
+                 'util/consumables/FamiliarConsumableSystem$ConsumableType',
+                 'util/consumables/FamiliarConsumableSystem$ConsumableData',
+                 'util/consumables/FamiliarConsumableComponent'}
+    host_names = {'item/curios/CurioBaseItem', 'api/spells/AbstractSpell', 'api/spells/CastSource', 'spells/holy/CleanseSpell',
+                  'capabilities/magic/MagicManager', 'api/magic/MagicData', 'effect/MagicMobEffect', 'effect/CustomDescriptionMobEffect', 'effect/EchoingStrikesData',
+                  'entity/spells/echoing_strikes/EchoingSword', 'entity/spells/echoing_strikes/EchoingArrowProjectile',
+                  'api/util/Utils', 'registries/MobEffectRegistry', 'util/ModTags',
+                  'entity/spells/AbstractMagicProjectile', 'entity/spells/magic_arrow/MagicArrowProjectile',
+                  'entity/mobs/abstract_spell_casting_mob/AbstractSpellCastingMob',
+                  'capabilities/magic/SyncedSpellData', 'entity/mobs/goals/WizardAttackGoal', 'api/spells/SchoolType',
+                  'entity/mobs/goals/WarlockAttackGoal', 'entity/mobs/wizards/GenericAnimatedWarlockAttackGoal', 'entity/mobs/goals/WizardSupportGoal', 'entity/mobs/goals/FindSupportableTargetGoal', 'item/weapons/StaffItem', 'api/item/weapons/ExtendedSwordItem'}
+    host_tokens = (b'COOLDOWN_REDUCTION', b'EVASION', b'TRUE_INVISIBILITY', b'OAKSKIN', b'MANA_REGEN', b'regenPlayerMana', b'HEARTSTOP', b'ECHOING_STRIKES', b'SPIDER_ASPECT', b'CHARGED')
+    lib_tokens = (b'getFamiliarsResist', b'getTrinket', b'getFamiliarTrinket', b'createAttackGoal', b'getOriginalQualityValues', b'canFamiliarBlock', b'getIsBlocking', b'AbstractFamiliarTotem', b'ShrinkingRecipe', b'getEnragedStacks', b'HEARTSTOP', b'SOUL_LINK', b'SELECTED_FAMILIARS', b'BLUEBERRY', b'crystal_berry', b'memory_fragment', b'MEMORY_FRAGMENT', b'MYSTERIOUS_ORB', b'mysterious_orb', b'updateMultiSelectionCurio', b'findAndClearAllMultiSelectionCurio', b'BERRY', b'FRAGMENTS', b'tickCooldown', b'handleFamiliarSummonPackage', b'supportTargetSelector', b'clericSetGoal', b'spawnFamiliar')
+    consumer_re = re.compile(r'(?i)(trinket|quality|createattackgoal|spellpower|spellresist|castspell|manaregen|mana_regen|evasion|oakskin|true_invisibility|trueinvisibility|regenplayermana|entitypowermultiplier|canfamiliarblock|getisblocking|abstractfamiliartotem|shrinkingrecipe)')
+    for label, jar, prefix in (('provider', args.alshanex, BASE),
+                               ('library', args.familiarslib, LIB_PREFIX),
+                               ('host', args.irons, IRON_PREFIX)):
+        with zipfile.ZipFile(jar) as archive:
+            paths = sorted(archive.namelist())
+            for path in paths:
+                if not path.startswith(prefix) or not path.endswith('.class'):
+                    continue
+                owner = path[:-6]
+                rel = owner[len(prefix):]
+                if rel != 'screen/MonocleOverlay' and re.search(r'(?i)(/client/|/screen/|renderer|model|/renderers/)', owner) and not (label == 'host' and b'TRUE_INVISIBILITY' in archive.read(path)):
+                    continue
+                raw = archive.read(path)
+                is_pet = label == 'provider' and re.fullmatch(r'entity/[^/$]+PetEntity', rel)
+                is_curio = label == 'provider' and re.fullmatch(r'item/curios/[^/$]+', rel)
+                is_trinket_base = label == 'library' and 'trinket' in rel.lower() and rel.startswith('item/')
+                is_host_effect = label == 'host' and bool(re.search(r'(?i)(evasion|oakskin|trueinvisibility|heartstop|echoingstrikes|spideraspect|chargeeffect|charged|abyssalshroud)', rel))
+                is_host_cooldown = (label == 'host' and not rel.startswith(('item/', 'datagen/'))
+                                    and (is_host_effect or any(t in raw for t in host_tokens)))
+                is_lib_consumer = label == 'library' and any(t in raw for t in lib_tokens)
+                is_item_origin = label == 'provider' and not rel.startswith('datagen/') and any(t in raw for t in (b'MEMORY_FRAGMENT', b'MYSTERIOUS_ORB', b'BLUEBERRY', b'memory_fragment', b'mysterious_orb', b'crystal_berry', b'tickCooldown'))
+                named = (label == 'provider' and rel in provider_names
+                         or label == 'provider' and rel.startswith('item/shards/')
+                         or label == 'library' and (rel in lib_names or rel.endswith('/AbstractRuneItem'))
+                         or label == 'host' and rel in host_names)
+                if not (named or is_pet or is_curio or is_trinket_base or is_host_cooldown or is_lib_consumer or is_item_origin):
+                    continue
+                reader = ClassReader(raw)
+                require(reader.name == owner, 'contract discovery owner mismatch')
+                bodies = disassemble(args.javap, jar, owner)
+                if (label == 'host' and rel == 'entity/mobs/abstract_spell_casting_mob/AbstractSpellCastingMob') or (label == 'library' and rel in {'entity/AbstractSpellCastingPet', 'entity/AbstractFlyingSpellCastingPet', 'entity/AbstractFlyingMeleeSpellCastingPet'}):
+                    print('ALSHANEX_51_SCOPE_HIERARCHY ' + json.dumps({'owner': owner, 'class_sha256': hashlib.sha256(raw).hexdigest(), 'superclass': reader.parent, 'interfaces': reader.interfaces}, separators=(',', ':')))
+                if (label == 'provider' and (rel.startswith('mixin/') or rel in {'event/ServerEvents', 'event/TunesCompatEvents', 'AlshanexFamiliarsMod', 'util/sculpture/SculptureZone'})) or (label == 'host' and (is_host_effect or rel in {'player/ServerPlayerEvents', 'effect/MagicMobEffect'})):
+                    metadata = class_metadata(raw)
+                    print('ALSHANEX_51_EVENT_METADATA ' + json.dumps({
+                        'owner': owner, 'class_sha256': hashlib.sha256(raw).hexdigest(),
+                        'annotations': metadata['annotations'],
+                        'methods': [{k: m[k] for k in ('name', 'descriptor', 'annotations')} for m in metadata['methods'] if m['annotations']]},
+                        ensure_ascii=True, separators=(',', ':')))
+                if is_pet or (label == 'provider' and rel in {'event/ServerEvents', 'event/ModEvents', 'event/TunesCompatEvents', 'event/FamiliarsStunHandler', 'setup/CommonSetup', 'util/familiars/AlshanexFamiliarManager'}):
+                    print('ALSHANEX_51_SCOPE_CLASS ' + json.dumps({'owner': owner, 'class_sha256': hashlib.sha256(raw).hexdigest(), 'methods': [[m['name'], m['descriptor']] for m in reader.methods]}, separators=(',', ':')))
+                for m in reader.methods:
+                    name = m['name']
+                    body = bodies.get((name, m['descriptor']))
+                    if not body:
+                        continue
+                    symbols = ' '.join(v[2] for v in body.values())
+                    if is_pet and not (rel == 'entity/HunterPetEntity' and name in {'<init>', 'isHunterPet', 'getFamiliarType', 'getFamiliarId'}) and name not in {'getPreferredPowerAttribute', 'registerGoals', 'prepareAttributes', 'mobInteract', 'tick', 'aiStep', 'hurt', 'die', 'customServerAiStep', 'applyFrostWalkerEffect', 'playMusic', 'stopMusic', 'stopMinecraftAmbientMusic', 'isFood', 'isSitItem', 'setRandomImpostor', '<init>', 'onAddedToLevel', 'hasEffect', 'canFreeze', 'isOnFire', 'checkFallDamage', 'onRemovedFromLevel', 'addAdditionalSaveData', 'readAdditionalSaveData'} and not name.startswith(('lambda$tick$', 'lambda$registerGoals$')) and rel != 'entity/ClericPetEntity' and 'tickCooldown' not in symbols and not consumer_re.search(name + ' ' + symbols):
+                        continue
+                    if is_curio or is_trinket_base:
+                        if re.search(r'(?i)(hover|tooltip|render|texture|animation|model)', name):
+                            continue
+                    if label == 'library' and rel == 'entity/AbstractSpellCastingPet' and not re.match(
+                            r'^(get|set)(ArmorStacks|HealthStacks|EnragedStacks|IsBlocking|PreferredPowerAttribute)$', name) and not consumer_re.search(name + ' ' + symbols) and not any(t.decode() in symbols for t in lib_tokens) and name not in {'mobInteract', 'interactAt', 'prepareAttributes', 'tick', 'aiStep', 'customServerAiStep', 'getSummoner', 'getOwnerUUID', 'getOwner', 'isHunterPet', 'getFamiliarType', 'getFamiliarId', 'isFood', 'isSitItem', 'setRandomImpostor', 'getIsImpostor', 'setIsImpostor'} and not name.startswith('lambda$mobInteract$'):
+                        continue
+                    if label == 'library' and rel == 'util/familiars/FamiliarHelper' and not re.search(r'(?i)(loot|drop)', name):
+                        continue
+                    if label == 'library' and rel.startswith('util/consumables/') and not re.match(
+                            r'^(get|set|apply|load|save|handle|can|update|<clinit>|<init>)', name):
+                        continue
+                    if label == 'host':
+                        if not (is_host_effect or rel in {'spells/holy/CleanseSpell', 'api/spells/CastSource'} or (rel == 'entity/mobs/abstract_spell_casting_mob/AbstractSpellCastingMob' and name == 'mobInteract') or rel in {'entity/mobs/goals/WizardAttackGoal','entity/mobs/goals/WarlockAttackGoal','entity/mobs/wizards/GenericAnimatedWarlockAttackGoal','entity/mobs/goals/WizardSupportGoal','entity/mobs/goals/FindSupportableTargetGoal','api/spells/SchoolType','item/weapons/StaffItem','api/item/weapons/ExtendedSwordItem'} or rel in {'effect/MagicMobEffect', 'effect/CustomDescriptionMobEffect', 'effect/EchoingStrikesData', 'entity/spells/echoing_strikes/EchoingSword', 'entity/spells/echoing_strikes/EchoingArrowProjectile', 'util/ModTags'} or (rel in {'entity/spells/AbstractMagicProjectile', 'entity/spells/magic_arrow/MagicArrowProjectile'} and re.search(r'(?i)(canHitEntity|tick|onHit|consumeEntityImpact|homing|die|travel)', name)) or 'supportTargetSelector' in symbols or (rel == 'api/util/Utils' and name in {'shouldHealEntity', 'moveToRelativeGroundLevel'}) or (rel == 'registries/MobEffectRegistry' and (name.startswith('lambda$') or name == '<clinit>')) or (rel == 'capabilities/magic/SyncedSpellData' and re.search(r'(?i)heartstop', name)) or (rel == 'capabilities/magic/MagicManager' and name == 'tick') or re.search(r'(?i)(cooldown|attribute|mana|evasion)', name)
+                                or consumer_re.search(name + ' ' + symbols)
+                                or any(t.decode() in symbols for t in host_tokens)):
+                            continue
+                    if is_lib_consumer and not named and not (any(t.decode() in symbols for t in lib_tokens) or consumer_re.search(name + ' ' + symbols)):
+                        continue
+                    if label == 'provider' and rel in {'registry/EntityRegistry','registry/ArmorMaterialRegistry'} and name != '<clinit>' and not name.startswith('lambda$'):
+                        continue
+                    if label == 'provider' and rel == 'registry/ItemRegistry' and name != '<clinit>' and not name.startswith('lambda$static$'):
+                        continue
+                    if label == 'provider' and rel == 'util/familiars/AlshanexFamiliarManager' and not re.search(r'(?i)(automator|automation|lambda)', name):
+                        continue
+                    if label == 'provider' and rel == 'AlshanexFamiliarsMod' and name != 'isTunesNTomesInstalled':
+                        continue
+                    anchors, bindings = [], []
+                    for off, (op, arg, sym) in body.items():
+                        if op.startswith(('invoke', 'getfield', 'putfield', 'getstatic', 'putstatic')):
+                            anchors.append([off, op, sym])
+                            if op == 'invokedynamic':
+                                cp = CP_OPERAND.fullmatch(arg)
+                                if cp and reader.pool[int(cp[1])][0] == 18:
+                                    _, bi, _ = reader.resolve(int(cp[1]))
+                                    bindings.append([off, reader.attributes['bootstrap_methods'][bi]])
+                        elif op in {'ldc', 'ldc_w'} and (cp := CP_OPERAND.fullmatch(arg)) and reader.pool[int(cp[1])][0] == 7:
+                            anchors.append([off, op, 'class ' + reader.resolve(int(cp[1]))])
+                        elif (op.startswith(('iconst_', 'lconst_', 'fconst_', 'dconst_', 'if', 'fload', 'iload', 'aload', 'astore'))
+                              or op in {'bipush','sipush','iadd','isub','imul','idiv','fadd','fsub',
+                                        'fmul','fdiv','dadd','dsub','dmul','ddiv','i2d','i2f','d2i',
+                                        'f2i','f2d','d2f','goto','checkcast','instanceof','irem',
+                                        'lrem','frem','drem','iinc','dneg','ineg','pop','iastore','fastore','iaload','faload','newarray','anewarray','arraylength','tableswitch','lookupswitch','aconst_null','bastore','baload','ior','iand','istore','dup','dup_x1','swap','ireturn','areturn','return'}
+                              or (op.startswith('ldc') and re.match(r'(int|float|double|long|String|class) ', sym))):
+                            anchors.append([off, op, sym if sym else arg])
+                    print('ALSHANEX_51_NEXT ' + json.dumps({
+                        'owner': owner, 'superclass': reader.parent, 'class_sha256': hashlib.sha256(raw).hexdigest(),
+                        'method': name, 'descriptor': m['descriptor'], 'code_sha256': m.get('code_sha256'),
+                        'anchors': anchors, 'bindings': bindings}, ensure_ascii=True, separators=(',', ':')))
+            if label == 'provider':
+                for path in paths:
+                    if path.endswith('.mixins.json') or path.endswith('neoforge.mods.toml'):
+                        raw = archive.read(path)
+                        print('ALSHANEX_51_CONFIG ' + json.dumps({'path': path, 'sha256': hashlib.sha256(raw).hexdigest(), 'text': raw.decode('utf-8')}, ensure_ascii=True, separators=(',', ':')))
+            # Search exact symbols throughout each pinned archive, including classes
+            # outside the selected disassembly scope. Presence is not proof of a call.
+            for path in paths:
+                if path.endswith('.class'):
+                    raw = archive.read(path)
+                    matches = [token.decode() for token in (b'tickCooldown', b'MYSTERIOUS_ORB', b'mysterious_orb', b'supportTargetSelector', b'clericSetGoal', b'LIFE_GEM', b'life_gem', b'RUSTY_HELMET', b'rusty_helmet', b'SPIDER_FANG', b'spider_fang', b'FAMILIAR_TOME', b'familiar_tome', b'FAMILIAR_SCULPTURE', b'familiar_sculpture', b'FAMILIAR_GUIDE', b'familiar_guide', b'isHunterPet', b'canDropItem', b'hunter_cannot_mark') if token in raw]
+                    if matches:
+                        print('ALSHANEX_51_REFERENCE ' + json.dumps({'archive': label, 'path': path, 'sha256': hashlib.sha256(raw).hexdigest(), 'tokens': matches}, separators=(',', ':')))
+                elif path.startswith('data/') and path.endswith('.json'):
+                    raw = archive.read(path)
+                    if label in {'provider', 'library'} and (any(token in raw for token in (b'spider_fang', b'familiar_food', b'familiar_tome', b'plague_food')) or 'food' in path.lower()):
+                        print('ALSHANEX_51_SCOPE_RESOURCE ' + json.dumps({'archive': label, 'path': path, 'sha256': hashlib.sha256(raw).hexdigest(), 'data': json.loads(raw, object_pairs_hook=unique_pairs)}, separators=(',', ':')))
+                    if path.rsplit('/', 1)[-1] in {'crystal_berry.json', 'fragments.json', 'illusionist_steals.json', 'hunter_cannot_mark.json', 'affected_by_spider_aspect.json', 'bypass_evasion.json', 'heartstop.json', 'pandora_box.json', 'village_allies.json', 'always_heal.json', 'familiar_shards.json'} or b'mysterious_orb' in raw:
+                        print('ALSHANEX_51_RESOURCE ' + json.dumps({'archive': label, 'path': path, 'sha256': hashlib.sha256(raw).hexdigest(), 'data': json.loads(raw, object_pairs_hook=unique_pairs)}, separators=(',', ':')))
+            if label == 'provider':
+                for path in paths:
+                    if not path.startswith('data/alshanex_familiars/recipe/') or not path.endswith('.json'):
+                        continue
+                    if '/ritual_recipes/' in path:
+                        continue
+                    raw = archive.read(path)
+                    print('ALSHANEX_51_NEXT_RECIPE ' + json.dumps({
+                        'path': path, 'sha256': hashlib.sha256(raw).hexdigest(),
+                        'data': json.loads(raw, object_pairs_hook=unique_pairs)}, separators=(',', ':')))
+                for path in paths:
+                    if not path.endswith('.json'):
+                        continue
+                    if path.startswith('data/alshanex_familiars/loot_modifiers/') or path == 'data/neoforge/loot_modifiers/global_loot_modifiers.json' or (path.startswith('data/alshanex_familiars/tags/') and ('structure' in path or 'spell' in path or any(t in path for t in ('druid_growables', 'druid_cannot_breed', 'necromancer_ability_blacklist')))) or (path.startswith('data/alshanex_familiars/advancement/') and any(t in path for t in ('anthropologist', 'revival', 'memory_fragment', 'crystal_berry', 'tame/'))):
+                        raw = archive.read(path)
+                        print('ALSHANEX_51_RESOURCE ' + json.dumps({'path': path, 'sha256': hashlib.sha256(raw).hexdigest(), 'data': json.loads(raw, object_pairs_hook=unique_pairs)}, separators=(',', ':')))
+                        continue
+                    if not path.startswith('data/alshanex_familiars/loot_table/'):
+                        continue
+                    raw = archive.read(path)
+                    if not re.search(rb'(?:trinket|healing_curio|statue_curio|invisibility_curio|evasion_curio|cracked_hourglass|poison_vial|broken_shield|life_gem|rusty_helmet|strange_mushroom|tiny_totem|pandora_box|monocle|familiar_idol|magic_power_tier_1|magic_resist_tier_1|armor_plate|life_fruit|memory_fragment|crystal_berry|mysterious_orb)', raw):
+                        continue
+                    print('ALSHANEX_51_LOOT ' + json.dumps({'path': path, 'sha256': hashlib.sha256(raw).hexdigest(),
+                        'data': json.loads(raw, object_pairs_hook=unique_pairs)}, separators=(',', ':')))
+
+
+def engine_contract_discovery(jar, javap):
+    """Read-only effect/attribute lifecycle evidence from the pinned NeoForge game artifact."""
+    import hashlib
+    from alexscaves_1010_armor_material_audit import ClassReader
+    from alshanex_51_end_mayhem import disassemble
+
+    selected = {
+        'net/minecraft/world/entity/LivingEntity': {
+            'addEffect', 'forceAddEffect', 'canBeAffected', 'onEffectAdded',
+            'onEffectUpdated', 'onEffectRemoved', 'onEffectsRemoved',
+            'removeEffect', 'removeEffectNoUpdate', 'tickEffects'},
+        'net/minecraft/world/effect/MobEffectInstance': {
+            '<init>', 'update', 'setDetailsFrom', 'tick', 'tickDownDuration',
+            'isShorterDurationThan', 'hasRemainingDuration', 'onEffectAdded', 'onEffectStarted', 'mapDuration', 'isInfiniteDuration'},
+        'net/minecraft/world/effect/MobEffect': {
+            'addAttributeModifiers', 'removeAttributeModifiers', 'createAttributeModifiers',
+            'addAttributeModifier', 'applyEffectTick', 'shouldApplyEffectTickThisTick',
+            'onEffectStarted', 'onEffectAdded'},
+        'net/minecraft/world/entity/ai/attributes/AttributeInstance': {'calculateValue'},
+        'net/minecraft/world/entity/projectile/Projectile': {'canHitEntity'},
+        'net/minecraft/world/entity/ai/goal/AvoidEntityGoal': None,
+        'net/minecraft/world/entity/ai/targeting/TargetingConditions': {'<init>', 'forCombat', 'forNonCombat', 'range', 'selector', 'test'},
+        'net/minecraft/world/entity/Mob': {'mobInteract'},
+    }
+    required = {
+        'net/minecraft/world/entity/LivingEntity': {'addEffect', 'onEffectAdded', 'onEffectUpdated', 'tickEffects'},
+        'net/minecraft/world/effect/MobEffectInstance': {'update', 'tick'},
+        'net/minecraft/world/effect/MobEffect': {'addAttributeModifiers', 'removeAttributeModifiers'},
+        'net/minecraft/world/entity/ai/attributes/AttributeInstance': {'calculateValue'},
+        'net/minecraft/world/entity/projectile/Projectile': {'canHitEntity'},
+        'net/minecraft/world/entity/ai/goal/AvoidEntityGoal': {'<init>', 'canUse', 'canContinueToUse', 'start', 'stop', 'tick'},
+        'net/minecraft/world/entity/ai/targeting/TargetingConditions': {'<init>', 'test'},
+        'net/minecraft/world/entity/Mob': {'mobInteract'},
+    }
+    with jar.open('rb') as stream:
+        artifact_sha = hashlib.file_digest(stream, 'sha256').hexdigest()
+    print('ALSHANEX_51_ENGINE_ARTIFACT ' + json.dumps({
+        'name': jar.name, 'size': jar.stat().st_size, 'sha256': artifact_sha,
+        'claim_scope': 'GENERATED_DEV_GAME_ARTIFACT_NOT_INSTALLED_BINARY'}, separators=(',', ':')))
+    with zipfile.ZipFile(jar) as archive:
+        entries = set(archive.namelist())
+        for path in sorted(entries):
+            if path.startswith('net/minecraft/world/effect/MobEffect$') and path.endswith('.class'):
+                selected[path[:-6]] = None
+        for owner, names in selected.items():
+            raw = archive.read(owner + '.class')
+            reader = ClassReader(raw)
+            require(reader.name == owner, 'engine owner mismatch: ' + owner)
+            bodies = disassemble(javap, jar, owner)
+            found = set()
+            for method in reader.methods:
+                name, descriptor = method['name'], method['descriptor']
+                if names is not None and name not in names and not (owner.endswith('/MobEffectInstance') and name.startswith('lambda$')):
+                    continue
+                body = bodies.get((name, descriptor))
+                if not body:
+                    continue
+                found.add(name)
+                anchors = [[offset, op, sym if sym else arg]
+                           for offset, (op, arg, sym) in body.items()]
+                bindings = []
+                from alshanex_51_end_mayhem import CP_OPERAND
+                for offset, (opcode, operand, _) in body.items():
+                    if opcode == 'invokedynamic':
+                        cp = CP_OPERAND.fullmatch(operand)
+                        if cp and reader.pool[int(cp[1])][0] == 18:
+                            _, index, _ = reader.resolve(int(cp[1]))
+                            bindings.append([offset, reader.attributes['bootstrap_methods'][index]])
+                print('ALSHANEX_51_ENGINE ' + json.dumps({
+                    'owner': owner, 'superclass': reader.parent,
+                    'class_sha256': hashlib.sha256(raw).hexdigest(),
+                    'method': name, 'descriptor': descriptor,
+                    'code_sha256': method.get('code_sha256'), 'anchors': anchors, 'bindings': bindings,
+                }, ensure_ascii=True, separators=(',', ':')))
+            require(required.get(owner, set()).issubset(found), 'missing engine methods: ' + owner)
+    print('PASS: scoped engine effect lifecycle and attribute bytecode extracted; semantic review required')
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     for name in ('alshanex', 'irons', 'familiarslib'):
-        parser.add_argument('--' + name, type=Path, required=True)
+        parser.add_argument('--' + name, type=Path)
     parser.add_argument('--javap', default='javap')
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument('--verify', action='store_true')
     mode.add_argument('--output', type=Path)
+    mode.add_argument('--engine-only', type=Path)
     args = parser.parse_args()
+    if args.engine_only is not None:
+        engine_contract_discovery(args.engine_only, args.javap)
+        return
+    if not all((args.alshanex, args.irons, args.familiarslib)):
+        parser.error('--alshanex, --irons and --familiarslib are required for publisher replay')
     current = {
         'alshanex': audit_jar(args.alshanex, PUBLISHER, args.javap, BASE, PROVIDER_METHODS,
                              (STATION_TAG, BOOK_RECIPE, BOOK_TAG, TRINKET_TAG, LANGUAGE)),
@@ -238,6 +610,21 @@ def main():
     else:
         args.output.write_text(result, encoding='utf-8')
     print('PASS: Switcheroo publisher 5.1 aim, owner resolution, teleport lifecycle and familiar spellbook')
+    if args.verify:
+        # Reuse the verified publisher download; metadata only, no class bodies or assets.
+        # This inventory does not confer any certificate or alter the existing seal.
+        with zipfile.ZipFile(args.alshanex) as archive:
+            names = sorted(archive.namelist())
+        print('ALSHANEX_51_DISCOVERY_BEGIN')
+        for name in names:
+            if (name.startswith(BASE) and name.endswith('.class')
+                    and not any(part in name.lower().split('/') for part in ('client', 'renderer', 'render', 'model', 'models'))):
+                print('class ' + name)
+            elif name.startswith('data/alshanex_familiars/') and name.endswith('.json'):
+                print('resource ' + name)
+        print('ALSHANEX_51_DISCOVERY_END')
+        equipment_discovery(args)
+        next_contract_discovery(args)
 
 
 if __name__ == '__main__':

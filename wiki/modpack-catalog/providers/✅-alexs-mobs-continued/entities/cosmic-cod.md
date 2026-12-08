@@ -1,0 +1,19 @@
+# Cosmic Cod
+
+**Estado:** ⚠️ PARTIAL — raiz independente observada; N2 não certificado.
+
+## Identidade e proveniência
+
+Alex's Mobs Continued 2.1.13, Minecraft 1.21.1 NeoForge; JAR alexsmobs-2.1.13-neoforge+1.21.1.jar, SHA-1 `50ddafdf3d12b33331e4eecb4ab514ae451baadd`, SHA-256 `eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8`, 27452738 bytes. Registry `alexsmobs:cosmic_cod`, AMEntityRegistry.<clinit> @1511–1522 #282, Code a7bee0e33ceb17057ad4a411137d1df89fa6b915719a0dfc0950a5e6d6e695e7; EntityCosmicCod SHA-256 fba44a1edc2a8b89e7e15e161e5d86801ffa01f22de41cb8c6d35fc9cfb14011. Modlist seleciona 2.1.13; divergência física histórica 2.3.0 separada.
+
+## Comportamento, parâmetros, targeting, estado e custos
+
+`hurt` 127e05cccabb472c4d91f24ab54a9131bd26c92a85f2595714743173c847605f super true → teleportIn5. `tick` 976e4b9d3374631c52b2ba4088e1fc67e6ba4c88eb58be1bfbd1a5831c5fbcb1 @200–389 servidor, timer0, outros CosmicCod AABB ±8; teleport() não nulo → baitballCooldown5 e chamadas dos outros teleport(DDD) com coordenadas originalmente propostas; retorno ignorado. teleport() e337ce4f8e3e7ca6baa5b665308ecddae2a41b13ce293baa6de48d9200e92267 vivo/servidor X/Z+(nextDouble-.5)*64, Y+nextInt64-32; se true limpa circlePos e retorna proposta. teleport(DDD) b7c56c0daeb99c6eb3c1075ae61d9397650f745a89f20db238a6261800780073: air e não água, som antes de EventHooks.onEnderTeleport, cancelado false, senão event46 e teleportTo coords do evento, true. Sem garantia de destino comum ou revalidação explícita. reset baitball120+nextInt100.
+
+Não inferir dano final, consumo adicional, mana/XP, garantia de sucesso ou configuração implantada a partir do pedido ao host.
+
+## Interoperabilidade e validação
+
+Pendências materiais: Persistência, outros produtores e settlement host. Pontos observados pertencem à autoridade do provider/host, não constituem hooks homologados. NO_MUTATION, fail-closed, hook NOT_VERIFIED, QA NOT_TESTED. Identidade e corpo causal sustentam inclusão no recorte amplo, não nova magia estrita.
+
+Evidência: CI [48105125568](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48105125568) SUCCESS, HEAD 8c1c5466aa5eefd5486d04886e886d84cf6ab5fa; artifact 16188131615 ZIP SHA-256 `8331ea89d9a61e354d173d3e6b4f9d6caedadd16d1f4344291cea8d1f4220823`, interoperability-followup.json SHA-256 `cde7fad4309ac412204decac9e9527695b46f5793930dda36deed018db2f3079`. Hashes recalculados; reprodução docs/qa/alexsmobs_230_differential.py --interoperability-followup-output, grupos open_contract_boundaries/open_contract_consumers.

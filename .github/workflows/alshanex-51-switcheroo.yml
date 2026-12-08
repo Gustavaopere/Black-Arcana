@@ -64,3 +64,36 @@ jobs:
           python3 docs/qa/alshanex_51_switcheroo.py \
             --alshanex "$directory/alshanex.jar" --irons "$directory/irons.jar" \
             --familiarslib "$directory/familiarslib.jar" --verify
+
+  exact_engine_effect_lifecycle_51:
+    # Modlist #001 pins NeoForge 21.1.250; the project default is a different build.
+    # Only resolve the named game artifact; do not compile or launch gameplay.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Resolve exact modlist engine and extract lifecycle evidence
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p build/alshanex-engine
+          cat > "$RUNNER_TEMP/alshanex-engine.gradle" <<'GRADLE'
+          gradle.projectsEvaluated {
+              rootProject.tasks.named('createMinecraftArtifacts').configure {
+                  doLast {
+                      project.rootProject.file('build/alshanex-engine/path.txt').text =
+                          gameJarArtifact.get().asFile.absolutePath
+                  }
+              }
+          }
+          GRADLE
+          bash ./gradlew createMinecraftArtifacts -Pneo_version=21.1.250 --no-daemon \
+            --no-configuration-cache --init-script "$RUNNER_TEMP/alshanex-engine.gradle"
+          engine="$(cat build/alshanex-engine/path.txt)"
+          test -f "$engine"
+          echo "ALSHANEX_51_ENGINE_VERSION Minecraft 1.21.1 / NeoForge 21.1.250 / ModDevGradle 2.0.144"
+          python3 docs/qa/alshanex_51_switcheroo.py --engine-only "$engine"

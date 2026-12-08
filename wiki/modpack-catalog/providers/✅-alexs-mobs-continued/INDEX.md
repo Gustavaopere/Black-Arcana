@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 83/85.**
+**Fichas catalogadas (somente fichas detectadas): 84/97.**
 
-**Barra das fichas catalogadas:** `███████████████████░ 97.6%`
+**Barra das fichas catalogadas:** `█████████████████░░░ 86.6%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 83/85.**
+**Homologadas para perks (somente fichas detectadas): 84/97.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████████░ 97.6%`
+**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 86.6%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -73,13 +73,23 @@
 | ✅ | Lavawax | [enchantments/lavawax.md](enchantments/lavawax.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Serpentfriend | [enchantments/serpentfriend.md](enchantments/serpentfriend.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Straddle Jump | [enchantments/straddle-jump.md](enchantments/straddle-jump.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Anaconda | [entities/anaconda.md](entities/anaconda.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Blue Jay | [entities/blue-jay.md](entities/blue-jay.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Bunfungus | [entities/bunfungus.md](entities/bunfungus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Catfish | [entities/catfish.md](entities/catfish.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cosmaw | [entities/cosmaw.md](entities/cosmaw.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Cosmic Cod | [entities/cosmic-cod.md](entities/cosmic-cod.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Crimson Mosquito | [entities/crimson-mosquito.md](entities/crimson-mosquito.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Crocodile | [entities/crocodile.md](entities/crocodile.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Elephant | [entities/elephant.md](entities/elephant.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Enderiophage | [entities/enderiophage.md](entities/enderiophage.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Farseer | [entities/farseer.md](entities/farseer.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Flutter | [entities/flutter.md](entities/flutter.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Fly | [entities/fly.md](entities/fly.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Giant Squid | [entities/giant-squid.md](entities/giant-squid.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Guster | [entities/guster.md](entities/guster.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Kangaroo | [entities/kangaroo.md](entities/kangaroo.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Laviathan | [entities/laviathan.md](entities/laviathan.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mantis Shrimp | [entities/mantis-shrimp.md](entities/mantis-shrimp.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mimic Octopus | [entities/mimic-octopus.md](entities/mimic-octopus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mimicube | [entities/mimicube.md](entities/mimicube.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -91,7 +101,9 @@
 | ✅ | Spectre | [entities/spectre.md](entities/spectre.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sugar Glider | [entities/sugar-glider.md](entities/sugar-glider.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Terrapin | [entities/terrapin.md](entities/terrapin.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Tusklin | [entities/tusklin.md](entities/tusklin.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Tusklin | [entities/tusklin.md](entities/tusklin.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Void Worm | [entities/void-worm.md](entities/void-worm.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Warped Mosco | [entities/warped-mosco.md](entities/warped-mosco.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Antler Headdress | [equipment/antler-headdress.md](equipment/antler-headdress.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Bison Fur Boots | [equipment/bison-fur-boots.md](equipment/bison-fur-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cave Centipede Leggings | [equipment/cave-centipede-leggings.md](equipment/cave-centipede-leggings.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -115,7 +127,7 @@
 | ✅ | Damage Types | 2/2 (100.0%) | 2 | [Abrir índice](damage-types/INDEX.md) |
 | ✅ | Effects | 19/19 (100.0%) | 19 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Enchantments | 4/4 (100.0%) | 4 | [Abrir índice](enchantments/INDEX.md) |
-| ⚠️ | Entities | 17/19 (89.5%) | 17 | [Abrir índice](entities/INDEX.md) |
+| ⚠️ | Entities | 18/31 (58.1%) | 18 | [Abrir índice](entities/INDEX.md) |
 | ✅ | Equipment | 11/11 (100.0%) | 11 | [Abrir índice](equipment/INDEX.md) |
 | ✅ | Items | 1/1 (100.0%) | 1 | [Abrir índice](items/INDEX.md) |
 | ✅ | Potions | 1/1 (100.0%) | 1 | [Abrir índice](potions/INDEX.md) |

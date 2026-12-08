@@ -95,3 +95,21 @@ Os corpos SHA-exatos nos grupos census_candidate_contracts/consumers comprovam q
 ## Triagem adicional do censo — 08/12/2026
 
 Artifact 16188131615: additional_gameplay_candidates contém corpos de Anaconda (constrição, tick @148–443), Bunfungus (lançamento e slam, tick @431–681), Cosmic Cod (teleportIn, teleporte coletivo, cancelamento de evento), Crimson Mosquito (spit e consumo de bloodLevel), Crocodile (deathroll e escudo), Elephant (triggerCharge e launch), Enderiophage (rideTick parasitismo/roubo de olho), Farseer (ray de laser), Giant Squid (holdTime e dano periódico), Laviathan (montaria/tack), Void Worm (portal de boss e wormAttack), Warped Mosco (spit de Hemolymph). Raízes amplas com corpo próprio, não casts estritos; ainda precisam fichas e inclusão de denominador, não contabilizar como certificadas. MudskipperAIAttack registrado, corpo pendente. BlockEndPirateAnchor tem corpo de climbChain, porém não consta no AMBlockRegistry.<clinit> (Code 626cf9194a508ec0d7c90385bb9781b05a5a47e1e5739e2e0460eec78c20a316, 105 linhas selecionadas) e data_paths não contém anchor: classe isolada não prova registro disponível. Manter fora do denominador até consumidor/registro positivo. CI 48105125568 SUCCESS em 8c1c5466aa5eefd5486d04886e886d84cf6ab5fa; artifact 16188131615, ZIP SHA-256 8331ea89d9a61e354d173d3e6b4f9d6caedadd16d1f4344291cea8d1f4220823, interoperability-followup.json SHA-256 cde7fad4309ac412204decac9e9527695b46f5793930dda36deed018db2f3079; host 16188801182, ZIP 751cfb15e03f9e949635ad5f8112e27c22cb24f6cc6714e79e8124394d15b12e, JSON ba2ffa793a97f1ebabf19b1a65c03251b1794755fae354ecd54dd59635fe47e7. Hashes recalculados nesta sessão. Publisher 2.1.13 SHA-256 eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8; artefato anterior 16172952872 reutilizado. Reprodução docs/qa/alexsmobs_230_differential.py --interoperability-followup-output / --host-followup-output. NO_MUTATION, hook NOT_VERIFIED, QA NOT_TESTED.
+
+
+## Publicação das doze raízes observadas — 08/12/2026
+
+Censo 85→97, certificados 83→84 (Tusklin). As fichas abaixo identificam corpos causais reais, mas permanecem PARTIAL; não contam como certificados N2. Kangaroo também permanece parcial. Sem alteração do recorte de três ações sobrenaturais estritas.
+
+- [Anaconda](entities/anaconda.md) — PARTIAL.
+- [Bunfungus](entities/bunfungus.md) — PARTIAL.
+- [Cosmic Cod](entities/cosmic-cod.md) — PARTIAL.
+- [Crimson Mosquito](entities/crimson-mosquito.md) — PARTIAL.
+- [Crocodile](entities/crocodile.md) — PARTIAL.
+- [Elephant](entities/elephant.md) — PARTIAL.
+- [Enderiophage](entities/enderiophage.md) — PARTIAL.
+- [Farseer](entities/farseer.md) — PARTIAL.
+- [Giant Squid](entities/giant-squid.md) — PARTIAL.
+- [Laviathan](entities/laviathan.md) — PARTIAL.
+- [Void Worm](entities/void-worm.md) — PARTIAL.
+- [Warped Mosco](entities/warped-mosco.md) — PARTIAL.
