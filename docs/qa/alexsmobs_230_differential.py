@@ -941,86 +941,55 @@ def catalog_registry_census(jar, javap):
 
 
 def interoperability_followup_pass(old, javap, output):
+    # Retain prior immutable runs; this tranche follows only still-open causal
+    # boundaries and a bounded set of newly observed gameplay candidates.
     groups = {
-        "armor": {
-            "AMItemRegistry": {"<clinit>", "lambda$static$87"},
-            "AMArmorMaterial": None, "ItemModArmor": None,
-            "ServerEvents": {"<clinit>", "getDownPos", "onLivingTick", "onLivingUpdate"},
-            "EntityFroststalker": {"registerGoals", "lookForPlayerLeader", "startFollowing", "stopFollowing",
-                                  "isFollower", "inRangeOfLeader", "pathToLeader", "tick"},
-            "FroststalkerAIFollowLeader": None, "FroststalkerAIMelee": {"canUse", "canContinueToUse"},
-            "CitadelEntityData": {"getOrCreateCitadelTag", "setCitadelTag"},
-            "PropertiesMessage": None, "PropertiesMessage$Handler": None,
-            "AMPlatform": {"swimSpeed", "blockReach", "entityReach"},
-            "RockyChestplateUtil": None, "FlyingFishBootsUtil": None,
-            "ItemTarantulaHawkElytra": None,
+        "falconry_dispatch": {
+            "MessageUpdateEagleControls": None, "MessageUpdateEagleControls$Handler": None,
+            "MessageMosquitoMountPlayer": None, "MessageMosquitoMountPlayer$Handler": None,
+            "AMCompat": {"startRiding", "isAquatic", "isUndead", "getOrCreateTag", "setTag", "contains", "getBoolean"},
+            "AMConfig": {"bake", "refresh", "<clinit>"}, "CommonConfig": {"<init>", "<clinit>"},
         },
-        "blocks_and_recipe": {
-            "AMBlockRegistry": {"lambda$static$0", "lambda$static$3", "lambda$static$19"},
-            "AMTileEntityRegistry": {"<clinit>", "lambda$static$5"},
-            "AMEntityRegistry": {"lambda$static$43"},
-            "BlockBananaPeel": None, "BlockCapsid": {"<init>", "newBlockEntity"},
-            "TileEntityCapsid": {"<init>", "getMaxStackSize", "getContainerSize", "getItem", "removeItem", "canPlaceItem"},
-            "CapsidRecipe": None, "CapsidRecipeManager": None, "MessageUpdateCapsid$Handler": None,
-            "BlockGustmaker": {"<init>", "getStateForPlacement", "createBlockStateDefinition", "<clinit>"},
-            "BlockSculkBoomer": {"<init>", "newBlockEntity", "getStateForPlacement", "createBlockStateDefinition"},
-            "RecipeMimicreamRepair": None, "AMRecipeRegistry": {"<clinit>"},
-            "AMConfig": {"<clinit>"}, "CommonConfig": {"<init>"},
+        "environment_lifecycle": {
+            "BlockCrystalizedMucus": None, "AMPlatform": {"pickupBlock"},
+            "EntitySkunk": {"tick", "registerGoals", "mobInteract", "bakeAttributes", "spawnLingeringCloud", "addAdditionalSaveData", "readAdditionalSaveData"},
+            "EntitySkunk$SprayGoal": None,
+            "EntityBananaSlug": {"tick", "mobInteract", "bakeAttributes", "registerGoals"},
         },
-        "action_boundaries": {
-            "AMCompat": {"knockback", "isUndead", "glider", "consume", "hurtAndBreak", "addCooldown",
-                         "getOrCreateTag", "setTag", "getList", "fromTag", "createTag", "getInt", "contains", "canShieldBlock"},
-            "EntityCachalotEcho": None, "AMPointOfInterestRegistry": None,
-            "AMItemRegistry": {"lambda$static$119"},
-            "AMWorldData": {"get", "getPupfishChunk", "isInPupfishChunk", "setPupfishChunk"},
-            "MessageSetPupfishChunkOnClient": None, "MessageSetPupfishChunkOnClient$Handler": None,
-            "ItemFalconryGlove$1": None, "IFalconry": None,
-            "EntityBaldEagle": {"onLaunch", "getRidingFalcons", "getHandOffset", "getOwner", "tick", "mobInteract", "rideTick", "directFromPlayer", "canFalconryAttack", "shouldHoodedReturn", "doHurtTarget", "remove", "isAlliedTo", "addAdditionalSaveData", "readAdditionalSaveData"},
-            "EntityPotoo": {"onLaunch", "getRidingFalcons", "getHandOffset", "tick", "mobInteract", "rideTick"},
-            "MessageSyncEntityPos$Handler": None, "MessageMosquitoDismount$Handler": None,
-            "ItemStraddleboard": None, "EntityStraddleboard": None,
+        "equipment_and_conditional_roots": {
+            "RecipeBisonUpgrade": None, "AMRecipeRegistry": {"<clinit>"},
+            "ItemModArmor": {"<init>", "isValidRepairItem", "onArmorTick", "inventoryTick"},
+            "LivingEntityMixin": None, "ICitadelDataEntity": None,
+            "AlexsMobs": {"isAprilFools"},
+            "EntitySeaBear": {"bakeAttributes", "registerGoals", "isMobSafe", "tick", "doHurtTarget", "addAdditionalSaveData", "readAdditionalSaveData"},
+            "EntitySeaBear$AttackAI": None, "EntitySeaBear$AvoidCircleAI": None,
         },
-        "new_observed_roots": {
-            "ItemModArrow": None, "EntitySharkToothArrow": None,
-            "BlockBananaSlugSlime": None, "BlockSkunkSpray": None,
-            "ItemStinkBottle": None, "BlockEndPirateAnchor": {"entityInside", "climbChain", "isLadder", "isScaffolding"},
-        },
-        "entity_boundaries": {
-            "EntitySandShot": None,
-            "EntityGust": {"<init>", "onImpact", "defineSynchedData", "getGustDir", "setGustDir"},
-            "EntityGuster": {"bakeAttributes", "registerGoals", "addAdditionalSaveData", "readAdditionalSaveData", "hasLiftedEntity", "doPush"},
-            "EntityGuster$MeleeGoal": None,
-            "EntityMimicOctopus": {"mobInteract", "tick", "getStateForItem", "registerGoals", "getVisibilityPercent",
-                                  "hasGuardianLaser", "getGuardianLaser", "creeperExplode",
-                                  "defineSynchedData", "addAdditionalSaveData", "readAdditionalSaveData",
-                                  "isTargetBlocked", "setMimicState", "getMimicState", "isActiveCamo", "mimicEnvironment", "getMimickedBlock", "setMimickedBlock", "bakeAttributes", "getCommand", "setCommand", "isAlliedTo"},
-            "EntityMimicOctopus$AIAttack": None, "EntityMimicOctopus$AIMimicNearbyMobs": None,
-            "EntityMimicOctopus$AIFlee": None, "EntityMimicOctopus$MimicState": None,
-            "EntityMimicube": {"mimicStack", "setItemSlot", "tick", "doHurtTarget", "performRangedAttack", "setCombatTask",
-                               "hurt", "isBlocking", "fireArrow", "attackEntityWithRangedAttackTrident",
-                               "getEquipmentDropChance", "shouldShoot", "bakeAttributes", "registerGoals"},
-            "EntityRockyRoller$AIMelee": None, "EntityRockyRoller$AIRollIdle": None,
-            "MimiCubeAIRangedAttack": None,
-            "EntityRockyRoller": {"tick", "earthquake", "handleRoll", "launch", "hurt", "isInvulnerableTo",
-                                 "canPassThrough", "collide", "bakeAttributes", "causeFallDamage", "defineSynchedData", "isHangingDripstone", "addAdditionalSaveData", "readAdditionalSaveData"},
-            "EntitySkreecher": {"dampensVibrations", "addAdditionalSaveData", "readAdditionalSaveData",
-                               "getDefaultDimensions", "defineSynchedData", "bakeAttributes", "setClapping", "isClapping", "<init>"},
+        "candidate_gameplay_roots": {
+            "EntityBlueJay": {"mobInteract", "tick", "setFeedTime", "getFeedTime", "getLastFeeder", "setLastFeeder", "addAdditionalSaveData", "readAdditionalSaveData"},
+            "EntityCosmaw": {"tick", "mobInteract", "positionRider", "registerGoals", "addAdditionalSaveData", "readAdditionalSaveData"},
+            "EntityRainFrog": {"changeWeather", "tick", "mobInteract", "addAdditionalSaveData", "readAdditionalSaveData"},
+            "EntityFly": {"tick", "mobInteract", "addAdditionalSaveData", "readAdditionalSaveData"},
+            "EntityMungus": {"mobInteract", "transformBiome", "tickDeath", "tick", "baseTick", "isWarpedMoscoReady", "addAdditionalSaveData", "readAdditionalSaveData"},
+            "EntitySugarGlider": {"rideTick", "mobInteract", "tick", "addAdditionalSaveData", "readAdditionalSaveData"},
+            "EntitySpectre": {"amTickLeash", "tick", "registerGoals"},
+            "EntityTerrapin": {"tick", "mobInteract", "addAdditionalSaveData", "readAdditionalSaveData"},
+            "EntityMantisShrimp": {"mobInteract", "tick", "doHurtTarget", "registerGoals", "addAdditionalSaveData", "readAdditionalSaveData"},
+            "BlockVoidWormBeak": None, "TileEntityVoidWormBeak": None,
         },
     }
     evidence = {group: gap_snapshot(old, "2.1.13", javap, methods, set(), set())
                 for group, methods in groups.items()}
-    evidence["banana_consumers"] = gap_snapshot(old, "2.1.13", javap, {}, set(), {"BANANA_PEEL"})
-    evidence["rocky_rolling_consumers"] = gap_snapshot(old, "2.1.13", javap, {},
-                                                       {"isRockyRolling", "tickRockyRolling", "rollFor"}, set())
-    evidence["mimicube_multiplier_consumers"] = gap_snapshot(old, "2.1.13", javap, {}, set(),
-                                                              {"mimicubeDamageMultiplier"})
+    evidence["eagle_control_consumers"] = gap_snapshot(old, "2.1.13", javap, {}, {"directFromPlayer", "shouldHoodedReturn"}, set())
+    evidence["spiked_shell_consumers"] = gap_snapshot(old, "2.1.13", javap, {}, set(), {"SPIKED_TURTLE_SHELL"})
+    evidence["environment_consumers"] = gap_snapshot(old, "2.1.13", javap, {}, set(), {"SKUNK_SPRAY", "CRYSTALIZED_BANANA_SLUG_MUCUS"})
+    evidence["mungal_spores_consumers"] = gap_snapshot(old, "2.1.13", javap, {}, set(), {"MUNGAL_SPORES"})
     resource_names = ("banana_peel", "capsid", "gustmaker", "sculk_boomer", "echolocator",
                       "endolocator", "falconry_glove", "ghostly_pickaxe", "skelewag_sword", "skelewag",
                       "straddleboard", "centipede_leggings", "flying_fish_boots",
                       "froststalker_helmet", "roadrunner_boots", "rocky_chestplate",
                       "moose_headgear", "unsettling_kimono", "kimono", "tarantula_hawk_elytra",
                       "mimicream", "ignores_kimono", "enderiophage_rocket", "pupfish_locator",
-                      "skreechers_can_spawn_wardens", "mimic_octopus", "shark_tooth_arrow", "banana_slug_slime", "skunk_spray", "stink_bottle")
+                      "skreechers_can_spawn_wardens", "mimic_octopus", "shark_tooth_arrow", "banana_slug_slime", "skunk_spray", "stink_bottle", "bison_upgrade", "spiked_turtle_shell", "sombrero", "sea_bear", "crystalized_banana_slug_mucus", "falconry_hood", "mungus", "mungal_spores", "void_worm_beak")
     with ZipFile(old) as archive:
         resources = {}
         for path in sorted(archive.namelist()):
@@ -1052,31 +1021,24 @@ def host_final_pass(server, srg, universal, javap, output, followup=False):
     }
     if followup:
         selectors = {
-            p+"entity/projectile/FireworkRocketEntity": {"<init>", "defineSynchedData", "tick", "getDefaultItem"},
-            p+"entity/projectile/ProjectileUtil": {"getHitResultOnMoveVector", "getHitResult", "getEntityHitResult", "getMobArrow"},
-            p+"entity/projectile/AbstractArrow": {"onHitEntity", "getBaseDamage", "setBaseDamage"},
+            p+"entity/projectile/AbstractArrow": {"onHitEntity", "getBaseDamage", "setBaseDamageFromMob"},
             p+"entity/projectile/ThrownTrident": {"onHitEntity", "<init>"},
-            p+"level/Explosion": {"<init>", "explode", "finalizeExplosion"},
-            "net/minecraft/server/level/ServerPlayerGameMode": {"destroyBlock"},
-            "net/neoforged/neoforge/common/CommonHooks": {"doPlayerHarvestCheck", "firePlayerHarvestCheck"},
-            p+"entity/LivingEntity": {"isBlocking", "isDamageSourceBlocked", "hurtCurrentlyUsedShield",
-                                     "updateFallFlying", "travel", "setPose", "getProjectile", "getDefaultDimensions"},
-            p+"entity/player/Player": {"attack", "hurtCurrentlyUsedShield", "isBlocking", "addItem", "getDimensions", "getDefaultDimensions", "tryToStartFallFlying", "startFallFlying", "getProjectile"},
-            p+"SimpleContainer": {"addItem", "removeItem", "createTag", "fromTag",
-                                  "moveItemToOccupiedSlotsWithSameType", "moveItemToEmptySlots", "moveItemsBetweenStacks", "lambda$fromTag$0"},
-            p+"ContainerHelper": {"removeItem"},
-            p+"item/Items": {"<clinit>"},
-            "net/neoforged/neoforge/common/extensions/IItemStackExtension": {"canElytraFly", "elytraFlightTick"},
-            p+"item/ItemStack": {"getDamageValue", "getMaxDamage", "isDamageableItem", "hurtAndBreak",
-                                "copy", "get", "getOrDefault", "canElytraFly", "elytraFlightTick"},
-            p+"entity/player/Inventory": {"add", "getFreeSlot"},
-            p+"entity/monster/warden/Warden": {"increaseAngerAt", "canTargetEntity"},
-            p+"item/ArmorItem": {"<init>", "use", "getDefaultAttributeModifiers", "lambda$new$0"},
-            p+"item/ArmorItem$Type": {"<clinit>", "getDurability", "getSlot"},
-            p+"entity/Entity": {"getBlockPosBelowThatAffectsMyMovement", "makeStuckInBlock", "refreshDimensions", "getDimensions", "setPose"},
-            p+"level/block/state/BlockBehaviour$BlockStateBase": {"getCollisionShape", "entityInside", "getFriction"},
-            "net/neoforged/neoforge/common/ItemAbilities": {"<clinit>"},
-            "net/neoforged/neoforge/common/extensions/IItemExtension": {"canElytraFly", "elytraFlightTick", "damageItem"},
+            p+"entity/projectile/ProjectileUtil": {"getMobArrow"},
+            p+"entity/monster/Monster": {"getProjectile", "performRangedAttack"},
+            p+"entity/Mob": {"getProjectile"},
+            p+"entity/LivingEntity": {"getProjectile"},
+            p+"level/Explosion": {"<init>", "explode", "makeDamageCalculator", "getSeenPercent"},
+            p+"level/ExplosionDamageCalculator": {"shouldDamageEntity", "getEntityDamageAmount", "getKnockbackMultiplier"},
+            p+"level/EntityBasedExplosionDamageCalculator": None,
+            p+"level/block/state/BlockBehaviour$BlockStateBase": {"canHarvestBlock"},
+            "net/neoforged/neoforge/common/extensions/IBlockStateExtension": {"canHarvestBlock"},
+            "net/neoforged/neoforge/common/extensions/IBlockExtension": {"canHarvestBlock"},
+            "net/neoforged/neoforge/common/CommonHooks": {"getProjectile", "doPlayerHarvestCheck", "firePlayerHarvestCheck"},
+            "net/neoforged/neoforge/event/EventHooks": {"doPlayerHarvestCheck", "firePlayerHarvestCheck", "getEntitySizeForge"},
+            p+"item/ItemStack": {"mineBlock"},
+            p+"entity/player/Player": {"<clinit>", "updatePlayerPose", "getDefaultDimensions", "setForcedPose", "getForcedPose", "getProjectile"},
+            p+"entity/Entity": {"refreshDimensions", "setPose"},
+            p+"entity/EntityDimensions": {"<init>", "scalable", "fixed", "withEyeHeight"},
         }
     records = {}
     with ZipFile(server) as overlay, ZipFile(srg) as base, ZipFile(universal) as neo:
