@@ -512,63 +512,7 @@ def engine_contract_discovery(jar, javap):
     with zipfile.ZipFile(jar) as archive:
         entries = set(archive.namelist())
         for path in sorted(entries):
-            if path.startswith('net/minecraft/world/effect/MobEffect    parser = argparse.ArgumentParser(description=__doc__)
-    for name in ('alshanex', 'irons', 'familiarslib'):
-        parser.add_argument('--' + name, type=Path)
-    parser.add_argument('--javap', default='javap')
-    mode = parser.add_mutually_exclusive_group(required=True)
-    mode.add_argument('--verify', action='store_true')
-    mode.add_argument('--output', type=Path)
-    mode.add_argument('--engine-only', type=Path)
-    args = parser.parse_args()
-    if args.engine_only is not None:
-        engine_contract_discovery(args.engine_only, args.javap)
-        return
-    if not all((args.alshanex, args.irons, args.familiarslib)):
-        parser.error('--alshanex, --irons and --familiarslib are required for publisher replay')
-    current = {
-        'alshanex': audit_jar(args.alshanex, PUBLISHER, args.javap, BASE, PROVIDER_METHODS,
-                             (STATION_TAG, BOOK_RECIPE, BOOK_TAG, TRINKET_TAG, LANGUAGE)),
-        'irons': audit_jar(args.irons, IRONS, args.javap, IRON_PREFIX, IRON_SWITCHEROO, ()),
-        'familiarslib': audit_jar(args.familiarslib, LIBRARY, args.javap, LIB_PREFIX, LIB_METHODS, ()),
-    }
-    result = canonical({
-        'schema_version': 1, 'spell_id': ID, 'alshanex_version': '5.1', 'irons_version': '3.16.4',
-        'familiarslib_version': '2.1', 'artifact_identity': 'EXACT_PUBLISHER_ONLY',
-        'installed_artifact_identity': 'NOT_VERIFIED', 'claim_scope': 'STATIC_TECHNICAL_CATALOG_ONLY',
-        'mutating_hook': 'NOT_VERIFIED', 'physical_qa': 'NOT_TESTED', 'perk_certification': 'NOT_CERTIFIED',
-        'mutation': 'NO_MUTATION', 'provider_universe_closed': False, **current,
-        'provider_bytecode': scoped_bytecode(args.alshanex, args.javap, BASE, {}, PROVIDER_BINDINGS),
-        'host_bytecode': scoped_bytecode(args.irons, args.javap, IRON_PREFIX,
-                                         IRON_SWITCHEROO_OVERLOADS, IRON_SWITCHEROO_BINDINGS),
-        'library_bytecode': scoped_bytecode(args.familiarslib, args.javap, LIB_PREFIX, {}, LIB_BINDINGS),
-        'acquisition': acquisition(args.alshanex, current),
-    })
-    if args.verify:
-        require(result == SEAL.read_text(encoding='utf-8'), 'Switcheroo 5.1 seal drift')
-    else:
-        args.output.write_text(result, encoding='utf-8')
-    print('PASS: Switcheroo publisher 5.1 aim, owner resolution, teleport lifecycle and familiar spellbook')
-    if args.verify:
-        # Reuse the verified publisher download; metadata only, no class bodies or assets.
-        # This inventory does not confer any certificate or alter the existing seal.
-        with zipfile.ZipFile(args.alshanex) as archive:
-            names = sorted(archive.namelist())
-        print('ALSHANEX_51_DISCOVERY_BEGIN')
-        for name in names:
-            if (name.startswith(BASE) and name.endswith('.class')
-                    and not any(part in name.lower().split('/') for part in ('client', 'renderer', 'render', 'model', 'models'))):
-                print('class ' + name)
-            elif name.startswith('data/alshanex_familiars/') and name.endswith('.json'):
-                print('resource ' + name)
-        print('ALSHANEX_51_DISCOVERY_END')
-        equipment_discovery(args)
-        next_contract_discovery(args)
-
-
-if __name__ == '__main__':
-    main()
-) and path.endswith('.class'):
+            if path.startswith('net/minecraft/world/effect/MobEffect$') and path.endswith('.class'):
                 selected[path[:-6]] = None
         for owner, names in selected.items():
             raw = archive.read(owner + '.class')
@@ -584,17 +528,8 @@ if __name__ == '__main__':
                 if not body:
                     continue
                 found.add(name)
-                anchors = []
-                for offset, (op, arg, sym) in body.items():
-                    if (op.startswith(('invoke', 'getfield', 'putfield', 'getstatic',
-                                      'putstatic', 'if', 'ldc', 'iconst_', 'dconst_',
-                                      'fconst_', 'aload', 'iload', 'fload', 'dload', 'astore'))
-                            or op in {'new', 'checkcast', 'instanceof', 'goto', 'return',
-                                      'ireturn', 'areturn', 'dreturn', 'freturn', 'bipush',
-                                      'sipush', 'iadd', 'isub', 'imul', 'dadd', 'dmul',
-                                      'dsub', 'i2d', 'f2d', 'd2i', 'dup', 'pop',
-                                      'iinc', 'istore', 'dstore', 'lookupswitch', 'tableswitch'}):
-                        anchors.append([offset, op, sym if sym else arg])
+                anchors = [[offset, op, sym if sym else arg]
+                           for offset, (op, arg, sym) in body.items()]
                 print('ALSHANEX_51_ENGINE ' + json.dumps({
                     'owner': owner, 'superclass': reader.parent,
                     'class_sha256': hashlib.sha256(raw).hexdigest(),
@@ -608,12 +543,18 @@ if __name__ == '__main__':
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     for name in ('alshanex', 'irons', 'familiarslib'):
-        parser.add_argument('--' + name, type=Path, required=True)
+        parser.add_argument('--' + name, type=Path)
     parser.add_argument('--javap', default='javap')
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument('--verify', action='store_true')
     mode.add_argument('--output', type=Path)
+    mode.add_argument('--engine-only', type=Path)
     args = parser.parse_args()
+    if args.engine_only is not None:
+        engine_contract_discovery(args.engine_only, args.javap)
+        return
+    if not all((args.alshanex, args.irons, args.familiarslib)):
+        parser.error('--alshanex, --irons and --familiarslib are required for publisher replay')
     current = {
         'alshanex': audit_jar(args.alshanex, PUBLISHER, args.javap, BASE, PROVIDER_METHODS,
                              (STATION_TAG, BOOK_RECIPE, BOOK_TAG, TRINKET_TAG, LANGUAGE)),
