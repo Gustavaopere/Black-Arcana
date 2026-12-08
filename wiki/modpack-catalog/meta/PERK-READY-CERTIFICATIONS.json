@@ -53708,6 +53708,52 @@
           "reason": "CI 47979244081 SUCCESS no HEAD 593a909ac2d3853bf9cedc5625c3e9d227db4683, artifact 16133531857 ZIP SHA-256 4725cc2a8ff1b664a5361ad3144bda95793d19f8ff1dc98671cab60472c00817, interoperability-followup.json SHA-256 e7983acfb3a3b1c8049fc7ceae1e4bb2ce51a40b321dfe837e66d69cd97a4fb8; ambos recalculados. Publisher 2.1.13 SHA-256 eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8. Reproduzir docs/qa/alexsmobs_230_differential.py --interoperability-followup-output, grupos final_native_gaps, candidate_gameplay_followup, candidate_gameplay_roots, residual_contracts, registry_census e resources. Modlist #21 2.1.13 e #001 NeoForge 21.1.250 reconfirmadas em main do sibling; sem inspeção física atual."
         }
       }
+    },
+    "✅-alexs-mobs-continued/entities/sea-bear.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Sea Bear conditional native behavior, not strict magic; publisher identity only, not current installed binary",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/sea-bear.md",
+          "reason": "Registry alexsmobs:sea_bear, publisher SHA exact, factory and entity class in ficha."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/sea-bear.md",
+          "reason": "ServerEvents.onLivingUpdate, calendar/config gate, attack and avoidance AI, position/spawn flow and lifetime in ficha."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/sea-bear.md",
+          "reason": "1/245 callback, AABB32, 15 offsets, HP200, attack requested6, animation17/25, point cooldown100..199, distances6/3.5."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/sea-bear.md",
+          "reason": "Sombrero wearer, water/side, protected creative or circle, setTarget and LOS conditions."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/sea-bear.md",
+          "reason": "No item debit, durability, mana or XP in activation path; stock sombrero loot and circle boundary documented."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/sea-bear.md",
+          "reason": "Native entry, target setter and attack request are observation candidates only; no hook/runtime or physical QA certification."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/sea-bear.md",
+          "reason": "CI 47979244081 SUCCESS, HEAD 593a909ac2d3853bf9cedc5625c3e9d227db4683, artifact 16133531857; ZIP SHA-256 4725cc2a8ff1b664a5361ad3144bda95793d19f8ff1dc98671cab60472c00817; interoperability-followup.json SHA-256 e7983acfb3a3b1c8049fc7ceae1e4bb2ce51a40b321dfe837e66d69cd97a4fb8, recalculados; docs/qa/alexsmobs_230_differential.py --interoperability-followup-output. Reutiliza old-consumers e followups SHA-exatos citados na ficha."
+        }
+      }
     }
   },
   "providers": {
