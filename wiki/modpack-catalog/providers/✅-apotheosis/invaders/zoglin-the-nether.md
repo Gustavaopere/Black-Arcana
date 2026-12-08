@@ -79,3 +79,7 @@ Invader.initBoss marca apoth.boss/apoth.boss.rarity, restaura vida, glow condici
 ## Evidências, validação e limites
 
 [Dossiê de consumidores, blobs e patches](../INVADERS-BRAIN-SHULKER-WOLF-8.9.0.md). [Geração/loot/AA](../INVADERS-RANGED-8.9.0.md), [melee/gear](../INVADERS-MELEE-CASTERS-8.9.0.md), [Pinnacle](../ELITES-8.9.0.md). Contrato delimitado à fonte de release 8.9.0 e host pinado; modlist publicada permanece 8.8.0, não se afirma equivalência do binário efetivamente instalado, configuração, hooks mutadores ou QA física. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
+## Complemento de fonte da versão declarada 8.8.0
+
+JSON stock idêntico; a [reconciliação causal histórica](../INVADERS-8.8.0.md#complemento-causal--versão-declarada-880-dos-invaders) documenta regras nulas na inicialização, gear sets Pinnacle, cap prot_shred e tracking overheal na AA 2.10.1. Aplicar somente aos ramos pertinentes ao perfil. Não transportar pool novo ou correções 8.9.0 à versão declarada. O certificado 8.9.0 é preservado; não se alega nova inspeção binária nem QA/hook.

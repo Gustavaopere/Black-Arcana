@@ -83,3 +83,7 @@ Invader.initBoss marca apoth.boss/apoth.boss.rarity, restaura vida, glow condici
 ## Validação e limites
 
 JSON idêntico entre releases; consumidores e fronteiras do contrato stock rastreados em fontes pinadas. [Evidência e reprodução](../INVADERS-PHANTOM-VINDICATOR-ZOMBIFIED-8.9.0.md). Não se certifica dano efetivamente aceito, comportamento de mixins externos, configuração carregada, instalação atual ou hook mutador. `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY` / `STATIC_TECHNICAL_CATALOG_ONLY` / `NO_MUTATION` / `NOT_VERIFIED` / `NOT_TESTED`.
+
+## Complemento de fonte da versão declarada 8.8.0
+
+JSON stock idêntico; a [reconciliação causal histórica](../INVADERS-8.8.0.md#complemento-causal--versão-declarada-880-dos-invaders) documenta regras nulas na inicialização, gear sets Pinnacle, cap prot_shred e tracking overheal na AA 2.10.1. Aplicar somente aos ramos pertinentes ao perfil. Não transportar pool novo ou correções 8.9.0 à versão declarada. O certificado 8.9.0 é preservado; não se alega nova inspeção binária nem QA/hook.
