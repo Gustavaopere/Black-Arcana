@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 108/112.**
+**Fichas catalogadas (somente fichas detectadas): 109/112.**
 
-**Barra das fichas catalogadas:** `███████████████████░ 96.4%`
+**Barra das fichas catalogadas:** `███████████████████░ 97.3%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 108/112.**
+**Homologadas para perks (somente fichas detectadas): 109/112.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████████░ 96.4%`
+**Barra dos contratos técnicos estáticos:** `███████████████████░ 97.3%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -105,7 +105,7 @@
 | ✅ | Switcheroo | [spells/switcheroo.md](spells/switcheroo.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Archmage Shulker Interception | [systems/archmage-shulker-interception.md](systems/archmage-shulker-interception.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Bard Melody Transformation | [systems/bard-melody-transformation.md](systems/bard-melody-transformation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Cleric Support | [systems/cleric-support.md](systems/cleric-support.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Cleric Support | [systems/cleric-support.md](systems/cleric-support.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cleric Zombie Conversion | [systems/cleric-zombie-conversion.md](systems/cleric-zombie-conversion.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dragon Warrior Breath Collection | [systems/dragon-warrior-breath-collection.md](systems/dragon-warrior-breath-collection.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Dragon Warrior Echoing Strikes | [systems/dragon-warrior-echoing-strikes.md](systems/dragon-warrior-echoing-strikes.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -142,7 +142,7 @@
 | ⚠️ | Items | 54/55 (98.2%) | 54 | [Abrir índice](items/INDEX.md) |
 | ✅ | Rituals | 19/19 (100.0%) | 19 | [Abrir índice](rituals/INDEX.md) |
 | ✅ | Spells | 7/7 (100.0%) | 7 | [Abrir índice](spells/INDEX.md) |
-| ⚠️ | Systems | 28/31 (90.3%) | 28 | [Abrir índice](systems/INDEX.md) |
+| ⚠️ | Systems | 29/31 (93.5%) | 29 | [Abrir índice](systems/INDEX.md) |
 
 ## Critério do ✅
 

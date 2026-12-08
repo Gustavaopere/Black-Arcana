@@ -32,3 +32,13 @@ EchoingSword.performHit()V (ddff53440030a7dc19728dd2028decb42f92f51abf3090028ba7
 ## Registro efetivo — replay 47897813014
 
 `EchoingStrikesEffect` SHA-256 `6b7efab505f9fc003f1a10b8baaf7df2af4f2e550b44715e7e8a4eb5327d48e4`: metadados confirmam EventBusSubscriber e SubscribeEvent em createEcho(LivingDamageEvent.Post). Os projéteis estendem respectivamente AbstractMagicProjectile e MagicArrowProjectile. Ainda falta delimitar o consumidor herdado e merge/refresh. [Replay aprovado](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47897813014/job/146905013251).
+
+## Ciclo dos ecos e filtro herdado — replay 47916229905
+
+`AbstractMagicProjectile.canHitEntity(Entity)Z` (`7d9cb9f5e68af3e670691966db3e1838c148d50853e74524bd8476f857bdbaa7`) delega Projectile.canHitEntity, exclui owner e, se owner não nulo, aliados em qualquer direção. Tick base (`0ba0a70d8e483cbe68329012762812cc33bdf8da4b7ae5abd8641bcb394cee2c`) descarta quando tickCount>300.
+
+- EchoingSword.tick (`41d757f62c258d233f506daf6ec5bbb79dd4b6eabc3c92cba92e8a3d920eb685`): sem alvo no tick inicial chama die; acompanha último centro do alvo, anima no tick 1, performHit no tick 25, die a partir de 45. die (`77f0042162f0de9b0e49a2087ee4252f4efe485ed1a23ddef8bf1069b4593210`) termina em discard.
+- EchoingArrowProjectile.tick (`2efebcb0fbef021efff28e20fac5a8e7df6e0be48bae54e8c23a83d831da2867`): após tick do pai, antes do tick 15 zera movimento e guarda o último centro do alvo resolvido. No tick 15, se lastHomingPosition nulo, descarta no servidor; senão retira invisibilidade, stopEntityHoming, velocidade inicial = normalize(lastHomingPosition − position)×2. handleHitDetection e travel só delegam ao pai a partir do tick 15 (corpos `f6643bd3e01e35c96626b99b8cd19563827aac56bac9901f4452493495fcd498`, `4460089b08f8cceb3bdabfa6441844ef686c480999ea6e00ea98774e07795cbf`).
+- Ambos shouldBeSaved()Z retornam false (`42ca1f85243342bd41983ab86f2235408fa46ded7466d4525196f66b9dbb5f3e`). Não garantir persistência dos ecos.
+
+[Replay aprovado](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47916229905/job/146966757200). A lacuna central remanescente é o merge/refresh vanilla/NeoForge, especialmente interação com onEffectStarted e contador de hits; não presumir que cada tentativa de addEffect recarregue o contador. NO_MUTATION, permanece parcial.

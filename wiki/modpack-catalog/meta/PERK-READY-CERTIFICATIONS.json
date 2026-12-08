@@ -50833,6 +50833,51 @@
           "reason": "Replays 47708945519, 47891099803, 47897813014 e 47916229905 success, hashes na ficha."
         }
       }
+    },
+    "✅-alshanex-familiars/systems/cleric-support.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/cleric-support.md",
+          "reason": "ClericPetEntity.registerGoals e WizardSupportGoal/FindSupportableTargetGoal, hashes pinados."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/cleric-support.md",
+          "reason": "Seleção condicional, timer, tentativa de cast e clear; scan dos três JARs não localizou consumidor nativo do selector independente; não comprova agendamento autônomo."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/cleric-support.md",
+          "reason": "Prioridade 2, speed 1,25, intervalo 100–180, raio 20, qualidade 0,1–0,3, fórmula e listas stock."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/cleric-support.md",
+          "reason": "Predicado HP×1,6 < maxHP, tipo/Player; shouldHealEntity, tags, LOS, suporte vivo HP<90%; seleção separada sem tick comprovado."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/cleric-support.md",
+          "reason": "Sem débito explícito no goal; custos e aplicação do cast delegados ao host."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/cleric-support.md",
+          "reason": "Não tratar registro/setter como execução aceita; NO_MUTATION; sem confirmação de dinâmica externa."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alshanex-familiars/systems/cleric-support.md",
+          "reason": "Replays 47708945519, 47891099803, 47897813014, 47916229905 aprovados; hashes, offsets e referência negativa na ficha."
+        }
+      }
     }
   },
   "providers": {

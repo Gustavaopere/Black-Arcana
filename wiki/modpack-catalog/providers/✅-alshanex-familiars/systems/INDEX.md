@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 28/31.**
+**Fichas catalogadas (somente fichas detectadas): 29/31.**
 
-**Barra das fichas catalogadas:** `██████████████████░░ 90.3%`
+**Barra das fichas catalogadas:** `██████████████████░░ 93.5%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 28/31.**
+**Homologadas para perks (somente fichas detectadas): 29/31.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████████░░ 90.3%`
+**Barra dos contratos técnicos estáticos:** `██████████████████░░ 93.5%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -22,7 +22,7 @@
 |---|---|---|---|---|---|
 | ✅ | Archmage Shulker Interception | [ficha/archmage-shulker-interception.md](archmage-shulker-interception.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Bard Melody Transformation | [ficha/bard-melody-transformation.md](bard-melody-transformation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Cleric Support | [ficha/cleric-support.md](cleric-support.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Cleric Support | [ficha/cleric-support.md](cleric-support.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cleric Zombie Conversion | [ficha/cleric-zombie-conversion.md](cleric-zombie-conversion.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dragon Warrior Breath Collection | [ficha/dragon-warrior-breath-collection.md](dragon-warrior-breath-collection.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Dragon Warrior Echoing Strikes | [ficha/dragon-warrior-echoing-strikes.md](dragon-warrior-echoing-strikes.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
