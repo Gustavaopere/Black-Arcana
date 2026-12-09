@@ -1,6 +1,6 @@
 # Affix Staff Melee Attribute Berserking
 
-**Estado:** ⚠️ parcial — perfis e consumidor Apotheosis pinados; cadeia específica de ataque/atributo Staff e certificação pendentes. NO_MUTATION; QA não executado.
+**Estado:** ⚠️ candidato a contrato estático de fonte; publicação ledger pendente. NO_MUTATION; QA não executado.
 
 ## Identidade e versão
 
@@ -36,6 +36,8 @@ Categoria staff: AbstractStaffItem, MAINHAND, prioridade1000, gate malum; caminh
 
 StepFunction Placebo9.9.2 (fonte pinada e fórmula em [evidência](EVIDENCE-MOB-EFFECT-DISPATCH-8.8.0.md)): N=round((max−min)/step), m=min+int(N×(L+.5/N))×step, default .01, getInt trunca, normal L em [0,1), persistido até2. Pesos relativos, não chance absoluta.
 
+Confirmação bolt: AbstractBoltProjectileEntity extends ThrowableItemProjectile, onHitEntity source malum:voodoo direct=this, causing=owner; não passa gate direto LivingEntity de AA Overheal. Dossiê nativo AA2.10.1 e fórmula em [Scythe Berserking](affix-scythe-attribute-berserking.md). Melee elegível se fonte direta física; não assumir resultado líquido de absorção.
+
 ## Custos, persistência, interoperabilidade e validação
 
-Sem cast, mana, charges ou cooldown próprios do affix (exceto parâmetro explícito se aplicável); staff mantém carga, desgaste e custo nativo de disparo. AFFIXES/RARITY/L da stack; atribuição pelo host; não duplicar proc, loot, dano, estado ou charge. [Evidência Staff](EVIDENCE-MALUM-STAFF-1.8.2.md) delimita produtores; resolver chamadas de impacto e gates específicos antes de certificar. Source/JSON pinados, SHA-1 release, sem SHA-256, paridade binária ou QA. Ancient condicional. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+Sem cast, mana, charges ou cooldown próprios do affix (exceto parâmetro explícito se aplicável); staff mantém carga, desgaste e custo nativo de disparo. AFFIXES/RARITY/L da stack; atribuição pelo host; não duplicar proc, loot, dano, estado ou charge. [Evidência Staff](EVIDENCE-MALUM-STAFF-1.8.2.md) delimita produtores; gates e chamadas de impacto relevantes delimitados no complemento causal. Source/JSON pinados, SHA-1 release, sem SHA-256, paridade binária ou QA. Ancient condicional. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

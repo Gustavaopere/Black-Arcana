@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 78/159.**
+**Fichas catalogadas (somente fichas detectadas): 78/160.**
 
-**Barra das fichas catalogadas:** `█████████░░░░░░░░░░░ 49.1%`
+**Barra das fichas catalogadas:** `█████████░░░░░░░░░░░ 48.8%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 78/159.**
+**Homologadas para perks (somente fichas detectadas): 78/160.**
 
-**Barra dos contratos técnicos estáticos:** `█████████░░░░░░░░░░░ 49.1%`
+**Barra dos contratos técnicos estáticos:** `█████████░░░░░░░░░░░ 48.8%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -148,6 +148,7 @@
 | ⚠️ | Affix Staff Ranged Attribute Ample | [ficha/affix-staff-ranged-attribute-ample.md](affix-staff-ranged-attribute-ample.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Staff Ranged Attribute Capacious | [ficha/affix-staff-ranged-attribute-capacious.md](affix-staff-ranged-attribute-capacious.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Staff Ranged Attribute Windswept | [ficha/affix-staff-ranged-attribute-windswept.md](affix-staff-ranged-attribute-windswept.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Staff Ranged Enchantment Prosperous | [ficha/affix-staff-ranged-enchantment-prosperous.md](affix-staff-ranged-enchantment-prosperous.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Staff Ranged Mob Effect Acidic | [ficha/affix-staff-ranged-mob-effect-acidic.md](affix-staff-ranged-mob-effect-acidic.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Staff Ranged Mob Effect Ensnaring | [ficha/affix-staff-ranged-mob-effect-ensnaring.md](affix-staff-ranged-mob-effect-ensnaring.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Staff Ranged Mob Effect Fleeting | [ficha/affix-staff-ranged-mob-effect-fleeting.md](affix-staff-ranged-mob-effect-fleeting.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |

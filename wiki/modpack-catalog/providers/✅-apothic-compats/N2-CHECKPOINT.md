@@ -156,3 +156,7 @@ HEAD anterior 1acbf87c1076b2b6b64fd404cca700aac0fa4a9b; main ec64060203ff64fcb06
 ## Lote 28 — Staff ranged efeitos
 
 HEAD anterior 93b14cedc1a495e2dbc0300c0847ee25e3a29837; main ec64060203ff64fcb068f3ae3b310aa22e55e63a. Seis fichas/12 JSONs; candidatos acidic, ensnaring, fleeting, grievous, ivy_laced, shulkers. Snapshot, ENTITY impact, owner/alvo, gates e status nativos delimitados. Branch 78/159; global 1447/3138. Próximo Staff ranged enchantment Prosperous e publicação dos candidatos. CI pendente; NO_MUTATION.
+
+## Lote 29 — Staff Prosperous e consolidação de candidatos
+
+HEAD anterior e0cba8114f5278eb1337623f7e403e34c0e6368d; main ec64060203ff64fcb068f3ae3b310aa22e55e63a. Prosperous regular/ancient, Looting SINGLE, consulta atual do owner e loot, 2 JSONs; complemento dos quatro primeiros Staff (Executing/Festive/Berserking/Forceful) com fontes de dispatch e bolt. Branch 78/160; global 1447/3139. 29 candidatos Staff (33 perfis novos, quatro Lodestone parciais), não promovidos até ledger. Próximo publicar candidatos e conferir completude dos 282 JSONs affix na árvore, depois extra gem bonuses. CI pendente; NO_MUTATION.
