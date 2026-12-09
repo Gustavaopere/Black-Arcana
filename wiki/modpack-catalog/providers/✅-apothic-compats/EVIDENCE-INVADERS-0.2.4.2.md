@@ -127,3 +127,7 @@ Artifact 11202548934: hashes.txt confirma versão física/publisher SHA-1 50ddaf
 ## Alex's Mobs lote 2
 
 Artifact 11202548934 comprova classes/loot de grizzly_bear, guster, murmur, rocky_roller, skreecher, straddler, tarantula_hawk, warped_mosco; registry/atributos não comprovados. 22/22 JSONs Alex's Mobs individualizados, sem certificado novo.
+
+## Allthemodium lote 1
+
+12 JSONs comprovam gate allthemodium, Ancient adicionalmente ancientreforging; nenhum localizado na modlist pinada. blaze, enderman, evoker, husk, phantom, piglin individualizados, sem certificado.

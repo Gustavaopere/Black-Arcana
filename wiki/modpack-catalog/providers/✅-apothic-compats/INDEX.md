@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 150/302.**
+**Fichas catalogadas (somente fichas detectadas): 150/308.**
 
-**Barra das fichas catalogadas:** `█████████░░░░░░░░░░░ 49.7%`
+**Barra das fichas catalogadas:** `█████████░░░░░░░░░░░ 48.7%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 150/302.**
+**Homologadas para perks (somente fichas detectadas): 150/308.**
 
-**Barra dos contratos técnicos estáticos:** `█████████░░░░░░░░░░░ 49.7%`
+**Barra dos contratos técnicos estáticos:** `█████████░░░░░░░░░░░ 48.7%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -288,6 +288,12 @@
 | ⚠️ | Invader Alexsmobs Straddler | [ficha/invader-alexsmobs-straddler.md](invader-alexsmobs-straddler.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexsmobs Tarantula Hawk | [ficha/invader-alexsmobs-tarantula-hawk.md](invader-alexsmobs-tarantula-hawk.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexsmobs Warped Mosco | [ficha/invader-alexsmobs-warped-mosco.md](invader-alexsmobs-warped-mosco.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Allthemodium Blaze | [ficha/invader-allthemodium-blaze.md](invader-allthemodium-blaze.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Allthemodium Enderman | [ficha/invader-allthemodium-enderman.md](invader-allthemodium-enderman.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Allthemodium Evoker | [ficha/invader-allthemodium-evoker.md](invader-allthemodium-evoker.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Allthemodium Husk | [ficha/invader-allthemodium-husk.md](invader-allthemodium-husk.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Allthemodium Phantom | [ficha/invader-allthemodium-phantom.md](invader-allthemodium-phantom.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Allthemodium Piglin | [ficha/invader-allthemodium-piglin.md](invader-allthemodium-piglin.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Ars Nouveau Defender | [ficha/invader-ars-nouveau-defender.md](invader-ars-nouveau-defender.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Ars Nouveau Hunter | [ficha/invader-ars-nouveau-hunter.md](invader-ars-nouveau-hunter.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Ars Nouveau Stalker | [ficha/invader-ars-nouveau-stalker.md](invader-ars-nouveau-stalker.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
