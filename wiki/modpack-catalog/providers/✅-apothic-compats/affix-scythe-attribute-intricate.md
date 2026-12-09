@@ -1,6 +1,6 @@
 # Affix Scythe Attribute Intricate
 
-**Estado:** ⚠️ candidato a contrato estático de fonte; publicação ledger pendente. NO_MUTATION; QA não executado.
+**Estado:** ✅ contrato técnico estático de fonte — perfil stock; ancient condicional, sem QA ou paridade binária.
 
 ## Identidade e versão
 
