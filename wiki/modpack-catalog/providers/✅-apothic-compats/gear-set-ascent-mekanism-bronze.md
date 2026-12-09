@@ -1,6 +1,6 @@
 # Gear Set Ascent Mekanism Bronze
 
-**Estado:** ⚠️ gate a reconciliar — definição e consumidor host verificados; IDs de itens do target e possíveis desvios de classificação ainda não confrontados com a revisão exata.
+**Estado:** ⚠️ condicionado — definição e consumidor host verificados; IDs de itens do target e possíveis desvios de classificação ainda não confrontados com a revisão exata.
 
 ## Identidade e proveniência
 
@@ -8,7 +8,7 @@ Gear set `apothic_compats:ascent/mekanism/bronze`, codec declarado `placebo:gear
 
 ## Ativação, condições e seleção
 
-Condições de dados: `{"type":"neoforge:mod_loaded","modid":"mekanismtools"}`. Presença declarada: mekanismtools: presença não verificada. Sem afirmar que o mod efetivamente carregou; se condição de mod-loaded não for satisfeita, o recurso não fica elegível. Tag(s) de seleção: `ascent_melee`; caminho não é restrição automática de tier. Peso declarado 15; quality 0 (default). Peso efetivo Placebo max(0,weight+int(luck*quality)), truncamento Java, e chance condicional peso efetivo / soma da população elegível. `BasicBossData.applyGearSet` consulta predicados do tier; `GearSetRegistry.getRandomSet` usa OR por tag ou ID e pode recorrer ao pool global se não houver match. Sem predicados em BasicBossData, não aplica. Não é chance de spawn ou cast.
+Condições de dados: `{"type":"neoforge:mod_loaded","modid":"mekanismtools"}`. Presença declarada: mekanismtools: nome/JAR não localizado na modlist pinada; gate condicionado. Sem afirmar que o mod efetivamente carregou; se condição de mod-loaded não for satisfeita, o recurso não fica elegível. Tag(s) de seleção: `ascent_melee`; caminho não é restrição automática de tier. Peso declarado 15; quality 0 (default). Peso efetivo Placebo max(0,weight+int(luck*quality)), truncamento Java, e chance condicional peso efetivo / soma da população elegível. `BasicBossData.applyGearSet` consulta predicados do tier; `GearSetRegistry.getRandomSet` usa OR por tag ou ID e pode recorrer ao pool global se não houver match. Sem predicados em BasicBossData, não aplica. Não é chance de spawn ou cast.
 
 ## Composição exata e efeito
 
@@ -33,4 +33,4 @@ Alvo é o LivingEntity recebido pelo gerador de equipamento, não alvo de feiti�
 
 ## Validação e limites
 
-[Evidência compartilhada](EVIDENCE-GEAR-SETS-0.2.4.2.md) fixa host e assinaturas; reproduzir git show do JSON e dos blobs host. Pendente: confrontar os IDs/registro de itens no source/artefato da versão declarada do target e eventuais limites materiais de codec/classificação. Não inferir que a geração foi aceita. Sem SHA-256, paridade binária, configuração física ou QA. STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED; fail-closed.
+[Evidência compartilhada](EVIDENCE-GEAR-SETS-0.2.4.2.md) fixa host e assinaturas; reproduzir git show do JSON e dos blobs host. Target Mekanism Tools não localizado por busca literal de nome/JAR na modlist pinada. Não presumir ativo nem certificação. Não inferir que a geração foi aceita. Sem SHA-256, paridade binária, configuração física ou QA. STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED; fail-closed.

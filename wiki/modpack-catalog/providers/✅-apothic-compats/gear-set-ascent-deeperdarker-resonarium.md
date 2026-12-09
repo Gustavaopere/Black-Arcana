@@ -1,6 +1,6 @@
 # Gear Set Ascent Deeperdarker Resonarium
 
-**Estado:** ⚠️ parcial — definição e consumidor host verificados; IDs de itens do target e possíveis desvios de classificação ainda não confrontados com a revisão exata.
+**Estado:** ✅ contrato técnico estático de fonte; NO_MUTATION, hook/QA não verificados.
 
 ## Identidade e proveniência
 
@@ -32,4 +32,8 @@ Alvo é o LivingEntity recebido pelo gerador de equipamento, não alvo de feiti�
 
 ## Validação e limites
 
-[Evidência compartilhada](EVIDENCE-GEAR-SETS-0.2.4.2.md) fixa host e assinaturas; reproduzir git show do JSON e dos blobs host. Pendente: confrontar os IDs/registro de itens no source/artefato da versão declarada do target e eventuais limites materiais de codec/classificação. Não inferir que a geração foi aceita. Sem SHA-256, paridade binária, configuração física ou QA. STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED; fail-closed.
+[Evidência compartilhada](EVIDENCE-GEAR-SETS-0.2.4.2.md) fixa host e assinaturas; reproduzir git show do JSON e dos blobs host. IDs de itens confrontados com source do target na versão declarada; classificação final e configuração física não presumidas. Não inferir que a geração foi aceita. Sem SHA-256, paridade binária, configuração física ou QA. STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED; fail-closed.
+
+## Fechamento do contrato de fonte
+
+Deeper and Darker 1.4.1, tag v1.4.1: [registro pinado](https://github.com/KyaniteMods/DeeperAndDarker/blob/f7ba235d078411a1165a8cac184adfe0ccc8cebe/src/main/java/com/kyanite/deeperdarker/content/DDItems.java), blob `a085e2f5d4ea77a961f272d6258fc825ef6c89fd`; gradle.properties da mesma revisão declara mod_version=1.4.1 e MC 1.21.1. 8/8 IDs conferidos (`deeperdarker:resonarium_sword`, `deeperdarker:resonarium_pickaxe`, `deeperdarker:resonarium_axe`, `deeperdarker:resonarium_shovel`, `deeperdarker:resonarium_helmet`, `deeperdarker:resonarium_chestplate`, `deeperdarker:resonarium_leggings`, `deeperdarker:resonarium_boots`). Peso do perfil 15, quality default 0, quatro opções mainhand de peso 10 cada (25% condicional após seleção do set); quatro peças de armadura determinísticas e offhand preservado; drop_chance ausente (-1). Sem efeitos/custos/cast próprios; seleção, equipamento e loot são autoridade host, sem garantia de afixo ou dano final. STATIC_TECHNICAL_CATALOG_ONLY, fonte exata e SHA-1 declarado, sem paridade SHA-256/QA físico. Não promover mutação.

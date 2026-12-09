@@ -220,3 +220,7 @@ HEAD anterior f9782a84fb9bfde34650424eb63d77e424eaf35c; 6 JSONs de 204, 3 fichas
 ## Publicação dos três certificados de invaders Ars
 
 HEAD anterior 3c251fa974bcda28082bc0cbdb96abbeb21a2c88; base main ec64060203ff64fcb068f3ae3b310aa22e55e63a. Transporte h2 falhou três vezes para ledger acima de ~3.9M caracteres; resolvido compactando somente serialização/whitespace de 398 registros anteriores no manifesto compartilhado (sem mudanças de valores, fichas ou metadados). Comparados todos os 1492 registros prévios e metadados JSON, igualdade integral; ledger blob 4f3f105b748d32629030bde39f0f114b65389776, 1495 registros. 3 certificados regulares publicados; Ancient condicionado. Branch 126/238 (52.9%), 112 parciais/condicionados, global 1495/3217; main zero deste provider, 8/164 providers integrais. 6/204 recursos invader mapeados, 53/53 gear, 282/282 affix, 37/37 extra gem bonuses. Sem merge parcial, NO_MUTATION; CI novo HEAD pendente.
+
+## Fechamento dos gear sets elegíveis na modlist declarada
+
+HEAD anterior 26ff52596ea05070a9ccc4d51b397a4eb975b32c; 3 certificados (Black Steel, Resonarium, Warden) publicados; 2 gates Mekanism Tools reconciliados. 53/53 perfis documentados, 6/6 de targets declarados certificados de fonte, 47 condicionados. Ledger 07ceb412f6b8b637aab0d1a51a6ca6553b663998, 1498 registros, igualdade semântica dos 1495 anteriores e metadados. Branch 129/238, 109 parciais/condicionados, global 1498/3217; main zero deste provider, 8/164 integrais global. Sem merge parcial, CI novo HEAD pendente. Próximo invaders/loot, demais consumidores.

@@ -1,6 +1,6 @@
 # Gear Set Ascent Cataclysm Black Steel
 
-**Estado:** ⚠️ parcial — definição e consumidor host verificados; IDs de itens do target e possíveis desvios de classificação ainda não confrontados com a revisão exata.
+**Estado:** ✅ contrato técnico estático de fonte; NO_MUTATION, hook/QA não verificados.
 
 ## Identidade e proveniência
 
@@ -32,4 +32,8 @@ Alvo é o LivingEntity recebido pelo gerador de equipamento, não alvo de feiti�
 
 ## Validação e limites
 
-[Evidência compartilhada](EVIDENCE-GEAR-SETS-0.2.4.2.md) fixa host e assinaturas; reproduzir git show do JSON e dos blobs host. Pendente: confrontar os IDs/registro de itens no source/artefato da versão declarada do target e eventuais limites materiais de codec/classificação. Não inferir que a geração foi aceita. Sem SHA-256, paridade binária, configuração física ou QA. STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED; fail-closed.
+[Evidência compartilhada](EVIDENCE-GEAR-SETS-0.2.4.2.md) fixa host e assinaturas; reproduzir git show do JSON e dos blobs host. IDs de itens confrontados com source do target na versão declarada; classificação final e configuração física não presumidas. Não inferir que a geração foi aceita. Sem SHA-256, paridade binária, configuração física ou QA. STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED; fail-closed.
+
+## Fechamento do contrato de fonte
+
+L_Ender's Cataclysm 3.33, branch 1.21: [registro pinado](https://github.com/lender544/new1.20.1/blob/025834103d897b723de7e56b890313949606bb98/src/main/java/com/github/L_Ender/cataclysm/init/ModItems.java), blob `bd09b758f1e217a52a42b5207330655822cdf624`; gradle.properties da mesma revisão declara mod_version=3.33 e MC 1.21.1. 5/5 IDs conferidos (`cataclysm:black_steel_sword`, `cataclysm:black_steel_axe`, `cataclysm:black_steel_pickaxe`, `cataclysm:black_steel_shovel`, `cataclysm:black_steel_targe`). Peso do perfil 10, quality default 0, quatro opções mainhand de peso 10 cada (25% condicional após seleção do set); offhand targe determinístico e quatro slots de armadura preservados; drop_chance ausente (-1). Sem efeitos/custos/cast próprios; seleção, equipamento e loot são autoridade host, sem garantia de afixo ou dano final. STATIC_TECHNICAL_CATALOG_ONLY, fonte exata e SHA-1 declarado, sem paridade SHA-256/QA físico. Não promover mutação.

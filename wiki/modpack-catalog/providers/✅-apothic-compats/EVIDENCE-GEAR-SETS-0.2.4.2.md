@@ -103,3 +103,7 @@ Modlist ebc94bc01367bcb02a0364cfbfc33b4d4c6f78bd, blob 5886f09c5e89dc556f402de26
 | `summit/ranged/eternal_starlight/petal.json` | `01cf93ea33b8fcc9db48a370bbe6434831b2cd93` | [gear-set-summit-ranged-eternal-starlight-petal.md](gear-set-summit-ranged-eternal-starlight-petal.md) | ⚠️ condicionado |
 | `summit/undergarden/forgotten.json` | `5555caf88c95764d24f21bb25ef784a735c4ea1c` | [gear-set-summit-undergarden-forgotten.md](gear-set-summit-undergarden-forgotten.md) | ⚠️ condicionado |
 | `summit/undergarden/utherium.json` | `707cc18a8c3c1adb019cb6e4eb9c5b4725523ac6` | [gear-set-summit-undergarden-utherium.md](gear-set-summit-undergarden-utherium.md) | ⚠️ condicionado |
+
+## Fechamento dos targets declarados
+
+Cataclysm 3.33 source `lender544/new1.20.1@025834103d897b723de7e56b890313949606bb98`, gradle.properties blob 0cfe39fb4a5e431e441c499e1a138b5498da89a8; ModItems blob bd09b758f1e217a52a42b5207330655822cdf624; 5/5 IDs black steel registrados. Deeper and Darker 1.4.1 tag v1.4.1 `KyaniteMods/DeeperAndDarker@f7ba235d078411a1165a8cac184adfe0ccc8cebe`, gradle.properties blob 12cad901295b7355495dc9ff119016dd56d8d197; DDItems blob a085e2f5d4ea77a961f272d6258fc825ef6c89fd; 8/8 IDs Resonarium e 8/8 Warden. Todos os 6 gear sets de targets declarados certificados no escopo de fonte; 47 condicionados por targets não localizados, incluindo os dois gates Mekanism Tools reconciliados. Nenhuma promoção de universo geral, mutação, configuração ou QA físico.
