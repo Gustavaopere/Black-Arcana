@@ -224,3 +224,7 @@ HEAD anterior 3c251fa974bcda28082bc0cbdb96abbeb21a2c88; base main ec64060203ff64
 ## Fechamento dos gear sets elegíveis na modlist declarada
 
 HEAD anterior 26ff52596ea05070a9ccc4d51b397a4eb975b32c; 3 certificados (Black Steel, Resonarium, Warden) publicados; 2 gates Mekanism Tools reconciliados. 53/53 perfis documentados, 6/6 de targets declarados certificados de fonte, 47 condicionados. Ledger 07ceb412f6b8b637aab0d1a51a6ca6553b663998, 1498 registros, igualdade semântica dos 1495 anteriores e metadados. Branch 129/238, 109 parciais/condicionados, global 1498/3217; main zero deste provider, 8/164 integrais global. Sem merge parcial, CI novo HEAD pendente. Próximo invaders/loot, demais consumidores.
+
+## Lote invaders Deeper and Darker
+
+HEAD anterior 651d0c5be8977758692602d4986579b85302533a; 6 recursos regulares/Ancient em 3 fichas novas, 3 certificados regulares; 12/204 invader JSONs individualizados. Registry, bases e dimensão target 1.4.1 pinados, data map addon e consumidores host. Ledger ea11833261be7d5e6750926c62c609f12165a893, 1501 registros, 1498 anteriores e metadados iguais. Branch 132/241, 109 parciais/condicionados; global branch 1501/3220; main zero deste provider e 8/164 integrais global. Sem merge parcial, CI novo HEAD pendente, NO_MUTATION.
