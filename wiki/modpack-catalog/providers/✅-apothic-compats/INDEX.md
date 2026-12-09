@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 150/281.**
+**Fichas catalogadas (somente fichas detectadas): 150/287.**
 
-**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 53.4%`
+**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 52.3%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 150/281.**
+**Homologadas para perks (somente fichas detectadas): 150/287.**
 
-**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░ 53.4%`
+**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░ 52.3%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -267,6 +267,12 @@
 | ⚠️ | Invader Alexscaves Gummy Bear | [ficha/invader-alexscaves-gummy-bear.md](invader-alexscaves-gummy-bear.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexscaves Licowitch | [ficha/invader-alexscaves-licowitch.md](invader-alexscaves-licowitch.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexscaves Magnetron | [ficha/invader-alexscaves-magnetron.md](invader-alexscaves-magnetron.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Alexscaves Teletor | [ficha/invader-alexscaves-teletor.md](invader-alexscaves-teletor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Alexscaves Tremorsaurus | [ficha/invader-alexscaves-tremorsaurus.md](invader-alexscaves-tremorsaurus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Alexscaves Tremorzilla | [ficha/invader-alexscaves-tremorzilla.md](invader-alexscaves-tremorzilla.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Alexscaves Underzealot | [ficha/invader-alexscaves-underzealot.md](invader-alexscaves-underzealot.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Alexscaves Vallumraptor | [ficha/invader-alexscaves-vallumraptor.md](invader-alexscaves-vallumraptor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Alexscaves Watcher | [ficha/invader-alexscaves-watcher.md](invader-alexscaves-watcher.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Ars Nouveau Defender | [ficha/invader-ars-nouveau-defender.md](invader-ars-nouveau-defender.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Ars Nouveau Hunter | [ficha/invader-ars-nouveau-hunter.md](invader-ars-nouveau-hunter.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Ars Nouveau Stalker | [ficha/invader-ars-nouveau-stalker.md](invader-ars-nouveau-stalker.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

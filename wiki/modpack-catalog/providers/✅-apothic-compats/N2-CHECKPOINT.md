@@ -256,3 +256,7 @@ HEAD anterior 31ccf7f9d5aac910e2bb5d4b7d4d4a5bab16634a; base ec64060203ff64fcb06
 ## Alex's Caves lote 2 e correção CI — 09/12/2026
 
 HEAD anterior 85e436526707200ad0cabcf2abd150c2a4a04c0c; correção de ordenação por path e barra floor publicada nesse HEAD após logs 148714401822/148714402011/148714401812 apontarem exclusivamente drift do INDEX do provider. 10 JSONs em 8 novas fichas; 71/204 invaders mapeados; branch 150/281, global 1519/3260; main 0 deste provider, 8/164 integrais na base ec64060203ff64fcb068f3ae3b310aa22e55e63a. Sem novos certificados; CI pendente; NO_MUTATION. Próximo Teletor e demais Alex's Caves.
+
+## Alex's Caves lote 3 — 09/12/2026
+
+HEAD anterior 591856b05cd911441d4751b6e068acc4f0ef57e7; 10 JSONs em 6 novas fichas; 81/204 invaders mapeados; branch 150/287, global 1519/3266; main 0 deste provider, 8/164 integrais na base ec64060203ff64fcb068f3ae3b310aa22e55e63a. 30/30 Alex's Caves JSONs. Sem novos certificados; CI pendente; NO_MUTATION. Próximo Alex's Mobs.

@@ -115,3 +115,7 @@ Recuperado ZIP de auditoria 11202366754 (run 36947136917), hashes.txt e jar-entr
 ## Alex's Caves lote 2
 
 Artifact 11202366754: classes e loot de ferrouslime, forsaken, gammaroach, gossamer, grottoceratops, gummy_bear, licowitch, magnetron confirmados; registry/atributos não comprovados. Forsaken exclusivamente Ancient. 10 JSONs individualizados, sem certificado novo.
+
+## Alex's Caves lote 3
+
+Artifact 11202366754: classes e loot de teletor, tremorsaurus, tremorzilla, underzealot, vallumraptor, watcher confirmados; registry/atributos não comprovados. Tremorzilla exclusivamente Ancient. 30/30 JSONs Alex's Caves individualizados, sem certificado novo.
