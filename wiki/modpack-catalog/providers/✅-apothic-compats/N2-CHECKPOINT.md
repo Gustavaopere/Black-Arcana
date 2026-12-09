@@ -320,3 +320,7 @@ HEAD anterior 52eeb92ecacfca1402c68548dc256dd086bc628d; base ec64060203ff64fcb06
 ## Affix loot entries — AE2 lote 1
 
 HEAD anterior ca06ee3b55d3d321d435ae73b3aca3af7df1b66b; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. Confronto da árvore source com INDEX confirma 204/204 invader recursos mapeados a 131 fichas, zero faltantes por path normalizado. Novo escopo: 397 loot entry IDs; 8/12 AE2 e 8/397 total documentados, condicionados. Evidência host e distinção de filtros explícitos/contextuais em EVIDENCE-AFFIX-LOOT-0.2.4.2.md. Branch 150/374, global 1519/3353; main zero deste provider e 8/164 integrais na base. Ledger preservado. Próximo quatro AE2 restantes, Aether; sem merge parcial, NO_MUTATION; CI novo HEAD pendente.
+
+## Reuso Curios e colisão Twilight
+
+HEAD anterior 82781fdf7adc4183a573a054b6a70fc5b295fb8b; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. 11/11 loot entries Curios mapeadas a fichas existentes por ID, blob e parâmetros já registrados; sem duplicação de fichas/certificados. Cobertura loot 19/397 recursos (8 AE2 + 11 Curios). 46 IDs Twilight coincidem com host e todos os blobs diferem; 3 amostras confirmam constraint dimensional extra, sem generalizar os demais 43. Branch 150/374, global 1519/3353; main 0 deste provider e 8/164 integrais na base. Ledger preservado. Próximo quatro AE2 e Aether; NO_MUTATION, sem merge parcial. CI novo HEAD pendente.

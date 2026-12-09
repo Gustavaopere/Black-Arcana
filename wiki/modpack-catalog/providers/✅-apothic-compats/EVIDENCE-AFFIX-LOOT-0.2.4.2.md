@@ -28,3 +28,25 @@ Reprodução: git show no commit fixado, conferir blobs e JSONs, validar gates e
 - [loot-entry-apothic-compats-ae2-fluix-pickaxe.md](loot-entry-apothic-compats-ae2-fluix-pickaxe.md): `fa68b5dea22b47a619469a6f55268df75bc15bd6`.
 - [loot-entry-apothic-compats-ae2-fluix-shovel.md](loot-entry-apothic-compats-ae2-fluix-shovel.md): `02f62e13de55692804f886354a5717f6ef97e748`.
 - [loot-entry-apothic-compats-ae2-fluix-sword.md](loot-entry-apothic-compats-ae2-fluix-sword.md): `53c332920089b626c45979f552aa17a2070b8fff`.
+
+## Reutilização — Curios 11/11
+
+Os onze IDs de loot Curios já estão documentados nos contratos certificados dos respectivos itens próprios (peso 20, quality 5, cinco tiers, stack 1, gate curios e divergência config). Confrontados ID e blob da árvore source com cada ficha; não criar objetos adicionais nem reabrir certificação sem lacuna material. Revisão do escopo: a regra de uma ficha por entrada não se aplica a este conjunto já absorvido pelas fichas dos itens próprios.
+
+| ID relativo | Blob | Ficha existente |
+|---|---|---|
+| `curios/adorned_boots` | `0944ac2bba17a540ae7e9dc204d489e70c055e09` | [curio-adorned-boots.md](curio-adorned-boots.md) |
+| `curios/back_plate` | `ef7e04e21256442c46c4dd90783700656c721bda` | [curio-back-plate.md](curio-back-plate.md) |
+| `curios/body_chain` | `516b7eee0d90c055eddf700e91f2530cb1cf63bc` | [curio-body-chain.md](curio-body-chain.md) |
+| `curios/embellished_curio` | `1ebc5b6d09dfb9678f9e337be1f018b016990beb` | [curio-embellished-curio.md](curio-embellished-curio.md) |
+| `curios/fancy_charm` | `dae8d8cd5a23272940e7de9e687ed00e55b04831` | [curio-fancy-charm.md](curio-fancy-charm.md) |
+| `curios/flashy_bracelet` | `6e0ee525f7960bed2e0dcba21e2cc6277f84e4c6` | [curio-flashy-bracelet.md](curio-flashy-bracelet.md) |
+| `curios/florid_belt` | `902df2799a202277ebebd26b1e82262b4835eca0` | [curio-florid-belt.md](curio-florid-belt.md) |
+| `curios/head_cover` | `f817efbf23b1c00d1c3a3c6dffe3f2fe27862bd3` | [curio-head-cover.md](curio-head-cover.md) |
+| `curios/ornamented_necklace` | `cbc6d71cc6eb991f9e33e492adaca666c3d3dd4b` | [curio-ornamented-necklace.md](curio-ornamented-necklace.md) |
+| `curios/ornate_ring` | `7999508fcb472a2d5177a7c5a9708d6e67d6dc6e` | [curio-ornate-ring.md](curio-ornate-ring.md) |
+| `curios/showy_gloves` | `bbef74fe6b346096279a60b2dcc0f66caf57aae9` | [curio-showy-gloves.md](curio-showy-gloves.md) |
+
+## Twilight — colisão de IDs com host
+
+Confronto das árvores recursivas não truncadas addon 0b9c900… e host e825cd9…: 46/46 nomes iguais, zero blobs iguais, zero IDs adicionais. Amostras arctic_boots, ender_bow e knightmetal_shield: JSON addon acrescenta constraints.dimensions=[twilightforest:twilight_forest], demais campos iguais aos do host. Não extrapolar igualdade de outros campos para 43 recursos ainda não comparados. Produtor addon `data/twilight/TwilightAffixLootProvider.java` blob bc9abcb4d4bb79db1036bda1d60a429505f80c2a usa Apotheosis.loc(twilight/...) e Constraints.forDimension(TWILIGHT) em addEntry. São potenciais overrides, não IDs novos; prioridade de datapack e presença de Twilight não verificadas em runtime.
