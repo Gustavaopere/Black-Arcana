@@ -1,6 +1,6 @@
 # Affix Melee Mob Effect Freezing
 
-**Estado:** ⚠️ contrato source com consumidor Ars 5.14.0 delimitado; publicação de certificado pendente.
+**Estado:** ✅ contrato técnico estático de fonte — perfil stock; ancient condicional, sem QA ou paridade binária.
 
 ## Identidade
 
@@ -40,3 +40,9 @@ Sem cast, mana, charges ou custo próprio; ataque/stack/raridade/nível e cooldo
 ## Consumidor específico — Ars Nouveau 5.14.0
 
 [ModPotions](https://github.com/baileyholl/Ars-Nouveau/blob/a4070672b58183e0a59dd86f3e20ad45dda07d24/src/main/java/com/hollingsworth/arsnouveau/setup/registry/ModPotions.java), blob 3df824acf97097cd719ff815c203adf2ca8a9887; [LibPotions](https://github.com/baileyholl/Ars-Nouveau/blob/a4070672b58183e0a59dd86f3e20ad45dda07d24/src/main/java/com/hollingsworth/arsnouveau/common/lib/LibPotions.java), blob b3bf137188c88e6b84dc91ac9405da9074998761: ars_nouveau:freezing = FreezingEffect. [FreezingEffect](https://github.com/baileyholl/Ars-Nouveau/blob/a4070672b58183e0a59dd86f3e20ad45dda07d24/src/main/java/com/hollingsworth/arsnouveau/common/potions/FreezingEffect.java), blob e88bcc4db2fc121bc08c697e105affd241581ae4: harmful, shouldApplyEffectTickThisTick retorna true em qualquer tick; applyEffectTick(LivingEntity,int) escreve frozenTicks'=min(ticksRequiredToFreeze+3,frozenTicks+3+amp), retorna true. É contador vanilla, não dano fixo nem bloqueio de movimento direto. Dano, imunidade e demais consequências de congelamento seguem Minecraft; não duplicar tick nativo. Busca pinada FREEZING_EFFECT encontrou ChillingPerk (outro produtor) e EffectColdSnap (se alvo com efeito, escreve contador no limiar+3 após rota própria de dano/ice); nenhum é acionado diretamente pelo affix. Ars 5.14.0 declarado; ancientreforging ausente. Sem presumir aceitação do efeito ou resultado físico.
+
+## Dispatch e cooldown efetivo
+
+[Evidência compartilhada](EVIDENCE-MOB-EFFECT-DISPATCH-8.8.0.md): pipeline de pós-ataque do host, todos slots do usuário, janela nativa de invulnerabilidade, fórmula CDR do receptor, comparação inclusiva, persistência por entidade/ID e limites de autoridade. Certificação PINNED_SOURCE_WITH_RELEASE_SHA_ONLY / STATIC_TECHNICAL_CATALOG_ONLY.
+
+[EffectColdSnap](https://github.com/baileyholl/Ars-Nouveau/blob/a4070672b58183e0a59dd86f3e20ad45dda07d24/src/main/java/com/hollingsworth/arsnouveau/common/spell/effect/EffectColdSnap.java), blob 6bebb7429d6beb45d6d9416fdab15ae927aec2e8, confirmou a rota descrita. [EventHandler.entityHurt(LivingDamageEvent.Pre)](https://github.com/baileyholl/Ars-Nouveau/blob/a4070672b58183e0a59dd86f3e20ad45dda07d24/src/main/java/com/hollingsworth/arsnouveau/common/event/EventHandler.java), blob ce699b892d5dff84745cace913d5b5336695e0d1: se HEX presente e frozenTicks>=ticksRequiredToFreeze, acrescenta 0.5+0.33×ampHex ao dano em processamento (OR com outros estados), aplica reduções nativas e escreve max(0,amount). Freezing pode satisfazer a condição, não cria HEX nem um ataque extra.

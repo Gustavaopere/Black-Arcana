@@ -1,6 +1,6 @@
 # Affix Melee Mob Effect Blasting
 
-**Estado:** ⚠️ contrato source com consumidor Ars 5.14.0 delimitado; certificação individual pendente.
+**Estado:** ✅ contrato técnico estático de fonte — perfil stock; ancient condicional, sem QA ou paridade binária.
 
 ## Identidade
 
@@ -40,3 +40,7 @@ Sem cast, mana, charges ou custo próprio; ataque/stack/raridade/nível e cooldo
 ## Consumidor específico — Ars Nouveau 5.14.0
 
 [ModPotions](https://github.com/baileyholl/Ars-Nouveau/blob/a4070672b58183e0a59dd86f3e20ad45dda07d24/src/main/java/com/hollingsworth/arsnouveau/setup/registry/ModPotions.java), blob 3df824acf97097cd719ff815c203adf2ca8a9887, e [LibPotions](https://github.com/baileyholl/Ars-Nouveau/blob/a4070672b58183e0a59dd86f3e20ad45dda07d24/src/main/java/com/hollingsworth/arsnouveau/common/lib/LibPotions.java), blob b3bf137188c88e6b84dc91ac9405da9074998761, registram ars_nouveau:blasting como BlastEffect. [BlastEffect](https://github.com/baileyholl/Ars-Nouveau/blob/a4070672b58183e0a59dd86f3e20ad45dda07d24/src/main/java/com/hollingsworth/arsnouveau/common/potions/BlastEffect.java), blob 39e4b57d204864186f08338bebac649fbf05986e: shouldApplyEffectTickThisTick(duration,amp) retorna duration==1; applyEffectTick chama explode(LivingEntity,int), solicita Level.explode com source null, centro (x,y+1,z), potência 2+amp, fire=false, ExplosionInteraction.NONE. Não é dano fixo, não atribuir explosão ao atacante original nem presumir destruição de blocos; resolução da explosão pertence a Minecraft. Reaplicação pode postergar o tick final e aumentar potência conforme stacking; morte, remoção/dispelling ou outras rotas de consumo podem impedir a explosão final. Busca pinada BlastEffect.explode/BLAST_EFFECT identificou [EffectFlare.onResolveEntity](https://github.com/baileyholl/Ars-Nouveau/blob/a4070672b58183e0a59dd86f3e20ad45dda07d24/src/main/java/com/hollingsworth/arsnouveau/common/spell/effect/EffectFlare.java), blob 2dfa3880dacec828a30d2ad589403b267a543e8d: alvo LivingEntity, ServerLevel e canDamage; após rota de dano e cinders, se tem BLAST_EFFECT lê amp, remove efeito e chama explode(alvo,amp+1), potência 3+amp original. Não precisa esperar duration==1; o efeito removido não executa depois a rota de término. Flare é consumidor externo, não cast disparado pelo affix. Não repetir explosão, não atribuir a autoria do Flare à fonte null da explosão. Outros produtores (comida/pocões) não são novos efeitos do addon. Ars 5.14.0 declarado, ancientreforging ausente; perfil ancient não presumido ativo.
+
+## Dispatch e cooldown efetivo
+
+[Evidência compartilhada](EVIDENCE-MOB-EFFECT-DISPATCH-8.8.0.md): pipeline de pós-ataque do host, todos slots do usuário, janela nativa de invulnerabilidade, fórmula CDR do receptor, comparação inclusiva, persistência por entidade/ID e limites de autoridade. Certificação PINNED_SOURCE_WITH_RELEASE_SHA_ONLY / STATIC_TECHNICAL_CATALOG_ONLY.

@@ -84,3 +84,7 @@ HEAD anterior 93f44f5ccd0555b0b66c2d6bd7e124063cb451b3; main ec64060203ff64fcb06
 ## Lote 14 — melee/mob_effect M–V
 
 HEAD anterior cfd44cd48746e94283a7b94ed8e8a180d208367c; main ec64060203ff64fcb068f3ae3b310aa22e55e63a. Cinco fichas/10 JSONs novos, Mana Regen, Paralyzed, Shocking, Snaring, Virulence. Família melee/mob_effect integralmente individualizada (15 pares regular/ancient); cinco candidatos com consumidores Ars 5.14.0 pinados, dez condicionais de mods não encontrados. Branch 40/90 certificados, 50 parciais/condicionados; global 1409/3069. Próximo publicar cinco certificados Ars, depois perfis potato_cannon; sem merge parcial, NO_MUTATION. CI novo HEAD pendente.
+
+### Certificados melee Ars — 09/12/2026
+
+HEAD anterior a417b3c13837f57808964da0cd24b4b0cdef0c29, main ec64060203ff64fcb068f3ae3b310aa22e55e63a. Cinco contratos publicados (Blasting, Freezing, Mana Regen, Shocking, Snaring); consumidores Ars 5.14.0, dispatcher e cooldown AA 2.10.1 comprovados. Ledger blob 4bde74807c5cd5b131cea89cbae3ad6dcc97e919; compactação exclusivamente de whitespace de 32 registros existentes Apotheosis (gems/core/breach a invaders/endermite-the-end), comparação JSON de todos os 1409 registros anteriores, metadados e cinco novos confirmada; 1414 entradas. Branch 45/90 certificados, 45 parciais/condicionados; global 1414/3069. Main 0 deste provider; global 8/164. Próximo Potato Cannon, após conferir HEAD e gates. NO_MUTATION; sem merge parcial. CI pendente no novo HEAD.

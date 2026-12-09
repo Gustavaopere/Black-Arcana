@@ -1,6 +1,6 @@
 # Affix Melee Mob Effect Snaring
 
-**Estado:** ⚠️ contrato source com consumidor Ars 5.14.0 delimitado; publicação de certificado pendente.
+**Estado:** ✅ contrato técnico estático de fonte — perfil stock; ancient condicional, sem QA ou paridade binária.
 
 ## Identidade
 
@@ -40,3 +40,7 @@ Sem cast, mana, charges ou custo próprio; ataque/stack/raridade/nível e cooldo
 ## Consumidor específico — Ars Nouveau 5.14.0
 
 [ModPotions](https://github.com/baileyholl/Ars-Nouveau/blob/a4070672b58183e0a59dd86f3e20ad45dda07d24/src/main/java/com/hollingsworth/arsnouveau/setup/registry/ModPotions.java), blob 3df824acf97097cd719ff815c203adf2ca8a9887; [LibPotions](https://github.com/baileyholl/Ars-Nouveau/blob/a4070672b58183e0a59dd86f3e20ad45dda07d24/src/main/java/com/hollingsworth/arsnouveau/common/lib/LibPotions.java), blob b3bf137188c88e6b84dc91ac9405da9074998761. Ars Nouveau 5.14.0 declarado, ancientreforging ausente. ars_nouveau:snared = SnareEffect. [SnareEffect](https://github.com/baileyholl/Ars-Nouveau/blob/a4070672b58183e0a59dd86f3e20ad45dda07d24/src/main/java/com/hollingsworth/arsnouveau/common/potions/SnareEffect.java), blob 01b28b38bdde19f9aec85be5e27935902c19fefe: harmful, modificador Attributes.MOVEMENT_SPEED, ID ars_nouveau:snare_modifier, ADD_MULTIPLIED_TOTAL base -1, escalado por (amp+1) pelo MobEffect; vanilla compõe e clampa o atributo. [EventHandler.jumpEvent(LivingEvent.LivingJumpEvent)](https://github.com/baileyholl/Ars-Nouveau/blob/a4070672b58183e0a59dd86f3e20ad45dda07d24/src/main/java/com/hollingsworth/arsnouveau/common/event/EventHandler.java), blob ce699b892d5dff84745cace913d5b5336695e0d1: se entidade tem SNARE_EFFECT, zera deltaMovement(0,0,0) e retorna. Não cancela explicitamente o evento; não é teleporte nem bloqueio universal de knockback. EffectSnare.onResolveEntity também zera movimento e marca hurtMarked em sua rota de glyph; esse efeito instantâneo é do glyph, não presumir que o affix o chama. ColdSnap é outro produtor. Afixo apenas aplica status; velocidade, jump e estado permanecem nativos.
+
+## Dispatch e cooldown efetivo
+
+[Evidência compartilhada](EVIDENCE-MOB-EFFECT-DISPATCH-8.8.0.md): pipeline de pós-ataque do host, todos slots do usuário, janela nativa de invulnerabilidade, fórmula CDR do receptor, comparação inclusiva, persistência por entidade/ID e limites de autoridade. Certificação PINNED_SOURCE_WITH_RELEASE_SHA_ONLY / STATIC_TECHNICAL_CATALOG_ONLY.

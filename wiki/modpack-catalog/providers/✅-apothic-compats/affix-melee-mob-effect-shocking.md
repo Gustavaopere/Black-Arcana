@@ -1,6 +1,6 @@
 # Affix Melee Mob Effect Shocking
 
-**Estado:** ⚠️ contrato source com consumidor Ars 5.14.0 delimitado; publicação de certificado pendente.
+**Estado:** ✅ contrato técnico estático de fonte — perfil stock; ancient condicional, sem QA ou paridade binária.
 
 ## Identidade
 
@@ -40,3 +40,7 @@ Sem cast, mana, charges ou custo próprio; ataque/stack/raridade/nível e cooldo
 ## Consumidor específico — Ars Nouveau 5.14.0
 
 [ModPotions](https://github.com/baileyholl/Ars-Nouveau/blob/a4070672b58183e0a59dd86f3e20ad45dda07d24/src/main/java/com/hollingsworth/arsnouveau/setup/registry/ModPotions.java), blob 3df824acf97097cd719ff815c203adf2ca8a9887; [LibPotions](https://github.com/baileyholl/Ars-Nouveau/blob/a4070672b58183e0a59dd86f3e20ad45dda07d24/src/main/java/com/hollingsworth/arsnouveau/common/lib/LibPotions.java), blob b3bf137188c88e6b84dc91ac9405da9074998761. Ars Nouveau 5.14.0 declarado, ancientreforging ausente. ars_nouveau:shocked = ShockedEffect. [ShockedEffect](https://github.com/baileyholl/Ars-Nouveau/blob/a4070672b58183e0a59dd86f3e20ad45dda07d24/src/main/java/com/hollingsworth/arsnouveau/common/potions/ShockedEffect.java), blob d301b4c2227672325af8fb68da0ae3ef8c0c6c21: harmful, shouldApplyEffectTickThisTick sempre true; applyEffectTick(LivingEntity,int) conta slots de armadura e mão principal/secundária com capability EnergyStorage.ITEM não nula (não lê nem consome energia). Se count>0, solicita hurt(lightningBolt,20×count×(amp+1)) a cada tick; count=0 não solicita esse dano. Fonte vanilla lightning_bolt, sem owner do affix preservado nessa chamada. [EventHandler.entityHurt(LivingDamageEvent.Pre)](https://github.com/baileyholl/Ars-Nouveau/blob/a4070672b58183e0a59dd86f3e20ad45dda07d24/src/main/java/com/hollingsworth/arsnouveau/common/event/EventHandler.java), blob ce699b892d5dff84745cace913d5b5336695e0d1, acrescenta 3+3×amp a qualquer dano lightning_bolt recebido enquanto shocked; se também HEX_EFFECT presente, condição shocked satisfaz ramo que soma 0.5+0.33×ampHex, antes de demais reduções do handler. Não somar diretamente ao dano efetivo: invulnerabilidade, mitigação, cancelamentos e demais listeners pertencem ao host. O dano por tick não é novo cast nem garantia de dano aceito; outras fontes (LightningEntity) podem reaplicar o mesmo efeito.
+
+## Dispatch e cooldown efetivo
+
+[Evidência compartilhada](EVIDENCE-MOB-EFFECT-DISPATCH-8.8.0.md): pipeline de pós-ataque do host, todos slots do usuário, janela nativa de invulnerabilidade, fórmula CDR do receptor, comparação inclusiva, persistência por entidade/ID e limites de autoridade. Certificação PINNED_SOURCE_WITH_RELEASE_SHA_ONLY / STATIC_TECHNICAL_CATALOG_ONLY.
