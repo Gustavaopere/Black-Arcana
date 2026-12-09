@@ -946,6 +946,28 @@ def interoperability_followup_pass(old, javap, output):
     groups = {
         # Candidate-only: exact census identified these independently useful
         # surfaces, but neither registration nor signature proves behavior.
+        "remaining_entity_gates": {
+            "AMEntityRegistry": {"buildPredicateFromTag", "buildPredicateFromTagTameable", "lambda$buildPredicateFromTag$117", "lambda$buildPredicateFromTagTameable$118"},
+            "EntityAINearestTarget3D": None,
+            "EntityAnaconda": {"awardKillScore", "doHurtTarget", "onKillEntity"},
+            "EntityAnacondaPart": {"setSwell", "getSwell"},
+            "EntityBunfungus": {"lambda$registerGoals$0", "isCarrot", "getTransformsIn", "getCarroted"},
+            "EntityCrimsonMosquito": {"isBittenByMosquito", "getBlockInTargetsViewMosquito", "isNonMungusWarpedTrigger", "mobInteract"},
+            "EntityMosquitoSpit": None,
+            "EntityCrocodile$1": None, "EntityCrocodile$2": None, "EntityCrocodile$3": None,
+            "EntityEnderiophage$FlyTowardsTarget": None,
+            "EntityEnderiophage$1": None, "EntityEnderiophage$2": None,
+            "EntityEnderiophage": {"lambda$static$0", "getBlockInViewAway", "isBittenByEnderiophage"},
+            "EntityGiantSquid$AIMelee": None, "EntityGiantSquid$1": None, "EntityGiantSquid$2": None,
+            "EntityGiantSquidPart": {"hurt"},
+            "EntityKangaroo$1": None, "EntityKangaroo$3": None,
+            "EntityLaviathan": {"getSeatRaytrace", "getRiderPosition", "shouldSwim"},
+            "EntityLaviathanPart": {"hurt"},
+            "EntityVoidWorm$AIEnterPortal": None, "EntityVoidWorm$AIAttack": None,
+            "EntityVoidWormShot": None, "EntityVoidWormPart": {"tick", "hurt", "die", "getHealthThreshold"},
+            "EntityWarpedMosco$AttackGoal": None,
+            "EntityHemolymph": {"tick", "onImpact", "canHitEntity", "onHitBlock", "addAdditionalSaveData", "readAdditionalSaveData"},
+        },
         "partial_entity_settlement": {
             "EntityAnacondaPart": {"hurtHeadId", "feedAnaconda", "onAttackedFromServer"},
             "AMCompat": {"selector", "hasTag"},
@@ -1119,8 +1141,8 @@ def interoperability_followup_pass(old, javap, output):
     }
     evidence = {group: gap_snapshot(old, "2.1.13", javap, methods, set(), set())
                 for group, methods in groups.items()
-                if group in {"partial_entity_settlement"}}
-    evidence["entity_contract_producers"] = gap_snapshot(old, "2.1.13", javap, {}, {"feedAnaconda", "hurtHeadId", "triggerCharge", "tickCaptured", "setCaptured", "setupShooting"}, {"ANACONDA_TARGETS"})
+                if group in {"remaining_entity_gates"}}
+    evidence["entity_contract_producers"] = gap_snapshot(old, "2.1.13", javap, {}, {"setSwell", "setTransformsIn", "setGrabbing", "isBittenByMosquito"}, {"ANACONDA_TARGETS"})
     evidence["open_contract_consumers"] = gap_snapshot(old, "2.1.13", javap, {}, {"bondWithBlueJays", "getLaunchStrength", "getMaxRidingTime"}, {"PIGSHOES"})
     evidence["census_candidate_consumers"] = gap_snapshot(old, "2.1.13", javap, {}, {"swallowEntity", "setRainbowType", "getRainbowType", "setupShooting"}, {"PIGSHOES"})
     evidence["candidate_gameplay_producers"] = gap_snapshot(old, "2.1.13", javap, {}, {"amTickLeash", "spinFor", "setRaccoonUUID", "setRaccoon", "highlightMonsters"}, {"lastLauncher"})
@@ -1175,7 +1197,7 @@ def host_final_pass(server, srg, universal, javap, output, followup=False):
             p+"item/LeadItem": {"interactLivingEntity"},
             p+"SimpleContainer": {"addItem", "canAddItem", "addItemToExistingStacks", "moveItemToEmptySlots", "moveItemsBetweenStacks"},
             p+"entity/Leashable": None,
-            p+"entity/LivingEntity": {"getProjectile", "knockback", "collectEquipmentChanges", "detectEquipmentUpdates", "teleportTo", "tick", "getWeaponItem", "lambda$collectEquipmentChanges$7", "lambda$collectEquipmentChanges$8", "handleEquipmentChanges"},
+            p+"entity/LivingEntity": {"getProjectile", "knockback", "collectEquipmentChanges", "detectEquipmentUpdates", "teleportTo", "tick", "getWeaponItem", "getMainHandItem", "lambda$collectEquipmentChanges$7", "lambda$collectEquipmentChanges$8", "handleEquipmentChanges"},
             p+"effect/MobEffectInstance": {"<init>"},
             p+"entity/AreaEffectCloud": {"<init>", "tick", "setDuration", "getDuration"},
             p+"level/Explosion": {"<init>", "explode", "makeDamageCalculator", "getSeenPercent"},
