@@ -317,3 +317,94 @@ Gerador AetherAffixLootProvider.java blob 03b467f061081d31249e60e9dec1f3789d3d56
 - [loot-entry-apothic-compats-farmersdelight-iron-knife.md](loot-entry-apothic-compats-farmersdelight-iron-knife.md): `0f1331292b62e7d3110946e2006fe7716e1dbd16`.
 
 Pendente leitura direta: nether/diamond_knife, nether/netherite_knife.
+
+## Farmer's Delight 1.3.4 — affix loot (Nether restante)
+
+[Gerador](https://github.com/ianm1647/apothic-compats/blob/0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4/src/main/java/ianm1647/apothic_compats/data/farmersdelight/FarmersDelightAffixLootProvider.java) blob `ca7aa41efad82f4944713a60dc496153276ccc94`: generate/addEntry; candidatos de weights e constraints derivados da fonte. Target declarado na modlist; não inferir categoria final. Reconstrução de JSON e verificação de SHA-1 Git conforme procedimento Aether.
+
+- [loot-entry-apothic-compats-farmersdelight-nether-diamond-knife.md](loot-entry-apothic-compats-farmersdelight-nether-diamond-knife.md): `586ba51e590c0188f8fcb06b2a2d98282c9ebf24`.
+- [loot-entry-apothic-compats-farmersdelight-nether-netherite-knife.md](loot-entry-apothic-compats-farmersdelight-nether-netherite-knife.md): `f31c23f1314bfa20f4ca02dbeec241825eb3060e`.
+
+## Mekanism Tools — affix loot
+
+[Gerador](https://github.com/ianm1647/apothic-compats/blob/0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4/src/main/java/ianm1647/apothic_compats/data/mekanism/MekanismAffixLootProvider.java) blob `acdb22aab32cbdd1f26184fdce63eba007246674`: generate/addEntry; candidatos de weights e constraints derivados da fonte. Target não localizado por nome na modlist. Reconstrução de JSON e verificação de SHA-1 Git conforme procedimento Aether.
+
+- [loot-entry-apothic-compats-mekanismtools-bronze-axe.md](loot-entry-apothic-compats-mekanismtools-bronze-axe.md): `023a1aed879c331f3cf9a1a013709bf300325155`.
+- [loot-entry-apothic-compats-mekanismtools-bronze-boots.md](loot-entry-apothic-compats-mekanismtools-bronze-boots.md): `cfd273ddc6c04b31248b5039e68e57314b3cc7d0`.
+- [loot-entry-apothic-compats-mekanismtools-bronze-chestplate.md](loot-entry-apothic-compats-mekanismtools-bronze-chestplate.md): `6ca693757ac1383280a81e0b42599d25c8b14d8f`.
+- [loot-entry-apothic-compats-mekanismtools-bronze-helmet.md](loot-entry-apothic-compats-mekanismtools-bronze-helmet.md): `a6342ee22b1b7c1ccc7d7573df8088778dcbff37`.
+- [loot-entry-apothic-compats-mekanismtools-bronze-leggings.md](loot-entry-apothic-compats-mekanismtools-bronze-leggings.md): `0104b29dde1474d74be4029fbc0f6cc2a83bd026`.
+- [loot-entry-apothic-compats-mekanismtools-bronze-paxel.md](loot-entry-apothic-compats-mekanismtools-bronze-paxel.md): `e90edf418161093bcdfb829448b2a6d9ee37f6e9`.
+- [loot-entry-apothic-compats-mekanismtools-bronze-pickaxe.md](loot-entry-apothic-compats-mekanismtools-bronze-pickaxe.md): `0d944fc0d6b96ca83c6bc133133664c91f232ac0`.
+- [loot-entry-apothic-compats-mekanismtools-bronze-shield.md](loot-entry-apothic-compats-mekanismtools-bronze-shield.md): `9c37b8a01c6f5cd052a705af0f037b975c4efc69`.
+- [loot-entry-apothic-compats-mekanismtools-bronze-shovel.md](loot-entry-apothic-compats-mekanismtools-bronze-shovel.md): `07cf24f27c083d4625630f3e5ac3db9110a8eb8e`.
+- [loot-entry-apothic-compats-mekanismtools-bronze-sword.md](loot-entry-apothic-compats-mekanismtools-bronze-sword.md): `37eb1f449399e8c802c0cb005a53c4d3750eab24`.
+- [loot-entry-apothic-compats-mekanismtools-lapis-lazuli-axe.md](loot-entry-apothic-compats-mekanismtools-lapis-lazuli-axe.md): `8aaa7f790838b3797735397c3e6f7d1f078e5fea`.
+- [loot-entry-apothic-compats-mekanismtools-lapis-lazuli-boots.md](loot-entry-apothic-compats-mekanismtools-lapis-lazuli-boots.md): `0450b29aebdedb5a72214cd91f82be28dfb0c69b`.
+- [loot-entry-apothic-compats-mekanismtools-lapis-lazuli-chestplate.md](loot-entry-apothic-compats-mekanismtools-lapis-lazuli-chestplate.md): `c6649e708283137d579b1c6693d1092f6ed5c154`.
+- [loot-entry-apothic-compats-mekanismtools-lapis-lazuli-helmet.md](loot-entry-apothic-compats-mekanismtools-lapis-lazuli-helmet.md): `d8315ee412c03d82f2db13b9a94e5203c1df636f`.
+- [loot-entry-apothic-compats-mekanismtools-lapis-lazuli-leggings.md](loot-entry-apothic-compats-mekanismtools-lapis-lazuli-leggings.md): `22cf209733703b44848712db0f350d445665a711`.
+- [loot-entry-apothic-compats-mekanismtools-lapis-lazuli-paxel.md](loot-entry-apothic-compats-mekanismtools-lapis-lazuli-paxel.md): `07667a80d59c05176e538de37398b88bee02b482`.
+- [loot-entry-apothic-compats-mekanismtools-lapis-lazuli-pickaxe.md](loot-entry-apothic-compats-mekanismtools-lapis-lazuli-pickaxe.md): `44cf68eb607a1c8e8e65462ca65241c5c2b532df`.
+- [loot-entry-apothic-compats-mekanismtools-lapis-lazuli-shield.md](loot-entry-apothic-compats-mekanismtools-lapis-lazuli-shield.md): `dd08b91a73e350e616ffbe41dc9a59dd4e56acde`.
+- [loot-entry-apothic-compats-mekanismtools-lapis-lazuli-shovel.md](loot-entry-apothic-compats-mekanismtools-lapis-lazuli-shovel.md): `2c178c6a6c0022c9557aa32b6766a30540b5e01a`.
+- [loot-entry-apothic-compats-mekanismtools-lapis-lazuli-sword.md](loot-entry-apothic-compats-mekanismtools-lapis-lazuli-sword.md): `1bfad170b0ff5d579b280271bfcd2e24c19adaa9`.
+- [loot-entry-apothic-compats-mekanismtools-osmium-axe.md](loot-entry-apothic-compats-mekanismtools-osmium-axe.md): `70d403d24d356ffa53c4ff69414371a3f02ee33f`.
+- [loot-entry-apothic-compats-mekanismtools-osmium-boots.md](loot-entry-apothic-compats-mekanismtools-osmium-boots.md): `9f5e55c411dbe300a24b63737d4ced29ae15592d`.
+- [loot-entry-apothic-compats-mekanismtools-osmium-chestplate.md](loot-entry-apothic-compats-mekanismtools-osmium-chestplate.md): `4906e119fad5f04d0255d1cc8dee2e26dca249af`.
+- [loot-entry-apothic-compats-mekanismtools-osmium-helmet.md](loot-entry-apothic-compats-mekanismtools-osmium-helmet.md): `a13237a79ad17e751f4ac9607f91152978c4d8f6`.
+- [loot-entry-apothic-compats-mekanismtools-osmium-hoe.md](loot-entry-apothic-compats-mekanismtools-osmium-hoe.md): `6c1a37b24798bc4e327db0ee8dc42977683ffed9`.
+- [loot-entry-apothic-compats-mekanismtools-osmium-leggings.md](loot-entry-apothic-compats-mekanismtools-osmium-leggings.md): `c67b729ee2a4b3563b08997551ec62f6dadfdf95`.
+- [loot-entry-apothic-compats-mekanismtools-osmium-paxel.md](loot-entry-apothic-compats-mekanismtools-osmium-paxel.md): `dd0c619a63ee14851665fad339831015942cf869`.
+- [loot-entry-apothic-compats-mekanismtools-osmium-pickaxe.md](loot-entry-apothic-compats-mekanismtools-osmium-pickaxe.md): `55e0af6f3e5b9221b269c1946b6409a902f9f3b9`.
+- [loot-entry-apothic-compats-mekanismtools-osmium-shield.md](loot-entry-apothic-compats-mekanismtools-osmium-shield.md): `99a4add93a63096b13c83e2da13d1d47b16a1f34`.
+- [loot-entry-apothic-compats-mekanismtools-osmium-shovel.md](loot-entry-apothic-compats-mekanismtools-osmium-shovel.md): `0c539984eb629a4fca06c964d195fd05b0f50d75`.
+- [loot-entry-apothic-compats-mekanismtools-osmium-sword.md](loot-entry-apothic-compats-mekanismtools-osmium-sword.md): `4e78091e2b8a8056c62d77b65c5d4b5182f87ff3`.
+- [loot-entry-apothic-compats-mekanismtools-refined-glowstone-axe.md](loot-entry-apothic-compats-mekanismtools-refined-glowstone-axe.md): `ba512296f4962d226fbff0be4ed5df6343dcaa8f`.
+- [loot-entry-apothic-compats-mekanismtools-refined-glowstone-boots.md](loot-entry-apothic-compats-mekanismtools-refined-glowstone-boots.md): `716ff7bb3a53167e6fb355362fa8a303d8814703`.
+- [loot-entry-apothic-compats-mekanismtools-refined-glowstone-chestplate.md](loot-entry-apothic-compats-mekanismtools-refined-glowstone-chestplate.md): `00b9c6974cd0733eb3993b250535c4e66ae4027c`.
+- [loot-entry-apothic-compats-mekanismtools-refined-glowstone-helmet.md](loot-entry-apothic-compats-mekanismtools-refined-glowstone-helmet.md): `5c3323e8bc32808c4f9d400082ca0998f040a59d`.
+- [loot-entry-apothic-compats-mekanismtools-refined-glowstone-leggings.md](loot-entry-apothic-compats-mekanismtools-refined-glowstone-leggings.md): `f966325810e7cdb6f9bcaaab3a725a2ec79c9f34`.
+- [loot-entry-apothic-compats-mekanismtools-refined-glowstone-paxel.md](loot-entry-apothic-compats-mekanismtools-refined-glowstone-paxel.md): `5b61656bd20a752818d190fcac4c692e6ee678f2`.
+- [loot-entry-apothic-compats-mekanismtools-refined-glowstone-pickaxe.md](loot-entry-apothic-compats-mekanismtools-refined-glowstone-pickaxe.md): `1fb3068d83aa7e7df188ebed7a41fb067a3f4bfb`.
+- [loot-entry-apothic-compats-mekanismtools-refined-glowstone-shield.md](loot-entry-apothic-compats-mekanismtools-refined-glowstone-shield.md): `84905b37dc84b675a0fdcfc970b20ffcfab5b56e`.
+- [loot-entry-apothic-compats-mekanismtools-refined-glowstone-shovel.md](loot-entry-apothic-compats-mekanismtools-refined-glowstone-shovel.md): `f6484beca15f693811da00f8067701ed346eb4b2`.
+- [loot-entry-apothic-compats-mekanismtools-refined-glowstone-sword.md](loot-entry-apothic-compats-mekanismtools-refined-glowstone-sword.md): `28b2211f376a392c9fb645b0910a39f8087b9c1d`.
+- [loot-entry-apothic-compats-mekanismtools-refined-obsidian-axe.md](loot-entry-apothic-compats-mekanismtools-refined-obsidian-axe.md): `dc4849478787e2e191f9d7313060883e1c2479f6`.
+- [loot-entry-apothic-compats-mekanismtools-refined-obsidian-boots.md](loot-entry-apothic-compats-mekanismtools-refined-obsidian-boots.md): `87207bfb96476917b5a71a199ba025b48982236f`.
+- [loot-entry-apothic-compats-mekanismtools-refined-obsidian-chestplate.md](loot-entry-apothic-compats-mekanismtools-refined-obsidian-chestplate.md): `20786b9a30cb7f02644ee2ebc9a755e47856d39d`.
+- [loot-entry-apothic-compats-mekanismtools-refined-obsidian-helmet.md](loot-entry-apothic-compats-mekanismtools-refined-obsidian-helmet.md): `f52b0f53d56423a84605e136882ace23d495edc8`.
+- [loot-entry-apothic-compats-mekanismtools-refined-obsidian-hoe.md](loot-entry-apothic-compats-mekanismtools-refined-obsidian-hoe.md): `b938fe344ebbcdbe4b62fd7a6fa6edcc19d947a8`.
+- [loot-entry-apothic-compats-mekanismtools-refined-obsidian-leggings.md](loot-entry-apothic-compats-mekanismtools-refined-obsidian-leggings.md): `602b11ab2ac9a476a15f67c3b00ce4c73c547035`.
+- [loot-entry-apothic-compats-mekanismtools-refined-obsidian-paxel.md](loot-entry-apothic-compats-mekanismtools-refined-obsidian-paxel.md): `52d4c20e3ebfb8fabfce3a5a165c5e8811b43250`.
+- [loot-entry-apothic-compats-mekanismtools-refined-obsidian-pickaxe.md](loot-entry-apothic-compats-mekanismtools-refined-obsidian-pickaxe.md): `e70382d53a1f0f303ee1fa0622e3f16de6541500`.
+- [loot-entry-apothic-compats-mekanismtools-refined-obsidian-shield.md](loot-entry-apothic-compats-mekanismtools-refined-obsidian-shield.md): `3181e973fa2c18e3cbd2ebea109a896f20c5ee7e`.
+- [loot-entry-apothic-compats-mekanismtools-refined-obsidian-shovel.md](loot-entry-apothic-compats-mekanismtools-refined-obsidian-shovel.md): `2cfcbdaec899d586c4e1c81d364815ec2485a636`.
+- [loot-entry-apothic-compats-mekanismtools-refined-obsidian-sword.md](loot-entry-apothic-compats-mekanismtools-refined-obsidian-sword.md): `e047f0a2079453f4b8e5795e9515de3f7f6df7a7`.
+- [loot-entry-apothic-compats-mekanismtools-steel-axe.md](loot-entry-apothic-compats-mekanismtools-steel-axe.md): `386f418e7a3195dd93a70fbf71fcf8f1150bb3c2`.
+- [loot-entry-apothic-compats-mekanismtools-steel-boots.md](loot-entry-apothic-compats-mekanismtools-steel-boots.md): `fb9ff469cecde87487fb60de985b919de2d01967`.
+- [loot-entry-apothic-compats-mekanismtools-steel-chestplate.md](loot-entry-apothic-compats-mekanismtools-steel-chestplate.md): `9acfa60a0b64d3d1dae6ffb4f4a6b42de588bc70`.
+- [loot-entry-apothic-compats-mekanismtools-steel-helmet.md](loot-entry-apothic-compats-mekanismtools-steel-helmet.md): `c84cc8869b5facc53b22e3642b211f4577c6426e`.
+- [loot-entry-apothic-compats-mekanismtools-steel-leggings.md](loot-entry-apothic-compats-mekanismtools-steel-leggings.md): `d6ecf9252d85d65d1043e26564944f7b696fb844`.
+- [loot-entry-apothic-compats-mekanismtools-steel-paxel.md](loot-entry-apothic-compats-mekanismtools-steel-paxel.md): `8bfa1476677b086b928b3f24796c1fd0e6ad0786`.
+- [loot-entry-apothic-compats-mekanismtools-steel-pickaxe.md](loot-entry-apothic-compats-mekanismtools-steel-pickaxe.md): `0b712a864bcd71a345585a64f55ada235574aade`.
+- [loot-entry-apothic-compats-mekanismtools-steel-shield.md](loot-entry-apothic-compats-mekanismtools-steel-shield.md): `9f1ddf7ad6849eac899d097e787d5089a3bfa6a3`.
+- [loot-entry-apothic-compats-mekanismtools-steel-shovel.md](loot-entry-apothic-compats-mekanismtools-steel-shovel.md): `8af51194275488d41e9bab37ebf2bfee04668449`.
+- [loot-entry-apothic-compats-mekanismtools-steel-sword.md](loot-entry-apothic-compats-mekanismtools-steel-sword.md): `eb7842b71471bfde1725aca3339fdf32592e6b8a`.
+
+## Bumblezone — affix loot
+
+[Gerador](https://github.com/ianm1647/apothic-compats/blob/0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4/src/main/java/ianm1647/apothic_compats/data/the_bumblezone/BumblezoneAffixLootProvider.java) blob `6c7911ac82baa7578f5fe3df8402f2fb0e1238d5`: generate/addEntry; candidatos de weights e constraints derivados da fonte. Target não localizado por nome na modlist. Reconstrução de JSON e verificação de SHA-1 Git conforme procedimento Aether.
+
+- [loot-entry-apothic-compats-the-bumblezone-bumble-bee-chestplate-1.md](loot-entry-apothic-compats-the-bumblezone-bumble-bee-chestplate-1.md): `d08ef032b7ac2587e3551ceb5b8c62752f6c9801`.
+- [loot-entry-apothic-compats-the-bumblezone-bumble-bee-chestplate-2.md](loot-entry-apothic-compats-the-bumblezone-bumble-bee-chestplate-2.md): `8853ba03db0856ce88f80be07928ea1c801c9668`.
+- [loot-entry-apothic-compats-the-bumblezone-bumble-bee-chestplate-trans-1.md](loot-entry-apothic-compats-the-bumblezone-bumble-bee-chestplate-trans-1.md): `2b9bd9bf6787bc58f4def7ccf989920df790eaef`.
+- [loot-entry-apothic-compats-the-bumblezone-bumble-bee-chestplate-trans-2.md](loot-entry-apothic-compats-the-bumblezone-bumble-bee-chestplate-trans-2.md): `f74181c560a8c887f9ee6ec310a6449d24f7626f`.
+- [loot-entry-apothic-compats-the-bumblezone-carpenter-bee-boots-1.md](loot-entry-apothic-compats-the-bumblezone-carpenter-bee-boots-1.md): `0ea53ed423f6ba557b0dfc64be2899b6603e5fea`.
+- [loot-entry-apothic-compats-the-bumblezone-carpenter-bee-boots-2.md](loot-entry-apothic-compats-the-bumblezone-carpenter-bee-boots-2.md): `f49ec2812090a01ea37a3490bcd085716e27d6ef`.
+- [loot-entry-apothic-compats-the-bumblezone-honey-bee-leggings-1.md](loot-entry-apothic-compats-the-bumblezone-honey-bee-leggings-1.md): `ff2e430b389579fedacf3b87f7689974bd67a69e`.
+- [loot-entry-apothic-compats-the-bumblezone-honey-bee-leggings-2.md](loot-entry-apothic-compats-the-bumblezone-honey-bee-leggings-2.md): `e2eabfdb05cab36db25d841ed47ee53452a1a8e8`.
+- [loot-entry-apothic-compats-the-bumblezone-honey-crystal-shield.md](loot-entry-apothic-compats-the-bumblezone-honey-crystal-shield.md): `91c93679c4c795d020c5eb75d885a487a5cdd788`.
+- [loot-entry-apothic-compats-the-bumblezone-stinger-spear.md](loot-entry-apothic-compats-the-bumblezone-stinger-spear.md): `fce4edb8ce14ee58b17cddc72caaeaba057660c4`.
+- [loot-entry-apothic-compats-the-bumblezone-stingless-bee-helmet-1.md](loot-entry-apothic-compats-the-bumblezone-stingless-bee-helmet-1.md): `7f16cda92d57dd4d45d79ca5612095dd5e186ef4`.
+- [loot-entry-apothic-compats-the-bumblezone-stingless-bee-helmet-2.md](loot-entry-apothic-compats-the-bumblezone-stingless-bee-helmet-2.md): `4499817d3727b6a7a8cac18057f333511ebabc3c`.
