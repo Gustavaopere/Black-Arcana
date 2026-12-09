@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 107/160.**
+**Fichas catalogadas (somente fichas detectadas): 107/167.**
 
-**Barra das fichas catalogadas:** `█████████████░░░░░░░ 66.9%`
+**Barra das fichas catalogadas:** `████████████░░░░░░░░ 64.1%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 107/160.**
+**Homologadas para perks (somente fichas detectadas): 107/167.**
 
-**Barra dos contratos técnicos estáticos:** `█████████████░░░░░░░ 66.9%`
+**Barra dos contratos técnicos estáticos:** `████████████░░░░░░░░ 64.1%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -168,6 +168,13 @@
 | ✅ | Curio Ornate Ring | [ficha/curio-ornate-ring.md](curio-ornate-ring.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Curio Showy Gloves | [ficha/curio-showy-gloves.md](curio-showy-gloves.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Double Skull Quanta | [ficha/double-skull-quanta.md](double-skull-quanta.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Extra Gem Apotheosis Core Ballast | [ficha/extra-gem-apotheosis-core-ballast.md](extra-gem-apotheosis-core-ballast.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Extra Gem Apotheosis Core Brawlers | [ficha/extra-gem-apotheosis-core-brawlers.md](extra-gem-apotheosis-core-brawlers.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Extra Gem Apotheosis Core Breach | [ficha/extra-gem-apotheosis-core-breach.md](extra-gem-apotheosis-core-breach.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Extra Gem Apotheosis Core Combatant | [ficha/extra-gem-apotheosis-core-combatant.md](extra-gem-apotheosis-core-combatant.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Extra Gem Apotheosis Core Guardian | [ficha/extra-gem-apotheosis-core-guardian.md](extra-gem-apotheosis-core-guardian.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Extra Gem Apotheosis Core Lightning | [ficha/extra-gem-apotheosis-core-lightning.md](extra-gem-apotheosis-core-lightning.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Extra Gem Apotheosis Core Lunar | [ficha/extra-gem-apotheosis-core-lunar.md](extra-gem-apotheosis-core-lunar.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gem Ars Nouveau Mana | [ficha/gem-ars-nouveau-mana.md](gem-ars-nouveau-mana.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gem Malum Etheric | [ficha/gem-malum-etheric.md](gem-malum-etheric.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gem Malum Soul Stained | [ficha/gem-malum-soul-stained.md](gem-malum-soul-stained.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
