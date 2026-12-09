@@ -124,3 +124,7 @@ HEAD anterior f9c0fe4c39587a0553990c282a0351dd2378edff; main ec64060203ff64fcb06
 ## Lote 21 — Scythe habilidades/efeitos I
 
 HEAD anterior c3ce160dc5a67ac864c8fc45e37a2dd76361483f; main ec64060203ff64fcb068f3ae3b310aa22e55e63a. Executing, Festive, Bloodletting e Caustic, oito JSONs; consumidores host 8.8.0/AA2.10.1, gate de execução e rota de drops. Quatro candidatos. Branch 70/123, global 1439/3102. Próximos Elusive, Omniscient, Sophisticated, Weakening. NO_MUTATION; CI pendente.
+
+## Lote 22 — Scythe efeitos II
+
+HEAD anterior 7c342b5e44f41f22525654c1c9fd75be79e86abd; main ec64060203ff64fcb068f3ae3b310aa22e55e63a. Elusive, Omniscient, Sophisticated, Weakening, oito JSONs; oito candidatos acumulados. Scythe 24 pares de perfis individualizados (inclui Cleaving/Thunderstruck anteriores), Vandalous parcial; demais aptos após publicar certificados. Branch 70/127, global 1439/3106. Próximo publicação e Staff. NO_MUTATION; CI pendente.

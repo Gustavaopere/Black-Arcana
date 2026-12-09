@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 70/123.**
+**Fichas catalogadas (somente fichas detectadas): 70/127.**
 
-**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 56.9%`
+**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 55.1%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 70/123.**
+**Homologadas para perks (somente fichas detectadas): 70/127.**
 
-**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 56.9%`
+**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 55.1%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -118,6 +118,10 @@
 | ⚠️ | Affix Scythe Festive | [ficha/affix-scythe-festive.md](affix-scythe-festive.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Scythe Mob Effect Bloodletting | [ficha/affix-scythe-mob-effect-bloodletting.md](affix-scythe-mob-effect-bloodletting.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Scythe Mob Effect Caustic | [ficha/affix-scythe-mob-effect-caustic.md](affix-scythe-mob-effect-caustic.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Scythe Mob Effect Elusive | [ficha/affix-scythe-mob-effect-elusive.md](affix-scythe-mob-effect-elusive.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Scythe Mob Effect Omniscient | [ficha/affix-scythe-mob-effect-omniscient.md](affix-scythe-mob-effect-omniscient.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Scythe Mob Effect Sophisticated | [ficha/affix-scythe-mob-effect-sophisticated.md](affix-scythe-mob-effect-sophisticated.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Scythe Mob Effect Weakening | [ficha/affix-scythe-mob-effect-weakening.md](affix-scythe-mob-effect-weakening.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Candle Holder Arcana | [ficha/candle-holder-arcana.md](candle-holder-arcana.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Curio Adorned Boots | [ficha/curio-adorned-boots.md](curio-adorned-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Curio Back Plate | [ficha/curio-back-plate.md](curio-back-plate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
