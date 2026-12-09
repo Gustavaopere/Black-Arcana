@@ -280,3 +280,7 @@ HEAD anterior 8b1e39c9a4049848292237270ef061369e23e826; 12 JSONs em 6 fichas con
 ## Allthemodium lote 3 — 09/12/2026
 
 HEAD anterior ba4fb1dcd969d83ff636a6634ecce2f4d89ff504; 4 JSONs em 2 fichas condicionadas, 131/204 invaders mapeados. Branch 150/316, global 1519/3295; main 0 deste provider, 8/164 integrais na base ec64060203ff64fcb068f3ae3b310aa22e55e63a. 28/28 Allthemodium, gates não instalados; NO_MUTATION, CI pendente. Próximo Born in Chaos.
+
+## Born in Chaos lote 1 — 09/12/2026
+
+HEAD anterior 63bb89ac04bb1fb74915deb03200536e8cdc344f; 10 JSONs em 8 fichas parciais, 141/204 invaders mapeados. Branch 150/324, global 1519/3303; main 0 deste provider, 8/164 integrais na base ec64060203ff64fcb068f3ae3b310aa22e55e63a. Registry/atributos wiring comprovados via artefato, bases pendentes; NO_MUTATION, CI pendente. Próximo Krampus e demais.

@@ -139,3 +139,7 @@ Artifact 11202548934 comprova classes/loot de grizzly_bear, guster, murmur, rock
 ## Allthemodium lote 3
 
 4 JSONs comprovam gate allthemodium, Ancient adicionalmente ancientreforging; nenhum localizado na modlist pinada. 28/28 recursos da família mapeados; sem certificado.
+
+## Born in Chaos 1.7.6 lote 1
+
+Artifact 11190708455 run 36919074090: hashes.txt SHA-1 73704f38ac368c03716f9cc8f537470d3b352fa2, SHA-256 a0271a24db8622434d9573c5e789d451a05c9211173885049284e1911e2499c7, CF 686437/8268280, 11842184 bytes. javap-registries.txt comprova IDs e vínculo de atributos dos oito targets, offsets nas fichas. O ID de Bloody Gladfly no recurso addon é mapeado ao verdadeiro bloody_gadfly; não inventar ID a partir do filename. Todos MONSTER, sem conteúdo do builder e sem certificação.
