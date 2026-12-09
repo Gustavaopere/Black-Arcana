@@ -40,3 +40,7 @@ Blob do ledger e4de3ed8dc35db4a7f850c64a57b97fd9ed4bb00 criado e vinculado ao co
 ## Lote 5 — Curios atributos (A–B)
 
 HEAD anterior fadb3c9fe1e5fb02dbfeebf5f90da83a46cc0398; base main 729852304718ef64447b1733a73f90893e76b77e. 5 novas fichas regular/ancient, 10 recursos; Adamantine, Aquatic, Berserking com consumidores nativos reutilizados, candidatos à certificação; Abjured/Adept aguardam evidência Lodestone/Malum 1.8.2 (conflito de licença source documentado no catálogo Malum; não presumir implementação). Modlist não contém Aether nem Ancient Reforging (busca literal), perfis condicionais não assumidos ativos. Placebo 9.9.2 StepFunction pinado d0ca04e..., blob 00b0659c... confirma passo .01, arredondamento e extrapolação. 17/39 certificados observados, 3 novos candidatos, 19 demais parciais; main 0. Próximo: Blessed, Destructive, Experienced, Fireproof, Graceful. CI novo HEAD pendente.
+
+## Lote 6 — Curios atributos (B–G)
+
+HEAD anterior 64c3b036cb7155ac03a9d639235444d4478c374e; base main 729852304718ef64447b1733a73f90893e76b77e. Blessed, Destructive, Experienced, Fireproof, Graceful: cinco fichas, dez JSONs, consumidores nativos e cadeia Curios delimitados. 17/44 certificados no ledger, 8 candidatos novos acumulados, 19 demais parciais; main 0. Próximo: Gravitational, Intricate, Ironforged, Lacerating, Lucky. NO_MUTATION; sem SHA-256/QA. CI pendente no novo HEAD.
