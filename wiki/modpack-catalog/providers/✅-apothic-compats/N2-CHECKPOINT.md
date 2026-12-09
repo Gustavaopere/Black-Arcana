@@ -128,3 +128,7 @@ HEAD anterior c3ce160dc5a67ac864c8fc45e37a2dd76361483f; main ec64060203ff64fcb06
 ## Lote 22 — Scythe efeitos II
 
 HEAD anterior 7c342b5e44f41f22525654c1c9fd75be79e86abd; main ec64060203ff64fcb068f3ae3b310aa22e55e63a. Elusive, Omniscient, Sophisticated, Weakening, oito JSONs; oito candidatos acumulados. Scythe 24 pares de perfis individualizados (inclui Cleaving/Thunderstruck anteriores), Vandalous parcial; demais aptos após publicar certificados. Branch 70/127, global 1439/3106. Próximo publicação e Staff. NO_MUTATION; CI pendente.
+
+## Lote 23 — Staff I, correção CI
+
+HEAD anterior 0d579ae17a8d655a438abfd96694f7f8430d719a; main ec64060203ff64fcb068f3ae3b310aa22e55e63a. Corrigido Diff sanity (run 48382834031, job 148585231512, whitespace final em scythe-executing/festive); índice anterior aprovado (48382835090). Quatro fichas Staff/8 JSONs novos, evidência compartilhada de produtores Malum 1.8.2. Branch 70/131 certificados observados, global 1439/3110. Oito Scythe candidatos anteriores permanecem a publicar; Staff parcial até fechar consumo relevante. Próximo Staff melee/attribute/giant_slaying, graceful, intricate, lacerating, magekilling. CI pendente. NO_MUTATION, sem merge parcial.

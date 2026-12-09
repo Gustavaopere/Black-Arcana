@@ -33,7 +33,7 @@ Categorias `["apothic_compats:scythe"]`; condições `[{"type":"neoforge:mod_loa
 
 Categoria Scythe MalumScytheItem MAINHAND, raridades conforme dados. Consumidor LivingDropsEvent, não cast no hit. [FestiveAffix 8.8.0](../✅-apotheosis/affixes/melee/festive.md): AdventureEvents.drops(LivingDropsEvent) LOW, source.getEntity Player, streamAffixes mainhand atual; rejeita vítima Player, apoth.no_pinata, drops vazios e instância inválida. nextFloat < chance. Snapshot drops elegíveis; rolls cópias por ItemEntity original, total rolls+1 incluindo original; não nova loot roll, não multiplicar drops já duplicados por iteração. Exclui stack marcada ou apotheosis:cannot_be_duplicated (occultism:soul_shattered opcional stock). Reposiciona drops na vítima, velocidade x/z [-.3,.3), y [.3,.6), som/partícula sem dano. deathMark LOW marca equipamento e ItemHandler.ENTITY modifiable de não Player; boolean em memória ItemStackMixin propagado por copy, limpeza LOWEST receiveCanceled, opt-out persistent data. Eventos/other mods podem alterar drops finais. Rebound snapshot damage não assegura mainhand correto na fase drops; fonte exige player e stack atual. Sem mana, cooldown ou dano próprio.
 
-StepFunction Placebo9.9.2 N=round((max-min)/step), m=min+int(N×(L+.5/N))×step, default .01, getInt trunca, L normal [0,1), persistido até2. Pesos relativos, não chance absoluta. 
+StepFunction Placebo9.9.2 N=round((max-min)/step), m=min+int(N×(L+.5/N))×step, default .01, getInt trunca, L normal [0,1), persistido até2. Pesos relativos, não chance absoluta.
 
 ## Custos, estado, interoperabilidade e validação
 

@@ -33,7 +33,7 @@ Categorias `["apothic_compats:scythe"]`; condições `[{"type":"neoforge:mod_loa
 
 Categoria Scythe MalumScytheItem MAINHAND, raridades conforme dados. [Dispatcher nativo](EVIDENCE-MOB-EFFECT-DISPATCH-8.8.0.md): EnchantmentHelperMixin TAIL doPostAttackEffectsWithItemSource, source.getEntity LivingEntity, todos slots user, gems antes de affixes, i-frame temporário no dispatch.  [ExecutingAffix 8.8.0](../✅-apotheosis/affixes/melee/executing.md): doPostAttack, servidor, força local>=.98, alvo LivingEntity não deadOrDying, HP/maxHP estritamente menor que StepFunction, sem RNG. Fonte apotheosis:execute com user; exhaustion100 scaling never. callCheckTotemDeathProtection(src) true evita ramo de morte; false: som de morte, setLastHurtByMob, setLastHurtByPlayer se Player, CombatTracker.recordDamage(src,99999), setHealth(0), die(src). 99999 é registro, não hurt nem dano real. Não passa mitigação normal; LivingDeathEvent cancelável, não garantir morte. Sem nova rolagem, mana, cooldown ou AOE própria. Malum rota melee altera source do hurt, mas execução só pelo dispatcher Apotheosis e força local; não presumir que arremesso atualiza strength.
 
-StepFunction Placebo9.9.2 N=round((max-min)/step), m=min+int(N×(L+.5/N))×step, default .01, getInt trunca, L normal [0,1), persistido até2. Pesos relativos, não chance absoluta. 
+StepFunction Placebo9.9.2 N=round((max-min)/step), m=min+int(N×(L+.5/N))×step, default .01, getInt trunca, L normal [0,1), persistido até2. Pesos relativos, não chance absoluta.
 
 ## Custos, estado, interoperabilidade e validação
 

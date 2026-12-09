@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 70/127.**
+**Fichas catalogadas (somente fichas detectadas): 70/131.**
 
-**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 55.1%`
+**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 53.4%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 70/127.**
+**Homologadas para perks (somente fichas detectadas): 70/131.**
 
-**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 55.1%`
+**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░ 53.4%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -122,6 +122,10 @@
 | ⚠️ | Affix Scythe Mob Effect Omniscient | [ficha/affix-scythe-mob-effect-omniscient.md](affix-scythe-mob-effect-omniscient.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Scythe Mob Effect Sophisticated | [ficha/affix-scythe-mob-effect-sophisticated.md](affix-scythe-mob-effect-sophisticated.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Scythe Mob Effect Weakening | [ficha/affix-scythe-mob-effect-weakening.md](affix-scythe-mob-effect-weakening.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Staff Executing | [ficha/affix-staff-executing.md](affix-staff-executing.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Staff Festive | [ficha/affix-staff-festive.md](affix-staff-festive.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Staff Melee Attribute Berserking | [ficha/affix-staff-melee-attribute-berserking.md](affix-staff-melee-attribute-berserking.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Staff Melee Attribute Forceful | [ficha/affix-staff-melee-attribute-forceful.md](affix-staff-melee-attribute-forceful.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Candle Holder Arcana | [ficha/candle-holder-arcana.md](candle-holder-arcana.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Curio Adorned Boots | [ficha/curio-adorned-boots.md](curio-adorned-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Curio Back Plate | [ficha/curio-back-plate.md](curio-back-plate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
