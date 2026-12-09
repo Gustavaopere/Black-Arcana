@@ -176,3 +176,7 @@ HEAD anterior 1398de01e5258d30544f9b2e57a748b687002115; 8 fichas novas, 12 recur
 ### Lote 32 — extra gem bonuses, dimensões e Twilight
 
 HEAD anterior d1abcef6b75c44baae0075e92a81a2fbb10e6a75; 7 fichas novas, 9 recursos source integralmente documentados. Cumulativo 22 fichas de extensão stock, 33 JSONs. Branch 107/182, global 1476/3161; main 8/164. Próximo: quatro complementos das gemas próprias e validação dos consumidores. NO_MUTATION, sem merge parcial.
+
+### Lote 33 — complementos Curios das quatro gemas próprias
+
+HEAD anterior bac7b4dffab793c8ae5eb97d560a5edbf4a0d194; 4 JSONs adicionais inseridos em fichas existentes. Universo de recursos extra_gem_bonuses: 37/37 documentados, 22 fichas novas de extensão stock + 4 fichas próprias complementadas, sem duplicar gemas. 282/282 recursos affix mapeados. Branch 107/182; global 1476/3161; main 8/164. Pendente certificação das extensões, verificação dos consumidores finais e inventário de invaders/gear/loot/ demais mecânicas. Sem encerramento do provider nem merge parcial. NO_MUTATION.
