@@ -1,5 +1,5 @@
 {
-  "status": "NOT_PUBLISHED_TO_LEDGER",
+  "status": "PUBLISHED_TO_LEDGER",
   "objects": {
     "✅-apothic-compats/affix-curios-attribute-adamantine.md": {
       "status": "COMPLETE_PERK_READY",

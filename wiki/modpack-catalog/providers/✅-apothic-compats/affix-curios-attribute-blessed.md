@@ -1,6 +1,6 @@
 # Affix Curios Attribute Blessed
 
-**Estado:** ⚠️ contrato estático de fonte delimitado; candidato à inscrição no ledger.
+**✅ Contrato técnico estático delimitado — source pinado e SHA-1 da release; condicionado a Curios/config.**
 
 ## Identidade
 
