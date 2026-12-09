@@ -159,3 +159,7 @@ Artifact 11190708455: javap-registries.txt comprova IDs e vínculo de atributos 
 ## Eternal Starlight e Friends & Foes
 
 13/13 Eternal Starlight e 6/6 Friends & Foes JSONs individualizados. Gates dos mods ausentes na modlist pinada e Ancient adicionalmente ancientreforging. Sem certificado.
+
+## Invaders Mowzie's Mobs
+
+6 JSONs em 4 fichas individuais; source fixado e blobs em cada ficha. Modlist declara Mowzie's Mobs 1.8.2; registry, atributos base e consumidores específicos pendentes. Ancient condicionado. 182/204 recursos invader mapeados; sem novos certificados.

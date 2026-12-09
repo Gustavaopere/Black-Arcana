@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 150/347.**
+**Fichas catalogadas (somente fichas detectadas): 150/351.**
 
-**Barra das fichas catalogadas:** `████████░░░░░░░░░░░░ 43.2%`
+**Barra das fichas catalogadas:** `████████░░░░░░░░░░░░ 42.7%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 150/347.**
+**Homologadas para perks (somente fichas detectadas): 150/351.**
 
-**Barra dos contratos técnicos estáticos:** `████████░░░░░░░░░░░░ 43.2%`
+**Barra dos contratos técnicos estáticos:** `████████░░░░░░░░░░░░ 42.7%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -359,6 +359,10 @@
 | ⚠️ | Invader Friendsandfoes Iceologer | [ficha/invader-friendsandfoes-iceologer.md](invader-friendsandfoes-iceologer.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Friendsandfoes Illusioner | [ficha/invader-friendsandfoes-illusioner.md](invader-friendsandfoes-illusioner.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Friendsandfoes Wildfire | [ficha/invader-friendsandfoes-wildfire.md](invader-friendsandfoes-wildfire.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Mowziesmobs Naga | [ficha/invader-mowziesmobs-naga.md](invader-mowziesmobs-naga.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Mowziesmobs Umvuthana Crane | [ficha/invader-mowziesmobs-umvuthana-crane.md](invader-mowziesmobs-umvuthana-crane.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Mowziesmobs Umvuthana Raptor | [ficha/invader-mowziesmobs-umvuthana-raptor.md](invader-mowziesmobs-umvuthana-raptor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Mowziesmobs Umvuthana | [ficha/invader-mowziesmobs-umvuthana.md](invader-mowziesmobs-umvuthana.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magical Dart | [ficha/magical-dart.md](magical-dart.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magical Potato | [ficha/magical-potato.md](magical-potato.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Projectile Velocity | [ficha/projectile-velocity.md](projectile-velocity.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |

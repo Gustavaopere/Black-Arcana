@@ -300,3 +300,7 @@ HEAD anterior 8fb087d18249b959d6692c064689e44160730447; 11 JSONs em 7 fichas con
 ## Eternal Starlight e Friends & Foes — 09/12/2026
 
 HEAD anterior 019da24bf923110b8145ff1891126305a811ad35; 8 JSONs em 4 fichas condicionadas, 176/204 invaders mapeados. Branch 150/347, global 1519/3326; main 0 deste provider, 8/164 integrais na base ec64060203ff64fcb068f3ae3b310aa22e55e63a. 13/13 Eternal Starlight e 6/6 Friends & Foes. Gates não instalados; NO_MUTATION, CI pendente. Próximo Mowzie's Mobs.
+
+## Invaders Mowzie's Mobs — 09/12/2026
+
+HEAD anterior 7db2f96db8e402c2a7277369cf8df917758eaecf; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. 6 JSONs em 4 fichas parciais; 182/204 invader JSONs mapeados. Branch 150/351, global 1519/3330; main zero deste provider e 8/164 integrais na base. Ledger preservado. Próximo Bumblezone, Twilight Forest e Undergarden; sem merge parcial, NO_MUTATION; CI novo HEAD pendente.
