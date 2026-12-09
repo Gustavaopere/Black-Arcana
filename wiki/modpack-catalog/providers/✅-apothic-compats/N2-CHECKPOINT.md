@@ -148,3 +148,7 @@ HEAD anterior 956c732b0dcea322647d12b41a0dffd10faf882a; main ec64060203ff64fcb06
 ## Lote 26 — Staff atributos IV
 
 HEAD anterior b2900c6081f6489ec3d49b6f18261657ab40b1a2; main ec64060203ff64fcb068f3ae3b310aa22e55e63a. Seis fichas/12 JSONs: Violent, Agile, Ample, Capacious e Windswept candidatos; Wizarding parcial Lodestone. Fechada individualização de todos os perfis Staff attribute; gates e fórmulas charge pinadas. Branch 78/147; global 1447/3126. Próximo Staff melee mob_effect, depois ranged enchantment/mob_effect; promover candidatos após ledger. CI pendente; NO_MUTATION.
+
+## Lote 27 — Staff melee efeitos
+
+HEAD anterior 1acbf87c1076b2b6b64fd404cca700aac0fa4a9b; main ec64060203ff64fcb068f3ae3b310aa22e55e63a. Seis fichas/12 JSONs; candidatos bloodletting, caustic, elusive, omniscient, sophisticated, weakening. Branch 78/153; global 1447/3132. Próximo Staff ranged Prosperous, Acidic, Ensnaring, Fleeting, Grievous, Ivy Laced, Shulkers. CI pendente; NO_MUTATION.

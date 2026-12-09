@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 78/147.**
+**Fichas catalogadas (somente fichas detectadas): 78/153.**
 
-**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 53.1%`
+**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 51.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 78/147.**
+**Homologadas para perks (somente fichas detectadas): 78/153.**
 
-**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░ 53.1%`
+**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░ 51.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -138,6 +138,12 @@
 | ⚠️ | Affix Staff Melee Attribute Vandalous | [ficha/affix-staff-melee-attribute-vandalous.md](affix-staff-melee-attribute-vandalous.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Staff Melee Attribute Violent | [ficha/affix-staff-melee-attribute-violent.md](affix-staff-melee-attribute-violent.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Staff Melee Attribute Wizarding | [ficha/affix-staff-melee-attribute-wizarding.md](affix-staff-melee-attribute-wizarding.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Staff Melee Mob Effect Bloodletting | [ficha/affix-staff-melee-mob-effect-bloodletting.md](affix-staff-melee-mob-effect-bloodletting.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Staff Melee Mob Effect Caustic | [ficha/affix-staff-melee-mob-effect-caustic.md](affix-staff-melee-mob-effect-caustic.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Staff Melee Mob Effect Elusive | [ficha/affix-staff-melee-mob-effect-elusive.md](affix-staff-melee-mob-effect-elusive.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Staff Melee Mob Effect Omniscient | [ficha/affix-staff-melee-mob-effect-omniscient.md](affix-staff-melee-mob-effect-omniscient.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Staff Melee Mob Effect Sophisticated | [ficha/affix-staff-melee-mob-effect-sophisticated.md](affix-staff-melee-mob-effect-sophisticated.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Staff Melee Mob Effect Weakening | [ficha/affix-staff-melee-mob-effect-weakening.md](affix-staff-melee-mob-effect-weakening.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Staff Ranged Attribute Agile | [ficha/affix-staff-ranged-attribute-agile.md](affix-staff-ranged-attribute-agile.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Staff Ranged Attribute Ample | [ficha/affix-staff-ranged-attribute-ample.md](affix-staff-ranged-attribute-ample.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Staff Ranged Attribute Capacious | [ficha/affix-staff-ranged-attribute-capacious.md](affix-staff-ranged-attribute-capacious.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
