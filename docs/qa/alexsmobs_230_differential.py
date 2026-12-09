@@ -1167,10 +1167,10 @@ def interoperability_followup_pass(old, javap, output):
     result = subprocess.run([str(javap), "-classpath", str(old), "-p", "-c", "-s", owner.replace("/", ".")],
                             capture_output=True, text=True, timeout=90)
     require(result.returncode == 0, "Mosco switch javap failed")
-    switches = re.findall(r"(?m)^\\s*(\\d+):\\s+(?:lookup|table)switch\\s*\\{[^\\n]*\\n([\\s\\S]*?)^\\s*\\}", result.stdout)
+    switches = re.findall(r"(?m)^\s*(\d+):\s+(?:lookup|table)switch\s*\{[^\n]*\n([\s\S]*?)^\s*\}", result.stdout)
     require(len(switches) == 1, "Mosco switch roster drift")
     offset, table = switches[0]
-    entries = re.findall(r"(?m)^\\s*(-?\\d+|default):\\s*(\\d+)\\s*$", table)
+    entries = re.findall(r"(?m)^\s*(-?\d+|default):\s*(\d+)\s*$", table)
     require(len(entries) == 5 and len(dict(entries)) == 5 and "default" in dict(entries), "Mosco switch case drift")
     attack = disassemble(old, javap, reader.name)[("tick", "()V")]
     require(int(offset) in attack and attack[int(offset)][0] in ("lookupswitch", "tableswitch"), "Mosco switch not in tick")
