@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 123/195.**
+**Fichas catalogadas (somente fichas detectadas): 123/205.**
 
-**Barra das fichas catalogadas:** `████████████░░░░░░░░ 63.1%`
+**Barra das fichas catalogadas:** `████████████░░░░░░░░ 60.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 123/195.**
+**Homologadas para perks (somente fichas detectadas): 123/205.**
 
-**Barra dos contratos técnicos estáticos:** `████████████░░░░░░░░ 63.1%`
+**Barra dos contratos técnicos estáticos:** `████████████░░░░░░░░ 60.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -201,8 +201,18 @@
 | ⚠️ | Gear Set Ascent Mekanism Bronze | [ficha/gear-set-ascent-mekanism-bronze.md](gear-set-ascent-mekanism-bronze.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gear Set Ascent Mekanism Osmium | [ficha/gear-set-ascent-mekanism-osmium.md](gear-set-ascent-mekanism-osmium.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gear Set Ascent Ranged Eternal Starlight Aethersent | [ficha/gear-set-ascent-ranged-eternal-starlight-aethersent.md](gear-set-ascent-ranged-eternal-starlight-aethersent.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Ascent Undergarden Froststeel | [ficha/gear-set-ascent-undergarden-froststeel.md](gear-set-ascent-undergarden-froststeel.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Frontier Ae2 Quartz | [ficha/gear-set-frontier-ae2-quartz.md](gear-set-frontier-ae2-quartz.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Frontier Aether Holystone | [ficha/gear-set-frontier-aether-holystone.md](gear-set-frontier-aether-holystone.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Frontier Aether Skyroot | [ficha/gear-set-frontier-aether-skyroot.md](gear-set-frontier-aether-skyroot.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gear Set Frontier Ars Nouveau Arcanist | [ficha/gear-set-frontier-ars-nouveau-arcanist.md](gear-set-frontier-ars-nouveau-arcanist.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gear Set Frontier Ars Nouveau Sorcerer | [ficha/gear-set-frontier-ars-nouveau-sorcerer.md](gear-set-frontier-ars-nouveau-sorcerer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Frontier Eternal Starlight Amaramber | [ficha/gear-set-frontier-eternal-starlight-amaramber.md](gear-set-frontier-eternal-starlight-amaramber.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Frontier Mekanism Lapis | [ficha/gear-set-frontier-mekanism-lapis.md](gear-set-frontier-mekanism-lapis.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Frontier Ranged Aether Skyroot | [ficha/gear-set-frontier-ranged-aether-skyroot.md](gear-set-frontier-ranged-aether-skyroot.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Frontier The Bumblezone Bee | [ficha/gear-set-frontier-the-bumblezone-bee.md](gear-set-frontier-the-bumblezone-bee.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Frontier Undergarden Ancient | [ficha/gear-set-frontier-undergarden-ancient.md](gear-set-frontier-undergarden-ancient.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Frontier Undergarden Cloggrum | [ficha/gear-set-frontier-undergarden-cloggrum.md](gear-set-frontier-undergarden-cloggrum.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gem Ars Nouveau Mana | [ficha/gem-ars-nouveau-mana.md](gem-ars-nouveau-mana.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gem Malum Etheric | [ficha/gem-malum-etheric.md](gem-malum-etheric.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gem Malum Soul Stained | [ficha/gem-malum-soul-stained.md](gem-malum-soul-stained.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |

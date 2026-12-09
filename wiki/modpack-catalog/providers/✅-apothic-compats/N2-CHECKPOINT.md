@@ -196,3 +196,7 @@ Base main ec64060203ff64fcb068f3ae3b310aa22e55e63a; HEAD anterior 2366c08210eaac
 ## Lote — gear sets 4 a 13
 
 Base main ec64060203ff64fcb068f3ae3b310aa22e55e63a; HEAD anterior 07d497aa8c614d840c1d59b2bc2e3374c07fbd05. 10 novos perfis, 6 condicionados, 2 parciais com target declarado, 2 gates a reconciliar; 0 recursos não obtidos. 13/53 recursos gear sets individualizados; IDs de slots, pesos, gates, drop chance e consumidores Placebo/Apotheosis registrados, sem fabricar prova de item registry. Denominador observado 185→195 pela inclusão de perfis independentes; branch 123/195 certificados, 72 parciais/condicionados, main 0; global branch 1492/3174, main 8/164. Ledger sem alteração. Próximo: demais gear sets e registro exato dos itens de targets instalados, invaders/loot. CI novo HEAD pendente, sem merge parcial, NO_MUTATION. [Mapa](EVIDENCE-GEAR-SETS-0.2.4.2.md).
+
+## Lote gear sets 14–23
+
+Base main ec64060203ff64fcb068f3ae3b310aa22e55e63a; HEAD anterior 830bf8133c5f6520538a5f33d80a22ddfffa31b0. 10 fichas novas, {"condicionado":10,"parcial":0,"gate a reconciliar":0}, 0 falhas; 23/53 gear sets individualizados. Branch 123/205, global branch 1492/3184, main 0 deste provider e 8/164 integrais global; denominador expandido pelos novos perfis, ledger preservado. Gates e hashes documentados. Próximo: gear sets restantes; corrigir classificação dos dois perfis Mekanism Tools anteriores conforme busca literal; registro Cataclysm/Deeper Darker; invaders/loot. CI novo HEAD pendente, NO_MUTATION, sem merge parcial.

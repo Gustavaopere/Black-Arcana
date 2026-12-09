@@ -35,3 +35,20 @@ Reprodução: git show dos paths citados nas revisões dos respectivos repositó
 | `ascent/mekanism/bronze.json` | `8274e8a36e57785a67abe5ce2a90c07156f37361` | [gear-set-ascent-mekanism-bronze.md](gear-set-ascent-mekanism-bronze.md) | ⚠️ gate a reconciliar |
 | `ascent/mekanism/osmium.json` | `59158a8a40b55dc8144920844d34cc3f5895affe` | [gear-set-ascent-mekanism-osmium.md](gear-set-ascent-mekanism-osmium.md) | ⚠️ gate a reconciliar |
 | `ascent/ranged/eternal_starlight/aethersent.json` | `be55714a6e1607eb49e8c7cd4065a8a3994685b1` | [gear-set-ascent-ranged-eternal-starlight-aethersent.md](gear-set-ascent-ranged-eternal-starlight-aethersent.md) | ⚠️ condicionado |
+
+## Cobertura — lote 14 a 23
+
+Modlist ebc94bc01367bcb02a0364cfbfc33b4d4c6f78bd, blob 5886f09c5e89dc556f402de26edd017e20c705be; busca literal de nome/JAR também não localizou Mekanism Tools (gate mecanismtools). Não afirmar metadata/loader física. {"condicionado":10,"parcial":0,"gate a reconciliar":0}; 0 falhas.
+
+| Recurso gear_sets | Blob | Ficha | Estado |
+|---|---|---|---|
+| `ascent/undergarden/froststeel.json` | `cf7aa727321c4031fc74fca350ebdd8de99bbe07` | [gear-set-ascent-undergarden-froststeel.md](gear-set-ascent-undergarden-froststeel.md) | ⚠️ condicionado |
+| `frontier/ae2/quartz.json` | `3a5bcb2b27555286d66ebdf30b8df2bcab27ea1c` | [gear-set-frontier-ae2-quartz.md](gear-set-frontier-ae2-quartz.md) | ⚠️ condicionado |
+| `frontier/aether/holystone.json` | `c3806eac12e7fe21a551029eef7ad967c097dda9` | [gear-set-frontier-aether-holystone.md](gear-set-frontier-aether-holystone.md) | ⚠️ condicionado |
+| `frontier/aether/skyroot.json` | `f3153dde93e4b0e8430eaf9693acbd31cb93fde1` | [gear-set-frontier-aether-skyroot.md](gear-set-frontier-aether-skyroot.md) | ⚠️ condicionado |
+| `frontier/eternal_starlight/amaramber.json` | `266648366202fb50d9b6643e723f31192fda573b` | [gear-set-frontier-eternal-starlight-amaramber.md](gear-set-frontier-eternal-starlight-amaramber.md) | ⚠️ condicionado |
+| `frontier/mekanism/lapis.json` | `ab4973c4ac017801415d88518317114b6933da0a` | [gear-set-frontier-mekanism-lapis.md](gear-set-frontier-mekanism-lapis.md) | ⚠️ condicionado |
+| `frontier/ranged/aether/skyroot.json` | `1db7f9774cf4ae82c0a6d628a9ed2d7b4ac5f7cc` | [gear-set-frontier-ranged-aether-skyroot.md](gear-set-frontier-ranged-aether-skyroot.md) | ⚠️ condicionado |
+| `frontier/the_bumblezone/bee.json` | `699e2ef33883b076fa96af362eaf88b68fe58616` | [gear-set-frontier-the-bumblezone-bee.md](gear-set-frontier-the-bumblezone-bee.md) | ⚠️ condicionado |
+| `frontier/undergarden/ancient.json` | `2d5c07aa4b91b5134269890cdd59f4a7a6e5be6a` | [gear-set-frontier-undergarden-ancient.md](gear-set-frontier-undergarden-ancient.md) | ⚠️ condicionado |
+| `frontier/undergarden/cloggrum.json` | `eb7b79edb91856f54fbd264378bed7764626cc8a` | [gear-set-frontier-undergarden-cloggrum.md](gear-set-frontier-undergarden-cloggrum.md) | ⚠️ condicionado |
