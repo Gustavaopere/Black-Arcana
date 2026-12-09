@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 150/672.**
+**Fichas catalogadas (somente fichas detectadas): 150/707.**
 
-**Barra das fichas catalogadas:** `████░░░░░░░░░░░░░░░░ 22.3%`
+**Barra das fichas catalogadas:** `████░░░░░░░░░░░░░░░░ 21.2%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 150/672.**
+**Homologadas para perks (somente fichas detectadas): 150/707.**
 
-**Barra dos contratos técnicos estáticos:** `████░░░░░░░░░░░░░░░░ 22.3%`
+**Barra dos contratos técnicos estáticos:** `████░░░░░░░░░░░░░░░░ 21.2%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -684,6 +684,41 @@
 | ⚠️ | Loot Entry Apothic Compats The Bumblezone Stinger Spear | [ficha/loot-entry-apothic-compats-the-bumblezone-stinger-spear.md](loot-entry-apothic-compats-the-bumblezone-stinger-spear.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Loot Entry Apothic Compats The Bumblezone Stingless Bee Helmet 1 | [ficha/loot-entry-apothic-compats-the-bumblezone-stingless-bee-helmet-1.md](loot-entry-apothic-compats-the-bumblezone-stingless-bee-helmet-1.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Loot Entry Apothic Compats The Bumblezone Stingless Bee Helmet 2 | [ficha/loot-entry-apothic-compats-the-bumblezone-stingless-bee-helmet-2.md](loot-entry-apothic-compats-the-bumblezone-stingless-bee-helmet-2.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Undergarden Ancient Chestplate | [ficha/loot-entry-apothic-compats-undergarden-ancient-chestplate.md](loot-entry-apothic-compats-undergarden-ancient-chestplate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Undergarden Ancient Helmet | [ficha/loot-entry-apothic-compats-undergarden-ancient-helmet.md](loot-entry-apothic-compats-undergarden-ancient-helmet.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Undergarden Ancient Leggings | [ficha/loot-entry-apothic-compats-undergarden-ancient-leggings.md](loot-entry-apothic-compats-undergarden-ancient-leggings.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Undergarden Cloggrum Axe | [ficha/loot-entry-apothic-compats-undergarden-cloggrum-axe.md](loot-entry-apothic-compats-undergarden-cloggrum-axe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Undergarden Cloggrum Battleaxe | [ficha/loot-entry-apothic-compats-undergarden-cloggrum-battleaxe.md](loot-entry-apothic-compats-undergarden-cloggrum-battleaxe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Undergarden Cloggrum Boots | [ficha/loot-entry-apothic-compats-undergarden-cloggrum-boots.md](loot-entry-apothic-compats-undergarden-cloggrum-boots.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Undergarden Cloggrum Chestplate | [ficha/loot-entry-apothic-compats-undergarden-cloggrum-chestplate.md](loot-entry-apothic-compats-undergarden-cloggrum-chestplate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Undergarden Cloggrum Helmet | [ficha/loot-entry-apothic-compats-undergarden-cloggrum-helmet.md](loot-entry-apothic-compats-undergarden-cloggrum-helmet.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Undergarden Cloggrum Leggings | [ficha/loot-entry-apothic-compats-undergarden-cloggrum-leggings.md](loot-entry-apothic-compats-undergarden-cloggrum-leggings.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Undergarden Cloggrum Pickaxe | [ficha/loot-entry-apothic-compats-undergarden-cloggrum-pickaxe.md](loot-entry-apothic-compats-undergarden-cloggrum-pickaxe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Undergarden Cloggrum Shovel | [ficha/loot-entry-apothic-compats-undergarden-cloggrum-shovel.md](loot-entry-apothic-compats-undergarden-cloggrum-shovel.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Undergarden Cloggrum Sword | [ficha/loot-entry-apothic-compats-undergarden-cloggrum-sword.md](loot-entry-apothic-compats-undergarden-cloggrum-sword.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Undergarden Forgotten Axe | [ficha/loot-entry-apothic-compats-undergarden-forgotten-axe.md](loot-entry-apothic-compats-undergarden-forgotten-axe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Undergarden Forgotten Battleaxe | [ficha/loot-entry-apothic-compats-undergarden-forgotten-battleaxe.md](loot-entry-apothic-compats-undergarden-forgotten-battleaxe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Undergarden Forgotten Pickaxe | [ficha/loot-entry-apothic-compats-undergarden-forgotten-pickaxe.md](loot-entry-apothic-compats-undergarden-forgotten-pickaxe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Undergarden Forgotten Shovel | [ficha/loot-entry-apothic-compats-undergarden-forgotten-shovel.md](loot-entry-apothic-compats-undergarden-forgotten-shovel.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Undergarden Forgotten Sword | [ficha/loot-entry-apothic-compats-undergarden-forgotten-sword.md](loot-entry-apothic-compats-undergarden-forgotten-sword.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Undergarden Froststeel Axe | [ficha/loot-entry-apothic-compats-undergarden-froststeel-axe.md](loot-entry-apothic-compats-undergarden-froststeel-axe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Undergarden Froststeel Boots | [ficha/loot-entry-apothic-compats-undergarden-froststeel-boots.md](loot-entry-apothic-compats-undergarden-froststeel-boots.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Undergarden Froststeel Chestplate | [ficha/loot-entry-apothic-compats-undergarden-froststeel-chestplate.md](loot-entry-apothic-compats-undergarden-froststeel-chestplate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Undergarden Froststeel Helmet | [ficha/loot-entry-apothic-compats-undergarden-froststeel-helmet.md](loot-entry-apothic-compats-undergarden-froststeel-helmet.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Undergarden Froststeel Leggings | [ficha/loot-entry-apothic-compats-undergarden-froststeel-leggings.md](loot-entry-apothic-compats-undergarden-froststeel-leggings.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Undergarden Froststeel Pickaxe | [ficha/loot-entry-apothic-compats-undergarden-froststeel-pickaxe.md](loot-entry-apothic-compats-undergarden-froststeel-pickaxe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Undergarden Froststeel Shovel | [ficha/loot-entry-apothic-compats-undergarden-froststeel-shovel.md](loot-entry-apothic-compats-undergarden-froststeel-shovel.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Undergarden Froststeel Sword | [ficha/loot-entry-apothic-compats-undergarden-froststeel-sword.md](loot-entry-apothic-compats-undergarden-froststeel-sword.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Undergarden Utherium Axe | [ficha/loot-entry-apothic-compats-undergarden-utherium-axe.md](loot-entry-apothic-compats-undergarden-utherium-axe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Undergarden Utherium Boots | [ficha/loot-entry-apothic-compats-undergarden-utherium-boots.md](loot-entry-apothic-compats-undergarden-utherium-boots.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Undergarden Utherium Chestplate | [ficha/loot-entry-apothic-compats-undergarden-utherium-chestplate.md](loot-entry-apothic-compats-undergarden-utherium-chestplate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Undergarden Utherium Helmet | [ficha/loot-entry-apothic-compats-undergarden-utherium-helmet.md](loot-entry-apothic-compats-undergarden-utherium-helmet.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Undergarden Utherium Hoe | [ficha/loot-entry-apothic-compats-undergarden-utherium-hoe.md](loot-entry-apothic-compats-undergarden-utherium-hoe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Undergarden Utherium Leggings | [ficha/loot-entry-apothic-compats-undergarden-utherium-leggings.md](loot-entry-apothic-compats-undergarden-utherium-leggings.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Undergarden Utherium Pickaxe | [ficha/loot-entry-apothic-compats-undergarden-utherium-pickaxe.md](loot-entry-apothic-compats-undergarden-utherium-pickaxe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Undergarden Utherium Shovel | [ficha/loot-entry-apothic-compats-undergarden-utherium-shovel.md](loot-entry-apothic-compats-undergarden-utherium-shovel.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Undergarden Utherium Sword | [ficha/loot-entry-apothic-compats-undergarden-utherium-sword.md](loot-entry-apothic-compats-undergarden-utherium-sword.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Twilight Dimension Override | [ficha/loot-entry-twilight-dimension-override.md](loot-entry-twilight-dimension-override.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magical Dart | [ficha/magical-dart.md](magical-dart.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magical Potato | [ficha/magical-potato.md](magical-potato.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Projectile Velocity | [ficha/projectile-velocity.md](projectile-velocity.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |

@@ -408,3 +408,46 @@ Pendente leitura direta: nether/diamond_knife, nether/netherite_knife.
 - [loot-entry-apothic-compats-the-bumblezone-stinger-spear.md](loot-entry-apothic-compats-the-bumblezone-stinger-spear.md): `fce4edb8ce14ee58b17cddc72caaeaba057660c4`.
 - [loot-entry-apothic-compats-the-bumblezone-stingless-bee-helmet-1.md](loot-entry-apothic-compats-the-bumblezone-stingless-bee-helmet-1.md): `7f16cda92d57dd4d45d79ca5612095dd5e186ef4`.
 - [loot-entry-apothic-compats-the-bumblezone-stingless-bee-helmet-2.md](loot-entry-apothic-compats-the-bumblezone-stingless-bee-helmet-2.md): `4499817d3727b6a7a8cac18057f333511ebabc3c`.
+
+## Undergarden — affix loot
+
+Gerador `undergarden/UndergardenAffixLootProvider.java`, blob `946b35e1d43c688f83d0bea1457d0b5ab8683915`, generate/addEntry; reconstrução por candidatos do gerador, hash Git confrontado com árvore. Gate undergarden; target não localizado por nome na modlist declarada.
+
+- [loot-entry-apothic-compats-undergarden-ancient-chestplate.md](loot-entry-apothic-compats-undergarden-ancient-chestplate.md): `5c854229368dd8185af7dd2966a35f3e85e39b14`.
+- [loot-entry-apothic-compats-undergarden-ancient-helmet.md](loot-entry-apothic-compats-undergarden-ancient-helmet.md): `2b82f3da0d4ef81a2502c67169322582ab8cf3f7`.
+- [loot-entry-apothic-compats-undergarden-ancient-leggings.md](loot-entry-apothic-compats-undergarden-ancient-leggings.md): `17071ffc9340efdb32c9bd0564857d3f07be3c30`.
+- [loot-entry-apothic-compats-undergarden-cloggrum-axe.md](loot-entry-apothic-compats-undergarden-cloggrum-axe.md): `3c4a97e99cdd35b3d2e13f9917b8002f5e04cc2a`.
+- [loot-entry-apothic-compats-undergarden-cloggrum-battleaxe.md](loot-entry-apothic-compats-undergarden-cloggrum-battleaxe.md): `1b6393eeb8e8f7eccb8a654fd1557c20a767f68a`.
+- [loot-entry-apothic-compats-undergarden-cloggrum-boots.md](loot-entry-apothic-compats-undergarden-cloggrum-boots.md): `b8c105106ba577ba9190d6ea3d1f017c6a640568`.
+- [loot-entry-apothic-compats-undergarden-cloggrum-chestplate.md](loot-entry-apothic-compats-undergarden-cloggrum-chestplate.md): `bef55ab74287ffdec585d891e1d636232851eb09`.
+- [loot-entry-apothic-compats-undergarden-cloggrum-helmet.md](loot-entry-apothic-compats-undergarden-cloggrum-helmet.md): `8c2495a9b4bc26f65ff3b2a81bbe6de3cd3cd6bb`.
+- [loot-entry-apothic-compats-undergarden-cloggrum-leggings.md](loot-entry-apothic-compats-undergarden-cloggrum-leggings.md): `70cfcd6d33dd965653a94f77eeb9fdf4727911c8`.
+- [loot-entry-apothic-compats-undergarden-cloggrum-pickaxe.md](loot-entry-apothic-compats-undergarden-cloggrum-pickaxe.md): `ddaa5c66f1a04c34b1f8a7e0a5a99f14987aa7da`.
+- [loot-entry-apothic-compats-undergarden-cloggrum-shovel.md](loot-entry-apothic-compats-undergarden-cloggrum-shovel.md): `b21a61f5ad8172e58d71f017a11da5cfea5643af`.
+- [loot-entry-apothic-compats-undergarden-cloggrum-sword.md](loot-entry-apothic-compats-undergarden-cloggrum-sword.md): `903e91f0776b9142c013549dcf61fac63a95c178`.
+- [loot-entry-apothic-compats-undergarden-forgotten-axe.md](loot-entry-apothic-compats-undergarden-forgotten-axe.md): `34fd78e75c6ce286f9322e914f79658784f51463`.
+- [loot-entry-apothic-compats-undergarden-forgotten-battleaxe.md](loot-entry-apothic-compats-undergarden-forgotten-battleaxe.md): `2f440bb072795f943430985cc0d04da8b79a3b2a`.
+- [loot-entry-apothic-compats-undergarden-forgotten-pickaxe.md](loot-entry-apothic-compats-undergarden-forgotten-pickaxe.md): `480f2c4d6d29b25f1c637dd206767426ff1c8e2e`.
+- [loot-entry-apothic-compats-undergarden-forgotten-shovel.md](loot-entry-apothic-compats-undergarden-forgotten-shovel.md): `7857d9435fbeb8b4e129bd22f56058152d75fc75`.
+- [loot-entry-apothic-compats-undergarden-forgotten-sword.md](loot-entry-apothic-compats-undergarden-forgotten-sword.md): `74cd8063a890b4213fa301dcb2d5f2ff60ebc9db`.
+- [loot-entry-apothic-compats-undergarden-froststeel-axe.md](loot-entry-apothic-compats-undergarden-froststeel-axe.md): `22f3b691736882f3da79760bc0ccec9a048c2990`.
+- [loot-entry-apothic-compats-undergarden-froststeel-boots.md](loot-entry-apothic-compats-undergarden-froststeel-boots.md): `fa19266fb224640ae6ab7c853c5f87f6e8672ba6`.
+- [loot-entry-apothic-compats-undergarden-froststeel-chestplate.md](loot-entry-apothic-compats-undergarden-froststeel-chestplate.md): `b3f4a463020fa1bda67f15e249e247f2d7029603`.
+- [loot-entry-apothic-compats-undergarden-froststeel-helmet.md](loot-entry-apothic-compats-undergarden-froststeel-helmet.md): `b572e7daa4b1313bd6caedc2d831c6bb5c19e2fa`.
+- [loot-entry-apothic-compats-undergarden-froststeel-leggings.md](loot-entry-apothic-compats-undergarden-froststeel-leggings.md): `9912fbcde6f5b7080fe7bd104db1d4dcc5a096ed`.
+- [loot-entry-apothic-compats-undergarden-froststeel-pickaxe.md](loot-entry-apothic-compats-undergarden-froststeel-pickaxe.md): `4d935f5156f562a5bb15667463aed0192f01c3f2`.
+- [loot-entry-apothic-compats-undergarden-froststeel-shovel.md](loot-entry-apothic-compats-undergarden-froststeel-shovel.md): `4b8d3f3008a43566f8449503aef0d6426ca5c915`.
+- [loot-entry-apothic-compats-undergarden-froststeel-sword.md](loot-entry-apothic-compats-undergarden-froststeel-sword.md): `72e5393f03efbd4389293db78060fa46c1e9d6a4`.
+- [loot-entry-apothic-compats-undergarden-utherium-axe.md](loot-entry-apothic-compats-undergarden-utherium-axe.md): `f4890823946e19d593267254d2ce34a5632f9ff4`.
+- [loot-entry-apothic-compats-undergarden-utherium-boots.md](loot-entry-apothic-compats-undergarden-utherium-boots.md): `0d7c0d2ad2601bb6e1b9788c1f0510e54dbd4933`.
+- [loot-entry-apothic-compats-undergarden-utherium-chestplate.md](loot-entry-apothic-compats-undergarden-utherium-chestplate.md): `4dc75e2249af928c88f956472503e722b7b4897d`.
+- [loot-entry-apothic-compats-undergarden-utherium-helmet.md](loot-entry-apothic-compats-undergarden-utherium-helmet.md): `e6701b2fd8422113871eafa51f16437d8dec9bbc`.
+- [loot-entry-apothic-compats-undergarden-utherium-hoe.md](loot-entry-apothic-compats-undergarden-utherium-hoe.md): `c43dbb88f0b757bc1255c62ae5e2881b6fc307ab`.
+- [loot-entry-apothic-compats-undergarden-utherium-leggings.md](loot-entry-apothic-compats-undergarden-utherium-leggings.md): `80c11b7adb61cde6ec50f84907f459658e5b5d79`.
+- [loot-entry-apothic-compats-undergarden-utherium-pickaxe.md](loot-entry-apothic-compats-undergarden-utherium-pickaxe.md): `a148b6ca4aced86b3db16ef76a6cef7bdeadc1ea`.
+- [loot-entry-apothic-compats-undergarden-utherium-shovel.md](loot-entry-apothic-compats-undergarden-utherium-shovel.md): `3b6c913da3509bbf2ff78d99f045b4890f89bff6`.
+- [loot-entry-apothic-compats-undergarden-utherium-sword.md](loot-entry-apothic-compats-undergarden-utherium-sword.md): `47a9717bc9962d198caad0a8f937ed9da48d7cc4`.
+
+## Twilight — comparação integral concluída
+
+46/46 pares verificados por reconstrução SHA-1 Git, em ambos os commits; cada objeto do host permanece com o mesmo ID, stack, weights, codec e gate. Única diferença é constraints.dimensions. [Ficha da regra de override](loot-entry-twilight-dimension-override.md) contém tabela de 46 pares e delimita consumidores. Uma regra semântica do addon, não 46 novos IDs. Não presumir prioridade efetiva do datapack. 397/397 recursos loot mapeados: 340 fichas próprias de perfis (351 menos 11 Curios), 11 Curios reutilizados, 46 overrides na ficha única. Cobertura de recursos não é certificação N2.
