@@ -240,3 +240,7 @@ HEAD anterior bd9c28a193218529adce8c9e614f8200583eb2ee; main ec64060203ff64fcb06
 ## Invaders Cataclysm lote 3 — 09/12/2026
 
 HEAD anterior b68aad2d55f55de4b8755c057b1afec953c8ef86; main ec64060203ff64fcb068f3ae3b310aa22e55e63a. 11 JSONs em 8 fichas, 6 certificados regulares, 2 perfis CREATURE parciais, 3 variantes Ancient condicionadas. 41/204 invader JSONs individualizados, 29/29 Cataclysm. Branch 150/261 certificados observados, 111 parciais/condicionados; global branch 1519/3240, main 0 deste provider e 8/164 integrais global. Preservação semântica dos 1513 registros anteriores e metadados verificada. CI novo HEAD pendente. Próximo: perfis pet, demais famílias invader e loot/consumidores. Sem merge parcial, NO_MUTATION.
+
+## Complemento pet — 09/12/2026
+
+HEAD anterior 385708b3dca30f5a18fcc281c5359b66230a88c5; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. Duas fichas CREATURE complementadas com owner/tame, config e fórmulas, slots/inventário, comportamento ofensivo, NBT e pickup/release via balde. Lacuna residual: serialização exata de NeoForgeData na rota herdada de Bucketable/MobBucketItem/Entity da versão 21.1.250; revisão da branch 1.21.1 não promovida a prova de versão. Sem novos certificados, branch 150/261, main zero, global branch 1519/3240 e main 8/164. Avançar demais famílias invader; sem merge parcial, NO_MUTATION.

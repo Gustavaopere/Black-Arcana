@@ -71,3 +71,21 @@ Registry e heranças já pinadas. Variantes Ancient condicionadas. NO_MUTATION.
 - the_watcher: AnimationMonster/The_Watcher_Entity.java `ce4f55095e74b048e5c5d020286aaf1733540aef`, extends LLibrary_Monster, the_watcher(): follow20; speed .28; attack5; HP25; armor5; step1.25; knockback resistance .5; categoria MONSTER; JSON regular `ca6145a557157ae61cd5a6b1f62a63fb29eebc66`; Ancient `8453dc1ceef6a5e18185ce364d5cff354aa7c845`.
 
 Dois alvos CREATURE mantidos parciais; filtro Monster sobre spawn original, createBoss carrega alvo por ID e converte para Mob. Não inferir comportamento pós-domesticação. Variantes Ancient condicionadas. NO_MUTATION.
+
+## Cataclysm — fronteira pet e balde
+
+Source Cataclysm 3.33 `025834103d897b723de7e56b890313949606bb98`:
+
+| Classe/recurso | Blob | Observação |
+|---|---|---|
+| [AnimationPet](https://github.com/lender544/new1.20.1/blob/025834103d897b723de7e56b890313949606bb98/src/main/java/com/github/L_Ender/cataclysm/entity/Pet/AnimationPet.java) | 89cefbc786e1ea36a16db5acefd9c8784dc37bb4 | TamableAnimal, sync de command/sit, NBT, config HP/dano transitório, não remove por distância. |
+| InternalAnimationPet.java | 00e7cb45c144675e951f481f9c82e67d96e23d65 | herda AnimationPet; attack state default 0. |
+| LLibraryAnimationPet.java | 35a37b18ae1bdd50c1fc1bea41b098fbd4115ece | herda AnimationPet; animação. |
+| Netherite_Ministrosity_Entity.java | 5fadbfcac5b9dcbb3b1d9a1994c6957d44e5bec9 | awake false, sem goal ofensivo próprio; inventário 17, tame/owner, bucket, dropEquipment. |
+| Modern_Remnant_Entity.java | 8bdc92e933f3aaaaa56c3998bd7390e0917a0a03 | tame/owner, ataque consome ATTACK_DAMAGE, bucket. |
+| config/CMCommonConfig.java | 560857aec3ff348c2b904c2e2de5f3fe9cf92193 | multiplicadores 1.0 declarados, carregados de config. |
+| init/ModItems.java | bd09b758f1e217a52a42b5207330655822cdf624 | dois baldes via ModernRemantBucket. |
+| items/ModernRemantBucket.java | 4654750958c11cc0681bacf4ef9d45df8de35e83 | consumidor de balde com checkExtraContent herdado. |
+| src/main/resources/data/cataclysm/tags/entity_type/modern_remnant_target.json | 8ee787e79175a11c2064d0f2747b6606555dd4c9 | sniffer, replace=false. |
+
+Limite específico: tags/ref NeoForge 21.1.250 e v21.1.250 não recuperadas pela API. Branch 1.21.1 em revisão `2ffbdab6d4ef41bce895fbeb14cca0795af239f0`, patch Entity.java blob `5f00155da659381df36e1f40a4445ebd6ff72715`, evidencia serialização de NeoForgeData separada de addAdditionalSaveData nessa revisão, mas não foi comprovada correspondência à instalação 21.1.250; Bucketable/MobBucketItem patches não recuperados. Não promover conclusão do ciclo de balde por analogia. Cataclysm e host específicos comprovam a fronteira até chamadas herdadas. Ministrosity/Modern Remnant continuam parciais; sem bloqueio global aos próximos perfis.
