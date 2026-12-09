@@ -61,3 +61,9 @@ setupShooting Code 27ae133efed2bfc97437e0c5cd2aafe7580ca61e243e58ff34777155cbea7
 
 
 **Evidência revalidada nesta sessão:** CI [48159353536](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48159353536), artifact 16215315329, ZIP SHA-256 `3be4dfb024e166d9dc8e2f2fbe530e6d4b12d21b3ec99d13ced87feb0ded388f`, JSON SHA-256 `ed336779526e732486aebcc98c5622662c43db77d892c4eec73141c04fa9a902`; hashes recalculados a partir dos bytes do ZIP e JSON; grupo additional_gameplay_candidates, publisher 2.1.13. Reprodução pelo auditor já referenciado na ficha. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
+## Consumidores de montagem/desmontagem — 09/12/2026
+
+MessageMosquitoMountPlayer$Handler.lambda$handle$0 Code `ad129626ff56776fd5b3c118e7ce8ccba0a5a2e71be93f9f895cc9758eb92dbb`: usa sender, substituído por proxy client-side se ctx.isClientSide; jogador e level não nulos; resolve rider e mount por ID nesse level. Rider deve ser CrimsonMosquito, Enderiophage ou BaldEagle; mount Player; distanceTo<16; chama AMCompat.startRiding(rider,mount,true), descarta boolean. MessageMosquitoDismount$Handler.lambda$handle$0 Code `9a4cf83615c564b41e5166ddb81688de3402302aeb3133d66e7dd4a1e0e4ee4f`: mesma resolução; rider um dos três tipos e mount não nulo; chama stopRiding no rider, sem comparar mount ao veículo atual. Ambos handlers enfileiram o lambda. Isso documenta consumidor e não prova direção de registro nem autorização C2S. Não criar mensagem substituta nem assumir que resultado de montagem foi aceito. Pendem ocupação e seleção espacial em classes internas corretas; PARTIAL.
+
+Evidência reutilizada e recalculada: CI [48409106349](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48409106349), artifact 16338027106 ZIP SHA-256 `b5c975ee664f38e74a645743f47f765a2fa726d2af889455d889c930acb311c7`, JSON SHA-256 `672a456968c7d598582989a8673ab328abe46b9c52dfacc8e3f1588688e6e226`, grupo partial_entity_settlement. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

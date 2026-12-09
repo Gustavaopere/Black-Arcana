@@ -8,6 +8,7 @@ import argparse
 import hashlib
 import json
 import re
+import subprocess
 from pathlib import Path
 from zipfile import ZipFile
 from alexscaves_1010_armor_material_audit import ClassReader, canonical, digest, require
@@ -946,6 +947,21 @@ def interoperability_followup_pass(old, javap, output):
     groups = {
         # Candidate-only: exact census identified these independently useful
         # surfaces, but neither registration nor signature proves behavior.
+        "final_observed_entity_gaps": {
+            "EntityCrimsonMosquito$FlyTowardsTarget": {"isBittenByMosquito"},
+            "EntityCrimsonMosquito$FlyAwayFromTarget": {"getBlockInTargetsViewMosquito"},
+            "EntityCrocodile": {"canRiderInteract", "shouldRiderSit", "canAddPassenger", "removePassenger", "mobInteract"},
+            "AMCompat": {"startRiding", "hurt"},
+            "MessageHurtMultipart": None,
+            "MessageHurtMultipart$Handler": None,
+            "EntityGiantSquidPart": {"onAttackedFromServer"},
+            "EntityHemolymph": {"checkLeftOwner", "lambda$checkLeftOwner$0"},
+            "EntityWarpedMosco": {"defineSynchedData", "bakeAttributes", "getBlockInViewAway"},
+            "EntityVoidWorm": {"defineSynchedData", "bakeAttributes"},
+            "EntityVoidWormPart": {"getHealthThreshold", "tick"},
+            "EntityVoidWorm$AIAttack": None,
+            "EntityVoidWorm$AIEnterPortal": None,
+        },
         "remaining_entity_gates": {
             "AMEntityRegistry": {"buildPredicateFromTag", "buildPredicateFromTagTameable", "lambda$buildPredicateFromTag$117", "lambda$buildPredicateFromTagTameable$118"},
             "EntityAINearestTarget3D": None,
@@ -1141,7 +1157,26 @@ def interoperability_followup_pass(old, javap, output):
     }
     evidence = {group: gap_snapshot(old, "2.1.13", javap, methods, set(), set())
                 for group, methods in groups.items()
-                if group in {"remaining_entity_gates"}}
+                if group in {"final_observed_entity_gaps"}}
+    # The shared instruction parser retains switch opcodes but not their case rows.
+    # Preserve the exact lookup table for the observed Mosco attack dispatch only.
+    owner = PREFIX + "entity/EntityWarpedMosco$AttackGoal"
+    with ZipFile(old) as archive:
+        raw = archive.read(owner + ".class")
+    reader = ClassReader(raw)
+    result = subprocess.run([str(javap), "-classpath", str(old), "-p", "-c", "-s", owner.replace("/", ".")],
+                            capture_output=True, text=True, timeout=90)
+    require(result.returncode == 0, "Mosco switch javap failed")
+    switches = re.findall(r"(?m)^\\s*(\\d+):\\s+(?:lookup|table)switch\\s*\\{[^\\n]*\\n([\\s\\S]*?)^\\s*\\}", result.stdout)
+    require(len(switches) == 1, "Mosco switch roster drift")
+    offset, table = switches[0]
+    entries = re.findall(r"(?m)^\\s*(-?\\d+|default):\\s*(\\d+)\\s*$", table)
+    require(len(entries) == 5 and len(dict(entries)) == 5 and "default" in dict(entries), "Mosco switch case drift")
+    attack = disassemble(old, javap, reader.name)[("tick", "()V")]
+    require(int(offset) in attack and attack[int(offset)][0] in ("lookupswitch", "tableswitch"), "Mosco switch not in tick")
+    evidence["warped_mosco_attack_switch"] = {"owner": owner, "class_sha256": digest(raw),
+        "method": summarize(reader, ("tick", "()V"), attack)["declaration"],
+        "offset": int(offset), "cases": {k: int(v) for k,v in entries}}
     evidence["entity_contract_producers"] = gap_snapshot(old, "2.1.13", javap, {}, {"setSwell", "setTransformsIn", "setGrabbing", "isBittenByMosquito"}, {"ANACONDA_TARGETS"})
     evidence["open_contract_consumers"] = gap_snapshot(old, "2.1.13", javap, {}, {"bondWithBlueJays", "getLaunchStrength", "getMaxRidingTime"}, {"PIGSHOES"})
     evidence["census_candidate_consumers"] = gap_snapshot(old, "2.1.13", javap, {}, {"swallowEntity", "setRainbowType", "getRainbowType", "setupShooting"}, {"PIGSHOES"})
@@ -1210,7 +1245,7 @@ def host_final_pass(server, srg, universal, javap, output, followup=False):
             "net/neoforged/neoforge/event/EventHooks": {"doPlayerHarvestCheck", "firePlayerHarvestCheck", "getEntitySizeForge", "onEnderTeleport"},
             p+"item/ItemStack": {"mineBlock"},
             p+"entity/player/Player": {"<clinit>", "updatePlayerPose", "getDefaultDimensions", "setForcedPose", "getForcedPose", "getProjectile"},
-            p+"entity/Entity": {"refreshDimensions", "setPose", "tick", "baseTick", "teleportTo"},
+            p+"entity/Entity": {"refreshDimensions", "setPose", "tick", "baseTick", "teleportTo", "startRiding", "canRide", "removeVehicle", "stopRiding", "ejectPassengers", "rideTick", "removePassenger", "canAddPassenger", "addPassenger"},
             p+"entity/EntityDimensions": {"<init>", "scalable", "fixed", "withEyeHeight"},
         }
     records = {}
