@@ -328,3 +328,7 @@ HEAD anterior 82781fdf7adc4183a573a054b6a70fc5b295fb8b; base ec64060203ff64fcb06
 ## Affix loot entries — AE2 final e Aether lote 1
 
 HEAD anterior 862670451cf379d26898d81c99f37cdbd9cff137; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. 10 novas fichas condicionadas; 12/12 AE2, 6/55 Aether, 29/397 loot recursos mapeados (inclui 11 Curios reutilizados). Geradores AE2/Aether lidos, blobs JSON confrontados. Branch 150/384, global 1519/3363; main zero deste provider e 8/164 integrais na base. Ledger preservado. Próximo Aether gravitite_chestplate e seguintes. NO_MUTATION, sem merge parcial; CI novo HEAD pendente.
+
+## Affix loot entries — Aether 55/55
+
+HEAD anterior bed0bca7c9efeb99221d1088b768d213ed6ab040; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. 55/55 JSONs Aether reconstruídos do gerador e SHA-1 Git confrontado com árvore; 49 novas fichas condicionadas, 6 preservadas. 78/397 loot recursos mapeados incluindo 11 Curios reutilizados. Branch 150/433, global 1519/3412; main zero deste provider e 8/164 integrais na base. Ledger preservado. Próximo Allthemodium e demais famílias. NO_MUTATION, sem merge parcial; CI novo HEAD pendente.

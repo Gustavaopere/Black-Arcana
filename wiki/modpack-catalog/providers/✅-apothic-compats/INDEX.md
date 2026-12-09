@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 150/384.**
+**Fichas catalogadas (somente fichas detectadas): 150/433.**
 
-**Barra das fichas catalogadas:** `███████░░░░░░░░░░░░░ 39.1%`
+**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 34.6%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 150/384.**
+**Homologadas para perks (somente fichas detectadas): 150/433.**
 
-**Barra dos contratos técnicos estáticos:** `███████░░░░░░░░░░░░░ 39.1%`
+**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 34.6%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -396,6 +396,55 @@
 | ⚠️ | Loot Entry Apothic Compats Aether Golden Dart Shooter | [ficha/loot-entry-apothic-compats-aether-golden-dart-shooter.md](loot-entry-apothic-compats-aether-golden-dart-shooter.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Loot Entry Apothic Compats Aether Gravitite Axe | [ficha/loot-entry-apothic-compats-aether-gravitite-axe.md](loot-entry-apothic-compats-aether-gravitite-axe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Loot Entry Apothic Compats Aether Gravitite Boots | [ficha/loot-entry-apothic-compats-aether-gravitite-boots.md](loot-entry-apothic-compats-aether-gravitite-boots.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Gravitite Chestplate | [ficha/loot-entry-apothic-compats-aether-gravitite-chestplate.md](loot-entry-apothic-compats-aether-gravitite-chestplate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Gravitite Helmet | [ficha/loot-entry-apothic-compats-aether-gravitite-helmet.md](loot-entry-apothic-compats-aether-gravitite-helmet.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Gravitite Leggings | [ficha/loot-entry-apothic-compats-aether-gravitite-leggings.md](loot-entry-apothic-compats-aether-gravitite-leggings.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Gravitite Pickaxe | [ficha/loot-entry-apothic-compats-aether-gravitite-pickaxe.md](loot-entry-apothic-compats-aether-gravitite-pickaxe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Gravitite Shovel | [ficha/loot-entry-apothic-compats-aether-gravitite-shovel.md](loot-entry-apothic-compats-aether-gravitite-shovel.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Gravitite Sword | [ficha/loot-entry-apothic-compats-aether-gravitite-sword.md](loot-entry-apothic-compats-aether-gravitite-sword.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Holy Sword | [ficha/loot-entry-apothic-compats-aether-holy-sword.md](loot-entry-apothic-compats-aether-holy-sword.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Holystone Axe | [ficha/loot-entry-apothic-compats-aether-holystone-axe.md](loot-entry-apothic-compats-aether-holystone-axe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Holystone Pickaxe | [ficha/loot-entry-apothic-compats-aether-holystone-pickaxe.md](loot-entry-apothic-compats-aether-holystone-pickaxe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Holystone Shovel | [ficha/loot-entry-apothic-compats-aether-holystone-shovel.md](loot-entry-apothic-compats-aether-holystone-shovel.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Holystone Sword | [ficha/loot-entry-apothic-compats-aether-holystone-sword.md](loot-entry-apothic-compats-aether-holystone-sword.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Lightning Sword | [ficha/loot-entry-apothic-compats-aether-lightning-sword.md](loot-entry-apothic-compats-aether-lightning-sword.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Neptune Boots | [ficha/loot-entry-apothic-compats-aether-neptune-boots.md](loot-entry-apothic-compats-aether-neptune-boots.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Neptune Chestplate | [ficha/loot-entry-apothic-compats-aether-neptune-chestplate.md](loot-entry-apothic-compats-aether-neptune-chestplate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Neptune Helmet | [ficha/loot-entry-apothic-compats-aether-neptune-helmet.md](loot-entry-apothic-compats-aether-neptune-helmet.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Neptune Leggings | [ficha/loot-entry-apothic-compats-aether-neptune-leggings.md](loot-entry-apothic-compats-aether-neptune-leggings.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Obsidian Boots | [ficha/loot-entry-apothic-compats-aether-obsidian-boots.md](loot-entry-apothic-compats-aether-obsidian-boots.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Obsidian Chestplate | [ficha/loot-entry-apothic-compats-aether-obsidian-chestplate.md](loot-entry-apothic-compats-aether-obsidian-chestplate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Obsidian Helmet | [ficha/loot-entry-apothic-compats-aether-obsidian-helmet.md](loot-entry-apothic-compats-aether-obsidian-helmet.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Obsidian Leggings | [ficha/loot-entry-apothic-compats-aether-obsidian-leggings.md](loot-entry-apothic-compats-aether-obsidian-leggings.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Phoenix Boots | [ficha/loot-entry-apothic-compats-aether-phoenix-boots.md](loot-entry-apothic-compats-aether-phoenix-boots.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Phoenix Bow | [ficha/loot-entry-apothic-compats-aether-phoenix-bow.md](loot-entry-apothic-compats-aether-phoenix-bow.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Phoenix Chestplate | [ficha/loot-entry-apothic-compats-aether-phoenix-chestplate.md](loot-entry-apothic-compats-aether-phoenix-chestplate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Phoenix Helmet | [ficha/loot-entry-apothic-compats-aether-phoenix-helmet.md](loot-entry-apothic-compats-aether-phoenix-helmet.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Phoenix Leggings | [ficha/loot-entry-apothic-compats-aether-phoenix-leggings.md](loot-entry-apothic-compats-aether-phoenix-leggings.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Poison Dart Shooter | [ficha/loot-entry-apothic-compats-aether-poison-dart-shooter.md](loot-entry-apothic-compats-aether-poison-dart-shooter.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Sentry Boots | [ficha/loot-entry-apothic-compats-aether-sentry-boots.md](loot-entry-apothic-compats-aether-sentry-boots.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Skyroot Axe | [ficha/loot-entry-apothic-compats-aether-skyroot-axe.md](loot-entry-apothic-compats-aether-skyroot-axe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Skyroot Pickaxe | [ficha/loot-entry-apothic-compats-aether-skyroot-pickaxe.md](loot-entry-apothic-compats-aether-skyroot-pickaxe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Skyroot Shovel | [ficha/loot-entry-apothic-compats-aether-skyroot-shovel.md](loot-entry-apothic-compats-aether-skyroot-shovel.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Skyroot Sword | [ficha/loot-entry-apothic-compats-aether-skyroot-sword.md](loot-entry-apothic-compats-aether-skyroot-sword.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Valkyrie Axe | [ficha/loot-entry-apothic-compats-aether-valkyrie-axe.md](loot-entry-apothic-compats-aether-valkyrie-axe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Valkyrie Boots | [ficha/loot-entry-apothic-compats-aether-valkyrie-boots.md](loot-entry-apothic-compats-aether-valkyrie-boots.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Valkyrie Chestplate | [ficha/loot-entry-apothic-compats-aether-valkyrie-chestplate.md](loot-entry-apothic-compats-aether-valkyrie-chestplate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Valkyrie Helmet | [ficha/loot-entry-apothic-compats-aether-valkyrie-helmet.md](loot-entry-apothic-compats-aether-valkyrie-helmet.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Valkyrie Hoe | [ficha/loot-entry-apothic-compats-aether-valkyrie-hoe.md](loot-entry-apothic-compats-aether-valkyrie-hoe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Valkyrie Lance | [ficha/loot-entry-apothic-compats-aether-valkyrie-lance.md](loot-entry-apothic-compats-aether-valkyrie-lance.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Valkyrie Leggings | [ficha/loot-entry-apothic-compats-aether-valkyrie-leggings.md](loot-entry-apothic-compats-aether-valkyrie-leggings.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Valkyrie Pickaxe | [ficha/loot-entry-apothic-compats-aether-valkyrie-pickaxe.md](loot-entry-apothic-compats-aether-valkyrie-pickaxe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Valkyrie Shovel | [ficha/loot-entry-apothic-compats-aether-valkyrie-shovel.md](loot-entry-apothic-compats-aether-valkyrie-shovel.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Vampire Blade | [ficha/loot-entry-apothic-compats-aether-vampire-blade.md](loot-entry-apothic-compats-aether-vampire-blade.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Zanite Axe | [ficha/loot-entry-apothic-compats-aether-zanite-axe.md](loot-entry-apothic-compats-aether-zanite-axe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Zanite Boots | [ficha/loot-entry-apothic-compats-aether-zanite-boots.md](loot-entry-apothic-compats-aether-zanite-boots.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Zanite Chestplate | [ficha/loot-entry-apothic-compats-aether-zanite-chestplate.md](loot-entry-apothic-compats-aether-zanite-chestplate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Zanite Helmet | [ficha/loot-entry-apothic-compats-aether-zanite-helmet.md](loot-entry-apothic-compats-aether-zanite-helmet.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Zanite Leggings | [ficha/loot-entry-apothic-compats-aether-zanite-leggings.md](loot-entry-apothic-compats-aether-zanite-leggings.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Zanite Pickaxe | [ficha/loot-entry-apothic-compats-aether-zanite-pickaxe.md](loot-entry-apothic-compats-aether-zanite-pickaxe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Zanite Shovel | [ficha/loot-entry-apothic-compats-aether-zanite-shovel.md](loot-entry-apothic-compats-aether-zanite-shovel.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Zanite Sword | [ficha/loot-entry-apothic-compats-aether-zanite-sword.md](loot-entry-apothic-compats-aether-zanite-sword.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magical Dart | [ficha/magical-dart.md](magical-dart.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magical Potato | [ficha/magical-potato.md](magical-potato.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Projectile Velocity | [ficha/projectile-velocity.md](projectile-velocity.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
