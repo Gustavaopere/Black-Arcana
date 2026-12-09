@@ -72,3 +72,7 @@ HEAD anterior 83152d593bf6ef07683fc3c13f8a00fe9ec457e6; base main ec64060203ff64
 ## Lote 11 — Dart Shooter condicionado
 
 HEAD anterior a4c75c5483aa4fe0b4b1757198a04e3179a50f72; base main ec64060203ff64fcb068f3ae3b310aa22e55e63a. 13 fichas novas/26 recursos regular/ancient: quatro atributos, Prosperous e oito MobEffectAffix; Magical Dart já certificado, sem duplicação. Aether ausente da modlist pinada; perfis documentados mas sem promover dependência ausente, downstream e compatibilidade da arma não presumidos. Retificações explícitas: Elven usa projectile_damage (não arrow_damage); Streamlined pode compor com passe adicional do addon; Acidic/Deathbound/Ivy Laced ancient têm stacking_limit omitido/default255. Branch 40/75 fichas estáticas certificadas, 35 condicionais/parciais; global 1409/3054. Próxima família melee/mob_effect anti_virulence etc. NO_MUTATION, sem merge parcial.
+
+## Lote 12 — melee/mob_effect A–C
+
+HEAD anterior 09b90ad5149a77d27a32e1e1f469c111747678f7; main ec64060203ff64fcb068f3ae3b310aa22e55e63a. CI geral e índice aprovados no HEAD anterior (48361641055/48361641353). Cinco novas fichas/10 JSONs (anti_virulence, beenergized, blasting, brittle, crystallized); quatro perfis de mods não encontrados na modlist pinada, Blasting com consumidor Ars 5.14.0 pinado e lacuna de callsites alternativos. Branch 40/80 certificados, 40 parciais/condicionados; global 1409/3059; main 0 certificados do provider. Próximo Featherweight, Freezing, Frosted, Hidden, Hive Protected. Sem merge parcial, NO_MUTATION. CI novo HEAD pendente.

@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 40/75.**
+**Fichas catalogadas (somente fichas detectadas): 40/80.**
 
-**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 53.3%`
+**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 50.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 40/75.**
+**Homologadas para perks (somente fichas detectadas): 40/80.**
 
-**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░ 53.3%`
+**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░ 50.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -70,6 +70,11 @@
 | ⚠️ | Affix Dart Shooter Mob Effect Grievous | [ficha/affix-dart-shooter-mob-effect-grievous.md](affix-dart-shooter-mob-effect-grievous.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Dart Shooter Mob Effect Ivy Laced | [ficha/affix-dart-shooter-mob-effect-ivy-laced.md](affix-dart-shooter-mob-effect-ivy-laced.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Dart Shooter Mob Effect Shulkers | [ficha/affix-dart-shooter-mob-effect-shulkers.md](affix-dart-shooter-mob-effect-shulkers.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Melee Mob Effect Anti Virulence | [ficha/affix-melee-mob-effect-anti-virulence.md](affix-melee-mob-effect-anti-virulence.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Melee Mob Effect Beenergized | [ficha/affix-melee-mob-effect-beenergized.md](affix-melee-mob-effect-beenergized.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Melee Mob Effect Blasting | [ficha/affix-melee-mob-effect-blasting.md](affix-melee-mob-effect-blasting.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Melee Mob Effect Brittle | [ficha/affix-melee-mob-effect-brittle.md](affix-melee-mob-effect-brittle.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Melee Mob Effect Crystallized | [ficha/affix-melee-mob-effect-crystallized.md](affix-melee-mob-effect-crystallized.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Candle Holder Arcana | [ficha/candle-holder-arcana.md](candle-holder-arcana.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Curio Adorned Boots | [ficha/curio-adorned-boots.md](curio-adorned-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Curio Back Plate | [ficha/curio-back-plate.md](curio-back-plate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
