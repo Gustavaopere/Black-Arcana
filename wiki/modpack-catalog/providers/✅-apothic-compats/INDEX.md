@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 57/105.**
+**Fichas catalogadas (somente fichas detectadas): 57/110.**
 
-**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 54.3%`
+**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 51.8%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 57/105.**
+**Homologadas para perks (somente fichas detectadas): 57/110.**
 
-**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░ 54.3%`
+**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░ 51.8%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -100,6 +100,11 @@
 | ⚠️ | Affix Ranged Mob Effect Gooey | [ficha/affix-ranged-mob-effect-gooey.md](affix-ranged-mob-effect-gooey.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Ranged Mob Effect Mana Regen | [ficha/affix-ranged-mob-effect-mana-regen.md](affix-ranged-mob-effect-mana-regen.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Ranged Mob Effect Virulence | [ficha/affix-ranged-mob-effect-virulence.md](affix-ranged-mob-effect-virulence.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Scythe Attribute Berserking | [ficha/affix-scythe-attribute-berserking.md](affix-scythe-attribute-berserking.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Scythe Attribute Forceful | [ficha/affix-scythe-attribute-forceful.md](affix-scythe-attribute-forceful.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Scythe Attribute Giant Slaying | [ficha/affix-scythe-attribute-giant-slaying.md](affix-scythe-attribute-giant-slaying.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Scythe Attribute Glacial | [ficha/affix-scythe-attribute-glacial.md](affix-scythe-attribute-glacial.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Scythe Attribute Graceful | [ficha/affix-scythe-attribute-graceful.md](affix-scythe-attribute-graceful.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Candle Holder Arcana | [ficha/candle-holder-arcana.md](candle-holder-arcana.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Curio Adorned Boots | [ficha/curio-adorned-boots.md](curio-adorned-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Curio Back Plate | [ficha/curio-back-plate.md](curio-back-plate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
