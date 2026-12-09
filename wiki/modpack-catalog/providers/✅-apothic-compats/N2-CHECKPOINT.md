@@ -308,3 +308,7 @@ HEAD anterior 7db2f96db8e402c2a7277369cf8df917758eaecf; base ec64060203ff64fcb06
 ## Invaders Bumblezone e Twilight Forest — 09/12/2026
 
 HEAD anterior c850af2b6718c30fbd8299c01ea526887f1937d7; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. 7 JSONs em 6 fichas condicionadas; 189/204 invader JSONs mapeados. Branch 150/357, global 1519/3336; main zero deste provider e 8/164 integrais na base. Ledger preservado. Próximo Undergarden; sem merge parcial, NO_MUTATION; CI novo HEAD pendente.
+
+## Invaders Undergarden lote 1 — 09/12/2026
+
+HEAD anterior 16f3b170b0f1a7ae7eed204e488706af8a11ab03; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. 9 JSONs em 5 fichas condicionadas; 198/204 invader JSONs mapeados. Branch 150/362, global 1519/3341; main zero deste provider e 8/164 integrais na base. Ledger preservado. Próximo Rotbeast, Rotwalker, Sploogie, Stoneborn; sem merge parcial, NO_MUTATION; CI novo HEAD pendente.

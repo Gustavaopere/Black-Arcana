@@ -167,3 +167,7 @@ Artifact 11190708455: javap-registries.txt comprova IDs e vínculo de atributos 
 ## Invaders Bumblezone e Twilight Forest
 
 7 JSONs em 6 fichas individuais; blobs e gates nas fichas. Bumblezone e Twilight Forest não localizados por nome na modlist declarada; Twilight exclusivamente Ancient no source pinado. 189/204 recursos mapeados; sem novos certificados.
+
+## Invaders Undergarden lote 1
+
+9 JSONs em 5 fichas individuais; blobs e gates nas fichas. Undergarden não localizado por nome na modlist declarada. 198/204 recursos mapeados; sem novos certificados.
