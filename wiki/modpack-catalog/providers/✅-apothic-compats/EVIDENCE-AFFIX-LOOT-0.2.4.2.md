@@ -227,3 +227,93 @@ Gerador AetherAffixLootProvider.java blob 03b467f061081d31249e60e9dec1f3789d3d56
 - [loot-entry-apothic-compats-deeperdarker-warden-pickaxe.md](loot-entry-apothic-compats-deeperdarker-warden-pickaxe.md): `a15e77d373f50bcb6ff4a402434d4f11fc1806b9`.
 - [loot-entry-apothic-compats-deeperdarker-warden-shovel.md](loot-entry-apothic-compats-deeperdarker-warden-shovel.md): `b966dab549d15a0f4436bcb81ccb2c7c94110535`.
 - [loot-entry-apothic-compats-deeperdarker-warden-sword.md](loot-entry-apothic-compats-deeperdarker-warden-sword.md): `023fe71b6da98ea13ea975df186b093e6557c12c`.
+
+## Eternal Starlight — affix loot
+
+[Gerador](https://github.com/ianm1647/apothic-compats/blob/0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4/src/main/java/ianm1647/apothic_compats/data/eternal_starlight/StarlightAffixLootProvider.java) blob `0cc4b0e1c9e39ad21f77f57a320496cd6cb6beb1`: generate/addEntry; candidatos de weights e constraints derivados da fonte. Target não localizado por nome na modlist. Reconstrução de JSON e verificação de SHA-1 Git conforme procedimento Aether.
+
+- [loot-entry-apothic-compats-eternal-starlight-aethersent-boots.md](loot-entry-apothic-compats-eternal-starlight-aethersent-boots.md): `337b2991db4f638d8e780ee23fe9aff93597b874`.
+- [loot-entry-apothic-compats-eternal-starlight-aethersent-bottoms.md](loot-entry-apothic-compats-eternal-starlight-aethersent-bottoms.md): `9f0202d6825432d0d6b2e84dd2699be4654f81fd`.
+- [loot-entry-apothic-compats-eternal-starlight-aethersent-cape.md](loot-entry-apothic-compats-eternal-starlight-aethersent-cape.md): `09e360ee354405bd97a66f7ea3cdf3be8ace686f`.
+- [loot-entry-apothic-compats-eternal-starlight-aethersent-hood.md](loot-entry-apothic-compats-eternal-starlight-aethersent-hood.md): `fbe9bc145920996218f54ef2815b12dc0e203c24`.
+- [loot-entry-apothic-compats-eternal-starlight-air-sac-boots.md](loot-entry-apothic-compats-eternal-starlight-air-sac-boots.md): `328a901e10dfd4293b8cb11b582e830d5a311488`.
+- [loot-entry-apothic-compats-eternal-starlight-air-sac-mask.md](loot-entry-apothic-compats-eternal-starlight-air-sac-mask.md): `c8e3870a06cc5970afbfb2bf2a3d09f2bf05dac8`.
+- [loot-entry-apothic-compats-eternal-starlight-alchemist-mask.md](loot-entry-apothic-compats-eternal-starlight-alchemist-mask.md): `77d7f082831a7040c87dfc36fdec7925ed723e25`.
+- [loot-entry-apothic-compats-eternal-starlight-alchemist-robe.md](loot-entry-apothic-compats-eternal-starlight-alchemist-robe.md): `5c093887ce8d205d50be2a5e93a6535c167861d9`.
+- [loot-entry-apothic-compats-eternal-starlight-amaramber-axe.md](loot-entry-apothic-compats-eternal-starlight-amaramber-axe.md): `ee656659949614bded0cb61372d2d377b147fbb3`.
+- [loot-entry-apothic-compats-eternal-starlight-amaramber-chestplate.md](loot-entry-apothic-compats-eternal-starlight-amaramber-chestplate.md): `06ca304dcb489723f64f81e76651236ad23a3f5c`.
+- [loot-entry-apothic-compats-eternal-starlight-amaramber-mask.md](loot-entry-apothic-compats-eternal-starlight-amaramber-mask.md): `3e3fda696140b2c9a2779dbd1a20d55653214dda`.
+- [loot-entry-apothic-compats-eternal-starlight-amaramber-pickaxe.md](loot-entry-apothic-compats-eternal-starlight-amaramber-pickaxe.md): `bb93083ff46b4a0a9a79ff3a19b84850f0a92898`.
+- [loot-entry-apothic-compats-eternal-starlight-amaramber-shovel.md](loot-entry-apothic-compats-eternal-starlight-amaramber-shovel.md): `f8252b7e3e57f62453b7d0e16299187e1199cea7`.
+- [loot-entry-apothic-compats-eternal-starlight-amaramber-sickle.md](loot-entry-apothic-compats-eternal-starlight-amaramber-sickle.md): `3a5f8784f28472cb47c6cf9c5325de00bcb6cd3c`.
+- [loot-entry-apothic-compats-eternal-starlight-amaramber-sword.md](loot-entry-apothic-compats-eternal-starlight-amaramber-sword.md): `0c338c4e1d3e1f5648a82121410a8db8a58266f5`.
+- [loot-entry-apothic-compats-eternal-starlight-candlash.md](loot-entry-apothic-compats-eternal-starlight-candlash.md): `6a93e8243ad2bb8dba53789def389fb6761a2c8f`.
+- [loot-entry-apothic-compats-eternal-starlight-crescent-spear.md](loot-entry-apothic-compats-eternal-starlight-crescent-spear.md): `9539b4f4d882d19b783e288e4ea0249bf58958a9`.
+- [loot-entry-apothic-compats-eternal-starlight-crystal-crossbow.md](loot-entry-apothic-compats-eternal-starlight-crystal-crossbow.md): `84ac6eaab9b216306319c254409d5d2bdbcf6ced`.
+- [loot-entry-apothic-compats-eternal-starlight-deepsilver-axe.md](loot-entry-apothic-compats-eternal-starlight-deepsilver-axe.md): `24eb75852dc80cf2ffdfaa3abdff5642b52752c7`.
+- [loot-entry-apothic-compats-eternal-starlight-deepsilver-boots.md](loot-entry-apothic-compats-eternal-starlight-deepsilver-boots.md): `5df07b1a4e3b137999885e7dc15d73eee470e69b`.
+- [loot-entry-apothic-compats-eternal-starlight-deepsilver-chestplate.md](loot-entry-apothic-compats-eternal-starlight-deepsilver-chestplate.md): `6d80fb5150dda506fce1c018328b287aca709de1`.
+- [loot-entry-apothic-compats-eternal-starlight-deepsilver-helmet.md](loot-entry-apothic-compats-eternal-starlight-deepsilver-helmet.md): `455708c25ec9b7ed1bb90ce2d49306dd5579d6b3`.
+- [loot-entry-apothic-compats-eternal-starlight-deepsilver-leggings.md](loot-entry-apothic-compats-eternal-starlight-deepsilver-leggings.md): `0ea1584324a0bf9120c9262cc56dd1c01bce42a1`.
+- [loot-entry-apothic-compats-eternal-starlight-deepsilver-pickaxe.md](loot-entry-apothic-compats-eternal-starlight-deepsilver-pickaxe.md): `c15830a3f05c09e3d0e27ecc91113c01e011222f`.
+- [loot-entry-apothic-compats-eternal-starlight-deepsilver-shovel.md](loot-entry-apothic-compats-eternal-starlight-deepsilver-shovel.md): `aff70b0eac07ed6de950dc6b0697a83955b5c4b0`.
+- [loot-entry-apothic-compats-eternal-starlight-deepsilver-sickle.md](loot-entry-apothic-compats-eternal-starlight-deepsilver-sickle.md): `df336c7e7b3c3a8a139bcee612a17c492a23bf62`.
+- [loot-entry-apothic-compats-eternal-starlight-deepsilver-sword.md](loot-entry-apothic-compats-eternal-starlight-deepsilver-sword.md): `f6733be5c8021554049d9c4bcf3ed6f33668a727`.
+- [loot-entry-apothic-compats-eternal-starlight-flowglaze-axe.md](loot-entry-apothic-compats-eternal-starlight-flowglaze-axe.md): `7e7245d03d26deb3ea364baf7cce66690e5dbc87`.
+- [loot-entry-apothic-compats-eternal-starlight-flowglaze-pickaxe.md](loot-entry-apothic-compats-eternal-starlight-flowglaze-pickaxe.md): `05cfae98ff6d5e9ca9a11a77e34a55e2dab62e98`.
+- [loot-entry-apothic-compats-eternal-starlight-flowglaze-scythe.md](loot-entry-apothic-compats-eternal-starlight-flowglaze-scythe.md): `4219d4e118b8f83b99f9e885cedfb5ba3bc0e616`.
+- [loot-entry-apothic-compats-eternal-starlight-flowglaze-shovel.md](loot-entry-apothic-compats-eternal-starlight-flowglaze-shovel.md): `51d63759c62d9e1a483955716dd6be6dcaf0c6ce`.
+- [loot-entry-apothic-compats-eternal-starlight-flowglaze-sword.md](loot-entry-apothic-compats-eternal-starlight-flowglaze-sword.md): `021ec955833e62b4680f6483350d8519d8ebf4fe`.
+- [loot-entry-apothic-compats-eternal-starlight-glacite-axe.md](loot-entry-apothic-compats-eternal-starlight-glacite-axe.md): `bcbb7c9802d5fb6876104497f83598aad889a1a0`.
+- [loot-entry-apothic-compats-eternal-starlight-glacite-boots.md](loot-entry-apothic-compats-eternal-starlight-glacite-boots.md): `1e6876bb47720c648d83f39c0ada359ca8f4197b`.
+- [loot-entry-apothic-compats-eternal-starlight-glacite-chestplate.md](loot-entry-apothic-compats-eternal-starlight-glacite-chestplate.md): `a2313b96676f25c3fb33dfe0d7c5dc7d8d9a5d64`.
+- [loot-entry-apothic-compats-eternal-starlight-glacite-helmet.md](loot-entry-apothic-compats-eternal-starlight-glacite-helmet.md): `b984d5a2163452b31320da63343620ef740ed44b`.
+- [loot-entry-apothic-compats-eternal-starlight-glacite-leggings.md](loot-entry-apothic-compats-eternal-starlight-glacite-leggings.md): `e55356002d1b7294b7114dd243e3bd9dca9eee38`.
+- [loot-entry-apothic-compats-eternal-starlight-glacite-pickaxe.md](loot-entry-apothic-compats-eternal-starlight-glacite-pickaxe.md): `7a8bfb0c2c56a3270bc2d8e79309eeb93809849d`.
+- [loot-entry-apothic-compats-eternal-starlight-glacite-scythe.md](loot-entry-apothic-compats-eternal-starlight-glacite-scythe.md): `24f8c61acd4f605703571a6c7814e487d50bd09e`.
+- [loot-entry-apothic-compats-eternal-starlight-glacite-shield.md](loot-entry-apothic-compats-eternal-starlight-glacite-shield.md): `dfa446a7caf92b6598bceb7dc4f93f3e6cdce77c`.
+- [loot-entry-apothic-compats-eternal-starlight-glacite-shovel.md](loot-entry-apothic-compats-eternal-starlight-glacite-shovel.md): `fbc0131bad83fd350b26a46186d7678d1ef25fc4`.
+- [loot-entry-apothic-compats-eternal-starlight-glacite-sword.md](loot-entry-apothic-compats-eternal-starlight-glacite-sword.md): `e2b994b7d4b696821687bd08ba17a53f76cfa73f`.
+- [loot-entry-apothic-compats-eternal-starlight-gravity-pickaxe.md](loot-entry-apothic-compats-eternal-starlight-gravity-pickaxe.md): `eda670cd79a041ca464205cb2545006ab6cc2942`.
+- [loot-entry-apothic-compats-eternal-starlight-malarite-axe.md](loot-entry-apothic-compats-eternal-starlight-malarite-axe.md): `27b469658cb234d6825213758dadaaee7f0030e3`.
+- [loot-entry-apothic-compats-eternal-starlight-malarite-pickaxe.md](loot-entry-apothic-compats-eternal-starlight-malarite-pickaxe.md): `93b91bce9b397dfc544901abbd153f8ec7ee2dd4`.
+- [loot-entry-apothic-compats-eternal-starlight-malarite-shovel.md](loot-entry-apothic-compats-eternal-starlight-malarite-shovel.md): `a2ac9aac7f5602cd587b9d86ce8224fbffe73898`.
+- [loot-entry-apothic-compats-eternal-starlight-malarite-sickle.md](loot-entry-apothic-compats-eternal-starlight-malarite-sickle.md): `8141adec8bb23fcb3ebcfee7bf8c207bf1d1ac0b`.
+- [loot-entry-apothic-compats-eternal-starlight-malarite-spear.md](loot-entry-apothic-compats-eternal-starlight-malarite-spear.md): `980614a431599d2979795df1446c813be991ed6a`.
+- [loot-entry-apothic-compats-eternal-starlight-malarite-sword.md](loot-entry-apothic-compats-eternal-starlight-malarite-sword.md): `007c18e9b125687ab1ea29dc794904944b4cedd6`.
+- [loot-entry-apothic-compats-eternal-starlight-mechanical-crossbow.md](loot-entry-apothic-compats-eternal-starlight-mechanical-crossbow.md): `3055a857482997a75eb22c9d1b763af50139a628`.
+- [loot-entry-apothic-compats-eternal-starlight-moonring-bow.md](loot-entry-apothic-compats-eternal-starlight-moonring-bow.md): `56f1f78e0e11a667d03769813c1c2b127f0eeddf`.
+- [loot-entry-apothic-compats-eternal-starlight-moonring-greatsword.md](loot-entry-apothic-compats-eternal-starlight-moonring-greatsword.md): `f012254206e03c3a3e03cb2d27fe8c5d33699ac1`.
+- [loot-entry-apothic-compats-eternal-starlight-petal-scythe.md](loot-entry-apothic-compats-eternal-starlight-petal-scythe.md): `c0268e1aa4021152e974e879f7e20c9cb015105e`.
+- [loot-entry-apothic-compats-eternal-starlight-rage-of-stars.md](loot-entry-apothic-compats-eternal-starlight-rage-of-stars.md): `465851b6fba778da414def42e7854eb2cd0b4261`.
+- [loot-entry-apothic-compats-eternal-starlight-shattered-sword.md](loot-entry-apothic-compats-eternal-starlight-shattered-sword.md): `1e14917e829a9ee1792234d499afb752eadfe135`.
+- [loot-entry-apothic-compats-eternal-starlight-starfall-longbow.md](loot-entry-apothic-compats-eternal-starlight-starfall-longbow.md): `371ed3fb02e58af28f25c0a850f6bd8f1e7a131b`.
+- [loot-entry-apothic-compats-eternal-starlight-starfire-axe.md](loot-entry-apothic-compats-eternal-starlight-starfire-axe.md): `f2177c18a0251f3b32793284eae84305395bf1ba`.
+- [loot-entry-apothic-compats-eternal-starlight-starfire-hammer.md](loot-entry-apothic-compats-eternal-starlight-starfire-hammer.md): `39588c14141aa03976a8eceb88d7faa163e90c0c`.
+- [loot-entry-apothic-compats-eternal-starlight-starfire-pickaxe.md](loot-entry-apothic-compats-eternal-starlight-starfire-pickaxe.md): `bb5fcb04485d6f1f9d61455d71fe48d4d12c0a33`.
+- [loot-entry-apothic-compats-eternal-starlight-starfire-scythe.md](loot-entry-apothic-compats-eternal-starlight-starfire-scythe.md): `e0531276cb33b930911a19b80f24a601172e77c9`.
+- [loot-entry-apothic-compats-eternal-starlight-starfire-shovel.md](loot-entry-apothic-compats-eternal-starlight-starfire-shovel.md): `0a95d205a49135daab9a28548b3a33e0269493d2`.
+- [loot-entry-apothic-compats-eternal-starlight-starfire-sword.md](loot-entry-apothic-compats-eternal-starlight-starfire-sword.md): `70e170d44eced2402506167e5d4f85485d85b4a3`.
+- [loot-entry-apothic-compats-eternal-starlight-starlit-diamond-axe.md](loot-entry-apothic-compats-eternal-starlight-starlit-diamond-axe.md): `8468f558312e867619fc0fe1e3739808ddf094a6`.
+- [loot-entry-apothic-compats-eternal-starlight-starlit-diamond-pickaxe.md](loot-entry-apothic-compats-eternal-starlight-starlit-diamond-pickaxe.md): `9e9b0e89e705614a742733df39c23bf8ec3753d3`.
+- [loot-entry-apothic-compats-eternal-starlight-starlit-diamond-shovel.md](loot-entry-apothic-compats-eternal-starlight-starlit-diamond-shovel.md): `573af3336848a113c1cd89cfaac34d80b1933de2`.
+- [loot-entry-apothic-compats-eternal-starlight-starlit-diamond-sword.md](loot-entry-apothic-compats-eternal-starlight-starlit-diamond-sword.md): `222cc2a31734108eb327cdcb5cd8b8e4d4d8054b`.
+- [loot-entry-apothic-compats-eternal-starlight-thermal-springstone-axe.md](loot-entry-apothic-compats-eternal-starlight-thermal-springstone-axe.md): `b346ee59ab05d31ed4bdd0cced4936d7768bbb52`.
+- [loot-entry-apothic-compats-eternal-starlight-thermal-springstone-boots.md](loot-entry-apothic-compats-eternal-starlight-thermal-springstone-boots.md): `f625f55adb8355556128cc9512cb2b3d310e9cf2`.
+- [loot-entry-apothic-compats-eternal-starlight-thermal-springstone-chestplate.md](loot-entry-apothic-compats-eternal-starlight-thermal-springstone-chestplate.md): `c4ad989a34c3d4f12a644003b99d5bf3b4bb9970`.
+- [loot-entry-apothic-compats-eternal-starlight-thermal-springstone-hammer.md](loot-entry-apothic-compats-eternal-starlight-thermal-springstone-hammer.md): `8a664369299ca733bfc382e53efceb4997a38fb2`.
+- [loot-entry-apothic-compats-eternal-starlight-thermal-springstone-helmet.md](loot-entry-apothic-compats-eternal-starlight-thermal-springstone-helmet.md): `d3684b572a87552caff1db1ddd48bf6a3169fb9e`.
+- [loot-entry-apothic-compats-eternal-starlight-thermal-springstone-leggings.md](loot-entry-apothic-compats-eternal-starlight-thermal-springstone-leggings.md): `328f33790d82d0d8ebb87ba180d20613e8362a25`.
+- [loot-entry-apothic-compats-eternal-starlight-thermal-springstone-pickaxe.md](loot-entry-apothic-compats-eternal-starlight-thermal-springstone-pickaxe.md): `73f833403c0397f31a61e6a93c4302706df25e4d`.
+- [loot-entry-apothic-compats-eternal-starlight-thermal-springstone-scythe.md](loot-entry-apothic-compats-eternal-starlight-thermal-springstone-scythe.md): `e3bbedbab01d8663d8bffb745f7fd5c6e8088495`.
+- [loot-entry-apothic-compats-eternal-starlight-thermal-springstone-shovel.md](loot-entry-apothic-compats-eternal-starlight-thermal-springstone-shovel.md): `aa3cfbdd6da65fd6b0a9e25dcc3e0ce8d4d78cad`.
+- [loot-entry-apothic-compats-eternal-starlight-thermal-springstone-sword.md](loot-entry-apothic-compats-eternal-starlight-thermal-springstone-sword.md): `148567c788b5b9a7c78ee30c06ed2c7495bb8c9a`.
+
+## Farmer's Delight 1.3.4 — affix loot
+
+[Gerador](https://github.com/ianm1647/apothic-compats/blob/0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4/src/main/java/ianm1647/apothic_compats/data/farmersdelight/FarmersDelightAffixLootProvider.java) blob `ca7aa41efad82f4944713a60dc496153276ccc94`: generate/addEntry; candidatos de weights e constraints derivados da fonte. Target declarado na modlist; não inferir categoria final. Reconstrução de JSON e verificação de SHA-1 Git conforme procedimento Aether.
+
+- [loot-entry-apothic-compats-farmersdelight-diamond-knife.md](loot-entry-apothic-compats-farmersdelight-diamond-knife.md): `a1d87d8abaa7d44668b664b30c9ed41d5c12741d`.
+- [loot-entry-apothic-compats-farmersdelight-iron-knife.md](loot-entry-apothic-compats-farmersdelight-iron-knife.md): `0f1331292b62e7d3110946e2006fe7716e1dbd16`.
+
+Pendente leitura direta: nether/diamond_knife, nether/netherite_knife.
