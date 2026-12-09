@@ -4,7 +4,7 @@
 
 ## 1. Identidade e proveniência
 
-Provider Apothic Compat (Apothic Category Compat no distribuidor), mod ID `apothic_compat`, versão 2.0.2, Minecraft 1.21.1, NeoForge, Java 21. JAR declarado `apothic_compat-2.0.2.jar`, SHA-1 físico histórico `868506b8367be2c155acde0ef186b5a3e6ba8db`; SHA-256 informado pelo asset da release `eaee4ee2be65b95fe10ee749dc2d023b90fb63338825f5ba0b697124f42295de`. Fonte oficial imutável `Nightwielder23/apothic-category-compat@cebf69a37f8c6573fc0c0295e627f4636e7bd026`; host declarado Apotheosis 8.8.0, fonte `Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6`. [Proveniência, inventário e reprodução](SOURCE-CATALOG-CLOSURE-2.0.2.md). Nenhuma igualdade binária fonte/JAR local é alegada.
+Provider Apothic Compat (Apothic Category Compat no distribuidor), mod ID `apothic_compat`, versão 2.0.2, Minecraft 1.21.1, NeoForge 21.1.250 declarado na modlist #001, Java 21. JAR declarado `apothic_compat-2.0.2.jar`, SHA-1 físico histórico `868506b8367be2c155acde0ef186b5a3e6ba8db`; SHA-256 informado pelo asset da release `eaee4ee2be65b95fe10ee749dc2d023b90fb63338825f5ba0b697124f42295de`. Fonte oficial imutável `Nightwielder23/apothic-category-compat@cebf69a37f8c6573fc0c0295e627f4636e7bd026`; host declarado Apotheosis 8.8.0, fonte `Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6`. [Proveniência, inventário e reprodução](SOURCE-CATALOG-CLOSURE-2.0.2.md). Nenhuma igualdade binária fonte/JAR local é alegada.
 
 Identidade funcional: chave `affix_blacklist` de `config/apothic_compat-common.toml`. Não há registry ID próprio de afixo, item ou spell; a chave seleciona IDs de afixos do host. Resumo interpretativo: restringe o pool de candidatos para novas seleções, preservando o registry de afixos.
 
