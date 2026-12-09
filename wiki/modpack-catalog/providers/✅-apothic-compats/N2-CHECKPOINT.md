@@ -324,3 +324,7 @@ HEAD anterior ca06ee3b55d3d321d435ae73b3aca3af7df1b66b; base ec64060203ff64fcb06
 ## Reuso Curios e colisão Twilight
 
 HEAD anterior 82781fdf7adc4183a573a054b6a70fc5b295fb8b; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. 11/11 loot entries Curios mapeadas a fichas existentes por ID, blob e parâmetros já registrados; sem duplicação de fichas/certificados. Cobertura loot 19/397 recursos (8 AE2 + 11 Curios). 46 IDs Twilight coincidem com host e todos os blobs diferem; 3 amostras confirmam constraint dimensional extra, sem generalizar os demais 43. Branch 150/374, global 1519/3353; main 0 deste provider e 8/164 integrais na base. Ledger preservado. Próximo quatro AE2 e Aether; NO_MUTATION, sem merge parcial. CI novo HEAD pendente.
+
+## Affix loot entries — AE2 final e Aether lote 1
+
+HEAD anterior 862670451cf379d26898d81c99f37cdbd9cff137; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. 10 novas fichas condicionadas; 12/12 AE2, 6/55 Aether, 29/397 loot recursos mapeados (inclui 11 Curios reutilizados). Geradores AE2/Aether lidos, blobs JSON confrontados. Branch 150/384, global 1519/3363; main zero deste provider e 8/164 integrais na base. Ledger preservado. Próximo Aether gravitite_chestplate e seguintes. NO_MUTATION, sem merge parcial; CI novo HEAD pendente.

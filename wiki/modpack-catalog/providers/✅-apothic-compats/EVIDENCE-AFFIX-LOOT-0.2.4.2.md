@@ -50,3 +50,16 @@ Os onze IDs de loot Curios já estão documentados nos contratos certificados do
 ## Twilight — colisão de IDs com host
 
 Confronto das árvores recursivas não truncadas addon 0b9c900… e host e825cd9…: 46/46 nomes iguais, zero blobs iguais, zero IDs adicionais. Amostras arctic_boots, ender_bow e knightmetal_shield: JSON addon acrescenta constraints.dimensions=[twilightforest:twilight_forest], demais campos iguais aos do host. Não extrapolar igualdade de outros campos para 43 recursos ainda não comparados. Produtor addon `data/twilight/TwilightAffixLootProvider.java` blob bc9abcb4d4bb79db1036bda1d60a429505f80c2a usa Apotheosis.loc(twilight/...) e Constraints.forDimension(TWILIGHT) em addEntry. São potenciais overrides, não IDs novos; prioridade de datapack e presença de Twilight não verificadas em runtime.
+
+## AE2 restante e Aether lote 1
+
+- [loot-entry-apothic-compats-ae2-nether-quartz-axe.md](loot-entry-apothic-compats-ae2-nether-quartz-axe.md): `3f19e584e637828d1b6f4408afd698adbeb5cbc4`.
+- [loot-entry-apothic-compats-ae2-nether-quartz-pickaxe.md](loot-entry-apothic-compats-ae2-nether-quartz-pickaxe.md): `8723b01fbb732a36a7aa1967d613ceda72401230`.
+- [loot-entry-apothic-compats-ae2-nether-quartz-shovel.md](loot-entry-apothic-compats-ae2-nether-quartz-shovel.md): `c8e931e977ec1fae6f12578283da351c1411631c`.
+- [loot-entry-apothic-compats-ae2-nether-quartz-sword.md](loot-entry-apothic-compats-ae2-nether-quartz-sword.md): `2a9152f84212e15b3d1333aa7278c1fbcc64ab63`.
+- [loot-entry-apothic-compats-aether-candy-cane-sword.md](loot-entry-apothic-compats-aether-candy-cane-sword.md): `3b88c377e776e06848f871c3cf4cfdafdffbcd80`.
+- [loot-entry-apothic-compats-aether-enchanted-dart-shooter.md](loot-entry-apothic-compats-aether-enchanted-dart-shooter.md): `f2cf02e4645705394ab81531a3c8119c859d4abd`.
+- [loot-entry-apothic-compats-aether-flaming-sword.md](loot-entry-apothic-compats-aether-flaming-sword.md): `ebf53021b70adfc51fa60d4a2e47a3ea07ddc784`.
+- [loot-entry-apothic-compats-aether-golden-dart-shooter.md](loot-entry-apothic-compats-aether-golden-dart-shooter.md): `8def00ffee85d2b5ed5c55af52e392a06c501214`.
+- [loot-entry-apothic-compats-aether-gravitite-axe.md](loot-entry-apothic-compats-aether-gravitite-axe.md): `3f8ef5f3c0e4b3f91d4968d3416e895c3671cc11`.
+- [loot-entry-apothic-compats-aether-gravitite-boots.md](loot-entry-apothic-compats-aether-gravitite-boots.md): `a09610fdeb6d738d53e87411045c7dbfade21456`.

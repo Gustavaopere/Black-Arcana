@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 150/374.**
+**Fichas catalogadas (somente fichas detectadas): 150/384.**
 
-**Barra das fichas catalogadas:** `████████░░░░░░░░░░░░ 40.1%`
+**Barra das fichas catalogadas:** `███████░░░░░░░░░░░░░ 39.1%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 150/374.**
+**Homologadas para perks (somente fichas detectadas): 150/384.**
 
-**Barra dos contratos técnicos estáticos:** `████████░░░░░░░░░░░░ 40.1%`
+**Barra dos contratos técnicos estáticos:** `███████░░░░░░░░░░░░░ 39.1%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -386,6 +386,16 @@
 | ⚠️ | Loot Entry Apothic Compats Ae2 Fluix Pickaxe | [ficha/loot-entry-apothic-compats-ae2-fluix-pickaxe.md](loot-entry-apothic-compats-ae2-fluix-pickaxe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Loot Entry Apothic Compats Ae2 Fluix Shovel | [ficha/loot-entry-apothic-compats-ae2-fluix-shovel.md](loot-entry-apothic-compats-ae2-fluix-shovel.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Loot Entry Apothic Compats Ae2 Fluix Sword | [ficha/loot-entry-apothic-compats-ae2-fluix-sword.md](loot-entry-apothic-compats-ae2-fluix-sword.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Ae2 Nether Quartz Axe | [ficha/loot-entry-apothic-compats-ae2-nether-quartz-axe.md](loot-entry-apothic-compats-ae2-nether-quartz-axe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Ae2 Nether Quartz Pickaxe | [ficha/loot-entry-apothic-compats-ae2-nether-quartz-pickaxe.md](loot-entry-apothic-compats-ae2-nether-quartz-pickaxe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Ae2 Nether Quartz Shovel | [ficha/loot-entry-apothic-compats-ae2-nether-quartz-shovel.md](loot-entry-apothic-compats-ae2-nether-quartz-shovel.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Ae2 Nether Quartz Sword | [ficha/loot-entry-apothic-compats-ae2-nether-quartz-sword.md](loot-entry-apothic-compats-ae2-nether-quartz-sword.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Candy Cane Sword | [ficha/loot-entry-apothic-compats-aether-candy-cane-sword.md](loot-entry-apothic-compats-aether-candy-cane-sword.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Enchanted Dart Shooter | [ficha/loot-entry-apothic-compats-aether-enchanted-dart-shooter.md](loot-entry-apothic-compats-aether-enchanted-dart-shooter.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Flaming Sword | [ficha/loot-entry-apothic-compats-aether-flaming-sword.md](loot-entry-apothic-compats-aether-flaming-sword.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Golden Dart Shooter | [ficha/loot-entry-apothic-compats-aether-golden-dart-shooter.md](loot-entry-apothic-compats-aether-golden-dart-shooter.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Gravitite Axe | [ficha/loot-entry-apothic-compats-aether-gravitite-axe.md](loot-entry-apothic-compats-aether-gravitite-axe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Aether Gravitite Boots | [ficha/loot-entry-apothic-compats-aether-gravitite-boots.md](loot-entry-apothic-compats-aether-gravitite-boots.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magical Dart | [ficha/magical-dart.md](magical-dart.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magical Potato | [ficha/magical-potato.md](magical-potato.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Projectile Velocity | [ficha/projectile-velocity.md](projectile-velocity.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
