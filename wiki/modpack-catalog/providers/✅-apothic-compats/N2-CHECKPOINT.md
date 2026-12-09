@@ -316,3 +316,7 @@ HEAD anterior 16f3b170b0f1a7ae7eed204e488706af8a11ab03; base ec64060203ff64fcb06
 ## Invaders Undergarden lote 2 — 09/12/2026
 
 HEAD anterior 52eeb92ecacfca1402c68548dc256dd086bc628d; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. 6 JSONs em 4 fichas condicionadas; 204/204 invader JSONs mapeados por contagem cumulativa. Branch 150/366, global 1519/3345; main zero deste provider e 8/164 integrais na base. Ledger preservado. Próximo: confrontar inventário source, 397 recursos affix loot entries e consumidores/gates pendentes; sem merge parcial, NO_MUTATION; CI novo HEAD pendente.
+
+## Affix loot entries — AE2 lote 1
+
+HEAD anterior ca06ee3b55d3d321d435ae73b3aca3af7df1b66b; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. Confronto da árvore source com INDEX confirma 204/204 invader recursos mapeados a 131 fichas, zero faltantes por path normalizado. Novo escopo: 397 loot entry IDs; 8/12 AE2 e 8/397 total documentados, condicionados. Evidência host e distinção de filtros explícitos/contextuais em EVIDENCE-AFFIX-LOOT-0.2.4.2.md. Branch 150/374, global 1519/3353; main zero deste provider e 8/164 integrais na base. Ledger preservado. Próximo quatro AE2 restantes, Aether; sem merge parcial, NO_MUTATION; CI novo HEAD pendente.

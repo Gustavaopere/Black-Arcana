@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 150/366.**
+**Fichas catalogadas (somente fichas detectadas): 150/374.**
 
-**Barra das fichas catalogadas:** `████████░░░░░░░░░░░░ 41.0%`
+**Barra das fichas catalogadas:** `████████░░░░░░░░░░░░ 40.1%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 150/366.**
+**Homologadas para perks (somente fichas detectadas): 150/374.**
 
-**Barra dos contratos técnicos estáticos:** `████████░░░░░░░░░░░░ 41.0%`
+**Barra dos contratos técnicos estáticos:** `████████░░░░░░░░░░░░ 40.1%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -378,6 +378,14 @@
 | ⚠️ | Invader Undergarden Rotwalker | [ficha/invader-undergarden-rotwalker.md](invader-undergarden-rotwalker.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Undergarden Sploogie | [ficha/invader-undergarden-sploogie.md](invader-undergarden-sploogie.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Undergarden Stoneborn | [ficha/invader-undergarden-stoneborn.md](invader-undergarden-stoneborn.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Ae2 Certus Quartz Axe | [ficha/loot-entry-apothic-compats-ae2-certus-quartz-axe.md](loot-entry-apothic-compats-ae2-certus-quartz-axe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Ae2 Certus Quartz Pickaxe | [ficha/loot-entry-apothic-compats-ae2-certus-quartz-pickaxe.md](loot-entry-apothic-compats-ae2-certus-quartz-pickaxe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Ae2 Certus Quartz Shovel | [ficha/loot-entry-apothic-compats-ae2-certus-quartz-shovel.md](loot-entry-apothic-compats-ae2-certus-quartz-shovel.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Ae2 Certus Quartz Sword | [ficha/loot-entry-apothic-compats-ae2-certus-quartz-sword.md](loot-entry-apothic-compats-ae2-certus-quartz-sword.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Ae2 Fluix Axe | [ficha/loot-entry-apothic-compats-ae2-fluix-axe.md](loot-entry-apothic-compats-ae2-fluix-axe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Ae2 Fluix Pickaxe | [ficha/loot-entry-apothic-compats-ae2-fluix-pickaxe.md](loot-entry-apothic-compats-ae2-fluix-pickaxe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Ae2 Fluix Shovel | [ficha/loot-entry-apothic-compats-ae2-fluix-shovel.md](loot-entry-apothic-compats-ae2-fluix-shovel.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Loot Entry Apothic Compats Ae2 Fluix Sword | [ficha/loot-entry-apothic-compats-ae2-fluix-sword.md](loot-entry-apothic-compats-ae2-fluix-sword.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magical Dart | [ficha/magical-dart.md](magical-dart.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magical Potato | [ficha/magical-potato.md](magical-potato.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Projectile Velocity | [ficha/projectile-velocity.md](projectile-velocity.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
