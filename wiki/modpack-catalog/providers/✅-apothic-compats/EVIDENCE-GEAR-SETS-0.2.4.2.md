@@ -52,3 +52,20 @@ Modlist ebc94bc01367bcb02a0364cfbfc33b4d4c6f78bd, blob 5886f09c5e89dc556f402de26
 | `frontier/the_bumblezone/bee.json` | `699e2ef33883b076fa96af362eaf88b68fe58616` | [gear-set-frontier-the-bumblezone-bee.md](gear-set-frontier-the-bumblezone-bee.md) | ⚠️ condicionado |
 | `frontier/undergarden/ancient.json` | `2d5c07aa4b91b5134269890cdd59f4a7a6e5be6a` | [gear-set-frontier-undergarden-ancient.md](gear-set-frontier-undergarden-ancient.md) | ⚠️ condicionado |
 | `frontier/undergarden/cloggrum.json` | `eb7b79edb91856f54fbd264378bed7764626cc8a` | [gear-set-frontier-undergarden-cloggrum.md](gear-set-frontier-undergarden-cloggrum.md) | ⚠️ condicionado |
+
+## Cobertura — lote 24 a 33
+
+{"condicionado":10,"parcial":0,"gate a reconciliar":0}; blobs confrontados com árvore pinada; modlist e limites conforme lote anterior.
+
+| Recurso gear_sets | Blob | Ficha | Estado |
+|---|---|---|---|
+| `pinnacle/aether/boss_crate.json` | `86607102b09f1a2851753bc9ee9b7adb5c6edcd3` | [gear-set-pinnacle-aether-boss-crate.md](gear-set-pinnacle-aether-boss-crate.md) | ⚠️ condicionado |
+| `pinnacle/aether/neptune.json` | `0e27bfbab4a0b45bdcf0ce14ddff0b0236732ed2` | [gear-set-pinnacle-aether-neptune.md](gear-set-pinnacle-aether-neptune.md) | ⚠️ condicionado |
+| `pinnacle/aether/obsidian.json` | `443cf5b9af746d4f977f821f481e72e55c483969` | [gear-set-pinnacle-aether-obsidian.md](gear-set-pinnacle-aether-obsidian.md) | ⚠️ condicionado |
+| `pinnacle/aether/phoenix.json` | `1a5b36f90ccb669212f45d8b8818750ce1a60bad` | [gear-set-pinnacle-aether-phoenix.md](gear-set-pinnacle-aether-phoenix.md) | ⚠️ condicionado |
+| `pinnacle/aether/valkyrie.json` | `3eaea3a6ff7bad5b44d21e73a12d187c355cc821` | [gear-set-pinnacle-aether-valkyrie.md](gear-set-pinnacle-aether-valkyrie.md) | ⚠️ condicionado |
+| `pinnacle/allthemodium/allthemodium.json` | `0d6972d30265effee2548b36ebd1f36e112783bd` | [gear-set-pinnacle-allthemodium-allthemodium.md](gear-set-pinnacle-allthemodium-allthemodium.md) | ⚠️ condicionado |
+| `pinnacle/allthemodium/unobtainium.json` | `e66904c85eacf40526449cc02d4bab6bf53b786d` | [gear-set-pinnacle-allthemodium-unobtainium.md](gear-set-pinnacle-allthemodium-unobtainium.md) | ⚠️ condicionado |
+| `pinnacle/allthemodium/vibranium.json` | `38e18c8e9c4d8f3dfbcafbca65b1e717c2d72417` | [gear-set-pinnacle-allthemodium-vibranium.md](gear-set-pinnacle-allthemodium-vibranium.md) | ⚠️ condicionado |
+| `pinnacle/deep_aether/stormforged.json` | `eeb114ca74962294cc2e1391f1c83dd61dde0ac5` | [gear-set-pinnacle-deep-aether-stormforged.md](gear-set-pinnacle-deep-aether-stormforged.md) | ⚠️ condicionado |
+| `pinnacle/deep_aether/stratus.json` | `b91395edb8097c80dbec761d822a4016146a4607` | [gear-set-pinnacle-deep-aether-stratus.md](gear-set-pinnacle-deep-aether-stratus.md) | ⚠️ condicionado |

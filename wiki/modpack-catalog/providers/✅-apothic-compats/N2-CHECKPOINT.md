@@ -200,3 +200,7 @@ Base main ec64060203ff64fcb068f3ae3b310aa22e55e63a; HEAD anterior 07d497aa8c614d
 ## Lote gear sets 14–23
 
 Base main ec64060203ff64fcb068f3ae3b310aa22e55e63a; HEAD anterior 830bf8133c5f6520538a5f33d80a22ddfffa31b0. 10 fichas novas, {"condicionado":10,"parcial":0,"gate a reconciliar":0}, 0 falhas; 23/53 gear sets individualizados. Branch 123/205, global branch 1492/3184, main 0 deste provider e 8/164 integrais global; denominador expandido pelos novos perfis, ledger preservado. Gates e hashes documentados. Próximo: gear sets restantes; corrigir classificação dos dois perfis Mekanism Tools anteriores conforme busca literal; registro Cataclysm/Deeper Darker; invaders/loot. CI novo HEAD pendente, NO_MUTATION, sem merge parcial.
+
+## Lote gear sets 24–33
+
+HEAD anterior 722094dcb133245df157adc68dbeb0a34a09659f; base main ec64060203ff64fcb068f3ae3b310aa22e55e63a. 10 fichas novas, {"condicionado":10,"parcial":0,"gate a reconciliar":0}. 33/53 gear sets individualizados. Branch 123/215; global branch 1492/3194; main 0 deste provider, 8/164 integrais global. Ledger preservado; CI do novo HEAD pendente; sem merge parcial, NO_MUTATION. Próximo: gear sets 34–53, comprovação dos targets instalados, invaders/loot.

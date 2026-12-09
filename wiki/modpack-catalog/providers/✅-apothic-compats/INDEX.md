@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 123/205.**
+**Fichas catalogadas (somente fichas detectadas): 123/215.**
 
-**Barra das fichas catalogadas:** `████████████░░░░░░░░ 60.0%`
+**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 57.2%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 123/205.**
+**Homologadas para perks (somente fichas detectadas): 123/215.**
 
-**Barra dos contratos técnicos estáticos:** `████████████░░░░░░░░ 60.0%`
+**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 57.2%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -213,6 +213,16 @@
 | ⚠️ | Gear Set Frontier The Bumblezone Bee | [ficha/gear-set-frontier-the-bumblezone-bee.md](gear-set-frontier-the-bumblezone-bee.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gear Set Frontier Undergarden Ancient | [ficha/gear-set-frontier-undergarden-ancient.md](gear-set-frontier-undergarden-ancient.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gear Set Frontier Undergarden Cloggrum | [ficha/gear-set-frontier-undergarden-cloggrum.md](gear-set-frontier-undergarden-cloggrum.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Pinnacle Aether Boss Crate | [ficha/gear-set-pinnacle-aether-boss-crate.md](gear-set-pinnacle-aether-boss-crate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Pinnacle Aether Neptune | [ficha/gear-set-pinnacle-aether-neptune.md](gear-set-pinnacle-aether-neptune.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Pinnacle Aether Obsidian | [ficha/gear-set-pinnacle-aether-obsidian.md](gear-set-pinnacle-aether-obsidian.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Pinnacle Aether Phoenix | [ficha/gear-set-pinnacle-aether-phoenix.md](gear-set-pinnacle-aether-phoenix.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Pinnacle Aether Valkyrie | [ficha/gear-set-pinnacle-aether-valkyrie.md](gear-set-pinnacle-aether-valkyrie.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Pinnacle Allthemodium Allthemodium | [ficha/gear-set-pinnacle-allthemodium-allthemodium.md](gear-set-pinnacle-allthemodium-allthemodium.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Pinnacle Allthemodium Unobtainium | [ficha/gear-set-pinnacle-allthemodium-unobtainium.md](gear-set-pinnacle-allthemodium-unobtainium.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Pinnacle Allthemodium Vibranium | [ficha/gear-set-pinnacle-allthemodium-vibranium.md](gear-set-pinnacle-allthemodium-vibranium.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Pinnacle Deep Aether Stormforged | [ficha/gear-set-pinnacle-deep-aether-stormforged.md](gear-set-pinnacle-deep-aether-stormforged.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Pinnacle Deep Aether Stratus | [ficha/gear-set-pinnacle-deep-aether-stratus.md](gear-set-pinnacle-deep-aether-stratus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gem Ars Nouveau Mana | [ficha/gem-ars-nouveau-mana.md](gem-ars-nouveau-mana.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gem Malum Etheric | [ficha/gem-malum-etheric.md](gem-malum-etheric.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gem Malum Soul Stained | [ficha/gem-malum-soul-stained.md](gem-malum-soul-stained.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
