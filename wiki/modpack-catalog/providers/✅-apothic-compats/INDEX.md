@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 70/119.**
+**Fichas catalogadas (somente fichas detectadas): 70/123.**
 
-**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 58.8%`
+**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 56.9%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 70/119.**
+**Homologadas para perks (somente fichas detectadas): 70/123.**
 
-**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 58.8%`
+**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 56.9%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -114,6 +114,10 @@
 | ✅ | Affix Scythe Attribute Vampiric | [ficha/affix-scythe-attribute-vampiric.md](affix-scythe-attribute-vampiric.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Scythe Attribute Vandalous | [ficha/affix-scythe-attribute-vandalous.md](affix-scythe-attribute-vandalous.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Scythe Attribute Violent | [ficha/affix-scythe-attribute-violent.md](affix-scythe-attribute-violent.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Scythe Executing | [ficha/affix-scythe-executing.md](affix-scythe-executing.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Scythe Festive | [ficha/affix-scythe-festive.md](affix-scythe-festive.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Scythe Mob Effect Bloodletting | [ficha/affix-scythe-mob-effect-bloodletting.md](affix-scythe-mob-effect-bloodletting.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Scythe Mob Effect Caustic | [ficha/affix-scythe-mob-effect-caustic.md](affix-scythe-mob-effect-caustic.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Candle Holder Arcana | [ficha/candle-holder-arcana.md](candle-holder-arcana.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Curio Adorned Boots | [ficha/curio-adorned-boots.md](curio-adorned-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Curio Back Plate | [ficha/curio-back-plate.md](curio-back-plate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
