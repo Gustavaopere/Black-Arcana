@@ -296,3 +296,7 @@ HEAD anterior 90ce671aeb3bf7065311a3134b460ff6c96007db; 7 JSONs em 5 fichas, 157
 ## Eternal Starlight lote 1 — 09/12/2026
 
 HEAD anterior 8fb087d18249b959d6692c064689e44160730447; 11 JSONs em 7 fichas condicionadas, 168/204 invaders mapeados. Branch 150/343, global 1519/3322; main 0 deste provider, 8/164 integrais na base ec64060203ff64fcb068f3ae3b310aa22e55e63a. Gate não instalado; NO_MUTATION, CI pendente. Próximo Thirst Walker e demais famílias.
+
+## Eternal Starlight e Friends & Foes — 09/12/2026
+
+HEAD anterior 019da24bf923110b8145ff1891126305a811ad35; 8 JSONs em 4 fichas condicionadas, 176/204 invaders mapeados. Branch 150/347, global 1519/3326; main 0 deste provider, 8/164 integrais na base ec64060203ff64fcb068f3ae3b310aa22e55e63a. 13/13 Eternal Starlight e 6/6 Friends & Foes. Gates não instalados; NO_MUTATION, CI pendente. Próximo Mowzie's Mobs.

@@ -155,3 +155,7 @@ Artifact 11190708455: javap-registries.txt comprova IDs e vínculo de atributos 
 ## Eternal Starlight lote 1
 
 11 JSONs comprovam gate eternal_starlight, Ancient adicionalmente ancientreforging; nenhum localizado na modlist pinada. astral_golem, boarwarf, creteor, freeze, lonestar_skeleton, nightfall_spider, tangled individualizados, sem certificado.
+
+## Eternal Starlight e Friends & Foes
+
+13/13 Eternal Starlight e 6/6 Friends & Foes JSONs individualizados. Gates dos mods ausentes na modlist pinada e Ancient adicionalmente ancientreforging. Sem certificado.

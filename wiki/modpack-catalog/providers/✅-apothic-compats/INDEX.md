@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 150/343.**
+**Fichas catalogadas (somente fichas detectadas): 150/347.**
 
-**Barra das fichas catalogadas:** `████████░░░░░░░░░░░░ 43.7%`
+**Barra das fichas catalogadas:** `████████░░░░░░░░░░░░ 43.2%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 150/343.**
+**Homologadas para perks (somente fichas detectadas): 150/347.**
 
-**Barra dos contratos técnicos estáticos:** `████████░░░░░░░░░░░░ 43.7%`
+**Barra dos contratos técnicos estáticos:** `████████░░░░░░░░░░░░ 43.2%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -355,6 +355,10 @@
 | ⚠️ | Invader Eternal Starlight Lonestar Skeleton | [ficha/invader-eternal-starlight-lonestar-skeleton.md](invader-eternal-starlight-lonestar-skeleton.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Eternal Starlight Nightfall Spider | [ficha/invader-eternal-starlight-nightfall-spider.md](invader-eternal-starlight-nightfall-spider.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Eternal Starlight Tangled | [ficha/invader-eternal-starlight-tangled.md](invader-eternal-starlight-tangled.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Eternal Starlight Thirst Walker | [ficha/invader-eternal-starlight-thirst-walker.md](invader-eternal-starlight-thirst-walker.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Friendsandfoes Iceologer | [ficha/invader-friendsandfoes-iceologer.md](invader-friendsandfoes-iceologer.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Friendsandfoes Illusioner | [ficha/invader-friendsandfoes-illusioner.md](invader-friendsandfoes-illusioner.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Friendsandfoes Wildfire | [ficha/invader-friendsandfoes-wildfire.md](invader-friendsandfoes-wildfire.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magical Dart | [ficha/magical-dart.md](magical-dart.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magical Potato | [ficha/magical-potato.md](magical-potato.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Projectile Velocity | [ficha/projectile-velocity.md](projectile-velocity.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
