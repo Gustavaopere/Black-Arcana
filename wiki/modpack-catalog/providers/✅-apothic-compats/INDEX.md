@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 107/182.**
+**Fichas catalogadas (somente fichas detectadas): 120/182.**
 
-**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 58.8%`
+**Barra das fichas catalogadas:** `█████████████░░░░░░░ 65.9%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 107/182.**
+**Homologadas para perks (somente fichas detectadas): 120/182.**
 
-**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 58.8%`
+**Barra dos contratos técnicos estáticos:** `█████████████░░░░░░░ 65.9%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -169,27 +169,27 @@
 | ✅ | Curio Showy Gloves | [ficha/curio-showy-gloves.md](curio-showy-gloves.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Double Skull Quanta | [ficha/double-skull-quanta.md](double-skull-quanta.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Extra Gem Apotheosis Core Ballast | [ficha/extra-gem-apotheosis-core-ballast.md](extra-gem-apotheosis-core-ballast.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Extra Gem Apotheosis Core Brawlers | [ficha/extra-gem-apotheosis-core-brawlers.md](extra-gem-apotheosis-core-brawlers.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Extra Gem Apotheosis Core Breach | [ficha/extra-gem-apotheosis-core-breach.md](extra-gem-apotheosis-core-breach.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Extra Gem Apotheosis Core Combatant | [ficha/extra-gem-apotheosis-core-combatant.md](extra-gem-apotheosis-core-combatant.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Extra Gem Apotheosis Core Guardian | [ficha/extra-gem-apotheosis-core-guardian.md](extra-gem-apotheosis-core-guardian.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Extra Gem Apotheosis Core Brawlers | [ficha/extra-gem-apotheosis-core-brawlers.md](extra-gem-apotheosis-core-brawlers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Extra Gem Apotheosis Core Breach | [ficha/extra-gem-apotheosis-core-breach.md](extra-gem-apotheosis-core-breach.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Extra Gem Apotheosis Core Combatant | [ficha/extra-gem-apotheosis-core-combatant.md](extra-gem-apotheosis-core-combatant.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Extra Gem Apotheosis Core Guardian | [ficha/extra-gem-apotheosis-core-guardian.md](extra-gem-apotheosis-core-guardian.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Extra Gem Apotheosis Core Lightning | [ficha/extra-gem-apotheosis-core-lightning.md](extra-gem-apotheosis-core-lightning.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Extra Gem Apotheosis Core Lunar | [ficha/extra-gem-apotheosis-core-lunar.md](extra-gem-apotheosis-core-lunar.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Extra Gem Apotheosis Core Samurai | [ficha/extra-gem-apotheosis-core-samurai.md](extra-gem-apotheosis-core-samurai.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Extra Gem Apotheosis Core Slipstream | [ficha/extra-gem-apotheosis-core-slipstream.md](extra-gem-apotheosis-core-slipstream.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Extra Gem Apotheosis Core Solar | [ficha/extra-gem-apotheosis-core-solar.md](extra-gem-apotheosis-core-solar.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Extra Gem Apotheosis Core Samurai | [ficha/extra-gem-apotheosis-core-samurai.md](extra-gem-apotheosis-core-samurai.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Extra Gem Apotheosis Core Slipstream | [ficha/extra-gem-apotheosis-core-slipstream.md](extra-gem-apotheosis-core-slipstream.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Extra Gem Apotheosis Core Solar | [ficha/extra-gem-apotheosis-core-solar.md](extra-gem-apotheosis-core-solar.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Extra Gem Apotheosis Core Splendor | [ficha/extra-gem-apotheosis-core-splendor.md](extra-gem-apotheosis-core-splendor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Extra Gem Apotheosis Core Tyrannical | [ficha/extra-gem-apotheosis-core-tyrannical.md](extra-gem-apotheosis-core-tyrannical.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Extra Gem Apotheosis Core Warlord | [ficha/extra-gem-apotheosis-core-warlord.md](extra-gem-apotheosis-core-warlord.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Extra Gem Apotheosis Core Tyrannical | [ficha/extra-gem-apotheosis-core-tyrannical.md](extra-gem-apotheosis-core-tyrannical.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Extra Gem Apotheosis Core Warlord | [ficha/extra-gem-apotheosis-core-warlord.md](extra-gem-apotheosis-core-warlord.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Extra Gem Apotheosis Overworld Earth | [ficha/extra-gem-apotheosis-overworld-earth.md](extra-gem-apotheosis-overworld-earth.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Extra Gem Apotheosis Overworld Royalty | [ficha/extra-gem-apotheosis-overworld-royalty.md](extra-gem-apotheosis-overworld-royalty.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Extra Gem Apotheosis Overworld Verdant Ruin | [ficha/extra-gem-apotheosis-overworld-verdant-ruin.md](extra-gem-apotheosis-overworld-verdant-ruin.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Extra Gem Apotheosis Overworld Verdant Ruin | [ficha/extra-gem-apotheosis-overworld-verdant-ruin.md](extra-gem-apotheosis-overworld-verdant-ruin.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Extra Gem Apotheosis The End Mageslayer | [ficha/extra-gem-apotheosis-the-end-mageslayer.md](extra-gem-apotheosis-the-end-mageslayer.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Extra Gem Apotheosis The Nether Blood Lord | [ficha/extra-gem-apotheosis-the-nether-blood-lord.md](extra-gem-apotheosis-the-nether-blood-lord.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Extra Gem Apotheosis The Nether Blood Lord | [ficha/extra-gem-apotheosis-the-nether-blood-lord.md](extra-gem-apotheosis-the-nether-blood-lord.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Extra Gem Apotheosis The Nether Inferno | [ficha/extra-gem-apotheosis-the-nether-inferno.md](extra-gem-apotheosis-the-nether-inferno.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Extra Gem Apotheosis The Nether Molten Breach | [ficha/extra-gem-apotheosis-the-nether-molten-breach.md](extra-gem-apotheosis-the-nether-molten-breach.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Extra Gem Apotheosis Twilight Forest | [ficha/extra-gem-apotheosis-twilight-forest.md](extra-gem-apotheosis-twilight-forest.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Extra Gem Apotheosis Twilight Queen | [ficha/extra-gem-apotheosis-twilight-queen.md](extra-gem-apotheosis-twilight-queen.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Extra Gem Apotheosis Twilight Forest | [ficha/extra-gem-apotheosis-twilight-forest.md](extra-gem-apotheosis-twilight-forest.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Extra Gem Apotheosis Twilight Queen | [ficha/extra-gem-apotheosis-twilight-queen.md](extra-gem-apotheosis-twilight-queen.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gem Ars Nouveau Mana | [ficha/gem-ars-nouveau-mana.md](gem-ars-nouveau-mana.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gem Malum Etheric | [ficha/gem-malum-etheric.md](gem-malum-etheric.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gem Malum Soul Stained | [ficha/gem-malum-soul-stained.md](gem-malum-soul-stained.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |

@@ -184,3 +184,7 @@ HEAD anterior bac7b4dffab793c8ae5eb97d560a5edbf4a0d194; 4 JSONs adicionais inser
 ### Lote 34 — validação da composição stock e candidatos
 
 HEAD anterior 66a85a5575f02472826af214bb9abe18993c1948. Verificados os 22 JSONs base de Apotheosis 8.8.0 e 33 perfis extras: classes sem sobreposição no recorte stock, unique/min_purity e condições registrados. 13 candidatos com cadeia de consumo nativa ou Malum delimitada; ainda sem promoção de manifesto neste commit. 9 extensões stock restantes mantidas parciais. Acrescentados dispatch/socketing, AllStatsBonus, EnchantmentBonus, DamageReductionBonus e MobEffectBonus. Branch 107/182, global 1476/3161; próximo publicação dos 13 candidatos. NO_MUTATION.
+
+### Publicação de 13 extensões de gemas
+
+HEAD anterior f713abb1cf4a9319962bf45ef3d0bd3dc9a595a9; ledger blob 65a8e98a351738e9b478f28aec67c3f381da649f. 13 certificados de extensões stock inscritos; 63 entradas anteriores do manifesto compartilhado compactadas em whitespace/serialização, igualdade semântica JSON de todas as 1476 anteriores, metadados e 13 novas validada; 1489 entradas totais. Nenhuma ficha de provider alheio editada. Branch 120/182 (65,9%), global 1489/3161; main 8/164 providers integrais, zero deste provider. Nove extensões stock e quatro gemas próprias ainda parciais; Lodestone e gates Curios condicionados. Próximo: fechar demais consumidores elegíveis e roster invaders/gear/loot. NO_MUTATION, sem merge parcial; CI novo HEAD pendente.

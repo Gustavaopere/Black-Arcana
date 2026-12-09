@@ -1,6 +1,6 @@
 # Extra Gem Apotheosis Core Breach
 
-**⚠️ Candidato a certificado estático; publicação no manifesto pendente** — recurso de bônus adicional de Apothic Compats 0.2.4.2, não nova gema stock.
+**✅ Contrato técnico estático delimitado — source pinado, condicionado a dependências/configuração** — recurso de bônus adicional de Apothic Compats 0.2.4.2, não nova gema stock.
 
 ## Identidade e parâmetros
 
