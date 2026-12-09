@@ -119,3 +119,7 @@ Artifact 11202366754: classes e loot de ferrouslime, forsaken, gammaroach, gossa
 ## Alex's Caves lote 3
 
 Artifact 11202366754: classes e loot de teletor, tremorsaurus, tremorzilla, underzealot, vallumraptor, watcher confirmados; registry/atributos não comprovados. Tremorzilla exclusivamente Ancient. 30/30 JSONs Alex's Caves individualizados, sem certificado novo.
+
+## Alex's Mobs lote 1
+
+Artifact 11202548934: hashes.txt confirma versão física/publisher SHA-1 50ddafdf3d12b33331e4eecb4ab514ae451baadd, SHA-256 eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8, CF 1635121/8856498, 27452738 bytes. jar-entries.txt comprova classes/loot de bunfungus, cosmaw, crimson_mosquito, dropbear, enderiophage, froststalker, gorilla; registry/atributos não comprovados. 10 JSONs, sem certificado novo.

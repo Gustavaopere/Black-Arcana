@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 150/287.**
+**Fichas catalogadas (somente fichas detectadas): 150/294.**
 
-**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 52.3%`
+**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 51.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 150/287.**
+**Homologadas para perks (somente fichas detectadas): 150/294.**
 
-**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░ 52.3%`
+**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░ 51.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -273,6 +273,13 @@
 | ⚠️ | Invader Alexscaves Underzealot | [ficha/invader-alexscaves-underzealot.md](invader-alexscaves-underzealot.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexscaves Vallumraptor | [ficha/invader-alexscaves-vallumraptor.md](invader-alexscaves-vallumraptor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexscaves Watcher | [ficha/invader-alexscaves-watcher.md](invader-alexscaves-watcher.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Alexsmobs Bunfungus | [ficha/invader-alexsmobs-bunfungus.md](invader-alexsmobs-bunfungus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Alexsmobs Cosmaw | [ficha/invader-alexsmobs-cosmaw.md](invader-alexsmobs-cosmaw.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Alexsmobs Crimson Mosquito | [ficha/invader-alexsmobs-crimson-mosquito.md](invader-alexsmobs-crimson-mosquito.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Alexsmobs Dropbear | [ficha/invader-alexsmobs-dropbear.md](invader-alexsmobs-dropbear.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Alexsmobs Enderiophage | [ficha/invader-alexsmobs-enderiophage.md](invader-alexsmobs-enderiophage.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Alexsmobs Froststalker | [ficha/invader-alexsmobs-froststalker.md](invader-alexsmobs-froststalker.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Alexsmobs Gorilla | [ficha/invader-alexsmobs-gorilla.md](invader-alexsmobs-gorilla.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Ars Nouveau Defender | [ficha/invader-ars-nouveau-defender.md](invader-ars-nouveau-defender.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Ars Nouveau Hunter | [ficha/invader-ars-nouveau-hunter.md](invader-ars-nouveau-hunter.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Ars Nouveau Stalker | [ficha/invader-ars-nouveau-stalker.md](invader-ars-nouveau-stalker.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
