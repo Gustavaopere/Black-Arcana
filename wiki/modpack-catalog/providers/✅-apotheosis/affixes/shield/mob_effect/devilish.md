@@ -1,5 +1,15 @@
 # Devilish
 
+## Contrato técnico estático — versão 8.9.0
+
+Registry ID: `apotheosis:shield/mob_effect/devilish`; codec `apotheosis:mob_effect`. Artefato e revisão conforme [evidência compartilhada](../../../EVIDENCE-8.9.0-SHEARS-SHIELD-RELEASE-SOURCE.md); JAR físico observado anteriormente, não relido nesta sessão. SHA-256 do JSON: `448dad0f21884c45b335db653ceefd75ad93025efcf91ea91ba919a2d645e39a` (igual às duas versões físicas registradas). Grau PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY, NO_MUTATION, hook NOT_VERIFIED, QA NOT_TESTED.
+
+BLOCK_ATTACKER: entidade direta LivingEntity, não dono do projétil. Bleeding, CD base 40 ticks, empilhamento com limite 4. BleedingEffect de AA pede hurt(1+A) a cada duração restante divisível por 40; fonte bleeding usa getLastAttacker() da vítima naquele tick, não necessariamente defensor original. Tag bypasses_armor não garante dano efetivo.
+
+Ver cadeia causal, condições, produtores/consumidores, limites de targeting, atribuição e persistência no dossiê acima. Tabelas históricas abaixo continuam aplicáveis aos recursos stock byte-idênticos; não se afirma equivalência integral do bytecode nem de datapacks alterados. Potenciais parâmetros de perks são apenas candidatos observáveis; sem hook mutador validado.
+
+## Registro histórico preservado — versão 8.8.0
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 ## Identidade e proveniência

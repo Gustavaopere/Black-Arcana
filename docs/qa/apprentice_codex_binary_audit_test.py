@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import importlib.util
+import os
 import subprocess
 import tempfile
 import unittest
@@ -118,6 +119,7 @@ class ExactClassfileAuditTest(unittest.TestCase):
                 self.jar, expected_sha1=hashlib.sha1(self.jar.read_bytes()).hexdigest()
             )
 
+    @unittest.skipIf(os.name == 'nt', 'Symlink creation requires admin on Windows')
     def test_symlink_rejected(self):
         target = self.root / "other.jar"
         target.write_bytes(self.jar.read_bytes())

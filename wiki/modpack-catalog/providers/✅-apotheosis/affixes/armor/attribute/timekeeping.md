@@ -1,8 +1,10 @@
 # Timekeeping
 
-**✅ Contrato técnico estático — Apotheosis 8.9.0, JAR físico.**
+> **Autoridade ativa — Apotheosis 8.8.0 (modlist #030).** Certificado estático de fonte pinada, SHA-1 histórico `1e4837fcaf24fe73dba1082656736d872690b303`, sem nova equivalência binária. 8.8.0: somente helmet/chestplate; shield e mudanças de sincronização AA 2.11.0 pertencem à comparação histórica 8.9.0. Usar a seção de identidade e os parâmetros 8.8.0 abaixo. [Reconciliação e consumidores](../../../EVIDENCE-8.8.0-8.9.0-ROSTER-RECONCILIATION.md). NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
 
-## Atualização diferencial da versão instalada (04/12/2026)
+**Histórico — contrato técnico estático da 8.9.0, JAR físico anteriormente auditado.**
+
+## Histórico diferencial da versão 8.9.0 (04/12/2026)
 
 Registry apotheosis:affix, ID apotheosis:armor/attribute/timekeeping, codec apotheosis:attribute. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; MC 1.21.1 / NeoForge 21.1.250 / Java 21. JSON SHA-256 atual 6e0983f9a05f08f6528bbc3d874921eadba2af9c417b562674cd203897d29691, histórico 7ca149ef57417b2989d316bc5758bb8cacc9004384e740ffba13aa69639c963f. JSON alterado: somente inclusão de shield; categorias atuais: helmet, chestplate, shield. As magnitudes históricas permanecem. Atributo apothic_attributes:cooldown_reduction, operação add_value, categorias apotheosis:helmet, apotheosis:chestplate, apotheosis:shield. Raridades e magnitudes declaradas: {"apotheosis:epic": {"max": 0.075, "min": 0.05, "step": 0.005}, "apotheosis:mythic": {"max": 0.1, "min": 0.05, "step": 0.005}, "apotheosis:rare": {"max": 0.05, "min": 0.01, "step": 0.005}}. Pesos/exclusões: {"affix_type": "stat", "exclusive_set": [], "weights": {"quality": 0.1, "weight": 25}}.
 
@@ -10,7 +12,7 @@ Mudança de JSON: adiciona categoria apotheosis:shield aos helmets/chestplate; g
 
 Aquisição, composição, filtros, nível, persistência de stack, mudança do produtor Malice e grupos de slot demonstrados no [dossiê diferencial físico](../../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). Contrato de versão atual limitado a JARs stock e consumidores demonstrados; não há custo/cooldown próprio, alvo externo, projétil, AOE ou novo cast. Pontos observáveis de integração não autorizam hooks mutadores. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Configuração efetivamente carregada, datapacks externos e coexistência em jogo não testados.
 
-## Registro histórico preservado — versão 8.8.0
+## Contrato ativo — versão declarada 8.8.0
 
 As seções seguintes conservam a certificação anterior de fonte pinada e suas limitações, sem atribuir afirmações específicas das dependências antigas à versão 8.9.0. Em caso de divergência, prevalece a seção atual acima.
 

@@ -1,5 +1,15 @@
 # Psychic
 
+## Contrato técnico estático — versão 8.9.0
+
+Registry ID: `apotheosis:shield/psychic`; codec `apotheosis:psychic`. Artefato e revisão conforme [evidência compartilhada](../../EVIDENCE-8.9.0-SHEARS-SHIELD-RELEASE-SOURCE.md); JAR físico observado anteriormente, não relido nesta sessão. SHA-256 do JSON: `5aaaa39baaad74eb478e7468b2ba220a3a67c64941ed06c427daf3493326228b` (igual às duas versões físicas registradas). Grau PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY, NO_MUTATION, hook NOT_VERIFIED, QA NOT_TESTED.
+
+PsychicAffix exige directEntity Projectile e owner LivingEntity. Solicita hurt(amount*m) no owner, Epic .5–.9 e Mythic .6–1.2; novo DamageSource apotheosis:psychic com defensor como fonte, exhaustion .1, scaling never, tags stock IS_MAGIC e BYPASSES_ARMOR. Sem distância/LOS/equipe explícitos; não reflete a entidade projétil, não garante true damage. Retorna amount; sem CD próprio.
+
+Ver cadeia causal, condições, produtores/consumidores, limites de targeting, atribuição e persistência no dossiê acima. Tabelas históricas abaixo continuam aplicáveis aos recursos stock byte-idênticos; não se afirma equivalência integral do bytecode nem de datapacks alterados. Potenciais parâmetros de perks são apenas candidatos observáveis; sem hook mutador validado.
+
+## Registro histórico preservado — versão 8.8.0
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 ## Identidade e proveniência

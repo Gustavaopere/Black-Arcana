@@ -10,6 +10,8 @@ ARMOR_TOUGHNESS ADD_VALUE, base 0, faixa host declarada [0,20]. getDamageAfterAr
 
 Aquisição, composição, filtros, nível, persistência de stack, mudança do produtor Malice e grupos de slot demonstrados no [dossiê diferencial físico](../../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). Contrato de versão atual limitado a JARs stock e consumidores demonstrados; não há custo/cooldown próprio, alvo externo, projétil, AOE ou novo cast. Pontos observáveis de integração não autorizam hooks mutadores. SHA_EXACT_BINARY_BEHAVIOR / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Configuração efetivamente carregada, datapacks externos e coexistência em jogo não testados.
 
+**Limites globais:** os intervalos vanilla acima precedem a alteração de Apotheosis. O construtor das releases 8.8.0 e 8.9.0 solicita maxValue=200 para ARMOR e 100 para ARMOR_TOUGHNESS. Ver [contrato de limites](../../../mechanics/armor-attribute-caps.md); sem alegar execução física ou ausência de outros escritores.
+
 ## Registro histórico preservado — versão 8.8.0
 
 As seções seguintes conservam a certificação anterior de fonte pinada e suas limitações, sem atribuir afirmações específicas das dependências antigas à versão 8.9.0. Em caso de divergência, prevalece a seção atual acima.

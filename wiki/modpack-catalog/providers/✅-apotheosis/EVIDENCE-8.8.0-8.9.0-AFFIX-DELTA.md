@@ -257,3 +257,15 @@ O checkpoint de 13 migrações acima permanece histórico. [Lote complementar de
 ## Continuidade — Shield: reuso de evidência física
 
 [Três contratos migrados com reuso SHA-exato](EVIDENCE-8.9.0-SHIELD-ATTRIBUTES-REUSE.md): Ironforged, Stalwart, Steel Touched. 78/99 afixos atuais, 3/11 Shield, 887 demais registros inalterados. Desktop offline; recursos da fonte pinada com hashes idênticos aos membros físicos previamente registrados e consumidores já auditados. Ranged e Shears bloqueados no delta por falta de evidência de seus callbacks próprios, sem perda do histórico. Retomar Ranged primeiro; não avançar runtime.
+
+## Continuidade — Ranged e Weapon por fonte oficial da release
+
+[Onze contratos estáticos migrados](EVIDENCE-8.9.0-RANGED-RELEASE-SOURCE-EFFECTS.md): dez Ranged restantes e Shredding. 15/15 Ranged, 3/3 Weapon; 89/99 afixos atuais, 78 SHA_EXACT_BINARY_BEHAVIOR e 11 PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY. Onze recursos da fonte oficial com SHA-256 idênticos aos membros físicos prévios; sem promoção ao grau de comportamento binário. 879 demais registros preservados. Desktop offline, paridade dos callbacks pendente; retomar Shears e Shield. Sem nova identidade ou implementação.
+
+### Continuidade — Shears e Shield
+
+Dez migrações restantes de afixos stock, sem novas identidades: [fonte pinada, hashes e cadeia causal](EVIDENCE-8.9.0-SHEARS-SHIELD-RELEASE-SOURCE.md). Grau PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY, distinto de SHA_EXACT_BINARY_BEHAVIOR. Modlist publicada ainda diverge da versão física anteriormente observada; nova inspeção física pendente.
+
+## Complemento de fonte — limites globais de atributos
+
+Os máximos vanilla 30 e 20 precedem as escritas de maxValue=200 e 100 no construtor de Apotheosis, confirmadas nas fontes 8.8.0 e 8.9.0. Ver [contrato individual](mechanics/armor-attribute-caps.md) e [dossiê](EVIDENCE-8.9.0-ATTRIBUTE-CAPS-AND-BOUNDARIES.md). Não reclassifica a prova física anterior.

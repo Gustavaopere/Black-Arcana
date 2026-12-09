@@ -1,5 +1,15 @@
 # Galvanizing
 
+## Contrato técnico estático — versão 8.9.0
+
+Registry ID: `apotheosis:shield/mob_effect/galvanizing`; codec `apotheosis:mob_effect`. Artefato e revisão conforme [evidência compartilhada](../../../EVIDENCE-8.9.0-SHEARS-SHIELD-RELEASE-SOURCE.md); JAR físico observado anteriormente, não relido nesta sessão. SHA-256 do JSON: `2391bc93484e66a1bff35a6b98da65fb46e8a1630c621d5f0fc5537efbbb2ebe` (igual às duas versões físicas registradas). Grau PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY, NO_MUTATION, hook NOT_VERIFIED, QA NOT_TESTED.
+
+BLOCK_SELF: Resistance, Mythic, duração 100–160 ticks passo 20, amplificador 0–1 passo .125 antes de conversão inteira; CD base 80, empilhamento limite 3; peso Pinnacle 20, quality .75. Declara Reinforcing exclusivo na seleção. Mitigação depende de tags de bypass, estágio de dano e Sundering de AA; não concede imunidade universal.
+
+Ver cadeia causal, condições, produtores/consumidores, limites de targeting, atribuição e persistência no dossiê acima. Tabelas históricas abaixo continuam aplicáveis aos recursos stock byte-idênticos; não se afirma equivalência integral do bytecode nem de datapacks alterados. Potenciais parâmetros de perks são apenas candidatos observáveis; sem hook mutador validado.
+
+## Registro histórico preservado — versão 8.8.0
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 ## Identidade e proveniência

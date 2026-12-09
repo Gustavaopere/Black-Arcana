@@ -50,3 +50,7 @@ O Iron’s controla início, custo, cooldown e eventos de dano. Alshanex control
 ## Evidência histórica
 
 O inventário anterior confirmou o registro e os descritores na 4.0.3. A prova numérica desta ficha usa os publishers 5.1, 3.16.4 e 2.1. [ABI da 4.0.3](../EXACT-4.0.3-RITUAL-SCHEMA-SPELL-ABI-20261029.md)
+
+## Consumidor de dimensões da estátua — complemento do replay 47972031659
+
+`net/alshanex/alshanex_familiars/mixin/FrozenLivingEntityMixin`, classe SHA-256 `9eb10d413f30197e07565a5cbda8a7251353bd02e47b22e269daf698a8dbb059`, método `modifyDimensions(Pose,CallbackInfoReturnable)V`, Code SHA-256 `e04431586d56a95c1e34790b67c8af640b812349c264e420373fb635deb990cd`: @Mixin LivingEntity, @Inject getDimensions HEAD cancellable=true. Só se this instanceof FrozenEntity @5–8, resolve getFrozenEntitySize @19 e setReturnValue @22; outras entidades seguem fluxo normal. Consumidor da estátua já catalogada, não nova magia nem novo efeito global. [Replay e metadata](https://github.com/Gustavaopere/Black-Arcana/actions/runs/47972031659/job/147160212135). NO_MUTATION.

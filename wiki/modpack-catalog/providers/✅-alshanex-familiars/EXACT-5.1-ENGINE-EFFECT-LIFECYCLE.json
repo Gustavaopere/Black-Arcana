@@ -1,0 +1,5798 @@
+{
+  "run": 47962920814,
+  "job": 147129596875,
+  "head": "74b9ed23001fd28304904db71f6972814e4f0e07",
+  "artifact": {
+    "name": "neoforge-21.1.250.jar",
+    "size": 22702884,
+    "sha256": "17c2f5423c91571c6a06ec45459fa23954f2d2ab0332af9d244fdb09719388e8",
+    "claim_scope": "GENERATED_DEV_GAME_ARTIFACT_NOT_INSTALLED_BINARY"
+  },
+  "methods": [
+    {
+      "owner": "net/minecraft/world/entity/LivingEntity",
+      "superclass": "net/minecraft/world/entity/Entity",
+      "class_sha256": "8c2f4deae6e0d5343882d41fede9381b17dcf0ee9e05f74f539210b1e58242ab",
+      "method": "tickEffects",
+      "descriptor": "()V",
+      "code_sha256": "df1eb2d3630bd7b87d195188bc7b847c54aae675c5bde3f8e316f1569afcd8c2",
+      "anchors": [
+        [
+          0,
+          "aload_0",
+          ""
+        ],
+        [
+          1,
+          "getfield",
+          "Field activeEffects:Ljava/util/Map;"
+        ],
+        [
+          4,
+          "invokeinterface",
+          "InterfaceMethod java/util/Map.keySet:()Ljava/util/Set;"
+        ],
+        [
+          9,
+          "invokeinterface",
+          "InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;"
+        ],
+        [
+          14,
+          "astore_1",
+          ""
+        ],
+        [
+          15,
+          "aload_1",
+          ""
+        ],
+        [
+          16,
+          "invokeinterface",
+          "InterfaceMethod java/util/Iterator.hasNext:()Z"
+        ],
+        [
+          21,
+          "ifeq",
+          "134"
+        ],
+        [
+          24,
+          "aload_1",
+          ""
+        ],
+        [
+          25,
+          "invokeinterface",
+          "InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;"
+        ],
+        [
+          30,
+          "checkcast",
+          "class net/minecraft/core/Holder"
+        ],
+        [
+          33,
+          "astore_2",
+          ""
+        ],
+        [
+          34,
+          "aload_0",
+          ""
+        ],
+        [
+          35,
+          "getfield",
+          "Field activeEffects:Ljava/util/Map;"
+        ],
+        [
+          38,
+          "aload_2",
+          ""
+        ],
+        [
+          39,
+          "invokeinterface",
+          "InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;"
+        ],
+        [
+          44,
+          "checkcast",
+          "class net/minecraft/world/effect/MobEffectInstance"
+        ],
+        [
+          47,
+          "astore_3",
+          ""
+        ],
+        [
+          48,
+          "aload_3",
+          ""
+        ],
+        [
+          49,
+          "aload_0",
+          ""
+        ],
+        [
+          50,
+          "aload_0",
+          ""
+        ],
+        [
+          51,
+          "aload_3",
+          ""
+        ],
+        [
+          52,
+          "invokedynamic",
+          "InvokeDynamic #5:run:(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/effect/MobEffectInstance;)Ljava/lang/Runnable;"
+        ],
+        [
+          57,
+          "invokevirtual",
+          "Method net/minecraft/world/effect/MobEffectInstance.tick:(Lnet/minecraft/world/entity/LivingEntity;Ljava/lang/Runnable;)Z"
+        ],
+        [
+          60,
+          "ifne",
+          "113"
+        ],
+        [
+          63,
+          "aload_0",
+          ""
+        ],
+        [
+          64,
+          "invokevirtual",
+          "Method level:()Lnet/minecraft/world/level/Level;"
+        ],
+        [
+          67,
+          "getfield",
+          "Field net/minecraft/world/level/Level.isClientSide:Z"
+        ],
+        [
+          70,
+          "ifne",
+          "131"
+        ],
+        [
+          73,
+          "getstatic",
+          "Field net/neoforged/neoforge/common/NeoForge.EVENT_BUS:Lnet/neoforged/bus/api/IEventBus;"
+        ],
+        [
+          76,
+          "new",
+          "class net/neoforged/neoforge/event/entity/living/MobEffectEvent$Expired"
+        ],
+        [
+          79,
+          "dup",
+          ""
+        ],
+        [
+          80,
+          "aload_0",
+          ""
+        ],
+        [
+          81,
+          "aload_3",
+          ""
+        ],
+        [
+          82,
+          "invokespecial",
+          "Method net/neoforged/neoforge/event/entity/living/MobEffectEvent$Expired.\"<init>\":(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/effect/MobEffectInstance;)V"
+        ],
+        [
+          85,
+          "invokeinterface",
+          "InterfaceMethod net/neoforged/bus/api/IEventBus.post:(Lnet/neoforged/bus/api/Event;)Lnet/neoforged/bus/api/Event;"
+        ],
+        [
+          90,
+          "checkcast",
+          "class net/neoforged/neoforge/event/entity/living/MobEffectEvent$Expired"
+        ],
+        [
+          93,
+          "invokevirtual",
+          "Method net/neoforged/neoforge/event/entity/living/MobEffectEvent$Expired.isCanceled:()Z"
+        ],
+        [
+          96,
+          "ifne",
+          "131"
+        ],
+        [
+          99,
+          "aload_1",
+          ""
+        ],
+        [
+          100,
+          "invokeinterface",
+          "InterfaceMethod java/util/Iterator.remove:()V"
+        ],
+        [
+          105,
+          "aload_0",
+          ""
+        ],
+        [
+          106,
+          "aload_3",
+          ""
+        ],
+        [
+          107,
+          "invokevirtual",
+          "Method onEffectRemoved:(Lnet/minecraft/world/effect/MobEffectInstance;)V"
+        ],
+        [
+          110,
+          "goto",
+          "131"
+        ],
+        [
+          113,
+          "aload_3",
+          ""
+        ],
+        [
+          114,
+          "invokevirtual",
+          "Method net/minecraft/world/effect/MobEffectInstance.getDuration:()I"
+        ],
+        [
+          117,
+          "sipush",
+          "600"
+        ],
+        [
+          120,
+          "irem",
+          ""
+        ],
+        [
+          121,
+          "ifne",
+          "131"
+        ],
+        [
+          124,
+          "aload_0",
+          ""
+        ],
+        [
+          125,
+          "aload_3",
+          ""
+        ],
+        [
+          126,
+          "iconst_0",
+          ""
+        ],
+        [
+          127,
+          "aconst_null",
+          ""
+        ],
+        [
+          128,
+          "invokevirtual",
+          "Method onEffectUpdated:(Lnet/minecraft/world/effect/MobEffectInstance;ZLnet/minecraft/world/entity/Entity;)V"
+        ],
+        [
+          131,
+          "goto",
+          "15"
+        ],
+        [
+          134,
+          "goto",
+          "138"
+        ],
+        [
+          137,
+          "astore_2",
+          ""
+        ],
+        [
+          138,
+          "aload_0",
+          ""
+        ],
+        [
+          139,
+          "getfield",
+          "Field effectsDirty:Z"
+        ],
+        [
+          142,
+          "ifeq",
+          "168"
+        ],
+        [
+          145,
+          "aload_0",
+          ""
+        ],
+        [
+          146,
+          "invokevirtual",
+          "Method level:()Lnet/minecraft/world/level/Level;"
+        ],
+        [
+          149,
+          "getfield",
+          "Field net/minecraft/world/level/Level.isClientSide:Z"
+        ],
+        [
+          152,
+          "ifne",
+          "163"
+        ],
+        [
+          155,
+          "aload_0",
+          ""
+        ],
+        [
+          156,
+          "invokevirtual",
+          "Method updateInvisibilityStatus:()V"
+        ],
+        [
+          159,
+          "aload_0",
+          ""
+        ],
+        [
+          160,
+          "invokevirtual",
+          "Method updateGlowingStatus:()V"
+        ],
+        [
+          163,
+          "aload_0",
+          ""
+        ],
+        [
+          164,
+          "iconst_0",
+          ""
+        ],
+        [
+          165,
+          "putfield",
+          "Field effectsDirty:Z"
+        ],
+        [
+          168,
+          "aload_0",
+          ""
+        ],
+        [
+          169,
+          "getfield",
+          "Field entityData:Lnet/minecraft/network/syncher/SynchedEntityData;"
+        ],
+        [
+          172,
+          "getstatic",
+          "Field DATA_EFFECT_PARTICLES:Lnet/minecraft/network/syncher/EntityDataAccessor;"
+        ],
+        [
+          175,
+          "invokevirtual",
+          "Method net/minecraft/network/syncher/SynchedEntityData.get:(Lnet/minecraft/network/syncher/EntityDataAccessor;)Ljava/lang/Object;"
+        ],
+        [
+          178,
+          "checkcast",
+          "class java/util/List"
+        ],
+        [
+          181,
+          "astore_2",
+          ""
+        ],
+        [
+          182,
+          "aload_2",
+          ""
+        ],
+        [
+          183,
+          "invokeinterface",
+          "InterfaceMethod java/util/List.isEmpty:()Z"
+        ],
+        [
+          188,
+          "ifne",
+          "290"
+        ],
+        [
+          191,
+          "aload_0",
+          ""
+        ],
+        [
+          192,
+          "getfield",
+          "Field entityData:Lnet/minecraft/network/syncher/SynchedEntityData;"
+        ],
+        [
+          195,
+          "getstatic",
+          "Field DATA_EFFECT_AMBIENCE_ID:Lnet/minecraft/network/syncher/EntityDataAccessor;"
+        ],
+        [
+          198,
+          "invokevirtual",
+          "Method net/minecraft/network/syncher/SynchedEntityData.get:(Lnet/minecraft/network/syncher/EntityDataAccessor;)Ljava/lang/Object;"
+        ],
+        [
+          201,
+          "checkcast",
+          "class java/lang/Boolean"
+        ],
+        [
+          204,
+          "invokevirtual",
+          "Method java/lang/Boolean.booleanValue:()Z"
+        ],
+        [
+          207,
+          "istore_3",
+          ""
+        ],
+        [
+          208,
+          "aload_0",
+          ""
+        ],
+        [
+          209,
+          "invokevirtual",
+          "Method isInvisible:()Z"
+        ],
+        [
+          212,
+          "ifeq",
+          "220"
+        ],
+        [
+          215,
+          "bipush",
+          "15"
+        ],
+        [
+          217,
+          "goto",
+          "221"
+        ],
+        [
+          220,
+          "iconst_4",
+          ""
+        ],
+        [
+          221,
+          "istore",
+          "4"
+        ],
+        [
+          223,
+          "iload_3",
+          ""
+        ],
+        [
+          224,
+          "ifeq",
+          "231"
+        ],
+        [
+          227,
+          "iconst_5",
+          ""
+        ],
+        [
+          228,
+          "goto",
+          "232"
+        ],
+        [
+          231,
+          "iconst_1",
+          ""
+        ],
+        [
+          232,
+          "istore",
+          "5"
+        ],
+        [
+          234,
+          "aload_0",
+          ""
+        ],
+        [
+          235,
+          "getfield",
+          "Field random:Lnet/minecraft/util/RandomSource;"
+        ],
+        [
+          238,
+          "iload",
+          "4"
+        ],
+        [
+          240,
+          "iload",
+          "5"
+        ],
+        [
+          242,
+          "imul",
+          ""
+        ],
+        [
+          243,
+          "invokeinterface",
+          "InterfaceMethod net/minecraft/util/RandomSource.nextInt:(I)I"
+        ],
+        [
+          248,
+          "ifne",
+          "290"
+        ],
+        [
+          251,
+          "aload_0",
+          ""
+        ],
+        [
+          252,
+          "invokevirtual",
+          "Method level:()Lnet/minecraft/world/level/Level;"
+        ],
+        [
+          255,
+          "aload_2",
+          ""
+        ],
+        [
+          256,
+          "aload_0",
+          ""
+        ],
+        [
+          257,
+          "getfield",
+          "Field random:Lnet/minecraft/util/RandomSource;"
+        ],
+        [
+          260,
+          "invokestatic",
+          "Method net/minecraft/Util.getRandom:(Ljava/util/List;Lnet/minecraft/util/RandomSource;)Ljava/lang/Object;"
+        ],
+        [
+          263,
+          "checkcast",
+          "class net/minecraft/core/particles/ParticleOptions"
+        ],
+        [
+          266,
+          "aload_0",
+          ""
+        ],
+        [
+          267,
+          "ldc2_w",
+          "double 0.5d"
+        ],
+        [
+          270,
+          "invokevirtual",
+          "Method getRandomX:(D)D"
+        ],
+        [
+          273,
+          "aload_0",
+          ""
+        ],
+        [
+          274,
+          "invokevirtual",
+          "Method getRandomY:()D"
+        ],
+        [
+          277,
+          "aload_0",
+          ""
+        ],
+        [
+          278,
+          "ldc2_w",
+          "double 0.5d"
+        ],
+        [
+          281,
+          "invokevirtual",
+          "Method getRandomZ:(D)D"
+        ],
+        [
+          284,
+          "dconst_1",
+          ""
+        ],
+        [
+          285,
+          "dconst_1",
+          ""
+        ],
+        [
+          286,
+          "dconst_1",
+          ""
+        ],
+        [
+          287,
+          "invokevirtual",
+          "Method net/minecraft/world/level/Level.addParticle:(Lnet/minecraft/core/particles/ParticleOptions;DDDDDD)V"
+        ],
+        [
+          290,
+          "return",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/entity/LivingEntity",
+      "superclass": "net/minecraft/world/entity/Entity",
+      "class_sha256": "8c2f4deae6e0d5343882d41fede9381b17dcf0ee9e05f74f539210b1e58242ab",
+      "method": "addEffect",
+      "descriptor": "(Lnet/minecraft/world/effect/MobEffectInstance;)Z",
+      "code_sha256": "d6103c3b01b1f66242f4d166b3dca4ced8e3476e5d0adfe87cd923d36973af77",
+      "anchors": [
+        [
+          0,
+          "aload_0",
+          ""
+        ],
+        [
+          1,
+          "aload_1",
+          ""
+        ],
+        [
+          2,
+          "aconst_null",
+          ""
+        ],
+        [
+          3,
+          "invokevirtual",
+          "Method addEffect:(Lnet/minecraft/world/effect/MobEffectInstance;Lnet/minecraft/world/entity/Entity;)Z"
+        ],
+        [
+          6,
+          "ireturn",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/entity/LivingEntity",
+      "superclass": "net/minecraft/world/entity/Entity",
+      "class_sha256": "8c2f4deae6e0d5343882d41fede9381b17dcf0ee9e05f74f539210b1e58242ab",
+      "method": "addEffect",
+      "descriptor": "(Lnet/minecraft/world/effect/MobEffectInstance;Lnet/minecraft/world/entity/Entity;)Z",
+      "code_sha256": "1392f459d6eb4e5745b7d971b0deb43948af52984e7ef440909748ffe4c6c5be",
+      "anchors": [
+        [
+          0,
+          "aload_0",
+          ""
+        ],
+        [
+          1,
+          "aload_1",
+          ""
+        ],
+        [
+          2,
+          "aload_2",
+          ""
+        ],
+        [
+          3,
+          "invokestatic",
+          "Method net/neoforged/neoforge/common/CommonHooks.canMobEffectBeApplied:(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/effect/MobEffectInstance;Lnet/minecraft/world/entity/Entity;)Z"
+        ],
+        [
+          6,
+          "ifne",
+          "11"
+        ],
+        [
+          9,
+          "iconst_0",
+          ""
+        ],
+        [
+          10,
+          "ireturn",
+          ""
+        ],
+        [
+          11,
+          "aload_0",
+          ""
+        ],
+        [
+          12,
+          "getfield",
+          "Field activeEffects:Ljava/util/Map;"
+        ],
+        [
+          15,
+          "aload_1",
+          ""
+        ],
+        [
+          16,
+          "invokevirtual",
+          "Method net/minecraft/world/effect/MobEffectInstance.getEffect:()Lnet/minecraft/core/Holder;"
+        ],
+        [
+          19,
+          "invokeinterface",
+          "InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;"
+        ],
+        [
+          24,
+          "checkcast",
+          "class net/minecraft/world/effect/MobEffectInstance"
+        ],
+        [
+          27,
+          "astore_3",
+          ""
+        ],
+        [
+          28,
+          "iconst_0",
+          ""
+        ],
+        [
+          29,
+          "istore",
+          "4"
+        ],
+        [
+          31,
+          "getstatic",
+          "Field net/neoforged/neoforge/common/NeoForge.EVENT_BUS:Lnet/neoforged/bus/api/IEventBus;"
+        ],
+        [
+          34,
+          "new",
+          "class net/neoforged/neoforge/event/entity/living/MobEffectEvent$Added"
+        ],
+        [
+          37,
+          "dup",
+          ""
+        ],
+        [
+          38,
+          "aload_0",
+          ""
+        ],
+        [
+          39,
+          "aload_3",
+          ""
+        ],
+        [
+          40,
+          "aload_1",
+          ""
+        ],
+        [
+          41,
+          "aload_2",
+          ""
+        ],
+        [
+          42,
+          "invokespecial",
+          "Method net/neoforged/neoforge/event/entity/living/MobEffectEvent$Added.\"<init>\":(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/effect/MobEffectInstance;Lnet/minecraft/world/effect/MobEffectInstance;Lnet/minecraft/world/entity/Entity;)V"
+        ],
+        [
+          45,
+          "invokeinterface",
+          "InterfaceMethod net/neoforged/bus/api/IEventBus.post:(Lnet/neoforged/bus/api/Event;)Lnet/neoforged/bus/api/Event;"
+        ],
+        [
+          50,
+          "pop",
+          ""
+        ],
+        [
+          51,
+          "aload_3",
+          ""
+        ],
+        [
+          52,
+          "ifnonnull",
+          "87"
+        ],
+        [
+          55,
+          "aload_0",
+          ""
+        ],
+        [
+          56,
+          "getfield",
+          "Field activeEffects:Ljava/util/Map;"
+        ],
+        [
+          59,
+          "aload_1",
+          ""
+        ],
+        [
+          60,
+          "invokevirtual",
+          "Method net/minecraft/world/effect/MobEffectInstance.getEffect:()Lnet/minecraft/core/Holder;"
+        ],
+        [
+          63,
+          "aload_1",
+          ""
+        ],
+        [
+          64,
+          "invokeinterface",
+          "InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        ],
+        [
+          69,
+          "pop",
+          ""
+        ],
+        [
+          70,
+          "aload_0",
+          ""
+        ],
+        [
+          71,
+          "aload_1",
+          ""
+        ],
+        [
+          72,
+          "aload_2",
+          ""
+        ],
+        [
+          73,
+          "invokevirtual",
+          "Method onEffectAdded:(Lnet/minecraft/world/effect/MobEffectInstance;Lnet/minecraft/world/entity/Entity;)V"
+        ],
+        [
+          76,
+          "iconst_1",
+          ""
+        ],
+        [
+          77,
+          "istore",
+          "4"
+        ],
+        [
+          79,
+          "aload_1",
+          ""
+        ],
+        [
+          80,
+          "aload_0",
+          ""
+        ],
+        [
+          81,
+          "invokevirtual",
+          "Method net/minecraft/world/effect/MobEffectInstance.onEffectAdded:(Lnet/minecraft/world/entity/LivingEntity;)V"
+        ],
+        [
+          84,
+          "goto",
+          "105"
+        ],
+        [
+          87,
+          "aload_3",
+          ""
+        ],
+        [
+          88,
+          "aload_1",
+          ""
+        ],
+        [
+          89,
+          "invokevirtual",
+          "Method net/minecraft/world/effect/MobEffectInstance.update:(Lnet/minecraft/world/effect/MobEffectInstance;)Z"
+        ],
+        [
+          92,
+          "ifeq",
+          "105"
+        ],
+        [
+          95,
+          "aload_0",
+          ""
+        ],
+        [
+          96,
+          "aload_3",
+          ""
+        ],
+        [
+          97,
+          "iconst_1",
+          ""
+        ],
+        [
+          98,
+          "aload_2",
+          ""
+        ],
+        [
+          99,
+          "invokevirtual",
+          "Method onEffectUpdated:(Lnet/minecraft/world/effect/MobEffectInstance;ZLnet/minecraft/world/entity/Entity;)V"
+        ],
+        [
+          102,
+          "iconst_1",
+          ""
+        ],
+        [
+          103,
+          "istore",
+          "4"
+        ],
+        [
+          105,
+          "aload_1",
+          ""
+        ],
+        [
+          106,
+          "aload_0",
+          ""
+        ],
+        [
+          107,
+          "invokevirtual",
+          "Method net/minecraft/world/effect/MobEffectInstance.onEffectStarted:(Lnet/minecraft/world/entity/LivingEntity;)V"
+        ],
+        [
+          110,
+          "iload",
+          "4"
+        ],
+        [
+          112,
+          "ireturn",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/entity/LivingEntity",
+      "superclass": "net/minecraft/world/entity/Entity",
+      "class_sha256": "8c2f4deae6e0d5343882d41fede9381b17dcf0ee9e05f74f539210b1e58242ab",
+      "method": "canBeAffected",
+      "descriptor": "(Lnet/minecraft/world/effect/MobEffectInstance;)Z",
+      "code_sha256": "5afe2468083959554737ffcfdd06c754bced842950956ffb15f6f764abce0f39",
+      "anchors": [
+        [
+          0,
+          "aload_0",
+          ""
+        ],
+        [
+          1,
+          "invokevirtual",
+          "Method getType:()Lnet/minecraft/world/entity/EntityType;"
+        ],
+        [
+          4,
+          "getstatic",
+          "Field net/minecraft/tags/EntityTypeTags.IMMUNE_TO_INFESTED:Lnet/minecraft/tags/TagKey;"
+        ],
+        [
+          7,
+          "invokevirtual",
+          "Method net/minecraft/world/entity/EntityType.is:(Lnet/minecraft/tags/TagKey;)Z"
+        ],
+        [
+          10,
+          "ifeq",
+          "29"
+        ],
+        [
+          13,
+          "aload_1",
+          ""
+        ],
+        [
+          14,
+          "getstatic",
+          "Field net/minecraft/world/effect/MobEffects.INFESTED:Lnet/minecraft/core/Holder;"
+        ],
+        [
+          17,
+          "invokevirtual",
+          "Method net/minecraft/world/effect/MobEffectInstance.is:(Lnet/minecraft/core/Holder;)Z"
+        ],
+        [
+          20,
+          "ifne",
+          "27"
+        ],
+        [
+          23,
+          "iconst_1",
+          ""
+        ],
+        [
+          24,
+          "goto",
+          "28"
+        ],
+        [
+          27,
+          "iconst_0",
+          ""
+        ],
+        [
+          28,
+          "ireturn",
+          ""
+        ],
+        [
+          29,
+          "aload_0",
+          ""
+        ],
+        [
+          30,
+          "invokevirtual",
+          "Method getType:()Lnet/minecraft/world/entity/EntityType;"
+        ],
+        [
+          33,
+          "getstatic",
+          "Field net/minecraft/tags/EntityTypeTags.IMMUNE_TO_OOZING:Lnet/minecraft/tags/TagKey;"
+        ],
+        [
+          36,
+          "invokevirtual",
+          "Method net/minecraft/world/entity/EntityType.is:(Lnet/minecraft/tags/TagKey;)Z"
+        ],
+        [
+          39,
+          "ifeq",
+          "58"
+        ],
+        [
+          42,
+          "aload_1",
+          ""
+        ],
+        [
+          43,
+          "getstatic",
+          "Field net/minecraft/world/effect/MobEffects.OOZING:Lnet/minecraft/core/Holder;"
+        ],
+        [
+          46,
+          "invokevirtual",
+          "Method net/minecraft/world/effect/MobEffectInstance.is:(Lnet/minecraft/core/Holder;)Z"
+        ],
+        [
+          49,
+          "ifne",
+          "56"
+        ],
+        [
+          52,
+          "iconst_1",
+          ""
+        ],
+        [
+          53,
+          "goto",
+          "57"
+        ],
+        [
+          56,
+          "iconst_0",
+          ""
+        ],
+        [
+          57,
+          "ireturn",
+          ""
+        ],
+        [
+          58,
+          "aload_0",
+          ""
+        ],
+        [
+          59,
+          "invokevirtual",
+          "Method getType:()Lnet/minecraft/world/entity/EntityType;"
+        ],
+        [
+          62,
+          "getstatic",
+          "Field net/minecraft/tags/EntityTypeTags.IGNORES_POISON_AND_REGEN:Lnet/minecraft/tags/TagKey;"
+        ],
+        [
+          65,
+          "invokevirtual",
+          "Method net/minecraft/world/entity/EntityType.is:(Lnet/minecraft/tags/TagKey;)Z"
+        ],
+        [
+          68,
+          "ifne",
+          "75"
+        ],
+        [
+          71,
+          "iconst_1",
+          ""
+        ],
+        [
+          72,
+          "goto",
+          "100"
+        ],
+        [
+          75,
+          "aload_1",
+          ""
+        ],
+        [
+          76,
+          "getstatic",
+          "Field net/minecraft/world/effect/MobEffects.REGENERATION:Lnet/minecraft/core/Holder;"
+        ],
+        [
+          79,
+          "invokevirtual",
+          "Method net/minecraft/world/effect/MobEffectInstance.is:(Lnet/minecraft/core/Holder;)Z"
+        ],
+        [
+          82,
+          "ifne",
+          "99"
+        ],
+        [
+          85,
+          "aload_1",
+          ""
+        ],
+        [
+          86,
+          "getstatic",
+          "Field net/minecraft/world/effect/MobEffects.POISON:Lnet/minecraft/core/Holder;"
+        ],
+        [
+          89,
+          "invokevirtual",
+          "Method net/minecraft/world/effect/MobEffectInstance.is:(Lnet/minecraft/core/Holder;)Z"
+        ],
+        [
+          92,
+          "ifne",
+          "99"
+        ],
+        [
+          95,
+          "iconst_1",
+          ""
+        ],
+        [
+          96,
+          "goto",
+          "100"
+        ],
+        [
+          99,
+          "iconst_0",
+          ""
+        ],
+        [
+          100,
+          "ireturn",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/entity/LivingEntity",
+      "superclass": "net/minecraft/world/entity/Entity",
+      "class_sha256": "8c2f4deae6e0d5343882d41fede9381b17dcf0ee9e05f74f539210b1e58242ab",
+      "method": "forceAddEffect",
+      "descriptor": "(Lnet/minecraft/world/effect/MobEffectInstance;Lnet/minecraft/world/entity/Entity;)V",
+      "code_sha256": "1d71c65082a3c3baef14d817b2fa0ec55b441c1c42d200ac15ef81a1aa051c03",
+      "anchors": [
+        [
+          0,
+          "aload_0",
+          ""
+        ],
+        [
+          1,
+          "aload_1",
+          ""
+        ],
+        [
+          2,
+          "aload_2",
+          ""
+        ],
+        [
+          3,
+          "invokestatic",
+          "Method net/neoforged/neoforge/common/CommonHooks.canMobEffectBeApplied:(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/effect/MobEffectInstance;Lnet/minecraft/world/entity/Entity;)Z"
+        ],
+        [
+          6,
+          "ifeq",
+          "52"
+        ],
+        [
+          9,
+          "aload_0",
+          ""
+        ],
+        [
+          10,
+          "getfield",
+          "Field activeEffects:Ljava/util/Map;"
+        ],
+        [
+          13,
+          "aload_1",
+          ""
+        ],
+        [
+          14,
+          "invokevirtual",
+          "Method net/minecraft/world/effect/MobEffectInstance.getEffect:()Lnet/minecraft/core/Holder;"
+        ],
+        [
+          17,
+          "aload_1",
+          ""
+        ],
+        [
+          18,
+          "invokeinterface",
+          "InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        ],
+        [
+          23,
+          "checkcast",
+          "class net/minecraft/world/effect/MobEffectInstance"
+        ],
+        [
+          26,
+          "astore_3",
+          ""
+        ],
+        [
+          27,
+          "aload_3",
+          ""
+        ],
+        [
+          28,
+          "ifnonnull",
+          "40"
+        ],
+        [
+          31,
+          "aload_0",
+          ""
+        ],
+        [
+          32,
+          "aload_1",
+          ""
+        ],
+        [
+          33,
+          "aload_2",
+          ""
+        ],
+        [
+          34,
+          "invokevirtual",
+          "Method onEffectAdded:(Lnet/minecraft/world/effect/MobEffectInstance;Lnet/minecraft/world/entity/Entity;)V"
+        ],
+        [
+          37,
+          "goto",
+          "52"
+        ],
+        [
+          40,
+          "aload_1",
+          ""
+        ],
+        [
+          41,
+          "aload_3",
+          ""
+        ],
+        [
+          42,
+          "invokevirtual",
+          "Method net/minecraft/world/effect/MobEffectInstance.copyBlendState:(Lnet/minecraft/world/effect/MobEffectInstance;)V"
+        ],
+        [
+          45,
+          "aload_0",
+          ""
+        ],
+        [
+          46,
+          "aload_1",
+          ""
+        ],
+        [
+          47,
+          "iconst_1",
+          ""
+        ],
+        [
+          48,
+          "aload_2",
+          ""
+        ],
+        [
+          49,
+          "invokevirtual",
+          "Method onEffectUpdated:(Lnet/minecraft/world/effect/MobEffectInstance;ZLnet/minecraft/world/entity/Entity;)V"
+        ],
+        [
+          52,
+          "return",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/entity/LivingEntity",
+      "superclass": "net/minecraft/world/entity/Entity",
+      "class_sha256": "8c2f4deae6e0d5343882d41fede9381b17dcf0ee9e05f74f539210b1e58242ab",
+      "method": "removeEffectNoUpdate",
+      "descriptor": "(Lnet/minecraft/core/Holder;)Lnet/minecraft/world/effect/MobEffectInstance;",
+      "code_sha256": "c344c91ad3da671c87b5d27778ef157d7b1770de67b522adade66388fe4e3e96",
+      "anchors": [
+        [
+          0,
+          "aload_0",
+          ""
+        ],
+        [
+          1,
+          "getfield",
+          "Field activeEffects:Ljava/util/Map;"
+        ],
+        [
+          4,
+          "aload_1",
+          ""
+        ],
+        [
+          5,
+          "invokeinterface",
+          "InterfaceMethod java/util/Map.remove:(Ljava/lang/Object;)Ljava/lang/Object;"
+        ],
+        [
+          10,
+          "checkcast",
+          "class net/minecraft/world/effect/MobEffectInstance"
+        ],
+        [
+          13,
+          "areturn",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/entity/LivingEntity",
+      "superclass": "net/minecraft/world/entity/Entity",
+      "class_sha256": "8c2f4deae6e0d5343882d41fede9381b17dcf0ee9e05f74f539210b1e58242ab",
+      "method": "removeEffect",
+      "descriptor": "(Lnet/minecraft/core/Holder;)Z",
+      "code_sha256": "073b5b13a18e23fa75c343dc20323628a5f3d08b145de5f19b2302f78df8d0e6",
+      "anchors": [
+        [
+          0,
+          "aload_0",
+          ""
+        ],
+        [
+          1,
+          "aload_1",
+          ""
+        ],
+        [
+          2,
+          "aconst_null",
+          ""
+        ],
+        [
+          3,
+          "invokestatic",
+          "Method net/neoforged/neoforge/event/EventHooks.onEffectRemoved:(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/core/Holder;Lnet/neoforged/neoforge/common/EffectCure;)Z"
+        ],
+        [
+          6,
+          "ifeq",
+          "11"
+        ],
+        [
+          9,
+          "iconst_0",
+          ""
+        ],
+        [
+          10,
+          "ireturn",
+          ""
+        ],
+        [
+          11,
+          "aload_0",
+          ""
+        ],
+        [
+          12,
+          "aload_1",
+          ""
+        ],
+        [
+          13,
+          "invokevirtual",
+          "Method removeEffectNoUpdate:(Lnet/minecraft/core/Holder;)Lnet/minecraft/world/effect/MobEffectInstance;"
+        ],
+        [
+          16,
+          "astore_2",
+          ""
+        ],
+        [
+          17,
+          "aload_2",
+          ""
+        ],
+        [
+          18,
+          "ifnull",
+          "28"
+        ],
+        [
+          21,
+          "aload_0",
+          ""
+        ],
+        [
+          22,
+          "aload_2",
+          ""
+        ],
+        [
+          23,
+          "invokevirtual",
+          "Method onEffectRemoved:(Lnet/minecraft/world/effect/MobEffectInstance;)V"
+        ],
+        [
+          26,
+          "iconst_1",
+          ""
+        ],
+        [
+          27,
+          "ireturn",
+          ""
+        ],
+        [
+          28,
+          "iconst_0",
+          ""
+        ],
+        [
+          29,
+          "ireturn",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/entity/LivingEntity",
+      "superclass": "net/minecraft/world/entity/Entity",
+      "class_sha256": "8c2f4deae6e0d5343882d41fede9381b17dcf0ee9e05f74f539210b1e58242ab",
+      "method": "onEffectAdded",
+      "descriptor": "(Lnet/minecraft/world/effect/MobEffectInstance;Lnet/minecraft/world/entity/Entity;)V",
+      "code_sha256": "bf8efe9ec296d8405d319eefd7980f256986b3879d1b8731434f1a21cedc968c",
+      "anchors": [
+        [
+          0,
+          "aload_0",
+          ""
+        ],
+        [
+          1,
+          "iconst_1",
+          ""
+        ],
+        [
+          2,
+          "putfield",
+          "Field effectsDirty:Z"
+        ],
+        [
+          5,
+          "aload_0",
+          ""
+        ],
+        [
+          6,
+          "invokevirtual",
+          "Method level:()Lnet/minecraft/world/level/Level;"
+        ],
+        [
+          9,
+          "getfield",
+          "Field net/minecraft/world/level/Level.isClientSide:Z"
+        ],
+        [
+          12,
+          "ifne",
+          "43"
+        ],
+        [
+          15,
+          "aload_1",
+          ""
+        ],
+        [
+          16,
+          "invokevirtual",
+          "Method net/minecraft/world/effect/MobEffectInstance.getEffect:()Lnet/minecraft/core/Holder;"
+        ],
+        [
+          19,
+          "invokeinterface",
+          "InterfaceMethod net/minecraft/core/Holder.value:()Ljava/lang/Object;"
+        ],
+        [
+          24,
+          "checkcast",
+          "class net/minecraft/world/effect/MobEffect"
+        ],
+        [
+          27,
+          "aload_0",
+          ""
+        ],
+        [
+          28,
+          "invokevirtual",
+          "Method getAttributes:()Lnet/minecraft/world/entity/ai/attributes/AttributeMap;"
+        ],
+        [
+          31,
+          "aload_1",
+          ""
+        ],
+        [
+          32,
+          "invokevirtual",
+          "Method net/minecraft/world/effect/MobEffectInstance.getAmplifier:()I"
+        ],
+        [
+          35,
+          "invokevirtual",
+          "Method net/minecraft/world/effect/MobEffect.addAttributeModifiers:(Lnet/minecraft/world/entity/ai/attributes/AttributeMap;I)V"
+        ],
+        [
+          38,
+          "aload_0",
+          ""
+        ],
+        [
+          39,
+          "aload_1",
+          ""
+        ],
+        [
+          40,
+          "invokevirtual",
+          "Method sendEffectToPassengers:(Lnet/minecraft/world/effect/MobEffectInstance;)V"
+        ],
+        [
+          43,
+          "return",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/entity/LivingEntity",
+      "superclass": "net/minecraft/world/entity/Entity",
+      "class_sha256": "8c2f4deae6e0d5343882d41fede9381b17dcf0ee9e05f74f539210b1e58242ab",
+      "method": "onEffectUpdated",
+      "descriptor": "(Lnet/minecraft/world/effect/MobEffectInstance;ZLnet/minecraft/world/entity/Entity;)V",
+      "code_sha256": "0ce2a7c306fff7a07267f3141202e22d10f1023596ba7e40e5377a87f063fc41",
+      "anchors": [
+        [
+          0,
+          "aload_0",
+          ""
+        ],
+        [
+          1,
+          "iconst_1",
+          ""
+        ],
+        [
+          2,
+          "putfield",
+          "Field effectsDirty:Z"
+        ],
+        [
+          5,
+          "iload_2",
+          ""
+        ],
+        [
+          6,
+          "ifeq",
+          "59"
+        ],
+        [
+          9,
+          "aload_0",
+          ""
+        ],
+        [
+          10,
+          "invokevirtual",
+          "Method level:()Lnet/minecraft/world/level/Level;"
+        ],
+        [
+          13,
+          "getfield",
+          "Field net/minecraft/world/level/Level.isClientSide:Z"
+        ],
+        [
+          16,
+          "ifne",
+          "59"
+        ],
+        [
+          19,
+          "aload_1",
+          ""
+        ],
+        [
+          20,
+          "invokevirtual",
+          "Method net/minecraft/world/effect/MobEffectInstance.getEffect:()Lnet/minecraft/core/Holder;"
+        ],
+        [
+          23,
+          "invokeinterface",
+          "InterfaceMethod net/minecraft/core/Holder.value:()Ljava/lang/Object;"
+        ],
+        [
+          28,
+          "checkcast",
+          "class net/minecraft/world/effect/MobEffect"
+        ],
+        [
+          31,
+          "astore",
+          "4"
+        ],
+        [
+          33,
+          "aload",
+          "4"
+        ],
+        [
+          35,
+          "aload_0",
+          ""
+        ],
+        [
+          36,
+          "invokevirtual",
+          "Method getAttributes:()Lnet/minecraft/world/entity/ai/attributes/AttributeMap;"
+        ],
+        [
+          39,
+          "invokevirtual",
+          "Method net/minecraft/world/effect/MobEffect.removeAttributeModifiers:(Lnet/minecraft/world/entity/ai/attributes/AttributeMap;)V"
+        ],
+        [
+          42,
+          "aload",
+          "4"
+        ],
+        [
+          44,
+          "aload_0",
+          ""
+        ],
+        [
+          45,
+          "invokevirtual",
+          "Method getAttributes:()Lnet/minecraft/world/entity/ai/attributes/AttributeMap;"
+        ],
+        [
+          48,
+          "aload_1",
+          ""
+        ],
+        [
+          49,
+          "invokevirtual",
+          "Method net/minecraft/world/effect/MobEffectInstance.getAmplifier:()I"
+        ],
+        [
+          52,
+          "invokevirtual",
+          "Method net/minecraft/world/effect/MobEffect.addAttributeModifiers:(Lnet/minecraft/world/entity/ai/attributes/AttributeMap;I)V"
+        ],
+        [
+          55,
+          "aload_0",
+          ""
+        ],
+        [
+          56,
+          "invokevirtual",
+          "Method refreshDirtyAttributes:()V"
+        ],
+        [
+          59,
+          "aload_0",
+          ""
+        ],
+        [
+          60,
+          "invokevirtual",
+          "Method level:()Lnet/minecraft/world/level/Level;"
+        ],
+        [
+          63,
+          "getfield",
+          "Field net/minecraft/world/level/Level.isClientSide:Z"
+        ],
+        [
+          66,
+          "ifne",
+          "74"
+        ],
+        [
+          69,
+          "aload_0",
+          ""
+        ],
+        [
+          70,
+          "aload_1",
+          ""
+        ],
+        [
+          71,
+          "invokevirtual",
+          "Method sendEffectToPassengers:(Lnet/minecraft/world/effect/MobEffectInstance;)V"
+        ],
+        [
+          74,
+          "return",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/entity/LivingEntity",
+      "superclass": "net/minecraft/world/entity/Entity",
+      "class_sha256": "8c2f4deae6e0d5343882d41fede9381b17dcf0ee9e05f74f539210b1e58242ab",
+      "method": "onEffectRemoved",
+      "descriptor": "(Lnet/minecraft/world/effect/MobEffectInstance;)V",
+      "code_sha256": "635fbffd51e49340658906d134173e30c224d809a790483f7088f793c223e838",
+      "anchors": [
+        [
+          0,
+          "aload_0",
+          ""
+        ],
+        [
+          1,
+          "iconst_1",
+          ""
+        ],
+        [
+          2,
+          "putfield",
+          "Field effectsDirty:Z"
+        ],
+        [
+          5,
+          "aload_0",
+          ""
+        ],
+        [
+          6,
+          "invokevirtual",
+          "Method level:()Lnet/minecraft/world/level/Level;"
+        ],
+        [
+          9,
+          "getfield",
+          "Field net/minecraft/world/level/Level.isClientSide:Z"
+        ],
+        [
+          12,
+          "ifne",
+          "106"
+        ],
+        [
+          15,
+          "aload_1",
+          ""
+        ],
+        [
+          16,
+          "invokevirtual",
+          "Method net/minecraft/world/effect/MobEffectInstance.getEffect:()Lnet/minecraft/core/Holder;"
+        ],
+        [
+          19,
+          "invokeinterface",
+          "InterfaceMethod net/minecraft/core/Holder.value:()Ljava/lang/Object;"
+        ],
+        [
+          24,
+          "checkcast",
+          "class net/minecraft/world/effect/MobEffect"
+        ],
+        [
+          27,
+          "aload_0",
+          ""
+        ],
+        [
+          28,
+          "invokevirtual",
+          "Method getAttributes:()Lnet/minecraft/world/entity/ai/attributes/AttributeMap;"
+        ],
+        [
+          31,
+          "invokevirtual",
+          "Method net/minecraft/world/effect/MobEffect.removeAttributeModifiers:(Lnet/minecraft/world/entity/ai/attributes/AttributeMap;)V"
+        ],
+        [
+          34,
+          "aload_0",
+          ""
+        ],
+        [
+          35,
+          "invokevirtual",
+          "Method refreshDirtyAttributes:()V"
+        ],
+        [
+          38,
+          "aload_0",
+          ""
+        ],
+        [
+          39,
+          "invokevirtual",
+          "Method getPassengers:()Ljava/util/List;"
+        ],
+        [
+          42,
+          "invokeinterface",
+          "InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;"
+        ],
+        [
+          47,
+          "astore_2",
+          ""
+        ],
+        [
+          48,
+          "aload_2",
+          ""
+        ],
+        [
+          49,
+          "invokeinterface",
+          "InterfaceMethod java/util/Iterator.hasNext:()Z"
+        ],
+        [
+          54,
+          "ifeq",
+          "106"
+        ],
+        [
+          57,
+          "aload_2",
+          ""
+        ],
+        [
+          58,
+          "invokeinterface",
+          "InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;"
+        ],
+        [
+          63,
+          "checkcast",
+          "class net/minecraft/world/entity/Entity"
+        ],
+        [
+          66,
+          "astore_3",
+          ""
+        ],
+        [
+          67,
+          "aload_3",
+          ""
+        ],
+        [
+          68,
+          "instanceof",
+          "class net/minecraft/server/level/ServerPlayer"
+        ],
+        [
+          71,
+          "ifeq",
+          "103"
+        ],
+        [
+          74,
+          "aload_3",
+          ""
+        ],
+        [
+          75,
+          "checkcast",
+          "class net/minecraft/server/level/ServerPlayer"
+        ],
+        [
+          78,
+          "astore",
+          "4"
+        ],
+        [
+          80,
+          "aload",
+          "4"
+        ],
+        [
+          82,
+          "getfield",
+          "Field net/minecraft/server/level/ServerPlayer.connection:Lnet/minecraft/server/network/ServerGamePacketListenerImpl;"
+        ],
+        [
+          85,
+          "new",
+          "class net/minecraft/network/protocol/game/ClientboundRemoveMobEffectPacket"
+        ],
+        [
+          88,
+          "dup",
+          ""
+        ],
+        [
+          89,
+          "aload_0",
+          ""
+        ],
+        [
+          90,
+          "invokevirtual",
+          "Method getId:()I"
+        ],
+        [
+          93,
+          "aload_1",
+          ""
+        ],
+        [
+          94,
+          "invokevirtual",
+          "Method net/minecraft/world/effect/MobEffectInstance.getEffect:()Lnet/minecraft/core/Holder;"
+        ],
+        [
+          97,
+          "invokespecial",
+          "Method net/minecraft/network/protocol/game/ClientboundRemoveMobEffectPacket.\"<init>\":(ILnet/minecraft/core/Holder;)V"
+        ],
+        [
+          100,
+          "invokevirtual",
+          "Method net/minecraft/server/network/ServerGamePacketListenerImpl.send:(Lnet/minecraft/network/protocol/Packet;)V"
+        ],
+        [
+          103,
+          "goto",
+          "48"
+        ],
+        [
+          106,
+          "return",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/effect/MobEffectInstance",
+      "superclass": "java/lang/Object",
+      "class_sha256": "a4336ebb7e30be8538b2f93f23f3d69e74c8e35e6b0a051e1bef705bd7a9695f",
+      "method": "<init>",
+      "descriptor": "(Lnet/minecraft/core/Holder;)V",
+      "code_sha256": "a7a20457417810766225bc6b9c46804b41fa68329d958205d71c95c5d21c205b",
+      "anchors": [
+        [
+          0,
+          "aload_0",
+          ""
+        ],
+        [
+          1,
+          "aload_1",
+          ""
+        ],
+        [
+          2,
+          "iconst_0",
+          ""
+        ],
+        [
+          3,
+          "iconst_0",
+          ""
+        ],
+        [
+          4,
+          "invokespecial",
+          "Method \"<init>\":(Lnet/minecraft/core/Holder;II)V"
+        ],
+        [
+          7,
+          "return",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/effect/MobEffectInstance",
+      "superclass": "java/lang/Object",
+      "class_sha256": "a4336ebb7e30be8538b2f93f23f3d69e74c8e35e6b0a051e1bef705bd7a9695f",
+      "method": "<init>",
+      "descriptor": "(Lnet/minecraft/core/Holder;I)V",
+      "code_sha256": "06a69552697053160dd15a4a46255187e61416a95e4cb00e7229ec8849852e06",
+      "anchors": [
+        [
+          0,
+          "aload_0",
+          ""
+        ],
+        [
+          1,
+          "aload_1",
+          ""
+        ],
+        [
+          2,
+          "iload_2",
+          ""
+        ],
+        [
+          3,
+          "iconst_0",
+          ""
+        ],
+        [
+          4,
+          "invokespecial",
+          "Method \"<init>\":(Lnet/minecraft/core/Holder;II)V"
+        ],
+        [
+          7,
+          "return",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/effect/MobEffectInstance",
+      "superclass": "java/lang/Object",
+      "class_sha256": "a4336ebb7e30be8538b2f93f23f3d69e74c8e35e6b0a051e1bef705bd7a9695f",
+      "method": "<init>",
+      "descriptor": "(Lnet/minecraft/core/Holder;II)V",
+      "code_sha256": "0ba67cfcf4832425066226834245b6c85b9e70d731193f1ce9331c20ccadfbc6",
+      "anchors": [
+        [
+          0,
+          "aload_0",
+          ""
+        ],
+        [
+          1,
+          "aload_1",
+          ""
+        ],
+        [
+          2,
+          "iload_2",
+          ""
+        ],
+        [
+          3,
+          "iload_3",
+          ""
+        ],
+        [
+          4,
+          "iconst_0",
+          ""
+        ],
+        [
+          5,
+          "iconst_1",
+          ""
+        ],
+        [
+          6,
+          "invokespecial",
+          "Method \"<init>\":(Lnet/minecraft/core/Holder;IIZZ)V"
+        ],
+        [
+          9,
+          "return",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/effect/MobEffectInstance",
+      "superclass": "java/lang/Object",
+      "class_sha256": "a4336ebb7e30be8538b2f93f23f3d69e74c8e35e6b0a051e1bef705bd7a9695f",
+      "method": "<init>",
+      "descriptor": "(Lnet/minecraft/core/Holder;IIZZ)V",
+      "code_sha256": "129a348c8839138dfaa7d81106f67a33b2019391f75d3eca92555c841660ca73",
+      "anchors": [
+        [
+          0,
+          "aload_0",
+          ""
+        ],
+        [
+          1,
+          "aload_1",
+          ""
+        ],
+        [
+          2,
+          "iload_2",
+          ""
+        ],
+        [
+          3,
+          "iload_3",
+          ""
+        ],
+        [
+          4,
+          "iload",
+          "4"
+        ],
+        [
+          6,
+          "iload",
+          "5"
+        ],
+        [
+          8,
+          "iload",
+          "5"
+        ],
+        [
+          10,
+          "invokespecial",
+          "Method \"<init>\":(Lnet/minecraft/core/Holder;IIZZZ)V"
+        ],
+        [
+          13,
+          "return",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/effect/MobEffectInstance",
+      "superclass": "java/lang/Object",
+      "class_sha256": "a4336ebb7e30be8538b2f93f23f3d69e74c8e35e6b0a051e1bef705bd7a9695f",
+      "method": "<init>",
+      "descriptor": "(Lnet/minecraft/core/Holder;IIZZZ)V",
+      "code_sha256": "8dba0561c90716871bec93be21d1d3e7b577d4ca8737e9c601e9502c16d08aab",
+      "anchors": [
+        [
+          0,
+          "aload_0",
+          ""
+        ],
+        [
+          1,
+          "aload_1",
+          ""
+        ],
+        [
+          2,
+          "iload_2",
+          ""
+        ],
+        [
+          3,
+          "iload_3",
+          ""
+        ],
+        [
+          4,
+          "iload",
+          "4"
+        ],
+        [
+          6,
+          "iload",
+          "5"
+        ],
+        [
+          8,
+          "iload",
+          "6"
+        ],
+        [
+          10,
+          "aconst_null",
+          ""
+        ],
+        [
+          11,
+          "invokespecial",
+          "Method \"<init>\":(Lnet/minecraft/core/Holder;IIZZZLnet/minecraft/world/effect/MobEffectInstance;)V"
+        ],
+        [
+          14,
+          "return",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/effect/MobEffectInstance",
+      "superclass": "java/lang/Object",
+      "class_sha256": "a4336ebb7e30be8538b2f93f23f3d69e74c8e35e6b0a051e1bef705bd7a9695f",
+      "method": "<init>",
+      "descriptor": "(Lnet/minecraft/core/Holder;IIZZZLnet/minecraft/world/effect/MobEffectInstance;)V",
+      "code_sha256": "6897f224863acc4964a756a92b15a283558142fcba0d1e239661afb81f92b7ed",
+      "anchors": [
+        [
+          0,
+          "aload_0",
+          ""
+        ],
+        [
+          1,
+          "invokespecial",
+          "Method java/lang/Object.\"<init>\":()V"
+        ],
+        [
+          4,
+          "aload_0",
+          ""
+        ],
+        [
+          5,
+          "new",
+          "class net/minecraft/world/effect/MobEffectInstance$BlendState"
+        ],
+        [
+          8,
+          "dup",
+          ""
+        ],
+        [
+          9,
+          "invokespecial",
+          "Method net/minecraft/world/effect/MobEffectInstance$BlendState.\"<init>\":()V"
+        ],
+        [
+          12,
+          "putfield",
+          "Field blendState:Lnet/minecraft/world/effect/MobEffectInstance$BlendState;"
+        ],
+        [
+          15,
+          "aload_0",
+          ""
+        ],
+        [
+          16,
+          "invokestatic",
+          "Method com/google/common/collect/Sets.newIdentityHashSet:()Ljava/util/Set;"
+        ],
+        [
+          19,
+          "putfield",
+          "Field cures:Ljava/util/Set;"
+        ],
+        [
+          22,
+          "aload_0",
+          ""
+        ],
+        [
+          23,
+          "aload_1",
+          ""
+        ],
+        [
+          24,
+          "putfield",
+          "Field effect:Lnet/minecraft/core/Holder;"
+        ],
+        [
+          27,
+          "aload_0",
+          ""
+        ],
+        [
+          28,
+          "iload_2",
+          ""
+        ],
+        [
+          29,
+          "putfield",
+          "Field duration:I"
+        ],
+        [
+          32,
+          "aload_0",
+          ""
+        ],
+        [
+          33,
+          "iload_3",
+          ""
+        ],
+        [
+          34,
+          "iconst_0",
+          ""
+        ],
+        [
+          35,
+          "sipush",
+          "255"
+        ],
+        [
+          38,
+          "invokestatic",
+          "Method net/minecraft/util/Mth.clamp:(III)I"
+        ],
+        [
+          41,
+          "putfield",
+          "Field amplifier:I"
+        ],
+        [
+          44,
+          "aload_0",
+          ""
+        ],
+        [
+          45,
+          "iload",
+          "4"
+        ],
+        [
+          47,
+          "putfield",
+          "Field ambient:Z"
+        ],
+        [
+          50,
+          "aload_0",
+          ""
+        ],
+        [
+          51,
+          "iload",
+          "5"
+        ],
+        [
+          53,
+          "putfield",
+          "Field visible:Z"
+        ],
+        [
+          56,
+          "aload_0",
+          ""
+        ],
+        [
+          57,
+          "iload",
+          "6"
+        ],
+        [
+          59,
+          "putfield",
+          "Field showIcon:Z"
+        ],
+        [
+          62,
+          "aload_0",
+          ""
+        ],
+        [
+          63,
+          "aload",
+          "7"
+        ],
+        [
+          65,
+          "putfield",
+          "Field hiddenEffect:Lnet/minecraft/world/effect/MobEffectInstance;"
+        ],
+        [
+          68,
+          "aload_0",
+          ""
+        ],
+        [
+          69,
+          "getfield",
+          "Field effect:Lnet/minecraft/core/Holder;"
+        ],
+        [
+          72,
+          "invokeinterface",
+          "InterfaceMethod net/minecraft/core/Holder.value:()Ljava/lang/Object;"
+        ],
+        [
+          77,
+          "checkcast",
+          "class net/minecraft/world/effect/MobEffect"
+        ],
+        [
+          80,
+          "aload_0",
+          ""
+        ],
+        [
+          81,
+          "getfield",
+          "Field cures:Ljava/util/Set;"
+        ],
+        [
+          84,
+          "aload_0",
+          ""
+        ],
+        [
+          85,
+          "invokevirtual",
+          "Method net/minecraft/world/effect/MobEffect.fillEffectCures:(Ljava/util/Set;Lnet/minecraft/world/effect/MobEffectInstance;)V"
+        ],
+        [
+          88,
+          "return",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/effect/MobEffectInstance",
+      "superclass": "java/lang/Object",
+      "class_sha256": "a4336ebb7e30be8538b2f93f23f3d69e74c8e35e6b0a051e1bef705bd7a9695f",
+      "method": "<init>",
+      "descriptor": "(Lnet/minecraft/world/effect/MobEffectInstance;)V",
+      "code_sha256": "df6c37603305e37734d7a1e67081486c5f5361d0ce734670397909c3e76b2cbb",
+      "anchors": [
+        [
+          0,
+          "aload_0",
+          ""
+        ],
+        [
+          1,
+          "invokespecial",
+          "Method java/lang/Object.\"<init>\":()V"
+        ],
+        [
+          4,
+          "aload_0",
+          ""
+        ],
+        [
+          5,
+          "new",
+          "class net/minecraft/world/effect/MobEffectInstance$BlendState"
+        ],
+        [
+          8,
+          "dup",
+          ""
+        ],
+        [
+          9,
+          "invokespecial",
+          "Method net/minecraft/world/effect/MobEffectInstance$BlendState.\"<init>\":()V"
+        ],
+        [
+          12,
+          "putfield",
+          "Field blendState:Lnet/minecraft/world/effect/MobEffectInstance$BlendState;"
+        ],
+        [
+          15,
+          "aload_0",
+          ""
+        ],
+        [
+          16,
+          "invokestatic",
+          "Method com/google/common/collect/Sets.newIdentityHashSet:()Ljava/util/Set;"
+        ],
+        [
+          19,
+          "putfield",
+          "Field cures:Ljava/util/Set;"
+        ],
+        [
+          22,
+          "aload_0",
+          ""
+        ],
+        [
+          23,
+          "aload_1",
+          ""
+        ],
+        [
+          24,
+          "getfield",
+          "Field effect:Lnet/minecraft/core/Holder;"
+        ],
+        [
+          27,
+          "putfield",
+          "Field effect:Lnet/minecraft/core/Holder;"
+        ],
+        [
+          30,
+          "aload_0",
+          ""
+        ],
+        [
+          31,
+          "aload_1",
+          ""
+        ],
+        [
+          32,
+          "invokevirtual",
+          "Method setDetailsFrom:(Lnet/minecraft/world/effect/MobEffectInstance;)V"
+        ],
+        [
+          35,
+          "return",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/effect/MobEffectInstance",
+      "superclass": "java/lang/Object",
+      "class_sha256": "a4336ebb7e30be8538b2f93f23f3d69e74c8e35e6b0a051e1bef705bd7a9695f",
+      "method": "<init>",
+      "descriptor": "(Lnet/minecraft/core/Holder;Lnet/minecraft/world/effect/MobEffectInstance$Details;)V",
+      "code_sha256": "3aa57ca85484f8ddac4cd99a53ee299676a507855b63de5dd6a505d544a180df",
+      "anchors": [
+        [
+          0,
+          "aload_0",
+          ""
+        ],
+        [
+          1,
+          "aload_1",
+          ""
+        ],
+        [
+          2,
+          "aload_2",
+          ""
+        ],
+        [
+          3,
+          "invokevirtual",
+          "Method net/minecraft/world/effect/MobEffectInstance$Details.duration:()I"
+        ],
+        [
+          6,
+          "aload_2",
+          ""
+        ],
+        [
+          7,
+          "invokevirtual",
+          "Method net/minecraft/world/effect/MobEffectInstance$Details.amplifier:()I"
+        ],
+        [
+          10,
+          "aload_2",
+          ""
+        ],
+        [
+          11,
+          "invokevirtual",
+          "Method net/minecraft/world/effect/MobEffectInstance$Details.ambient:()Z"
+        ],
+        [
+          14,
+          "aload_2",
+          ""
+        ],
+        [
+          15,
+          "invokevirtual",
+          "Method net/minecraft/world/effect/MobEffectInstance$Details.showParticles:()Z"
+        ],
+        [
+          18,
+          "aload_2",
+          ""
+        ],
+        [
+          19,
+          "invokevirtual",
+          "Method net/minecraft/world/effect/MobEffectInstance$Details.showIcon:()Z"
+        ],
+        [
+          22,
+          "aload_2",
+          ""
+        ],
+        [
+          23,
+          "invokevirtual",
+          "Method net/minecraft/world/effect/MobEffectInstance$Details.hiddenEffect:()Ljava/util/Optional;"
+        ],
+        [
+          26,
+          "aload_1",
+          ""
+        ],
+        [
+          27,
+          "invokedynamic",
+          "InvokeDynamic #0:apply:(Lnet/minecraft/core/Holder;)Ljava/util/function/Function;"
+        ],
+        [
+          32,
+          "invokevirtual",
+          "Method java/util/Optional.map:(Ljava/util/function/Function;)Ljava/util/Optional;"
+        ],
+        [
+          35,
+          "aconst_null",
+          ""
+        ],
+        [
+          36,
+          "invokevirtual",
+          "Method java/util/Optional.orElse:(Ljava/lang/Object;)Ljava/lang/Object;"
+        ],
+        [
+          39,
+          "checkcast",
+          "class net/minecraft/world/effect/MobEffectInstance"
+        ],
+        [
+          42,
+          "invokespecial",
+          "Method \"<init>\":(Lnet/minecraft/core/Holder;IIZZZLnet/minecraft/world/effect/MobEffectInstance;)V"
+        ],
+        [
+          45,
+          "aload_0",
+          ""
+        ],
+        [
+          46,
+          "getfield",
+          "Field cures:Ljava/util/Set;"
+        ],
+        [
+          49,
+          "invokeinterface",
+          "InterfaceMethod java/util/Set.clear:()V"
+        ],
+        [
+          54,
+          "aload_2",
+          ""
+        ],
+        [
+          55,
+          "invokevirtual",
+          "Method net/minecraft/world/effect/MobEffectInstance$Details.cures:()Ljava/util/Optional;"
+        ],
+        [
+          58,
+          "aload_0",
+          ""
+        ],
+        [
+          59,
+          "getfield",
+          "Field cures:Ljava/util/Set;"
+        ],
+        [
+          62,
+          "dup",
+          ""
+        ],
+        [
+          63,
+          "invokestatic",
+          "Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;"
+        ],
+        [
+          66,
+          "pop",
+          ""
+        ],
+        [
+          67,
+          "invokedynamic",
+          "InvokeDynamic #1:accept:(Ljava/util/Set;)Ljava/util/function/Consumer;"
+        ],
+        [
+          72,
+          "invokevirtual",
+          "Method java/util/Optional.ifPresent:(Ljava/util/function/Consumer;)V"
+        ],
+        [
+          75,
+          "return",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/effect/MobEffectInstance",
+      "superclass": "java/lang/Object",
+      "class_sha256": "a4336ebb7e30be8538b2f93f23f3d69e74c8e35e6b0a051e1bef705bd7a9695f",
+      "method": "setDetailsFrom",
+      "descriptor": "(Lnet/minecraft/world/effect/MobEffectInstance;)V",
+      "code_sha256": "59ffe03d01f4e8752f05d4cf97624634d3d6fa8966e5d1585c71157a7fe2db36",
+      "anchors": [
+        [
+          0,
+          "aload_0",
+          ""
+        ],
+        [
+          1,
+          "aload_1",
+          ""
+        ],
+        [
+          2,
+          "getfield",
+          "Field duration:I"
+        ],
+        [
+          5,
+          "putfield",
+          "Field duration:I"
+        ],
+        [
+          8,
+          "aload_0",
+          ""
+        ],
+        [
+          9,
+          "aload_1",
+          ""
+        ],
+        [
+          10,
+          "getfield",
+          "Field amplifier:I"
+        ],
+        [
+          13,
+          "putfield",
+          "Field amplifier:I"
+        ],
+        [
+          16,
+          "aload_0",
+          ""
+        ],
+        [
+          17,
+          "aload_1",
+          ""
+        ],
+        [
+          18,
+          "getfield",
+          "Field ambient:Z"
+        ],
+        [
+          21,
+          "putfield",
+          "Field ambient:Z"
+        ],
+        [
+          24,
+          "aload_0",
+          ""
+        ],
+        [
+          25,
+          "aload_1",
+          ""
+        ],
+        [
+          26,
+          "getfield",
+          "Field visible:Z"
+        ],
+        [
+          29,
+          "putfield",
+          "Field visible:Z"
+        ],
+        [
+          32,
+          "aload_0",
+          ""
+        ],
+        [
+          33,
+          "aload_1",
+          ""
+        ],
+        [
+          34,
+          "getfield",
+          "Field showIcon:Z"
+        ],
+        [
+          37,
+          "putfield",
+          "Field showIcon:Z"
+        ],
+        [
+          40,
+          "aload_0",
+          ""
+        ],
+        [
+          41,
+          "getfield",
+          "Field cures:Ljava/util/Set;"
+        ],
+        [
+          44,
+          "invokeinterface",
+          "InterfaceMethod java/util/Set.clear:()V"
+        ],
+        [
+          49,
+          "aload_0",
+          ""
+        ],
+        [
+          50,
+          "getfield",
+          "Field cures:Ljava/util/Set;"
+        ],
+        [
+          53,
+          "aload_1",
+          ""
+        ],
+        [
+          54,
+          "getfield",
+          "Field cures:Ljava/util/Set;"
+        ],
+        [
+          57,
+          "invokeinterface",
+          "InterfaceMethod java/util/Set.addAll:(Ljava/util/Collection;)Z"
+        ],
+        [
+          62,
+          "pop",
+          ""
+        ],
+        [
+          63,
+          "return",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/effect/MobEffectInstance",
+      "superclass": "java/lang/Object",
+      "class_sha256": "a4336ebb7e30be8538b2f93f23f3d69e74c8e35e6b0a051e1bef705bd7a9695f",
+      "method": "update",
+      "descriptor": "(Lnet/minecraft/world/effect/MobEffectInstance;)Z",
+      "code_sha256": "3a78f4d49785b4657224cc5410bac4642e29b844a26ddfc37a36641a42dde3bf",
+      "anchors": [
+        [
+          0,
+          "aload_0",
+          ""
+        ],
+        [
+          1,
+          "getfield",
+          "Field effect:Lnet/minecraft/core/Holder;"
+        ],
+        [
+          4,
+          "aload_1",
+          ""
+        ],
+        [
+          5,
+          "getfield",
+          "Field effect:Lnet/minecraft/core/Holder;"
+        ],
+        [
+          8,
+          "invokeinterface",
+          "InterfaceMethod net/minecraft/core/Holder.equals:(Ljava/lang/Object;)Z"
+        ],
+        [
+          13,
+          "ifne",
+          "26"
+        ],
+        [
+          16,
+          "getstatic",
+          "Field LOGGER:Lorg/slf4j/Logger;"
+        ],
+        [
+          19,
+          "ldc",
+          "String This method should only be called for matching effects!"
+        ],
+        [
+          21,
+          "invokeinterface",
+          "InterfaceMethod org/slf4j/Logger.warn:(Ljava/lang/String;)V"
+        ],
+        [
+          26,
+          "iconst_0",
+          ""
+        ],
+        [
+          27,
+          "istore_2",
+          ""
+        ],
+        [
+          28,
+          "aload_1",
+          ""
+        ],
+        [
+          29,
+          "getfield",
+          "Field amplifier:I"
+        ],
+        [
+          32,
+          "aload_0",
+          ""
+        ],
+        [
+          33,
+          "getfield",
+          "Field amplifier:I"
+        ],
+        [
+          36,
+          "if_icmple",
+          "93"
+        ],
+        [
+          39,
+          "aload_1",
+          ""
+        ],
+        [
+          40,
+          "aload_0",
+          ""
+        ],
+        [
+          41,
+          "invokevirtual",
+          "Method isShorterDurationThan:(Lnet/minecraft/world/effect/MobEffectInstance;)Z"
+        ],
+        [
+          44,
+          "ifeq",
+          "72"
+        ],
+        [
+          47,
+          "aload_0",
+          ""
+        ],
+        [
+          48,
+          "getfield",
+          "Field hiddenEffect:Lnet/minecraft/world/effect/MobEffectInstance;"
+        ],
+        [
+          51,
+          "astore_3",
+          ""
+        ],
+        [
+          52,
+          "aload_0",
+          ""
+        ],
+        [
+          53,
+          "new",
+          "class net/minecraft/world/effect/MobEffectInstance"
+        ],
+        [
+          56,
+          "dup",
+          ""
+        ],
+        [
+          57,
+          "aload_0",
+          ""
+        ],
+        [
+          58,
+          "invokespecial",
+          "Method \"<init>\":(Lnet/minecraft/world/effect/MobEffectInstance;)V"
+        ],
+        [
+          61,
+          "putfield",
+          "Field hiddenEffect:Lnet/minecraft/world/effect/MobEffectInstance;"
+        ],
+        [
+          64,
+          "aload_0",
+          ""
+        ],
+        [
+          65,
+          "getfield",
+          "Field hiddenEffect:Lnet/minecraft/world/effect/MobEffectInstance;"
+        ],
+        [
+          68,
+          "aload_3",
+          ""
+        ],
+        [
+          69,
+          "putfield",
+          "Field hiddenEffect:Lnet/minecraft/world/effect/MobEffectInstance;"
+        ],
+        [
+          72,
+          "aload_0",
+          ""
+        ],
+        [
+          73,
+          "aload_1",
+          ""
+        ],
+        [
+          74,
+          "getfield",
+          "Field amplifier:I"
+        ],
+        [
+          77,
+          "putfield",
+          "Field amplifier:I"
+        ],
+        [
+          80,
+          "aload_0",
+          ""
+        ],
+        [
+          81,
+          "aload_1",
+          ""
+        ],
+        [
+          82,
+          "getfield",
+          "Field duration:I"
+        ],
+        [
+          85,
+          "putfield",
+          "Field duration:I"
+        ],
+        [
+          88,
+          "iconst_1",
+          ""
+        ],
+        [
+          89,
+          "istore_2",
+          ""
+        ],
+        [
+          90,
+          "goto",
+          "156"
+        ],
+        [
+          93,
+          "aload_0",
+          ""
+        ],
+        [
+          94,
+          "aload_1",
+          ""
+        ],
+        [
+          95,
+          "invokevirtual",
+          "Method isShorterDurationThan:(Lnet/minecraft/world/effect/MobEffectInstance;)Z"
+        ],
+        [
+          98,
+          "ifeq",
+          "156"
+        ],
+        [
+          101,
+          "aload_1",
+          ""
+        ],
+        [
+          102,
+          "getfield",
+          "Field amplifier:I"
+        ],
+        [
+          105,
+          "aload_0",
+          ""
+        ],
+        [
+          106,
+          "getfield",
+          "Field amplifier:I"
+        ],
+        [
+          109,
+          "if_icmpne",
+          "125"
+        ],
+        [
+          112,
+          "aload_0",
+          ""
+        ],
+        [
+          113,
+          "aload_1",
+          ""
+        ],
+        [
+          114,
+          "getfield",
+          "Field duration:I"
+        ],
+        [
+          117,
+          "putfield",
+          "Field duration:I"
+        ],
+        [
+          120,
+          "iconst_1",
+          ""
+        ],
+        [
+          121,
+          "istore_2",
+          ""
+        ],
+        [
+          122,
+          "goto",
+          "156"
+        ],
+        [
+          125,
+          "aload_0",
+          ""
+        ],
+        [
+          126,
+          "getfield",
+          "Field hiddenEffect:Lnet/minecraft/world/effect/MobEffectInstance;"
+        ],
+        [
+          129,
+          "ifnonnull",
+          "147"
+        ],
+        [
+          132,
+          "aload_0",
+          ""
+        ],
+        [
+          133,
+          "new",
+          "class net/minecraft/world/effect/MobEffectInstance"
+        ],
+        [
+          136,
+          "dup",
+          ""
+        ],
+        [
+          137,
+          "aload_1",
+          ""
+        ],
+        [
+          138,
+          "invokespecial",
+          "Method \"<init>\":(Lnet/minecraft/world/effect/MobEffectInstance;)V"
+        ],
+        [
+          141,
+          "putfield",
+          "Field hiddenEffect:Lnet/minecraft/world/effect/MobEffectInstance;"
+        ],
+        [
+          144,
+          "goto",
+          "156"
+        ],
+        [
+          147,
+          "aload_0",
+          ""
+        ],
+        [
+          148,
+          "getfield",
+          "Field hiddenEffect:Lnet/minecraft/world/effect/MobEffectInstance;"
+        ],
+        [
+          151,
+          "aload_1",
+          ""
+        ],
+        [
+          152,
+          "invokevirtual",
+          "Method update:(Lnet/minecraft/world/effect/MobEffectInstance;)Z"
+        ],
+        [
+          155,
+          "pop",
+          ""
+        ],
+        [
+          156,
+          "aload_1",
+          ""
+        ],
+        [
+          157,
+          "getfield",
+          "Field ambient:Z"
+        ],
+        [
+          160,
+          "ifne",
+          "170"
+        ],
+        [
+          163,
+          "aload_0",
+          ""
+        ],
+        [
+          164,
+          "getfield",
+          "Field ambient:Z"
+        ],
+        [
+          167,
+          "ifne",
+          "174"
+        ],
+        [
+          170,
+          "iload_2",
+          ""
+        ],
+        [
+          171,
+          "ifeq",
+          "184"
+        ],
+        [
+          174,
+          "aload_0",
+          ""
+        ],
+        [
+          175,
+          "aload_1",
+          ""
+        ],
+        [
+          176,
+          "getfield",
+          "Field ambient:Z"
+        ],
+        [
+          179,
+          "putfield",
+          "Field ambient:Z"
+        ],
+        [
+          182,
+          "iconst_1",
+          ""
+        ],
+        [
+          183,
+          "istore_2",
+          ""
+        ],
+        [
+          184,
+          "aload_1",
+          ""
+        ],
+        [
+          185,
+          "getfield",
+          "Field visible:Z"
+        ],
+        [
+          188,
+          "aload_0",
+          ""
+        ],
+        [
+          189,
+          "getfield",
+          "Field visible:Z"
+        ],
+        [
+          192,
+          "if_icmpeq",
+          "205"
+        ],
+        [
+          195,
+          "aload_0",
+          ""
+        ],
+        [
+          196,
+          "aload_1",
+          ""
+        ],
+        [
+          197,
+          "getfield",
+          "Field visible:Z"
+        ],
+        [
+          200,
+          "putfield",
+          "Field visible:Z"
+        ],
+        [
+          203,
+          "iconst_1",
+          ""
+        ],
+        [
+          204,
+          "istore_2",
+          ""
+        ],
+        [
+          205,
+          "aload_1",
+          ""
+        ],
+        [
+          206,
+          "getfield",
+          "Field showIcon:Z"
+        ],
+        [
+          209,
+          "aload_0",
+          ""
+        ],
+        [
+          210,
+          "getfield",
+          "Field showIcon:Z"
+        ],
+        [
+          213,
+          "if_icmpeq",
+          "226"
+        ],
+        [
+          216,
+          "aload_0",
+          ""
+        ],
+        [
+          217,
+          "aload_1",
+          ""
+        ],
+        [
+          218,
+          "getfield",
+          "Field showIcon:Z"
+        ],
+        [
+          221,
+          "putfield",
+          "Field showIcon:Z"
+        ],
+        [
+          224,
+          "iconst_1",
+          ""
+        ],
+        [
+          225,
+          "istore_2",
+          ""
+        ],
+        [
+          226,
+          "iload_2",
+          ""
+        ],
+        [
+          227,
+          "ireturn",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/effect/MobEffectInstance",
+      "superclass": "java/lang/Object",
+      "class_sha256": "a4336ebb7e30be8538b2f93f23f3d69e74c8e35e6b0a051e1bef705bd7a9695f",
+      "method": "isShorterDurationThan",
+      "descriptor": "(Lnet/minecraft/world/effect/MobEffectInstance;)Z",
+      "code_sha256": "32afcd883827d50f6b9a79172c6a7e3e18ef78fb77049d9f272ac833e27c2205",
+      "anchors": [
+        [
+          0,
+          "aload_0",
+          ""
+        ],
+        [
+          1,
+          "invokevirtual",
+          "Method isInfiniteDuration:()Z"
+        ],
+        [
+          4,
+          "ifne",
+          "29"
+        ],
+        [
+          7,
+          "aload_0",
+          ""
+        ],
+        [
+          8,
+          "getfield",
+          "Field duration:I"
+        ],
+        [
+          11,
+          "aload_1",
+          ""
+        ],
+        [
+          12,
+          "getfield",
+          "Field duration:I"
+        ],
+        [
+          15,
+          "if_icmplt",
+          "25"
+        ],
+        [
+          18,
+          "aload_1",
+          ""
+        ],
+        [
+          19,
+          "invokevirtual",
+          "Method isInfiniteDuration:()Z"
+        ],
+        [
+          22,
+          "ifeq",
+          "29"
+        ],
+        [
+          25,
+          "iconst_1",
+          ""
+        ],
+        [
+          26,
+          "goto",
+          "30"
+        ],
+        [
+          29,
+          "iconst_0",
+          ""
+        ],
+        [
+          30,
+          "ireturn",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/effect/MobEffectInstance",
+      "superclass": "java/lang/Object",
+      "class_sha256": "a4336ebb7e30be8538b2f93f23f3d69e74c8e35e6b0a051e1bef705bd7a9695f",
+      "method": "tick",
+      "descriptor": "(Lnet/minecraft/world/entity/LivingEntity;Ljava/lang/Runnable;)Z",
+      "code_sha256": "4a9bfe8ef97ab026e65c3ad8eb95e5c3e859c5f49ce2fe25909758590b989b25",
+      "anchors": [
+        [
+          0,
+          "aload_0",
+          ""
+        ],
+        [
+          1,
+          "invokevirtual",
+          "Method hasRemainingDuration:()Z"
+        ],
+        [
+          4,
+          "ifeq",
+          "125"
+        ],
+        [
+          7,
+          "aload_0",
+          ""
+        ],
+        [
+          8,
+          "invokevirtual",
+          "Method isInfiniteDuration:()Z"
+        ],
+        [
+          11,
+          "ifeq",
+          "21"
+        ],
+        [
+          14,
+          "aload_1",
+          ""
+        ],
+        [
+          15,
+          "getfield",
+          "Field net/minecraft/world/entity/LivingEntity.tickCount:I"
+        ],
+        [
+          18,
+          "goto",
+          "25"
+        ],
+        [
+          21,
+          "aload_0",
+          ""
+        ],
+        [
+          22,
+          "getfield",
+          "Field duration:I"
+        ],
+        [
+          25,
+          "istore_3",
+          ""
+        ],
+        [
+          26,
+          "aload_0",
+          ""
+        ],
+        [
+          27,
+          "getfield",
+          "Field effect:Lnet/minecraft/core/Holder;"
+        ],
+        [
+          30,
+          "invokeinterface",
+          "InterfaceMethod net/minecraft/core/Holder.value:()Ljava/lang/Object;"
+        ],
+        [
+          35,
+          "checkcast",
+          "class net/minecraft/world/effect/MobEffect"
+        ],
+        [
+          38,
+          "iload_3",
+          ""
+        ],
+        [
+          39,
+          "aload_0",
+          ""
+        ],
+        [
+          40,
+          "getfield",
+          "Field amplifier:I"
+        ],
+        [
+          43,
+          "invokevirtual",
+          "Method net/minecraft/world/effect/MobEffect.shouldApplyEffectTickThisTick:(II)Z"
+        ],
+        [
+          46,
+          "ifeq",
+          "81"
+        ],
+        [
+          49,
+          "aload_0",
+          ""
+        ],
+        [
+          50,
+          "getfield",
+          "Field effect:Lnet/minecraft/core/Holder;"
+        ],
+        [
+          53,
+          "invokeinterface",
+          "InterfaceMethod net/minecraft/core/Holder.value:()Ljava/lang/Object;"
+        ],
+        [
+          58,
+          "checkcast",
+          "class net/minecraft/world/effect/MobEffect"
+        ],
+        [
+          61,
+          "aload_1",
+          ""
+        ],
+        [
+          62,
+          "aload_0",
+          ""
+        ],
+        [
+          63,
+          "getfield",
+          "Field amplifier:I"
+        ],
+        [
+          66,
+          "invokevirtual",
+          "Method net/minecraft/world/effect/MobEffect.applyEffectTick:(Lnet/minecraft/world/entity/LivingEntity;I)Z"
+        ],
+        [
+          69,
+          "ifne",
+          "81"
+        ],
+        [
+          72,
+          "aload_1",
+          ""
+        ],
+        [
+          73,
+          "aload_0",
+          ""
+        ],
+        [
+          74,
+          "getfield",
+          "Field effect:Lnet/minecraft/core/Holder;"
+        ],
+        [
+          77,
+          "invokevirtual",
+          "Method net/minecraft/world/entity/LivingEntity.removeEffect:(Lnet/minecraft/core/Holder;)Z"
+        ],
+        [
+          80,
+          "pop",
+          ""
+        ],
+        [
+          81,
+          "aload_0",
+          ""
+        ],
+        [
+          82,
+          "invokevirtual",
+          "Method tickDownDuration:()I"
+        ],
+        [
+          85,
+          "pop",
+          ""
+        ],
+        [
+          86,
+          "aload_0",
+          ""
+        ],
+        [
+          87,
+          "getfield",
+          "Field duration:I"
+        ],
+        [
+          90,
+          "ifne",
+          "125"
+        ],
+        [
+          93,
+          "aload_0",
+          ""
+        ],
+        [
+          94,
+          "getfield",
+          "Field hiddenEffect:Lnet/minecraft/world/effect/MobEffectInstance;"
+        ],
+        [
+          97,
+          "ifnull",
+          "125"
+        ],
+        [
+          100,
+          "aload_0",
+          ""
+        ],
+        [
+          101,
+          "aload_0",
+          ""
+        ],
+        [
+          102,
+          "getfield",
+          "Field hiddenEffect:Lnet/minecraft/world/effect/MobEffectInstance;"
+        ],
+        [
+          105,
+          "invokevirtual",
+          "Method setDetailsFrom:(Lnet/minecraft/world/effect/MobEffectInstance;)V"
+        ],
+        [
+          108,
+          "aload_0",
+          ""
+        ],
+        [
+          109,
+          "aload_0",
+          ""
+        ],
+        [
+          110,
+          "getfield",
+          "Field hiddenEffect:Lnet/minecraft/world/effect/MobEffectInstance;"
+        ],
+        [
+          113,
+          "getfield",
+          "Field hiddenEffect:Lnet/minecraft/world/effect/MobEffectInstance;"
+        ],
+        [
+          116,
+          "putfield",
+          "Field hiddenEffect:Lnet/minecraft/world/effect/MobEffectInstance;"
+        ],
+        [
+          119,
+          "aload_2",
+          ""
+        ],
+        [
+          120,
+          "invokeinterface",
+          "InterfaceMethod java/lang/Runnable.run:()V"
+        ],
+        [
+          125,
+          "aload_0",
+          ""
+        ],
+        [
+          126,
+          "getfield",
+          "Field blendState:Lnet/minecraft/world/effect/MobEffectInstance$BlendState;"
+        ],
+        [
+          129,
+          "aload_0",
+          ""
+        ],
+        [
+          130,
+          "invokevirtual",
+          "Method net/minecraft/world/effect/MobEffectInstance$BlendState.tick:(Lnet/minecraft/world/effect/MobEffectInstance;)V"
+        ],
+        [
+          133,
+          "aload_0",
+          ""
+        ],
+        [
+          134,
+          "invokevirtual",
+          "Method hasRemainingDuration:()Z"
+        ],
+        [
+          137,
+          "ireturn",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/effect/MobEffectInstance",
+      "superclass": "java/lang/Object",
+      "class_sha256": "a4336ebb7e30be8538b2f93f23f3d69e74c8e35e6b0a051e1bef705bd7a9695f",
+      "method": "hasRemainingDuration",
+      "descriptor": "()Z",
+      "code_sha256": "eea3e81e9684ca035b4386f5c3b419f792b714eac9357e87a58b81a641bc1da6",
+      "anchors": [
+        [
+          0,
+          "aload_0",
+          ""
+        ],
+        [
+          1,
+          "invokevirtual",
+          "Method isInfiniteDuration:()Z"
+        ],
+        [
+          4,
+          "ifne",
+          "14"
+        ],
+        [
+          7,
+          "aload_0",
+          ""
+        ],
+        [
+          8,
+          "getfield",
+          "Field duration:I"
+        ],
+        [
+          11,
+          "ifle",
+          "18"
+        ],
+        [
+          14,
+          "iconst_1",
+          ""
+        ],
+        [
+          15,
+          "goto",
+          "19"
+        ],
+        [
+          18,
+          "iconst_0",
+          ""
+        ],
+        [
+          19,
+          "ireturn",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/effect/MobEffectInstance",
+      "superclass": "java/lang/Object",
+      "class_sha256": "a4336ebb7e30be8538b2f93f23f3d69e74c8e35e6b0a051e1bef705bd7a9695f",
+      "method": "tickDownDuration",
+      "descriptor": "()I",
+      "code_sha256": "caee198e71dd209819f6a000ca9c78378174b674fb7a6d3f8fbc1ab9e44241c2",
+      "anchors": [
+        [
+          0,
+          "aload_0",
+          ""
+        ],
+        [
+          1,
+          "getfield",
+          "Field hiddenEffect:Lnet/minecraft/world/effect/MobEffectInstance;"
+        ],
+        [
+          4,
+          "ifnull",
+          "15"
+        ],
+        [
+          7,
+          "aload_0",
+          ""
+        ],
+        [
+          8,
+          "getfield",
+          "Field hiddenEffect:Lnet/minecraft/world/effect/MobEffectInstance;"
+        ],
+        [
+          11,
+          "invokevirtual",
+          "Method tickDownDuration:()I"
+        ],
+        [
+          14,
+          "pop",
+          ""
+        ],
+        [
+          15,
+          "aload_0",
+          ""
+        ],
+        [
+          16,
+          "aload_0",
+          ""
+        ],
+        [
+          17,
+          "invokedynamic",
+          "InvokeDynamic #4:get:()Lit/unimi/dsi/fastutil/ints/Int2IntFunction;"
+        ],
+        [
+          22,
+          "invokevirtual",
+          "Method mapDuration:(Lit/unimi/dsi/fastutil/ints/Int2IntFunction;)I"
+        ],
+        [
+          25,
+          "dup_x1",
+          ""
+        ],
+        [
+          26,
+          "putfield",
+          "Field duration:I"
+        ],
+        [
+          29,
+          "ireturn",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/effect/MobEffectInstance",
+      "superclass": "java/lang/Object",
+      "class_sha256": "a4336ebb7e30be8538b2f93f23f3d69e74c8e35e6b0a051e1bef705bd7a9695f",
+      "method": "onEffectStarted",
+      "descriptor": "(Lnet/minecraft/world/entity/LivingEntity;)V",
+      "code_sha256": "39bb63a08f7a317a89088de09333f64b2f2767f80f126079c38155ede59c7190",
+      "anchors": [
+        [
+          0,
+          "aload_0",
+          ""
+        ],
+        [
+          1,
+          "getfield",
+          "Field effect:Lnet/minecraft/core/Holder;"
+        ],
+        [
+          4,
+          "invokeinterface",
+          "InterfaceMethod net/minecraft/core/Holder.value:()Ljava/lang/Object;"
+        ],
+        [
+          9,
+          "checkcast",
+          "class net/minecraft/world/effect/MobEffect"
+        ],
+        [
+          12,
+          "aload_1",
+          ""
+        ],
+        [
+          13,
+          "aload_0",
+          ""
+        ],
+        [
+          14,
+          "getfield",
+          "Field amplifier:I"
+        ],
+        [
+          17,
+          "invokevirtual",
+          "Method net/minecraft/world/effect/MobEffect.onEffectStarted:(Lnet/minecraft/world/entity/LivingEntity;I)V"
+        ],
+        [
+          20,
+          "return",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/effect/MobEffectInstance",
+      "superclass": "java/lang/Object",
+      "class_sha256": "a4336ebb7e30be8538b2f93f23f3d69e74c8e35e6b0a051e1bef705bd7a9695f",
+      "method": "onEffectAdded",
+      "descriptor": "(Lnet/minecraft/world/entity/LivingEntity;)V",
+      "code_sha256": "dab1067b284e0bc32d470b35b13917971e5f2039a641ce766829e9be6d5cb97a",
+      "anchors": [
+        [
+          0,
+          "aload_0",
+          ""
+        ],
+        [
+          1,
+          "getfield",
+          "Field effect:Lnet/minecraft/core/Holder;"
+        ],
+        [
+          4,
+          "invokeinterface",
+          "InterfaceMethod net/minecraft/core/Holder.value:()Ljava/lang/Object;"
+        ],
+        [
+          9,
+          "checkcast",
+          "class net/minecraft/world/effect/MobEffect"
+        ],
+        [
+          12,
+          "aload_1",
+          ""
+        ],
+        [
+          13,
+          "aload_0",
+          ""
+        ],
+        [
+          14,
+          "getfield",
+          "Field amplifier:I"
+        ],
+        [
+          17,
+          "invokevirtual",
+          "Method net/minecraft/world/effect/MobEffect.onEffectAdded:(Lnet/minecraft/world/entity/LivingEntity;I)V"
+        ],
+        [
+          20,
+          "return",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/effect/MobEffect",
+      "superclass": "java/lang/Object",
+      "class_sha256": "5dcdd9d98fe6f5e3723cefd9fc07e88803b6291b95f38d732e56a9683e85e65f",
+      "method": "applyEffectTick",
+      "descriptor": "(Lnet/minecraft/world/entity/LivingEntity;I)Z",
+      "code_sha256": "95ef737cd8a13db65e3eb3c18e8816a5179dcbdf341309522ab00e95d5aae6d2",
+      "anchors": [
+        [
+          0,
+          "iconst_1",
+          ""
+        ],
+        [
+          1,
+          "ireturn",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/effect/MobEffect",
+      "superclass": "java/lang/Object",
+      "class_sha256": "5dcdd9d98fe6f5e3723cefd9fc07e88803b6291b95f38d732e56a9683e85e65f",
+      "method": "shouldApplyEffectTickThisTick",
+      "descriptor": "(II)Z",
+      "code_sha256": "42ca1f85243342bd41983ab86f2235408fa46ded7466d4525196f66b9dbb5f3e",
+      "anchors": [
+        [
+          0,
+          "iconst_0",
+          ""
+        ],
+        [
+          1,
+          "ireturn",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/effect/MobEffect",
+      "superclass": "java/lang/Object",
+      "class_sha256": "5dcdd9d98fe6f5e3723cefd9fc07e88803b6291b95f38d732e56a9683e85e65f",
+      "method": "onEffectStarted",
+      "descriptor": "(Lnet/minecraft/world/entity/LivingEntity;I)V",
+      "code_sha256": "149488d869cbef080602a371ab0d39d97af103fb726aaeb02ccd36c06f494e5d",
+      "anchors": [
+        [
+          0,
+          "return",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/effect/MobEffect",
+      "superclass": "java/lang/Object",
+      "class_sha256": "5dcdd9d98fe6f5e3723cefd9fc07e88803b6291b95f38d732e56a9683e85e65f",
+      "method": "onEffectAdded",
+      "descriptor": "(Lnet/minecraft/world/entity/LivingEntity;I)V",
+      "code_sha256": "40d93249df40ea8b50d0807cb1ecd5c3256ab63dbdcb0039cc32eca843d935b1",
+      "anchors": [
+        [
+          0,
+          "aload_0",
+          ""
+        ],
+        [
+          1,
+          "getfield",
+          "Field soundOnAdded:Ljava/util/Optional;"
+        ],
+        [
+          4,
+          "aload_1",
+          ""
+        ],
+        [
+          5,
+          "invokedynamic",
+          "InvokeDynamic #2:accept:(Lnet/minecraft/world/entity/LivingEntity;)Ljava/util/function/Consumer;"
+        ],
+        [
+          10,
+          "invokevirtual",
+          "Method java/util/Optional.ifPresent:(Ljava/util/function/Consumer;)V"
+        ],
+        [
+          13,
+          "return",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/effect/MobEffect",
+      "superclass": "java/lang/Object",
+      "class_sha256": "5dcdd9d98fe6f5e3723cefd9fc07e88803b6291b95f38d732e56a9683e85e65f",
+      "method": "addAttributeModifier",
+      "descriptor": "(Lnet/minecraft/core/Holder;Lnet/minecraft/resources/ResourceLocation;DLnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;)Lnet/minecraft/world/effect/MobEffect;",
+      "code_sha256": "4950e3eec3f4a57549099b121ed1c61a9a79d146dd482b6d71d9c95898e59b82",
+      "anchors": [
+        [
+          0,
+          "aload_0",
+          ""
+        ],
+        [
+          1,
+          "getfield",
+          "Field attributeModifiers:Ljava/util/Map;"
+        ],
+        [
+          4,
+          "aload_1",
+          ""
+        ],
+        [
+          5,
+          "new",
+          "class net/minecraft/world/effect/MobEffect$AttributeTemplate"
+        ],
+        [
+          8,
+          "dup",
+          ""
+        ],
+        [
+          9,
+          "aload_2",
+          ""
+        ],
+        [
+          10,
+          "dload_3",
+          ""
+        ],
+        [
+          11,
+          "aload",
+          "5"
+        ],
+        [
+          13,
+          "invokespecial",
+          "Method net/minecraft/world/effect/MobEffect$AttributeTemplate.\"<init>\":(Lnet/minecraft/resources/ResourceLocation;DLnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;)V"
+        ],
+        [
+          16,
+          "invokeinterface",
+          "InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        ],
+        [
+          21,
+          "pop",
+          ""
+        ],
+        [
+          22,
+          "aload_0",
+          ""
+        ],
+        [
+          23,
+          "areturn",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/effect/MobEffect",
+      "superclass": "java/lang/Object",
+      "class_sha256": "5dcdd9d98fe6f5e3723cefd9fc07e88803b6291b95f38d732e56a9683e85e65f",
+      "method": "addAttributeModifier",
+      "descriptor": "(Lnet/minecraft/core/Holder;Lnet/minecraft/resources/ResourceLocation;Lnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;Lit/unimi/dsi/fastutil/ints/Int2DoubleFunction;)Lnet/minecraft/world/effect/MobEffect;",
+      "code_sha256": "5b2bb8c472c7954a5344bc3b64d2fc85d06c1fd8e680b8ab55bd362928caebcc",
+      "anchors": [
+        [
+          0,
+          "aload_0",
+          ""
+        ],
+        [
+          1,
+          "getfield",
+          "Field attributeModifiers:Ljava/util/Map;"
+        ],
+        [
+          4,
+          "aload_1",
+          ""
+        ],
+        [
+          5,
+          "new",
+          "class net/minecraft/world/effect/MobEffect$AttributeTemplate"
+        ],
+        [
+          8,
+          "dup",
+          ""
+        ],
+        [
+          9,
+          "aload_2",
+          ""
+        ],
+        [
+          10,
+          "aload",
+          "4"
+        ],
+        [
+          12,
+          "iconst_0",
+          ""
+        ],
+        [
+          13,
+          "invokestatic",
+          "Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;"
+        ],
+        [
+          16,
+          "invokeinterface",
+          "InterfaceMethod it/unimi/dsi/fastutil/ints/Int2DoubleFunction.apply:(Ljava/lang/Object;)Ljava/lang/Object;"
+        ],
+        [
+          21,
+          "checkcast",
+          "class java/lang/Double"
+        ],
+        [
+          24,
+          "invokevirtual",
+          "Method java/lang/Double.doubleValue:()D"
+        ],
+        [
+          27,
+          "aload_3",
+          ""
+        ],
+        [
+          28,
+          "aload",
+          "4"
+        ],
+        [
+          30,
+          "invokespecial",
+          "Method net/minecraft/world/effect/MobEffect$AttributeTemplate.\"<init>\":(Lnet/minecraft/resources/ResourceLocation;DLnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;Lit/unimi/dsi/fastutil/ints/Int2DoubleFunction;)V"
+        ],
+        [
+          33,
+          "invokeinterface",
+          "InterfaceMethod java/util/Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+        ],
+        [
+          38,
+          "pop",
+          ""
+        ],
+        [
+          39,
+          "aload_0",
+          ""
+        ],
+        [
+          40,
+          "areturn",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/effect/MobEffect",
+      "superclass": "java/lang/Object",
+      "class_sha256": "5dcdd9d98fe6f5e3723cefd9fc07e88803b6291b95f38d732e56a9683e85e65f",
+      "method": "removeAttributeModifiers",
+      "descriptor": "(Lnet/minecraft/world/entity/ai/attributes/AttributeMap;)V",
+      "code_sha256": "8800de7a8e01a8d5837943a420541e24a029d91f5d5c8c5dde40f01c237abacf",
+      "anchors": [
+        [
+          0,
+          "aload_0",
+          ""
+        ],
+        [
+          1,
+          "getfield",
+          "Field attributeModifiers:Ljava/util/Map;"
+        ],
+        [
+          4,
+          "invokeinterface",
+          "InterfaceMethod java/util/Map.entrySet:()Ljava/util/Set;"
+        ],
+        [
+          9,
+          "invokeinterface",
+          "InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;"
+        ],
+        [
+          14,
+          "astore_2",
+          ""
+        ],
+        [
+          15,
+          "aload_2",
+          ""
+        ],
+        [
+          16,
+          "invokeinterface",
+          "InterfaceMethod java/util/Iterator.hasNext:()Z"
+        ],
+        [
+          21,
+          "ifeq",
+          "75"
+        ],
+        [
+          24,
+          "aload_2",
+          ""
+        ],
+        [
+          25,
+          "invokeinterface",
+          "InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;"
+        ],
+        [
+          30,
+          "checkcast",
+          "class java/util/Map$Entry"
+        ],
+        [
+          33,
+          "astore_3",
+          ""
+        ],
+        [
+          34,
+          "aload_1",
+          ""
+        ],
+        [
+          35,
+          "aload_3",
+          ""
+        ],
+        [
+          36,
+          "invokeinterface",
+          "InterfaceMethod java/util/Map$Entry.getKey:()Ljava/lang/Object;"
+        ],
+        [
+          41,
+          "checkcast",
+          "class net/minecraft/core/Holder"
+        ],
+        [
+          44,
+          "invokevirtual",
+          "Method net/minecraft/world/entity/ai/attributes/AttributeMap.getInstance:(Lnet/minecraft/core/Holder;)Lnet/minecraft/world/entity/ai/attributes/AttributeInstance;"
+        ],
+        [
+          47,
+          "astore",
+          "4"
+        ],
+        [
+          49,
+          "aload",
+          "4"
+        ],
+        [
+          51,
+          "ifnull",
+          "72"
+        ],
+        [
+          54,
+          "aload",
+          "4"
+        ],
+        [
+          56,
+          "aload_3",
+          ""
+        ],
+        [
+          57,
+          "invokeinterface",
+          "InterfaceMethod java/util/Map$Entry.getValue:()Ljava/lang/Object;"
+        ],
+        [
+          62,
+          "checkcast",
+          "class net/minecraft/world/effect/MobEffect$AttributeTemplate"
+        ],
+        [
+          65,
+          "invokevirtual",
+          "Method net/minecraft/world/effect/MobEffect$AttributeTemplate.id:()Lnet/minecraft/resources/ResourceLocation;"
+        ],
+        [
+          68,
+          "invokevirtual",
+          "Method net/minecraft/world/entity/ai/attributes/AttributeInstance.removeModifier:(Lnet/minecraft/resources/ResourceLocation;)Z"
+        ],
+        [
+          71,
+          "pop",
+          ""
+        ],
+        [
+          72,
+          "goto",
+          "15"
+        ],
+        [
+          75,
+          "return",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/effect/MobEffect",
+      "superclass": "java/lang/Object",
+      "class_sha256": "5dcdd9d98fe6f5e3723cefd9fc07e88803b6291b95f38d732e56a9683e85e65f",
+      "method": "addAttributeModifiers",
+      "descriptor": "(Lnet/minecraft/world/entity/ai/attributes/AttributeMap;I)V",
+      "code_sha256": "2f2160dcbfc9b9aea3f1d8bd9d34a9d3b5c2cff920a962f8dea2fc7f468e3a1c",
+      "anchors": [
+        [
+          0,
+          "aload_0",
+          ""
+        ],
+        [
+          1,
+          "getfield",
+          "Field attributeModifiers:Ljava/util/Map;"
+        ],
+        [
+          4,
+          "invokeinterface",
+          "InterfaceMethod java/util/Map.entrySet:()Ljava/util/Set;"
+        ],
+        [
+          9,
+          "invokeinterface",
+          "InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;"
+        ],
+        [
+          14,
+          "astore_3",
+          ""
+        ],
+        [
+          15,
+          "aload_3",
+          ""
+        ],
+        [
+          16,
+          "invokeinterface",
+          "InterfaceMethod java/util/Iterator.hasNext:()Z"
+        ],
+        [
+          21,
+          "ifeq",
+          "97"
+        ],
+        [
+          24,
+          "aload_3",
+          ""
+        ],
+        [
+          25,
+          "invokeinterface",
+          "InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;"
+        ],
+        [
+          30,
+          "checkcast",
+          "class java/util/Map$Entry"
+        ],
+        [
+          33,
+          "astore",
+          "4"
+        ],
+        [
+          35,
+          "aload_1",
+          ""
+        ],
+        [
+          36,
+          "aload",
+          "4"
+        ],
+        [
+          38,
+          "invokeinterface",
+          "InterfaceMethod java/util/Map$Entry.getKey:()Ljava/lang/Object;"
+        ],
+        [
+          43,
+          "checkcast",
+          "class net/minecraft/core/Holder"
+        ],
+        [
+          46,
+          "invokevirtual",
+          "Method net/minecraft/world/entity/ai/attributes/AttributeMap.getInstance:(Lnet/minecraft/core/Holder;)Lnet/minecraft/world/entity/ai/attributes/AttributeInstance;"
+        ],
+        [
+          49,
+          "astore",
+          "5"
+        ],
+        [
+          51,
+          "aload",
+          "5"
+        ],
+        [
+          53,
+          "ifnull",
+          "94"
+        ],
+        [
+          56,
+          "aload",
+          "5"
+        ],
+        [
+          58,
+          "aload",
+          "4"
+        ],
+        [
+          60,
+          "invokeinterface",
+          "InterfaceMethod java/util/Map$Entry.getValue:()Ljava/lang/Object;"
+        ],
+        [
+          65,
+          "checkcast",
+          "class net/minecraft/world/effect/MobEffect$AttributeTemplate"
+        ],
+        [
+          68,
+          "invokevirtual",
+          "Method net/minecraft/world/effect/MobEffect$AttributeTemplate.id:()Lnet/minecraft/resources/ResourceLocation;"
+        ],
+        [
+          71,
+          "invokevirtual",
+          "Method net/minecraft/world/entity/ai/attributes/AttributeInstance.removeModifier:(Lnet/minecraft/resources/ResourceLocation;)Z"
+        ],
+        [
+          74,
+          "pop",
+          ""
+        ],
+        [
+          75,
+          "aload",
+          "5"
+        ],
+        [
+          77,
+          "aload",
+          "4"
+        ],
+        [
+          79,
+          "invokeinterface",
+          "InterfaceMethod java/util/Map$Entry.getValue:()Ljava/lang/Object;"
+        ],
+        [
+          84,
+          "checkcast",
+          "class net/minecraft/world/effect/MobEffect$AttributeTemplate"
+        ],
+        [
+          87,
+          "iload_2",
+          ""
+        ],
+        [
+          88,
+          "invokevirtual",
+          "Method net/minecraft/world/effect/MobEffect$AttributeTemplate.create:(I)Lnet/minecraft/world/entity/ai/attributes/AttributeModifier;"
+        ],
+        [
+          91,
+          "invokevirtual",
+          "Method net/minecraft/world/entity/ai/attributes/AttributeInstance.addPermanentModifier:(Lnet/minecraft/world/entity/ai/attributes/AttributeModifier;)V"
+        ],
+        [
+          94,
+          "goto",
+          "15"
+        ],
+        [
+          97,
+          "return",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/entity/ai/attributes/AttributeInstance",
+      "superclass": "java/lang/Object",
+      "class_sha256": "734e75edbc569c72565a92e05653ae126fe554f4872faf72c0916463bef399ba",
+      "method": "calculateValue",
+      "descriptor": "()D",
+      "code_sha256": "5501cb230450ff3e46b08c64dc26553474911cdbaf31188316a9ee80cb1f9e35",
+      "anchors": [
+        [
+          0,
+          "aload_0",
+          ""
+        ],
+        [
+          1,
+          "invokevirtual",
+          "Method getBaseValue:()D"
+        ],
+        [
+          4,
+          "dstore_1",
+          ""
+        ],
+        [
+          5,
+          "aload_0",
+          ""
+        ],
+        [
+          6,
+          "getstatic",
+          "Field net/minecraft/world/entity/ai/attributes/AttributeModifier$Operation.ADD_VALUE:Lnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;"
+        ],
+        [
+          9,
+          "invokevirtual",
+          "Method getModifiersOrEmpty:(Lnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;)Ljava/util/Collection;"
+        ],
+        [
+          12,
+          "invokeinterface",
+          "InterfaceMethod java/util/Collection.iterator:()Ljava/util/Iterator;"
+        ],
+        [
+          17,
+          "astore_3",
+          ""
+        ],
+        [
+          18,
+          "aload_3",
+          ""
+        ],
+        [
+          19,
+          "invokeinterface",
+          "InterfaceMethod java/util/Iterator.hasNext:()Z"
+        ],
+        [
+          24,
+          "ifeq",
+          "49"
+        ],
+        [
+          27,
+          "aload_3",
+          ""
+        ],
+        [
+          28,
+          "invokeinterface",
+          "InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;"
+        ],
+        [
+          33,
+          "checkcast",
+          "class net/minecraft/world/entity/ai/attributes/AttributeModifier"
+        ],
+        [
+          36,
+          "astore",
+          "4"
+        ],
+        [
+          38,
+          "dload_1",
+          ""
+        ],
+        [
+          39,
+          "aload",
+          "4"
+        ],
+        [
+          41,
+          "invokevirtual",
+          "Method net/minecraft/world/entity/ai/attributes/AttributeModifier.amount:()D"
+        ],
+        [
+          44,
+          "dadd",
+          ""
+        ],
+        [
+          45,
+          "dstore_1",
+          ""
+        ],
+        [
+          46,
+          "goto",
+          "18"
+        ],
+        [
+          49,
+          "dload_1",
+          ""
+        ],
+        [
+          50,
+          "dstore_3",
+          ""
+        ],
+        [
+          51,
+          "aload_0",
+          ""
+        ],
+        [
+          52,
+          "getstatic",
+          "Field net/minecraft/world/entity/ai/attributes/AttributeModifier$Operation.ADD_MULTIPLIED_BASE:Lnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;"
+        ],
+        [
+          55,
+          "invokevirtual",
+          "Method getModifiersOrEmpty:(Lnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;)Ljava/util/Collection;"
+        ],
+        [
+          58,
+          "invokeinterface",
+          "InterfaceMethod java/util/Collection.iterator:()Ljava/util/Iterator;"
+        ],
+        [
+          63,
+          "astore",
+          "5"
+        ],
+        [
+          65,
+          "aload",
+          "5"
+        ],
+        [
+          67,
+          "invokeinterface",
+          "InterfaceMethod java/util/Iterator.hasNext:()Z"
+        ],
+        [
+          72,
+          "ifeq",
+          "100"
+        ],
+        [
+          75,
+          "aload",
+          "5"
+        ],
+        [
+          77,
+          "invokeinterface",
+          "InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;"
+        ],
+        [
+          82,
+          "checkcast",
+          "class net/minecraft/world/entity/ai/attributes/AttributeModifier"
+        ],
+        [
+          85,
+          "astore",
+          "6"
+        ],
+        [
+          87,
+          "dload_3",
+          ""
+        ],
+        [
+          88,
+          "dload_1",
+          ""
+        ],
+        [
+          89,
+          "aload",
+          "6"
+        ],
+        [
+          91,
+          "invokevirtual",
+          "Method net/minecraft/world/entity/ai/attributes/AttributeModifier.amount:()D"
+        ],
+        [
+          94,
+          "dmul",
+          ""
+        ],
+        [
+          95,
+          "dadd",
+          ""
+        ],
+        [
+          96,
+          "dstore_3",
+          ""
+        ],
+        [
+          97,
+          "goto",
+          "65"
+        ],
+        [
+          100,
+          "aload_0",
+          ""
+        ],
+        [
+          101,
+          "getstatic",
+          "Field net/minecraft/world/entity/ai/attributes/AttributeModifier$Operation.ADD_MULTIPLIED_TOTAL:Lnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;"
+        ],
+        [
+          104,
+          "invokevirtual",
+          "Method getModifiersOrEmpty:(Lnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;)Ljava/util/Collection;"
+        ],
+        [
+          107,
+          "invokeinterface",
+          "InterfaceMethod java/util/Collection.iterator:()Ljava/util/Iterator;"
+        ],
+        [
+          112,
+          "astore",
+          "5"
+        ],
+        [
+          114,
+          "aload",
+          "5"
+        ],
+        [
+          116,
+          "invokeinterface",
+          "InterfaceMethod java/util/Iterator.hasNext:()Z"
+        ],
+        [
+          121,
+          "ifeq",
+          "149"
+        ],
+        [
+          124,
+          "aload",
+          "5"
+        ],
+        [
+          126,
+          "invokeinterface",
+          "InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;"
+        ],
+        [
+          131,
+          "checkcast",
+          "class net/minecraft/world/entity/ai/attributes/AttributeModifier"
+        ],
+        [
+          134,
+          "astore",
+          "6"
+        ],
+        [
+          136,
+          "dload_3",
+          ""
+        ],
+        [
+          137,
+          "dconst_1",
+          ""
+        ],
+        [
+          138,
+          "aload",
+          "6"
+        ],
+        [
+          140,
+          "invokevirtual",
+          "Method net/minecraft/world/entity/ai/attributes/AttributeModifier.amount:()D"
+        ],
+        [
+          143,
+          "dadd",
+          ""
+        ],
+        [
+          144,
+          "dmul",
+          ""
+        ],
+        [
+          145,
+          "dstore_3",
+          ""
+        ],
+        [
+          146,
+          "goto",
+          "114"
+        ],
+        [
+          149,
+          "aload_0",
+          ""
+        ],
+        [
+          150,
+          "getfield",
+          "Field attribute:Lnet/minecraft/core/Holder;"
+        ],
+        [
+          153,
+          "invokeinterface",
+          "InterfaceMethod net/minecraft/core/Holder.value:()Ljava/lang/Object;"
+        ],
+        [
+          158,
+          "checkcast",
+          "class net/minecraft/world/entity/ai/attributes/Attribute"
+        ],
+        [
+          161,
+          "dload_3",
+          ""
+        ],
+        [
+          162,
+          "invokevirtual",
+          "Method net/minecraft/world/entity/ai/attributes/Attribute.sanitizeValue:(D)D"
+        ],
+        [
+          165,
+          "dreturn",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/entity/projectile/Projectile",
+      "superclass": "net/minecraft/world/entity/Entity",
+      "class_sha256": "42e5b3a088bd4446abab0fe8cd2e61368095fe664aa38d6b256ab0424625326d",
+      "method": "canHitEntity",
+      "descriptor": "(Lnet/minecraft/world/entity/Entity;)Z",
+      "code_sha256": "e8c2bcfa74ee76c5cf11183e0261c2d5ec98a3212453fa8f01e7501b4783eb6b",
+      "anchors": [
+        [
+          0,
+          "aload_1",
+          ""
+        ],
+        [
+          1,
+          "invokevirtual",
+          "Method net/minecraft/world/entity/Entity.canBeHitByProjectile:()Z"
+        ],
+        [
+          4,
+          "ifne",
+          "9"
+        ],
+        [
+          7,
+          "iconst_0",
+          ""
+        ],
+        [
+          8,
+          "ireturn",
+          ""
+        ],
+        [
+          9,
+          "aload_0",
+          ""
+        ],
+        [
+          10,
+          "invokevirtual",
+          "Method getOwner:()Lnet/minecraft/world/entity/Entity;"
+        ],
+        [
+          13,
+          "astore_2",
+          ""
+        ],
+        [
+          14,
+          "aload_2",
+          ""
+        ],
+        [
+          15,
+          "ifnull",
+          "33"
+        ],
+        [
+          18,
+          "aload_0",
+          ""
+        ],
+        [
+          19,
+          "getfield",
+          "Field leftOwner:Z"
+        ],
+        [
+          22,
+          "ifne",
+          "33"
+        ],
+        [
+          25,
+          "aload_2",
+          ""
+        ],
+        [
+          26,
+          "aload_1",
+          ""
+        ],
+        [
+          27,
+          "invokevirtual",
+          "Method net/minecraft/world/entity/Entity.isPassengerOfSameVehicle:(Lnet/minecraft/world/entity/Entity;)Z"
+        ],
+        [
+          30,
+          "ifne",
+          "37"
+        ],
+        [
+          33,
+          "iconst_1",
+          ""
+        ],
+        [
+          34,
+          "goto",
+          "38"
+        ],
+        [
+          37,
+          "iconst_0",
+          ""
+        ],
+        [
+          38,
+          "ireturn",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/effect/MobEffect$AttributeTemplate",
+      "superclass": "java/lang/Record",
+      "class_sha256": "d9cc351c09a94e558af36fdbeff365f5ddef870e1d97c599b9c56e9eea20a6d5",
+      "method": "<init>",
+      "descriptor": "(Lnet/minecraft/resources/ResourceLocation;DLnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;)V",
+      "code_sha256": "bdd35e964a2cc69e41af1e07ba132608c37f0b6ee1f65a579c992693e5724d49",
+      "anchors": [
+        [
+          0,
+          "aload_0",
+          ""
+        ],
+        [
+          1,
+          "aload_1",
+          ""
+        ],
+        [
+          2,
+          "dload_2",
+          ""
+        ],
+        [
+          3,
+          "aload",
+          "4"
+        ],
+        [
+          5,
+          "aconst_null",
+          ""
+        ],
+        [
+          6,
+          "invokespecial",
+          "Method \"<init>\":(Lnet/minecraft/resources/ResourceLocation;DLnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;Lit/unimi/dsi/fastutil/ints/Int2DoubleFunction;)V"
+        ],
+        [
+          9,
+          "return",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/effect/MobEffect$AttributeTemplate",
+      "superclass": "java/lang/Record",
+      "class_sha256": "d9cc351c09a94e558af36fdbeff365f5ddef870e1d97c599b9c56e9eea20a6d5",
+      "method": "<init>",
+      "descriptor": "(Lnet/minecraft/resources/ResourceLocation;DLnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;Lit/unimi/dsi/fastutil/ints/Int2DoubleFunction;)V",
+      "code_sha256": "17a4588289856acaf835642c6ae007d2492be91274eff69ab1eebdfd1fddd07f",
+      "anchors": [
+        [
+          0,
+          "aload_0",
+          ""
+        ],
+        [
+          1,
+          "invokespecial",
+          "Method java/lang/Record.\"<init>\":()V"
+        ],
+        [
+          4,
+          "aload_0",
+          ""
+        ],
+        [
+          5,
+          "aload_1",
+          ""
+        ],
+        [
+          6,
+          "putfield",
+          "Field id:Lnet/minecraft/resources/ResourceLocation;"
+        ],
+        [
+          9,
+          "aload_0",
+          ""
+        ],
+        [
+          10,
+          "dload_2",
+          ""
+        ],
+        [
+          11,
+          "putfield",
+          "Field amount:D"
+        ],
+        [
+          14,
+          "aload_0",
+          ""
+        ],
+        [
+          15,
+          "aload",
+          "4"
+        ],
+        [
+          17,
+          "putfield",
+          "Field operation:Lnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;"
+        ],
+        [
+          20,
+          "aload_0",
+          ""
+        ],
+        [
+          21,
+          "aload",
+          "5"
+        ],
+        [
+          23,
+          "putfield",
+          "Field curve:Lit/unimi/dsi/fastutil/ints/Int2DoubleFunction;"
+        ],
+        [
+          26,
+          "return",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/effect/MobEffect$AttributeTemplate",
+      "superclass": "java/lang/Record",
+      "class_sha256": "d9cc351c09a94e558af36fdbeff365f5ddef870e1d97c599b9c56e9eea20a6d5",
+      "method": "create",
+      "descriptor": "(I)Lnet/minecraft/world/entity/ai/attributes/AttributeModifier;",
+      "code_sha256": "0c68a618e51944cc72fff9acadecf4d7dc3583bbd4c2003ba3a33552bd105d48",
+      "anchors": [
+        [
+          0,
+          "aload_0",
+          ""
+        ],
+        [
+          1,
+          "getfield",
+          "Field curve:Lit/unimi/dsi/fastutil/ints/Int2DoubleFunction;"
+        ],
+        [
+          4,
+          "ifnull",
+          "42"
+        ],
+        [
+          7,
+          "new",
+          "class net/minecraft/world/entity/ai/attributes/AttributeModifier"
+        ],
+        [
+          10,
+          "dup",
+          ""
+        ],
+        [
+          11,
+          "aload_0",
+          ""
+        ],
+        [
+          12,
+          "getfield",
+          "Field id:Lnet/minecraft/resources/ResourceLocation;"
+        ],
+        [
+          15,
+          "aload_0",
+          ""
+        ],
+        [
+          16,
+          "getfield",
+          "Field curve:Lit/unimi/dsi/fastutil/ints/Int2DoubleFunction;"
+        ],
+        [
+          19,
+          "iload_1",
+          ""
+        ],
+        [
+          20,
+          "invokestatic",
+          "Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;"
+        ],
+        [
+          23,
+          "invokeinterface",
+          "InterfaceMethod it/unimi/dsi/fastutil/ints/Int2DoubleFunction.apply:(Ljava/lang/Object;)Ljava/lang/Object;"
+        ],
+        [
+          28,
+          "checkcast",
+          "class java/lang/Double"
+        ],
+        [
+          31,
+          "invokevirtual",
+          "Method java/lang/Double.doubleValue:()D"
+        ],
+        [
+          34,
+          "aload_0",
+          ""
+        ],
+        [
+          35,
+          "getfield",
+          "Field operation:Lnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;"
+        ],
+        [
+          38,
+          "invokespecial",
+          "Method net/minecraft/world/entity/ai/attributes/AttributeModifier.\"<init>\":(Lnet/minecraft/resources/ResourceLocation;DLnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;)V"
+        ],
+        [
+          41,
+          "areturn",
+          ""
+        ],
+        [
+          42,
+          "new",
+          "class net/minecraft/world/entity/ai/attributes/AttributeModifier"
+        ],
+        [
+          45,
+          "dup",
+          ""
+        ],
+        [
+          46,
+          "aload_0",
+          ""
+        ],
+        [
+          47,
+          "getfield",
+          "Field id:Lnet/minecraft/resources/ResourceLocation;"
+        ],
+        [
+          50,
+          "aload_0",
+          ""
+        ],
+        [
+          51,
+          "getfield",
+          "Field amount:D"
+        ],
+        [
+          54,
+          "iload_1",
+          ""
+        ],
+        [
+          55,
+          "iconst_1",
+          ""
+        ],
+        [
+          56,
+          "iadd",
+          ""
+        ],
+        [
+          57,
+          "i2d",
+          ""
+        ],
+        [
+          58,
+          "dmul",
+          ""
+        ],
+        [
+          59,
+          "aload_0",
+          ""
+        ],
+        [
+          60,
+          "getfield",
+          "Field operation:Lnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;"
+        ],
+        [
+          63,
+          "invokespecial",
+          "Method net/minecraft/world/entity/ai/attributes/AttributeModifier.\"<init>\":(Lnet/minecraft/resources/ResourceLocation;DLnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;)V"
+        ],
+        [
+          66,
+          "areturn",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/effect/MobEffect$AttributeTemplate",
+      "superclass": "java/lang/Record",
+      "class_sha256": "d9cc351c09a94e558af36fdbeff365f5ddef870e1d97c599b9c56e9eea20a6d5",
+      "method": "toString",
+      "descriptor": "()Ljava/lang/String;",
+      "code_sha256": "d3947e8de32e5544023bb63499c495bc2486bb0af1cc295f28936ceb3a67282e",
+      "anchors": [
+        [
+          0,
+          "aload_0",
+          ""
+        ],
+        [
+          1,
+          "invokedynamic",
+          "InvokeDynamic #0:toString:(Lnet/minecraft/world/effect/MobEffect$AttributeTemplate;)Ljava/lang/String;"
+        ],
+        [
+          6,
+          "areturn",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/effect/MobEffect$AttributeTemplate",
+      "superclass": "java/lang/Record",
+      "class_sha256": "d9cc351c09a94e558af36fdbeff365f5ddef870e1d97c599b9c56e9eea20a6d5",
+      "method": "hashCode",
+      "descriptor": "()I",
+      "code_sha256": "1bf0cd00e86e80576cb1634b41622c3b4f39b194ff8c0ca16844627c6b38b946",
+      "anchors": [
+        [
+          0,
+          "aload_0",
+          ""
+        ],
+        [
+          1,
+          "invokedynamic",
+          "InvokeDynamic #0:hashCode:(Lnet/minecraft/world/effect/MobEffect$AttributeTemplate;)I"
+        ],
+        [
+          6,
+          "ireturn",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/effect/MobEffect$AttributeTemplate",
+      "superclass": "java/lang/Record",
+      "class_sha256": "d9cc351c09a94e558af36fdbeff365f5ddef870e1d97c599b9c56e9eea20a6d5",
+      "method": "equals",
+      "descriptor": "(Ljava/lang/Object;)Z",
+      "code_sha256": "74bcf8d7b80d6b9179fa9670a6a1b2293d5fb15c3d9d76a7a637f40530e47cae",
+      "anchors": [
+        [
+          0,
+          "aload_0",
+          ""
+        ],
+        [
+          1,
+          "aload_1",
+          ""
+        ],
+        [
+          2,
+          "invokedynamic",
+          "InvokeDynamic #0:equals:(Lnet/minecraft/world/effect/MobEffect$AttributeTemplate;Ljava/lang/Object;)Z"
+        ],
+        [
+          7,
+          "ireturn",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/effect/MobEffect$AttributeTemplate",
+      "superclass": "java/lang/Record",
+      "class_sha256": "d9cc351c09a94e558af36fdbeff365f5ddef870e1d97c599b9c56e9eea20a6d5",
+      "method": "id",
+      "descriptor": "()Lnet/minecraft/resources/ResourceLocation;",
+      "code_sha256": "d9805f1cc312a6c5dc7280f67846541eb4e5c517e0172dd663b5749d4f0e247f",
+      "anchors": [
+        [
+          0,
+          "aload_0",
+          ""
+        ],
+        [
+          1,
+          "getfield",
+          "Field id:Lnet/minecraft/resources/ResourceLocation;"
+        ],
+        [
+          4,
+          "areturn",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/effect/MobEffect$AttributeTemplate",
+      "superclass": "java/lang/Record",
+      "class_sha256": "d9cc351c09a94e558af36fdbeff365f5ddef870e1d97c599b9c56e9eea20a6d5",
+      "method": "amount",
+      "descriptor": "()D",
+      "code_sha256": "d547db9bd688f846a72df6b6e554bd16d300c9a25bf6e10755f1010f2288b2a4",
+      "anchors": [
+        [
+          0,
+          "aload_0",
+          ""
+        ],
+        [
+          1,
+          "getfield",
+          "Field amount:D"
+        ],
+        [
+          4,
+          "dreturn",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/effect/MobEffect$AttributeTemplate",
+      "superclass": "java/lang/Record",
+      "class_sha256": "d9cc351c09a94e558af36fdbeff365f5ddef870e1d97c599b9c56e9eea20a6d5",
+      "method": "operation",
+      "descriptor": "()Lnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;",
+      "code_sha256": "a91d890976fe2c888e0abca7a49d2153194d61007974b138f321f40f2d006787",
+      "anchors": [
+        [
+          0,
+          "aload_0",
+          ""
+        ],
+        [
+          1,
+          "getfield",
+          "Field operation:Lnet/minecraft/world/entity/ai/attributes/AttributeModifier$Operation;"
+        ],
+        [
+          4,
+          "areturn",
+          ""
+        ]
+      ]
+    },
+    {
+      "owner": "net/minecraft/world/effect/MobEffect$AttributeTemplate",
+      "superclass": "java/lang/Record",
+      "class_sha256": "d9cc351c09a94e558af36fdbeff365f5ddef870e1d97c599b9c56e9eea20a6d5",
+      "method": "curve",
+      "descriptor": "()Lit/unimi/dsi/fastutil/ints/Int2DoubleFunction;",
+      "code_sha256": "74d3b3eaa2e3751f214b4ad6026daaaff754ddb4139283403f8d492b37ee8de9",
+      "anchors": [
+        [
+          0,
+          "aload_0",
+          ""
+        ],
+        [
+          1,
+          "getfield",
+          "Field curve:Lit/unimi/dsi/fastutil/ints/Int2DoubleFunction;"
+        ],
+        [
+          4,
+          "areturn",
+          ""
+        ]
+      ]
+    }
+  ]
+}

@@ -1,5 +1,22 @@
 # Spectral
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, fonte da release pinada e identidade binária SHA-exata previamente observada.**
+
+## Atualização da versão instalada (05/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:ranged/spectral, codec apotheosis:spectral. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; MC 1.21.1 / NeoForge 21.1.250 / Java 21; AA 2.11.0 e Placebo 9.9.4 físicos previamente observados. [Recurso stock na release](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/generated/resources/data/apotheosis/affixes/ranged/spectral.json), blob b976009fed09132eaf7220467c9911a79d541450, SHA-256 bfc47963f47796f23e83bc1e85ce742c5fb4e9af718efc042617192d245f81d5 recomputado nesta sessão sobre o arquivo da fonte atual, idêntico aos membros físicos 8.8.0/8.9.0 anteriormente registrados.
+
+SpectralShotAffix.onProjectileFired(AffixInstance,LivingEntity,Projectile):void, nextFloat<=chance antes de gate servidor/AbstractArrow. Epic .2–.5, Mythic .3–.7, default step .01, L2 .8/1.1 sem cap próprio. Cria Items.SPECTRAL_ARROW.createArrow(level,defaultStack,user,inst.stack()), chama shoot(XRot,YRot,0,2,1), sobrescreve deltaMovement com original e XRot/YRot atuais, crit flag, baseDamage, remainingFireTicks. cloneMotion autoatribui dest.yRotO e dest.xRotO, não copia rotações anteriores, posição ou NBT integral. pickup CREATIVE_ONLY, apoth.generated=true, addFreshEntity, retorno ignorado. Owner user, arma nativa associada pela factory, sem segundo consumo explícito de munição/cast/CD próprio. fireProjectile ignora generated, sem snapshot apoth.source_weapon por essa rota nem recursão própria. AA arrow join default e marcador separado podem escalar nova flecha uma vez; não garantir paridade de dano com original. Host SpectralArrowEntity.onHit após dano aceito solicita Glowing A0 D200 default, getEffectCause; NBT Duration, imunidade/merge aplicáveis. Não garante spawn/acerto.
+
+AdventureEvents.fireProjectile(EntityJoinLevelEvent) HIGH: Projectile sem apoth.generated, owner LivingEntity, seleciona getUseItem; se vazio mainhand, se vazia/não ranged offhand, se vazia retorna. Não comprova arma usada por todo projétil custom; sem gate explícito servidor/loadedFromDisk no dispatch. Gemas antes de streamAffixes(weapon).onProjectileFired; depois AffixHelper.copyToProjectile(ItemStack,Entity) serializa stack inteira em apoth.source_weapon se afixos/gemas presentes. getSourceWeapon(Entity):ItemStack parseOptional com registryAccess; getAffixes(Projectile) revalida stack/holder/categoria/raridade e lê nível. NeoForgeData persiste, sem garantia de snapshot imutável após novo join. AdventureEvents.impact(ProjectileImpactEvent) prioridade padrão, gemas antes de afixos; AffixInstance.onProjectileImpact(Projectile,HitResult,HitResult.Type) delega nível/raridade/resultado. Patch AbstractArrow.tick chama EventHooks.onProjectileImpact antes de hitTargetOrDeflectSelf; cancelamento retorna true e break. Impacto não implica hurt aceito. Sem gate de lado no dispatch; aplicação do status verifica servidor.
+
+Nível L inicial nextFloat, persistido [0,2]; StepFunction float32 N=round((max-min)/step), m=min+int(N*(L+0.5/N))*step, default .01; getInt trunca. Tabelas históricas de D/A/CD e raridade aplicáveis por igualdade byte-exata do recurso; L=2 extrapolação, não rolagem normal. Custos nativos de ataque/munição permanecem. Dossiê [fonte correspondente e evidências](../../EVIDENCE-8.9.0-RANGED-RELEASE-SOURCE-EFFECTS.md), [delta físico](../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). Sem QA física, sem nova leitura dos corpos binários específicos nesta sessão, sem garantia de paridade fonte/JAR completa. Grau PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY, não SHA_EXACT_BINARY_BEHAVIOR. STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
+## Registro histórico preservado — versão 8.8.0
+
+Em divergência prevalece a seção atual. Referências de host são espelho Yarn pinado e patches NeoForge, não fonte oficial Mojang.
+
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 ## Identidade e proveniência

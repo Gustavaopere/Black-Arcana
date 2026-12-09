@@ -1,5 +1,22 @@
 # Shredding
 
+**✅ Contrato técnico estático — Apotheosis 8.9.0, fonte da release pinada e identidade binária SHA-exata previamente observada.**
+
+## Atualização da versão instalada (05/12/2026)
+
+Registry apotheosis:affix, ID apotheosis:weapon/attribute/shredding, codec apotheosis:attribute. JAR Apotheosis-1.21.1-8.9.0.jar, SHA-1 2d8b59070a221bcc2e3ea08b3b48cbf034b77c71, SHA-256 23a8b4a21d0d8744f097c77c8a96fcba14c4b95f3b1bb542412f40dab272872e; MC 1.21.1 / NeoForge 21.1.250 / Java 21; AA 2.11.0 e Placebo 9.9.4 físicos previamente observados. [Recurso stock na release](https://github.com/Shadows-of-Fire/Apotheosis/blob/7dd7cec26830074f1745529eb8f1f533092733d0/src/generated/resources/data/apotheosis/affixes/weapon/attribute/shredding.json), blob bd65ba8bef5f22688af75948b132ca85191b5306, SHA-256 324f3584529d16caa0944e90f033168b5370e10dc3d7d46f314e228e2880a042 recomputado nesta sessão sobre o arquivo da fonte atual, idêntico aos membros físicos 8.8.0/8.9.0 anteriormente registrados.
+
+ARMOR_SHRED PercentageAttribute base0 [0,2], sync, ALObjects.Attributes fonte AA 2.11.0; ADD_VALUE, melee_weapon/trident MAINHAND, bow HAND. Produtor e StepFunction físicos já comprovados. ALCombatRules.getDamageAfterArmor(LivingEntity,DamageSource,float,float,float):float lê s do responsável LivingEntity no cálculo, não snapshot da arma. Gate s>.001; r=min(.02*T,.6) default/config física registrada, custom clamp [0,1]; A'=A*(1-s*(1-r)), depois p>.001 subtrai p*(1-r). A_residual<=0 -> D*(1+.015*(-A_residual)); positivo -> D*a/(a+A_residual), a=10 se D<20 senão 10+(D-20)/2; encantamentos podem modificar efetividade com arma não nula e ServerLevel, clamp [0,1]. Ex.: D10,A20,T10,s=.4,p0 -> A'=13.6 e ~4.237 HP nessa etapa. Sem atacante LivingEntity ou BYPASSES_ARMOR não usa shred. Não altera armadura armazenada, não cap artificial de 100%, não PROT_SHRED. Sem cast, dano separado, CD ou custo adicional.
+
+AffixHelper.getAffixesImpl -> AdventureEvents.affixModifiers -> AffixInstance.addModifiers -> AttributeAffix.addModifiers -> ModifierInst.build; grupo por categoria, ID por afixo/grupo/sufixo, filtro categoria/raridade; sem mutação.
+
+Nível L inicial nextFloat, persistido [0,2]; StepFunction float32 N=round((max-min)/step), m=min+int(N*(L+0.5/N))*step, default .01; getInt trunca. Tabelas históricas de D/A/CD e raridade aplicáveis por igualdade byte-exata do recurso; L=2 extrapolação, não rolagem normal. Custos nativos de ataque/munição permanecem. Dossiê [fonte correspondente e evidências](../../../EVIDENCE-8.9.0-RANGED-RELEASE-SOURCE-EFFECTS.md), [delta físico](../../../EVIDENCE-8.8.0-8.9.0-AFFIX-DELTA.md). Sem QA física, sem nova leitura dos corpos binários específicos nesta sessão, sem garantia de paridade fonte/JAR completa. Grau PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY, não SHA_EXACT_BINARY_BEHAVIOR. STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
+## Registro histórico preservado — versão 8.8.0
+
+Em divergência prevalece a seção atual. Referências de host são espelho Yarn pinado e patches NeoForge, não fonte oficial Mojang.
+
+
 **✅ Contrato técnico estático — fonte da versão exata, sem paridade binária comprovada** · Apotheosis 8.8.0
 
 ## Identidade e proveniência
