@@ -151,3 +151,7 @@ Artifact 11190708455: javap-registries.txt comprova IDs e vínculo de atributos 
 ## Born in Chaos 1.7.6 lote 3
 
 Artifact 11190708455: javap-registries.txt comprova IDs e vínculo de atributos de skeleton_thrasher, supreme_bonescaller, zombie_bruiser, zombie_clown, zombie_lumberjack; offsets nas fichas. Todos MONSTER; sem conteúdo do builder e sem certificação. 26/26 JSONs Born in Chaos individualizados.
+
+## Eternal Starlight lote 1
+
+11 JSONs comprovam gate eternal_starlight, Ancient adicionalmente ancientreforging; nenhum localizado na modlist pinada. astral_golem, boarwarf, creteor, freeze, lonestar_skeleton, nightfall_spider, tangled individualizados, sem certificado.

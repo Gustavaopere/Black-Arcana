@@ -292,3 +292,7 @@ HEAD anterior 1b8e146d9a7ce7bfbf30ff850083de181e5b63fb; 9 JSONs em 7 fichas, 150
 ## Born in Chaos lote 3 — 09/12/2026
 
 HEAD anterior 90ce671aeb3bf7065311a3134b460ff6c96007db; 7 JSONs em 5 fichas, 157/204 invaders mapeados. Branch 150/336, global 1519/3315; main 0 deste provider, 8/164 integrais na base ec64060203ff64fcb068f3ae3b310aa22e55e63a. 26/26 Born in Chaos. Registry/atributos wiring comprovados via artefato, bases pendentes; NO_MUTATION, CI pendente. Próximo Eternal Starlight e demais.
+
+## Eternal Starlight lote 1 — 09/12/2026
+
+HEAD anterior 8fb087d18249b959d6692c064689e44160730447; 11 JSONs em 7 fichas condicionadas, 168/204 invaders mapeados. Branch 150/343, global 1519/3322; main 0 deste provider, 8/164 integrais na base ec64060203ff64fcb068f3ae3b310aa22e55e63a. Gate não instalado; NO_MUTATION, CI pendente. Próximo Thirst Walker e demais famílias.
