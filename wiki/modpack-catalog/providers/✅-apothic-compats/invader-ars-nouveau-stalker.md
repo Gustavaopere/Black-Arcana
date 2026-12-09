@@ -1,6 +1,6 @@
 # Invader Ars Nouveau Stalker
 
-Estado: ⚠️ candidato N2 regular; publicação do certificado pendente. Ancient condicionado. NO_MUTATION, QA/hook não verificados.
+Estado: ✅ contrato estático regular certificado; Ancient condicionado. NO_MUTATION, QA/hook não verificados.
 
 ## Identidade e parâmetros
 
@@ -82,4 +82,4 @@ ApothMobEvents.trySpawnInvader → InvaderRegistry/Constraints/TieredWeights →
 
 ## Validação e interoperabilidade
 
-[Prova compartilhada](EVIDENCE-INVADERS-0.2.4.2.md): registry Ars 5.14.0, fórmulas, consumidores exatos Placebo e Apotheosis, pesos stock, source blobs e limites. Observação read-only; não invocar initBoss, duplicar spawn ou loot; autoridade host preservada. Fonte exata/SHA-1 declarado, não configuração efetiva ou SHA-256. A ficha registra ambas variantes sem contabilizar Ancient como nova habilidade. Certificado ainda não inscrito no ledger.
+[Prova compartilhada](EVIDENCE-INVADERS-0.2.4.2.md): registry Ars 5.14.0, fórmulas, consumidores exatos Placebo e Apotheosis, pesos stock, source blobs e limites. Observação read-only; não invocar initBoss, duplicar spawn ou loot; autoridade host preservada. Fonte exata/SHA-1 declarado, não configuração efetiva ou SHA-256. A ficha registra ambas variantes sem contabilizar Ancient como nova habilidade. Certificado inscrito no ledger, escopo regular de fonte; variante Ancient condicionada, sem promoção de hook ou QA.

@@ -216,3 +216,7 @@ HEAD anterior eead1379fa720204c2e4a54c066116eeac5b4887; base main ec64060203ff64
 ## Lote invaders Ars Nouveau
 
 HEAD anterior f9782a84fb9bfde34650424eb63d77e424eaf35c; 6 JSONs de 204, 3 fichas novas (regular e Ancient), parâmetros exatos, registry Ars 5.14.0 e host/Placebo demonstrados em EVIDENCE-INVADERS-0.2.4.2.md. Tentativa de publicar junto ao ledger falhou no transporte h2; fichas candidatas preservadas separadamente, sem promoção indevida. Branch 123/238, global 1492/3217; main 0 deste provider e 8/164 integrais global. Próximo: inscrição dos 3 certificados regulares após validação do ledger, restante invaders/loot, consumidores e targets pendentes. NO_MUTATION, sem merge parcial.
+
+## Publicação dos três certificados de invaders Ars
+
+HEAD anterior 3c251fa974bcda28082bc0cbdb96abbeb21a2c88; base main ec64060203ff64fcb068f3ae3b310aa22e55e63a. Transporte h2 falhou três vezes para ledger acima de ~3.9M caracteres; resolvido compactando somente serialização/whitespace de 398 registros anteriores no manifesto compartilhado (sem mudanças de valores, fichas ou metadados). Comparados todos os 1492 registros prévios e metadados JSON, igualdade integral; ledger blob 4f3f105b748d32629030bde39f0f114b65389776, 1495 registros. 3 certificados regulares publicados; Ancient condicionado. Branch 126/238 (52.9%), 112 parciais/condicionados, global 1495/3217; main zero deste provider, 8/164 providers integrais. 6/204 recursos invader mapeados, 53/53 gear, 282/282 affix, 37/37 extra gem bonuses. Sem merge parcial, NO_MUTATION; CI novo HEAD pendente.
