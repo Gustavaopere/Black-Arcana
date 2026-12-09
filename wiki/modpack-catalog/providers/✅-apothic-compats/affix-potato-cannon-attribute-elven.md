@@ -1,6 +1,6 @@
 # Affix Potato Cannon Attribute Elven
 
-**Estado:** ⚠️ contrato de fonte delimitado; publicação de certificado pendente.
+**Estado:** ✅ contrato técnico estático de fonte — perfil stock; ancient condicional, sem QA ou paridade binária.
 
 ## Identidade
 

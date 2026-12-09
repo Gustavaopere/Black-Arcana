@@ -1,6 +1,6 @@
-# Affix Potato_cannon Mob_effect Ensnaring
+# Affix Potato Cannon Mob Effect Ensnaring
 
-**Estado:** ⚠️ pendente publicação de contrato estático; NO_MUTATION; QA físico não executado.
+**Estado:** ✅ contrato técnico estático de fonte — perfil stock; ancient condicional, sem QA ou paridade binária.
 
 ## Identidade e versão
 

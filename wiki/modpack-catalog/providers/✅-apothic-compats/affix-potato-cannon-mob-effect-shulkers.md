@@ -1,6 +1,6 @@
 # Affix Potato Cannon Mob Effect Shulkers
 
-**Estado:** ⚠️ pendente publicação do contrato estático; NO_MUTATION; QA não executado.
+**Estado:** ✅ contrato técnico estático de fonte — perfil stock; ancient condicional, sem QA ou paridade binária.
 
 ## Identidade e versão
 
