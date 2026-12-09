@@ -56,3 +56,17 @@ registerGoals Code 1d925b94c534cc8375b8fa7fe5e14d4a35f3c99843ee836aed65578b96888
 
 
 **Evidência revalidada nesta sessão:** CI [48415686014](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48415686014), artifact 16339699860, ZIP SHA-256 `a9b031469220e713f2dd68487f6f33bbf5db171f9021d0d56aa9f6e0943f5a5d`, JSON SHA-256 `431a5448e09d7b8636b4c47fc75b3252e728ac84d7f07da88931e5d9aa22eaa8`; hashes recalculados, grupo remaining_entity_gates, publisher 2.1.13. Reprodução pelo auditor já referenciado na ficha. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
+## Fases de ataque e entrada no portal — 09/12/2026
+
+EntityVoidWorm$AIAttack.canUse()Z Code `d5f04e49616456d85d6b45ce1842132a35e8c281c19aea1f165efb51fdb72a4c` exige target não nulo e vivo; start Code `04829d06b543e025c0869d72d3d0789e5215a35f0b65a2ff1e3007ec5d364d81` seleciona CIRCLE e maxCircleTime=60+nextInt(200), stop Code `693b5bfc747d1f3c396980c87978264ef2d8a959fde50baa2f2122eadf7902ac` CIRCLE e modeTicks=0. tick Code `a1cdc721abdc494a72d284dc1f237f94a98d36af5225408ffee162c40c327c28`:
+
+- @12–186 consulta LivingEntity na AABB.inflate(2), exclui self (is e igualdade), VoidWormPart e alvo.isAlliedTo(self). Boca aberta → launch(alvo,true), marca contato e pede wormAttack(mobAttack(self),8+8*nextFloat), descarta boolean; boca fechada → openMouth(15). Contato não implica dano aceito.
+- @190–463 CIRCLE: se moveTo nulo, distância²<16 ou colisão horizontal, escolhe getBlockInViewAway(target.position,.4+.2*nextFloat). Intervalo de disparo 15 se HP<maxHP e !splitter, senão 40; modeTicks%interval==0 → quatro chamadas spit(Vec3, false), vetores (±3,±3,0). Incrementa modeTicks; se >maxCircleTime, sorteia 60+nextInt(200), SLAM_RISE, zera contador e moveTo.
+- @466–558 SLAM_RISE: se moveTo nulo, getBlockInViewAwaySlam(target.position,20+nextInt(20)); com destino não nulo e self.y>target.y+15, limpa moveTo, zera contador e SLAM_FALL.
+- @561–678 SLAM_FALL: fator MoveControl 2 (demais 1), lookAt(target,360,360), destino target.position; colisão horizontal → (target.x,self.y+3,target.z); openMouth(20). Distância² ao destino<4 ou contato marcado → CIRCLE, moveTo=null, modeTicks=0.
+- @681–798 sem LOS, nextInt(100)==0 e makePortalCooldown==0 → createPortal(self.position+look*20, (target.x,target.AABB.maxY+.1,target.z),UP), cooldown50 e SLAM_FALL, sem confirmar spawn. @798–848 moveTo não nulo e portalTarget nulo → MoveControl.setWantedPosition(destino,fator).
+
+AIEnterPortal.canUse()Z Code `23aeee6cbd1fa7316600650dcc6787c4deecb454786dd0511ac64d460d2299d4` testa portalTarget não nulo. tick Code `6d66a0527bfff5154b6b9d72ba4288a7888e05f0236abd2fc266ab77a5e2f43d`: se portalTarget não nulo, noPhysics=true; vetor portal(x,y(.5),z)−self(x,y(.5),z), normaliza somente se length>1, escala .4000000059604645 e soma ao delta atual. Não é o settlement do teleporte nem autorização de atravessar blocos por perk.
+
+Reutilização do artifact 16339699860 (CI [48415686014](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48415686014)), grupo remaining_entity_gates, hashes conferidos e registrados acima. Permanece PARTIAL até evidência material dos consumidores de portal, limites de targeting/atributos/estado e partes. NO_MUTATION / hook NOT_VERIFIED / QA NOT_TESTED.
