@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 57/115.**
+**Fichas catalogadas (somente fichas detectadas): 57/119.**
 
-**Barra das fichas catalogadas:** `█████████░░░░░░░░░░░ 49.6%`
+**Barra das fichas catalogadas:** `█████████░░░░░░░░░░░ 47.9%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 57/115.**
+**Homologadas para perks (somente fichas detectadas): 57/119.**
 
-**Barra dos contratos técnicos estáticos:** `█████████░░░░░░░░░░░ 49.6%`
+**Barra dos contratos técnicos estáticos:** `█████████░░░░░░░░░░░ 47.9%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -110,6 +110,10 @@
 | ⚠️ | Affix Scythe Attribute Lacerating | [ficha/affix-scythe-attribute-lacerating.md](affix-scythe-attribute-lacerating.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Scythe Attribute Lengthy | [ficha/affix-scythe-attribute-lengthy.md](affix-scythe-attribute-lengthy.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Scythe Attribute Murderous | [ficha/affix-scythe-attribute-murderous.md](affix-scythe-attribute-murderous.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Scythe Attribute Piercing | [ficha/affix-scythe-attribute-piercing.md](affix-scythe-attribute-piercing.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Scythe Attribute Vampiric | [ficha/affix-scythe-attribute-vampiric.md](affix-scythe-attribute-vampiric.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Scythe Attribute Vandalous | [ficha/affix-scythe-attribute-vandalous.md](affix-scythe-attribute-vandalous.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Scythe Attribute Violent | [ficha/affix-scythe-attribute-violent.md](affix-scythe-attribute-violent.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Candle Holder Arcana | [ficha/candle-holder-arcana.md](candle-holder-arcana.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Curio Adorned Boots | [ficha/curio-adorned-boots.md](curio-adorned-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Curio Back Plate | [ficha/curio-back-plate.md](curio-back-plate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

@@ -112,3 +112,7 @@ HEAD anterior 804ce3e93b87a570eaab3fc59c265b7f6ae6581e; main ec64060203ff64fcb06
 ## Lote 19 — Scythe atributos II
 
 HEAD anterior 71d4f61114e2f4a6817280c352c4a9e1828ad2f7; main ec64060203ff64fcb068f3ae3b310aa22e55e63a. Cinco fichas/10 JSONs; infernal, intricate, lacerating, lengthy, murderous; fórmulas AA e vanilla pinadas, distinção de crítico/alcance e dano snapshot. Dez candidatos acumulados. Branch 57/115, global 1426/3094. Próximo Piercing, Vampiric, Vandalous, Violent. NO_MUTATION; CI pendente.
+
+## Lote 20 — Scythe atributos III
+
+HEAD anterior 0673d2afe94669932e0b783c05eb17334f548204; main ec64060203ff64fcb068f3ae3b310aa22e55e63a. Quatro fichas/8 JSONs: piercing, vampiric, vandalous, violent; Vandalous parcial (Lodestone); demais três candidatos, total 13. Branch 57/119, global 1426/3098. Próximo publicar candidatos e Scythe Executing/Festive/mob_effect. NO_MUTATION; CI pendente.
