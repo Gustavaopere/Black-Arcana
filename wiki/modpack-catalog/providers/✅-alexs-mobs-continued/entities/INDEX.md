@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 26/32.**
+**Fichas catalogadas (somente fichas detectadas): 27/32.**
 
-**Barra das fichas catalogadas:** `████████████████░░░░ 81.2%`
+**Barra das fichas catalogadas:** `████████████████░░░░ 84.4%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 26/32.**
+**Homologadas para perks (somente fichas detectadas): 27/32.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 81.2%`
+**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 84.4%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -29,7 +29,7 @@
 | ⚠️ | Crimson Mosquito | [ficha/crimson-mosquito.md](crimson-mosquito.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Crocodile | [ficha/crocodile.md](crocodile.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Elephant | [ficha/elephant.md](elephant.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Enderiophage | [ficha/enderiophage.md](enderiophage.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Enderiophage | [ficha/enderiophage.md](enderiophage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Farseer | [ficha/farseer.md](farseer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Flutter | [ficha/flutter.md](flutter.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Fly | [ficha/fly.md](fly.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

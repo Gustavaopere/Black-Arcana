@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 92/98.**
+**Fichas catalogadas (somente fichas detectadas): 93/98.**
 
-**Barra das fichas catalogadas:** `██████████████████░░ 93.9%`
+**Barra das fichas catalogadas:** `██████████████████░░ 94.9%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 92/98.**
+**Homologadas para perks (somente fichas detectadas): 93/98.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████████░░ 93.9%`
+**Barra dos contratos técnicos estáticos:** `██████████████████░░ 94.9%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -82,7 +82,7 @@
 | ⚠️ | Crimson Mosquito | [entities/crimson-mosquito.md](entities/crimson-mosquito.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Crocodile | [entities/crocodile.md](entities/crocodile.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Elephant | [entities/elephant.md](entities/elephant.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Enderiophage | [entities/enderiophage.md](entities/enderiophage.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Enderiophage | [entities/enderiophage.md](entities/enderiophage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Farseer | [entities/farseer.md](entities/farseer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Flutter | [entities/flutter.md](entities/flutter.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Fly | [entities/fly.md](entities/fly.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -128,7 +128,7 @@
 | ✅ | Damage Types | 2/2 (100.0%) | 2 | [Abrir índice](damage-types/INDEX.md) |
 | ✅ | Effects | 19/19 (100.0%) | 19 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Enchantments | 4/4 (100.0%) | 4 | [Abrir índice](enchantments/INDEX.md) |
-| ⚠️ | Entities | 26/32 (81.2%) | 26 | [Abrir índice](entities/INDEX.md) |
+| ⚠️ | Entities | 27/32 (84.4%) | 27 | [Abrir índice](entities/INDEX.md) |
 | ✅ | Equipment | 11/11 (100.0%) | 11 | [Abrir índice](equipment/INDEX.md) |
 | ✅ | Items | 1/1 (100.0%) | 1 | [Abrir índice](items/INDEX.md) |
 | ✅ | Potions | 1/1 (100.0%) | 1 | [Abrir índice](potions/INDEX.md) |
