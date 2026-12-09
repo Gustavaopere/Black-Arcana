@@ -131,3 +131,7 @@ Artifact 11202548934 comprova classes/loot de grizzly_bear, guster, murmur, rock
 ## Allthemodium lote 1
 
 12 JSONs comprovam gate allthemodium, Ancient adicionalmente ancientreforging; nenhum localizado na modlist pinada. blaze, enderman, evoker, husk, phantom, piglin individualizados, sem certificado.
+
+## Allthemodium lote 2
+
+12 JSONs comprovam gate allthemodium, Ancient adicionalmente ancientreforging; nenhum localizado na modlist pinada. piglin_brute, skeleton, vindicator, witch, wither_skeleton, zoglin individualizados, sem certificado.

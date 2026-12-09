@@ -272,3 +272,7 @@ HEAD anterior 8d5b0b32b4b56239e8e49843a6181b425ec35fe5; 12 JSONs em 8 novas fich
 ## Allthemodium lote 1 — 09/12/2026
 
 HEAD anterior 3bc9bf63b3fc3805980e2a221d6e07fc868f075e; 12 JSONs em 6 fichas condicionadas, 115/204 invaders mapeados. Branch 150/308, global 1519/3287; main 0 deste provider, 8/164 integrais na base ec64060203ff64fcb068f3ae3b310aa22e55e63a. Gate não instalado; NO_MUTATION, CI pendente. Correção do index HEAD 85e436526707200ad0cabcf2abd150c2a4a04c0c comprovada por workflow 48419907877 success. Próximo Piglin Brute.
+
+## Allthemodium lote 2 — 09/12/2026
+
+HEAD anterior 8b1e39c9a4049848292237270ef061369e23e826; 12 JSONs em 6 fichas condicionadas, 127/204 invaders mapeados. Branch 150/314, global 1519/3293; main 0 deste provider, 8/164 integrais na base ec64060203ff64fcb068f3ae3b310aa22e55e63a. Gate não instalado; NO_MUTATION, CI pendente. Próximo Zombie e Zombified Piglin.

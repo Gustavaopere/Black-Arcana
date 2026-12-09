@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 150/308.**
+**Fichas catalogadas (somente fichas detectadas): 150/314.**
 
-**Barra das fichas catalogadas:** `█████████░░░░░░░░░░░ 48.7%`
+**Barra das fichas catalogadas:** `█████████░░░░░░░░░░░ 47.8%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 150/308.**
+**Homologadas para perks (somente fichas detectadas): 150/314.**
 
-**Barra dos contratos técnicos estáticos:** `█████████░░░░░░░░░░░ 48.7%`
+**Barra dos contratos técnicos estáticos:** `█████████░░░░░░░░░░░ 47.8%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -293,7 +293,13 @@
 | ⚠️ | Invader Allthemodium Evoker | [ficha/invader-allthemodium-evoker.md](invader-allthemodium-evoker.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Allthemodium Husk | [ficha/invader-allthemodium-husk.md](invader-allthemodium-husk.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Allthemodium Phantom | [ficha/invader-allthemodium-phantom.md](invader-allthemodium-phantom.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Allthemodium Piglin Brute | [ficha/invader-allthemodium-piglin-brute.md](invader-allthemodium-piglin-brute.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Allthemodium Piglin | [ficha/invader-allthemodium-piglin.md](invader-allthemodium-piglin.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Allthemodium Skeleton | [ficha/invader-allthemodium-skeleton.md](invader-allthemodium-skeleton.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Allthemodium Vindicator | [ficha/invader-allthemodium-vindicator.md](invader-allthemodium-vindicator.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Allthemodium Witch | [ficha/invader-allthemodium-witch.md](invader-allthemodium-witch.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Allthemodium Wither Skeleton | [ficha/invader-allthemodium-wither-skeleton.md](invader-allthemodium-wither-skeleton.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Allthemodium Zoglin | [ficha/invader-allthemodium-zoglin.md](invader-allthemodium-zoglin.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Ars Nouveau Defender | [ficha/invader-ars-nouveau-defender.md](invader-ars-nouveau-defender.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Ars Nouveau Hunter | [ficha/invader-ars-nouveau-hunter.md](invader-ars-nouveau-hunter.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Ars Nouveau Stalker | [ficha/invader-ars-nouveau-stalker.md](invader-ars-nouveau-stalker.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
