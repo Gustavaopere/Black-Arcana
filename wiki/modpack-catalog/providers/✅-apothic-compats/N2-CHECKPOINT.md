@@ -304,3 +304,7 @@ HEAD anterior 019da24bf923110b8145ff1891126305a811ad35; 8 JSONs em 4 fichas cond
 ## Invaders Mowzie's Mobs — 09/12/2026
 
 HEAD anterior 7db2f96db8e402c2a7277369cf8df917758eaecf; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. 6 JSONs em 4 fichas parciais; 182/204 invader JSONs mapeados. Branch 150/351, global 1519/3330; main zero deste provider e 8/164 integrais na base. Ledger preservado. Próximo Bumblezone, Twilight Forest e Undergarden; sem merge parcial, NO_MUTATION; CI novo HEAD pendente.
+
+## Invaders Bumblezone e Twilight Forest — 09/12/2026
+
+HEAD anterior c850af2b6718c30fbd8299c01ea526887f1937d7; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. 7 JSONs em 6 fichas condicionadas; 189/204 invader JSONs mapeados. Branch 150/357, global 1519/3336; main zero deste provider e 8/164 integrais na base. Ledger preservado. Próximo Undergarden; sem merge parcial, NO_MUTATION; CI novo HEAD pendente.

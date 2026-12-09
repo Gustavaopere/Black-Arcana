@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 150/351.**
+**Fichas catalogadas (somente fichas detectadas): 150/357.**
 
-**Barra das fichas catalogadas:** `████████░░░░░░░░░░░░ 42.7%`
+**Barra das fichas catalogadas:** `████████░░░░░░░░░░░░ 42.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 150/351.**
+**Homologadas para perks (somente fichas detectadas): 150/357.**
 
-**Barra dos contratos técnicos estáticos:** `████████░░░░░░░░░░░░ 42.7%`
+**Barra dos contratos técnicos estáticos:** `████████░░░░░░░░░░░░ 42.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -363,6 +363,12 @@
 | ⚠️ | Invader Mowziesmobs Umvuthana Crane | [ficha/invader-mowziesmobs-umvuthana-crane.md](invader-mowziesmobs-umvuthana-crane.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Mowziesmobs Umvuthana Raptor | [ficha/invader-mowziesmobs-umvuthana-raptor.md](invader-mowziesmobs-umvuthana-raptor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Mowziesmobs Umvuthana | [ficha/invader-mowziesmobs-umvuthana.md](invader-mowziesmobs-umvuthana.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader The Bumblezone Bee | [ficha/invader-the-bumblezone-bee.md](invader-the-bumblezone-bee.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader The Bumblezone Beehemoth | [ficha/invader-the-bumblezone-beehemoth.md](invader-the-bumblezone-beehemoth.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Twilightforest Carminite Golem | [ficha/invader-twilightforest-carminite-golem.md](invader-twilightforest-carminite-golem.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Twilightforest Goblin Knight | [ficha/invader-twilightforest-goblin-knight.md](invader-twilightforest-goblin-knight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Twilightforest Helmet Crab | [ficha/invader-twilightforest-helmet-crab.md](invader-twilightforest-helmet-crab.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Twilightforest Skeleton Druid | [ficha/invader-twilightforest-skeleton-druid.md](invader-twilightforest-skeleton-druid.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magical Dart | [ficha/magical-dart.md](magical-dart.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magical Potato | [ficha/magical-potato.md](magical-potato.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Projectile Velocity | [ficha/projectile-velocity.md](projectile-velocity.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |

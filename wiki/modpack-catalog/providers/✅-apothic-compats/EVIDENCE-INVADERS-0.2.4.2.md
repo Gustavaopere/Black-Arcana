@@ -163,3 +163,7 @@ Artifact 11190708455: javap-registries.txt comprova IDs e vínculo de atributos 
 ## Invaders Mowzie's Mobs
 
 6 JSONs em 4 fichas individuais; source fixado e blobs em cada ficha. Modlist declara Mowzie's Mobs 1.8.2; registry, atributos base e consumidores específicos pendentes. Ancient condicionado. 182/204 recursos invader mapeados; sem novos certificados.
+
+## Invaders Bumblezone e Twilight Forest
+
+7 JSONs em 6 fichas individuais; blobs e gates nas fichas. Bumblezone e Twilight Forest não localizados por nome na modlist declarada; Twilight exclusivamente Ancient no source pinado. 189/204 recursos mapeados; sem novos certificados.
