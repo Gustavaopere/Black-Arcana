@@ -76,3 +76,7 @@ HEAD anterior a4c75c5483aa4fe0b4b1757198a04e3179a50f72; base main ec64060203ff64
 ## Lote 12 — melee/mob_effect A–C
 
 HEAD anterior 09b90ad5149a77d27a32e1e1f469c111747678f7; main ec64060203ff64fcb068f3ae3b310aa22e55e63a. CI geral e índice aprovados no HEAD anterior (48361641055/48361641353). Cinco novas fichas/10 JSONs (anti_virulence, beenergized, blasting, brittle, crystallized); quatro perfis de mods não encontrados na modlist pinada, Blasting com consumidor Ars 5.14.0 pinado e lacuna de callsites alternativos. Branch 40/80 certificados, 40 parciais/condicionados; global 1409/3059; main 0 certificados do provider. Próximo Featherweight, Freezing, Frosted, Hidden, Hive Protected. Sem merge parcial, NO_MUTATION. CI novo HEAD pendente.
+
+## Lote 13 — melee/mob_effect F–H
+
+HEAD anterior 93f44f5ccd0555b0b66c2d6bd7e124063cb451b3; main ec64060203ff64fcb068f3ae3b310aa22e55e63a. Cinco fichas/10 JSONs novos, Featherweight, Freezing, Frosted, Hidden, Hive Protected; quatro perfis condicionais de dependências não encontradas; Freezing e Blasting consumidores Ars delimitados, Blasting incluindo Flare antecipado. Branch 40/85 certificados, 45 parciais/condicionados, dois candidatos Ars ainda não publicados; global 1409/3064. Próximo Mana Regen, Paralyzed, Shocking, Snaring, Virulence. Sem merge parcial, NO_MUTATION. CI novo HEAD pendente.
