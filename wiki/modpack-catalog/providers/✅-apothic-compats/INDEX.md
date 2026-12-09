@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 40/85.**
+**Fichas catalogadas (somente fichas detectadas): 40/90.**
 
-**Barra das fichas catalogadas:** `█████████░░░░░░░░░░░ 47.1%`
+**Barra das fichas catalogadas:** `████████░░░░░░░░░░░░ 44.4%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 40/85.**
+**Homologadas para perks (somente fichas detectadas): 40/90.**
 
-**Barra dos contratos técnicos estáticos:** `█████████░░░░░░░░░░░ 47.1%`
+**Barra dos contratos técnicos estáticos:** `████████░░░░░░░░░░░░ 44.4%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -80,6 +80,11 @@
 | ⚠️ | Affix Melee Mob Effect Frosted | [ficha/affix-melee-mob-effect-frosted.md](affix-melee-mob-effect-frosted.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Melee Mob Effect Hidden | [ficha/affix-melee-mob-effect-hidden.md](affix-melee-mob-effect-hidden.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Melee Mob Effect Hive Protected | [ficha/affix-melee-mob-effect-hive-protected.md](affix-melee-mob-effect-hive-protected.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Melee Mob Effect Mana Regen | [ficha/affix-melee-mob-effect-mana-regen.md](affix-melee-mob-effect-mana-regen.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Melee Mob Effect Paralyzed | [ficha/affix-melee-mob-effect-paralyzed.md](affix-melee-mob-effect-paralyzed.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Melee Mob Effect Shocking | [ficha/affix-melee-mob-effect-shocking.md](affix-melee-mob-effect-shocking.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Melee Mob Effect Snaring | [ficha/affix-melee-mob-effect-snaring.md](affix-melee-mob-effect-snaring.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Melee Mob Effect Virulence | [ficha/affix-melee-mob-effect-virulence.md](affix-melee-mob-effect-virulence.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Candle Holder Arcana | [ficha/candle-holder-arcana.md](candle-holder-arcana.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Curio Adorned Boots | [ficha/curio-adorned-boots.md](curio-adorned-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Curio Back Plate | [ficha/curio-back-plate.md](curio-back-plate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

@@ -80,3 +80,7 @@ HEAD anterior 09b90ad5149a77d27a32e1e1f469c111747678f7; main ec64060203ff64fcb06
 ## Lote 13 — melee/mob_effect F–H
 
 HEAD anterior 93f44f5ccd0555b0b66c2d6bd7e124063cb451b3; main ec64060203ff64fcb068f3ae3b310aa22e55e63a. Cinco fichas/10 JSONs novos, Featherweight, Freezing, Frosted, Hidden, Hive Protected; quatro perfis condicionais de dependências não encontradas; Freezing e Blasting consumidores Ars delimitados, Blasting incluindo Flare antecipado. Branch 40/85 certificados, 45 parciais/condicionados, dois candidatos Ars ainda não publicados; global 1409/3064. Próximo Mana Regen, Paralyzed, Shocking, Snaring, Virulence. Sem merge parcial, NO_MUTATION. CI novo HEAD pendente.
+
+## Lote 14 — melee/mob_effect M–V
+
+HEAD anterior cfd44cd48746e94283a7b94ed8e8a180d208367c; main ec64060203ff64fcb068f3ae3b310aa22e55e63a. Cinco fichas/10 JSONs novos, Mana Regen, Paralyzed, Shocking, Snaring, Virulence. Família melee/mob_effect integralmente individualizada (15 pares regular/ancient); cinco candidatos com consumidores Ars 5.14.0 pinados, dez condicionais de mods não encontrados. Branch 40/90 certificados, 50 parciais/condicionados; global 1409/3069. Próximo publicar cinco certificados Ars, depois perfis potato_cannon; sem merge parcial, NO_MUTATION. CI novo HEAD pendente.
