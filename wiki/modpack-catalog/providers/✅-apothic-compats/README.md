@@ -151,3 +151,7 @@ Still fail-closed:
 Exact metadata declares `MIT`, and the publisher labels the distributed project MIT. The repository does not expose a normal project `LICENSE` file at the inspected root; `TEMPLATE_LICENSE.txt` explicitly licenses NeoForged MDK template files, not by itself the whole project implementation. This catalog therefore records the metadata/publisher license evidence without treating the template license as a broader grant.
 
 Inspection is factual and read-only for compatibility cataloging. No third-party source, assets, models, textures, sounds or implementation are copied into Black Arcana.
+
+## Retificação N2 — 09/12/2026
+
+Quatro codecs custom Malum registrados não equivalem a quatro consumidores custom ativos. JSONs scythe/staff Thunderstruck stock (regular e ancient) declaram apotheosis:thunderstruck; consumidor nativo. Ver [Scythe](scythe-thunderstruck.md) e [Staff](staff-thunderstruck.md). Cleaving custom descarta retorno getAttackStrengthScale(300), não escreve attackStrengthTicker. [Inventário](SOURCE-ROSTER-0.2.4.2.md) e [checkpoint](N2-CHECKPOINT.md) delimitam a cobertura N2 ainda aberta; fechamento histórico de spells standalone permanece.

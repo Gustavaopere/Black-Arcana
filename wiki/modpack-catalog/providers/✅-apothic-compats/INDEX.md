@@ -4,22 +4,36 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 0/0.**
+**Fichas catalogadas (somente fichas detectadas): 0/14.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ — não determinado`
+**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/0.**
+**Homologadas para perks (somente fichas detectadas): 0/14.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ — não determinado`
+**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
 **Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; universo integral ainda depende de validação.
 
-*Nenhuma ficha individual detectada nesta árvore pelas regras conservadoras.* Isso **não significa zero** magias/habilidades: podem existir inventários agregados, JSONs, classes ou registros ainda não desmembrados.
-
+| Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
+|---|---|---|---|---|---|
+| ⚠️ | Candle Holder Arcana | [ficha/candle-holder-arcana.md](candle-holder-arcana.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Double Skull Quanta | [ficha/double-skull-quanta.md](double-skull-quanta.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gem Ars Nouveau Mana | [ficha/gem-ars-nouveau-mana.md](gem-ars-nouveau-mana.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gem Malum Etheric | [ficha/gem-malum-etheric.md](gem-malum-etheric.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gem Malum Soul Stained | [ficha/gem-malum-soul-stained.md](gem-malum-soul-stained.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gem Malum Thief | [ficha/gem-malum-thief.md](gem-malum-thief.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Magical Dart | [ficha/magical-dart.md](magical-dart.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Magical Potato | [ficha/magical-potato.md](magical-potato.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Projectile Velocity | [ficha/projectile-velocity.md](projectile-velocity.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Scythe Cleaving | [ficha/scythe-cleaving.md](scythe-cleaving.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Scythe Thunderstruck | [ficha/scythe-thunderstruck.md](scythe-thunderstruck.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Skull Candle Stats | [ficha/skull-candle-stats.md](skull-candle-stats.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Staff Cleaving | [ficha/staff-cleaving.md](staff-cleaving.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Staff Thunderstruck | [ficha/staff-thunderstruck.md](staff-thunderstruck.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 
@@ -28,16 +42,3 @@
 **Contrato estático:** somente fichas individualmente auditadas no manifesto [PERK-READY-CERTIFICATIONS.json](../../meta/PERK-READY-CERTIFICATIONS.json) recebem ✅ nessa coluna, exigindo identidade, comportamento, parâmetros, targeting, custos, boundary de integração e validação documentados. Hook inseguro ou desconhecido nunca é presumido. Hooks e QA exigem seus próprios estados verificados no certificado, sem promoção a partir do catálogo.
 
 Arquivos técnicos de apoio e inventários agregados continuam relevantes, mas não são contabilizados como objetos concluídos. O algoritmo deve ser revisado por provider antes de declarar universo fechado.
-
-## Lote N2 — 09/12/2026
-
-Fichas parciais do source (0 certificadas; universo integral indeterminado):
-
-- ⚠️ [Candle Holder — Arcana](candle-holder-arcana.md)
-- ⚠️ [Double Skull — Quanta](double-skull-quanta.md)
-- ⚠️ [Magical Dart](magical-dart.md)
-- ⚠️ [Magical Potato](magical-potato.md)
-- ⚠️ [Projectile velocity — passe de atributo](projectile-velocity.md)
-- ⚠️ [Skull Candle — Arcana e Quanta](skull-candle-stats.md)
-
-[Checkpoint de continuidade](N2-CHECKPOINT.md). [README legado](README.md) e [proveniência](EVIDENCE-AND-PROVENANCE.md) preservados.

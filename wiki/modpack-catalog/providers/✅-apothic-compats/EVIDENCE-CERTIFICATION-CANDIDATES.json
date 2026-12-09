@@ -1,0 +1,264 @@
+{
+  "status": "NOT_PUBLISHED_TO_LEDGER",
+  "note": "Candidatos; não contam como certificação até inscrição no manifesto canônico e revisão. Transporte do manifesto de 3,89 MB falhou.",
+  "objects": {
+    "✅-apothic-compats/scythe-cleaving.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "ianm1647/apothic-compats@0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4",
+      "version": "0.2.4.2",
+      "artifact_sha1": "46d3699a4af63531fe84c69fdd2623fbe71fbc75",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "CANDIDATO: contrato stock delimitado; sem equivalência binária, configuração instalada ou QA física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/scythe-cleaving.md",
+          "reason": "ID scythe/cleaving, JSON regular e ancient, categoria, codec e release source SHA-1 comprovados."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/scythe-cleaving.md",
+          "reason": "ScytheCleavingAffix.doPostAttack(AffixInstance,LivingEntity,Entity):void exige servidor, força local >=0.98 e guarda estática desta classe falsa. Guarda true antes do RNG; nextFloat < chance e user Player. Até N tentativas Player.attack(candidate), decrementa por tentativa. O retorno getAttackStrengthScale(300) é descartado; NÃO escreve attackStrengthTicker=300 como Cleaving nativo. Não garante ataque carregado, dano fixo ou sucesso. Guarda limpa no retorno normal, sem finally, não protege outros procs."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/scythe-cleaving.md",
+          "reason": "Epic chance 0,30–0,50 / 2–5 tentativas; Mythic 0,40–0,60 / 3–6; Ancient 0,80–1,00 / 3–6; passos 0,05 e 1. StepFunction e nível de affix delimitados."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/scythe-cleaving.md",
+          "reason": "AABB do bloco do alvo original inflada 6 por eixo, não esfera. Exclui alvo original pelo argumento da consulta, atacante, mortos e não LivingEntity. Animal exige alvo original Animal; aldeão exige AbstractVillager; se alvo original Enemy exige Enemy; Player depende de AdventureConfig.cleaveHitsPlayers (default false no host 8.8.0). Sem LOS, ordenação por distância ou filtro de equipe adicional."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/scythe-cleaving.md",
+          "reason": "Sem mana, cooldown, charges ou cast próprios; custos e resultado nativos preservados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/scythe-cleaving.md",
+          "reason": "Apotheosis/Malum/addon authority; distinção codec stock/registrado e NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/scythe-cleaving.md",
+          "reason": "JSONs e corpos source pinados, blobs da árvore Git, consumidores host 8.8.0; release SHA-1 proveniência apenas."
+        }
+      }
+    },
+    "✅-apothic-compats/scythe-thunderstruck.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "ianm1647/apothic-compats@0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4",
+      "version": "0.2.4.2",
+      "artifact_sha1": "46d3699a4af63531fe84c69fdd2623fbe71fbc75",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "CANDIDATO: contrato stock delimitado; sem equivalência binária, configuração instalada ou QA física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/scythe-thunderstruck.md",
+          "reason": "ID scythe/thunderstruck, JSON regular e ancient, categoria, codec e release source SHA-1 comprovados."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/scythe-thunderstruck.md",
+          "reason": "JSON usa apotheosis:thunderstruck e não apothic_compats:scythe_thunderstruck. Consumidor efetivo stock nativo ThunderstruckAffix.doPostAttack(AffixInstance,LivingEntity,Entity):void, servidor e força local >=0.98. Para cada candidato cria mobAttack(user), acrescenta IS_LIGHTNING e BYPASSES_ARMOR e solicita hurt pelo StepFunction. Sem RNG, limite numérico de candidatos ou guarda local; não invoca LightningBolt, não muda ID de tipo de dano, não garante dano aceito ou bypass de toda mitigação. Autor direto/causador user."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/scythe-thunderstruck.md",
+          "reason": "Epic 3–6 HP; Mythic 4–8 HP; Ancient 7–11 HP solicitados por candidato, passo 1. StepFunction e nível de affix delimitados."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/scythe-thunderstruck.md",
+          "reason": "AABB do bloco do alvo original inflada 6 por eixo, não esfera. Exclui alvo original pelo argumento da consulta, atacante, mortos e não LivingEntity. Animal exige alvo original Animal; aldeão exige AbstractVillager; se alvo original Enemy exige Enemy; Player depende de AdventureConfig.cleaveHitsPlayers (default false no host 8.8.0). Sem LOS, ordenação por distância ou filtro de equipe adicional."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/scythe-thunderstruck.md",
+          "reason": "Sem mana, cooldown, charges ou cast próprios; custos e resultado nativos preservados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/scythe-thunderstruck.md",
+          "reason": "Apotheosis/Malum/addon authority; distinção codec stock/registrado e NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/scythe-thunderstruck.md",
+          "reason": "JSONs e corpos source pinados, blobs da árvore Git, consumidores host 8.8.0; release SHA-1 proveniência apenas."
+        }
+      }
+    },
+    "✅-apothic-compats/staff-cleaving.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "ianm1647/apothic-compats@0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4",
+      "version": "0.2.4.2",
+      "artifact_sha1": "46d3699a4af63531fe84c69fdd2623fbe71fbc75",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "CANDIDATO: contrato stock delimitado; sem equivalência binária, configuração instalada ou QA física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/staff-cleaving.md",
+          "reason": "ID staff/cleaving, JSON regular e ancient, categoria, codec e release source SHA-1 comprovados."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/staff-cleaving.md",
+          "reason": "StaffCleavingAffix.doPostAttack(AffixInstance,LivingEntity,Entity):void exige servidor, força local >=0.98 e guarda estática desta classe falsa. Guarda true antes do RNG; nextFloat < chance e user Player. Até N tentativas Player.attack(candidate), decrementa por tentativa. O retorno getAttackStrengthScale(300) é descartado; NÃO escreve attackStrengthTicker=300 como Cleaving nativo. Não garante ataque carregado, dano fixo ou sucesso. Guarda limpa no retorno normal, sem finally, não protege outros procs."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/staff-cleaving.md",
+          "reason": "Epic chance 0,30–0,50 / 2–5 tentativas; Mythic 0,40–0,60 / 3–6; Ancient 0,80–1,00 / 3–6; passos 0,05 e 1. StepFunction e nível de affix delimitados."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/staff-cleaving.md",
+          "reason": "AABB do bloco do alvo original inflada 6 por eixo, não esfera. Exclui alvo original pelo argumento da consulta, atacante, mortos e não LivingEntity. Animal exige alvo original Animal; aldeão exige AbstractVillager; se alvo original Enemy exige Enemy; Player depende de AdventureConfig.cleaveHitsPlayers (default false no host 8.8.0). Sem LOS, ordenação por distância ou filtro de equipe adicional."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/staff-cleaving.md",
+          "reason": "Sem mana, cooldown, charges ou cast próprios; custos e resultado nativos preservados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/staff-cleaving.md",
+          "reason": "Apotheosis/Malum/addon authority; distinção codec stock/registrado e NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/staff-cleaving.md",
+          "reason": "JSONs e corpos source pinados, blobs da árvore Git, consumidores host 8.8.0; release SHA-1 proveniência apenas."
+        }
+      }
+    },
+    "✅-apothic-compats/staff-thunderstruck.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "ianm1647/apothic-compats@0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4",
+      "version": "0.2.4.2",
+      "artifact_sha1": "46d3699a4af63531fe84c69fdd2623fbe71fbc75",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "CANDIDATO: contrato stock delimitado; sem equivalência binária, configuração instalada ou QA física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/staff-thunderstruck.md",
+          "reason": "ID staff/thunderstruck, JSON regular e ancient, categoria, codec e release source SHA-1 comprovados."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/staff-thunderstruck.md",
+          "reason": "JSON usa apotheosis:thunderstruck e não apothic_compats:staff_thunderstruck. Consumidor efetivo stock nativo ThunderstruckAffix.doPostAttack(AffixInstance,LivingEntity,Entity):void, servidor e força local >=0.98. Para cada candidato cria mobAttack(user), acrescenta IS_LIGHTNING e BYPASSES_ARMOR e solicita hurt pelo StepFunction. Sem RNG, limite numérico de candidatos ou guarda local; não invoca LightningBolt, não muda ID de tipo de dano, não garante dano aceito ou bypass de toda mitigação. Autor direto/causador user."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/staff-thunderstruck.md",
+          "reason": "Epic 3–6 HP; Mythic 4–8 HP; Ancient 7–11 HP solicitados por candidato, passo 1. StepFunction e nível de affix delimitados."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/staff-thunderstruck.md",
+          "reason": "AABB do bloco do alvo original inflada 6 por eixo, não esfera. Exclui alvo original pelo argumento da consulta, atacante, mortos e não LivingEntity. Animal exige alvo original Animal; aldeão exige AbstractVillager; se alvo original Enemy exige Enemy; Player depende de AdventureConfig.cleaveHitsPlayers (default false no host 8.8.0). Sem LOS, ordenação por distância ou filtro de equipe adicional."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/staff-thunderstruck.md",
+          "reason": "Sem mana, cooldown, charges ou cast próprios; custos e resultado nativos preservados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/staff-thunderstruck.md",
+          "reason": "Apotheosis/Malum/addon authority; distinção codec stock/registrado e NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/staff-thunderstruck.md",
+          "reason": "JSONs e corpos source pinados, blobs da árvore Git, consumidores host 8.8.0; release SHA-1 proveniência apenas."
+        }
+      }
+    },
+    "✅-apothic-compats/magical-dart.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "ianm1647/apothic-compats@0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4",
+      "version": "0.2.4.2",
+      "artifact_sha1": "46d3699a4af63531fe84c69fdd2623fbe71fbc75",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "CANDIDATO: contrato stock delimitado; sem equivalência binária, configuração instalada ou QA física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/magical-dart.md",
+          "reason": "ID dart_shooter/magical, JSON regular/ancient, codec e raridade, release source SHA-1."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/magical-dart.md",
+          "reason": "AffixEvents.modifyIncomingDamageTags(EntityInvulnerabilityCheckEvent):void HIGH, gate aether. MagicalDartAffix.modifyIncomingDamageTags exige entidade direta AbstractDart com affix da classe em AffixHelper.streamAffixes(projectile); acrescenta IS_MAGIC e BYPASSES_ARMOR ao DamageSource existente. Não cria dano, cast, alteração de magnitude, owner, RNG ou cooldown; não cancela evento nem garante bypass de todas as mitigações."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/magical-dart.md",
+          "reason": "Epic/Mythic, ancient condicional, peso 25 qualidade 0.1; sem multiplicador de dano próprio."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/magical-dart.md",
+          "reason": "Entidade direta AbstractDart, snapshot contendo affix válido; owner e alvo originais."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/magical-dart.md",
+          "reason": "Sem mana, RNG ou CD próprios; uso de arma e munição nativos."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/magical-dart.md",
+          "reason": "Snapshot e fallback isRanged delimitados; tags e autoria provider-native; NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/magical-dart.md",
+          "reason": "Source e JSONs pinados, blob Git e consumidor 8.8.0; SHA-1 release apenas, sem QA."
+        }
+      }
+    },
+    "✅-apothic-compats/magical-potato.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "ianm1647/apothic-compats@0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4",
+      "version": "0.2.4.2",
+      "artifact_sha1": "46d3699a4af63531fe84c69fdd2623fbe71fbc75",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "CANDIDATO: contrato stock delimitado; sem equivalência binária, configuração instalada ou QA física.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/magical-potato.md",
+          "reason": "ID potato_cannon/magical, JSON regular/ancient, codec e raridade, release source SHA-1."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/magical-potato.md",
+          "reason": "AffixEvents.modifyIncomingDamageTags(EntityInvulnerabilityCheckEvent):void HIGH, gate create. MagicalPotatoAffix.modifyIncomingDamageTags exige entidade direta PotatoProjectileEntity com affix da classe em AffixHelper.streamAffixes(projectile); acrescenta IS_MAGIC e BYPASSES_ARMOR ao DamageSource existente. Não cria dano, cast, alteração de magnitude, owner, RNG ou cooldown; não cancela evento nem garante bypass de todas as mitigações."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/magical-potato.md",
+          "reason": "Epic/Mythic, ancient condicional, peso 25 qualidade 0.1; sem multiplicador de dano próprio."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/magical-potato.md",
+          "reason": "Entidade direta PotatoProjectileEntity, snapshot contendo affix válido; owner e alvo originais."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/magical-potato.md",
+          "reason": "Sem mana, RNG ou CD próprios; uso de arma e munição nativos."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/magical-potato.md",
+          "reason": "Snapshot e fallback isRanged delimitados; tags e autoria provider-native; NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/magical-potato.md",
+          "reason": "Source e JSONs pinados, blob Git e consumidor 8.8.0; SHA-1 release apenas, sem QA."
+        }
+      }
+    }
+  }
+}
