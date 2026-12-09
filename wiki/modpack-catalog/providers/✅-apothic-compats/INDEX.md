@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 78/153.**
+**Fichas catalogadas (somente fichas detectadas): 78/159.**
 
-**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 51.0%`
+**Barra das fichas catalogadas:** `█████████░░░░░░░░░░░ 49.1%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 78/153.**
+**Homologadas para perks (somente fichas detectadas): 78/159.**
 
-**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░ 51.0%`
+**Barra dos contratos técnicos estáticos:** `█████████░░░░░░░░░░░ 49.1%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -148,6 +148,12 @@
 | ⚠️ | Affix Staff Ranged Attribute Ample | [ficha/affix-staff-ranged-attribute-ample.md](affix-staff-ranged-attribute-ample.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Staff Ranged Attribute Capacious | [ficha/affix-staff-ranged-attribute-capacious.md](affix-staff-ranged-attribute-capacious.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Staff Ranged Attribute Windswept | [ficha/affix-staff-ranged-attribute-windswept.md](affix-staff-ranged-attribute-windswept.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Staff Ranged Mob Effect Acidic | [ficha/affix-staff-ranged-mob-effect-acidic.md](affix-staff-ranged-mob-effect-acidic.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Staff Ranged Mob Effect Ensnaring | [ficha/affix-staff-ranged-mob-effect-ensnaring.md](affix-staff-ranged-mob-effect-ensnaring.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Staff Ranged Mob Effect Fleeting | [ficha/affix-staff-ranged-mob-effect-fleeting.md](affix-staff-ranged-mob-effect-fleeting.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Staff Ranged Mob Effect Grievous | [ficha/affix-staff-ranged-mob-effect-grievous.md](affix-staff-ranged-mob-effect-grievous.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Staff Ranged Mob Effect Ivy Laced | [ficha/affix-staff-ranged-mob-effect-ivy-laced.md](affix-staff-ranged-mob-effect-ivy-laced.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Staff Ranged Mob Effect Shulkers | [ficha/affix-staff-ranged-mob-effect-shulkers.md](affix-staff-ranged-mob-effect-shulkers.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Candle Holder Arcana | [ficha/candle-holder-arcana.md](candle-holder-arcana.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Curio Adorned Boots | [ficha/curio-adorned-boots.md](curio-adorned-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Curio Back Plate | [ficha/curio-back-plate.md](curio-back-plate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
