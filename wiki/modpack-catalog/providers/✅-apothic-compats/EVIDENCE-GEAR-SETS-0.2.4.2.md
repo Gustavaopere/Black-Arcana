@@ -86,3 +86,20 @@ Modlist ebc94bc01367bcb02a0364cfbfc33b4d4c6f78bd, blob 5886f09c5e89dc556f402de26
 | `pinnacle/ranged/eternal_starlight/flowglaze.json` | `90e4eb6d8d4ce3a7cbe3b25ffa5123d20f084819` | [gear-set-pinnacle-ranged-eternal-starlight-flowglaze.md](gear-set-pinnacle-ranged-eternal-starlight-flowglaze.md) | ⚠️ condicionado |
 | `pinnacle/ranged/eternal_starlight/starfire.json` | `f5161305f88da82330c79e6bb286eb4e387a3871` | [gear-set-pinnacle-ranged-eternal-starlight-starfire.md](gear-set-pinnacle-ranged-eternal-starlight-starfire.md) | ⚠️ condicionado |
 | `summit/aether/gravitite.json` | `5dc7ecba46267d7ade4b5a1e19879f712a694855` | [gear-set-summit-aether-gravitite.md](gear-set-summit-aether-gravitite.md) | ⚠️ condicionado |
+
+## Cobertura — lote 44 a 53
+
+{"condicionado":9,"parcial":1,"gate a reconciliar":0}; blobs confrontados com árvore pinada; modlist e limites conforme lote anterior. 53/53 recursos com fichas, três certificados Ars, três parciais com targets declarados e demais condicionados ou gates ainda a reconciliar. Cobertura de recursos não equivale a fechamento integral do provider.
+
+| Recurso gear_sets | Blob | Ficha | Estado |
+|---|---|---|---|
+| `summit/deep_aether/skyjade.json` | `560c9c93a76a32dab22d20371b8b14f9d362b42a` | [gear-set-summit-deep-aether-skyjade.md](gear-set-summit-deep-aether-skyjade.md) | ⚠️ condicionado |
+| `summit/deeperdarker/warden.json` | `4b90fd03b75e8d7ce0110fd10f6d49ac9cc787dd` | [gear-set-summit-deeperdarker-warden.md](gear-set-summit-deeperdarker-warden.md) | ⚠️ parcial |
+| `summit/eternal_starlight/deepsilver.json` | `e4746941a21981edf4823b74ab6327ea45792e78` | [gear-set-summit-eternal-starlight-deepsilver.md](gear-set-summit-eternal-starlight-deepsilver.md) | ⚠️ condicionado |
+| `summit/eternal_starlight/glacite.json` | `c299958dc271d85474c84e0c14911a433de19e90` | [gear-set-summit-eternal-starlight-glacite.md](gear-set-summit-eternal-starlight-glacite.md) | ⚠️ condicionado |
+| `summit/eternal_starlight/petal.json` | `c1042b055bb7b566ab07354bbe1fe0c3b3754e19` | [gear-set-summit-eternal-starlight-petal.md](gear-set-summit-eternal-starlight-petal.md) | ⚠️ condicionado |
+| `summit/eternal_starlight/thermal.json` | `7264625bfff187877cf203c9d1a15c5a80075fcf` | [gear-set-summit-eternal-starlight-thermal.md](gear-set-summit-eternal-starlight-thermal.md) | ⚠️ condicionado |
+| `summit/mekanism/steel.json` | `b19594ec7a54852f88bea1aa8833e1fa7351960f` | [gear-set-summit-mekanism-steel.md](gear-set-summit-mekanism-steel.md) | ⚠️ condicionado |
+| `summit/ranged/eternal_starlight/petal.json` | `01cf93ea33b8fcc9db48a370bbe6434831b2cd93` | [gear-set-summit-ranged-eternal-starlight-petal.md](gear-set-summit-ranged-eternal-starlight-petal.md) | ⚠️ condicionado |
+| `summit/undergarden/forgotten.json` | `5555caf88c95764d24f21bb25ef784a735c4ea1c` | [gear-set-summit-undergarden-forgotten.md](gear-set-summit-undergarden-forgotten.md) | ⚠️ condicionado |
+| `summit/undergarden/utherium.json` | `707cc18a8c3c1adb019cb6e4eb9c5b4725523ac6` | [gear-set-summit-undergarden-utherium.md](gear-set-summit-undergarden-utherium.md) | ⚠️ condicionado |

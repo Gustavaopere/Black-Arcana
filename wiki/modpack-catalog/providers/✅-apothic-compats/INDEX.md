@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 123/225.**
+**Fichas catalogadas (somente fichas detectadas): 123/235.**
 
-**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 54.7%`
+**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 52.3%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 123/225.**
+**Homologadas para perks (somente fichas detectadas): 123/235.**
 
-**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░ 54.7%`
+**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░ 52.3%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -233,6 +233,16 @@
 | ⚠️ | Gear Set Pinnacle Ranged Eternal Starlight Flowglaze | [ficha/gear-set-pinnacle-ranged-eternal-starlight-flowglaze.md](gear-set-pinnacle-ranged-eternal-starlight-flowglaze.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gear Set Pinnacle Ranged Eternal Starlight Starfire | [ficha/gear-set-pinnacle-ranged-eternal-starlight-starfire.md](gear-set-pinnacle-ranged-eternal-starlight-starfire.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gear Set Summit Aether Gravitite | [ficha/gear-set-summit-aether-gravitite.md](gear-set-summit-aether-gravitite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Summit Deep Aether Skyjade | [ficha/gear-set-summit-deep-aether-skyjade.md](gear-set-summit-deep-aether-skyjade.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Summit Deeperdarker Warden | [ficha/gear-set-summit-deeperdarker-warden.md](gear-set-summit-deeperdarker-warden.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Summit Eternal Starlight Deepsilver | [ficha/gear-set-summit-eternal-starlight-deepsilver.md](gear-set-summit-eternal-starlight-deepsilver.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Summit Eternal Starlight Glacite | [ficha/gear-set-summit-eternal-starlight-glacite.md](gear-set-summit-eternal-starlight-glacite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Summit Eternal Starlight Petal | [ficha/gear-set-summit-eternal-starlight-petal.md](gear-set-summit-eternal-starlight-petal.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Summit Eternal Starlight Thermal | [ficha/gear-set-summit-eternal-starlight-thermal.md](gear-set-summit-eternal-starlight-thermal.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Summit Mekanism Steel | [ficha/gear-set-summit-mekanism-steel.md](gear-set-summit-mekanism-steel.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Summit Ranged Eternal Starlight Petal | [ficha/gear-set-summit-ranged-eternal-starlight-petal.md](gear-set-summit-ranged-eternal-starlight-petal.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Summit Undergarden Forgotten | [ficha/gear-set-summit-undergarden-forgotten.md](gear-set-summit-undergarden-forgotten.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Summit Undergarden Utherium | [ficha/gear-set-summit-undergarden-utherium.md](gear-set-summit-undergarden-utherium.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gem Ars Nouveau Mana | [ficha/gem-ars-nouveau-mana.md](gem-ars-nouveau-mana.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gem Malum Etheric | [ficha/gem-malum-etheric.md](gem-malum-etheric.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gem Malum Soul Stained | [ficha/gem-malum-soul-stained.md](gem-malum-soul-stained.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
