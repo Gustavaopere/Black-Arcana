@@ -352,3 +352,7 @@ HEAD anterior f2c67ca3b8313fce037f26285c5b9ca7c43ed2ee; base ec64060203ff64fcb06
 ## Certificação loot — armaduras Ars, lote 1
 
 HEAD anterior 30a7af28f2af6f350b9b296791c1a0358bf5b461; oito perfis Arcanist/Battlemage, registro e classe/slot stock em source 5.14.0 pinado. Branch 158/707; global 1527/3686; main 0 deste provider, global integral 8/164. NO_MUTATION; CI pendente.
+
+## Certificação loot — Sorcerer e Resonarium
+
+HEAD anterior 1c405878239ad9c539a01a1a6e312ecbbe52efd6; oito perfis, registro e classe/slot stock em source 5.14.0 e 1.4.1 pinados. Branch 166/707; global 1535/3686; main 0 deste provider, global integral 8/164. NO_MUTATION; CI pendente.
