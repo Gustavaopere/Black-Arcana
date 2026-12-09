@@ -58,3 +58,16 @@ Herança pinada: LLibrary_Boss_Monster cf2269dac4b48d1ef165e96b74552d64ba49df40 
 - ender_golem: AnimationMonster/BossMonsters/Ender_Golem_Entity.java `478aeb1c6feb3e1cb3f5d0f082eb3967a166397f`, extends LLibrary_Boss_Monster, ender_golem(): follow20; speed .28; attack10; HP150; armor12; step1.5; knockback resistance1; JSON regular `3052c27e61477383263b7ba1fcc25beb42fbafe7`.
 
 Registry e heranças já pinadas. Variantes Ancient condicionadas. NO_MUTATION.
+
+## Cataclysm 3.33 — lote 3
+
+- endermaptera: AnimationMonster/Endermaptera_Entity.java `f1c972d5a7ebb2435db2a29de81dd82bf86ca5b3`, extends Monster, endermaptera(): speed .27; attack4; HP16; armor6; knockback resistance .25; categoria MONSTER; JSON regular `c9129d712e701e75ffe92ea7c21c63b70db20b07`; Ancient `14923fa6a8e649571732f432f355111165000968`.
+- koboleton: AnimationMonster/Koboleton_Entity.java `1c66a2fcae0e841c5578c4ee6c19fda80cb3db7c`, extends Animation_Monster, koboleton(): follow15; speed .4; attack3; HP25; armor0; step1.25; knockback resistance .25; categoria MONSTER; JSON regular `e685c48d86994d8057417815487b49da5fd03dd9`; Ancient `32be42c26b8311d26447d88679f900aba8aa4d71`.
+- netherite_ministrosity: Pet/Netherite_Ministrosity_Entity.java `5fadbfcac5b9dcbb3b1d9a1994c6957d44e5bec9`, extends InternalAnimationPet, ministrosity(): HP120; knockback resistance .5; armor5; follow32; speed .4; categoria CREATURE; JSON regular `d73b4536503c21c9e1279aee12b342cc90725c04`.
+- modern_remnant: Pet/Modern_Remnant_Entity.java `8bdc92e933f3aaaaa56c3998bd7390e0917a0a03`, extends LLibraryAnimationPet, modernremnant(): HP150; knockback resistance .5; armor5; follow32; attack6; step1; speed .4; categoria CREATURE; JSON regular `eefc881be5ccdc8e5b5b7b033521c29de196f905`.
+- the_prowler: InternalAnimationMonster/The_Prowler_Entity.java `d55943dde72432ee7997208c920a8df619250fd7`, extends Internal_Animation_Monster, the_prowler(): follow30; speed .28; attack14; HP160; armor10; step1.5; knockback resistance .95; categoria MONSTER; JSON regular `724a6d48337b7ce367f4c55896a8e81d9d66131e`.
+- ignited_revenant: AnimationMonster/BossMonsters/Ignited_Revenant_Entity.java `c2fd38d04df1f11c55c179a79d6e6aaee73c878d`, extends LLibrary_Boss_Monster, ignited_revenant(): follow20; speed .28; attack6; HP80; armor12; step1.5; knockback resistance1; categoria MONSTER; JSON regular `6b4f8c82819f8dbb0a4b9e96f73f277f968e4f79`.
+- royal_draugr: InternalAnimationMonster/Draugar/Royal_Draugr_Entity.java `7719be08638caa317969ef29d6139d5ab664080f`, extends Monster, royal_draugr(): follow30; speed .27; attack5; HP30; armor5; knockback resistance .1; categoria MONSTER; JSON regular `611e62ebca789fc574f1d13b96cdb5676f15cf69`.
+- the_watcher: AnimationMonster/The_Watcher_Entity.java `ce4f55095e74b048e5c5d020286aaf1733540aef`, extends LLibrary_Monster, the_watcher(): follow20; speed .28; attack5; HP25; armor5; step1.25; knockback resistance .5; categoria MONSTER; JSON regular `ca6145a557157ae61cd5a6b1f62a63fb29eebc66`; Ancient `8453dc1ceef6a5e18185ce364d5cff354aa7c845`.
+
+Dois alvos CREATURE mantidos parciais; filtro Monster sobre spawn original, createBoss carrega alvo por ID e converte para Mob. Não inferir comportamento pós-domesticação. Variantes Ancient condicionadas. NO_MUTATION.

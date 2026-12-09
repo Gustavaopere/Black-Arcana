@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 144/253.**
+**Fichas catalogadas (somente fichas detectadas): 150/261.**
 
-**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 56.9%`
+**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 57.5%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 144/253.**
+**Homologadas para perks (somente fichas detectadas): 150/261.**
 
-**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 56.9%`
+**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 57.5%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -262,6 +262,14 @@
 | ✅ | Invader Cataclysm Draugr | [ficha/invader-cataclysm-draugr.md](invader-cataclysm-draugr.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Cataclysm Elite Draugr | [ficha/invader-cataclysm-elite-draugr.md](invader-cataclysm-elite-draugr.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Cataclysm Ender Golem | [ficha/invader-cataclysm-ender-golem.md](invader-cataclysm-ender-golem.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Cataclysm Endermaptera | [ficha/invader-cataclysm-endermaptera.md](invader-cataclysm-endermaptera.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Cataclysm Koboleton | [ficha/invader-cataclysm-koboleton.md](invader-cataclysm-koboleton.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Cataclysm Ministrosity | [ficha/invader-cataclysm-ministrosity.md](invader-cataclysm-ministrosity.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Cataclysm Modern Remnant | [ficha/invader-cataclysm-modern-remnant.md](invader-cataclysm-modern-remnant.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Cataclysm Prowler | [ficha/invader-cataclysm-prowler.md](invader-cataclysm-prowler.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Cataclysm Revenant | [ficha/invader-cataclysm-revenant.md](invader-cataclysm-revenant.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Cataclysm Royal Draugr | [ficha/invader-cataclysm-royal-draugr.md](invader-cataclysm-royal-draugr.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Cataclysm Watcher | [ficha/invader-cataclysm-watcher.md](invader-cataclysm-watcher.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Deeperdarker Shattered | [ficha/invader-deeperdarker-shattered.md](invader-deeperdarker-shattered.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Deeperdarker Shriek Worm | [ficha/invader-deeperdarker-shriek-worm.md](invader-deeperdarker-shriek-worm.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Deeperdarker Stalker | [ficha/invader-deeperdarker-stalker.md](invader-deeperdarker-stalker.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
