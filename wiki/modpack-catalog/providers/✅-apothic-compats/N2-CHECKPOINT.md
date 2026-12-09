@@ -28,3 +28,7 @@ Transporte alternativo via blob separado funcionou: a818e96d3e423585de531949b161
 ## Lote 3 — Curios
 
 HEAD anterior 20240f3ec7741a1fbc6a97392b5029f106ac64c9, base main 729852304718ef64447b1733a73f90893e76b77e; 11 itens-base individualizados, 25 fichas observadas, 6 certificados no ledger e 11 candidatos adicionais (não certificados até publicação), 0 integradas na main. [Evidência Curios](EVIDENCE-CURIOS-9.6.1.md) fixa host 9.6.1 e divergência piso NeoForge 21.1.265 vs 21.1.250 declarado. Publicação de candidatos será separada do ledger por limitação de transporte. Próximo: publicar candidatos, affixes armor/attribute, gems, perfis invader. CI pendente no novo HEAD.
+
+## Lote 4 — 09/12/2026
+
+HEAD anterior 5d9c1f794419b7317be7da013c5886d197ecc26c, base main 729852304718ef64447b1733a73f90893e76b77e. CI geral e index coverage deste HEAD aprovadas (48294364196, 48294364188). Cinco novas fichas: scythe_proficiency, ward_capacity, ward_integrity, inebriation, sculky; 10 JSONs regular/ancient verificados. 34 fichas observadas, 6 certificados, 11 candidatos Curios, 17 demais parciais; main 0. Próximo: consumidores finais Malum/Aether/Deeper Darker, demais affixes (curios/attribute/abjured). Não presumir equivalência binária ou runtime ativo.
