@@ -34,3 +34,17 @@ Data map host src/generated/resources/data/apotheosis/data_maps/dimension_type/i
 ## Deeper and Darker 1.4.1
 
 Tag v1.4.1 `KyaniteMods/DeeperAndDarker@f7ba235d078411a1165a8cac184adfe0ccc8cebe`; gradle.properties blob 12cad901295b7355495dc9ff119016dd56d8d197 confirma mod_version 1.4.1/MC1.21.1. src/main/java/com/kyanite/deeperdarker/content/DDEntities.java blob 81a9c879faebde1ef6a79f716c7f0925078f7503 registra shattered, shriek_worm, stalker como MONSTER. Classes content/entities/Shattered.java 8ebd21ddb951f7205e65713c4235f9d23cdbc6ba, ShriekWorm.java ae9909d221179bf2aa04d82bdad54b4cab765fd3, Stalker.java 22abcf599e63e3bbb36c0544544ff86fd0476c76 estendem Monster e declaram bases individualizadas nas fichas. Dimensão src/generated/resources/data/deeperdarker/dimension/otherside.json blob 4fa762622e11b1b3ad2566e2b610e49d2bc16773 referencia dimension_type deeperdarker:otherside (dimension_type/otherside.json 2ca3fa2f5a7b1893475064900921cdb7c131334e). Addon data map blob 2cd81936ac4f3f316c7680c397beaa969c04c62e define Otherside: 0/.013/.018/.025/.03, surface any; cooldown não sobrescrito. Variantes Ancient condicionadas. Sem inferência de IA/loot/dano final ou QA físico.
+
+## Cataclysm 3.33 — lote 1
+
+Source `lender544/new1.20.1@025834103d897b723de7e56b890313949606bb98` branch 1.21; gradle.properties blob 0cfe39fb4a5e431e441c499e1a138b5498da89a8 confirma mod_version 3.33/MC 1.21.1. src/main/java/com/github/L_Ender/cataclysm/init/ModEntities.java blob 679845dda69e95c66619fdfbe7b25950dcad556a registra os sete IDs como MONSTER. Classes sob entity/:
+
+- AnimationMonster/BossMonsters/Amethyst_Crab_Entity.java e0d77b6820e315b313f6a18d4d3477405d789a9e; amethyst_crab: HP200 speed .28 attack 13 armor 10 follow20 step1.5 knockback resistance1
+- InternalAnimationMonster/Ignited_Berserker_Entity.java 4cd39084ab8f17097b4f9b716a9cfa5d0b476d95; ignited_berserker: HP65 speed .32 attack7.5 armor8 follow20 step1.25 knockback resistance1
+- Deepling/Coral_Golem_Entity.java be8df8d95a092524dc07b4acc4d3e9b09687b6d1; coral_golem: HP110 speed .28 attack11 armor5 follow20 step1.5 knockback resistance .8
+- InternalAnimationMonster/Coralssus_Entity.java 0bacda9de96a764ab1635b99de20e33d2c069417; coralssus: HP160 speed .28 attack10 armor5 follow30 step1.25 knockback resistance1
+- Deepling/Deepling_Entity.java 52a394d641b2610e8ccc740fc1f6603af3ea6c96; deepling: HP26 speed .27 attack4 follow20 knockback resistance .25
+- Deepling/Deepling_Angler_Entity.java 1521a165b1c21edfad23535747a3081363522d5c; deepling_angler: HP30 speed .27 attack4 follow20 knockback resistance .25
+- Deepling/Deepling_Brute_Entity.java 1a3adcd0983346bb579c395f5c08cf0cf2c23f06; deepling_brute: HP60 speed .29 attack5 follow20 armor8 knockback resistance .35
+
+Herança pinada: LLibrary_Boss_Monster cf2269dac4b48d1ef165e96b74552d64ba49df40 → LLibrary_Monster a4a5ae2c5e91f03bf2381940d96d48673aa1283d; AbstractDeepling 3c18363dbb2caabaa4c7daf285327f7933b8664d → LLibrary_Monster; Internal_Animation_Monster 58f751f66214f3ecc3e025f5f28405fa1930fa0e e LLibrary_Monster → Animation_Monsters 3af7369bdde39fe97da667156fccdeea19b38b0b → Monster. Spawn dimensions vanilla e stats fonte; variantes Ancient não ativas. Não inferir comportamento final da IA ou efeitos de combate do target.

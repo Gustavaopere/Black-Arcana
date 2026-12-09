@@ -228,3 +228,7 @@ HEAD anterior 26ff52596ea05070a9ccc4d51b397a4eb975b32c; 3 certificados (Black St
 ## Lote invaders Deeper and Darker
 
 HEAD anterior 651d0c5be8977758692602d4986579b85302533a; 6 recursos regulares/Ancient em 3 fichas novas, 3 certificados regulares; 12/204 invader JSONs individualizados. Registry, bases e dimensão target 1.4.1 pinados, data map addon e consumidores host. Ledger ea11833261be7d5e6750926c62c609f12165a893, 1501 registros, 1498 anteriores e metadados iguais. Branch 132/241, 109 parciais/condicionados; global branch 1501/3220; main zero deste provider e 8/164 integrais global. Sem merge parcial, CI novo HEAD pendente, NO_MUTATION.
+
+## Invaders Cataclysm lote 1
+
+HEAD anterior c95f312b01f4cc944afa4b968c1431c0007ee120; 10 JSONs (7 regulares, 3 Ancient) em 7 fichas e certificados regulares. 22/204 invader JSONs individualizados. Registry, herança Monster e bases target 3.33 pinados. Ledger 5ec4a93bde47532dc0e943a5095713f290db1a9f, igualdade dos 1501 certificados anteriores/metadados. Branch 139/248, 109 parciais/condicionados; global branch 1508/3227; main zero deste provider, 8/164 integrais global. Sem merge parcial, CI novo HEAD pendente. Próximo: demais 19 Cataclysm JSONs e outros targets.

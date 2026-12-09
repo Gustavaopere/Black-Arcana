@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 132/241.**
+**Fichas catalogadas (somente fichas detectadas): 139/248.**
 
-**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 54.8%`
+**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 56.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 132/241.**
+**Homologadas para perks (somente fichas detectadas): 139/248.**
 
-**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░ 54.8%`
+**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 56.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -250,6 +250,13 @@
 | ✅ | Invader Ars Nouveau Defender | [ficha/invader-ars-nouveau-defender.md](invader-ars-nouveau-defender.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Ars Nouveau Hunter | [ficha/invader-ars-nouveau-hunter.md](invader-ars-nouveau-hunter.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Ars Nouveau Stalker | [ficha/invader-ars-nouveau-stalker.md](invader-ars-nouveau-stalker.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Cataclysm Amethyst Crab | [ficha/invader-cataclysm-amethyst-crab.md](invader-cataclysm-amethyst-crab.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Cataclysm Berserker | [ficha/invader-cataclysm-berserker.md](invader-cataclysm-berserker.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Cataclysm Coral Golem | [ficha/invader-cataclysm-coral-golem.md](invader-cataclysm-coral-golem.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Cataclysm Coralssus | [ficha/invader-cataclysm-coralssus.md](invader-cataclysm-coralssus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Cataclysm Deepling Angler | [ficha/invader-cataclysm-deepling-angler.md](invader-cataclysm-deepling-angler.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Cataclysm Deepling Brute | [ficha/invader-cataclysm-deepling-brute.md](invader-cataclysm-deepling-brute.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Cataclysm Deepling | [ficha/invader-cataclysm-deepling.md](invader-cataclysm-deepling.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Deeperdarker Shattered | [ficha/invader-deeperdarker-shattered.md](invader-deeperdarker-shattered.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Deeperdarker Shriek Worm | [ficha/invader-deeperdarker-shriek-worm.md](invader-deeperdarker-shriek-worm.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Deeperdarker Stalker | [ficha/invader-deeperdarker-stalker.md](invader-deeperdarker-stalker.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
