@@ -172,3 +172,7 @@ HEAD anterior ec1181157e5f79d7ba4204954052af38de9cb91a; main ec64060203ff64fcb06
 ### Lote 31 — extra gem bonuses, core e overworld
 
 HEAD anterior 1398de01e5258d30544f9b2e57a748b687002115; 8 fichas novas, 12 recursos source integralmente documentados; cumulativo 15 fichas de extensão stock, 24 JSONs. Branch 107/175, global 1476/3154; main 8/164. Próximo: sete extensões stock restantes (9 JSONs) e quatro complementos das gemas próprias. Sem promoção semântica nem merge parcial. NO_MUTATION.
+
+### Lote 32 — extra gem bonuses, dimensões e Twilight
+
+HEAD anterior d1abcef6b75c44baae0075e92a81a2fbb10e6a75; 7 fichas novas, 9 recursos source integralmente documentados. Cumulativo 22 fichas de extensão stock, 33 JSONs. Branch 107/182, global 1476/3161; main 8/164. Próximo: quatro complementos das gemas próprias e validação dos consumidores. NO_MUTATION, sem merge parcial.

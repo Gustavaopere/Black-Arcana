@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 107/175.**
+**Fichas catalogadas (somente fichas detectadas): 107/182.**
 
-**Barra das fichas catalogadas:** `████████████░░░░░░░░ 61.1%`
+**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 58.8%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 107/175.**
+**Homologadas para perks (somente fichas detectadas): 107/182.**
 
-**Barra dos contratos técnicos estáticos:** `████████████░░░░░░░░ 61.1%`
+**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 58.8%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -183,6 +183,13 @@
 | ⚠️ | Extra Gem Apotheosis Core Warlord | [ficha/extra-gem-apotheosis-core-warlord.md](extra-gem-apotheosis-core-warlord.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Extra Gem Apotheosis Overworld Earth | [ficha/extra-gem-apotheosis-overworld-earth.md](extra-gem-apotheosis-overworld-earth.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Extra Gem Apotheosis Overworld Royalty | [ficha/extra-gem-apotheosis-overworld-royalty.md](extra-gem-apotheosis-overworld-royalty.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Extra Gem Apotheosis Overworld Verdant Ruin | [ficha/extra-gem-apotheosis-overworld-verdant-ruin.md](extra-gem-apotheosis-overworld-verdant-ruin.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Extra Gem Apotheosis The End Mageslayer | [ficha/extra-gem-apotheosis-the-end-mageslayer.md](extra-gem-apotheosis-the-end-mageslayer.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Extra Gem Apotheosis The Nether Blood Lord | [ficha/extra-gem-apotheosis-the-nether-blood-lord.md](extra-gem-apotheosis-the-nether-blood-lord.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Extra Gem Apotheosis The Nether Inferno | [ficha/extra-gem-apotheosis-the-nether-inferno.md](extra-gem-apotheosis-the-nether-inferno.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Extra Gem Apotheosis The Nether Molten Breach | [ficha/extra-gem-apotheosis-the-nether-molten-breach.md](extra-gem-apotheosis-the-nether-molten-breach.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Extra Gem Apotheosis Twilight Forest | [ficha/extra-gem-apotheosis-twilight-forest.md](extra-gem-apotheosis-twilight-forest.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Extra Gem Apotheosis Twilight Queen | [ficha/extra-gem-apotheosis-twilight-queen.md](extra-gem-apotheosis-twilight-queen.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gem Ars Nouveau Mana | [ficha/gem-ars-nouveau-mana.md](gem-ars-nouveau-mana.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gem Malum Etheric | [ficha/gem-malum-etheric.md](gem-malum-etheric.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gem Malum Soul Stained | [ficha/gem-malum-soul-stained.md](gem-malum-soul-stained.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
