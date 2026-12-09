@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 123/185.**
+**Fichas catalogadas (somente fichas detectadas): 123/195.**
 
-**Barra das fichas catalogadas:** `█████████████░░░░░░░ 66.5%`
+**Barra das fichas catalogadas:** `████████████░░░░░░░░ 63.1%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 123/185.**
+**Homologadas para perks (somente fichas detectadas): 123/195.**
 
-**Barra dos contratos técnicos estáticos:** `█████████████░░░░░░░ 66.5%`
+**Barra dos contratos técnicos estáticos:** `████████████░░░░░░░░ 63.1%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -190,7 +190,17 @@
 | ⚠️ | Extra Gem Apotheosis The Nether Molten Breach | [ficha/extra-gem-apotheosis-the-nether-molten-breach.md](extra-gem-apotheosis-the-nether-molten-breach.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Extra Gem Apotheosis Twilight Forest | [ficha/extra-gem-apotheosis-twilight-forest.md](extra-gem-apotheosis-twilight-forest.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Extra Gem Apotheosis Twilight Queen | [ficha/extra-gem-apotheosis-twilight-queen.md](extra-gem-apotheosis-twilight-queen.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Ascent Ae2 Certus | [ficha/gear-set-ascent-ae2-certus.md](gear-set-ascent-ae2-certus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Ascent Ae2 Fluix | [ficha/gear-set-ascent-ae2-fluix.md](gear-set-ascent-ae2-fluix.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Ascent Aether Zanite | [ficha/gear-set-ascent-aether-zanite.md](gear-set-ascent-aether-zanite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gear Set Ascent Ars Nouveau Battlemage | [ficha/gear-set-ascent-ars-nouveau-battlemage.md](gear-set-ascent-ars-nouveau-battlemage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Ascent Cataclysm Black Steel | [ficha/gear-set-ascent-cataclysm-black-steel.md](gear-set-ascent-cataclysm-black-steel.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Ascent Deeperdarker Resonarium | [ficha/gear-set-ascent-deeperdarker-resonarium.md](gear-set-ascent-deeperdarker-resonarium.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Ascent Eternal Starlight Aethersent | [ficha/gear-set-ascent-eternal-starlight-aethersent.md](gear-set-ascent-eternal-starlight-aethersent.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Ascent Eternal Starlight Malarite | [ficha/gear-set-ascent-eternal-starlight-malarite.md](gear-set-ascent-eternal-starlight-malarite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Ascent Mekanism Bronze | [ficha/gear-set-ascent-mekanism-bronze.md](gear-set-ascent-mekanism-bronze.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Ascent Mekanism Osmium | [ficha/gear-set-ascent-mekanism-osmium.md](gear-set-ascent-mekanism-osmium.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Ascent Ranged Eternal Starlight Aethersent | [ficha/gear-set-ascent-ranged-eternal-starlight-aethersent.md](gear-set-ascent-ranged-eternal-starlight-aethersent.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gear Set Frontier Ars Nouveau Arcanist | [ficha/gear-set-frontier-ars-nouveau-arcanist.md](gear-set-frontier-ars-nouveau-arcanist.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gear Set Frontier Ars Nouveau Sorcerer | [ficha/gear-set-frontier-ars-nouveau-sorcerer.md](gear-set-frontier-ars-nouveau-sorcerer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gem Ars Nouveau Mana | [ficha/gem-ars-nouveau-mana.md](gem-ars-nouveau-mana.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |

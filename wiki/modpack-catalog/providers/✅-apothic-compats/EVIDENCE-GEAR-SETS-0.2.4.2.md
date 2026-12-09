@@ -18,3 +18,20 @@ Gear set tem ID dinâmico independente, peso, tags de seleção e composição d
 - Ars Nouveau 5.14.0 [ItemsRegistry.java](https://github.com/baileyholl/Ars-Nouveau/blob/a4070672b58183e0a59dd86f3e20ad45dda07d24/src/main/java/com/hollingsworth/arsnouveau/setup/registry/ItemsRegistry.java) blob 2461ddae2e29b0bc88e49ada365bee77fd2c0e9b registra as 12 peças light/medium/heavy e enchanters_sword/shield; [LibItemNames.java](https://github.com/baileyholl/Ars-Nouveau/blob/a4070672b58183e0a59dd86f3e20ad45dda07d24/src/main/java/com/hollingsworth/arsnouveau/common/lib/LibItemNames.java) blob d5723f848439c98910b3f51c61b769dd5b2df63c confirma os IDs literais. Comportamento dos itens é autoridade Ars, não constitui novos objetos deste addon.
 
 Reprodução: git show dos paths citados nas revisões dos respectivos repositórios; comparar blobs do Git, JSONs gerados e assinaturas. Não reproduz source ou assets proprietários. Sem mutação, sem igualdade JAR/source, sem teste de datapack/config efetivo ou QA física. STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
+## Cobertura de gear sets — lote 4 a 13
+
+10 JSONs lidos na revisão exata e blobs confrontados à árvore; 6 condicionados por dependência não localizada na modlist, 2 com targets declarados e identidade de item ainda pendente, 2 gate a reconciliar. Modlist blob 5886f09c5e89dc556f402de26edd017e20c705be, revisão ebc94bc01367bcb02a0364cfbfc33b4d4c6f78bd. Ausência inferida exclusivamente da tabela declarada de JARs, não de inspeção do mod loader em execução. Não contar registros dormentes como conteúdo ativo; manter futura partição do escopo explícita.
+
+| Recurso gear_sets | Blob | Ficha | Estado |
+|---|---|---|---|
+| `ascent/ae2/certus.json` | `b3b8e09bd8ca5f633c8c16323f372d09001818fc` | [gear-set-ascent-ae2-certus.md](gear-set-ascent-ae2-certus.md) | ⚠️ condicionado |
+| `ascent/ae2/fluix.json` | `594e7d4c7646e6bcff5843f3816b0ceff180c859` | [gear-set-ascent-ae2-fluix.md](gear-set-ascent-ae2-fluix.md) | ⚠️ condicionado |
+| `ascent/aether/zanite.json` | `f0c0a2752369f7ca65e91e60277c49aa3c70e2c4` | [gear-set-ascent-aether-zanite.md](gear-set-ascent-aether-zanite.md) | ⚠️ condicionado |
+| `ascent/cataclysm/black_steel.json` | `4ba4a684a149661dce55f7a2d2ce0f6712e5ac04` | [gear-set-ascent-cataclysm-black-steel.md](gear-set-ascent-cataclysm-black-steel.md) | ⚠️ parcial |
+| `ascent/deeperdarker/resonarium.json` | `af01124c27f9a4d22988051c9b09e9b9b19dd098` | [gear-set-ascent-deeperdarker-resonarium.md](gear-set-ascent-deeperdarker-resonarium.md) | ⚠️ parcial |
+| `ascent/eternal_starlight/aethersent.json` | `bfa8ee02a048adccd8396ba76bee111ae19379ee` | [gear-set-ascent-eternal-starlight-aethersent.md](gear-set-ascent-eternal-starlight-aethersent.md) | ⚠️ condicionado |
+| `ascent/eternal_starlight/malarite.json` | `2dccfb092c70ab6f6ff74a9e6283129cec37c93b` | [gear-set-ascent-eternal-starlight-malarite.md](gear-set-ascent-eternal-starlight-malarite.md) | ⚠️ condicionado |
+| `ascent/mekanism/bronze.json` | `8274e8a36e57785a67abe5ce2a90c07156f37361` | [gear-set-ascent-mekanism-bronze.md](gear-set-ascent-mekanism-bronze.md) | ⚠️ gate a reconciliar |
+| `ascent/mekanism/osmium.json` | `59158a8a40b55dc8144920844d34cc3f5895affe` | [gear-set-ascent-mekanism-osmium.md](gear-set-ascent-mekanism-osmium.md) | ⚠️ gate a reconciliar |
+| `ascent/ranged/eternal_starlight/aethersent.json` | `be55714a6e1607eb49e8c7cd4065a8a3994685b1` | [gear-set-ascent-ranged-eternal-starlight-aethersent.md](gear-set-ascent-ranged-eternal-starlight-aethersent.md) | ⚠️ condicionado |
