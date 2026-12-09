@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 107/167.**
+**Fichas catalogadas (somente fichas detectadas): 107/175.**
 
-**Barra das fichas catalogadas:** `████████████░░░░░░░░ 64.1%`
+**Barra das fichas catalogadas:** `████████████░░░░░░░░ 61.1%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 107/167.**
+**Homologadas para perks (somente fichas detectadas): 107/175.**
 
-**Barra dos contratos técnicos estáticos:** `████████████░░░░░░░░ 64.1%`
+**Barra dos contratos técnicos estáticos:** `████████████░░░░░░░░ 61.1%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -175,6 +175,14 @@
 | ⚠️ | Extra Gem Apotheosis Core Guardian | [ficha/extra-gem-apotheosis-core-guardian.md](extra-gem-apotheosis-core-guardian.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Extra Gem Apotheosis Core Lightning | [ficha/extra-gem-apotheosis-core-lightning.md](extra-gem-apotheosis-core-lightning.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Extra Gem Apotheosis Core Lunar | [ficha/extra-gem-apotheosis-core-lunar.md](extra-gem-apotheosis-core-lunar.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Extra Gem Apotheosis Core Samurai | [ficha/extra-gem-apotheosis-core-samurai.md](extra-gem-apotheosis-core-samurai.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Extra Gem Apotheosis Core Slipstream | [ficha/extra-gem-apotheosis-core-slipstream.md](extra-gem-apotheosis-core-slipstream.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Extra Gem Apotheosis Core Solar | [ficha/extra-gem-apotheosis-core-solar.md](extra-gem-apotheosis-core-solar.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Extra Gem Apotheosis Core Splendor | [ficha/extra-gem-apotheosis-core-splendor.md](extra-gem-apotheosis-core-splendor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Extra Gem Apotheosis Core Tyrannical | [ficha/extra-gem-apotheosis-core-tyrannical.md](extra-gem-apotheosis-core-tyrannical.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Extra Gem Apotheosis Core Warlord | [ficha/extra-gem-apotheosis-core-warlord.md](extra-gem-apotheosis-core-warlord.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Extra Gem Apotheosis Overworld Earth | [ficha/extra-gem-apotheosis-overworld-earth.md](extra-gem-apotheosis-overworld-earth.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Extra Gem Apotheosis Overworld Royalty | [ficha/extra-gem-apotheosis-overworld-royalty.md](extra-gem-apotheosis-overworld-royalty.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gem Ars Nouveau Mana | [ficha/gem-ars-nouveau-mana.md](gem-ars-nouveau-mana.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gem Malum Etheric | [ficha/gem-malum-etheric.md](gem-malum-etheric.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gem Malum Soul Stained | [ficha/gem-malum-soul-stained.md](gem-malum-soul-stained.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |

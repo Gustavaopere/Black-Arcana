@@ -1,0 +1,25 @@
+# Extra Gem Apotheosis Core Warlord
+
+**⚠️ Parcial/condicionado** — recurso de bônus adicional de Apothic Compats 0.2.4.2, não nova gema stock.
+
+## Identidade e parâmetros
+
+Gema alvo `apotheosis:core/warlord`; registry `apotheosis:extra_gem_bonus`. Source `ianm1647/apothic-compats@0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4`; JAR declarado SHA-1 46d3699a4af63531fe84c69fdd2623fbe71fbc75, SHA-256 não verificado.
+
+### `apothic_compats:curios/apotheosis/core/warlord`
+
+[JSON upstream](https://github.com/ianm1647/apothic-compats/blob/0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4/src/generated/resources/data/apothic_compats/extra_gem_bonuses/curios/apotheosis/core/warlord.json) — blob `52ce4b575405a9b5091204c2f8fb1c198a000e08`. Condições: `[{"type":"neoforge:mod_loaded","modid":"curios"}]`.
+
+- Tipo `apotheosis:attribute`; classe `{"key":"curios","types":["apothic_compats:hands","apothic_compats:bracelet","apothic_compats:ring","apothic_compats:body","apothic_compats:back","apothic_compats:belt","apothic_compats:feet","apothic_compats:head","apothic_compats:necklace","apothic_compats:charm","apothic_compats:curio","apothic_compats:brooch","apothic_compats:rune","apothic_compats:an_focus"]}`.
+- Parâmetros exatos: `{"attribute":"minecraft:generic.attack_knockback","operation":"add_multiplied_total","values":{"cracked":0.05,"chipped":0.1,"flawed":0.15,"normal":0.2,"flawless":0.25,"perfect":0.45}}`.
+
+### `apothic_compats:malum/apotheosis/core/warlord`
+
+[JSON upstream](https://github.com/ianm1647/apothic-compats/blob/0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4/src/generated/resources/data/apothic_compats/extra_gem_bonuses/malum/apotheosis/core/warlord.json) — blob `4f2edf3d9d48dfdf18d5192823912914c3713791`. Condições: `[{"type":"neoforge:mod_loaded","modid":"malum"}]`.
+
+- Tipo `apotheosis:attribute`; classe `{"key":"malum_weapon","types":["apothic_compats:scythe","apothic_compats:staff"]}`.
+- Parâmetros exatos: `{"attribute":"apothic_attributes:crit_chance","operation":"add_value","values":{"cracked":0.05,"chipped":0.15,"flawed":0.25,"normal":0.35,"flawless":0.4,"perfect":0.5}}`.
+
+## Contrato e limites
+
+[Seleção e consumidores compartilhados](EVIDENCE-EXTRA-GEM-BONUSES-8.8.0.md). Cada categoria aceita apenas um bônus por gema; AttributeBonus usa mapa de pureza discreto e operação nativa; MultiAttrBonus emite modificadores indexados, quando aplicável. Não somar categorias ou extrapolar purezas. Pendente: validar categorias contra definição stock e consumidor final de cada atributo ou efeito. Dependências e configuração efetiva não presumidas. Sem custo, cast ou cooldown próprio quando tipo atributo; sockets e pureza pertencem ao host. STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

@@ -168,3 +168,7 @@ HEAD anterior be45e99112feebe636c38060ff08f4ac44ca867a; main ec64060203ff64fcb06
 ### Lote 30 — cobertura affix e primeiro recorte extra gem bonuses
 
 HEAD anterior ec1181157e5f79d7ba4204954052af38de9cb91a; main ec64060203ff64fcb068f3ae3b310aa22e55e63a. 141/141 pares regular/ancient mapeados para 141 fichas, 282 blobs source, sem promover certificações. Sete novas fichas de extensão de gemas stock, 12 recursos JSON Curios/Malum documentados integralmente, sem promover contratos até validar consumidor final. Evidência comum de seleção, conflitos, pureza e modifiers. Branch 107/167; global 1476/3146; main 8/164 providers. Próximo: 15 gemas stock restantes e 4 complementos próprios. NO_MUTATION, sem merge parcial.
+
+### Lote 31 — extra gem bonuses, core e overworld
+
+HEAD anterior 1398de01e5258d30544f9b2e57a748b687002115; 8 fichas novas, 12 recursos source integralmente documentados; cumulativo 15 fichas de extensão stock, 24 JSONs. Branch 107/175, global 1476/3154; main 8/164. Próximo: sete extensões stock restantes (9 JSONs) e quatro complementos das gemas próprias. Sem promoção semântica nem merge parcial. NO_MUTATION.
