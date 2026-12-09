@@ -232,3 +232,7 @@ HEAD anterior 651d0c5be8977758692602d4986579b85302533a; 6 recursos regulares/Anc
 ## Invaders Cataclysm lote 1
 
 HEAD anterior c95f312b01f4cc944afa4b968c1431c0007ee120; 10 JSONs (7 regulares, 3 Ancient) em 7 fichas e certificados regulares. 22/204 invader JSONs individualizados. Registry, herança Monster e bases target 3.33 pinados. Ledger 5ec4a93bde47532dc0e943a5095713f290db1a9f, igualdade dos 1501 certificados anteriores/metadados. Branch 139/248, 109 parciais/condicionados; global branch 1508/3227; main zero deste provider, 8/164 integrais global. Sem merge parcial, CI novo HEAD pendente. Próximo: demais 19 Cataclysm JSONs e outros targets.
+
+## Invaders Cataclysm lote 2 — 09/12/2026
+
+HEAD anterior bd9c28a193218529adce8c9e614f8200583eb2ee; main ec64060203ff64fcb068f3ae3b310aa22e55e63a. 8 JSONs em 5 fichas, 5 certificados regulares, 3 variantes Ancient condicionadas. 30/204 invader JSONs individualizados. Branch 144/253 certificados observados, 109 parciais/condicionados; global branch 1513/3232, main 0 deste provider e 8/164 integrais global. Preservação semântica dos 1508 registros anteriores e metadados verificada. HEAD anterior 60 checks retornados success; CI novo HEAD pendente. Próximo Endermaptera, Koboleton, demais Cataclysm. Sem merge parcial, NO_MUTATION.

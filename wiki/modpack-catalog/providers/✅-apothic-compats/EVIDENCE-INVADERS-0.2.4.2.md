@@ -48,3 +48,13 @@ Source `lender544/new1.20.1@025834103d897b723de7e56b890313949606bb98` branch 1.2
 - Deepling/Deepling_Brute_Entity.java 1a3adcd0983346bb579c395f5c08cf0cf2c23f06; deepling_brute: HP60 speed .29 attack5 follow20 armor8 knockback resistance .35
 
 Herança pinada: LLibrary_Boss_Monster cf2269dac4b48d1ef165e96b74552d64ba49df40 → LLibrary_Monster a4a5ae2c5e91f03bf2381940d96d48673aa1283d; AbstractDeepling 3c18363dbb2caabaa4c7daf285327f7933b8664d → LLibrary_Monster; Internal_Animation_Monster 58f751f66214f3ecc3e025f5f28405fa1930fa0e e LLibrary_Monster → Animation_Monsters 3af7369bdde39fe97da667156fccdeea19b38b0b → Monster. Spawn dimensions vanilla e stats fonte; variantes Ancient não ativas. Não inferir comportamento final da IA ou efeitos de combate do target.
+
+## Cataclysm 3.33 — lote 2
+
+- deepling_priest: Deepling/Deepling_Priest_Entity.java `4910f28b46a829e9259d6db3c3d11d85c7ba51fc`, extends AbstractDeepling, deeplingpriest(): speed .27; attack 4; HP45; follow20; knockback resistance .25; JSON regular `052634bb64a95009fe2b7030278491133c987613`.
+- deepling_warlock: Deepling/Deepling_Warlock_Entity.java `5bc254d7dbb38497edbcc7bda1bd4abb9fa3f58f`, extends AbstractDeepling, deeplingwarlock(): speed .27; attack 4; HP45; follow20; knockback resistance .25; JSON regular `3d2fc713266c183b740492bca0c58c572cfafa1a`; Ancient `10f8f508a6019c51540dd40138b7966b48c56d23`.
+- draugr: InternalAnimationMonster/Draugar/Draugr_Entity.java `9ca767aec5c03d50dd9086d2896639d120dcce9b`, extends Monster, draugr(): follow30; speed .25; attack4; HP28; armor3; knockback resistance .05; JSON regular `c88b2b160dc5232603405ef43a34fc2620c2a9f5`; Ancient `4ef825939e2d66f49938c2b01fd1d9edf6106e16`.
+- elite_draugr: InternalAnimationMonster/Draugar/Elite_Draugr_Entity.java `6397be23edb971c96c23abe689db002af8358110`, extends Internal_Animation_Monster, elite_draugr(): follow30; speed .27; attack5; HP32; armor3; knockback resistance .1; JSON regular `6920b031d6e0346432dfe2041a8c27d03648a103`; Ancient `fdb2312d60558c66da37d5ee10a34953b94c4a45`.
+- ender_golem: AnimationMonster/BossMonsters/Ender_Golem_Entity.java `478aeb1c6feb3e1cb3f5d0f082eb3967a166397f`, extends LLibrary_Boss_Monster, ender_golem(): follow20; speed .28; attack10; HP150; armor12; step1.5; knockback resistance1; JSON regular `3052c27e61477383263b7ba1fcc25beb42fbafe7`.
+
+Registry e heranças já pinadas. Variantes Ancient condicionadas. NO_MUTATION.

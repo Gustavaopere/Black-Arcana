@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 139/248.**
+**Fichas catalogadas (somente fichas detectadas): 144/253.**
 
-**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 56.0%`
+**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 56.9%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 139/248.**
+**Homologadas para perks (somente fichas detectadas): 144/253.**
 
-**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 56.0%`
+**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 56.9%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -257,6 +257,11 @@
 | ✅ | Invader Cataclysm Deepling Angler | [ficha/invader-cataclysm-deepling-angler.md](invader-cataclysm-deepling-angler.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Cataclysm Deepling Brute | [ficha/invader-cataclysm-deepling-brute.md](invader-cataclysm-deepling-brute.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Cataclysm Deepling | [ficha/invader-cataclysm-deepling.md](invader-cataclysm-deepling.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Cataclysm Deepling Priest | [ficha/invader-cataclysm-deepling-priest.md](invader-cataclysm-deepling-priest.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Cataclysm Deepling Warlock | [ficha/invader-cataclysm-deepling-warlock.md](invader-cataclysm-deepling-warlock.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Cataclysm Draugr | [ficha/invader-cataclysm-draugr.md](invader-cataclysm-draugr.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Cataclysm Elite Draugr | [ficha/invader-cataclysm-elite-draugr.md](invader-cataclysm-elite-draugr.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Cataclysm Ender Golem | [ficha/invader-cataclysm-ender-golem.md](invader-cataclysm-ender-golem.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Deeperdarker Shattered | [ficha/invader-deeperdarker-shattered.md](invader-deeperdarker-shattered.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Deeperdarker Shriek Worm | [ficha/invader-deeperdarker-shriek-worm.md](invader-deeperdarker-shriek-worm.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Deeperdarker Stalker | [ficha/invader-deeperdarker-stalker.md](invader-deeperdarker-stalker.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
