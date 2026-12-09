@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 150/362.**
+**Fichas catalogadas (somente fichas detectadas): 150/366.**
 
-**Barra das fichas catalogadas:** `████████░░░░░░░░░░░░ 41.4%`
+**Barra das fichas catalogadas:** `████████░░░░░░░░░░░░ 41.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 150/362.**
+**Homologadas para perks (somente fichas detectadas): 150/366.**
 
-**Barra dos contratos técnicos estáticos:** `████████░░░░░░░░░░░░ 41.4%`
+**Barra dos contratos técnicos estáticos:** `████████░░░░░░░░░░░░ 41.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -374,6 +374,10 @@
 | ⚠️ | Invader Undergarden Forgotten Guardian | [ficha/invader-undergarden-forgotten-guardian.md](invader-undergarden-forgotten-guardian.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Undergarden Forgotten | [ficha/invader-undergarden-forgotten.md](invader-undergarden-forgotten.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Undergarden Nargoyle | [ficha/invader-undergarden-nargoyle.md](invader-undergarden-nargoyle.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Undergarden Rotbeast | [ficha/invader-undergarden-rotbeast.md](invader-undergarden-rotbeast.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Undergarden Rotwalker | [ficha/invader-undergarden-rotwalker.md](invader-undergarden-rotwalker.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Undergarden Sploogie | [ficha/invader-undergarden-sploogie.md](invader-undergarden-sploogie.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Undergarden Stoneborn | [ficha/invader-undergarden-stoneborn.md](invader-undergarden-stoneborn.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magical Dart | [ficha/magical-dart.md](magical-dart.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magical Potato | [ficha/magical-potato.md](magical-potato.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Projectile Velocity | [ficha/projectile-velocity.md](projectile-velocity.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |

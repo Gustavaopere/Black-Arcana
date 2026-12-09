@@ -312,3 +312,7 @@ HEAD anterior c850af2b6718c30fbd8299c01ea526887f1937d7; base ec64060203ff64fcb06
 ## Invaders Undergarden lote 1 — 09/12/2026
 
 HEAD anterior 16f3b170b0f1a7ae7eed204e488706af8a11ab03; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. 9 JSONs em 5 fichas condicionadas; 198/204 invader JSONs mapeados. Branch 150/362, global 1519/3341; main zero deste provider e 8/164 integrais na base. Ledger preservado. Próximo Rotbeast, Rotwalker, Sploogie, Stoneborn; sem merge parcial, NO_MUTATION; CI novo HEAD pendente.
+
+## Invaders Undergarden lote 2 — 09/12/2026
+
+HEAD anterior 52eeb92ecacfca1402c68548dc256dd086bc628d; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. 6 JSONs em 4 fichas condicionadas; 204/204 invader JSONs mapeados por contagem cumulativa. Branch 150/366, global 1519/3345; main zero deste provider e 8/164 integrais na base. Ledger preservado. Próximo: confrontar inventário source, 397 recursos affix loot entries e consumidores/gates pendentes; sem merge parcial, NO_MUTATION; CI novo HEAD pendente.

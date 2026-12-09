@@ -171,3 +171,7 @@ Artifact 11190708455: javap-registries.txt comprova IDs e vínculo de atributos 
 ## Invaders Undergarden lote 1
 
 9 JSONs em 5 fichas individuais; blobs e gates nas fichas. Undergarden não localizado por nome na modlist declarada. 198/204 recursos mapeados; sem novos certificados.
+
+## Invaders Undergarden lote 2
+
+6 JSONs em 4 fichas individuais; blobs e gates nas fichas. Undergarden não localizado por nome na modlist declarada. 15/15 recursos Undergarden, 204/204 recursos invader mapeados por contagem cumulativa dos lotes. Isso não encerra certificação nem universo semântico do provider.
