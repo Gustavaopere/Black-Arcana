@@ -946,6 +946,37 @@ def interoperability_followup_pass(old, javap, output):
     groups = {
         # Candidate-only: exact census identified these independently useful
         # surfaces, but neither registration nor signature proves behavior.
+        "partial_entity_settlement": {
+            "EntityAnacondaPart": {"hurtHeadId", "feedAnaconda", "onAttackedFromServer"},
+            "AMCompat": {"selector", "hasTag"},
+            "AMTagRegistry": {"<clinit>"},
+            "EntityBunfungus": {"registerGoals", "bakeAttributes", "setTransformsIn", "isRabbitForm", "isCarroted", "setCarroted", "<clinit>"},
+            "BunfungusAIMelee": {"canUse", "tick"},
+            "EntityCrimsonMosquito": {"registerGoals", "setupShooting", "getBloodLevel", "setBloodLevel", "setSick", "setShrink", "addAdditionalSaveData", "readAdditionalSaveData", "<clinit>"},
+            "EntityCrimsonMosquito$FlyAwayFromTarget": {"canUse", "canContinueToUse", "start", "stop", "tick"},
+            "EntityCrimsonMosquito$FlyTowardsTarget": {"canUse", "canContinueToUse", "start", "stop", "tick"},
+            "MessageMosquitoMountPlayer": None,
+            "MessageMosquitoMountPlayer$Handler": None,
+            "MessageMosquitoDismount": None,
+            "MessageMosquitoDismount$Handler": None,
+            "EntityCrocodile": {"registerGoals", "addAdditionalSaveData", "readAdditionalSaveData", "mobInteract", "isAlliedTo", "getControllingPassenger", "setStunTicks", "<clinit>"},
+            "CrocodileAIMelee": {"canUse", "canContinueToUse", "amCheckAndPerformAttack"},
+            "EntityElephant": {"registerGoals", "getControllingPassenger", "getRiddenInput", "getRiddenSpeed", "canTargetItem", "addAdditionalSaveData", "readAdditionalSaveData", "isChargePlayer", "<clinit>"},
+            "EntityEnderiophage": {"registerGoals", "addAdditionalSaveData", "readAdditionalSaveData", "setMissingEye", "<clinit>"},
+            "EntityFarseer": {"registerGoals", "addAdditionalSaveData", "readAdditionalSaveData", "bakeAttributes"},
+            "EntityFarseer$AttackGoal": {"canUse", "tick", "stop", "willLaserHit"},
+            "EntityGiantSquid": {"registerGoals", "addAdditionalSaveData", "readAdditionalSaveData", "attackEntityPartFrom", "getGrabbedEntity", "setCaptured", "setGrabbing"},
+            "EntityCachalotWhale": {"registerGoals", "tick", "doHurtTarget"},
+            "EntityKangaroo": {"registerGoals", "getItemBySlot", "containerChanged"},
+            "EntityLaviathan": {"registerGoals", "canAddPassenger", "getControllingPassenger", "addPassenger", "removePassenger", "getRiddenInput", "getRiddenSpeed", "positionRider", "attackEntityPartFrom", "addAdditionalSaveData", "readAdditionalSaveData", "lambda$static$0", "<clinit>"},
+            "EntityMudskipper$1": None,
+            "EntityMobProjectile": {"<init>", "calcOffsetVec", "shoot", "setShooter", "getShooter"},
+            "EntityVoidWorm": {"registerGoals", "addAdditionalSaveData", "readAdditionalSaveData", "resetPortalLogic", "teleportTo", "isAlliedTo"},
+            "EntityVoidWormPart": {"hurt", "die", "getWorm", "getParent", "getHealthThreshold", "addAdditionalSaveData", "readAdditionalSaveData"},
+            "EntityVoidPortal": {"tick", "teleportEntityFromDimension", "link", "addAdditionalSaveData", "readAdditionalSaveData"},
+            "EntityWarpedMosco": {"registerGoals", "positionRider", "shouldRangeAttack", "canRiderInteract", "shouldRiderSit", "<clinit>"},
+            "EntityHemolymph": {"<init>", "shoot", "onEntityHit", "getOwner", "setShooter"},
+        },
         "open_contract_boundaries": {
             "EntityRaccoon": {"bondWithBlueJays", "mobInteract", "onGetItem", "onEatItem", "postWashItem"},
             "EntityCatfish$TargetFoodGoal": None,
@@ -1088,8 +1119,8 @@ def interoperability_followup_pass(old, javap, output):
     }
     evidence = {group: gap_snapshot(old, "2.1.13", javap, methods, set(), set())
                 for group, methods in groups.items()
-                if group in {"open_contract_boundaries", "additional_gameplay_candidates"}}
-    evidence["entity_contract_producers"] = gap_snapshot(old, "2.1.13", javap, {}, {"setStrangling", "collectEquipmentChanges", "feed", "spit"}, {"teleportIn"})
+                if group in {"partial_entity_settlement"}}
+    evidence["entity_contract_producers"] = gap_snapshot(old, "2.1.13", javap, {}, {"feedAnaconda", "hurtHeadId", "triggerCharge", "tickCaptured", "setCaptured", "setupShooting"}, {"ANACONDA_TARGETS"})
     evidence["open_contract_consumers"] = gap_snapshot(old, "2.1.13", javap, {}, {"bondWithBlueJays", "getLaunchStrength", "getMaxRidingTime"}, {"PIGSHOES"})
     evidence["census_candidate_consumers"] = gap_snapshot(old, "2.1.13", javap, {}, {"swallowEntity", "setRainbowType", "getRainbowType", "setupShooting"}, {"PIGSHOES"})
     evidence["candidate_gameplay_producers"] = gap_snapshot(old, "2.1.13", javap, {}, {"amTickLeash", "spinFor", "setRaccoonUUID", "setRaccoon", "highlightMonsters"}, {"lastLauncher"})
@@ -1144,7 +1175,8 @@ def host_final_pass(server, srg, universal, javap, output, followup=False):
             p+"item/LeadItem": {"interactLivingEntity"},
             p+"SimpleContainer": {"addItem", "canAddItem", "addItemToExistingStacks", "moveItemToEmptySlots", "moveItemsBetweenStacks"},
             p+"entity/Leashable": None,
-            p+"entity/LivingEntity": {"getProjectile", "knockback", "collectEquipmentChanges", "detectEquipmentUpdates", "teleportTo"},
+            p+"entity/LivingEntity": {"getProjectile", "knockback", "collectEquipmentChanges", "detectEquipmentUpdates", "teleportTo", "tick", "getWeaponItem", "lambda$collectEquipmentChanges$7", "lambda$collectEquipmentChanges$8", "handleEquipmentChanges"},
+            p+"effect/MobEffectInstance": {"<init>"},
             p+"entity/AreaEffectCloud": {"<init>", "tick", "setDuration", "getDuration"},
             p+"level/Explosion": {"<init>", "explode", "makeDamageCalculator", "getSeenPercent"},
             p+"level/ExplosionDamageCalculator": {"shouldDamageEntity", "getEntityDamageAmount", "getKnockbackMultiplier"},
