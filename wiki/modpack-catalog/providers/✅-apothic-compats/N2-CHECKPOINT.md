@@ -140,3 +140,7 @@ HEAD anterior 79df5eb42242f219814708ab3f1cbc090a0dab99; main ec64060203ff64fcb06
 ## Lote 24 — Staff atributos II e evidência de bolts/charges
 
 HEAD anterior 2f1a9287ade9ea30e7bf15b39c769af3748376d5; main ec64060203ff64fcb068f3ae3b310aa22e55e63a. Cinco fichas/10 JSONs: giant_slaying, graceful, intricate, lacerating candidatos; magekilling parcial Lodestone. Evidência Malum Staff ampliada com AbstractBoltProjectileEntity, source VOODOO, tags e StaffAbilityData/atributos/config. Branch 78/136; global 1447/3115. Próximo Murderous, Mystic, Piercing, Vampiric, Vandalous. CI pendente; NO_MUTATION.
+
+## Lote 25 — Staff atributos III
+
+HEAD anterior 956c732b0dcea322647d12b41a0dffd10faf882a; main ec64060203ff64fcb068f3ae3b310aa22e55e63a. Cinco fichas/10 JSONs: Murderous, Piercing, Vampiric candidatos; Mystic/Vandalous parciais Lodestone. Branch 78/141; global 1447/3120. Próximo Violent, Wizarding e Staff melee mob_effect. CI pendente; NO_MUTATION.

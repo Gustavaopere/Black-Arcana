@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 78/136.**
+**Fichas catalogadas (somente fichas detectadas): 78/141.**
 
-**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 57.4%`
+**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 55.3%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 78/136.**
+**Homologadas para perks (somente fichas detectadas): 78/141.**
 
-**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 57.4%`
+**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 55.3%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -131,6 +131,11 @@
 | ⚠️ | Affix Staff Melee Attribute Intricate | [ficha/affix-staff-melee-attribute-intricate.md](affix-staff-melee-attribute-intricate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Staff Melee Attribute Lacerating | [ficha/affix-staff-melee-attribute-lacerating.md](affix-staff-melee-attribute-lacerating.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Staff Melee Attribute Magekilling | [ficha/affix-staff-melee-attribute-magekilling.md](affix-staff-melee-attribute-magekilling.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Staff Melee Attribute Murderous | [ficha/affix-staff-melee-attribute-murderous.md](affix-staff-melee-attribute-murderous.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Staff Melee Attribute Mystic | [ficha/affix-staff-melee-attribute-mystic.md](affix-staff-melee-attribute-mystic.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Staff Melee Attribute Piercing | [ficha/affix-staff-melee-attribute-piercing.md](affix-staff-melee-attribute-piercing.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Staff Melee Attribute Vampiric | [ficha/affix-staff-melee-attribute-vampiric.md](affix-staff-melee-attribute-vampiric.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Staff Melee Attribute Vandalous | [ficha/affix-staff-melee-attribute-vandalous.md](affix-staff-melee-attribute-vandalous.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Candle Holder Arcana | [ficha/candle-holder-arcana.md](candle-holder-arcana.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Curio Adorned Boots | [ficha/curio-adorned-boots.md](curio-adorned-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Curio Back Plate | [ficha/curio-back-plate.md](curio-back-plate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
