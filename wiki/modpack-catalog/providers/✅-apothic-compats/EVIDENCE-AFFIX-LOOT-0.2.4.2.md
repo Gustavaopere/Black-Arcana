@@ -117,3 +117,113 @@ Gerador AetherAffixLootProvider.java blob 03b467f061081d31249e60e9dec1f3789d3d56
 - [loot-entry-apothic-compats-aether-zanite-pickaxe.md](loot-entry-apothic-compats-aether-zanite-pickaxe.md): `3da24d6ae8ab3a76063ecfd2cb0079d1df82335f`.
 - [loot-entry-apothic-compats-aether-zanite-shovel.md](loot-entry-apothic-compats-aether-zanite-shovel.md): `6e0141c9ecab53c01aa2524ad1c362fab78f4a7c`.
 - [loot-entry-apothic-compats-aether-zanite-sword.md](loot-entry-apothic-compats-aether-zanite-sword.md): `ac987e0eff017c911a64fca7eafbbff5dc779624`.
+
+## Allthemodium — affix loot
+
+[Gerador](https://github.com/ianm1647/apothic-compats/blob/0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4/src/main/java/ianm1647/apothic_compats/data/allthemodium/ATMAffixLootProvider.java) blob `7f537ccf4f667456816c53c2c90069f39a59341d`: generate/addEntry; candidatos de weights e constraints derivados da fonte. Target não localizado por nome na modlist. Reconstrução de JSON e verificação de SHA-1 Git conforme procedimento Aether.
+
+- [loot-entry-apothic-compats-allthemodium-allthemodium-axe.md](loot-entry-apothic-compats-allthemodium-allthemodium-axe.md): `3a907d9faedca3da3ab1a52218e01b748fe2a39a`.
+- [loot-entry-apothic-compats-allthemodium-allthemodium-boots.md](loot-entry-apothic-compats-allthemodium-allthemodium-boots.md): `3981956794aea0509256b3cea87ee9dc0ab8a4c4`.
+- [loot-entry-apothic-compats-allthemodium-allthemodium-chestplate.md](loot-entry-apothic-compats-allthemodium-allthemodium-chestplate.md): `b73f7a3eff439e40b627eb4f20e2a5ac183c8451`.
+- [loot-entry-apothic-compats-allthemodium-allthemodium-helmet.md](loot-entry-apothic-compats-allthemodium-allthemodium-helmet.md): `a1bce3ab85baa6aea1e368c483bbaf3ebd31e1e5`.
+- [loot-entry-apothic-compats-allthemodium-allthemodium-hoe.md](loot-entry-apothic-compats-allthemodium-allthemodium-hoe.md): `a4aa55b1f4d1d4c057987c369bc46088fe576334`.
+- [loot-entry-apothic-compats-allthemodium-allthemodium-leggings.md](loot-entry-apothic-compats-allthemodium-allthemodium-leggings.md): `65a540adf5e3cb0e1bd19f049f7bd0a51dd42c69`.
+- [loot-entry-apothic-compats-allthemodium-allthemodium-mace.md](loot-entry-apothic-compats-allthemodium-allthemodium-mace.md): `ba44cd060f6a0f10d200ea71d474e0ed1ba5ed92`.
+- [loot-entry-apothic-compats-allthemodium-allthemodium-pickaxe.md](loot-entry-apothic-compats-allthemodium-allthemodium-pickaxe.md): `e508a0b6bb40a114101e5f148d20201271846adf`.
+- [loot-entry-apothic-compats-allthemodium-allthemodium-shovel.md](loot-entry-apothic-compats-allthemodium-allthemodium-shovel.md): `022f5718518d33e70a7d5a1885988e39150b40d3`.
+- [loot-entry-apothic-compats-allthemodium-allthemodium-sword.md](loot-entry-apothic-compats-allthemodium-allthemodium-sword.md): `654db7d269a33638c8bd8a34c8fdc4257a43a51b`.
+- [loot-entry-apothic-compats-allthemodium-unobtainium-axe.md](loot-entry-apothic-compats-allthemodium-unobtainium-axe.md): `c0729bea47ff09814fe7193b975928290ffae9bf`.
+- [loot-entry-apothic-compats-allthemodium-unobtainium-boots.md](loot-entry-apothic-compats-allthemodium-unobtainium-boots.md): `39ce04e67bb15db861050ef5d495c6c57b1a21a2`.
+- [loot-entry-apothic-compats-allthemodium-unobtainium-chestplate.md](loot-entry-apothic-compats-allthemodium-unobtainium-chestplate.md): `9bb7110275b0fe2a5572ef805ed57a491d9e66c2`.
+- [loot-entry-apothic-compats-allthemodium-unobtainium-helmet.md](loot-entry-apothic-compats-allthemodium-unobtainium-helmet.md): `973a60b6960fd987c5a4b56c86397c14b6e11229`.
+- [loot-entry-apothic-compats-allthemodium-unobtainium-hoe.md](loot-entry-apothic-compats-allthemodium-unobtainium-hoe.md): `7829b9096f7e43a14560e39a8e91e4d1891d68da`.
+- [loot-entry-apothic-compats-allthemodium-unobtainium-leggings.md](loot-entry-apothic-compats-allthemodium-unobtainium-leggings.md): `053f3dc5fc5e6dd77dfd61d00c8b667f62033e3f`.
+- [loot-entry-apothic-compats-allthemodium-unobtainium-mace.md](loot-entry-apothic-compats-allthemodium-unobtainium-mace.md): `06dca6c363adacd8a1faefaae29903c71a35536e`.
+- [loot-entry-apothic-compats-allthemodium-unobtainium-pickaxe.md](loot-entry-apothic-compats-allthemodium-unobtainium-pickaxe.md): `928580856a8561354c9885b85bc23b39f5e8569d`.
+- [loot-entry-apothic-compats-allthemodium-unobtainium-shovel.md](loot-entry-apothic-compats-allthemodium-unobtainium-shovel.md): `c3a5d1cde61e46ec3c9394be7cfccb6db2c434b8`.
+- [loot-entry-apothic-compats-allthemodium-unobtainium-sword.md](loot-entry-apothic-compats-allthemodium-unobtainium-sword.md): `43552a9dcde25cf50c53049fa047bce78bfc5c75`.
+- [loot-entry-apothic-compats-allthemodium-vibranium-axe.md](loot-entry-apothic-compats-allthemodium-vibranium-axe.md): `2f1d031a29487ea8137c2fe91d0e9719f3532f90`.
+- [loot-entry-apothic-compats-allthemodium-vibranium-boots.md](loot-entry-apothic-compats-allthemodium-vibranium-boots.md): `6f67f0551cd2bf03d7cbad103a746533b499cbab`.
+- [loot-entry-apothic-compats-allthemodium-vibranium-chestplate.md](loot-entry-apothic-compats-allthemodium-vibranium-chestplate.md): `8cf24a5d29558ae526abe441040e20a45c597eea`.
+- [loot-entry-apothic-compats-allthemodium-vibranium-helmet.md](loot-entry-apothic-compats-allthemodium-vibranium-helmet.md): `2f011fb0d8d4d2a279048d102f385d12c40614e8`.
+- [loot-entry-apothic-compats-allthemodium-vibranium-hoe.md](loot-entry-apothic-compats-allthemodium-vibranium-hoe.md): `fbc3008f32306deca58b7c9601cd9497b00dd637`.
+- [loot-entry-apothic-compats-allthemodium-vibranium-leggings.md](loot-entry-apothic-compats-allthemodium-vibranium-leggings.md): `f5360617bf82bdb8718ae6cb690dde6f65792cdb`.
+- [loot-entry-apothic-compats-allthemodium-vibranium-mace.md](loot-entry-apothic-compats-allthemodium-vibranium-mace.md): `e88ab5e0e567e00fbc2e485e9fee149f939df744`.
+- [loot-entry-apothic-compats-allthemodium-vibranium-pickaxe.md](loot-entry-apothic-compats-allthemodium-vibranium-pickaxe.md): `e25ae70e51898c11436c24f59abb5de0da7a7577`.
+- [loot-entry-apothic-compats-allthemodium-vibranium-shovel.md](loot-entry-apothic-compats-allthemodium-vibranium-shovel.md): `99329f6a6f78baa211415ea75655975465ab919a`.
+- [loot-entry-apothic-compats-allthemodium-vibranium-sword.md](loot-entry-apothic-compats-allthemodium-vibranium-sword.md): `2b2f62e358e130b11e34d582353dc0dd81729a49`.
+
+## Ars Nouveau 5.14.0 — affix loot
+
+[Gerador](https://github.com/ianm1647/apothic-compats/blob/0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4/src/main/java/ianm1647/apothic_compats/data/ars_nouveau/ArsAffixLootProvider.java) blob `ec0584f953da4ef49985e42a00d0701c79cac106`: generate/addEntry; candidatos de weights e constraints derivados da fonte. Target declarado na modlist; não inferir categoria final. Reconstrução de JSON e verificação de SHA-1 Git conforme procedimento Aether.
+
+- [loot-entry-apothic-compats-ars-nouveau-arcanist-boots.md](loot-entry-apothic-compats-ars-nouveau-arcanist-boots.md): `2e96599c423dada95d8af4dc68011e962d8303c8`.
+- [loot-entry-apothic-compats-ars-nouveau-arcanist-hood.md](loot-entry-apothic-compats-ars-nouveau-arcanist-hood.md): `efafed671b77d588223fb5dcca3d961cbe48c08a`.
+- [loot-entry-apothic-compats-ars-nouveau-arcanist-leggings.md](loot-entry-apothic-compats-ars-nouveau-arcanist-leggings.md): `baaa16b18509831812cec3b492592b20ef6ac3a6`.
+- [loot-entry-apothic-compats-ars-nouveau-arcanist-robes.md](loot-entry-apothic-compats-ars-nouveau-arcanist-robes.md): `8cc241921fa4c95d9e195f9cfad7ae006864dbe2`.
+- [loot-entry-apothic-compats-ars-nouveau-battlemage-boots.md](loot-entry-apothic-compats-ars-nouveau-battlemage-boots.md): `660b568d3663ef401476895495f808dfb2a1f391`.
+- [loot-entry-apothic-compats-ars-nouveau-battlemage-hood.md](loot-entry-apothic-compats-ars-nouveau-battlemage-hood.md): `d34fe5a8c48e0128ec529f1623601b78856f9f2e`.
+- [loot-entry-apothic-compats-ars-nouveau-battlemage-leggings.md](loot-entry-apothic-compats-ars-nouveau-battlemage-leggings.md): `4b4ae5a7f02a7a0a01d66b672a764e16d9990a4a`.
+- [loot-entry-apothic-compats-ars-nouveau-battlemage-robes.md](loot-entry-apothic-compats-ars-nouveau-battlemage-robes.md): `db79457133f5efdf8b9601d5cef9872d8e4e063b`.
+- [loot-entry-apothic-compats-ars-nouveau-enchanters-shield.md](loot-entry-apothic-compats-ars-nouveau-enchanters-shield.md): `49e8f760f34b1cedf8e755df0886185daaa470c0`.
+- [loot-entry-apothic-compats-ars-nouveau-enchanters-sword.md](loot-entry-apothic-compats-ars-nouveau-enchanters-sword.md): `51a71f61c2ab2d252fa2c1d27979706b1357e54c`.
+- [loot-entry-apothic-compats-ars-nouveau-sorcerer-boots.md](loot-entry-apothic-compats-ars-nouveau-sorcerer-boots.md): `d77236183d606c4ae71558ff74e943a44da3b1bd`.
+- [loot-entry-apothic-compats-ars-nouveau-sorcerer-hood.md](loot-entry-apothic-compats-ars-nouveau-sorcerer-hood.md): `e57231b490e56cc2b072496ad9ece5ef0ff7a62a`.
+- [loot-entry-apothic-compats-ars-nouveau-sorcerer-leggings.md](loot-entry-apothic-compats-ars-nouveau-sorcerer-leggings.md): `abbe59b7833558dca3238e29f585fbaa021c2d89`.
+- [loot-entry-apothic-compats-ars-nouveau-sorcerer-robes.md](loot-entry-apothic-compats-ars-nouveau-sorcerer-robes.md): `9817ffcb5ae8d0db129f769f09511d797eed24f0`.
+
+## Cataclysm 3.33 — affix loot
+
+[Gerador](https://github.com/ianm1647/apothic-compats/blob/0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4/src/main/java/ianm1647/apothic_compats/data/cataclysm/CataclysmAffixLootProvider.java) blob `afa72b733526b4756665edd7e2740cf9e8c483cb`: generate/addEntry; candidatos de weights e constraints derivados da fonte. Target declarado na modlist; não inferir categoria final. Reconstrução de JSON e verificação de SHA-1 Git conforme procedimento Aether.
+
+- [loot-entry-apothic-compats-cataclysm-black-steel-axe.md](loot-entry-apothic-compats-cataclysm-black-steel-axe.md): `6301f7762864cc1d3a3d500f4297e8d458c9c491`.
+- [loot-entry-apothic-compats-cataclysm-black-steel-pickaxe.md](loot-entry-apothic-compats-cataclysm-black-steel-pickaxe.md): `4fc41f036b78e1e06d3de6a2a5d71189fb72e4e1`.
+- [loot-entry-apothic-compats-cataclysm-black-steel-shovel.md](loot-entry-apothic-compats-cataclysm-black-steel-shovel.md): `217b1072c2863245d2a6c91bc0663756e781d638`.
+- [loot-entry-apothic-compats-cataclysm-black-steel-sword.md](loot-entry-apothic-compats-cataclysm-black-steel-sword.md): `3ee22729d55ed184911a699f897215beda0ce090`.
+
+## Deep Aether — affix loot
+
+[Gerador](https://github.com/ianm1647/apothic-compats/blob/0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4/src/main/java/ianm1647/apothic_compats/data/deep_aether/DeepAetherAffixLootProvider.java) blob `daa4815ab15a4d9b3e05eec3a51f573bafd0189f`: generate/addEntry; candidatos de weights e constraints derivados da fonte. Target não localizado por nome na modlist. Reconstrução de JSON e verificação de SHA-1 Git conforme procedimento Aether.
+
+- [loot-entry-apothic-compats-deep-aether-skyjade-boots.md](loot-entry-apothic-compats-deep-aether-skyjade-boots.md): `89821bf39c837194750da0c8504cb1dc8e2a7a38`.
+- [loot-entry-apothic-compats-deep-aether-skyjade-chestplate.md](loot-entry-apothic-compats-deep-aether-skyjade-chestplate.md): `3cb4f3961e452da8aac14068495686fc3cda54c2`.
+- [loot-entry-apothic-compats-deep-aether-skyjade-helmet.md](loot-entry-apothic-compats-deep-aether-skyjade-helmet.md): `7458808d0166bc441944e6db19122db1fc069420`.
+- [loot-entry-apothic-compats-deep-aether-skyjade-leggings.md](loot-entry-apothic-compats-deep-aether-skyjade-leggings.md): `3f6cc20402839cfb3a1b59876a4700ecaae4602d`.
+- [loot-entry-apothic-compats-deep-aether-skyjade-pickaxe.md](loot-entry-apothic-compats-deep-aether-skyjade-pickaxe.md): `a8d114b9a1c28e64168f6476a1d70dcfd84e9713`.
+- [loot-entry-apothic-compats-deep-aether-skyjade-shovel.md](loot-entry-apothic-compats-deep-aether-skyjade-shovel.md): `a9c47b1bcc16ef2b86bc48ebdde85c4c865e95b7`.
+- [loot-entry-apothic-compats-deep-aether-skyjade-sword.md](loot-entry-apothic-compats-deep-aether-skyjade-sword.md): `a79caf6e32f88bcaa582ebe138b862f09b3d0444`.
+- [loot-entry-apothic-compats-deep-aether-storm-bow.md](loot-entry-apothic-compats-deep-aether-storm-bow.md): `9d96e6a9f9cf1e7d6430c685fb42aeabbb6b33db`.
+- [loot-entry-apothic-compats-deep-aether-storm-sword.md](loot-entry-apothic-compats-deep-aether-storm-sword.md): `7d1882d4b1d010e892f669c3bfe29670bd9f2419`.
+- [loot-entry-apothic-compats-deep-aether-stormforged-boots.md](loot-entry-apothic-compats-deep-aether-stormforged-boots.md): `4ecbd5a24021e6261ac64aaa5922ae0e40b440e5`.
+- [loot-entry-apothic-compats-deep-aether-stormforged-chestplate.md](loot-entry-apothic-compats-deep-aether-stormforged-chestplate.md): `54eebc5c22bd567d233439b6ee6c15087f0f2fe7`.
+- [loot-entry-apothic-compats-deep-aether-stormforged-helmet.md](loot-entry-apothic-compats-deep-aether-stormforged-helmet.md): `7ea79f0f444ef7e9227fd53167a67c8066590f2d`.
+- [loot-entry-apothic-compats-deep-aether-stormforged-leggings.md](loot-entry-apothic-compats-deep-aether-stormforged-leggings.md): `0baff1e443039369f5712d110ddbeab8d19fcc1f`.
+- [loot-entry-apothic-compats-deep-aether-stratus-axe.md](loot-entry-apothic-compats-deep-aether-stratus-axe.md): `dc052bc5ad7a162b3e6bba839cef0c493a0d3410`.
+- [loot-entry-apothic-compats-deep-aether-stratus-boots.md](loot-entry-apothic-compats-deep-aether-stratus-boots.md): `5a5578efba57e4569c06972dafc3e12a566462ff`.
+- [loot-entry-apothic-compats-deep-aether-stratus-chestplate.md](loot-entry-apothic-compats-deep-aether-stratus-chestplate.md): `ce89bc841f5271a1d2ed8d6626a93f334d2bbded`.
+- [loot-entry-apothic-compats-deep-aether-stratus-helmet.md](loot-entry-apothic-compats-deep-aether-stratus-helmet.md): `b24b0c6e8fa945e42f9166a2ceb74e80fe0ee546`.
+- [loot-entry-apothic-compats-deep-aether-stratus-leggings.md](loot-entry-apothic-compats-deep-aether-stratus-leggings.md): `e4140559f8e303689364122eca756a96f6ddf645`.
+- [loot-entry-apothic-compats-deep-aether-stratus-pickaxe.md](loot-entry-apothic-compats-deep-aether-stratus-pickaxe.md): `f2a99f2db518b61273823f5c80b7ba45db126ff8`.
+- [loot-entry-apothic-compats-deep-aether-stratus-shovel.md](loot-entry-apothic-compats-deep-aether-stratus-shovel.md): `580d6793e6d555cb65794b530ebd0a57a88a6694`.
+- [loot-entry-apothic-compats-deep-aether-stratus-sword.md](loot-entry-apothic-compats-deep-aether-stratus-sword.md): `821f3e13c8f4b2c33846881981ba571db9418965`.
+
+## Deeper and Darker 1.4.1 — affix loot
+
+[Gerador](https://github.com/ianm1647/apothic-compats/blob/0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4/src/main/java/ianm1647/apothic_compats/data/deeperdarker/DeeperDarkerAffixLootProvider.java) blob `1677527c73563dc46ca1dbf279b6521a053731f2`: generate/addEntry; candidatos de weights e constraints derivados da fonte. Target declarado na modlist; não inferir categoria final. Reconstrução de JSON e verificação de SHA-1 Git conforme procedimento Aether.
+
+- [loot-entry-apothic-compats-deeperdarker-resonarium-axe.md](loot-entry-apothic-compats-deeperdarker-resonarium-axe.md): `716a76f89a5f6c31afe47f680357ab29a579b12a`.
+- [loot-entry-apothic-compats-deeperdarker-resonarium-boots.md](loot-entry-apothic-compats-deeperdarker-resonarium-boots.md): `08d725ea64c609f52a79538ec63f592b7525111e`.
+- [loot-entry-apothic-compats-deeperdarker-resonarium-chestplate.md](loot-entry-apothic-compats-deeperdarker-resonarium-chestplate.md): `64ec0b311a70e19607a84f39238568218f5c719a`.
+- [loot-entry-apothic-compats-deeperdarker-resonarium-helmet.md](loot-entry-apothic-compats-deeperdarker-resonarium-helmet.md): `94a7dc7a110b7a5b79b4cbbcfb5721697ccc329b`.
+- [loot-entry-apothic-compats-deeperdarker-resonarium-leggings.md](loot-entry-apothic-compats-deeperdarker-resonarium-leggings.md): `9d89a6e41b50df2012e9e188baa4849f06e0fde9`.
+- [loot-entry-apothic-compats-deeperdarker-resonarium-pickaxe.md](loot-entry-apothic-compats-deeperdarker-resonarium-pickaxe.md): `79d280b906dceb822b239ba2e03d82f3c70c9674`.
+- [loot-entry-apothic-compats-deeperdarker-resonarium-shovel.md](loot-entry-apothic-compats-deeperdarker-resonarium-shovel.md): `2da35fa6d80b2a5d99288e55dad2d02cf56f2e7f`.
+- [loot-entry-apothic-compats-deeperdarker-resonarium-sword.md](loot-entry-apothic-compats-deeperdarker-resonarium-sword.md): `9020b37a9c7cf646ec8fb1ae044c2583c40604c3`.
+- [loot-entry-apothic-compats-deeperdarker-warden-axe.md](loot-entry-apothic-compats-deeperdarker-warden-axe.md): `4a4749b7ffbd315a31afa80cfa196caca5f5938f`.
+- [loot-entry-apothic-compats-deeperdarker-warden-boots.md](loot-entry-apothic-compats-deeperdarker-warden-boots.md): `7a49bc1fb7d88f619024d958ca85e8d570747444`.
+- [loot-entry-apothic-compats-deeperdarker-warden-chestplate.md](loot-entry-apothic-compats-deeperdarker-warden-chestplate.md): `744a034144ada805d31027c5daaff2be3349a72f`.
+- [loot-entry-apothic-compats-deeperdarker-warden-helmet.md](loot-entry-apothic-compats-deeperdarker-warden-helmet.md): `05d62cd29f1d7edced4a6376f82906e0aa303e26`.
+- [loot-entry-apothic-compats-deeperdarker-warden-leggings.md](loot-entry-apothic-compats-deeperdarker-warden-leggings.md): `7bd29a8df42309965ebb9bfd213e6d9194246536`.
+- [loot-entry-apothic-compats-deeperdarker-warden-pickaxe.md](loot-entry-apothic-compats-deeperdarker-warden-pickaxe.md): `a15e77d373f50bcb6ff4a402434d4f11fc1806b9`.
+- [loot-entry-apothic-compats-deeperdarker-warden-shovel.md](loot-entry-apothic-compats-deeperdarker-warden-shovel.md): `b966dab549d15a0f4436bcb81ccb2c7c94110535`.
+- [loot-entry-apothic-compats-deeperdarker-warden-sword.md](loot-entry-apothic-compats-deeperdarker-warden-sword.md): `023fe71b6da98ea13ea975df186b093e6557c12c`.

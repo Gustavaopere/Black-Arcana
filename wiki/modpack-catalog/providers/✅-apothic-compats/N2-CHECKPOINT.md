@@ -332,3 +332,7 @@ HEAD anterior 862670451cf379d26898d81c99f37cdbd9cff137; base ec64060203ff64fcb06
 ## Affix loot entries — Aether 55/55
 
 HEAD anterior bed0bca7c9efeb99221d1088b768d213ed6ab040; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. 55/55 JSONs Aether reconstruídos do gerador e SHA-1 Git confrontado com árvore; 49 novas fichas condicionadas, 6 preservadas. 78/397 loot recursos mapeados incluindo 11 Curios reutilizados. Branch 150/433, global 1519/3412; main zero deste provider e 8/164 integrais na base. Ledger preservado. Próximo Allthemodium e demais famílias. NO_MUTATION, sem merge parcial; CI novo HEAD pendente.
+
+## Affix loot entries — Allthemodium a Deeper and Darker
+
+HEAD anterior 4d0256c43fe52c7f7febf82cb5f26bcad8f222df; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. 85 novos perfis; correspondência SHA-1 Git de candidatos dos geradores à árvore. Resultados: [{"family":"allthemodium","total":30,"matched":30,"miss":[]},{"family":"ars_nouveau","total":14,"matched":14,"miss":[]},{"family":"cataclysm","total":4,"matched":4,"miss":[]},{"family":"deep_aether","total":21,"matched":21,"miss":[]},{"family":"deeperdarker","total":16,"matched":16,"miss":[]}]. 163/397 loot recursos mapeados. Branch 150/518, global 1519/3497; main zero deste provider e 8/164 integrais na base. Ledger preservado. Próximo Eternal Starlight e Farmers Delight, leitura direta de eventuais não correspondentes e validação dos targets instalados. NO_MUTATION, sem merge parcial; CI novo HEAD pendente.
