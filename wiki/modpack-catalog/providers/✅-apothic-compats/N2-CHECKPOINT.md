@@ -356,3 +356,7 @@ HEAD anterior 30a7af28f2af6f350b9b296791c1a0358bf5b461; oito perfis Arcanist/Bat
 ## Certificação loot — Sorcerer e Resonarium
 
 HEAD anterior 1c405878239ad9c539a01a1a6e312ecbbe52efd6; oito perfis, registro e classe/slot stock em source 5.14.0 e 1.4.1 pinados. Branch 166/707; global 1535/3686; main 0 deste provider, global integral 8/164. NO_MUTATION; CI pendente.
+
+## Certificação loot — Warden
+
+HEAD anterior 72b01900562033d6d6910fb31439c00cf47d08eb; quatro perfis de armadura Warden, registro e classe/slot stock em source 1.4.1 pinado. Branch 170/707; global 1539/3686; main 0 deste provider, global integral 8/164. NO_MUTATION; CI pendente.

@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 166/707.**
+**Fichas catalogadas (somente fichas detectadas): 170/707.**
 
-**Barra das fichas catalogadas:** `████░░░░░░░░░░░░░░░░ 23.5%`
+**Barra das fichas catalogadas:** `████░░░░░░░░░░░░░░░░ 24.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 166/707.**
+**Homologadas para perks (somente fichas detectadas): 170/707.**
 
-**Barra dos contratos técnicos estáticos:** `████░░░░░░░░░░░░░░░░ 23.5%`
+**Barra dos contratos técnicos estáticos:** `████░░░░░░░░░░░░░░░░ 24.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -523,10 +523,10 @@
 | ⚠️ | Loot Entry Apothic Compats Deeperdarker Resonarium Shovel | [ficha/loot-entry-apothic-compats-deeperdarker-resonarium-shovel.md](loot-entry-apothic-compats-deeperdarker-resonarium-shovel.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Loot Entry Apothic Compats Deeperdarker Resonarium Sword | [ficha/loot-entry-apothic-compats-deeperdarker-resonarium-sword.md](loot-entry-apothic-compats-deeperdarker-resonarium-sword.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Loot Entry Apothic Compats Deeperdarker Warden Axe | [ficha/loot-entry-apothic-compats-deeperdarker-warden-axe.md](loot-entry-apothic-compats-deeperdarker-warden-axe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Loot Entry Apothic Compats Deeperdarker Warden Boots | [ficha/loot-entry-apothic-compats-deeperdarker-warden-boots.md](loot-entry-apothic-compats-deeperdarker-warden-boots.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Loot Entry Apothic Compats Deeperdarker Warden Chestplate | [ficha/loot-entry-apothic-compats-deeperdarker-warden-chestplate.md](loot-entry-apothic-compats-deeperdarker-warden-chestplate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Loot Entry Apothic Compats Deeperdarker Warden Helmet | [ficha/loot-entry-apothic-compats-deeperdarker-warden-helmet.md](loot-entry-apothic-compats-deeperdarker-warden-helmet.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Loot Entry Apothic Compats Deeperdarker Warden Leggings | [ficha/loot-entry-apothic-compats-deeperdarker-warden-leggings.md](loot-entry-apothic-compats-deeperdarker-warden-leggings.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Loot Entry Apothic Compats Deeperdarker Warden Boots | [ficha/loot-entry-apothic-compats-deeperdarker-warden-boots.md](loot-entry-apothic-compats-deeperdarker-warden-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Loot Entry Apothic Compats Deeperdarker Warden Chestplate | [ficha/loot-entry-apothic-compats-deeperdarker-warden-chestplate.md](loot-entry-apothic-compats-deeperdarker-warden-chestplate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Loot Entry Apothic Compats Deeperdarker Warden Helmet | [ficha/loot-entry-apothic-compats-deeperdarker-warden-helmet.md](loot-entry-apothic-compats-deeperdarker-warden-helmet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Loot Entry Apothic Compats Deeperdarker Warden Leggings | [ficha/loot-entry-apothic-compats-deeperdarker-warden-leggings.md](loot-entry-apothic-compats-deeperdarker-warden-leggings.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Loot Entry Apothic Compats Deeperdarker Warden Pickaxe | [ficha/loot-entry-apothic-compats-deeperdarker-warden-pickaxe.md](loot-entry-apothic-compats-deeperdarker-warden-pickaxe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Loot Entry Apothic Compats Deeperdarker Warden Shovel | [ficha/loot-entry-apothic-compats-deeperdarker-warden-shovel.md](loot-entry-apothic-compats-deeperdarker-warden-shovel.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Loot Entry Apothic Compats Deeperdarker Warden Sword | [ficha/loot-entry-apothic-compats-deeperdarker-warden-sword.md](loot-entry-apothic-compats-deeperdarker-warden-sword.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |

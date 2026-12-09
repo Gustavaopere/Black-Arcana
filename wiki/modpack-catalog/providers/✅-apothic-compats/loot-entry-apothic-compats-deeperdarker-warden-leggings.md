@@ -1,6 +1,6 @@
 # Loot Entry Apothic Compats Deeperdarker Warden Leggings
 
-**Estado:** ⚠️ parcial — Deeper and Darker 1.4.1 declarado; registro/categoria do item e fronteiras de geração a confrontar. NO_MUTATION; hook/QA não verificados.
+**Estado:** ✅ contrato técnico estático de fonte; NO_MUTATION; hook/QA não verificados.
 
 ## Identidade e proveniência
 
@@ -23,8 +23,12 @@ Gate NeoForge no carregamento; AffixLootRegistry.validateItem exige categoria n�
 
 ## Autoria, estado, custos e interoperabilidade
 
-Autoridade Apotheosis sobre registry, RNG, contexto, categoria, raridade e componentes da stack; item-base e atributos do target pertencem ao mod alvo. Não há mana, custo de cast, cooldown, entidade/projétil ou estado de caster próprio. Pontos observáveis: AffixLootEntry.weights/constraints/stack/rarities, LootCategory.forItem, LootController.createLootItem. Não são hooks homologados. Pendente confirmar registro, categoria e gate do target; não inferir que item existe ou é afixável neste ambiente.
+Autoridade Apotheosis sobre registry, RNG, contexto, categoria, raridade e componentes da stack; item-base e atributos do target pertencem ao mod alvo. Não há mana, custo de cast, cooldown, entidade/projétil ou estado de caster próprio. Pontos observáveis: AffixLootEntry.weights/constraints/stack/rarities, LootCategory.forItem, LootController.createLootItem. Não são hooks homologados. Registro e categoria stock comprovados em fonte; não inferir carregamento efetivo nem overrides do ambiente.
 
 ## Validação
 
-[Evidência compartilhada](EVIDENCE-AFFIX-LOOT-0.2.4.2.md) com classes, blobs e limites. JSON reconstruído do gerador na revisão fixa; SHA-1 do blob calculado e idêntico à árvore oficial. Sem certificação, NO_MUTATION / fail-closed, hook não verificado, QA não testado.
+[Evidência compartilhada](EVIDENCE-AFFIX-LOOT-0.2.4.2.md) com classes, blobs e limites. JSON reconstruído do gerador na revisão fixa; SHA-1 do blob calculado e idêntico à árvore oficial. Certificação estática de fonte, NO_MUTATION / fail-closed, hook não verificado, QA não testado.
+
+## Fechamento do contrato de fonte — target declarado
+
+Deeper and Darker 1.4.1, revisão `f7ba235d078411a1165a8cac184adfe0ccc8cebe`: `DDItems.java` blob `a085e2f5d4ea77a961f272d6258fc825ef6c89fd` vincula `deeperdarker:warden_leggings` ao construtor WardenArmorItem com slot leggings; `WardenArmorItem.java` blob `bd3ff54f2c32c1c298a292d462b5a8d9141afab7` estende ArmorItem. Host 8.8.0: `Apoth.java` blob `7a26c869e82ba1376746dffa7c5a4822d19fd3f2` define `apotheosis:leggings` por slot; `LootCategory.java` blob `ad198894e7937b776f5cb21f4724fef94f4073f9` resolve override antes dos predicados. Categoria stock sustentada pelo tipo/slot; configuração e ordem efetiva do modpack não demonstradas. Entrada não duplica a armadura nem efeitos de combate. JSON, peso, gate e cadeia de geração comprovados no escopo de fonte. Sem paridade binária, hook mutador ou QA físico. STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
