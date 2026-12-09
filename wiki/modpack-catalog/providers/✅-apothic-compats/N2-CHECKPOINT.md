@@ -24,3 +24,7 @@ PR #1366, base main 729852304718ef64447b1733a73f90893e76b77e, HEAD anterior 0392
 ### Publicação dos certificados
 
 Transporte alternativo via blob separado funcionou: a818e96d3e423585de531949b1616dda9d125b31. 6/14 fichas detectadas certificadas, 8 parciais; main 0. Progresso global de fichas observadas da branch 1373/2991, provider integral 7/164 na main (recorte). CI aguarda execução no novo HEAD. Não há merge.
+
+## Lote 3 — Curios
+
+HEAD anterior 20240f3ec7741a1fbc6a97392b5029f106ac64c9, base main 729852304718ef64447b1733a73f90893e76b77e; 11 itens-base individualizados, 25 fichas observadas, 6 certificados no ledger e 11 candidatos adicionais (não certificados até publicação), 0 integradas na main. [Evidência Curios](EVIDENCE-CURIOS-9.6.1.md) fixa host 9.6.1 e divergência piso NeoForge 21.1.265 vs 21.1.250 declarado. Publicação de candidatos será separada do ledger por limitação de transporte. Próximo: publicar candidatos, affixes armor/attribute, gems, perfis invader. CI pendente no novo HEAD.

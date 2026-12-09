@@ -1,0 +1,478 @@
+{
+  "status": "NOT_PUBLISHED_TO_LEDGER",
+  "objects": {
+    "✅-apothic-compats/curio-adorned-boots.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "ianm1647/apothic-compats@0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4",
+      "version": "0.2.4.2",
+      "artifact_sha1": "46d3699a4af63531fe84c69fdd2623fbe71fbc75",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Perfil stock condicionado à presença e carregamento de Curios e config; sem garantia de launch, equip efetivo ou identidade binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-adorned-boots.md",
+          "reason": "Registry minecraft:item, ID apothic_compats:adorned_boots, source e SHA-1 da release; gate Curios/config."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-adorned-boots.md",
+          "reason": "ModCurioItem permite equip-from-use; host valida slot ativo e move/troca stack; sem proc ou atributo intrínseco."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-adorned-boots.md",
+          "reason": "Stack 1, slot feet, 2 no CuriosProvider, player, sem slot cosmético; loot count1 weight20 quality5 por tier."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-adorned-boots.md",
+          "reason": "Tag curios:feet, capability e inventário do jogador; validação host e evento, sem garantir slot disponível."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-adorned-boots.md",
+          "reason": "Sem mana, CD ou charges; movimento de stack nativo, creative e troca distinguidos."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-adorned-boots.md",
+          "reason": "Categoria/slot/loot e estado host-owned, conflitos e gate de versão explícitos, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-adorned-boots.md",
+          "reason": "JSON individual lido, blobs source pinados, Curios 9.6.1/Apotheosis 8.8.0; SHA-1 release apenas, QA não testada."
+        }
+      }
+    },
+    "✅-apothic-compats/curio-back-plate.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "ianm1647/apothic-compats@0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4",
+      "version": "0.2.4.2",
+      "artifact_sha1": "46d3699a4af63531fe84c69fdd2623fbe71fbc75",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Perfil stock condicionado à presença e carregamento de Curios e config; sem garantia de launch, equip efetivo ou identidade binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-back-plate.md",
+          "reason": "Registry minecraft:item, ID apothic_compats:back_plate, source e SHA-1 da release; gate Curios/config."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-back-plate.md",
+          "reason": "ModCurioItem permite equip-from-use; host valida slot ativo e move/troca stack; sem proc ou atributo intrínseco."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-back-plate.md",
+          "reason": "Stack 1, slot back, 1 no CuriosProvider, player, sem slot cosmético; loot count1 weight20 quality5 por tier."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-back-plate.md",
+          "reason": "Tag curios:back, capability e inventário do jogador; validação host e evento, sem garantir slot disponível."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-back-plate.md",
+          "reason": "Sem mana, CD ou charges; movimento de stack nativo, creative e troca distinguidos."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-back-plate.md",
+          "reason": "Categoria/slot/loot e estado host-owned, conflitos e gate de versão explícitos, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-back-plate.md",
+          "reason": "JSON individual lido, blobs source pinados, Curios 9.6.1/Apotheosis 8.8.0; SHA-1 release apenas, QA não testada."
+        }
+      }
+    },
+    "✅-apothic-compats/curio-body-chain.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "ianm1647/apothic-compats@0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4",
+      "version": "0.2.4.2",
+      "artifact_sha1": "46d3699a4af63531fe84c69fdd2623fbe71fbc75",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Perfil stock condicionado à presença e carregamento de Curios e config; sem garantia de launch, equip efetivo ou identidade binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-body-chain.md",
+          "reason": "Registry minecraft:item, ID apothic_compats:body_chain, source e SHA-1 da release; gate Curios/config."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-body-chain.md",
+          "reason": "ModCurioItem permite equip-from-use; host valida slot ativo e move/troca stack; sem proc ou atributo intrínseco."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-body-chain.md",
+          "reason": "Stack 1, slot body, 1 no CuriosProvider, player, sem slot cosmético; loot count1 weight20 quality5 por tier."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-body-chain.md",
+          "reason": "Tag curios:body, capability e inventário do jogador; validação host e evento, sem garantir slot disponível."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-body-chain.md",
+          "reason": "Sem mana, CD ou charges; movimento de stack nativo, creative e troca distinguidos."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-body-chain.md",
+          "reason": "Categoria/slot/loot e estado host-owned, conflitos e gate de versão explícitos, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-body-chain.md",
+          "reason": "JSON individual lido, blobs source pinados, Curios 9.6.1/Apotheosis 8.8.0; SHA-1 release apenas, QA não testada."
+        }
+      }
+    },
+    "✅-apothic-compats/curio-embellished-curio.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "ianm1647/apothic-compats@0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4",
+      "version": "0.2.4.2",
+      "artifact_sha1": "46d3699a4af63531fe84c69fdd2623fbe71fbc75",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Perfil stock condicionado à presença e carregamento de Curios e config; sem garantia de launch, equip efetivo ou identidade binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-embellished-curio.md",
+          "reason": "Registry minecraft:item, ID apothic_compats:embellished_curio, source e SHA-1 da release; gate Curios/config."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-embellished-curio.md",
+          "reason": "ModCurioItem permite equip-from-use; host valida slot ativo e move/troca stack; sem proc ou atributo intrínseco."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-embellished-curio.md",
+          "reason": "Stack 1, slot curio, 1 no CuriosProvider, player, sem slot cosmético; loot count1 weight20 quality5 por tier."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-embellished-curio.md",
+          "reason": "Tag curios:curio, capability e inventário do jogador; validação host e evento, sem garantir slot disponível."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-embellished-curio.md",
+          "reason": "Sem mana, CD ou charges; movimento de stack nativo, creative e troca distinguidos."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-embellished-curio.md",
+          "reason": "Categoria/slot/loot e estado host-owned, conflitos e gate de versão explícitos, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-embellished-curio.md",
+          "reason": "JSON individual lido, blobs source pinados, Curios 9.6.1/Apotheosis 8.8.0; SHA-1 release apenas, QA não testada."
+        }
+      }
+    },
+    "✅-apothic-compats/curio-fancy-charm.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "ianm1647/apothic-compats@0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4",
+      "version": "0.2.4.2",
+      "artifact_sha1": "46d3699a4af63531fe84c69fdd2623fbe71fbc75",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Perfil stock condicionado à presença e carregamento de Curios e config; sem garantia de launch, equip efetivo ou identidade binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-fancy-charm.md",
+          "reason": "Registry minecraft:item, ID apothic_compats:fancy_charm, source e SHA-1 da release; gate Curios/config."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-fancy-charm.md",
+          "reason": "ModCurioItem permite equip-from-use; host valida slot ativo e move/troca stack; sem proc ou atributo intrínseco."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-fancy-charm.md",
+          "reason": "Stack 1, slot charm, 4 no CuriosProvider, player, sem slot cosmético; loot count1 weight20 quality5 por tier."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-fancy-charm.md",
+          "reason": "Tag curios:charm, capability e inventário do jogador; validação host e evento, sem garantir slot disponível."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-fancy-charm.md",
+          "reason": "Sem mana, CD ou charges; movimento de stack nativo, creative e troca distinguidos."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-fancy-charm.md",
+          "reason": "Categoria/slot/loot e estado host-owned, conflitos e gate de versão explícitos, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-fancy-charm.md",
+          "reason": "JSON individual lido, blobs source pinados, Curios 9.6.1/Apotheosis 8.8.0; SHA-1 release apenas, QA não testada."
+        }
+      }
+    },
+    "✅-apothic-compats/curio-flashy-bracelet.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "ianm1647/apothic-compats@0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4",
+      "version": "0.2.4.2",
+      "artifact_sha1": "46d3699a4af63531fe84c69fdd2623fbe71fbc75",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Perfil stock condicionado à presença e carregamento de Curios e config; sem garantia de launch, equip efetivo ou identidade binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-flashy-bracelet.md",
+          "reason": "Registry minecraft:item, ID apothic_compats:flashy_bracelet, source e SHA-1 da release; gate Curios/config."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-flashy-bracelet.md",
+          "reason": "ModCurioItem permite equip-from-use; host valida slot ativo e move/troca stack; sem proc ou atributo intrínseco."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-flashy-bracelet.md",
+          "reason": "Stack 1, slot bracelet, 2 no CuriosProvider, player, sem slot cosmético; loot count1 weight20 quality5 por tier."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-flashy-bracelet.md",
+          "reason": "Tag curios:bracelet, capability e inventário do jogador; validação host e evento, sem garantir slot disponível."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-flashy-bracelet.md",
+          "reason": "Sem mana, CD ou charges; movimento de stack nativo, creative e troca distinguidos."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-flashy-bracelet.md",
+          "reason": "Categoria/slot/loot e estado host-owned, conflitos e gate de versão explícitos, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-flashy-bracelet.md",
+          "reason": "JSON individual lido, blobs source pinados, Curios 9.6.1/Apotheosis 8.8.0; SHA-1 release apenas, QA não testada."
+        }
+      }
+    },
+    "✅-apothic-compats/curio-florid-belt.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "ianm1647/apothic-compats@0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4",
+      "version": "0.2.4.2",
+      "artifact_sha1": "46d3699a4af63531fe84c69fdd2623fbe71fbc75",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Perfil stock condicionado à presença e carregamento de Curios e config; sem garantia de launch, equip efetivo ou identidade binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-florid-belt.md",
+          "reason": "Registry minecraft:item, ID apothic_compats:florid_belt, source e SHA-1 da release; gate Curios/config."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-florid-belt.md",
+          "reason": "ModCurioItem permite equip-from-use; host valida slot ativo e move/troca stack; sem proc ou atributo intrínseco."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-florid-belt.md",
+          "reason": "Stack 1, slot belt, não definido pelo addon; depende de slots do host/pack; loot count1 weight20 quality5 por tier."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-florid-belt.md",
+          "reason": "Tag curios:belt, capability e inventário do jogador; validação host e evento, sem garantir slot disponível."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-florid-belt.md",
+          "reason": "Sem mana, CD ou charges; movimento de stack nativo, creative e troca distinguidos."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-florid-belt.md",
+          "reason": "Categoria/slot/loot e estado host-owned, conflitos e gate de versão explícitos, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-florid-belt.md",
+          "reason": "JSON individual lido, blobs source pinados, Curios 9.6.1/Apotheosis 8.8.0; SHA-1 release apenas, QA não testada."
+        }
+      }
+    },
+    "✅-apothic-compats/curio-head-cover.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "ianm1647/apothic-compats@0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4",
+      "version": "0.2.4.2",
+      "artifact_sha1": "46d3699a4af63531fe84c69fdd2623fbe71fbc75",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Perfil stock condicionado à presença e carregamento de Curios e config; sem garantia de launch, equip efetivo ou identidade binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-head-cover.md",
+          "reason": "Registry minecraft:item, ID apothic_compats:head_cover, source e SHA-1 da release; gate Curios/config."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-head-cover.md",
+          "reason": "ModCurioItem permite equip-from-use; host valida slot ativo e move/troca stack; sem proc ou atributo intrínseco."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-head-cover.md",
+          "reason": "Stack 1, slot head, não definido pelo addon; depende de slots do host/pack; loot count1 weight20 quality5 por tier."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-head-cover.md",
+          "reason": "Tag curios:head, capability e inventário do jogador; validação host e evento, sem garantir slot disponível."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-head-cover.md",
+          "reason": "Sem mana, CD ou charges; movimento de stack nativo, creative e troca distinguidos."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-head-cover.md",
+          "reason": "Categoria/slot/loot e estado host-owned, conflitos e gate de versão explícitos, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-head-cover.md",
+          "reason": "JSON individual lido, blobs source pinados, Curios 9.6.1/Apotheosis 8.8.0; SHA-1 release apenas, QA não testada."
+        }
+      }
+    },
+    "✅-apothic-compats/curio-ornamented-necklace.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "ianm1647/apothic-compats@0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4",
+      "version": "0.2.4.2",
+      "artifact_sha1": "46d3699a4af63531fe84c69fdd2623fbe71fbc75",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Perfil stock condicionado à presença e carregamento de Curios e config; sem garantia de launch, equip efetivo ou identidade binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-ornamented-necklace.md",
+          "reason": "Registry minecraft:item, ID apothic_compats:ornamented_necklace, source e SHA-1 da release; gate Curios/config."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-ornamented-necklace.md",
+          "reason": "ModCurioItem permite equip-from-use; host valida slot ativo e move/troca stack; sem proc ou atributo intrínseco."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-ornamented-necklace.md",
+          "reason": "Stack 1, slot necklace, não definido pelo addon; depende de slots do host/pack; loot count1 weight20 quality5 por tier."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-ornamented-necklace.md",
+          "reason": "Tag curios:necklace, capability e inventário do jogador; validação host e evento, sem garantir slot disponível."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-ornamented-necklace.md",
+          "reason": "Sem mana, CD ou charges; movimento de stack nativo, creative e troca distinguidos."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-ornamented-necklace.md",
+          "reason": "Categoria/slot/loot e estado host-owned, conflitos e gate de versão explícitos, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-ornamented-necklace.md",
+          "reason": "JSON individual lido, blobs source pinados, Curios 9.6.1/Apotheosis 8.8.0; SHA-1 release apenas, QA não testada."
+        }
+      }
+    },
+    "✅-apothic-compats/curio-ornate-ring.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "ianm1647/apothic-compats@0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4",
+      "version": "0.2.4.2",
+      "artifact_sha1": "46d3699a4af63531fe84c69fdd2623fbe71fbc75",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Perfil stock condicionado à presença e carregamento de Curios e config; sem garantia de launch, equip efetivo ou identidade binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-ornate-ring.md",
+          "reason": "Registry minecraft:item, ID apothic_compats:ornate_ring, source e SHA-1 da release; gate Curios/config."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-ornate-ring.md",
+          "reason": "ModCurioItem permite equip-from-use; host valida slot ativo e move/troca stack; sem proc ou atributo intrínseco."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-ornate-ring.md",
+          "reason": "Stack 1, slot ring, não definido pelo addon; depende de slots do host/pack; loot count1 weight20 quality5 por tier."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-ornate-ring.md",
+          "reason": "Tag curios:ring, capability e inventário do jogador; validação host e evento, sem garantir slot disponível."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-ornate-ring.md",
+          "reason": "Sem mana, CD ou charges; movimento de stack nativo, creative e troca distinguidos."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-ornate-ring.md",
+          "reason": "Categoria/slot/loot e estado host-owned, conflitos e gate de versão explícitos, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-ornate-ring.md",
+          "reason": "JSON individual lido, blobs source pinados, Curios 9.6.1/Apotheosis 8.8.0; SHA-1 release apenas, QA não testada."
+        }
+      }
+    },
+    "✅-apothic-compats/curio-showy-gloves.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "ianm1647/apothic-compats@0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4",
+      "version": "0.2.4.2",
+      "artifact_sha1": "46d3699a4af63531fe84c69fdd2623fbe71fbc75",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Perfil stock condicionado à presença e carregamento de Curios e config; sem garantia de launch, equip efetivo ou identidade binária.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-showy-gloves.md",
+          "reason": "Registry minecraft:item, ID apothic_compats:showy_gloves, source e SHA-1 da release; gate Curios/config."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-showy-gloves.md",
+          "reason": "ModCurioItem permite equip-from-use; host valida slot ativo e move/troca stack; sem proc ou atributo intrínseco."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-showy-gloves.md",
+          "reason": "Stack 1, slot hands, não definido pelo addon; depende de slots do host/pack; loot count1 weight20 quality5 por tier."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-showy-gloves.md",
+          "reason": "Tag curios:hands, capability e inventário do jogador; validação host e evento, sem garantir slot disponível."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-showy-gloves.md",
+          "reason": "Sem mana, CD ou charges; movimento de stack nativo, creative e troca distinguidos."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-showy-gloves.md",
+          "reason": "Categoria/slot/loot e estado host-owned, conflitos e gate de versão explícitos, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/curio-showy-gloves.md",
+          "reason": "JSON individual lido, blobs source pinados, Curios 9.6.1/Apotheosis 8.8.0; SHA-1 release apenas, QA não testada."
+        }
+      }
+    }
+  }
+}

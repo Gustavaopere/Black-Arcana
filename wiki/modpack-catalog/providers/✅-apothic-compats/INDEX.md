@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 6/14.**
+**Fichas catalogadas (somente fichas detectadas): 6/25.**
 
-**Barra das fichas catalogadas:** `████████░░░░░░░░░░░░ 42.9%`
+**Barra das fichas catalogadas:** `████░░░░░░░░░░░░░░░░ 24.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 6/14.**
+**Homologadas para perks (somente fichas detectadas): 6/25.**
 
-**Barra dos contratos técnicos estáticos:** `████████░░░░░░░░░░░░ 42.9%`
+**Barra dos contratos técnicos estáticos:** `████░░░░░░░░░░░░░░░░ 24.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -21,6 +21,17 @@
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
 | ⚠️ | Candle Holder Arcana | [ficha/candle-holder-arcana.md](candle-holder-arcana.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Curio Adorned Boots | [ficha/curio-adorned-boots.md](curio-adorned-boots.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Curio Back Plate | [ficha/curio-back-plate.md](curio-back-plate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Curio Body Chain | [ficha/curio-body-chain.md](curio-body-chain.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Curio Embellished Curio | [ficha/curio-embellished-curio.md](curio-embellished-curio.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Curio Fancy Charm | [ficha/curio-fancy-charm.md](curio-fancy-charm.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Curio Flashy Bracelet | [ficha/curio-flashy-bracelet.md](curio-flashy-bracelet.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Curio Florid Belt | [ficha/curio-florid-belt.md](curio-florid-belt.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Curio Head Cover | [ficha/curio-head-cover.md](curio-head-cover.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Curio Ornamented Necklace | [ficha/curio-ornamented-necklace.md](curio-ornamented-necklace.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Curio Ornate Ring | [ficha/curio-ornate-ring.md](curio-ornate-ring.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Curio Showy Gloves | [ficha/curio-showy-gloves.md](curio-showy-gloves.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Double Skull Quanta | [ficha/double-skull-quanta.md](double-skull-quanta.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gem Ars Nouveau Mana | [ficha/gem-ars-nouveau-mana.md](gem-ars-nouveau-mana.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gem Malum Etheric | [ficha/gem-malum-etheric.md](gem-malum-etheric.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
