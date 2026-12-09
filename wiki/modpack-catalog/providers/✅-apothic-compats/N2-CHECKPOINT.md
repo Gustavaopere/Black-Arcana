@@ -96,3 +96,7 @@ HEAD anterior c545a81d89171c313ea142102c50376303a0028f; main ec64060203ff64fcb06
 ## Lote 16 — Potato Cannon efeitos I
 
 HEAD anterior 7001f6551a06619b2a194a9920f3afb8b4e2b67a; main ec64060203ff64fcb068f3ae3b310aa22e55e63a. Cinco fichas/10 JSONs: blighted, deathbound, ensnaring, fleeting, grievous; consumidores vanilla 1.21.1 e AA 2.10.1 reutilizados, targeting, snapshot, cooldown e stacking documentados; candidatos a certificado. Branch 45/100, global 1414/3079. Próximo Ivy Laced, Shulkers e ranged; NO_MUTATION, sem merge parcial. CI pendente.
+
+## Lote 17 — Potato Cannon efeitos II e ranged
+
+HEAD anterior f422d582813a970b16db5f5b040de6501927c25d; main ec64060203ff64fcb068f3ae3b310aa22e55e63a. Cinco fichas/10 JSONs; Ivy Laced e Shulkers, Gooey e Virulence condicionais (Undergarden ausente), Mana Regen ranged aplica ao alvo, não ao owner. Três novos candidatos. Branch 45/105, global 1414/3084. Próximo publicar contratos elegíveis e continuar Scythe. NO_MUTATION; sem merge parcial; CI pendente.
