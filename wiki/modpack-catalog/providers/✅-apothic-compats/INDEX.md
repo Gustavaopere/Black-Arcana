@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 57/110.**
+**Fichas catalogadas (somente fichas detectadas): 57/115.**
 
-**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 51.8%`
+**Barra das fichas catalogadas:** `█████████░░░░░░░░░░░ 49.6%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 57/110.**
+**Homologadas para perks (somente fichas detectadas): 57/115.**
 
-**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░ 51.8%`
+**Barra dos contratos técnicos estáticos:** `█████████░░░░░░░░░░░ 49.6%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -105,6 +105,11 @@
 | ⚠️ | Affix Scythe Attribute Giant Slaying | [ficha/affix-scythe-attribute-giant-slaying.md](affix-scythe-attribute-giant-slaying.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Scythe Attribute Glacial | [ficha/affix-scythe-attribute-glacial.md](affix-scythe-attribute-glacial.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Scythe Attribute Graceful | [ficha/affix-scythe-attribute-graceful.md](affix-scythe-attribute-graceful.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Scythe Attribute Infernal | [ficha/affix-scythe-attribute-infernal.md](affix-scythe-attribute-infernal.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Scythe Attribute Intricate | [ficha/affix-scythe-attribute-intricate.md](affix-scythe-attribute-intricate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Scythe Attribute Lacerating | [ficha/affix-scythe-attribute-lacerating.md](affix-scythe-attribute-lacerating.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Scythe Attribute Lengthy | [ficha/affix-scythe-attribute-lengthy.md](affix-scythe-attribute-lengthy.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Scythe Attribute Murderous | [ficha/affix-scythe-attribute-murderous.md](affix-scythe-attribute-murderous.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Candle Holder Arcana | [ficha/candle-holder-arcana.md](candle-holder-arcana.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Curio Adorned Boots | [ficha/curio-adorned-boots.md](curio-adorned-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Curio Back Plate | [ficha/curio-back-plate.md](curio-back-plate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

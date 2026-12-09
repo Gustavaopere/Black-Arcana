@@ -108,3 +108,7 @@ HEAD anterior f7d50303a5e8522b8f7ad163329530542ee4f476; main ec64060203ff64fcb06
 ## Lote 18 — Scythe atributos I
 
 HEAD anterior 804ce3e93b87a570eaab3fc59c265b7f6ae6581e; main ec64060203ff64fcb068f3ae3b310aa22e55e63a. Cinco fichas/10 JSONs; berserking, forceful, giant_slaying, glacial, graceful; evidência Malum 1.8.2 pinada, gate directEntity físico, melee/sweep/Rebound, sem confundir atributo vivo com snapshot. Cinco candidatos. Branch 57/110, global 1426/3089. Próximo Infernal, Intricate, Lacerating, Lengthy, Murderous. NO_MUTATION, sem merge parcial. CI pendente.
+
+## Lote 19 — Scythe atributos II
+
+HEAD anterior 71d4f61114e2f4a6817280c352c4a9e1828ad2f7; main ec64060203ff64fcb068f3ae3b310aa22e55e63a. Cinco fichas/10 JSONs; infernal, intricate, lacerating, lengthy, murderous; fórmulas AA e vanilla pinadas, distinção de crítico/alcance e dano snapshot. Dez candidatos acumulados. Branch 57/115, global 1426/3094. Próximo Piercing, Vampiric, Vandalous, Violent. NO_MUTATION; CI pendente.
