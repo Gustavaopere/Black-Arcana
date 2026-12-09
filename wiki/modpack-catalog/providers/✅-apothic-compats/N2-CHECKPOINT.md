@@ -52,3 +52,7 @@ Main avançou de 729852304718ef64447b1733a73f90893e76b77e para ec64060203ff64fcb
 ## Lote 7 — Curios atributos (G–L)
 
 HEAD anterior 16d0bfad8a03cb46916254e945b6d74ccef092b6; base main ec64060203ff64fcb068f3ae3b310aa22e55e63a. Gravitational, Intricate, Ironforged, Lacerating, Lucky: cinco fichas, dez JSONs, consumidores nativos e cadeia Curios delimitados. 17/49 certificados no ledger, 13 candidatos adicionais, 19 demais parciais; main 0. Próximo: Mana, Murderous, Mystic, Oxygenated, Regenerative. NO_MUTATION; sem SHA-256/QA. CI pendente no novo HEAD.
+
+## Lote 8 — Curios Mana a Regenerative
+
+HEAD anterior 3bdd8ac8b0943f6d3d68ffcd7fae1bb00142e59e; main reconciliada ec64060203ff64fcb068f3ae3b310aa22e55e63a. Cinco fichas/10 JSONs novos; quatro candidatos com consumidores nativos ou Ars Nouveau 5.14.0 fixado; Mystic parcial (regular scythe/ADD_VALUE, ancient Curios/ADD_MULTIPLIED_BASE, consumidor Lodestone não comprovado). Branch 17/54 certificados observados, 17 candidatos não publicados, 20 parciais restantes; global 1386/3033. Próximo: Scythe Proficiency, Spell Damaged, Spiritual, Stalwart, Submerged, Vampiric, Vandalous, Windswept. NO_MUTATION.

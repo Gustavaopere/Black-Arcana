@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 17/49.**
+**Fichas catalogadas (somente fichas detectadas): 17/54.**
 
-**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 34.7%`
+**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 31.5%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 17/49.**
+**Homologadas para perks (somente fichas detectadas): 17/54.**
 
-**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 34.7%`
+**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 31.5%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -44,6 +44,11 @@
 | ⚠️ | Affix Curios Attribute Ironforged | [ficha/affix-curios-attribute-ironforged.md](affix-curios-attribute-ironforged.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Curios Attribute Lacerating | [ficha/affix-curios-attribute-lacerating.md](affix-curios-attribute-lacerating.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Curios Attribute Lucky | [ficha/affix-curios-attribute-lucky.md](affix-curios-attribute-lucky.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Curios Attribute Mana | [ficha/affix-curios-attribute-mana.md](affix-curios-attribute-mana.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Curios Attribute Murderous | [ficha/affix-curios-attribute-murderous.md](affix-curios-attribute-murderous.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Curios Attribute Mystic | [ficha/affix-curios-attribute-mystic.md](affix-curios-attribute-mystic.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Curios Attribute Oxygenated | [ficha/affix-curios-attribute-oxygenated.md](affix-curios-attribute-oxygenated.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Curios Attribute Regenerative | [ficha/affix-curios-attribute-regenerative.md](affix-curios-attribute-regenerative.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Candle Holder Arcana | [ficha/candle-holder-arcana.md](candle-holder-arcana.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Curio Adorned Boots | [ficha/curio-adorned-boots.md](curio-adorned-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Curio Back Plate | [ficha/curio-back-plate.md](curio-back-plate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
