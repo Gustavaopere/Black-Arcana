@@ -4,7 +4,7 @@
 
 ## Identidade e parâmetros
 
-Gema alvo `apotheosis:core/lightning`; registry `apotheosis:extra_gem_bonus`. Source `ianm1647/apothic-compats@0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4`; JAR declarado SHA-1 46d3699a4af63531fe84c69fdd2623fbe71fbc75, SHA-256 não verificado.
+Gema alvo `apotheosis:core/lightning`; registry dinâmico `extra_gem_bonuses`; codec `apotheosis:extra_gem_bonus`. Source `ianm1647/apothic-compats@0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4`; JAR declarado SHA-1 46d3699a4af63531fe84c69fdd2623fbe71fbc75, SHA-256 não verificado.
 
 ### `apothic_compats:curios/apotheosis/core/lightning`
 
@@ -16,3 +16,7 @@ Gema alvo `apotheosis:core/lightning`; registry `apotheosis:extra_gem_bonus`. So
 ## Contrato e limites
 
 [Seleção e consumidores compartilhados](EVIDENCE-EXTRA-GEM-BONUSES-8.8.0.md). AttributeBonus emite modificadores na categoria do item socketado; mapa de pureza discreto. Operações nativas ADD_VALUE, ADD_MULTIPLIED_BASE, ADD_MULTIPLIED_TOTAL não são intercambiáveis. Não criar gema nova nem somar classes conflitantes. Pendente: validar categorias contra a definição stock e consumidor final de cada atributo; dependências e configuração efetiva não presumidas. Sem custo, cast ou cooldown próprio quando tipo atributo; estado do socket e pureza pertence ao host. STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
+## Confronto com gema stock 8.8.0
+
+[JSON base](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/generated/resources/data/apotheosis/gems/core/lightning.json), blob `678ef131c370f8451fb73262f461dc4d9f2bb863`; unique=false, min_purity=cracked; categorias stock `apotheosis:bow, apotheosis:breaker, apotheosis:shears, apotheosis:leggings, apotheosis:boots`. Classes extras acima disjuntas entre si e das categorias base por IDs stock. Não prova coexistência com datapacks alheios. A pureza efetiva é elevada ao mínimo da gema base; mapas não contêm valores implícitos. Unique limita repetição da mesma gema em sockets válidos do mesmo item, não do jogador inteiro.
