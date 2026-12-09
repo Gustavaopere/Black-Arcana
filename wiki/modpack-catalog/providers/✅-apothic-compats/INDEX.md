@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 150/261.**
+**Fichas catalogadas (somente fichas detectadas): 150/267.**
 
-**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 57.5%`
+**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 56.2%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 150/261.**
+**Homologadas para perks (somente fichas detectadas): 150/267.**
 
-**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 57.5%`
+**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 56.2%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -247,6 +247,12 @@
 | ⚠️ | Gem Malum Etheric | [ficha/gem-malum-etheric.md](gem-malum-etheric.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gem Malum Soul Stained | [ficha/gem-malum-soul-stained.md](gem-malum-soul-stained.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gem Malum Thief | [ficha/gem-malum-thief.md](gem-malum-thief.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Aether Aerwhale | [ficha/invader-aether-aerwhale.md](invader-aether-aerwhale.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Aether Cockatrice | [ficha/invader-aether-cockatrice.md](invader-aether-cockatrice.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Aether Fire Minion | [ficha/invader-aether-fire-minion.md](invader-aether-fire-minion.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Aether Sentry | [ficha/invader-aether-sentry.md](invader-aether-sentry.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Aether Valkyrie | [ficha/invader-aether-valkyrie.md](invader-aether-valkyrie.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Aether Zephyr | [ficha/invader-aether-zephyr.md](invader-aether-zephyr.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Ars Nouveau Defender | [ficha/invader-ars-nouveau-defender.md](invader-ars-nouveau-defender.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Ars Nouveau Hunter | [ficha/invader-ars-nouveau-hunter.md](invader-ars-nouveau-hunter.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Ars Nouveau Stalker | [ficha/invader-ars-nouveau-stalker.md](invader-ars-nouveau-stalker.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

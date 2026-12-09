@@ -244,3 +244,7 @@ HEAD anterior b68aad2d55f55de4b8755c057b1afec953c8ef86; main ec64060203ff64fcb06
 ## Complemento pet — 09/12/2026
 
 HEAD anterior 385708b3dca30f5a18fcc281c5359b66230a88c5; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. Duas fichas CREATURE complementadas com owner/tame, config e fórmulas, slots/inventário, comportamento ofensivo, NBT e pickup/release via balde. Lacuna residual: serialização exata de NeoForgeData na rota herdada de Bucketable/MobBucketItem/Entity da versão 21.1.250; revisão da branch 1.21.1 não promovida a prova de versão. Sem novos certificados, branch 150/261, main zero, global branch 1519/3240 e main 8/164. Avançar demais famílias invader; sem merge parcial, NO_MUTATION.
+
+## Invaders Aether — 09/12/2026
+
+HEAD anterior bf02d912d09e5969d6ac7aa4a8502efc8b5d11e6; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. 10 JSONs em seis novas fichas condicionadas à presença de Aether; quatro variantes Ancient também condicionadas. 51/204 invader JSONs individualizados. Branch 150/267 certificados observados, 117 parciais/condicionados; global branch 1519/3246, main zero deste provider e 8/164 integrais global. Ledger preservado. Próximo Alex's Caves Continued, Alex's Mobs Continued e demais famílias. Sem merge parcial, NO_MUTATION; CI novo HEAD pendente.

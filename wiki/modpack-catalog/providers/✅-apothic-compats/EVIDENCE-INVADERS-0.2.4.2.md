@@ -89,3 +89,14 @@ Source Cataclysm 3.33 `025834103d897b723de7e56b890313949606bb98`:
 | src/main/resources/data/cataclysm/tags/entity_type/modern_remnant_target.json | 8ee787e79175a11c2064d0f2747b6606555dd4c9 | sniffer, replace=false. |
 
 Limite específico: tags/ref NeoForge 21.1.250 e v21.1.250 não recuperadas pela API. Branch 1.21.1 em revisão `2ffbdab6d4ef41bce895fbeb14cca0795af239f0`, patch Entity.java blob `5f00155da659381df36e1f40a4445ebd6ff72715`, evidencia serialização de NeoForgeData separada de addAdditionalSaveData nessa revisão, mas não foi comprovada correspondência à instalação 21.1.250; Bucketable/MobBucketItem patches não recuperados. Não promover conclusão do ciclo de balde por analogia. Cataclysm e host específicos comprovam a fronteira até chamadas herdadas. Ministrosity/Modern Remnant continuam parciais; sem bloqueio global aos próximos perfis.
+
+## Aether — perfis condicionados
+
+Aether e Ancient Reforging não localizados na modlist pinada. 10 JSONs de invader em seis raízes; nenhum alvo ativo presumido. Gating de mod_loaded confirmado individualmente. Não confundir source do addon com comportamento de dependência não instalada.
+
+- aerwhale: regular `28ed6aff3d825944c21f6ec9016f41021012a357`.
+- cockatrice: regular `2a903aa586b6740d30ec93e03a330e1d8ef44ef8`; Ancient `001233cc6b08b403f05f3d5f08281a7cbb8918b9`.
+- fire_minion: regular `b31daca1ab4b4c53b50f084e368713ecbae20f48`; Ancient `14997f3766b4142d0ba35897c3f7900201bf20c7`.
+- sentry: regular `210bbfaa14258971078ab8f14f4546d37d37c8df`.
+- valkyrie: regular `7deb5d8eef740af65ad6c1a470ae2e28cf75409e`; Ancient `87d22ec6c99a037977bb78be4adf958245d18cc8`.
+- zephyr: regular `9166a3b54ee4425d6005210fba627cd2e0253691`; Ancient `d778776946b2024524b844b67e31eba65088c2d4`.
