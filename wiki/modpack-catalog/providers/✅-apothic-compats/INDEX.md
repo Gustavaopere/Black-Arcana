@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 150/324.**
+**Fichas catalogadas (somente fichas detectadas): 150/331.**
 
-**Barra das fichas catalogadas:** `█████████░░░░░░░░░░░ 46.3%`
+**Barra das fichas catalogadas:** `█████████░░░░░░░░░░░ 45.3%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 150/324.**
+**Homologadas para perks (somente fichas detectadas): 150/331.**
 
-**Barra dos contratos técnicos estáticos:** `█████████░░░░░░░░░░░ 46.3%`
+**Barra dos contratos técnicos estáticos:** `█████████░░░░░░░░░░░ 45.3%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -313,6 +313,13 @@
 | ⚠️ | Invader Born In Chaos V1 Door Knight | [ficha/invader-born-in-chaos-v1-door-knight.md](invader-born-in-chaos-v1-door-knight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Born In Chaos V1 Dread Hound | [ficha/invader-born-in-chaos-v1-dread-hound.md](invader-born-in-chaos-v1-dread-hound.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Born In Chaos V1 Fallen Chaos Knight | [ficha/invader-born-in-chaos-v1-fallen-chaos-knight.md](invader-born-in-chaos-v1-fallen-chaos-knight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Born In Chaos V1 Krampus Henchman | [ficha/invader-born-in-chaos-v1-krampus-henchman.md](invader-born-in-chaos-v1-krampus-henchman.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Born In Chaos V1 Krampus | [ficha/invader-born-in-chaos-v1-krampus.md](invader-born-in-chaos-v1-krampus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Born In Chaos V1 Lifestealer | [ficha/invader-born-in-chaos-v1-lifestealer.md](invader-born-in-chaos-v1-lifestealer.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Born In Chaos V1 Missionary | [ficha/invader-born-in-chaos-v1-missionary.md](invader-born-in-chaos-v1-missionary.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Born In Chaos V1 Mother Spider | [ficha/invader-born-in-chaos-v1-mother-spider.md](invader-born-in-chaos-v1-mother-spider.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Born In Chaos V1 Pumpkin Spirit | [ficha/invader-born-in-chaos-v1-pumpkin-spirit.md](invader-born-in-chaos-v1-pumpkin-spirit.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Born In Chaos V1 Sir Pumpkinhead | [ficha/invader-born-in-chaos-v1-sir-pumpkinhead.md](invader-born-in-chaos-v1-sir-pumpkinhead.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Cataclysm Amethyst Crab | [ficha/invader-cataclysm-amethyst-crab.md](invader-cataclysm-amethyst-crab.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Cataclysm Berserker | [ficha/invader-cataclysm-berserker.md](invader-cataclysm-berserker.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Cataclysm Coral Golem | [ficha/invader-cataclysm-coral-golem.md](invader-cataclysm-coral-golem.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
