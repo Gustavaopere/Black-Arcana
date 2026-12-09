@@ -1,6 +1,6 @@
 {
-  "status": "NOT_PUBLISHED_TO_LEDGER",
-  "note": "Candidatos; não contam como certificação até inscrição no manifesto canônico e revisão. Transporte do manifesto de 3,89 MB falhou.",
+  "status": "PUBLISHED_TO_LEDGER",
+  "note": "Seis contratos inscritos no ledger canônico da branch, sem promoção do provider ou hooks/QA. Blob do ledger: a818e96d3e423585de531949b1616dda9d125b31",
   "objects": {
     "✅-apothic-compats/scythe-cleaving.md": {
       "status": "COMPLETE_PERK_READY",

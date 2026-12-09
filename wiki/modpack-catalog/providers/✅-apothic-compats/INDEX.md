@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 0/14.**
+**Fichas catalogadas (somente fichas detectadas): 6/14.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `████████░░░░░░░░░░░░ 42.9%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/14.**
+**Homologadas para perks (somente fichas detectadas): 6/14.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████░░░░░░░░░░░░ 42.9%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -26,14 +26,14 @@
 | ⚠️ | Gem Malum Etheric | [ficha/gem-malum-etheric.md](gem-malum-etheric.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gem Malum Soul Stained | [ficha/gem-malum-soul-stained.md](gem-malum-soul-stained.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gem Malum Thief | [ficha/gem-malum-thief.md](gem-malum-thief.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Magical Dart | [ficha/magical-dart.md](magical-dart.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Magical Potato | [ficha/magical-potato.md](magical-potato.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Magical Dart | [ficha/magical-dart.md](magical-dart.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Magical Potato | [ficha/magical-potato.md](magical-potato.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Projectile Velocity | [ficha/projectile-velocity.md](projectile-velocity.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Scythe Cleaving | [ficha/scythe-cleaving.md](scythe-cleaving.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Scythe Thunderstruck | [ficha/scythe-thunderstruck.md](scythe-thunderstruck.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Scythe Cleaving | [ficha/scythe-cleaving.md](scythe-cleaving.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Scythe Thunderstruck | [ficha/scythe-thunderstruck.md](scythe-thunderstruck.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Skull Candle Stats | [ficha/skull-candle-stats.md](skull-candle-stats.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Staff Cleaving | [ficha/staff-cleaving.md](staff-cleaving.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Staff Thunderstruck | [ficha/staff-thunderstruck.md](staff-thunderstruck.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Staff Cleaving | [ficha/staff-cleaving.md](staff-cleaving.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Staff Thunderstruck | [ficha/staff-thunderstruck.md](staff-thunderstruck.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

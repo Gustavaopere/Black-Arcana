@@ -20,3 +20,7 @@ Inventariar affixes regulares/ancient, gems, loot/gear/invaders, categorias, slo
 ## Lote 2 — 09/12/2026
 
 PR #1366, base main 729852304718ef64447b1733a73f90893e76b77e, HEAD anterior 0392fb8b73a2e18f982c64da4828860e2ee34db6. 14 fichas observadas, 6 candidatos source/release SHA-1, 0 certificados no ledger, 0 integrados na main. [Inventário source](SOURCE-ROSTER-0.2.4.2.md). Retificação: JSONs stock scythe/staff Thunderstruck usam codec nativo apotheosis:thunderstruck, não os registrados custom. Cleaving custom descarta retorno getAttackStrengthScale(300); não escreve ticker. SHA-256 CDN e CurseMaven falharam por DNS; grau PINNED_SOURCE_WITH_RELEASE_SHA_ONLY permitido nas regras vigentes, sem paridade binária. Tentativa de envio do ledger de 3,89 MB falhou por erro de transporte H2; candidatos preservados em EVIDENCE-CERTIFICATION-CANDIDATES.json sem promoção. Índices reconciliados conforme gerador lido, CI pendente. Próximo: publicar ledger com transporte alternativo, Curios, gems e affixes restantes; universo aberto; sem merge parcial.
+
+### Publicação dos certificados
+
+Transporte alternativo via blob separado funcionou: a818e96d3e423585de531949b1616dda9d125b31. 6/14 fichas detectadas certificadas, 8 parciais; main 0. Progresso global de fichas observadas da branch 1373/2991, provider integral 7/164 na main (recorte). CI aguarda execução no novo HEAD. Não há merge.
