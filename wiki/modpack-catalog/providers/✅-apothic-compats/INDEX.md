@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 150/707.**
+**Fichas catalogadas (somente fichas detectadas): 158/707.**
 
-**Barra das fichas catalogadas:** `████░░░░░░░░░░░░░░░░ 21.2%`
+**Barra das fichas catalogadas:** `████░░░░░░░░░░░░░░░░ 22.3%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 150/707.**
+**Homologadas para perks (somente fichas detectadas): 158/707.**
 
-**Barra dos contratos técnicos estáticos:** `████░░░░░░░░░░░░░░░░ 21.2%`
+**Barra dos contratos técnicos estáticos:** `████░░░░░░░░░░░░░░░░ 22.3%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -475,14 +475,14 @@
 | ⚠️ | Loot Entry Apothic Compats Allthemodium Vibranium Pickaxe | [ficha/loot-entry-apothic-compats-allthemodium-vibranium-pickaxe.md](loot-entry-apothic-compats-allthemodium-vibranium-pickaxe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Loot Entry Apothic Compats Allthemodium Vibranium Shovel | [ficha/loot-entry-apothic-compats-allthemodium-vibranium-shovel.md](loot-entry-apothic-compats-allthemodium-vibranium-shovel.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Loot Entry Apothic Compats Allthemodium Vibranium Sword | [ficha/loot-entry-apothic-compats-allthemodium-vibranium-sword.md](loot-entry-apothic-compats-allthemodium-vibranium-sword.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Loot Entry Apothic Compats Ars Nouveau Arcanist Boots | [ficha/loot-entry-apothic-compats-ars-nouveau-arcanist-boots.md](loot-entry-apothic-compats-ars-nouveau-arcanist-boots.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Loot Entry Apothic Compats Ars Nouveau Arcanist Hood | [ficha/loot-entry-apothic-compats-ars-nouveau-arcanist-hood.md](loot-entry-apothic-compats-ars-nouveau-arcanist-hood.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Loot Entry Apothic Compats Ars Nouveau Arcanist Leggings | [ficha/loot-entry-apothic-compats-ars-nouveau-arcanist-leggings.md](loot-entry-apothic-compats-ars-nouveau-arcanist-leggings.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Loot Entry Apothic Compats Ars Nouveau Arcanist Robes | [ficha/loot-entry-apothic-compats-ars-nouveau-arcanist-robes.md](loot-entry-apothic-compats-ars-nouveau-arcanist-robes.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Loot Entry Apothic Compats Ars Nouveau Battlemage Boots | [ficha/loot-entry-apothic-compats-ars-nouveau-battlemage-boots.md](loot-entry-apothic-compats-ars-nouveau-battlemage-boots.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Loot Entry Apothic Compats Ars Nouveau Battlemage Hood | [ficha/loot-entry-apothic-compats-ars-nouveau-battlemage-hood.md](loot-entry-apothic-compats-ars-nouveau-battlemage-hood.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Loot Entry Apothic Compats Ars Nouveau Battlemage Leggings | [ficha/loot-entry-apothic-compats-ars-nouveau-battlemage-leggings.md](loot-entry-apothic-compats-ars-nouveau-battlemage-leggings.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Loot Entry Apothic Compats Ars Nouveau Battlemage Robes | [ficha/loot-entry-apothic-compats-ars-nouveau-battlemage-robes.md](loot-entry-apothic-compats-ars-nouveau-battlemage-robes.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Loot Entry Apothic Compats Ars Nouveau Arcanist Boots | [ficha/loot-entry-apothic-compats-ars-nouveau-arcanist-boots.md](loot-entry-apothic-compats-ars-nouveau-arcanist-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Loot Entry Apothic Compats Ars Nouveau Arcanist Hood | [ficha/loot-entry-apothic-compats-ars-nouveau-arcanist-hood.md](loot-entry-apothic-compats-ars-nouveau-arcanist-hood.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Loot Entry Apothic Compats Ars Nouveau Arcanist Leggings | [ficha/loot-entry-apothic-compats-ars-nouveau-arcanist-leggings.md](loot-entry-apothic-compats-ars-nouveau-arcanist-leggings.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Loot Entry Apothic Compats Ars Nouveau Arcanist Robes | [ficha/loot-entry-apothic-compats-ars-nouveau-arcanist-robes.md](loot-entry-apothic-compats-ars-nouveau-arcanist-robes.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Loot Entry Apothic Compats Ars Nouveau Battlemage Boots | [ficha/loot-entry-apothic-compats-ars-nouveau-battlemage-boots.md](loot-entry-apothic-compats-ars-nouveau-battlemage-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Loot Entry Apothic Compats Ars Nouveau Battlemage Hood | [ficha/loot-entry-apothic-compats-ars-nouveau-battlemage-hood.md](loot-entry-apothic-compats-ars-nouveau-battlemage-hood.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Loot Entry Apothic Compats Ars Nouveau Battlemage Leggings | [ficha/loot-entry-apothic-compats-ars-nouveau-battlemage-leggings.md](loot-entry-apothic-compats-ars-nouveau-battlemage-leggings.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Loot Entry Apothic Compats Ars Nouveau Battlemage Robes | [ficha/loot-entry-apothic-compats-ars-nouveau-battlemage-robes.md](loot-entry-apothic-compats-ars-nouveau-battlemage-robes.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Loot Entry Apothic Compats Ars Nouveau Enchanters Shield | [ficha/loot-entry-apothic-compats-ars-nouveau-enchanters-shield.md](loot-entry-apothic-compats-ars-nouveau-enchanters-shield.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Loot Entry Apothic Compats Ars Nouveau Enchanters Sword | [ficha/loot-entry-apothic-compats-ars-nouveau-enchanters-sword.md](loot-entry-apothic-compats-ars-nouveau-enchanters-sword.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Loot Entry Apothic Compats Ars Nouveau Sorcerer Boots | [ficha/loot-entry-apothic-compats-ars-nouveau-sorcerer-boots.md](loot-entry-apothic-compats-ars-nouveau-sorcerer-boots.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |

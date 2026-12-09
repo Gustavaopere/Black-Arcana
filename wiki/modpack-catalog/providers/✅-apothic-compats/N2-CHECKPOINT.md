@@ -348,3 +348,7 @@ HEAD anterior 6d1b33173361d7e879ba7afb32a6cfc5f57e828e; base ec64060203ff64fcb06
 ## Affix loot entries — inventário 397/397
 
 HEAD anterior f2c67ca3b8313fce037f26285c5b9ca7c43ed2ee; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. 34 fichas Undergarden condicionadas, 46 pares Twilight verificados por hash Git em ambos os repositórios, uma ficha de override (diferença exclusiva constraints.dimensions). 397/397 recursos loot mapeados, 340 perfis novos no namespace addon, 11 Curios reutilizados e 46 recursos host em uma regra; não duplicar objetos host. Branch 150/707, global 1519/3686; main zero deste provider e 8/164 integrais na base. Ledger preservado. Próximo comprovar registros e categorias dos 38 perfis loot com targets declarados (Ars 14, Cataclysm 4, Deeper and Darker 16, Farmer's Delight 4), demais consumidores/gates e universo de data maps/rarity/recipes/tags. Sem merge parcial, NO_MUTATION; CI novo HEAD pendente.
+
+## Certificação loot — armaduras Ars, lote 1
+
+HEAD anterior 30a7af28f2af6f350b9b296791c1a0358bf5b461; oito perfis Arcanist/Battlemage, registro e classe/slot stock em source 5.14.0 pinado. Branch 158/707; global 1527/3686; main 0 deste provider, global integral 8/164. NO_MUTATION; CI pendente.
