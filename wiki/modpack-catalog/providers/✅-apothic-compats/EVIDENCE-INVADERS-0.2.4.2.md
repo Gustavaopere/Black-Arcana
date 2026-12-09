@@ -111,3 +111,7 @@ Recuperado ZIP de auditoria 11202366754 (run 36947136917), hashes.txt e jar-entr
 - deep_one: DeepOneEntity.class, loot deep_one.json; deep_one `445e39ce8c103454d77b01c9745793c7308b3ee0`.
 - deep_one_knight: DeepOneKnightEntity.class, loot deep_one_knight.json; deep_one_knight `8a939eaff92f939a844f283148e0dbb85492a1c1`; ancient/deep_one_knight `80450ae26e80c1926b4caad25931d8875c3dc4ca`.
 - deep_one_mage: DeepOneMageEntity.class, loot deep_one_mage.json; deep_one_mage `8815426ed0eb2f8a0f25a6ed3c5c88e5ef15620f`; ancient/deep_one_mage `a41700691848d20224cb06ab668993d0e516618f`.
+
+## Alex's Caves lote 2
+
+Artifact 11202366754: classes e loot de ferrouslime, forsaken, gammaroach, gossamer, grottoceratops, gummy_bear, licowitch, magnetron confirmados; registry/atributos não comprovados. Forsaken exclusivamente Ancient. 10 JSONs individualizados, sem certificado novo.
