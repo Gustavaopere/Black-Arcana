@@ -56,3 +56,7 @@ HEAD anterior 16d0bfad8a03cb46916254e945b6d74ccef092b6; base main ec64060203ff64
 ## Lote 8 — Curios Mana a Regenerative
 
 HEAD anterior 3bdd8ac8b0943f6d3d68ffcd7fae1bb00142e59e; main reconciliada ec64060203ff64fcb068f3ae3b310aa22e55e63a. Cinco fichas/10 JSONs novos; quatro candidatos com consumidores nativos ou Ars Nouveau 5.14.0 fixado; Mystic parcial (regular scythe/ADD_VALUE, ancient Curios/ADD_MULTIPLIED_BASE, consumidor Lodestone não comprovado). Branch 17/54 certificados observados, 17 candidatos não publicados, 20 parciais restantes; global 1386/3033. Próximo: Scythe Proficiency, Spell Damaged, Spiritual, Stalwart, Submerged, Vampiric, Vandalous, Windswept. NO_MUTATION.
+
+## Lote 9 — Curios Scythe Proficiency a Stalwart
+
+HEAD anterior ebc406e1fed0b56844e11ff1ee95264b9de32fb6; main reconciliada ec64060203ff64fcb068f3ae3b310aa22e55e63a. Quatro fichas/8 JSONs; três candidatos completos de fonte, Scythe Proficiency parcial. Spell Damaged comprovado em Ars Nouveau 5.14.0 por IDamageEffect e BubbleEntity. Branch 17/58 certificados observados, 20 candidatos não publicados, 21 demais parciais; global 1386/3037. Próximo Submerged, Vampiric, Vandalous, Windswept. NO_MUTATION.

@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 17/54.**
+**Fichas catalogadas (somente fichas detectadas): 17/58.**
 
-**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 31.5%`
+**Barra das fichas catalogadas:** `█████░░░░░░░░░░░░░░░ 29.3%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 17/54.**
+**Homologadas para perks (somente fichas detectadas): 17/58.**
 
-**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 31.5%`
+**Barra dos contratos técnicos estáticos:** `█████░░░░░░░░░░░░░░░ 29.3%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -49,6 +49,10 @@
 | ⚠️ | Affix Curios Attribute Mystic | [ficha/affix-curios-attribute-mystic.md](affix-curios-attribute-mystic.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Curios Attribute Oxygenated | [ficha/affix-curios-attribute-oxygenated.md](affix-curios-attribute-oxygenated.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Curios Attribute Regenerative | [ficha/affix-curios-attribute-regenerative.md](affix-curios-attribute-regenerative.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Curios Attribute Scythe Proficiency | [ficha/affix-curios-attribute-scythe-proficiency.md](affix-curios-attribute-scythe-proficiency.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Curios Attribute Spell Damaged | [ficha/affix-curios-attribute-spell-damaged.md](affix-curios-attribute-spell-damaged.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Curios Attribute Spiritual | [ficha/affix-curios-attribute-spiritual.md](affix-curios-attribute-spiritual.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Curios Attribute Stalwart | [ficha/affix-curios-attribute-stalwart.md](affix-curios-attribute-stalwart.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Candle Holder Arcana | [ficha/candle-holder-arcana.md](candle-holder-arcana.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Curio Adorned Boots | [ficha/curio-adorned-boots.md](curio-adorned-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Curio Back Plate | [ficha/curio-back-plate.md](curio-back-plate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
