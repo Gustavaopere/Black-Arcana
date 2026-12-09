@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 45/95.**
+**Fichas catalogadas (somente fichas detectadas): 45/100.**
 
-**Barra das fichas catalogadas:** `█████████░░░░░░░░░░░ 47.4%`
+**Barra das fichas catalogadas:** `█████████░░░░░░░░░░░ 45.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 45/95.**
+**Homologadas para perks (somente fichas detectadas): 45/100.**
 
-**Barra dos contratos técnicos estáticos:** `█████████░░░░░░░░░░░ 47.4%`
+**Barra dos contratos técnicos estáticos:** `█████████░░░░░░░░░░░ 45.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -90,6 +90,11 @@
 | ⚠️ | Affix Potato Cannon Attribute Windswept | [ficha/affix-potato-cannon-attribute-windswept.md](affix-potato-cannon-attribute-windswept.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Potato Cannon Enchantment Reclaimed | [ficha/affix-potato-cannon-enchantment-reclaimed.md](affix-potato-cannon-enchantment-reclaimed.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Potato Cannon Mob Effect Acidic | [ficha/affix-potato-cannon-mob-effect-acidic.md](affix-potato-cannon-mob-effect-acidic.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Potato_cannon Mob_effect Blighted | [ficha/affix-potato_cannon-mob_effect-blighted.md](affix-potato_cannon-mob_effect-blighted.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Potato_cannon Mob_effect Deathbound | [ficha/affix-potato_cannon-mob_effect-deathbound.md](affix-potato_cannon-mob_effect-deathbound.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Potato_cannon Mob_effect Ensnaring | [ficha/affix-potato_cannon-mob_effect-ensnaring.md](affix-potato_cannon-mob_effect-ensnaring.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Potato_cannon Mob_effect Fleeting | [ficha/affix-potato_cannon-mob_effect-fleeting.md](affix-potato_cannon-mob_effect-fleeting.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Potato_cannon Mob_effect Grievous | [ficha/affix-potato_cannon-mob_effect-grievous.md](affix-potato_cannon-mob_effect-grievous.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Candle Holder Arcana | [ficha/candle-holder-arcana.md](candle-holder-arcana.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Curio Adorned Boots | [ficha/curio-adorned-boots.md](curio-adorned-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Curio Back Plate | [ficha/curio-back-plate.md](curio-back-plate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
