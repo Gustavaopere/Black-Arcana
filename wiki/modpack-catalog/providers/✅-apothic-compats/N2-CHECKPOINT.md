@@ -288,3 +288,7 @@ HEAD anterior 63bb89ac04bb1fb74915deb03200536e8cdc344f; 10 JSONs em 8 fichas par
 ## Born in Chaos lote 2 — 09/12/2026
 
 HEAD anterior 1b8e146d9a7ce7bfbf30ff850083de181e5b63fb; 9 JSONs em 7 fichas, 150/204 invaders mapeados. Branch 150/331, global 1519/3310; main 0 deste provider, 8/164 integrais na base ec64060203ff64fcb068f3ae3b310aa22e55e63a. Registry/atributos wiring comprovados via artefato, bases pendentes; NO_MUTATION, CI pendente. Próximo Skeleton Thrasher e demais.
+
+## Born in Chaos lote 3 — 09/12/2026
+
+HEAD anterior 90ce671aeb3bf7065311a3134b460ff6c96007db; 7 JSONs em 5 fichas, 157/204 invaders mapeados. Branch 150/336, global 1519/3315; main 0 deste provider, 8/164 integrais na base ec64060203ff64fcb068f3ae3b310aa22e55e63a. 26/26 Born in Chaos. Registry/atributos wiring comprovados via artefato, bases pendentes; NO_MUTATION, CI pendente. Próximo Eternal Starlight e demais.

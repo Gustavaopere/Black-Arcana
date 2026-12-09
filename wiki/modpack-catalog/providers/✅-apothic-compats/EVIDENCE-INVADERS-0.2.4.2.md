@@ -147,3 +147,7 @@ Artifact 11190708455 run 36919074090: hashes.txt SHA-1 73704f38ac368c03716f9cc8f
 ## Born in Chaos 1.7.6 lote 2
 
 Artifact 11190708455: javap-registries.txt comprova IDs e vínculo de atributos de krampus, krampus_henchman, lifestealer, missioner, mother_spider, pumpkin_spirit, sir_pumpkinhead; offsets nas fichas. Missionary usa missioner, não missionary_raider. Krampus exclusivamente Ancient, demais regulares presentes. Todos MONSTER; sem conteúdo do builder e sem certificação.
+
+## Born in Chaos 1.7.6 lote 3
+
+Artifact 11190708455: javap-registries.txt comprova IDs e vínculo de atributos de skeleton_thrasher, supreme_bonescaller, zombie_bruiser, zombie_clown, zombie_lumberjack; offsets nas fichas. Todos MONSTER; sem conteúdo do builder e sem certificação. 26/26 JSONs Born in Chaos individualizados.
