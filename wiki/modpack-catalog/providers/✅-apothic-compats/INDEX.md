@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 45/90.**
+**Fichas catalogadas (somente fichas detectadas): 45/95.**
 
-**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 50.0%`
+**Barra das fichas catalogadas:** `█████████░░░░░░░░░░░ 47.4%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 45/90.**
+**Homologadas para perks (somente fichas detectadas): 45/95.**
 
-**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░ 50.0%`
+**Barra dos contratos técnicos estáticos:** `█████████░░░░░░░░░░░ 47.4%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -85,6 +85,11 @@
 | ✅ | Affix Melee Mob Effect Shocking | [ficha/affix-melee-mob-effect-shocking.md](affix-melee-mob-effect-shocking.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Melee Mob Effect Snaring | [ficha/affix-melee-mob-effect-snaring.md](affix-melee-mob-effect-snaring.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Melee Mob Effect Virulence | [ficha/affix-melee-mob-effect-virulence.md](affix-melee-mob-effect-virulence.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Potato Cannon Attribute Agile | [ficha/affix-potato-cannon-attribute-agile.md](affix-potato-cannon-attribute-agile.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Potato Cannon Attribute Elven | [ficha/affix-potato-cannon-attribute-elven.md](affix-potato-cannon-attribute-elven.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Potato Cannon Attribute Windswept | [ficha/affix-potato-cannon-attribute-windswept.md](affix-potato-cannon-attribute-windswept.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Potato Cannon Enchantment Reclaimed | [ficha/affix-potato-cannon-enchantment-reclaimed.md](affix-potato-cannon-enchantment-reclaimed.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Potato Cannon Mob Effect Acidic | [ficha/affix-potato-cannon-mob-effect-acidic.md](affix-potato-cannon-mob-effect-acidic.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Candle Holder Arcana | [ficha/candle-holder-arcana.md](candle-holder-arcana.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Curio Adorned Boots | [ficha/curio-adorned-boots.md](curio-adorned-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Curio Back Plate | [ficha/curio-back-plate.md](curio-back-plate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

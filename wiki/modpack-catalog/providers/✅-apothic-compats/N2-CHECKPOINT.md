@@ -88,3 +88,7 @@ HEAD anterior cfd44cd48746e94283a7b94ed8e8a180d208367c; main ec64060203ff64fcb06
 ### Certificados melee Ars — 09/12/2026
 
 HEAD anterior a417b3c13837f57808964da0cd24b4b0cdef0c29, main ec64060203ff64fcb068f3ae3b310aa22e55e63a. Cinco contratos publicados (Blasting, Freezing, Mana Regen, Shocking, Snaring); consumidores Ars 5.14.0, dispatcher e cooldown AA 2.10.1 comprovados. Ledger blob 4bde74807c5cd5b131cea89cbae3ad6dcc97e919; compactação exclusivamente de whitespace de 32 registros existentes Apotheosis (gems/core/breach a invaders/endermite-the-end), comparação JSON de todos os 1409 registros anteriores, metadados e cinco novos confirmada; 1414 entradas. Branch 45/90 certificados, 45 parciais/condicionados; global 1414/3069. Main 0 deste provider; global 8/164. Próximo Potato Cannon, após conferir HEAD e gates. NO_MUTATION; sem merge parcial. CI pendente no novo HEAD.
+
+## Lote 15 — Potato Cannon atributos, Reclaimed, Acidic
+
+HEAD anterior c545a81d89171c313ea142102c50376303a0028f; main ec64060203ff64fcb068f3ae3b310aa22e55e63a. Cinco fichas/10 JSONs; fonte Create 6.0.10 tag fixada, evidência compartilhada de disparo instantâneo, categoria/snapshot, recarga e projétil. Agile não prova alteração de reload, Elven usa owner atual, Windswept velocidade do portador, Acidic Sundering nativo; quatro candidatos, Reclaimed pendente ligação GetEnchantmentLevelEvent. Branch 45/95 certificados, 50 parciais/condicionados; global 1414/3074. Próximo Blighted, Deathbound, Ensnaring, Fleeting, Grievous. NO_MUTATION; sem merge parcial; CI pendente no novo HEAD.
