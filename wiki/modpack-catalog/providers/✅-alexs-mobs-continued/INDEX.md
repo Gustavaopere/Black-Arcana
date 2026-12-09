@@ -128,7 +128,7 @@
 | ✅ | Damage Types | 2/2 (100.0%) | 2 | [Abrir índice](damage-types/INDEX.md) |
 | ✅ | Effects | 19/19 (100.0%) | 19 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Enchantments | 4/4 (100.0%) | 4 | [Abrir índice](enchantments/INDEX.md) |
-| ⚠️ | Entities | 26/32 (81.3%) | 26 | [Abrir índice](entities/INDEX.md) |
+| ⚠️ | Entities | 26/32 (81.2%) | 26 | [Abrir índice](entities/INDEX.md) |
 | ✅ | Equipment | 11/11 (100.0%) | 11 | [Abrir índice](equipment/INDEX.md) |
 | ✅ | Items | 1/1 (100.0%) | 1 | [Abrir índice](items/INDEX.md) |
 | ✅ | Potions | 1/1 (100.0%) | 1 | [Abrir índice](potions/INDEX.md) |
