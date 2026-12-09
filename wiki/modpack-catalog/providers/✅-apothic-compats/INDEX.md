@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 40/62.**
+**Fichas catalogadas (somente fichas detectadas): 40/75.**
 
-**Barra das fichas catalogadas:** `████████████░░░░░░░░ 64.5%`
+**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 53.3%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 40/62.**
+**Homologadas para perks (somente fichas detectadas): 40/75.**
 
-**Barra dos contratos técnicos estáticos:** `████████████░░░░░░░░ 64.5%`
+**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░ 53.3%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -57,6 +57,19 @@
 | ✅ | Affix Curios Attribute Vampiric | [ficha/affix-curios-attribute-vampiric.md](affix-curios-attribute-vampiric.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Curios Attribute Vandalous | [ficha/affix-curios-attribute-vandalous.md](affix-curios-attribute-vandalous.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Curios Attribute Windswept | [ficha/affix-curios-attribute-windswept.md](affix-curios-attribute-windswept.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Dart Shooter Attribute Agile | [ficha/affix-dart-shooter-attribute-agile.md](affix-dart-shooter-attribute-agile.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Dart Shooter Attribute Elven | [ficha/affix-dart-shooter-attribute-elven.md](affix-dart-shooter-attribute-elven.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Dart Shooter Attribute Streamlined | [ficha/affix-dart-shooter-attribute-streamlined.md](affix-dart-shooter-attribute-streamlined.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Dart Shooter Attribute Windswept | [ficha/affix-dart-shooter-attribute-windswept.md](affix-dart-shooter-attribute-windswept.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Dart Shooter Enchantment Prosperous | [ficha/affix-dart-shooter-enchantment-prosperous.md](affix-dart-shooter-enchantment-prosperous.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Dart Shooter Mob Effect Acidic | [ficha/affix-dart-shooter-mob-effect-acidic.md](affix-dart-shooter-mob-effect-acidic.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Dart Shooter Mob Effect Blighted | [ficha/affix-dart-shooter-mob-effect-blighted.md](affix-dart-shooter-mob-effect-blighted.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Dart Shooter Mob Effect Deathbound | [ficha/affix-dart-shooter-mob-effect-deathbound.md](affix-dart-shooter-mob-effect-deathbound.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Dart Shooter Mob Effect Ensnaring | [ficha/affix-dart-shooter-mob-effect-ensnaring.md](affix-dart-shooter-mob-effect-ensnaring.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Dart Shooter Mob Effect Fleeting | [ficha/affix-dart-shooter-mob-effect-fleeting.md](affix-dart-shooter-mob-effect-fleeting.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Dart Shooter Mob Effect Grievous | [ficha/affix-dart-shooter-mob-effect-grievous.md](affix-dart-shooter-mob-effect-grievous.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Dart Shooter Mob Effect Ivy Laced | [ficha/affix-dart-shooter-mob-effect-ivy-laced.md](affix-dart-shooter-mob-effect-ivy-laced.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Dart Shooter Mob Effect Shulkers | [ficha/affix-dart-shooter-mob-effect-shulkers.md](affix-dart-shooter-mob-effect-shulkers.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Candle Holder Arcana | [ficha/candle-holder-arcana.md](candle-holder-arcana.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Curio Adorned Boots | [ficha/curio-adorned-boots.md](curio-adorned-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Curio Back Plate | [ficha/curio-back-plate.md](curio-back-plate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
