@@ -2,6 +2,92 @@
   "schema_version": 1,
   "definition": "COMPLETE_PERK_READY denotes complete scoped STATIC technical catalog of one object with version, targeting applicability and bounded evidence; it NEVER certifies a mutating hook, live gameplay, installed config or provider-wide 100%.",
   "objects": {
+    "✅-apothic-compat/affix-blacklist.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Nightwielder23/apothic-category-compat@cebf69a37f8c6573fc0c0295e627f4636e7bd026",
+      "version": "2.0.2",
+      "artifact_sha1": "868506b8367be2c155acde0ef186b5a3e6ba8db9",
+      "artifact_sha256": "eaee4ee2be65b95fe10ee749dc2d023b90fb63338825f5ba0b697124f42295de",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "scope_note": "Fonte oficial 2.0.2, consumidor host 8.8.0 pinado, hash histórico/publisher como proveniência; sem paridade binária, config instalada ou QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compat/SOURCE-CATALOG-CLOSURE-2.0.2.md",
+          "reason": "Modlist e dossiê versão 2.0.2, hashes e fonte oficial pinada."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compat/affix-blacklist.md",
+          "reason": "Cadeia config/commands/eventos, reconstrução byType e consumidor getAvailableAffixes comprovados na fonte."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compat/affix-blacklist.md",
+          "reason": "Default vazio, parser, matched distintos, diferença added/removed, mtime/hash e retorno no-op; ramos e limites explícitos."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compat/affix-blacklist.md",
+          "reason": "IDs de afixo e AffixType do pool global, sem alvo de entidade ou cast."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compat/affix-blacklist.md",
+          "reason": "Comando op 2 e configuração administrativa sem mana, item consumido ou cooldown."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compat/affix-blacklist.md",
+          "reason": "Campo privado byType e getTypeMap observáveis, não homologados para mutação; NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compat/SOURCE-CATALOG-CLOSURE-2.0.2.md",
+          "reason": "Árvore pinada, blobs provider e host e comandos de reprodução; sem prova binária ou QA física."
+        }
+      }
+    },
+    "✅-apothic-compat/loot-category-overrides.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Nightwielder23/apothic-category-compat@cebf69a37f8c6573fc0c0295e627f4636e7bd026",
+      "version": "2.0.2",
+      "artifact_sha1": "868506b8367be2c155acde0ef186b5a3e6ba8db9",
+      "artifact_sha256": "eaee4ee2be65b95fe10ee749dc2d023b90fb63338825f5ba0b697124f42295de",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "scope_note": "Fonte oficial 2.0.2, consumidor host 8.8.0 pinado, hash histórico/publisher como proveniência; sem paridade binária, config instalada ou QA.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compat/SOURCE-CATALOG-CLOSURE-2.0.2.md",
+          "reason": "Modlist e dossiê versão 2.0.2, recurso ITEM e hashes com fonte oficial pinada."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compat/loot-category-overrides.md",
+          "reason": "Data map antes de predicados em LootCategory.forItem; consumidores affix e gema descritos."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compat/loot-category-overrides.md",
+          "reason": "Treze chaves exatas, valor bow único, prioridade 1000 e grupo HAND; condições de carga explícitas."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compat/loot-category-overrides.md",
+          "reason": "Item holder key, não entidade; dependências e IDs de ports condicionais."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compat/loot-category-overrides.md",
+          "reason": "Classificação declarativa sem custo próprio, mana, cooldown ou consumo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compat/loot-category-overrides.md",
+          "reason": "Host mantém categoria e procs, data map nativo global, NO_MUTATION sem hook homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compat/SOURCE-CATALOG-CLOSURE-2.0.2.md",
+          "reason": "Árvore pinada, blobs e comandos para reproduzir valores e host; sem equivalência binária ou QA."
+        }
+      }
+    },
     "✅-aces-spell-utils/attachments/keep_inv_on_death.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
@@ -59555,6 +59641,13 @@
     }
   },
   "providers": {
+    "✅-apothic-compat": {
+      "universe_closed": true,
+      "evidence": "wiki/modpack-catalog/providers/✅-apothic-compat/SOURCE-CATALOG-CLOSURE-2.0.2.md",
+      "version": "2.0.2",
+      "object_count": 2,
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY"
+    },
     "✅-aeromancy-additions": {
       "universe_closed": true,
       "evidence": "wiki/modpack-catalog/providers/✅-aeromancy-additions/SOURCE-CATALOG-CLOSURE-1.2.8.md",
