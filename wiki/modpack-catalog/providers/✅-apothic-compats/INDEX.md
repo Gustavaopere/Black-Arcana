@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 150/314.**
+**Fichas catalogadas (somente fichas detectadas): 150/316.**
 
-**Barra das fichas catalogadas:** `█████████░░░░░░░░░░░ 47.8%`
+**Barra das fichas catalogadas:** `█████████░░░░░░░░░░░ 47.5%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 150/314.**
+**Homologadas para perks (somente fichas detectadas): 150/316.**
 
-**Barra dos contratos técnicos estáticos:** `█████████░░░░░░░░░░░ 47.8%`
+**Barra dos contratos técnicos estáticos:** `█████████░░░░░░░░░░░ 47.5%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -300,6 +300,8 @@
 | ⚠️ | Invader Allthemodium Witch | [ficha/invader-allthemodium-witch.md](invader-allthemodium-witch.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Allthemodium Wither Skeleton | [ficha/invader-allthemodium-wither-skeleton.md](invader-allthemodium-wither-skeleton.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Allthemodium Zoglin | [ficha/invader-allthemodium-zoglin.md](invader-allthemodium-zoglin.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Allthemodium Zombie | [ficha/invader-allthemodium-zombie.md](invader-allthemodium-zombie.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Allthemodium Zombified Piglin | [ficha/invader-allthemodium-zombified-piglin.md](invader-allthemodium-zombified-piglin.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Ars Nouveau Defender | [ficha/invader-ars-nouveau-defender.md](invader-ars-nouveau-defender.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Ars Nouveau Hunter | [ficha/invader-ars-nouveau-hunter.md](invader-ars-nouveau-hunter.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Ars Nouveau Stalker | [ficha/invader-ars-nouveau-stalker.md](invader-ars-nouveau-stalker.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

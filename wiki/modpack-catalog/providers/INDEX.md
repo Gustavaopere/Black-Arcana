@@ -6,7 +6,7 @@
 
 **Barra dos providers catalogados:** `█░░░░░░░░░░░░░░░░░░░ 6.1%`
 
-**Fichas catalogadas (somente fichas detectadas): 1519/3293.**
+**Fichas catalogadas (somente fichas detectadas): 1519/3295.**
 
 **Barra das fichas catalogadas:** `█████████░░░░░░░░░░░ 46.1%`
 
@@ -18,7 +18,7 @@
 
 **Próximo na fila alfabética:** Alexs Caves Continued.
 
-**Fichas com contrato técnico estático certificado: 1519/3293.**
+**Fichas com contrato técnico estático certificado: 1519/3295.**
 
 **Barra das fichas estáticas observadas:** `█████████░░░░░░░░░░░ 46.1%`
 
@@ -42,7 +42,7 @@
 | ✅ | Apotheotic Creation | 2/2 (100.0%) | 2 | ✅ | ⚠️ 0/2 verificados | ⚠️ 0/2 testados | [Ver fichas](✅-apotheotic-creation/INDEX.md) |
 | ✅ | Apothic Attributes | 72/72 (100.0%) | 72 | ✅ | ⚠️ 0/72 verificados | ⚠️ 0/72 testados | [Ver fichas](✅-apothic-attributes/INDEX.md) |
 | ✅ | Apothic Compat | 2/2 (100.0%) | 2 | ✅ | ⚠️ 0/2 verificados | ⚠️ 0/2 testados | [Ver fichas](✅-apothic-compat/INDEX.md) |
-| ⚠️ | Apothic Compats | 150/314 (47.8%) | 150 | ⚠️ | ⚠️ 0/314 verificados | ⚠️ 0/314 testados | [Ver fichas](✅-apothic-compats/INDEX.md) |
+| ⚠️ | Apothic Compats | 150/316 (47.5%) | 150 | ⚠️ | ⚠️ 0/316 verificados | ⚠️ 0/316 testados | [Ver fichas](✅-apothic-compats/INDEX.md) |
 | ⚠️ | Apothic Enchanting | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-apothic-enchanting/INDEX.md) |
 | ⚠️ | Apothic Spawners | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-apothic-spawners/INDEX.md) |
 | ⚠️ | Apprentice Codex | 94/94 (100.0%) | 94 | ⚠️ | ⚠️ 0/94 verificados | ⚠️ 0/94 testados | [Ver fichas](✅-apprentice-codex/INDEX.md) |
