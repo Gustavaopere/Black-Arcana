@@ -132,3 +132,7 @@ HEAD anterior 7c342b5e44f41f22525654c1c9fd75be79e86abd; main ec64060203ff64fcb06
 ## Lote 23 — Staff I, correção CI
 
 HEAD anterior 0d579ae17a8d655a438abfd96694f7f8430d719a; main ec64060203ff64fcb068f3ae3b310aa22e55e63a. Corrigido Diff sanity (run 48382834031, job 148585231512, whitespace final em scythe-executing/festive); índice anterior aprovado (48382835090). Quatro fichas Staff/8 JSONs novos, evidência compartilhada de produtores Malum 1.8.2. Branch 70/131 certificados observados, global 1439/3110. Oito Scythe candidatos anteriores permanecem a publicar; Staff parcial até fechar consumo relevante. Próximo Staff melee/attribute/giant_slaying, graceful, intricate, lacerating, magekilling. CI pendente. NO_MUTATION, sem merge parcial.
+
+### Publicação de oito contratos Scythe
+
+HEAD anterior 79df5eb42242f219814708ab3f1cbc090a0dab99; main ec64060203ff64fcb068f3ae3b310aa22e55e63a. Inscritos Executing, Festive, Bloodletting, Caustic, Elusive, Omniscient, Sophisticated e Weakening; ledger blob ac371706cc0d71be330fe35a315aa8b5ee1beae1. Transporte: compactação exclusivamente de whitespace/serialização de 36 registros preexistentes do manifesto compartilhado, sem edição de fichas alheias. Comparação JSON dos 1439 registros anteriores, metadados e oito novos comprovou igualdade de valores; 1447 entradas. Branch 78/131, 53 parciais/condicionados, global 1447/3110; main 0 deste provider, global 8/164. Próximo Staff melee/attribute/giant_slaying. Sem merge parcial, NO_MUTATION; CI pendente no novo HEAD.

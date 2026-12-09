@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 70/131.**
+**Fichas catalogadas (somente fichas detectadas): 78/131.**
 
-**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 53.4%`
+**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 59.5%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 70/131.**
+**Homologadas para perks (somente fichas detectadas): 78/131.**
 
-**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░ 53.4%`
+**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 59.5%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -114,14 +114,14 @@
 | ✅ | Affix Scythe Attribute Vampiric | [ficha/affix-scythe-attribute-vampiric.md](affix-scythe-attribute-vampiric.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Scythe Attribute Vandalous | [ficha/affix-scythe-attribute-vandalous.md](affix-scythe-attribute-vandalous.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Scythe Attribute Violent | [ficha/affix-scythe-attribute-violent.md](affix-scythe-attribute-violent.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Scythe Executing | [ficha/affix-scythe-executing.md](affix-scythe-executing.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Scythe Festive | [ficha/affix-scythe-festive.md](affix-scythe-festive.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Scythe Mob Effect Bloodletting | [ficha/affix-scythe-mob-effect-bloodletting.md](affix-scythe-mob-effect-bloodletting.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Scythe Mob Effect Caustic | [ficha/affix-scythe-mob-effect-caustic.md](affix-scythe-mob-effect-caustic.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Scythe Mob Effect Elusive | [ficha/affix-scythe-mob-effect-elusive.md](affix-scythe-mob-effect-elusive.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Scythe Mob Effect Omniscient | [ficha/affix-scythe-mob-effect-omniscient.md](affix-scythe-mob-effect-omniscient.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Scythe Mob Effect Sophisticated | [ficha/affix-scythe-mob-effect-sophisticated.md](affix-scythe-mob-effect-sophisticated.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Scythe Mob Effect Weakening | [ficha/affix-scythe-mob-effect-weakening.md](affix-scythe-mob-effect-weakening.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Scythe Executing | [ficha/affix-scythe-executing.md](affix-scythe-executing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Scythe Festive | [ficha/affix-scythe-festive.md](affix-scythe-festive.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Scythe Mob Effect Bloodletting | [ficha/affix-scythe-mob-effect-bloodletting.md](affix-scythe-mob-effect-bloodletting.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Scythe Mob Effect Caustic | [ficha/affix-scythe-mob-effect-caustic.md](affix-scythe-mob-effect-caustic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Scythe Mob Effect Elusive | [ficha/affix-scythe-mob-effect-elusive.md](affix-scythe-mob-effect-elusive.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Scythe Mob Effect Omniscient | [ficha/affix-scythe-mob-effect-omniscient.md](affix-scythe-mob-effect-omniscient.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Scythe Mob Effect Sophisticated | [ficha/affix-scythe-mob-effect-sophisticated.md](affix-scythe-mob-effect-sophisticated.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Scythe Mob Effect Weakening | [ficha/affix-scythe-mob-effect-weakening.md](affix-scythe-mob-effect-weakening.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Staff Executing | [ficha/affix-staff-executing.md](affix-staff-executing.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Staff Festive | [ficha/affix-staff-festive.md](affix-staff-festive.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Staff Melee Attribute Berserking | [ficha/affix-staff-melee-attribute-berserking.md](affix-staff-melee-attribute-berserking.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
