@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 78/160.**
+**Fichas catalogadas (somente fichas detectadas): 107/160.**
 
-**Barra das fichas catalogadas:** `█████████░░░░░░░░░░░ 48.8%`
+**Barra das fichas catalogadas:** `█████████████░░░░░░░ 66.9%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 78/160.**
+**Homologadas para perks (somente fichas detectadas): 107/160.**
 
-**Barra dos contratos técnicos estáticos:** `█████████░░░░░░░░░░░ 48.8%`
+**Barra dos contratos técnicos estáticos:** `█████████████░░░░░░░ 66.9%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -122,39 +122,39 @@
 | ✅ | Affix Scythe Mob Effect Omniscient | [ficha/affix-scythe-mob-effect-omniscient.md](affix-scythe-mob-effect-omniscient.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Scythe Mob Effect Sophisticated | [ficha/affix-scythe-mob-effect-sophisticated.md](affix-scythe-mob-effect-sophisticated.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Scythe Mob Effect Weakening | [ficha/affix-scythe-mob-effect-weakening.md](affix-scythe-mob-effect-weakening.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Staff Executing | [ficha/affix-staff-executing.md](affix-staff-executing.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Staff Festive | [ficha/affix-staff-festive.md](affix-staff-festive.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Staff Melee Attribute Berserking | [ficha/affix-staff-melee-attribute-berserking.md](affix-staff-melee-attribute-berserking.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Staff Melee Attribute Forceful | [ficha/affix-staff-melee-attribute-forceful.md](affix-staff-melee-attribute-forceful.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Staff Melee Attribute Giant Slaying | [ficha/affix-staff-melee-attribute-giant-slaying.md](affix-staff-melee-attribute-giant-slaying.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Staff Melee Attribute Graceful | [ficha/affix-staff-melee-attribute-graceful.md](affix-staff-melee-attribute-graceful.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Staff Melee Attribute Intricate | [ficha/affix-staff-melee-attribute-intricate.md](affix-staff-melee-attribute-intricate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Staff Melee Attribute Lacerating | [ficha/affix-staff-melee-attribute-lacerating.md](affix-staff-melee-attribute-lacerating.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Staff Executing | [ficha/affix-staff-executing.md](affix-staff-executing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Staff Festive | [ficha/affix-staff-festive.md](affix-staff-festive.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Staff Melee Attribute Berserking | [ficha/affix-staff-melee-attribute-berserking.md](affix-staff-melee-attribute-berserking.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Staff Melee Attribute Forceful | [ficha/affix-staff-melee-attribute-forceful.md](affix-staff-melee-attribute-forceful.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Staff Melee Attribute Giant Slaying | [ficha/affix-staff-melee-attribute-giant-slaying.md](affix-staff-melee-attribute-giant-slaying.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Staff Melee Attribute Graceful | [ficha/affix-staff-melee-attribute-graceful.md](affix-staff-melee-attribute-graceful.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Staff Melee Attribute Intricate | [ficha/affix-staff-melee-attribute-intricate.md](affix-staff-melee-attribute-intricate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Staff Melee Attribute Lacerating | [ficha/affix-staff-melee-attribute-lacerating.md](affix-staff-melee-attribute-lacerating.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Staff Melee Attribute Magekilling | [ficha/affix-staff-melee-attribute-magekilling.md](affix-staff-melee-attribute-magekilling.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Staff Melee Attribute Murderous | [ficha/affix-staff-melee-attribute-murderous.md](affix-staff-melee-attribute-murderous.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Staff Melee Attribute Murderous | [ficha/affix-staff-melee-attribute-murderous.md](affix-staff-melee-attribute-murderous.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Staff Melee Attribute Mystic | [ficha/affix-staff-melee-attribute-mystic.md](affix-staff-melee-attribute-mystic.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Staff Melee Attribute Piercing | [ficha/affix-staff-melee-attribute-piercing.md](affix-staff-melee-attribute-piercing.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Staff Melee Attribute Vampiric | [ficha/affix-staff-melee-attribute-vampiric.md](affix-staff-melee-attribute-vampiric.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Staff Melee Attribute Piercing | [ficha/affix-staff-melee-attribute-piercing.md](affix-staff-melee-attribute-piercing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Staff Melee Attribute Vampiric | [ficha/affix-staff-melee-attribute-vampiric.md](affix-staff-melee-attribute-vampiric.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Staff Melee Attribute Vandalous | [ficha/affix-staff-melee-attribute-vandalous.md](affix-staff-melee-attribute-vandalous.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Staff Melee Attribute Violent | [ficha/affix-staff-melee-attribute-violent.md](affix-staff-melee-attribute-violent.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Staff Melee Attribute Violent | [ficha/affix-staff-melee-attribute-violent.md](affix-staff-melee-attribute-violent.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Staff Melee Attribute Wizarding | [ficha/affix-staff-melee-attribute-wizarding.md](affix-staff-melee-attribute-wizarding.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Staff Melee Mob Effect Bloodletting | [ficha/affix-staff-melee-mob-effect-bloodletting.md](affix-staff-melee-mob-effect-bloodletting.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Staff Melee Mob Effect Caustic | [ficha/affix-staff-melee-mob-effect-caustic.md](affix-staff-melee-mob-effect-caustic.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Staff Melee Mob Effect Elusive | [ficha/affix-staff-melee-mob-effect-elusive.md](affix-staff-melee-mob-effect-elusive.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Staff Melee Mob Effect Omniscient | [ficha/affix-staff-melee-mob-effect-omniscient.md](affix-staff-melee-mob-effect-omniscient.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Staff Melee Mob Effect Sophisticated | [ficha/affix-staff-melee-mob-effect-sophisticated.md](affix-staff-melee-mob-effect-sophisticated.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Staff Melee Mob Effect Weakening | [ficha/affix-staff-melee-mob-effect-weakening.md](affix-staff-melee-mob-effect-weakening.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Staff Ranged Attribute Agile | [ficha/affix-staff-ranged-attribute-agile.md](affix-staff-ranged-attribute-agile.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Staff Ranged Attribute Ample | [ficha/affix-staff-ranged-attribute-ample.md](affix-staff-ranged-attribute-ample.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Staff Ranged Attribute Capacious | [ficha/affix-staff-ranged-attribute-capacious.md](affix-staff-ranged-attribute-capacious.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Staff Ranged Attribute Windswept | [ficha/affix-staff-ranged-attribute-windswept.md](affix-staff-ranged-attribute-windswept.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Staff Ranged Enchantment Prosperous | [ficha/affix-staff-ranged-enchantment-prosperous.md](affix-staff-ranged-enchantment-prosperous.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Staff Ranged Mob Effect Acidic | [ficha/affix-staff-ranged-mob-effect-acidic.md](affix-staff-ranged-mob-effect-acidic.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Staff Ranged Mob Effect Ensnaring | [ficha/affix-staff-ranged-mob-effect-ensnaring.md](affix-staff-ranged-mob-effect-ensnaring.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Staff Ranged Mob Effect Fleeting | [ficha/affix-staff-ranged-mob-effect-fleeting.md](affix-staff-ranged-mob-effect-fleeting.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Staff Ranged Mob Effect Grievous | [ficha/affix-staff-ranged-mob-effect-grievous.md](affix-staff-ranged-mob-effect-grievous.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Staff Ranged Mob Effect Ivy Laced | [ficha/affix-staff-ranged-mob-effect-ivy-laced.md](affix-staff-ranged-mob-effect-ivy-laced.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Staff Ranged Mob Effect Shulkers | [ficha/affix-staff-ranged-mob-effect-shulkers.md](affix-staff-ranged-mob-effect-shulkers.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Staff Melee Mob Effect Bloodletting | [ficha/affix-staff-melee-mob-effect-bloodletting.md](affix-staff-melee-mob-effect-bloodletting.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Staff Melee Mob Effect Caustic | [ficha/affix-staff-melee-mob-effect-caustic.md](affix-staff-melee-mob-effect-caustic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Staff Melee Mob Effect Elusive | [ficha/affix-staff-melee-mob-effect-elusive.md](affix-staff-melee-mob-effect-elusive.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Staff Melee Mob Effect Omniscient | [ficha/affix-staff-melee-mob-effect-omniscient.md](affix-staff-melee-mob-effect-omniscient.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Staff Melee Mob Effect Sophisticated | [ficha/affix-staff-melee-mob-effect-sophisticated.md](affix-staff-melee-mob-effect-sophisticated.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Staff Melee Mob Effect Weakening | [ficha/affix-staff-melee-mob-effect-weakening.md](affix-staff-melee-mob-effect-weakening.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Staff Ranged Attribute Agile | [ficha/affix-staff-ranged-attribute-agile.md](affix-staff-ranged-attribute-agile.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Staff Ranged Attribute Ample | [ficha/affix-staff-ranged-attribute-ample.md](affix-staff-ranged-attribute-ample.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Staff Ranged Attribute Capacious | [ficha/affix-staff-ranged-attribute-capacious.md](affix-staff-ranged-attribute-capacious.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Staff Ranged Attribute Windswept | [ficha/affix-staff-ranged-attribute-windswept.md](affix-staff-ranged-attribute-windswept.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Staff Ranged Enchantment Prosperous | [ficha/affix-staff-ranged-enchantment-prosperous.md](affix-staff-ranged-enchantment-prosperous.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Staff Ranged Mob Effect Acidic | [ficha/affix-staff-ranged-mob-effect-acidic.md](affix-staff-ranged-mob-effect-acidic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Staff Ranged Mob Effect Ensnaring | [ficha/affix-staff-ranged-mob-effect-ensnaring.md](affix-staff-ranged-mob-effect-ensnaring.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Staff Ranged Mob Effect Fleeting | [ficha/affix-staff-ranged-mob-effect-fleeting.md](affix-staff-ranged-mob-effect-fleeting.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Staff Ranged Mob Effect Grievous | [ficha/affix-staff-ranged-mob-effect-grievous.md](affix-staff-ranged-mob-effect-grievous.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Staff Ranged Mob Effect Ivy Laced | [ficha/affix-staff-ranged-mob-effect-ivy-laced.md](affix-staff-ranged-mob-effect-ivy-laced.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Staff Ranged Mob Effect Shulkers | [ficha/affix-staff-ranged-mob-effect-shulkers.md](affix-staff-ranged-mob-effect-shulkers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Candle Holder Arcana | [ficha/candle-holder-arcana.md](candle-holder-arcana.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Curio Adorned Boots | [ficha/curio-adorned-boots.md](curio-adorned-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Curio Back Plate | [ficha/curio-back-plate.md](curio-back-plate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
