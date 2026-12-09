@@ -840,6 +840,132 @@
           "reason": "JSONs, source e consumidores pinados por revisão."
         }
       }
+    },
+    "✅-apothic-compats/affix-curios-attribute-submerged.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "ianm1647/apothic-compats@0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4",
+      "version": "0.2.4.2",
+      "artifact_sha1": "46d3699a4af63531fe84c69fdd2623fbe71fbc75",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "scope_note": "Condicionado a Curios/config; sem QA/binário.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/affix-curios-attribute-submerged.md",
+          "reason": "IDs regular/ancient, versão, gate e SHA-1."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/affix-curios-attribute-submerged.md",
+          "reason": "Modificador nativo e consumidor final demonstrados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/affix-curios-attribute-submerged.md",
+          "reason": "Operação, categorias, raridades e StepFunction."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/affix-curios-attribute-submerged.md",
+          "reason": "Portador em slot elegível; filtro Curios/host."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/affix-curios-attribute-submerged.md",
+          "reason": "Passivo; sem mana, cooldown ou charges."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/affix-curios-attribute-submerged.md",
+          "reason": "Authority nativa, condicionais e NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/affix-curios-attribute-submerged.md",
+          "reason": "JSONs, source e consumidores pinados por revisão."
+        }
+      }
+    },
+    "✅-apothic-compats/affix-curios-attribute-vampiric.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "ianm1647/apothic-compats@0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4",
+      "version": "0.2.4.2",
+      "artifact_sha1": "46d3699a4af63531fe84c69fdd2623fbe71fbc75",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "scope_note": "Condicionado a Curios/config; sem QA/binário.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/affix-curios-attribute-vampiric.md",
+          "reason": "IDs regular/ancient, versão, gate e SHA-1."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/affix-curios-attribute-vampiric.md",
+          "reason": "Modificador nativo e consumidor final demonstrados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/affix-curios-attribute-vampiric.md",
+          "reason": "Operação, categorias, raridades e StepFunction."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/affix-curios-attribute-vampiric.md",
+          "reason": "Portador em slot elegível; filtro Curios/host."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/affix-curios-attribute-vampiric.md",
+          "reason": "Passivo; sem mana, cooldown ou charges."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/affix-curios-attribute-vampiric.md",
+          "reason": "Authority nativa, condicionais e NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/affix-curios-attribute-vampiric.md",
+          "reason": "JSONs, source e consumidores pinados por revisão."
+        }
+      }
+    },
+    "✅-apothic-compats/affix-curios-attribute-windswept.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "ianm1647/apothic-compats@0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4",
+      "version": "0.2.4.2",
+      "artifact_sha1": "46d3699a4af63531fe84c69fdd2623fbe71fbc75",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "scope_note": "Condicionado a Curios/config; sem QA/binário.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/affix-curios-attribute-windswept.md",
+          "reason": "IDs regular/ancient, versão, gate e SHA-1."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/affix-curios-attribute-windswept.md",
+          "reason": "Modificador nativo e consumidor final demonstrados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/affix-curios-attribute-windswept.md",
+          "reason": "Operação, categorias, raridades e StepFunction."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/affix-curios-attribute-windswept.md",
+          "reason": "Portador em slot elegível; filtro Curios/host."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/affix-curios-attribute-windswept.md",
+          "reason": "Passivo; sem mana, cooldown ou charges."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/affix-curios-attribute-windswept.md",
+          "reason": "Authority nativa, condicionais e NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-compats/affix-curios-attribute-windswept.md",
+          "reason": "JSONs, source e consumidores pinados por revisão."
+        }
+      }
     }
   }
 }

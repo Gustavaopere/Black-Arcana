@@ -60,3 +60,7 @@ HEAD anterior 3bdd8ac8b0943f6d3d68ffcd7fae1bb00142e59e; main reconciliada ec6406
 ## Lote 9 — Curios Scythe Proficiency a Stalwart
 
 HEAD anterior ebc406e1fed0b56844e11ff1ee95264b9de32fb6; main reconciliada ec64060203ff64fcb068f3ae3b310aa22e55e63a. Quatro fichas/8 JSONs; três candidatos completos de fonte, Scythe Proficiency parcial. Spell Damaged comprovado em Ars Nouveau 5.14.0 por IDamageEffect e BubbleEntity. Branch 17/58 certificados observados, 20 candidatos não publicados, 21 demais parciais; global 1386/3037. Próximo Submerged, Vampiric, Vandalous, Windswept. NO_MUTATION.
+
+## Lote 10 — Curios Submerged a Windswept
+
+HEAD anterior ff94a656930315df8ed40962cf0baefe065bb451; main reconciliada ec64060203ff64fcb068f3ae3b310aa22e55e63a. Quatro fichas/8 JSONs; três candidatos completos de fonte, Vandalous parcial. Série Curios attribute documentada. Branch 17/62 certificados observados, 23 candidatos não publicados, 22 demais parciais; global 1386/3041. Próximo: comparar árvore de affixes restantes ao índice e seguir primeira categoria ainda não documentada; consolidar candidatos sem adulterar ledger. NO_MUTATION.
