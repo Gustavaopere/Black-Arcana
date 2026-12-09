@@ -6,13 +6,13 @@
 
 **Fichas catalogadas (somente fichas detectadas): 150/273.**
 
-**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 54.9%`
+**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 54.9%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
 **Homologadas para perks (somente fichas detectadas): 150/273.**
 
-**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 54.9%`
+**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░ 54.9%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -256,9 +256,9 @@
 | ⚠️ | Invader Alexscaves Brainiac | [ficha/invader-alexscaves-brainiac.md](invader-alexscaves-brainiac.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexscaves Caniac | [ficha/invader-alexscaves-caniac.md](invader-alexscaves-caniac.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexscaves Corrodent | [ficha/invader-alexscaves-corrodent.md](invader-alexscaves-corrodent.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Invader Alexscaves Deep One | [ficha/invader-alexscaves-deep-one.md](invader-alexscaves-deep-one.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexscaves Deep One Knight | [ficha/invader-alexscaves-deep-one-knight.md](invader-alexscaves-deep-one-knight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexscaves Deep One Mage | [ficha/invader-alexscaves-deep-one-mage.md](invader-alexscaves-deep-one-mage.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Alexscaves Deep One | [ficha/invader-alexscaves-deep-one.md](invader-alexscaves-deep-one.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Ars Nouveau Defender | [ficha/invader-ars-nouveau-defender.md](invader-ars-nouveau-defender.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Ars Nouveau Hunter | [ficha/invader-ars-nouveau-hunter.md](invader-ars-nouveau-hunter.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Ars Nouveau Stalker | [ficha/invader-ars-nouveau-stalker.md](invader-ars-nouveau-stalker.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -268,9 +268,9 @@
 | ✅ | Invader Cataclysm Coralssus | [ficha/invader-cataclysm-coralssus.md](invader-cataclysm-coralssus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Cataclysm Deepling Angler | [ficha/invader-cataclysm-deepling-angler.md](invader-cataclysm-deepling-angler.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Cataclysm Deepling Brute | [ficha/invader-cataclysm-deepling-brute.md](invader-cataclysm-deepling-brute.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Invader Cataclysm Deepling | [ficha/invader-cataclysm-deepling.md](invader-cataclysm-deepling.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Cataclysm Deepling Priest | [ficha/invader-cataclysm-deepling-priest.md](invader-cataclysm-deepling-priest.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Cataclysm Deepling Warlock | [ficha/invader-cataclysm-deepling-warlock.md](invader-cataclysm-deepling-warlock.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Cataclysm Deepling | [ficha/invader-cataclysm-deepling.md](invader-cataclysm-deepling.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Cataclysm Draugr | [ficha/invader-cataclysm-draugr.md](invader-cataclysm-draugr.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Cataclysm Elite Draugr | [ficha/invader-cataclysm-elite-draugr.md](invader-cataclysm-elite-draugr.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Cataclysm Ender Golem | [ficha/invader-cataclysm-ender-golem.md](invader-cataclysm-ender-golem.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
