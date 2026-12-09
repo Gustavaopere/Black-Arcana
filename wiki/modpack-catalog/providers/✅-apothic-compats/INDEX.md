@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 6/25.**
+**Fichas catalogadas (somente fichas detectadas): 6/29.**
 
-**Barra das fichas catalogadas:** `████░░░░░░░░░░░░░░░░ 24.0%`
+**Barra das fichas catalogadas:** `████░░░░░░░░░░░░░░░░ 20.7%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 6/25.**
+**Homologadas para perks (somente fichas detectadas): 6/29.**
 
-**Barra dos contratos técnicos estáticos:** `████░░░░░░░░░░░░░░░░ 24.0%`
+**Barra dos contratos técnicos estáticos:** `████░░░░░░░░░░░░░░░░ 20.7%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -20,6 +20,10 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
+| ⚠️ | Affix Armor Attribute Abjured | [ficha/affix-armor-attribute-abjured.md](affix-armor-attribute-abjured.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Armor Attribute Adept | [ficha/affix-armor-attribute-adept.md](affix-armor-attribute-adept.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Armor Attribute Malevolent | [ficha/affix-armor-attribute-malevolent.md](affix-armor-attribute-malevolent.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Armor Attribute Mana | [ficha/affix-armor-attribute-mana.md](affix-armor-attribute-mana.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Candle Holder Arcana | [ficha/candle-holder-arcana.md](candle-holder-arcana.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Curio Adorned Boots | [ficha/curio-adorned-boots.md](curio-adorned-boots.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Curio Back Plate | [ficha/curio-back-plate.md](curio-back-plate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
