@@ -136,3 +136,7 @@ HEAD anterior 0d579ae17a8d655a438abfd96694f7f8430d719a; main ec64060203ff64fcb06
 ### Publicação de oito contratos Scythe
 
 HEAD anterior 79df5eb42242f219814708ab3f1cbc090a0dab99; main ec64060203ff64fcb068f3ae3b310aa22e55e63a. Inscritos Executing, Festive, Bloodletting, Caustic, Elusive, Omniscient, Sophisticated e Weakening; ledger blob ac371706cc0d71be330fe35a315aa8b5ee1beae1. Transporte: compactação exclusivamente de whitespace/serialização de 36 registros preexistentes do manifesto compartilhado, sem edição de fichas alheias. Comparação JSON dos 1439 registros anteriores, metadados e oito novos comprovou igualdade de valores; 1447 entradas. Branch 78/131, 53 parciais/condicionados, global 1447/3110; main 0 deste provider, global 8/164. Próximo Staff melee/attribute/giant_slaying. Sem merge parcial, NO_MUTATION; CI pendente no novo HEAD.
+
+## Lote 24 — Staff atributos II e evidência de bolts/charges
+
+HEAD anterior 2f1a9287ade9ea30e7bf15b39c769af3748376d5; main ec64060203ff64fcb068f3ae3b310aa22e55e63a. Cinco fichas/10 JSONs: giant_slaying, graceful, intricate, lacerating candidatos; magekilling parcial Lodestone. Evidência Malum Staff ampliada com AbstractBoltProjectileEntity, source VOODOO, tags e StaffAbilityData/atributos/config. Branch 78/136; global 1447/3115. Próximo Murderous, Mystic, Piercing, Vampiric, Vandalous. CI pendente; NO_MUTATION.
