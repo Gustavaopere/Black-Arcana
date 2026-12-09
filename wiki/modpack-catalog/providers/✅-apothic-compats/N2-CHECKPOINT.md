@@ -1,0 +1,18 @@
+# Continuidade N2 — Apothic Compats 0.2.4.2
+
+09/12/2026 — ChatGPT, CATÁLOGO - 1 APOTHIC COMPATS (numeração inicial sugerida, histórico não confirmado).
+
+Ciclo N2 justificado por lacuna material: PR histórico [#155](https://github.com/Gustavaopere/Black-Arcana/pull/155) mergeado em 09/09 (merge `063135e690b4c066db582be1be6dd1e1387f1758`), fecha magia standalone e deduplicação, não fichas N2 individuais. Índice atual 0/0 detectado não encerra universo. Manifesto PERK-READY-CERTIFICATIONS sem entradas deste provider. Nenhum PR aberto localizado pela busca apothic compats/apothic-compats; branch histórica mergeada não deve ser sobrescrita. Novo ciclo N2 usa `catalog/provider/apothic-compats`. Base main observada `729852304718ef64447b1733a73f90893e76b77e`. Versão mantida na modlist atual #033; SHA-1 e source conforme fichas; upstream 0.2.6.1 não instalado. Source 0.2.4.2 verificado via commit e gradle.properties; release CF 8483936. Sem prova binária SHA-256; acesso de rede do executor a GitHub/Forge CDN falhou por DNS; API GitHub de conteúdo funcionou. Não solicitar JAR local prematuramente.
+
+## Lote source
+- ⚠️ [Candle Holder — Arcana](candle-holder-arcana.md)
+- ⚠️ [Double Skull — Quanta](double-skull-quanta.md)
+- ⚠️ [Magical Dart](magical-dart.md)
+- ⚠️ [Magical Potato](magical-potato.md)
+- ⚠️ [Projectile velocity — passe de atributo](projectile-velocity.md)
+- ⚠️ [Skull Candle — Arcana e Quanta](skull-candle-stats.md)
+
+Main: 0 contratos individuais certificados observados. Branch: 6 fichas parciais, 0 certificadas; denominador integral ainda não fechado. Não somar a cobertura histórica de 47/100 ao ledger N2 atual. Sem alteração no manifesto global antes de certificação. Sem merge parcial.
+
+## Próximo trabalho
+Inventariar affixes regulares/ancient, gems, loot/gear/invaders, categorias, slot groups e dados de Curios com identidade independente; separar variantes e componentes técnicos, validar dados gerados e consumidores na versão instalada. Fonte `ApothicCompats.data(GatherDataEvent)` registra geradores de Aether, AE2, Alex's, Allthemodium, Ars, Born in Chaos, Cataclysm, Create, Curios, Deep Aether, Deeper Darker, Farmer's Delight, Friends & Foes, Eternal Starlight, Malum, Mekanism, Mowzie, Bumblezone, Twilight e Undergarden. `ModAffixRegistry.registerAffixes()` comprova seis codecs customizados (magical_dart, magical_potato, scythe/staff cleaving/thunderstruck). `Comp.register` comprova 11 Curios condicionais a curios e startup `Curios.enableCustomCurios` (default true); `ModCurioItem` stack 1, canEquipFromUse=true; falta analisar tags/slots e loot efetivo para fichas independentes. Priorizar affixes e gems em ordem alfabética. JAR oficial e/ou prova de release SHA-256, parâmetros e consumidores permanecem pendentes. Reutilizar [README](README.md) e [proveniência](EVIDENCE-AND-PROVENANCE.md). CI verificar no HEAD publicado, não presumir aprovação.
