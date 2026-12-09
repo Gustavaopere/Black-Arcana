@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 150/267.**
+**Fichas catalogadas (somente fichas detectadas): 150/273.**
 
-**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 56.2%`
+**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 54.9%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 150/267.**
+**Homologadas para perks (somente fichas detectadas): 150/273.**
 
-**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 56.2%`
+**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 54.9%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -253,6 +253,12 @@
 | ⚠️ | Invader Aether Sentry | [ficha/invader-aether-sentry.md](invader-aether-sentry.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Aether Valkyrie | [ficha/invader-aether-valkyrie.md](invader-aether-valkyrie.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Aether Zephyr | [ficha/invader-aether-zephyr.md](invader-aether-zephyr.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Alexscaves Brainiac | [ficha/invader-alexscaves-brainiac.md](invader-alexscaves-brainiac.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Alexscaves Caniac | [ficha/invader-alexscaves-caniac.md](invader-alexscaves-caniac.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Alexscaves Corrodent | [ficha/invader-alexscaves-corrodent.md](invader-alexscaves-corrodent.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Alexscaves Deep One | [ficha/invader-alexscaves-deep-one.md](invader-alexscaves-deep-one.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Alexscaves Deep One Knight | [ficha/invader-alexscaves-deep-one-knight.md](invader-alexscaves-deep-one-knight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Alexscaves Deep One Mage | [ficha/invader-alexscaves-deep-one-mage.md](invader-alexscaves-deep-one-mage.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Ars Nouveau Defender | [ficha/invader-ars-nouveau-defender.md](invader-ars-nouveau-defender.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Ars Nouveau Hunter | [ficha/invader-ars-nouveau-hunter.md](invader-ars-nouveau-hunter.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Ars Nouveau Stalker | [ficha/invader-ars-nouveau-stalker.md](invader-ars-nouveau-stalker.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

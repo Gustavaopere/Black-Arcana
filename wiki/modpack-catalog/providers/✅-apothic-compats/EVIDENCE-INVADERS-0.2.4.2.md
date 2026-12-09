@@ -100,3 +100,14 @@ Aether e Ancient Reforging não localizados na modlist pinada. 10 JSONs de invad
 - sentry: regular `210bbfaa14258971078ab8f14f4546d37d37c8df`.
 - valkyrie: regular `7deb5d8eef740af65ad6c1a470ae2e28cf75409e`; Ancient `87d22ec6c99a037977bb78be4adf958245d18cc8`.
 - zephyr: regular `9166a3b54ee4425d6005210fba627cd2e0253691`; Ancient `d778776946b2024524b844b67e31eba65088c2d4`.
+
+## Alex's Caves Continued 1.0.10 — lote 1
+
+Recuperado ZIP de auditoria 11202366754 (run 36947136917), hashes.txt e jar-entries.txt. JAR físico/publisher SHA-1 6960b299a39a039ac8a5eb9b07be4ad0e3e0a570; SHA-256 36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c (conferir valor exato na ficha de identidade). O ZIP contém disassembly de itens/blocos e seams de ações, não prova atributos de cada entidade. Source pública 1.1.1 não equivale ao JAR 1.0.10; sem promoção indevida.
+
+- brainiac: BrainiacEntity.class, loot brainiac.json; brainiac `ee2f1de0abedc5cf11f22ac2751e4b5d869e51e8`; ancient/brainiac `107041ffc939cdcd5ddc06808ea1a51dca0ae1d9`.
+- caniac: CaniacEntity.class, loot caniac.json; caniac `355fee8102e4577cbe15f1ea4c2793695da6aaaf`; ancient/caniac `d323dd725232561522837a8d973a1913a0973ca3`.
+- corrodent: CorrodentEntity.class, loot corrodent.json; corrodent `d1e745a53bee794db9ceb6b3a45012c26b94f415`.
+- deep_one: DeepOneEntity.class, loot deep_one.json; deep_one `445e39ce8c103454d77b01c9745793c7308b3ee0`.
+- deep_one_knight: DeepOneKnightEntity.class, loot deep_one_knight.json; deep_one_knight `8a939eaff92f939a844f283148e0dbb85492a1c1`; ancient/deep_one_knight `80450ae26e80c1926b4caad25931d8875c3dc4ca`.
+- deep_one_mage: DeepOneMageEntity.class, loot deep_one_mage.json; deep_one_mage `8815426ed0eb2f8a0f25a6ed3c5c88e5ef15620f`; ancient/deep_one_mage `a41700691848d20224cb06ab668993d0e516618f`.

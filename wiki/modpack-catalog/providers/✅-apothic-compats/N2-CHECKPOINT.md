@@ -248,3 +248,7 @@ HEAD anterior 385708b3dca30f5a18fcc281c5359b66230a88c5; base ec64060203ff64fcb06
 ## Invaders Aether — 09/12/2026
 
 HEAD anterior bf02d912d09e5969d6ac7aa4a8502efc8b5d11e6; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. 10 JSONs em seis novas fichas condicionadas à presença de Aether; quatro variantes Ancient também condicionadas. 51/204 invader JSONs individualizados. Branch 150/267 certificados observados, 117 parciais/condicionados; global branch 1519/3246, main zero deste provider e 8/164 integrais global. Ledger preservado. Próximo Alex's Caves Continued, Alex's Mobs Continued e demais famílias. Sem merge parcial, NO_MUTATION; CI novo HEAD pendente.
+
+## Invaders Alex's Caves lote 1 — 09/12/2026
+
+HEAD anterior 31ccf7f9d5aac910e2bb5d4b7d4d4a5bab16634a; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. 10 JSONs em seis novas fichas parciais, evidência exata de classes/loot do artifact 11202366754; falta registry/atributos target. 61/204 invader JSONs individualizados. Branch 150/273 certificados observados, 123 parciais/condicionados; global branch 1519/3252, main zero deste provider e 8/164 integrais global. Ledger preservado. Próximo Ferrouslime e seguintes. Sem merge parcial, NO_MUTATION; CI novo HEAD pendente.
