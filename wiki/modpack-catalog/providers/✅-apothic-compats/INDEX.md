@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 78/141.**
+**Fichas catalogadas (somente fichas detectadas): 78/147.**
 
-**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 55.3%`
+**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 53.1%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 78/141.**
+**Homologadas para perks (somente fichas detectadas): 78/147.**
 
-**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 55.3%`
+**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░ 53.1%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -136,6 +136,12 @@
 | ⚠️ | Affix Staff Melee Attribute Piercing | [ficha/affix-staff-melee-attribute-piercing.md](affix-staff-melee-attribute-piercing.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Staff Melee Attribute Vampiric | [ficha/affix-staff-melee-attribute-vampiric.md](affix-staff-melee-attribute-vampiric.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Staff Melee Attribute Vandalous | [ficha/affix-staff-melee-attribute-vandalous.md](affix-staff-melee-attribute-vandalous.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Staff Melee Attribute Violent | [ficha/affix-staff-melee-attribute-violent.md](affix-staff-melee-attribute-violent.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Staff Melee Attribute Wizarding | [ficha/affix-staff-melee-attribute-wizarding.md](affix-staff-melee-attribute-wizarding.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Staff Ranged Attribute Agile | [ficha/affix-staff-ranged-attribute-agile.md](affix-staff-ranged-attribute-agile.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Staff Ranged Attribute Ample | [ficha/affix-staff-ranged-attribute-ample.md](affix-staff-ranged-attribute-ample.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Staff Ranged Attribute Capacious | [ficha/affix-staff-ranged-attribute-capacious.md](affix-staff-ranged-attribute-capacious.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Affix Staff Ranged Attribute Windswept | [ficha/affix-staff-ranged-attribute-windswept.md](affix-staff-ranged-attribute-windswept.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Candle Holder Arcana | [ficha/candle-holder-arcana.md](candle-holder-arcana.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Curio Adorned Boots | [ficha/curio-adorned-boots.md](curio-adorned-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Curio Back Plate | [ficha/curio-back-plate.md](curio-back-plate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

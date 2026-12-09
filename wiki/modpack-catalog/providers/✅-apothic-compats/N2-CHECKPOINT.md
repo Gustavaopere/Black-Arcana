@@ -144,3 +144,7 @@ HEAD anterior 2f1a9287ade9ea30e7bf15b39c769af3748376d5; main ec64060203ff64fcb06
 ## Lote 25 — Staff atributos III
 
 HEAD anterior 956c732b0dcea322647d12b41a0dffd10faf882a; main ec64060203ff64fcb068f3ae3b310aa22e55e63a. Cinco fichas/10 JSONs: Murderous, Piercing, Vampiric candidatos; Mystic/Vandalous parciais Lodestone. Branch 78/141; global 1447/3120. Próximo Violent, Wizarding e Staff melee mob_effect. CI pendente; NO_MUTATION.
+
+## Lote 26 — Staff atributos IV
+
+HEAD anterior b2900c6081f6489ec3d49b6f18261657ab40b1a2; main ec64060203ff64fcb068f3ae3b310aa22e55e63a. Seis fichas/12 JSONs: Violent, Agile, Ample, Capacious e Windswept candidatos; Wizarding parcial Lodestone. Fechada individualização de todos os perfis Staff attribute; gates e fórmulas charge pinadas. Branch 78/147; global 1447/3126. Próximo Staff melee mob_effect, depois ranged enchantment/mob_effect; promover candidatos após ledger. CI pendente; NO_MUTATION.
