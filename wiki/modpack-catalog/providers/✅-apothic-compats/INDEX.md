@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 123/215.**
+**Fichas catalogadas (somente fichas detectadas): 123/225.**
 
-**Barra das fichas catalogadas:** `███████████░░░░░░░░░ 57.2%`
+**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 54.7%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 123/215.**
+**Homologadas para perks (somente fichas detectadas): 123/225.**
 
-**Barra dos contratos técnicos estáticos:** `███████████░░░░░░░░░ 57.2%`
+**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░ 54.7%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -223,6 +223,16 @@
 | ⚠️ | Gear Set Pinnacle Allthemodium Vibranium | [ficha/gear-set-pinnacle-allthemodium-vibranium.md](gear-set-pinnacle-allthemodium-vibranium.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gear Set Pinnacle Deep Aether Stormforged | [ficha/gear-set-pinnacle-deep-aether-stormforged.md](gear-set-pinnacle-deep-aether-stormforged.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gear Set Pinnacle Deep Aether Stratus | [ficha/gear-set-pinnacle-deep-aether-stratus.md](gear-set-pinnacle-deep-aether-stratus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Pinnacle Eternal Starlight Flowglaze | [ficha/gear-set-pinnacle-eternal-starlight-flowglaze.md](gear-set-pinnacle-eternal-starlight-flowglaze.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Pinnacle Eternal Starlight Starfire | [ficha/gear-set-pinnacle-eternal-starlight-starfire.md](gear-set-pinnacle-eternal-starlight-starfire.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Pinnacle Eternal Starlight Starlit Diamond | [ficha/gear-set-pinnacle-eternal-starlight-starlit-diamond.md](gear-set-pinnacle-eternal-starlight-starlit-diamond.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Pinnacle Mekanism Refined Glowstone | [ficha/gear-set-pinnacle-mekanism-refined-glowstone.md](gear-set-pinnacle-mekanism-refined-glowstone.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Pinnacle Mekanism Refined Obsidian | [ficha/gear-set-pinnacle-mekanism-refined-obsidian.md](gear-set-pinnacle-mekanism-refined-obsidian.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Pinnacle Ranged Aether Phoenix | [ficha/gear-set-pinnacle-ranged-aether-phoenix.md](gear-set-pinnacle-ranged-aether-phoenix.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Pinnacle Ranged Deep Aether Stormforged | [ficha/gear-set-pinnacle-ranged-deep-aether-stormforged.md](gear-set-pinnacle-ranged-deep-aether-stormforged.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Pinnacle Ranged Eternal Starlight Flowglaze | [ficha/gear-set-pinnacle-ranged-eternal-starlight-flowglaze.md](gear-set-pinnacle-ranged-eternal-starlight-flowglaze.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Pinnacle Ranged Eternal Starlight Starfire | [ficha/gear-set-pinnacle-ranged-eternal-starlight-starfire.md](gear-set-pinnacle-ranged-eternal-starlight-starfire.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gear Set Summit Aether Gravitite | [ficha/gear-set-summit-aether-gravitite.md](gear-set-summit-aether-gravitite.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gem Ars Nouveau Mana | [ficha/gem-ars-nouveau-mana.md](gem-ars-nouveau-mana.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gem Malum Etheric | [ficha/gem-malum-etheric.md](gem-malum-etheric.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gem Malum Soul Stained | [ficha/gem-malum-soul-stained.md](gem-malum-soul-stained.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |

@@ -69,3 +69,20 @@ Modlist ebc94bc01367bcb02a0364cfbfc33b4d4c6f78bd, blob 5886f09c5e89dc556f402de26
 | `pinnacle/allthemodium/vibranium.json` | `38e18c8e9c4d8f3dfbcafbca65b1e717c2d72417` | [gear-set-pinnacle-allthemodium-vibranium.md](gear-set-pinnacle-allthemodium-vibranium.md) | ⚠️ condicionado |
 | `pinnacle/deep_aether/stormforged.json` | `eeb114ca74962294cc2e1391f1c83dd61dde0ac5` | [gear-set-pinnacle-deep-aether-stormforged.md](gear-set-pinnacle-deep-aether-stormforged.md) | ⚠️ condicionado |
 | `pinnacle/deep_aether/stratus.json` | `b91395edb8097c80dbec761d822a4016146a4607` | [gear-set-pinnacle-deep-aether-stratus.md](gear-set-pinnacle-deep-aether-stratus.md) | ⚠️ condicionado |
+
+## Cobertura — lote 34 a 43
+
+{"condicionado":10,"parcial":0,"gate a reconciliar":0}; blobs confrontados com árvore pinada; modlist e limites conforme lote anterior.
+
+| Recurso gear_sets | Blob | Ficha | Estado |
+|---|---|---|---|
+| `pinnacle/eternal_starlight/flowglaze.json` | `b60a9d84ab008f77e45dc296cdc2b59e72e38a23` | [gear-set-pinnacle-eternal-starlight-flowglaze.md](gear-set-pinnacle-eternal-starlight-flowglaze.md) | ⚠️ condicionado |
+| `pinnacle/eternal_starlight/starfire.json` | `1aafa09591621cf85424d4759f7e4e808acb6fd5` | [gear-set-pinnacle-eternal-starlight-starfire.md](gear-set-pinnacle-eternal-starlight-starfire.md) | ⚠️ condicionado |
+| `pinnacle/eternal_starlight/starlit_diamond.json` | `b3b2fb5fb5b34fa7e1aaab37f277de6dd8f18203` | [gear-set-pinnacle-eternal-starlight-starlit-diamond.md](gear-set-pinnacle-eternal-starlight-starlit-diamond.md) | ⚠️ condicionado |
+| `pinnacle/mekanism/refined_glowstone.json` | `7d417e79d1eed0c3cb2c3c8ded1926ee7cba89ab` | [gear-set-pinnacle-mekanism-refined-glowstone.md](gear-set-pinnacle-mekanism-refined-glowstone.md) | ⚠️ condicionado |
+| `pinnacle/mekanism/refined_obsidian.json` | `757da6c6a2a43d0fbed939e379f59a9deb03334d` | [gear-set-pinnacle-mekanism-refined-obsidian.md](gear-set-pinnacle-mekanism-refined-obsidian.md) | ⚠️ condicionado |
+| `pinnacle/ranged/aether/phoenix.json` | `dfc04c769921c9b7087915eb90f625438f1702c1` | [gear-set-pinnacle-ranged-aether-phoenix.md](gear-set-pinnacle-ranged-aether-phoenix.md) | ⚠️ condicionado |
+| `pinnacle/ranged/deep_aether/stormforged.json` | `5c400021e3ddf192f2741342d0752129355e9b58` | [gear-set-pinnacle-ranged-deep-aether-stormforged.md](gear-set-pinnacle-ranged-deep-aether-stormforged.md) | ⚠️ condicionado |
+| `pinnacle/ranged/eternal_starlight/flowglaze.json` | `90e4eb6d8d4ce3a7cbe3b25ffa5123d20f084819` | [gear-set-pinnacle-ranged-eternal-starlight-flowglaze.md](gear-set-pinnacle-ranged-eternal-starlight-flowglaze.md) | ⚠️ condicionado |
+| `pinnacle/ranged/eternal_starlight/starfire.json` | `f5161305f88da82330c79e6bb286eb4e387a3871` | [gear-set-pinnacle-ranged-eternal-starlight-starfire.md](gear-set-pinnacle-ranged-eternal-starlight-starfire.md) | ⚠️ condicionado |
+| `summit/aether/gravitite.json` | `5dc7ecba46267d7ade4b5a1e19879f712a694855` | [gear-set-summit-aether-gravitite.md](gear-set-summit-aether-gravitite.md) | ⚠️ condicionado |
