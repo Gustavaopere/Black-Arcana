@@ -123,3 +123,7 @@ Artifact 11202366754: classes e loot de teletor, tremorsaurus, tremorzilla, unde
 ## Alex's Mobs lote 1
 
 Artifact 11202548934: hashes.txt confirma versão física/publisher SHA-1 50ddafdf3d12b33331e4eecb4ab514ae451baadd, SHA-256 eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8, CF 1635121/8856498, 27452738 bytes. jar-entries.txt comprova classes/loot de bunfungus, cosmaw, crimson_mosquito, dropbear, enderiophage, froststalker, gorilla; registry/atributos não comprovados. 10 JSONs, sem certificado novo.
+
+## Alex's Mobs lote 2
+
+Artifact 11202548934 comprova classes/loot de grizzly_bear, guster, murmur, rocky_roller, skreecher, straddler, tarantula_hawk, warped_mosco; registry/atributos não comprovados. 22/22 JSONs Alex's Mobs individualizados, sem certificado novo.

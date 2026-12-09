@@ -264,3 +264,7 @@ HEAD anterior 591856b05cd911441d4751b6e068acc4f0ef57e7; 10 JSONs em 6 novas fich
 ## Alex's Mobs lote 1 — 09/12/2026
 
 HEAD anterior 960ac4e1855ba7ee6c5cf877e2ef3e9afa7f79dd; 10 JSONs em 7 novas fichas; 91/204 invaders mapeados; branch 150/294, global 1519/3273; main 0 deste provider, 8/164 integrais na base ec64060203ff64fcb068f3ae3b310aa22e55e63a. Sem novos certificados; CI pendente; NO_MUTATION. Próximo Grizzly Bear e demais Alex's Mobs.
+
+## Alex's Mobs lote 2 — 09/12/2026
+
+HEAD anterior 8d5b0b32b4b56239e8e49843a6181b425ec35fe5; 12 JSONs em 8 novas fichas; 103/204 invaders mapeados; branch 150/302, global 1519/3281; main 0 deste provider, 8/164 integrais na base ec64060203ff64fcb068f3ae3b310aa22e55e63a. 22/22 Alex's Mobs JSONs. Sem novos certificados; CI pendente; NO_MUTATION. Próximo Allthemodium e demais famílias.
