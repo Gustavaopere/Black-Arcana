@@ -1,0 +1,32 @@
+# Invaders — consumidores estáticos
+
+Addon 0.2.4.2, source `ianm1647/apothic-compats@0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4`, release CF 8483936 SHA-1 declarado 46d3699a4af63531fe84c69fdd2623fbe71fbc75. Modlist ebc94bc01367bcb02a0364cfbfc33b4d4c6f78bd, blob 5886f09c5e89dc556f402de26edd017e20c705be. Fonte não prova SHA-256 ou paridade binária. Perfis de dados, não classes novas de entidades ou magias.
+
+## Host exato
+
+Apotheosis 8.8.0 `Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6`, paths src/main/java/dev/shadowsoffire/apotheosis:
+
+| Classe | Blob | Contrato |
+|---|---|---|
+| mobs/ApothMobEvents.java | 576ba6bdf49e67dfabd974f01d5e33113eb32e97 | FinalizeSpawnEvent; contexto jogador, NATURAL/CHUNK_GENERATION, Monster, cooldown, chance/superfície por dimensão, seleção, canSpawn, criação; sucesso cancela spawn original e atribui cooldown de grupo. |
+| mobs/InvaderSpawnRules.java | b87727d90b47acb4b1755e00fe9beaad88fee82b | Data map de dimension_type, chance tier, superfície, cooldown opcional. |
+| mobs/registries/InvaderRegistry.java | 7b70853d9a59f547cd625e9799b49e03b30d1287 | Registry dinâmico de invaders. |
+| tiers/Constraints.java | 22d0486896e56713f42a827d6bf2fb55a3b87edf | Filtros tiers/dimensões/biomas e pelo menos um stage se não vazio. |
+| tiers/TieredWeights.java | 9338fd8efda0d341ab5106a0f2d9e977bf76dd51 | Peso efetivo max(0,weight+Math.round(luck*quality)), tier omitido zero. |
+| tiers/TieredDynamicRegistry.java | f5f9cbd8f0400c819de8dec3816c44030baa6983 | Sorteio ponderado do pool elegível. |
+| loot/LootRarity.java | 390a466a946215d6b115c6ebd779d8fdc6900264 | random(ctx,pool) restringe RarityRegistry às chaves stats. |
+| mobs/types/Invader.java | 6f46c81c3a3fb517702fb5af2f69f34f5abd2f50 | CODEC basic_data/entity/size/stats; createBoss por ID/NBT; initBoss, efeitos, atributos, nome, gear, loot e NBT; mount tratado, finalize/supporting entities TODO. |
+| mobs/util/BossStats.java | d9e21068a1e1080e50808ab6716fe8af748b8837 | enchant_chance, primary/secondary, efeitos e atributos opcionais. |
+| mobs/util/BasicBossData.java | 35186df00f9012f3cda32b8d241516594e671d82 | Dados de contexto, gear por tier, nome e bonus loot; [gear sets](EVIDENCE-GEAR-SETS-0.2.4.2.md). |
+
+Placebo 9.9.2 `Shadows-of-Fire/Placebo@d0ca04e61ff805461fbc957e38f3f3741e18cdae`, paths src/main/java/dev/shadowsoffire/placebo: json/RandomAttributeModifier.java blob 83b9386cbf551e7b4d3007dac5dd81b9fe681a0e (get(nextFloat()), addPermanentModifier só se atributo presente); util/StepFunction.java blob 00b0659c44e7c625aaf78fc3c03b2684f763706c (step default .01, steps=Math.round((max-min)/step), valor min+(int)(steps*(level+0.5F/steps))*step; constantes); json/ChancedEffectInstance.java blob 4fff120e2535a5d8874974860f69ce77dc163dc5 (chance default 1, amplifier 0, ambient true, visible false; getInt(nextFloat())). Invader usa nextFloat <= chance, duração 6000 ticks para Creeper e Integer.MAX_VALUE para outros. Amplifier zero-based.
+
+Gear sorteado por predicados, fallback conforme evidência de gear; não necessariamente perfil do addon. Slot garantido dentre seis, contador inicial 50 com tries-- <= 0; se não vazio, dropChance=2F, LootController e affix upgrade aditivo .1–.25 limitado a STANDARD_MAX_LEVEL, nível primário de encantamento. Outros slots não vazios nextFloat < enchantChance e nível secundário. Marca apoth.boss e apoth.boss.rarity, saúde max, glow opcional 3600 ticks, bonus loot. Não garantir dano/loot final, targeting de IA ou spawn físico.
+
+## Regras stock
+
+Data map host src/generated/resources/data/apotheosis/data_maps/dimension_type/invader_spawn_rules.json blob 9ac36b9b72497adfd34086c0ae635849f674522d: overworld Haven 0, Frontier .018, Ascent .02, Summit .025, Pinnacle .03; needs_sky_or_same_vertical_slice. Addon data map blob 2cd81936ac4f3f316c7680c397beaa969c04c62e não declara overworld. Pesos stock de raridades por tier Haven/Frontier/Ascent/Summit/Pinnacle, weight/quality (rarities/*.json): uncommon blob 9579be30f28635ec5ddd0b8d37a7871651c8d0f0: 360/2.5,600/0,300/0,120/0,0/0; rare e717dce11087a0d6a586f4a9e851259c4216df1d: 40/5,100/5,500/2.5,290/2.5,100/0; epic c9c6cf98fa371a9f71389e4b4b9a35ec17d34f82: 0/0,10/0,100/5,540/5,650/2.5; mythic 30c8b6557ea4c52721a8e1f5c262b158c46d3009: 0/0,0/0,0/0,50/5,250/10. Configuração efetiva não comprovada.
+
+## Registro Ars 5.14.0
+
+`baileyholl/Ars-Nouveau@a4070672b58183e0a59dd86f3e20ad45dda07d24`, paths src/main/java/com/hollingsworth/arsnouveau: setup/registry/ModEntities.java blob 21e02d84f10c93cf2711e8a52f78feae4f115383 e common/lib/LibEntityNames.java bb50505e8ed3a3befbd476b2c39a1ae5a96254aa comprovam IDs e registro de atributos. Monster: common/entity/WildenGuardian.java 15bdc94368a5dbf5b2a9bd7a948e8b013b8f7c67, WildenHunter.java 7bd7a16f4a5ff93178cef469439b985114c994c8, WildenStalker.java 584bd083c7f97c653a42d8e7501f12fd4f13bd12. Bases explicitamente adicionadas: Guardian HP25 speed .25 knockback resistance .6 attack knockback 1 attack damage 4.5 armor 2; Hunter 20/.25/.6/1.5/4.5/2; Stalker HP15 speed .25 attack knockback .7 attack damage 2.5; demais herdados/condicionados. Ancient Reforging não localizado na modlist; variantes condicionadas. Reproduzir pelos blobs e revisões acima, NO_MUTATION, sem QA físico.

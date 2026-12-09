@@ -212,3 +212,7 @@ HEAD anterior 4d28c989be522b01db03421f73794787b3a207a0; base main ec64060203ff64
 ## Lote gear sets 44–53
 
 HEAD anterior eead1379fa720204c2e4a54c066116eeac5b4887; base main ec64060203ff64fcb068f3ae3b310aa22e55e63a. 10 fichas novas, {"condicionado":9,"parcial":1,"gate a reconciliar":0}. 53/53 gear sets individualizados. Branch 123/235; global branch 1492/3214; main 0 deste provider, 8/164 integrais global. Ledger preservado; CI do novo HEAD pendente; sem merge parcial, NO_MUTATION. Próximo: comprovação dos targets instalados, invaders/loot e consumidores pendentes.
+
+## Lote invaders Ars Nouveau
+
+HEAD anterior f9782a84fb9bfde34650424eb63d77e424eaf35c; 6 JSONs de 204, 3 fichas novas (regular e Ancient), parâmetros exatos, registry Ars 5.14.0 e host/Placebo demonstrados em EVIDENCE-INVADERS-0.2.4.2.md. Tentativa de publicar junto ao ledger falhou no transporte h2; fichas candidatas preservadas separadamente, sem promoção indevida. Branch 123/238, global 1492/3217; main 0 deste provider e 8/164 integrais global. Próximo: inscrição dos 3 certificados regulares após validação do ledger, restante invaders/loot, consumidores e targets pendentes. NO_MUTATION, sem merge parcial.
