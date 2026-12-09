@@ -1,6 +1,6 @@
 # Embellished Curio
 
-**⚠️ Contrato source delimitado; candidato à certificação, publicação no ledger pendente.**
+**✅ Contrato técnico estático delimitado — source pinado e SHA-1 da release; condicionado a Curios/config.**
 
 ## Identidade e proveniência
 Registry minecraft:item, ID apothic_compats:embellished_curio. Apothic Compats 0.2.4.2, Minecraft 1.21.1 / NeoForge / Java 21; JAR apothic_compats-0.2.4.2.jar, CF 8483936, SHA-1 46d3699a4af63531fe84c69fdd2623fbe71fbc75; source ianm1647/apothic-compats@0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4. Sem SHA-256/paridade binária. Modlist declara Curios 9.6.1+1.21.1, Apotheosis 8.8.0 e NeoForge 21.1.250; piso Curios 21.1.265 no source, comportamento condicionado a carregamento compatível. [Evidência](EVIDENCE-CURIOS-9.6.1.md).

@@ -32,3 +32,7 @@ HEAD anterior 20240f3ec7741a1fbc6a97392b5029f106ac64c9, base main 729852304718ef
 ## Lote 4 — 09/12/2026
 
 HEAD anterior 5d9c1f794419b7317be7da013c5886d197ecc26c, base main 729852304718ef64447b1733a73f90893e76b77e. CI geral e index coverage deste HEAD aprovadas (48294364196, 48294364188). Cinco novas fichas: scythe_proficiency, ward_capacity, ward_integrity, inebriation, sculky; 10 JSONs regular/ancient verificados. 34 fichas observadas, 6 certificados, 11 candidatos Curios, 17 demais parciais; main 0. Próximo: consumidores finais Malum/Aether/Deeper Darker, demais affixes (curios/attribute/abjured). Não presumir equivalência binária ou runtime ativo.
+
+### Publicação do lote Curios — 09/12/2026
+
+Blob do ledger e4de3ed8dc35db4a7f850c64a57b97fd9ed4bb00 criado e vinculado ao commit com onze certificados Curios, preservando os 1373 certificados anteriores por comparação JSON individual e todos os metadados globais. Compactação restrita às entradas Apothic Compats, racional por campo presente e evidência completa nas fichas. 17/34 fichas detectadas certificadas; 17 parciais; main 0. Progresso branch global 1384/3011 fichas detectadas. Gate de versão Curios permanece documentado e NÃO comprova launch. Próximo: atributos de Curios em ordem alfabética; verificar consumidores Malum, Ars e Deeper Darker; preservar source/artefato exato. CI no novo HEAD pendente.

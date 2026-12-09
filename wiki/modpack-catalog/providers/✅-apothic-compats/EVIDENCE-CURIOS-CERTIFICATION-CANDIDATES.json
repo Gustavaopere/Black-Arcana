@@ -1,5 +1,5 @@
 {
-  "status": "NOT_PUBLISHED_TO_LEDGER",
+  "status": "PUBLISHED_TO_LEDGER",
   "objects": {
     "✅-apothic-compats/curio-adorned-boots.md": {
       "status": "COMPLETE_PERK_READY",
@@ -474,5 +474,6 @@
         }
       }
     }
-  }
+  },
+  "note": "11 certificados incluídos no ledger canônico da branch pelo blob e4de3ed8dc35db4a7f850c64a57b97fd9ed4bb00. Racionais concisos no manifesto; evidência completa nas fichas e neste arquivo. Apenas entradas deste provider compactadas; demais objetos/metadados preservados semanticamente. Sem promoção de hook, QA ou provider integral."
 }
