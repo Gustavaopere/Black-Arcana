@@ -433,3 +433,7 @@ HEAD anterior 7c16ee865fa54734b753699a8b409b3755a11ebd; base ec64060203ff64fcb06
 ## Invaders Cataclysm — fechamento pets — 09/12/2026
 
 HEAD anterior c6a7c8b21f11fac6de9ffc5b8b70a5dd7e64bd6b; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. +2 certificados Ministrosity/Modern Remnant; falta de transporte de apoth.boss e apoth.boss.rarity na rota stock de balde demonstrada por NeoForge 21.1.250, espelho MC 1.21.1 e classes Cataclysm 3.33, sem inferir estado runtime. [Evidência](EVIDENCE-INVADERS-0.2.4.2.md). Branch 242/803 (30,1%), 561 parciais/condicionadas, recorte provisório 242/310 (68 retidas); 493 candidatas condicionadas. Global branch 1611/3782; main zero deste provider, 8/164 integrais. Ledger 933179cce61c00efad7191e812048861a6cde94a, 1609 entradas anteriores preservadas. CI novo HEAD a verificar. Próximo: demais invaders, gems e enchanting. NO_MUTATION, sem merge parcial.
+
+## Reclaimed — 10/12/2026
+
+HEAD anterior a517d835af92407537c667f261f608177b678782; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. +1 certificado estático: consulta NeoForge 21.1.250, dispatcher HIGH do host, cap Mutable 255 e recovery Create 6.0.10 demonstrados. Branch 243/803 (30,3%), 560 parciais/condicionadas; recorte provisório 243/310 (67 retidas), 493 candidatas condicionadas. Global branch 1612/3782; main zero deste provider, 8/164 integrais na base. 1611 entradas prévias e metadados semanticamente preservados. CI HEAD anterior 61 success; CI novo HEAD a verificar. Próximo: Candle Holder, Double Skull, demais gems e invaders. NO_MUTATION, sem merge parcial.

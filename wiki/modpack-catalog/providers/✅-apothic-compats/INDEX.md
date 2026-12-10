@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 242/803.**
+**Fichas catalogadas (somente fichas detectadas): 243/803.**
 
-**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 30.1%`
+**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 30.3%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 242/803.**
+**Homologadas para perks (somente fichas detectadas): 243/803.**
 
-**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 30.1%`
+**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 30.3%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -88,7 +88,7 @@
 | ✅ | Affix Potato Cannon Attribute Agile | [ficha/affix-potato-cannon-attribute-agile.md](affix-potato-cannon-attribute-agile.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Potato Cannon Attribute Elven | [ficha/affix-potato-cannon-attribute-elven.md](affix-potato-cannon-attribute-elven.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Potato Cannon Attribute Windswept | [ficha/affix-potato-cannon-attribute-windswept.md](affix-potato-cannon-attribute-windswept.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Potato Cannon Enchantment Reclaimed | [ficha/affix-potato-cannon-enchantment-reclaimed.md](affix-potato-cannon-enchantment-reclaimed.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Potato Cannon Enchantment Reclaimed | [ficha/affix-potato-cannon-enchantment-reclaimed.md](affix-potato-cannon-enchantment-reclaimed.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Potato Cannon Mob Effect Acidic | [ficha/affix-potato-cannon-mob-effect-acidic.md](affix-potato-cannon-mob-effect-acidic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Potato Cannon Mob Effect Blighted | [ficha/affix-potato-cannon-mob-effect-blighted.md](affix-potato-cannon-mob-effect-blighted.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Potato Cannon Mob Effect Deathbound | [ficha/affix-potato-cannon-mob-effect-deathbound.md](affix-potato-cannon-mob-effect-deathbound.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
