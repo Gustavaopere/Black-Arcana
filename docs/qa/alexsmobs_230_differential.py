@@ -1335,6 +1335,26 @@ def interoperability_followup_pass(old, javap, output):
         "BlockHummingbirdFeeder": None,
         "AMFrostWalker": None,
     }, set(), set())
+    # Only still-partial native roots: settle item filters, colony return,
+    # owned target goals and packet recipients, reusing prior immutable evidence.
+    evidence["final_partial_fauna_boundaries"] = gap_snapshot(old, "2.1.13", javap, {
+        "CreatureAITargetItems$1": None, "CreatureAITargetItems$Sorter": None,
+        "ITargetsDroppedItems": None,
+        "EntityAnteater": {"canTargetItem", "onGetItem", "getMaxDistToItem", "registerGoals"},
+        "EntityCrow$AITargetItems": None,
+        "MessageCrowMountPlayer$Handler": None, "MessageCrowDismount$Handler": None,
+        "EntityGorilla": {"registerGoals", "positionRider", "getMaxDistToItem", "canTargetItem", "onGetItem"},
+        "GorillaAIFollowCaravan": None, "AnimalAIRideParent": None,
+        "EntityGrizzlyBear": {"registerGoals", "readAdditionalSaveData", "getMaxDistToItem", "positionRider", "tickRidden", "canTargetItem", "onGetItem"},
+        "GrizzlyBearAIFleeBees": None, "GrizzlyBearAIAprilFools": None,
+        "EntityGrizzlyBear$HurtByTargetGoal": None, "EntityGrizzlyBear$AttackPlayerGoal": None,
+        "EntityGrizzlyBear$MeleeAttackGoal": None, "EntityGrizzlyBear$PanicGoal": None,
+        "EntityKomodoDragon": {"getMaxDistToItem", "canTargetItem", "onGetItem", "registerGoals"},
+        "EntityLeafcutterAnt$ReturnToHiveGoal": None,
+        "EntityLeafcutterAnt$AngerGoal": None,
+        "TileEntityLeafcutterAnthill$Ant": None,
+        "EntityManedWolf": {"getMaxDistToItem", "registerGoals", "canTargetItem", "onGetItem"},
+    }, set(), set())
     # The landing/split consumer census is retained in run 48449898688.
     # Capture Stradpole switch targets in the same read-only pass; the
     # standard instruction rows do not retain the key table.
