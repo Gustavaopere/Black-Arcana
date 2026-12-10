@@ -63,3 +63,7 @@ Os auditores anteriores de Alex's Caves/Mobs/Born in Chaos não incluem todos os
 ## Atualização 10/12/2026
 
 Inventário histórico acima (55); 12 certificados posteriores, 43 remanescentes (41 invaders, Double Skull Quanta e Skull Candle Stats). Os 41 invaders já possuem os complementos das bases e fronteiras no próprio cartão. Extrator atual exige classes/consumidores identificados nesses cartões, incluindo objetivos internos e procedures Born in Chaos, e EnhancedSkullBlockTile. Sem promover nada até obter e analisar os novos resultados. Para o addon, job exact_addon_inventory verifica SHA-1 da modlist, calcula SHA-256, guarda inventário de classes e recursos e diferenças do source pinado. Não executar JAR nem inferir igualdade antes do resultado.
+
+## Complemento de dependências causais (10/12/2026)
+
+276 certificados, 34 retidas no recorte provisório. Classes ausentes identificadas por referências no javap do run 48635007187, não por inferência do nome. Lista fixa no workflow inclui MobTarget3DGoal, DeepOneReaction e seletores/projéteis, dependências de Licowitch/Dinosaurs/Magnetron, EntityAINearestTarget3D, objetivos de ataque/cuidado e AMConfig/AMTagRegistry, e quatro procedures internas de Born in Chaos (GadflyAttackConditionProcedure, RainPProcedure, DreadHoundMirProcedure, SpidersMotherAtackCodisionProcedure), além do registry de gamerules. Validar os corpos obtidos e as fronteiras antes da promoção; sem repetir análise de contratos já certificados. NO_MUTATION.

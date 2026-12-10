@@ -517,3 +517,7 @@ HEAD anterior 2bd6aa379d918895dbb0389a5bd651f21c503d01; +1 contrato N2 Guster, f
 ## Born in Chaos — dois contratos de melee e morte
 
 HEAD anterior d41d20395002f990b5ee89a10ef962cca1b43676; +2 contratos N2 Fallen Chaos Knight e Zombie Bruiser, alcance fixo/LoS, atributos efetivos no ataque, resistência DROWN, MAGGOT condicional e fronteiras de spawn natural. Branch 276/803, recorte provisório 276/310 (34 retidas), 493 candidatas condicionadas; global branch 1645/3782; main ec64060203ff64fcb068f3ae3b310aa22e55e63a, zero deste provider, 8/164 integrais. Ledger anterior preservado; CI novo HEAD a verificar. NO_MUTATION.
+
+## Extração residual complementar — dependências confirmadas
+
+HEAD anterior 23ccbb2a61718b684f96aee35a667ca6307540d9; a auditoria das classes internas revelou procedures não contidas no ZIP Born in Chaos (GadflyAttackConditionProcedure, RainPProcedure, DreadHoundMirProcedure, SpidersMotherAtackCodisionProcedure) e consumers/seletores explicitamente referenciados por bytecode dos targets Alex's Caves e Alex's Mobs. Lista fixa ampliada no extrator existente, sem alterar digests nem promover fichas. Os artefatos do run 48635007187 permanecem válidos. Novo run deverá fornecer os corpos ausentes; falha de extração não é prova de ausência. Branch 276/803, recorte provisório 276/310, 34 retidas, 493 condicionadas, global branch 1645/3782, main zero deste provider e 8/164 integrais. NO_MUTATION.

@@ -67,6 +67,33 @@ jobs:
           # Gossamer's JSON selects Gammaroach, not the similarly named worm; preserve both historical extractions.
           targets = {
               'alexscaves': '''
+                  MobTarget3DGoal
+                  DeepOneReaction
+                  DeepOneBarterGoal
+                  DeepOneDisappearGoal
+                  DeepOneReactToPlayerGoal
+                  DeepOneKnightEntity$1
+                  DeepOneMageEntity$1
+                  DeepOneMageEntity$2
+                  WaterBoltEntity
+                  WaveEntity
+                  InkBombEntity
+                  LicowitchUseCrucibleGoal
+                  LicowitchEntity$RandomlyTeleportGoal
+                  SpinningPeppermintEntity
+                  SugarStaffHexEntity
+                  MagnetronJoint
+                  MagnetronEntity$AttackPose
+                  MagnetronEntity$1
+                  MobTargetClosePlayers
+                  MobTargetUntamedGoal
+                  AnimalPackTargetGoal
+                  AnimalJoinPackGoal
+                  TremorsaurusEntity$1
+                  VallumraptorEntity$1
+                  VallumraptorEntity$2
+                  VallumraptorEntity$FleeGoal
+                  GrottoceratopsEatPlantsGoal
                   ACEntityRegistry BrainiacEntity CaniacEntity CorrodentEntity DeepOneEntity
                   DeepOneKnightEntity DeepOneMageEntity FerrouslimeEntity GammaroachEntity GossamerWormEntity
                   GrottoceratopsEntity GummyBearEntity LicowitchEntity MagnetronEntity TeletorEntity
@@ -77,6 +104,31 @@ jobs:
                   DeepOneBaseEntity$HurtByHostileTargetGoal DeepOneTargetHostilePlayersGoal
               ''',
               'alexsmobs': '''
+                  EntityAINearestTarget3D
+                  EntityMurmurHead$AttackGoal
+                  EntityMurmurHead$MoveController
+                  EntitySkreecher$WanderUpsideDownGoal
+                  AMConfig
+                  AMTagRegistry
+                  AMPlatform
+                  EntityTarantulaHawk$1
+                  AnimalAIHurtByTargetNotBaby
+                  FlyingAIFollowOwner
+                  GorillaAIForageLeaves
+                  GorillaAIFollowCaravan
+                  CreatureAITargetItems
+                  EntityGorilla$AIWalkIdle
+                  GrizzlyBearAIAprilFools
+                  GrizzlyBearAIBeehive
+                  GrizzlyBearAIFleeBees
+                  TameableAIFollowOwner
+                  TameableAITempt
+                  EntityFroststalker$1
+                  AMFrostWalker
+                  FroststalkerAIFollowLeader
+                  EntityFroststalker$AIAvoidFire
+                  EntityCrimsonMosquito$RandomFlyGoal
+                  EntityEnderiophage$AIWalkIdle
                   AMEntityRegistry EntityBunfungus EntityCosmaw EntityCrimsonMosquito EntityDropBear
                   EntityEnderiophage EntityFroststalker EntityGorilla EntityGrizzlyBear EntityGuster
                   EntityMurmur EntityRockyRoller EntitySkreecher EntityStraddler EntityTarantulaHawk EntityWarpedMosco
@@ -108,6 +160,11 @@ jobs:
                   StraddlerAIShoot
               ''',
               'born_in_chaos_v1': '''
+                  GadflyAttackConditionProcedure
+                  RainPProcedure
+                  DreadHoundMirProcedure
+                  SpidersMotherAtackCodisionProcedure
+                  BornInChaosV1ModGameRules
                   BornInChaosV1ModEntities BloodyGadflyEntity BoneImpEntity BonescallerEntity DarkVortexEntity
                   DireHoundLeaderEntity DoorKnightEntity DreadHoundEntity FallenChaosKnightEntity KrampusHenchmanEntity
                   LifestealerEntity MissionerEntity MotherSpiderEntity PumpkinSpiritEntity SirPumpkinheadEntity
