@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 52/65.**
+**Fichas catalogadas (somente fichas detectadas): 53/65.**
 
-**Barra das fichas catalogadas:** `████████████████░░░░ 80.0%`
+**Barra das fichas catalogadas:** `████████████████░░░░ 81.5%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 52/65.**
+**Homologadas para perks (somente fichas detectadas): 53/65.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 80.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 81.5%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -54,7 +54,7 @@
 | ⚠️ | Gorilla | [ficha/gorilla.md](gorilla.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Grizzly Bear | [ficha/grizzly-bear.md](grizzly-bear.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Guster | [ficha/guster.md](guster.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Hummingbird | [ficha/hummingbird.md](hummingbird.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Hummingbird | [ficha/hummingbird.md](hummingbird.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Kangaroo | [ficha/kangaroo.md](kangaroo.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Komodo Dragon | [ficha/komodo-dragon.md](komodo-dragon.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Laviathan | [ficha/laviathan.md](laviathan.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

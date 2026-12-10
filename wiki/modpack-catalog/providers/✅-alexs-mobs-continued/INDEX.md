@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 118/131.**
+**Fichas catalogadas (somente fichas detectadas): 119/131.**
 
-**Barra das fichas catalogadas:** `██████████████████░░ 90.1%`
+**Barra das fichas catalogadas:** `██████████████████░░ 90.8%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 118/131.**
+**Homologadas para perks (somente fichas detectadas): 119/131.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████████░░ 90.1%`
+**Barra dos contratos técnicos estáticos:** `██████████████████░░ 90.8%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -107,7 +107,7 @@
 | ⚠️ | Gorilla | [entities/gorilla.md](entities/gorilla.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Grizzly Bear | [entities/grizzly-bear.md](entities/grizzly-bear.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Guster | [entities/guster.md](entities/guster.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Hummingbird | [entities/hummingbird.md](entities/hummingbird.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Hummingbird | [entities/hummingbird.md](entities/hummingbird.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Kangaroo | [entities/kangaroo.md](entities/kangaroo.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Komodo Dragon | [entities/komodo-dragon.md](entities/komodo-dragon.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Laviathan | [entities/laviathan.md](entities/laviathan.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -161,7 +161,7 @@
 | ✅ | Damage Types | 2/2 (100.0%) | 2 | [Abrir índice](damage-types/INDEX.md) |
 | ✅ | Effects | 19/19 (100.0%) | 19 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Enchantments | 4/4 (100.0%) | 4 | [Abrir índice](enchantments/INDEX.md) |
-| ⚠️ | Entities | 52/65 (80.0%) | 52 | [Abrir índice](entities/INDEX.md) |
+| ⚠️ | Entities | 53/65 (81.5%) | 53 | [Abrir índice](entities/INDEX.md) |
 | ✅ | Equipment | 11/11 (100.0%) | 11 | [Abrir índice](equipment/INDEX.md) |
 | ✅ | Items | 1/1 (100.0%) | 1 | [Abrir índice](items/INDEX.md) |
 | ✅ | Potions | 1/1 (100.0%) | 1 | [Abrir índice](potions/INDEX.md) |
