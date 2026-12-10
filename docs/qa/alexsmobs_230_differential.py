@@ -1311,6 +1311,18 @@ def interoperability_followup_pass(old, javap, output):
         "BlockTerrapinEgg": {"randomTick", "canGrow", "tryTrample"},
         "ItemModArmor": {"getDefaultAttributeModifiers", "buildAMModifiers"},
     }, set(), set())
+    # Complete only the material residual roots, reusing immutable evidence for certified cards.
+    evidence["residual_twelve_contracts"] = gap_snapshot(old, "2.1.13", javap, {
+        "EntityAlligatorSnappingTurtle": None, "EntityAnteater": None, "AnteaterAIRaidNest": None,
+        "TileEntityLeafcutterAnthill": {"angerAntsBecauseAnteater", "shrinkFungus", "hasNoAnts"},
+        "EntityBoneSerpent": None, "EntityBoneSerpentPart": None, "BoneSerpentAIMeleeJump": None,
+        "EntityCaiman": None, "CaimanAIMelee": None,
+        "EntityCentipedeHead": None, "EntityCentipedeBody": None,
+        "EntityCrow": None, "CrowAICircleCrops": None,
+        "EntityEmu": None, "EntityFlyingFish": None, "EntityFrilledShark": None,
+        "EntityFroststalker": None, "EntityIceShard": None,
+        "EntityGazelle": None, "EntityGeladaMonkey": None,
+    }, {"setGliding", "setTameAttackFlag", "isSlimed", "isDepressurized"}, set())
     # The landing/split consumer census is retained in run 48449898688.
     # Capture Stradpole switch targets in the same read-only pass; the
     # standard instruction rows do not retain the key table.
@@ -1365,7 +1377,7 @@ def interoperability_followup_pass(old, javap, output):
                       "froststalker_helmet", "roadrunner_boots", "rocky_chestplate",
                       "moose_headgear", "unsettling_kimono", "kimono", "tarantula_hawk_elytra",
                       "mimicream", "ignores_kimono", "enderiophage_rocket", "pupfish_locator",
-                      "skreechers_can_spawn_wardens", "mimic_octopus", "shark_tooth_arrow", "banana_slug_slime", "skunk_spray", "stink_bottle", "bison_upgrade", "spiked_turtle_shell", "sombrero", "sea_bear", "crystalized_banana_slug_mucus", "falconry_hood", "mungus", "mungal_spores", "void_worm_beak", "blue_jay", "cosmaw", "leafcutter_pupa", "am_spawns", "shrimp_rice", "mantis_shrimp", "sand_circle", "soul_heart", "catfish", "flutter", "kangaroo", "tusklin", "bison", "endergrade", "murmur", "platypus", "underminer", "warped_toad", "cachalot_whale", "tiger", "dropbear", "rhinoceros", "capuchin_monkey", "straddler", "stradpole", "anaconda", "bunfungus", "cosmic_cod", "crimson_mosquito", "crocodile", "elephant", "enderiophage", "farseer", "giant_squid", "laviathan", "mudskipper", "void_worm", "warped_mosco", "rainbow_jelly", "pigshoes", "emu_egg", "cockroach_ootheca", "end_pirate_anchor")
+                      "skreechers_can_spawn_wardens", "mimic_octopus", "shark_tooth_arrow", "banana_slug_slime", "skunk_spray", "stink_bottle", "bison_upgrade", "spiked_turtle_shell", "sombrero", "sea_bear", "crystalized_banana_slug_mucus", "falconry_hood", "mungus", "mungal_spores", "void_worm_beak", "blue_jay", "cosmaw", "leafcutter_pupa", "am_spawns", "shrimp_rice", "mantis_shrimp", "sand_circle", "soul_heart", "catfish", "flutter", "kangaroo", "tusklin", "bison", "endergrade", "murmur", "platypus", "underminer", "warped_toad", "cachalot_whale", "tiger", "dropbear", "rhinoceros", "capuchin_monkey", "straddler", "stradpole", "anaconda", "bunfungus", "cosmic_cod", "crimson_mosquito", "crocodile", "elephant", "enderiophage", "farseer", "giant_squid", "laviathan", "mudskipper", "void_worm", "warped_mosco", "rainbow_jelly", "pigshoes", "emu_egg", "cockroach_ootheca", "end_pirate_anchor", "alligator_snapping_turtle", "anteater", "bone_serpent", "caiman", "centipede", "crow", "emu", "flying_fish", "frilled_shark", "froststalker", "gazelle", "gelada_monkey")
     with ZipFile(old) as archive:
         resources = {}
         for path in sorted(archive.namelist()):

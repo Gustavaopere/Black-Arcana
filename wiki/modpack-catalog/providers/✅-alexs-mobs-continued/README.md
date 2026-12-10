@@ -172,3 +172,5 @@ A instalação local autorizada contém `alexsmobs-2.3.0-neoforge-1.21.1.jar` (S
 **Checkpoint Bison — 10/12/2026:** 111/111 contratos N2 certificados no recorte observado, 45/45 entidades observadas. Coleta 48464340145 SUCCESS, artifact 16361868835 verificado; cinco etapas de evidência preservadas na ficha. Universo ainda aberto pela disposição residual; não confundir 100% observado com 100% integral, não fazer merge parcial.
 
 **Checkpoint residual — 10/12/2026:** coleta 48465031451 SUCCESS, artifact 16363207583 com digest conferido. Seis raízes independentes comprovadas e fichas parciais criadas: Alligator Snapping Turtle, Anteater, Bone Serpent, Caiman, Centipede Head e Crow. Denominador observado 111→117, 111 certificados preservados (45/51 entidades); universo aberto. Não confundir inclusão por corpo causal com conclusão N2.
+
+**Checkpoint residual II — 10/12/2026:** mais seis raízes independentes comprovadas, fichas PARTIAL: Emu, Flying Fish, Frilled Shark, Froststalker, Gazelle, Gelada Monkey. 111/123 N2 (45/57 entidades), denominador ampliado por corpo causal, nenhum certificado reaberto. Coleta focalizada nos doze parciais; universo aberto.

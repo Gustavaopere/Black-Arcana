@@ -190,3 +190,14 @@ A coleta `remaining_fauna_triage` e `remaining_cross_domain_triage` seleciona so
 - [Crow](entities/crow.md) — PARTIAL, corpo causal comprovado na coleta 48465031451; lacunas delimitadas na ficha.
 
 Centipede body/tail e Bone Serpent part são componentes, não denominadores adicionais. 111→117 observadas; certificados 111 mantidos. [CI 48465031451](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48465031451) SUCCESS, HEAD `a71f99fc8d62a4cb62dc286bcb5245a56139ad67`, [artifact 16363207583](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48465031451/artifacts/16363207583), ZIP SHA-256 `03e4e2c54083bf3b1118131865103c6288ec22bf7a877657131ff262006f43d7`, interoperability-followup.json SHA-256 `4dd27db107fe1a69e0951770c1633d84ca5620649d84738b0c293c294518c803`. Digests recalculados e fingerprint exato; grupo `remaining_fauna_triage`, reprodução `docs/qa/alexsmobs_230_differential.py --interoperability-followup-output` no HEAD citado. Possíveis pontos observáveis são decisões e parâmetros documentados; nenhuma API/hook homologado. PARTIAL / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Sem certificado no ledger.
+
+## Lote residual II — seis raízes de combate e movimento
+
+- [Emu](entities/emu.md) — PARTIAL; corpo causal SHA-exato observado, lacunas na ficha.
+- [Flying Fish](entities/flying-fish.md) — PARTIAL; corpo causal SHA-exato observado, lacunas na ficha.
+- [Frilled Shark](entities/frilled-shark.md) — PARTIAL; corpo causal SHA-exato observado, lacunas na ficha.
+- [Froststalker](entities/froststalker.md) — PARTIAL; corpo causal SHA-exato observado, lacunas na ficha.
+- [Gazelle](entities/gazelle.md) — PARTIAL; corpo causal SHA-exato observado, lacunas na ficha.
+- [Gelada Monkey](entities/gelada-monkey.md) — PARTIAL; corpo causal SHA-exato observado, lacunas na ficha.
+
+Ice Shard é componente do Froststalker, não nova raiz. Blobfish, Comb Jelly, Cockroach e Devil's Hole Pupfish permanecem em disposição: estados cosméticos, locomoção/ovo vanilla e reprodução não são automaticamente objeto relevante; verificar consumidores independentes antes de excluir. 117→123; 111 certificados mantidos. [CI 48465031451](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48465031451) SUCCESS, HEAD `a71f99fc8d62a4cb62dc286bcb5245a56139ad67`, artifact 16363207583, ZIP SHA-256 `03e4e2c54083bf3b1118131865103c6288ec22bf7a877657131ff262006f43d7`, JSON SHA-256 `4dd27db107fe1a69e0951770c1633d84ca5620649d84738b0c293c294518c803`. Digests recalculados e fingerprint publisher conferido. Grupo `remaining_fauna_triage`; reprodução `docs/qa/alexsmobs_230_differential.py --interoperability-followup-output` no HEAD citado. Nenhum hook mutador homologado, nenhum QA físico, sem certificado. PARTIAL / NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
