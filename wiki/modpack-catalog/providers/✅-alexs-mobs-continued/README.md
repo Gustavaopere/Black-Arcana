@@ -160,3 +160,5 @@ A instalação local autorizada contém `alexsmobs-2.3.0-neoforge-1.21.1.jar` (S
 **Revisão posterior:** Warped Mosco certificado; Capuchin Monkey, Rhinoceros e Straddler PARTIAL com corpo causal SHA-exato; 97/104, 31/38 entidades, universo aberto. Main 3 históricos. Nenhum merge parcial.
 
 **Complemento de inventário:** 104→105 objetos, Stradpole independente por transformação acionada via item (chance .45f, custo, criação e discard condicionado). 97/105 N2, 31/39 entidades, universo aberto. Não contar o Stradpole de ataque duas vezes.
+
+**Checkpoint de continuidade:** 101/105 N2 no recorte observado, 35/39 entidades; Cachalot Whale, Dropbear, Stradpole (transformação) e Tiger certificados; Capuchin Monkey, Rhinoceros, Straddler e Void Worm aprofundados e ainda parciais. Universo integral aberto, main três históricos. Sem merge parcial.

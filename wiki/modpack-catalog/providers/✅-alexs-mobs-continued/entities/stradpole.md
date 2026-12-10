@@ -1,6 +1,6 @@
 # Stradpole — transformação
 
-**Estado:** ⚠️ PARTIAL — transformação por interação própria, N2 não certificado.
+**Estado:** ✅ COMPLETE_PERK_READY — contrato estático N2 delimitado.
 
 ## Identidade e proveniência
 
@@ -17,3 +17,12 @@ mobInteract(Player,InteractionHand)InteractionResult Code `5189ee647c9ecb3b6536b
 ## Evidência e pendências
 
 CI [48436934710](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48436934710) SUCCESS, HEAD `df03cbc1fe2366885e7883843a64ea3871ca3341`; artifact 16351424027 ZIP SHA-256 `8beb99db4c13ab79d25d31478c03b617d47ca5aad80d2ee78477110463b691c4`, JSON SHA-256 `38139b76bded0274783aa7f94a2869b0843de9af0737f69bdea8f428f35e3a64`. Hashes recalculados e digest Actions confrontado; publisher 2.1.13. Reproduzir `docs/qa/alexsmobs_230_differential.py --interoperability-followup-output` nesse HEAD, grupo newly_observed_roots / registry_census. NO_MUTATION / NOT_VERIFIED / NOT_TESTED. PARTIAL até conteúdo da tag, fronteiras de criação/retorno pertinentes e estado do bucket; nenhum teste físico declarado.
+
+## Fechamento N2 — tag, estado e fronteira de criação
+
+STRADPOLE_GROWABLES SHA-256 `02a3d0dc7da5fea1c153e0427e4b2e8cc705b693f7ee754c73881c0eba290921`, replace=false, único membro publicado alexsmobs:mosquito_larva. A resolução efetiva pode ser alterada por datapacks. Gatilho/custo/chance e condição de descarte descritos na ficha são o contrato da transformação; addFreshEntity aceito é o gate para remover original, não inferir que a nova entidade herda owner/HP ou finalizeSpawn. A criação por registry e a resolução de mundo pertencem ao provider/host. Não repetir tentativa, shrink ou criação em integração externa.
+
+getBucketItemStack Code `d1a05220df50d6c63572240f499ca7ebf7ed26dc5a64bc1a5bb7d7e252c261aa` cria STRADPOLE_BUCKET e copia nome se custom. saveToBucketTag(ItemStack)V Code `ea9d9ce6bec0d086181168786df8e1f74efde344cb34b91ed80c9972c2291a37` copia nome e delega Bucketable.saveDefaultDataToBucketTag; loadFromBucketTag Code `d063a63e49b880411dc5012a23207092767a95c4f482b7ca57f73b5a69f4df20` delega loadDefaultDataFromBucketTag. Não copia explicitamente ParentUUID/DespawnSoon nesse par de métodos. NBT da entidade add/read Code `9aee1a279c820700df082239b8558883269f523a0df6277c7dccadf8929747c8` / `e70854450d1d67454e46609a1d998c1a24ce7b4206c373ce2133878e3f47b47e`: super WaterAnimal, ParentUUID condicional, FromBucket, DespawnSoon; LAUNCHED, ricochetCount e despawnTimer não explícitos. Bucket é fronteira de transporte e não outro cast, não homologar conteúdo dos componentes default além da delegação. N/A dano/alcance/AOE de transformação: é interação no próprio Stradpole com item, não ataque. Pontos observáveis: tag, consumo, sorteio, criação e resultado de spawn. Escopo independente da transformação fechado; projétil permanece na ficha Straddler.
+
+
+**Evidência e validação:** CI [48449898688](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48449898688) SUCCESS no HEAD `80490b56ac2bf2e7947a58cb2f8fc2988e99ede3`; artifact 16357366097 ZIP SHA-256 `985dcd3162e72ea0d349a40e67ba1f8d4d4c5efd33b9dbef94db5e94be970452`, interoperability-followup.json SHA-256 `2cf066fac1369e02d971fe4e91b6be8857025b4cc5d073c20a773027315e4fdd`. Host artifact 16355638931 ZIP SHA-256 `b62f082259758184b68afc7c8d52e7739a8ef5d74dd2f35a10f6a535847924c1`, host-followup.json SHA-256 `7d625aa5e0d4376261b57c238018bf4cdfa215fe4800cf73f4b2a0364af47f7f` (mesmo JSON do host anterior). ZIPs e JSONs recalculados; digests Actions conferidos; fingerprint interno do provider 2.1.13 confere. Reprodução `docs/qa/alexsmobs_230_differential.py --interoperability-followup-output` e `--host-followup-output` no HEAD citado; grupos remaining_native_root_settlement, landing_and_split_calls e resources. NO_MUTATION / hook NOT_VERIFIED / QA NOT_TESTED.
