@@ -1,6 +1,6 @@
 # Affix Curios Attribute Mystic
 
-**Estado:** ⚠️ parcial; consumidor final não demonstrado.
+**Estado:** ✅ contrato técnico estático certificado; NO_MUTATION; hook e QA físico não verificados.
 
 
 ## Identidade
@@ -42,8 +42,14 @@ Apothic Compats 0.2.4.2; JAR apothic_compats-0.2.4.2.jar; SHA-1 `46d3699a4af6353
 
 ## Consumidor final e limites
 
-Divergência real: regular está no diretório curios mas categoria exclusiva apothic_compats:scythe, gate malum e ADD_VALUE; ancient usa 14 categorias Curios, gates curios+ancientreforging+malum e ADD_MULTIPLIED_BASE. Não normalizar nem presumir erro corrigido. Regular segue elegibilidade de scythe, não evento Curios. Consumidor final lodestone:magic_damage de Lodestone/Malum 1.8.2 não demonstrado com evidência binária adequada; catálogo Malum registra conflito de licença da fonte para promoção de implementação. Não certificar fórmula de dano final nem comportamento de magia; parcial.
+Divergência real: regular está no diretório curios mas categoria exclusiva apothic_compats:scythe, gate malum e ADD_VALUE; ancient usa 14 categorias Curios, gates curios+ancientreforging+malum e ADD_MULTIPLIED_BASE. Não normalizar nem presumir erro corrigido. Regular segue elegibilidade de scythe, não evento Curios. Consumidor final delimitado abaixo; sem paridade binária.
 
 ## Custos, estado, integração e validação
 
 Não é cast/ação independente; sem mana, cooldown, duração, charges ou custo próprio. Loot/reforja e estado do item pertencem a Apotheosis; equip/slot a Curios. Curios 9.6.1 declarado exige NeoForge [21.1.265,) na fonte; loader declarado 21.1.250. Comportamento condicionado ao carregamento compatível. Ancient exige ancientreforging (ausente da modlist consultada); não assumir variante ativa. Fonte pinada, hashes dos blobs e consumidores reutilizados; sem paridade binária, QA física ou config instalada. NO_MUTATION / NOT_VERIFIED / NOT_TESTED; fail-closed. Reproduzir git show da revisão e caminhos indicados. Não reexecutar efeito nativo.
+
+## Fechamento do consumidor — Lodestone 1.8.2
+
+MAGIC_DAMAGE base 0, [0,2048], syncable; ADD_VALUE soma, ADD_MULTIPLIED_BASE escala base após aditivos, sem criar dano sobre zero isolado. Post originalDamage>0, causing LivingEntity, c:can_trigger_magic_damage, atributo >0 e alvo vivo solicita minecraft:magic(M), com M×getAttackStrengthScale(0) para Player salvo tag de exceção; zera invulnerableTime, não confere retorno hurt. Pre mágico pode aplicar resistência/proficiência; não duplicar solicitação nativa. Scythe MAINHAND: Rebound captura M lançamento e solicita voodoo após hit elegível; Ascension lê M e aplica multiplicadores nativos. Ambos podem integrar trigger Post stock; não presumir soma garantida nem substituir snapshot por atributo atual. Custos/CD nativos na evidência. Regular scythe ADD_VALUE; Ancient Curios ADD_MULTIPLIED_BASE; não equivalentes.
+
+[Evidência de registro, fórmulas, tags, eventos, blobs e limites](EVIDENCE-LODESTONE-ATTRIBUTES-1.8.2.md). Condicionado à classificação/slot e dependências; sem paridade JAR, launch, config efetiva, hook mutador ou QA. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

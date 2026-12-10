@@ -1,6 +1,6 @@
 # Affix Curios Attribute Adept
 
-**Estado:** ⚠️ parcial — consumidor final Lodestone/Malum ainda não comprovado.
+**Estado:** ✅ contrato técnico estático certificado; NO_MUTATION; hook e QA físico não verificados.
 
 ## Identidade
 
@@ -40,8 +40,14 @@ Curios/AA 2.10.1: [composição de Curios](../✅-apothic-attributes/systems/cur
 
 ## Consumidor final e limites
 
-O ID do atributo e emissão do modificador são demonstrados; falta prova de registro, faixa e consumidores Lodestone 1.8.2/Malum 1.8.2. O catálogo Malum registra conflito de licença do source 1.8.2; não reutilizar implementação nem atribuir comportamento sem evidência adequada. Preservar ficha parcial.
+Registro, faixa e consumidores delimitados abaixo; sem reutilização de implementação Malum.
 
 ## Custos, estado, integração e validação
 
 Não é cast/ação independente; sem mana, cooldown, duração, charges ou custo próprio. Loot/reforja e estado do item pertencem a Apotheosis; equip/slot a Curios. Curios 9.6.1 declarado exige NeoForge [21.1.265,) na fonte, loader declarado 21.1.250; comportamento condicionado ao carregamento compatível. Ancient exige ancientreforging (ausente da modlist consultada); não assumir variante ativa. Fonte pinada, hashes dos blobs e consumidores reutilizados; sem paridade binária/QA física/config instalada. NO_MUTATION / NOT_VERIFIED / NOT_TESTED; fail-closed. Reproduzir git show da revisão e caminhos indicados, observar atributo e categoria, não reexecutar o efeito nativo.
+
+## Fechamento do consumidor — Lodestone 1.8.2
+
+MAGIC_PROFICIENCY base 1, [0,2048], syncable. Portador elegível é causing LivingEntity. Pre originalDamage>0, c:is_magic: D'=D_original/max(R,0.01)×P (fator R=1 se ausente). ADD_MULTIPLIED_BASE modifica P; não exige directEntity atacante. Malignant Conversion pode consumir bônus acima da base (stock 10 armor/5 aegis). Outros modificadores/listeners impedem presumir HP perdido.
+
+[Evidência de registro, fórmulas, tags, eventos, blobs e limites](EVIDENCE-LODESTONE-ATTRIBUTES-1.8.2.md). Condicionado à classificação/slot e dependências; sem paridade JAR, launch, config efetiva, hook mutador ou QA. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

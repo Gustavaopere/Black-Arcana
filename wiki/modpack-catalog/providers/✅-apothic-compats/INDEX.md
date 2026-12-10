@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 225/803.**
+**Fichas catalogadas (somente fichas detectadas): 236/803.**
 
-**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 28.0%`
+**Barra das fichas catalogadas:** `█████░░░░░░░░░░░░░░░ 29.4%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 225/803.**
+**Homologadas para perks (somente fichas detectadas): 236/803.**
 
-**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 28.0%`
+**Barra dos contratos técnicos estáticos:** `█████░░░░░░░░░░░░░░░ 29.4%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -20,8 +20,8 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Affix Armor Attribute Abjured | [ficha/affix-armor-attribute-abjured.md](affix-armor-attribute-abjured.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Armor Attribute Adept | [ficha/affix-armor-attribute-adept.md](affix-armor-attribute-adept.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Armor Attribute Abjured | [ficha/affix-armor-attribute-abjured.md](affix-armor-attribute-abjured.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Armor Attribute Adept | [ficha/affix-armor-attribute-adept.md](affix-armor-attribute-adept.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Armor Attribute Malevolent | [ficha/affix-armor-attribute-malevolent.md](affix-armor-attribute-malevolent.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Armor Attribute Mana | [ficha/affix-armor-attribute-mana.md](affix-armor-attribute-mana.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Armor Attribute Scythe Proficiency | [ficha/affix-armor-attribute-scythe-proficiency.md](affix-armor-attribute-scythe-proficiency.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -29,9 +29,9 @@
 | ✅ | Affix Armor Attribute Ward Integrity | [ficha/affix-armor-attribute-ward-integrity.md](affix-armor-attribute-ward-integrity.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Armor Mob Effect Inebriation | [ficha/affix-armor-mob-effect-inebriation.md](affix-armor-mob-effect-inebriation.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Breaker Mob Effect Sculky | [ficha/affix-breaker-mob-effect-sculky.md](affix-breaker-mob-effect-sculky.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Curios Attribute Abjured | [ficha/affix-curios-attribute-abjured.md](affix-curios-attribute-abjured.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Curios Attribute Abjured | [ficha/affix-curios-attribute-abjured.md](affix-curios-attribute-abjured.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Curios Attribute Adamantine | [ficha/affix-curios-attribute-adamantine.md](affix-curios-attribute-adamantine.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Curios Attribute Adept | [ficha/affix-curios-attribute-adept.md](affix-curios-attribute-adept.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Curios Attribute Adept | [ficha/affix-curios-attribute-adept.md](affix-curios-attribute-adept.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Curios Attribute Aquatic | [ficha/affix-curios-attribute-aquatic.md](affix-curios-attribute-aquatic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Curios Attribute Berserking | [ficha/affix-curios-attribute-berserking.md](affix-curios-attribute-berserking.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Curios Attribute Blessed | [ficha/affix-curios-attribute-blessed.md](affix-curios-attribute-blessed.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -46,7 +46,7 @@
 | ✅ | Affix Curios Attribute Lucky | [ficha/affix-curios-attribute-lucky.md](affix-curios-attribute-lucky.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Curios Attribute Mana | [ficha/affix-curios-attribute-mana.md](affix-curios-attribute-mana.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Curios Attribute Murderous | [ficha/affix-curios-attribute-murderous.md](affix-curios-attribute-murderous.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Curios Attribute Mystic | [ficha/affix-curios-attribute-mystic.md](affix-curios-attribute-mystic.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Curios Attribute Mystic | [ficha/affix-curios-attribute-mystic.md](affix-curios-attribute-mystic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Curios Attribute Oxygenated | [ficha/affix-curios-attribute-oxygenated.md](affix-curios-attribute-oxygenated.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Curios Attribute Regenerative | [ficha/affix-curios-attribute-regenerative.md](affix-curios-attribute-regenerative.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Curios Attribute Scythe Proficiency | [ficha/affix-curios-attribute-scythe-proficiency.md](affix-curios-attribute-scythe-proficiency.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -55,7 +55,7 @@
 | ✅ | Affix Curios Attribute Stalwart | [ficha/affix-curios-attribute-stalwart.md](affix-curios-attribute-stalwart.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Curios Attribute Submerged | [ficha/affix-curios-attribute-submerged.md](affix-curios-attribute-submerged.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Curios Attribute Vampiric | [ficha/affix-curios-attribute-vampiric.md](affix-curios-attribute-vampiric.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Curios Attribute Vandalous | [ficha/affix-curios-attribute-vandalous.md](affix-curios-attribute-vandalous.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Curios Attribute Vandalous | [ficha/affix-curios-attribute-vandalous.md](affix-curios-attribute-vandalous.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Curios Attribute Windswept | [ficha/affix-curios-attribute-windswept.md](affix-curios-attribute-windswept.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Dart Shooter Attribute Agile | [ficha/affix-dart-shooter-attribute-agile.md](affix-dart-shooter-attribute-agile.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Dart Shooter Attribute Elven | [ficha/affix-dart-shooter-attribute-elven.md](affix-dart-shooter-attribute-elven.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -112,7 +112,7 @@
 | ✅ | Affix Scythe Attribute Murderous | [ficha/affix-scythe-attribute-murderous.md](affix-scythe-attribute-murderous.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Scythe Attribute Piercing | [ficha/affix-scythe-attribute-piercing.md](affix-scythe-attribute-piercing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Scythe Attribute Vampiric | [ficha/affix-scythe-attribute-vampiric.md](affix-scythe-attribute-vampiric.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Scythe Attribute Vandalous | [ficha/affix-scythe-attribute-vandalous.md](affix-scythe-attribute-vandalous.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Scythe Attribute Vandalous | [ficha/affix-scythe-attribute-vandalous.md](affix-scythe-attribute-vandalous.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Scythe Attribute Violent | [ficha/affix-scythe-attribute-violent.md](affix-scythe-attribute-violent.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Scythe Executing | [ficha/affix-scythe-executing.md](affix-scythe-executing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Scythe Festive | [ficha/affix-scythe-festive.md](affix-scythe-festive.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -130,14 +130,14 @@
 | ✅ | Affix Staff Melee Attribute Graceful | [ficha/affix-staff-melee-attribute-graceful.md](affix-staff-melee-attribute-graceful.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Staff Melee Attribute Intricate | [ficha/affix-staff-melee-attribute-intricate.md](affix-staff-melee-attribute-intricate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Staff Melee Attribute Lacerating | [ficha/affix-staff-melee-attribute-lacerating.md](affix-staff-melee-attribute-lacerating.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Staff Melee Attribute Magekilling | [ficha/affix-staff-melee-attribute-magekilling.md](affix-staff-melee-attribute-magekilling.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Staff Melee Attribute Magekilling | [ficha/affix-staff-melee-attribute-magekilling.md](affix-staff-melee-attribute-magekilling.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Staff Melee Attribute Murderous | [ficha/affix-staff-melee-attribute-murderous.md](affix-staff-melee-attribute-murderous.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Staff Melee Attribute Mystic | [ficha/affix-staff-melee-attribute-mystic.md](affix-staff-melee-attribute-mystic.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Staff Melee Attribute Mystic | [ficha/affix-staff-melee-attribute-mystic.md](affix-staff-melee-attribute-mystic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Staff Melee Attribute Piercing | [ficha/affix-staff-melee-attribute-piercing.md](affix-staff-melee-attribute-piercing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Staff Melee Attribute Vampiric | [ficha/affix-staff-melee-attribute-vampiric.md](affix-staff-melee-attribute-vampiric.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Staff Melee Attribute Vandalous | [ficha/affix-staff-melee-attribute-vandalous.md](affix-staff-melee-attribute-vandalous.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Staff Melee Attribute Vandalous | [ficha/affix-staff-melee-attribute-vandalous.md](affix-staff-melee-attribute-vandalous.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Staff Melee Attribute Violent | [ficha/affix-staff-melee-attribute-violent.md](affix-staff-melee-attribute-violent.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Staff Melee Attribute Wizarding | [ficha/affix-staff-melee-attribute-wizarding.md](affix-staff-melee-attribute-wizarding.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Staff Melee Attribute Wizarding | [ficha/affix-staff-melee-attribute-wizarding.md](affix-staff-melee-attribute-wizarding.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Staff Melee Mob Effect Bloodletting | [ficha/affix-staff-melee-mob-effect-bloodletting.md](affix-staff-melee-mob-effect-bloodletting.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Staff Melee Mob Effect Caustic | [ficha/affix-staff-melee-mob-effect-caustic.md](affix-staff-melee-mob-effect-caustic.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Staff Melee Mob Effect Elusive | [ficha/affix-staff-melee-mob-effect-elusive.md](affix-staff-melee-mob-effect-elusive.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

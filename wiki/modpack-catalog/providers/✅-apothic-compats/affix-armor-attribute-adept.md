@@ -1,6 +1,6 @@
 # Affix Armor Attribute Adept
 
-**Estado:** ⚠️ parcial — perfis de dados e consumidor nativo verificados; cadeia do atributo e certificado pendentes. NO_MUTATION; hook não verificado; QA físico não executado.
+**Estado:** ✅ contrato técnico estático certificado; NO_MUTATION; hook e QA físico não verificados.
 
 ## Identidade
 
@@ -36,4 +36,10 @@ Apothic Compats 0.2.4.2 / Minecraft 1.21.1 / NeoForge. Fonte `ianm1647/apothic-c
 
 ## Custos, estado e validação
 
-Não é cast; sem mana, cooldown ou recurso consumível próprio. Equipamento e regras de raridade pertencem ao host; não há runtime, adapter ou hook implementado. Falta comprovar cadeia de consumo específica do atributo e publicar certificado individual. Ancient e mods opcionais são condicionais; carregamento e identidade binária não verificados.
+Não é cast; sem mana, cooldown ou recurso consumível próprio. Equipamento e regras de raridade pertencem ao host; não há runtime, adapter ou hook implementado. Cadeia de consumo específica delimitada abaixo. Ancient e mods opcionais são condicionais; carregamento e identidade binária não verificados.
+
+## Fechamento do consumidor — Lodestone 1.8.2
+
+MAGIC_PROFICIENCY base 1, [0,2048], syncable. Portador elegível é causing LivingEntity. Pre originalDamage>0, c:is_magic: D'=D_original/max(R,0.01)×P (fator R=1 se ausente). ADD_MULTIPLIED_BASE modifica P; não exige directEntity atacante. Malignant Conversion pode consumir bônus acima da base (stock 10 armor/5 aegis). Outros modificadores/listeners impedem presumir HP perdido.
+
+[Evidência de registro, fórmulas, tags, eventos, blobs e limites](EVIDENCE-LODESTONE-ATTRIBUTES-1.8.2.md). Condicionado à classificação/slot e dependências; sem paridade JAR, launch, config efetiva, hook mutador ou QA. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
