@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 276/803.**
+**Fichas catalogadas (somente fichas detectadas): 277/803.**
 
-**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 34.4%`
+**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 34.5%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 276/803.**
+**Homologadas para perks (somente fichas detectadas): 277/803.**
 
-**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 34.4%`
+**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 34.5%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -315,7 +315,7 @@
 | ✅ | Invader Born In Chaos V1 Fallen Chaos Knight | [ficha/invader-born-in-chaos-v1-fallen-chaos-knight.md](invader-born-in-chaos-v1-fallen-chaos-knight.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Born In Chaos V1 Krampus Henchman | [ficha/invader-born-in-chaos-v1-krampus-henchman.md](invader-born-in-chaos-v1-krampus-henchman.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Born In Chaos V1 Krampus | [ficha/invader-born-in-chaos-v1-krampus.md](invader-born-in-chaos-v1-krampus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Invader Born In Chaos V1 Lifestealer | [ficha/invader-born-in-chaos-v1-lifestealer.md](invader-born-in-chaos-v1-lifestealer.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Born In Chaos V1 Lifestealer | [ficha/invader-born-in-chaos-v1-lifestealer.md](invader-born-in-chaos-v1-lifestealer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Born In Chaos V1 Missionary | [ficha/invader-born-in-chaos-v1-missionary.md](invader-born-in-chaos-v1-missionary.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Born In Chaos V1 Mother Spider | [ficha/invader-born-in-chaos-v1-mother-spider.md](invader-born-in-chaos-v1-mother-spider.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Born In Chaos V1 Pumpkin Spirit | [ficha/invader-born-in-chaos-v1-pumpkin-spirit.md](invader-born-in-chaos-v1-pumpkin-spirit.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |

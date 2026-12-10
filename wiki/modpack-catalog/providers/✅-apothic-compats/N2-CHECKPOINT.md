@@ -521,3 +521,7 @@ HEAD anterior d41d20395002f990b5ee89a10ef962cca1b43676; +2 contratos N2 Fallen C
 ## Extração residual complementar — dependências confirmadas
 
 HEAD anterior 23ccbb2a61718b684f96aee35a667ca6307540d9; a auditoria das classes internas revelou procedures não contidas no ZIP Born in Chaos (GadflyAttackConditionProcedure, RainPProcedure, DreadHoundMirProcedure, SpidersMotherAtackCodisionProcedure) e consumers/seletores explicitamente referenciados por bytecode dos targets Alex's Caves e Alex's Mobs. Lista fixa ampliada no extrator existente, sem alterar digests nem promover fichas. Os artefatos do run 48635007187 permanecem válidos. Novo run deverá fornecer os corpos ausentes; falha de extração não é prova de ausência. Branch 276/803, recorte provisório 276/310, 34 retidas, 493 condicionadas, global branch 1645/3782, main zero deste provider e 8/164 integrais. NO_MUTATION.
+
+## Born in Chaos — Lifestealer
+
+HEAD anterior 91a1997907145e08e0039b556fc1493d85fbff1b; +1 N2 Lifestealer, transformação por HP efetivo, descarte mesmo sem spawn, alteração DARK_ICE, dano/alcance e predicado natural. ZIP anterior reutilizado e hash verificado; 803 linhas do índice reconciliadas com 493 candidatas únicas, sem interseção com certificados. Branch 277/803, recorte provisório 277/310 (33 retidas), 493 condicionadas; global branch 1646/3782; main ec64060203ff64fcb068f3ae3b310aa22e55e63a, zero deste provider, 8/164 integrais. Run complementar 48646622395 ainda em fila na verificação anterior; nenhum gate promovido. NO_MUTATION.
