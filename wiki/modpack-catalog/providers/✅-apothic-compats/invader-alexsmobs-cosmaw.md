@@ -1,6 +1,6 @@
 # Invader Alexsmobs Cosmaw
 
-**Estado:** ⚠️ parcial — perfil e presença de classe/loot comprovados; registry, atributos e consumidores do target não delimitados. NO_MUTATION; hook/QA não verificados.
+**Estado:** ✅ contrato técnico estático certificado — perfil regular; variantes Ancient condicionadas quando existentes; NO_MUTATION; hook/QA não verificados.
 
 ## Identidade e proveniência
 
@@ -70,4 +70,12 @@ ApothMobEvents.trySpawnInvader → InvaderRegistry/Constraints/TieredWeights →
 
 ## Interoperabilidade e validação
 
-[Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) fixa host/Placebo e consumidores; artefato comprova existência de classes/loot, não registro e bases exatos. Ancient Reforging não localizado na modlist; nenhuma execução presumida. NO_MUTATION, fail-closed, sem hook ou QA físico.
+[Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) fixa host/Placebo e consumidores; registro e bases exatos comprovados pelo artefato complementar abaixo. Ancient Reforging não localizado na modlist; nenhuma execução presumida. NO_MUTATION, fail-closed, sem hook ou QA físico.
+
+## Consumidor exato — Alex's Mobs Continued 2.1.13
+
+[Artefato de bytecode 16427748894](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48595759071/artifacts/16427748894), ZIP SHA-256 e3762882006832149e7e0fbb89f472bcd7a56eeae8df6e3d069f3d87c82db4d6 conferido. `AMEntityRegistry` literal cosmaw offset 1273, ligação ao builder offset 1092; `com.github.alexthe666.alexsmobs.entity.EntityCosmaw` extends TamableAnimal, categoria CREATURE, dimensão registrada 1.95 × 1.8 blocos. Builder parte de Monster.createMonsterAttributes, bases explícitas: MAX_HEALTH=20; FOLLOW_RANGE=32; ATTACK_DAMAGE=1; MOVEMENT_SPEED=0.30000001192092896. Não confundir base com atributo efetivo; host só aplica modificador permanente quando instância existe, não reescreve base do builder. Escala/HP/armadura/toughness/velocidade/resistência passam pelas instâncias e pipeline do host/vanilla; AABB size do perfil não é dimensão registrada.
+
+doHurtTarget(Entity) agenda ATTACK_TICK=5 se contador=0 e biteProgress=0; retorna true sem dano imediato. tick offsets325–329 lê ATTACK_DAMAGE efetivo e passa float a hurt(mobAttack(this),valor); offset434 solicita heal(4). NBT CosmawSitting, Command delega a TamableAnimal; não implica owner ou tame atribuído pelo perfil. O perfil não atribui owner.
+
+O host não chama finalizeSpawn/supporting entities, não injeta NBT específico do target sem basicData.nbt. Atesta-se somente contrato do perfil e rotas materialmente afetadas, não a totalidade da IA, efeitos externos nem dano/loot final. Reprodução: JAR CF 8856498 SHA-256 eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8; javap -p -s -c -constants nas classes e registry. [Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md). NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

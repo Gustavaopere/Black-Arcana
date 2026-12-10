@@ -1,6 +1,6 @@
 # Invader Alexsmobs Dropbear
 
-**Estado:** ⚠️ parcial — perfil e presença de classe/loot comprovados; registry, atributos e consumidores do target não delimitados. NO_MUTATION; hook/QA não verificados.
+**Estado:** ✅ contrato técnico estático certificado — perfil regular; variantes Ancient condicionadas quando existentes; NO_MUTATION; hook/QA não verificados.
 
 ## Identidade e proveniência
 
@@ -88,4 +88,12 @@ ApothMobEvents.trySpawnInvader → InvaderRegistry/Constraints/TieredWeights →
 
 ## Interoperabilidade e validação
 
-[Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) fixa host/Placebo e consumidores; artefato comprova existência de classes/loot, não registro e bases exatos. Ancient Reforging não localizado na modlist; nenhuma execução presumida. NO_MUTATION, fail-closed, sem hook ou QA físico.
+[Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) fixa host/Placebo e consumidores; registro e bases exatos comprovados pelo artefato complementar abaixo. Ancient Reforging não localizado na modlist; nenhuma execução presumida. NO_MUTATION, fail-closed, sem hook ou QA físico.
+
+## Consumidor exato — Alex's Mobs Continued 2.1.13
+
+[Artefato de bytecode 16427748894](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48595759071/artifacts/16427748894), ZIP SHA-256 e3762882006832149e7e0fbb89f472bcd7a56eeae8df6e3d069f3d87c82db4d6 conferido. `AMEntityRegistry` literal dropbear offset 899, ligação ao builder offset 786; `com.github.alexthe666.alexsmobs.entity.EntityDropBear` extends Monster, categoria MONSTER, dimensão registrada 1.65 × 1.5 blocos. Builder parte de Monster.createMonsterAttributes, bases explícitas: MAX_HEALTH=22; FOLLOW_RANGE=20; KNOCKBACK_RESISTANCE=0.699999988079071; ATTACK_DAMAGE=2; MOVEMENT_SPEED=.25. Não confundir base com atributo efetivo; host só aplica modificador permanente quando instância existe, não reescreve base do builder. Escala/HP/armadura/toughness/velocidade/resistência passam pelas instâncias e pipeline do host/vanilla; AABB size do perfil não é dimensão registrada.
+
+doHurtTarget agenda animação bite ou swipe quando NO_ANIMATION e retorna true sem dano imediato. tick offsets264–271,352–359,431–438 usa getBaseValue de ATTACK_DAMAGE: modificadores do perfil não entram nessas rotas. onLand() server-only consulta LivingEntity em AABB inflate2.5, exclui aliado, DropBear e self; dano 2+5×nextFloat em mobAttack e launch mesmo sem verificar retorno. isInvulnerableTo rejeita IS_FALL, IN_WALL ou super. finalizeSpawn NATURAL chama doInitialPosing mas host não chama finalizeSpawn.
+
+O host não chama finalizeSpawn/supporting entities, não injeta NBT específico do target sem basicData.nbt. Atesta-se somente contrato do perfil e rotas materialmente afetadas, não a totalidade da IA, efeitos externos nem dano/loot final. Reprodução: JAR CF 8856498 SHA-256 eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8; javap -p -s -c -constants nas classes e registry. [Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md). NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

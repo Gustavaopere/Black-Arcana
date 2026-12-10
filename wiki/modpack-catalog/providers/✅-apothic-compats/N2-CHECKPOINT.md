@@ -473,3 +473,7 @@ HEAD anterior af967c78e0d5ec4a4d594aaff55209c55f45a01f; base ec64060203ff64fcb06
 ## Invaders Alex's Caves — lote 1 — 10/12/2026
 
 HEAD anterior 7fada96f898970257085071bfcf58463d396b1f9; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. +7 contratos estáticos (Brainiac, Corrodent, Gammaroach, Gossamer, Gummy Bear, Underzealot, Watcher); perfil Gossamer aponta para Gammaroach no JSON stock. JAR 1.0.10 e ZIP verificados, registry/builder e rotas relevantes delimitadas. Branch 263/803 (32,8%); recorte provisório 263/310 (47 retidas, 493 candidatas condicionadas); global branch 1632/3782, main 0 deste provider, 8/164 integrais na base. 1625 certificados anteriores preservados. Próximo: demais invaders e EnhancedSkullBlockTile. CI novo HEAD pendente. NO_MUTATION, sem merge parcial.
+
+## Invaders Alex's Mobs — lote 1 — 10/12/2026
+
+HEAD anterior 68c816a377ae5f2963d707cf601a5e2f990c4296; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. +4 contratos (Bunfungus, Cosmaw, Dropbear, Warped Mosco), incluindo leituras de valor-base versus efetivo, cooldown/ataque por animação e limites de knockback. Corrigidas duas frases antigas de pendência já superadas no lote anterior, sem reabrir certificados. Branch 267/803 (33,3%), recorte provisório 267/310 (43 retidas, 493 candidatas condicionadas), global 1636/3782 na branch. 1632 certificados anteriores preservados. Main 0 deste provider; 8/164 integrais na base. CI novo HEAD pendente. NO_MUTATION, sem merge parcial.

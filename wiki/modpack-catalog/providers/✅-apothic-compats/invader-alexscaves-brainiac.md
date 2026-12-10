@@ -88,7 +88,7 @@ ApothMobEvents.trySpawnInvader → InvaderRegistry/Constraints/TieredWeights →
 
 ## Interoperabilidade e validação
 
-[Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) fixa host e Placebo, fórmulas e consumidores. JSON e arquivo exato de presença comprovados; falta disassembly do registro/atributos e fronteiras causalmente relevantes de BrainiacEntity na 1.0.10. Não confundir loot resource com registry. NO_MUTATION, fail-closed, sem hook ou QA físico.
+[Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) fixa host e Placebo, fórmulas e consumidores. Registry/atributos e fronteiras pertinentes comprovados no lote binário abaixo; não confundir loot resource com registry. NO_MUTATION, fail-closed, sem hook ou QA físico.
 
 ## Consumidor exato — Alex's Caves Continued 1.0.10
 

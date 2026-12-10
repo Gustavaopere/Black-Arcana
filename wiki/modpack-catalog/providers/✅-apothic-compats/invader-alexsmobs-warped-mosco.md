@@ -1,6 +1,6 @@
 # Invader Alexsmobs Warped Mosco
 
-**Estado:** ⚠️ parcial — perfil e presença de classe/loot comprovados; registry, atributos e consumidores do target não delimitados. NO_MUTATION; hook/QA não verificados.
+**Estado:** ✅ contrato técnico estático certificado — perfil regular; variantes Ancient condicionadas quando existentes; NO_MUTATION; hook/QA não verificados.
 
 ## Identidade e proveniência
 
@@ -88,4 +88,12 @@ ApothMobEvents.trySpawnInvader → InvaderRegistry/Constraints/TieredWeights →
 
 ## Interoperabilidade e validação
 
-[Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) fixa host/Placebo e consumidores; artefato comprova existência de classes/loot, não registro e bases exatos. Ancient Reforging não localizado na modlist; nenhuma execução presumida. NO_MUTATION, fail-closed, sem hook ou QA físico.
+[Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) fixa host/Placebo e consumidores; registro e bases exatos comprovados pelo artefato complementar abaixo. Ancient Reforging não localizado na modlist; nenhuma execução presumida. NO_MUTATION, fail-closed, sem hook ou QA físico.
+
+## Consumidor exato — Alex's Mobs Continued 2.1.13
+
+[Artefato de bytecode 16427748894](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48595759071/artifacts/16427748894), ZIP SHA-256 e3762882006832149e7e0fbb89f472bcd7a56eeae8df6e3d069f3d87c82db4d6 conferido. `AMEntityRegistry` literal warped_mosco offset 763, ligação ao builder offset 696; `com.github.alexthe666.alexsmobs.entity.EntityWarpedMosco` extends Monster, categoria MONSTER, dimensão registrada 1.99 × 3.25 blocos. Builder parte de Monster.createMonsterAttributes, bases explícitas: MAX_HEALTH=100; FOLLOW_RANGE=128; ATTACK_DAMAGE=10; ARMOR=10; KNOCKBACK_RESISTANCE=1; ARMOR_TOUGHNESS=2; MOVEMENT_SPEED=.3. Não confundir base com atributo efetivo; host só aplica modificador permanente quando instância existe, não reescreve base do builder. Escala/HP/armadura/toughness/velocidade/resistência passam pelas instâncias e pipeline do host/vanilla; AABB size do perfil não é dimensão registrada.
+
+tick offsets706–710 e positionRider offsets174–178 leem ATTACK_DAMAGE efetivo, passam float a hurt(mobAttack); outra rota tick offset638 tem dano calculado independentemente (não presumir que todo ataque usa esse atributo). knockbackRidiculous(LivingEntity,float) offset21 chama AMCompat.knockback; componente vertical acrescentado = clamp(1−resistência efetiva do próprio atacante,0,1)×float×.45 (offsets24–58), não resistência da vítima. Com base resistência 1 e bônus positivo, o fator vertical dessa rota permanece zero no clamp vanilla; não implica imunidade geral a deslocamento.
+
+O host não chama finalizeSpawn/supporting entities, não injeta NBT específico do target sem basicData.nbt. Atesta-se somente contrato do perfil e rotas materialmente afetadas, não a totalidade da IA, efeitos externos nem dano/loot final. Reprodução: JAR CF 8856498 SHA-256 eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8; javap -p -s -c -constants nas classes e registry. [Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md). NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

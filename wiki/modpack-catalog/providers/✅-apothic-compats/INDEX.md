@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 263/803.**
+**Fichas catalogadas (somente fichas detectadas): 267/803.**
 
-**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 32.8%`
+**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 33.3%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 263/803.**
+**Homologadas para perks (somente fichas detectadas): 267/803.**
 
-**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 32.8%`
+**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 33.3%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -273,10 +273,10 @@
 | ✅ | Invader Alexscaves Underzealot | [ficha/invader-alexscaves-underzealot.md](invader-alexscaves-underzealot.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexscaves Vallumraptor | [ficha/invader-alexscaves-vallumraptor.md](invader-alexscaves-vallumraptor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Alexscaves Watcher | [ficha/invader-alexscaves-watcher.md](invader-alexscaves-watcher.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Invader Alexsmobs Bunfungus | [ficha/invader-alexsmobs-bunfungus.md](invader-alexsmobs-bunfungus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Invader Alexsmobs Cosmaw | [ficha/invader-alexsmobs-cosmaw.md](invader-alexsmobs-cosmaw.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Alexsmobs Bunfungus | [ficha/invader-alexsmobs-bunfungus.md](invader-alexsmobs-bunfungus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Alexsmobs Cosmaw | [ficha/invader-alexsmobs-cosmaw.md](invader-alexsmobs-cosmaw.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexsmobs Crimson Mosquito | [ficha/invader-alexsmobs-crimson-mosquito.md](invader-alexsmobs-crimson-mosquito.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Invader Alexsmobs Dropbear | [ficha/invader-alexsmobs-dropbear.md](invader-alexsmobs-dropbear.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Alexsmobs Dropbear | [ficha/invader-alexsmobs-dropbear.md](invader-alexsmobs-dropbear.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexsmobs Enderiophage | [ficha/invader-alexsmobs-enderiophage.md](invader-alexsmobs-enderiophage.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexsmobs Froststalker | [ficha/invader-alexsmobs-froststalker.md](invader-alexsmobs-froststalker.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexsmobs Gorilla | [ficha/invader-alexsmobs-gorilla.md](invader-alexsmobs-gorilla.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -287,7 +287,7 @@
 | ⚠️ | Invader Alexsmobs Skreecher | [ficha/invader-alexsmobs-skreecher.md](invader-alexsmobs-skreecher.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexsmobs Straddler | [ficha/invader-alexsmobs-straddler.md](invader-alexsmobs-straddler.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexsmobs Tarantula Hawk | [ficha/invader-alexsmobs-tarantula-hawk.md](invader-alexsmobs-tarantula-hawk.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Invader Alexsmobs Warped Mosco | [ficha/invader-alexsmobs-warped-mosco.md](invader-alexsmobs-warped-mosco.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Alexsmobs Warped Mosco | [ficha/invader-alexsmobs-warped-mosco.md](invader-alexsmobs-warped-mosco.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Allthemodium Blaze | [ficha/invader-allthemodium-blaze.md](invader-allthemodium-blaze.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Allthemodium Enderman | [ficha/invader-allthemodium-enderman.md](invader-allthemodium-enderman.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Allthemodium Evoker | [ficha/invader-allthemodium-evoker.md](invader-allthemodium-evoker.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
