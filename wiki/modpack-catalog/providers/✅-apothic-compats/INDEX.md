@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 213/779.**
+**Fichas catalogadas (somente fichas detectadas): 213/791.**
 
-**Barra das fichas catalogadas:** `█████░░░░░░░░░░░░░░░ 27.3%`
+**Barra das fichas catalogadas:** `█████░░░░░░░░░░░░░░░ 26.9%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 213/779.**
+**Homologadas para perks (somente fichas detectadas): 213/791.**
 
-**Barra dos contratos técnicos estáticos:** `█████░░░░░░░░░░░░░░░ 27.3%`
+**Barra dos contratos técnicos estáticos:** `█████░░░░░░░░░░░░░░░ 26.9%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -789,11 +789,23 @@
 | ✅ | Salvaging Malum Soulhunter Armor | [ficha/salvaging-malum-soulhunter-armor.md](salvaging-malum-soulhunter-armor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Salvaging Malum Soulstained Armor | [ficha/salvaging-malum-soulstained-armor.md](salvaging-malum-soulstained-armor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Salvaging Malum Soulstained Tools | [ficha/salvaging-malum-soulstained-tools.md](salvaging-malum-soulstained-tools.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging mekanismtools bronze armor | [ficha/salvaging-mekanismtools-bronze-armor.md](salvaging-mekanismtools-bronze-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging mekanismtools bronze tools | [ficha/salvaging-mekanismtools-bronze-tools.md](salvaging-mekanismtools-bronze-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Salvaging mekanismtools lapis armor | [ficha/salvaging-mekanismtools-lapis-armor.md](salvaging-mekanismtools-lapis-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Salvaging mekanismtools lapis tools | [ficha/salvaging-mekanismtools-lapis-tools.md](salvaging-mekanismtools-lapis-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Salvaging mekanismtools osmium armor | [ficha/salvaging-mekanismtools-osmium-armor.md](salvaging-mekanismtools-osmium-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Salvaging mekanismtools osmium tools | [ficha/salvaging-mekanismtools-osmium-tools.md](salvaging-mekanismtools-osmium-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging mekanismtools refined glowstone armor | [ficha/salvaging-mekanismtools-refined-glowstone-armor.md](salvaging-mekanismtools-refined-glowstone-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging mekanismtools refined glowstone tools | [ficha/salvaging-mekanismtools-refined-glowstone-tools.md](salvaging-mekanismtools-refined-glowstone-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging mekanismtools refined obsidian armor | [ficha/salvaging-mekanismtools-refined-obsidian-armor.md](salvaging-mekanismtools-refined-obsidian-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging mekanismtools refined obsidian tools | [ficha/salvaging-mekanismtools-refined-obsidian-tools.md](salvaging-mekanismtools-refined-obsidian-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging mekanismtools steel armor | [ficha/salvaging-mekanismtools-steel-armor.md](salvaging-mekanismtools-steel-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Salvaging mekanismtools steel tools | [ficha/salvaging-mekanismtools-steel-tools.md](salvaging-mekanismtools-steel-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging twilightforest arctic fur armor | [ficha/salvaging-twilightforest-arctic-fur-armor.md](salvaging-twilightforest-arctic-fur-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging twilightforest fiery tools | [ficha/salvaging-twilightforest-fiery-tools.md](salvaging-twilightforest-fiery-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging twilightforest ironwood tools | [ficha/salvaging-twilightforest-ironwood-tools.md](salvaging-twilightforest-ironwood-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging twilightforest knightmetal tools | [ficha/salvaging-twilightforest-knightmetal-tools.md](salvaging-twilightforest-knightmetal-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging twilightforest steeleaf tools | [ficha/salvaging-twilightforest-steeleaf-tools.md](salvaging-twilightforest-steeleaf-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Scythe Cleaving | [ficha/scythe-cleaving.md](scythe-cleaving.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Scythe Thunderstruck | [ficha/scythe-thunderstruck.md](scythe-thunderstruck.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Skull Candle Stats | [ficha/skull-candle-stats.md](skull-candle-stats.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |

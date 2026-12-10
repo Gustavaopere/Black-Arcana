@@ -34,3 +34,7 @@ Recuperar JSONs por paths e blobs de cada ficha; git show nos SHAs pinados. Dado
 ## Lote condicional Deep Aether/Eternal Starlight/Mekanism Tools
 
 24 JSONs recuperados, 51/75 fichas de recipe individualizadas (12 certificadas, 39 condicionadas). Targets não localizados na modlist. Restam 24.
+
+## Lote condicional Mekanism Tools/Twilight Forest
+
+12 JSONs recuperados, 63/75 fichas de recipe individualizadas (12 certificadas, 51 condicionadas). Targets não localizados na modlist. Restam 12.
