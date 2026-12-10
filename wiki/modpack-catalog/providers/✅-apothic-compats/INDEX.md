@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 198/740.**
+**Fichas catalogadas (somente fichas detectadas): 204/740.**
 
-**Barra das fichas catalogadas:** `█████░░░░░░░░░░░░░░░ 26.8%`
+**Barra das fichas catalogadas:** `█████░░░░░░░░░░░░░░░ 27.6%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 198/740.**
+**Homologadas para perks (somente fichas detectadas): 204/740.**
 
-**Barra dos contratos técnicos estáticos:** `█████░░░░░░░░░░░░░░░ 26.8%`
+**Barra dos contratos técnicos estáticos:** `█████░░░░░░░░░░░░░░░ 27.6%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -490,8 +490,8 @@
 | ✅ | Loot Entry Apothic Compats Ars Nouveau Battlemage Hood | [ficha/loot-entry-apothic-compats-ars-nouveau-battlemage-hood.md](loot-entry-apothic-compats-ars-nouveau-battlemage-hood.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Loot Entry Apothic Compats Ars Nouveau Battlemage Leggings | [ficha/loot-entry-apothic-compats-ars-nouveau-battlemage-leggings.md](loot-entry-apothic-compats-ars-nouveau-battlemage-leggings.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Loot Entry Apothic Compats Ars Nouveau Battlemage Robes | [ficha/loot-entry-apothic-compats-ars-nouveau-battlemage-robes.md](loot-entry-apothic-compats-ars-nouveau-battlemage-robes.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Loot Entry Apothic Compats Ars Nouveau Enchanters Shield | [ficha/loot-entry-apothic-compats-ars-nouveau-enchanters-shield.md](loot-entry-apothic-compats-ars-nouveau-enchanters-shield.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Loot Entry Apothic Compats Ars Nouveau Enchanters Sword | [ficha/loot-entry-apothic-compats-ars-nouveau-enchanters-sword.md](loot-entry-apothic-compats-ars-nouveau-enchanters-sword.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Loot Entry Apothic Compats Ars Nouveau Enchanters Shield | [ficha/loot-entry-apothic-compats-ars-nouveau-enchanters-shield.md](loot-entry-apothic-compats-ars-nouveau-enchanters-shield.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Loot Entry Apothic Compats Ars Nouveau Enchanters Sword | [ficha/loot-entry-apothic-compats-ars-nouveau-enchanters-sword.md](loot-entry-apothic-compats-ars-nouveau-enchanters-sword.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Loot Entry Apothic Compats Ars Nouveau Sorcerer Boots | [ficha/loot-entry-apothic-compats-ars-nouveau-sorcerer-boots.md](loot-entry-apothic-compats-ars-nouveau-sorcerer-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Loot Entry Apothic Compats Ars Nouveau Sorcerer Hood | [ficha/loot-entry-apothic-compats-ars-nouveau-sorcerer-hood.md](loot-entry-apothic-compats-ars-nouveau-sorcerer-hood.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Loot Entry Apothic Compats Ars Nouveau Sorcerer Leggings | [ficha/loot-entry-apothic-compats-ars-nouveau-sorcerer-leggings.md](loot-entry-apothic-compats-ars-nouveau-sorcerer-leggings.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -613,10 +613,10 @@
 | ⚠️ | Loot Entry Apothic Compats Eternal Starlight Thermal Springstone Scythe | [ficha/loot-entry-apothic-compats-eternal-starlight-thermal-springstone-scythe.md](loot-entry-apothic-compats-eternal-starlight-thermal-springstone-scythe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Loot Entry Apothic Compats Eternal Starlight Thermal Springstone Shovel | [ficha/loot-entry-apothic-compats-eternal-starlight-thermal-springstone-shovel.md](loot-entry-apothic-compats-eternal-starlight-thermal-springstone-shovel.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Loot Entry Apothic Compats Eternal Starlight Thermal Springstone Sword | [ficha/loot-entry-apothic-compats-eternal-starlight-thermal-springstone-sword.md](loot-entry-apothic-compats-eternal-starlight-thermal-springstone-sword.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Loot Entry Apothic Compats Farmersdelight Diamond Knife | [ficha/loot-entry-apothic-compats-farmersdelight-diamond-knife.md](loot-entry-apothic-compats-farmersdelight-diamond-knife.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Loot Entry Apothic Compats Farmersdelight Iron Knife | [ficha/loot-entry-apothic-compats-farmersdelight-iron-knife.md](loot-entry-apothic-compats-farmersdelight-iron-knife.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Loot Entry Apothic Compats Farmersdelight Nether Diamond Knife | [ficha/loot-entry-apothic-compats-farmersdelight-nether-diamond-knife.md](loot-entry-apothic-compats-farmersdelight-nether-diamond-knife.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Loot Entry Apothic Compats Farmersdelight Nether Netherite Knife | [ficha/loot-entry-apothic-compats-farmersdelight-nether-netherite-knife.md](loot-entry-apothic-compats-farmersdelight-nether-netherite-knife.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Loot Entry Apothic Compats Farmersdelight Diamond Knife | [ficha/loot-entry-apothic-compats-farmersdelight-diamond-knife.md](loot-entry-apothic-compats-farmersdelight-diamond-knife.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Loot Entry Apothic Compats Farmersdelight Iron Knife | [ficha/loot-entry-apothic-compats-farmersdelight-iron-knife.md](loot-entry-apothic-compats-farmersdelight-iron-knife.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Loot Entry Apothic Compats Farmersdelight Nether Diamond Knife | [ficha/loot-entry-apothic-compats-farmersdelight-nether-diamond-knife.md](loot-entry-apothic-compats-farmersdelight-nether-diamond-knife.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Loot Entry Apothic Compats Farmersdelight Nether Netherite Knife | [ficha/loot-entry-apothic-compats-farmersdelight-nether-netherite-knife.md](loot-entry-apothic-compats-farmersdelight-nether-netherite-knife.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Loot Entry Apothic Compats Mekanismtools Bronze Axe | [ficha/loot-entry-apothic-compats-mekanismtools-bronze-axe.md](loot-entry-apothic-compats-mekanismtools-bronze-axe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Loot Entry Apothic Compats Mekanismtools Bronze Boots | [ficha/loot-entry-apothic-compats-mekanismtools-bronze-boots.md](loot-entry-apothic-compats-mekanismtools-bronze-boots.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Loot Entry Apothic Compats Mekanismtools Bronze Chestplate | [ficha/loot-entry-apothic-compats-mekanismtools-bronze-chestplate.md](loot-entry-apothic-compats-mekanismtools-bronze-chestplate.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |

@@ -1,6 +1,6 @@
 # Loot Entry Apothic Compats Ars Nouveau Enchanters Shield
 
-**Estado:** ⚠️ parcial — Ars Nouveau 5.14.0 declarado; registro/categoria do item e fronteiras de geração a confrontar. NO_MUTATION; hook/QA não verificados.
+**Estado:** ✅ contrato técnico estático de fonte; NO_MUTATION; hook/QA não verificados.
 
 ## Identidade e proveniência
 
@@ -23,8 +23,12 @@ Gate NeoForge no carregamento; AffixLootRegistry.validateItem exige categoria n�
 
 ## Autoria, estado, custos e interoperabilidade
 
-Autoridade Apotheosis sobre registry, RNG, contexto, categoria, raridade e componentes da stack; item-base e atributos do target pertencem ao mod alvo. Não há mana, custo de cast, cooldown, entidade/projétil ou estado de caster próprio. Pontos observáveis: AffixLootEntry.weights/constraints/stack/rarities, LootCategory.forItem, LootController.createLootItem. Não são hooks homologados. Pendente confirmar registro, categoria e gate do target; não inferir que item existe ou é afixável neste ambiente.
+Autoridade Apotheosis sobre registry, RNG, contexto, categoria, raridade e componentes da stack; item-base e atributos do target pertencem ao mod alvo. Não há mana, custo de cast, cooldown, entidade/projétil ou estado de caster próprio. Pontos observáveis: AffixLootEntry.weights/constraints/stack/rarities, LootCategory.forItem, LootController.createLootItem. Não são hooks homologados. Registry e categoria stock comprovados em fonte; não inferir carregamento efetivo nem overrides do ambiente.
 
 ## Validação
 
-[Evidência compartilhada](EVIDENCE-AFFIX-LOOT-0.2.4.2.md) com classes, blobs e limites. JSON reconstruído do gerador na revisão fixa; SHA-1 do blob calculado e idêntico à árvore oficial. Sem certificação, NO_MUTATION / fail-closed, hook não verificado, QA não testado.
+[Evidência compartilhada](EVIDENCE-AFFIX-LOOT-0.2.4.2.md) com classes, blobs e limites. JSON reconstruído do gerador na revisão fixa; SHA-1 do blob calculado e idêntico à árvore oficial. Certificação estática de fonte, NO_MUTATION / fail-closed, hook não verificado, QA não testado.
+
+## Fechamento do contrato de fonte — target declarado
+
+Ars Nouveau 5.14.0 source a4070672b58183e0a59dd86f3e20ad45dda07d24; ItemsRegistry.java 2461ddae2e29b0bc88e49ada365bee77fd2c0e9b, LibItemNames.java d5723f848439c98910b3f51c61b769dd5b2df63c confirmam ID. EnchantersShield.java a78efecd261efa4065e1f75bd4a315ce2972b20e herda ShieldItem, gate SHIELD_BLOCK; patch NeoForge 21.1.250 comprovado. Apoth.java 7a26c869e82ba1376746dffa7c5a4822d19fd3f2 e LootCategory.java ad198894e7937b776f5cb21f4724fef94f4073f9 demonstram categoria stock apotheosis:shield e precedência de overrides. [Evidência](EVIDENCE-LOOT-TARGET-CATEGORIES-0.2.4.2.md). Não afirmar categoria efetiva sob configuração externa, paridade binária, hook ou QA. STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
