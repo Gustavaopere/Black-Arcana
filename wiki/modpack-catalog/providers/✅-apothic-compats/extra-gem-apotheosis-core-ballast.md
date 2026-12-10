@@ -1,6 +1,6 @@
 # Extra Gem Apotheosis Core Ballast
 
-**⚠️ Parcial/condicionado** — recurso de bônus adicional de Apothic Compats 0.2.4.2, não nova gema stock.
+**✅ Contrato técnico estático certificado** — recurso de bônus adicional de Apothic Compats 0.2.4.2, não nova gema stock.
 
 ## Identidade e parâmetros
 
@@ -22,8 +22,14 @@ Gema alvo `apotheosis:core/ballast`; registry dinâmico `extra_gem_bonuses`; cod
 
 ## Contrato e limites
 
-[Seleção e consumidores compartilhados](EVIDENCE-EXTRA-GEM-BONUSES-8.8.0.md). AttributeBonus emite modificadores na categoria do item socketado; mapa de pureza discreto. Operações nativas ADD_VALUE, ADD_MULTIPLIED_BASE, ADD_MULTIPLIED_TOTAL não são intercambiáveis. Não criar gema nova nem somar classes conflitantes. Pendente: validar categorias contra a definição stock e consumidor final de cada atributo; dependências e configuração efetiva não presumidas. Sem custo, cast ou cooldown próprio quando tipo atributo; estado do socket e pureza pertence ao host. STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+[Seleção e consumidores compartilhados](EVIDENCE-EXTRA-GEM-BONUSES-8.8.0.md). AttributeBonus emite modificadores na categoria do item socketado; mapa de pureza discreto. Operações nativas ADD_VALUE, ADD_MULTIPLIED_BASE, ADD_MULTIPLIED_TOTAL não são intercambiáveis. Não criar gema nova nem somar classes conflitantes. Categorias stock confrontadas e consumidor final delimitado abaixo; dependências e configuração efetiva não presumidas. Sem custo, cast ou cooldown próprio quando tipo atributo; estado do socket e pureza pertence ao host. STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
 
 ## Confronto com gema stock 8.8.0
 
 [JSON base](https://github.com/Shadows-of-Fire/Apotheosis/blob/e825cd9dcb9a6fff5e163659812ff32390e343a6/src/generated/resources/data/apotheosis/gems/core/ballast.json), blob `d33fa0856ea060f4fde927578e78b123e8e26213`; unique=false, min_purity=cracked; categorias stock `apotheosis:melee_weapon, apotheosis:trident, apotheosis:breaker, apotheosis:shears, apotheosis:chestplate, apotheosis:leggings`. Classes extras acima disjuntas entre si e das categorias base por IDs stock. Não prova coexistência com datapacks alheios. A pureza efetiva é elevada ao mínimo da gema base; mapas não contêm valores implícitos. Unique limita repetição da mesma gema em sockets válidos do mesmo item, não do jogador inteiro.
+
+## Fechamento N2 — consumidor final
+
+Curios: generic.attack_speed base4 [0,1024], ADD_MULTIPLIED_TOTAL. O jogador portador usa S efetivo em delay=20/S ticks, h=clamp((ticker+.5)/(20/S),0,1), ataque vanilla escala base por .2+.8h² e bônus encantamento por h. Reset do ticker após eventos no patch NeoForge. Malum weapon: MAGIC_DAMAGE base0 [0,2048], ADD_VALUE; Post Lodestone exige originalDamage>0, causing living, tag trigger e alvo vivo, solicita minecraft:magic de M efetivo (Player com h salvo tag). Staff captura M no disparo; scythe Rebound/Ascension têm rotas voodoo próprias. Não duplicar danos nativos nem inferir CD de cast.
+
+[Evidência dos atributos vanilla e integrações](EVIDENCE-EXTRA-GEM-ATTRIBUTE-CONSUMERS-1.21.1.md). [Seleção e custos](EVIDENCE-EXTRA-GEM-BONUSES-8.8.0.md). Gema base 8.8.0 confrontada; bônus adicional não gema nova. Sem paridade binária, launch, config efetiva, hook ou QA; NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
