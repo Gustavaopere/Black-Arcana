@@ -1,6 +1,6 @@
 # Affix Armor Attribute Scythe Proficiency
 
-**Estado:** ⚠️ parcial — perfil regular/ancient e consumidor nativo comprovados; consumidor final e certificado pendentes. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+**Estado:** ✅ contrato técnico estático de fonte delimitado; NO_MUTATION; hook não verificado; QA físico não executado.
 
 ## Identidade e versão
 
@@ -39,4 +39,10 @@ L é nível interno da instância de affix, não XP. StepFunction e parâmetros 
 
 ## Custos, estado e interoperabilidade
 
-Sem mana, charges ou cast próprio. Sem cooldown próprio. Custos nativos de equipamento/ataque/quebra continuam aplicáveis. Persistência de affix/raridade/nível pertence ao item e ao host. Ponto de leitura: instância, categoria, atributo/efeito e parâmetros. Sem hook homologado; não alterar runtime ou criar duplicata de recurso. Ancient exige ancientreforging e mod-alvo; não presumir presença. Fonte e blobs reproduzíveis via git show no commit fixado. Sem identidade binária ou QA física; falta cadeia material do atributo do host correspondente, incluindo condições e efeitos downstream, antes de certificação.
+Sem mana, charges ou cast próprio. Sem cooldown próprio. Custos nativos de equipamento/ataque/quebra continuam aplicáveis. Persistência de affix/raridade/nível pertence ao item e ao host. Ponto de leitura: instância, categoria, atributo/efeito e parâmetros. Sem hook homologado; não alterar runtime ou criar duplicata de recurso. Ancient exige ancientreforging e mod-alvo; não presumir presença. Fonte e blobs reproduzíveis via git show no commit fixado. Sem identidade binária ou QA física; cadeia material do atributo delimitada abaixo.
+
+## Fechamento do contrato de fonte — Malum 1.8.2
+
+MalumAttributes.SCYTHE_PROFICIENCY base 1, faixa 0..2048, syncable. RuntimeEvents.onHurt(LivingDamageEvent.Pre) chama processAttributes após Soul Ward, Oaken Might e Stone Ward. MalumAttributeEventHandler.processAttributes exige newDamage>0, causing entity LivingEntity, damage source em malum:is_scythe, instância de atributo presente. Dano nessa etapa D' = (float)(D×valor efetivo do atributo do atacante); não soma dano independente. Não exige directEntity=atacante, nem toda fonte de foice/magia. Tag stock inclui oito IDs demonstrados na [evidência](EVIDENCE-MALUM-ATTRIBUTES-1.8.2.md), não voodoo; pode ser alterada por datapack. Se base1 e nenhuma outra modificação, m=.2 dá atributo1.2, multiplicador 1.2 nessa etapa; não dano final. Portador de armadura é o atacante quando satisfaz gate. Sem custo, cooldown ou ação própria; host mantém componentes; fonte Malum determina atribuição. Passo .01 default Placebo, nível normal [0,1), persistido até2; peso relativo max(0,25+round(luck×.1)).
+
+Proveniência: Malum 03b743a37f3eeb0cc7f4364f0730e1f135f78408; [registro, dispatch, parâmetros, blobs e reprodução](EVIDENCE-MALUM-ATTRIBUTES-1.8.2.md). Addon 0.2.4.2, CF 8483936, JAR apothic_compats-0.2.4.2.jar; NeoForge 21.1.250, Java21. Ancient Reforging ausente na modlist declarada; variante condicionada. SHA-256/paridade binária, ordem efetiva, config, launch e QA não comprovados. STATIC_TECHNICAL_CATALOG_ONLY / PINNED_SOURCE_WITH_RELEASE_SHA_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

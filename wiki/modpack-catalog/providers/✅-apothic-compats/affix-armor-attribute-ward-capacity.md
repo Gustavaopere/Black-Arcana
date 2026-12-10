@@ -1,6 +1,6 @@
 # Affix Armor Attribute Ward Capacity
 
-**Estado:** ⚠️ parcial — perfil regular/ancient e consumidor nativo comprovados; consumidor final e certificado pendentes. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+**Estado:** ✅ contrato técnico estático de fonte delimitado; NO_MUTATION; hook não verificado; QA físico não executado.
 
 ## Identidade e versão
 
@@ -39,4 +39,10 @@ L é nível interno da instância de affix, não XP. StepFunction e parâmetros 
 
 ## Custos, estado e interoperabilidade
 
-Sem mana, charges ou cast próprio. Sem cooldown próprio. Custos nativos de equipamento/ataque/quebra continuam aplicáveis. Persistência de affix/raridade/nível pertence ao item e ao host. Ponto de leitura: instância, categoria, atributo/efeito e parâmetros. Sem hook homologado; não alterar runtime ou criar duplicata de recurso. Ancient exige ancientreforging e mod-alvo; não presumir presença. Fonte e blobs reproduzíveis via git show no commit fixado. Sem identidade binária ou QA física; falta cadeia material do atributo do host correspondente, incluindo condições e efeitos downstream, antes de certificação.
+Sem mana, charges ou cast próprio. Sem cooldown próprio. Custos nativos de equipamento/ataque/quebra continuam aplicáveis. Persistência de affix/raridade/nível pertence ao item e ao host. Ponto de leitura: instância, categoria, atributo/efeito e parâmetros. Sem hook homologado; não alterar runtime ou criar duplicata de recurso. Ancient exige ancientreforging e mod-alvo; não presumir presença. Fonte e blobs reproduzíveis via git show no commit fixado. Sem identidade binária ou QA física; cadeia material do atributo delimitada abaixo.
+
+## Fechamento do contrato de fonte — Malum 1.8.2
+
+MalumAttributes.SOUL_WARD_CAPACITY base0, faixa0..2048, syncable. ADD_VALUE acrescenta capacidade ao portador (não saldo imediatamente). RuntimeEvents.onLivingTick → SoulWardHandler.entityTick(EntityTickEvent.Pre) → SoulWardData.tickData(LivingEntity): servidor, só ignora quando capacity=0 e attachment ausente; abaixo do cap decrementa cooldown, recupera 1×recovery_gain quando <=0, cooldown base floor(rate/recovery_rate) (defaults rate100, ganho/velocidade1), clamp do saldo ao cap no tick. O dano elegível no LivingDamageEvent.Pre aciona cooldown ×4; com W>0, absorção D×A e perda D×A/max(2×integrity,0.01), onde A=1−config física/mágica e valores podem ser alterados por responders/evento. Perda não limitada ao saldo antes de calcular absorção, saldo limitado inferiormente a zero. Não equivale a conceder HP ou absorção vanilla. Bypass tag e defaults documentados em [evidência](EVIDENCE-MALUM-ATTRIBUTES-1.8.2.md). Malignant Conversion pode consumir o atributo e destinar a armor/aegis (ratios .5/.25 stock), capacidade efetiva não é soma simples quando presente. Attachment soul_ward serializa/sincroniza saldo, cooldown, multiplicador; autoridade Malum. Sem custo/cast próprio; consumir ward é custo nativo do dano, não do afixo.
+
+Proveniência: Malum 03b743a37f3eeb0cc7f4364f0730e1f135f78408; [registro, dispatch, parâmetros, blobs e reprodução](EVIDENCE-MALUM-ATTRIBUTES-1.8.2.md). Addon 0.2.4.2, CF 8483936, JAR apothic_compats-0.2.4.2.jar; NeoForge 21.1.250, Java21. Ancient Reforging ausente na modlist declarada; variante condicionada. SHA-256/paridade binária, ordem efetiva, config, launch e QA não comprovados. STATIC_TECHNICAL_CATALOG_ONLY / PINNED_SOURCE_WITH_RELEASE_SHA_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

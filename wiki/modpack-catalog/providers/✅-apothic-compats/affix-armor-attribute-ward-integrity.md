@@ -1,6 +1,6 @@
 # Affix Armor Attribute Ward Integrity
 
-**Estado:** ⚠️ parcial — perfil regular/ancient e consumidor nativo comprovados; consumidor final e certificado pendentes. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+**Estado:** ✅ contrato técnico estático de fonte delimitado; NO_MUTATION; hook não verificado; QA físico não executado.
 
 ## Identidade e versão
 
@@ -39,4 +39,10 @@ L é nível interno da instância de affix, não XP. StepFunction e parâmetros 
 
 ## Custos, estado e interoperabilidade
 
-Sem mana, charges ou cast próprio. Sem cooldown próprio. Custos nativos de equipamento/ataque/quebra continuam aplicáveis. Persistência de affix/raridade/nível pertence ao item e ao host. Ponto de leitura: instância, categoria, atributo/efeito e parâmetros. Sem hook homologado; não alterar runtime ou criar duplicata de recurso. Ancient exige ancientreforging e mod-alvo; não presumir presença. Fonte e blobs reproduzíveis via git show no commit fixado. Sem identidade binária ou QA física; falta cadeia material do atributo do host correspondente, incluindo condições e efeitos downstream, antes de certificação.
+Sem mana, charges ou cast próprio. Sem cooldown próprio. Custos nativos de equipamento/ataque/quebra continuam aplicáveis. Persistência de affix/raridade/nível pertence ao item e ao host. Ponto de leitura: instância, categoria, atributo/efeito e parâmetros. Sem hook homologado; não alterar runtime ou criar duplicata de recurso. Ancient exige ancientreforging e mod-alvo; não presumir presença. Fonte e blobs reproduzíveis via git show no commit fixado. Sem identidade binária ou QA física; cadeia material do atributo delimitada abaixo.
+
+## Fechamento do contrato de fonte — Malum 1.8.2
+
+MalumAttributes.SOUL_WARD_INTEGRITY base1, faixa0..2048, syncable. ADD_MULTIPLIED_BASE altera atributo efetivo, não coeficiente de absorção diretamente. RuntimeEvents.onHurt → SoulWardHandler.shieldPlayer(LivingDamageEvent.Pre) no servidor para dano positivo sem malum:bypasses_soul_ward. Cooldown ×4 mesmo depletado; se W>0, I inicial=2×integrity, A física/mágica=1−config (defaults .7/.1 de dano restante), ambos podem ser alterados por responders/ModifySoulWardPropertiesEvent. Absorve D×A, perde D×A/max(I,0.01), newDamage=D−D×A; não limita absorção ao saldo antes de perda. Exemplo sem outros modificadores: m=.2 → integrity1.2 → I=2.4 versus 2, perda menor para mesmo D×A; não aumenta por si só A. SoulWardData reduz W até mínimo0, recovery tick/config/attachment em [evidência](EVIDENCE-MALUM-ATTRIBUTES-1.8.2.md). Malignant Conversion stock pode consumir parte do atributo e converter incremento acima da base em armor/aegis ratios10/5; não presumir saldo ou combinação final. Sem cast ou custo próprio, estado e callbacks nativos. Passo .01 default Placebo; peso relativo, nível persistido até2.
+
+Proveniência: Malum 03b743a37f3eeb0cc7f4364f0730e1f135f78408; [registro, dispatch, parâmetros, blobs e reprodução](EVIDENCE-MALUM-ATTRIBUTES-1.8.2.md). Addon 0.2.4.2, CF 8483936, JAR apothic_compats-0.2.4.2.jar; NeoForge 21.1.250, Java21. Ancient Reforging ausente na modlist declarada; variante condicionada. SHA-256/paridade binária, ordem efetiva, config, launch e QA não comprovados. STATIC_TECHNICAL_CATALOG_ONLY / PINNED_SOURCE_WITH_RELEASE_SHA_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

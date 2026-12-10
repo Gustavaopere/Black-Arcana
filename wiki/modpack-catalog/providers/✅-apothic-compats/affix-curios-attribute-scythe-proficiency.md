@@ -1,6 +1,6 @@
 # Affix Curios Attribute Scythe Proficiency
 
-**Estado:** ⚠️ parcial; consumidor final não demonstrado.
+**Estado:** ✅ contrato técnico estático de fonte delimitado; NO_MUTATION; hook não verificado; QA físico não executado.
 
 ## Identidade
 
@@ -40,8 +40,14 @@ Apothic Compats 0.2.4.2; JAR apothic_compats-0.2.4.2.jar; SHA-1 `46d3699a4af6353
 
 ## Consumidor final e limites
 
-Atributo malum:scythe_proficiency, operação ADD_MULTIPLIED_BASE; consumidor final Malum 1.8.2 e semântica da proficiência não demonstrados em evidência apropriada. Conflito de licença da fonte upstream registrado no catálogo Malum; preservar somente parâmetros observáveis e não promover implementação derivada. Não presumir dano, velocidade ou proc.
+Consumidor final Malum 1.8.2 demonstrado na seção de fechamento abaixo; sem reprodução de implementação.
 
 ## Custos, estado, integração e validação
 
 Não é cast/ação independente; sem mana, cooldown, duração, charges ou custo próprio. Loot/reforja e estado do item pertencem a Apotheosis; equip/slot a Curios. Curios 9.6.1 declarado exige NeoForge [21.1.265,) na fonte; loader declarado 21.1.250. Comportamento condicionado ao carregamento compatível. Ancient exige ancientreforging (ausente da modlist consultada); não assumir variante ativa. Fonte pinada, hashes dos blobs e consumidores reutilizados; sem paridade binária, QA física ou config instalada. NO_MUTATION / NOT_VERIFIED / NOT_TESTED; fail-closed. Reproduzir git show da revisão e caminhos indicados. Não reexecutar efeito nativo.
+
+## Fechamento do contrato de fonte — Malum 1.8.2
+
+MalumAttributes.SCYTHE_PROFICIENCY base1, faixa0..2048, syncable. RuntimeEvents.onHurt(LivingDamageEvent.Pre) → MalumAttributeEventHandler.processAttributes após os consumidores internos Soul Ward/Oaken Might/Stone Ward: newDamage>0, causing entity LivingEntity, source em malum:is_scythe, instância presente → multiplica dano nessa etapa pelo valor efetivo do atributo do atacante (float). DirectEntity não precisa ser atacante; tag stock de oito IDs (não voodoo) e atribuição de projétil/foice em [evidência](EVIDENCE-MALUM-ATTRIBUTES-1.8.2.md). Portador de Curio elegível é o atacante quando causar fonte correspondente. Com base1 sem outras fontes, m=.2 → multiplicador 1.2 nessa etapa, não dano final. Curios/AA bridge e categoria/grupo descritos acima, dependem de carregamento compatível; Ancient condicionado. Sem custo próprio; não é efeito adicional independente. A divergência de licença é respeitada mediante documentação factual do comportamento, sem reprodução de implementação.
+
+Proveniência: Malum 03b743a37f3eeb0cc7f4364f0730e1f135f78408; [registro, dispatch, parâmetros, blobs e reprodução](EVIDENCE-MALUM-ATTRIBUTES-1.8.2.md). Addon 0.2.4.2, CF 8483936, JAR apothic_compats-0.2.4.2.jar; NeoForge 21.1.250, Java21. Ancient Reforging ausente na modlist declarada; variante condicionada. SHA-256/paridade binária, ordem efetiva, config, launch e QA não comprovados. STATIC_TECHNICAL_CATALOG_ONLY / PINNED_SOURCE_WITH_RELEASE_SHA_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

@@ -1,6 +1,6 @@
 # Affix Armor Attribute Malevolent
 
-**Estado:** ⚠️ parcial — perfis de dados e consumidor nativo verificados; cadeia do atributo e certificado pendentes. NO_MUTATION; hook não verificado; QA físico não executado.
+**Estado:** ✅ contrato técnico estático de fonte delimitado; NO_MUTATION; hook não verificado; QA físico não executado.
 
 ## Identidade
 
@@ -37,4 +37,10 @@ Apothic Compats 0.2.4.2 / Minecraft 1.21.1 / NeoForge. Fonte `ianm1647/apothic-c
 
 ## Custos, estado e validação
 
-Não é cast; sem mana, cooldown ou recurso consumível próprio. Equipamento e regras de raridade pertencem ao host; não há runtime, adapter ou hook implementado. Falta comprovar cadeia de consumo específica do atributo e publicar certificado individual. Ancient e mods opcionais são condicionais; carregamento e identidade binária não verificados.
+Não é cast; sem mana, cooldown ou recurso consumível próprio. Equipamento e regras de raridade pertencem ao host; não há runtime, adapter ou hook implementado. A cadeia de consumo está delimitada na seção a seguir. Ancient e mods opcionais são condicionais; carregamento e identidade binária não verificados.
+
+## Fechamento do contrato de fonte — Malum 1.8.2
+
+O atributo malum:malignant_conversion registrado por Malum 1.8.2 tem base 0, faixa [0,1] e syncable. A operação ADD_MULTIPLIED_BASE isolada sobre base zero não fornece conversão: com bônus ADD_VALUE anterior B, o afixo multiplica B na fase de base, antes dos multiplicadores totais/clamp. Portanto a faixa do JSON não representa percentual absoluto de conversão. RuntimeEvents.onLivingTick → MalignantConversionHandler.entityTick(EntityTickEvent.Pre) → runConversionLogic(LivingEntity) → tryConvertAttribute; no servidor, player não espectador a cada tick, outros LivingEntity a cada 40 ticks. Se atributo presente e attachment existente ou conversão positiva, mudança de valor força conversões; para fonte sem toll anterior X (menos base quando ignore_base_value), strength C e razão r, bônus de destino ADD_VALUE = X×C×r se positivo; toll da fonte ADD_MULTIPLIED_TOTAL = −C×consumptionRatio. Cache e modificadores transitórios, ids por fonte. Oito regras stock, ratios/defaults, reload, aegis, consequência de dano e risco de colisão/estado descritos na [evidência](EVIDENCE-MALUM-ATTRIBUTES-1.8.2.md). A fonte e o destino precisam estar registrados e presentes na entidade; ausência não gera conversão. Não inferir blindagem ou dano final. Sem custo próprio de cast; estado do host e Malum, não perk. Não alterar atributos/conversão por fora do pipeline.
+
+Proveniência: Malum 03b743a37f3eeb0cc7f4364f0730e1f135f78408; [registro, dispatch, parâmetros, blobs e reprodução](EVIDENCE-MALUM-ATTRIBUTES-1.8.2.md). Addon 0.2.4.2, CF 8483936, JAR apothic_compats-0.2.4.2.jar; NeoForge 21.1.250, Java21. Ancient Reforging ausente na modlist declarada; variante condicionada. SHA-256/paridade binária, ordem efetiva, config, launch e QA não comprovados. STATIC_TECHNICAL_CATALOG_ONLY / PINNED_SOURCE_WITH_RELEASE_SHA_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
