@@ -1,6 +1,6 @@
 # Affix Breaker Mob Effect Sculky
 
-**Estado:** ⚠️ parcial — perfil regular/ancient e consumidor nativo comprovados; consumidor final e certificado pendentes. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+**Estado:** ✅ contrato técnico estático certificado — perfil e consumidor final de fonte comprovados. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
 
 ## Identidade e versão
 
@@ -40,3 +40,13 @@ L é nível interno da instância de affix, não XP. StepFunction e parâmetros 
 ## Custos, estado e interoperabilidade
 
 Sem mana, charges ou cast próprio. Cooldown pertence ao alvo do efeito por ID de affix; não duplicar proc nem estado de CD. Custos nativos de equipamento/ataque/quebra continuam aplicáveis. Persistência de affix/raridade/nível pertence ao item e ao host. Ponto de leitura: instância, categoria, atributo/efeito e parâmetros. Sem hook homologado; não alterar runtime ou criar duplicata de recurso. Ancient exige ancientreforging e mod-alvo; não presumir presença. Fonte e blobs reproduzíveis via git show no commit fixado. Sem identidade binária ou QA física; falta cadeia material do status do host correspondente, incluindo condições e efeitos downstream, antes de certificação.
+
+## Cadeia final — Deeper and Darker 1.4.1
+
+Fonte oficial KyaniteMods/DeeperAndDarker@f7ba235d078411a1165a8cac184adfe0ccc8cebe, tag v1.4.1; modlist declarada 1.4.1. [Auditoria de reprodução do target](../✅-deeper-and-darker/SOURCE-1.4.1-REPRO-AUDIT.md) comprova correspondência de versão e baseline publisher, mas documenta divergência física do JAR local; não inferir identidade binária. Recorte certificado é o contrato estático do addon com consumidor de fonte pinada, não a execução do repack físico.
+
+- src/main/java/com/kyanite/deeperdarker/content/DDEffects.java (a93f78a1332b7a5b357b6e90347541be9b451b3b): SCULK_AFFINITY = efeito beneficial registrado sculk_affinity em namespace deeperdarker, DDMobEffect herda MobEffect e não sobrescreve efeito por tick ou modificador de atributo. Amplificador não é consultado pelo consumidor mostrado abaixo.
+- src/main/java/com/kyanite/deeperdarker/mixin/VibrationListenerMixin.java (672e2950da7de8f688439e923d1fdecaa764c75f): inject HEAD cancelável em VibrationSystem.Listener.handleGameEvent(ServerLevel,Holder<GameEvent>,GameEvent.Context,Vec3,CallbackInfoReturnable<Boolean>): se context.sourceEntity() é LivingEntity e hasEffect(SCULK_AFFINITY), retorna false. Impede processamento da vibração nessa rota; não elimina todo GameEvent, não impede dano, som ou agressão geral. Outros gates independentes: tag SCULK da entidade e peças chest/feet DAMPENS_VIBRATIONS com tags de evento correspondentes. WardenMixin.java (e1b1fa51559915881871bbe05e57de84a9bdf96e) canTargetEntity cancela para LivingEntity tag SCULK, não consulta SCULK_AFFINITY; não afirmar imunidade total ao Warden. Config mixin src/main/resources/deeperdarker.mixins.json blob 1ecfce61fead43094b75c7eb3d564475cf70f9bf.
+- Apotheosis AdventureEvents.java (a932667f501bca3827cf58e25b01936e66f60093), blockBreak(BreakEvent): stack mainhand do jogador, gems antes de AffixHelper.streamAffixes, onBlockBreak do affix. Não é cast, nem garantia de destruição consumada; outro listener pode cancelar quebra. AffixInstance delega; MobEffectAffix BREAK_SELF aplica ao jogador. [Cooldown compartilhado](EVIDENCE-MOB-EFFECT-DISPATCH-8.8.0.md) detalha CDR receptor, registro por ID, limite inclusivo e persistência. Amp stacking altera estado/duração mas não intensifica a condição booleana hasEffect demonstrada. Não estender a eventos sem source LivingEntity ou a outros consumidores desconhecidos.
+
+Authority: Apotheosis é dono da emissão/proc e dados do affix; Deeper and Darker governa filtro de vibração; efeito e cooldown têm lifecycle nativo. Preservar a mesma cadeia, sem duplicar supressão de evento ou alterar entidade/tag. STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 218/803.**
+**Fichas catalogadas (somente fichas detectadas): 220/803.**
 
-**Barra das fichas catalogadas:** `█████░░░░░░░░░░░░░░░ 27.1%`
+**Barra das fichas catalogadas:** `█████░░░░░░░░░░░░░░░ 27.4%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 218/803.**
+**Homologadas para perks (somente fichas detectadas): 220/803.**
 
-**Barra dos contratos técnicos estáticos:** `█████░░░░░░░░░░░░░░░ 27.1%`
+**Barra dos contratos técnicos estáticos:** `█████░░░░░░░░░░░░░░░ 27.4%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -28,7 +28,7 @@
 | ⚠️ | Affix Armor Attribute Ward Capacity | [ficha/affix-armor-attribute-ward-capacity.md](affix-armor-attribute-ward-capacity.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Armor Attribute Ward Integrity | [ficha/affix-armor-attribute-ward-integrity.md](affix-armor-attribute-ward-integrity.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Armor Mob Effect Inebriation | [ficha/affix-armor-mob-effect-inebriation.md](affix-armor-mob-effect-inebriation.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Breaker Mob Effect Sculky | [ficha/affix-breaker-mob-effect-sculky.md](affix-breaker-mob-effect-sculky.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Breaker Mob Effect Sculky | [ficha/affix-breaker-mob-effect-sculky.md](affix-breaker-mob-effect-sculky.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Curios Attribute Abjured | [ficha/affix-curios-attribute-abjured.md](affix-curios-attribute-abjured.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Curios Attribute Adamantine | [ficha/affix-curios-attribute-adamantine.md](affix-curios-attribute-adamantine.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Curios Attribute Adept | [ficha/affix-curios-attribute-adept.md](affix-curios-attribute-adept.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -243,7 +243,7 @@
 | ⚠️ | Gear Set Summit Ranged Eternal Starlight Petal | [ficha/gear-set-summit-ranged-eternal-starlight-petal.md](gear-set-summit-ranged-eternal-starlight-petal.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gear Set Summit Undergarden Forgotten | [ficha/gear-set-summit-undergarden-forgotten.md](gear-set-summit-undergarden-forgotten.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gear Set Summit Undergarden Utherium | [ficha/gear-set-summit-undergarden-utherium.md](gear-set-summit-undergarden-utherium.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gem Ars Nouveau Mana | [ficha/gem-ars-nouveau-mana.md](gem-ars-nouveau-mana.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gem Ars Nouveau Mana | [ficha/gem-ars-nouveau-mana.md](gem-ars-nouveau-mana.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gem Malum Etheric | [ficha/gem-malum-etheric.md](gem-malum-etheric.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gem Malum Soul Stained | [ficha/gem-malum-soul-stained.md](gem-malum-soul-stained.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gem Malum Thief | [ficha/gem-malum-thief.md](gem-malum-thief.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |

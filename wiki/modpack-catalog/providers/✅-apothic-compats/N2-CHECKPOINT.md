@@ -408,3 +408,7 @@ HEAD anterior 05f7a44232babe31c7607dae3d6254182de16bb5; base ec64060203ff64fcb06
 ## Afixo de mana — 09/12/2026
 
 HEAD anterior 1c61fd3b2847c05be5d3e289f66757a8fd776960; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. Certificada cadeia final do afixo MAX_MANA de Ars Nouveau 5.14.0: atributo player, composição com modificador de config, evento de reserva, atualização do cap e persistência. 218/803 (27,1%), 585 parciais/condicionadas; global branch 1587/3782. Ledger 749f33aa171836104059cf1dc83bac198b47a9de, 1586 entradas preservadas. Main zero deste provider e 8/164 integrais na base. Próximo: gem Mana e consumidores restantes; CI do novo HEAD pendente. NO_MUTATION; sem merge parcial.
+
+## Mana gem e Sculky — 09/12/2026
+
+HEAD anterior 785d7042599a2fe0b5c0569b755e48a307b39437; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. Gem Ars Mana: cadeia de atributos, cap/regen/dano/warding, freezing e dispatch/CD/pureza/sockets; Sculky: filtro de vibração e distinção de Warden targeting. Dois certificados estáticos novos, branch 220/803 (27.4%), 583 parciais/condicionadas; global branch 1589/3782 (42.0%), main zero deste provider e 8/164 integrais. Ledger b6c4f7c8106c25b352b7ad4f5ffca91581918693, 1587 entradas anteriores e metadados preservados. Repack físico do target Deeper and Darker não presumido idêntico; fonte pinada delimitada. NO_MUTATION; sem merge parcial. CI a verificar. Próximo: outros consumidores Malum/Curios, encantamentos e stats; particionar universo condicionado com prova de modlist.
