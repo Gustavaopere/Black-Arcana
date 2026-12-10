@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 274/803.**
+**Fichas catalogadas (somente fichas detectadas): 276/803.**
 
-**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 34.1%`
+**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 34.4%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 274/803.**
+**Homologadas para perks (somente fichas detectadas): 276/803.**
 
-**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 34.1%`
+**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 34.4%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -312,7 +312,7 @@
 | ⚠️ | Invader Born In Chaos V1 Dire Hound Leader | [ficha/invader-born-in-chaos-v1-dire-hound-leader.md](invader-born-in-chaos-v1-dire-hound-leader.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Born In Chaos V1 Door Knight | [ficha/invader-born-in-chaos-v1-door-knight.md](invader-born-in-chaos-v1-door-knight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Born In Chaos V1 Dread Hound | [ficha/invader-born-in-chaos-v1-dread-hound.md](invader-born-in-chaos-v1-dread-hound.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Invader Born In Chaos V1 Fallen Chaos Knight | [ficha/invader-born-in-chaos-v1-fallen-chaos-knight.md](invader-born-in-chaos-v1-fallen-chaos-knight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Born In Chaos V1 Fallen Chaos Knight | [ficha/invader-born-in-chaos-v1-fallen-chaos-knight.md](invader-born-in-chaos-v1-fallen-chaos-knight.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Born In Chaos V1 Krampus Henchman | [ficha/invader-born-in-chaos-v1-krampus-henchman.md](invader-born-in-chaos-v1-krampus-henchman.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Born In Chaos V1 Krampus | [ficha/invader-born-in-chaos-v1-krampus.md](invader-born-in-chaos-v1-krampus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Born In Chaos V1 Lifestealer | [ficha/invader-born-in-chaos-v1-lifestealer.md](invader-born-in-chaos-v1-lifestealer.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -322,7 +322,7 @@
 | ⚠️ | Invader Born In Chaos V1 Sir Pumpkinhead | [ficha/invader-born-in-chaos-v1-sir-pumpkinhead.md](invader-born-in-chaos-v1-sir-pumpkinhead.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Born In Chaos V1 Skeleton Thrasher | [ficha/invader-born-in-chaos-v1-skeleton-thrasher.md](invader-born-in-chaos-v1-skeleton-thrasher.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Born In Chaos V1 Supreme Bonescaller | [ficha/invader-born-in-chaos-v1-supreme-bonescaller.md](invader-born-in-chaos-v1-supreme-bonescaller.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Invader Born In Chaos V1 Zombie Bruiser | [ficha/invader-born-in-chaos-v1-zombie-bruiser.md](invader-born-in-chaos-v1-zombie-bruiser.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Born In Chaos V1 Zombie Bruiser | [ficha/invader-born-in-chaos-v1-zombie-bruiser.md](invader-born-in-chaos-v1-zombie-bruiser.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Born In Chaos V1 Zombie Clown | [ficha/invader-born-in-chaos-v1-zombie-clown.md](invader-born-in-chaos-v1-zombie-clown.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Born In Chaos V1 Zombie Lumberjack | [ficha/invader-born-in-chaos-v1-zombie-lumberjack.md](invader-born-in-chaos-v1-zombie-lumberjack.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Cataclysm Amethyst Crab | [ficha/invader-cataclysm-amethyst-crab.md](invader-cataclysm-amethyst-crab.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

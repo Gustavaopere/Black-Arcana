@@ -513,3 +513,7 @@ HEAD anterior d6494f2e445cd154de559d050bb7d9b478c389e3; +1 contrato N2 Straddler
 ## Alex's Mobs — Guster
 
 HEAD anterior 2bd6aa379d918895dbb0389a5bd651f21c503d01; +1 contrato N2 Guster, fórmulas lift, dano recebido de projectile, SandShot Entity não Projectile (2.5 fixo), autoria, filtros, timer e variantes. Branch 274/803, recorte provisório 274/310 (36 retidas), 493 candidatas condicionadas; global branch 1643/3782; main ec64060203ff64fcb068f3ae3b310aa22e55e63a, zero deste provider, 8/164 integrais. Ledger anterior preservado; CI novo HEAD a verificar. NO_MUTATION.
+
+## Born in Chaos — dois contratos de melee e morte
+
+HEAD anterior d41d20395002f990b5ee89a10ef962cca1b43676; +2 contratos N2 Fallen Chaos Knight e Zombie Bruiser, alcance fixo/LoS, atributos efetivos no ataque, resistência DROWN, MAGGOT condicional e fronteiras de spawn natural. Branch 276/803, recorte provisório 276/310 (34 retidas), 493 candidatas condicionadas; global branch 1645/3782; main ec64060203ff64fcb068f3ae3b310aa22e55e63a, zero deste provider, 8/164 integrais. Ledger anterior preservado; CI novo HEAD a verificar. NO_MUTATION.
