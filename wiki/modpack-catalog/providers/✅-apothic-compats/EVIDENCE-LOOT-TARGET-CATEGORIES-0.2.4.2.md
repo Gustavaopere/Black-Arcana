@@ -21,3 +21,11 @@ vectorwing/FarmersDelight@dd8b9b0bfec916a2da88a6d64e3a37f4a02c3259; gradle.prope
 ## Limites
 
 Contrato de source da geração, registry e categoria stock demonstrado. Sem paridade SHA-256, datapack efetivo, launch, hook ou QA. NO_MUTATION, fail-closed.
+
+## Cataclysm 3.33 e Deeper and Darker 1.4.1
+
+Cataclysm: lender544/new1.20.1@025834103d897b723de7e56b890313949606bb98; src/main/java/com/github/L_Ender/cataclysm/init/ModItems.java blob bd09b758f1e217a52a42b5207330655822cdf624 registra black_steel_axe/pickaxe/shovel/sword como AxeItem/PickaxeItem/ShovelItem/SwordItem vanilla diretos. createAttributes recebe axe 6/-3.1, pickaxe 1/-2.8, shovel 1.5/-3, sword 3/-2.4. items/Tooltier.java blob 1008ff583a305e5d593fed6cd26ee1fe8270e7a7 BLACK_STEEL SimpleTier 750 durability, mining speed 8, attack bonus 2, enchantability 25.
+
+Deeper and Darker: KyaniteMods/DeeperAndDarker@f7ba235d078411a1165a8cac184adfe0ccc8cebe; src/main/java/com/kyanite/deeperdarker/content/DDItems.java blob a085e2f5d4ea77a961f272d6258fc825ef6c89fd registra resonarium_axe/pickaxe/shovel/sword e warden_axe/pickaxe/shovel/sword como classes vanilla diretas; createAttributes axe 5/-3, pickaxe 1/-2.8, shovel 1.5/-3, sword 3/-2.4. util/DDTiers.java blob c21f748f23d3432abbc3f7bfd827f02921da2d29: RESONARIUM uses 1601, mining speed 8.5, attack bonus 3, enchantability 11; WARDEN uses 2519, mining speed 10, attack bonus 5, enchantability 18.
+
+Pickaxe e Shovel satisfazem gate BREAKER de prioridade 1000; Sword satisfaz SWORD_DIG (MELEE_WEAPON, 2000); source NeoForge exato acima. AxeItem tem DEFAULT_AXE_ACTIONS sem PICKAXE_DIG/SHOVEL_DIG/SWORD_DIG. Candidato MELEE_WEAPON pelo fallback getDefaultModifiers(stack).compute(1,MAINHAND)>1; inputs de createAttributes e tier confirmados, corpo vanilla exato de createAttributes e compute ainda não recuperado. [Docs NeoForge 1.21.1](https://docs.neoforged.net/docs/1.21.1/items/tools/) e [assinatura 1.21.1](https://mappings.dev/1.21.1/net/minecraft/world/item/component/ItemAttributeModifiers.html) não substituem prova do corpo. Três axes permanecem parciais. Não presumir datapack efetivo.
