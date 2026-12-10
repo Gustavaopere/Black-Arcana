@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 186/728.**
+**Fichas catalogadas (somente fichas detectadas): 198/740.**
 
-**Barra das fichas catalogadas:** `█████░░░░░░░░░░░░░░░ 25.5%`
+**Barra das fichas catalogadas:** `█████░░░░░░░░░░░░░░░ 26.8%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 186/728.**
+**Homologadas para perks (somente fichas detectadas): 198/740.**
 
-**Barra dos contratos técnicos estáticos:** `█████░░░░░░░░░░░░░░░ 25.5%`
+**Barra dos contratos técnicos estáticos:** `█████░░░░░░░░░░░░░░░ 26.8%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -743,6 +743,18 @@
 | ✅ | Rarity Override Necklace | [ficha/rarity-override-necklace.md](rarity-override-necklace.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rarity Override Ring | [ficha/rarity-override-ring.md](rarity-override-ring.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rarity Override Rune | [ficha/rarity-override-rune.md](rarity-override-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Salvaging Ars Nouveau Arcanist Armor | [ficha/salvaging-ars-nouveau-arcanist-armor.md](salvaging-ars-nouveau-arcanist-armor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Salvaging Ars Nouveau Battlemage Armor | [ficha/salvaging-ars-nouveau-battlemage-armor.md](salvaging-ars-nouveau-battlemage-armor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Salvaging Ars Nouveau Sorceror Armor | [ficha/salvaging-ars-nouveau-sorceror-armor.md](salvaging-ars-nouveau-sorceror-armor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Salvaging Cataclysm Black Steel Tools | [ficha/salvaging-cataclysm-black-steel-tools.md](salvaging-cataclysm-black-steel-tools.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Salvaging Deeperdarker Stratus Armor | [ficha/salvaging-deeperdarker-stratus-armor.md](salvaging-deeperdarker-stratus-armor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Salvaging Deeperdarker Stratus Tools | [ficha/salvaging-deeperdarker-stratus-tools.md](salvaging-deeperdarker-stratus-tools.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Salvaging Deeperdarker Warden Armor | [ficha/salvaging-deeperdarker-warden-armor.md](salvaging-deeperdarker-warden-armor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Salvaging Deeperdarker Warden Tools | [ficha/salvaging-deeperdarker-warden-tools.md](salvaging-deeperdarker-warden-tools.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Salvaging Malum Malignant Stronghold Armor | [ficha/salvaging-malum-malignant-stronghold-armor.md](salvaging-malum-malignant-stronghold-armor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Salvaging Malum Soulhunter Armor | [ficha/salvaging-malum-soulhunter-armor.md](salvaging-malum-soulhunter-armor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Salvaging Malum Soulstained Armor | [ficha/salvaging-malum-soulstained-armor.md](salvaging-malum-soulstained-armor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Salvaging Malum Soulstained Tools | [ficha/salvaging-malum-soulstained-tools.md](salvaging-malum-soulstained-tools.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Scythe Cleaving | [ficha/scythe-cleaving.md](scythe-cleaving.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Scythe Thunderstruck | [ficha/scythe-thunderstruck.md](scythe-thunderstruck.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Skull Candle Stats | [ficha/skull-candle-stats.md](skull-candle-stats.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
