@@ -154,3 +154,5 @@ A instalação local autorizada contém `alexsmobs-2.3.0-neoforge-1.21.1.jar` (S
 **Revisão do recorte amplo — 09/12/2026:** 93/100 N2 na branch; duas raízes PARTIAL novas com corpo comprovado (Dropbear e Tiger), além das cinco anteriores. Universo aberto; veja [disposição](INTERACTION-DISPOSITION-2.1.13.md). Main conserva 3 históricos. Nenhuma alteração de ledger ou promoção de certificado.
 
 **Checkpoint complementar:** Cachalot Whale tem ficha PARTIAL por prova causal de eco e carga. 93/101 N2 observados; 8 parciais, universo aberto. Não confundir as duas raízes independentes (Cachalot e Giant Squid) com dois casts do mesmo evento de captura.
+
+**Checkpoint posterior — 09/12/2026:** 96/101 N2 observados, 30/35 entidades. Crimson Mosquito, Crocodile e Giant Squid têm fechamento estático no recorte delimitado; Dropbear, Tiger e Warped Mosco aprofundados, PARTIAL. Main conserva três históricos; universo amplo permanece aberto.

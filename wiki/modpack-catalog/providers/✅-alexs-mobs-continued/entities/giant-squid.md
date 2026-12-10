@@ -1,6 +1,6 @@
 # Giant Squid
 
-**Estado:** ⚠️ PARTIAL — raiz independente observada; N2 não certificado.
+**Estado:** ✅ COMPLETE_PERK_READY — contrato estático N2 delimitado.
 
 ## Identidade e proveniência
 
@@ -52,3 +52,11 @@ EntityCachalotWhale.aiStep Code 24388cd07de0343fc544fc5e113191237cad07592bfeda29
 
 
 **Evidência revalidada nesta sessão:** CI [48409106349](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48409106349), artifact 16338027106, ZIP SHA-256 `b5c975ee664f38e74a645743f47f765a2fa726d2af889455d889c930acb311c7`, JSON SHA-256 `672a456968c7d598582989a8673ab328abe46b9c52dfacc8e3f1588688e6e226`; hashes recalculados, grupo partial_entity_settlement, publisher 2.1.13. Reprodução pelo auditor já referenciado na ficha. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
+## Fechamento N2 — receptor multipart
+
+MessageHurtMultipart$Handler.lambda$handle$0 Code `97f3f6298558c43cab95f437019a928f8d6a6420d4dd31ab9cfa533ece817388`: sender, substituído por proxy client-side quando ctx.isClientSide; player e level não nulos → resolve part e parent por IDs no mesmo nível, obtém Holder por AMCompat.damageTypeHolder(level,damageType). Holder não nulo → cria DamageSource(Holder), sem entidade autora explícita nesse construtor. Part IHurtableMultipart e parent LivingEntity → onAttackedFromServer(parent,damage,source). Se part==null, parent!=null e AMCompat.isMultipart(parent), pede parent.hurt(source,damage), ignora retorno. Não há no corpo teste explícito de vínculo part-parent, de alcance ou de direção autorizada da mensagem. EntityGiantSquidPart.onAttackedFromServer(LivingEntity,F,DamageSource)V Code `4dbcc913af54c37d4d8e3970be45cc64431a83369c5eb271920ad0f918f87026` chama hurt no parâmetro LivingEntity, descarta boolean. AMCompat.hurt Code `d30b4a4e7826a5b4279eca59ba8ade281900e7b8c6a6a770ae0e7f5c359faad2` delega Entity.hurt(source,amount) e retorna resultado. Não confundir o parent resolvido por ID com autoria de dano, nem tratar mensagem como API homologada de dano.
+
+O contrato estático abrange captura defensiva pela baleia, ataque de retenção e dano periódico, liberação, targeting, estado e encaminhamento multipart, sem nova liquidação externa. Nenhum mana/XP/item debitado nos corpos ofensivos descritos. Fronteiras observáveis: setGrabbing, holdTime, alvo, hurt e retorno nativo, mensagens e setCaptured; não duplicar captura ou dano, fail-closed para rotas de rede. Não prometer aceitação de mensagem ou validação de segurança ausente. Pendências materiais anteriores de consumidor resolvidas no escopo delimitado; PARTIAL anteriores são histórico.
+
+**Evidência e validação:** CI [48436934710](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48436934710) SUCCESS no HEAD `df03cbc1fe2366885e7883843a64ea3871ca3341`; artifact 16351424027 ZIP SHA-256 `8beb99db4c13ab79d25d31478c03b617d47ca5aad80d2ee78477110463b691c4`, interoperability-followup.json SHA-256 `38139b76bded0274783aa7f94a2869b0843de9af0737f69bdea8f428f35e3a64`; host artifact 16353526780 ZIP SHA-256 `21aadb2d2b2d02e3a6192cc994c6cae60f1188b5910a8b8ad599de9e26e473c1`, host-followup.json SHA-256 `7d625aa5e0d4376261b57c238018bf4cdfa215fe4800cf73f4b2a0364af47f7f`. ZIPs recalculados e comparados aos digests Actions; JSONs recalculados. Publisher 2.1.13 e host NeoForge 21.1.250. Reprodução docs/qa/alexsmobs_230_differential.py --interoperability-followup-output / --host-followup-output no HEAD indicado. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 27/35.**
+**Fichas catalogadas (somente fichas detectadas): 30/35.**
 
-**Barra das fichas catalogadas:** `███████████████░░░░░ 77.1%`
+**Barra das fichas catalogadas:** `█████████████████░░░ 85.7%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 27/35.**
+**Homologadas para perks (somente fichas detectadas): 30/35.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████░░░░░ 77.1%`
+**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 85.7%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -27,15 +27,15 @@
 | ✅ | Catfish | [ficha/catfish.md](catfish.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cosmaw | [ficha/cosmaw.md](cosmaw.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cosmic Cod | [ficha/cosmic-cod.md](cosmic-cod.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Crimson Mosquito | [ficha/crimson-mosquito.md](crimson-mosquito.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Crocodile | [ficha/crocodile.md](crocodile.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Crimson Mosquito | [ficha/crimson-mosquito.md](crimson-mosquito.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Crocodile | [ficha/crocodile.md](crocodile.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Dropbear | [ficha/dropbear.md](dropbear.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Elephant | [ficha/elephant.md](elephant.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Enderiophage | [ficha/enderiophage.md](enderiophage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Farseer | [ficha/farseer.md](farseer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Flutter | [ficha/flutter.md](flutter.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Fly | [ficha/fly.md](fly.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Giant Squid | [ficha/giant-squid.md](giant-squid.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Giant Squid | [ficha/giant-squid.md](giant-squid.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Guster | [ficha/guster.md](guster.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Kangaroo | [ficha/kangaroo.md](kangaroo.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Laviathan | [ficha/laviathan.md](laviathan.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
