@@ -12,7 +12,7 @@
 
 **Homologadas para perks (somente fichas detectadas): 44/45.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████████░░ 97.8%`
+**Barra dos contratos técnicos estáticos:** `███████████████████░ 97.8%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
