@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 113/127.**
+**Fichas catalogadas (somente fichas detectadas): 113/131.**
 
-**Barra das fichas catalogadas:** `█████████████████░░░ 89.0%`
+**Barra das fichas catalogadas:** `█████████████████░░░ 86.3%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 113/127.**
+**Homologadas para perks (somente fichas detectadas): 113/131.**
 
-**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 89.0%`
+**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 86.3%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -111,9 +111,13 @@
 | ✅ | Kangaroo | [entities/kangaroo.md](entities/kangaroo.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Komodo Dragon | [entities/komodo-dragon.md](entities/komodo-dragon.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Laviathan | [entities/laviathan.md](entities/laviathan.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Leafcutter Ant | [entities/leafcutter-ant.md](entities/leafcutter-ant.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Lobster | [entities/lobster.md](entities/lobster.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Maned Wolf | [entities/maned-wolf.md](entities/maned-wolf.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mantis Shrimp | [entities/mantis-shrimp.md](entities/mantis-shrimp.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mimic Octopus | [entities/mimic-octopus.md](entities/mimic-octopus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mimicube | [entities/mimicube.md](entities/mimicube.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Moose | [entities/moose.md](entities/moose.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mudskipper | [entities/mudskipper.md](entities/mudskipper.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mungus | [entities/mungus.md](entities/mungus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Murmur | [entities/murmur.md](entities/murmur.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -157,7 +161,7 @@
 | ✅ | Damage Types | 2/2 (100.0%) | 2 | [Abrir índice](damage-types/INDEX.md) |
 | ✅ | Effects | 19/19 (100.0%) | 19 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Enchantments | 4/4 (100.0%) | 4 | [Abrir índice](enchantments/INDEX.md) |
-| ⚠️ | Entities | 47/61 (77.0%) | 47 | [Abrir índice](entities/INDEX.md) |
+| ⚠️ | Entities | 47/65 (72.3%) | 47 | [Abrir índice](entities/INDEX.md) |
 | ✅ | Equipment | 11/11 (100.0%) | 11 | [Abrir índice](equipment/INDEX.md) |
 | ✅ | Items | 1/1 (100.0%) | 1 | [Abrir índice](items/INDEX.md) |
 | ✅ | Potions | 1/1 (100.0%) | 1 | [Abrir índice](potions/INDEX.md) |
