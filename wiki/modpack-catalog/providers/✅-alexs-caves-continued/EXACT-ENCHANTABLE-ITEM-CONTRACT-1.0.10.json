@@ -182,7 +182,7 @@
   },
   "references": {
     "minecraft_version": "1.21.1",
-    "mojang_metadata_sha1": "ff7ef54488da4a711f3c8a781a9f79105bbe801a",
+    "mojang_metadata_sha1": "4ff15ed09cdf54e6fc68fed9f24ac0b6a5cad437",
     "mojang_client_sha1": "30c73b1c5da787909b2f73340419fdf13b9def88",
     "mojang_client_sha256": "499f6897d1837516680f3114072d8106e11c9adcd933fe5cf051b551089b0c99",
     "mojang_mappings_sha1": "2244b6f072256667bcd9a73df124d6c58de77992",
@@ -199,7 +199,7 @@
       "job": 134829679393
     },
     "boundary": {
-      "sha256": "2666fde10c15277042eea741f770c0bab4e1487ac0d0730b37494e47a45adf5d",
+      "sha256": "f28f7fb9069283bd68feb950e9732da38f4567b29bc0330706478214fe8fca35",
       "run": 44313906227,
       "job": 134834846277
     }
@@ -209,5 +209,8 @@
     "boundary_auditor": "docs/qa/alexscaves_1010_enchantable_item_boundary.py",
     "tests": "docs/qa/alexscaves_1010_enchantable_item_probe_test.py",
     "workflow": ".github/workflows/alexscaves-1010-enchantable-item-probe.yml"
-  }
+  },
+  "notes": [
+    "Boundary report hash/metadata SHA-1 updated after reproducing identical vanilla/NeoForge analysis; Mojang 1.21.1 version-manifest metadata SHA-1 drifted upstream (ff7ef54488da4a711f3c8a781a9f79105bbe801a -> 4ff15ed09cdf54e6fc68fed9f24ac0b6a5cad437) while pinned client/mappings SHA-256 and all method/class hashes remained identical."
+  ]
 }

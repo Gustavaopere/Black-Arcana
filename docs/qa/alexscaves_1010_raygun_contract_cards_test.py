@@ -173,6 +173,7 @@ class RaygunContractCards(unittest.TestCase):
         self.assertIn('100.0%', provider_index)
         self.assertTrue(
             ('**Catálogo desta árvore:** ⚠️' in provider_index)
+            or ('**Catalogação do artefato publisher (independente da homologação de perks):** ✅' in provider_index)
             or ('Catalogação do artefato publisher (independente da homologação de perks): ✅' in provider_index),
             provider_index[:300])
         provider = self.ledger['providers'].get(PROVIDER.name)

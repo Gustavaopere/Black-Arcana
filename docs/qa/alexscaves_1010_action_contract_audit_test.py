@@ -506,7 +506,6 @@ class ContractAuditTests(unittest.TestCase):
         self.assertEqual("NOT_TESTED", result["physical_qa"])
         self.assertNotIn("catalog_family", self.inspect())
 
-    @unittest.skipIf(os.name == 'nt', 'Symlink creation requires admin on Windows')
     def test_effects_profile_checks_card_seals_and_symlink_containment(self):
         doc = self.effects_fixture()
         card = self.root / "effects/irradiated.md"
@@ -517,7 +516,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-effect.md"
         outside.write_bytes(original)
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaises(ValueError):
             self.inspect(doc, profile="effects")
 
@@ -741,7 +743,6 @@ class ContractAuditTests(unittest.TestCase):
             with self.subTest(mode=mode), self.assertRaises(ValueError):
                 audit.validate_structure(doc, profile="acid")
 
-    @unittest.skipIf(os.name == 'nt', 'Symlink creation requires admin on Windows')
     def test_acid_profile_rejects_stale_card_or_symlink_escape(self):
         doc = self.acid_fixture()
         card = self.root / "damage-types/acid.md"
@@ -752,7 +753,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-acid.md"
         outside.write_bytes(original)
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaises(ValueError):
             self.inspect(doc, profile="acid")
 
@@ -864,7 +868,6 @@ class ContractAuditTests(unittest.TestCase):
             with self.subTest(mode=mode), self.assertRaises(ValueError):
                 audit.validate_structure(doc, profile="desolate_dagger")
 
-    @unittest.skipIf(os.name == 'nt', 'Symlink creation requires admin on Windows')
     def test_desolate_dagger_rejects_stale_card_and_symlink_escape(self):
         doc = self.desolate_dagger_fixture()
         card = self.root / "equipment/desolate-dagger.md"
@@ -875,7 +878,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-dagger.md"
         outside.write_bytes(original)
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaises(ValueError):
             self.inspect(doc, profile="desolate_dagger")
 
@@ -978,7 +984,6 @@ class ContractAuditTests(unittest.TestCase):
             with self.subTest(alias=alias), self.assertRaises(ValueError):
                 audit.validate_structure(doc, profile="forsaken")
 
-    @unittest.skipIf(os.name == 'nt', 'Symlink creation requires admin on Windows')
     def test_forsaken_rejects_stale_card_and_matching_hash_symlink_escape(self):
         doc = self.forsaken_fixture()
         card = self.root / "damage-types/forsaken-sonic-boom.md"
@@ -989,7 +994,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-forsaken.md"
         outside.write_bytes(original)
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaises(ValueError):
             self.inspect(doc, profile="forsaken")
 
@@ -1138,7 +1146,6 @@ class ContractAuditTests(unittest.TestCase):
             with self.subTest(mode=mode), self.assertRaises(ValueError):
                 audit.validate_structure(doc, profile="gumball")
 
-    @unittest.skipIf(os.name == 'nt', 'Symlink creation requires admin on Windows')
     def test_gumball_rejects_stale_card_and_symlink_escape(self):
         doc = self.gumball_fixture()
         card = self.root / "equipment/shot-gum.md"
@@ -1149,7 +1156,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-gumball.md"
         outside.write_bytes(original)
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaises(ValueError):
             self.inspect(doc, profile="gumball")
 
@@ -1280,7 +1290,6 @@ class ContractAuditTests(unittest.TestCase):
             with self.subTest(mode=mode), self.assertRaises(ValueError):
                 audit.validate_structure(doc, profile="nuclear")
 
-    @unittest.skipIf(os.name == 'nt', 'Symlink creation requires admin on Windows')
     def test_nuclear_rejects_stale_card_and_symlink_escape(self):
         doc = self.nuclear_fixture()
         card = self.root / "damage-types/intentional-game-design.md"
@@ -1291,7 +1300,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-nuclear.md"
         outside.write_bytes(original)
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaises(ValueError):
             self.inspect(doc, profile="nuclear")
 
@@ -1406,7 +1418,6 @@ class ContractAuditTests(unittest.TestCase):
             with self.subTest(alias=alias), self.assertRaises(ValueError):
                 audit.validate_structure(doc, profile="spirit_dinosaur")
 
-    @unittest.skipIf(os.name == 'nt', 'Symlink creation requires admin on Windows')
     def test_spirit_dinosaur_rejects_forged_card_seal_and_symlink_escape(self):
         doc = self.spirit_dinosaur_fixture()
         relative = "damage-types/spirit-dinosaur.md"
@@ -1418,7 +1429,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-spirit.md"
         outside.write_bytes(card.read_bytes())
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaisesRegex(ValueError, "escapes provider root"):
             self.inspect(doc, profile="spirit_dinosaur")
 
@@ -1545,7 +1559,6 @@ class ContractAuditTests(unittest.TestCase):
             with self.subTest(alias=alias), self.assertRaises(ValueError):
                 audit.validate_structure(doc, profile="heavy_slam")
 
-    @unittest.skipIf(os.name == 'nt', 'Symlink creation requires admin on Windows')
     def test_heavy_slam_rejects_forged_card_seal_and_symlink_escape(self):
         doc = self.heavy_slam_fixture()
         relative = "enchantments/heavy-slam.md"
@@ -1557,7 +1570,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-heavy-slam.md"
         outside.write_bytes(card.read_bytes())
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaisesRegex(ValueError, "escapes provider root"):
             self.inspect(doc, profile="heavy_slam")
 
@@ -1725,7 +1741,6 @@ class ContractAuditTests(unittest.TestCase):
             with self.subTest(alias=alias), self.assertRaises(ValueError):
                 audit.validate_structure(doc, profile="herd_phalanx")
 
-    @unittest.skipIf(os.name == 'nt', 'Symlink creation requires admin on Windows')
     def test_herd_phalanx_rejects_forged_card_seal_and_symlink_escape(self):
         doc = self.herd_phalanx_fixture()
         relative = "enchantments/herd-phalanx.md"
@@ -1737,7 +1752,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-herd-phalanx.md"
         outside.write_bytes(card.read_bytes())
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaisesRegex(ValueError, "escapes provider root"):
             self.inspect(doc, profile="herd_phalanx")
 
@@ -1914,7 +1932,6 @@ class ContractAuditTests(unittest.TestCase):
             with self.subTest(alias=alias), self.assertRaises(ValueError):
                 audit.validate_structure(doc, profile="impending_stab")
 
-    @unittest.skipIf(os.name == 'nt', 'Symlink creation requires admin on Windows')
     def test_impending_stab_rejects_forged_card_seal_and_symlink_escape(self):
         doc = self.impending_stab_fixture()
         relative = "enchantments/impending-stab.md"
@@ -1926,7 +1943,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-impending-stab.md"
         outside.write_bytes(card.read_bytes())
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaisesRegex(ValueError, "escapes provider root"):
             self.inspect(doc, profile="impending_stab")
 
@@ -2111,7 +2131,6 @@ class ContractAuditTests(unittest.TestCase):
             with self.subTest(alias=alias), self.assertRaises(ValueError):
                 audit.validate_structure(doc, profile="lasting_morale")
 
-    @unittest.skipIf(os.name == 'nt', 'Symlink creation requires admin on Windows')
     def test_lasting_morale_rejects_forged_card_seal_and_symlink_escape(self):
         doc = self.lasting_morale_fixture()
         relative = "enchantments/lasting-morale.md"
@@ -2123,7 +2142,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-lasting-morale.md"
         outside.write_bytes(card.read_bytes())
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaisesRegex(ValueError, "escapes provider root"):
             self.inspect(doc, profile="lasting_morale")
 
@@ -2338,7 +2360,6 @@ class ContractAuditTests(unittest.TestCase):
             with self.subTest(alias=alias), self.assertRaises(ValueError):
                 audit.validate_structure(doc, profile="multiple_mint")
 
-    @unittest.skipIf(os.name == 'nt', 'Symlink creation requires admin on Windows')
     def test_multiple_mint_rejects_forged_card_seal_and_symlink_escape(self):
         doc = self.multiple_mint_fixture()
         relative = "enchantments/multiple-mint.md"
@@ -2350,7 +2371,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-multiple-mint.md"
         outside.write_bytes(card.read_bytes())
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaisesRegex(ValueError, "escapes provider root"):
             self.inspect(doc, profile="multiple_mint")
 
@@ -2568,7 +2592,6 @@ class ContractAuditTests(unittest.TestCase):
             with self.subTest(alias=alias), self.assertRaises(ValueError):
                 audit.validate_structure(doc, profile="relentless_darkness")
 
-    @unittest.skipIf(os.name == 'nt', 'Symlink creation requires admin on Windows')
     def test_relentless_darkness_rejects_forged_card_seal_and_symlink_escape(self):
         doc = self.relentless_darkness_fixture()
         relative = "enchantments/relentless-darkness.md"
@@ -2580,7 +2603,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-relentless-darkness.md"
         outside.write_bytes(card.read_bytes())
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaisesRegex(ValueError, "escapes provider root"):
             self.inspect(doc, profile="relentless_darkness")
 
@@ -2800,7 +2826,6 @@ class ContractAuditTests(unittest.TestCase):
             with self.subTest(alias=alias), self.assertRaises(ValueError):
                 audit.validate_structure(doc, profile="sated_blade")
 
-    @unittest.skipIf(os.name == 'nt', 'Symlink creation requires admin on Windows')
     def test_sated_blade_rejects_forged_card_seal_and_symlink_escape(self):
         doc = self.sated_blade_fixture()
         relative = "enchantments/sated-blade.md"
@@ -2812,7 +2837,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-sated-blade.md"
         outside.write_bytes(card.read_bytes())
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaisesRegex(ValueError, "escapes provider root"):
             self.inspect(doc, profile="sated_blade")
 
@@ -3034,7 +3062,6 @@ class ContractAuditTests(unittest.TestCase):
             with self.subTest(alias=alias), self.assertRaises(ValueError):
                 audit.validate_structure(doc, profile="seapairing")
 
-    @unittest.skipIf(os.name == 'nt', 'Symlink creation requires admin on Windows')
     def test_seapairing_rejects_forged_card_seal_and_symlink_escape(self):
         doc = self.seapairing_fixture()
         relative = "enchantments/seapairing.md"
@@ -3046,7 +3073,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-seapairing.md"
         outside.write_bytes(card.read_bytes())
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaisesRegex(ValueError, "escapes provider root"):
             self.inspect(doc, profile="seapairing")
 
@@ -3268,7 +3298,6 @@ class ContractAuditTests(unittest.TestCase):
             with self.subTest(alias=alias), self.assertRaises(ValueError):
                 audit.validate_structure(doc, profile="shaded_respite")
 
-    @unittest.skipIf(os.name == 'nt', 'Symlink creation requires admin on Windows')
     def test_shaded_respite_rejects_forged_card_seal_and_symlink_escape(self):
         doc = self.shaded_respite_fixture()
         relative = "enchantments/shaded-respite.md"
@@ -3280,7 +3309,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-shaded_respite.md"
         outside.write_bytes(card.read_bytes())
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaisesRegex(ValueError, "escapes provider root"):
             self.inspect(doc, profile="shaded_respite")
 
@@ -3505,7 +3537,6 @@ class ContractAuditTests(unittest.TestCase):
             with self.subTest(alias=alias), self.assertRaises(ValueError):
                 audit.validate_structure(doc, profile="sharp_cane")
 
-    @unittest.skipIf(os.name == 'nt', 'Symlink creation requires admin on Windows')
     def test_sharp_cane_rejects_forged_card_seal_and_symlink_escape(self):
         doc = self.sharp_cane_fixture()
         relative = "enchantments/sharp-cane.md"
@@ -3517,7 +3548,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-sharp_cane.md"
         outside.write_bytes(card.read_bytes())
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaisesRegex(ValueError, "escapes provider root"):
             self.inspect(doc, profile="sharp_cane")
 
@@ -3760,7 +3794,6 @@ class ContractAuditTests(unittest.TestCase):
             with self.subTest(alias=alias), self.assertRaises(ValueError):
                 audit.validate_structure(doc, profile="triple_splash")
 
-    @unittest.skipIf(os.name == 'nt', 'Symlink creation requires admin on Windows')
     def test_triple_splash_rejects_forged_card_seal_and_symlink_escape(self):
         doc = self.triple_splash_fixture()
         relative = "enchantments/triple-splash.md"
@@ -3772,7 +3805,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-triple_splash.md"
         outside.write_bytes(card.read_bytes())
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaisesRegex(ValueError, "escapes provider root"):
             self.inspect(doc, profile="triple_splash")
 
@@ -4017,7 +4053,6 @@ class ContractAuditTests(unittest.TestCase):
             with self.subTest(alias=alias), self.assertRaises(ValueError):
                 audit.validate_structure(doc, profile="triple_split")
 
-    @unittest.skipIf(os.name == 'nt', 'Symlink creation requires admin on Windows')
     def test_triple_split_rejects_forged_card_seal_and_symlink_escape(self):
         doc = self.triple_split_fixture()
         relative = "enchantments/triple-split.md"
@@ -4029,7 +4064,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-triple_split.md"
         outside.write_bytes(card.read_bytes())
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaisesRegex(ValueError, "escapes provider root"):
             self.inspect(doc, profile="triple_split")
 
@@ -4275,7 +4313,6 @@ class ContractAuditTests(unittest.TestCase):
             with self.subTest(alias=alias), self.assertRaises(ValueError):
                 audit.validate_structure(doc, profile="tsunami")
 
-    @unittest.skipIf(os.name == 'nt', 'Symlink creation requires admin on Windows')
     def test_tsunami_rejects_forged_card_seal_and_symlink_escape(self):
         doc = self.tsunami_fixture()
         relative = "enchantments/tsunami.md"
@@ -4287,7 +4324,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-tsunami.md"
         outside.write_bytes(card.read_bytes())
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaisesRegex(ValueError, "escapes provider root"):
             self.inspect(doc, profile="tsunami")
 
@@ -4534,7 +4574,6 @@ class ContractAuditTests(unittest.TestCase):
             with self.subTest(alias=alias), self.assertRaises(ValueError):
                 audit.validate_structure(doc, profile="arrow_inducting")
 
-    @unittest.skipIf(os.name == 'nt', 'Symlink creation requires admin on Windows')
     def test_arrow_inducting_rejects_forged_card_seal_and_symlink_escape(self):
         doc = self.arrow_inducting_fixture()
         relative = "enchantments/arrow-inducting.md"
@@ -4546,7 +4585,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-arrow_inducting.md"
         outside.write_bytes(card.read_bytes())
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaisesRegex(ValueError, "escapes provider root"):
             self.inspect(doc, profile="arrow_inducting")
 
@@ -4793,7 +4835,6 @@ class ContractAuditTests(unittest.TestCase):
             with self.subTest(alias=alias), self.assertRaises(ValueError):
                 audit.validate_structure(doc, profile="astral_transferring")
 
-    @unittest.skipIf(os.name == 'nt', 'Symlink creation requires admin on Windows')
     def test_astral_transferring_rejects_forged_card_seal_and_symlink_escape(self):
         doc = self.astral_transferring_fixture()
         relative = "enchantments/astral-transferring.md"
@@ -4805,7 +4846,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-astral_transferring.md"
         outside.write_bytes(card.read_bytes())
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaisesRegex(ValueError, "escapes provider root"):
             self.inspect(doc, profile="astral_transferring")
 
@@ -4990,14 +5034,17 @@ class ContractAuditTests(unittest.TestCase):
         self.write_jar()
         self.assertEqual(9, self.inspect()["classes_checked"])
 
-    @unittest.skipIf(os.name == 'nt', 'Symlink creation requires admin on Windows')
     def test_stale_card_or_symlink_escape_rejected(self):
         card = self.root / ACTIONS[0]
         card.write_text("stale doc", encoding="utf8")
         with self.assertRaises(ValueError): audit.validate_cards(self.doc, self.root)
         outside = Path(self.temp.name) / "outside.md"
         outside.write_bytes(card.read_bytes()); self.doc["cards"][ACTIONS[0]] = sha256(outside.read_bytes())
-        card.unlink(); card.symlink_to(outside)
+        card.unlink()
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaises(ValueError): audit.validate_cards(self.doc, self.root)
 
     def test_valid_synthetic_archive_and_read_only_javap_arguments(self):
