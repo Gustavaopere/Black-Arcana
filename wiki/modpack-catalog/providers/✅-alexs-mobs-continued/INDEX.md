@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 110/111.**
+**Fichas catalogadas (somente fichas detectadas): 111/111.**
 
-**Barra das fichas catalogadas:** `███████████████████░ 99.1%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 110/111.**
+**Homologadas para perks (somente fichas detectadas): 111/111.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████████░ 99.1%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -74,7 +74,7 @@
 | ✅ | Serpentfriend | [enchantments/serpentfriend.md](enchantments/serpentfriend.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Straddle Jump | [enchantments/straddle-jump.md](enchantments/straddle-jump.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Anaconda | [entities/anaconda.md](entities/anaconda.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Bison | [entities/bison.md](entities/bison.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Bison | [entities/bison.md](entities/bison.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Blue Jay | [entities/blue-jay.md](entities/blue-jay.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Bunfungus | [entities/bunfungus.md](entities/bunfungus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cachalot Whale | [entities/cachalot-whale.md](entities/cachalot-whale.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -141,7 +141,7 @@
 | ✅ | Damage Types | 2/2 (100.0%) | 2 | [Abrir índice](damage-types/INDEX.md) |
 | ✅ | Effects | 19/19 (100.0%) | 19 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Enchantments | 4/4 (100.0%) | 4 | [Abrir índice](enchantments/INDEX.md) |
-| ⚠️ | Entities | 44/45 (97.8%) | 44 | [Abrir índice](entities/INDEX.md) |
+| ✅ | Entities | 45/45 (100.0%) | 45 | [Abrir índice](entities/INDEX.md) |
 | ✅ | Equipment | 11/11 (100.0%) | 11 | [Abrir índice](equipment/INDEX.md) |
 | ✅ | Items | 1/1 (100.0%) | 1 | [Abrir índice](items/INDEX.md) |
 | ✅ | Potions | 1/1 (100.0%) | 1 | [Abrir índice](potions/INDEX.md) |

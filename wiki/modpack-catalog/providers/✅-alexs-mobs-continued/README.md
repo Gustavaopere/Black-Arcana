@@ -168,3 +168,5 @@ A instalação local autorizada contém `alexsmobs-2.3.0-neoforge-1.21.1.jar` (S
 **Triagem do recorte amplo:** 105/111 certificados, 39/45 entidades; seis novas fichas PARTIAL (Bison, Endergrade, Murmur, Platypus, Underminer, Warped Toad), todas com corpos comprovados. Universo aberto; main três históricos.
 
 **Checkpoint 10/12/2026:** 110/111 N2 observados, 44/45 entidades; Platypus, Endergrade, Murmur, Underminer e Warped Toad certificados, Bison parcial por lifecycle/cooldown. [Disposição residual do censo](INTERACTION-DISPOSITION-2.1.13.md#disposição-residual-por-registro--10122026-revisão-do-recorte-amplo) separa os 48 IDs de entidade ainda não classificados da contagem semântica. Modlist 2.1.13; universo aberto, main três históricos; nenhum merge parcial.
+
+**Checkpoint Bison — 10/12/2026:** 111/111 contratos N2 certificados no recorte observado, 45/45 entidades observadas. Coleta 48464340145 SUCCESS, artifact 16361868835 verificado; cinco etapas de evidência preservadas na ficha. Universo ainda aberto pela disposição residual; não confundir 100% observado com 100% integral, não fazer merge parcial.
