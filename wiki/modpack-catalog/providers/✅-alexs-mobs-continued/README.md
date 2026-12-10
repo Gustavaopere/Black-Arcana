@@ -166,3 +166,5 @@ A instalação local autorizada contém `alexsmobs-2.3.0-neoforge-1.21.1.jar` (S
 **Checkpoint posterior:** 105/105 contratos observados N2; 39/39 entidades observadas. Fechados Capuchin Monkey, Rhinoceros, Straddler e Void Worm. Universo amplo ainda aberto, triagem bounded_candidate_triage em curso; não declarar provider integralmente fechado nem fazer merge parcial.
 
 **Triagem do recorte amplo:** 105/111 certificados, 39/45 entidades; seis novas fichas PARTIAL (Bison, Endergrade, Murmur, Platypus, Underminer, Warped Toad), todas com corpos comprovados. Universo aberto; main três históricos.
+
+**Checkpoint 10/12/2026:** 110/111 N2 observados, 44/45 entidades; Platypus, Endergrade, Murmur, Underminer e Warped Toad certificados, Bison parcial por lifecycle/cooldown. [Disposição residual do censo](INTERACTION-DISPOSITION-2.1.13.md#disposição-residual-por-registro--10122026-revisão-do-recorte-amplo) separa os 48 IDs de entidade ainda não classificados da contagem semântica. Modlist 2.1.13; universo aberto, main três históricos; nenhum merge parcial.
