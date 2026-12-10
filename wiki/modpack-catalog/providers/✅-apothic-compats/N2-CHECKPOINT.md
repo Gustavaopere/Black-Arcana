@@ -445,3 +445,7 @@ HEAD anterior fa8490f2cfd04faf8aff79c188d37eebb8a62d2c; base ec64060203ff64fcb06
 ## Bônus de Malum/AA — 10/12/2026
 
 HEAD anterior 27888a64a7799f6b79cead1c4be862487c85b238; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. +3 certificados Splendor, Earth, Inferno: Spirit Spoils, virtual EnchantmentBonus, Rebound, Capacitor, Spirit Plunder, Healing Received, Mining Speed e Life Steal. [Evidência](EVIDENCE-MALUM-GEM-CONSUMERS-1.8.2.md). Branch 247/803 (30,8%), 556 parciais/condicionadas; recorte provisório 247/310 (63 retidas), 493 candidatas condicionadas. Global branch 1616/3782, main zero deste provider, 8/164 integrais. Ledger 1613 entradas anteriores preservadas semanticamente. CI anterior provider_index_consistency success, demais jobs em execução na consulta. Próximo: Royalty, três gemas Malum e invaders. NO_MUTATION; sem merge parcial.
+
+## Mowzie's Mobs — 10/12/2026
+
+HEAD anterior 6d0275f62096a6a219dfb114c164a195243d2ef1; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. +4 contratos (Naga, Umvuthana, Crane, Raptor), source oficial 1.8.2 pinada. Projectile Damage não alcança PoisonBall stock; finalizeSpawn/supporting entities não implementados no host; masks/NBT e cura fixa delimitados. Branch 251/803 (31,3%), recorte 251/310 (59 retidas), 493 candidatas condicionadas; global branch 1620/3782, main 0 individual deste provider, 8/164 integrais. Ledger preserva 1616 entradas. CI final a verificar. Próximo: Royalty, três gemas Malum e invaders Alex/Born in Chaos; stats de blocos bloqueados por versões exatas. NO_MUTATION, sem merge parcial.

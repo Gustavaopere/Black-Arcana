@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 247/803.**
+**Fichas catalogadas (somente fichas detectadas): 251/803.**
 
-**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 30.8%`
+**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 31.3%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 247/803.**
+**Homologadas para perks (somente fichas detectadas): 251/803.**
 
-**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 30.8%`
+**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 31.3%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -359,10 +359,10 @@
 | ⚠️ | Invader Friendsandfoes Iceologer | [ficha/invader-friendsandfoes-iceologer.md](invader-friendsandfoes-iceologer.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Friendsandfoes Illusioner | [ficha/invader-friendsandfoes-illusioner.md](invader-friendsandfoes-illusioner.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Friendsandfoes Wildfire | [ficha/invader-friendsandfoes-wildfire.md](invader-friendsandfoes-wildfire.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Invader Mowziesmobs Naga | [ficha/invader-mowziesmobs-naga.md](invader-mowziesmobs-naga.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Invader Mowziesmobs Umvuthana Crane | [ficha/invader-mowziesmobs-umvuthana-crane.md](invader-mowziesmobs-umvuthana-crane.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Invader Mowziesmobs Umvuthana Raptor | [ficha/invader-mowziesmobs-umvuthana-raptor.md](invader-mowziesmobs-umvuthana-raptor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Invader Mowziesmobs Umvuthana | [ficha/invader-mowziesmobs-umvuthana.md](invader-mowziesmobs-umvuthana.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Mowziesmobs Naga | [ficha/invader-mowziesmobs-naga.md](invader-mowziesmobs-naga.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Mowziesmobs Umvuthana Crane | [ficha/invader-mowziesmobs-umvuthana-crane.md](invader-mowziesmobs-umvuthana-crane.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Mowziesmobs Umvuthana Raptor | [ficha/invader-mowziesmobs-umvuthana-raptor.md](invader-mowziesmobs-umvuthana-raptor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Mowziesmobs Umvuthana | [ficha/invader-mowziesmobs-umvuthana.md](invader-mowziesmobs-umvuthana.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Spawn Rule Aether | [ficha/invader-spawn-rule-aether.md](invader-spawn-rule-aether.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Spawn Rule Allthemodium | [ficha/invader-spawn-rule-allthemodium.md](invader-spawn-rule-allthemodium.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Spawn Rule Deeperdarker | [ficha/invader-spawn-rule-deeperdarker.md](invader-spawn-rule-deeperdarker.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

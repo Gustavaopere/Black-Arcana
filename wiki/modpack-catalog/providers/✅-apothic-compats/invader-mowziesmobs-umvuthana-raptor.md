@@ -1,6 +1,6 @@
 # Invader Mowziesmobs Umvuthana Raptor
 
-**Estado:** ⚠️ parcial — Mowzie's Mobs 1.8.2 declarado na modlist; registry, atributos base e consumidores específicos não comprovados. NO_MUTATION; hook/QA não verificados.
+**Estado:** ✅ contrato técnico estático certificado — perfil regular; NO_MUTATION; hook/QA não verificados.
 
 ## Identidade e proveniência
 
@@ -8,7 +8,7 @@ Apothic Compats 0.2.4.2, `apothic_compats-0.2.4.2.jar`, CF 8483936, SHA-1 declar
 
 ## Perfis e parâmetros
 
-### Regular — parcial
+### Regular — contrato estático certificado
 
 ID `apothic_compats:mowziesmobs/umvuthana_raptor`; [JSON](https://github.com/ianm1647/apothic-compats/blob/0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4/src/generated/resources/data/apothic_compats/apothic_invaders/mowziesmobs/umvuthana_raptor.json) blob `7dfe66ea9d71eb4bf53ee367da118bb33bc802ad`; codec `apotheosis:invader`, alvo `mowziesmobs:umvuthana_raptor`, size `{"height":1,"width":1}`, gates `[{"type":"neoforge:mod_loaded","modid":"mowziesmobs"}]`. Basic data: `{"bonus_loot":["apotheosis:entity/boss_drops","apotheosis:entity/rare_boss_drops"],"constraints":{"dimensions":["minecraft:overworld"]},"name":"use_name_generation","valid_gear_sets":{"haven":["#haven_melee"],"frontier":["#frontier_melee"],"ascent":["#ascent_melee"],"summit":["#summit_melee"],"pinnacle":["#pinnacle_melee"]},"weights":{"ascent":{"quality":0.1,"weight":100},"summit":{"quality":0.1,"weight":100},"pinnacle":{"quality":0.1,"weight":100}}}`.
 
@@ -88,4 +88,10 @@ ApothMobEvents.trySpawnInvader → InvaderRegistry/Constraints/TieredWeights →
 
 ## Interoperabilidade e validação
 
-[Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) fixa host/Placebo e consumidores. Pendente confirmar registry, atributos base, ataque/projéteis e estado do target na versão 1.8.2; Ancient Reforging não localizado na modlist. Sem promoção de certificado. NO_MUTATION, fail-closed, sem hook ou QA físico.
+[Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) fixa host/Placebo e consumidores. Registry, consumidores e limites pinados para 1.8.2. Ancient Reforging não localizado na modlist; variante permanece condicionada. NO_MUTATION, fail-closed, sem hook ou QA físico.
+
+## Consumidor do target 1.8.2
+
+Registry UMVUTHANA_RAPTOR → EntityUmvuthanaRaptor; base HP10, attack_damage6, step_height1. Constructor FURY e xpReward8. `finalizeSpawn` calcula size=nextInt(2)+3 e loop inclusivo i<=size gera 4–5 seguidores; host não executa finalizeSpawn nem supporting entities, portanto grupo não decorre automaticamente deste perfil. NBT mask/weapon compartilhado e gear host podem alterar equipamento; não assumir pack criado. Ataque e counter usam consumidor de melee compartilhado.
+
+Ver seção Mowzie's Mobs de [evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) para blobs, fórmulas, dispatch, limites de criação e reprodução. Sem SHA-256/paridade física; não homologar mutação.

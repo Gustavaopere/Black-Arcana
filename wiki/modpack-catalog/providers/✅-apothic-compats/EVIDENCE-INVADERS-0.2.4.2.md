@@ -185,3 +185,28 @@ Espelho decompilado terceiro MC 1.21.1 [Soumeh/1.21.1-Deobfuscated@414d16968de22
 Cataclysm 3.33 revisão 025834103d897b723de7e56b890313949606bb98: classes/blobs de pets, AnimationPet e ModernRemantBucket já pinados acima e reconferidos. Ministrosity.saveToBucketTag atualiza BUCKET_ENTITY_DATA via addAdditionalSaveData antes de default; Modern Remnant faz default antes de addAdditionalSaveData; ambos loadFromBucketTag chamam readAdditionalSaveData e loadDefaultDataFromBucketTag. Não chamam Entity.save/load completo nem copiam getPersistentData. getBucketItemStack cria stack nova do item correspondente. Host Invader.java blob 6f46c81c3a3fb517702fb5af2f69f34f5abd2f50 grava BOSS_KEY apoth.boss e RARITY_KEY apoth.boss.rarity em getPersistentData; ApothMobEvents.java blob 576ba6bdf49e67dfabd974f01d5e33113eb32e97 lê essas chaves para getName/getRarity/getRarityHolder e trySpawnInvader exige NATURAL/CHUNK_GENERATION de Monster original, não BUCKET.
 
 Conclusão delimitada: na rota stock normal de captura e soltura, sem mods/listeners/components externos acrescentando dados, marcas NeoForgeData do invader não são transportadas no BUCKET_ENTITY_DATA; nova entidade não recebe as marcas antigas nessa cadeia, nem é recriada como invader por trySpawnInvader em BUCKET. Não equivale a reset total de atributos, equipamento, nome, owner, efeitos ou inventário; dados adicionais são transportados seletivamente. Não afirmar perda em runtime com mixins/datapacks externos, nem equiparar descarte da captura a morte e loot. Contrato estático do perfil pode descrever perda das marcas stock e preservar demais limites sem exigir QA físico. NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Sem paridade binária ou config efetiva.
+
+## Mowzie's Mobs 1.8.2 — quatro perfis
+
+Modlist #411, `mowziesmobs-1.21.1-1.8.2.jar`, [CF 7760267](https://www.curseforge.com/minecraft/mc-mods/mowzies-mobs/files/7760267). Fonte oficial pública [BobMowzie/MowziesMobs-Public@7aa17309337cbd4102efc418cba12a4983b1540c](https://github.com/BobMowzie/MowziesMobs-Public/tree/7aa17309337cbd4102efc418cba12a4983b1540c), commit 1.8.2 update; gradle.properties blob 1004cf6fa19bbf522727246d22ca3ccc00cbda07 confirma 1.8.2/MC1.21.1; não comprova paridade binária. Caminhos relativos a src/main/java/com/bobmowzie/mowziesmobs/server/.
+
+| Arquivo | Blob | Contrato |
+|---|---|---|
+| entity/EntityHandler.java | f5f9878d63c2f2b56d330389ac6df6f13456efc2 | Quatro IDs MONSTER e respectivos builders em EntityAttributeCreationEvent. |
+| entity/MowzieEntity.java | 9c28600bbc5603e26dcd3cbdf4eedfc7aa78c752 | Estende PathfinderMob, não Monster; constructor config e doHurtTarget. |
+| entity/MowzieLLibraryEntity.java | 35e74335739a181c54aa04519ceb5472b82d1a42 | Herda MowzieEntity. |
+| entity/MowzieGeckoEntity.java | 33f6e2515115e8730291223f84ec84c63d686fc9 | Herda MowzieEntity. |
+| config/ConfigHandler.java | 3afbbccbafd2790a5a43f85ee9bfdd2fde09ec65 | NAGA e UMVUTHANA healthMultiplier/attackMultiplier default1. |
+| entity/naga/EntityNaga.java | f9bcbe937e86ed720287163d7fa1b3d1e9c41bc6 | Builder, ranged, NBT home. |
+| entity/effects/EntityPoisonBall.java | eaef2d9d1a4983e8c7c7dda82c5eae1d7fb6b147 | Dano indireto mágico usa config, não stat projectile_damage. |
+| entity/effects/EntityMagicEffect.java | 7bc6c26b814f9fb598251b275194a11961df225e | Entity, caster UUID/sync/NBT; não Projectile. |
+| entity/umvuthana/EntityUmvuthana.java | 6884f2cdcde6e4d9a9125f220c3f057e6dc8c5b3 | Builder, mask/weapon NBT, ataque/counter. |
+| entity/umvuthana/MaskType.java | f6cd020042b53d1afbcfa28c13831d57474a428f | FURY ordinal0, inválido→MISERY. |
+| entity/umvuthana/EntityUmvuthanaMinion.java | 87b5954e76d70e0b0a68fdb4c76945d0d6a9df4b | Constructor/finalize de minion. |
+| entity/umvuthana/EntityUmvuthanaCrane.java | d982dba9f08d2b12fa61b5a1837128afda0f5c1f | Constructor, heal e guarda de invulnerabilidade. |
+| entity/umvuthana/EntityUmvuthanaRaptor.java | cb6e5997c82952746d92be887132377318f73a4b | Builder e finalize pack. |
+| ability/abilities/mob/MeleeAttackAbility.java | 924332bbf14f4504c373e42b605bce53e6c9e3cd | Alvo não nulo em targetDistance<=range, doHurtTarget no active. |
+
+MowzieEntity adiciona ATTACK_DAMAGE a Mob.createMobAttributes; constructor adiciona transitoriamente base×(config−1) ao HP e ataque. Host Invader.createBoss (blob 6f46c81c3a3fb517702fb5af2f69f34f5abd2f50) carrega fakeNbt com id, chama initBoss, não implementa finalizeSpawn/supporting entities; re-read de dados adicionais apenas se basicData.nbt presente. Nenhum dos quatro JSONs regulares define nbt. Categoria MONSTER não equivale a extends Monster: gate de ApothMobEvents.trySpawnInvader é sobre spawn original, não sobre classe do target criado. Não exigir que o próprio Mowzie seja Monster para ser target. AABB do perfil é gate de espaço, não dimensão física comprovada.
+
+Umvuthana attack: MeleeAttackAbility range3, dano×1, knockback×1, startup13/recovery9; counter range2.2, dano×1.2, knockback×3, startup7/recovery11, invulnerável entre start/end. MowzieEntity.doHurtTarget(Entity,float,float,boolean) lê ATTACK_DAMAGE efetivo × multiplicador, modifica por encantamentos no ServerLevel, chama hurt mobAttack(this); sucesso permite knockback e post attack. Não afirmar dano HP líquido. AA2.10.1 AttributeEvents.projDmg blob 9d20549dbbba4270ac9462a9401e71002c387968 exige Projectile direto e LivingEntity causador; Naga acid não satisfaz esse gate. Composição de atributos e clamps, gear, estados e custos conforme evidência host, sem mutação/QA. Escopo somente perfis do addon.

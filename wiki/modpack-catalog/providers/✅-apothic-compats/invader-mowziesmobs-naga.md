@@ -1,6 +1,6 @@
 # Invader Mowziesmobs Naga
 
-**Estado:** ⚠️ parcial — Mowzie's Mobs 1.8.2 declarado na modlist; registry, atributos base e consumidores específicos não comprovados. NO_MUTATION; hook/QA não verificados.
+**Estado:** ✅ contrato técnico estático certificado — perfil regular; NO_MUTATION; hook/QA não verificados.
 
 ## Identidade e proveniência
 
@@ -8,7 +8,7 @@ Apothic Compats 0.2.4.2, `apothic_compats-0.2.4.2.jar`, CF 8483936, SHA-1 declar
 
 ## Perfis e parâmetros
 
-### Regular — parcial
+### Regular — contrato estático certificado
 
 ID `apothic_compats:mowziesmobs/naga`; [JSON](https://github.com/ianm1647/apothic-compats/blob/0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4/src/generated/resources/data/apothic_compats/apothic_invaders/mowziesmobs/naga.json) blob `752fb136177dc6aabf0d25a6667cd1b1564ca6b5`; codec `apotheosis:invader`, alvo `mowziesmobs:naga`, size `{"height":1,"width":1}`, gates `[{"type":"neoforge:mod_loaded","modid":"mowziesmobs"}]`. Basic data: `{"bonus_loot":["apotheosis:entity/boss_drops","apotheosis:entity/rare_boss_drops"],"constraints":{"dimensions":["minecraft:overworld"]},"name":"use_name_generation","valid_gear_sets":{"haven":["#haven_ranged"],"frontier":["#frontier_ranged"],"ascent":["#ascent_ranged"],"summit":["#summit_ranged"],"pinnacle":["#pinnacle_ranged"]},"weights":{"ascent":{"quality":0.1,"weight":100},"summit":{"quality":0.1,"weight":100},"pinnacle":{"quality":0.1,"weight":100}}}`.
 
@@ -88,4 +88,10 @@ ApothMobEvents.trySpawnInvader → InvaderRegistry/Constraints/TieredWeights →
 
 ## Interoperabilidade e validação
 
-[Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) fixa host/Placebo e consumidores. Pendente confirmar registry, atributos base, ataque/projéteis e estado do target na versão 1.8.2; Ancient Reforging não localizado na modlist. Sem promoção de certificado. NO_MUTATION, fail-closed, sem hook ou QA físico.
+[Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) fixa host/Placebo e consumidores. Registry, consumidores e limites pinados para 1.8.2. Ancient Reforging não localizado na modlist; variante permanece condicionada. NO_MUTATION, fail-closed, sem hook ou QA físico.
+
+## Consumidor do target 1.8.2
+
+Registry NAGA → EntityNaga; base HP30, movement_speed 12, follow_range40, attack_damage4. `finalizeSpawn` restringe à posição inicial em raio50, mas o host não o chama. `readAdditionalSaveData` lê HomePosX/Y/Z e HomeDist, inclusive valores default do NBT sem campos; não assumir home normal. `performRangedAttack(LivingEntity,float)` cria EntityPoisonBall ligado ao caster se não interrupted. `EntityPoisonBall.tick` aplica gravidade .05, move, tenta dano indirectMagic de 3×multiplicador de ataque da config em entidades próximas (raio1), exclui caster, Naga e ItemEntity; sucesso em LivingEntity solicita poison 80t amp1. Colisão em bbox inflada .1 chama explode (raio2, exclui caster/Naga, mesmo dano, poison80t amp0), descarte; também descarta após tickCount>50. EntityMagicEffect estende Entity, não Projectile; AA AttributeEvents.projDmg exige directEntity instanceof Projectile e owner LivingEntity. Assim o modificador projectile_damage do perfil não multiplica essa rota de ácido, embora seja um stat declarado. Dano efetivo e aceitação de status condicionados à vítima/handlers.
+
+Ver seção Mowzie's Mobs de [evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) para blobs, fórmulas, dispatch, limites de criação e reprodução. Sem SHA-256/paridade física; não homologar mutação.
