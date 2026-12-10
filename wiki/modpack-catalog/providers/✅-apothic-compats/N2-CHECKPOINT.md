@@ -567,3 +567,7 @@ HEAD anterior f3ac3b0c1547726c5cd4f43f60c8b9d142e08301; +1 N2 Bloody Gadfly (nom
 ## Lote Deep Ones — 10/12/2026
 
 Base main ec64060203ff64fcb068f3ae3b310aa22e55e63a; HEAD pai 63632493b852b2ce8da50313789f75752bfe86ba. PR 1366. +1 N2 Deep One; Knight e Mage complementados sem promoção. Branch 286/803, recorte provisório 286/310 (24 retidas), 493 condicionadas sem exclusão formal, global branch 1655/3782. Main zero deste provider e 8/164 integrais. ZIP 16461689958 conferido; ACWorldData, altar, Submarine, BubbledEffect e consumers de mage documentados. Próximo: Knight/Mage, demais invaders retidas e delimitação das condicionadas. NO_MUTATION; CI do novo HEAD ainda não aferida. Ledger anterior preservado semanticamente.
+
+## Lote Deep One Mage — 10/12/2026
+
+Base main ec64060203ff64fcb068f3ae3b310aa22e55e63a; HEAD pai c364ca300077206b5f73d4b35138aaa562c89465, PR 1366. +1 N2 Mage; branch 287/803, recorte provisório 287/310 (23 retidas), 493 condicionadas; global branch 1656/3782; main zero deste provider e 8/164 integrais. Wave/WaterBolt lifecycle, parâmetros, owner e persistência fechados a partir do ZIP 16461689958. Ledger prévio preservado semanticamente. NO_MUTATION; CI novo HEAD ainda não aferida. Próximo: Knight, demais invaders e delimitação das condicionadas. Sem merge parcial.
