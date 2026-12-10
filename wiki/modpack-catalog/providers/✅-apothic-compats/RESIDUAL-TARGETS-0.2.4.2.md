@@ -67,3 +67,7 @@ Inventário histórico acima (55); 12 certificados posteriores, 43 remanescentes
 ## Complemento de dependências causais (10/12/2026)
 
 276 certificados, 34 retidas no recorte provisório. Classes ausentes identificadas por referências no javap do run 48635007187, não por inferência do nome. Lista fixa no workflow inclui MobTarget3DGoal, DeepOneReaction e seletores/projéteis, dependências de Licowitch/Dinosaurs/Magnetron, EntityAINearestTarget3D, objetivos de ataque/cuidado e AMConfig/AMTagRegistry, e quatro procedures internas de Born in Chaos (GadflyAttackConditionProcedure, RainPProcedure, DreadHoundMirProcedure, SpidersMotherAtackCodisionProcedure), além do registry de gamerules. Validar os corpos obtidos e as fronteiras antes da promoção; sem repetir análise de contratos já certificados. NO_MUTATION.
+
+## Segundo complemento Alex's Caves (10/12/2026)
+
+Run 48646622395, job Alex's Caves success, artefato 16459236042 e SHA-256 conferido. Ferrouslime certificado; Deep One / Knight / Mage e Magnetron receberam fronteiras adicionais. Próxima extração fixa ACWorldData, AbyssalAltarBlockEntity, SubmarineEntity, BubbledEffect, MultipartEntityMessage e ACMath por referências exatas das classes já disassembled. Reutilizar JAR/hashes e guardas existentes. Não promover sem fechar consumidor relevante. 279 certificados de 803, 31 retidas no recorte provisório de 310; 493 condicionadas sem exclusão definitiva.

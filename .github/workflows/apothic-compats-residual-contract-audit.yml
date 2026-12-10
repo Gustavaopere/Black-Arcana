@@ -69,6 +69,8 @@ jobs:
               'alexscaves': '''
                   MobTarget3DGoal
                   DeepOneReaction
+                  ACWorldData AbyssalAltarBlockEntity SubmarineEntity BubbledEffect
+                  MultipartEntityMessage ACMath
                   DeepOneBarterGoal
                   DeepOneDisappearGoal
                   DeepOneReactToPlayerGoal
