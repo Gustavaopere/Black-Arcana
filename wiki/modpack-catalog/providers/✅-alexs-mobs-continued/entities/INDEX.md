@@ -21,8 +21,8 @@
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
 | ✅ | Anaconda | [ficha/anaconda.md](anaconda.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Blue Jay | [ficha/blue-jay.md](blue-jay.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Bison | [ficha/bison.md](bison.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Blue Jay | [ficha/blue-jay.md](blue-jay.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Bunfungus | [ficha/bunfungus.md](bunfungus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cachalot Whale | [ficha/cachalot-whale.md](cachalot-whale.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Capuchin Monkey | [ficha/capuchin-monkey.md](capuchin-monkey.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -46,9 +46,9 @@
 | ✅ | Mimic Octopus | [ficha/mimic-octopus.md](mimic-octopus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mimicube | [ficha/mimicube.md](mimicube.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mudskipper | [ficha/mudskipper.md](mudskipper.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Platypus | [ficha/platypus.md](platypus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mungus | [ficha/mungus.md](mungus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Murmur | [ficha/murmur.md](murmur.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Platypus | [ficha/platypus.md](platypus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rain Frog | [ficha/rain-frog.md](rain-frog.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rhinoceros | [ficha/rhinoceros.md](rhinoceros.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rocky Roller | [ficha/rocky-roller.md](rocky-roller.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

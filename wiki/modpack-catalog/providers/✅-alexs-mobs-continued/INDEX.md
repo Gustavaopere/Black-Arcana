@@ -74,8 +74,8 @@
 | ✅ | Serpentfriend | [enchantments/serpentfriend.md](enchantments/serpentfriend.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Straddle Jump | [enchantments/straddle-jump.md](enchantments/straddle-jump.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Anaconda | [entities/anaconda.md](entities/anaconda.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Blue Jay | [entities/blue-jay.md](entities/blue-jay.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Bison | [entities/bison.md](entities/bison.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Blue Jay | [entities/blue-jay.md](entities/blue-jay.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Bunfungus | [entities/bunfungus.md](entities/bunfungus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cachalot Whale | [entities/cachalot-whale.md](entities/cachalot-whale.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Capuchin Monkey | [entities/capuchin-monkey.md](entities/capuchin-monkey.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -99,9 +99,9 @@
 | ✅ | Mimic Octopus | [entities/mimic-octopus.md](entities/mimic-octopus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mimicube | [entities/mimicube.md](entities/mimicube.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mudskipper | [entities/mudskipper.md](entities/mudskipper.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Platypus | [entities/platypus.md](entities/platypus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mungus | [entities/mungus.md](entities/mungus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Murmur | [entities/murmur.md](entities/murmur.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Platypus | [entities/platypus.md](entities/platypus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rain Frog | [entities/rain-frog.md](entities/rain-frog.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rhinoceros | [entities/rhinoceros.md](entities/rhinoceros.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rocky Roller | [entities/rocky-roller.md](entities/rocky-roller.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
