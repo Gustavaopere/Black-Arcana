@@ -80,4 +80,12 @@ Bases explícitas do builder: MAX_HEALTH=10; ARMOR=20; FOLLOW_RANGE=20; KNOCKBAC
 
 tick@239 solicita hurt com parcela random.nextFloat()*2 somada; earthquake@101 solicita efeito 20 ticks/amplifier0; hurt@71 solicita thorns(this) 2 ao LivingEntity. Não se presume dano final, consumo de ATTACK_DAMAGE ou sucesso. Falta AI melee/roll e efeito.
 
-O contrato do perfil permanece parcial até fechar a fronteira residual. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+O contrato do perfil permanece parcial até fechar o efeito Earthquake, identificado na extração complementar. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
+## Complemento — rolamento e consumidor pendente (10/12/2026)
+
+ZIP [16464455523](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48653610143/artifacts/16464455523), SHA-256 `9f073d5192b54fa7d345ffe471aa3ac25a3109eb0bef608c9cb0bd34f2ab6bd9`; JAR target SHA-256 acima. AMEntityRegistry, EntityRockyRoller, $AIMelee, $AIRollIdle e AMEffectRegistry.
+
+- Registry `lambda$static$81`: MONSTER 1.2×1.45 tracking8, literal `rocky_roller` @25. Alvos Villager1 e Player2, retaliação3; AIMelee1 e AIRollIdle2.
+- `tick`: raiva no servidor com alvo vivo e distância²<400; se rolling e cooldown<=0, `handleRoll`; contato usa AABB inflada .30000001192092896, exclui próprio/alinhado; pede `mobAttack(this)` com dano (5 se alvo atual, 2 nos demais)+2*nextFloat. Não lê ATTACK_DAMAGE nessa colisão. Lançamento em solo independe de retorno do hurt; contato com alvo estende maxRollTime=rollCounter+10. `handleRoll`: incrementa contador; colisão horizontal no servidor com earthquakeCooldown==0 e angry chama earthquake, atribui cooldown=maxRollTime; quando contador>maxRollTime encerra, cooldown 10+nextInt(10), contador0 e velocidade ZERO. `rollFor` exige cooldown0, define maxRollTime e zera earthquakeCooldown. `hurt` em condição estacionária, excluindo MAGIC, EXPLOSION, outro RockyRoller e hurtMarked, solicita thorns(this) 2 ao LivingEntity direto antes da delegação ao pai.
+- `earthquake` busca LivingEntity em AABB.inflate(6,8,6), vivos e não RockyRoller, solicita EARTHQUAKE 20 ticks, amplifier0; ramo de blocos condicionado por céu e MOB_GRIEFING, não se confunde com aplicação do efeito. AMEffectRegistry @276–290 e factory `lambda$static$15` vincula `EffectEarthquake`; corpo desse efeito ausente no ZIP. Extração complementar limitada a essa classe, sem certificar antes de inspecionar o consumidor. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

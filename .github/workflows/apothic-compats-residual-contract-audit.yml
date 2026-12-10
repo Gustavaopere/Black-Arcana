@@ -150,6 +150,7 @@ jobs:
                   EntityMurmurHead
                   EntityRockyRoller$AIMelee
                   EntityRockyRoller$AIRollIdle
+                  EffectEarthquake
                   EntitySandShot
                   EntitySkreecher$1
                   EntitySkreecher$2

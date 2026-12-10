@@ -1,6 +1,6 @@
 # Invader Alexsmobs Murmur
 
-**Estado:** ⚠️ parcial — perfil e presença de classe/loot comprovados; registry, atributos e consumidores do target não delimitados. NO_MUTATION; hook/QA não verificados.
+**Estado:** ✅ contrato técnico estático certificado — perfil regular, corpo/cabeça, autoria, dano e ciclo de vida delimitados; Ancient condicionado. NO_MUTATION; hook/QA não verificados.
 
 ## Identidade e proveniência
 
@@ -98,4 +98,15 @@ Bases explícitas do builder: MAX_HEALTH=30; FOLLOW_RANGE=48; ATTACK_DAMAGE=3; K
 
 Classe de corpo referencia EntityMurmurHead; não há chamada direta hurt/doHurtTarget no disassembly do corpo, o que não prova ausência de ataque. Falta cabeça e seus consumidores para delimitar autoria/atributos.
 
-O contrato do perfil permanece parcial até fechar a fronteira residual. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+A fronteira residual acima foi fechada pela extração complementar abaixo; preservada a trilha histórica. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
+## Fechamento N2 — corpo, cabeça e mordida (10/12/2026)
+
+ZIP [16464455523](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48653610143/artifacts/16464455523), SHA-256 `9f073d5192b54fa7d345ffe471aa3ac25a3109eb0bef608c9cb0bd34f2ab6bd9`; target SHA-256 `eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8`. `javap -p -s -c -constants` de AMEntityRegistry, EntityMurmur, EntityMurmurHead, EntityMurmurHead$AttackGoal, EntityMurmurHead$MoveController, EntityAINearestTarget3D e AMCompat.
+
+- Registry `lambda$static$107` registra `murmur` MONSTER 0.7×1.45 tracking 8; `lambda$static$108` registra `murmur_head` MONSTER .55×.55 tracking 8. Binding de builders @1614 e @1632. Corpo: bases acima. Cabeça separada: HP30, follow48, attack3, speed .20000000298023224. A dimensão registrada não equivale à AABB do perfil.
+- `EntityMurmur.tick` @51–100: servidor, `getHead()==null` cria nova cabeça, grava UUID e ID sincronizado; `createHead` constrói `EntityMurmurHead(this)` e chama `addFreshEntity`, ignorando retorno. Não é outro invader selecionado pelo perfil; não copia gear, marcas, modificadores ou efeitos do corpo nesse caminho. Corpo resolve UUID no ServerLevel, ID no cliente. NBT `HeadUUID`; cabeça persiste `BodyUUID`, resolve corpo correspondente. Cabeça remove-se DISCARDED quando corpo removido ou ausente após tickCount>20; não presume morte/loot pelo descarte.
+- Corpo registra FloatGoal0, AnimalAILeaveWater1, AnimalAIWanderRanged2 (55,1,14,7), HurtByTargetGoal0. Cabeça: AttackGoal1; retaliação1, Player2 (intervalo10), AbstractVillager3 (intervalo30), ambos mustSee=false/mustReach=true; `EntityAINearestTarget3D` delimita aquisição. `tick` @303–382 sincroniza alvo vivo com corpo mediante canAttack; rejeição pelo corpo limpa ambos. Quando recolhida e corpo vivo, retorna ao pescoço+Y .550000011920929; distância<1 reposiciona, caso contrário v normalizado ×.3 com alvo vivo ou ×.15 sem alvo, noPhysics=true até proximidade.
+- AttackGoal.canUse exige alvo vivo; start zera time/cooldown; stop recolhe e desativa raiva. `tick` @51–121: distância corpo/alvo>16 e time>30 solicita navegação do corpo 1.35; >64 recolhe. Cooldown==0 estende cabeça; após time>30 persegue eye position a 1.3. @436–528: distância cabeça/olhos do alvo <1.5 e LoS, define biteCooldown=5+nextInt(15), solicita `hurt(mobAttack(head),5.0f)` e ignora retorno. @572–589 decrementa cooldown positivo inclusive na mesma execução; não equivale a cooldown absoluto de 5–19 ticks de servidor. Não lê ATTACK_DAMAGE do corpo nem da cabeça nesse callsite. Autoria = cabeça. Nenhum consumo mana/charge.
+- `EntityMurmurHead.hurt` @0–40: invulnerabilidade antes; se corpo resolvido, solicita dano original ×.5 ao corpo via AMCompat.hurt (delega Entity.hurt); se aceito retorna true; caso contrário aplica dano original à cabeça via Monster.hurt. `isInvulnerableTo` inclui IN_WALL. Não afirmar divisão garantida de dano, dupla aplicação ou resultado pós mitigação.
+- O perfil e `Invader.createBoss` atuam no corpo registrado; atributos efetivos do corpo influenciam consumidores vanilla do próprio corpo, mas o ataque fixo da cabeça e seu builder separado não recebem propagação automática. Ancient mantém gate ausente. Hooks/QA NÃO verificados; nenhuma mutação ou runtime implementado.

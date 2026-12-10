@@ -575,3 +575,7 @@ Base main ec64060203ff64fcb068f3ae3b310aa22e55e63a; HEAD pai c364ca300077206b5f7
 ## Retomada — Knight, Krampus Henchman e Dark Vortex (10/12/2026)
 
 Base main ec64060203ff64fcb068f3ae3b310aa22e55e63a, HEAD pai 106da028262bd5f834bfa6b35a5427afbdcaff28, PR #1366. Modlist reconferida 0.2.4.2. CI HEAD pai 60/60 workflows retornados success. +2 N2 Knight e Krampus Henchman; Dark Vortex aprofundado sem promoção. Branch 289/803, recorte provisório 289/310 (21 retidas), 493 condicionadas, global branch 1658/3782. Main 0 deste provider, 8/164 integrais. ZIPs 16461689958 e 16460329718 SHA-exatos; tridente por espelho 1.21.1 pinado e patches NeoForge; nova extração StaffofBlindnessProjectileEntity no auditor existente. Sem alteração de gates. Próximo: demais invaders, efeito/projétil pendente e fechamento condicional. NO_MUTATION; CI novo HEAD a verificar, sem merge parcial.
+
+## Lote Murmur / Rocky Roller — 10/12/2026
+
+HEAD pai 3da1cdd817412c5a53415a17b5955ba8c4018e9f; main ec64060203ff64fcb068f3ae3b310aa22e55e63a; PR #1366. +1 N2 Murmur: cabeça autônoma, dano fixo, vínculo e redirecionamento de dano comprovados. Rocky Roller aprofundado, não promovido; efeito Earthquake ainda depende de extração. Branch 290/803, recorte provisório 290/310 (20 retidas), 493 condicionadas; global 1659/3782. Ledger anterior preservado semanticamente. Extração EffectEarthquake adicionada ao auditor existente sem alterar gates. NO_MUTATION, sem merge parcial; CI do novo HEAD a verificar.
