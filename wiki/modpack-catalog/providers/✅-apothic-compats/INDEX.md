@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 243/803.**
+**Fichas catalogadas (somente fichas detectadas): 244/803.**
 
-**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 30.3%`
+**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 30.4%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 243/803.**
+**Homologadas para perks (somente fichas detectadas): 244/803.**
 
-**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 30.3%`
+**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 30.4%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -187,7 +187,7 @@
 | ✅ | Extra Gem Apotheosis The End Mageslayer | [ficha/extra-gem-apotheosis-the-end-mageslayer.md](extra-gem-apotheosis-the-end-mageslayer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Extra Gem Apotheosis The Nether Blood Lord | [ficha/extra-gem-apotheosis-the-nether-blood-lord.md](extra-gem-apotheosis-the-nether-blood-lord.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Extra Gem Apotheosis The Nether Inferno | [ficha/extra-gem-apotheosis-the-nether-inferno.md](extra-gem-apotheosis-the-nether-inferno.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Extra Gem Apotheosis The Nether Molten Breach | [ficha/extra-gem-apotheosis-the-nether-molten-breach.md](extra-gem-apotheosis-the-nether-molten-breach.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Extra Gem Apotheosis The Nether Molten Breach | [ficha/extra-gem-apotheosis-the-nether-molten-breach.md](extra-gem-apotheosis-the-nether-molten-breach.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Extra Gem Apotheosis Twilight Forest | [ficha/extra-gem-apotheosis-twilight-forest.md](extra-gem-apotheosis-twilight-forest.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Extra Gem Apotheosis Twilight Queen | [ficha/extra-gem-apotheosis-twilight-queen.md](extra-gem-apotheosis-twilight-queen.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gear Set Ascent Ae2 Certus | [ficha/gear-set-ascent-ae2-certus.md](gear-set-ascent-ae2-certus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
