@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 281/803.**
+**Fichas catalogadas (somente fichas detectadas): 283/803.**
 
-**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 35.0%`
+**Barra das fichas catalogadas:** `███████░░░░░░░░░░░░░ 35.2%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 281/803.**
+**Homologadas para perks (somente fichas detectadas): 283/803.**
 
-**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 35.0%`
+**Barra dos contratos técnicos estáticos:** `███████░░░░░░░░░░░░░ 35.2%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -284,7 +284,7 @@
 | ✅ | Invader Alexsmobs Guster | [ficha/invader-alexsmobs-guster.md](invader-alexsmobs-guster.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexsmobs Murmur | [ficha/invader-alexsmobs-murmur.md](invader-alexsmobs-murmur.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexsmobs Rocky Roller | [ficha/invader-alexsmobs-rocky-roller.md](invader-alexsmobs-rocky-roller.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Invader Alexsmobs Skreecher | [ficha/invader-alexsmobs-skreecher.md](invader-alexsmobs-skreecher.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Alexsmobs Skreecher | [ficha/invader-alexsmobs-skreecher.md](invader-alexsmobs-skreecher.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Alexsmobs Straddler | [ficha/invader-alexsmobs-straddler.md](invader-alexsmobs-straddler.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexsmobs Tarantula Hawk | [ficha/invader-alexsmobs-tarantula-hawk.md](invader-alexsmobs-tarantula-hawk.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Alexsmobs Warped Mosco | [ficha/invader-alexsmobs-warped-mosco.md](invader-alexsmobs-warped-mosco.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -324,7 +324,7 @@
 | ⚠️ | Invader Born In Chaos V1 Supreme Bonescaller | [ficha/invader-born-in-chaos-v1-supreme-bonescaller.md](invader-born-in-chaos-v1-supreme-bonescaller.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Born In Chaos V1 Zombie Bruiser | [ficha/invader-born-in-chaos-v1-zombie-bruiser.md](invader-born-in-chaos-v1-zombie-bruiser.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Born In Chaos V1 Zombie Clown | [ficha/invader-born-in-chaos-v1-zombie-clown.md](invader-born-in-chaos-v1-zombie-clown.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Invader Born In Chaos V1 Zombie Lumberjack | [ficha/invader-born-in-chaos-v1-zombie-lumberjack.md](invader-born-in-chaos-v1-zombie-lumberjack.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Born In Chaos V1 Zombie Lumberjack | [ficha/invader-born-in-chaos-v1-zombie-lumberjack.md](invader-born-in-chaos-v1-zombie-lumberjack.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Cataclysm Amethyst Crab | [ficha/invader-cataclysm-amethyst-crab.md](invader-cataclysm-amethyst-crab.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Cataclysm Berserker | [ficha/invader-cataclysm-berserker.md](invader-cataclysm-berserker.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Cataclysm Coral Golem | [ficha/invader-cataclysm-coral-golem.md](invader-cataclysm-coral-golem.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

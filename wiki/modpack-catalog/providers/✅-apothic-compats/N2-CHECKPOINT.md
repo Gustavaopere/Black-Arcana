@@ -548,3 +548,8 @@ HEAD anterior b21eba474b3bade1d3dbb42197cc663c1927f688; +1 N2 Gorilla: dano base
 ## Cinco complementos sem promoção
 
 HEAD anterior 29166b3e0d4f9bbf4cbc79bc5941856c6aecee96; Tremorsaurus, Skreecher, Zombie Lumberjack, Skeleton Thrasher, Supreme Bonescaller aprofundados por ZIPs SHA-exatos; fronteiras pendentes explicitadas nas fichas. 281/803 N2 na branch, 281/310 no recorte provisório, 29 retidas e 493 condicionadas; main ec64060203ff64fcb068f3ae3b310aa22e55e63a e 8/164 integrais. Ledger não alterado. NO_MUTATION.
+
+
+## Skreecher e Zombie Lumberjack — artefatos complementares
+
+HEAD anterior 654846fe680f0e275d29af47d885c37c058f64f4; +2 N2; ZIP 16457599953 e 16460836154, SHA-256 de ambos e hashes target conferidos. Branch 283/803, 283/310 recorte provisório, 27 retidas e 493 condicionadas, global branch 1652/3782; main ec64060203ff64fcb068f3ae3b310aa22e55e63a, zero deste provider e 8/164 integrais. Gates HEAD pendentes. NO_MUTATION. Ledger anterior preservado.

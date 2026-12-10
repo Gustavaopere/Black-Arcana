@@ -1,6 +1,6 @@
 # Invader Alexsmobs Skreecher
 
-**Estado:** ⚠️ parcial — perfil e presença de classe/loot comprovados; registry, atributos e consumidores do target não delimitados. NO_MUTATION; hook/QA não verificados.
+**Estado:** ✅ contrato técnico estático N2 — perfil regular, seleção, clapping, Warden, config e persistência delimitados; Ancient condicionado. NO_MUTATION.
 
 ## Identidade e proveniência
 
@@ -78,9 +78,9 @@ ZIP [16427748894](https://github.com/Gustavaopere/Black-Arcana/actions/runs/4859
 
 Bases explícitas do builder: MAX_HEALTH=2; ATTACK_DAMAGE=1; MOVEMENT_SPEED=0.20000000298023224; FOLLOW_RANGE=64. Valores efetivos dependem de operação, modificadores, clamps e caminho consumidor; não confundir base e resultado.
 
-hurt@27 escreve clingCooldown e @33 encaminha ao Monster.hurt. Não há chamada ofensiva direta no corpo extraído; falta FollowTargetGoal e objetivos locais para delimitar resposta/efeitos.
+hurt@27 escreve clingCooldown e @33 encaminha ao Monster.hurt. Não há chamada ofensiva direta no corpo extraído; FollowTargetGoal e objetivos locais delimitados no complemento.
 
-O contrato do perfil permanece parcial até fechar a fronteira residual. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+Contrato estático regular delimitado nos complementos. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
 
 ## Complemento — aquisição, grito e Warden
 
@@ -88,4 +88,8 @@ O contrato do perfil permanece parcial até fechar a fronteira residual. NO_MUTA
 - Goals: float0, FollowTargetGoal2, AvoidEntityGoal<Warden>3 range6 speed1/1.2; HurtByTarget1, Player goal derivado de EntityAINearestTarget3D mustSee=true; getTargetSearchArea sobrescreve range solicitado: inflate16 X/Z, Y -64..320. FollowTargetGoal canUse target vivo e clingCooldown<=0; navega quando clinging para X/Z do alvo e Y de teto menos nextFloat*4, speed1.2000000477, senão speed1. Look360/180; distância horizontal<2.5 e cooldown0 inicia clapping. hurt limpa clinging/clapping, cooldown200+nextInt200 antes de super.hurt; decremento no tick.
 - tick clapping/vivo/cooldown<=0: a cada8 som, AMPlatform.ENTITY_ACTION gameEvent e angerAllNearbyWardens; outro ramo a cada15 chama angerAllNearbyWardens. AABB Warden X/Z ±35, Y entre -64 e self.y+(clinging?5:25); Warden com LoS ao Skreecher recebe increaseAngerAt(self,100,false), não ao Player. Sem chamada direta de dano nesse corpo. Não presumir que ATTACK_DAMAGE controla grito.
 - clapTick>=100, tentativa ainda não registrada, AMConfig.skreechersSummonWarden: flag marcada antes dos testes de spawn. Busca para baixo até Y>-64 e face UP sturdy; servidor, nenhum Warden próximo e biome tag SKREECHERS_CAN_SPAWN_WARDENS: cria Warden, posiciona X/Z próprios e Y do chão+1, finalizeSpawn TRIGGERED, setAttackTarget(self), increaseAngerAt(self,79,false), addFreshEntity com retorno descartado. Sem cópia explícita das marcas do invader. Não tratar flag como spawn aceito. Ao final servidor para clapping se target ausente/morto, LoS falha, alvo invisível ou self cego ou distância horizontal>20. NBT Clinging, CeilDist, SummonedWarden, ClingCooldown; clapTick transitório.
-- Pendem base EntityAINearestTarget3D, AMConfig/default, AMPlatform e conteúdo/registro de tag. Não promover. NO_MUTATION.
+- Base, configuração e identidade da tag comprovadas abaixo; conteúdo carregado do datapack é variável externa, sem assumir valor efetivo. NO_MUTATION.
+
+## Fechamento N2 — selectors e configuração
+
+[ZIP 16457599953](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48646622395/artifacts/16457599953), SHA-256 `f743501a0f409e136f598bcaafe510c51400b157792ad13520781d4c4674e4db`, hashes.txt SHA-1 `50ddafdf3d12b33331e4eecb4ab514ae451baadd` e SHA-256 `eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8` conferidos. AMEntityRegistry clinit1800–1811 registra skreecher; lambda static105 0–39 categoria CREATURE, largura .99, altura .95, velocity updates true, intervalo1, tracking8. Binding bakeAttributes1578–1581. EntityAINearestTarget3D(Mob,Class,Z) delega ao NearestAttackableTargetGoal vanilla; sua busca base infla d nos três eixos, mas override EntitySkreecher$1 define AABB própria conforme complemento. AMConfig clinit1019–1020 inicializa skreechersSummonWarden=true; atualização3969–3984 lê BooleanValue de ConfigHolder.COMMON.skreechersSummonWarden. Não afirmar valor real após configuração nem default de arquivo CommonConfig. AMTagRegistry clinit1867–1873 e registerBiomeTag 0–12: biome tag `alexsmobs:skreechers_can_spawn_wardens`. Associação de biomas depende do datapack carregado, não presumida. AMPlatform clinit0–3 vincula exatamente GameEvent.ENTITY_ACTION vanilla. Sem outra escala de dano demonstrada para grito ou Warden; o invader não delega gear/marks ao Warden criado. Custo/tier/cooldown host, sem mana própria. Contrato regular estático; Ancient ausente, hook NOT_VERIFIED, QA NOT_TESTED, NO_MUTATION.

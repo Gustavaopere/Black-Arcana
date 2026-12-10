@@ -1,6 +1,6 @@
 # Invader Born In Chaos V1 Zombie Lumberjack
 
-**Estado:** ⚠️ parcial — JSON, registry e ligação ao builder de atributos comprovados; valores e consumidores internos não delimitados. NO_MUTATION; hook/QA não verificados.
+**Estado:** ✅ contrato técnico estático N2 — perfil regular, atributos, melee, clima, spawn natural e morte delimitados; Ancient condicionado. NO_MUTATION.
 
 ## Identidade e proveniência
 
@@ -70,7 +70,7 @@ ApothMobEvents.trySpawnInvader → InvaderRegistry/Constraints/TieredWeights →
 
 ## Interoperabilidade e validação
 
-[Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) fixa host/Placebo e consumidores. Registry exato comprovado; falta bytecode do createAttributes e fronteiras causais internas da entidade. Ancient Reforging ausente. NO_MUTATION, fail-closed, sem hook ou QA físico.
+[Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) fixa host/Placebo e consumidores. Registry, builder e fronteiras causais comprovados nos complementos. Ancient Reforging ausente. NO_MUTATION, fail-closed, sem hook ou QA físico.
 
 ## Evidência residual — bases do target e fronteiras de procedures (10/12/2026)
 
@@ -91,11 +91,15 @@ Callsites de `net.mcreator.borninchaosv.procedures.*Procedure.execute` observado
 - `tickDeath@47` → `DoorKnightDeathTimeIsReachedProcedure.execute`.
 - `lambda$init$1@28` → `ZombielumberjackpriProcedure.execute`.
 
-Os nomes das procedures não provam seu comportamento. Não atribuir efeitos, dano, drops ou reset de modificadores a partir de seus nomes. Necessário fechar procedimentos e objetivos de IA efetivamente alcançados; o predicado de spawn natural não equivale ao caminho de criação do host. Sem promoção de certificado; NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+Os nomes das procedures não provam seu comportamento. Não atribuir efeitos, dano, drops ou reset de modificadores a partir de seus nomes. Procedimentos e objetivos alcançados delimitados nos complementos; o predicado de spawn natural não equivale ao caminho de criação do host. Contrato estático regular conforme fechamento abaixo; NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
 
 ## Complemento — alcance, sol, morte e predicado natural
 
 [ZIP 16451331458](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48635007187/artifacts/16451331458), SHA-256 `c3c6c35bb6f14dbc6f4f94d3011c68f782e3c2c6d26c856319b31eae0e6ea8ab`; hashes target 1.7.6 conferidos. ZombieLumberjackEntity, inner $1/$2, DecrepitSkeletonPriObnovlieniiTaktaSushchnostiProcedure, DoorKnightDeathTimeIsReachedProcedure, ZombielumberjackpriProcedure.
 - Melee prioridade1 speed1.1 following=false; Player target2 mustSee=false/mustReach=false; retaliação3 alertOthers, BreakDoor4 predicado difficulty true, RestrictSun5. $1.canPerformAttack 0–59 isTimeToAttack && distanceToSqr < selfWidth*selfWidth + targetWidth && LoS. Preservar literal de unidades mistas. Sem override direto do ataque, rota efetiva vanilla, sem garantir dano aceito. hurt rejeita DROWN, senão Monster.hurt. NBT Texture, XP9, refreshDimensions.
 - baseTick chama solar procedure: null retorna; céu visível em y+1, Level daytime, !raining, !thundering, !inWaterRainOrBubble, !onFire, !client => igniteForSeconds(5). Céu visível e inWaterRainOrBubble limpa fogo (sem guard de lado explícito nesse ramo). tickDeath==20 remove KILLED, dropExperience e DoorKnightDeathTimeIsReachedProcedure; MAGGOTS_APPEARANCE e Math.random<.2 levam a duas tentativas MAGGOT MOB_SUMMONED em ServerLevel, sem copiar marcas.
-- Predicado natural: ZOMBIE_LUMBERJACK_SPAWN, céu brilho<=4 ou sem céu brilho<=0; exclui deep_dark/mushroom_fields; dimensão OVERWORLD e tags minecraft:is_forest OU minecraft:is_taiga. Não equivale ao createBoss host. RestrictSun $2 ainda chama RainPProcedure.execute(LevelAccessor) em canUse/canContinue após super, corpo ausente; manter parcial.
+- Predicado natural: ZOMBIE_LUMBERJACK_SPAWN, céu brilho<=4 ou sem céu brilho<=0; exclui deep_dark/mushroom_fields; dimensão OVERWORLD e tags minecraft:is_forest OU minecraft:is_taiga. Não equivale ao createBoss host. RestrictSun $2 ainda chama RainPProcedure.execute(LevelAccessor) em canUse/canContinue após super, corpo comprovado abaixo.
+
+## Fechamento N2 — clima e RestrictSun
+
+[ZIP 16460836154](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48646622395/artifacts/16460836154), SHA-256 `9a10bea9eeef1f0db5373b05d91449d60ced8009d8faaced3c0ead82e9ef488b`, hashes.txt target SHA-1 `73704f38ac368c03716f9cc8f537470d3b352fa2`, SHA-256 `a0271a24db8622434d9573c5e789d451a05c9211173885049284e1911e2499c7` conferidos. RainPProcedure.execute(LevelAccessor)Z offsets0–31: retorna !getLevelData().isThundering() && !getLevelData().isRaining(), sem outro parâmetro. ZombieLumberjackEntity$2.canUse e canContinueToUse 40–60 fazem short-circuit super.RestrictSunGoal && RainPProcedure.execute(level) nos dois casos. Não confundir com imunidade solar; ignite/clearFire e spawn/morte seguem os consumidores já delimitados. Sem mutar clima, score, owner, loot, gear ou marks; dano efetivo vanilla não equivale a resultado aceito; host mantém autoridade de spawn/atributos/cooldown. Ancient ausente; NO_MUTATION, hook NOT_VERIFIED, QA NOT_TESTED.
