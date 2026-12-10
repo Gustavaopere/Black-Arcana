@@ -384,3 +384,7 @@ HEAD anterior e9260a9fb13ec030d2b2b30a6ee7e7a556faf639; base ec64060203ff64fcb06
 ## Salvaging — AE2, Aether, Allthemodium
 
 HEAD anterior 3e3e37bc1c0662f1a44a455ac5071a4349c7c76d; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. 15 fichas condicionadas, dados JSON recuperados e vinculados aos blobs; nenhum certificado novo sem target declarado. Branch 213/755 (28.2%), 542 parciais/condicionadas; global branch 1582/3734; main zero deste provider, 8/164 integrais. Ledger intacto. 27/75 receitas individualizadas; 48 restantes. NO_MUTATION, sem merge parcial. CI a verificar no HEAD.
+
+## Salvaging — Deep Aether, Eternal Starlight, Mekanism Tools
+
+HEAD anterior 3649b36071b9d12d97765a60c8d5c0f02185560f; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. 24 fichas condicionadas, JSONs e blobs; nenhum certificado novo sem target declarado. Branch 213/779 (27.3%), 566 parciais/condicionadas; global branch 1582/3758; main zero deste provider, 8/164 integrais. Ledger intacto. 51/75 receitas individualizadas; 24 restantes. NO_MUTATION, sem merge parcial. CI a verificar.

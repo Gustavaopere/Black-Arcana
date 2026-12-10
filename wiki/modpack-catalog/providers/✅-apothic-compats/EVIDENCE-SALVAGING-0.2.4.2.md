@@ -30,3 +30,7 @@ Recuperar JSONs por paths e blobs de cada ficha; git show nos SHAs pinados. Dado
 ## Lote condicional AE2/Aether/Allthemodium
 
 15 JSONs recuperados, 27/75 fichas de recipe individualizadas (12 certificadas, 15 condicionadas). Targets não localizados na modlist; não presumir registry ou presença. Restam 48.
+
+## Lote condicional Deep Aether/Eternal Starlight/Mekanism Tools
+
+24 JSONs recuperados, 51/75 fichas de recipe individualizadas (12 certificadas, 39 condicionadas). Targets não localizados na modlist. Restam 24.
