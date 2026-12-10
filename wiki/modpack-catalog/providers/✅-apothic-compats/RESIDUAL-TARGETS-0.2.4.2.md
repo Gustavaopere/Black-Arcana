@@ -1,0 +1,61 @@
+# Evidência residual — recorte provisório
+
+55 fichas retidas após 255 certificados, sem alterar denominadores ou certificar exclusões. Auditoria exclusivamente estática, leitura de JAR publicado com SHA-256 histórico quando disponível. Três ports com hashes previamente comprovados; Supplementaries 4.1.4 CF 9724360 e Amendments 2.3.5 CF 10047749 identificados em releases NeoForge 1.21.1; hashes dessas duas dependências ainda a calcular. Sem paridade local assumida.
+
+- `candle-holder-arcana.md`
+- `double-skull-quanta.md`
+- `invader-alexscaves-brainiac.md`
+- `invader-alexscaves-caniac.md`
+- `invader-alexscaves-corrodent.md`
+- `invader-alexscaves-deep-one-knight.md`
+- `invader-alexscaves-deep-one-mage.md`
+- `invader-alexscaves-deep-one.md`
+- `invader-alexscaves-ferrouslime.md`
+- `invader-alexscaves-gammaroach.md`
+- `invader-alexscaves-gossamer.md`
+- `invader-alexscaves-grottoceratops.md`
+- `invader-alexscaves-gummy-bear.md`
+- `invader-alexscaves-licowitch.md`
+- `invader-alexscaves-magnetron.md`
+- `invader-alexscaves-teletor.md`
+- `invader-alexscaves-tremorsaurus.md`
+- `invader-alexscaves-underzealot.md`
+- `invader-alexscaves-vallumraptor.md`
+- `invader-alexscaves-watcher.md`
+- `invader-alexsmobs-bunfungus.md`
+- `invader-alexsmobs-cosmaw.md`
+- `invader-alexsmobs-crimson-mosquito.md`
+- `invader-alexsmobs-dropbear.md`
+- `invader-alexsmobs-enderiophage.md`
+- `invader-alexsmobs-froststalker.md`
+- `invader-alexsmobs-gorilla.md`
+- `invader-alexsmobs-grizzly-bear.md`
+- `invader-alexsmobs-guster.md`
+- `invader-alexsmobs-murmur.md`
+- `invader-alexsmobs-rocky-roller.md`
+- `invader-alexsmobs-skreecher.md`
+- `invader-alexsmobs-straddler.md`
+- `invader-alexsmobs-tarantula-hawk.md`
+- `invader-alexsmobs-warped-mosco.md`
+- `invader-born-in-chaos-v1-bloody-gladfly.md`
+- `invader-born-in-chaos-v1-bone-imp.md`
+- `invader-born-in-chaos-v1-bonescaller.md`
+- `invader-born-in-chaos-v1-dark-vortex.md`
+- `invader-born-in-chaos-v1-dire-hound-leader.md`
+- `invader-born-in-chaos-v1-door-knight.md`
+- `invader-born-in-chaos-v1-dread-hound.md`
+- `invader-born-in-chaos-v1-fallen-chaos-knight.md`
+- `invader-born-in-chaos-v1-krampus-henchman.md`
+- `invader-born-in-chaos-v1-lifestealer.md`
+- `invader-born-in-chaos-v1-missionary.md`
+- `invader-born-in-chaos-v1-mother-spider.md`
+- `invader-born-in-chaos-v1-pumpkin-spirit.md`
+- `invader-born-in-chaos-v1-sir-pumpkinhead.md`
+- `invader-born-in-chaos-v1-skeleton-thrasher.md`
+- `invader-born-in-chaos-v1-supreme-bonescaller.md`
+- `invader-born-in-chaos-v1-zombie-bruiser.md`
+- `invader-born-in-chaos-v1-zombie-clown.md`
+- `invader-born-in-chaos-v1-zombie-lumberjack.md`
+- `skull-candle-stats.md`
+
+Os auditores anteriores de Alex's Caves/Mobs/Born in Chaos não incluem todos os builders e consumidores de entidade necessários (runs 36947136917, 36949047824, 36919074090). O workflow residual único usa as mesmas URLs CurseMaven e hashes previamente verificados, limita classes às fichas retidas e registro, guarda saídas javap, sem launch nem alteração de runtime. Falha de extração não é prova de ausência. Completar análise dos consumidores antes de qualquer promoção. NO_MUTATION.

@@ -461,3 +461,7 @@ HEAD anterior 5cc06bca0f08664f6d23afd1807ebe9af1b3b0bb; base ec64060203ff64fcb06
 ## Etheric e Thief — 10/12/2026
 
 HEAD anterior dd11928d4a1e821f98cb0ccbee7f87d6c4f33b90; base ec64060203ff64fcb068f3ae3b310aa22e55e63a; PR #1366. +2 certificados Malum, 12 consumidores/callbacks de ressonância delimitados, coleta antes do gate de pickup, Iron's 3.16.4 fonte do bump de versão 3d6165c75f374e2924016201699f4aa1f573baea e softcap CDR; [evidência](EVIDENCE-MALUM-RESONANCE-1.8.2.md). Branch 255/803 (31,8%), 548 parciais/condicionadas; recorte provisório 255/310 (55 retidas), 493 candidatas condicionadas; global branch 1624/3782, main 0 individual deste provider e 8/164 integrais na base. 1622 registros anteriores e metadados preservados semanticamente. Próximo: invaders e blocos com dependências exatas; CI novo HEAD a verificar. NO_MUTATION, sem merge parcial.
+
+## Extração residual — 10/12/2026
+
+HEAD anterior eac2373c6632d2ee2a39521b28a304031e7bd86e; branch 255/803 e recorte provisório 255/310. Reconciliadas 493 candidatas e 55 retidas (52 invaders, três stats). Consulta a logs dos três auditores de artefato exato confirmou ausência de cobertura integral dos builders de entidade; acesso direto a CurseMaven nesta sessão falhou por DNS. Iniciada extração read-only única e delimitada das classes remanescentes, sem alteração de gates gerais nem do runtime. [Lista](RESIDUAL-TARGETS-0.2.4.2.md). CI e resultados ainda não comprovados. Sem merge parcial.
