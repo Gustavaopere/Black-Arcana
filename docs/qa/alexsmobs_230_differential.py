@@ -881,7 +881,6 @@ def interoperability_pass(old, javap, output):
     evidence = {}
     for group, (methods, calls, fields) in groups.items():
         evidence[group] = gap_snapshot(old, "2.1.13", javap, methods, calls, fields)
-    resource_names += ("hummingbird", "leafcutter_ant", "leafcutter_anthill", "lobster", "maned_wolf", "moose")
     with ZipFile(old) as archive:
         resources = {}
         for path in sorted(archive.namelist()):
@@ -1326,13 +1325,14 @@ def interoperability_followup_pass(old, javap, output):
         "BlockLeafcutterAnthill": {"isUnfilledChamber", "amUse", "amStompAnthill", "angerNearbyAnts"},
         "BlockLeafcutterAntChamber": {"isUnfilledChamber", "amUse", "randomTick", "angerNearbyAnts"},
         "EntityCrow$AIDepositChests$1": None, "EntityCrow$AIDepositChests$Sorter": None,
-        "AnimalAITargetItems": None, "AMItemHandlers": {"find"},
+        "CreatureAITargetItems": None, "AMItemHandlers": {"find"},
         "MessageCrowMountPlayer": None, "MessageCrowDismount": None,
         "EntityLeafcutterAnt": None, "LeafcutterAntAIForageLeaves": None,
         "LeafcutterAntAIFollowCaravan": None,
         "EntityLobster": None, "EntityManedWolf": None,
         "EntityMoose": None, "MooseAIJostle": None,
         "BlockHummingbirdFeeder": None,
+        "AMFrostWalker": None,
     }, set(), set())
     # The landing/split consumer census is retained in run 48449898688.
     # Capture Stradpole switch targets in the same read-only pass; the
@@ -1373,6 +1373,24 @@ def interoperability_followup_pass(old, javap, output):
     evidence["stradpole_impact_switch"] = {"owner": pole_owner, "class_sha256": digest(pole_raw),
         "method": summarize(pole_reader, pole_impact_key, pole_impact)["declaration"],
         "offset": 109, "cases": {k: int(v) for k,v in pole_entries}}
+    # The Froststalker attack dispatch table is not retained in ordinary rows.
+    frost_owner = PREFIX + "entity/EntityFroststalker"
+    with ZipFile(old) as archive:
+        frost_raw = archive.read(frost_owner + ".class")
+    frost_reader = ClassReader(frost_raw)
+    frost_result = subprocess.run([str(javap), "-classpath", str(old), "-p", "-c", "-s", frost_owner.replace("/", ".")],
+                                  capture_output=True, text=True, timeout=90)
+    require(frost_result.returncode == 0, "Froststalker switch javap failed")
+    frost_switches = re.findall(r"(?m)^\s*(\d+):\s+(?:lookup|table)switch\s*\{[^\n]*\n([\s\S]*?)^\s*\}", frost_result.stdout)
+    frost_key = ("doHurtTarget", "(Lnet/minecraft/world/entity/Entity;)Z")
+    frost_attack = disassemble(old, javap, frost_reader.name)[frost_key]
+    frost_tables = [(offset, table) for offset, table in frost_switches if int(offset) == 22]
+    require(len(frost_tables) == 1 and frost_attack[22][0] == "tableswitch", "Froststalker attack switch drift")
+    frost_entries = re.findall(r"(?m)^\s*(-?\d+|default):\s*(\d+)\s*$", frost_tables[0][1])
+    require(len(frost_entries) == 5 and set(dict(frost_entries)) == {"0", "1", "2", "3", "default"}, "Froststalker attack cases drift")
+    evidence["froststalker_attack_switch"] = {"owner": frost_owner, "class_sha256": digest(frost_raw),
+        "method": summarize(frost_reader, frost_key, frost_attack)["declaration"],
+        "offset": 22, "cases": {k: int(v) for k,v in frost_entries}}
     evidence["entity_contract_producers"] = gap_snapshot(old, "2.1.13", javap, {}, {"setSwell", "setTransformsIn", "setGrabbing", "isBittenByMosquito"}, {"ANACONDA_TARGETS"})
     evidence["open_contract_consumers"] = gap_snapshot(old, "2.1.13", javap, {}, {"bondWithBlueJays", "getLaunchStrength", "getMaxRidingTime"}, {"PIGSHOES"})
     evidence["census_candidate_consumers"] = gap_snapshot(old, "2.1.13", javap, {}, {"swallowEntity", "setRainbowType", "getRainbowType", "setupShooting"}, {"PIGSHOES"})
@@ -1389,6 +1407,7 @@ def interoperability_followup_pass(old, javap, output):
                       "moose_headgear", "unsettling_kimono", "kimono", "tarantula_hawk_elytra",
                       "mimicream", "ignores_kimono", "enderiophage_rocket", "pupfish_locator",
                       "skreechers_can_spawn_wardens", "mimic_octopus", "shark_tooth_arrow", "banana_slug_slime", "skunk_spray", "stink_bottle", "bison_upgrade", "spiked_turtle_shell", "sombrero", "sea_bear", "crystalized_banana_slug_mucus", "falconry_hood", "mungus", "mungal_spores", "void_worm_beak", "blue_jay", "cosmaw", "leafcutter_pupa", "am_spawns", "shrimp_rice", "mantis_shrimp", "sand_circle", "soul_heart", "catfish", "flutter", "kangaroo", "tusklin", "bison", "endergrade", "murmur", "platypus", "underminer", "warped_toad", "cachalot_whale", "tiger", "dropbear", "rhinoceros", "capuchin_monkey", "straddler", "stradpole", "anaconda", "bunfungus", "cosmic_cod", "crimson_mosquito", "crocodile", "elephant", "enderiophage", "farseer", "giant_squid", "laviathan", "mudskipper", "void_worm", "warped_mosco", "rainbow_jelly", "pigshoes", "emu_egg", "cockroach_ootheca", "end_pirate_anchor", "alligator_snapping_turtle", "anteater", "bone_serpent", "caiman", "centipede", "crow", "emu", "flying_fish", "frilled_shark", "froststalker", "gazelle", "gelada_monkey")
+    resource_names += ("hummingbird", "leafcutter_ant", "leafcutter_anthill", "lobster", "maned_wolf", "moose")
     with ZipFile(old) as archive:
         resources = {}
         for path in sorted(archive.namelist()):
