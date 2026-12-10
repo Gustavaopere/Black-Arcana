@@ -1,6 +1,6 @@
 # Grizzly Bear
 
-**Estado:** ⚠️ PARTIAL / SHA_EXACT_BINARY_BEHAVIOR — contrato N2 não concluído.
+**Estado:** ✅ COMPLETE_PERK_READY / SHA_EXACT_BINARY_BEHAVIOR — contrato N2 estático concluído.
 
 ## Identidade e proveniência
 
@@ -59,3 +59,9 @@ Evidência: [CI 48646291697](https://github.com/Gustavaopere/Black-Arcana/action
 Recursos extraídos do [fonte oficial em e0dda181](https://github.com/Codx-org/AlexsMobsContinued/tree/e0dda181b999b3df09c4a4f7fd41e55f1b621ed8/src/main/resources/data/alexsmobs/tags), bytes decodificados e SHA-256 calculado, confrontado individualmente com `registry_census.data_paths` do artefato 2.1.13 (pastas de tags no JAR em singular; upstream plural). Somente hashes iguais são usados. Não presumir equivalência de classe/fonte nem conteúdo efetivo em datapack. GRIZZLY_BEEHIVE (#minecraft:beehives, SHA `7dad7580cf7a9fb1c2e5707c02c1baf9343035cb14935d3f99607718cf7ab741`); GRIZZLY_BREEDABLES/TAMEABLES (minecraft:salmon, SHA `f6a2c9ce289e53ec1b49d5ba0cbb5ab46f569ae47f11727f147aa19e314f3601`); GRIZZLY_FOODSTUFFS (#alexsmobs:grizzly_honey, #alexsmobs:grizzly_breedables, #alexsmobs:grizzly_tameables, minecraft:bee_nest, minecraft:beetroot, SHA `f35037362626f1b10da0d906b3f1518d780368f2eb722da152f27d2537e96470`); GRIZZLY_HONEY (honeycomb, honey_block, honeycomb_block, honey_bottle minecraft, SHA `04fb2b9c9d84159bc0190d25f4b78bd7fbd402867e4957e4542b88dbff185208`). Todos replace=false. Ainda falta predicado Bee na fuga; manter PARTIAL até coleta focal.
 
 Evidência: [CI 48646291697](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48646291697) SUCCESS no HEAD `04e6c749d648e1ad4953dd69f511d21aa0faeae7`, [artifact 16457616914](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48646291697/artifacts/16457616914), ZIP SHA-256 `f76d45e710e3edccfdd5c16794cc472e6c7062b2284fb865cfe25b5c67292a99`, JSON SHA-256 `e00fd4f630e3b0e4f694de5d8a4a47f2c04be951a3b86abd46a0af4f1dbbda1a`; ambos recalculados, publisher 2.1.13 conferido. Grupo `final_partial_fauna_boundaries` e registry_census; reprodução `docs/qa/alexsmobs_230_differential.py --interoperability-followup-output`. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
+## Fechamento estático — fronteiras remanescentes
+
+`GrizzlyBearAIFleeBees$1` SHA-256 `fec09c8f253cd3a0322713027c1dd2ebc4773394a5424a9c1b07c2295a27aacd`; `apply(Bee)Z` Code `d1932cc1d815955b24803f7b08893a5b039d521c6c6dda1056d130b957c82615`: exige bee viva (@1), LOS do sensing do urso (@18), não aliada (@32), persistent anger time>0 (@39–42). Bridge apply(Object) delega. Não exige que o alvo de raiva seja o urso; seleção anterior usa primeiro candidato, não ordenação por proximidade. Completa fronteira de fuga, preservando gates de tame, honeyed, targeting, ataque, beehive e settlement anteriormente documentados.
+
+Evidência: [CI 48654038711](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48654038711) SUCCESS no HEAD `b7859ed211aab6dae4c7210ecf72f6f7fc224faa`, [artifact 16461571566](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48654038711/artifacts/16461571566); ZIP SHA-256 `617c1cef78f229a65d7305b82162cd6d0dc718a7504b5efb3aea0318e2d8f4cb`, JSON SHA-256 `880ec3593c0cb3e60e57b40e1f31e5b2e254ed7b7434dc157c283aa7214f1ada`, ambos recalculados e fingerprint publisher 2.1.13 conferido. Grupos `recent_fauna_consumers`, `leafcutter_config_boundaries` e `resources`; reprodução `docs/qa/alexsmobs_230_differential.py --interoperability-followup-output`. Lacunas PARTIAL anteriores superadas no recorte N2 estático; hook e QA permanecem NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
