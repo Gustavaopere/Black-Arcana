@@ -1,6 +1,6 @@
 # Invader Alexscaves Ferrouslime
 
-**Estado:** ⚠️ parcial — perfil e presença de classe/loot comprovados; registry, atributos e consumidores do target não delimitados. NO_MUTATION; hook/QA não verificados.
+**Estado:** ⚠️ parcial — dados do addon, registry e bases explícitas do target comprovados; consumidor residual específico abaixo ainda pendente. NO_MUTATION; hook/QA não verificados.
 
 ## Identidade e proveniência
 
@@ -71,3 +71,13 @@ ApothMobEvents.trySpawnInvader → InvaderRegistry/Constraints/TieredWeights →
 ## Interoperabilidade e validação
 
 [Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) fixa host/Placebo e consumidores; artefato comprova existência de classes/loot, não registro e bases exatos. Ancient Reforging não localizado na modlist; nenhuma execução presumida. NO_MUTATION, fail-closed, sem hook ou QA físico.
+
+## Evidência residual — registro, builders e consumidores parciais (10/12/2026)
+
+ZIP [16427849799](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48595759071/artifacts/16427849799), SHA-256 `087e957993d19e541aaef7d5decaf5177cff37da4d1755dfd57fa2f92d3121bd`, conferido localmente; `hashes.txt` confirma JAR CF 8856293 SHA-256 `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`. Disassembly `javap -p -s -c -constants` de ACEntityRegistry e `com.github.alexmodguy.alexscaves.server.entity.living.FerrouslimeEntity`; literal em static initializer e binding de EntityAttributeCreationEvent.put pelos offsets abaixo. A dimensão é a largura × altura registrada; não é AABB declarada no perfil nem dimensão após escala. As bases explícitas de createAttributes() não são valores efetivos. Os modificadores permanentes do host não substituem bases e não garantem consumo por rotas customizadas. As pendências de registro e bases das seções anteriores foram superadas; consumidores adicionais ainda necessários, sem certificação antecipada. 
+
+- Registro literal 163 e binding builder 96; categoria MONSTER, dimensão 0.85 × 0.85 blocos.
+- Bases explícitas: ATTACK_DAMAGE 2; MOVEMENT_SPEED .35; MAX_HEALTH 10.
+- tick 68–113 redefine bases HP=clamp(10×headCount,10,100) e ataque=clamp(2×headCount,2,10) quando progresso de merge chega a 5 e headCount mudou; 116–156 lê HP máximo efetivo e solicita heal(ceil(max−health)) se headCount>0 e health<max. Ataque secundário tick 241–296 requer attackProgress≥3, alvo não nulo e distância<getSlimeSize(1), solicita mobAttack(this), dano fixo 4+2×headCount (não usa ATTACK_DAMAGE). doHurtTarget define ATTACK_TICK=10 e chama super. split/makeSlime cria novo alvo por ACCompat.createEntity, copia nome/noAI/invulnerabilidade/cooldown, remove original DISCARDED; não inferir transporte de marcas NBT. Falta corpo ACCompat para concluir.
+
+NO_MUTATION / NOT_VERIFIED / NOT_TESTED; sem promoção de certificado. Reprodução: JAR pinado e classes acima, mais consumidores ainda pendentes.

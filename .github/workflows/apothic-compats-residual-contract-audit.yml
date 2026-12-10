@@ -60,31 +60,82 @@ jobs:
         run: |
           python3 - <<'PY'
           import os, pathlib, re, subprocess, zipfile
-          root = pathlib.Path('wiki/modpack-catalog/providers/✅-apothic-compats')
           out = pathlib.Path('build/residual-contract')
           jar = out / 'target.jar'
           scope = os.environ['AUDIT_ID']
-          held = (root / 'RESIDUAL-TARGETS-0.2.4.2.md').read_text()
-          names = re.findall(r'^- `([^\x60]+\.md)`$', held, re.M)
-          target_names = set()
-          if scope in ('alexscaves', 'alexsmobs', 'born_in_chaos_v1'):
-              prefix = 'invader-' + scope.replace('_', '-') + '-'
-              docs = [root / n for n in names if n.startswith(prefix)]
-              if not docs: raise RuntimeError('no held fichas for ' + scope)
-              for doc in docs:
-                  body = doc.read_text()
-                  if scope == 'born_in_chaos_v1':
-                      hits = re.findall(r'\b([A-Za-z0-9_$]+Entity)\.createAttributes\(', body)
-                  else:
-                      hits = re.findall(r'\b([A-Za-z0-9_$]+)\.class\b', body)
-                  if not hits: raise RuntimeError('missing class evidence in ' + str(doc))
-                  target_names.update(hits)
-          elif scope == 'supplementaries':
-              target_names = {'CandleHolderBlock'}
-          else:
-              target_names = {'DoubleSkullBlock','DoubleSkullBlockTile','AbstractCandleSkullBlock','CandleSkullBlockTile'}
+          # Freeze the previously verified artifact selections; card prose is not an executable input.
+          # Gossamer's JSON selects Gammaroach, not the similarly named worm; preserve both historical extractions.
+          targets = {
+              'alexscaves': '''
+                  ACEntityRegistry BrainiacEntity CaniacEntity CorrodentEntity DeepOneEntity
+                  DeepOneKnightEntity DeepOneMageEntity FerrouslimeEntity GammaroachEntity GossamerWormEntity
+                  GrottoceratopsEntity GummyBearEntity LicowitchEntity MagnetronEntity TeletorEntity
+                  TremorsaurusEntity UnderzealotEntity VallumraptorEntity WatcherEntity
+                  DeepOneBaseEntity DeepOneAttackGoal DinosaurEntity ACCompat PossessedByLicowitch
+                  LicowitchAttackGoal MagnetronPartEntity MagnetronEntity$MeleeGoal TeletorEntity$MeleeGoal
+                  MagneticWeaponEntity TremorsaurusMeleeGoal VallumraptorMeleeGoal GrottoceratopsMeleeGoal
+              ''',
+              'alexsmobs': '''
+                  AMEntityRegistry EntityBunfungus EntityCosmaw EntityCrimsonMosquito EntityDropBear
+                  EntityEnderiophage EntityFroststalker EntityGorilla EntityGrizzlyBear EntityGuster
+                  EntityMurmur EntityRockyRoller EntitySkreecher EntityStraddler EntityTarantulaHawk EntityWarpedMosco
+              ''',
+              'born_in_chaos_v1': '''
+                  BornInChaosV1ModEntities BloodyGadflyEntity BoneImpEntity BonescallerEntity DarkVortexEntity
+                  DireHoundLeaderEntity DoorKnightEntity DreadHoundEntity FallenChaosKnightEntity KrampusHenchmanEntity
+                  LifestealerEntity MissionerEntity MotherSpiderEntity PumpkinSpiritEntity SirPumpkinheadEntity
+                  SkeletonThrasherEntity SupremeBonescallerEntity ZombieBruiserEntity ZombieClownEntity ZombieLumberjackEntity
+              ''',
+              'supplementaries': 'CandleHolderBlock',
+              'amendments': 'DoubleSkullBlock DoubleSkullBlockTile AbstractCandleSkullBlock CandleSkullBlockTile EnhancedSkullBlockTile',
+          }
+          target_names = set(targets[scope].split())
           with zipfile.ZipFile(jar) as z:
-              names = [n for n in z.namelist() if n.endswith('.class') and '$' not in n.rsplit('/',1)[-1]]
+              names = [n for n in z.namelist() if n.endswith('.class') and (']
+              chosen = {n for n in names if n.rsplit('/',1)[-1][:-6] in target_names}
+              unresolved = sorted(target_names - {n.rsplit('/',1)[-1][:-6] for n in chosen})
+              if unresolved: raise RuntimeError('missing exact class names: ' + repr(unresolved))
+              related = set()
+              refs = [n[:-6].encode() for n in chosen]
+              for n in names:
+                  raw = z.read(n)
+                  if any(ref in raw for ref in refs) and (b'EntityAttributeCreationEvent' in raw or b'DeferredRegister' in raw or b'RegistryObject' in raw):
+                      related.add(n)
+              if len(related) > 70: raise RuntimeError('registry candidate set unexpectedly broad')
+              selected = sorted(chosen | related)
+              (out/'selected.txt').write_text('\n'.join(selected)+'\n')
+              for path in selected:
+                  cls = path[:-6].replace('/','.')
+                  result = subprocess.run(['javap','-classpath',str(jar),'-p','-s','-c','-constants',cls],capture_output=True,text=True,check=True)
+                  dest = out / (cls+'.txt')
+                  dest.write_text(result.stdout)
+                  if path in chosen:
+                      print('=== ' + cls + ' ===')
+                      if scope in ('supplementaries','amendments'):
+                          print(result.stdout)
+                      else:
+                          # Preserve full target disassembly as artifact; expose attribute builder methods in job log.
+                          methods = re.split(r'(?m)(?=^  (?:public|protected|private|static) .+;\s*$)',result.stdout)
+                          for method in methods:
+                              if re.search(r'^  .* (?:createAttributes|createMobAttributes|bakeAttributes|createLivingAttributes)\(',method,re.M):
+                                  print(method)
+              for meta in ('META-INF/neoforge.mods.toml','META-INF/mods.toml','META-INF/MANIFEST.MF'):
+                  if meta in z.namelist():
+                      (out / meta.rsplit('/',1)[-1]).write_bytes(z.read(meta))
+              print('Selected exact classes:',len(chosen),'registry candidates:',len(related))
+          PY
+      - name: Preserve exact read-only evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: apothic-compats-residual-${{ matrix.id }}
+          path: |
+            build/residual-contract/*.txt
+            build/residual-contract/*.toml
+            build/residual-contract/*.MF
+          if-no-files-found: warn
+          retention-days: 14
+ not in n.rsplit('/',1)[-1] or n.rsplit('/',1)[-1][:-6] in target_names)]
               chosen = {n for n in names if n.rsplit('/',1)[-1][:-6] in target_names}
               unresolved = sorted(target_names - {n.rsplit('/',1)[-1][:-6] for n in chosen})
               if unresolved: raise RuntimeError('missing exact class names: ' + repr(unresolved))

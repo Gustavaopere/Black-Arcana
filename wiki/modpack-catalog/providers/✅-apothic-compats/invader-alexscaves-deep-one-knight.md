@@ -1,6 +1,6 @@
 # Invader Alexscaves Deep One Knight
 
-**Estado:** ⚠️ parcial — dados addon e presença de classe/recurso alvo comprovados; registro, bases e consumidores exatos do alvo não delimitados. Ancient condicionado a Ancient Reforging ausente da modlist. NO_MUTATION; hook/QA não verificados.
+**Estado:** ⚠️ parcial — dados do addon, registry e bases explícitas do target comprovados; consumidor residual específico abaixo ainda pendente. NO_MUTATION; hook/QA não verificados.
 
 ## Identidade e proveniência
 
@@ -127,3 +127,13 @@ ApothMobEvents.trySpawnInvader → InvaderRegistry/Constraints/TieredWeights →
 ## Interoperabilidade e validação
 
 [Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) fixa host e Placebo, fórmulas e consumidores. JSON e arquivo exato de presença comprovados; falta disassembly do registro/atributos e fronteiras causalmente relevantes de DeepOneKnightEntity na 1.0.10. Não confundir loot resource com registry. NO_MUTATION, fail-closed, sem hook ou QA físico.
+
+## Evidência residual — registro, builders e consumidores parciais (10/12/2026)
+
+ZIP [16427849799](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48595759071/artifacts/16427849799), SHA-256 `087e957993d19e541aaef7d5decaf5177cff37da4d1755dfd57fa2f92d3121bd`, conferido localmente; `hashes.txt` confirma JAR CF 8856293 SHA-256 `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`. Disassembly `javap -p -s -c -constants` de ACEntityRegistry e `com.github.alexmodguy.alexscaves.server.entity.living.DeepOneKnightEntity`; literal em static initializer e binding de EntityAttributeCreationEvent.put pelos offsets abaixo. A dimensão é a largura × altura registrada; não é AABB declarada no perfil nem dimensão após escala. As bases explícitas de createAttributes() não são valores efetivos. Os modificadores permanentes do host não substituem bases e não garantem consumo por rotas customizadas. As pendências de registro e bases das seções anteriores foram superadas; consumidores adicionais ainda necessários, sem certificação antecipada. 
+
+- Registro literal 775 e binding builder 558; categoria MONSTER, dimensão 1.15 × 2.5 blocos.
+- Bases explícitas: MOVEMENT_SPEED .25; MAX_HEALTH 60; ATTACK_DAMAGE 5.
+- Herda DeepOneBaseEntity; registerGoals instala DeepOneAttackGoal. addAdditionalSaveData/readAdditionalSaveData registram LastTridentUUID, e pickUpTrident() pode remover a entidade do tridente com DISCARDED. Falta verificar consumidor base e ataque de tridente; não assumir transferência de afixos.
+
+NO_MUTATION / NOT_VERIFIED / NOT_TESTED; sem promoção de certificado. Reprodução: JAR pinado e classes acima, mais consumidores ainda pendentes.
