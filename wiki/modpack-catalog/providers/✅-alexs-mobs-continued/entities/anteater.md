@@ -1,0 +1,16 @@
+# Anteater
+
+**Estado:** ⚠️ PARTIAL / SHA_EXACT_BINARY_BEHAVIOR — contrato N2 não concluído.
+
+## Identidade e proveniência
+
+Alex's Mobs Continued 2.1.13, mod ID alexsmobs, Minecraft 1.21.1 NeoForge/Java21; modlist #021 `alexsmobs-2.1.13-neoforge+1.21.1.jar`, 27452738 bytes, SHA-1 `50ddafdf3d12b33331e4eecb4ab514ae451baadd`, SHA-256 `eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8`. AMEntityRegistry.<clinit> Code `a7bee0e33ceb17057ad4a411137d1df89fa6b915719a0dfc0950a5e6d6e695e7`. Não transportar 2.3.0. Registry `alexsmobs:anteater` @1375–1386 / bootstrap274; EntityAnteater SHA-256 `265d2eb8307264bda46937a5ac5fb0e1e4427d9a43548ae1f6d78531737cc819`.
+
+## Contrato observado — alimentação e raid
+`mobInteract` Code `430359e40943bbb30a97feac243c0368da199251cf5cd6bd2e84edc42c9d855b`: após Animal.mobInteract, item food-tag gera cópia de count1, stopBeingAngry, heal4 e mão principal; se breedable retorna resultado super, senão usePlayerItem e SUCCESS. Não assumir consumo em creative ou lado sem resolver helper. `shouldTargetAnts()Z` Code `efa83e019c9b7ae78a6d0ac0697ef894f3e84889a525ddf803f1ea87037ea5f9` retorna !isAngry. `tick` Code `a2d3e835cfe81c46577721c9a7ef6b52d6c235e96f4cbd363990289a1e9a0014`: cooldown positivo decrementado; antsEatenRecently>=3 e cooldown<=0 resetam estado; ticksAntOnTongue>10 e hasAntOnTongue → heal6. Restante do settlement deve ser delimitado antes da certificação.
+`AnteaterAIRaidNest` SHA `4e458144a1054f18fdf4851cd639650c4cca25b36f4d2a5f80d1599881b24df2`; `eatHive()V` Code `b8857133123a3cc5aa5f7065e493ceacfca726971cd122c48b7572173aedb158`: gate AMPlatform.mobGriefing @11, anthill branch @44–293 chama angerAntsBecauseAnteater, neighbor output, hasNoAnts e shrinkFungus; resultado chamber com fungo>=5 cria ItemEntity GONGYLIDIA, pickup delay, addFreshEntity (bool ignorado). Chamber branch @296–486 destrói bloco sem drop, se fungo>=5 cria recurso e seta bloco atualizado; seta antOnTongue. @486–626 consulta LeafcutterAnt em AABB ±15 do alvo, seta persistent anger 100, target self e stayOutOfHiveCountdown 400. Mutação depende de host; não reproduzir raid ou drop.
+## Limite N2
+Faltam condições/chances completas do raid, tempo/cooldown, atributos, ataque e captura, tags, persistência e lifecycle da colônia. Sem hook mutador. A raiz de interação ecológica com efeito de mundo/recurso é relevante, independente da simples alimentação.
+
+## Evidência e interoperabilidade
+[CI 48465031451](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48465031451) SUCCESS, HEAD `a71f99fc8d62a4cb62dc286bcb5245a56139ad67`, [artifact 16363207583](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48465031451/artifacts/16363207583), ZIP SHA-256 `03e4e2c54083bf3b1118131865103c6288ec22bf7a877657131ff262006f43d7`, interoperability-followup.json SHA-256 `4dd27db107fe1a69e0951770c1633d84ca5620649d84738b0c293c294518c803`. Digests recalculados e fingerprint exato; grupo `remaining_fauna_triage`, reprodução `docs/qa/alexsmobs_230_differential.py --interoperability-followup-output` no HEAD citado. Possíveis pontos observáveis são decisões e parâmetros documentados; nenhuma API/hook homologado. PARTIAL / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Sem certificado no ledger.

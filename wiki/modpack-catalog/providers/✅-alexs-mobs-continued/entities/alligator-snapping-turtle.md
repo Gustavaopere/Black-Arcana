@@ -1,0 +1,16 @@
+# Alligator Snapping Turtle
+
+**Estado:** ⚠️ PARTIAL / SHA_EXACT_BINARY_BEHAVIOR — contrato N2 não concluído.
+
+## Identidade e proveniência
+
+Alex's Mobs Continued 2.1.13, mod ID alexsmobs, Minecraft 1.21.1 NeoForge/Java21; modlist #021 `alexsmobs-2.1.13-neoforge+1.21.1.jar`, 27452738 bytes, SHA-1 `50ddafdf3d12b33331e4eecb4ab514ae451baadd`, SHA-256 `eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8`. AMEntityRegistry.<clinit> Code `a7bee0e33ceb17057ad4a411137d1df89fa6b915719a0dfc0950a5e6d6e695e7`. Não transportar 2.3.0. Registry `alexsmobs:alligator_snapping_turtle` @661–672 / bootstrap232; EntityAlligatorSnappingTurtle SHA-256 `932dc35e22bf40ebafa486e8cb2c0466f190746ba04d6460ebcf7a9adde988e5`.
+
+## Contrato observado — emboscada, lunge e escalada
+`doHurtTarget(Entity)Z` Code `95ef737cd8a13db65e3eb3c18e8816a5179dcbdf341309522ab00e95d5aae6d2` retorna true sem dano. `tick()V` Code `efbd6d9cb0fbbc0040fb0586dde780ae1b9aa808cbf6b64e27eb868b1e7dd6ce`: LUNGE_FLAG incrementa attackProgress em 1 até 5; fora do flag decrementa até 0. openMouthProgress varia 0–5 quando espera ou ataque sem lunge. @167–258: progress==4, alvo não nulo, self vivo, LOS e distância <2.3f → hurt(mobAttack(self), baby?1:ATTACK_DAMAGE base convertido a float), retorno ignorado. Não há gate de lado explícito nesse trecho; branch servidor posterior @308+. biteTick recebe 5 quando progress>4 e decrementa positivo no mesmo tick.
+Servidor: colisão horizontal e água setam escalada; `onClimbable` Code `fe4ec20bf1e2db0e57de807fc3a2b3eb0609ee2523cd2c36207f614e57767d8c` retorna flag de escalada. Espera: waitTime++, timeUntilWait=1500; encerra se waitTime>1500 ou alvo não nulo. Fora da espera decrementa timeUntilWait e zera waitTime. Alvo nulo/morto, timeUntilWait<=0 e água iniciam espera. Alvo não nulo e biteTick==0 seta ataque, desativa espera, chaseTime++, look 360/40; boca>4, LOS e d<2.3 ativam lunge. chaseTime>40 e distância>5 (Player) ou >10 (outros) limpa target/last hurt/last hurt by player e seta chaseTime=-50. Branch alternativa limpa flags de ataque e lunge. mossTime++ e água com mossTime>12000 → reset e moss=min(10,moss+1).
+## Limite N2
+Faltam bakeAttributes, registerGoals e lifecycle dos flags, alvo e moss (interação/colheita). Nenhum custo mana/XP identificado no corpo do golpe; não duplicar hurt nem presumir autoridade de lado. Raiz independente observada por dano adiado e estado de emboscada; não é cast estrito.
+
+## Evidência e interoperabilidade
+[CI 48465031451](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48465031451) SUCCESS, HEAD `a71f99fc8d62a4cb62dc286bcb5245a56139ad67`, [artifact 16363207583](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48465031451/artifacts/16363207583), ZIP SHA-256 `03e4e2c54083bf3b1118131865103c6288ec22bf7a877657131ff262006f43d7`, interoperability-followup.json SHA-256 `4dd27db107fe1a69e0951770c1633d84ca5620649d84738b0c293c294518c803`. Digests recalculados e fingerprint exato; grupo `remaining_fauna_triage`, reprodução `docs/qa/alexsmobs_230_differential.py --interoperability-followup-output` no HEAD citado. Possíveis pontos observáveis são decisões e parâmetros documentados; nenhuma API/hook homologado. PARTIAL / NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Sem certificado no ledger.
