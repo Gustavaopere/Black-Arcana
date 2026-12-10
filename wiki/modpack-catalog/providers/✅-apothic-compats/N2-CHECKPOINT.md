@@ -525,3 +525,7 @@ HEAD anterior 23ccbb2a61718b684f96aee35a667ca6307540d9; a auditoria das classes 
 ## Born in Chaos — Lifestealer
 
 HEAD anterior 91a1997907145e08e0039b556fc1493d85fbff1b; +1 N2 Lifestealer, transformação por HP efetivo, descarte mesmo sem spawn, alteração DARK_ICE, dano/alcance e predicado natural. ZIP anterior reutilizado e hash verificado; 803 linhas do índice reconciliadas com 493 candidatas únicas, sem interseção com certificados. Branch 277/803, recorte provisório 277/310 (33 retidas), 493 condicionadas; global branch 1646/3782; main ec64060203ff64fcb068f3ae3b310aa22e55e63a, zero deste provider, 8/164 integrais. Run complementar 48646622395 ainda em fila na verificação anterior; nenhum gate promovido. NO_MUTATION.
+
+## Born in Chaos — Pumpkin Spirit e Door Knight
+
+HEAD anterior 7d9a0f0baf72b2b0914806ea233126a63710e255; +1 N2 Pumpkin Spirit, categoria MONSTER/classe Animal, custo/cura por interação, persistência e transformação/descarte. Door Knight aprofundado sem promoção: consumidor de bloc/BLOCK_BREAK ainda não comprovado. Branch 278/803, recorte provisório 278/310 (32 retidas), 493 condicionadas; global branch 1647/3782; main ec64060203ff64fcb068f3ae3b310aa22e55e63a zero deste provider, 8/164 integrais. CI 48648811668 em fila na consulta anterior. Ledger anterior semanticamente preservado. NO_MUTATION.
