@@ -158,3 +158,5 @@ A instalação local autorizada contém `alexsmobs-2.3.0-neoforge-1.21.1.jar` (S
 **Checkpoint posterior — 09/12/2026:** 96/101 N2 observados, 30/35 entidades. Crimson Mosquito, Crocodile e Giant Squid têm fechamento estático no recorte delimitado; Dropbear, Tiger e Warped Mosco aprofundados, PARTIAL. Main conserva três históricos; universo amplo permanece aberto.
 
 **Revisão posterior:** Warped Mosco certificado; Capuchin Monkey, Rhinoceros e Straddler PARTIAL com corpo causal SHA-exato; 97/104, 31/38 entidades, universo aberto. Main 3 históricos. Nenhum merge parcial.
+
+**Complemento de inventário:** 104→105 objetos, Stradpole independente por transformação acionada via item (chance .45f, custo, criação e discard condicionado). 97/105 N2, 31/39 entidades, universo aberto. Não contar o Stradpole de ataque duas vezes.

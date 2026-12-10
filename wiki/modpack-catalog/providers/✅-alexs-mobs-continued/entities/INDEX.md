@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 31/38.**
+**Fichas catalogadas (somente fichas detectadas): 31/39.**
 
-**Barra das fichas catalogadas:** `████████████████░░░░ 81.6%`
+**Barra das fichas catalogadas:** `███████████████░░░░░ 79.5%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 31/38.**
+**Homologadas para perks (somente fichas detectadas): 31/39.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 81.6%`
+**Barra dos contratos técnicos estáticos:** `███████████████░░░░░ 79.5%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -52,6 +52,7 @@
 | ✅ | Skreecher | [ficha/skreecher.md](skreecher.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Spectre | [ficha/spectre.md](spectre.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Straddler | [ficha/straddler.md](straddler.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Stradpole | [ficha/stradpole.md](stradpole.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sugar Glider | [ficha/sugar-glider.md](sugar-glider.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Terrapin | [ficha/terrapin.md](terrapin.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Tiger | [ficha/tiger.md](tiger.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |

@@ -961,7 +961,7 @@ def interoperability_followup_pass(old, javap, output):
             "EntityCapuchinMonkey": {"registerGoals", "getDartTarget", "setAttackDecision", "addAdditionalSaveData", "readAdditionalSaveData", "bakeAttributes", "<clinit>"},
             "EntityTossedItem": None,
             "EntityStraddler": {"registerGoals", "performRangedAttack", "bakeAttributes", "<clinit>"},
-            "EntityStradpole": {"getParent", "shoot", "damageShieldFor", "canHitEntity", "onImpact", "addAdditionalSaveData", "readAdditionalSaveData"},
+            "EntityStradpole": {"getParent", "shoot", "damageShieldFor", "canHitEntity", "onImpact", "addAdditionalSaveData", "readAdditionalSaveData", "saveToBucketTag", "loadFromBucketTag", "getBucketItemStack", "isDespawnSoon", "setDespawnSoon"},
         },
         "newly_observed_roots": {
             "EntityDropBear": {"getLowestPos", "doHurtTarget", "registerGoals", "bakeAttributes", "checkFallDamage", "onLand", "launch", "defineSynchedData", "isUpsideDown", "setUpsideDown", "getPositionAbove", "<clinit>"},
