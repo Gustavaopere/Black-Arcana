@@ -948,36 +948,19 @@ def interoperability_followup_pass(old, javap, output):
     # report exceeded the existing 20 MB hard bound in run 48650035463.
     # Preserve the bound and collect only remaining causal roots and resources.
     evidence = {}
-    evidence["fauna_final_residual"] = gap_snapshot(old, "2.1.13", javap, {
-        "EntityOrca": {"addAdditionalSaveData", "readAdditionalSaveData", "lambda$static$0", "lambda$static$1", "setTarget", "hurt", "mobInteract", "isAlliedTo", "<clinit>"},
-        "OrcaAIMelee": None,
-        "EntityAINearestTarget3D": None,
-        "EntityRaccoon": {"isRaccoonFood", "isFood", "mobInteract", "tick", "addAdditionalSaveData", "readAdditionalSaveData", "doHurtTarget", "hurt", "canLoot", "onLoot", "getMaxDistToItem"},
-        "AnimalAILootChests": None, "EntityRaccoon$AIStealFromVillagers": None,
-        "TameableAIDestroyTurtleEggs": None,
-        "EntityRattlesnake": {"travel", "isFood", "lambda$static$0", "lambda$static$1", "<clinit>", "defineSynchedData"},
-        "EntityRattlesnake$WarnPredatorsGoal": None, "EntityRattlesnake$ShortDistanceTarget": None,
-        "EntityRoadrunner": {"isMeep", "isFood", "causeFallDamage", "checkFallDamage", "<init>", "addAdditionalSaveData", "readAdditionalSaveData", "defineSynchedData"},
-        "EntitySeagull": {"tick", "addAdditionalSaveData", "readAdditionalSaveData", "getMaxDistToItem", "isFood", "defineSynchedData"},
-        "EntitySeal": {"tick", "hurt", "mobInteract", "addAdditionalSaveData", "readAdditionalSaveData", "getMaxDistToItem", "isFood", "doHurtTarget"},
-        "EntityShoebill": {"tick", "hurt", "mobInteract", "addAdditionalSaveData", "readAdditionalSaveData", "getMaxDistToItem", "doHurtTarget"},
-        "EntitySkelewag": {"addAdditionalSaveData", "readAdditionalSaveData", "defineSynchedData", "checkSpawnRules", "canSkelewagSpawn", "canBeRiddenUnderFluidType", "<clinit>"},
-        "EntitySnowLeopard": {"addAdditionalSaveData", "readAdditionalSaveData", "isFood", "getMaxDistToItem", "doHurtTarget", "<clinit>"},
-        "EntityTasmanianDevil": {"tick", "addAdditionalSaveData", "readAdditionalSaveData", "isFood", "<clinit>", "defineSynchedData"},
-        "EntityToucan": {"tick", "addAdditionalSaveData", "readAdditionalSaveData", "bakeAttributes", "getMaxDistToItem", "isFood", "<init>", "setGoldenTime", "getGoldenTime", "setEnchanted", "isEnchanted"},
-        "EntityToucan$AIPlantTrees": None, "FlyingAITargetDroppedItems": None,
-        "AMCompat": {"fishingLoot", "isEdible", "isMeat", "isUndead"},
-    }, set(), set())
-    evidence["four_new_fauna_boundaries"] = gap_snapshot(old, "2.1.13", javap, {
-        "EntityHammerheadShark": {"bakeAttributes", "lambda$static$0", "<clinit>"},
-        "EntitySoulVulture": {"bakeAttributes", "getDefaultLootTable", "shouldSwoop", "hasSoulHeart", "getSoulLevel", "setSoulLevel", "addAdditionalSaveData", "readAdditionalSaveData", "defineSynchedData"},
-        "EntityTarantulaHawk": {"bakeAttributes", "addAdditionalSaveData", "readAdditionalSaveData", "isFood", "isAlliedTo", "getCommand", "setCommand", "shouldFollow", "setDragging", "setDigging", "genSandPos", "spawnChildFromBreeding", "getBreedOffspring"},
-        "EntityTarantulaHawk$AIMelee": {"canUse", "stop", "tick"},
-        "EntityTarantulaHawk$AIBury": {"start", "stop"},
-        "EntityTriops": {"addAdditionalSaveData", "readAdditionalSaveData", "saveToBucketTag", "loadFromBucketTag", "setBabyAge", "getBabyAge"},
-        "EntityTriops$BreedGoal": None,
-        "EntityTriops$LayEggGoal": None,
-        "CreatureAITargetItems": {"tick", "makeUpdate", "canContinueToUse"},
+    # Prior full method bodies are preserved at artifact 16463353683.
+    # Collect only missing producer/host boundaries; no new certificates here.
+    evidence["remaining_fauna_producer_boundaries"] = gap_snapshot(old, "2.1.13", javap, {
+        "AMCompat": {"doHurtTarget", "spawnAtLocation", "lootKey"},
+        "EntitySoulVulture": {"<clinit>"},
+        "EntityShoebill": {"lambda$static$0", "<clinit>"},
+        "EntityTasmanianDevil": {"lambda$registerGoals$0"},
+        "EntitySeagull$AITargetItems": None,
+        "EntityRaccoon": {"<clinit>", "registerGoals"},
+        "EntityRaccoon$AIStealFromVillagers": {"<clinit>"},
+        "EntityToucan": {"isGolden"},
+        "BlockTriopsEggs": {"<init>"},
+        "EntityTriops": {"<init>", "handleAirSupply"},
     }, set(), set())
     resource_names = ("leafcutter", "bananas", "insect_items", "gorilla", "grizzly", "komodo_dragon",
                       "orca", "raccoon", "rattlesnake", "roadrunner", "seagull", "tasmanian_devil",
@@ -1014,6 +997,7 @@ def host_final_pass(server, srg, universal, javap, output, followup=False):
     }
     if followup:
         selectors = {
+            p+"level/block/FrogspawnBlock": None,
             p+"entity/projectile/AbstractArrow": {"onHitEntity", "getBaseDamage", "setBaseDamageFromMob"},
             p+"entity/projectile/ThrownTrident": {"onHitEntity", "<init>"},
             p+"entity/projectile/ProjectileUtil": {"getMobArrow"},
