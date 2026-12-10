@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 270/803.**
+**Fichas catalogadas (somente fichas detectadas): 272/803.**
 
-**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 33.6%`
+**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 33.9%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 270/803.**
+**Homologadas para perks (somente fichas detectadas): 272/803.**
 
-**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 33.6%`
+**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 33.9%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -254,7 +254,7 @@
 | ⚠️ | Invader Aether Valkyrie | [ficha/invader-aether-valkyrie.md](invader-aether-valkyrie.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Aether Zephyr | [ficha/invader-aether-zephyr.md](invader-aether-zephyr.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Alexscaves Brainiac | [ficha/invader-alexscaves-brainiac.md](invader-alexscaves-brainiac.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Invader Alexscaves Caniac | [ficha/invader-alexscaves-caniac.md](invader-alexscaves-caniac.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Alexscaves Caniac | [ficha/invader-alexscaves-caniac.md](invader-alexscaves-caniac.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Alexscaves Corrodent | [ficha/invader-alexscaves-corrodent.md](invader-alexscaves-corrodent.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexscaves Deep One Knight | [ficha/invader-alexscaves-deep-one-knight.md](invader-alexscaves-deep-one-knight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexscaves Deep One Mage | [ficha/invader-alexscaves-deep-one-mage.md](invader-alexscaves-deep-one-mage.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -267,7 +267,7 @@
 | ✅ | Invader Alexscaves Gummy Bear | [ficha/invader-alexscaves-gummy-bear.md](invader-alexscaves-gummy-bear.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexscaves Licowitch | [ficha/invader-alexscaves-licowitch.md](invader-alexscaves-licowitch.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexscaves Magnetron | [ficha/invader-alexscaves-magnetron.md](invader-alexscaves-magnetron.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Invader Alexscaves Teletor | [ficha/invader-alexscaves-teletor.md](invader-alexscaves-teletor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Alexscaves Teletor | [ficha/invader-alexscaves-teletor.md](invader-alexscaves-teletor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexscaves Tremorsaurus | [ficha/invader-alexscaves-tremorsaurus.md](invader-alexscaves-tremorsaurus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexscaves Tremorzilla | [ficha/invader-alexscaves-tremorzilla.md](invader-alexscaves-tremorzilla.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Alexscaves Underzealot | [ficha/invader-alexscaves-underzealot.md](invader-alexscaves-underzealot.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

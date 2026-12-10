@@ -501,3 +501,7 @@ Revisão oficial do release [CF 8483936](https://www.curseforge.com/minecraft/mc
 ## Retomada — artefato exato, CI e três contratos N2
 
 HEAD anterior dfb942782a29b35da65503ff18255826b5ef25f4; main ec64060203ff64fcb068f3ae3b310aa22e55e63a; PR #1366. Run 48635007187 passou; ZIPs do addon e três targets/Amendments conferidos; JAR addon SHA-256 a03cabe9638a810f214865d1c4ab22651895fb14a2b408bf6f49008af8875930 e 1107/1107 data idênticos byte a byte. CI geral anterior falhou Diff sanity (job 149468864909); 11 whitespace corrigidos em dfb9427. +3 certificados Double Skull, Skull Candle, Bone Imp. Branch 270/803, recorte provisório 270/310, 40 retidas, 493 candidatas condicionadas; global branch 1639/3782; main 0 deste provider, 8/164 integrais. Ledger preserva 1636 entradas anteriores e metadados; compactação somente serialização. Próximo: consumidores dos 40 invaders; validar CI e universo. NO_MUTATION, sem merge parcial.
+
+## Alex's Caves — consumidores complementares
+
+HEAD anterior 4401d6ed2de7cccc88fe2c3e742626456dbe138b; +2 certificados Caniac, Teletor; Ferrouslime complementado sem promoção (MobTarget3DGoal ainda não extraído). Teletor regular sem arma magnética stock porque Invader não chama finalizeSpawn, não confundir gear com entidade weapon; Caniac distinção entre dano spin escalável e dano fixo 3. Branch 272/803, recorte 272/310 (38 retidas); global branch 1641/3782; main zero deste provider, global integral 8/164. Ledger 1639 entradas anteriores preservadas. CI anterior em andamento; CI novo HEAD a verificar. NO_MUTATION.
