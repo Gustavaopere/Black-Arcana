@@ -1312,17 +1312,30 @@ def interoperability_followup_pass(old, javap, output):
         "ItemModArmor": {"getDefaultAttributeModifiers", "buildAMModifiers"},
     }, set(), set())
     # Complete only the material residual roots, reusing immutable evidence for certified cards.
-    evidence["residual_twelve_contracts"] = gap_snapshot(old, "2.1.13", javap, {
-        "EntityAlligatorSnappingTurtle": None, "EntityAnteater": None, "AnteaterAIRaidNest": None,
-        "TileEntityLeafcutterAnthill": {"angerAntsBecauseAnteater", "shrinkFungus", "hasNoAnts"},
-        "EntityBoneSerpent": None, "EntityBoneSerpentPart": None, "BoneSerpentAIMeleeJump": None,
-        "EntityCaiman": None, "CaimanAIMelee": None,
-        "EntityCentipedeHead": None, "EntityCentipedeBody": None,
-        "EntityCrow": None, "CrowAICircleCrops": None,
-        "EntityEmu": None, "EntityFlyingFish": None, "EntityFrilledShark": None,
-        "EntityFroststalker": None, "EntityIceShard": None,
-        "EntityGazelle": None, "EntityGeladaMonkey": None,
-    }, {"setGliding", "setTameAttackFlag", "isSlimed", "isDepressurized"}, set())
+    # Prior full root bodies remain in immutable artifact 16364700707 (run 48467767046).
+    # Collect only unresolved owned goals/state writers and the four newly discovered roots.
+    evidence["remaining_owned_goals_contracts"] = gap_snapshot(old, "2.1.13", javap, {
+        "EntityAlligatorSnappingTurtle$1": None, "EntityAlligatorSnappingTurtle$2": None,
+        "EntityAnteater$AIMelee": None, "EntityAnteater$AITargetAnts": None,
+        "TileEntityLeafcutterAnthill": {"hasAtleastThisManyAnts", "angerAntsBecauseAnteater", "shrinkFungus", "hasNoAnts"},
+        "BoneSerpentAIJump": None, "EntityCaiman$1": None, "EntityCaiman$2": None,
+        "EntityCaiman$3": None, "CaimanAIBellow": None,
+        "EntityCrow$AIDepositChests": None, "EntityCrow$AITargetItems": None,
+        "EntityCrow$AIAvoidPumpkins": None, "CrowAIMelee": None, "CrowAIFollowOwner": None,
+        "EntityEmu$1": None, "EntityEmu$HurtByTargetGoal": None,
+        "EntityFlyingFish$GlideGoal": None, "EntityFrilledShark$AIMelee": None,
+        "EntityFroststalker$1": None, "EntityFroststalker$AIAvoidFire": None,
+        "FroststalkerAIMelee": None, "FroststalkerAIFollowLeader": None,
+        "EntityGeladaMonkey$1": None, "EntityGeladaMonkey$AIClearGrass": None,
+        "GeladaAIGroom": None,
+        "EntityGorilla": None, "GorillaAIForageLeaves": None, "GorillaAIChargeLooker": None,
+        "GorillaAIFollowCaravan": None,
+        "EntityGrizzlyBear": None, "GrizzlyBearAIBeehive": None, "GrizzlyBearAIFleeBees": None,
+        "EntityGrizzlyBear$MeleeAttackGoal": None, "EntityGrizzlyBear$PanicGoal": None,
+        "EntityGrizzlyBear$HurtByTargetGoal": None, "EntityGrizzlyBear$AttackPlayerGoal": None,
+        "EntityHummingbird": None, "EntityHummingbird$AIUseFeeder": None, "HummingbirdAIPollinate": None,
+        "EntityKomodoDragon": None, "KomodoDragonAIBreed": None, "KomodoDragonAIJostle": None,
+    }, set(), {"tameAttackFlag"})
     # The landing/split consumer census is retained in run 48449898688.
     # Capture Stradpole switch targets in the same read-only pass; the
     # standard instruction rows do not retain the key table.
