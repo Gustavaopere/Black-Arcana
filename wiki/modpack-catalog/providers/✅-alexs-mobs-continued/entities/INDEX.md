@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 57/65.**
+**Fichas catalogadas (somente fichas detectadas): 58/65.**
 
-**Barra das fichas catalogadas:** `█████████████████░░░ 87.7%`
+**Barra das fichas catalogadas:** `█████████████████░░░ 89.2%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 57/65.**
+**Homologadas para perks (somente fichas detectadas): 58/65.**
 
-**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 87.7%`
+**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 89.2%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -47,7 +47,7 @@
 | ✅ | Fly | [ficha/fly.md](fly.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Flying Fish | [ficha/flying-fish.md](flying-fish.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Frilled Shark | [ficha/frilled-shark.md](frilled-shark.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Froststalker | [ficha/froststalker.md](froststalker.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Froststalker | [ficha/froststalker.md](froststalker.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gazelle | [ficha/gazelle.md](gazelle.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gelada Monkey | [ficha/gelada-monkey.md](gelada-monkey.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Giant Squid | [ficha/giant-squid.md](giant-squid.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
