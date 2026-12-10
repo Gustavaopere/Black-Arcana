@@ -947,6 +947,19 @@ def interoperability_followup_pass(old, javap, output):
     groups = {
         # Candidate-only: exact census identified these independently useful
         # surfaces, but neither registration nor signature proves behavior.
+        "six_native_root_boundaries": {
+            "EntityBison": {"registerGoals", "bakeAttributes", "<clinit>", "setCharging", "hurt", "addAdditionalSaveData", "readAdditionalSaveData"},
+            "BisonAIMelee": None, "BisonAICharge": None,
+            "EntityEndergrade": {"travel", "bakeAttributes", "defineSynchedData", "addAdditionalSaveData", "readAdditionalSaveData", "isSaddled", "setSaddled", "canAddPassenger"},
+            "EntityMurmur": {"createHead", "getHead", "getNeckBottom", "tick", "hurt", "registerGoals", "bakeAttributes", "addAdditionalSaveData", "readAdditionalSaveData"},
+            "EntityMurmurHead": {"getBody", "doHurtTarget", "bakeAttributes", "isPulledIn", "setPulledIn", "addAdditionalSaveData", "readAdditionalSaveData"},
+            "EntityPlatypus": {"setSensing", "setDigging", "bakeAttributes", "addAdditionalSaveData", "readAdditionalSaveData", "canTargetItem"},
+            "PlatypusAIDigForItems": None,
+            "EntityUnderminer": {"registerGoals", "tick", "mobInteract", "onGetItem", "bakeAttributes", "addAdditionalSaveData", "readAdditionalSaveData"},
+            "UnderminerAIMine": None,
+            "EntityWarpedToad": {"registerGoals", "bakeAttributes", "setTongueLength", "setTongueOut", "defineSynchedData", "addAdditionalSaveData", "readAdditionalSaveData"},
+            "WarpedToadAIAttack": None,
+        },
         "open_four_contracts": {
             "CapuchinAIMelee": None, "CapuchinAIRangedAttack": None,
             "CapuchinAITargetBalloons": {"canUse", "findNearestTarget", "isSuitableTarget", "start", "stop", "lambda$static$0"},
@@ -1204,8 +1217,8 @@ def interoperability_followup_pass(old, javap, output):
     }
     evidence = {group: gap_snapshot(old, "2.1.13", javap, methods, set(), set())
                 for group, methods in groups.items()
-                if group in {"open_four_contracts", "bounded_candidate_triage"}}
-    evidence["remaining_state_callers"] = gap_snapshot(old, "2.1.13", javap, {}, {"setDartTarget"}, {"doesParentControlPos"})
+                if group in {"six_native_root_boundaries"}}
+    evidence["six_root_callers"] = gap_snapshot(old, "2.1.13", javap, {}, {"applyKnockbackFromBuffalo", "isValidCharging", "getNearbyObscuredOres", "setTongueOut", "setSensing", "setPulledIn"}, set())
     # The landing/split consumer census is retained in run 48449898688.
     # Capture Stradpole switch targets in the same read-only pass; the
     # standard instruction rows do not retain the key table.

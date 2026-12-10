@@ -164,3 +164,5 @@ A instalação local autorizada contém `alexsmobs-2.3.0-neoforge-1.21.1.jar` (S
 **Checkpoint de continuidade:** 101/105 N2 no recorte observado, 35/39 entidades; Cachalot Whale, Dropbear, Stradpole (transformação) e Tiger certificados; Capuchin Monkey, Rhinoceros, Straddler e Void Worm aprofundados e ainda parciais. Universo integral aberto, main três históricos. Sem merge parcial.
 
 **Checkpoint posterior:** 105/105 contratos observados N2; 39/39 entidades observadas. Fechados Capuchin Monkey, Rhinoceros, Straddler e Void Worm. Universo amplo ainda aberto, triagem bounded_candidate_triage em curso; não declarar provider integralmente fechado nem fazer merge parcial.
+
+**Triagem do recorte amplo:** 105/111 certificados, 39/45 entidades; seis novas fichas PARTIAL (Bison, Endergrade, Murmur, Platypus, Underminer, Warped Toad), todas com corpos comprovados. Universo aberto; main três históricos.

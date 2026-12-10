@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 39/39.**
+**Fichas catalogadas (somente fichas detectadas): 39/45.**
 
-**Barra das fichas catalogadas:** `████████████████████ 100.0%`
+**Barra das fichas catalogadas:** `█████████████████░░░ 86.7%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 39/39.**
+**Homologadas para perks (somente fichas detectadas): 39/45.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
+**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 86.7%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -22,6 +22,7 @@
 |---|---|---|---|---|---|
 | ✅ | Anaconda | [ficha/anaconda.md](anaconda.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Blue Jay | [ficha/blue-jay.md](blue-jay.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Bison | [ficha/bison.md](bison.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Bunfungus | [ficha/bunfungus.md](bunfungus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cachalot Whale | [ficha/cachalot-whale.md](cachalot-whale.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Capuchin Monkey | [ficha/capuchin-monkey.md](capuchin-monkey.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -32,6 +33,7 @@
 | ✅ | Crocodile | [ficha/crocodile.md](crocodile.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dropbear | [ficha/dropbear.md](dropbear.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Elephant | [ficha/elephant.md](elephant.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Endergrade | [ficha/endergrade.md](endergrade.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Enderiophage | [ficha/enderiophage.md](enderiophage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Farseer | [ficha/farseer.md](farseer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Flutter | [ficha/flutter.md](flutter.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -44,7 +46,9 @@
 | ✅ | Mimic Octopus | [ficha/mimic-octopus.md](mimic-octopus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mimicube | [ficha/mimicube.md](mimicube.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mudskipper | [ficha/mudskipper.md](mudskipper.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Platypus | [ficha/platypus.md](platypus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mungus | [ficha/mungus.md](mungus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Murmur | [ficha/murmur.md](murmur.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rain Frog | [ficha/rain-frog.md](rain-frog.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rhinoceros | [ficha/rhinoceros.md](rhinoceros.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rocky Roller | [ficha/rocky-roller.md](rocky-roller.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -57,8 +61,10 @@
 | ✅ | Terrapin | [ficha/terrapin.md](terrapin.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Tiger | [ficha/tiger.md](tiger.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Tusklin | [ficha/tusklin.md](tusklin.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Underminer | [ficha/underminer.md](underminer.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Void Worm | [ficha/void-worm.md](void-worm.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Warped Mosco | [ficha/warped-mosco.md](warped-mosco.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Warped Toad | [ficha/warped-toad.md](warped-toad.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 
