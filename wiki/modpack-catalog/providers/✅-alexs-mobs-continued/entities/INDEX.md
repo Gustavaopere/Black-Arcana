@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 69/80.**
+**Fichas catalogadas (somente fichas detectadas): 70/80.**
 
-**Barra das fichas catalogadas:** `█████████████████░░░ 86.2%`
+**Barra das fichas catalogadas:** `█████████████████░░░ 87.5%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 69/80.**
+**Homologadas para perks (somente fichas detectadas): 70/80.**
 
-**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 86.2%`
+**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 87.5%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -79,7 +79,7 @@
 | ✅ | Rocky Roller | [ficha/rocky-roller.md](rocky-roller.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sea Bear | [ficha/sea-bear.md](sea-bear.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Seagull | [ficha/seagull.md](seagull.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Seal | [ficha/seal.md](seal.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Seal | [ficha/seal.md](seal.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Shoebill | [ficha/shoebill.md](shoebill.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Skelewag | [ficha/skelewag.md](skelewag.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Skreecher | [ficha/skreecher.md](skreecher.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

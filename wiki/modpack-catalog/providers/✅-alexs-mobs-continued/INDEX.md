@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 136/147.**
+**Fichas catalogadas (somente fichas detectadas): 137/147.**
 
-**Barra das fichas catalogadas:** `██████████████████░░ 92.5%`
+**Barra das fichas catalogadas:** `██████████████████░░ 93.2%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 136/147.**
+**Homologadas para perks (somente fichas detectadas): 137/147.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████████░░ 92.5%`
+**Barra dos contratos técnicos estáticos:** `██████████████████░░ 93.2%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -133,7 +133,7 @@
 | ✅ | Rocky Roller | [entities/rocky-roller.md](entities/rocky-roller.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sea Bear | [entities/sea-bear.md](entities/sea-bear.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Seagull | [entities/seagull.md](entities/seagull.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Seal | [entities/seal.md](entities/seal.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Seal | [entities/seal.md](entities/seal.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Shoebill | [entities/shoebill.md](entities/shoebill.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Skelewag | [entities/skelewag.md](entities/skelewag.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Skreecher | [entities/skreecher.md](entities/skreecher.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -177,7 +177,7 @@
 | ✅ | Damage Types | 2/2 (100.0%) | 2 | [Abrir índice](damage-types/INDEX.md) |
 | ✅ | Effects | 19/19 (100.0%) | 19 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Enchantments | 4/4 (100.0%) | 4 | [Abrir índice](enchantments/INDEX.md) |
-| ⚠️ | Entities | 69/80 (86.2%) | 69 | [Abrir índice](entities/INDEX.md) |
+| ⚠️ | Entities | 70/80 (87.5%) | 70 | [Abrir índice](entities/INDEX.md) |
 | ✅ | Equipment | 11/11 (100.0%) | 11 | [Abrir índice](equipment/INDEX.md) |
 | ✅ | Items | 1/1 (100.0%) | 1 | [Abrir índice](items/INDEX.md) |
 | ✅ | Potions | 1/1 (100.0%) | 1 | [Abrir índice](potions/INDEX.md) |
