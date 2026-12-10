@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 273/803.**
+**Fichas catalogadas (somente fichas detectadas): 274/803.**
 
-**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 34.0%`
+**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 34.1%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 273/803.**
+**Homologadas para perks (somente fichas detectadas): 274/803.**
 
-**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 34.0%`
+**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 34.1%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -281,7 +281,7 @@
 | ⚠️ | Invader Alexsmobs Froststalker | [ficha/invader-alexsmobs-froststalker.md](invader-alexsmobs-froststalker.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexsmobs Gorilla | [ficha/invader-alexsmobs-gorilla.md](invader-alexsmobs-gorilla.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexsmobs Grizzly Bear | [ficha/invader-alexsmobs-grizzly-bear.md](invader-alexsmobs-grizzly-bear.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Invader Alexsmobs Guster | [ficha/invader-alexsmobs-guster.md](invader-alexsmobs-guster.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Alexsmobs Guster | [ficha/invader-alexsmobs-guster.md](invader-alexsmobs-guster.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexsmobs Murmur | [ficha/invader-alexsmobs-murmur.md](invader-alexsmobs-murmur.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexsmobs Rocky Roller | [ficha/invader-alexsmobs-rocky-roller.md](invader-alexsmobs-rocky-roller.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexsmobs Skreecher | [ficha/invader-alexsmobs-skreecher.md](invader-alexsmobs-skreecher.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |

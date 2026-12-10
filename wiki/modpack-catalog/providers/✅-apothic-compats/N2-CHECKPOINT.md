@@ -509,3 +509,7 @@ HEAD anterior 4401d6ed2de7cccc88fe2c3e742626456dbe138b; +2 certificados Caniac, 
 ## Alex's Mobs — Straddler
 
 HEAD anterior d6494f2e445cd154de559d050bb7d9b478c389e3; +1 contrato N2 Straddler, goal e entidade Stradpole WaterAnimal, dano solicitado fixo 3, autoria parent UUID e fronteira Projectile, escudo condicional, sem consumo de munição. Branch 273/803, recorte provisório 273/310 (37 retidas), 493 candidatas condicionadas; global branch 1642/3782; main ec64060203ff64fcb068f3ae3b310aa22e55e63a, zero deste provider, 8/164 integrais. Ledger anterior preservado; CI novo HEAD a verificar. NO_MUTATION.
+
+## Alex's Mobs — Guster
+
+HEAD anterior 2bd6aa379d918895dbb0389a5bd651f21c503d01; +1 contrato N2 Guster, fórmulas lift, dano recebido de projectile, SandShot Entity não Projectile (2.5 fixo), autoria, filtros, timer e variantes. Branch 274/803, recorte provisório 274/310 (36 retidas), 493 candidatas condicionadas; global branch 1643/3782; main ec64060203ff64fcb068f3ae3b310aa22e55e63a, zero deste provider, 8/164 integrais. Ledger anterior preservado; CI novo HEAD a verificar. NO_MUTATION.
