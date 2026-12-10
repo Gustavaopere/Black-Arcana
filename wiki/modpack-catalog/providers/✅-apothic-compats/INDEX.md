@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 256/803.**
+**Fichas catalogadas (somente fichas detectadas): 263/803.**
 
-**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 31.9%`
+**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 32.8%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 256/803.**
+**Homologadas para perks (somente fichas detectadas): 263/803.**
 
-**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 31.9%`
+**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 32.8%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -253,26 +253,26 @@
 | ⚠️ | Invader Aether Sentry | [ficha/invader-aether-sentry.md](invader-aether-sentry.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Aether Valkyrie | [ficha/invader-aether-valkyrie.md](invader-aether-valkyrie.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Aether Zephyr | [ficha/invader-aether-zephyr.md](invader-aether-zephyr.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Invader Alexscaves Brainiac | [ficha/invader-alexscaves-brainiac.md](invader-alexscaves-brainiac.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Alexscaves Brainiac | [ficha/invader-alexscaves-brainiac.md](invader-alexscaves-brainiac.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexscaves Caniac | [ficha/invader-alexscaves-caniac.md](invader-alexscaves-caniac.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Invader Alexscaves Corrodent | [ficha/invader-alexscaves-corrodent.md](invader-alexscaves-corrodent.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Alexscaves Corrodent | [ficha/invader-alexscaves-corrodent.md](invader-alexscaves-corrodent.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexscaves Deep One Knight | [ficha/invader-alexscaves-deep-one-knight.md](invader-alexscaves-deep-one-knight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexscaves Deep One Mage | [ficha/invader-alexscaves-deep-one-mage.md](invader-alexscaves-deep-one-mage.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexscaves Deep One | [ficha/invader-alexscaves-deep-one.md](invader-alexscaves-deep-one.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexscaves Ferrouslime | [ficha/invader-alexscaves-ferrouslime.md](invader-alexscaves-ferrouslime.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexscaves Forsaken | [ficha/invader-alexscaves-forsaken.md](invader-alexscaves-forsaken.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Invader Alexscaves Gammaroach | [ficha/invader-alexscaves-gammaroach.md](invader-alexscaves-gammaroach.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Invader Alexscaves Gossamer | [ficha/invader-alexscaves-gossamer.md](invader-alexscaves-gossamer.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Alexscaves Gammaroach | [ficha/invader-alexscaves-gammaroach.md](invader-alexscaves-gammaroach.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Alexscaves Gossamer | [ficha/invader-alexscaves-gossamer.md](invader-alexscaves-gossamer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexscaves Grottoceratops | [ficha/invader-alexscaves-grottoceratops.md](invader-alexscaves-grottoceratops.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Invader Alexscaves Gummy Bear | [ficha/invader-alexscaves-gummy-bear.md](invader-alexscaves-gummy-bear.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Alexscaves Gummy Bear | [ficha/invader-alexscaves-gummy-bear.md](invader-alexscaves-gummy-bear.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexscaves Licowitch | [ficha/invader-alexscaves-licowitch.md](invader-alexscaves-licowitch.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexscaves Magnetron | [ficha/invader-alexscaves-magnetron.md](invader-alexscaves-magnetron.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexscaves Teletor | [ficha/invader-alexscaves-teletor.md](invader-alexscaves-teletor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexscaves Tremorsaurus | [ficha/invader-alexscaves-tremorsaurus.md](invader-alexscaves-tremorsaurus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexscaves Tremorzilla | [ficha/invader-alexscaves-tremorzilla.md](invader-alexscaves-tremorzilla.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Invader Alexscaves Underzealot | [ficha/invader-alexscaves-underzealot.md](invader-alexscaves-underzealot.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Alexscaves Underzealot | [ficha/invader-alexscaves-underzealot.md](invader-alexscaves-underzealot.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexscaves Vallumraptor | [ficha/invader-alexscaves-vallumraptor.md](invader-alexscaves-vallumraptor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Invader Alexscaves Watcher | [ficha/invader-alexscaves-watcher.md](invader-alexscaves-watcher.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Alexscaves Watcher | [ficha/invader-alexscaves-watcher.md](invader-alexscaves-watcher.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexsmobs Bunfungus | [ficha/invader-alexsmobs-bunfungus.md](invader-alexsmobs-bunfungus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexsmobs Cosmaw | [ficha/invader-alexsmobs-cosmaw.md](invader-alexsmobs-cosmaw.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexsmobs Crimson Mosquito | [ficha/invader-alexsmobs-crimson-mosquito.md](invader-alexsmobs-crimson-mosquito.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |

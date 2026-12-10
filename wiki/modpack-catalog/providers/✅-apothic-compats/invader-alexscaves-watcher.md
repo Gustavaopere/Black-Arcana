@@ -1,6 +1,6 @@
 # Invader Alexscaves Watcher
 
-**Estado:** ⚠️ parcial — perfil e presença de classe/loot comprovados; registry, atributos e consumidores do target não delimitados. NO_MUTATION; hook/QA não verificados.
+**Estado:** ✅ contrato técnico estático certificado — perfil regular; variantes Ancient condicionadas quando existentes; NO_MUTATION; hook/QA não verificados.
 
 ## Identidade e proveniência
 
@@ -126,4 +126,12 @@ ApothMobEvents.trySpawnInvader → InvaderRegistry/Constraints/TieredWeights →
 
 ## Interoperabilidade e validação
 
-[Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) fixa host/Placebo e consumidores; artefato comprova existência de classes/loot, não registro e bases exatos. Ancient Reforging não localizado na modlist; nenhuma execução presumida. NO_MUTATION, fail-closed, sem hook ou QA físico.
+[Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) fixa host/Placebo e consumidores; registro e bases exatos comprovados pelo artefato complementar abaixo. Ancient Reforging não localizado na modlist; nenhuma execução presumida. NO_MUTATION, fail-closed, sem hook ou QA físico.
+
+## Consumidor exato — Alex's Caves Continued 1.0.10
+
+[Artefato de bytecode 16427849799](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48595759071/artifacts/16427849799) (ZIP SHA-256 087e957993d19e541aaef7d5decaf5177cff37da4d1755dfd57fa2f92d3121bd, conferido). `ACEntityRegistry` literal watcher offset 979, ligação ao builder offset 663; `com.github.alexmodguy.alexscaves.server.entity.living.WatcherEntity` extends Monster, categoria MONSTER, dimensão registrada .9 × 1.9 blocos. Builder parte de Monster.createMonsterAttributes; bases explicitamente declaradas: MOVEMENT_SPEED=.25; MAX_HEALTH=30; ATTACK_DAMAGE=4; FOLLOW_RANGE=256. Atributos herdados e valores efetivos não equivalem às bases locais; o host adiciona o modificador somente se a instância existe, não muda o valor-base do builder. Escala de entidade, HP, velocidade, armadura, toughness e resistência ao knockback passam pelo pipeline vanilla/host; não extrapolar a todos os ataques customizados. AABB size do perfil não é a dimensão registrada.
+
+Classe alvo não declara overrides de hurt, doHurtTarget, getScale, canBeAffected, finalizeSpawn ou readAdditionalSaveData; contrato do bônus usa instâncias de atributos e pipeline herdado. Não confundir FOLLOW_RANGE 256 com alcance garantido do ataque ou da seleção do perfil; a IA e a geometria continuam autoridade nativa.
+
+O contrato cobre o perfil do addon, seleção/criação e rotas relevantes aos seus modificadores; não certifica a totalidade do mob externo nem um hook de escrita. O host não executa finalizeSpawn/supporting entities. Sem NBT próprio no perfil, não injeta estado particular do mob; preserva a autoridade nativa. Ver [evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md). Reprodução: JAR exato de CF 8856293, SHA-256 36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c; javap -p -s -c -constants no registry e classe indicados. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

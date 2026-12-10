@@ -1,10 +1,10 @@
 # Invader Alexscaves Gossamer
 
-**Estado:** ⚠️ parcial — perfil e presença de classe/loot comprovados; registry, atributos e consumidores do target não delimitados. NO_MUTATION; hook/QA não verificados.
+**Estado:** ✅ contrato técnico estático certificado — perfil regular; variantes Ancient condicionadas quando existentes; NO_MUTATION; hook/QA não verificados.
 
 ## Identidade e proveniência
 
-Apothic Compats 0.2.4.2, `apothic_compats-0.2.4.2.jar`, CF 8483936, SHA-1 declarado `46d3699a4af63531fe84c69fdd2623fbe71fbc75`; MC 1.21.1, NeoForge 21.1.250, Java 21. SHA-256/paridade binária do addon não comprovados. Target Alex's Caves Continued 1.0.10, SHA-1 `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570`, SHA-256 `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`. [Artefato](https://github.com/Gustavaopere/Black-Arcana/actions/runs/36947136917/artifacts/11202366754) jar-entries.txt: classe `GossamerWormEntity.class`, loot `data/alexscaves/loot_table/entities/gossamer_worm.json`. Não prova registro ou atributos. Source de outra versão não promovida.
+Apothic Compats 0.2.4.2, `apothic_compats-0.2.4.2.jar`, CF 8483936, SHA-1 declarado `46d3699a4af63531fe84c69fdd2623fbe71fbc75`; MC 1.21.1, NeoForge 21.1.250, Java 21. SHA-256/paridade binária do addon não comprovados. Target Alex's Caves Continued 1.0.10, SHA-1 `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570`, SHA-256 `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`. [Artefato](https://github.com/Gustavaopere/Black-Arcana/actions/runs/36947136917/artifacts/11202366754) jar-entries.txt: inventário anterior incluía GossamerWormEntity, mas este NÃO é o alvo do JSON; o alvo comprovado abaixo é GammaroachEntity. Source de outra versão não promovida.
 
 ## Perfis e parâmetros
 
@@ -70,4 +70,12 @@ ApothMobEvents.trySpawnInvader → InvaderRegistry/Constraints/TieredWeights →
 
 ## Interoperabilidade e validação
 
-[Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) fixa host/Placebo e consumidores; artefato comprova existência de classes/loot, não registro e bases exatos. Ancient Reforging não localizado na modlist; nenhuma execução presumida. NO_MUTATION, fail-closed, sem hook ou QA físico.
+[Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) fixa host/Placebo e consumidores; registro e bases exatos comprovados pelo artefato complementar abaixo. Ancient Reforging não localizado na modlist; nenhuma execução presumida. NO_MUTATION, fail-closed, sem hook ou QA físico.
+
+## Consumidor exato — Alex's Caves Continued 1.0.10
+
+[Artefato de bytecode 16427849799](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48595759071/artifacts/16427849799) (ZIP SHA-256 087e957993d19e541aaef7d5decaf5177cff37da4d1755dfd57fa2f92d3121bd, conferido). `ACEntityRegistry` literal gammaroach offset 571, ligação ao builder offset 369; `com.github.alexmodguy.alexscaves.server.entity.living.GammaroachEntity` extends PathfinderMob, categoria AMBIENT, dimensão registrada 1.25 × .9 blocos. Builder parte de Monster.createMonsterAttributes; bases explicitamente declaradas: MOVEMENT_SPEED=.4; MAX_HEALTH=14; ATTACK_DAMAGE=2. Atributos herdados e valores efetivos não equivalem às bases locais; o host adiciona o modificador somente se a instância existe, não muda o valor-base do builder. Escala de entidade, HP, velocidade, armadura, toughness e resistência ao knockback passam pelo pipeline vanilla/host; não extrapolar a todos os ataques customizados. AABB size do perfil não é a dimensão registrada.
+
+Divergência upstream: o recurso gossamer.json (blob b6341550747278ae3b97d9b70bdadbd71ea32874) declara entity alexscaves:gammaroach, NÃO gossamer_worm. O registro real de GossamerWormEntity não é o consumidor deste perfil. Gates de bioma/pesos do próprio recurso mantidos; o consumidor é o da ficha gammaroach (canBeAffected exclui IRRADIATED; hurt super e triggerSpraying com causador LivingEntity não irradiado; NBT SprayCooldown). Não corrigir datapack.
+
+O contrato cobre o perfil do addon, seleção/criação e rotas relevantes aos seus modificadores; não certifica a totalidade do mob externo nem um hook de escrita. O host não executa finalizeSpawn/supporting entities. Sem NBT próprio no perfil, não injeta estado particular do mob; preserva a autoridade nativa. Ver [evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md). Reprodução: JAR exato de CF 8856293, SHA-256 36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c; javap -p -s -c -constants no registry e classe indicados. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

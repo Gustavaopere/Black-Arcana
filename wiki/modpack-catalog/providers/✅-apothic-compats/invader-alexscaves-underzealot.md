@@ -1,6 +1,6 @@
 # Invader Alexscaves Underzealot
 
-**Estado:** ⚠️ parcial — perfil e presença de classe/loot comprovados; registry, atributos e consumidores do target não delimitados. NO_MUTATION; hook/QA não verificados.
+**Estado:** ✅ contrato técnico estático certificado — perfil regular; variantes Ancient condicionadas quando existentes; NO_MUTATION; hook/QA não verificados.
 
 ## Identidade e proveniência
 
@@ -70,4 +70,12 @@ ApothMobEvents.trySpawnInvader → InvaderRegistry/Constraints/TieredWeights →
 
 ## Interoperabilidade e validação
 
-[Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) fixa host/Placebo e consumidores; artefato comprova existência de classes/loot, não registro e bases exatos. Ancient Reforging não localizado na modlist; nenhuma execução presumida. NO_MUTATION, fail-closed, sem hook ou QA físico.
+[Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) fixa host/Placebo e consumidores; registro e bases exatos comprovados pelo artefato complementar abaixo. Ancient Reforging não localizado na modlist; nenhuma execução presumida. NO_MUTATION, fail-closed, sem hook ou QA físico.
+
+## Consumidor exato — Alex's Caves Continued 1.0.10
+
+[Artefato de bytecode 16427849799](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48595759071/artifacts/16427849799) (ZIP SHA-256 087e957993d19e541aaef7d5decaf5177cff37da4d1755dfd57fa2f92d3121bd, conferido). `ACEntityRegistry` literal underzealot offset 962, ligação ao builder offset 642; `com.github.alexmodguy.alexscaves.server.entity.living.UnderzealotEntity` extends Monster, categoria MONSTER, dimensão registrada .8 × 1.2 blocos. Builder parte de Monster.createMonsterAttributes; bases explicitamente declaradas: MOVEMENT_SPEED=.25; MAX_HEALTH=20; ATTACK_DAMAGE=4; FOLLOW_RANGE=20. Atributos herdados e valores efetivos não equivalem às bases locais; o host adiciona o modificador somente se a instância existe, não muda o valor-base do builder. Escala de entidade, HP, velocidade, armadura, toughness e resistência ao knockback passam pelo pipeline vanilla/host; não extrapolar a todos os ataques customizados. AABB size do perfil não é a dimensão registrada.
+
+isInvulnerableTo offsets 0–23 rejeita IN_WALL ou super; hurt offsets 0–41 chama super e, após sucesso, se isVehicle e random.nextFloat()<.65, ejectPassengers. NBT Buried e posições RX/RY/RZ, SX/SY/SZ condicionadas à presença das três chaves; não confundir esses estados do target com apoth.boss. finalizeSpawn nativo não chamado pelo host.
+
+O contrato cobre o perfil do addon, seleção/criação e rotas relevantes aos seus modificadores; não certifica a totalidade do mob externo nem um hook de escrita. O host não executa finalizeSpawn/supporting entities. Sem NBT próprio no perfil, não injeta estado particular do mob; preserva a autoridade nativa. Ver [evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md). Reprodução: JAR exato de CF 8856293, SHA-256 36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c; javap -p -s -c -constants no registry e classe indicados. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
