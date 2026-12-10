@@ -179,3 +179,6 @@ A instalação local autorizada contém `alexsmobs-2.3.0-neoforge-1.21.1.jar` (S
 
 
 **Checkpoint 10/12/2026:** Emu, Gelada Monkey e Froststalker certificados; seis fichas parciais anteriores aprofundadas; seis novas raízes parciais (Orca, Raccoon, Rattlesnake, Roadrunner, Seagull, Tasmanian Devil) comprovadas por corpo causal. 125/138 N2 observados, 58/71 entidades. Main três históricos, universo integral aberto, sem merge parcial. [Disposição](INTERACTION-DISPOSITION-2.1.13.md).
+
+
+**Checkpoint 10/12/2026:** cinco novas raízes parciais (Seal, Shoebill, Skelewag, Snow Leopard, Toucan), comprovadas por corpo causal; 125/143 N2 observados, 58/76 entidades. Main três históricos, universo integral aberto, sem merge parcial. [Disposição](INTERACTION-DISPOSITION-2.1.13.md).

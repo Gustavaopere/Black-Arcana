@@ -224,3 +224,14 @@ Ice Shard é componente do Froststalker, não nova raiz. Blobfish, Comb Jelly, C
 - [Tasmanian Devil](entities/tasmanian-devil.md) — PARTIAL, corpo causal comprovado na coleta SHA-exata 48629656350, artifact 16447162269.
 
 Orca: ataque/salto distinto de Orca's Might; Raccoon: lavagem/domesticação distinta do bonding Blue Jay; Rattlesnake: veneno e regra de presa; Roadrunner: mudança de MOVEMENT_SPEED base no modo Meep; Seagull: roubo de inventário; Tasmanian Devil: uivo com remoção de targets e fuga. 132→138 observadas, 125 certificados preservados, 58/71 entidades. Não promover fichas parciais, universo aberto. Demais candidatos continuam em triagem. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
+
+## Lote residual — cinco raízes independentes (10/12/2026)
+
+- [Seal](entities/seal.md) — PARTIAL, corpo causal comprovado na coleta SHA-exata 48629656350, artifact 16447162269.
+- [Shoebill](entities/shoebill.md) — PARTIAL, corpo causal comprovado na coleta SHA-exata 48629656350, artifact 16447162269.
+- [Skelewag](entities/skelewag.md) — PARTIAL, corpo causal comprovado na coleta SHA-exata 48629656350, artifact 16447162269.
+- [Snow Leopard](entities/snow-leopard.md) — PARTIAL, corpo causal comprovado na coleta SHA-exata 48629656350, artifact 16447162269.
+- [Toucan](entities/toucan.md) — PARTIAL, corpo causal comprovado na coleta SHA-exata 48629656350, artifact 16447162269.
+
+Seal: recompensa por escavação e entrega; Shoebill: pesca com luck/lure; Skelewag: estocada e slash multihit; Snow Leopard: pounce com multiplicador de dano; Toucan: alimentação e produção de estado sapling/golden, sem afirmar consumidor de plantio ainda não observado. 138→143 observadas, 125 certificados preservados, 58/76 entidades. Nenhuma promoção automática. Universe aberto. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 125/138.**
+**Fichas catalogadas (somente fichas detectadas): 125/143.**
 
-**Barra das fichas catalogadas:** `██████████████████░░ 90.6%`
+**Barra das fichas catalogadas:** `█████████████████░░░ 87.4%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 125/138.**
+**Homologadas para perks (somente fichas detectadas): 125/143.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████████░░ 90.6%`
+**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 87.4%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -132,7 +132,11 @@
 | ✅ | Rocky Roller | [entities/rocky-roller.md](entities/rocky-roller.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sea Bear | [entities/sea-bear.md](entities/sea-bear.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Seagull | [entities/seagull.md](entities/seagull.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Seal | [entities/seal.md](entities/seal.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Shoebill | [entities/shoebill.md](entities/shoebill.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Skelewag | [entities/skelewag.md](entities/skelewag.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Skreecher | [entities/skreecher.md](entities/skreecher.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Snow Leopard | [entities/snow-leopard.md](entities/snow-leopard.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Spectre | [entities/spectre.md](entities/spectre.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Straddler | [entities/straddler.md](entities/straddler.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Stradpole | [entities/stradpole.md](entities/stradpole.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -140,6 +144,7 @@
 | ⚠️ | Tasmanian Devil | [entities/tasmanian-devil.md](entities/tasmanian-devil.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Terrapin | [entities/terrapin.md](entities/terrapin.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Tiger | [entities/tiger.md](entities/tiger.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Toucan | [entities/toucan.md](entities/toucan.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Tusklin | [entities/tusklin.md](entities/tusklin.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Underminer | [entities/underminer.md](entities/underminer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Void Worm | [entities/void-worm.md](entities/void-worm.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -168,7 +173,7 @@
 | ✅ | Damage Types | 2/2 (100.0%) | 2 | [Abrir índice](damage-types/INDEX.md) |
 | ✅ | Effects | 19/19 (100.0%) | 19 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Enchantments | 4/4 (100.0%) | 4 | [Abrir índice](enchantments/INDEX.md) |
-| ⚠️ | Entities | 58/71 (81.7%) | 58 | [Abrir índice](entities/INDEX.md) |
+| ⚠️ | Entities | 58/76 (76.3%) | 58 | [Abrir índice](entities/INDEX.md) |
 | ✅ | Equipment | 11/11 (100.0%) | 11 | [Abrir índice](equipment/INDEX.md) |
 | ✅ | Items | 1/1 (100.0%) | 1 | [Abrir índice](items/INDEX.md) |
 | ✅ | Potions | 1/1 (100.0%) | 1 | [Abrir índice](potions/INDEX.md) |
