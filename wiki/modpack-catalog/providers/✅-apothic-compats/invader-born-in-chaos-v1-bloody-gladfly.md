@@ -1,10 +1,10 @@
 # Invader Born In Chaos V1 Bloody Gladfly
 
-**Estado:** ⚠️ parcial — JSON, registry e ligação ao builder de atributos comprovados; valores e consumidores internos não delimitados. NO_MUTATION; hook/QA não verificados.
+**Estado:** ✅ contrato técnico estático N2 — perfil regular, melee, seleção, efeitos e fronteira de finalizeSpawn delimitados; Ancient condicionado. NO_MUTATION.
 
 ## Identidade e proveniência
 
-Apothic Compats 0.2.4.2, `apothic_compats-0.2.4.2.jar`, CF 8483936, SHA-1 declarado `46d3699a4af63531fe84c69fdd2623fbe71fbc75`; MC 1.21.1, NeoForge 21.1.250, Java 21. SHA-256/paridade binária do addon não comprovados. Born in Chaos 1.7.6, SHA-1 `73704f38ac368c03716f9cc8f537470d3b352fa2`, SHA-256 `a0271a24db8622434d9573c5e789d451a05c9211173885049284e1911e2499c7`, [artefato 11190708455](https://github.com/Gustavaopere/Black-Arcana/actions/runs/36919074090/artifacts/11190708455). javap-registries.txt: BornInChaosV1ModEntities.<clinit> offset 2064 ID `bloody_gadfly`, MobCategory.MONSTER; registerAttributes offset 922 chamada `BloodyGadflyEntity.createAttributes()Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder;`, seguida de EntityAttributeCreationEvent.put. Não comprova conteúdo do builder.
+Apothic Compats 0.2.4.2, `apothic_compats-0.2.4.2.jar`, CF 8483936, SHA-1 declarado `46d3699a4af63531fe84c69fdd2623fbe71fbc75`; MC 1.21.1, NeoForge 21.1.250, Java 21. SHA-256 publisher `a03cabe9638a810f214865d1c4ab22651895fb14a2b408bf6f49008af8875930`; 1107 recursos data idênticos à fonte pinada; sem presumir paridade de código compilado. Born in Chaos 1.7.6, SHA-1 `73704f38ac368c03716f9cc8f537470d3b352fa2`, SHA-256 `a0271a24db8622434d9573c5e789d451a05c9211173885049284e1911e2499c7`, [artefato 11190708455](https://github.com/Gustavaopere/Black-Arcana/actions/runs/36919074090/artifacts/11190708455). javap-registries.txt: BornInChaosV1ModEntities.<clinit> offset 2064 ID `bloody_gadfly`, MobCategory.MONSTER; registerAttributes offset 922 chamada `BloodyGadflyEntity.createAttributes()Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder;`, seguida de EntityAttributeCreationEvent.put. Builder comprovado nos complementos.
 
 ## Perfis e parâmetros
 
@@ -70,7 +70,7 @@ ApothMobEvents.trySpawnInvader → InvaderRegistry/Constraints/TieredWeights →
 
 ## Interoperabilidade e validação
 
-[Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) fixa host/Placebo e consumidores. Registry exato comprovado; falta bytecode do createAttributes e fronteiras causais internas da entidade. Ancient Reforging ausente. NO_MUTATION, fail-closed, sem hook ou QA físico.
+[Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) fixa host/Placebo e consumidores. Registry, builder e fronteiras causais comprovados nos complementos. Ancient Reforging ausente. NO_MUTATION, fail-closed, sem hook ou QA físico.
 
 ## Evidência residual — bases do target e fronteiras de procedures (10/12/2026)
 
@@ -91,4 +91,13 @@ Callsites de `net.mcreator.borninchaosv.procedures.*Procedure.execute` observado
 - `baseTick@5` → `CorpseFlyappearanceProcedure.execute`.
 - `lambda$init$0@28` → `GadflyPriProcedure.execute`.
 
-Os nomes das procedures não provam seu comportamento. Não atribuir efeitos, dano, drops ou reset de modificadores a partir de seus nomes. Necessário fechar procedimentos e objetivos de IA efetivamente alcançados; o predicado de spawn natural não equivale ao caminho de criação do host. Sem promoção de certificado; NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+Os nomes das procedures não provam seu comportamento. Não atribuir efeitos, dano, drops ou reset de modificadores a partir de seus nomes. Procedimentos e objetivos alcançados delimitados abaixo; o predicado de spawn natural não equivale ao caminho de criação do host. Contrato estático regular conforme fechamento abaixo; NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
+## Fechamento N2 — Bloody Gadfly: seleção, queda e efeitos
+
+[ZIP 16460836154](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48646622395/artifacts/16460836154), SHA-256 `9a10bea9eeef1f0db5373b05d91449d60ced8009d8faaced3c0ead82e9ef488b`, hashes.txt target conforme identidade, conferidos. Nome de ficha preservado; classe alvo é BloodyGadflyEntity, não GladflyEntity. Registry/ID conforme identidade.
+- registerGoals 4–199: melee1 speed1 following=false, HurtByTarget2 alertOthers, WaterAvoidingRandomStroll3 speed.8, AvoidEntityGoal4 Spider e 5 CaveSpider ambos range12 speed1/1.2, Float6, Player target7, Cow8 e Horse9; todos os NearestAttackableTargetGoal locais usam mustSee=false/mustReach=false. $1.canPerformAttack 0–59 exige isTimeToAttack, distanceToSqr<selfWidth²+targetWidth e LoS; literal dimensional misto. Sem override doHurtTarget: rota efetiva vanilla, não garantia de dano aceito.
+- Cow/Horse $2/$3 canUse/canContinueToUse 40–60: super && GadflyAttackConditionProcedure.execute(self). Procedure 0–31 retorna false se null ou LivingEntity com REGENERATION; true nos demais. O efeito é testado no próprio Gadfly, não na vaca/cavalo. Não extrapolar a Player/retaliação.
+- hurt 0–30 rejeita FALL e CACTUS; outros seguem Monster.hurt. baseTick chama super, CorpseFlyappearanceProcedure e refreshDimensions. Procedure 0–47 aplica SLOW_FALLING duração20 amp2 ambient=false visible=false em LivingEntity servidor, ignora retorno addEffect. Não se confunde com dano ou velocidade efetiva. finalizeSpawn chama super e MaggotPriNachalnomPrizyvieSushchnostiProcedure, que solicita DAMAGE_RESISTANCE20 amp5 e BLOCK_BREAK20 amp0, ambos ambient/visible false no servidor. A rota createBoss do host não chama finalizeSpawn; não presumir esses dois efeitos naturais no invader. Não se certifica consumidor independente de BLOCK_BREAK do mod alvo.
+- GadflyPriProcedure: gamerule BLOODY_GADFLY_SPAWN (literal bloodyGadflySpawn, SPAWNING, default registrado true clinit345–357); céu y+1 e brilho<=4 ou sem céu e brilho<=0; OVERWORLD e uma entre tags minecraft:is_river, minecraft:has_structure/swamp_hut, minecraft:is_beach, minecraft:is_swamp, IDs beach, river, mangrove_swamp. Spawn placement ON_GROUND/MOTION_BLOCKING_NO_LEAVES REPLACE. Não confundir predicado natural com seleção do host nem presumir biomas carregados.
+- NBT Texture, getDefaultDimensions super.scale(1), tickDeath==20 remove KILLED/dropExperience. Sem cópia de marks nem mutação de atributos/owner/gear no corpo causal local. Custo/tier/cooldown host; sem mana. Ancient ausente, QA NOT_TESTED, hook NOT_VERIFIED, NO_MUTATION.

@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 284/803.**
+**Fichas catalogadas (somente fichas detectadas): 285/803.**
 
-**Barra das fichas catalogadas:** `███████░░░░░░░░░░░░░ 35.4%`
+**Barra das fichas catalogadas:** `███████░░░░░░░░░░░░░ 35.5%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 284/803.**
+**Homologadas para perks (somente fichas detectadas): 285/803.**
 
-**Barra dos contratos técnicos estáticos:** `███████░░░░░░░░░░░░░ 35.4%`
+**Barra dos contratos técnicos estáticos:** `███████░░░░░░░░░░░░░ 35.5%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -305,7 +305,7 @@
 | ✅ | Invader Ars Nouveau Defender | [ficha/invader-ars-nouveau-defender.md](invader-ars-nouveau-defender.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Ars Nouveau Hunter | [ficha/invader-ars-nouveau-hunter.md](invader-ars-nouveau-hunter.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Ars Nouveau Stalker | [ficha/invader-ars-nouveau-stalker.md](invader-ars-nouveau-stalker.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Invader Born In Chaos V1 Bloody Gladfly | [ficha/invader-born-in-chaos-v1-bloody-gladfly.md](invader-born-in-chaos-v1-bloody-gladfly.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Born In Chaos V1 Bloody Gladfly | [ficha/invader-born-in-chaos-v1-bloody-gladfly.md](invader-born-in-chaos-v1-bloody-gladfly.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Born In Chaos V1 Bone Imp | [ficha/invader-born-in-chaos-v1-bone-imp.md](invader-born-in-chaos-v1-bone-imp.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Born In Chaos V1 Bonescaller | [ficha/invader-born-in-chaos-v1-bonescaller.md](invader-born-in-chaos-v1-bonescaller.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Born In Chaos V1 Dark Vortex | [ficha/invader-born-in-chaos-v1-dark-vortex.md](invader-born-in-chaos-v1-dark-vortex.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |

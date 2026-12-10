@@ -558,3 +558,8 @@ HEAD anterior 654846fe680f0e275d29af47d885c37c058f64f4; +2 N2; ZIP 16457599953 e
 ## Dread Hound — DOGTRUCE e seleção
 
 HEAD anterior 945631945f8d03131aec071f389fadcff094b0e7; +1 N2 com gate DOGTRUCE no próprio mob, seleção de classes e predicado natural. Branch 284/803, recorte provisório 284/310 (26 retidas), 493 condicionadas, global branch 1653/3782. Main ec64060203ff64fcb068f3ae3b310aa22e55e63a, zero deste provider, 8/164 integrais. Gates HEAD pendentes; ledger anterior preservado. NO_MUTATION.
+
+
+## Bloody Gadfly — aquisição e efeitos
+
+HEAD anterior f3ac3b0c1547726c5cd4f43f60c8b9d142e08301; +1 N2 Bloody Gadfly (nome histórico da ficha Gladfly preservado), aquisição e efeito de regen no próprio mob, efeitos por baseTick/finalizeSpawn e limite host. Branch 285/803, recorte provisório 285/310 (25 retidas), 493 condicionadas, global branch 1654/3782. Main ec64060203ff64fcb068f3ae3b310aa22e55e63a, zero deste provider e 8/164 integrais. Gates HEAD pendentes. Ledger anterior preservado; NO_MUTATION.
