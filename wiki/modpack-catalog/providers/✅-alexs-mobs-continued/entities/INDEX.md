@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 27/32.**
+**Fichas catalogadas (somente fichas detectadas): 27/34.**
 
-**Barra das fichas catalogadas:** `████████████████░░░░ 84.4%`
+**Barra das fichas catalogadas:** `███████████████░░░░░ 79.4%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 27/32.**
+**Homologadas para perks (somente fichas detectadas): 27/34.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 84.4%`
+**Barra dos contratos técnicos estáticos:** `███████████████░░░░░ 79.4%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -28,6 +28,7 @@
 | ✅ | Cosmic Cod | [ficha/cosmic-cod.md](cosmic-cod.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Crimson Mosquito | [ficha/crimson-mosquito.md](crimson-mosquito.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Crocodile | [ficha/crocodile.md](crocodile.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Dropbear | [ficha/dropbear.md](dropbear.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Elephant | [ficha/elephant.md](elephant.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Enderiophage | [ficha/enderiophage.md](enderiophage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Farseer | [ficha/farseer.md](farseer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -49,6 +50,7 @@
 | ✅ | Spectre | [ficha/spectre.md](spectre.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sugar Glider | [ficha/sugar-glider.md](sugar-glider.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Terrapin | [ficha/terrapin.md](terrapin.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Tiger | [ficha/tiger.md](tiger.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Tusklin | [ficha/tusklin.md](tusklin.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Void Worm | [ficha/void-worm.md](void-worm.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Warped Mosco | [ficha/warped-mosco.md](warped-mosco.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
