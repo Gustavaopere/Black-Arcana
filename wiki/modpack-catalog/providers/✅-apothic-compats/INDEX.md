@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 272/803.**
+**Fichas catalogadas (somente fichas detectadas): 273/803.**
 
-**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 33.9%`
+**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 34.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 272/803.**
+**Homologadas para perks (somente fichas detectadas): 273/803.**
 
-**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 33.9%`
+**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 34.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -285,7 +285,7 @@
 | ⚠️ | Invader Alexsmobs Murmur | [ficha/invader-alexsmobs-murmur.md](invader-alexsmobs-murmur.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexsmobs Rocky Roller | [ficha/invader-alexsmobs-rocky-roller.md](invader-alexsmobs-rocky-roller.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexsmobs Skreecher | [ficha/invader-alexsmobs-skreecher.md](invader-alexsmobs-skreecher.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Invader Alexsmobs Straddler | [ficha/invader-alexsmobs-straddler.md](invader-alexsmobs-straddler.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Alexsmobs Straddler | [ficha/invader-alexsmobs-straddler.md](invader-alexsmobs-straddler.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexsmobs Tarantula Hawk | [ficha/invader-alexsmobs-tarantula-hawk.md](invader-alexsmobs-tarantula-hawk.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Alexsmobs Warped Mosco | [ficha/invader-alexsmobs-warped-mosco.md](invader-alexsmobs-warped-mosco.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Allthemodium Blaze | [ficha/invader-allthemodium-blaze.md](invader-allthemodium-blaze.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |

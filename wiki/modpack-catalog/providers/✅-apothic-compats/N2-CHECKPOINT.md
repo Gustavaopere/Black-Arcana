@@ -505,3 +505,7 @@ HEAD anterior dfb942782a29b35da65503ff18255826b5ef25f4; main ec64060203ff64fcb06
 ## Alex's Caves — consumidores complementares
 
 HEAD anterior 4401d6ed2de7cccc88fe2c3e742626456dbe138b; +2 certificados Caniac, Teletor; Ferrouslime complementado sem promoção (MobTarget3DGoal ainda não extraído). Teletor regular sem arma magnética stock porque Invader não chama finalizeSpawn, não confundir gear com entidade weapon; Caniac distinção entre dano spin escalável e dano fixo 3. Branch 272/803, recorte 272/310 (38 retidas); global branch 1641/3782; main zero deste provider, global integral 8/164. Ledger 1639 entradas anteriores preservadas. CI anterior em andamento; CI novo HEAD a verificar. NO_MUTATION.
+
+## Alex's Mobs — Straddler
+
+HEAD anterior d6494f2e445cd154de559d050bb7d9b478c389e3; +1 contrato N2 Straddler, goal e entidade Stradpole WaterAnimal, dano solicitado fixo 3, autoria parent UUID e fronteira Projectile, escudo condicional, sem consumo de munição. Branch 273/803, recorte provisório 273/310 (37 retidas), 493 candidatas condicionadas; global branch 1642/3782; main ec64060203ff64fcb068f3ae3b310aa22e55e63a, zero deste provider, 8/164 integrais. Ledger anterior preservado; CI novo HEAD a verificar. NO_MUTATION.
