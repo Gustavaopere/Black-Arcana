@@ -1,6 +1,6 @@
 # Emu
 
-**Estado:** ⚠️ PARTIAL / SHA_EXACT_BINARY_BEHAVIOR — contrato N2 não concluído.
+**Estado:** ✅ COMPLETE_PERK_READY / SHA_EXACT_BINARY_BEHAVIOR — contrato N2 estático concluído.
 
 ## Identidade e proveniência
 
@@ -39,4 +39,4 @@ Emu.canPanic()Z retorna true (Code `95ef737cd8a13db65e3eb3c18e8816a5179dcbdf3413
 
 Emu: `canPanic()` retorna true, portanto o filtro não exige idade. Tag publisher `emu_breedables.json` SHA-256 `b6c7cac0b480ef81ea0862bfcdd4892c958547c23420ee9d912bb8c0fd076013`: wheat, replace=false, sujeito a datapack. Golpe/pânico sem custo próprio de mana/XP/itens; reprodução/consumo host. Pontos observáveis: janelas tick8/15, dano, impulso, revengeCooldown, goal, predicado e AMConfig.emuTargetSkeletons.
 
-Evidência: [CI 48629656350](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48629656350) SUCCESS no HEAD `ddda2a5f978fd5f0d05dc4f5b401a932e4a339da`, [artifact 16447162269](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48629656350/artifacts/16447162269), ZIP SHA-256 `c3779ccc3e019a0973872eb84feff68b40fffadddcd4a0daafedbb83feed02f5`, JSON SHA-256 `e20839b0e203b6752009e00b0573456eee2a2852668f6438ddf6cd32848d6b5f`; digests recalculados, grupo `remaining_unresolved_fauna_contracts`, publisher 2.1.13 SHA-exato. Reprodução: `docs/qa/alexsmobs_230_differential.py --interoperability-followup-output` no HEAD citado. Lacuna do predicado fechada; status PARTIAL preservado até publicação atômica do ledger e índices. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+Evidência: [CI 48629656350](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48629656350) SUCCESS no HEAD `ddda2a5f978fd5f0d05dc4f5b401a932e4a339da`, [artifact 16447162269](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48629656350/artifacts/16447162269), ZIP SHA-256 `c3779ccc3e019a0973872eb84feff68b40fffadddcd4a0daafedbb83feed02f5`, JSON SHA-256 `e20839b0e203b6752009e00b0573456eee2a2852668f6438ddf6cd32848d6b5f`; digests recalculados, grupo `remaining_unresolved_fauna_contracts`, publisher 2.1.13 SHA-exato. Reprodução: `docs/qa/alexsmobs_230_differential.py --interoperability-followup-output` no HEAD citado. Lacuna do predicado fechada; contrato estático certificado no recorte delimitado. Os registros PARTIAL anteriores são históricos. Não implica QA físico, configuração implantada ou certificação integral do provider. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

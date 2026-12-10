@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 55/65.**
+**Fichas catalogadas (somente fichas detectadas): 57/65.**
 
-**Barra das fichas catalogadas:** `████████████████░░░░ 84.6%`
+**Barra das fichas catalogadas:** `█████████████████░░░ 87.7%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 55/65.**
+**Homologadas para perks (somente fichas detectadas): 57/65.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 84.6%`
+**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 87.7%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -39,7 +39,7 @@
 | ⚠️ | Crow | [ficha/crow.md](crow.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dropbear | [ficha/dropbear.md](dropbear.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Elephant | [ficha/elephant.md](elephant.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Emu | [ficha/emu.md](emu.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Emu | [ficha/emu.md](emu.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Endergrade | [ficha/endergrade.md](endergrade.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Enderiophage | [ficha/enderiophage.md](enderiophage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Farseer | [ficha/farseer.md](farseer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -49,7 +49,7 @@
 | ✅ | Frilled Shark | [ficha/frilled-shark.md](frilled-shark.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Froststalker | [ficha/froststalker.md](froststalker.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gazelle | [ficha/gazelle.md](gazelle.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gelada Monkey | [ficha/gelada-monkey.md](gelada-monkey.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gelada Monkey | [ficha/gelada-monkey.md](gelada-monkey.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Giant Squid | [ficha/giant-squid.md](giant-squid.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gorilla | [ficha/gorilla.md](gorilla.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Grizzly Bear | [ficha/grizzly-bear.md](grizzly-bear.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |

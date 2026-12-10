@@ -1,6 +1,6 @@
 # Gelada Monkey
 
-**Estado:** ⚠️ PARTIAL / SHA_EXACT_BINARY_BEHAVIOR — contrato N2 não concluído.
+**Estado:** ✅ COMPLETE_PERK_READY / SHA_EXACT_BINARY_BEHAVIOR — contrato N2 estático concluído.
 
 ## Identidade e proveniência
 
@@ -40,4 +40,4 @@ Para Gelada Monkey, canPanic condicionado ao último agressor Gelada e chance 1/
 
 Gelada Monkey: cada candidato avalia seu próprio `canPanic()` (último agressor Gelada e chance 1/3); não é propagação determinística. Tags publisher replace=false: breedables dead_bush SHA-256 `8757987db55d507783cb08237eac984ecfa378cf7a91b94f8193cbec501e36a1`; land_clearing_foods wheat SHA-256 `540d6b50af335cd817f803395e17d942ddf5747e017338e47306de72c272cea3`; grass/short_grass opcionais, tall_grass, dead_bush, fern, large_fern, glow_lichen SHA-256 `fd834fcc558fa72cb89ee5158ab917897e26621a5bd476092ca615728a406ede`. Sem mana/XP por combate/pânico/grooming; capina via usePlayerItem host. Pontos observáveis: tick, swipe, leaderFightTime, revengeCooldown, clearGrassTime, goals e predicado.
 
-Evidência: [CI 48629656350](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48629656350) SUCCESS no HEAD `ddda2a5f978fd5f0d05dc4f5b401a932e4a339da`, [artifact 16447162269](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48629656350/artifacts/16447162269), ZIP SHA-256 `c3779ccc3e019a0973872eb84feff68b40fffadddcd4a0daafedbb83feed02f5`, JSON SHA-256 `e20839b0e203b6752009e00b0573456eee2a2852668f6438ddf6cd32848d6b5f`; digests recalculados, grupo `remaining_unresolved_fauna_contracts`, publisher 2.1.13 SHA-exato. Reprodução: `docs/qa/alexsmobs_230_differential.py --interoperability-followup-output` no HEAD citado. Lacuna do predicado fechada; status PARTIAL preservado até publicação atômica do ledger e índices. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+Evidência: [CI 48629656350](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48629656350) SUCCESS no HEAD `ddda2a5f978fd5f0d05dc4f5b401a932e4a339da`, [artifact 16447162269](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48629656350/artifacts/16447162269), ZIP SHA-256 `c3779ccc3e019a0973872eb84feff68b40fffadddcd4a0daafedbb83feed02f5`, JSON SHA-256 `e20839b0e203b6752009e00b0573456eee2a2852668f6438ddf6cd32848d6b5f`; digests recalculados, grupo `remaining_unresolved_fauna_contracts`, publisher 2.1.13 SHA-exato. Reprodução: `docs/qa/alexsmobs_230_differential.py --interoperability-followup-output` no HEAD citado. Lacuna do predicado fechada; contrato estático certificado no recorte delimitado. Os registros PARTIAL anteriores são históricos. Não implica QA físico, configuração implantada ou certificação integral do provider. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
