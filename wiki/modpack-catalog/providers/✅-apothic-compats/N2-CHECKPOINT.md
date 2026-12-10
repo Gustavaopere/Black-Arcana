@@ -360,3 +360,7 @@ HEAD anterior 1c405878239ad9c539a01a1a6e312ecbbe52efd6; oito perfis, registro e 
 ## Certificação loot — Warden
 
 HEAD anterior 72b01900562033d6d6910fb31439c00cf47d08eb; quatro perfis de armadura Warden, registro e classe/slot stock em source 1.4.1 pinado. Branch 170/707; global 1539/3686; main 0 deste provider, global integral 8/164. NO_MUTATION; CI pendente.
+
+## Rarity overrides — 09/12/2026
+
+HEAD anterior 0bf21539510e7ce2dfbb225daffb4b014a926ec0; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. ChatGPT: 28/28 JSONs diretamente recuperados, 14 categorias com variantes exclusivas, 14 novas fichas e certificados de fonte. Branch 184/721 (25,5%), 537 parciais/condicionados, global branch 1553/3700; main zero deste provider e 8/164 integrais na base. Denominador 707→721 por categoria independente. Ausência de gate Curios no JSON e piso NeoForge divergente documentados. [Matriz](EVIDENCE-RARITY-OVERRIDES-0.2.4.2.md). Ledger blob 210cf97ef5acd68d1fd5485cc8d1975a8a56942d, 350 registros anteriores compactados exclusivamente na serialização; igualdade de todos os 1539 valores anteriores e metadados validada. CI novo HEAD pendente; próximo: 18 loot perfis com targets instalados, data maps, salvaging, consumidores e fechamento de universo. NO_MUTATION, sem merge parcial.

@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 170/707.**
+**Fichas catalogadas (somente fichas detectadas): 184/721.**
 
-**Barra das fichas catalogadas:** `████░░░░░░░░░░░░░░░░ 24.0%`
+**Barra das fichas catalogadas:** `█████░░░░░░░░░░░░░░░ 25.5%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 170/707.**
+**Homologadas para perks (somente fichas detectadas): 184/721.**
 
-**Barra dos contratos técnicos estáticos:** `████░░░░░░░░░░░░░░░░ 24.0%`
+**Barra dos contratos técnicos estáticos:** `█████░░░░░░░░░░░░░░░ 25.5%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -722,6 +722,20 @@
 | ✅ | Magical Dart | [ficha/magical-dart.md](magical-dart.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magical Potato | [ficha/magical-potato.md](magical-potato.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Projectile Velocity | [ficha/projectile-velocity.md](projectile-velocity.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Rarity Override An Focus | [ficha/rarity-override-an-focus.md](rarity-override-an-focus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Rarity Override Back | [ficha/rarity-override-back.md](rarity-override-back.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Rarity Override Belt | [ficha/rarity-override-belt.md](rarity-override-belt.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Rarity Override Body | [ficha/rarity-override-body.md](rarity-override-body.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Rarity Override Bracelet | [ficha/rarity-override-bracelet.md](rarity-override-bracelet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Rarity Override Brooch | [ficha/rarity-override-brooch.md](rarity-override-brooch.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Rarity Override Charm | [ficha/rarity-override-charm.md](rarity-override-charm.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Rarity Override Curio | [ficha/rarity-override-curio.md](rarity-override-curio.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Rarity Override Feet | [ficha/rarity-override-feet.md](rarity-override-feet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Rarity Override Hands | [ficha/rarity-override-hands.md](rarity-override-hands.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Rarity Override Head | [ficha/rarity-override-head.md](rarity-override-head.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Rarity Override Necklace | [ficha/rarity-override-necklace.md](rarity-override-necklace.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Rarity Override Ring | [ficha/rarity-override-ring.md](rarity-override-ring.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Rarity Override Rune | [ficha/rarity-override-rune.md](rarity-override-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Scythe Cleaving | [ficha/scythe-cleaving.md](scythe-cleaving.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Scythe Thunderstruck | [ficha/scythe-thunderstruck.md](scythe-thunderstruck.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Skull Candle Stats | [ficha/skull-candle-stats.md](skull-candle-stats.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
