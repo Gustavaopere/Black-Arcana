@@ -185,3 +185,6 @@ A instalação local autorizada contém `alexsmobs-2.3.0-neoforge-1.21.1.jar` (S
 
 
 **Checkpoint 10/12/2026 — fechamento residual:** Crow e Maned Wolf certificados no publisher 2.1.13 a partir de artifact 16457616914/CI 48646291697 SUCCESS (ZIP/JSON rehashados); Anteater, Gorilla, Grizzly Bear e Komodo Dragon aprofundados. 127/143 contratos N2 observados, 60/76 entidades; universo integral aberto e main 3 históricos; sem merge parcial.
+
+
+**Checkpoint 10/12/2026 — recursos SHA-exatos:** Anteater e Komodo Dragon certificados após validação dos recursos de tag e do filtro/settlement de pickup; Leafcutter Ant, Gorilla e Grizzly Bear aprofundados sem promoção antecipada. 129/143 N2 observados (62/76 entidades), main três históricos, universo aberto. BANANAS upstream divergente rejeitada. Nenhum merge parcial.
