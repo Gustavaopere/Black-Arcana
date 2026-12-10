@@ -18,3 +18,9 @@ Publisher 2.1.13, Minecraft 1.21.1/NeoForge, alexsmobs-2.1.13-neoforge+1.21.1.ja
 Provider mantém autoridade sobre execução, estado, custos, targeting e settlement. Pontos conceituais são parâmetros observáveis; não constituem hooks homologados. NO_MUTATION / fail-closed. Sem duplicar efeitos, consumo, dano ou spawn.
 
 static_technical_contract=PARTIAL; mutating_hook=NOT_VERIFIED; physical_qa=NOT_TESTED; perk_certification=NOT_CERTIFIED; provider_universe_closed=false.
+
+## Complemento causal — fronteiras da coleta residual
+
+`AIBury.start()V` Code `3ee5c713580686c7d38f507be680166bfd0170cd3d063fe86d819c3a2fd243db`: digTime0 e captura stageX/Y/Z do hawk. `stop()V` Code `bc6fc0785c748db76d2174b46e929c14cf3eabaf652c7e451a72549166fb0d20`: digTime0, setDigging(false), setDragging(false), target=null, lastHurtByMob=null; não restaura noPhysics da vítima nesse corpo, não presumir cleanup de remoção antecipada. O estado de física do efeito continua documentado na ficha Debilitating Sting; não promover por associação. Coleta adicional inclui corpos de setters, owner/alliance, reprodução e NBT; restam documentá-los e resolver tags antes do certificado.
+
+Evidência residual: [CI 48661186378](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48661186378) SUCCESS, HEAD `0dff892343650a780be1360483fc959b49aa9e87`, [artifact 16463353683](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48661186378/artifacts/16463353683), ZIP SHA-256 `bb4b05af6fe82b104e8464838f7bf647cb5fad541015e523dee0e99febf0b342`, JSON SHA-256 `50dfeb1319a2e4b27712cc6b7e5969b8a75c416357ead1ea0b5a84f5b14336c2`; ambos recalculados, fingerprint publisher 2.1.13 conferido nos dois grupos. Reprodução `docs/qa/alexsmobs_230_differential.py --interoperability-followup-output` nesse HEAD. PARTIAL até fechar as lacunas explicitadas; NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
