@@ -94,7 +94,7 @@ ApothMobEvents.trySpawnInvader → InvaderRegistry/Constraints/TieredWeights →
 
 ZIP [16427849799](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48595759071/artifacts/16427849799), SHA-256 `087e957993d19e541aaef7d5decaf5177cff37da4d1755dfd57fa2f92d3121bd`, conferido localmente; `hashes.txt` confirma JAR CF 8856293 SHA-256 `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`. Disassembly `javap -p -s -c -constants` de ACEntityRegistry e `com.github.alexmodguy.alexscaves.server.entity.living.VallumraptorEntity`; literal em static initializer e binding de EntityAttributeCreationEvent.put pelos offsets abaixo. A dimensão é a largura × altura registrada; não é AABB declarada no perfil nem dimensão após escala. As bases explícitas de createAttributes() não são valores efetivos. Os modificadores permanentes do host não substituem bases e não garantem consumo por rotas customizadas. As pendências de registro e bases das seções anteriores foram superadas; consumidores adicionais ainda necessários, sem certificação antecipada. 
 
-- Registro literal 248 e binding builder 201; categoria CAVE_CREATURE, dimensão 0.8 × 1.5 blocos.
+- Registro literal 248 e binding builder 159; categoria CAVE_CREATURE, dimensão 0.8 × 1.5 blocos.
 - Bases explícitas: ATTACK_DAMAGE 3; MOVEMENT_SPEED .2; FOLLOW_RANGE 32; MAX_HEALTH 28.
 - Builder termina ACCompat.temptable, herda DinosaurEntity. tick 282–324 alterna movimento .35/.2; 346–376 ao elder HP base32/armor5 e heal36, 398–426 ao sair HP base24/armor0 e heal28 (distinto do builder 28). Não presume reset de modificadores. Falta DinosaurEntity e VallumraptorMeleeGoal para ataque/owner.
 
