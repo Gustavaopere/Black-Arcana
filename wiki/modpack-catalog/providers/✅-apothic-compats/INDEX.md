@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 278/803.**
+**Fichas catalogadas (somente fichas detectadas): 279/803.**
 
-**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 34.6%`
+**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 34.7%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 278/803.**
+**Homologadas para perks (somente fichas detectadas): 279/803.**
 
-**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 34.6%`
+**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 34.7%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -259,7 +259,7 @@
 | ⚠️ | Invader Alexscaves Deep One Knight | [ficha/invader-alexscaves-deep-one-knight.md](invader-alexscaves-deep-one-knight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexscaves Deep One Mage | [ficha/invader-alexscaves-deep-one-mage.md](invader-alexscaves-deep-one-mage.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexscaves Deep One | [ficha/invader-alexscaves-deep-one.md](invader-alexscaves-deep-one.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Invader Alexscaves Ferrouslime | [ficha/invader-alexscaves-ferrouslime.md](invader-alexscaves-ferrouslime.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Alexscaves Ferrouslime | [ficha/invader-alexscaves-ferrouslime.md](invader-alexscaves-ferrouslime.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexscaves Forsaken | [ficha/invader-alexscaves-forsaken.md](invader-alexscaves-forsaken.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Alexscaves Gammaroach | [ficha/invader-alexscaves-gammaroach.md](invader-alexscaves-gammaroach.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Alexscaves Gossamer | [ficha/invader-alexscaves-gossamer.md](invader-alexscaves-gossamer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

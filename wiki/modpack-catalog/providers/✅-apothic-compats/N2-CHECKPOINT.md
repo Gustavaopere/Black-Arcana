@@ -529,3 +529,7 @@ HEAD anterior 91a1997907145e08e0039b556fc1493d85fbff1b; +1 N2 Lifestealer, trans
 ## Born in Chaos — Pumpkin Spirit e Door Knight
 
 HEAD anterior 7d9a0f0baf72b2b0914806ea233126a63710e255; +1 N2 Pumpkin Spirit, categoria MONSTER/classe Animal, custo/cura por interação, persistência e transformação/descarte. Door Knight aprofundado sem promoção: consumidor de bloc/BLOCK_BREAK ainda não comprovado. Branch 278/803, recorte provisório 278/310 (32 retidas), 493 condicionadas; global branch 1647/3782; main ec64060203ff64fcb068f3ae3b310aa22e55e63a zero deste provider, 8/164 integrais. CI 48648811668 em fila na consulta anterior. Ledger anterior semanticamente preservado. NO_MUTATION.
+
+## Alex's Caves — Ferrouslime, extração complementar
+
+HEAD anterior 95fd4a0be151ff83f75f33c7279d82ff50b2765f; main ec64060203ff64fcb068f3ae3b310aa22e55e63a, modlist blob 5886f09c5e89dc556f402de26edd017e20c705be reconferidos. Run 48646622395 job alexscaves success, ZIP 16459236042 conferido; +1 N2 Ferrouslime pela fronteira MobTarget3DGoal. Branch 279/803, recorte provisório 279/310 (31 retidas), 493 condicionadas; global branch 1648/3782; main zero deste provider e 8/164 integrais. Ledger 1647 entradas anteriores preservadas. Outros jobs residuais e gates em fila na consulta anterior. NO_MUTATION.
