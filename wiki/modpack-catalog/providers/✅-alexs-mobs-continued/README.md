@@ -162,3 +162,5 @@ A instalação local autorizada contém `alexsmobs-2.3.0-neoforge-1.21.1.jar` (S
 **Complemento de inventário:** 104→105 objetos, Stradpole independente por transformação acionada via item (chance .45f, custo, criação e discard condicionado). 97/105 N2, 31/39 entidades, universo aberto. Não contar o Stradpole de ataque duas vezes.
 
 **Checkpoint de continuidade:** 101/105 N2 no recorte observado, 35/39 entidades; Cachalot Whale, Dropbear, Stradpole (transformação) e Tiger certificados; Capuchin Monkey, Rhinoceros, Straddler e Void Worm aprofundados e ainda parciais. Universo integral aberto, main três históricos. Sem merge parcial.
+
+**Checkpoint posterior:** 105/105 contratos observados N2; 39/39 entidades observadas. Fechados Capuchin Monkey, Rhinoceros, Straddler e Void Worm. Universo amplo ainda aberto, triagem bounded_candidate_triage em curso; não declarar provider integralmente fechado nem fazer merge parcial.
