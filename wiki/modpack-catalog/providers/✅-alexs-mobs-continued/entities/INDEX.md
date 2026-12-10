@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 45/61.**
+**Fichas catalogadas (somente fichas detectadas): 47/61.**
 
-**Barra das fichas catalogadas:** `██████████████░░░░░░ 73.8%`
+**Barra das fichas catalogadas:** `███████████████░░░░░ 77.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 45/61.**
+**Homologadas para perks (somente fichas detectadas): 47/61.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████░░░░░░ 73.8%`
+**Barra dos contratos técnicos estáticos:** `███████████████░░░░░ 77.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -31,7 +31,7 @@
 | ⚠️ | Caiman | [ficha/caiman.md](caiman.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Capuchin Monkey | [ficha/capuchin-monkey.md](capuchin-monkey.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Catfish | [ficha/catfish.md](catfish.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Centipede Head | [ficha/centipede-head.md](centipede-head.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Centipede Head | [ficha/centipede-head.md](centipede-head.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cosmaw | [ficha/cosmaw.md](cosmaw.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cosmic Cod | [ficha/cosmic-cod.md](cosmic-cod.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Crimson Mosquito | [ficha/crimson-mosquito.md](crimson-mosquito.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -48,7 +48,7 @@
 | ⚠️ | Flying Fish | [ficha/flying-fish.md](flying-fish.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Frilled Shark | [ficha/frilled-shark.md](frilled-shark.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Froststalker | [ficha/froststalker.md](froststalker.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gazelle | [ficha/gazelle.md](gazelle.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gazelle | [ficha/gazelle.md](gazelle.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gelada Monkey | [ficha/gelada-monkey.md](gelada-monkey.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Giant Squid | [ficha/giant-squid.md](giant-squid.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gorilla | [ficha/gorilla.md](gorilla.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
