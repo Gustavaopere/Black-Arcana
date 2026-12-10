@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 54/65.**
+**Fichas catalogadas (somente fichas detectadas): 55/65.**
 
-**Barra das fichas catalogadas:** `████████████████░░░░ 83.1%`
+**Barra das fichas catalogadas:** `████████████████░░░░ 84.6%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 54/65.**
+**Homologadas para perks (somente fichas detectadas): 55/65.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 83.1%`
+**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 84.6%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -64,7 +64,7 @@
 | ✅ | Mantis Shrimp | [ficha/mantis-shrimp.md](mantis-shrimp.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mimic Octopus | [ficha/mimic-octopus.md](mimic-octopus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mimicube | [ficha/mimicube.md](mimicube.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Moose | [ficha/moose.md](moose.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Moose | [ficha/moose.md](moose.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mudskipper | [ficha/mudskipper.md](mudskipper.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mungus | [ficha/mungus.md](mungus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Murmur | [ficha/murmur.md](murmur.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

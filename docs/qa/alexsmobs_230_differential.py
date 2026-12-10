@@ -1318,10 +1318,11 @@ def interoperability_followup_pass(old, javap, output):
     # This tranche requests only unresolved causal boundaries; do not promote
     # certificates from signature discovery alone.
     evidence["remaining_unresolved_fauna_contracts"] = gap_snapshot(old, "2.1.13", javap, {
-        "AnimalAIHerdPanic": None,
+        "AnimalAIHerdPanic": None, "AnimalAIHerdPanic$1": None,
+        "EntityAINearestTarget3D": None, "AnimalAIHurtByTargetNotBaby": {"canUse"},
         "AMPlatform": {"attackReachSqr"},
         "EntityAnteater": {"tick", "doHurtTarget"},
-        "TileEntityLeafcutterAnthill": {"tryReleaseAntAnteater", "isUnfilledChamber", "shrinkFungus", "angerAntsBecauseAnteater"},
+        "TileEntityLeafcutterAnthill": None,
         "BlockLeafcutterAnthill": {"isUnfilledChamber", "amUse", "amStompAnthill", "angerNearbyAnts"},
         "BlockLeafcutterAntChamber": {"isUnfilledChamber", "amUse", "randomTick", "angerNearbyAnts"},
         "EntityCrow$AIDepositChests$1": None, "EntityCrow$AIDepositChests$Sorter": None,
