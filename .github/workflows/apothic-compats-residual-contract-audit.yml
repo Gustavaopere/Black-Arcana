@@ -86,6 +86,31 @@ jobs:
                   DireHoundLeaderEntity DoorKnightEntity DreadHoundEntity FallenChaosKnightEntity KrampusHenchmanEntity
                   LifestealerEntity MissionerEntity MotherSpiderEntity PumpkinSpiritEntity SirPumpkinheadEntity
                   SkeletonThrasherEntity SupremeBonescallerEntity ZombieBruiserEntity ZombieClownEntity ZombieLumberjackEntity
+                  BonecallerSupRanProcedure
+                  MissionarySpawnProProcedure
+                  MissionerDeathTimeIsReachedProcedure
+                  MissionerPriGibieliSushchnostiProcedure
+                  MissionerPriNachalnomPrizyvieSushchnostiProcedure
+                  MissionerPriRanieniiSushchnostiProcedure
+                  MotherSpiderDeathTimeIsReachedProcedure
+                  MotherSpiderPriGibieliSushchnostiProcedure
+                  MotherSpiderSpawnProProcedure
+                  MotherSpiderSummonProcedure
+                  PumpkinSpiritPriObnovlieniiTaktaSushchnostiProcedure
+                  PumpkinSpiritPriShchielchkiePKMPoSushchnostiProcedure
+                  SerPumpkinheadGProcedure
+                  SerPumpkinheadPiProcedure
+                  SerPumpkinheadSpavnProcedure
+                  SheldBlocProcedure
+                  SkeletonThrasherNaturalnoieUsloviiePoiavlieniiaSushchnostiProcedure
+                  SupremeBonecallerPriObnovlieniiTaktaSushchnostiProcedure
+                  ZombieBruiserPriProcedure
+                  ZombieBruiserdedProcedure
+                  ZombieClownDeathTimeIsReachedProcedure
+                  ZombieClownNaturalSpavnProcedure
+                  ZombieClownPriGibieliSushchnostiProcedure
+                  ZombieClownPriRanieniiSushchnostiProcedure
+                  ZombielumberjackpriProcedure
                   BoneImpNaturalnoieUsloviiePoiavlieniiaSushchnostiProcedure
                   BonescallerKoghdaSushchnostRanienaProcedure
                   BonescallerNaturalnoieUsloviiePoiavlieniiaSushchnostiProcedure

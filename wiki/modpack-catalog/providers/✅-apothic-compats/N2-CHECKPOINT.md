@@ -485,3 +485,7 @@ HEAD anterior c0866ba82071bead4c5700764f0248fc45601b6c; base ec64060203ff64fcb06
 ## Lote Born in Chaos — 10/12/2026
 
 10 fichas parciais receberam bases explícitas e callsites de procedures verificadas no ZIP 16429980798. Extração residual ampliada para procedures e classes internas de objetivos; corrigidos sintaxe do extrator e offset Vallumraptor 159 no commit 9c7b010. Sem certificados novos: 267/803; 267/310 no recorte. NO_MUTATION.
+
+## Lote Born in Chaos — complemento
+
+Mais 9 fichas com os parâmetros explícitos e callsites; 19/19 perfis retidos de Born in Chaos com bases e fronteiras, ainda parciais. Extrator ampliado para procedures residuais do segundo lote. Sem certificado novo ou alteração de contagens. Próximo: 11 perfis Alex's Mobs e consumidores extraídos. NO_MUTATION.
