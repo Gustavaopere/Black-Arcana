@@ -553,3 +553,8 @@ HEAD anterior 29166b3e0d4f9bbf4cbc79bc5941856c6aecee96; Tremorsaurus, Skreecher,
 ## Skreecher e Zombie Lumberjack — artefatos complementares
 
 HEAD anterior 654846fe680f0e275d29af47d885c37c058f64f4; +2 N2; ZIP 16457599953 e 16460836154, SHA-256 de ambos e hashes target conferidos. Branch 283/803, 283/310 recorte provisório, 27 retidas e 493 condicionadas, global branch 1652/3782; main ec64060203ff64fcb068f3ae3b310aa22e55e63a, zero deste provider e 8/164 integrais. Gates HEAD pendentes. NO_MUTATION. Ledger anterior preservado.
+
+
+## Dread Hound — DOGTRUCE e seleção
+
+HEAD anterior 945631945f8d03131aec071f389fadcff094b0e7; +1 N2 com gate DOGTRUCE no próprio mob, seleção de classes e predicado natural. Branch 284/803, recorte provisório 284/310 (26 retidas), 493 condicionadas, global branch 1653/3782. Main ec64060203ff64fcb068f3ae3b310aa22e55e63a, zero deste provider, 8/164 integrais. Gates HEAD pendentes; ledger anterior preservado. NO_MUTATION.

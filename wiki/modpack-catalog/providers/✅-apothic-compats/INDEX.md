@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 283/803.**
+**Fichas catalogadas (somente fichas detectadas): 284/803.**
 
-**Barra das fichas catalogadas:** `███████░░░░░░░░░░░░░ 35.2%`
+**Barra das fichas catalogadas:** `███████░░░░░░░░░░░░░ 35.4%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 283/803.**
+**Homologadas para perks (somente fichas detectadas): 284/803.**
 
-**Barra dos contratos técnicos estáticos:** `███████░░░░░░░░░░░░░ 35.2%`
+**Barra dos contratos técnicos estáticos:** `███████░░░░░░░░░░░░░ 35.4%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -311,7 +311,7 @@
 | ⚠️ | Invader Born In Chaos V1 Dark Vortex | [ficha/invader-born-in-chaos-v1-dark-vortex.md](invader-born-in-chaos-v1-dark-vortex.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Born In Chaos V1 Dire Hound Leader | [ficha/invader-born-in-chaos-v1-dire-hound-leader.md](invader-born-in-chaos-v1-dire-hound-leader.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Born In Chaos V1 Door Knight | [ficha/invader-born-in-chaos-v1-door-knight.md](invader-born-in-chaos-v1-door-knight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Invader Born In Chaos V1 Dread Hound | [ficha/invader-born-in-chaos-v1-dread-hound.md](invader-born-in-chaos-v1-dread-hound.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Born In Chaos V1 Dread Hound | [ficha/invader-born-in-chaos-v1-dread-hound.md](invader-born-in-chaos-v1-dread-hound.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Born In Chaos V1 Fallen Chaos Knight | [ficha/invader-born-in-chaos-v1-fallen-chaos-knight.md](invader-born-in-chaos-v1-fallen-chaos-knight.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Born In Chaos V1 Krampus Henchman | [ficha/invader-born-in-chaos-v1-krampus-henchman.md](invader-born-in-chaos-v1-krampus-henchman.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Born In Chaos V1 Krampus | [ficha/invader-born-in-chaos-v1-krampus.md](invader-born-in-chaos-v1-krampus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
