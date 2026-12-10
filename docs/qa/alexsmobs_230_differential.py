@@ -947,6 +947,17 @@ def interoperability_followup_pass(old, javap, output):
     groups = {
         # Candidate-only: exact census identified these independently useful
         # surfaces, but neither registration nor signature proves behavior.
+        "newly_observed_roots": {
+            "EntityDropBear": {"getLowestPos", "doHurtTarget", "registerGoals", "bakeAttributes", "checkFallDamage", "onLand", "launch", "defineSynchedData", "isUpsideDown", "setUpsideDown", "getPositionAbove", "<clinit>"},
+            "EntityDropBear$AIDropMelee": {"canUse", "canContinueToUse", "start", "stop"},
+            "EntityTiger": {"getVisibilityPercent", "bakeAttributes", "setHolding", "addAdditionalSaveData", "readAdditionalSaveData", "<clinit>"},
+            "EntityCachalotWhale": {"recieveEcho", "getReturnEchoVector", "registerGoals", "launch", "attackEntityPartFrom", "bakeAttributes", "addAdditionalSaveData", "readAdditionalSaveData", "defineSynchedData", "setTarget"},
+            "EntityCachalotEcho": {"<init>", "tick", "onEntityHit", "onHitBlock", "canHitEntity", "getOwner", "shoot", "setShooter", "addAdditionalSaveData", "readAdditionalSaveData"},
+            "EntityRhinoceros": {"attackWithPotion", "applyPotion", "mobInteract", "getContainedPotion"},
+            "EntityCapuchinMonkey": {"doHurtTarget", "tick", "mobInteract"},
+            "EntityStraddler": {"tick", "shouldShoot"},
+            "EntityStradpole": {"tick", "onEntityHit", "mobInteract"},
+        },
         "final_observed_entity_gaps": {
             "EntityCrimsonMosquito$FlyTowardsTarget": {"isBittenByMosquito"},
             "EntityCrimsonMosquito$FlyAwayFromTarget": {"getBlockInTargetsViewMosquito"},
@@ -1157,7 +1168,7 @@ def interoperability_followup_pass(old, javap, output):
     }
     evidence = {group: gap_snapshot(old, "2.1.13", javap, methods, set(), set())
                 for group, methods in groups.items()
-                if group in {"final_observed_entity_gaps"}}
+                if group in {"final_observed_entity_gaps", "newly_observed_roots"}}
     # The shared instruction parser retains switch opcodes but not their case rows.
     # Preserve the exact lookup table for the observed Mosco attack dispatch only.
     owner = PREFIX + "entity/EntityWarpedMosco$AttackGoal"

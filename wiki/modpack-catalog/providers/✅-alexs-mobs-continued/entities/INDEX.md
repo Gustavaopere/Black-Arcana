@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 27/34.**
+**Fichas catalogadas (somente fichas detectadas): 27/35.**
 
-**Barra das fichas catalogadas:** `███████████████░░░░░ 79.4%`
+**Barra das fichas catalogadas:** `███████████████░░░░░ 77.1%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 27/34.**
+**Homologadas para perks (somente fichas detectadas): 27/35.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████░░░░░ 79.4%`
+**Barra dos contratos técnicos estáticos:** `███████████████░░░░░ 77.1%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -23,6 +23,7 @@
 | ✅ | Anaconda | [ficha/anaconda.md](anaconda.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Blue Jay | [ficha/blue-jay.md](blue-jay.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Bunfungus | [ficha/bunfungus.md](bunfungus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Cachalot Whale | [ficha/cachalot-whale.md](cachalot-whale.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Catfish | [ficha/catfish.md](catfish.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cosmaw | [ficha/cosmaw.md](cosmaw.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cosmic Cod | [ficha/cosmic-cod.md](cosmic-cod.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

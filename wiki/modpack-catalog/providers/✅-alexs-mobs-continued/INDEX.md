@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 93/100.**
+**Fichas catalogadas (somente fichas detectadas): 93/101.**
 
-**Barra das fichas catalogadas:** `██████████████████░░ 93.0%`
+**Barra das fichas catalogadas:** `██████████████████░░ 92.1%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 93/100.**
+**Homologadas para perks (somente fichas detectadas): 93/101.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████████░░ 93.0%`
+**Barra dos contratos técnicos estáticos:** `██████████████████░░ 92.1%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -76,6 +76,7 @@
 | ✅ | Anaconda | [entities/anaconda.md](entities/anaconda.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Blue Jay | [entities/blue-jay.md](entities/blue-jay.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Bunfungus | [entities/bunfungus.md](entities/bunfungus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Cachalot Whale | [entities/cachalot-whale.md](entities/cachalot-whale.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Catfish | [entities/catfish.md](entities/catfish.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cosmaw | [entities/cosmaw.md](entities/cosmaw.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cosmic Cod | [entities/cosmic-cod.md](entities/cosmic-cod.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -130,7 +131,7 @@
 | ✅ | Damage Types | 2/2 (100.0%) | 2 | [Abrir índice](damage-types/INDEX.md) |
 | ✅ | Effects | 19/19 (100.0%) | 19 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Enchantments | 4/4 (100.0%) | 4 | [Abrir índice](enchantments/INDEX.md) |
-| ⚠️ | Entities | 27/34 (79.4%) | 27 | [Abrir índice](entities/INDEX.md) |
+| ⚠️ | Entities | 27/35 (77.1%) | 27 | [Abrir índice](entities/INDEX.md) |
 | ✅ | Equipment | 11/11 (100.0%) | 11 | [Abrir índice](equipment/INDEX.md) |
 | ✅ | Items | 1/1 (100.0%) | 1 | [Abrir índice](items/INDEX.md) |
 | ✅ | Potions | 1/1 (100.0%) | 1 | [Abrir índice](potions/INDEX.md) |
