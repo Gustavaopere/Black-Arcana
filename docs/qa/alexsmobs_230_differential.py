@@ -1355,6 +1355,32 @@ def interoperability_followup_pass(old, javap, output):
         "TileEntityLeafcutterAnthill$Ant": None,
         "EntityManedWolf": {"getMaxDistToItem", "registerGoals", "canTargetItem", "onGetItem"},
     }, set(), set())
+    # Narrow remaining entity consumers: prior roots are retained in immutable artifacts.
+    evidence["recent_fauna_consumers"] = gap_snapshot(old, "2.1.13", javap, {
+        "EntityOrca": {"registerGoals", "bakeAttributes", "onJumpHit", "breakBlock", "customServerAiStep"},
+        "OrcaAIJump": None, "OrcaAIMeleeJump": None,
+        "EntityRaccoon": {"registerGoals", "onGetItem", "shouldLootItem", "isLootable", "canTargetItem", "onEatItem", "postWashItem", "bondWithBlueJays", "bakeAttributes"},
+        "RaccoonAIWash": None,
+        "EntityRattlesnake": {"registerGoals", "canBeAffected", "bakeAttributes", "doHurtTarget"},
+        "EntityRoadrunner": {"registerGoals", "aiStep", "doHurtTarget", "isInvulnerableTo", "bakeAttributes"},
+        "EntitySeagull": {"registerGoals", "canTargetItem", "onGetItem", "eatItem", "setDataFromTreasureMap", "mobInteract", "bakeAttributes"},
+        "SeagullAIRevealTreasure": None, "SeagullAIStealFromPlayers": None,
+        "EntityTasmanianDevil": {"registerGoals", "onGetItem", "dropBonemeal", "killed", "canTargetItem", "bakeAttributes"},
+        "EntitySeal": {"registerGoals", "onGetItem", "canTargetItem", "isSeekingTreasure", "bakeAttributes"},
+        "SealAIDiveForItems": None,
+        "EntityShoebill": {"registerGoals", "resetFishingCooldown", "onGetItem", "canTargetItem", "bakeAttributes"},
+        "ShoebillAIFish": None,
+        "EntitySkelewag": {"registerGoals", "positionRider", "finalizeSpawn", "bakeAttributes"},
+        "EntitySkelewag$AttackGoal": None,
+        "EntitySnowLeopard": {"registerGoals", "onGetItem", "canTargetItem", "bakeAttributes", "hurt"},
+        "SnowLeopardAIMelee": None,
+        "EntityToucan": {"registerGoals", "getSaplingFor", "initFeedingData", "onGetItem", "canTargetItem", "setSaplingTime", "hasLineOfSightSapling"},
+        "EntitySoulVulture$AITackleMelee": None,
+        "EntityHammerheadShark$CirclePreyGoal": None,
+        "EntityTarantulaHawk$AIBury": None,
+        "EntityTriops": {"registerGoals", "onGetItem", "canTargetItem", "isSearchingForMate", "bakeAttributes"},
+        "GrizzlyBearAIFleeBees$1": None,
+    }, set(), set())
     # The landing/split consumer census is retained in run 48449898688.
     # Capture Stradpole switch targets in the same read-only pass; the
     # standard instruction rows do not retain the key table.
@@ -1429,6 +1455,7 @@ def interoperability_followup_pass(old, javap, output):
                       "mimicream", "ignores_kimono", "enderiophage_rocket", "pupfish_locator",
                       "skreechers_can_spawn_wardens", "mimic_octopus", "shark_tooth_arrow", "banana_slug_slime", "skunk_spray", "stink_bottle", "bison_upgrade", "spiked_turtle_shell", "sombrero", "sea_bear", "crystalized_banana_slug_mucus", "falconry_hood", "mungus", "mungal_spores", "void_worm_beak", "blue_jay", "cosmaw", "leafcutter_pupa", "am_spawns", "shrimp_rice", "mantis_shrimp", "sand_circle", "soul_heart", "catfish", "flutter", "kangaroo", "tusklin", "bison", "endergrade", "murmur", "platypus", "underminer", "warped_toad", "cachalot_whale", "tiger", "dropbear", "rhinoceros", "capuchin_monkey", "straddler", "stradpole", "anaconda", "bunfungus", "cosmic_cod", "crimson_mosquito", "crocodile", "elephant", "enderiophage", "farseer", "giant_squid", "laviathan", "mudskipper", "void_worm", "warped_mosco", "rainbow_jelly", "pigshoes", "emu_egg", "cockroach_ootheca", "end_pirate_anchor", "alligator_snapping_turtle", "anteater", "bone_serpent", "caiman", "centipede", "crow", "emu", "flying_fish", "frilled_shark", "froststalker", "gazelle", "gelada_monkey")
     resource_names += ("hummingbird", "leafcutter_ant", "leafcutter_anthill", "lobster", "maned_wolf", "moose")
+    resource_names += ("gorilla", "grizzly", "komodo_dragon", "orca", "raccoon", "rattlesnake", "roadrunner", "seagull", "tasmanian_devil", "seal", "shoebill", "snow_leopard", "toucan", "triops", "hammerhead", "soul_vulture", "tarantula_hawk")
     with ZipFile(old) as archive:
         resources = {}
         for path in sorted(archive.namelist()):
