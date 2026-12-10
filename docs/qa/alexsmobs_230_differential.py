@@ -1218,20 +1218,11 @@ def interoperability_followup_pass(old, javap, output):
     evidence = {group: gap_snapshot(old, "2.1.13", javap, methods, set(), set())
                 for group, methods in groups.items()
                 if group in {"six_native_root_boundaries"}}
-    # Remaining five observed causal gaps; prior six-root evidence is immutable.
-    evidence["five_root_residual"] = gap_snapshot(old, "2.1.13", javap, {
+    # Remaining Bison cooldown/partner lifecycle. Reuse previous immutable exact runs for other roots.
+    evidence["bison_final_residual"] = gap_snapshot(old, "2.1.13", javap, {
+        "EntityBison": None,
         "EntityBison$AIChargeFurthest": None,
-        "EntityBison": {"pushBackJostling", "applyKnockbackFromBuffalo", "tick", "isValidCharging"},
-        "EntityEndergrade": None,
-        "EntityMurmurHead$AttackGoal": None,
-        "EntityMurmurHead": {"<init>", "registerGoals", "hurt"},
-        "EntityMurmur": {"tick", "createHead", "getHead"},
-        "EntityUnderminer$MineGoal": None,
-        "EntityUnderminer": None,
-        "EntityWarpedToad$TongueAttack": None,
-        "EntityWarpedToad": {"mobInteract", "getJumpPower", "aiStep", "tick", "registerGoals"},
-        "AMCompat": {"isInvulnerableTo", "hurt", "spawnAtLocation"},
-    }, set(), {"lastGivenStack", "minePretendPos"})
+    }, set(), {"chargeCooldown", "chargePartner"})
     # The landing/split consumer census is retained in run 48449898688.
     # Capture Stradpole switch targets in the same read-only pass; the
     # standard instruction rows do not retain the key table.
