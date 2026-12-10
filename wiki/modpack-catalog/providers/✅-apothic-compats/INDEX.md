@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 217/803.**
+**Fichas catalogadas (somente fichas detectadas): 218/803.**
 
-**Barra das fichas catalogadas:** `█████░░░░░░░░░░░░░░░ 27.0%`
+**Barra das fichas catalogadas:** `█████░░░░░░░░░░░░░░░ 27.1%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 217/803.**
+**Homologadas para perks (somente fichas detectadas): 218/803.**
 
-**Barra dos contratos técnicos estáticos:** `█████░░░░░░░░░░░░░░░ 27.0%`
+**Barra dos contratos técnicos estáticos:** `█████░░░░░░░░░░░░░░░ 27.1%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -23,7 +23,7 @@
 | ⚠️ | Affix Armor Attribute Abjured | [ficha/affix-armor-attribute-abjured.md](affix-armor-attribute-abjured.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Armor Attribute Adept | [ficha/affix-armor-attribute-adept.md](affix-armor-attribute-adept.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Armor Attribute Malevolent | [ficha/affix-armor-attribute-malevolent.md](affix-armor-attribute-malevolent.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Affix Armor Attribute Mana | [ficha/affix-armor-attribute-mana.md](affix-armor-attribute-mana.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Affix Armor Attribute Mana | [ficha/affix-armor-attribute-mana.md](affix-armor-attribute-mana.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Armor Attribute Scythe Proficiency | [ficha/affix-armor-attribute-scythe-proficiency.md](affix-armor-attribute-scythe-proficiency.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Armor Attribute Ward Capacity | [ficha/affix-armor-attribute-ward-capacity.md](affix-armor-attribute-ward-capacity.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Affix Armor Attribute Ward Integrity | [ficha/affix-armor-attribute-ward-integrity.md](affix-armor-attribute-ward-integrity.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
