@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 213/740.**
+**Fichas catalogadas (somente fichas detectadas): 213/755.**
 
-**Barra das fichas catalogadas:** `█████░░░░░░░░░░░░░░░ 28.8%`
+**Barra das fichas catalogadas:** `█████░░░░░░░░░░░░░░░ 28.2%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 213/740.**
+**Homologadas para perks (somente fichas detectadas): 213/755.**
 
-**Barra dos contratos técnicos estáticos:** `█████░░░░░░░░░░░░░░░ 28.8%`
+**Barra dos contratos técnicos estáticos:** `█████░░░░░░░░░░░░░░░ 28.2%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -743,6 +743,21 @@
 | ✅ | Rarity Override Necklace | [ficha/rarity-override-necklace.md](rarity-override-necklace.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rarity Override Ring | [ficha/rarity-override-ring.md](rarity-override-ring.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rarity Override Rune | [ficha/rarity-override-rune.md](rarity-override-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging ae2 certus tools | [ficha/salvaging-ae2-certus-tools.md](salvaging-ae2-certus-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging ae2 fluix tools | [ficha/salvaging-ae2-fluix-tools.md](salvaging-ae2-fluix-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging ae2 quartz tools | [ficha/salvaging-ae2-quartz-tools.md](salvaging-ae2-quartz-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging aether gravitite armor | [ficha/salvaging-aether-gravitite-armor.md](salvaging-aether-gravitite-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging aether gravitite tools | [ficha/salvaging-aether-gravitite-tools.md](salvaging-aether-gravitite-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging aether holystone tools | [ficha/salvaging-aether-holystone-tools.md](salvaging-aether-holystone-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging aether skyroot tools | [ficha/salvaging-aether-skyroot-tools.md](salvaging-aether-skyroot-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging aether zanite armor | [ficha/salvaging-aether-zanite-armor.md](salvaging-aether-zanite-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging aether zanite tools | [ficha/salvaging-aether-zanite-tools.md](salvaging-aether-zanite-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging allthemodium allthemodium armor | [ficha/salvaging-allthemodium-allthemodium-armor.md](salvaging-allthemodium-allthemodium-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging allthemodium allthemodium tools | [ficha/salvaging-allthemodium-allthemodium-tools.md](salvaging-allthemodium-allthemodium-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging allthemodium unobtainium armor | [ficha/salvaging-allthemodium-unobtainium-armor.md](salvaging-allthemodium-unobtainium-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging allthemodium unobtainium tools | [ficha/salvaging-allthemodium-unobtainium-tools.md](salvaging-allthemodium-unobtainium-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging allthemodium vibranium armor | [ficha/salvaging-allthemodium-vibranium-armor.md](salvaging-allthemodium-vibranium-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging allthemodium vibranium tools | [ficha/salvaging-allthemodium-vibranium-tools.md](salvaging-allthemodium-vibranium-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Salvaging Ars Nouveau Arcanist Armor | [ficha/salvaging-ars-nouveau-arcanist-armor.md](salvaging-ars-nouveau-arcanist-armor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Salvaging Ars Nouveau Battlemage Armor | [ficha/salvaging-ars-nouveau-battlemage-armor.md](salvaging-ars-nouveau-battlemage-armor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Salvaging Ars Nouveau Sorceror Armor | [ficha/salvaging-ars-nouveau-sorceror-armor.md](salvaging-ars-nouveau-sorceror-armor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

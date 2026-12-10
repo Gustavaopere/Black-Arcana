@@ -26,3 +26,7 @@ Paths sob src/main/java/dev/shadowsoffire/apotheosis/affix/salvaging/ em e825cd9
 ## Validação e limites
 
 Recuperar JSONs por paths e blobs de cada ficha; git show nos SHAs pinados. Dados, registro alvo e consumidores comprovados em fonte, sem SHA-256, configuração/ordem de datapacks, launch ou QA físico. Nenhuma implementação de perk ou hook; NO_MUTATION, fail-closed. Receitas adicionais do host podem coincidir; não garantir rendimento total nem duplicar pipeline.
+
+## Lote condicional AE2/Aether/Allthemodium
+
+15 JSONs recuperados, 27/75 fichas de recipe individualizadas (12 certificadas, 15 condicionadas). Targets não localizados na modlist; não presumir registry ou presença. Restam 48.

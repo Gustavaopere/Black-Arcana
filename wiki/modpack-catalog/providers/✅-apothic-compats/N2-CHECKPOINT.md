@@ -380,3 +380,7 @@ HEAD anterior 7f682cb93bfe2c3dd8a8233fe2b093f7fb792d4a; base ec64060203ff64fcb06
 ## Loot — Cataclysm e Deeper Darker
 
 HEAD anterior e9260a9fb13ec030d2b2b30a6ee7e7a556faf639; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. 9 certificados (pickaxe/shovel/sword em Black Steel/Resonarium/Warden); 3 axes registry confirmado na evidência compartilhada e fallback de categoria pendente por ausência de corpo vanilla createAttributes/compute. [Evidência](EVIDENCE-LOOT-TARGET-CATEGORIES-0.2.4.2.md). Branch 213/740 (28,8%), 527 parciais/condicionadas; global branch 1582/3719; main zero deste provider, 8/164 integrais na base. Ledger blob a0d95b810097c92dc114ea196fccdabe6ccdf6f5, 1573 registros anteriores e metadados preservados. Próximo: 3 axes, 63 salvaging restantes, consumidores e fechamento do universo. NO_MUTATION; CI novo HEAD pendente, sem merge parcial.
+
+## Salvaging — AE2, Aether, Allthemodium
+
+HEAD anterior 3e3e37bc1c0662f1a44a455ac5071a4349c7c76d; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. 15 fichas condicionadas, dados JSON recuperados e vinculados aos blobs; nenhum certificado novo sem target declarado. Branch 213/755 (28.2%), 542 parciais/condicionadas; global branch 1582/3734; main zero deste provider, 8/164 integrais. Ledger intacto. 27/75 receitas individualizadas; 48 restantes. NO_MUTATION, sem merge parcial. CI a verificar no HEAD.
