@@ -176,3 +176,6 @@ A instalação local autorizada contém `alexsmobs-2.3.0-neoforge-1.21.1.jar` (S
 **Checkpoint residual II — 10/12/2026:** mais seis raízes independentes comprovadas, fichas PARTIAL: Emu, Flying Fish, Frilled Shark, Froststalker, Gazelle, Gelada Monkey. 111/123 N2 (45/57 entidades), denominador ampliado por corpo causal, nenhum certificado reaberto. Coleta focalizada nos doze parciais; universo aberto.
 
 **Checkpoint residual III — 10/12/2026:** quatro novas raízes comprovadas e fichas PARTIAL (Gorilla, Grizzly Bear, Hummingbird, Komodo Dragon). Jerboa: produtor/remoção do Fleet Footed já certificado e demais ramos observados de cura/befriended e feedback de salto, sem nova raiz independente comprovada. Hammerhead Shark: CirclePreyGoal identificado, aguarda corpo antes de materializar. 111/127 N2, 45/61 entidades; universo aberto.
+
+
+**Checkpoint 10/12/2026:** Emu, Gelada Monkey e Froststalker certificados; seis fichas parciais anteriores aprofundadas; seis novas raízes parciais (Orca, Raccoon, Rattlesnake, Roadrunner, Seagull, Tasmanian Devil) comprovadas por corpo causal. 125/138 N2 observados, 58/71 entidades. Main três históricos, universo integral aberto, sem merge parcial. [Disposição](INTERACTION-DISPOSITION-2.1.13.md).

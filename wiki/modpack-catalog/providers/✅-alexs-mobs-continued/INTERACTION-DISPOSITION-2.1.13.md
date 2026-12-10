@@ -212,3 +212,15 @@ Ice Shard é componente do Froststalker, não nova raiz. Blobfish, Comb Jelly, C
 - Hammerhead Shark (270–281 bootstrap209): registerGoals Code `f8a37b538797dfdbd7bcd57af65dfa2667dc43b50274d2cdb1ba20858a436ff9` goal CirclePreyGoal prioridade1. Não contar antes de verificar o corpo do goal e settlement.
 
 123→127; 111 certificados mantidos. [CI 48465031451](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48465031451) SUCCESS, HEAD `a71f99fc8d62a4cb62dc286bcb5245a56139ad67`, artifact 16363207583, ZIP SHA-256 `03e4e2c54083bf3b1118131865103c6288ec22bf7a877657131ff262006f43d7`, JSON SHA-256 `4dd27db107fe1a69e0951770c1633d84ca5620649d84738b0c293c294518c803`. Digests recalculados e fingerprint publisher conferido. Grupo `remaining_fauna_triage`; reprodução `docs/qa/alexsmobs_230_differential.py --interoperability-followup-output` no HEAD citado. PARTIAL / NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
+
+## Lote residual — seis raízes independentes (10/12/2026)
+
+- [Orca](entities/orca.md) — PARTIAL, corpo causal comprovado na coleta SHA-exata 48629656350, artifact 16447162269.
+- [Raccoon](entities/raccoon.md) — PARTIAL, corpo causal comprovado na coleta SHA-exata 48629656350, artifact 16447162269.
+- [Rattlesnake](entities/rattlesnake.md) — PARTIAL, corpo causal comprovado na coleta SHA-exata 48629656350, artifact 16447162269.
+- [Roadrunner](entities/roadrunner.md) — PARTIAL, corpo causal comprovado na coleta SHA-exata 48629656350, artifact 16447162269.
+- [Seagull](entities/seagull.md) — PARTIAL, corpo causal comprovado na coleta SHA-exata 48629656350, artifact 16447162269.
+- [Tasmanian Devil](entities/tasmanian-devil.md) — PARTIAL, corpo causal comprovado na coleta SHA-exata 48629656350, artifact 16447162269.
+
+Orca: ataque/salto distinto de Orca's Might; Raccoon: lavagem/domesticação distinta do bonding Blue Jay; Rattlesnake: veneno e regra de presa; Roadrunner: mudança de MOVEMENT_SPEED base no modo Meep; Seagull: roubo de inventário; Tasmanian Devil: uivo com remoção de targets e fuga. 132→138 observadas, 125 certificados preservados, 58/71 entidades. Não promover fichas parciais, universo aberto. Demais candidatos continuam em triagem. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
