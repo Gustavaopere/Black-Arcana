@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 280/803.**
+**Fichas catalogadas (somente fichas detectadas): 281/803.**
 
-**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 34.9%`
+**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 35.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 280/803.**
+**Homologadas para perks (somente fichas detectadas): 281/803.**
 
-**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 34.9%`
+**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 35.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -279,7 +279,7 @@
 | ✅ | Invader Alexsmobs Dropbear | [ficha/invader-alexsmobs-dropbear.md](invader-alexsmobs-dropbear.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexsmobs Enderiophage | [ficha/invader-alexsmobs-enderiophage.md](invader-alexsmobs-enderiophage.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexsmobs Froststalker | [ficha/invader-alexsmobs-froststalker.md](invader-alexsmobs-froststalker.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Invader Alexsmobs Gorilla | [ficha/invader-alexsmobs-gorilla.md](invader-alexsmobs-gorilla.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Alexsmobs Gorilla | [ficha/invader-alexsmobs-gorilla.md](invader-alexsmobs-gorilla.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexsmobs Grizzly Bear | [ficha/invader-alexsmobs-grizzly-bear.md](invader-alexsmobs-grizzly-bear.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Alexsmobs Guster | [ficha/invader-alexsmobs-guster.md](invader-alexsmobs-guster.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexsmobs Murmur | [ficha/invader-alexsmobs-murmur.md](invader-alexsmobs-murmur.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |

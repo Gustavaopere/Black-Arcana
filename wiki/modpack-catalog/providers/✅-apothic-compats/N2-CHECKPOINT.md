@@ -538,3 +538,8 @@ HEAD anterior 95fd4a0be151ff83f75f33c7279d82ff50b2765f; main ec64060203ff64fcb06
 ## Alex's Caves — Grottoceratops e complemento de consumidores
 
 HEAD anterior 2f74d1945ba3c9d80e08887fd34097e168f0061c; +1 N2 Grottoceratops com dano efetivo, retaliação, cura, efeitos de bloco e estado. Deep One / Knight / Mage e Magnetron aprofundados sem promover, inventário publisher reconciliado aritmeticamente com 803 fichas; dependências causais adicionais fixadas no workflow. Branch 280/803, 280/310 no recorte provisório (30 retidas), 493 condicionadas; global branch 1649/3782, main ec64060203ff64fcb068f3ae3b310aa22e55e63a, zero deste provider e 8/164 integrais. Ledger anterior preservado. NO_MUTATION; gates HEAD pendentes.
+
+
+## Gorilla — consumidor de valor base
+
+HEAD anterior b21eba474b3bade1d3dbb42197cc663c1927f688; +1 N2 Gorilla: dano base, resets silverback, charge e tame. Branch 281/803, recorte provisório 281/310 (29 retidas), 493 condicionadas; global branch 1650/3782; main ec64060203ff64fcb068f3ae3b310aa22e55e63a, zero deste provider e 8/164 integrais. Gates HEAD pendentes. Ledger anterior preservado. NO_MUTATION.
