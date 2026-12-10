@@ -18,3 +18,7 @@
 | apothic_compats/recipe | 75 |
 | apothic_compats/tags | 7 |
 | curios/tags | 11 |
+
+## Inventário do artefato publisher — 10/12/2026
+
+[Run 48635007187, artefato 16452016617](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48635007187/artifacts/16452016617), ZIP SHA-256 132109b69ea318bd257267880a5217428ebc9b115c7c2719be4cb8a94e0e5dbc recalculado. JAR oficial CF 8483936, SHA-1 46d3699a4af63531fe84c69fdd2623fbe71fbc75 coincide com modlist; SHA-256 a03cabe9638a810f214865d1c4ab22651895fb14a2b408bf6f49008af8875930. neoforge.mods.toml comprova modId/version/license, required neoforge [21,), minecraft [1.21.1,1.22), placebo [9.6.1,), apotheosis [8.0.1,). source-comparison.json: jar_data_count=source_data_count=1107; source_duplicate_conflicts, jar_only, source_only, semantic_equal_different_bytes, changed todos vazios. Logo igualdade byte a byte dos recursos data/ (não identidade binária de todo código compilado com source). Inventário inclui três mixins, runtime affix/event/loot/curio e classes datagen; ainda reconciliar classes/semântica e fechamento aplicável. Sem execução física. Reproduzir job exact_addon_inventory com archive source pinado e SHA-1 gate; verificar data-sha256.txt. Não substituir a contagem de fichas pela de recursos.

@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 267/803.**
+**Fichas catalogadas (somente fichas detectadas): 270/803.**
 
-**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 33.3%`
+**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 33.6%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 267/803.**
+**Homologadas para perks (somente fichas detectadas): 270/803.**
 
-**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 33.3%`
+**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 33.6%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -167,7 +167,7 @@
 | ✅ | Curio Ornamented Necklace | [ficha/curio-ornamented-necklace.md](curio-ornamented-necklace.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Curio Ornate Ring | [ficha/curio-ornate-ring.md](curio-ornate-ring.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Curio Showy Gloves | [ficha/curio-showy-gloves.md](curio-showy-gloves.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Double Skull Quanta | [ficha/double-skull-quanta.md](double-skull-quanta.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Double Skull Quanta | [ficha/double-skull-quanta.md](double-skull-quanta.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Extra Gem Apotheosis Core Ballast | [ficha/extra-gem-apotheosis-core-ballast.md](extra-gem-apotheosis-core-ballast.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Extra Gem Apotheosis Core Brawlers | [ficha/extra-gem-apotheosis-core-brawlers.md](extra-gem-apotheosis-core-brawlers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Extra Gem Apotheosis Core Breach | [ficha/extra-gem-apotheosis-core-breach.md](extra-gem-apotheosis-core-breach.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -306,7 +306,7 @@
 | ✅ | Invader Ars Nouveau Hunter | [ficha/invader-ars-nouveau-hunter.md](invader-ars-nouveau-hunter.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Ars Nouveau Stalker | [ficha/invader-ars-nouveau-stalker.md](invader-ars-nouveau-stalker.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Born In Chaos V1 Bloody Gladfly | [ficha/invader-born-in-chaos-v1-bloody-gladfly.md](invader-born-in-chaos-v1-bloody-gladfly.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Invader Born In Chaos V1 Bone Imp | [ficha/invader-born-in-chaos-v1-bone-imp.md](invader-born-in-chaos-v1-bone-imp.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Born In Chaos V1 Bone Imp | [ficha/invader-born-in-chaos-v1-bone-imp.md](invader-born-in-chaos-v1-bone-imp.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Born In Chaos V1 Bonescaller | [ficha/invader-born-in-chaos-v1-bonescaller.md](invader-born-in-chaos-v1-bonescaller.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Born In Chaos V1 Dark Vortex | [ficha/invader-born-in-chaos-v1-dark-vortex.md](invader-born-in-chaos-v1-dark-vortex.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Born In Chaos V1 Dire Hound Leader | [ficha/invader-born-in-chaos-v1-dire-hound-leader.md](invader-born-in-chaos-v1-dire-hound-leader.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -820,7 +820,7 @@
 | ⚠️ | Salvaging Undergarden Utherium Tools | [ficha/salvaging-undergarden-utherium-tools.md](salvaging-undergarden-utherium-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Scythe Cleaving | [ficha/scythe-cleaving.md](scythe-cleaving.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Scythe Thunderstruck | [ficha/scythe-thunderstruck.md](scythe-thunderstruck.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Skull Candle Stats | [ficha/skull-candle-stats.md](skull-candle-stats.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Skull Candle Stats | [ficha/skull-candle-stats.md](skull-candle-stats.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Staff Cleaving | [ficha/staff-cleaving.md](staff-cleaving.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Staff Thunderstruck | [ficha/staff-thunderstruck.md](staff-thunderstruck.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
