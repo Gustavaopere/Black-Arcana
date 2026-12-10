@@ -881,6 +881,7 @@ def interoperability_pass(old, javap, output):
     evidence = {}
     for group, (methods, calls, fields) in groups.items():
         evidence[group] = gap_snapshot(old, "2.1.13", javap, methods, calls, fields)
+    resource_names += ("hummingbird", "leafcutter_ant", "leafcutter_anthill", "lobster", "maned_wolf", "moose")
     with ZipFile(old) as archive:
         resources = {}
         for path in sorted(archive.namelist()):
@@ -1314,28 +1315,25 @@ def interoperability_followup_pass(old, javap, output):
     # Complete only the material residual roots, reusing immutable evidence for certified cards.
     # Prior full root bodies remain in immutable artifact 16364700707 (run 48467767046).
     # Collect only unresolved owned goals/state writers and the four newly discovered roots.
-    evidence["remaining_owned_goals_contracts"] = gap_snapshot(old, "2.1.13", javap, {
-        "EntityAlligatorSnappingTurtle$1": None, "EntityAlligatorSnappingTurtle$2": None,
-        "EntityAnteater$AIMelee": None, "EntityAnteater$AITargetAnts": None,
-        "TileEntityLeafcutterAnthill": {"hasAtleastThisManyAnts", "angerAntsBecauseAnteater", "shrinkFungus", "hasNoAnts"},
-        "BoneSerpentAIJump": None, "EntityCaiman$1": None, "EntityCaiman$2": None,
-        "EntityCaiman$3": None, "CaimanAIBellow": None,
-        "EntityCrow$AIDepositChests": None, "EntityCrow$AITargetItems": None,
-        "EntityCrow$AIAvoidPumpkins": None, "CrowAIMelee": None, "CrowAIFollowOwner": None,
-        "EntityEmu$1": None, "EntityEmu$HurtByTargetGoal": None,
-        "EntityFlyingFish$GlideGoal": None, "EntityFrilledShark$AIMelee": None,
-        "EntityFroststalker$1": None, "EntityFroststalker$AIAvoidFire": None,
-        "FroststalkerAIMelee": None, "FroststalkerAIFollowLeader": None,
-        "EntityGeladaMonkey$1": None, "EntityGeladaMonkey$AIClearGrass": None,
-        "GeladaAIGroom": None,
-        "EntityGorilla": None, "GorillaAIForageLeaves": None, "GorillaAIChargeLooker": None,
-        "GorillaAIFollowCaravan": None,
-        "EntityGrizzlyBear": None, "GrizzlyBearAIBeehive": None, "GrizzlyBearAIFleeBees": None,
-        "EntityGrizzlyBear$MeleeAttackGoal": None, "EntityGrizzlyBear$PanicGoal": None,
-        "EntityGrizzlyBear$HurtByTargetGoal": None, "EntityGrizzlyBear$AttackPlayerGoal": None,
-        "EntityHummingbird": None, "EntityHummingbird$AIUseFeeder": None, "HummingbirdAIPollinate": None,
-        "EntityKomodoDragon": None, "KomodoDragonAIBreed": None, "KomodoDragonAIJostle": None,
-    }, set(), {"tameAttackFlag"})
+    # Prior owned goals are retained in immutable artifact 16428028166.
+    # This tranche requests only unresolved causal boundaries; do not promote
+    # certificates from signature discovery alone.
+    evidence["remaining_unresolved_fauna_contracts"] = gap_snapshot(old, "2.1.13", javap, {
+        "AnimalAIHerdPanic": None,
+        "AMPlatform": {"attackReachSqr"},
+        "EntityAnteater": {"tick", "doHurtTarget"},
+        "TileEntityLeafcutterAnthill": {"tryReleaseAntAnteater", "isUnfilledChamber", "shrinkFungus", "angerAntsBecauseAnteater"},
+        "BlockLeafcutterAnthill": {"isUnfilledChamber", "amUse", "amStompAnthill", "angerNearbyAnts"},
+        "BlockLeafcutterAntChamber": {"isUnfilledChamber", "amUse", "randomTick", "angerNearbyAnts"},
+        "EntityCrow$AIDepositChests$1": None, "EntityCrow$AIDepositChests$Sorter": None,
+        "AnimalAITargetItems": None, "AMItemHandlers": {"find"},
+        "MessageCrowMountPlayer": None, "MessageCrowDismount": None,
+        "EntityLeafcutterAnt": None, "LeafcutterAntAIForageLeaves": None,
+        "LeafcutterAntAIFollowCaravan": None,
+        "EntityLobster": None, "EntityManedWolf": None,
+        "EntityMoose": None, "MooseAIJostle": None,
+        "BlockHummingbirdFeeder": None,
+    }, set(), set())
     # The landing/split consumer census is retained in run 48449898688.
     # Capture Stradpole switch targets in the same read-only pass; the
     # standard instruction rows do not retain the key table.
