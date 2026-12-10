@@ -1,10 +1,10 @@
 # Invader Alexscaves Grottoceratops
 
-**Estado:** ⚠️ parcial — dados do addon, registry e bases explícitas do target comprovados; consumidor residual específico abaixo ainda pendente. NO_MUTATION; hook/QA não verificados.
+**Estado:** ✅ contrato técnico estático N2 — perfil regular, aquisição reativa, dano, cura e estado do target comprovados; Ancient condicionado. NO_MUTATION.
 
 ## Identidade e proveniência
 
-Apothic Compats 0.2.4.2, `apothic_compats-0.2.4.2.jar`, CF 8483936, SHA-1 declarado `46d3699a4af63531fe84c69fdd2623fbe71fbc75`; MC 1.21.1, NeoForge 21.1.250, Java 21. SHA-256/paridade binária do addon não comprovados. Target Alex's Caves Continued 1.0.10, SHA-1 `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570`, SHA-256 `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`. [Artefato](https://github.com/Gustavaopere/Black-Arcana/actions/runs/36947136917/artifacts/11202366754) jar-entries.txt: classe `GrottoceratopsEntity.class`, loot `data/alexscaves/loot_table/entities/grottoceratops.json`. Não prova registro ou atributos. Source de outra versão não promovida.
+Apothic Compats 0.2.4.2, `apothic_compats-0.2.4.2.jar`, CF 8483936, SHA-1 declarado `46d3699a4af63531fe84c69fdd2623fbe71fbc75`; MC 1.21.1, NeoForge 21.1.250, Java 21. SHA-256 publisher a03cabe9638a810f214865d1c4ab22651895fb14a2b408bf6f49008af8875930; 1107 recursos data idênticos ao source (ver [inventário](SOURCE-ROSTER-0.2.4.2.md)), sem paridade de código compilado presumida. Target Alex's Caves Continued 1.0.10, SHA-1 `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570`, SHA-256 `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`. [Artefato](https://github.com/Gustavaopere/Black-Arcana/actions/runs/36947136917/artifacts/11202366754) jar-entries.txt: classe `GrottoceratopsEntity.class`, loot `data/alexscaves/loot_table/entities/grottoceratops.json`. Não prova registro ou atributos. Source de outra versão não promovida.
 
 ## Perfis e parâmetros
 
@@ -78,6 +78,17 @@ ZIP [16427849799](https://github.com/Gustavaopere/Black-Arcana/actions/runs/4859
 
 - Registro literal 265 e binding builder 180; categoria CAVE_CREATURE, dimensão 2.3 × 2.5 blocos.
 - Bases explícitas: ATTACK_DAMAGE 10; MOVEMENT_SPEED .2; KNOCKBACK_RESISTANCE .9; FOLLOW_RANGE 32; MAX_HEALTH 50; ARMOR 8.
-- Builder termina com ACCompat.temptable; herda DinosaurEntity. hurt(DamageSource,float) chama DinosaurEntity.hurt no offset 18; GrottoceratopsMeleeGoal instalado. Falta fechar efeitos herdados e ataque, sem inferir dono ou domesticação.
+- Builder termina com ACCompat.temptable; herda DinosaurEntity. hurt(DamageSource,float) chama DinosaurEntity.hurt no offset 18; GrottoceratopsMeleeGoal instalado. Efeitos herdados e ataque delimitados na seção de fechamento abaixo.
 
-NO_MUTATION / NOT_VERIFIED / NOT_TESTED; sem promoção de certificado. Reprodução: JAR pinado e classes acima, mais consumidores ainda pendentes.
+NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Reprodução: JAR pinado, classes acima e complemento abaixo.
+
+
+## Fechamento N2 — combate, cura e estado
+
+[ZIP 16459236042](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48646622395/artifacts/16459236042), SHA-256 5e6db645cdac23f596e5ac6999868518d913a13b55c908e135b0df7f5bf375e7, hashes do target conferidos. GrottoceratopsEntity, DinosaurEntity, GrottoceratopsMeleeGoal, GrottoceratopsEatPlantsGoal, ACCompat.
+
+- registerGoals 185–217: HurtByTargetGoal prioridade 1 exclui GrottoceratopsEntity e setAlertOthers; nenhum NearestAttackableTargetGoal<Player> nessa variante. Invader por si não implica ataque imediato ao jogador. MeleeGoal prioridade 1, canUse alvo vivo. Seleção de ram/tail quando distância < soma das larguras +3 e NO_ANIMATION; animações 20 ticks, ram coeficiente 1 e tail 1.5, janelas ticks 11–12. checkAndDealDamage 0–127 exige LoS e distância < soma das larguras +1, lê AttributeInstance.getValue de ATTACK_DAMAGE, solicita dano mobAttack(this) multiplicado pelo coeficiente, depois ACCompat.knockback (= delegação LivingEntity.knockback) força .8+.5*coeficiente, sem condicionar ao retorno hurt. Navegação 1.35 fora de ramo de animação. Aumento de ATTACK_DAMAGE afeta esse valor solicitado; ATTACK_KNOCKBACK não é lido pelo método; escala altera larguras usadas nos gates, não substituir pela AABB de spawn do JSON.
+- hurt 0–21 multiplica dano recebido por .75 se entidade direta VallumraptorEntity, depois delega DinosaurEntity.hurt. tick 157–199 solicita heal(5) se CHEW (40 ticks) ou CHEW_FROM_GROUND (60) e tick da animação > duração-1; tick 251–278 a cada 100 ticks, saúde < max efetivo, solicita heal(2). Não garantir cura líquida nem inferir multiplicador HEALING_RECEIVED sem host/AA. tick 278–347 decrementa resetAttackerCooldown positivo; quando <=0, servidor, não baby e lastHurtByMob nulo/morto, setTarget(lastHurtByMob) e cooldown 600.
+- EatPlantsGoal prioridade 5, range do construtor 16; canContinue exige super e mão principal vazia; acceptedDistance largura+1. isValidTarget lê bloco acima: CURLY_FERN lower ou tag GROTTOCERATOPS_FOOD_BLOCKS; tick quando alcançado e idle inicia CHEW_FROM_GROUND, após tick>15 solicita destroyBlock(pos,false), ignora retorno; se estado anterior CURLY_FERN, solicita FIDDLEHEAD. Não há checagem própria de mobGriefing nesse método; não afirmar destruição aceita. Cura decorre de animação, não do retorno do destroyBlock. isFood TREE_STAR, setInLove chama super e CHEW se idle; getBreedOffspring cria nova entidade via ACCompat.createEntity, sem copiar modifiers/marcas nessa chamada.
+- DinosaurEntity estende TamableAnimal; NBT delega super e grava/recupera Command, Egg, AltSkin (Retro true legado =>1). travel cancela path e zera entrada quando dancing/sitting, depois delega. canOwnerMount, canOwnerCommand, tamesFromHatching, onFeedMixture retornam false e não têm overrides na variante. isAlliedTo trata owner quando tame e outros TamableAnimal do mesmo owner, depois fallback. Não atribuir owner pelo invader. O ciclo autônomo de reprodução/ovo é fronteira do target e não do perfil de geração; não afirmar transmissão dos modificadores a descendentes. O contrato cobre a geração e o mob resultante, não catálogo independente de reprodução nem gameplay do target inteiro.
+- Intervenção potencial: parâmetros de atributo e tier no host, consumo do atributo no checkAndDealDamage, gates de IA e cura; hooks mutadores não comprovados, não implementar. Custo inicial/chance/cooldown do perfil conforme host acima, nenhum cast/mana próprio. Ancient condicionado à presença não observada. QA física NOT_TESTED, NO_MUTATION.

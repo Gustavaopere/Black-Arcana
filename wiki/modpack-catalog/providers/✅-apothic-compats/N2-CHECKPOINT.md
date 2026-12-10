@@ -533,3 +533,8 @@ HEAD anterior 7d9a0f0baf72b2b0914806ea233126a63710e255; +1 N2 Pumpkin Spirit, ca
 ## Alex's Caves — Ferrouslime, extração complementar
 
 HEAD anterior 95fd4a0be151ff83f75f33c7279d82ff50b2765f; main ec64060203ff64fcb068f3ae3b310aa22e55e63a, modlist blob 5886f09c5e89dc556f402de26edd017e20c705be reconferidos. Run 48646622395 job alexscaves success, ZIP 16459236042 conferido; +1 N2 Ferrouslime pela fronteira MobTarget3DGoal. Branch 279/803, recorte provisório 279/310 (31 retidas), 493 condicionadas; global branch 1648/3782; main zero deste provider e 8/164 integrais. Ledger 1647 entradas anteriores preservadas. Outros jobs residuais e gates em fila na consulta anterior. NO_MUTATION.
+
+
+## Alex's Caves — Grottoceratops e complemento de consumidores
+
+HEAD anterior 2f74d1945ba3c9d80e08887fd34097e168f0061c; +1 N2 Grottoceratops com dano efetivo, retaliação, cura, efeitos de bloco e estado. Deep One / Knight / Mage e Magnetron aprofundados sem promover, inventário publisher reconciliado aritmeticamente com 803 fichas; dependências causais adicionais fixadas no workflow. Branch 280/803, 280/310 no recorte provisório (30 retidas), 493 condicionadas; global branch 1649/3782, main ec64060203ff64fcb068f3ae3b310aa22e55e63a, zero deste provider e 8/164 integrais. Ledger anterior preservado. NO_MUTATION; gates HEAD pendentes.
