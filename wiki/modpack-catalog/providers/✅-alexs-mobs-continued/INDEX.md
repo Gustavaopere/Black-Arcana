@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 113/131.**
+**Fichas catalogadas (somente fichas detectadas): 116/131.**
 
-**Barra das fichas catalogadas:** `█████████████████░░░ 86.3%`
+**Barra das fichas catalogadas:** `█████████████████░░░ 88.5%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 113/131.**
+**Homologadas para perks (somente fichas detectadas): 116/131.**
 
-**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 86.3%`
+**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 88.5%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -73,15 +73,15 @@
 | ✅ | Lavawax | [enchantments/lavawax.md](enchantments/lavawax.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Serpentfriend | [enchantments/serpentfriend.md](enchantments/serpentfriend.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Straddle Jump | [enchantments/straddle-jump.md](enchantments/straddle-jump.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Alligator Snapping Turtle | [entities/alligator-snapping-turtle.md](entities/alligator-snapping-turtle.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Alligator Snapping Turtle | [entities/alligator-snapping-turtle.md](entities/alligator-snapping-turtle.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Anaconda | [entities/anaconda.md](entities/anaconda.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Anteater | [entities/anteater.md](entities/anteater.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Bison | [entities/bison.md](entities/bison.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Blue Jay | [entities/blue-jay.md](entities/blue-jay.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Bone Serpent | [entities/bone-serpent.md](entities/bone-serpent.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Bone Serpent | [entities/bone-serpent.md](entities/bone-serpent.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Bunfungus | [entities/bunfungus.md](entities/bunfungus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cachalot Whale | [entities/cachalot-whale.md](entities/cachalot-whale.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Caiman | [entities/caiman.md](entities/caiman.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Caiman | [entities/caiman.md](entities/caiman.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Capuchin Monkey | [entities/capuchin-monkey.md](entities/capuchin-monkey.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Catfish | [entities/catfish.md](entities/catfish.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Centipede Head | [entities/centipede-head.md](entities/centipede-head.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -161,7 +161,7 @@
 | ✅ | Damage Types | 2/2 (100.0%) | 2 | [Abrir índice](damage-types/INDEX.md) |
 | ✅ | Effects | 19/19 (100.0%) | 19 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Enchantments | 4/4 (100.0%) | 4 | [Abrir índice](enchantments/INDEX.md) |
-| ⚠️ | Entities | 47/65 (72.3%) | 47 | [Abrir índice](entities/INDEX.md) |
+| ⚠️ | Entities | 50/65 (76.9%) | 50 | [Abrir índice](entities/INDEX.md) |
 | ✅ | Equipment | 11/11 (100.0%) | 11 | [Abrir índice](equipment/INDEX.md) |
 | ✅ | Items | 1/1 (100.0%) | 1 | [Abrir índice](items/INDEX.md) |
 | ✅ | Potions | 1/1 (100.0%) | 1 | [Abrir índice](potions/INDEX.md) |

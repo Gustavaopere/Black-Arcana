@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 47/65.**
+**Fichas catalogadas (somente fichas detectadas): 50/65.**
 
-**Barra das fichas catalogadas:** `██████████████░░░░░░ 72.3%`
+**Barra das fichas catalogadas:** `███████████████░░░░░ 76.9%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 47/65.**
+**Homologadas para perks (somente fichas detectadas): 50/65.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████░░░░░░ 72.3%`
+**Barra dos contratos técnicos estáticos:** `███████████████░░░░░ 76.9%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -20,15 +20,15 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Alligator Snapping Turtle | [ficha/alligator-snapping-turtle.md](alligator-snapping-turtle.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Alligator Snapping Turtle | [ficha/alligator-snapping-turtle.md](alligator-snapping-turtle.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Anaconda | [ficha/anaconda.md](anaconda.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Anteater | [ficha/anteater.md](anteater.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Bison | [ficha/bison.md](bison.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Blue Jay | [ficha/blue-jay.md](blue-jay.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Bone Serpent | [ficha/bone-serpent.md](bone-serpent.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Bone Serpent | [ficha/bone-serpent.md](bone-serpent.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Bunfungus | [ficha/bunfungus.md](bunfungus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cachalot Whale | [ficha/cachalot-whale.md](cachalot-whale.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Caiman | [ficha/caiman.md](caiman.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Caiman | [ficha/caiman.md](caiman.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Capuchin Monkey | [ficha/capuchin-monkey.md](capuchin-monkey.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Catfish | [ficha/catfish.md](catfish.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Centipede Head | [ficha/centipede-head.md](centipede-head.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
