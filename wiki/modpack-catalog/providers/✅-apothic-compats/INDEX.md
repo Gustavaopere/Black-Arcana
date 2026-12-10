@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 255/803.**
+**Fichas catalogadas (somente fichas detectadas): 256/803.**
 
-**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 31.8%`
+**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 31.9%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 255/803.**
+**Homologadas para perks (somente fichas detectadas): 256/803.**
 
-**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 31.8%`
+**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 31.9%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -155,7 +155,7 @@
 | ✅ | Affix Staff Ranged Mob Effect Grievous | [ficha/affix-staff-ranged-mob-effect-grievous.md](affix-staff-ranged-mob-effect-grievous.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Staff Ranged Mob Effect Ivy Laced | [ficha/affix-staff-ranged-mob-effect-ivy-laced.md](affix-staff-ranged-mob-effect-ivy-laced.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Affix Staff Ranged Mob Effect Shulkers | [ficha/affix-staff-ranged-mob-effect-shulkers.md](affix-staff-ranged-mob-effect-shulkers.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Candle Holder Arcana | [ficha/candle-holder-arcana.md](candle-holder-arcana.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Candle Holder Arcana | [ficha/candle-holder-arcana.md](candle-holder-arcana.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Curio Adorned Boots | [ficha/curio-adorned-boots.md](curio-adorned-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Curio Back Plate | [ficha/curio-back-plate.md](curio-back-plate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Curio Body Chain | [ficha/curio-body-chain.md](curio-body-chain.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

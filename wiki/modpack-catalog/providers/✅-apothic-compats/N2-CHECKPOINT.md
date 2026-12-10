@@ -465,3 +465,7 @@ HEAD anterior dd11928d4a1e821f98cb0ccbee7f87d6c4f33b90; base ec64060203ff64fcb06
 ## Extração residual — 10/12/2026
 
 HEAD anterior eac2373c6632d2ee2a39521b28a304031e7bd86e; branch 255/803 e recorte provisório 255/310. Reconciliadas 493 candidatas e 55 retidas (52 invaders, três stats). Consulta a logs dos três auditores de artefato exato confirmou ausência de cobertura integral dos builders de entidade; acesso direto a CurseMaven nesta sessão falhou por DNS. Iniciada extração read-only única e delimitada das classes remanescentes, sem alteração de gates gerais nem do runtime. [Lista](RESIDUAL-TARGETS-0.2.4.2.md). CI e resultados ainda não comprovados. Sem merge parcial.
+
+## Retomada — resultado de extração residual e Candle Holder — 10/12/2026
+
+HEAD anterior af967c78e0d5ec4a4d594aaff55209c55f45a01f; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. CI anterior 60/60 workflows success; auditor run 48595759071 5/5 jobs success. Todos cinco ZIPs baixados e digests verificados. +1 certificado Candle Holder por JAR alvo Supplementaries 4.1.4, getter/estado 1..4 e consumidor 1.6.2. Double Skull/Skull Candle complementados, sem promoção: getters herdados e invariantes nulos ainda pendentes. Branch 256/803 (31,9%), recorte provisório 256/310 (54 retidas, 493 candidatas condicionadas); global branch 1625/3782. Main zero do provider, 8/164 integrais na base. Preservação semântica dos 1624 certificados anteriores. Próximo: invaders com artefatos agora disponíveis; obter EnhancedSkullBlockTile. NO_MUTATION, sem merge parcial.
