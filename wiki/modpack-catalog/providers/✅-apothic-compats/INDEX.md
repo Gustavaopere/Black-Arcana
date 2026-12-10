@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 251/803.**
+**Fichas catalogadas (somente fichas detectadas): 252/803.**
 
-**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 31.3%`
+**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 31.4%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 251/803.**
+**Homologadas para perks (somente fichas detectadas): 252/803.**
 
-**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 31.3%`
+**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 31.4%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -245,7 +245,7 @@
 | ⚠️ | Gear Set Summit Undergarden Utherium | [ficha/gear-set-summit-undergarden-utherium.md](gear-set-summit-undergarden-utherium.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gem Ars Nouveau Mana | [ficha/gem-ars-nouveau-mana.md](gem-ars-nouveau-mana.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gem Malum Etheric | [ficha/gem-malum-etheric.md](gem-malum-etheric.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gem Malum Soul Stained | [ficha/gem-malum-soul-stained.md](gem-malum-soul-stained.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gem Malum Soul Stained | [ficha/gem-malum-soul-stained.md](gem-malum-soul-stained.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gem Malum Thief | [ficha/gem-malum-thief.md](gem-malum-thief.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Aether Aerwhale | [ficha/invader-aether-aerwhale.md](invader-aether-aerwhale.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Aether Cockatrice | [ficha/invader-aether-cockatrice.md](invader-aether-cockatrice.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |

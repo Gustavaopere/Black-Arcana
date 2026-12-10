@@ -26,3 +26,7 @@ ID do recurso `apothic_compats:curios/malum/etheric`; [JSON pinado](https://gith
 - `{"type":"apotheosis:attribute","attribute":"malum:soul_ward_capacity","gem_class":{"key":"curios","types":["apothic_compats:hands","apothic_compats:bracelet","apothic_compats:ring","apothic_compats:body","apothic_compats:back","apothic_compats:belt","apothic_compats:feet","apothic_compats:head","apothic_compats:necklace","apothic_compats:charm","apothic_compats:curio","apothic_compats:brooch","apothic_compats:rune","apothic_compats:an_focus"]},"operation":"add_value","values":{"flawed":3,"normal":6,"flawless":9,"perfect":12}}`
 
 [Prova de seleção e consumidores](EVIDENCE-EXTRA-GEM-BONUSES-8.8.0.md): extensão da mesma gema, não nova gema. GemRegistry.onReload e Gem.appendExtraBonus rejeitam conflito de categoria; seleção por categoria e pureza suportada. Não confundir custos do socket com cast nem assumir coexistência com outro bônus da mesma categoria. Curios/NeoForge e consumidor final ainda condicionados. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
+## Complemento causal — 10/12/2026
+
+[Fiery Embrace e ressonância](EVIDENCE-MALUM-GEM-STATE-1.8.2.md): tick quando duração%10=0, extingue fogo e solicita cura A+1 quando ferido, não resistência contínua. ARCANE_RESONANCE base1, faixa0..2048, lida no triggerSpiritCollection e encaminhada a responders; consumidores finais individuais ainda não delimitados. SOUL_WARD_CAPACITY ADD_VALUE no Curios usa saldo e cap no tick, não absorção direta de HP ([evidência](EVIDENCE-MALUM-ATTRIBUTES-1.8.2.md)). Manter parcial, NO_MUTATION.
