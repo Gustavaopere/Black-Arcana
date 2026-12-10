@@ -86,6 +86,30 @@ jobs:
                   DireHoundLeaderEntity DoorKnightEntity DreadHoundEntity FallenChaosKnightEntity KrampusHenchmanEntity
                   LifestealerEntity MissionerEntity MotherSpiderEntity PumpkinSpiritEntity SirPumpkinheadEntity
                   SkeletonThrasherEntity SupremeBonescallerEntity ZombieBruiserEntity ZombieClownEntity ZombieLumberjackEntity
+                  BoneImpNaturalnoieUsloviiePoiavlieniiaSushchnostiProcedure
+                  BonescallerKoghdaSushchnostRanienaProcedure
+                  BonescallerNaturalnoieUsloviiePoiavlieniiaSushchnostiProcedure
+                  BonescallerPriGibieliSushchnostiProcedure
+                  CorpseFlyappearanceProcedure
+                  DarcGonProcedure
+                  DarkVortexPriGibieliSushchnostiProcedure
+                  DarkVortexSProcedure
+                  DecrepitSkeletonPriObnovlieniiTaktaSushchnostiProcedure
+                  DireHoundLeaderPriGibieliSushchnostiProcedure
+                  DireHoundLeadercallProcedure
+                  DirehoundleaderspawnProcedure
+                  DoorKnightDeathTimeIsReachedProcedure
+                  DreadHoundSpProcedure
+                  FallenChaosKnightSProcedure
+                  GadflyPriProcedure
+                  KrampusHenchmanPriNachalnomPrizyvieSushchnostiProcedure
+                  KrampusHenchmanPriObnovlieniiTikaSushchnostiProcedure
+                  KrampusSpawnProProcedure
+                  LifestealerPriObnovlieniiTikaSushchnostiProcedure
+                  LifestealerSpawnProProcedure
+                  MaggotPriNachalnomPrizyvieSushchnostiProcedure
+                  ZombieswithDoorKoghdaSushchnostRanienaProcedure
+                  ZombieswithDoorNaturalnoieUsloviiePoiavlieniiaSushchnostiProcedure
               ''',
               'supplementaries': 'CandleHolderBlock',
               'amendments': 'DoubleSkullBlock DoubleSkullBlockTile AbstractCandleSkullBlock CandleSkullBlockTile EnhancedSkullBlockTile',
@@ -94,6 +118,9 @@ jobs:
           with zipfile.ZipFile(jar) as z:
               names = [n for n in z.namelist() if n.endswith('.class')]
               chosen = {n for n in names if n.rsplit('/',1)[-1][:-6] in target_names}
+              if scope == 'born_in_chaos_v1':
+                  entity_names = {n for n in target_names if n.endswith('Entity')}
+                  chosen.update(n for n in names if n.rsplit('/',1)[-1].split('$')[0] in entity_names and '$' in n.rsplit('/',1)[-1])
               unresolved = sorted(target_names - {n.rsplit('/',1)[-1][:-6] for n in chosen})
               if unresolved: raise RuntimeError('missing exact class names: ' + repr(unresolved))
               related = set()

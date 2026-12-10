@@ -481,3 +481,7 @@ HEAD anterior 68c816a377ae5f2963d707cf601a5e2f990c4296; base ec64060203ff64fcb06
 ## Retomada — correção do auditor e fronteiras Alex's Caves — 10/12/2026
 
 HEAD anterior c0866ba82071bead4c5700764f0248fc45601b6c; base ec64060203ff64fcb068f3ae3b310aa22e55e63a; PR #1366. 59/60 workflows anteriores success, falha única no job 149428733867: regex de classe em Gossamer após revisão da ficha. Corrigido extrator read-only para lista fixa das classes efetivamente extraídas (ZIPs verificados) e dependências causalmente referenciadas, preservando gates/hash. Onze fichas parciais Alex's Caves receberam registry, builder, bases, dimensões e fronteiras de consumo; não promovidas sem os consumidores restantes. Branch 267/803, recorte provisório 267/310 (43 retidas), 493 candidatas condicionadas; global branch 1636/3782; main zero deste provider e 8/164 integrais na base. Ledger/índices de contagem intactos. Próximo: ler nova extração e concluir contratos elegíveis; demais Alex's Mobs/Born in Chaos e stats. NO_MUTATION; CI novo HEAD pendente, sem merge parcial.
+
+## Lote Born in Chaos — 10/12/2026
+
+10 fichas parciais receberam bases explícitas e callsites de procedures verificadas no ZIP 16429980798. Extração residual ampliada para procedures e classes internas de objetivos; corrigidos sintaxe do extrator e offset Vallumraptor 159 no commit 9c7b010. Sem certificados novos: 267/803; 267/310 no recorte. NO_MUTATION.

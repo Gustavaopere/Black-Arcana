@@ -71,3 +71,24 @@ ApothMobEvents.trySpawnInvader → InvaderRegistry/Constraints/TieredWeights →
 ## Interoperabilidade e validação
 
 [Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) fixa host/Placebo e consumidores. Registry exato comprovado; falta bytecode do createAttributes e fronteiras causais internas da entidade. Ancient Reforging ausente. NO_MUTATION, fail-closed, sem hook ou QA físico.
+
+## Evidência residual — bases do target e fronteiras de procedures (10/12/2026)
+
+ZIP [16429980798](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48595759071/artifacts/16429980798), SHA-256 `028c395edb05d7747be3dc7e6598251ac20f8b44fc6d85490f12efb05788ea9a`; JAR CF 8268280 SHA-256 `a0271a24db8622434d9573c5e789d451a05c9211173885049284e1911e2499c7` (hashes.txt). `javap -p -s -c -constants net.mcreator.borninchaosv.entity.KrampusHenchmanEntity`: createAttributes inicia por Mob.createMobAttributes, depois adiciona bases explícitas (não valores efetivos):
+
+- `MOVEMENT_SPEED` = .29
+- `MAX_HEALTH` = 30
+- `ARMOR` = 5
+- `ATTACK_DAMAGE` = 4
+- `FOLLOW_RANGE` = 32
+- `STEP_HEIGHT` = .8
+- `KNOCKBACK_RESISTANCE` = .2
+- `ATTACK_KNOCKBACK` = .6
+
+Callsites de `net.mcreator.borninchaosv.procedures.*Procedure.execute` observados no corpo da classe (offset por método):
+
+- `finalizeSpawn@13` → `KrampusHenchmanPriNachalnomPrizyvieSushchnostiProcedure.execute`.
+- `baseTick@5` → `KrampusHenchmanPriObnovlieniiTikaSushchnostiProcedure.execute`.
+- `lambda$init$0@28` → `KrampusSpawnProProcedure.execute`.
+
+Os nomes das procedures não provam seu comportamento. Não atribuir efeitos, dano, drops ou reset de modificadores a partir de seus nomes. Necessário fechar procedimentos e objetivos de IA efetivamente alcançados; o predicado de spawn natural não equivale ao caminho de criação do host. Sem promoção de certificado; NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
