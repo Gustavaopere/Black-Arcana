@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 45/57.**
+**Fichas catalogadas (somente fichas detectadas): 45/61.**
 
-**Barra das fichas catalogadas:** `███████████████░░░░░ 78.9%`
+**Barra das fichas catalogadas:** `██████████████░░░░░░ 73.8%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 45/57.**
+**Homologadas para perks (somente fichas detectadas): 45/61.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████░░░░░ 78.9%`
+**Barra dos contratos técnicos estáticos:** `██████████████░░░░░░ 73.8%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -51,8 +51,12 @@
 | ⚠️ | Gazelle | [ficha/gazelle.md](gazelle.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gelada Monkey | [ficha/gelada-monkey.md](gelada-monkey.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Giant Squid | [ficha/giant-squid.md](giant-squid.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gorilla | [ficha/gorilla.md](gorilla.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Grizzly Bear | [ficha/grizzly-bear.md](grizzly-bear.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Guster | [ficha/guster.md](guster.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Hummingbird | [ficha/hummingbird.md](hummingbird.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Kangaroo | [ficha/kangaroo.md](kangaroo.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Komodo Dragon | [ficha/komodo-dragon.md](komodo-dragon.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Laviathan | [ficha/laviathan.md](laviathan.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mantis Shrimp | [ficha/mantis-shrimp.md](mantis-shrimp.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mimic Octopus | [ficha/mimic-octopus.md](mimic-octopus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

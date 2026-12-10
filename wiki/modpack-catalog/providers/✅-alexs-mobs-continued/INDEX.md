@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 111/123.**
+**Fichas catalogadas (somente fichas detectadas): 111/127.**
 
-**Barra das fichas catalogadas:** `██████████████████░░ 90.2%`
+**Barra das fichas catalogadas:** `█████████████████░░░ 87.4%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 111/123.**
+**Homologadas para perks (somente fichas detectadas): 111/127.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████████░░ 90.2%`
+**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 87.4%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -104,8 +104,12 @@
 | ⚠️ | Gazelle | [entities/gazelle.md](entities/gazelle.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Gelada Monkey | [entities/gelada-monkey.md](entities/gelada-monkey.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Giant Squid | [entities/giant-squid.md](entities/giant-squid.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gorilla | [entities/gorilla.md](entities/gorilla.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Grizzly Bear | [entities/grizzly-bear.md](entities/grizzly-bear.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Guster | [entities/guster.md](entities/guster.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Hummingbird | [entities/hummingbird.md](entities/hummingbird.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Kangaroo | [entities/kangaroo.md](entities/kangaroo.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Komodo Dragon | [entities/komodo-dragon.md](entities/komodo-dragon.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Laviathan | [entities/laviathan.md](entities/laviathan.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mantis Shrimp | [entities/mantis-shrimp.md](entities/mantis-shrimp.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mimic Octopus | [entities/mimic-octopus.md](entities/mimic-octopus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -153,7 +157,7 @@
 | ✅ | Damage Types | 2/2 (100.0%) | 2 | [Abrir índice](damage-types/INDEX.md) |
 | ✅ | Effects | 19/19 (100.0%) | 19 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Enchantments | 4/4 (100.0%) | 4 | [Abrir índice](enchantments/INDEX.md) |
-| ⚠️ | Entities | 45/57 (78.9%) | 45 | [Abrir índice](entities/INDEX.md) |
+| ⚠️ | Entities | 45/61 (73.8%) | 45 | [Abrir índice](entities/INDEX.md) |
 | ✅ | Equipment | 11/11 (100.0%) | 11 | [Abrir índice](equipment/INDEX.md) |
 | ✅ | Items | 1/1 (100.0%) | 1 | [Abrir índice](items/INDEX.md) |
 | ✅ | Potions | 1/1 (100.0%) | 1 | [Abrir índice](potions/INDEX.md) |

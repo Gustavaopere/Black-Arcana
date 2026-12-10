@@ -201,3 +201,14 @@ Centipede body/tail e Bone Serpent part são componentes, não denominadores adi
 - [Gelada Monkey](entities/gelada-monkey.md) — PARTIAL; corpo causal SHA-exato observado, lacunas na ficha.
 
 Ice Shard é componente do Froststalker, não nova raiz. Blobfish, Comb Jelly, Cockroach e Devil's Hole Pupfish permanecem em disposição: estados cosméticos, locomoção/ovo vanilla e reprodução não são automaticamente objeto relevante; verificar consumidores independentes antes de excluir. 117→123; 111 certificados mantidos. [CI 48465031451](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48465031451) SUCCESS, HEAD `a71f99fc8d62a4cb62dc286bcb5245a56139ad67`, artifact 16363207583, ZIP SHA-256 `03e4e2c54083bf3b1118131865103c6288ec22bf7a877657131ff262006f43d7`, JSON SHA-256 `4dd27db107fe1a69e0951770c1633d84ca5620649d84738b0c293c294518c803`. Digests recalculados e fingerprint publisher conferido. Grupo `remaining_fauna_triage`; reprodução `docs/qa/alexsmobs_230_differential.py --interoperability-followup-output` no HEAD citado. Nenhum hook mutador homologado, nenhum QA físico, sem certificado. PARTIAL / NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
+## Lote residual III — mundo, cultivo e combate
+
+- [Gorilla](entities/gorilla.md) — PARTIAL com corpo causal comprovado.
+- [Grizzly Bear](entities/grizzly-bear.md) — PARTIAL com corpo causal comprovado.
+- [Hummingbird](entities/hummingbird.md) — PARTIAL com corpo causal comprovado.
+- [Komodo Dragon](entities/komodo-dragon.md) — PARTIAL com corpo causal comprovado.
+- Jerboa (1460–1471 bootstrap279): mobInteract e hurt com hashes coincidentes com [Fleet Footed](effects/fleet-footed.md); não duplicar produtor. jumpFromGround Code `8c24a835838b8ae9509f05b0a9fc608ac5592104ab45c44ee98902e4f8aecd45` delega Animal.jumpFromGround, branches de velocidade/distância convergem sem alteração adicional de delta e emite evento1 servidor. Cura/befriended já delimitados em Fleet Footed. Sem outra raiz independente comprovada nesse recorte.
+- Hammerhead Shark (270–281 bootstrap209): registerGoals Code `f8a37b538797dfdbd7bcd57af65dfa2667dc43b50274d2cdb1ba20858a436ff9` goal CirclePreyGoal prioridade1. Não contar antes de verificar o corpo do goal e settlement.
+
+123→127; 111 certificados mantidos. [CI 48465031451](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48465031451) SUCCESS, HEAD `a71f99fc8d62a4cb62dc286bcb5245a56139ad67`, artifact 16363207583, ZIP SHA-256 `03e4e2c54083bf3b1118131865103c6288ec22bf7a877657131ff262006f43d7`, JSON SHA-256 `4dd27db107fe1a69e0951770c1633d84ca5620649d84738b0c293c294518c803`. Digests recalculados e fingerprint publisher conferido. Grupo `remaining_fauna_triage`; reprodução `docs/qa/alexsmobs_230_differential.py --interoperability-followup-output` no HEAD citado. PARTIAL / NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
