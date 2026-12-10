@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 252/803.**
+**Fichas catalogadas (somente fichas detectadas): 253/803.**
 
-**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 31.4%`
+**Barra das fichas catalogadas:** `██████░░░░░░░░░░░░░░ 31.5%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 252/803.**
+**Homologadas para perks (somente fichas detectadas): 253/803.**
 
-**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 31.4%`
+**Barra dos contratos técnicos estáticos:** `██████░░░░░░░░░░░░░░ 31.5%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -182,7 +182,7 @@
 | ✅ | Extra Gem Apotheosis Core Tyrannical | [ficha/extra-gem-apotheosis-core-tyrannical.md](extra-gem-apotheosis-core-tyrannical.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Extra Gem Apotheosis Core Warlord | [ficha/extra-gem-apotheosis-core-warlord.md](extra-gem-apotheosis-core-warlord.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Extra Gem Apotheosis Overworld Earth | [ficha/extra-gem-apotheosis-overworld-earth.md](extra-gem-apotheosis-overworld-earth.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Extra Gem Apotheosis Overworld Royalty | [ficha/extra-gem-apotheosis-overworld-royalty.md](extra-gem-apotheosis-overworld-royalty.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Extra Gem Apotheosis Overworld Royalty | [ficha/extra-gem-apotheosis-overworld-royalty.md](extra-gem-apotheosis-overworld-royalty.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Extra Gem Apotheosis Overworld Verdant Ruin | [ficha/extra-gem-apotheosis-overworld-verdant-ruin.md](extra-gem-apotheosis-overworld-verdant-ruin.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Extra Gem Apotheosis The End Mageslayer | [ficha/extra-gem-apotheosis-the-end-mageslayer.md](extra-gem-apotheosis-the-end-mageslayer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Extra Gem Apotheosis The Nether Blood Lord | [ficha/extra-gem-apotheosis-the-nether-blood-lord.md](extra-gem-apotheosis-the-nether-blood-lord.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
