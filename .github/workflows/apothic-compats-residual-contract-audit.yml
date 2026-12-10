@@ -80,6 +80,32 @@ jobs:
                   AMEntityRegistry EntityBunfungus EntityCosmaw EntityCrimsonMosquito EntityDropBear
                   EntityEnderiophage EntityFroststalker EntityGorilla EntityGrizzlyBear EntityGuster
                   EntityMurmur EntityRockyRoller EntitySkreecher EntityStraddler EntityTarantulaHawk EntityWarpedMosco
+                  AMCompat
+                  AMEffectRegistry
+                  EntityCrimsonMosquito$FlyAwayFromTarget
+                  EntityCrimsonMosquito$FlyTowardsTarget
+                  EntityEnderiophage$1
+                  EntityEnderiophage$2
+                  EntityEnderiophage$FlyTowardsTarget
+                  EntityGrizzlyBear$AttackPlayerGoal
+                  EntityGrizzlyBear$HurtByTargetGoal
+                  EntityGrizzlyBear$MeleeAttackGoal
+                  EntityGuster$MeleeGoal
+                  EntityIceShard
+                  EntityMosquitoSpit
+                  EntityMurmurHead
+                  EntityRockyRoller$AIMelee
+                  EntityRockyRoller$AIRollIdle
+                  EntitySandShot
+                  EntitySkreecher$1
+                  EntitySkreecher$2
+                  EntitySkreecher$FollowTargetGoal
+                  EntityStradpole
+                  EntityTarantulaHawk$AIBury
+                  EntityTarantulaHawk$AIMelee
+                  FroststalkerAIMelee
+                  GorillaAIChargeLooker
+                  StraddlerAIShoot
               ''',
               'born_in_chaos_v1': '''
                   BornInChaosV1ModEntities BloodyGadflyEntity BoneImpEntity BonescallerEntity DarkVortexEntity

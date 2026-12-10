@@ -89,3 +89,13 @@ ApothMobEvents.trySpawnInvader → InvaderRegistry/Constraints/TieredWeights →
 ## Interoperabilidade e validação
 
 [Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) fixa host/Placebo e consumidores; artefato comprova existência de classes/loot, não registro e bases exatos. Ancient Reforging não localizado na modlist; nenhuma execução presumida. NO_MUTATION, fail-closed, sem hook ou QA físico.
+
+## Evidência residual — bases e fronteiras dos consumidores (10/12/2026)
+
+ZIP [16427748894](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48595759071/artifacts/16427748894), SHA-256 `e3762882006832149e7e0fbb89f472bcd7a56eeae8df6e3d069f3d87c82db4d6`; JAR CF 8856498 SHA-256 `eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8` (hashes.txt). `javap -p -s -c -constants com.github.alexthe666.alexsmobs.entity.EntityEnderiophage`.
+
+Bases explícitas do builder: MAX_HEALTH=20; FOLLOW_RANGE=16; MOVEMENT_SPEED=0.15000000596046448; ATTACK_DAMAGE=2. Valores efetivos dependem de operação, modificadores, clamps e caminho consumidor; não confundir base e resultado.
+
+rideTick@322: AMCompat.hurt com mobAttack(this), fload 10; @399 BLINDNESS 400 ticks em EnderMan; @494 ENDER_FLU 12000 ticks; @602 amplifier limitado por Math.min(n+1,4). Falta fechar cálculo de fload 10, AMCompat, seleção de hospedeiro e efeito ENDER_FLU.
+
+O contrato do perfil permanece parcial até fechar a fronteira residual. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

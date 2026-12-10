@@ -489,3 +489,7 @@ HEAD anterior c0866ba82071bead4c5700764f0248fc45601b6c; base ec64060203ff64fcb06
 ## Lote Born in Chaos — complemento
 
 Mais 9 fichas com os parâmetros explícitos e callsites; 19/19 perfis retidos de Born in Chaos com bases e fronteiras, ainda parciais. Extrator ampliado para procedures residuais do segundo lote. Sem certificado novo ou alteração de contagens. Próximo: 11 perfis Alex's Mobs e consumidores extraídos. NO_MUTATION.
+
+## Lote Alex's Mobs — 10/12/2026
+
+11/11 perfis retidos complementados com bases explícitas e callsites/fronteiras do ZIP 16427748894. Extração seletiva ampliada para consumidores comprovados por referências no bytecode. 41 fichas parciais de invaders trabalhadas nesta sessão (11 Alex's Caves, 19 Born in Chaos, 11 Alex's Mobs); dois stats de skull restantes também precisam de consumidores. Contagens inalteradas: 267/803; 267/310 no recorte. CI reexecutada pela mudança de extrator, resultado pendente. NO_MUTATION.

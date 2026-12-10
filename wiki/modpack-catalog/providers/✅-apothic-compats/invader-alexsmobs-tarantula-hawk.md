@@ -71,3 +71,13 @@ ApothMobEvents.trySpawnInvader → InvaderRegistry/Constraints/TieredWeights →
 ## Interoperabilidade e validação
 
 [Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) fixa host/Placebo e consumidores; artefato comprova existência de classes/loot, não registro e bases exatos. Ancient Reforging não localizado na modlist; nenhuma execução presumida. NO_MUTATION, fail-closed, sem hook ou QA físico.
+
+## Evidência residual — bases e fronteiras dos consumidores (10/12/2026)
+
+ZIP [16427748894](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48595759071/artifacts/16427748894), SHA-256 `e3762882006832149e7e0fbb89f472bcd7a56eeae8df6e3d069f3d87c82db4d6`; JAR CF 8856498 SHA-256 `eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8` (hashes.txt). `javap -p -s -c -constants com.github.alexthe666.alexsmobs.entity.EntityTarantulaHawk`.
+
+Bases explícitas do builder: MAX_HEALTH=18; ARMOR=4; FOLLOW_RANGE=32; MOVEMENT_SPEED=0.30000001192092896; ATTACK_DAMAGE=5. Valores efetivos dependem de operação, modificadores, clamps e caminho consumidor; não confundir base e resultado.
+
+tick@1078–1083 solicita hurt por mobAttack(this), constante 10, não ATTACK_DAMAGE nesse callsite. Falta AIMelee/AIBury para dano, efeitos e ownership; não presume multiplicação do hit fixo.
+
+O contrato do perfil permanece parcial até fechar a fronteira residual. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
