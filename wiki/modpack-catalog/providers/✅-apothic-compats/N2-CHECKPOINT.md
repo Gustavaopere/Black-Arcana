@@ -396,3 +396,7 @@ HEAD anterior d5ecc8bed927f61e1f86710e54c1482ef8379032; base ec64060203ff64fcb06
 ## Salvaging — Twilight Forest e Undergarden
 
 HEAD anterior c6aeb1c4916c40c88714928f4d58ebc28eb450db; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. 12 fichas condicionadas, JSONs e blobs; nenhum certificado novo sem target declarado. Branch 213/803 (26.5%), 590 parciais/condicionadas; global branch 1582/3782; main zero deste provider, 8/164 integrais. Ledger intacto. 75/75 receitas individualizadas; 0 restantes. NO_MUTATION, sem merge parcial. CI a verificar.
+
+## Correção de CI — 09/12/2026
+
+HEAD anterior 05b388cb91d805a41c952e00feb65fef717ec759; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. Job [provider_index_consistency](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48440701557/job/148791290002) aponta exclusivamente rendered index drift do INDEX deste provider; logs de três checks de Alexs Caves confirmam mesma falha no checker final. 63 títulos condicionais de salvaging divergiam de friendly(card.stem) do gerador 4e1a49c5203e4eff836fa65bbf4aff5cc6e6047f. Corrigidos títulos para .title() com underscores/hífens convertidos em espaços, sem mudar status, links, contagens, ledger ou gates. Branch 213/803 (26,5%), 590 parciais/condicionadas; main 0 deste provider e global integral main 8/164. CI novo HEAD a verificar. Próximo: consumidores de afixos/gemas, mecânicas transversais, categorias e fechamento do universo aplicável. NO_MUTATION, sem merge parcial.

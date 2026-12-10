@@ -743,81 +743,81 @@
 | ✅ | Rarity Override Necklace | [ficha/rarity-override-necklace.md](rarity-override-necklace.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rarity Override Ring | [ficha/rarity-override-ring.md](rarity-override-ring.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rarity Override Rune | [ficha/rarity-override-rune.md](rarity-override-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging ae2 certus tools | [ficha/salvaging-ae2-certus-tools.md](salvaging-ae2-certus-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging ae2 fluix tools | [ficha/salvaging-ae2-fluix-tools.md](salvaging-ae2-fluix-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging ae2 quartz tools | [ficha/salvaging-ae2-quartz-tools.md](salvaging-ae2-quartz-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging aether gravitite armor | [ficha/salvaging-aether-gravitite-armor.md](salvaging-aether-gravitite-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging aether gravitite tools | [ficha/salvaging-aether-gravitite-tools.md](salvaging-aether-gravitite-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging aether holystone tools | [ficha/salvaging-aether-holystone-tools.md](salvaging-aether-holystone-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging aether skyroot tools | [ficha/salvaging-aether-skyroot-tools.md](salvaging-aether-skyroot-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging aether zanite armor | [ficha/salvaging-aether-zanite-armor.md](salvaging-aether-zanite-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging aether zanite tools | [ficha/salvaging-aether-zanite-tools.md](salvaging-aether-zanite-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging allthemodium allthemodium armor | [ficha/salvaging-allthemodium-allthemodium-armor.md](salvaging-allthemodium-allthemodium-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging allthemodium allthemodium tools | [ficha/salvaging-allthemodium-allthemodium-tools.md](salvaging-allthemodium-allthemodium-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging allthemodium unobtainium armor | [ficha/salvaging-allthemodium-unobtainium-armor.md](salvaging-allthemodium-unobtainium-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging allthemodium unobtainium tools | [ficha/salvaging-allthemodium-unobtainium-tools.md](salvaging-allthemodium-unobtainium-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging allthemodium vibranium armor | [ficha/salvaging-allthemodium-vibranium-armor.md](salvaging-allthemodium-vibranium-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging allthemodium vibranium tools | [ficha/salvaging-allthemodium-vibranium-tools.md](salvaging-allthemodium-vibranium-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Ae2 Certus Tools | [ficha/salvaging-ae2-certus-tools.md](salvaging-ae2-certus-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Ae2 Fluix Tools | [ficha/salvaging-ae2-fluix-tools.md](salvaging-ae2-fluix-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Ae2 Quartz Tools | [ficha/salvaging-ae2-quartz-tools.md](salvaging-ae2-quartz-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Aether Gravitite Armor | [ficha/salvaging-aether-gravitite-armor.md](salvaging-aether-gravitite-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Aether Gravitite Tools | [ficha/salvaging-aether-gravitite-tools.md](salvaging-aether-gravitite-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Aether Holystone Tools | [ficha/salvaging-aether-holystone-tools.md](salvaging-aether-holystone-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Aether Skyroot Tools | [ficha/salvaging-aether-skyroot-tools.md](salvaging-aether-skyroot-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Aether Zanite Armor | [ficha/salvaging-aether-zanite-armor.md](salvaging-aether-zanite-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Aether Zanite Tools | [ficha/salvaging-aether-zanite-tools.md](salvaging-aether-zanite-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Allthemodium Allthemodium Armor | [ficha/salvaging-allthemodium-allthemodium-armor.md](salvaging-allthemodium-allthemodium-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Allthemodium Allthemodium Tools | [ficha/salvaging-allthemodium-allthemodium-tools.md](salvaging-allthemodium-allthemodium-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Allthemodium Unobtainium Armor | [ficha/salvaging-allthemodium-unobtainium-armor.md](salvaging-allthemodium-unobtainium-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Allthemodium Unobtainium Tools | [ficha/salvaging-allthemodium-unobtainium-tools.md](salvaging-allthemodium-unobtainium-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Allthemodium Vibranium Armor | [ficha/salvaging-allthemodium-vibranium-armor.md](salvaging-allthemodium-vibranium-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Allthemodium Vibranium Tools | [ficha/salvaging-allthemodium-vibranium-tools.md](salvaging-allthemodium-vibranium-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Salvaging Ars Nouveau Arcanist Armor | [ficha/salvaging-ars-nouveau-arcanist-armor.md](salvaging-ars-nouveau-arcanist-armor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Salvaging Ars Nouveau Battlemage Armor | [ficha/salvaging-ars-nouveau-battlemage-armor.md](salvaging-ars-nouveau-battlemage-armor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Salvaging Ars Nouveau Sorceror Armor | [ficha/salvaging-ars-nouveau-sorceror-armor.md](salvaging-ars-nouveau-sorceror-armor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Salvaging Cataclysm Black Steel Tools | [ficha/salvaging-cataclysm-black-steel-tools.md](salvaging-cataclysm-black-steel-tools.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging deep_aether skyjade armor | [ficha/salvaging-deep-aether-skyjade-armor.md](salvaging-deep-aether-skyjade-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging deep_aether skyjade tools | [ficha/salvaging-deep-aether-skyjade-tools.md](salvaging-deep-aether-skyjade-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging deep_aether stratus armor | [ficha/salvaging-deep-aether-stratus-armor.md](salvaging-deep-aether-stratus-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging deep_aether stratus tools | [ficha/salvaging-deep-aether-stratus-tools.md](salvaging-deep-aether-stratus-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Deep Aether Skyjade Armor | [ficha/salvaging-deep-aether-skyjade-armor.md](salvaging-deep-aether-skyjade-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Deep Aether Skyjade Tools | [ficha/salvaging-deep-aether-skyjade-tools.md](salvaging-deep-aether-skyjade-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Deep Aether Stratus Armor | [ficha/salvaging-deep-aether-stratus-armor.md](salvaging-deep-aether-stratus-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Deep Aether Stratus Tools | [ficha/salvaging-deep-aether-stratus-tools.md](salvaging-deep-aether-stratus-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Salvaging Deeperdarker Stratus Armor | [ficha/salvaging-deeperdarker-stratus-armor.md](salvaging-deeperdarker-stratus-armor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Salvaging Deeperdarker Stratus Tools | [ficha/salvaging-deeperdarker-stratus-tools.md](salvaging-deeperdarker-stratus-tools.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Salvaging Deeperdarker Warden Armor | [ficha/salvaging-deeperdarker-warden-armor.md](salvaging-deeperdarker-warden-armor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Salvaging Deeperdarker Warden Tools | [ficha/salvaging-deeperdarker-warden-tools.md](salvaging-deeperdarker-warden-tools.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging eternal_starlight aethersent armor | [ficha/salvaging-eternal-starlight-aethersent-armor.md](salvaging-eternal-starlight-aethersent-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging eternal_starlight aethersent tools | [ficha/salvaging-eternal-starlight-aethersent-tools.md](salvaging-eternal-starlight-aethersent-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging eternal_starlight amaramber armor | [ficha/salvaging-eternal-starlight-amaramber-armor.md](salvaging-eternal-starlight-amaramber-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging eternal_starlight amaramber tools | [ficha/salvaging-eternal-starlight-amaramber-tools.md](salvaging-eternal-starlight-amaramber-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging eternal_starlight deepsilver armor | [ficha/salvaging-eternal-starlight-deepsilver-armor.md](salvaging-eternal-starlight-deepsilver-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging eternal_starlight deepsilver tools | [ficha/salvaging-eternal-starlight-deepsilver-tools.md](salvaging-eternal-starlight-deepsilver-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging eternal_starlight flowglaze tools | [ficha/salvaging-eternal-starlight-flowglaze-tools.md](salvaging-eternal-starlight-flowglaze-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging eternal_starlight glacite armor | [ficha/salvaging-eternal-starlight-glacite-armor.md](salvaging-eternal-starlight-glacite-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging eternal_starlight glacite tools | [ficha/salvaging-eternal-starlight-glacite-tools.md](salvaging-eternal-starlight-glacite-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging eternal_starlight malarite tools | [ficha/salvaging-eternal-starlight-malarite-tools.md](salvaging-eternal-starlight-malarite-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging eternal_starlight starfire tools | [ficha/salvaging-eternal-starlight-starfire-tools.md](salvaging-eternal-starlight-starfire-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging eternal_starlight starlit diamond armor | [ficha/salvaging-eternal-starlight-starlit-diamond-armor.md](salvaging-eternal-starlight-starlit-diamond-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging eternal_starlight starlit diamond tools | [ficha/salvaging-eternal-starlight-starlit-diamond-tools.md](salvaging-eternal-starlight-starlit-diamond-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging eternal_starlight thermal springstone armor | [ficha/salvaging-eternal-starlight-thermal-springstone-armor.md](salvaging-eternal-starlight-thermal-springstone-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging eternal_starlight thermal springstone tools | [ficha/salvaging-eternal-starlight-thermal-springstone-tools.md](salvaging-eternal-starlight-thermal-springstone-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Eternal Starlight Aethersent Armor | [ficha/salvaging-eternal-starlight-aethersent-armor.md](salvaging-eternal-starlight-aethersent-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Eternal Starlight Aethersent Tools | [ficha/salvaging-eternal-starlight-aethersent-tools.md](salvaging-eternal-starlight-aethersent-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Eternal Starlight Amaramber Armor | [ficha/salvaging-eternal-starlight-amaramber-armor.md](salvaging-eternal-starlight-amaramber-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Eternal Starlight Amaramber Tools | [ficha/salvaging-eternal-starlight-amaramber-tools.md](salvaging-eternal-starlight-amaramber-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Eternal Starlight Deepsilver Armor | [ficha/salvaging-eternal-starlight-deepsilver-armor.md](salvaging-eternal-starlight-deepsilver-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Eternal Starlight Deepsilver Tools | [ficha/salvaging-eternal-starlight-deepsilver-tools.md](salvaging-eternal-starlight-deepsilver-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Eternal Starlight Flowglaze Tools | [ficha/salvaging-eternal-starlight-flowglaze-tools.md](salvaging-eternal-starlight-flowglaze-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Eternal Starlight Glacite Armor | [ficha/salvaging-eternal-starlight-glacite-armor.md](salvaging-eternal-starlight-glacite-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Eternal Starlight Glacite Tools | [ficha/salvaging-eternal-starlight-glacite-tools.md](salvaging-eternal-starlight-glacite-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Eternal Starlight Malarite Tools | [ficha/salvaging-eternal-starlight-malarite-tools.md](salvaging-eternal-starlight-malarite-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Eternal Starlight Starfire Tools | [ficha/salvaging-eternal-starlight-starfire-tools.md](salvaging-eternal-starlight-starfire-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Eternal Starlight Starlit Diamond Armor | [ficha/salvaging-eternal-starlight-starlit-diamond-armor.md](salvaging-eternal-starlight-starlit-diamond-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Eternal Starlight Starlit Diamond Tools | [ficha/salvaging-eternal-starlight-starlit-diamond-tools.md](salvaging-eternal-starlight-starlit-diamond-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Eternal Starlight Thermal Springstone Armor | [ficha/salvaging-eternal-starlight-thermal-springstone-armor.md](salvaging-eternal-starlight-thermal-springstone-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Eternal Starlight Thermal Springstone Tools | [ficha/salvaging-eternal-starlight-thermal-springstone-tools.md](salvaging-eternal-starlight-thermal-springstone-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Salvaging Malum Malignant Stronghold Armor | [ficha/salvaging-malum-malignant-stronghold-armor.md](salvaging-malum-malignant-stronghold-armor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Salvaging Malum Soulhunter Armor | [ficha/salvaging-malum-soulhunter-armor.md](salvaging-malum-soulhunter-armor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Salvaging Malum Soulstained Armor | [ficha/salvaging-malum-soulstained-armor.md](salvaging-malum-soulstained-armor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Salvaging Malum Soulstained Tools | [ficha/salvaging-malum-soulstained-tools.md](salvaging-malum-soulstained-tools.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging mekanismtools bronze armor | [ficha/salvaging-mekanismtools-bronze-armor.md](salvaging-mekanismtools-bronze-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging mekanismtools bronze tools | [ficha/salvaging-mekanismtools-bronze-tools.md](salvaging-mekanismtools-bronze-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging mekanismtools lapis armor | [ficha/salvaging-mekanismtools-lapis-armor.md](salvaging-mekanismtools-lapis-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging mekanismtools lapis tools | [ficha/salvaging-mekanismtools-lapis-tools.md](salvaging-mekanismtools-lapis-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging mekanismtools osmium armor | [ficha/salvaging-mekanismtools-osmium-armor.md](salvaging-mekanismtools-osmium-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging mekanismtools osmium tools | [ficha/salvaging-mekanismtools-osmium-tools.md](salvaging-mekanismtools-osmium-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging mekanismtools refined glowstone armor | [ficha/salvaging-mekanismtools-refined-glowstone-armor.md](salvaging-mekanismtools-refined-glowstone-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging mekanismtools refined glowstone tools | [ficha/salvaging-mekanismtools-refined-glowstone-tools.md](salvaging-mekanismtools-refined-glowstone-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging mekanismtools refined obsidian armor | [ficha/salvaging-mekanismtools-refined-obsidian-armor.md](salvaging-mekanismtools-refined-obsidian-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging mekanismtools refined obsidian tools | [ficha/salvaging-mekanismtools-refined-obsidian-tools.md](salvaging-mekanismtools-refined-obsidian-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging mekanismtools steel armor | [ficha/salvaging-mekanismtools-steel-armor.md](salvaging-mekanismtools-steel-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging mekanismtools steel tools | [ficha/salvaging-mekanismtools-steel-tools.md](salvaging-mekanismtools-steel-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging twilightforest alpha yeti armor | [ficha/salvaging-twilightforest-alpha-yeti-armor.md](salvaging-twilightforest-alpha-yeti-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging twilightforest arctic fur armor | [ficha/salvaging-twilightforest-arctic-fur-armor.md](salvaging-twilightforest-arctic-fur-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging twilightforest fiery armor | [ficha/salvaging-twilightforest-fiery-armor.md](salvaging-twilightforest-fiery-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging twilightforest fiery tools | [ficha/salvaging-twilightforest-fiery-tools.md](salvaging-twilightforest-fiery-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging twilightforest ironwood armor | [ficha/salvaging-twilightforest-ironwood-armor.md](salvaging-twilightforest-ironwood-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging twilightforest ironwood tools | [ficha/salvaging-twilightforest-ironwood-tools.md](salvaging-twilightforest-ironwood-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging twilightforest knightmetal armor | [ficha/salvaging-twilightforest-knightmetal-armor.md](salvaging-twilightforest-knightmetal-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging twilightforest knightmetal tools | [ficha/salvaging-twilightforest-knightmetal-tools.md](salvaging-twilightforest-knightmetal-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging twilightforest steeleaf armor | [ficha/salvaging-twilightforest-steeleaf-armor.md](salvaging-twilightforest-steeleaf-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging twilightforest steeleaf tools | [ficha/salvaging-twilightforest-steeleaf-tools.md](salvaging-twilightforest-steeleaf-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging undergarden cloggrum armor | [ficha/salvaging-undergarden-cloggrum-armor.md](salvaging-undergarden-cloggrum-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging undergarden cloggrum tools | [ficha/salvaging-undergarden-cloggrum-tools.md](salvaging-undergarden-cloggrum-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging undergarden forgotten tools | [ficha/salvaging-undergarden-forgotten-tools.md](salvaging-undergarden-forgotten-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging undergarden froststeel armor | [ficha/salvaging-undergarden-froststeel-armor.md](salvaging-undergarden-froststeel-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging undergarden froststeel tools | [ficha/salvaging-undergarden-froststeel-tools.md](salvaging-undergarden-froststeel-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging undergarden utherium armor | [ficha/salvaging-undergarden-utherium-armor.md](salvaging-undergarden-utherium-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Salvaging undergarden utherium tools | [ficha/salvaging-undergarden-utherium-tools.md](salvaging-undergarden-utherium-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Mekanismtools Bronze Armor | [ficha/salvaging-mekanismtools-bronze-armor.md](salvaging-mekanismtools-bronze-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Mekanismtools Bronze Tools | [ficha/salvaging-mekanismtools-bronze-tools.md](salvaging-mekanismtools-bronze-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Mekanismtools Lapis Armor | [ficha/salvaging-mekanismtools-lapis-armor.md](salvaging-mekanismtools-lapis-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Mekanismtools Lapis Tools | [ficha/salvaging-mekanismtools-lapis-tools.md](salvaging-mekanismtools-lapis-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Mekanismtools Osmium Armor | [ficha/salvaging-mekanismtools-osmium-armor.md](salvaging-mekanismtools-osmium-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Mekanismtools Osmium Tools | [ficha/salvaging-mekanismtools-osmium-tools.md](salvaging-mekanismtools-osmium-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Mekanismtools Refined Glowstone Armor | [ficha/salvaging-mekanismtools-refined-glowstone-armor.md](salvaging-mekanismtools-refined-glowstone-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Mekanismtools Refined Glowstone Tools | [ficha/salvaging-mekanismtools-refined-glowstone-tools.md](salvaging-mekanismtools-refined-glowstone-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Mekanismtools Refined Obsidian Armor | [ficha/salvaging-mekanismtools-refined-obsidian-armor.md](salvaging-mekanismtools-refined-obsidian-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Mekanismtools Refined Obsidian Tools | [ficha/salvaging-mekanismtools-refined-obsidian-tools.md](salvaging-mekanismtools-refined-obsidian-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Mekanismtools Steel Armor | [ficha/salvaging-mekanismtools-steel-armor.md](salvaging-mekanismtools-steel-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Mekanismtools Steel Tools | [ficha/salvaging-mekanismtools-steel-tools.md](salvaging-mekanismtools-steel-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Twilightforest Alpha Yeti Armor | [ficha/salvaging-twilightforest-alpha-yeti-armor.md](salvaging-twilightforest-alpha-yeti-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Twilightforest Arctic Fur Armor | [ficha/salvaging-twilightforest-arctic-fur-armor.md](salvaging-twilightforest-arctic-fur-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Twilightforest Fiery Armor | [ficha/salvaging-twilightforest-fiery-armor.md](salvaging-twilightforest-fiery-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Twilightforest Fiery Tools | [ficha/salvaging-twilightforest-fiery-tools.md](salvaging-twilightforest-fiery-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Twilightforest Ironwood Armor | [ficha/salvaging-twilightforest-ironwood-armor.md](salvaging-twilightforest-ironwood-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Twilightforest Ironwood Tools | [ficha/salvaging-twilightforest-ironwood-tools.md](salvaging-twilightforest-ironwood-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Twilightforest Knightmetal Armor | [ficha/salvaging-twilightforest-knightmetal-armor.md](salvaging-twilightforest-knightmetal-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Twilightforest Knightmetal Tools | [ficha/salvaging-twilightforest-knightmetal-tools.md](salvaging-twilightforest-knightmetal-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Twilightforest Steeleaf Armor | [ficha/salvaging-twilightforest-steeleaf-armor.md](salvaging-twilightforest-steeleaf-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Twilightforest Steeleaf Tools | [ficha/salvaging-twilightforest-steeleaf-tools.md](salvaging-twilightforest-steeleaf-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Undergarden Cloggrum Armor | [ficha/salvaging-undergarden-cloggrum-armor.md](salvaging-undergarden-cloggrum-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Undergarden Cloggrum Tools | [ficha/salvaging-undergarden-cloggrum-tools.md](salvaging-undergarden-cloggrum-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Undergarden Forgotten Tools | [ficha/salvaging-undergarden-forgotten-tools.md](salvaging-undergarden-forgotten-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Undergarden Froststeel Armor | [ficha/salvaging-undergarden-froststeel-armor.md](salvaging-undergarden-froststeel-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Undergarden Froststeel Tools | [ficha/salvaging-undergarden-froststeel-tools.md](salvaging-undergarden-froststeel-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Undergarden Utherium Armor | [ficha/salvaging-undergarden-utherium-armor.md](salvaging-undergarden-utherium-armor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Salvaging Undergarden Utherium Tools | [ficha/salvaging-undergarden-utherium-tools.md](salvaging-undergarden-utherium-tools.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Scythe Cleaving | [ficha/scythe-cleaving.md](scythe-cleaving.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Scythe Thunderstruck | [ficha/scythe-thunderstruck.md](scythe-thunderstruck.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Skull Candle Stats | [ficha/skull-candle-stats.md](skull-candle-stats.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
