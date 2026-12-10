@@ -968,6 +968,17 @@ def interoperability_followup_pass(old, javap, output):
         "EntityToucan$AIPlantTrees": None, "FlyingAITargetDroppedItems": None,
         "AMCompat": {"fishingLoot", "isEdible", "isMeat", "isUndead"},
     }, set(), set())
+    evidence["four_new_fauna_boundaries"] = gap_snapshot(old, "2.1.13", javap, {
+        "EntityHammerheadShark": {"bakeAttributes", "lambda$static$0", "<clinit>"},
+        "EntitySoulVulture": {"bakeAttributes", "getDefaultLootTable", "shouldSwoop", "hasSoulHeart", "getSoulLevel", "setSoulLevel", "addAdditionalSaveData", "readAdditionalSaveData", "defineSynchedData"},
+        "EntityTarantulaHawk": {"bakeAttributes", "addAdditionalSaveData", "readAdditionalSaveData", "isFood", "isAlliedTo", "getCommand", "setCommand", "shouldFollow", "setDragging", "setDigging", "genSandPos", "spawnChildFromBreeding", "getBreedOffspring"},
+        "EntityTarantulaHawk$AIMelee": {"canUse", "stop", "tick"},
+        "EntityTarantulaHawk$AIBury": {"start", "stop"},
+        "EntityTriops": {"addAdditionalSaveData", "readAdditionalSaveData", "saveToBucketTag", "loadFromBucketTag", "setBabyAge", "getBabyAge"},
+        "EntityTriops$BreedGoal": None,
+        "EntityTriops$LayEggGoal": None,
+        "CreatureAITargetItems": {"tick", "makeUpdate", "canContinueToUse"},
+    }, set(), set())
     resource_names = ("leafcutter", "bananas", "insect_items", "gorilla", "grizzly", "komodo_dragon",
                       "orca", "raccoon", "rattlesnake", "roadrunner", "seagull", "tasmanian_devil",
                       "seal", "shoebill", "skelewag", "snow_leopard", "toucan", "triops",
