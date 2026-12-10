@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 65/80.**
+**Fichas catalogadas (somente fichas detectadas): 69/80.**
 
-**Barra das fichas catalogadas:** `████████████████░░░░ 81.3%`
+**Barra das fichas catalogadas:** `█████████████████░░░ 86.2%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 65/80.**
+**Homologadas para perks (somente fichas detectadas): 69/80.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 81.3%`
+**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 86.2%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -69,19 +69,19 @@
 | ✅ | Mudskipper | [ficha/mudskipper.md](mudskipper.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mungus | [ficha/mungus.md](mungus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Murmur | [ficha/murmur.md](murmur.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Orca | [ficha/orca.md](orca.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Orca | [ficha/orca.md](orca.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Platypus | [ficha/platypus.md](platypus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Raccoon | [ficha/raccoon.md](raccoon.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rain Frog | [ficha/rain-frog.md](rain-frog.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Rattlesnake | [ficha/rattlesnake.md](rattlesnake.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Rattlesnake | [ficha/rattlesnake.md](rattlesnake.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rhinoceros | [ficha/rhinoceros.md](rhinoceros.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Roadrunner | [ficha/roadrunner.md](roadrunner.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Roadrunner | [ficha/roadrunner.md](roadrunner.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rocky Roller | [ficha/rocky-roller.md](rocky-roller.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sea Bear | [ficha/sea-bear.md](sea-bear.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Seagull | [ficha/seagull.md](seagull.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Seal | [ficha/seal.md](seal.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Shoebill | [ficha/shoebill.md](shoebill.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Skelewag | [ficha/skelewag.md](skelewag.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Skelewag | [ficha/skelewag.md](skelewag.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Skreecher | [ficha/skreecher.md](skreecher.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Snow Leopard | [ficha/snow-leopard.md](snow-leopard.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Soul Vulture | [ficha/soul-vulture.md](soul-vulture.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
