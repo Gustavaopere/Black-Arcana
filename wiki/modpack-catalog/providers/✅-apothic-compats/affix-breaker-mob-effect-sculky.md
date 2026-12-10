@@ -39,7 +39,7 @@ L é nível interno da instância de affix, não XP. StepFunction e parâmetros 
 
 ## Custos, estado e interoperabilidade
 
-Sem mana, charges ou cast próprio. Cooldown pertence ao alvo do efeito por ID de affix; não duplicar proc nem estado de CD. Custos nativos de equipamento/ataque/quebra continuam aplicáveis. Persistência de affix/raridade/nível pertence ao item e ao host. Ponto de leitura: instância, categoria, atributo/efeito e parâmetros. Sem hook homologado; não alterar runtime ou criar duplicata de recurso. Ancient exige ancientreforging e mod-alvo; não presumir presença. Fonte e blobs reproduzíveis via git show no commit fixado. Sem identidade binária ou QA física; falta cadeia material do status do host correspondente, incluindo condições e efeitos downstream, antes de certificação.
+Sem mana, charges ou cast próprio. Cooldown pertence ao alvo do efeito por ID de affix; não duplicar proc nem estado de CD. Custos nativos de equipamento/ataque/quebra continuam aplicáveis. Persistência de affix/raridade/nível pertence ao item e ao host. Ponto de leitura: instância, categoria, atributo/efeito e parâmetros. Sem hook homologado; não alterar runtime ou criar duplicata de recurso. Ancient exige ancientreforging e mod-alvo; não presumir presença. Fonte e blobs reproduzíveis via git show no commit fixado. Sem identidade binária ou QA física; cadeia material do status do host correspondente comprovada na seção seguinte.
 
 ## Cadeia final — Deeper and Darker 1.4.1
 

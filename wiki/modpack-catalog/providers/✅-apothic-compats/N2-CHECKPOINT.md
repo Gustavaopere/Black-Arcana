@@ -412,3 +412,8 @@ HEAD anterior 1c61fd3b2847c05be5d3e289f66757a8fd776960; base ec64060203ff64fcb06
 ## Mana gem e Sculky — 09/12/2026
 
 HEAD anterior 785d7042599a2fe0b5c0569b755e48a307b39437; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. Gem Ars Mana: cadeia de atributos, cap/regen/dano/warding, freezing e dispatch/CD/pureza/sockets; Sculky: filtro de vibração e distinção de Warden targeting. Dois certificados estáticos novos, branch 220/803 (27.4%), 583 parciais/condicionadas; global branch 1589/3782 (42.0%), main zero deste provider e 8/164 integrais. Ledger b6c4f7c8106c25b352b7ad4f5ffca91581918693, 1587 entradas anteriores e metadados preservados. Repack físico do target Deeper and Darker não presumido idêntico; fonte pinada delimitada. NO_MUTATION; sem merge parcial. CI a verificar. Próximo: outros consumidores Malum/Curios, encantamentos e stats; particionar universo condicionado com prova de modlist.
+
+
+## Partição documental — 09/12/2026
+
+HEAD anterior 82920bc701e5fde67541d7a851ecaecd7779f75b; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. [Evidência de aplicabilidade](EVIDENCE-APPLICABILITY-0.2.4.2.md): 493 candidatas condicionadas por gates positivos de dependências não listadas; 90 pendentes retidas no recorte potencial (310 = 220 + 90). 220/803 oficiais, main zero deste provider; 8/164 globais integrais. Ledger e índices sem mudança. Nenhum fechamento formal, nenhum descarte de ficha. Removida frase de pendência obsoleta da ficha Sculky já certificada; evidência e certificado preservados. CI novo HEAD a verificar. Próximo: 90 fichas retidas em ordem alfabética, cobertura de classes e gates; NO_MUTATION, sem merge parcial.
