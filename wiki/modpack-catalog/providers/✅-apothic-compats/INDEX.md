@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 287/803.**
+**Fichas catalogadas (somente fichas detectadas): 289/803.**
 
-**Barra das fichas catalogadas:** `███████░░░░░░░░░░░░░ 35.7%`
+**Barra das fichas catalogadas:** `███████░░░░░░░░░░░░░ 36.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 287/803.**
+**Homologadas para perks (somente fichas detectadas): 289/803.**
 
-**Barra dos contratos técnicos estáticos:** `███████░░░░░░░░░░░░░ 35.7%`
+**Barra dos contratos técnicos estáticos:** `███████░░░░░░░░░░░░░ 36.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -256,7 +256,7 @@
 | ✅ | Invader Alexscaves Brainiac | [ficha/invader-alexscaves-brainiac.md](invader-alexscaves-brainiac.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Alexscaves Caniac | [ficha/invader-alexscaves-caniac.md](invader-alexscaves-caniac.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Alexscaves Corrodent | [ficha/invader-alexscaves-corrodent.md](invader-alexscaves-corrodent.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Invader Alexscaves Deep One Knight | [ficha/invader-alexscaves-deep-one-knight.md](invader-alexscaves-deep-one-knight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Alexscaves Deep One Knight | [ficha/invader-alexscaves-deep-one-knight.md](invader-alexscaves-deep-one-knight.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Alexscaves Deep One Mage | [ficha/invader-alexscaves-deep-one-mage.md](invader-alexscaves-deep-one-mage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Alexscaves Deep One | [ficha/invader-alexscaves-deep-one.md](invader-alexscaves-deep-one.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Alexscaves Ferrouslime | [ficha/invader-alexscaves-ferrouslime.md](invader-alexscaves-ferrouslime.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -313,7 +313,7 @@
 | ⚠️ | Invader Born In Chaos V1 Door Knight | [ficha/invader-born-in-chaos-v1-door-knight.md](invader-born-in-chaos-v1-door-knight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Born In Chaos V1 Dread Hound | [ficha/invader-born-in-chaos-v1-dread-hound.md](invader-born-in-chaos-v1-dread-hound.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Born In Chaos V1 Fallen Chaos Knight | [ficha/invader-born-in-chaos-v1-fallen-chaos-knight.md](invader-born-in-chaos-v1-fallen-chaos-knight.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Invader Born In Chaos V1 Krampus Henchman | [ficha/invader-born-in-chaos-v1-krampus-henchman.md](invader-born-in-chaos-v1-krampus-henchman.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Born In Chaos V1 Krampus Henchman | [ficha/invader-born-in-chaos-v1-krampus-henchman.md](invader-born-in-chaos-v1-krampus-henchman.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Born In Chaos V1 Krampus | [ficha/invader-born-in-chaos-v1-krampus.md](invader-born-in-chaos-v1-krampus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Born In Chaos V1 Lifestealer | [ficha/invader-born-in-chaos-v1-lifestealer.md](invader-born-in-chaos-v1-lifestealer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Born In Chaos V1 Missionary | [ficha/invader-born-in-chaos-v1-missionary.md](invader-born-in-chaos-v1-missionary.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |

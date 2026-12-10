@@ -163,6 +163,7 @@ jobs:
               ''',
               'born_in_chaos_v1': '''
                   GadflyAttackConditionProcedure
+                  StaffofBlindnessProjectileEntity
                   RainPProcedure
                   DreadHoundMirProcedure
                   SpidersMotherAtackCodisionProcedure

@@ -71,3 +71,7 @@ Inventário histórico acima (55); 12 certificados posteriores, 43 remanescentes
 ## Segundo complemento Alex's Caves (10/12/2026)
 
 Run 48646622395, job Alex's Caves success, artefato 16459236042 e SHA-256 conferido. Ferrouslime certificado; Deep One / Knight / Mage e Magnetron receberam fronteiras adicionais. Próxima extração fixa ACWorldData, AbyssalAltarBlockEntity, SubmarineEntity, BubbledEffect, MultipartEntityMessage e ACMath por referências exatas das classes já disassembled. Reutilizar JAR/hashes e guardas existentes. Não promover sem fechar consumidor relevante. 279 certificados de 803, 31 retidas no recorte provisório de 310; 493 condicionadas sem exclusão definitiva.
+
+## Complemento de projétil Born in Chaos (10/12/2026)
+
+DarkVortexEntity.performRangedAttack(LivingEntity,F)V offset2 referencia StaffofBlindnessProjectileEntity.shoot(LivingEntity,LivingEntity); classe ausente no ZIP 16460329718. Acrescentada a seleção fixa pelo callsite observado, sem afrouxar hash ou gate. Verificar o corpo antes de promover Dark Vortex; nenhum resultado presumido. NO_MUTATION.

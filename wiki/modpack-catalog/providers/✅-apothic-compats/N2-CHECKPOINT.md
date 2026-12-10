@@ -571,3 +571,7 @@ Base main ec64060203ff64fcb068f3ae3b310aa22e55e63a; HEAD pai 63632493b852b2ce8da
 ## Lote Deep One Mage — 10/12/2026
 
 Base main ec64060203ff64fcb068f3ae3b310aa22e55e63a; HEAD pai c364ca300077206b5f73d4b35138aaa562c89465, PR 1366. +1 N2 Mage; branch 287/803, recorte provisório 287/310 (23 retidas), 493 condicionadas; global branch 1656/3782; main zero deste provider e 8/164 integrais. Wave/WaterBolt lifecycle, parâmetros, owner e persistência fechados a partir do ZIP 16461689958. Ledger prévio preservado semanticamente. NO_MUTATION; CI novo HEAD ainda não aferida. Próximo: Knight, demais invaders e delimitação das condicionadas. Sem merge parcial.
+
+## Retomada — Knight, Krampus Henchman e Dark Vortex (10/12/2026)
+
+Base main ec64060203ff64fcb068f3ae3b310aa22e55e63a, HEAD pai 106da028262bd5f834bfa6b35a5427afbdcaff28, PR #1366. Modlist reconferida 0.2.4.2. CI HEAD pai 60/60 workflows retornados success. +2 N2 Knight e Krampus Henchman; Dark Vortex aprofundado sem promoção. Branch 289/803, recorte provisório 289/310 (21 retidas), 493 condicionadas, global branch 1658/3782. Main 0 deste provider, 8/164 integrais. ZIPs 16461689958 e 16460329718 SHA-exatos; tridente por espelho 1.21.1 pinado e patches NeoForge; nova extração StaffofBlindnessProjectileEntity no auditor existente. Sem alteração de gates. Próximo: demais invaders, efeito/projétil pendente e fechamento condicional. NO_MUTATION; CI novo HEAD a verificar, sem merge parcial.

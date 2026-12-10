@@ -1,10 +1,10 @@
 # Invader Born In Chaos V1 Krampus Henchman
 
-**Estado:** ⚠️ parcial — JSON, registry e ligação ao builder de atributos comprovados; valores e consumidores internos não delimitados. NO_MUTATION; hook/QA não verificados.
+**Estado:** ✅ contrato técnico estático N2 — perfil regular, melee, resistência, estado e fronteira de spawn delimitados; NO_MUTATION.
 
 ## Identidade e proveniência
 
-Apothic Compats 0.2.4.2, `apothic_compats-0.2.4.2.jar`, CF 8483936, SHA-1 declarado `46d3699a4af63531fe84c69fdd2623fbe71fbc75`; MC 1.21.1, NeoForge 21.1.250, Java 21. SHA-256/paridade binária do addon não comprovados. Born in Chaos 1.7.6, SHA-1 `73704f38ac368c03716f9cc8f537470d3b352fa2`, SHA-256 `a0271a24db8622434d9573c5e789d451a05c9211173885049284e1911e2499c7`, [artefato 11190708455](https://github.com/Gustavaopere/Black-Arcana/actions/runs/36919074090/artifacts/11190708455). javap-registries.txt: BornInChaosV1ModEntities.<clinit> offset 4002 ID `krampus_henchman`, MobCategory.MONSTER; registerAttributes offset 1568 chamada `KrampusHenchmanEntity.createAttributes()Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder;`, seguida de EntityAttributeCreationEvent.put. Não comprova conteúdo do builder.
+Apothic Compats 0.2.4.2, `apothic_compats-0.2.4.2.jar`, CF 8483936, SHA-1 declarado `46d3699a4af63531fe84c69fdd2623fbe71fbc75`; MC 1.21.1, NeoForge 21.1.250, Java 21. SHA-256 publisher a03cabe9638a810f214865d1c4ab22651895fb14a2b408bf6f49008af8875930, 1107 recursos data idênticos ao source pinado (ver [inventário](SOURCE-ROSTER-0.2.4.2.md)); sem paridade de código compilado ou arquivo instalado presumida. Born in Chaos 1.7.6, SHA-1 `73704f38ac368c03716f9cc8f537470d3b352fa2`, SHA-256 `a0271a24db8622434d9573c5e789d451a05c9211173885049284e1911e2499c7`, [artefato 11190708455](https://github.com/Gustavaopere/Black-Arcana/actions/runs/36919074090/artifacts/11190708455). javap-registries.txt: BornInChaosV1ModEntities.<clinit> offset 4002 ID `krampus_henchman`, MobCategory.MONSTER; registerAttributes offset 1568 chamada `KrampusHenchmanEntity.createAttributes()Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder;`, seguida de EntityAttributeCreationEvent.put. Não comprova conteúdo do builder.
 
 ## Perfis e parâmetros
 
@@ -70,7 +70,7 @@ ApothMobEvents.trySpawnInvader → InvaderRegistry/Constraints/TieredWeights →
 
 ## Interoperabilidade e validação
 
-[Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) fixa host/Placebo e consumidores. Registry exato comprovado; falta bytecode do createAttributes e fronteiras causais internas da entidade. Ancient Reforging ausente. NO_MUTATION, fail-closed, sem hook ou QA físico.
+[Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) fixa host/Placebo e consumidores. Registry, builder e consumidores exatos comprovados pelos complementos. Ancient Reforging ausente. NO_MUTATION, fail-closed, sem hook ou QA físico.
 
 ## Evidência residual — bases do target e fronteiras de procedures (10/12/2026)
 
@@ -91,4 +91,14 @@ Callsites de `net.mcreator.borninchaosv.procedures.*Procedure.execute` observado
 - `baseTick@5` → `KrampusHenchmanPriObnovlieniiTikaSushchnostiProcedure.execute`.
 - `lambda$init$0@28` → `KrampusSpawnProProcedure.execute`.
 
-Os nomes das procedures não provam seu comportamento. Não atribuir efeitos, dano, drops ou reset de modificadores a partir de seus nomes. Necessário fechar procedimentos e objetivos de IA efetivamente alcançados; o predicado de spawn natural não equivale ao caminho de criação do host. Sem promoção de certificado; NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+Os corpos das procedures e objetivos foram delimitados no complemento abaixo. O predicado de spawn natural não equivale ao caminho de criação do host.
+
+## Fechamento — ataque, aparência e spawn
+
+[ZIP 16460329718](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48653610143/artifacts/16460329718), SHA-256 189408efa8aefa4e318da2c23fad07ceafad9690f09cbcd57e90286dd2ca71d8 recalculado; hashes.txt confirma CF8268280 acima. `javap -p -s -c -constants` das classes KrampusHenchmanEntity, KrampusHenchmanEntity$1 e três procedures listadas.
+
+- Registry 4002–4041: MONSTER, .8 × 1.6, tracking 90/update 3. registerGoals 0–144: melee prioridade 1 speed 1.2, longMemory=false; PanicGoal 2 speed 1.2, HurtByTarget alertOthers 3, stroll 4 speed .8, look 5, float 6, Player target 7 mustSee=false/mustReach=false. $1.canPerformAttack(LivingEntity)Z exige isTimeToAttack, distância quadrática estrita <1.69 (1.3 blocos) e LoS. Ataque delegado ao Mob sem override próprio; consumo de ATTACK_DAMAGE efetivo e knockback conforme fronteira vanilla host, não dano final garantido. hurt 0–52 retorna false para FALL, DROWN, WITHER/WITHER_SKULL antes de Monster.hurt. Não equivale a invulnerabilidade universal.
+- finalizeSpawn 0–18 chama super e procedure; esta solicita no servidor DAMAGE_RESISTANCE e BLOCK_BREAK (40 ticks, amp4, ambient/visible=false), mais partículas. Host Invader.createBoss não chama finalizeSpawn; não presumir esses efeitos iniciais no invader stock. baseTick 0–12 executa super, procedure, refreshDimensions. KrampusHenchmanPriObnovlieniiTikaSushchnostiProcedure.execute(Entity)V 5–25 remove BONE_CHILLING; se simultaneamente DAMAGE_RESISTANCE e BLOCK_BREAK (25–66), lê persistentData appearance (double), se zero grava 1, senão subtrai 1; quando resultado zero, setAnimation("appearance") e remove ambos os efeitos (116–185). Sem guarda de lado explícita nesse corpo. Não confundir com nova aplicação de efeito; no perfil regular a FIRE_RESISTANCE não é DAMAGE_RESISTANCE. Nenhuma promoção de comportamento downstream de BLOCK_BREAK em contextos externos; este perfil não o produz pelo caminho host. NBT adicional Texture, appearance em persistentData NeoForgeData separado; tickDeath 0–31 remove KILLED e dropExperience quando deathTime ==20, sem procedure adicional. Não inferir resultado de loot/XP.
+- KrampusSpawnProProcedure.execute(LevelAccessor,DDD)Z 0–313: dayTime>=228400, sky y+1 com brilho <=4 OU sem sky com brilho <=0, exclui deep_dark/mushroom_fields, gamerule KRAMPUS_SPAWN true, dimensão Overworld, biome tag minecraft:is_overworld ou terralith:all_terralith_biomes, temperatura base ×100 <=.15 (literal, não corrigir para .15°C nem inferir configuração). Predicado da rota natural não é requisito extra presumido do host.
+
+Escopo regular N2: modificadores, targeting, custos/chance/tier/cooldown, dano vanilla, estado e efeitos da rota autônoma delimitados; não extrapolar para efeitos de spawn externo. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
