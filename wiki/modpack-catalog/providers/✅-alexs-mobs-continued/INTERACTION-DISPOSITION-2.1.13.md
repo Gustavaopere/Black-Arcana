@@ -235,3 +235,15 @@ Orca: ataque/salto distinto de Orca's Might; Raccoon: lavagem/domesticação dis
 - [Toucan](entities/toucan.md) — PARTIAL, corpo causal comprovado na coleta SHA-exata 48629656350, artifact 16447162269.
 
 Seal: recompensa por escavação e entrega; Shoebill: pesca com luck/lure; Skelewag: estocada e slash multihit; Snow Leopard: pounce com multiplicador de dano; Toucan: alimentação e produção de estado sapling/golden, sem afirmar consumidor de plantio ainda não observado. 138→143 observadas, 125 certificados preservados, 58/76 entidades. Nenhuma promoção automática. Universe aberto. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
+
+## Lote residual — quatro raízes comprovadas (10/12/2026)
+
+- [Hammerhead Shark](entities/hammerhead-shark.md) — PARTIAL, registro e produtor/consumidor delimitados.
+- [Soul Vulture](entities/soul-vulture.md) — PARTIAL, registro e produtor/consumidor delimitados.
+- [Tarantula Hawk](entities/tarantula-hawk.md) — PARTIAL, registro e produtor/consumidor delimitados.
+- [Triops](entities/triops.md) — PARTIAL, registro e produtor/consumidor delimitados.
+
+Hammerhead: ciclo circular e tentativa de ataque com chance de dente; Soul Vulture: tackle, cura e acúmulo; Tarantula Hawk: domesticação/comando/transporte independentes do efeito Debilitating Sting e da elytra, sem duplicar seu pipeline; Triops: alimentação e reprodução customizada com goals próprios. O universo observado passa de 143 para 147 (entidades 76→80); 132 certificados preservados, 65 de entidades. Não promover fichas novas automaticamente. Publisher 2.1.13, Minecraft 1.21.1/NeoForge, alexsmobs-2.1.13-neoforge+1.21.1.jar, 27452738 bytes; SHA-1 50ddafdf3d12b33331e4eecb4ab514ae451baadd; SHA-256 eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8. Modlist documentada; não alegar fingerprint local. Evidência 48654038711 SUCCESS no HEAD b7859ed211aab6dae4c7210ecf72f6f7fc224faa, [artifact 16461571566](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48654038711/artifacts/16461571566), ZIP SHA-256 617c1cef78f229a65d7305b82162cd6d0dc718a7504b5efb3aea0318e2d8f4cb, JSON SHA-256 880ec3593c0cb3e60e57b40e1f31e5b2e254ed7b7434dc157c283aa7214f1ada; grupo recent_fauna_consumers, registry_census e resources. Complemento 48629656350 SUCCESS, HEAD ddda2a5f978fd5f0d05dc4f5b401a932e4a339da, [artifact 16447162269](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48629656350/artifacts/16447162269), ZIP SHA-256 c3779ccc3e019a0973872eb84feff68b40fffadddcd4a0daafedbb83feed02f5, JSON SHA-256 e20839b0e203b6752009e00b0573456eee2a2852668f6438ddf6cd32848d6b5f; grupo remaining_fauna_triage. Digests recalculados. Reprodução docs/qa/alexsmobs_230_differential.py --interoperability-followup-output nos respectivos HEADs.
+
+NO_MUTATION / NOT_VERIFIED / NOT_TESTED; universo integral aberto.
