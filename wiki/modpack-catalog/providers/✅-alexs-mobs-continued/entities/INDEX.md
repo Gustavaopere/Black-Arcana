@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 58/76.**
+**Fichas catalogadas (somente fichas detectadas): 60/76.**
 
-**Barra das fichas catalogadas:** `███████████████░░░░░ 76.3%`
+**Barra das fichas catalogadas:** `███████████████░░░░░ 78.9%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 58/76.**
+**Homologadas para perks (somente fichas detectadas): 60/76.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████░░░░░ 76.3%`
+**Barra dos contratos técnicos estáticos:** `███████████████░░░░░ 78.9%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -36,7 +36,7 @@
 | ✅ | Cosmic Cod | [ficha/cosmic-cod.md](cosmic-cod.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Crimson Mosquito | [ficha/crimson-mosquito.md](crimson-mosquito.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Crocodile | [ficha/crocodile.md](crocodile.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Crow | [ficha/crow.md](crow.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Crow | [ficha/crow.md](crow.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dropbear | [ficha/dropbear.md](dropbear.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Elephant | [ficha/elephant.md](elephant.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Emu | [ficha/emu.md](emu.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -60,7 +60,7 @@
 | ✅ | Laviathan | [ficha/laviathan.md](laviathan.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Leafcutter Ant | [ficha/leafcutter-ant.md](leafcutter-ant.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Lobster | [ficha/lobster.md](lobster.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Maned Wolf | [ficha/maned-wolf.md](maned-wolf.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Maned Wolf | [ficha/maned-wolf.md](maned-wolf.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mantis Shrimp | [ficha/mantis-shrimp.md](mantis-shrimp.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mimic Octopus | [ficha/mimic-octopus.md](mimic-octopus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mimicube | [ficha/mimicube.md](mimicube.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

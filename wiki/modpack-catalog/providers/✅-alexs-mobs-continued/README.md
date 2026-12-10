@@ -182,3 +182,6 @@ A instalação local autorizada contém `alexsmobs-2.3.0-neoforge-1.21.1.jar` (S
 
 
 **Checkpoint 10/12/2026:** cinco novas raízes parciais (Seal, Shoebill, Skelewag, Snow Leopard, Toucan), comprovadas por corpo causal; 125/143 N2 observados, 58/76 entidades. Main três históricos, universo integral aberto, sem merge parcial. [Disposição](INTERACTION-DISPOSITION-2.1.13.md).
+
+
+**Checkpoint 10/12/2026 — fechamento residual:** Crow e Maned Wolf certificados no publisher 2.1.13 a partir de artifact 16457616914/CI 48646291697 SUCCESS (ZIP/JSON rehashados); Anteater, Gorilla, Grizzly Bear e Komodo Dragon aprofundados. 127/143 contratos N2 observados, 60/76 entidades; universo integral aberto e main 3 históricos; sem merge parcial.
