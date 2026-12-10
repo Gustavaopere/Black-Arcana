@@ -30,11 +30,11 @@ jobs:
           - id: supplementaries
             project: supplementaries-412082
             file: '9724360'
-            sha256: ''
+            sha256: '04bf0c80070fdcafd4dfc2f8a259d32ec7abc7c31b7667e00d01d67e77d5c7f0'
           - id: amendments
             project: amendments-896746
             file: '10047749'
-            sha256: ''
+            sha256: 'd90e1ba754bd382c43f1a21f48fb9a4825136b7186373106d8d2129f1cfb046a'
     env:
       AUDIT_ID: ${{ matrix.id }}
       AUDIT_PROJECT: ${{ matrix.project }}
@@ -212,5 +212,75 @@ jobs:
             build/residual-contract/*.txt
             build/residual-contract/*.toml
             build/residual-contract/*.MF
+          if-no-files-found: warn
+          retention-days: 14
+
+  exact_addon_inventory:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Download official release and pinned source archive
+        run: |
+          set -euo pipefail
+          mkdir -p build/addon-inventory
+          curl --fail --silent --show-error --location --retry 3 --connect-timeout 20 --max-time 180 "https://cursemaven.com/curse/maven/apothic-compats-1188699/8483936/apothic-compats-1188699-8483936.jar" -o build/addon-inventory/addon.jar
+          sha1sum build/addon-inventory/addon.jar | tee build/addon-inventory/hashes.txt
+          sha256sum build/addon-inventory/addon.jar | tee -a build/addon-inventory/hashes.txt
+          test "$(sha1sum build/addon-inventory/addon.jar | cut -d ' ' -f1)" = "46d3699a4af63531fe84c69fdd2623fbe71fbc75"
+          curl --fail --silent --show-error --location --retry 3 --connect-timeout 20 --max-time 180 "https://codeload.github.com/ianm1647/apothic-compats/zip/0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4" -o build/addon-inventory/source.zip
+      - name: Compare runtime data inventory against pinned source without executing code
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, pathlib, zipfile
+          out = pathlib.Path('build/addon-inventory')
+          def digest(data):
+              return hashlib.sha256(data).hexdigest()
+          with zipfile.ZipFile(out/'addon.jar') as jar, zipfile.ZipFile(out/'source.zip') as source:
+              names = sorted(n for n in jar.namelist() if not n.endswith('/'))
+              (out/'jar-entries.txt').write_text('\n'.join(names)+'\n')
+              data = {n:jar.read(n) for n in names if n.startswith('data/')}
+              expected = {}
+              duplicates = []
+              for n in sorted(source.namelist()):
+                  if n.endswith('/'):
+                      continue
+                  for prefix in ('/src/main/resources/data/', '/src/generated/resources/data/'):
+                      if prefix in n:
+                          key = 'data/' + n.split(prefix, 1)[1]
+                          value = source.read(n)
+                          if key in expected and expected[key] != value:
+                              duplicates.append(key)
+                          expected[key] = value
+              (out/'data-sha256.txt').write_text(''.join(digest(value)+'  '+key+'\n' for key,value in sorted(data.items())))
+              changed = []
+              semantic_equal = []
+              for key in sorted(data.keys() & expected.keys()):
+                  if data[key] == expected[key]:
+                      continue
+                  if key.endswith('.json'):
+                      try:
+                          if json.loads(data[key]) == json.loads(expected[key]):
+                              semantic_equal.append(key)
+                              continue
+                      except (ValueError, UnicodeDecodeError):
+                          pass
+                  changed.append(key)
+              result = {'jar_data_count':len(data),'source_data_count':len(expected),'source_duplicate_conflicts':sorted(set(duplicates)),'jar_only':sorted(data.keys()-expected.keys()),'source_only':sorted(expected.keys()-data.keys()),'semantic_equal_different_bytes':semantic_equal,'changed':changed}
+              (out/'source-comparison.json').write_text(json.dumps(result,indent=2)+'\n')
+              print(json.dumps(result,indent=2))
+              for meta in ('META-INF/neoforge.mods.toml','META-INF/mods.toml','META-INF/MANIFEST.MF'):
+                  if meta in names:
+                      (out/meta.rsplit('/',1)[-1]).write_bytes(jar.read(meta))
+          PY
+      - name: Preserve inventory evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: apothic-compats-exact-addon-inventory
+          path: |
+            build/addon-inventory/*.txt
+            build/addon-inventory/*.json
+            build/addon-inventory/*.toml
+            build/addon-inventory/*.MF
           if-no-files-found: warn
           retention-days: 14

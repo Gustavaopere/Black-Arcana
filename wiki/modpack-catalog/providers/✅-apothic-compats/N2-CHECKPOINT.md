@@ -493,3 +493,7 @@ Mais 9 fichas com os parâmetros explícitos e callsites; 19/19 perfis retidos d
 ## Lote Alex's Mobs — 10/12/2026
 
 11/11 perfis retidos complementados com bases explícitas e callsites/fronteiras do ZIP 16427748894. Extração seletiva ampliada para consumidores comprovados por referências no bytecode. 41 fichas parciais de invaders trabalhadas nesta sessão (11 Alex's Caves, 19 Born in Chaos, 11 Alex's Mobs); dois stats de skull restantes também precisam de consumidores. Contagens inalteradas: 267/803; 267/310 no recorte. CI reexecutada pela mudança de extrator, resultado pendente. NO_MUTATION.
+
+## Checkpoint — fechamento das extrações residuais
+
+Revisão oficial do release [CF 8483936](https://www.curseforge.com/minecraft/mc-mods/apothic-compats/files/8483936) confirma Maven apothic-compats-1188699:8483936. Download direto do CDN não disponível no ambiente desta sessão (DNS); acrescentado job read-only ao auditor existente, com guarda SHA-1 da modlist e comparação semântica de data/ contra fonte pinada, para fechar proveniência e inventário. Hashes SHA-256 já comprovados de Amendments/Supplementaries agora fixados no extrator. Não confundir execução pendente com resultado. 41 fichas de invaders complementadas, sem promover certificação. Próxima ação: verificar jobs do HEAD, baixar ZIPs, fechar as 43 fichas do recorte e só então validar partição de 493 candidatas/exclusões e gates. NO_MUTATION.

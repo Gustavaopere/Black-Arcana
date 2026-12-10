@@ -59,3 +59,7 @@
 - `skull-candle-stats.md`
 
 Os auditores anteriores de Alex's Caves/Mobs/Born in Chaos não incluem todos os builders e consumidores de entidade necessários (runs 36947136917, 36949047824, 36919074090). O workflow residual único usa as mesmas URLs CurseMaven e hashes previamente verificados, limita classes às fichas retidas e registro, guarda saídas javap, sem launch nem alteração de runtime. Falha de extração não é prova de ausência. Completar análise dos consumidores antes de qualquer promoção. NO_MUTATION.
+
+## Atualização 10/12/2026
+
+Inventário histórico acima (55); 12 certificados posteriores, 43 remanescentes (41 invaders, Double Skull Quanta e Skull Candle Stats). Os 41 invaders já possuem os complementos das bases e fronteiras no próprio cartão. Extrator atual exige classes/consumidores identificados nesses cartões, incluindo objetivos internos e procedures Born in Chaos, e EnhancedSkullBlockTile. Sem promover nada até obter e analisar os novos resultados. Para o addon, job exact_addon_inventory verifica SHA-1 da modlist, calcula SHA-256, guarda inventário de classes e recursos e diferenças do source pinado. Não executar JAR nem inferir igualdade antes do resultado.
