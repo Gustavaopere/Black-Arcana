@@ -1,6 +1,6 @@
 # Loot Entry Apothic Compats Cataclysm Black Steel Axe
 
-**Estado:** ⚠️ parcial — Cataclysm 3.33 declarado; registro/categoria do item e fronteiras de geração a confrontar. NO_MUTATION; hook/QA não verificados.
+**Estado:** ✅ contrato técnico estático de fonte; categoria stock delimitada; NO_MUTATION; hook/QA não verificados.
 
 ## Identidade e proveniência
 
@@ -23,8 +23,12 @@ Gate NeoForge no carregamento; AffixLootRegistry.validateItem exige categoria n�
 
 ## Autoria, estado, custos e interoperabilidade
 
-Autoridade Apotheosis sobre registry, RNG, contexto, categoria, raridade e componentes da stack; item-base e atributos do target pertencem ao mod alvo. Não há mana, custo de cast, cooldown, entidade/projétil ou estado de caster próprio. Pontos observáveis: AffixLootEntry.weights/constraints/stack/rarities, LootCategory.forItem, LootController.createLootItem. Não são hooks homologados. Pendente confirmar registro, categoria e gate do target; não inferir que item existe ou é afixável neste ambiente.
+Autoridade Apotheosis sobre registry, RNG, contexto, categoria, raridade e componentes da stack; item-base e atributos do target pertencem ao mod alvo. Não há mana, custo de cast, cooldown, entidade/projétil ou estado de caster próprio. Pontos observáveis: AffixLootEntry.weights/constraints/stack/rarities, LootCategory.forItem, LootController.createLootItem. Não são hooks homologados. Registro e categoria stock confrontados em fonte, com limites do espelho vanilla e de overrides abaixo; não inferir configuração efetiva.
 
 ## Validação
 
-[Evidência compartilhada](EVIDENCE-AFFIX-LOOT-0.2.4.2.md) com classes, blobs e limites. JSON reconstruído do gerador na revisão fixa; SHA-1 do blob calculado e idêntico à árvore oficial. Sem certificação, NO_MUTATION / fail-closed, hook não verificado, QA não testado.
+[Evidência compartilhada](EVIDENCE-AFFIX-LOOT-0.2.4.2.md) com classes, blobs e limites. JSON reconstruído do gerador na revisão fixa; SHA-1 do blob calculado e idêntico à árvore oficial. Certificação estática de fonte, NO_MUTATION / fail-closed, hook não verificado, QA não testado.
+
+## Fechamento do contrato — fallback MELEE_WEAPON
+
+Cataclysm 3.33, ID cataclysm:black_steel_axe; registro como AxeItem vanilla direto, argumentos de createAttributes e tier pinados em [evidência de categorias](EVIDENCE-LOOT-TARGET-CATEGORIES-0.2.4.2.md). DEFAULT_AXE_ACTIONS não satisfaz PICKAXE_DIG/SHOVEL_DIG/SWORD_DIG. No espelho vanilla 1.21.1 pinado (não prova binária) DiggerItem.createAttributes mapeado a MiningToolItem.createAttributeModifiers produz dois ADD_VALUE MAINHAND: ataque e velocidade. ItemAttributeModifiers.compute mapeado a applyOperations percorre todos os modificadores daquele slot, sem filtrar o atributo; host getDefaultModifiers(...).compute(1,MAINHAND)=1+6+2−3.1≈5.9, portanto >1 no stack stock e categoria MELEE_WEAPON. A soma não é dano efetivo. NeoForge 21.1.250 não altera os dois corpos por patch da árvore consultada. Data map e outras categorias/modificações externas podem preceder ou alterar resolução real. Reusar blobs e paths da evidência compartilhada; sem SHA-256, QA, launch ou hook. PINNED_SOURCE_WITH_RELEASE_SHA_ONLY / STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

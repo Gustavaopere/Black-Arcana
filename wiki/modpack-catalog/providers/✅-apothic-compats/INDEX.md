@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 213/803.**
+**Fichas catalogadas (somente fichas detectadas): 217/803.**
 
-**Barra das fichas catalogadas:** `█████░░░░░░░░░░░░░░░ 26.5%`
+**Barra das fichas catalogadas:** `█████░░░░░░░░░░░░░░░ 27.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 213/803.**
+**Homologadas para perks (somente fichas detectadas): 217/803.**
 
-**Barra dos contratos técnicos estáticos:** `█████░░░░░░░░░░░░░░░ 26.5%`
+**Barra dos contratos técnicos estáticos:** `█████░░░░░░░░░░░░░░░ 27.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -496,7 +496,7 @@
 | ✅ | Loot Entry Apothic Compats Ars Nouveau Sorcerer Hood | [ficha/loot-entry-apothic-compats-ars-nouveau-sorcerer-hood.md](loot-entry-apothic-compats-ars-nouveau-sorcerer-hood.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Loot Entry Apothic Compats Ars Nouveau Sorcerer Leggings | [ficha/loot-entry-apothic-compats-ars-nouveau-sorcerer-leggings.md](loot-entry-apothic-compats-ars-nouveau-sorcerer-leggings.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Loot Entry Apothic Compats Ars Nouveau Sorcerer Robes | [ficha/loot-entry-apothic-compats-ars-nouveau-sorcerer-robes.md](loot-entry-apothic-compats-ars-nouveau-sorcerer-robes.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Loot Entry Apothic Compats Cataclysm Black Steel Axe | [ficha/loot-entry-apothic-compats-cataclysm-black-steel-axe.md](loot-entry-apothic-compats-cataclysm-black-steel-axe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Loot Entry Apothic Compats Cataclysm Black Steel Axe | [ficha/loot-entry-apothic-compats-cataclysm-black-steel-axe.md](loot-entry-apothic-compats-cataclysm-black-steel-axe.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Loot Entry Apothic Compats Cataclysm Black Steel Pickaxe | [ficha/loot-entry-apothic-compats-cataclysm-black-steel-pickaxe.md](loot-entry-apothic-compats-cataclysm-black-steel-pickaxe.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Loot Entry Apothic Compats Cataclysm Black Steel Shovel | [ficha/loot-entry-apothic-compats-cataclysm-black-steel-shovel.md](loot-entry-apothic-compats-cataclysm-black-steel-shovel.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Loot Entry Apothic Compats Cataclysm Black Steel Sword | [ficha/loot-entry-apothic-compats-cataclysm-black-steel-sword.md](loot-entry-apothic-compats-cataclysm-black-steel-sword.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -521,7 +521,7 @@
 | ⚠️ | Loot Entry Apothic Compats Deep Aether Stratus Pickaxe | [ficha/loot-entry-apothic-compats-deep-aether-stratus-pickaxe.md](loot-entry-apothic-compats-deep-aether-stratus-pickaxe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Loot Entry Apothic Compats Deep Aether Stratus Shovel | [ficha/loot-entry-apothic-compats-deep-aether-stratus-shovel.md](loot-entry-apothic-compats-deep-aether-stratus-shovel.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Loot Entry Apothic Compats Deep Aether Stratus Sword | [ficha/loot-entry-apothic-compats-deep-aether-stratus-sword.md](loot-entry-apothic-compats-deep-aether-stratus-sword.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Loot Entry Apothic Compats Deeperdarker Resonarium Axe | [ficha/loot-entry-apothic-compats-deeperdarker-resonarium-axe.md](loot-entry-apothic-compats-deeperdarker-resonarium-axe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Loot Entry Apothic Compats Deeperdarker Resonarium Axe | [ficha/loot-entry-apothic-compats-deeperdarker-resonarium-axe.md](loot-entry-apothic-compats-deeperdarker-resonarium-axe.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Loot Entry Apothic Compats Deeperdarker Resonarium Boots | [ficha/loot-entry-apothic-compats-deeperdarker-resonarium-boots.md](loot-entry-apothic-compats-deeperdarker-resonarium-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Loot Entry Apothic Compats Deeperdarker Resonarium Chestplate | [ficha/loot-entry-apothic-compats-deeperdarker-resonarium-chestplate.md](loot-entry-apothic-compats-deeperdarker-resonarium-chestplate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Loot Entry Apothic Compats Deeperdarker Resonarium Helmet | [ficha/loot-entry-apothic-compats-deeperdarker-resonarium-helmet.md](loot-entry-apothic-compats-deeperdarker-resonarium-helmet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -529,7 +529,7 @@
 | ✅ | Loot Entry Apothic Compats Deeperdarker Resonarium Pickaxe | [ficha/loot-entry-apothic-compats-deeperdarker-resonarium-pickaxe.md](loot-entry-apothic-compats-deeperdarker-resonarium-pickaxe.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Loot Entry Apothic Compats Deeperdarker Resonarium Shovel | [ficha/loot-entry-apothic-compats-deeperdarker-resonarium-shovel.md](loot-entry-apothic-compats-deeperdarker-resonarium-shovel.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Loot Entry Apothic Compats Deeperdarker Resonarium Sword | [ficha/loot-entry-apothic-compats-deeperdarker-resonarium-sword.md](loot-entry-apothic-compats-deeperdarker-resonarium-sword.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Loot Entry Apothic Compats Deeperdarker Warden Axe | [ficha/loot-entry-apothic-compats-deeperdarker-warden-axe.md](loot-entry-apothic-compats-deeperdarker-warden-axe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Loot Entry Apothic Compats Deeperdarker Warden Axe | [ficha/loot-entry-apothic-compats-deeperdarker-warden-axe.md](loot-entry-apothic-compats-deeperdarker-warden-axe.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Loot Entry Apothic Compats Deeperdarker Warden Boots | [ficha/loot-entry-apothic-compats-deeperdarker-warden-boots.md](loot-entry-apothic-compats-deeperdarker-warden-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Loot Entry Apothic Compats Deeperdarker Warden Chestplate | [ficha/loot-entry-apothic-compats-deeperdarker-warden-chestplate.md](loot-entry-apothic-compats-deeperdarker-warden-chestplate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Loot Entry Apothic Compats Deeperdarker Warden Helmet | [ficha/loot-entry-apothic-compats-deeperdarker-warden-helmet.md](loot-entry-apothic-compats-deeperdarker-warden-helmet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -728,7 +728,7 @@
 | ⚠️ | Loot Entry Twilight Dimension Override | [ficha/loot-entry-twilight-dimension-override.md](loot-entry-twilight-dimension-override.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magical Dart | [ficha/magical-dart.md](magical-dart.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Magical Potato | [ficha/magical-potato.md](magical-potato.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Projectile Velocity | [ficha/projectile-velocity.md](projectile-velocity.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Projectile Velocity | [ficha/projectile-velocity.md](projectile-velocity.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rarity Override An Focus | [ficha/rarity-override-an-focus.md](rarity-override-an-focus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rarity Override Back | [ficha/rarity-override-back.md](rarity-override-back.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rarity Override Belt | [ficha/rarity-override-belt.md](rarity-override-belt.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
