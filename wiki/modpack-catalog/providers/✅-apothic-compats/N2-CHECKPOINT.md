@@ -543,3 +543,8 @@ HEAD anterior 2f74d1945ba3c9d80e08887fd34097e168f0061c; +1 N2 Grottoceratops com
 ## Gorilla — consumidor de valor base
 
 HEAD anterior b21eba474b3bade1d3dbb42197cc663c1927f688; +1 N2 Gorilla: dano base, resets silverback, charge e tame. Branch 281/803, recorte provisório 281/310 (29 retidas), 493 condicionadas; global branch 1650/3782; main ec64060203ff64fcb068f3ae3b310aa22e55e63a, zero deste provider e 8/164 integrais. Gates HEAD pendentes. Ledger anterior preservado. NO_MUTATION.
+
+
+## Cinco complementos sem promoção
+
+HEAD anterior 29166b3e0d4f9bbf4cbc79bc5941856c6aecee96; Tremorsaurus, Skreecher, Zombie Lumberjack, Skeleton Thrasher, Supreme Bonescaller aprofundados por ZIPs SHA-exatos; fronteiras pendentes explicitadas nas fichas. 281/803 N2 na branch, 281/310 no recorte provisório, 29 retidas e 493 condicionadas; main ec64060203ff64fcb068f3ae3b310aa22e55e63a e 8/164 integrais. Ledger não alterado. NO_MUTATION.

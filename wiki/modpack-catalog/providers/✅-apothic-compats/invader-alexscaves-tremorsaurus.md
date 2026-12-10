@@ -4,7 +4,7 @@
 
 ## Identidade e proveniência
 
-Apothic Compats 0.2.4.2, `apothic_compats-0.2.4.2.jar`, CF 8483936, SHA-1 declarado `46d3699a4af63531fe84c69fdd2623fbe71fbc75`; MC 1.21.1, NeoForge 21.1.250, Java 21. SHA-256/paridade binária do addon não comprovados. Target Alex's Caves Continued 1.0.10, SHA-1 `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570`, SHA-256 `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`. [Artefato](https://github.com/Gustavaopere/Black-Arcana/actions/runs/36947136917/artifacts/11202366754) jar-entries.txt: classe `TremorsaurusEntity.class`, loot `data/alexscaves/loot_table/entities/tremorsaurus.json`. Não prova registro ou atributos. Source de outra versão não promovida.
+Apothic Compats 0.2.4.2, `apothic_compats-0.2.4.2.jar`, CF 8483936, SHA-1 declarado `46d3699a4af63531fe84c69fdd2623fbe71fbc75`; MC 1.21.1, NeoForge 21.1.250, Java 21. SHA-256 publisher `a03cabe9638a810f214865d1c4ab22651895fb14a2b408bf6f49008af8875930`; 1107 recursos data idênticos à fonte pinada; sem presumir paridade de código compilado. Target Alex's Caves Continued 1.0.10, SHA-1 `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570`, SHA-256 `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`. [Artefato](https://github.com/Gustavaopere/Black-Arcana/actions/runs/36947136917/artifacts/11202366754) jar-entries.txt: classe `TremorsaurusEntity.class`, loot `data/alexscaves/loot_table/entities/tremorsaurus.json`. Não prova registro ou atributos. Source de outra versão não promovida.
 
 ## Perfis e parâmetros
 
@@ -99,3 +99,11 @@ ZIP [16427849799](https://github.com/Gustavaopere/Black-Arcana/actions/runs/4859
 - Builder termina ACCompat.temptable, herda DinosaurEntity. tick 232–274 alterna velocidade base .35/.2; 588–610 riderHitEntity recebe mobAttack(this) com ATTACK_DAMAGE efetivo; outra rota 1047–1060 solicita 5+nextInt(2), independente do stat. Falta base, goal e ACCompat para limites de targeting/knockback e montagem.
 
 NO_MUTATION / NOT_VERIFIED / NOT_TESTED; sem promoção de certificado. Reprodução: JAR pinado e classes acima, mais consumidores ainda pendentes.
+
+## Complemento — mordida, presa e rugido
+
+[ZIP 16459236042](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48646622395/artifacts/16459236042), SHA-256 `5e6db645cdac23f596e5ac6999868518d913a13b55c908e135b0df7f5bf375e7`; hashes target 1.0.10 conferidos. TremorsaurusEntity, TremorsaurusMeleeGoal e DinosaurEntity, ACCompat.
+- canUse exige target vivo e não dancing; start running=!isVehicle, stop running=false. tick move1, look, tryRoar. Distância < soma das larguras+1 e idle permite seleção: (!random.nextBoolean && max(altura,largura do alvo)<2) ou isFlyingTarget encaminha a shake se adulto, senão bite; demais bite. checkAndDealDamage nos ticks 11–12 de bite exige LoS e distância < larguras+2, lê ATTACK_DAMAGE efetivo por AttributeInstance.getValue e solicita mobAttack(this), knockback .5 com deslocamento self−target, não ATTACK_KNOCKBACK; retorno hurt não condiciona knockback.
+- tryRoar idle/cooldown0 fixa 200+nextInt200, decremento enquanto positivo. scareMobs AABB inflate(30,10,30), LivingEntity excluindo tag RESISTS_TREMORSAURUS_ROAR e aliados; PathfinderMob elegível não sentado limpa target/lastHurtByMob e recebe tentativa de fuga; tame recebe WEAKNESS 200 amp0 ambient/visible true. Não inferir conteúdo da tag nem resultado de navegação.
+- tick 940–1081 resolve HeldMobId !=-1, até tick35 move presa em direção a getShakePreyPos, a cada10 solicita mobAttack(this) 5+nextInt(2), não lê ATTACK_DAMAGE; depois escala velocidade .60000002384. Assim multiplicadores de dano do invader não escalam automaticamente essa rota. onFeedMixture SERENE_SALAD + STUNNED remove efeito, visual, incrementa tentativas servidor; sucesso tentativas>3 e nextInt(2)==0 ou >8, solicita tame do player e broadcast. canOwnerMount para não baby.
+- Restam implementação ACFlyingAnimals/isFlyingAnimal, fronteiras de STUNNED/tag e controle de montaria relevante. Sem certificar. NO_MUTATION.

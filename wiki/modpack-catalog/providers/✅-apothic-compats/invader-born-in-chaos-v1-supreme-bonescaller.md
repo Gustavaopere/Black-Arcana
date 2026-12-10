@@ -4,7 +4,7 @@
 
 ## Identidade e proveniência
 
-Apothic Compats 0.2.4.2, `apothic_compats-0.2.4.2.jar`, CF 8483936, SHA-1 declarado `46d3699a4af63531fe84c69fdd2623fbe71fbc75`; MC 1.21.1, NeoForge 21.1.250, Java 21. SHA-256/paridade binária do addon não comprovados. Born in Chaos 1.7.6, SHA-1 `73704f38ac368c03716f9cc8f537470d3b352fa2`, SHA-256 `a0271a24db8622434d9573c5e789d451a05c9211173885049284e1911e2499c7`, [artefato 11190708455](https://github.com/Gustavaopere/Black-Arcana/actions/runs/36919074090/artifacts/11190708455). javap-registries.txt: BornInChaosV1ModEntities.<clinit> offset 826 ID `supreme_bonescaller`, MobCategory.MONSTER; registerAttributes offset 371 chamada `SupremeBonescallerEntity.createAttributes()Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder;`, seguida de EntityAttributeCreationEvent.put. Não comprova conteúdo do builder.
+Apothic Compats 0.2.4.2, `apothic_compats-0.2.4.2.jar`, CF 8483936, SHA-1 declarado `46d3699a4af63531fe84c69fdd2623fbe71fbc75`; MC 1.21.1, NeoForge 21.1.250, Java 21. SHA-256 publisher `a03cabe9638a810f214865d1c4ab22651895fb14a2b408bf6f49008af8875930`; 1107 recursos data idênticos à fonte pinada; sem presumir paridade de código compilado. Born in Chaos 1.7.6, SHA-1 `73704f38ac368c03716f9cc8f537470d3b352fa2`, SHA-256 `a0271a24db8622434d9573c5e789d451a05c9211173885049284e1911e2499c7`, [artefato 11190708455](https://github.com/Gustavaopere/Black-Arcana/actions/runs/36919074090/artifacts/11190708455). javap-registries.txt: BornInChaosV1ModEntities.<clinit> offset 826 ID `supreme_bonescaller`, MobCategory.MONSTER; registerAttributes offset 371 chamada `SupremeBonescallerEntity.createAttributes()Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder;`, seguida de EntityAttributeCreationEvent.put. Não comprova conteúdo do builder.
 
 ## Perfis e parâmetros
 
@@ -110,3 +110,9 @@ Callsites de `net.mcreator.borninchaosv.procedures.*Procedure.execute` observado
 - `lambda$init$0@28` → `BonescallerNaturalnoieUsloviiePoiavlieniiaSushchnostiProcedure.execute`.
 
 Os nomes das procedures não provam seu comportamento. Não atribuir efeitos, dano, drops ou reset de modificadores a partir de seus nomes. Necessário fechar procedimentos e objetivos de IA efetivamente alcançados; o predicado de spawn natural não equivale ao caminho de criação do host. Sem promoção de certificado; NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
+## Complemento — fase e projétil
+
+[ZIP 16451331458](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48635007187/artifacts/16451331458), SHA-256 `c3c6c35bb6f14dbc6f4f94d3011c68f782e3c2c6d26c856319b31eae0e6ea8ab`; hashes target 1.7.6 conferidos. SupremeBonescallerEntity e SupremeBonecallerPriObnovlieniiTaktaSushchnostiProcedure.
+- RangedAttackGoal speed1.25, intervalo45, alcance10; alvo retaliação alertOthers e Player prioridade4 mustSee=false/mustReach=false. performRangedAttack chama StaffofMagicArrows2ProjectileEntity.shoot(LivingEntity,LivingEntity) sem encaminhar argumento float de distância. Não usar contrato do cajado do jogador para esse projétil distinto; o corpo consumidor está ausente.
+- baseTick: HP<=15 é limiar absoluto de transição para fase2, não porcentagem de max HP. Tenta spawn da fase2 com MOB_SUMMONED e copia orientação, descarta original no servidor mesmo quando spawn não retorna entidade; não há cópia explícita de marks/modificadores/gear/owner da entidade anterior nessa procedure. Não equiparar descarte a morte/drop. A fase2 não é uma segunda aplicação automática do perfil. Restam projétil e fronteiras de reação/score/efeitos. Parcial; NO_MUTATION.

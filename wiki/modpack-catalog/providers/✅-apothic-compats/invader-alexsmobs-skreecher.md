@@ -4,7 +4,7 @@
 
 ## Identidade e proveniência
 
-Apothic Compats 0.2.4.2, `apothic_compats-0.2.4.2.jar`, CF 8483936, SHA-1 declarado `46d3699a4af63531fe84c69fdd2623fbe71fbc75`; MC 1.21.1, NeoForge 21.1.250, Java 21. SHA-256/paridade binária do addon não comprovados. Target Alex's Mobs Continued 2.1.13, SHA-1 `50ddafdf3d12b33331e4eecb4ab514ae451baadd`, SHA-256 `eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8`. [Artefato](https://github.com/Gustavaopere/Black-Arcana/actions/runs/36949047824/artifacts/11202548934) jar-entries.txt: `com/github/alexthe666/alexsmobs/entity/EntitySkreecher.class`, loot `data/alexsmobs/loot_table/entities/skreecher.json`. Não prova registro ou atributos. Source de outra versão não promovida.
+Apothic Compats 0.2.4.2, `apothic_compats-0.2.4.2.jar`, CF 8483936, SHA-1 declarado `46d3699a4af63531fe84c69fdd2623fbe71fbc75`; MC 1.21.1, NeoForge 21.1.250, Java 21. SHA-256 publisher `a03cabe9638a810f214865d1c4ab22651895fb14a2b408bf6f49008af8875930`; 1107 recursos data idênticos à fonte pinada; sem presumir paridade de código compilado. Target Alex's Mobs Continued 2.1.13, SHA-1 `50ddafdf3d12b33331e4eecb4ab514ae451baadd`, SHA-256 `eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8`. [Artefato](https://github.com/Gustavaopere/Black-Arcana/actions/runs/36949047824/artifacts/11202548934) jar-entries.txt: `com/github/alexthe666/alexsmobs/entity/EntitySkreecher.class`, loot `data/alexsmobs/loot_table/entities/skreecher.json`. Não prova registro ou atributos. Source de outra versão não promovida.
 
 ## Perfis e parâmetros
 
@@ -81,3 +81,11 @@ Bases explícitas do builder: MAX_HEALTH=2; ATTACK_DAMAGE=1; MOVEMENT_SPEED=0.20
 hurt@27 escreve clingCooldown e @33 encaminha ao Monster.hurt. Não há chamada ofensiva direta no corpo extraído; falta FollowTargetGoal e objetivos locais para delimitar resposta/efeitos.
 
 O contrato do perfil permanece parcial até fechar a fronteira residual. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
+## Complemento — aquisição, grito e Warden
+
+[ZIP 16450479676](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48635007187/artifacts/16450479676), SHA-256 `6c58082ffc0a0514ea95412b2b35e8952dadde78e75a6479cde1247d43b2e077`; hashes target 2.1.13 conferidos. EntitySkreecher e inner goals disponíveis no ZIP.
+- Goals: float0, FollowTargetGoal2, AvoidEntityGoal<Warden>3 range6 speed1/1.2; HurtByTarget1, Player goal derivado de EntityAINearestTarget3D mustSee=true; getTargetSearchArea sobrescreve range solicitado: inflate16 X/Z, Y -64..320. FollowTargetGoal canUse target vivo e clingCooldown<=0; navega quando clinging para X/Z do alvo e Y de teto menos nextFloat*4, speed1.2000000477, senão speed1. Look360/180; distância horizontal<2.5 e cooldown0 inicia clapping. hurt limpa clinging/clapping, cooldown200+nextInt200 antes de super.hurt; decremento no tick.
+- tick clapping/vivo/cooldown<=0: a cada8 som, AMPlatform.ENTITY_ACTION gameEvent e angerAllNearbyWardens; outro ramo a cada15 chama angerAllNearbyWardens. AABB Warden X/Z ±35, Y entre -64 e self.y+(clinging?5:25); Warden com LoS ao Skreecher recebe increaseAngerAt(self,100,false), não ao Player. Sem chamada direta de dano nesse corpo. Não presumir que ATTACK_DAMAGE controla grito.
+- clapTick>=100, tentativa ainda não registrada, AMConfig.skreechersSummonWarden: flag marcada antes dos testes de spawn. Busca para baixo até Y>-64 e face UP sturdy; servidor, nenhum Warden próximo e biome tag SKREECHERS_CAN_SPAWN_WARDENS: cria Warden, posiciona X/Z próprios e Y do chão+1, finalizeSpawn TRIGGERED, setAttackTarget(self), increaseAngerAt(self,79,false), addFreshEntity com retorno descartado. Sem cópia explícita das marcas do invader. Não tratar flag como spawn aceito. Ao final servidor para clapping se target ausente/morto, LoS falha, alvo invisível ou self cego ou distância horizontal>20. NBT Clinging, CeilDist, SummonedWarden, ClingCooldown; clapTick transitório.
+- Pendem base EntityAINearestTarget3D, AMConfig/default, AMPlatform e conteúdo/registro de tag. Não promover. NO_MUTATION.
