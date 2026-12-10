@@ -392,3 +392,7 @@ HEAD anterior 3649b36071b9d12d97765a60c8d5c0f02185560f; base ec64060203ff64fcb06
 ## Salvaging — Mekanism Tools e Twilight Forest
 
 HEAD anterior d5ecc8bed927f61e1f86710e54c1482ef8379032; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. 12 fichas condicionadas, JSONs e blobs; nenhum certificado novo sem target declarado. Branch 213/791 (26.9%), 578 parciais/condicionadas; global branch 1582/3770; main zero deste provider, 8/164 integrais. Ledger intacto. 63/75 receitas individualizadas; 12 restantes. NO_MUTATION, sem merge parcial. CI a verificar.
+
+## Salvaging — Twilight Forest e Undergarden
+
+HEAD anterior c6aeb1c4916c40c88714928f4d58ebc28eb450db; base ec64060203ff64fcb068f3ae3b310aa22e55e63a. 12 fichas condicionadas, JSONs e blobs; nenhum certificado novo sem target declarado. Branch 213/803 (26.5%), 590 parciais/condicionadas; global branch 1582/3782; main zero deste provider, 8/164 integrais. Ledger intacto. 75/75 receitas individualizadas; 0 restantes. NO_MUTATION, sem merge parcial. CI a verificar.

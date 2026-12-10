@@ -38,3 +38,7 @@ Recuperar JSONs por paths e blobs de cada ficha; git show nos SHAs pinados. Dado
 ## Lote condicional Mekanism Tools/Twilight Forest
 
 12 JSONs recuperados, 63/75 fichas de recipe individualizadas (12 certificadas, 51 condicionadas). Targets não localizados na modlist. Restam 12.
+
+## Lote condicional Twilight Forest/Undergarden
+
+12 JSONs recuperados, 75/75 fichas de recipe individualizadas (12 certificadas, 63 condicionadas). Targets não localizados na modlist. Restam 0. Inventário de receitas source encerrado; não equivale a fechar universo do provider nem certificar targets ausentes.
