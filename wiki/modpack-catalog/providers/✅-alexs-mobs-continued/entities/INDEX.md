@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 70/80.**
+**Fichas catalogadas (somente fichas detectadas): 76/80.**
 
-**Barra das fichas catalogadas:** `█████████████████░░░ 87.5%`
+**Barra das fichas catalogadas:** `███████████████████░ 95.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 70/80.**
+**Homologadas para perks (somente fichas detectadas): 76/80.**
 
-**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 87.5%`
+**Barra dos contratos técnicos estáticos:** `███████████████████░ 95.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -54,7 +54,7 @@
 | ✅ | Gorilla | [ficha/gorilla.md](gorilla.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Grizzly Bear | [ficha/grizzly-bear.md](grizzly-bear.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Guster | [ficha/guster.md](guster.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Hammerhead Shark | [ficha/hammerhead-shark.md](hammerhead-shark.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Hammerhead Shark | [ficha/hammerhead-shark.md](hammerhead-shark.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Hummingbird | [ficha/hummingbird.md](hummingbird.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Kangaroo | [ficha/kangaroo.md](kangaroo.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Komodo Dragon | [ficha/komodo-dragon.md](komodo-dragon.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -80,21 +80,21 @@
 | ✅ | Sea Bear | [ficha/sea-bear.md](sea-bear.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Seagull | [ficha/seagull.md](seagull.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Seal | [ficha/seal.md](seal.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Shoebill | [ficha/shoebill.md](shoebill.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Shoebill | [ficha/shoebill.md](shoebill.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Skelewag | [ficha/skelewag.md](skelewag.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Skreecher | [ficha/skreecher.md](skreecher.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Snow Leopard | [ficha/snow-leopard.md](snow-leopard.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Soul Vulture | [ficha/soul-vulture.md](soul-vulture.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Snow Leopard | [ficha/snow-leopard.md](snow-leopard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Soul Vulture | [ficha/soul-vulture.md](soul-vulture.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Spectre | [ficha/spectre.md](spectre.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Straddler | [ficha/straddler.md](straddler.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Stradpole | [ficha/stradpole.md](stradpole.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sugar Glider | [ficha/sugar-glider.md](sugar-glider.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Tarantula Hawk | [ficha/tarantula-hawk.md](tarantula-hawk.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Tasmanian Devil | [ficha/tasmanian-devil.md](tasmanian-devil.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Tasmanian Devil | [ficha/tasmanian-devil.md](tasmanian-devil.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Terrapin | [ficha/terrapin.md](terrapin.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Tiger | [ficha/tiger.md](tiger.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Toucan | [ficha/toucan.md](toucan.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Triops | [ficha/triops.md](triops.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Triops | [ficha/triops.md](triops.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Tusklin | [ficha/tusklin.md](tusklin.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Underminer | [ficha/underminer.md](underminer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Void Worm | [ficha/void-worm.md](void-worm.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

@@ -1,6 +1,6 @@
 # Snow Leopard
 
-**Estado:** ⚠️ PARTIAL / SHA_EXACT_BINARY_BEHAVIOR — contrato N2 não concluído.
+**Estado:** ✅ COMPLETE_PERK_READY / SHA_EXACT_BINARY_BEHAVIOR — contrato N2 estático concluído.
 
 ## Identidade e proveniência
 
@@ -35,3 +35,11 @@ SnowLeopardAIMelee.start Code `a7812a02bdf6cbfa25ebce0259eaf25cbe7b9f6755267adc4
 calculateVantagePoint Code `dc4f5a6b3a6256f13b253d980c78b0412d78e82e1db8c94b98b45cce76d08fc5`: 10 candidatos usando RNG do alvo; deslocamento em torno do alvo, Y>=0 e <=maxBuildHeight, gate de restrição, estabilidade quando solicitada, rejeição WATER quando flag false, pathfinding malus==0; escolhe maior walkTargetValue estrito, retorna centro inferior. getRandomDelta Code `96ea04e5c7cf517c9fa9acb9b5381eb890d549c41b6189e6d3f7fdbb856c6660`: atan2(dirZ,dirX)−π/2, ângulo uniforme ±ângulo, raio sqrt(nextDouble)×sqrt2×range; x=−r sin, z=r cos, ambos limitados a range; Y nextInt(2*v+1)−v+offset; fallback cartesiano uniforme se dir null/ângulo>=π. O ponto externo de calculateFarPoint exige d²>arg e seleciona maior Y. Não garantir teleporte/alcance de trajetória. Resta resolver fronteira AMCompat.doHurtTarget e seleção registrada dos goals.
 
 Evidência: corpos nos artifacts 16461571566 e 16463353683 com SHA-exatos e HEADs já citados nesta ficha. PARTIAL / NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
+## Fechamento estático — fronteiras causais finais
+
+`AMCompat.doHurtTarget(Mob,Entity)Z` Code `2b3121ba6b57f682992583754d2475b05c3cae28ddc3b0ff59eec26fe14c7aa6` é delegação virtual a Mob.doHurtTarget, sem cálculo extra. Host 21.1.250 `Mob.doHurtTarget(Entity)Z` Code `4a4721e75d021c8e8e1d24df6f7953804aa96ed409ec8268d0df58f7252fcbd9`: ATTACK_DAMAGE efetivo convertido a float, fonte mobAttack(self), servidor EnchantmentHelper.modifyDamage, hurt; apenas se true, getKnockback>0 e LivingEntity -> knockback .5×K, self delta X/Z×.6; postAttackEffects servidor, setLastHurtMob e som. Não confundir dano solicitado com dano final nem duplicar pós-ataque. `registerGoals()` Code `709e9595e8107d17f7be841d0922dd2c389af574bd701d79d95c5a383927b4d1` artifact 16461571566: SnowLeopardAIMelee prioridade3; target AnimalAIHurtByTargetNotBaby prioridade1, LivingEntity intervalo10, flags false,true e predicado SNOW_LEOPARD_TARGETS prioridade2, CreatureAITargetItems(false,30) prioridade3. Goal de pickup executa callback antes de shrink1, idade>30. No ramo não-stalking, d<3 e animação ativa no tick5 solicita wrapper independentemente de LOS explícito naquele ramo; no tick7 o consumidor separado exige alcance e LOS. Pounce pede hurt direto com 2.5×ATTACK_DAMAGE efetivo, sem wrapper. Não colapsar os três callsites nem garantir múltiplos hits aceitos. NBT: ausência de override próprio de add/read no censo; sincronização não equivale a persistência.
+
+CI 48668205781 SUCCESS no HEAD 606cba2468cfc231721335f38d2dbb40581bb866; artifact [16466575839](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48668205781/artifacts/16466575839), ZIP SHA-256 bb004aecf600c56d934916e6ea99db3cc3a8de08cb197d691df1261296fec9dd, JSON 482dfb92129f648e6576fc44ca4fe0f2df397772e7386703ae306c815a069671, grupo remaining_fauna_producer_boundaries; host [16465604208](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48668205781/artifacts/16465604208), ZIP 11d30e2ae21d8d89520821a470f68259161fc22f1a5ec671685671affd7e1376, JSON b2908f63eef7b84c586f2d9c32212cbbd3db4722592ebbdcd8775154a9a08625. ZIP/JSON recalculados, fingerprint publisher 2.1.13 e host NeoForge 21.1.250 conferidos. Reprodução docs/qa/alexsmobs_230_differential.py --interoperability-followup-output e --host-followup-output no HEAD indicado; evidências anteriores preservadas.
+
+Lacunas históricas acima superadas no contrato N2 delimitado. NO_MUTATION / NOT_VERIFIED / NOT_TESTED; sem homologação de hook/QA ou fechamento automático do provider.
