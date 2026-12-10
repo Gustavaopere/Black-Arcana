@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 119/131.**
+**Fichas catalogadas (somente fichas detectadas): 121/132.**
 
-**Barra das fichas catalogadas:** `██████████████████░░ 90.8%`
+**Barra das fichas catalogadas:** `██████████████████░░ 91.7%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 119/131.**
+**Homologadas para perks (somente fichas detectadas): 121/132.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████████░░ 90.8%`
+**Barra dos contratos técnicos estáticos:** `██████████████████░░ 91.7%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -45,6 +45,7 @@
 | ✅ | Banana Slug Slime | [blocks/banana-slug-slime.md](blocks/banana-slug-slime.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Capsid | [blocks/capsid.md](blocks/capsid.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gustmaker | [blocks/gustmaker.md](blocks/gustmaker.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Hummingbird Feeder | [blocks/hummingbird-feeder.md](blocks/hummingbird-feeder.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sculk Boomer | [blocks/sculk-boomer.md](blocks/sculk-boomer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Skunk Spray | [blocks/skunk-spray.md](blocks/skunk-spray.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Void Worm Beak | [blocks/void-worm-beak.md](blocks/void-worm-beak.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -112,7 +113,7 @@
 | ⚠️ | Komodo Dragon | [entities/komodo-dragon.md](entities/komodo-dragon.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Laviathan | [entities/laviathan.md](entities/laviathan.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Leafcutter Ant | [entities/leafcutter-ant.md](entities/leafcutter-ant.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Lobster | [entities/lobster.md](entities/lobster.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Lobster | [entities/lobster.md](entities/lobster.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Maned Wolf | [entities/maned-wolf.md](entities/maned-wolf.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mantis Shrimp | [entities/mantis-shrimp.md](entities/mantis-shrimp.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mimic Octopus | [entities/mimic-octopus.md](entities/mimic-octopus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -157,11 +158,11 @@
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
 | ✅ | Actions | 21/21 (100.0%) | 21 | [Abrir índice](actions/INDEX.md) |
-| ✅ | Blocks | 7/7 (100.0%) | 7 | [Abrir índice](blocks/INDEX.md) |
+| ✅ | Blocks | 8/8 (100.0%) | 8 | [Abrir índice](blocks/INDEX.md) |
 | ✅ | Damage Types | 2/2 (100.0%) | 2 | [Abrir índice](damage-types/INDEX.md) |
 | ✅ | Effects | 19/19 (100.0%) | 19 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Enchantments | 4/4 (100.0%) | 4 | [Abrir índice](enchantments/INDEX.md) |
-| ⚠️ | Entities | 53/65 (81.5%) | 53 | [Abrir índice](entities/INDEX.md) |
+| ⚠️ | Entities | 54/65 (83.1%) | 54 | [Abrir índice](entities/INDEX.md) |
 | ✅ | Equipment | 11/11 (100.0%) | 11 | [Abrir índice](equipment/INDEX.md) |
 | ✅ | Items | 1/1 (100.0%) | 1 | [Abrir índice](items/INDEX.md) |
 | ✅ | Potions | 1/1 (100.0%) | 1 | [Abrir índice](potions/INDEX.md) |

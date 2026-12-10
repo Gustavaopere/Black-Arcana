@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 53/65.**
+**Fichas catalogadas (somente fichas detectadas): 54/65.**
 
-**Barra das fichas catalogadas:** `████████████████░░░░ 81.5%`
+**Barra das fichas catalogadas:** `████████████████░░░░ 83.1%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 53/65.**
+**Homologadas para perks (somente fichas detectadas): 54/65.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 81.5%`
+**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 83.1%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -59,7 +59,7 @@
 | ⚠️ | Komodo Dragon | [ficha/komodo-dragon.md](komodo-dragon.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Laviathan | [ficha/laviathan.md](laviathan.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Leafcutter Ant | [ficha/leafcutter-ant.md](leafcutter-ant.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Lobster | [ficha/lobster.md](lobster.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Lobster | [ficha/lobster.md](lobster.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Maned Wolf | [ficha/maned-wolf.md](maned-wolf.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mantis Shrimp | [ficha/mantis-shrimp.md](mantis-shrimp.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mimic Octopus | [ficha/mimic-octopus.md](mimic-octopus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

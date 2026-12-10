@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 7/7.**
+**Fichas catalogadas (somente fichas detectadas): 8/8.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 7/7.**
+**Homologadas para perks (somente fichas detectadas): 8/8.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -24,6 +24,7 @@
 | ✅ | Banana Slug Slime | [ficha/banana-slug-slime.md](banana-slug-slime.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Capsid | [ficha/capsid.md](capsid.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gustmaker | [ficha/gustmaker.md](gustmaker.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Hummingbird Feeder | [ficha/hummingbird-feeder.md](hummingbird-feeder.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sculk Boomer | [ficha/sculk-boomer.md](sculk-boomer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Skunk Spray | [ficha/skunk-spray.md](skunk-spray.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Void Worm Beak | [ficha/void-worm-beak.md](void-worm-beak.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
