@@ -81,3 +81,7 @@ ZIP [16427849799](https://github.com/Gustavaopere/Black-Arcana/actions/runs/4859
 - Herda DeepOneBaseEntity; registerGoals instala DeepOneAttackGoal, DeepOneBarterGoal e DeepOneReactToPlayerGoal. A cadeia de dano/hostilidade e persistência herdada ainda exige o base e goal; não assumir comportamento de Monster direto.
 
 NO_MUTATION / NOT_VERIFIED / NOT_TESTED; sem promoção de certificado. Reprodução: JAR pinado e classes acima, mais consumidores ainda pendentes.
+
+## Complemento — ataque, troca e desaparecimento
+
+[Consumidores comuns e proveniência](EVIDENCE-INVADERS-0.2.4.2.md#deep-ones--consumidores-compartilhados-no-artefato-complementar). DeepOneEntity.registerGoals: ataque prioridade 0, barter 1, reação 2, desaparecer 3, wander 4; retaliação prioridade 1 e alvo hostil Player 2. startAttackBehavior: sem animação e distância < larguras +1 escolhe scratch/bite aleatoriamente; navega velocidade 1.3 se distância > larguras +4. Janelas scratch ticks 6..8 e 13..15; bite 4..7; coeficiente de dano 1, passa pela verificação compartilhada de LoS/distância. Múltiplas solicitações não provam múltiplos hits aceitos. startDisappearBehavior: instala INK_BOMB se mão vazia, inicia throw quando sem animação; após tick >10 limpa a mão se for ink bomb e delega ao comportamento base. Não atribuir ink bomb ao gear inicial do invader; item pode ser instalado/substituído por IA. O combate consome ATTACK_DAMAGE efetivo; nenhum novo atributo/mutação do host. Pendentes somente fronteiras compartilhadas apontadas na evidência; não certificado.
