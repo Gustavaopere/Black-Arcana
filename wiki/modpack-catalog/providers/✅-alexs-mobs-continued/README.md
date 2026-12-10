@@ -156,3 +156,5 @@ A instalação local autorizada contém `alexsmobs-2.3.0-neoforge-1.21.1.jar` (S
 **Checkpoint complementar:** Cachalot Whale tem ficha PARTIAL por prova causal de eco e carga. 93/101 N2 observados; 8 parciais, universo aberto. Não confundir as duas raízes independentes (Cachalot e Giant Squid) com dois casts do mesmo evento de captura.
 
 **Checkpoint posterior — 09/12/2026:** 96/101 N2 observados, 30/35 entidades. Crimson Mosquito, Crocodile e Giant Squid têm fechamento estático no recorte delimitado; Dropbear, Tiger e Warped Mosco aprofundados, PARTIAL. Main conserva três históricos; universo amplo permanece aberto.
+
+**Revisão posterior:** Warped Mosco certificado; Capuchin Monkey, Rhinoceros e Straddler PARTIAL com corpo causal SHA-exato; 97/104, 31/38 entidades, universo aberto. Main 3 históricos. Nenhum merge parcial.

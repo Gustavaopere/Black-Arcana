@@ -947,6 +947,22 @@ def interoperability_followup_pass(old, javap, output):
     groups = {
         # Candidate-only: exact census identified these independently useful
         # surfaces, but neither registration nor signature proves behavior.
+        "remaining_native_root_settlement": {
+            "EntityCachalotWhale$2": None,
+            "EntityCachalotWhale": {"getVec", "setGrabbing"},
+            "EntityCachalotEcho": {"onImpact", "checkLeftOwner"},
+            "EntityCachalotPart": {"hurt", "onAttackedFromServer"},
+            "EntityDropBear$1": None, "EntityDropBear$2": None,
+            "EntityDropBear": {"addAdditionalSaveData", "readAdditionalSaveData"},
+            "EntityTiger$1": None, "EntityTiger$AngerGoal": None, "EntityTiger$AttackPlayerGoal": None,
+            "EntityVoidWormPart": {"teleportTo"},
+            "EntityVoidWorm": {"getBlockInViewAway", "getBlockInViewAwaySlam", "isTargetBlocked", "resetWormScales"},
+            "EntityRhinoceros": {"registerGoals", "tick", "doHurtTarget", "resetPotion", "getPotionEffect", "addAdditionalSaveData", "readAdditionalSaveData", "bakeAttributes", "launch", "trusts"},
+            "EntityCapuchinMonkey": {"registerGoals", "getDartTarget", "setAttackDecision", "addAdditionalSaveData", "readAdditionalSaveData", "bakeAttributes", "<clinit>"},
+            "EntityTossedItem": None,
+            "EntityStraddler": {"registerGoals", "performRangedAttack", "bakeAttributes", "<clinit>"},
+            "EntityStradpole": {"getParent", "shoot", "damageShieldFor", "canHitEntity", "onImpact", "addAdditionalSaveData", "readAdditionalSaveData"},
+        },
         "newly_observed_roots": {
             "EntityDropBear": {"getLowestPos", "doHurtTarget", "registerGoals", "bakeAttributes", "checkFallDamage", "onLand", "launch", "defineSynchedData", "isUpsideDown", "setUpsideDown", "getPositionAbove", "<clinit>"},
             "EntityDropBear$AIDropMelee": {"canUse", "canContinueToUse", "start", "stop"},
@@ -1168,7 +1184,8 @@ def interoperability_followup_pass(old, javap, output):
     }
     evidence = {group: gap_snapshot(old, "2.1.13", javap, methods, set(), set())
                 for group, methods in groups.items()
-                if group in {"final_observed_entity_gaps", "newly_observed_roots"}}
+                if group in {"remaining_native_root_settlement"}}
+    evidence["landing_and_split_calls"] = gap_snapshot(old, "2.1.13", javap, {}, {"onLand", "getHealthThreshold"}, set())
     # The shared instruction parser retains switch opcodes but not their case rows.
     # Preserve the exact lookup table for the observed Mosco attack dispatch only.
     owner = PREFIX + "entity/EntityWarpedMosco$AttackGoal"
@@ -1203,7 +1220,7 @@ def interoperability_followup_pass(old, javap, output):
                       "froststalker_helmet", "roadrunner_boots", "rocky_chestplate",
                       "moose_headgear", "unsettling_kimono", "kimono", "tarantula_hawk_elytra",
                       "mimicream", "ignores_kimono", "enderiophage_rocket", "pupfish_locator",
-                      "skreechers_can_spawn_wardens", "mimic_octopus", "shark_tooth_arrow", "banana_slug_slime", "skunk_spray", "stink_bottle", "bison_upgrade", "spiked_turtle_shell", "sombrero", "sea_bear", "crystalized_banana_slug_mucus", "falconry_hood", "mungus", "mungal_spores", "void_worm_beak", "blue_jay", "cosmaw", "leafcutter_pupa", "am_spawns", "shrimp_rice", "mantis_shrimp", "sand_circle", "soul_heart", "catfish", "flutter", "kangaroo", "tusklin", "anaconda", "bunfungus", "cosmic_cod", "crimson_mosquito", "crocodile", "elephant", "enderiophage", "farseer", "giant_squid", "laviathan", "mudskipper", "void_worm", "warped_mosco", "rainbow_jelly", "pigshoes", "emu_egg", "cockroach_ootheca", "end_pirate_anchor")
+                      "skreechers_can_spawn_wardens", "mimic_octopus", "shark_tooth_arrow", "banana_slug_slime", "skunk_spray", "stink_bottle", "bison_upgrade", "spiked_turtle_shell", "sombrero", "sea_bear", "crystalized_banana_slug_mucus", "falconry_hood", "mungus", "mungal_spores", "void_worm_beak", "blue_jay", "cosmaw", "leafcutter_pupa", "am_spawns", "shrimp_rice", "mantis_shrimp", "sand_circle", "soul_heart", "catfish", "flutter", "kangaroo", "tusklin", "cachalot_whale", "tiger", "dropbear", "rhinoceros", "capuchin_monkey", "straddler", "stradpole", "anaconda", "bunfungus", "cosmic_cod", "crimson_mosquito", "crocodile", "elephant", "enderiophage", "farseer", "giant_squid", "laviathan", "mudskipper", "void_worm", "warped_mosco", "rainbow_jelly", "pigshoes", "emu_egg", "cockroach_ootheca", "end_pirate_anchor")
     with ZipFile(old) as archive:
         resources = {}
         for path in sorted(archive.namelist()):
