@@ -947,6 +947,26 @@ def interoperability_followup_pass(old, javap, output):
     groups = {
         # Candidate-only: exact census identified these independently useful
         # surfaces, but neither registration nor signature proves behavior.
+        "open_four_contracts": {
+            "CapuchinAIMelee": None, "CapuchinAIRangedAttack": None,
+            "CapuchinAITargetBalloons": {"canUse", "findNearestTarget", "isSuitableTarget", "start", "stop", "lambda$static$0"},
+            "EntityCapuchinMonkey": {"rideTick", "isAlliedTo", "hasDartTarget", "setDartTarget", "defineSynchedData", "dropEquipment"},
+            "EntityTossedItem": {"<init>", "defineSynchedData", "addAdditionalSaveData", "readAdditionalSaveData"},
+            "EntityRhinoceros$DefendTrustedTargetGoal": None,
+            "EntityRhinoceros$1": None, "EntityRhinoceros$AIAttackNearPlayers": None,
+            "EntityRhinoceros": {"lambda$registerGoals$0", "isAlliedTo", "getTrustedUUIDs", "addTrustedUUID", "<clinit>"},
+            "StraddlerAIShoot": None, "EntityStradpole$1": {"<clinit>"},
+            "EntityVoidWorm": {"getGround", "getHeighestAirAbove", "getChild", "getBaseMaxHealth", "setBaseMaxHealth", "finalizeSpawn", "wormAttack", "launch"},
+            "EntityVoidWormPart": {"getChild", "onAttackedFromServer", "setInitialPartPos", "isInvulnerableTo", "bakeAttributes"},
+        },
+        "bounded_candidate_triage": {
+            "EntityBison": {"tick", "doHurtTarget", "launch", "knockbackTarget", "isValidCharging", "applyKnockbackFromBuffalo"},
+            "EntityEndergrade": {"mobInteract", "getControllingPassenger", "getRiddenInput", "tickRidden", "getRiddenSpeed", "bite"},
+            "EntityMurmurHead": {"tick", "hurt", "registerGoals"},
+            "EntityPlatypus": {"mobInteract", "hurt", "tick", "onGetItem", "registerGoals"},
+            "EntityUnderminer": {"getNearbyObscuredOres", "isValidMiningBlock", "getObscuringBlockOf", "aiStep"},
+            "EntityWarpedToad": {"tick", "aiStep", "mobInteract", "getJumpPower"},
+        },
         "remaining_native_root_settlement": {
             "EntityCachalotWhale$2": None,
             "EntityCachalotWhale": {"getVec", "setGrabbing"},
@@ -1184,8 +1204,11 @@ def interoperability_followup_pass(old, javap, output):
     }
     evidence = {group: gap_snapshot(old, "2.1.13", javap, methods, set(), set())
                 for group, methods in groups.items()
-                if group in {"remaining_native_root_settlement"}}
-    evidence["landing_and_split_calls"] = gap_snapshot(old, "2.1.13", javap, {}, {"onLand", "getHealthThreshold"}, set())
+                if group in {"open_four_contracts", "bounded_candidate_triage"}}
+    evidence["remaining_state_callers"] = gap_snapshot(old, "2.1.13", javap, {}, {"setDartTarget"}, {"doesParentControlPos"})
+    # The landing/split consumer census is retained in run 48449898688.
+    # Capture Stradpole switch targets in the same read-only pass; the
+    # standard instruction rows do not retain the key table.
     # The shared instruction parser retains switch opcodes but not their case rows.
     # Preserve the exact lookup table for the observed Mosco attack dispatch only.
     owner = PREFIX + "entity/EntityWarpedMosco$AttackGoal"
@@ -1205,6 +1228,23 @@ def interoperability_followup_pass(old, javap, output):
     evidence["warped_mosco_attack_switch"] = {"owner": owner, "class_sha256": digest(raw),
         "method": summarize(reader, ("tick", "()V"), attack)["declaration"],
         "offset": int(offset), "cases": {k: int(v) for k,v in entries}}
+    pole_owner = PREFIX + "entity/EntityStradpole"
+    with ZipFile(old) as archive:
+        pole_raw = archive.read(pole_owner + ".class")
+    pole_reader = ClassReader(pole_raw)
+    pole_result = subprocess.run([str(javap), "-classpath", str(old), "-p", "-c", "-s", pole_owner.replace("/", ".")],
+                                 capture_output=True, text=True, timeout=90)
+    require(pole_result.returncode == 0, "Stradpole javap failed")
+    pole_switches = re.findall(r"(?m)^\s*(\d+):\s+(?:lookup|table)switch\s*\{[^\n]*\n([\s\S]*?)^\s*\}", pole_result.stdout)
+    pole_impact_key = ("onImpact", "(Lnet/minecraft/world/phys/HitResult;)V")
+    pole_impact = disassemble(old, javap, pole_reader.name)[pole_impact_key]
+    pole_tables = [(offset, table) for offset, table in pole_switches if int(offset) == 109]
+    require(len(pole_tables) == 1 and pole_impact[109][0] == "tableswitch", "Stradpole impact switch drift")
+    pole_entries = re.findall(r"(?m)^\s*(-?\d+|default):\s*(\d+)\s*$", pole_tables[0][1])
+    require(len(pole_entries) == 5 and len(dict(pole_entries)) == 5 and "default" in dict(pole_entries), "Stradpole case drift")
+    evidence["stradpole_impact_switch"] = {"owner": pole_owner, "class_sha256": digest(pole_raw),
+        "method": summarize(pole_reader, pole_impact_key, pole_impact)["declaration"],
+        "offset": 109, "cases": {k: int(v) for k,v in pole_entries}}
     evidence["entity_contract_producers"] = gap_snapshot(old, "2.1.13", javap, {}, {"setSwell", "setTransformsIn", "setGrabbing", "isBittenByMosquito"}, {"ANACONDA_TARGETS"})
     evidence["open_contract_consumers"] = gap_snapshot(old, "2.1.13", javap, {}, {"bondWithBlueJays", "getLaunchStrength", "getMaxRidingTime"}, {"PIGSHOES"})
     evidence["census_candidate_consumers"] = gap_snapshot(old, "2.1.13", javap, {}, {"swallowEntity", "setRainbowType", "getRainbowType", "setupShooting"}, {"PIGSHOES"})
@@ -1220,7 +1260,7 @@ def interoperability_followup_pass(old, javap, output):
                       "froststalker_helmet", "roadrunner_boots", "rocky_chestplate",
                       "moose_headgear", "unsettling_kimono", "kimono", "tarantula_hawk_elytra",
                       "mimicream", "ignores_kimono", "enderiophage_rocket", "pupfish_locator",
-                      "skreechers_can_spawn_wardens", "mimic_octopus", "shark_tooth_arrow", "banana_slug_slime", "skunk_spray", "stink_bottle", "bison_upgrade", "spiked_turtle_shell", "sombrero", "sea_bear", "crystalized_banana_slug_mucus", "falconry_hood", "mungus", "mungal_spores", "void_worm_beak", "blue_jay", "cosmaw", "leafcutter_pupa", "am_spawns", "shrimp_rice", "mantis_shrimp", "sand_circle", "soul_heart", "catfish", "flutter", "kangaroo", "tusklin", "cachalot_whale", "tiger", "dropbear", "rhinoceros", "capuchin_monkey", "straddler", "stradpole", "anaconda", "bunfungus", "cosmic_cod", "crimson_mosquito", "crocodile", "elephant", "enderiophage", "farseer", "giant_squid", "laviathan", "mudskipper", "void_worm", "warped_mosco", "rainbow_jelly", "pigshoes", "emu_egg", "cockroach_ootheca", "end_pirate_anchor")
+                      "skreechers_can_spawn_wardens", "mimic_octopus", "shark_tooth_arrow", "banana_slug_slime", "skunk_spray", "stink_bottle", "bison_upgrade", "spiked_turtle_shell", "sombrero", "sea_bear", "crystalized_banana_slug_mucus", "falconry_hood", "mungus", "mungal_spores", "void_worm_beak", "blue_jay", "cosmaw", "leafcutter_pupa", "am_spawns", "shrimp_rice", "mantis_shrimp", "sand_circle", "soul_heart", "catfish", "flutter", "kangaroo", "tusklin", "bison", "endergrade", "murmur", "platypus", "underminer", "warped_toad", "cachalot_whale", "tiger", "dropbear", "rhinoceros", "capuchin_monkey", "straddler", "stradpole", "anaconda", "bunfungus", "cosmic_cod", "crimson_mosquito", "crocodile", "elephant", "enderiophage", "farseer", "giant_squid", "laviathan", "mudskipper", "void_worm", "warped_mosco", "rainbow_jelly", "pigshoes", "emu_egg", "cockroach_ootheca", "end_pirate_anchor")
     with ZipFile(old) as archive:
         resources = {}
         for path in sorted(archive.namelist()):
@@ -1256,11 +1296,12 @@ def host_final_pass(server, srg, universal, javap, output, followup=False):
             p+"entity/projectile/ThrownTrident": {"onHitEntity", "<init>"},
             p+"entity/projectile/ProjectileUtil": {"getMobArrow"},
             p+"entity/monster/Monster": {"getProjectile", "performRangedAttack"},
+            p+"entity/animal/Animal": {"usePlayerItem"},
             p+"entity/Mob": {"doHurtTarget", "getProjectile", "canBeLeashed", "checkAndHandleImportantInteractions", "interact", "dropLeash", "tick", "serverAiStep", "readAdditionalSaveData", "addAdditionalSaveData"},
             p+"item/LeadItem": {"interactLivingEntity"},
             p+"SimpleContainer": {"addItem", "canAddItem", "addItemToExistingStacks", "moveItemToEmptySlots", "moveItemsBetweenStacks"},
             p+"entity/Leashable": None,
-            p+"entity/LivingEntity": {"getProjectile", "knockback", "collectEquipmentChanges", "detectEquipmentUpdates", "teleportTo", "tick", "getWeaponItem", "getMainHandItem", "lambda$collectEquipmentChanges$7", "lambda$collectEquipmentChanges$8", "handleEquipmentChanges"},
+            p+"entity/LivingEntity": {"checkFallDamage", "playBlockFallSound", "getProjectile", "knockback", "collectEquipmentChanges", "detectEquipmentUpdates", "teleportTo", "tick", "getWeaponItem", "getMainHandItem", "lambda$collectEquipmentChanges$7", "lambda$collectEquipmentChanges$8", "handleEquipmentChanges"},
             p+"effect/MobEffectInstance": {"<init>"},
             p+"entity/AreaEffectCloud": {"<init>", "tick", "setDuration", "getDuration"},
             p+"level/Explosion": {"<init>", "explode", "makeDamageCalculator", "getSeenPercent"},
