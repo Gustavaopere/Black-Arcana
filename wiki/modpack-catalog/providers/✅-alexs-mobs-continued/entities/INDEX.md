@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 39/45.**
+**Fichas catalogadas (somente fichas detectadas): 40/45.**
 
-**Barra das fichas catalogadas:** `█████████████████░░░ 86.7%`
+**Barra das fichas catalogadas:** `██████████████████░░ 88.9%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 39/45.**
+**Homologadas para perks (somente fichas detectadas): 40/45.**
 
-**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 86.7%`
+**Barra dos contratos técnicos estáticos:** `██████████████████░░ 88.9%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -48,7 +48,7 @@
 | ✅ | Mudskipper | [ficha/mudskipper.md](mudskipper.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mungus | [ficha/mungus.md](mungus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Murmur | [ficha/murmur.md](murmur.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Platypus | [ficha/platypus.md](platypus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Platypus | [ficha/platypus.md](platypus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rain Frog | [ficha/rain-frog.md](rain-frog.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rhinoceros | [ficha/rhinoceros.md](rhinoceros.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rocky Roller | [ficha/rocky-roller.md](rocky-roller.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
