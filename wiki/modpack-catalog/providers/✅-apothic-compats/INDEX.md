@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 184/721.**
+**Fichas catalogadas (somente fichas detectadas): 186/728.**
 
 **Barra das fichas catalogadas:** `█████░░░░░░░░░░░░░░░ 25.5%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 184/721.**
+**Homologadas para perks (somente fichas detectadas): 186/728.**
 
 **Barra dos contratos técnicos estáticos:** `█████░░░░░░░░░░░░░░░ 25.5%`
 
@@ -363,6 +363,12 @@
 | ⚠️ | Invader Mowziesmobs Umvuthana Crane | [ficha/invader-mowziesmobs-umvuthana-crane.md](invader-mowziesmobs-umvuthana-crane.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Mowziesmobs Umvuthana Raptor | [ficha/invader-mowziesmobs-umvuthana-raptor.md](invader-mowziesmobs-umvuthana-raptor.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Mowziesmobs Umvuthana | [ficha/invader-mowziesmobs-umvuthana.md](invader-mowziesmobs-umvuthana.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Spawn Rule Aether | [ficha/invader-spawn-rule-aether.md](invader-spawn-rule-aether.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Spawn Rule Allthemodium | [ficha/invader-spawn-rule-allthemodium.md](invader-spawn-rule-allthemodium.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Spawn Rule Deeperdarker | [ficha/invader-spawn-rule-deeperdarker.md](invader-spawn-rule-deeperdarker.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Spawn Rule Eternal Starlight | [ficha/invader-spawn-rule-eternal-starlight.md](invader-spawn-rule-eternal-starlight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Spawn Rule The Bumblezone | [ficha/invader-spawn-rule-the-bumblezone.md](invader-spawn-rule-the-bumblezone.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Invader Spawn Rule Undergarden | [ficha/invader-spawn-rule-undergarden.md](invader-spawn-rule-undergarden.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader The Bumblezone Bee | [ficha/invader-the-bumblezone-bee.md](invader-the-bumblezone-bee.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader The Bumblezone Beehemoth | [ficha/invader-the-bumblezone-beehemoth.md](invader-the-bumblezone-beehemoth.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Twilightforest Carminite Golem | [ficha/invader-twilightforest-carminite-golem.md](invader-twilightforest-carminite-golem.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -378,6 +384,7 @@
 | ⚠️ | Invader Undergarden Rotwalker | [ficha/invader-undergarden-rotwalker.md](invader-undergarden-rotwalker.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Undergarden Sploogie | [ficha/invader-undergarden-sploogie.md](invader-undergarden-sploogie.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Undergarden Stoneborn | [ficha/invader-undergarden-stoneborn.md](invader-undergarden-stoneborn.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Loot Category Exclusion | [ficha/loot-category-exclusion.md](loot-category-exclusion.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Loot Entry Apothic Compats Ae2 Certus Quartz Axe | [ficha/loot-entry-apothic-compats-ae2-certus-quartz-axe.md](loot-entry-apothic-compats-ae2-certus-quartz-axe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Loot Entry Apothic Compats Ae2 Certus Quartz Pickaxe | [ficha/loot-entry-apothic-compats-ae2-certus-quartz-pickaxe.md](loot-entry-apothic-compats-ae2-certus-quartz-pickaxe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Loot Entry Apothic Compats Ae2 Certus Quartz Shovel | [ficha/loot-entry-apothic-compats-ae2-certus-quartz-shovel.md](loot-entry-apothic-compats-ae2-certus-quartz-shovel.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
