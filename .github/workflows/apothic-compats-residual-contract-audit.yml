@@ -1,0 +1,416 @@
+name: Apothic Compats 0.2.4.2 residual contract evidence
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/apothic-compats-residual-contract-audit.yml'
+      - 'wiki/modpack-catalog/providers/✅-apothic-compats/RESIDUAL-TARGETS-0.2.4.2.md'
+permissions:
+  contents: read
+jobs:
+  exact_target_read_only:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - id: alexscaves
+            project: alexs-caves-continued-1645389
+            file: '8856293'
+            sha256: '36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c'
+          - id: alexsmobs
+            project: alexs-mobs-continued-1635121
+            file: '8856498'
+            sha256: 'eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8'
+          - id: born_in_chaos_v1
+            project: born-in-chaos-686437
+            file: '8268280'
+            sha256: 'a0271a24db8622434d9573c5e789d451a05c9211173885049284e1911e2499c7'
+          - id: supplementaries
+            project: supplementaries-412082
+            file: '9724360'
+            sha256: '04bf0c80070fdcafd4dfc2f8a259d32ec7abc7c31b7667e00d01d67e77d5c7f0'
+          - id: amendments
+            project: amendments-896746
+            file: '10047749'
+            sha256: 'd90e1ba754bd382c43f1a21f48fb9a4825136b7186373106d8d2129f1cfb046a'
+    env:
+      AUDIT_ID: ${{ matrix.id }}
+      AUDIT_PROJECT: ${{ matrix.project }}
+      AUDIT_FILE: ${{ matrix.file }}
+      EXPECTED_SHA256: ${{ matrix.sha256 }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Download publisher artifact and verify known digest
+        run: |
+          set -euo pipefail
+          mkdir -p build/residual-contract
+          curl --fail --silent --show-error --location --retry 3 --connect-timeout 20 --max-time 180 "https://cursemaven.com/curse/maven/$AUDIT_PROJECT/$AUDIT_FILE/$AUDIT_PROJECT-$AUDIT_FILE.jar" -o build/residual-contract/target.jar
+          sha1sum build/residual-contract/target.jar | tee build/residual-contract/hashes.txt
+          sha256sum build/residual-contract/target.jar | tee -a build/residual-contract/hashes.txt
+          if [ -n "$EXPECTED_SHA256" ]; then
+            test "$(sha256sum build/residual-contract/target.jar | cut -d ' ' -f1)" = "$EXPECTED_SHA256"
+          fi
+      - name: Extract only classes referenced by held contracts and registry seams
+        run: |
+          python3 - <<'PY'
+          import os, pathlib, re, subprocess, zipfile
+          out = pathlib.Path('build/residual-contract')
+          jar = out / 'target.jar'
+          scope = os.environ['AUDIT_ID']
+          # Freeze the previously verified artifact selections; card prose is not an executable input.
+          # Gossamer's JSON selects Gammaroach, not the similarly named worm; preserve both historical extractions.
+          targets = {
+              'alexscaves': '''
+                  MobTarget3DGoal ACFlyingAnimals
+                  DeepOneReaction
+                  ACWorldData AbyssalAltarBlockEntity SubmarineEntity BubbledEffect
+                  MultipartEntityMessage ACMath
+                  DeepOneBarterGoal
+                  DeepOneDisappearGoal
+                  DeepOneReactToPlayerGoal
+                  DeepOneKnightEntity$1
+                  DeepOneMageEntity$1
+                  DeepOneMageEntity$2
+                  WaterBoltEntity
+                  WaveEntity
+                  InkBombEntity
+                  LicowitchUseCrucibleGoal ConversionCrucibleBlockEntity
+                  LicowitchEntity$RandomlyTeleportGoal
+                  SpinningPeppermintEntity
+                  SugarStaffHexEntity
+                  MagnetronJoint
+                  MagnetronEntity$AttackPose
+                  MagnetronEntity$1
+                  MobTargetClosePlayers
+                  MobTargetUntamedGoal
+                  AnimalPackTargetGoal
+                  AnimalJoinPackGoal
+                  TremorsaurusEntity$1
+                  VallumraptorEntity$1
+                  VallumraptorEntity$2
+                  VallumraptorEntity$FleeGoal
+                  AnimalLootChestsGoal MobTargetItemGoal
+                  MobTargetItemGoal$1 MobTargetItemGoal$Sorter ChestThief TargetsDroppedItems
+                  GrottoceratopsEatPlantsGoal
+                  ACEntityRegistry BrainiacEntity CaniacEntity CorrodentEntity DeepOneEntity
+                  DeepOneKnightEntity DeepOneMageEntity FerrouslimeEntity GammaroachEntity GossamerWormEntity
+                  GrottoceratopsEntity GummyBearEntity LicowitchEntity MagnetronEntity TeletorEntity
+                  TremorsaurusEntity UnderzealotEntity VallumraptorEntity WatcherEntity
+                  DeepOneBaseEntity DeepOneAttackGoal DinosaurEntity ACCompat PossessedByLicowitch
+                  LicowitchAttackGoal MagnetronPartEntity MagnetronEntity$MeleeGoal TeletorEntity$MeleeGoal
+                  MagneticWeaponEntity TremorsaurusMeleeGoal VallumraptorMeleeGoal GrottoceratopsMeleeGoal CaniacMeleeGoal FerrouslimeEntity$MeleeGoal FerrouslimeEntity$FormGoal
+                  DeepOneBaseEntity$HurtByHostileTargetGoal DeepOneTargetHostilePlayersGoal
+              ''',
+              'alexsmobs': '''
+                  EntityAINearestTarget3D
+                  EntityMurmurHead$AttackGoal
+                  EntityMurmurHead$MoveController
+                  EntitySkreecher$WanderUpsideDownGoal
+                  AMConfig
+                  AMTagRegistry
+                  AMPlatform
+                  EntityTarantulaHawk$1
+                  AnimalAIHurtByTargetNotBaby
+                  FlyingAIFollowOwner
+                  GorillaAIForageLeaves
+                  GorillaAIFollowCaravan
+                  CreatureAITargetItems
+                  EntityGorilla$AIWalkIdle
+                  GrizzlyBearAIAprilFools
+                  GrizzlyBearAIBeehive
+                  GrizzlyBearAIFleeBees
+                  TameableAIFollowOwner
+                  TameableAITempt
+                  EntityFroststalker$1
+                  AMFrostWalker
+                  FroststalkerAIFollowLeader
+                  EntityFroststalker$AIAvoidFire
+                  EntityCrimsonMosquito$RandomFlyGoal
+                  EntityMungus EffectEnderFlu EffectDebilitatingSting EffectMosquitoRepellent
+                  EntityEnderiophage$AIWalkIdle
+                  AMEntityRegistry EntityBunfungus EntityCosmaw EntityCrimsonMosquito EntityDropBear
+                  EntityEnderiophage EntityFroststalker EntityGorilla EntityGrizzlyBear EntityGuster
+                  EntityMurmur EntityRockyRoller EntitySkreecher EntityStraddler EntityTarantulaHawk EntityWarpedMosco
+                  AMCompat
+                  AMEffectRegistry
+                  EntityCrimsonMosquito$FlyAwayFromTarget
+                  EntityCrimsonMosquito$FlyTowardsTarget
+                  EntityEnderiophage$1
+                  EntityEnderiophage$2
+                  EntityEnderiophage$FlyTowardsTarget
+                  EntityGrizzlyBear$AttackPlayerGoal
+                  EntityGrizzlyBear$HurtByTargetGoal
+                  EntityGrizzlyBear$MeleeAttackGoal
+                  EntityGuster$MeleeGoal
+                  EntityIceShard
+                  EntityMosquitoSpit
+                  EntityMurmurHead
+                  EntityRockyRoller$AIMelee
+                  EntityRockyRoller$AIRollIdle
+                  EffectEarthquake
+                  EntitySandShot
+                  EntitySkreecher$1
+                  EntitySkreecher$2
+                  EntitySkreecher$FollowTargetGoal
+                  EntityStradpole
+                  EntityTarantulaHawk$AIBury
+                  EntityTarantulaHawk$AIMelee
+                  FroststalkerAIMelee
+                  GorillaAIChargeLooker
+                  StraddlerAIShoot
+              ''',
+              'born_in_chaos_v1': '''
+                  GadflyAttackConditionProcedure
+                  StaffofBlindnessProjectileEntity
+                  StaffofMagicArrows2ProjectileEntity MissionaryChargeEntity
+                  BlockBreakMobEffect MagicDepletionMobEffect StunningStrikeMobEffect UndeadSummonunMobEffect
+                  StunMobEffect JawattackMobEffect BornInChaosV1ModBlocks
+                  JawattackPriNalozhieniiEffiektaProcedure StunKazhdyiTikVoVriemiaEffiektaProcedure
+                  CobwebCoverPriObnovlieniiTikaProcedure CobwebCoverPriStolknovieniiSushchnostiSBlokomProcedure
+                  FelSoilDestructiblePriDobavlieniiBlokaProcedure FelSoilDestructibleObnovlieniieTikaProcedure FelSoilKoghdaSushchnostKhoditPoBlokuProcedure
+                  FelSoilDestructibleObnovlieniieTikaProcedure$1 FelSoilDestructibleObnovlieniieTikaProcedure$2
+                  BlockBreakKoghdaEffiektNachatprimienienProcedure
+                  StunningStrikePriNalozhieniiEffiektaProcedure StunningStrikeKazhdyiTikVoVriemiaEffiektaProcedure
+                  StaffofMagicArrowsProjectileKoghdaSnariadPopadaietVSushchnostProcedure StaffofMagicArrowsKoghdaSnariadLietitTaktProcedure
+                  MissionaryChargeKoghdaSnariadPopadaietVSushchnostProcedure
+                  StaffofBlindnessKoghdaSnariadPopadaietVSushchnostProcedure
+                  StaffofBlindnessProgecProcedure
+                  RainPProcedure
+                  DreadHoundMirProcedure
+                  SpidersMotherAtackCodisionProcedure
+                  BornInChaosV1ModGameRules BornInChaosV1ModMobEffects
+                  BornInChaosV1ModEntities BloodyGadflyEntity BoneImpEntity BonescallerEntity DarkVortexEntity
+                  DireHoundLeaderEntity DoorKnightEntity DreadHoundEntity FallenChaosKnightEntity KrampusHenchmanEntity
+                  LifestealerEntity MissionerEntity MotherSpiderEntity PumpkinSpiritEntity SirPumpkinheadEntity
+                  SkeletonThrasherEntity SupremeBonescallerEntity ZombieBruiserEntity ZombieClownEntity ZombieLumberjackEntity
+                  BonecallerSupRanProcedure
+                  MissionarySpawnProProcedure
+                  MissionerDeathTimeIsReachedProcedure
+                  MissionerPriGibieliSushchnostiProcedure
+                  MissionerPriNachalnomPrizyvieSushchnostiProcedure
+                  MissionerPriRanieniiSushchnostiProcedure
+                  MotherSpiderDeathTimeIsReachedProcedure
+                  MotherSpiderPriGibieliSushchnostiProcedure
+                  MotherSpiderSpawnProProcedure
+                  MotherSpiderSummonProcedure
+                  PumpkinSpiritPriObnovlieniiTaktaSushchnostiProcedure
+                  PumpkinSpiritPriShchielchkiePKMPoSushchnostiProcedure
+                  SerPumpkinheadGProcedure
+                  SerPumpkinheadPiProcedure
+                  SerPumpkinheadSpavnProcedure
+                  SheldBlocProcedure BlockSkeletonTrasherProcedure ZombieswithDoorPriObnovlieniiTaktaSushchnostiProcedure
+                  SkeletonThrasherNaturalnoieUsloviiePoiavlieniiaSushchnostiProcedure
+                  SupremeBonecallerPriObnovlieniiTaktaSushchnostiProcedure
+                  ZombieBruiserPriProcedure
+                  ZombieBruiserdedProcedure
+                  ZombieClownDeathTimeIsReachedProcedure
+                  ZombieClownNaturalSpavnProcedure
+                  ZombieClownPriGibieliSushchnostiProcedure
+                  ZombieClownPriRanieniiSushchnostiProcedure
+                  ZombielumberjackpriProcedure
+                  BoneImpNaturalnoieUsloviiePoiavlieniiaSushchnostiProcedure
+                  BonescallerKoghdaSushchnostRanienaProcedure
+                  BonescallerNaturalnoieUsloviiePoiavlieniiaSushchnostiProcedure
+                  BonescallerPriGibieliSushchnostiProcedure
+                  CorpseFlyappearanceProcedure
+                  DarcGonProcedure
+                  DarkVortexPriGibieliSushchnostiProcedure
+                  DarkVortexSProcedure
+                  DecrepitSkeletonPriObnovlieniiTaktaSushchnostiProcedure
+                  DireHoundLeaderPriGibieliSushchnostiProcedure
+                  DireHoundLeadercallProcedure
+                  DirehoundleaderspawnProcedure
+                  DoorKnightDeathTimeIsReachedProcedure
+                  DreadHoundSpProcedure
+                  FallenChaosKnightSProcedure
+                  GadflyPriProcedure
+                  KrampusHenchmanPriNachalnomPrizyvieSushchnostiProcedure
+                  KrampusHenchmanPriObnovlieniiTikaSushchnostiProcedure
+                  KrampusSpawnProProcedure
+                  LifestealerPriObnovlieniiTikaSushchnostiProcedure
+                  LifestealerSpawnProProcedure
+                  MaggotPriNachalnomPrizyvieSushchnostiProcedure
+                  ZombieswithDoorKoghdaSushchnostRanienaProcedure
+                  ZombieswithDoorNaturalnoieUsloviiePoiavlieniiaSushchnostiProcedure
+              ''',
+              'supplementaries': 'CandleHolderBlock',
+              'amendments': 'DoubleSkullBlock DoubleSkullBlockTile AbstractCandleSkullBlock CandleSkullBlockTile EnhancedSkullBlockTile',
+          }
+          target_names = set(targets[scope].split())
+          with zipfile.ZipFile(jar) as z:
+              names = [n for n in z.namelist() if n.endswith('.class')]
+              chosen = {n for n in names if n.rsplit('/',1)[-1][:-6] in target_names}
+              if scope == 'born_in_chaos_v1':
+                  entity_names = {n for n in target_names if n.endswith('Entity')}
+                  chosen.update(n for n in names if n.rsplit('/',1)[-1].split('$')[0] in entity_names and '$' in n.rsplit('/',1)[-1])
+              if scope == 'born_in_chaos_v1':
+                  # Zombie Clown's observed getstatic fields STIMULATINGSURGE and STIMULATION.
+                  # Keep matching exact field references and narrowly named implementation classes;
+                  # these candidates are inspected manually, not treated as certified.
+                  effect_candidates = set()
+                  for n in names:
+                      raw = z.read(n)
+                      simple = n.rsplit('/', 1)[-1].lower()
+                      if b'net/mcreator/borninchaosv/init/BornInChaosV1ModMobEffects' in raw and (b'STIMULATINGSURGE' in raw or b'STIMULATION' in raw):
+                          effect_candidates.add(n)
+                      elif 'stimulat' in simple and ('/potion/' in n or '/effect/' in n or '/procedures/' in n):
+                          effect_candidates.add(n)
+                  if len(effect_candidates) > 60:
+                      raise RuntimeError('stimulation candidate set unexpectedly broad')
+                  (out/'stimulation-candidates.txt').write_text('\n'.join(sorted(effect_candidates))+'\n')
+                  chosen.update(effect_candidates)
+              # Narrow constant-pool candidates from observed callsites; no runtime execution.
+              if scope == 'alexscaves':
+                  candidates = {n for n in names if b'onFeedMixture' in z.read(n)}
+                  if len(candidates) > 25: raise RuntimeError('onFeedMixture candidate set unexpectedly broad')
+                  (out/'feed-mixture-candidates.txt').write_text('\n'.join(sorted(candidates))+'\n')
+                  chosen.update(candidates)
+              if scope == 'born_in_chaos_v1':
+                  candidates = set()
+                  for n in names:
+                      if '/procedures/' not in n: continue
+                      raw = z.read(n)
+                      if ((b'BornInChaosV1ModMobEffects' in raw and any(k in raw for k in (b'BLOCK_BREAK', b'MAGIC_DEPLETION', b'UNDEAD_SUMMONUN')))
+                          or (b'Scoreboard' in raw and (b'bloc' in raw or b'blocc' in raw))):
+                          candidates.add(n)
+                  if len(candidates) > 100: raise RuntimeError('effect/score candidate set unexpectedly broad')
+                  (out/'effect-score-candidates.txt').write_text('\n'.join(sorted(candidates))+'\n')
+                  chosen.update(candidates)
+              if scope == 'born_in_chaos_v1':
+                  score_procedures = {'BlockSkeletonTrasherProcedure', 'ZombieswithDoorPriObnovlieniiTaktaSushchnostiProcedure'}
+                  chosen.update(n for n in names if '$' in n.rsplit('/',1)[-1] and n.rsplit('/',1)[-1].split('$')[0] in score_procedures)
+              if scope == 'born_in_chaos_v1':
+                  # Narrow selectors from the observed registry fields, not proof of semantics.
+                  extra = set()
+                  for n in names:
+                      simple = n.rsplit('/',1)[-1].lower()
+                      if '/block/' in n and ('cobwebcover' in simple or 'felsoildestructible' in simple):
+                          extra.add(n)
+                      elif '/procedures/' in n:
+                          raw = z.read(n)
+                          if (b'BornInChaosV1ModMobEffects' in raw and (b'JAWATTACK' in raw or b'STUN' in raw)) or (b'BornInChaosV1ModBlocks' in raw and (b'COBWEB_COVER' in raw or b'FEL_SOIL_DESTRUCTIBLE' in raw)):
+                              extra.add(n)
+                  if len(extra) > 120: raise RuntimeError('stun/block candidate set unexpectedly broad')
+                  (out/'stun-block-candidates.txt').write_text('\n'.join(sorted(extra))+'\n')
+                  chosen.update(extra)
+              unresolved = sorted(target_names - {n.rsplit('/',1)[-1][:-6] for n in chosen})
+              if unresolved: raise RuntimeError('missing exact class names: ' + repr(unresolved))
+              related = set()
+              refs = [n[:-6].encode() for n in chosen]
+              for n in names:
+                  raw = z.read(n)
+                  if any(ref in raw for ref in refs) and (b'EntityAttributeCreationEvent' in raw or b'DeferredRegister' in raw or b'RegistryObject' in raw):
+                      related.add(n)
+              if len(related) > 70: raise RuntimeError('registry candidate set unexpectedly broad')
+              selected = sorted(chosen | related)
+              (out/'selected.txt').write_text('\n'.join(selected)+'\n')
+              for path in selected:
+                  cls = path[:-6].replace('/','.')
+                  result = subprocess.run(['javap','-classpath',str(jar),'-p','-s','-c','-constants',cls],capture_output=True,text=True,check=True)
+                  dest = out / (cls+'.txt')
+                  dest.write_text(result.stdout)
+                  if scope == 'born_in_chaos_v1' and cls.rsplit('.',1)[-1] in {'BlockSkeletonTrasherProcedure', 'ZombieswithDoorPriObnovlieniiTaktaSushchnostiProcedure'}:
+                      verbose = subprocess.run(['javap','-classpath',str(jar),'-p','-v',cls],capture_output=True,text=True,check=True)
+                      (out/(cls+'.verbose.txt')).write_text(verbose.stdout)
+                  if path in chosen:
+                      print('=== ' + cls + ' ===')
+                      if scope in ('supplementaries','amendments'):
+                          print(result.stdout)
+                      else:
+                          # Preserve full target disassembly as artifact; expose attribute builder methods in job log.
+                          methods = re.split(r'(?m)(?=^  (?:public|protected|private|static) .+;\s*$)',result.stdout)
+                          for method in methods:
+                              if re.search(r'^  .* (?:createAttributes|createMobAttributes|bakeAttributes|createLivingAttributes)\(',method,re.M):
+                                  print(method)
+              for meta in ('META-INF/neoforge.mods.toml','META-INF/mods.toml','META-INF/MANIFEST.MF'):
+                  if meta in z.namelist():
+                      (out / meta.rsplit('/',1)[-1]).write_bytes(z.read(meta))
+              print('Selected exact classes:',len(chosen),'registry candidates:',len(related))
+          PY
+      - name: Preserve exact read-only evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: apothic-compats-residual-${{ matrix.id }}
+          path: |
+            build/residual-contract/*.txt
+            build/residual-contract/*.toml
+            build/residual-contract/*.MF
+          if-no-files-found: warn
+          retention-days: 14
+
+  exact_addon_inventory:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Download official release and pinned source archive
+        run: |
+          set -euo pipefail
+          mkdir -p build/addon-inventory
+          curl --fail --silent --show-error --location --retry 3 --connect-timeout 20 --max-time 180 "https://cursemaven.com/curse/maven/apothic-compats-1188699/8483936/apothic-compats-1188699-8483936.jar" -o build/addon-inventory/addon.jar
+          sha1sum build/addon-inventory/addon.jar | tee build/addon-inventory/hashes.txt
+          sha256sum build/addon-inventory/addon.jar | tee -a build/addon-inventory/hashes.txt
+          test "$(sha1sum build/addon-inventory/addon.jar | cut -d ' ' -f1)" = "46d3699a4af63531fe84c69fdd2623fbe71fbc75"
+          curl --fail --silent --show-error --location --retry 3 --connect-timeout 20 --max-time 180 "https://codeload.github.com/ianm1647/apothic-compats/zip/0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4" -o build/addon-inventory/source.zip
+      - name: Compare runtime data inventory against pinned source without executing code
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, pathlib, zipfile
+          out = pathlib.Path('build/addon-inventory')
+          def digest(data):
+              return hashlib.sha256(data).hexdigest()
+          with zipfile.ZipFile(out/'addon.jar') as jar, zipfile.ZipFile(out/'source.zip') as source:
+              names = sorted(n for n in jar.namelist() if not n.endswith('/'))
+              (out/'jar-entries.txt').write_text('\n'.join(names)+'\n')
+              data = {n:jar.read(n) for n in names if n.startswith('data/')}
+              expected = {}
+              duplicates = []
+              for n in sorted(source.namelist()):
+                  if n.endswith('/'):
+                      continue
+                  for prefix in ('/src/main/resources/data/', '/src/generated/resources/data/'):
+                      if prefix in n:
+                          key = 'data/' + n.split(prefix, 1)[1]
+                          value = source.read(n)
+                          if key in expected and expected[key] != value:
+                              duplicates.append(key)
+                          expected[key] = value
+              (out/'data-sha256.txt').write_text(''.join(digest(value)+'  '+key+'\n' for key,value in sorted(data.items())))
+              changed = []
+              semantic_equal = []
+              for key in sorted(data.keys() & expected.keys()):
+                  if data[key] == expected[key]:
+                      continue
+                  if key.endswith('.json'):
+                      try:
+                          if json.loads(data[key]) == json.loads(expected[key]):
+                              semantic_equal.append(key)
+                              continue
+                      except (ValueError, UnicodeDecodeError):
+                          pass
+                  changed.append(key)
+              result = {'jar_data_count':len(data),'source_data_count':len(expected),'source_duplicate_conflicts':sorted(set(duplicates)),'jar_only':sorted(data.keys()-expected.keys()),'source_only':sorted(expected.keys()-data.keys()),'semantic_equal_different_bytes':semantic_equal,'changed':changed}
+              (out/'source-comparison.json').write_text(json.dumps(result,indent=2)+'\n')
+              print(json.dumps(result,indent=2))
+              for meta in ('META-INF/neoforge.mods.toml','META-INF/mods.toml','META-INF/MANIFEST.MF'):
+                  if meta in names:
+                      (out/meta.rsplit('/',1)[-1]).write_bytes(jar.read(meta))
+          PY
+      - name: Preserve inventory evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: apothic-compats-exact-addon-inventory
+          path: |
+            build/addon-inventory/*.txt
+            build/addon-inventory/*.json
+            build/addon-inventory/*.toml
+            build/addon-inventory/*.MF
+          if-no-files-found: warn
+          retention-days: 14
