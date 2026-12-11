@@ -171,6 +171,9 @@ jobs:
                   StaffofMagicArrows2ProjectileEntity MissionaryChargeEntity
                   BlockBreakMobEffect MagicDepletionMobEffect StunningStrikeMobEffect UndeadSummonunMobEffect
                   StunMobEffect JawattackMobEffect BornInChaosV1ModBlocks
+                  JawattackPriNalozhieniiEffiektaProcedure StunKazhdyiTikVoVriemiaEffiektaProcedure
+                  CobwebCoverPriObnovlieniiTikaProcedure CobwebCoverPriStolknovieniiSushchnostiSBlokomProcedure
+                  FelSoilDestructiblePriDobavlieniiBlokaProcedure FelSoilDestructibleObnovlieniieTikaProcedure FelSoilKoghdaSushchnostKhoditPoBlokuProcedure
                   BlockBreakKoghdaEffiektNachatprimienienProcedure
                   StunningStrikePriNalozhieniiEffiektaProcedure StunningStrikeKazhdyiTikVoVriemiaEffiektaProcedure
                   StaffofMagicArrowsProjectileKoghdaSnariadPopadaietVSushchnostProcedure StaffofMagicArrowsKoghdaSnariadLietitTaktProcedure
