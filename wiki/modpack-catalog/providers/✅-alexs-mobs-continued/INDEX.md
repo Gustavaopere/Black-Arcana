@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 143/147.**
+**Fichas catalogadas (somente fichas detectadas): 144/147.**
 
-**Barra das fichas catalogadas:** `███████████████████░ 97.3%`
+**Barra das fichas catalogadas:** `███████████████████░ 98.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 143/147.**
+**Homologadas para perks (somente fichas detectadas): 144/147.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████████░ 97.3%`
+**Barra dos contratos técnicos estáticos:** `███████████████████░ 98.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -143,7 +143,7 @@
 | ✅ | Straddler | [entities/straddler.md](entities/straddler.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Stradpole | [entities/stradpole.md](entities/stradpole.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sugar Glider | [entities/sugar-glider.md](entities/sugar-glider.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Tarantula Hawk | [entities/tarantula-hawk.md](entities/tarantula-hawk.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Tarantula Hawk | [entities/tarantula-hawk.md](entities/tarantula-hawk.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Tasmanian Devil | [entities/tasmanian-devil.md](entities/tasmanian-devil.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Terrapin | [entities/terrapin.md](entities/terrapin.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Tiger | [entities/tiger.md](entities/tiger.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -177,7 +177,7 @@
 | ✅ | Damage Types | 2/2 (100.0%) | 2 | [Abrir índice](damage-types/INDEX.md) |
 | ✅ | Effects | 19/19 (100.0%) | 19 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Enchantments | 4/4 (100.0%) | 4 | [Abrir índice](enchantments/INDEX.md) |
-| ⚠️ | Entities | 76/80 (95.0%) | 76 | [Abrir índice](entities/INDEX.md) |
+| ⚠️ | Entities | 77/80 (96.2%) | 77 | [Abrir índice](entities/INDEX.md) |
 | ✅ | Equipment | 11/11 (100.0%) | 11 | [Abrir índice](equipment/INDEX.md) |
 | ✅ | Items | 1/1 (100.0%) | 1 | [Abrir índice](items/INDEX.md) |
 | ✅ | Potions | 1/1 (100.0%) | 1 | [Abrir índice](potions/INDEX.md) |

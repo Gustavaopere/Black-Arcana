@@ -951,19 +951,26 @@ def interoperability_followup_pass(old, javap, output):
     # Prior full method bodies are preserved at artifact 16463353683.
     # Collect only missing producer/host boundaries; no new certificates here.
     # Remaining four cards; previous full bodies remain pinned in the cards.
-    evidence["remaining_four_causal_boundaries"] = gap_snapshot(old, "2.1.13", javap, {
-        "CreatureAITargetItems": {"<init>", "canUse", "getFollowDistance", "getTargetableArea", "start", "stop"},
-        "ITargetsDroppedItems": {"getMaxDistToItem"},
-        "TameableAIDestroyTurtleEggs": None,
-        "RaccoonAIBeg": {"canUse", "canContinueToUse", "start", "stop", "tick"},
-        "EntityRaccoon": {"shouldFollow", "bondWithBlueJays", "getCarpetItemBeingWorn"},
-        "EntitySeagull": {"getSeagullGround", "getTreasurePos", "setTreasurePos"},
-        "EntityTarantulaHawk": {"registerGoals", "tick", "mobInteract", "positionRider", "setDragging", "setDigging"},
-        "EntityTarantulaHawk$AIMelee": {"canUse", "stop"},
-        "EntityToucan": {"setSaplingState", "getSaplingState", "getSaplingTime", "defineSynchedData"},
-        "AMConfig": {"<clinit>", "bake"},
-        "AMCompat": {"startRiding", "isArthropod"},
-    }, set(), set())
+    # Exact prior bodies are pinned in the four cards; select unresolved
+    # pickup predicate, sapling timer and residual semantic roots.
+    evidence["remaining_pickup_and_disposition"] = gap_snapshot(old, "2.1.13", javap, {
+        "CreatureAITargetItems$1": None,
+        "CreatureAITargetItems$Sorter": None,
+        "RaccoonAIBeg": {"<clinit>"},
+        "EntityCockroach": {"hurt", "mobInteract", "tellOthersImPlayingLaCucaracha", "shear", "onSheared", "onGetItem", "tick"},
+        "EntityDevilsHolePupfish": {"getFoodLoot", "spawnBabiesWith", "mobInteract", "tick"},
+        "EntityBlobfish": {"tick", "mobInteract", "handleAirSupply"},
+        "EntityCombJelly": {"tick", "mobInteract"},
+        "EntityBananaSlug": {"tick", "onInsideBlock"},
+        "EntityBaldEagle": {"mobInteract"},
+        "EntityPotoo": {"mobInteract"},
+        "EntitySunbird": {"tick"},
+        "EntitySkunk": {"spawnLingeringCloud"},
+        "EntityFart": {"onEntityHit", "onHitBlock"},
+        "BlockCrystalizedMucus": {"randomTick", "tick", "updateShape"},
+        "BlockEnderResidue": {"randomTick", "tick", "neighborChanged"},
+        "ItemModArmor": {"buildAMModifiers", "getDefaultAttributeModifiers"},
+    }, {"setSaplingTime"}, set())
     resource_names = ("leafcutter", "bananas", "insect_items", "gorilla", "grizzly", "komodo_dragon",
                       "orca", "raccoon", "rattlesnake", "roadrunner", "seagull", "tasmanian_devil",
                       "seal", "shoebill", "skelewag", "snow_leopard", "toucan", "triops",

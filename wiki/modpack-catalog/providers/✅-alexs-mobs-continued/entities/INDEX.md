@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 76/80.**
+**Fichas catalogadas (somente fichas detectadas): 77/80.**
 
-**Barra das fichas catalogadas:** `███████████████████░ 95.0%`
+**Barra das fichas catalogadas:** `███████████████████░ 96.2%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 76/80.**
+**Homologadas para perks (somente fichas detectadas): 77/80.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████████░ 95.0%`
+**Barra dos contratos técnicos estáticos:** `███████████████████░ 96.2%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -89,7 +89,7 @@
 | ✅ | Straddler | [ficha/straddler.md](straddler.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Stradpole | [ficha/stradpole.md](stradpole.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sugar Glider | [ficha/sugar-glider.md](sugar-glider.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Tarantula Hawk | [ficha/tarantula-hawk.md](tarantula-hawk.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Tarantula Hawk | [ficha/tarantula-hawk.md](tarantula-hawk.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Tasmanian Devil | [ficha/tasmanian-devil.md](tasmanian-devil.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Terrapin | [ficha/terrapin.md](terrapin.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Tiger | [ficha/tiger.md](tiger.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
