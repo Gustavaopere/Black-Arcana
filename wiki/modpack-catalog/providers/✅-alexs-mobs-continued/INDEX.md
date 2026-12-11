@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 144/147.**
+**Fichas catalogadas (somente fichas detectadas): 146/149.**
 
 **Barra das fichas catalogadas:** `███████████████████░ 98.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 144/147.**
+**Homologadas para perks (somente fichas detectadas): 146/149.**
 
 **Barra dos contratos técnicos estáticos:** `███████████████████░ 98.0%`
 
@@ -157,6 +157,8 @@
 | ✅ | Antler Headdress | [equipment/antler-headdress.md](equipment/antler-headdress.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Bison Fur Boots | [equipment/bison-fur-boots.md](equipment/bison-fur-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cave Centipede Leggings | [equipment/cave-centipede-leggings.md](equipment/cave-centipede-leggings.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Crocodile Chestplate | [equipment/crocodile-chestplate.md](equipment/crocodile-chestplate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Emu Leggings | [equipment/emu-leggings.md](equipment/emu-leggings.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Flying Fish Boots | [equipment/flying-fish-boots.md](equipment/flying-fish-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Frontiersman Cap | [equipment/frontiersman-cap.md](equipment/frontiersman-cap.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Froststalker Helmet | [equipment/froststalker-helmet.md](equipment/froststalker-helmet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -178,7 +180,7 @@
 | ✅ | Effects | 19/19 (100.0%) | 19 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Enchantments | 4/4 (100.0%) | 4 | [Abrir índice](enchantments/INDEX.md) |
 | ⚠️ | Entities | 77/80 (96.2%) | 77 | [Abrir índice](entities/INDEX.md) |
-| ✅ | Equipment | 11/11 (100.0%) | 11 | [Abrir índice](equipment/INDEX.md) |
+| ✅ | Equipment | 13/13 (100.0%) | 13 | [Abrir índice](equipment/INDEX.md) |
 | ✅ | Items | 1/1 (100.0%) | 1 | [Abrir índice](items/INDEX.md) |
 | ✅ | Potions | 1/1 (100.0%) | 1 | [Abrir índice](potions/INDEX.md) |
 

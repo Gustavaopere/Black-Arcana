@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 11/11.**
+**Fichas catalogadas (somente fichas detectadas): 13/13.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 11/11.**
+**Homologadas para perks (somente fichas detectadas): 13/13.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -23,6 +23,8 @@
 | ✅ | Antler Headdress | [ficha/antler-headdress.md](antler-headdress.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Bison Fur Boots | [ficha/bison-fur-boots.md](bison-fur-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cave Centipede Leggings | [ficha/cave-centipede-leggings.md](cave-centipede-leggings.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Crocodile Chestplate | [ficha/crocodile-chestplate.md](crocodile-chestplate.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Emu Leggings | [ficha/emu-leggings.md](emu-leggings.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Flying Fish Boots | [ficha/flying-fish-boots.md](flying-fish-boots.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Frontiersman Cap | [ficha/frontiersman-cap.md](frontiersman-cap.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Froststalker Helmet | [ficha/froststalker-helmet.md](froststalker-helmet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

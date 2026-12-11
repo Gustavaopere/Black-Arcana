@@ -2,6 +2,98 @@
   "schema_version": 1,
   "definition": "COMPLETE_PERK_READY denotes complete scoped STATIC technical catalog of one object with version, targeting applicability and bounded evidence; it NEVER certifies a mutating hook, live gameplay, installed config or provider-wide 100%.",
   "objects": {
+    "✅-alexs-mobs-continued/equipment/crocodile-chestplate.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "N2 estático de comportamento stock; sem homologar mutação, config efetiva, QA ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/crocodile-chestplate.md",
+          "reason": "alexsmobs:crocodile_chestplate, AMItemRegistry.<clinit> @806–817 bootstrap107, factory lambda$static$12, ItemModArmor(CROCODILE_ARMOR_MATERIAL,CHESTPLATE)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/crocodile-chestplate.md",
+          "reason": "ItemModArmor.getDefaultAttributeModifiers seleciona buildAMModifiers; @146–179 material crocodile e holder swim não nulo adiciona SWIM_SPEED +1 ADD_VALUE. Host collectEquipmentChanges aplica/remove modificadores por slot e travel @248–265 multiplica aceleração aquática pelo atributo efetivo."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/crocodile-chestplate.md",
+          "reason": "Fator22, durabilidade 22×16=352; defesa 5 (array [2,5,7,3] indexado por ordinal CHESTPLATE=1), toughness1, encantabilidade25, knockback0; +1 ADD_VALUE swim speed, não 2× velocidade final garantida."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/crocodile-chestplate.md",
+          "reason": "Portador do slot CHEST; holder e AttributeInstance não nulos; sem alvo externo, área ou cast. Host substitui modificador de mesmo ID e remove na troca de equipamento."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/crocodile-chestplate.md",
+          "reason": "Receita 8 crocodile_scute; sem consumo/desgaste/cooldown próprio do modificador, durabilidade ordinária do item não é mana."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/crocodile-chestplate.md",
+          "reason": "AMPlatform.swimSpeed -> NeoForgeMod.SWIM_SPEED; ItemAttributeModifiers/EquipmentSlotGroup e LivingEntity.travel são pontos observáveis. NO_MUTATION, não duplicar modificador, sem hook homologado."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/crocodile-chestplate.md",
+          "reason": "Artifacts SHA-exatos 16447162269, 11202548934, 16469479390, 16470084779, 16123428326; hashes, offsets, reprodução e host NeoForge 21.1.250 na ficha; CI de evidência concluídas."
+        }
+      }
+    },
+    "✅-alexs-mobs-continued/equipment/emu-leggings.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "N2 estático de comportamento stock; sem homologar mutação, config efetiva, QA ou universo integral.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/emu-leggings.md",
+          "reason": "alexsmobs:emu_leggings, AMItemRegistry.<clinit> @1562–1573 bootstrap161 factory lambda$static$66, ItemModArmor(EMU_ARMOR_MATERIAL,LEGGINGS)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/emu-leggings.md",
+          "reason": "ServerEvents.onLivingDamageEvent @372–450, item exato LEGS não vazio e DamageSource.is(IS_PROJECTILE); victim RNG nextFloat < AMConfig.emuPantsDodgeChance solicita event.setCanceled(true). Sem cancelamento garantido de efeitos prévios ou de mods terceiros."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/emu-leggings.md",
+          "reason": "CommonConfig @614–632 default 0.45 faixa 0–1; AMConfig inicializa 0.44999998807907104 e bake lê DoubleValue; config efetiva desconhecida. Defesa4, toughness0.5, encantabilidade20, durabilidade9×15=135."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/emu-leggings.md",
+          "reason": "LivingEntity vítima vestindo LEGS, não restrito a Player no ramo; tag de dano, não classe do projétil; execução condicionada ao fluxo do evento; sem área ou alvo externo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/emu-leggings.md",
+          "reason": "Receita 4 feathers e 3 kangaroo hides; nenhuma cobrança, desgaste adicional, cooldown ou mana no ramo de esquiva."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/emu-leggings.md",
+          "reason": "Evento LivingIncomingDamageEvent é boundary observável; preservar ordem, cancelamento e RNG do provider; NO_MUTATION, runtime_dispatch NOT_VERIFIED, física NOT_TESTED."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/equipment/emu-leggings.md",
+          "reason": "Artifacts SHA-exatos 16447162269, 16461571566, 16469479390, 11202548934, 16123428326; hashes e offsets na ficha; CI de evidência concluídas; prova estática da solicitação de cancelamento, não QA físico."
+        }
+      }
+    },
     "✅-alexs-mobs-continued/entities/tarantula-hawk.md": {"status":"COMPLETE_PERK_READY","claim_scope":"STATIC_TECHNICAL_CATALOG_ONLY","evidence_grade":"SHA_EXACT_BINARY_BEHAVIOR","version":"2.1.13","artifact_sha1":"50ddafdf3d12b33331e4eecb4ab514ae451baadd","artifact_sha256":"eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8","artifact_size_bytes":27452738,"mutating_hook":"NOT_VERIFIED","physical_qa":"NOT_TESTED","perk_certification":"NOT_CERTIFIED","runtime_dispatch":"NOT_VERIFIED","mutation":"NO_MUTATION","provider_universe_closed":false,"scope_note":"Domesticação, comando, alimentação e transferência de item; estados causais de combate e arrasto delimitados, efeito terminal na ficha Debilitating Sting.","evidence":{"identity":{"path":"wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/tarantula-hawk.md","reason":"Registro alexsmobs:tarantula_hawk, classe e publisher 2.1.13 SHA-exatos."},"behavior":{"path":"wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/tarantula-hawk.md","reason":"Domesticação, comando, alimentação e transferência de item; estados causais de combate e arrasto delimitados, efeito terminal na ficha Debilitating Sting."},"parameters":{"path":"wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/tarantula-hawk.md","reason":"HP18, armor4, attack5; 15–25 alimentações chance 1/6, >25 ramo tame, heal5, comandos 0–2, transferência 1, parâmetros de arrasto documentados."},"targeting":{"path":"wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/tarantula-hawk.md","reason":"Tags de alimento, owner e estado; registro de goals e limites da presa no escopo."},"costs":{"path":"wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/tarantula-hawk.md","reason":"Animal.usePlayerItem delega consume(1,player), shrink1 explícito na transferência; XP de breeding condicionado, sem mana."},"integration":{"path":"wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/tarantula-hawk.md","reason":"Autoridade nativa e host, parâmetros observáveis, NO_MUTATION, fail-closed; sem duplicar Debilitating Sting."},"validation":{"path":"wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/tarantula-hawk.md","reason":"CI 48677867940 SUCCESS no HEAD 9f8811b9ddaa319518a6f07d85eae2091fd10077; artifact 16469479390 ZIP SHA-256 3f46dde0ba8922a3a00b24805f5b3ae10d1592fd88cf52f9c3d76ae6612a60fc, JSON 7e2bf8a96c6be75b721d77cd97680489d76babaff1f47f87cd9830dd4d0304a2; host 16470084779 ZIP b83c23f3e2f8fcc15e773d5976a27d0a855310bb17bbbb9832dc058a800156f5, JSON b2908f63eef7b84c586f2d9c32212cbbd3db4722592ebbdcd8775154a9a08625; hashes recalculados e comparados com Actions; evidências anteriores na ficha."}}},
     "✅-alexs-mobs-continued/entities/hammerhead-shark.md": {"status":"COMPLETE_PERK_READY","claim_scope":"STATIC_TECHNICAL_CATALOG_ONLY","evidence_grade":"SHA_EXACT_BINARY_BEHAVIOR","version":"2.1.13","artifact_sha1":"50ddafdf3d12b33331e4eecb4ab514ae451baadd","artifact_sha256":"eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8","artifact_size_bytes":27452738,"mutating_hook":"NOT_VERIFIED","physical_qa":"NOT_TESTED","perk_certification":"NOT_CERTIFIED","runtime_dispatch":"NOT_VERIFIED","mutation":"NO_MUTATION","provider_universe_closed":false,"scope_note":"Ciclo de caça circular, ataque e produção probabilística de dente.","evidence":{"identity":{"path":"wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/hammerhead-shark.md","reason":"Registry, modlist #021 e classfiles SHA-exatos na ficha."},"behavior":{"path":"wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/hammerhead-shark.md","reason":"Ciclo de caça circular, ataque e produção probabilística de dente."},"parameters":{"path":"wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/hammerhead-shark.md","reason":"HP30, attack5, speed.5, raio5–10, ciclo360–439t, d<2, chance dente .3."},"targeting":{"path":"wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/hammerhead-shark.md","reason":"Predicado health<=maxHealth/2, goals de presas, água e seleção circular."},"costs":{"path":"wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/hammerhead-shark.md","reason":"Sem débito autônomo; ataque e drop solicitados, host possui settlement."},"integration":{"path":"wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/hammerhead-shark.md","reason":"Produtores, consumidores e parâmetros observáveis; authority provider/host, NO_MUTATION e fail-closed."},"validation":{"path":"wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/hammerhead-shark.md","reason":"CI 48668205781 SUCCESS no HEAD 606cba2468cfc231721335f38d2dbb40581bb866; artifact [16466575839](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48668205781/artifacts/16466575839), ZIP SHA-256 bb004aecf600c56d934916e6ea99db3cc3a8de08cb197d691df1261296fec9dd, JSON 482dfb92129f648e6576fc44ca4fe0f2df397772e7386703ae306c815a069671, grupo remaining_fauna_producer_boundaries; host [16465604208](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48668205781/artifacts/16465604208), ZIP 11d30e2ae21d8d89520821a470f68259161fc22f1a5ec671685671affd7e1376, JSON b2908f63eef7b84c586f2d9c32212cbbd3db4722592ebbdcd8775154a9a08625. ZIP/JSON recalculados, fingerprint publisher 2.1.13 e host NeoForge 21.1.250 conferidos. Reprodução docs/qa/alexsmobs_230_differential.py --interoperability-followup-output e --host-followup-output no HEAD indicado; evidências anteriores preservadas."}}},
     "✅-alexs-mobs-continued/entities/shoebill.md": {"status":"COMPLETE_PERK_READY","claim_scope":"STATIC_TECHNICAL_CATALOG_ONLY","evidence_grade":"SHA_EXACT_BINARY_BEHAVIOR","version":"2.1.13","artifact_sha1":"50ddafdf3d12b33331e4eecb4ab514ae451baadd","artifact_sha256":"eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8","artifact_size_bytes":27452738,"mutating_hook":"NOT_VERIFIED","physical_qa":"NOT_TESTED","perk_certification":"NOT_CERTIFIED","runtime_dispatch":"NOT_VERIFIED","mutation":"NO_MUTATION","provider_universe_closed":false,"scope_note":"Pesca, sorte/lure, alimentação, cooldown e ataque/pânico.","evidence":{"identity":{"path":"wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/shoebill.md","reason":"Registry, modlist #021 e classfiles SHA-exatos na ficha."},"behavior":{"path":"wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/shoebill.md","reason":"Pesca, sorte/lure, alimentação, cooldown e ataque/pânico."},"parameters":{"path":"wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/shoebill.md","reason":"Luck/lure 0–10 por interação; luck loot=.5×level; cooldown max(1200+rand[0,1199]−120*lure,200), ataque base4."},"targeting":{"path":"wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/shoebill.md","reason":"Água e terra, loot vanilla, tags de alimentos, target baby e revenge."},"costs":{"path":"wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/shoebill.md","reason":"Shrink1 por interação ou produtor pickup, sem duplicar; não há XP/mana de pescaria própria."},"integration":{"path":"wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/shoebill.md","reason":"Produtores, consumidores e parâmetros observáveis; authority provider/host, NO_MUTATION e fail-closed."},"validation":{"path":"wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/shoebill.md","reason":"CI 48668205781 SUCCESS no HEAD 606cba2468cfc231721335f38d2dbb40581bb866; artifact [16466575839](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48668205781/artifacts/16466575839), ZIP SHA-256 bb004aecf600c56d934916e6ea99db3cc3a8de08cb197d691df1261296fec9dd, JSON 482dfb92129f648e6576fc44ca4fe0f2df397772e7386703ae306c815a069671, grupo remaining_fauna_producer_boundaries; host [16465604208](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48668205781/artifacts/16465604208), ZIP 11d30e2ae21d8d89520821a470f68259161fc22f1a5ec671685671affd7e1376, JSON b2908f63eef7b84c586f2d9c32212cbbd3db4722592ebbdcd8775154a9a08625. ZIP/JSON recalculados, fingerprint publisher 2.1.13 e host NeoForge 21.1.250 conferidos. Reprodução docs/qa/alexsmobs_230_differential.py --interoperability-followup-output e --host-followup-output no HEAD indicado; evidências anteriores preservadas."}}},
