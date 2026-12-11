@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 80/83.**
+**Fichas catalogadas (somente fichas detectadas): 81/83.**
 
-**Barra das fichas catalogadas:** `███████████████████░ 96.4%`
+**Barra das fichas catalogadas:** `███████████████████░ 97.6%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 80/83.**
+**Homologadas para perks (somente fichas detectadas): 81/83.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████████░ 96.4%`
+**Barra dos contratos técnicos estáticos:** `███████████████████░ 97.6%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -24,7 +24,7 @@
 | ✅ | Anaconda | [ficha/anaconda.md](anaconda.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Anteater | [ficha/anteater.md](anteater.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Bison | [ficha/bison.md](bison.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Blobfish | [ficha/blobfish.md](blobfish.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Blobfish | [ficha/blobfish.md](blobfish.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Blue Jay | [ficha/blue-jay.md](blue-jay.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Bone Serpent | [ficha/bone-serpent.md](bone-serpent.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Bunfungus | [ficha/bunfungus.md](bunfungus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

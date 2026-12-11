@@ -954,14 +954,18 @@ def interoperability_followup_pass(old, javap, output):
     # Exact prior bodies are pinned in the four cards; select unresolved
     # pickup predicate, sapling timer and residual semantic roots.
     # Previous pickup predicates and disposition are preserved in artifact 16471829135.
-    evidence["three_residual_entity_boundaries"] = gap_snapshot(old, "2.1.13", javap, {
-        "EntityBlobfish": {"bakeAttributes", "defineSynchedData", "getDefaultDimensions", "addAdditionalSaveData", "readAdditionalSaveData", "saveToBucketTag", "loadFromBucketTag", "setSlimed", "isSlimed", "setDepressurized", "isDepressurized", "travel"},
-        "EntityCockroach": {"<init>", "bakeAttributes", "registerGoals", "defineSynchedData", "addAdditionalSaveData", "readAdditionalSaveData", "getDefaultLootTable", "isInvulnerableTo", "getMusicianDistance", "getNearestMusician", "setNearestMusician", "setRecordPlayingNearby", "readyForShearing", "isShearable", "canTargetItem", "isFood", "getBreedOffspring"},
-        "EntityCockroachEgg": {"onHitEntity", "onHit", "onHitBlock"},
-        "EntityDevilsHolePupfish": {"<init>", "<clinit>", "bakeAttributes", "registerGoals", "defineSynchedData", "getDefaultDimensions", "addAdditionalSaveData", "readAdditionalSaveData", "saveToBucketTag", "loadFromBucketTag", "getFeedingTime", "setFeedingTime", "getBabyAge", "setBabyAge", "isBaby", "canSeeBlock", "handleAirSupply", "getMaxAirSupply"},
-        "BlockCrystalizedMucus": {"updateDistance", "isDecaying", "getStateForPlacement"},
-        "BlockEnderResidue": {"incrementAge", "onPlace"},
-    }, {"getFoodLoot", "spawnBabiesWith"}, set())
+    # Prior full bodies are pinned in artifact 16473101281.
+    evidence["residual_targeting_and_block_producers"] = gap_snapshot(old, "2.1.13", javap, {
+        "EntityBlobfish": {"hasClearance", "setBlobfishScale", "getBlobfishScale", "finalizeSpawn", "requiresCustomPersistence", "removeWhenFarAway", "getBucketItemStack"},
+        "EntityCockroach$1": None,
+        "EntityCockroach$2": None,
+        "EntityCockroach": {"<clinit>", "setBreaded", "isBreaded", "setHeadless", "isHeadless", "travel", "getDefaultDimensions", "requiresCustomPersistence", "removeWhenFarAway"},
+        "EntityDevilsHolePupfish$ChaseGoal": {"<init>", "canUse", "canContinueToUse", "start", "tick", "lambda$new$0"},
+        "EntityDevilsHolePupfish$EatMossGoal": {"<init>", "canUse", "canContinueToUse", "start", "stop", "searchForDestination", "isMossBlock", "isCloseToMoss"},
+        "EntityDevilsHolePupfish": {"setPupfishScale", "getPupfishScale", "travel", "requiresCustomPersistence", "removeWhenFarAway", "getBucketItemStack"},
+        "BlockCrystalizedMucus": {"<init>", "decaying", "getDistanceAt", "<clinit>"},
+        "BlockEnderResidue": {"<init>", "fewerNeigboursThan", "getCloneItemStack", "<clinit>"},
+    }, {"setRecordPlayingNearby"}, {"CRYSTALIZED_MUCUS", "ENDER_RESIDUE"})
     resource_names = ("leafcutter", "bananas", "insect_items", "gorilla", "grizzly", "komodo_dragon",
                       "orca", "raccoon", "rattlesnake", "roadrunner", "seagull", "tasmanian_devil",
                       "seal", "shoebill", "skelewag", "snow_leopard", "toucan", "triops",
