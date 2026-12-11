@@ -127,3 +127,8 @@ ConversionCrucibleBlockEntity: callsites de LicowitchUseCrucibleGoal (`setWitchM
 ## Continuidade — Bonescallers (11/12/2026 UTC)
 
 304/803 N2, 6 retidas no recorte provisório: Licowitch, Door Knight, Missionary, Mother Spider, Sir Pumpkinhead, Skeleton Thrasher. Mother Spider death/cobweb producer comprovado, consumidor de bloco ainda não. Bonescallers certificados. NO_MUTATION.
+
+
+## Últimas fronteiras (11/12/2026 UTC)
+
+Missionary: StunningStrike consumer, JAWATTACK hit, weather producer documentados; StunMobEffect/JawattackMobEffect explicitamente referenciados no registry. Mother Spider e Sir Pumpkinhead: produtores COBWEB_COVER/FEL_SOIL_DESTRUCTIBLE; seleção estreita por campos e registry BornInChaosV1ModBlocks para confirmar classes. Não assumir semântica por nome, nem promover fichas enquanto retidas. 304/803, 6 retidas. NO_MUTATION.

@@ -92,3 +92,11 @@ Callsites de `net.mcreator.borninchaosv.procedures.*Procedure.execute` observado
 - `lambda$init$0@28` → `SerPumpkinheadSpavnProcedure.execute`.
 
 Os nomes das procedures não provam seu comportamento. Não atribuir efeitos, dano, drops ou reset de modificadores a partir de seus nomes. Necessário fechar procedimentos e objetivos de IA efetivamente alcançados; o predicado de spawn natural não equivale ao caminho de criação do host. Sem promoção de certificado; NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
+
+## Complemento causal — artefato exato (11/12/2026 UTC)
+
+[ZIP 16480050762](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48695217226/artifacts/16480050762), SHA-256 `8f3e3dccb40dae6b5698ef90df9a1ea131a6a97025fff7d1cf8cbcdacc85538d`; JAR CF8268280 SHA-256 `a0271a24db8622434d9573c5e789d451a05c9211173885049284e1911e2499c7`; `javap -p -s -c -constants`.
+
+- SerPumpkinheadPiProcedure.execute(LevelAccessor,DDD,Entity)V @6–136: !isOnFire e sem MAGIC_DEPLETION, sem teste de HP neste gate; solicita DAMAGE_RESISTANCE 150 ticks amp1 e MAGIC_DEPLETION 200 amp0 (LivingEntity lado não cliente, ambient/visible false), retorno ignorado. @136–834 tenta MR_PUMPKIN MOB_SUMMONED duas vezes em x±2,y,z+.5 com bloco não oclusivo ou SNOW, ServerLevel, copia orientação quando retorno não nulo, sem cópia de marcas/owner/gear. @834+ ramo teleporte e manipulação de posição ainda a delimitar. MagicDepletionMobEffect HARMFUL, fillEffectCures só adiciona PROTECTED_BY_TOTEM, sem tick de mana; gate de presença e tempo do próprio mob.
+- SerPumpkinheadGProcedure: baseTick avalia HP<=30 (absoluto, não proporção de maxHealth); @97 descarta original no ramo servidor, @339–448 tenta FELSTEED e SIR_PUMPKINHEAD_WITHOUT_HORSE MOB_SUMMONED (este y+1.3), copia orientação se não nulo; não copiar automaticamente atributos de invader, não equiparar discard a morte/drop. @891–905 escreve FEL_SOIL_DESTRUCTIBLE defaultBlockState flag3 na posição abaixo em branch de condição de bloco (inclui KELP_PLANT/SEAGRASS/TALL_SEAGRASS); retorno descartado. Não inferir efeito do bloco pelo nome. Retida para fechar gates de teleporte/transição/solo e consumidor do bloco. NO_MUTATION.

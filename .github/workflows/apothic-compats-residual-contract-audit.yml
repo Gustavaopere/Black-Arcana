@@ -170,6 +170,7 @@ jobs:
                   StaffofBlindnessProjectileEntity
                   StaffofMagicArrows2ProjectileEntity MissionaryChargeEntity
                   BlockBreakMobEffect MagicDepletionMobEffect StunningStrikeMobEffect UndeadSummonunMobEffect
+                  StunMobEffect JawattackMobEffect BornInChaosV1ModBlocks
                   BlockBreakKoghdaEffiektNachatprimienienProcedure
                   StunningStrikePriNalozhieniiEffiektaProcedure StunningStrikeKazhdyiTikVoVriemiaEffiektaProcedure
                   StaffofMagicArrowsProjectileKoghdaSnariadPopadaietVSushchnostProcedure StaffofMagicArrowsKoghdaSnariadLietitTaktProcedure
@@ -507,6 +508,20 @@ jobs:
           if-no-files-found: warn
           retention-days: 14
 )[0] in score_procedures)
+              if scope == 'born_in_chaos_v1':
+                  # Narrow selectors from the observed registry fields, not proof of semantics.
+                  extra = set()
+                  for n in names:
+                      simple = n.rsplit('/',1)[-1].lower()
+                      if '/block/' in n and ('cobwebcover' in simple or 'felsoildestructible' in simple):
+                          extra.add(n)
+                      elif '/procedures/' in n:
+                          raw = z.read(n)
+                          if (b'BornInChaosV1ModMobEffects' in raw and (b'JAWATTACK' in raw or b'STUN' in raw)) or (b'BornInChaosV1ModBlocks' in raw and (b'COBWEB_COVER' in raw or b'FEL_SOIL_DESTRUCTIBLE' in raw)):
+                              extra.add(n)
+                  if len(extra) > 120: raise RuntimeError('stun/block candidate set unexpectedly broad')
+                  (out/'stun-block-candidates.txt').write_text('\n'.join(sorted(extra))+'\n')
+                  chosen.update(extra)
               unresolved = sorted(target_names - {n.rsplit('/',1)[-1][:-6] for n in chosen})
               if unresolved: raise RuntimeError('missing exact class names: ' + repr(unresolved))
               related = set()

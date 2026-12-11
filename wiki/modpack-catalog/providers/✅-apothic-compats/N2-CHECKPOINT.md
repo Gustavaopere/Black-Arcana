@@ -651,3 +651,6 @@ HEAD pai 066e4a7d4ec144dd2a63025259b356ce1ce92eaa; auditor residual existente am
 ## Retomada — Bonescallers (11/12/2026 UTC)
 
 HEAD pai 8ae99cd276f29eba14787e03a390bc756fd77b59; +2 N2 Bonescaller e Supreme Bonescaller, goal ranged, projétil, Magic Depletion, reações e fase delimitados. Mother Spider complementada com death/spawn/targeting, retido consumidor COBWEB_COVER. 304/803, 304/310 provisório, 6 retidas/493 condicionadas; global branch 1673/3782; main 8/164 integrais, zero provider integrado. CI pendente; NO_MUTATION, sem merge parcial.
+
+
+HEAD pai 0885f5f59b3fb10d14b7f76220d3bbfbe5720da3; Missionary e Sir Pumpkinhead complementados sem promoção; extração limitada por registry/fields para STUN/JAWATTACK/COBWEB_COVER/FEL_SOIL_DESTRUCTIBLE. 304/803, 304/310 provisório, 6 retidas/493 condicionadas. Sem alteração de ledger, sem merge parcial. CI pendente.
