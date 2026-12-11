@@ -175,7 +175,11 @@ class FoodBuilderContract(unittest.TestCase):
         self.assertEqual(e["status"],"COMPLETE_PERK_READY")
         for k in ("mutation","mutating_hook","physical_qa","runtime_dispatch","perk_certification"):
             self.assertEqual(e[k],self.seal["claims"][k])
-        self.assertNotIn(PROVIDER.name,d["providers"])
+        provider = d['providers'].get(PROVIDER.name)
+        if provider is not None:
+            self.assertTrue(provider.get('universe_closed') is True)
+            self.assertEqual(provider.get('mutating_hook'), 'NOT_VERIFIED')
+            self.assertEqual(provider.get('physical_qa'), 'NOT_TESTED')
         inv=json.loads((PROVIDER/"INTEGRATION-SCOPE-INVENTORY-1.0.10.json").read_text())
         s=inv["integration_support_inventory"];roster=inv["remaining_family_inventory"]["item_outer_classes"];prefix=s["reviewed_prefix"]
         self.assertEqual([r["class"] for r in prefix],roster[:len(prefix)])

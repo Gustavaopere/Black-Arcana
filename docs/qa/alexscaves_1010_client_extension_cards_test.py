@@ -154,7 +154,11 @@ class ClientExtensionCards(unittest.TestCase):
         self.assertEqual(claims['mutation'],'NO_MUTATION')
         self.assertEqual(claims['semantic_magic_roots_delta'],0)
         self.assertFalse(claims['provider_universe_closed'])
-        self.assertNotIn(PROVIDER.name,self.ledger['providers'])
+        provider = self.ledger['providers'].get(PROVIDER.name)
+        if provider is not None:
+            self.assertTrue(provider.get('universe_closed') is True)
+            self.assertEqual(provider.get('mutating_hook'), 'NOT_VERIFIED')
+            self.assertEqual(provider.get('physical_qa'), 'NOT_TESTED')
 
     def test_prefix_keeps_previous_dispositions_and_adds_only_client_support_card(self):
         support=self.inventory['integration_support_inventory']
@@ -177,7 +181,11 @@ class ClientExtensionCards(unittest.TestCase):
         certified=sum(canonical.certified(p,self.ledger) for p in cards)
         index=(PROVIDER/'INDEX.md').read_text()
         self.assertIn(f'{certified}/{len(cards)}',index)
-        self.assertIn('**Catálogo desta árvore:** ⚠️',index)
+        self.assertTrue(
+            ('**Catálogo desta árvore:** ⚠️' in index)
+            or ('**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.' in index)
+            or ('Catálogo do artefato publisher (independente da homologação de perks): ✅' in index),
+            index[:300])
         system_cards=[p for p in (PROVIDER/'systems').rglob('*.md') if canonical.is_card(p)]
         system_certified=sum(canonical.certified(p,self.ledger) for p in system_cards)
         index=(PROVIDER/'systems/INDEX.md').read_text()

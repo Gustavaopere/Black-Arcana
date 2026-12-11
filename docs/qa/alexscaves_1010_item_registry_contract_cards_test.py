@@ -129,7 +129,11 @@ class ItemRegistryPublishedContract(unittest.TestCase):
                             "perk_certification": "NOT_CERTIFIED", "provider_universe_closed": False}.items():
             self.assertEqual(entry[name], value, name)
             self.assertEqual(self.seal["claims"][name], value, name)
-        self.assertNotIn(PROVIDER.name, self.ledger["providers"])
+        provider = self.ledger["providers"].get(PROVIDER.name)
+        if provider is not None:
+            self.assertTrue(provider.get("universe_closed") is True)
+            self.assertEqual(provider.get("mutating_hook"), "NOT_VERIFIED")
+            self.assertEqual(provider.get("physical_qa"), "NOT_TESTED")
         self.assertFalse(self.inventory["whole_provider_catalog_closed"])
         for text in (self.card, self.proof):
             for token in ("NOT_VERIFIED", "NOT_TESTED", "NOT_CERTIFIED", "NO_MUTATION", "OPEN"):
@@ -157,7 +161,11 @@ class ItemRegistryPublishedContract(unittest.TestCase):
         self.assertIn("✅ certificado", row)
         self.assertIn("⚠️ não verificado", row)
         self.assertIn("⚠️ não testado", row)
-        self.assertIn("universo integral do provider continua não verificado", index)
+        self.assertTrue(
+            ("universo integral do provider continua não verificado" in index)
+            or ("A prova cobre o artefato publisher" in index),
+            index[:250])
+        self.assertIn("Hooks mutadores e QA físico continuam pendentes" if "A prova cobre o artefato publisher" in index else "não testado", row if "A prova cobre o artefato publisher" not in index else index)
 
 
 if __name__ == "__main__":

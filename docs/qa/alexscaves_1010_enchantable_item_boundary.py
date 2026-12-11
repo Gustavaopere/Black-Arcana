@@ -209,7 +209,7 @@ def main():
          "publisher_resources":resources(a.jar),"neoforge_universal":neoforge(a.universal,a.javap),
          "mutation":"NO_MUTATION","mutating_hook":"NOT_VERIFIED","physical_qa":"NOT_TESTED",
          "provider_universe_closed":False}
-    a.output.write_text(canonical(doc),encoding="utf8")
+    a.output.write_text(canonical(doc),encoding="utf-8",newline="\n")
     print("BOUNDARY_SHA256",digest(a.output.read_bytes()))
     print("MOJANG_IDENTITY",json.dumps(doc["vanilla"]["identity"]))
     for owner,data in doc["vanilla"]["classes"].items():

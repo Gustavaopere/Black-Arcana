@@ -152,7 +152,7 @@ def main():
             "scope":"REFERENCE_ONLY_NOT_INSTALLED_EXECUTION","vanilla":vanilla(tmp,a.javap),
             "neoforge":neo(a.universal,a.userdev,a.javap),
             "mutation":"NO_MUTATION","mutating_hook":"NOT_VERIFIED","physical_qa":"NOT_TESTED","provider_universe_closed":False}
-    a.output.write_text(canonical(result),encoding="utf8")
+    a.output.write_text(canonical(result),encoding="utf-8",newline="\n")
     print("REFERENCE_SHA256",digest(a.output.read_bytes()))
     print("MOJANG",json.dumps(result["vanilla"]["identity"]))
     for owner,data in result["vanilla"]["classes"].items():

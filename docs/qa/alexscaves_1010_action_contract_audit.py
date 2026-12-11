@@ -540,7 +540,9 @@ def validate_cards(manifest, providerroot, *, profile="actions"):
     root = Path(providerroot).resolve(strict=True)
     for relative, expected in manifest["cards"].items():
         require(relative in roster and canonical(relative), "invalid card path")
-        card = (root / relative).resolve(strict=True)
+        card_path = root / relative
+        require(not card_path.is_symlink(), "card escapes provider root (symlink): " + relative)
+        card = card_path.resolve(strict=True)
         require(card.is_relative_to(root) and card.is_file(), "card escapes provider root: " + relative)
         require(hashlib.sha256(card.read_bytes()).hexdigest() == expected, "stale card seal: " + relative)
 
