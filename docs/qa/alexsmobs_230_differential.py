@@ -982,6 +982,22 @@ def interoperability_followup_pass(old, javap, output):
         "ItemCosmicCodBucket": None,
         "AMItemRegistry": {"init", "initSpawnEggs", "registerPatternItem", "initDispenser"},
     }, set(), {"BEAR_DUST", "MARACA", "RAINBOW_GLASS", "AMBERGRIS", "COSMIC_COD_BUCKET"})
+    # Final residual registration consumers: preserve the existing report cap.
+    evidence["loot_dispense_fuel_disposition"] = gap_snapshot(old, "2.1.13", javap, {
+        "AMLootModifiers": None,
+        "AMLootModifiers$Appender": None,
+        "AncientDartLootModifier": None,
+        "BananaLootModifier": None,
+        "BlossomLootModifier": None,
+        "PigshoesLootModifier": None,
+        "AMItemRegistry$1": None,
+        "AMItemRegistry$2": None,
+        "AMItemRegistry$3": None,
+        "AMItemRegistry$4": None,
+        "AMItemRegistry$5": None,
+        "AMItemRegistry$6": None,
+        "ItemModFishBucket": {"checkExtraContent", "spawnFish", "emptyContents"},
+    }, set(), {"ANCIENT_DART"})
     resource_names = ("leafcutter", "bananas", "insect_items", "gorilla", "grizzly", "komodo_dragon",
                       "orca", "raccoon", "rattlesnake", "roadrunner", "seagull", "tasmanian_devil",
                       "seal", "shoebill", "skelewag", "snow_leopard", "toucan", "triops",
@@ -989,8 +1005,9 @@ def interoperability_followup_pass(old, javap, output):
     with ZipFile(old) as archive:
         resources = {}
         for path in sorted(archive.namelist()):
-            if (path.startswith("data/alexsmobs/") and path.endswith(".json")
-                    and any(name in path for name in resource_names)):
+            if (path.endswith(".json") and ((path.startswith("data/alexsmobs/")
+                    and (any(name in path for name in resource_names) or "/loot_modifiers/" in path))
+                    or path == "data/neoforge/loot_modifiers/global_loot_modifiers.json")):
                 raw = archive.read(path)
                 resources[path] = {"sha256": digest(raw), "data": json.loads(raw)}
     write_residual({"scope": "INTEROPERABILITY_REMAINING_NATIVE_BOUNDARIES",
@@ -1043,7 +1060,10 @@ def host_final_pass(server, srg, universal, javap, output, followup=False):
             "net/neoforged/neoforge/common/extensions/IBlockExtension": {"canHarvestBlock", "getFriction"},
             "net/neoforged/neoforge/common/CommonHooks": {"getProjectile", "doPlayerHarvestCheck", "firePlayerHarvestCheck", "canMobEffectBeApplied"},
             "net/neoforged/neoforge/event/EventHooks": {"doPlayerHarvestCheck", "firePlayerHarvestCheck", "getEntitySizeForge", "onEnderTeleport"},
-            p+"item/ItemStack": {"mineBlock", "finishUsingItem", "consume"},
+            p+"item/ItemStack": {"mineBlock", "finishUsingItem", "consume", "getBurnTime"},
+            "net/neoforged/neoforge/common/extensions/IItemExtension": {"getBurnTime"},
+            "net/neoforged/neoforge/common/extensions/IItemStackExtension": {"getBurnTime"},
+            p+"level/block/entity/AbstractFurnaceBlockEntity": {"getBurnDuration"},
             p+"item/Item": {"use", "finishUsingItem", "getUseDuration"},
             p+"food/FoodProperties$Builder": {"<init>", "build", "effect", "nutrition", "saturationModifier"},
             p+"food/FoodProperties": {"eatDurationTicks"},
