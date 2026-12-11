@@ -122,3 +122,8 @@ ZIPs 16480050762 e 16479856762: Dire Hound Leader certificado; Licowitch feitiç
 ## Extração complementar delimitada (11/12/2026 UTC)
 
 ConversionCrucibleBlockEntity: callsites de LicowitchUseCrucibleGoal (`setWitchModeDuration`, `rerollWantedItem`, `getWantItem`). BlockSkeletonTrasherProcedure e ZombieswithDoorPriObnovlieniiTaktaSushchnostiProcedure: incluir classes internas observadas no constant pool e `javap -p -v` das classes externas para confirmar vínculo do evento; não executar bytecode. Reutilizar mesmo auditor/hash; sem novas certificações automáticas. 302/803, 8 retidas.
+
+
+## Continuidade — Bonescallers (11/12/2026 UTC)
+
+304/803 N2, 6 retidas no recorte provisório: Licowitch, Door Knight, Missionary, Mother Spider, Sir Pumpkinhead, Skeleton Thrasher. Mother Spider death/cobweb producer comprovado, consumidor de bloco ainda não. Bonescallers certificados. NO_MUTATION.

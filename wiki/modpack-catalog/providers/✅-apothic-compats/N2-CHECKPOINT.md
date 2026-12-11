@@ -646,3 +646,8 @@ HEAD pai 8548f386dc3d61414401a4984d030f23efc5694d; PR #1366; +1 N2 Dire Hound Le
 
 
 HEAD pai 066e4a7d4ec144dd2a63025259b356ce1ce92eaa; auditor residual existente ampliado apenas por callsites de caldeirão e helpers/annotations de score. Nenhuma modificação de gameplay ou gate; 302/803, 302/310 provisório, 8 retidas, 493 condicionadas. CI pendente.
+
+
+## Retomada — Bonescallers (11/12/2026 UTC)
+
+HEAD pai 8ae99cd276f29eba14787e03a390bc756fd77b59; +2 N2 Bonescaller e Supreme Bonescaller, goal ranged, projétil, Magic Depletion, reações e fase delimitados. Mother Spider complementada com death/spawn/targeting, retido consumidor COBWEB_COVER. 304/803, 304/310 provisório, 6 retidas/493 condicionadas; global branch 1673/3782; main 8/164 integrais, zero provider integrado. CI pendente; NO_MUTATION, sem merge parcial.
