@@ -972,6 +972,16 @@ def interoperability_followup_pass(old, javap, output):
         "AMItemRegistry": {"lambda$static$8", "lambda$static$41"},
         "AMBlockRegistry": None,
     }, set(), {"LAVA_BOTTLE", "BLOBFISH"})
+    # Exact earlier lava/food and rainbow bodies are pinned in their evidence.
+    # Remaining semantic disposition: sound producers, typed consumers,
+    # special non-static item registration, and vanilla movement boundary.
+    evidence["residual_semantic_disposition"] = gap_snapshot(old, "2.1.13", javap, {
+        "ItemBearDust": None,
+        "ItemMaraca": None,
+        "ItemFuel": None,
+        "ItemCosmicCodBucket": None,
+        "AMItemRegistry": {"init", "initSpawnEggs", "registerPatternItem", "initDispenser"},
+    }, set(), {"BEAR_DUST", "MARACA", "RAINBOW_GLASS", "AMBERGRIS", "COSMIC_COD_BUCKET"})
     resource_names = ("leafcutter", "bananas", "insect_items", "gorilla", "grizzly", "komodo_dragon",
                       "orca", "raccoon", "rattlesnake", "roadrunner", "seagull", "tasmanian_devil",
                       "seal", "shoebill", "skelewag", "snow_leopard", "toucan", "triops",
@@ -1017,14 +1027,15 @@ def host_final_pass(server, srg, universal, javap, output, followup=False):
             p+"item/LeadItem": {"interactLivingEntity"},
             p+"SimpleContainer": {"addItem", "canAddItem", "addItemToExistingStacks", "moveItemToEmptySlots", "moveItemsBetweenStacks"},
             p+"entity/Leashable": None,
-            p+"entity/LivingEntity": {"checkFallDamage", "playBlockFallSound", "getProjectile", "knockback", "collectEquipmentChanges", "detectEquipmentUpdates", "teleportTo", "tick", "getWeaponItem", "getMainHandItem", "eat", "addEatEffect", "addEffect", "lambda$collectEquipmentChanges$7", "lambda$collectEquipmentChanges$8", "handleEquipmentChanges"},
+            p+"entity/LivingEntity": {"travel", "handleRelativeFrictionAndCalculateMovement", "getFrictionInfluencedSpeed", "checkFallDamage", "playBlockFallSound", "getProjectile", "knockback", "collectEquipmentChanges", "detectEquipmentUpdates", "teleportTo", "tick", "getWeaponItem", "getMainHandItem", "eat", "addEatEffect", "addEffect", "lambda$collectEquipmentChanges$7", "lambda$collectEquipmentChanges$8", "handleEquipmentChanges"},
             p+"effect/MobEffectInstance": {"<init>"},
             p+"entity/AreaEffectCloud": {"<init>", "tick", "setDuration", "getDuration"},
             p+"level/Explosion": {"<init>", "explode", "makeDamageCalculator", "getSeenPercent"},
             p+"level/ExplosionDamageCalculator": {"shouldDamageEntity", "getEntityDamageAmount", "getKnockbackMultiplier"},
             p+"level/EntityBasedExplosionDamageCalculator": None,
             p+"level/block/state/BlockBehaviour$BlockStateBase": {"canHarvestBlock"},
-            "net/neoforged/neoforge/common/extensions/IBlockStateExtension": {"canHarvestBlock"},
+            p+"level/block/Block": {"getFriction"},
+            "net/neoforged/neoforge/common/extensions/IBlockStateExtension": {"getFriction", "canHarvestBlock"},
             "net/neoforged/neoforge/common/extensions/IBlockExtension": {"canHarvestBlock"},
             "net/neoforged/neoforge/common/CommonHooks": {"getProjectile", "doPlayerHarvestCheck", "firePlayerHarvestCheck", "canMobEffectBeApplied"},
             "net/neoforged/neoforge/event/EventHooks": {"doPlayerHarvestCheck", "firePlayerHarvestCheck", "getEntitySizeForge", "onEnderTeleport"},
