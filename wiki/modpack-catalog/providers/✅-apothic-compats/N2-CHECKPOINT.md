@@ -633,3 +633,8 @@ HEAD pai c84ef71f549b20e6149c674056b77af3307ff0a7; main ec64060203ff64fcb068f3ae
 ## Complemento Born in Chaos e seleção residual — 11/12/2026 UTC
 
 HEAD pai 40059a0b6b8bb10e9c0bf4b6a4026b8bf33fafd2; PR #1366. ZIP 16475626048 SHA-256 conferido, projéteis/efeito BlockBreak delimitados até callsites ausentes; sete fichas parciais aprofundadas. Auditor existente ampliado por classes referenciadas e candidatos estreitos, hashes e gates intactos. 299/803, 299/310 recorte provisório, 11 retidas e 493 condicionadas; ledger sem alteração. Sem merge parcial, NO_MUTATION.
+
+
+## Retomada — Tremorsaurus / Vallumraptor (11/12/2026 UTC)
+
+HEAD pai 582fad3c76a0921f3f0c04cdbd8a4b964dd694d7; main ec64060203ff64fcb068f3ae3b310aa22e55e63a; PR #1366. Modlist/dossiê 5886f09c5e89dc556f402de26edd017e20c705be / 1d8e494265afe7d32f293ec4ae27718bfb7e0746 mantidos. CI pai 60/60 success; residual 48695217226, ZIPs 16479856762/16480050762/16478948051 hashes conferidos. +2 N2 com produtor de onFeedMixture, custo e montaria delimitados; 301/803, 301/310 provisório, 9 retidas/493 condicionadas; global branch 1670/3782; main zero deste provider, 8/164 integrais. Ledger preservado. NO_MUTATION, sem merge parcial.

@@ -107,3 +107,8 @@ ZIPs novos 16476022113/16475641422/16475626048 com hashes conferidos. Enderiopha
 ## Seleção residual pós-299 — 11/12/2026 UTC
 
 299/803 N2, 11 retidas do recorte provisório. ZIP 16475626048: corpos de StaffofMagicArrows2ProjectileEntity e MissionaryChargeEntity obtidos; procedimentos de impacto/tick e BlockBreak/StunningStrike referenciados, não ainda delimitados. Seleção exata estendida pelas seis classes observadas; ACFlyingAnimals por chamada em TremorsaurusMeleeGoal. Busca estática limitada de onFeedMixture e referências de efeitos/score para descobrir consumidores, sem execução e sem alterar hash gates. Fichas Bonescaller, Supreme Bonescaller, Missionary, Door Knight, Skeleton Thrasher, Dire Hound Leader e Mother Spider complementadas, sem promoção.
+
+
+## Fechamento dos dinossauros (11/12/2026 UTC)
+
+ZIP 16479856762 SHA-256 conferido; PrehistoricMixtureItem é produtor explícito de onFeedMixture, ACFlyingAnimals predicado de classe. Vallumraptor e Tremorsaurus certificados no regular; Ancient permanece condicionado. 301/803, 9 retidas no recorte provisório; resta Licowitch e oito Born in Chaos. NO_MUTATION.
