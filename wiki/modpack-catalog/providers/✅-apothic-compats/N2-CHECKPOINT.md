@@ -613,3 +613,8 @@ HEAD pai 56b39945331cba98aa5dda4932db3dc5abb628e6; main ec64060203ff64fcb068f3ae
 ## Lote residual — 10/12/2026 (UTC 11/12)
 
 HEAD pai 42c88bf245ecd311013a20c4f62175baa7c164e2; main ec64060203ff64fcb068f3ae3b310aa22e55e63a; PR #1366. Mother Spider e Dire Hound Leader: parâmetros do goal melee e reação pré-dano, limiares de saúde, efeitos solicitados e tentativas de invocação comprovados no ZIP 16472466648. Fichas permanecem parciais por consumidores ausentes; seleção residual de 10 classes a partir de callsites e registry observados em ZIPs 16472466648 e 16472407047. Sem alterar hashes, gates, ledger ou índices. 296/803 N2, 296/310 recorte provisório (14 retidas), 493 condicionadas. CI nova a verificar. NO_MUTATION; sem merge parcial.
+
+
+## Lote Alex’s Mobs — 10/12/2026 (UTC 11/12)
+
+HEAD pai af9b180fd280cae379a087a8f18462f31207d53c; main ec64060203ff64fcb068f3ae3b310aa22e55e63a; PR #1366. ZIP 16473151880 SHA-256 local e hashes target conferidos. Crimson Mosquito, Enderiophage, Tarantula Hawk complementados com dano, autoria, duração/amp e efeitos solicitados, estado e bury, sem promoção; quatro classes referenciadas selecionadas no auditor existente. CI pai ainda sem workflows retornados na consulta; CI do novo HEAD a verificar. Branch 296/803, recorte provisório 296/310 (14 retidas), 493 condicionadas; global branch 1665/3782; main zero deste provider, 8/164 integrais. Ledger e índices intactos; NO_MUTATION, sem merge parcial.

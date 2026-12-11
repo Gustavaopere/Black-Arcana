@@ -132,6 +132,7 @@ jobs:
                   FroststalkerAIFollowLeader
                   EntityFroststalker$AIAvoidFire
                   EntityCrimsonMosquito$RandomFlyGoal
+                  EntityMungus EffectEnderFlu EffectDebilitatingSting EffectMosquitoRepellent
                   EntityEnderiophage$AIWalkIdle
                   AMEntityRegistry EntityBunfungus EntityCosmaw EntityCrimsonMosquito EntityDropBear
                   EntityEnderiophage EntityFroststalker EntityGorilla EntityGrizzlyBear EntityGuster

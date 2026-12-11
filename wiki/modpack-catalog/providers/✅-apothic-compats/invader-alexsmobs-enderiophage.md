@@ -99,3 +99,12 @@ Bases explícitas do builder: MAX_HEALTH=20; FOLLOW_RANGE=16; MOVEMENT_SPEED=0.1
 rideTick@322: AMCompat.hurt com mobAttack(this), fload 10; @399 BLINDNESS 400 ticks em EnderMan; @494 ENDER_FLU 12000 ticks; @602 amplifier limitado por Math.min(n+1,4). Falta fechar cálculo de fload 10, AMCompat, seleção de hospedeiro e efeito ENDER_FLU.
 
 O contrato do perfil permanece parcial até fechar a fronteira residual. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
+
+## Complemento de consumidores — 10/12/2026 (UTC 11/12)
+
+ZIP [16473151880](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48681276491/artifacts/16473151880), SHA-256 `f51e1e37ac6b15aaaeb8cd15fb64761e62445189a96598b2daaa7930959fac55` conferido localmente; hashes.txt SHA-1 `50ddafdf3d12b33331e4eecb4ab514ae451baadd`, SHA-256 `eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8`. `javap -p -s -c -constants`.
+
+- `EntityEnderiophage.rideTick()V` @248–328: servidor, attachTime>15, dano mobAttack(this) 6 se health do hospedeiro > .2*maxHealth, senão 1; com health<1.5 pula hurt e segue ramo subsequente; caso contrário exige AMCompat.hurt true (delegação Entity.hurt). Não lê ATTACK_DAMAGE nesse callsite. @335 fixa dismountCooldown=100. @341–423 EnderMan: missingEye=false, heal(5) do phage, BLINDNESS 400 ticks amp0 no EnderMan, fleeAfterStealTime=400, flying=true e angryEnderman=vehicle.
+- @426–605 outro LivingEntity: nextInt(3)==0 e !missingEye; solicita ENDER_FLU 12000 ticks amp0 se ausente; se presente remove instância, solicita mesma duração restante e amplifier min(anterior+1,4), usa defaults 12000/0 apenas se getEffect retornar null nesse ramo. Retornos de remove/addEffect ignorados. A chance não é uma garantia de infecção. O ramo de sucesso cura phage 5 e altera estado; detalhar efeito final somente com consumidor exato.
+- NBT adicional Flying, MissingEye, Variant, SlowDownTicks; não há escrita explícita de attachTime/dismountCooldown nesse override. AMEffectRegistry referencia construtor EffectEnderFlu @0 da lambda. Faltam corpo do efeito, targeting de hospedeiro e fronteiras de estado restantes. NO_MUTATION; sem promover N2.

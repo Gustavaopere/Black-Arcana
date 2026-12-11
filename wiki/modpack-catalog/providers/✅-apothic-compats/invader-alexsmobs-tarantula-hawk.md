@@ -81,3 +81,12 @@ Bases explícitas do builder: MAX_HEALTH=18; ARMOR=4; FOLLOW_RANGE=32; MOVEMENT_
 tick@1078–1083 solicita hurt por mobAttack(this), constante 10, não ATTACK_DAMAGE nesse callsite. Falta AIMelee/AIBury para dano, efeitos e ownership; não presume multiplicação do hit fixo.
 
 O contrato do perfil permanece parcial até fechar a fronteira residual. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
+
+## Complemento de consumidores — 10/12/2026 (UTC 11/12)
+
+ZIP [16473151880](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48681276491/artifacts/16473151880), SHA-256 `f51e1e37ac6b15aaaeb8cd15fb64761e62445189a96598b2daaa7930959fac55` conferido localmente; hashes.txt SHA-1 `50ddafdf3d12b33331e4eecb4ab514ae451baadd`, SHA-256 `eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8`. `javap -p -s -c -constants`.
+
+- `EntityTarantulaHawk$AIMelee.tick()V` @604–739: attackProgress==0 solicita ATTACK_TICK=7; attackProgress==5 chama AMCompat.doHurtTarget(Mob,Entity)Z, delega Mob.doHurtTarget, ignora retorno. Se bredBuryFlag e alvo health<=1 após tentativa, heal(5) no alvo. Solicita DEBILITATING_STING 2400 ticks se AMCompat.isArthropod (EntityTypeTags.ARTHROPOD via holder), senão 600; amp1 se bredBuryFlag, senão amp0. Não condiciona o efeito à aceitação do golpe. Distinto da chamada fixa de dano 10 em tick; não presumir que o atributo ATTACK_DAMAGE altere esse valor fixo.
+- `EntityTarantulaHawk$AIBury.tick()V` @0–87 flying=false, dragging=true, inicia digging se distância quadrática ao centro buryPos <9 e !digging, grava stageX/Y/Z da presa. @88–175 digging: target.noPhysics=true, digTime++, ejectPassengers, setPos(stageX,stageY−min(3,digTime*.05f),stageZ), navigation.moveTo(stage, .8500000238418579); ramo não digging navega ao bloco com velocidade .5. Não é teleporte garantido nem prova de controle fora do goal. Consumidores do efeito e ciclo de restauração/remoção ainda pendentes.
+- AMEffectRegistry referencia construtor EffectDebilitatingSting @0 da lambda; não deduzir efeitos a partir do nome. Faltam corpo do efeito, demais filtros de AIBury, persistência e autoria. NO_MUTATION; sem promover N2.
