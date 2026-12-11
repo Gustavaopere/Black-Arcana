@@ -2,21 +2,21 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
+**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 21/21.**
+**Fichas catalogadas (somente fichas detectadas): 21/22.**
 
-**Barra das fichas catalogadas:** `████████████████████ 100.0%`
+**Barra das fichas catalogadas:** `███████████████████░ 95.5%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 21/21.**
+**Homologadas para perks (somente fichas detectadas): 21/22.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
+**Barra dos contratos técnicos estáticos:** `███████████████████░ 95.5%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
+**Contratos desta subpasta:** ⚠️ existem fichas sem certificado técnico estático.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
@@ -29,6 +29,7 @@
 | ✅ | Ghostly Pickaxe | [ficha/ghostly-pickaxe.md](ghostly-pickaxe.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Hemolymph Blaster | [ficha/hemolymph-blaster.md](hemolymph-blaster.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Item Transmutation | [ficha/item-transmutation.md](item-transmutation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Lava Bottling | [ficha/lava-bottling.md](lava-bottling.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Leafcutter Ant Pupa | [ficha/leafcutter-ant-pupa.md](leafcutter-ant-pupa.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Pocket Sand | [ficha/pocket-sand.md](pocket-sand.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Pupfish Locator | [ficha/pupfish-locator.md](pupfish-locator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
