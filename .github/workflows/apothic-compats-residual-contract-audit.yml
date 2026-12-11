@@ -170,7 +170,7 @@ jobs:
                   RainPProcedure
                   DreadHoundMirProcedure
                   SpidersMotherAtackCodisionProcedure
-                  BornInChaosV1ModGameRules
+                  BornInChaosV1ModGameRules BornInChaosV1ModMobEffects
                   BornInChaosV1ModEntities BloodyGadflyEntity BoneImpEntity BonescallerEntity DarkVortexEntity
                   DireHoundLeaderEntity DoorKnightEntity DreadHoundEntity FallenChaosKnightEntity KrampusHenchmanEntity
                   LifestealerEntity MissionerEntity MotherSpiderEntity PumpkinSpiritEntity SirPumpkinheadEntity
@@ -235,6 +235,22 @@ jobs:
               if scope == 'born_in_chaos_v1':
                   entity_names = {n for n in target_names if n.endswith('Entity')}
                   chosen.update(n for n in names if n.rsplit('/',1)[-1].split('$')[0] in entity_names and '$' in n.rsplit('/',1)[-1])
+              if scope == 'born_in_chaos_v1':
+                  # Zombie Clown's observed getstatic fields STIMULATINGSURGE and STIMULATION.
+                  # Keep matching exact field references and narrowly named implementation classes;
+                  # these candidates are inspected manually, not treated as certified.
+                  effect_candidates = set()
+                  for n in names:
+                      raw = z.read(n)
+                      simple = n.rsplit('/', 1)[-1].lower()
+                      if b'net/mcreator/borninchaosv/init/BornInChaosV1ModMobEffects' in raw and (b'STIMULATINGSURGE' in raw or b'STIMULATION' in raw):
+                          effect_candidates.add(n)
+                      elif 'stimulat' in simple and ('/potion/' in n or '/effect/' in n or '/procedures/' in n):
+                          effect_candidates.add(n)
+                  if len(effect_candidates) > 60:
+                      raise RuntimeError('stimulation candidate set unexpectedly broad')
+                  (out/'stimulation-candidates.txt').write_text('\n'.join(sorted(effect_candidates))+'\n')
+                  chosen.update(effect_candidates)
               unresolved = sorted(target_names - {n.rsplit('/',1)[-1][:-6] for n in chosen})
               if unresolved: raise RuntimeError('missing exact class names: ' + repr(unresolved))
               related = set()

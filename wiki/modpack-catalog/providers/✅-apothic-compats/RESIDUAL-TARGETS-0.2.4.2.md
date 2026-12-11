@@ -79,3 +79,7 @@ DarkVortexEntity.performRangedAttack(LivingEntity,F)V offset2 referencia Staffof
 ## Complemento Staff of Blindness (10/12/2026)
 
 ZIP 16469915676, run 48675051107, classe StaffofBlindnessProjectileEntity verificada. onHitEntity @9 chama StaffofBlindnessKoghdaSnariadPopadaietVSushchnostProcedure.execute(Entity)V; tick @20 chama StaffofBlindnessProgecProcedure.execute(LevelAccessor,DDD)V. Ausentes da extração, selecionadas por callsites exatos. Dark Vortex parcial. Rocky Roller certificado após inspeção de EffectEarthquake no ZIP 16467459860, sem promover hooks/QA.
+
+## Reação do Zombie Clown (10/12/2026)
+
+ZIP 16471256759: Dark Vortex certificado após procedures do projétil; ZombieClownPriRanieniiSushchnostiProcedure.execute(Entity)V @67 referencia STIMULATION, @113 referencia STIMULATINGSURGE no registry BornInChaosV1ModMobEffects. Seleção residual acrescenta registry exato e conjunto delimitado por referências binárias a esses campos ou nomes de implementação correlatos nos pacotes potion/effect/procedures; teto 60, evidência a inspecionar, sem certificar por nomes. Nenhum gate de hash ou autorização de runtime alterado. 295/803 N2, 15 retidas no recorte provisório de 310. NO_MUTATION.

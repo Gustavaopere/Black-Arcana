@@ -595,3 +595,7 @@ HEAD pai 4a9dfeb3b1ce3488ab14c29ebd9079b9dff68d2e; main ec64060203ff64fcb068f3ae
 ## Lote Dark Vortex / Zombie Clown — 10/12/2026 (UTC 11/12)
 
 HEAD pai 713e88d60e26c286872e6fff203dffb12c10a5ac; main ec64060203ff64fcb068f3ae3b310aa22e55e63a; PR #1366. +1 N2 Dark Vortex: procedures de impacto/tick, autoria e multiplicadores AA distintos; Zombie Clown complementado sem promoção por efeito STIMULATINGSURGE pendente. ZIP 16471256759 SHA-256 e hashes target conferidos. Branch 295/803, recorte provisório 295/310 (15 retidas), 493 condicionadas; global branch 1664/3782; main zero deste provider, 8/164 integrais. Ledger anterior preservado semanticamente. NO_MUTATION; sem merge parcial; CI novo HEAD a verificar.
+
+## Correção de consistência / reação Zombie Clown — 10/12/2026
+
+HEAD pai 5adb903d0cadadf43d45545b47873f3b0ad29bb2. Corrigida coluna de certificado Dark Vortex no índice (ledger já certificado); esclarecido consumidor AA para IceShard que não deriva de Projectile. Seleção de auditor existente ampliada apenas para referências observadas a STIMULATION/STIMULATINGSURGE e registry; sem promoção do Zombie Clown. 295/803, 295/310 provisório, 493 condicionadas; sem alteração do ledger. CI novo HEAD pendente. NO_MUTATION.

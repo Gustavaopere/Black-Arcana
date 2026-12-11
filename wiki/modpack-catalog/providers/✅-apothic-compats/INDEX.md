@@ -308,7 +308,7 @@
 | ✅ | Invader Born In Chaos V1 Bloody Gladfly | [ficha/invader-born-in-chaos-v1-bloody-gladfly.md](invader-born-in-chaos-v1-bloody-gladfly.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Born In Chaos V1 Bone Imp | [ficha/invader-born-in-chaos-v1-bone-imp.md](invader-born-in-chaos-v1-bone-imp.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Born In Chaos V1 Bonescaller | [ficha/invader-born-in-chaos-v1-bonescaller.md](invader-born-in-chaos-v1-bonescaller.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ✅ | Invader Born In Chaos V1 Dark Vortex | [ficha/invader-born-in-chaos-v1-dark-vortex.md](invader-born-in-chaos-v1-dark-vortex.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Born In Chaos V1 Dark Vortex | [ficha/invader-born-in-chaos-v1-dark-vortex.md](invader-born-in-chaos-v1-dark-vortex.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Born In Chaos V1 Dire Hound Leader | [ficha/invader-born-in-chaos-v1-dire-hound-leader.md](invader-born-in-chaos-v1-dire-hound-leader.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Born In Chaos V1 Door Knight | [ficha/invader-born-in-chaos-v1-door-knight.md](invader-born-in-chaos-v1-door-knight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Born In Chaos V1 Dread Hound | [ficha/invader-born-in-chaos-v1-dread-hound.md](invader-born-in-chaos-v1-dread-hound.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
