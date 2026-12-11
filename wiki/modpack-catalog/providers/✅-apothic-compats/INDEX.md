@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 291/803.**
+**Fichas catalogadas (somente fichas detectadas): 292/803.**
 
-**Barra das fichas catalogadas:** `███████░░░░░░░░░░░░░ 36.2%`
+**Barra das fichas catalogadas:** `███████░░░░░░░░░░░░░ 36.4%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 291/803.**
+**Homologadas para perks (somente fichas detectadas): 292/803.**
 
-**Barra dos contratos técnicos estáticos:** `███████░░░░░░░░░░░░░ 36.2%`
+**Barra dos contratos técnicos estáticos:** `███████░░░░░░░░░░░░░ 36.4%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -266,7 +266,7 @@
 | ✅ | Invader Alexscaves Grottoceratops | [ficha/invader-alexscaves-grottoceratops.md](invader-alexscaves-grottoceratops.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Alexscaves Gummy Bear | [ficha/invader-alexscaves-gummy-bear.md](invader-alexscaves-gummy-bear.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexscaves Licowitch | [ficha/invader-alexscaves-licowitch.md](invader-alexscaves-licowitch.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Invader Alexscaves Magnetron | [ficha/invader-alexscaves-magnetron.md](invader-alexscaves-magnetron.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Alexscaves Magnetron | [ficha/invader-alexscaves-magnetron.md](invader-alexscaves-magnetron.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Alexscaves Teletor | [ficha/invader-alexscaves-teletor.md](invader-alexscaves-teletor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexscaves Tremorsaurus | [ficha/invader-alexscaves-tremorsaurus.md](invader-alexscaves-tremorsaurus.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Alexscaves Tremorzilla | [ficha/invader-alexscaves-tremorzilla.md](invader-alexscaves-tremorzilla.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |

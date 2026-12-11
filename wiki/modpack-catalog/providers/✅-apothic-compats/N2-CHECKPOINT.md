@@ -583,3 +583,7 @@ HEAD pai 3da1cdd817412c5a53415a17b5955ba8c4018e9f; main ec64060203ff64fcb068f3ae
 ## Lote Rocky Roller / Dark Vortex — 10/12/2026
 
 HEAD pai a576fe600e1ad3a51f079bf3c56a12d7ba74957f; main ec64060203ff64fcb068f3ae3b310aa22e55e63a; PR #1366. +1 N2 Rocky Roller (Earthquake, AI, movimento e ramo de blocos), Dark Vortex aprofundado sem promoção (duas procedures do projétil). ZIPs 16467459860 e 16469915676 conferidos por SHA-256 e hashes target. Branch 291/803, recorte provisório 291/310 (19 retidas), 493 condicionadas; global 1660/3782; main zero deste provider, 8/164 integrais. Seleção de auditor complementada pelas duas procedures identificadas nos callsites. Sem merge parcial, NO_MUTATION; gates do novo HEAD a verificar.
+
+## Lote Magnetron — 10/12/2026
+
+HEAD pai 30a81a1bf1bbc0d41c1703a40be1486151c0c2bc; main ec64060203ff64fcb068f3ae3b310aa22e55e63a; PR #1366. +1 N2 Magnetron por fechamento multipart, ACMath e retorno de blocos (ZIP 16468193764). Ledger 1660 registros anteriores preservados semanticamente; branch 292/803, recorte provisório 292/310 (18 retidas), 493 condicionadas; global 1661/3782, main zero deste provider e 8/164 integrais. CI do novo HEAD pendente; sem merge parcial, NO_MUTATION.
