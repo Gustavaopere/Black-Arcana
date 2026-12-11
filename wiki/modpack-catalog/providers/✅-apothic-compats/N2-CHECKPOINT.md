@@ -643,3 +643,6 @@ HEAD pai 582fad3c76a0921f3f0c04cdbd8a4b964dd694d7; main ec64060203ff64fcb068f3ae
 ## Retomada — Dire Hound Leader e consumidores residuais (11/12/2026 UTC)
 
 HEAD pai 8548f386dc3d61414401a4984d030f23efc5694d; PR #1366; +1 N2 Dire Hound Leader, BLOCK_BREAK e seleção/natural/death fechados. Licowitch, Door Knight e Skeleton Thrasher receberam complemento sem promoção: caldeirão e helpers/annotation de score retidos. 302/803, 302/310 recorte provisório, 8 retidas/493 condicionadas. Global branch 1671/3782; main ec64060203ff64fcb068f3ae3b310aa22e55e63a, 8/164 integrais. NO_MUTATION, sem merge parcial; CI do novo HEAD pendente.
+
+
+HEAD pai 066e4a7d4ec144dd2a63025259b356ce1ce92eaa; auditor residual existente ampliado apenas por callsites de caldeirão e helpers/annotations de score. Nenhuma modificação de gameplay ou gate; 302/803, 302/310 provisório, 8 retidas, 493 condicionadas. CI pendente.

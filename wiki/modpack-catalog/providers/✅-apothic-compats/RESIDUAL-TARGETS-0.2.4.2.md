@@ -117,3 +117,8 @@ ZIP 16479856762 SHA-256 conferido; PrehistoricMixtureItem é produtor explícito
 ## Complemento final parcial (11/12/2026 UTC)
 
 ZIPs 16480050762 e 16479856762: Dire Hound Leader certificado; Licowitch feitiços e goal crucible, Door Knight/Skeleton Thrasher leitores de score documentados parcialmente. 302/803, 8 retidas no recorte provisório. Próximos: ConversionCrucibleBlockEntity e helpers/annotations de score, cinco outros Born in Chaos. NO_MUTATION.
+
+
+## Extração complementar delimitada (11/12/2026 UTC)
+
+ConversionCrucibleBlockEntity: callsites de LicowitchUseCrucibleGoal (`setWitchModeDuration`, `rerollWantedItem`, `getWantItem`). BlockSkeletonTrasherProcedure e ZombieswithDoorPriObnovlieniiTaktaSushchnostiProcedure: incluir classes internas observadas no constant pool e `javap -p -v` das classes externas para confirmar vínculo do evento; não executar bytecode. Reutilizar mesmo auditor/hash; sem novas certificações automáticas. 302/803, 8 retidas.
