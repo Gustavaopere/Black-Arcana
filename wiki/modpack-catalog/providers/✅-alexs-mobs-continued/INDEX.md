@@ -174,10 +174,10 @@
 | ✅ | Unsettling Kimono | [equipment/unsettling-kimono.md](equipment/unsettling-kimono.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Blobfish Food | [items/blobfish-food.md](items/blobfish-food.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mimicream | [items/mimicream.md](items/mimicream.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ancient Dart Loot | [loot-modifiers/ancient-dart-loot.md](loot-modifiers/ancient-dart-loot.md) | ⚠️ parcial | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Banana Drop | [loot-modifiers/banana-drop.md](loot-modifiers/banana-drop.md) | ⚠️ parcial | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Blossom Drop | [loot-modifiers/blossom-drop.md](loot-modifiers/blossom-drop.md) | ⚠️ parcial | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Pigshoes Loot | [loot-modifiers/pigshoes-loot.md](loot-modifiers/pigshoes-loot.md) | ⚠️ parcial | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Ancient Dart Loot | [loot-modifiers/ancient-dart-loot.md](loot-modifiers/ancient-dart-loot.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Banana Drop | [loot-modifiers/banana-drop.md](loot-modifiers/banana-drop.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Blossom Drop | [loot-modifiers/blossom-drop.md](loot-modifiers/blossom-drop.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Pigshoes Loot | [loot-modifiers/pigshoes-loot.md](loot-modifiers/pigshoes-loot.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Speed Iii | [potions/speed-iii.md](potions/speed-iii.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas

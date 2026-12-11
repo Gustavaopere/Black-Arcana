@@ -16,14 +16,14 @@
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ contratos técnicos estáticos de fichas detectadas ainda pendentes.
+**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Ancient Dart Loot | [ficha/ancient-dart-loot.md](ancient-dart-loot.md) | ⚠️ parcial | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Banana Drop | [ficha/banana-drop.md](banana-drop.md) | ⚠️ parcial | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Blossom Drop | [ficha/blossom-drop.md](blossom-drop.md) | ⚠️ parcial | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Pigshoes Loot | [ficha/pigshoes-loot.md](pigshoes-loot.md) | ⚠️ parcial | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Ancient Dart Loot | [ficha/ancient-dart-loot.md](ancient-dart-loot.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Banana Drop | [ficha/banana-drop.md](banana-drop.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Blossom Drop | [ficha/blossom-drop.md](blossom-drop.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Pigshoes Loot | [ficha/pigshoes-loot.md](pigshoes-loot.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 
