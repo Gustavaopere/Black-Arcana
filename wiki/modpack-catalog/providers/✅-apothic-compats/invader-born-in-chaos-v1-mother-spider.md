@@ -104,3 +104,10 @@ ZIP [16472466648](https://github.com/Gustavaopere/Black-Arcana/actions/runs/4868
 - `hurt(DamageSource,F)Z` @9 invoca MotherSpiderSummonProcedure antes de rejeitar FALL @18–28 ou delegar Spider.hurt @32. Não depende de aceitação posterior do dano. Procedure `execute(LevelAccessor,D,Entity)V` @20–83: sem BLOCK_BREAK, fora de lava e health < maxHealth; usa os valores efetivos de saúde do host.
 - @116–175 solicita DAMAGE_RESISTANCE 80 ticks amp0 e BLOCK_BREAK 100 ticks amp0, ambos ambient/visible false, guardas LivingEntity e !isClientSide; retorno addEffect ignorado. @176–738 tenta até dois BABY_SPIDER em BlockPos.containing(x±2,y+1,z+0.5), bloco sem oclusão ou SNOW, ServerLevel, MobSpawnType.MOB_SUMMONED; @296 e segundo ramo após @541 chamadas spawn, orientação copiada quando entidade retornada; sem cópia explícita de owner, gear, raridade ou marcas de invader. Partículas POOF/WEB_SPLASH no ramo. Nenhuma garantia de aceitação ou número efetivo.
 - Pendente: consumidor de BLOCK_BREAK, demais objetivos, procedures de morte e spawn. Mantém parcial; NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
+
+## Complemento — projéteis e efeitos residuais (11/12/2026 UTC)
+
+[ZIP 16475626048](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48687505343/artifacts/16475626048), SHA-256 `a884105be776f8d76b6709347aa3662cc9f37c2f53e71f58a6e622383edbf5be`, target 1.7.6 SHA-256 conferido. `javap -p -s -c -constants`.
+
+- BlockBreakMobEffect: categoria HARMFUL; onEffectStarted(LivingEntity,I)V chama BlockBreakKoghdaEffiektNachatprimienienProcedure.execute(Entity)V @1. O corpo de inicialização não foi obtido neste ZIP, portanto não confundir presença do efeito com consumidor completo. Extração acrescentada pelo callsite; busca de candidatos de campo BLOCK_BREAK e scoreboard a partir de constant pool, com limites, sem atribuir semântica só pelo nome. Mantém parcial, NO_MUTATION.

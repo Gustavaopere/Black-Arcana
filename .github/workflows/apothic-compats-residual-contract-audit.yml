@@ -67,7 +67,7 @@ jobs:
           # Gossamer's JSON selects Gammaroach, not the similarly named worm; preserve both historical extractions.
           targets = {
               'alexscaves': '''
-                  MobTarget3DGoal
+                  MobTarget3DGoal ACFlyingAnimals
                   DeepOneReaction
                   ACWorldData AbyssalAltarBlockEntity SubmarineEntity BubbledEffect
                   MultipartEntityMessage ACMath
@@ -170,6 +170,10 @@ jobs:
                   StaffofBlindnessProjectileEntity
                   StaffofMagicArrows2ProjectileEntity MissionaryChargeEntity
                   BlockBreakMobEffect MagicDepletionMobEffect StunningStrikeMobEffect UndeadSummonunMobEffect
+                  BlockBreakKoghdaEffiektNachatprimienienProcedure
+                  StunningStrikePriNalozhieniiEffiektaProcedure StunningStrikeKazhdyiTikVoVriemiaEffiektaProcedure
+                  StaffofMagicArrowsProjectileKoghdaSnariadPopadaietVSushchnostProcedure StaffofMagicArrowsKoghdaSnariadLietitTaktProcedure
+                  MissionaryChargeKoghdaSnariadPopadaietVSushchnostProcedure
                   StaffofBlindnessKoghdaSnariadPopadaietVSushchnostProcedure
                   StaffofBlindnessProgecProcedure
                   RainPProcedure
@@ -256,6 +260,23 @@ jobs:
                       raise RuntimeError('stimulation candidate set unexpectedly broad')
                   (out/'stimulation-candidates.txt').write_text('\n'.join(sorted(effect_candidates))+'\n')
                   chosen.update(effect_candidates)
+              # Narrow constant-pool candidates from observed callsites; no runtime execution.
+              if scope == 'alexscaves':
+                  candidates = {n for n in names if b'onFeedMixture' in z.read(n)}
+                  if len(candidates) > 25: raise RuntimeError('onFeedMixture candidate set unexpectedly broad')
+                  (out/'feed-mixture-candidates.txt').write_text('\n'.join(sorted(candidates))+'\n')
+                  chosen.update(candidates)
+              if scope == 'born_in_chaos_v1':
+                  candidates = set()
+                  for n in names:
+                      if '/procedures/' not in n: continue
+                      raw = z.read(n)
+                      if ((b'BornInChaosV1ModMobEffects' in raw and any(k in raw for k in (b'BLOCK_BREAK', b'MAGIC_DEPLETION', b'UNDEAD_SUMMONUN')))
+                          or (b'Scoreboard' in raw and (b'bloc' in raw or b'blocc' in raw))):
+                          candidates.add(n)
+                  if len(candidates) > 100: raise RuntimeError('effect/score candidate set unexpectedly broad')
+                  (out/'effect-score-candidates.txt').write_text('\n'.join(sorted(candidates))+'\n')
+                  chosen.update(candidates)
               unresolved = sorted(target_names - {n.rsplit('/',1)[-1][:-6] for n in chosen})
               if unresolved: raise RuntimeError('missing exact class names: ' + repr(unresolved))
               related = set()

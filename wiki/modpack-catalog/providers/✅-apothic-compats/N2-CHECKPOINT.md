@@ -628,3 +628,8 @@ HEAD pai bed4aafe06661d37e4cbc13f33c7c3f8c2612c15; main ec64060203ff64fcb068f3ae
 ## Lote Crimson Mosquito / Tarantula Hawk — 11/12/2026 UTC
 
 HEAD pai c84ef71f549b20e6149c674056b77af3307ff0a7; main ec64060203ff64fcb068f3ae3b310aa22e55e63a; PR #1366. +2 N2 por ZIP 16476022113 SHA-256 conferido; targeting, estado, custo, dano, efeitos e consumidores delimitados. Correção de arredondamento global 44.1% (CI pai apontou index drift). 299/803, 299/310 recorte provisório (11 retidas), 493 condicionadas; global 1668/3782. Ledger anterior preservado. NO_MUTATION, sem merge parcial.
+
+
+## Complemento Born in Chaos e seleção residual — 11/12/2026 UTC
+
+HEAD pai 40059a0b6b8bb10e9c0bf4b6a4026b8bf33fafd2; PR #1366. ZIP 16475626048 SHA-256 conferido, projéteis/efeito BlockBreak delimitados até callsites ausentes; sete fichas parciais aprofundadas. Auditor existente ampliado por classes referenciadas e candidatos estreitos, hashes e gates intactos. 299/803, 299/310 recorte provisório, 11 retidas e 493 condicionadas; ledger sem alteração. Sem merge parcial, NO_MUTATION.

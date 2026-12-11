@@ -93,3 +93,11 @@ Callsites de `net.mcreator.borninchaosv.procedures.*Procedure.execute` observado
 - `lambda$init$0@28` → `BonescallerNaturalnoieUsloviiePoiavlieniiaSushchnostiProcedure.execute`.
 
 Os nomes das procedures não provam seu comportamento. Não atribuir efeitos, dano, drops ou reset de modificadores a partir de seus nomes. Necessário fechar procedimentos e objetivos de IA efetivamente alcançados; o predicado de spawn natural não equivale ao caminho de criação do host. Sem promoção de certificado; NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
+
+## Complemento — projéteis e efeitos residuais (11/12/2026 UTC)
+
+[ZIP 16475626048](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48687505343/artifacts/16475626048), SHA-256 `a884105be776f8d76b6709347aa3662cc9f37c2f53e71f58a6e622383edbf5be`, target 1.7.6 SHA-256 conferido. `javap -p -s -c -constants`.
+
+- StaffofMagicArrows2ProjectileEntity.shoot(LivingEntity,LivingEntity) @0–22 cria AbstractArrow via registry, shooter primeiro argumento, stack null. @23–85: dx=target.x−shooter.x, dz análogo, dy=target.y+eyeHeight−1.1−projectile.y+.20000000298023224*hypot(dx,dz); shoot(DDDFF) velocidade2/inaccuracy12. @88–107 silent=true, setBaseDamage(2.5), knockback0, crit=false. @110–118 addFreshEntity ignora retorno, som em seguida. Não equivale a dano final 2.5; AbstractArrow e consumidores de projétil AA são relevantes (contrato compartilhado), não confundir com stat melee.
+- onHitEntity chama AbstractArrow.onHitEntity primeiro, depois StaffofMagicArrowsProjectileKoghdaSnariadPopadaietVSushchnostProcedure.execute, sem condicionamento explícito a retorno de dano nesse override. tick chama super, depois StaffofMagicArrowsKoghdaSnariadLietitTaktProcedure.execute e descarta quando inGround. Sem consumo de munição no overload do mob. Não inferir efeito da procedure não obtida; seleção residual ampliada pelos nomes exatos. Sem certificação antecipada; NO_MUTATION.

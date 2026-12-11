@@ -121,3 +121,10 @@ ZIP [16472466648](https://github.com/Gustavaopere/Black-Arcana/actions/runs/4868
 - `hurt(DamageSource,F)Z` @9 invoca DireHoundLeadercallProcedure antes de Monster.hurt @20. Procedure `execute(LevelAccessor,D,Entity)V` @20–86: sem BLOCK_BREAK, fora de lava, health <= maxHealth−20; limiar usa saúde efetiva. @119–180 solicita DAMAGE_RESISTANCE e BLOCK_BREAK, ambos 140 ticks amp0, ambient/visible false, guardas LivingEntity e !isClientSide; retorno ignorado.
 - @295 e @507 tenta EntityType.spawn DREAD_HOUND em BlockPos.containing(x−2,y,z+0.5) e (x+2,y,z+0.5), respectivamente, quando bloco não oclusivo ou SNOW e ServerLevel, MobSpawnType.MOB_SUMMONED. Copia orientação se retorno não nulo, sem atribuir owner, marcas ou modificadores de invader. `DirehoundleaderspawnProcedure` @119/@331 tem as duas mesmas posições, chamada de finalizeSpawn distinta da reação a dano. Não presumir finalizeSpawn na fábrica do host, nem que ambas as tentativas sejam aceitas.
 - Pendente: consumidor BLOCK_BREAK, demais objetivos, predicado natural e demais efeitos relevantes. Mantém parcial; NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
+
+## Complemento — projéteis e efeitos residuais (11/12/2026 UTC)
+
+[ZIP 16475626048](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48687505343/artifacts/16475626048), SHA-256 `a884105be776f8d76b6709347aa3662cc9f37c2f53e71f58a6e622383edbf5be`, target 1.7.6 SHA-256 conferido. `javap -p -s -c -constants`.
+
+- BlockBreakMobEffect: categoria HARMFUL; onEffectStarted(LivingEntity,I)V chama BlockBreakKoghdaEffiektNachatprimienienProcedure.execute(Entity)V @1. O corpo de inicialização não foi obtido neste ZIP, portanto não confundir presença do efeito com consumidor completo. Extração acrescentada pelo callsite; busca de candidatos de campo BLOCK_BREAK e scoreboard a partir de constant pool, com limites, sem atribuir semântica só pelo nome. Mantém parcial, NO_MUTATION.

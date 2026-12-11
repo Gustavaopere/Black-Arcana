@@ -102,3 +102,8 @@ ZIP 16473151880 SHA-256 conferido, target Alex’s Mobs Continued 2.1.13 hash ig
 ## Retomada 11/12/2026 UTC
 
 ZIPs novos 16476022113/16475641422/16475626048 com hashes conferidos. Enderiophage certificado; seletores de Vallumraptor fechados, resta caller de onFeedMixture; Tarantula Hawk efeito Sting fechado, filtros e estado restantes. Nenhum certificado reaberto. 297/803 N2; recorte provisório 297/310. NO_MUTATION.
+
+
+## Seleção residual pós-299 — 11/12/2026 UTC
+
+299/803 N2, 11 retidas do recorte provisório. ZIP 16475626048: corpos de StaffofMagicArrows2ProjectileEntity e MissionaryChargeEntity obtidos; procedimentos de impacto/tick e BlockBreak/StunningStrike referenciados, não ainda delimitados. Seleção exata estendida pelas seis classes observadas; ACFlyingAnimals por chamada em TremorsaurusMeleeGoal. Busca estática limitada de onFeedMixture e referências de efeitos/score para descobrir consumidores, sem execução e sem alterar hash gates. Fichas Bonescaller, Supreme Bonescaller, Missionary, Door Knight, Skeleton Thrasher, Dire Hound Leader e Mother Spider complementadas, sem promoção.
