@@ -1,6 +1,8 @@
 # Lava Bottling
 
-**Estado:** ⚠️ PARTIAL — contrato técnico estático N2 ainda não certificado; NO_MUTATION.
+**Estado:** ⚠️ evidência técnica N2 individual completada; registro do certificado no ledger pendente. NO_MUTATION.
+
+> Lacunas intermediárias são histórico de coleta; consultar a seção final.
 
 ## Identidade e proveniência
 
@@ -24,3 +26,13 @@ Host `Entity.igniteForSeconds(F)V` Code `425aee89ac267d0ef44af6105a675122beaa21d
 
 
 CI [48696143754](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48696143754) SUCCESS no HEAD `49ea452f9bc5e3e4c1c001e4920762d470d8a006`; artifact 16479591296, ZIP SHA-256 `8963ad014df38f3e91a61ba24023684a9999901fecaec3dbdf635aa93b9227b8`, interoperability-followup.json SHA-256 `979a5183d2c0d98d668377af5f5b1deea7d1e243489e6d5dc72a3c9ac711fcf6`; grupo `residual_item_boundaries`, publisher 2.1.13 fingerprint conferido. Host artifact 16479019004, ZIP SHA-256 `b6e05640d2a857d23e8b3ca2abafe8d4e04e693fca14439c1e99df0d180a5e90`, host-followup.json SHA-256 `cff53bf1080c1efb9c5483eb57f70a1f3cbb93b467c2d9102ed61cae2eb89a49`; NeoForge 21.1.250. Ambos ZIPs/JSONs recalculados; digests ZIP confrontados com Actions. Reprodução `docs/qa/alexsmobs_230_differential.py --interoperability-followup-output` e `--host-followup-output` no HEAD indicado.
+
+## Fechamento causal individual — 10/12/2026
+
+`AMPlatform.blockReach()Lnet/minecraft/core/Holder;` Code `52e5e73c15d3971ee3ed64ef939ce9e7efb87f4bab98190acb05047ed5ce4b44` retorna `Attributes.BLOCK_INTERACTION_RANGE`; rayTrace usa valor desse atributo quando disponível e fallback 5 conforme seção anterior. `Entity.igniteForTicks(I)V` Code `2634dee7b872ef968e8aca960d3e0bcd53a2b4dcddeb97d36a83a2365faac50d` só chama setRemainingFireTicks se remainingFireTicks < argumento; setter Code `6b4d3146bd7b61af9b6a4d789213d6a176f5751bf2be9b5301bbc8771a1fb327` escreve campo. Pedido de 6 s eleva contador a pelo menos 120 ticks no momento da chamada; não reduz fogo anterior maior. Não afirma dano de fogo ou duração final após outros sistemas.
+
+`Inventory.add(ItemStack)Z` Code `88a803df4e6bc05899284392dd06a9ba323e27736f2c9c0b8b01bc762b9caf54` delega add(-1,stack); `add(ILnet/minecraft/world/item/ItemStack;)Z` Code `537ef561768bbce8d07322489e48bb88172711595ab50e6f3c0ed377c0c4c0c1` tenta inserção enquanto a contagem diminui, retorna true se houve redução na última iteração, ou zera stack e retorna true se materiais infinitos e não houve progresso. `addResource(ItemStack)I` Code `11e802b86bf858cfa7507ec712909dd74ea15692532cf1235965374c68c6e61e` procura slot compatível, depois livre; se nenhum retorna contagem original. Overload com slot Code `7a43967e66092ff4087bc15e55bc15b2104e08f6d362535342e4e1fb9d3c4dc9` move min(contagem, capacidade restante). Para stack unitária da lava, há inserção/consumo pelo inventário ou fallback de spawn solicitado se false. Criação efetiva de entidade-item não comprovada. Sem débito da fonte, mana, cooldown ou escalonamento próprio. Autor/beneficiário/alvo de ignição é jogador do evento. Boundary conceitual ServerEvents.onUseItem, não hook homologado; não repetir entrega, consumo ou ignição.
+
+CI [48698608563](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48698608563) SUCCESS no HEAD `734759e43d2d93987760c0dee67a5d7a131e5977`; artifact 16479229552 ZIP SHA-256 `43d1656f138be789cc842918e5379a3de0c05061929d76e64f8b99c59a28fa63`, interoperability-followup.json SHA-256 `1c505dd7f3264038f70408be391ad4d0a9e41b7d41ee4c1cff4b4b257ad6a98e`. Host artifact 16480193023 ZIP SHA-256 `ef5b62ea62a715132d1e46a8a2eced983ab56d94932c0187bdaecd6b5592c320`, host-followup.json SHA-256 `791145f3673056b79645011df83d2504878e46cee547782d01953b24649e14d0`. Digests ZIP confirmados com Actions; ZIPs e JSONs recalculados. Publisher 2.1.13 SHA-exato, NeoForge 21.1.250. Reprodução docs/qa/alexsmobs_230_differential.py --interoperability-followup-output (residual_item_boundaries) e --host-followup-output.
+
+Os sete campos N2 estão documentados para o escopo individual. Formalização no ledger ainda pendente por falha de transporte do conector ao gravar o manifesto global; não alterar os índices nem contar certificado até registrar esse ledger. `NO_MUTATION`; `mutating_hook=NOT_VERIFIED`; `runtime_dispatch=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `perk_certification=NOT_CERTIFIED`; `provider_universe_closed=false`. Não atesta aceitação física ou configuração implantada.
