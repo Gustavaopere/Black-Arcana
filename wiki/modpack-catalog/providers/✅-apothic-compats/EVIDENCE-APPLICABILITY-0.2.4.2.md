@@ -6,7 +6,7 @@ Estado: PARTIÇÃO DOCUMENTAL PROVISÓRIA; universo integral não certificado. N
 - Modlist declarada [revisão fixa](https://github.com/Gustavaopere/neoforge-rpg-skilltree/blob/ebc94bc01367bcb02a0364cfbfc33b4d4c6f78bd/PROJECT-INSTRUCTIONS/modlist/modlist.md), blob 5886f09c5e89dc556f402de26edd017e20c705be. Foram examinadas as 567 linhas numeradas da tabela vigente (001–587 com lacunas) e as inclusões sem ordinal declaradas; o preâmbulo ainda menciona 571 linhas, portanto não confundir contagem textual antiga com a tabela observada. Não é dump de mods carregados nem prova de ausência em JAR-in-JAR.
 - Ausentes da composição documental por título/nome de JAR: ae2, aether, allthemodium, ancientreforging, deep_aether, eternal_starlight, friendsandfoes, mekanismtools, the_bumblezone, twilightforest, undergarden. A menção de Applied Energistics 2 nas categorias de Sophisticated JEI Index não é instalação do AE2. Born in Chaos (#084), Alex's Caves Continued (#019), Alex's Mobs Continued (#021), Mowzie's Mobs (#411), Malum (#389), Cataclysm (#368), Deeper and Darker (#215), Ars Nouveau (#047), Curios (#211) e Create são mantidos no recorte potencialmente aplicável. Não equiparar versões de ports a código original.
 - Método: conferir o diff completo de cada uma das 583 fichas não certificadas no PR #1366 (HEAD 82920bc701e5fde67541d7a851ecaecd7779f75b), contagem de linhas de hunk integral, condições positivas mod_loaded, uma condição por JSON de fonte pinada; no caso das regras dimensionais, usar matriz de data maps; override Twilight usa comparação dos 46 pares e gate comum. Só classificar como candidato excluído se **todas** as variantes da ficha tiverem ao menos um gate positivo ausente. Não excluir regular por ausência apenas de Ancient. Sem hipótese sobre configs, integração física ou compatibilidade.
-- Contabilidade atualizada em 11/12/2026 UTC: 803 fichas preservadas; 307 certificadas estáticas; 493 candidatas a OPTIONAL_DEPENDENCY_ABSENT, sem certificação; 3 não certificadas conservadoramente retidas. 310 fichas no recorte potencial (307 + 3), 99,0% desse recorte provisório. A barra oficial permanece 307/803 (38,2%); não promover recorte a denominador definitivo antes do fechamento e da validação de CI. Nenhum hook mutador/QA físico, NO_MUTATION.
+- Contabilidade atualizada em 11/12/2026 UTC: 803 fichas preservadas; 309 certificadas estáticas; 493 candidatas a OPTIONAL_DEPENDENCY_ABSENT sem certificação; uma retida. 309/310 (99,7%) recorte provisório; 309/803 (38,5%) denominador observado. Não publicar applicable_scope antes da última prova e gates. NO_MUTATION.
 
 ## Candidatas condicionadas
 
@@ -510,8 +510,6 @@ As razões são restritas à composição declarada e não afirmam indisponibili
 
 ## Fichas não certificadas retidas no recorte potencial
 
-- [invader-born-in-chaos-v1-missionary.md](invader-born-in-chaos-v1-missionary.md)
-- [invader-born-in-chaos-v1-mother-spider.md](invader-born-in-chaos-v1-mother-spider.md)
 - [invader-born-in-chaos-v1-sir-pumpkinhead.md](invader-born-in-chaos-v1-sir-pumpkinhead.md)
 
 ## Próximos critérios de fechamento
@@ -520,4 +518,4 @@ Certificar as cadeias técnicas das fichas retidas; reconciliar classes e invent
 
 ## Reconciliação de caminhos — 11/12/2026 UTC
 
-[Checkpoint PR #1366](https://github.com/Gustavaopere/Black-Arcana/pull/1366#issuecomment-7608931927). Árvore fonte pinada não truncada e inventário do JAR publisher: 1107 arquivos de dados idênticos byte a byte. Dos 1107, 1082 mapeados a 799 fichas, 25 auxiliares (Curios slots/entities/tags); quatro fichas de código completam 803. 141 raízes de afixos e 131 de invaders; nenhum caminho sem correspondência. A normalização e deduplicação documentadas no checkpoint preservam variantes de Ancient e regras transversais. 493 candidatos únicos, todos no índice, sem interseção com certificados; 307 certificados e três retidos. O escopo aplicável continua provisório, sem promover provider/ledger.
+[Checkpoint PR #1366](https://github.com/Gustavaopere/Black-Arcana/pull/1366#issuecomment-7608931927). Árvore fonte pinada não truncada e inventário do JAR publisher: 1107 arquivos de dados idênticos byte a byte. Dos 1107, 1082 mapeados a 799 fichas, 25 auxiliares (Curios slots/entities/tags); quatro fichas de código completam 803. 141 raízes de afixos e 131 de invaders; nenhum caminho sem correspondência. A normalização e deduplicação documentadas no checkpoint preservam variantes de Ancient e regras transversais. 493 candidatos únicos, todos no índice, sem interseção com certificados; 309 certificados e um retido. O escopo aplicável continua provisório, sem promover provider/ledger.

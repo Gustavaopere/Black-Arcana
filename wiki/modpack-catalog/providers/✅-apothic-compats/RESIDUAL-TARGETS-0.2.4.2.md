@@ -132,3 +132,7 @@ ConversionCrucibleBlockEntity: callsites de LicowitchUseCrucibleGoal (`setWitchM
 ## Últimas fronteiras (11/12/2026 UTC)
 
 Missionary: StunningStrike consumer, JAWATTACK hit, weather producer documentados; StunMobEffect/JawattackMobEffect explicitamente referenciados no registry. Mother Spider e Sir Pumpkinhead: produtores COBWEB_COVER/FEL_SOIL_DESTRUCTIBLE; seleção estreita por campos e registry BornInChaosV1ModBlocks para confirmar classes. Não assumir semântica por nome, nem promover fichas enquanto retidas. 304/803, 6 retidas. NO_MUTATION.
+
+## Última fronteira — 11/12/2026 UTC
+
+ZIP 16484463465 (run 48708061079), hash conferido: sete procedures obtidas. Missionary/Mother Spider certificados; Sir Pumpkinhead recebe timer e HOT_FLOOR, resta corpo exato de FelSoilDestructibleObnovlieniieTikaProcedure$1/$2, selecionados por getValue callsites @67/@117. 309/803; 309/310 provisório. NO_MUTATION.

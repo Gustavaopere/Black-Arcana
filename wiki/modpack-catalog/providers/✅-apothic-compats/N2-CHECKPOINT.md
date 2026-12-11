@@ -666,3 +666,7 @@ HEAD pai `1877a68c1078aa925f2c933205bd6a28bc72a06a`, main `ec64060203ff64fcb068f
 ## Promoção de três contratos — 11/12/2026 UTC
 
 HEAD pai `400256d021d4938f14a2ad22b428d70736855b75`; +3 certificados (Licowitch, Door Knight, Skeleton Thrasher); 307/803 (38,2%), recorte provisório 307/310 (99,0%), 493 condicionadas preservadas, 3 retidas: Missionary, Mother Spider, Sir Pumpkinhead. Global branch 1676/3782; main 8/164 integrais, zero provider integrado. CI do novo HEAD pendente. NO_MUTATION, sem merge parcial.
+
+## Retomada — 11/12/2026 UTC
+
+HEAD pai `966daf6ac93966fb5a1bbb2a757e4c8160864f16`; main `ec64060203ff64fcb068f3ae3b310aa22e55e63a`; modlist pinada e dossiê conferidos (blob 1d8e494265afe7d32f293ec4ae27718bfb7e0746). ZIP 16484463465 contém as sete procedures; SHA-256 conferido. +2 certificados Missionary e Mother Spider. 309/803 (38,5%), 309/310 provisório (99,7%), 493 condicionadas preservadas. Resta Sir Pumpkinhead: dois helpers do timer Fel Soil, selecionados por callsites exatos, sem relaxar guardas. Global main 8/164 integrais; provider main 0. CI pendente, sem merge parcial, NO_MUTATION.
