@@ -579,3 +579,7 @@ Base main ec64060203ff64fcb068f3ae3b310aa22e55e63a, HEAD pai 106da028262bd5f834b
 ## Lote Murmur / Rocky Roller — 10/12/2026
 
 HEAD pai 3da1cdd817412c5a53415a17b5955ba8c4018e9f; main ec64060203ff64fcb068f3ae3b310aa22e55e63a; PR #1366. +1 N2 Murmur: cabeça autônoma, dano fixo, vínculo e redirecionamento de dano comprovados. Rocky Roller aprofundado, não promovido; efeito Earthquake ainda depende de extração. Branch 290/803, recorte provisório 290/310 (20 retidas), 493 condicionadas; global 1659/3782. Ledger anterior preservado semanticamente. Extração EffectEarthquake adicionada ao auditor existente sem alterar gates. NO_MUTATION, sem merge parcial; CI do novo HEAD a verificar.
+
+## Lote Rocky Roller / Dark Vortex — 10/12/2026
+
+HEAD pai a576fe600e1ad3a51f079bf3c56a12d7ba74957f; main ec64060203ff64fcb068f3ae3b310aa22e55e63a; PR #1366. +1 N2 Rocky Roller (Earthquake, AI, movimento e ramo de blocos), Dark Vortex aprofundado sem promoção (duas procedures do projétil). ZIPs 16467459860 e 16469915676 conferidos por SHA-256 e hashes target. Branch 291/803, recorte provisório 291/310 (19 retidas), 493 condicionadas; global 1660/3782; main zero deste provider, 8/164 integrais. Seleção de auditor complementada pelas duas procedures identificadas nos callsites. Sem merge parcial, NO_MUTATION; gates do novo HEAD a verificar.

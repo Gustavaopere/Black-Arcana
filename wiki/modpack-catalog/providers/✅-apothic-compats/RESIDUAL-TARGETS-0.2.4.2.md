@@ -75,3 +75,7 @@ Run 48646622395, job Alex's Caves success, artefato 16459236042 e SHA-256 confer
 ## Complemento de projétil Born in Chaos (10/12/2026)
 
 DarkVortexEntity.performRangedAttack(LivingEntity,F)V offset2 referencia StaffofBlindnessProjectileEntity.shoot(LivingEntity,LivingEntity); classe ausente no ZIP 16460329718. Acrescentada a seleção fixa pelo callsite observado, sem afrouxar hash ou gate. Verificar o corpo antes de promover Dark Vortex; nenhum resultado presumido. NO_MUTATION.
+
+## Complemento Staff of Blindness (10/12/2026)
+
+ZIP 16469915676, run 48675051107, classe StaffofBlindnessProjectileEntity verificada. onHitEntity @9 chama StaffofBlindnessKoghdaSnariadPopadaietVSushchnostProcedure.execute(Entity)V; tick @20 chama StaffofBlindnessProgecProcedure.execute(LevelAccessor,DDD)V. Ausentes da extração, selecionadas por callsites exatos. Dark Vortex parcial. Rocky Roller certificado após inspeção de EffectEarthquake no ZIP 16467459860, sem promover hooks/QA.
