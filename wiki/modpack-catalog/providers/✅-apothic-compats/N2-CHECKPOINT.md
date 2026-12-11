@@ -623,3 +623,8 @@ HEAD pai af9b180fd280cae379a087a8f18462f31207d53c; main ec64060203ff64fcb068f3ae
 ## Retomada — Enderiophage / seletores Vallumraptor / Sting (11/12/2026 UTC)
 
 HEAD pai bed4aafe06661d37e4cbc13f33c7c3f8c2612c15; main ec64060203ff64fcb068f3ae3b310aa22e55e63a; PR #1366. CI pai 60/60 workflows retornados success; run residual 48687505343. ZIPs 16476022113, 16475641422, 16475626048 obtidos e SHA-256/target conferidos. +1 N2 Enderiophage (registry, alvo, montagem, dano fixo, efeito terminal e novas entidades); Vallumraptor seletores e Tarantula Hawk Sting complementados sem promoção. Branch 297/803, 297/310 recorte provisório (13 retidas), 493 condicionadas; global branch 1666/3782; main zero deste provider, 8/164 integrais. Ledger anterior preservado semanticamente. CI novo HEAD pendente; NO_MUTATION, sem merge parcial.
+
+
+## Lote Crimson Mosquito / Tarantula Hawk — 11/12/2026 UTC
+
+HEAD pai c84ef71f549b20e6149c674056b77af3307ff0a7; main ec64060203ff64fcb068f3ae3b310aa22e55e63a; PR #1366. +2 N2 por ZIP 16476022113 SHA-256 conferido; targeting, estado, custo, dano, efeitos e consumidores delimitados. Correção de arredondamento global 44.1% (CI pai apontou index drift). 299/803, 299/310 recorte provisório (11 retidas), 493 condicionadas; global 1668/3782. Ledger anterior preservado. NO_MUTATION, sem merge parcial.

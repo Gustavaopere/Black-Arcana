@@ -1,10 +1,10 @@
 # Invader Alexsmobs Crimson Mosquito
 
-**Estado:** ⚠️ parcial — perfil e presença de classe/loot comprovados; registry, atributos e consumidores do target não delimitados. NO_MUTATION; hook/QA não verificados.
+**Estado:** ✅ contrato técnico estático certificado (N2), perfil regular. NO_MUTATION; hook/QA físico não verificados.
 
 ## Identidade e proveniência
 
-Apothic Compats 0.2.4.2, `apothic_compats-0.2.4.2.jar`, CF 8483936, SHA-1 declarado `46d3699a4af63531fe84c69fdd2623fbe71fbc75`; MC 1.21.1, NeoForge 21.1.250, Java 21. SHA-256/paridade binária do addon não comprovados. Target Alex's Mobs Continued 2.1.13, SHA-1 `50ddafdf3d12b33331e4eecb4ab514ae451baadd`, SHA-256 `eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8`. [Artefato](https://github.com/Gustavaopere/Black-Arcana/actions/runs/36949047824/artifacts/11202548934) jar-entries.txt: `com/github/alexthe666/alexsmobs/entity/EntityCrimsonMosquito.class`, loot `data/alexsmobs/loot_table/entities/crimson_mosquito.json`. Não prova registro ou atributos. Source de outra versão não promovida.
+Apothic Compats 0.2.4.2, `apothic_compats-0.2.4.2.jar`, CF 8483936, SHA-1 declarado `46d3699a4af63531fe84c69fdd2623fbe71fbc75`; MC 1.21.1, NeoForge 21.1.250, Java 21. SHA-256 publisher `a03cabe9638a810f214865d1c4ab22651895fb14a2b408bf6f49008af8875930`; sem paridade local presumida. Target Alex's Mobs Continued 2.1.13, SHA-1 `50ddafdf3d12b33331e4eecb4ab514ae451baadd`, SHA-256 `eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8`. [Artefato](https://github.com/Gustavaopere/Black-Arcana/actions/runs/36949047824/artifacts/11202548934) jar-entries.txt: `com/github/alexthe666/alexsmobs/entity/EntityCrimsonMosquito.class`, loot `data/alexsmobs/loot_table/entities/crimson_mosquito.json`. Não prova registro ou atributos. Source de outra versão não promovida.
 
 ## Perfis e parâmetros
 
@@ -70,7 +70,7 @@ ApothMobEvents.trySpawnInvader → InvaderRegistry/Constraints/TieredWeights →
 
 ## Interoperabilidade e validação
 
-[Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) fixa host/Placebo e consumidores; artefato comprova existência de classes/loot, não registro e bases exatos. Ancient Reforging não localizado na modlist; nenhuma execução presumida. NO_MUTATION, fail-closed, sem hook ou QA físico.
+[Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) fixa host/Placebo e consumidores; artefato inicial comprova existência de classes/loot; os complementos abaixo documentam registro, bases e consumidores. Ancient Reforging não localizado na modlist; nenhuma execução presumida. NO_MUTATION, fail-closed, sem hook ou QA físico.
 
 ## Evidência residual — bases e fronteiras dos consumidores (10/12/2026)
 
@@ -80,7 +80,7 @@ Bases explícitas do builder: MAX_HEALTH=10; FOLLOW_RANGE=32; ARMOR=0; ATTACK_DA
 
 rideTick@260–278: mobAttack(this), dano solicitado 7 ou 2 segundo iload 10, AMCompat.hurt; sucesso condiciona ramo posterior. Não lê ATTACK_DAMAGE nessa chamada. Falta corpo AMCompat e EntityMosquitoSpit/FlyTowardsTarget.
 
-O contrato do perfil permanece parcial até fechar a fronteira residual. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+A fronteira residual histórica é fechada na seção final. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
 
 
 ## Complemento de consumidores — 10/12/2026 (UTC 11/12)
@@ -92,3 +92,14 @@ ZIP [16473151880](https://github.com/Gustavaopere/Black-Arcana/actions/runs/4868
 - `EntityMosquitoSpit.onEntityHit(EntityHitResult)V` @0–35 resolve owner, exige LivingEntity, solicita mobProjectile(this,owner) 4 de dano ao atingido, ignora retorno; @36–71 se outro EntityCrimsonMosquito e servidor aumenta sangue em 1 sem depender do dano aceito. Owner por UUID salvo/resolvido em ServerLevel, não atribuir ao jogador. Não é dano base de ataque do mosquito.
 - `isInvulnerableTo(DamageSource)Z` rejeita FALL, DROWN, IN_WALL, LAVA, IS_FIRE ou superclass. NBT FlightTicks, SickTicks, MosquitoScale, Flying, Shrinking, IsFromFly, Sick; os contadores sangue, drinkTime e shootingTicks não são explicitamente salvos nesse override. `tick` @1228–1364 doença incrementa sickTicks, limpa target quando não passageiro, >100 aumenta escala .015; >160 tenta criar Warped Mosco, copiar posição e finalizeSpawn CONVERSION no servidor. Sem inferir herança de marcas/gear do invader.
 - Pendente: condições integrais de targeting/repelente, Mungus.isWarpedMoscoReady/disableExplosion e consumidor da transformação. NO_MUTATION; sem promover N2.
+
+
+## Fechamento causal N2 — 11/12/2026 UTC
+
+[ZIP 16476022113](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48687505343/artifacts/16476022113), SHA-256 `04ace8951cdba964f781dda835e500448627562b069295a47783188339f2a99f`, hashes target 2.1.13 conferidos. `javap -p -s -c -constants` nos consumidores abaixo.
+
+- AMEntityRegistry: <clinit> @202–213 ID crimson_mosquito; lambda11 MONSTER, 1.25 × 1.15, fireImmune, tracking8; binding de atributos @199–213. Bases acima. Goals: HurtByTarget prioridade1 exclui classe própria e Warped Mosco; Player prioridade2 intervalo20 mustSee=true/mustReach=false com NO_REPELLENT; LivingEntity prioridade2 intervalo50 mustSee=false/mustReach=true e tag crimson_mosquito_targets; AvoidEntityGoal Triops raio16. NO_REPELLENT exige ausência de MOSQUITO_REPELLENT; REPELLENT aceita efeito ou Triops. EffectMosquitoRepellent é BENEFICIAL, applyEffectTick retorna true, sem dano direto.
+- EntityCrimsonMosquito.tick @189–305 procura LivingEntity em AABB inflada30 se target ausente e diferença de tick>50, escolhe mais próximo pelo predicado; target repelente a distância<20 ativa fleeing ID. Enquanto repelente vivo aplicável e dentro de20, limpa target/lastHurtByMob, desmonta e tenta posição de fuga LandRandomPos(8,4), reavalia se sem posição, distância<3 ou nextInt(40)==0; caso contrário invalida ID. Não garante deslocamento. FlyTowardsTarget exige flying, blood<=0, drinkTime>=0, fleeing ID=-1, não passageiro, target sem outro mosquito montado; move speed1, AABB inflada .3000000119 intersectando alvo e drinkTime==0 solicita startRiding forçado, retorno ignorado; mensagem servidor. FlyAwayFromTarget exige flying, sangue>0 ou drinkTime<0, não passageiro, target e sem fuga; distância² da shootPos<2.5, cooldown0 e sangue>0 chama setupShooting e fixa cooldown20. Delay5 e gasto de um sangue acima. getBloodLevel limita superiormente a4; setter grava valor bruto.
+- EntityMosquitoSpit deriva de Entity, não de Projectile/AbstractArrow. onEntityHit solicita 4 via mobProjectile(this,owner) se owner LivingEntity; o ramo de alvo Crimson Mosquito no servidor incrementa sangue sem exigir aceitação do dano. canHitEntity exclui espectador, morto, não pickable e, antes de leftOwner, entidade no mesmo veículo do owner. Impacto em bloco descarta no servidor; movimento via ProjectileUtil, drag .9900000095 e gravidade .05999999866 quando aplicável, água/bolhas descartam. UUID owner persistido; sem atribuição automática ao jogador. AttributeEvents.projDmg de Apothic Attributes 2.10.1 exige directEntity instanceof Projectile (ver contrato compartilhado); portanto o modificador projectile_damage do perfil não multiplica este hit via esse consumidor. Tampouco há AbstractArrow para consumidores de flecha. Não confundir DamageSource com hierarquia Java.
+- EntityMungus.isWarpedMoscoReady compara referência getMushroomState()==WARPED_FUNGUS.defaultBlockState e mushroomCount>=5; disableExplosion grava flag sincronizada. tickDeath exige count>=5, mungusBiomeTransformationType>0, não baby, não disabled, deathTime19 e !hasExploded, então marca e chama explode. tick tem contador mosquitoAttackCooldown com teste <0 para incrementar e >200 para limpar flag; não inferir duração de 200 ticks. No mosquito, doença após mordida aceita implica flying=false, flightTicks=-150-nextInt(200); sangue>3 desmonta e fixa flightTicks=-15. tick sick>160 tenta novo Warped Mosco, copia posição, finalizeSpawn CONVERSION e addFreshEntity no servidor sem testar retorno; descarta mosquito original. Sem copiar explicitamente marcas/gear do invader. hurt com atacante no mesmo root vehicle solicita dano multiplicado por .333 antes do super; demais ramos podem resetar flightTicks negativo. Spawn natural tem roll de config, independente do host.
+- Sem custo de mana/carga própria do perfil; sangue, montagem, fuga e doença pertencem ao mob nativo. Loot/gear, clamps de atributos e aplicação final dependem dos consumidores compartilhados e runtime. N2 estático, NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

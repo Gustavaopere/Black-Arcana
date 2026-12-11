@@ -1,6 +1,6 @@
 # Invader Alexsmobs Tarantula Hawk
 
-**Estado:** ⚠️ parcial — perfil e presença de classe/loot comprovados; registry, atributos e consumidores do target não delimitados. NO_MUTATION; hook/QA não verificados.
+**Estado:** ✅ contrato técnico estático certificado (N2), perfil regular. NO_MUTATION; hook/QA físico não verificados.
 
 ## Identidade e proveniência
 
@@ -70,7 +70,7 @@ ApothMobEvents.trySpawnInvader → InvaderRegistry/Constraints/TieredWeights →
 
 ## Interoperabilidade e validação
 
-[Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) fixa host/Placebo e consumidores; artefato comprova existência de classes/loot, não registro e bases exatos. Ancient Reforging não localizado na modlist; nenhuma execução presumida. NO_MUTATION, fail-closed, sem hook ou QA físico.
+[Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) fixa host/Placebo e consumidores; artefato inicial comprova existência de classes/loot; os complementos abaixo documentam registro, bases e consumidores. Ancient Reforging não localizado na modlist; nenhuma execução presumida. NO_MUTATION, fail-closed, sem hook ou QA físico.
 
 ## Evidência residual — bases e fronteiras dos consumidores (10/12/2026)
 
@@ -80,7 +80,7 @@ Bases explícitas do builder: MAX_HEALTH=18; ARMOR=4; FOLLOW_RANGE=32; MOVEMENT_
 
 tick@1078–1083 solicita hurt por mobAttack(this), constante 10, não ATTACK_DAMAGE nesse callsite. Falta AIMelee/AIBury para dano, efeitos e ownership; não presume multiplicação do hit fixo.
 
-O contrato do perfil permanece parcial até fechar a fronteira residual. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+A fronteira residual histórica é fechada na seção final. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
 
 
 ## Complemento de consumidores — 10/12/2026 (UTC 11/12)
@@ -100,3 +100,14 @@ ZIP [16473151880](https://github.com/Gustavaopere/Black-Arcana/actions/runs/4868
 - `applyEffectTick(LivingEntity,I)Z` @0–65 não artrópode: remove modifier alexsmobs:paralysis se presente e, se health>.5*maxHealth, solicita magic() 1 por tick de efeito; não força HP mínimo nem garante dano aceito. Artrópode @68–145: se dentro de bloco opaco, velocidade zero/noPhysics=true; noGravity recebe resultado do predicado, jumping=false; se Mob não passageiro e MoveControl de classe diferente de MoveControl base, força vetor (0,−1,0). `isEntityInsideOpaqueBlock` usa AABB centrada nos olhos com largura e profundidade .8*largura do pose, altura 1e−6, predicado de bloco sufocante e interseção da forma de colisão; não equivale a mero bloco não vazio.
 - Artrópode e lastDuration==1 @145–325: solicita magic() 30*(amp+1), sem depender do retorno; se amp>0 procura bloco vazio acima a partir da posição até Y>=256, cria um Tarantula Hawk baby na posição X/Z da vítima, Y encontrado+.1; no servidor finalizeSpawn BREEDING e addFreshEntity (retorno ignorado). Restaura noGravity=false/noPhysics=false nesse ramo final, não há prova de restauração por remoção antecipada. Sem atribuição explícita do dano terminal à vespa original nem transferência de owner/gear/raridade ao baby. A amp1 do ataque reprodutivo implica pedido 60 de dano e uma tentativa de spawn, não dano/filhote garantidos.
 - Restam delimitar os demais filtros do goal de enterro/combate e a persistência/owner da vespa antes da certificação. NO_MUTATION.
+
+
+## Fechamento causal N2 — 11/12/2026 UTC
+
+[ZIP 16476022113](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48687505343/artifacts/16476022113), SHA-256 `04ace8951cdba964f781dda835e500448627562b069295a47783188339f2a99f`, hashes target 2.1.13 conferidos. `javap -p -s -c -constants` nos consumidores abaixo.
+
+- AMEntityRegistry <clinit> @1069–1080 ID tarantula_hawk; lambda$static$62 CREATURE 1.2 × .9, tracking10; binding bakeAttributes @919–933. Bases acima. Goals: melee prioridade4, bury5; owner revenge1/2, AnimalAIHurtByTargetNotBaby3 e selector Spider4 intervalo15 mustSee/mustReach=true; selector $1 exige super, !baby e !sitting. AIMelee.canUse exige alvo vivo, !sitting/!scared/!dragging/!digging, alvo !noPhysics e não passageiro.
+- AIMelee.tick @0–86 distingue artrópode paralisado (sting e !noPhysics) e amp>0. @284–462 arrasta apenas se (artrópode paralisado e untamed) ou (amp>0 e bredBuryFlag), sandPos presente; aproximação por navegação/voo, distância < largura do alvo+1.5, alvo não passageiro: dragging=true, flying=false, solicita startRiding(target,hawk,true) sem usar retorno. Sem amp positivo, inicia ataque a distância < largura do alvo+2.5, navegação/voo speed1; ataque solicita ATTACK_TICK=7 se tick e progress zero; progress5 chama AMCompat.doHurtTarget -> Mob.doHurtTarget e aplica Sting independentemente da aceitação do hit, conforme seções anteriores. Orbit cooldown após ataque: artrópode 200+nextInt(200), demais 10+nextInt(20), não equivale a cadência garantida.
+- genSandPos @13–126: 15 tentativas, dx/dz em [-12,11], y-5, sobe até bloco vazio ou Y>=255, exige SAND abaixo. AIBury.canUse exige dragging, alvo e posição encontrada; continua com dragging, digTime<200, alvo presente e tag SAND. stop zera digTime/digging/dragging, limpa target/lastHurtByMob; não restaura noPhysics diretamente. Tick dragging sem digging por mais de5000 solicita 10 fixos mobAttack(this) em passageiros, ignora retorno, ejeta e limpa dragging. O valor fixo não é ATTACK_DAMAGE. Restauração de noPhysics/noGravity no último tick do Sting já delimitada; remoção prematura não garante restauração. Nenhum hook mutador autorizado.
+- mobInteract untamed + TAMEABLES tag usa usePlayerItem herdado, incrementa spiderFeedings; se >=15 e nextInt(6)==0 ou >25, tame e evento7, senão evento6. Tame com food tag e HP<max usa usePlayerItem e heal5. Owner pode alternar item da mão agachado (deposita unidade e shrink1, ou solicita spawn de item e limpa mão); interação normal sem alimento cicla command 0–2, sentar==2. Custo do helper vanilla delegado, sem presumir regra de consumo em creative fora do corpo. isAlliedTo considera owner, pets do mesmo owner e alianças do owner, fallback super. spawnChildFromBreeding marca bredBuryFlag, ambos age6000 e resetLove; não cria filho nessa chamada, o consumidor Sting acima é a rota de geração. NBT HawkSitting, Nether, Digging, Flying, Command, SpiderFeedings e BreedFlag, owner herdado; digTime e contadores de combate não explicitamente gravados neste override.
+- fireImmune depende de isNether ou config fireproof; imunidade cactus. canTarantulaHawkSpawn aceita (tag TARANTULA_HAWK_SPAWNS abaixo e brilho bruto>8) ou biome Nether ou config fireproof; separado do host. Sem transferência explícita de raridade/marcas/owner para filho Sting. Dano terminal magic() não carrega autoria explícita da vespa. Dano/controle/enterramento físicos e compatibilidade com outros hooks permanecem não testados. N2 estático do perfil regular, NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
