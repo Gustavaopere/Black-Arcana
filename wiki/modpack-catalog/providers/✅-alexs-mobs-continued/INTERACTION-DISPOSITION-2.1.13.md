@@ -332,3 +332,102 @@ Quatro N2 certificados: [Ancient Dart Loot](loot-modifiers/ancient-dart-loot.md)
 `AMItemRegistry$2.getProjectile(Level,Position,ItemStack)Projectile` Code `d1d16c5cb9b4bc128961154cdd2b286c571e5e5aa79cd326e9bb2eb6b95ad9cb` instancia `EntityTossedItem(Level,DDD)` e seta Dart=true, sem owner explícito. Construtor Code `130679505b69182ff99c2654e49e1c1911b8ced4e5bf0f516a41b33c9eb1bc22` delega versão coordenadas de ThrowableItemProjectile. `onHitEntity` Code `bb9b2884ec6f57b29ad1f15ad62544097903240f5292b002113532d1ab704576` @5–12 exige owner instanceof EntityCapuchinMonkey após super; sem ele retorna sem pedir dano próprio 8/4. `onHit` Code `8dd57bf77e929ed22829cc0c752bfb859e77f35bdd0c51e3e7db92744bc8f9c9` descarta servidor em BLOCK ou !Dart. Não garantir dano por mero lançamento de dispenser, não duplicar raiz; projectile permanece componente de Capuchin, loot Ancient Dart é raiz de obtenção independente. Ambergris: ItemFuel.getBurnTime(ItemStack)I legado retorna 12800, host 21.1.250 consome IItemExtension.getBurnTime(ItemStack,RecipeType)I; sem override correspondente ou recurso furnace_fuels observado no JAR, não promover 12800 a duração efetiva. Material de loot/comércio. NO_MUTATION.
 
 CI [48709011872](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48709011872) SUCCESS, HEAD `65c429e2e2e8758b15b45974fe4f637ba2c79d31`; artifact [16486485715](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48709011872/artifacts/16486485715), ZIP SHA-256 `9d412956de9161cee04685a219ddc829e124ebee638e4645dd2de6224765bab0`, interoperability-followup.json SHA-256 `a7b2e4ddd2197bb89ba12e92974ffc83ea4285dcf51363dbd3546d7c1b7c7b85`, grupos `loot_dispatch_final` e `loot_dispense_fuel_disposition`. Host artifact 16485915417 ZIP SHA-256 `97bf1cbbb014afbb0764a7291e45c7e659199104483d875b6fac23984e00f192`, host-followup.json SHA-256 `a3719fd9716c4e3e7716c5b3b8f4d1db3eb3047b6aa2e8a618bf63ef4a649dfc`. ZIPs/JSONs recalculados e digests ZIP confrontados com Actions; publisher 2.1.13 SHA256 eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8. Reproduzir docs/qa/alexsmobs_230_differential.py --interoperability-followup-output / --host-followup-output no HEAD indicado.
+
+## Fechamento integral do escopo N2 — 11/12/2026
+
+STATIC_TECHNICAL_CATALOG_ONLY
+version=2.1.13
+artifact_sha1=50ddafdf3d12b33331e4eecb4ab514ae451baadd
+artifact_sha256=eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8
+artifact_size_bytes=27452738
+installed_artifact_identity=NOT_VERIFIED
+mutating_hook=NOT_VERIFIED
+physical_qa=NOT_TESTED
+mutation=NO_MUTATION
+
+O fechamento é do universo de objetos relevantes para interoperabilidade estática N2 da versão documentada na modlist, não de toda classe, receita, estado de entidade ou evento vanilla. A versão 2.3.0 e sua identificação física histórica continuam separadas. Não há inferência de paridade do pack atual, de configuração implantada, de dispatch físico nem de homologação de mutadores.
+
+### Prova e critério de parada
+
+- Censo do artefato SHA-exato, não inferido do número de fichas: registry_census de [16486485715](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48709011872/artifacts/16486485715), SHA-256 do JSON a7b2e4ddd2197bb89ba12e92974ffc83ea4285dcf51363dbd3546d7c1b7c7b85. Recontagem por String imediatamente anterior a InvokeDynamic no corpo registral, sem aliases: 116 entidades, 25 blocos, 151 factories estáticas de item. Reconciliação dos conjuntos item/entidade/bloco com as disposições abaixo. Os 346 classfiles focalizados e 608 caminhos de dados são métricas de evidência, não objetos. Evidência de classes adicionais e factories dinâmicas no artefato 11202548934, ZIP e TXT SHA-exatos já citados nesta disposição; recontadas as receitas por tipo.
+- As fichas certificadas e seus artefatos causais são a autoridade de cada parâmetro. A classificação abaixo integra o trabalho anterior, sem converter um consumidor, registro, cosmético ou insumo em outra habilidade. Nenhuma nova certificação por contagem. Os IDs abaixo são do namespace alexsmobs; o alias de arquivo não cria outra identidade. As condições stock/config e gates de dependência pertinentes permanecem nas fichas. As classes BlockEndPirate* presentes no class census não correspondem a IDs do AMBlockRegistry desta versão; não promover implementação residual não registrada a conteúdo ativo.
+- Registro comum e fontes complementares: modlist documentada #021, blob 5886f09c5e89dc556f402de26edd017e20c705be; dossiê 1f54b22afbf7aaa6adcd8dff502e5751bbdb19f9, NeoForge 21.1.250. Artefato do publisher 1635121/8856498, 27452738 bytes. Fichas válidas preservadas. Nenhum novo teste físico ou intervenção executado.
+
+### Entidades — 116 IDs
+
+83 IDs têm ficha em entities/ (hífen no lugar de underscore), conjunto confrontado com o ledger individual:
+
+`alligator_snapping_turtle`, `anaconda`, `anteater`, `bison`, `blobfish`, `blue_jay`, `bone_serpent`, `bunfungus`, `cachalot_whale`, `caiman`, `capuchin_monkey`, `catfish`, `centipede_head`, `cockroach`, `cosmaw`, `cosmic_cod`, `crimson_mosquito`, `crocodile`, `crow`, `devils_hole_pupfish`, `dropbear`, `elephant`, `emu`, `endergrade`, `enderiophage`, `farseer`, `flutter`, `fly`, `flying_fish`, `frilled_shark`, `froststalker`, `gazelle`, `gelada_monkey`, `giant_squid`, `gorilla`, `grizzly_bear`, `guster`, `hammerhead_shark`, `hummingbird`, `kangaroo`, `komodo_dragon`, `laviathan`, `leafcutter_ant`, `lobster`, `maned_wolf`, `mantis_shrimp`, `mimic_octopus`, `mimicube`, `moose`, `mudskipper`, `mungus`, `murmur`, `orca`, `platypus`, `raccoon`, `rain_frog`, `rattlesnake`, `rhinoceros`, `roadrunner`, `rocky_roller`, `sea_bear`, `seagull`, `seal`, `shoebill`, `skelewag`, `skreecher`, `snow_leopard`, `soul_vulture`, `spectre`, `straddler`, `stradpole`, `sugar_glider`, `tarantula_hawk`, `tasmanian_devil`, `terrapin`, `tiger`, `toucan`, `triops`, `tusklin`, `underminer`, `void_worm`, `warped_mosco`, `warped_toad`.
+
+33 IDs restantes: componentes ou mecânicas já atribuídos, ou locomoção/estado ordinário sem raiz própria adicional comprovada:
+
+| IDs | Destino e disposição |
+|---|---|
+| anaconda_part; bone_serpent_part; centipede_body; centipede_tail; murmur_head | Componentes multipart dos respectivos contratos de Anaconda, Bone Serpent, Centipede Head e Murmur. |
+| void_worm_part; void_worm_shot; void_portal | Void Worm / Dimensional Carver Passage: segmentos, ataque e portal compartilhado. |
+| cachalot_echo; cockroach_egg; emu_egg | Cachalot/Echolocator, Cockroach, Emu: ecolocalização e reprodução. |
+| enderiophage_rocket; fart; gust; sand_shot; hemolymph | Enderiophage Rocket, Stink Ray/Skunk Spray, Gustmaker/Guster, Guster/Pocket Sand, Hemolymph Blaster/Warped Mosco. |
+| ice_shard; mosquito_spit; mud_ball; pollen_ball; tossed_item | Froststalker, Crimson Mosquito, Mudskipper, Flutter, Capuchin: projéteis produtores/consumidores de ações existentes. |
+| shark_tooth_arrow; squid_grapple; straddleboard; tendon_segment; vine_lasso | Contratos das ações homônimas, Tendon Whip para o segmento. |
+| bald_eagle; potoo; banana_slug; skunk; sunbird; jerboa | Falconry Glove, Banana Slug Slime, Skunk Spray, Sunbird Blessing/Curse, Fleet Footed. Raízes relevantes atribuídas aos contratos correspondentes. |
+| comb_jelly | Variante, bucket e locomoção aquática ordinária; HP6/speed0.2 e delta (.9,.6,.9) conforme evidência anterior; nenhuma raiz autônoma adicional de combate/controle demonstrada. |
+
+### Blocos — 25 IDs
+
+9 fichas: `banana_peel`, `banana_slug_slime_block`, `capsid`, `gustmaker`, `hummingbird_feeder`, `rainbow_glass`, `sculk_boomer`, `skunk_spray`, `void_worm_beak`.
+
+| 16 IDs restantes | Disposição |
+|---|---|
+| crocodile_egg; platypus_egg; terrapin_egg; caiman_egg; triops_eggs | Reprodução das entidades respectivas. |
+| leafcutter_anthill; leafcutter_ant_chamber | Leafcutter Ant e Leafcutter Ant Pupa. |
+| transmutation_table; ender_residue | Item Transmutation e proteção/cleanup de loot de Void Worm. |
+| crystalized_banana_slug_mucus | Componente de Banana Slug Slime; produtor causal e lifecycle abaixo. |
+| bison_fur_block; straddlite_block | Insumo do upgrade de Bison Fur Boots; bloco de material stock. |
+| bison_carpet; void_worm_effigy; sand_circle; red_sand_circle | Shape/orientação ou bloco colorido de gravidade stock; sem nova raiz independente. |
+
+Crystalized Mucus: o caller tipado `BlockBananaSlugSlime.removeWaterBreadthFirstSearch(Level,BlockPos)Z` Code 539b166324643214bad57d64ce1d1002e47d991a0c81c9807c4f64623ef43476 solicita default state do bloco cristalizado por setBlockAndUpdate @154,178,422,499 nos caminhos de água. `BlockCrystalizedMucus.getStateForPlacement(BlockPlaceContext)` Code 8aa2a6312004e0d6b0d8fe43345c89ff090d73fc1684084c0f62c6250730f63a marca PERSISTENT=true e atualiza DISTANCE. O default gerado é não persistente, DISTANCE7; decay, propagação e remoção conforme seção anterior. Componente da drenagem/estado do slime, não outra ativação independente. Evidência final_registry_disposition do artefato acima.
+
+### Itens — 151 factories estáticas e registros dinâmicos
+
+Conjuntos disjuntos comparados aos 151 IDs exatos do registry (nenhum ID faltante, extra ou duplicado). O grupo de fichas próprias corresponde a identidades já catalogadas; os aliases de nomes incluem moose_headgear→Antler Headdress, frontier_cap→Frontiersman Cap, rocky_chestplate→Rock Shell Chestplate, mysterious_worm→Void Worm Summoning, lava_bottle→Lava Bottling. Bison Fur Boots é upgrade de botas, não ID de item independente.
+
+**Fichas de ação/item/equipamento (35):** `roadrunner_boots`, `lava_bottle`, `crocodile_chestplate`, `blood_sprayer`, `shark_tooth_arrow`, `centipede_leggings`, `moose_headgear`, `mimicream`, `frontier_cap`, `blobfish`, `spiked_turtle_shell`, `pocket_sand`, `hemolymph_blaster`, `straddleboard`, `emu_leggings`, `echolocator`, `endolocator`, `leafcutter_ant_pupa`, `enderiophage_rocket`, `falconry_glove`, `tarantula_hawk_elytra`, `mysterious_worm`, `dimensional_carver`, `shield_of_the_deep`, `froststalker_helmet`, `vine_lasso`, `rocky_chestplate`, `squid_grapple`, `pupfish_locator`, `flying_fish_boots`, `skelewag_sword`, `ghostly_pickaxe`, `tendon_whip`, `unsettling_kimono`, `stink_ray`.
+
+**Produtores/insumos/variantes de contratos e loot (25):** `gazelle_horn`, `banana`, `ancient_dart`, `chorus_on_a_stick`, `komodo_spit_bottle`, `poison_bottle`, `fish_oil`, `sombrero`, `cockroach_ootheca`, `acacia_blossom`, `emu_egg`, `fedora`, `falconry_hood`, `shattered_dimensional_carver`, `pigshoes`, `straddle_helmet`, `straddle_saddle`, `cosmic_cod`, `potted_flutter`, `rainbow_jelly`, `mungal_spores`, `bison_fur`, `stink_bottle`, `banana_slug_slime`, `mosquito_repellent_stew`.
+
+**Captura/liberação e estado da fauna (16):** `lobster_bucket`, `blobfish_bucket`, `stradpole_bucket`, `platypus_bucket`, `frilled_shark_bucket`, `mimic_octopus_bucket`, `terrapin_bucket`, `comb_jelly_bucket`, `cosmic_cod_bucket`, `devils_hole_pupfish_bucket`, `small_catfish_bucket`, `medium_catfish_bucket`, `large_catfish_bucket`, `flying_fish_bucket`, `mudskipper_bucket`, `triops_bucket`.
+
+**Representações hand/inventory (10):** `falconry_glove_inventory`, `falconry_glove_hand`, `vine_lasso_inventory`, `vine_lasso_hand`, `skelewag_sword_inventory`, `skelewag_sword_hand`, `stink_ray_hand`, `stink_ray_inventory`, `stink_ray_empty_hand`, `stink_ray_empty_inventory`.
+
+**Interface, som, cosmética e equipamento residual (10):** `tab_icon`, `fancy_item`, `effect_item`, `animal_dictionary`, `bear_dust`, `maraca`, `halo`, `novelty_hat`, `music_disc_thime`, `music_disc_daze`.
+
+**Alimentos/consumíveis comuns sem efeito independente nos builders (14):** `maggot`, `lobster_tail`, `cooked_lobster_tail`, `sopa_de_macaco`, `moose_ribs`, `cooked_moose_ribs`, `shrimp_fried_rice`, `boiled_emu_egg`, `kangaroo_meat`, `cooked_kangaroo_meat`, `kangaroo_burger`, `raw_catfish`, `cooked_catfish`, `flying_fish`.
+
+**Insumos, loot, comércio, crafting e consumíveis de produtor (41):** `bear_fur`, `roadrunner_feather`, `bone_serpent_tooth`, `crocodile_scute`, `blood_sac`, `mosquito_proboscis`, `rattlesnake_rattle`, `shark_tooth`, `komodo_spit`, `centipede_leg`, `mosquito_larva`, `moose_antler`, `raccoon_tail`, `cockroach_wing_fragment`, `cockroach_wing`, `soul_heart`, `spiked_scute`, `guster_eye`, `warped_muscle`, `hemolymph_sac`, `warped_mixture`, `straddlite`, `emu_feather`, `dropbear_claw`, `kangaroo_hide`, `ambergris`, `cachalot_whale_tooth`, `gongylidia`, `tarantula_hawk_wing_fragment`, `tarantula_hawk_wing`, `void_worm_mandible`, `void_worm_eye`, `serrated_shark_tooth`, `froststalker_horn`, `shed_snake_skin`, `rocky_shell`, `lost_tentacle`, `fish_bones`, `farseer_arm`, `skreecher_soul`, `elastic_tendon`.
+
+Relações materiais retidas: Gazelle Horn→Speed III; Banana/Acacia Blossom→GLM próprios e alimentação; Ancient Dart→loot próprio/Capuchin; Chorus on a Stick→Endergrade; Komodo Spit Bottle/Poison Bottle→Poison Resistance; Fish Oil→Oiled; Sombrero→Sea Bear; ootecas/ovos→reprodução; Fedora→Platypus; Falconry Hood→Falconry Glove; Shattered Carver→variante de Dimensional Carver; Pigshoes→Tusklin e GLM; Straddle Helmet/Saddle→Laviathan; Cosmic Cod e Mosquito Repellent Stew→efeitos respectivos; Potted Flutter→Flutter; Rainbow Jelly→coloração/consumidor já disposto; Mungal Spores→Bunfungus; Bison Fur→upgrade; Stink Bottle→Skunk Spray; Banana Slug Slime→bloco. Bear Dust/Maraca, dispenser Ancient Dart e ItemFuel legado tiveram as fronteiras materiais fechadas nas seções acima. Não inferir duração de combustível a partir do overload legado. Os 89 spawn eggs explícitos, 5 padrões e 11 shards indexados são outras entradas registradas fora de <clinit>; composição de fauna/apresentação, não 105 raízes de perk adicionais.
+
+### Efeitos, encantamentos, recursos e demais registries
+
+- 19 MobEffect registrados: 19 fichas de effects/; EffectSunbird sustenta dois IDs. 15 Potion registradas: 14 variantes nas fichas dos respectivos efeitos e uma ficha potions/speed-iii.md (rota de brewing com efeito vanilla). Evidência independente dos registros e factories no [relatório de versões](ARTIFACT-VERSION-DIVERGENCE-2.3.0.md), seção de artefatos 15962321343 e 15965670524 (old-independent 2.1.13).
+- 4 enchantments (board_return, lavawax, serpentfriend, straddle_jump), 2 damage types (farseer, freddy) e 4 GLMs (ancient_dart, banana_drop, blossom_drop, pigshoes) correspondem a fichas individuais. Não confundir ID de dano com o mob.
+- 84 receitas do publisher (47 shaped, 20 shapeless, 5 smelting, 5 campfire_cooking, 5 smoking, 1 bison_upgrade, 1 mimicream_repair); os dois serializers próprios estão nas fichas Bison Fur Boots e Mimicream. 4 capsid_recipes (cosmic_cod, music_disc_daze, mysterious_worm, shattered_dimensional_carver) no contrato Capsid e suas ações de destino. Transmutation Table tem ação e menu/estado próprios, não é uma receita adicional inferida.
+- Os 608 caminhos data/alexsmobs do censo: 249 tags, 139 loot_table, 106 advancement, 84 recipe, 5 banner_pattern, 4 capsid_recipes, 4 enchantment, 4 jukebox_song, 4 loot_modifiers, 3 neoforge (dois biome_modifier e um structure_modifier de spawn), 2 damage_type, 2 painting_variant, 2 worldgen (configured/placed feature de leafcutter_anthill). Contagem de recursos, não de efeitos independentes. Tags, loot, receitas comuns e worldgen/spawns são dados de condição, aquisição ou produtores das raízes; não se reivindica certificação individual de todos os caminhos. Os avanços/trigger, pintura, som, banner, criative tab e client registries são apresentação/conquista, não sistema de perk próprio. AMMenuRegistry/AMTileEntityRegistry/AMPointOfInterestRegistry, AMRecipeRegistry/AMFeatureRegistry/AMWorldRegistry e AMTagRegistry são fronteiras das raízes de menu, bloco, receita, fauna/colônia e condição já inventariadas. O inventário histórico também registra compat/jei (Capsid) e mixins: suas superfícies materialmente relevantes são tratadas nos contratos produtores/consumidores; nenhuma nova ação é deduzida por classe auxiliar. Não afirmar ausência de comportamento de dependência ou de datapacks externos.
+
+### Denominador congelado e verificação
+
+| Família | Contratos certificados |
+|---|---:|
+| actions | 22 |
+| blocks | 9 |
+| damage-types | 2 |
+| effects | 19 |
+| enchantments | 4 |
+| entities | 83 |
+| equipment | 13 |
+| items | 2 |
+| loot-modifiers | 4 |
+| potions | 1 |
+| **Total** | **159/159** |
+
+Verificação contra PERK-READY-CERTIFICATIONS.json no HEAD `f9686df555db60d0d8a4742dd3a5157c9b74c3ef`: 159 entradas COMPLETE_PERK_READY de versão 2.1.13, SHA-1 do publisher indicado. A ficha Dimensional Carver tem SHA-1 e evidência de replay própria; as demais entradas têm também SHA-256 explícito. O índice coincide com o roster. Este fechamento integral é do escopo técnico relevante N2 declarado; não reclassifica 159 objetos como feitiços, nem implica QA física ou integração mutadora. O ledger do provider referencia esta disposição. Gates de merge: CI e consistência dos índices do HEAD final; sem merge parcial. Alteração de versão/hash, evidência material inválida ou nova mecânica comprovada justifica revisão, não reauditoria arbitrária.
