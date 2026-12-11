@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 146/149.**
+**Fichas catalogadas (somente fichas detectadas): 149/152.**
 
 **Barra das fichas catalogadas:** `███████████████████░ 98.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 146/149.**
+**Homologadas para perks (somente fichas detectadas): 149/152.**
 
 **Barra dos contratos técnicos estáticos:** `███████████████████░ 98.0%`
 
@@ -78,6 +78,7 @@
 | ✅ | Anaconda | [entities/anaconda.md](entities/anaconda.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Anteater | [entities/anteater.md](entities/anteater.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Bison | [entities/bison.md](entities/bison.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Blobfish | [entities/blobfish.md](entities/blobfish.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Blue Jay | [entities/blue-jay.md](entities/blue-jay.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Bone Serpent | [entities/bone-serpent.md](entities/bone-serpent.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Bunfungus | [entities/bunfungus.md](entities/bunfungus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -86,11 +87,13 @@
 | ✅ | Capuchin Monkey | [entities/capuchin-monkey.md](entities/capuchin-monkey.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Catfish | [entities/catfish.md](entities/catfish.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Centipede Head | [entities/centipede-head.md](entities/centipede-head.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Cockroach | [entities/cockroach.md](entities/cockroach.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cosmaw | [entities/cosmaw.md](entities/cosmaw.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cosmic Cod | [entities/cosmic-cod.md](entities/cosmic-cod.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Crimson Mosquito | [entities/crimson-mosquito.md](entities/crimson-mosquito.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Crocodile | [entities/crocodile.md](entities/crocodile.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Crow | [entities/crow.md](entities/crow.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Devils Hole Pupfish | [entities/devils-hole-pupfish.md](entities/devils-hole-pupfish.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dropbear | [entities/dropbear.md](entities/dropbear.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Elephant | [entities/elephant.md](entities/elephant.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Emu | [entities/emu.md](entities/emu.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -125,14 +128,14 @@
 | ✅ | Murmur | [entities/murmur.md](entities/murmur.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Orca | [entities/orca.md](entities/orca.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Platypus | [entities/platypus.md](entities/platypus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Raccoon | [entities/raccoon.md](entities/raccoon.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Raccoon | [entities/raccoon.md](entities/raccoon.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rain Frog | [entities/rain-frog.md](entities/rain-frog.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rattlesnake | [entities/rattlesnake.md](entities/rattlesnake.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rhinoceros | [entities/rhinoceros.md](entities/rhinoceros.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Roadrunner | [entities/roadrunner.md](entities/roadrunner.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rocky Roller | [entities/rocky-roller.md](entities/rocky-roller.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sea Bear | [entities/sea-bear.md](entities/sea-bear.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Seagull | [entities/seagull.md](entities/seagull.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Seagull | [entities/seagull.md](entities/seagull.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Seal | [entities/seal.md](entities/seal.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Shoebill | [entities/shoebill.md](entities/shoebill.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Skelewag | [entities/skelewag.md](entities/skelewag.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -147,7 +150,7 @@
 | ✅ | Tasmanian Devil | [entities/tasmanian-devil.md](entities/tasmanian-devil.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Terrapin | [entities/terrapin.md](entities/terrapin.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Tiger | [entities/tiger.md](entities/tiger.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Toucan | [entities/toucan.md](entities/toucan.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Toucan | [entities/toucan.md](entities/toucan.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Triops | [entities/triops.md](entities/triops.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Tusklin | [entities/tusklin.md](entities/tusklin.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Underminer | [entities/underminer.md](entities/underminer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -179,7 +182,7 @@
 | ✅ | Damage Types | 2/2 (100.0%) | 2 | [Abrir índice](damage-types/INDEX.md) |
 | ✅ | Effects | 19/19 (100.0%) | 19 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Enchantments | 4/4 (100.0%) | 4 | [Abrir índice](enchantments/INDEX.md) |
-| ⚠️ | Entities | 77/80 (96.2%) | 77 | [Abrir índice](entities/INDEX.md) |
+| ⚠️ | Entities | 80/83 (96.4%) | 80 | [Abrir índice](entities/INDEX.md) |
 | ✅ | Equipment | 13/13 (100.0%) | 13 | [Abrir índice](equipment/INDEX.md) |
 | ✅ | Items | 1/1 (100.0%) | 1 | [Abrir índice](items/INDEX.md) |
 | ✅ | Potions | 1/1 (100.0%) | 1 | [Abrir índice](potions/INDEX.md) |

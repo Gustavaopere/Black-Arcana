@@ -2,6 +2,144 @@
   "schema_version": 1,
   "definition": "COMPLETE_PERK_READY denotes complete scoped STATIC technical catalog of one object with version, targeting applicability and bounded evidence; it NEVER certifies a mutating hook, live gameplay, installed config or provider-wide 100%.",
   "objects": {
+    "✅-alexs-mobs-continued/entities/raccoon.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Domesticação, comando, alimentação e transferência de item; estados causais de combate e arrasto delimitados, efeito terminal na ficha Debilitating Sting.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/raccoon.md",
+          "reason": "alexsmobs:raccoon @474–485, bootstrap221, EntityRaccoon class SHA-256 740d4dcd3aa57254a631287efcc71c109ed6007e76a301c30874a93febd335c5."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/raccoon.md",
+          "reason": "Lavagem, domesticação por ovo e owner UUID, comer/curar, cooperação Blue Jay, roubo de contêiner/oferta, pedido de comida, combate e comandos. Consumidores e débitos descritos; destruição de ovo delegada a RemoveBlockGoal host com gate !isTame, não nova ação de perk."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/raccoon.md",
+          "reason": "HP9, attack2, speed.25; wash>100 (açúcar>20), chance tame .3; heal10, redução (amount+1)/4 no ramo tame, loot timer10, cooldown villager24000–71999; valores/ordem nos corpos."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/raccoon.md",
+          "reason": "AABB radius9, tickThreshold0, predicate stack não vazio + canTargetItem + tickCount>0, Sorter distância quadrática; owner/food tags, busca água, comerciante/golem e LOS documentados; beg noncombat range32."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/raccoon.md",
+          "reason": "Pickup callback antes de shrink1; lavagem/consumo/remainder, roubo reduz stack ou incrementa offer uses; sem mana; sem duplicar settlement."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/raccoon.md",
+          "reason": "Provider controla goals, SynchedEntityData/NBT, autoria, RNG, mão e callbacks; delegações host explicitadas, NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/raccoon.md",
+          "reason": "CI 48680423449 SUCCESS, artifact 16471829135 ZIP 902199bc41f758d148fda6eee137dfc68565cb6f65db63d5fabb84654a8b8eb4 JSON fcbd1ba70b7b758633398515c22613d773b73c19a6bc1c23435cd6edbf291dd9; demais grupos e hashes na ficha."
+        }
+      }
+    },
+    "✅-alexs-mobs-continued/entities/seagull.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Domesticação, comando, alimentação e transferência de item; estados causais de combate e arrasto delimitados, efeito terminal na ficha Debilitating Sting.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/seagull.md",
+          "reason": "alexsmobs:seagull @1188–1199 bootstrap263, EntitySeagull SHA-256 0894cead9c6cf69aab9ba18f4c82369b43998e79b7da2011134da935946ef30b."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/seagull.md",
+          "reason": "Roubo de comida de hotbar, fuga, aquisição de oferta, orientação a marcador de mapa, consumo e cura; não gera baú. Predicado e comparador de pickup fechados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/seagull.md",
+          "reason": "HP8 attack1 speed.2; stealCooldown1500–2999, flee60; oferta soma600–1799, mapa d² horizontal<=400, treasureSitTime300; consumo heldItemTime>200, heal4; valores e limites na ficha."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/seagull.md",
+          "reason": "Player não creative/spectator na seleção inicial, AABB10/25/10, slots0–8 edible sem blacklist; ItemEntity radius16, tickCount>15, canTargetItem e stack não vazio; ordenação por distância quadrática; mapa RED_X/TARGET_X."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/seagull.md",
+          "reason": "Shrink1 do original no roubo ou após callback no pickup, cópia count1, comer/remainder, sem débito extra ou mana."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/seagull.md",
+          "reason": "Autoridade de inventário, cooldown, NBT/posição, RNG e goal permanece provider; NO_MUTATION, não reexecutar roubo nem criar tesouro."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/seagull.md",
+          "reason": "CI 48680423449 SUCCESS, artifact 16471829135 ZIP 902199bc41f758d148fda6eee137dfc68565cb6f65db63d5fabb84654a8b8eb4 JSON fcbd1ba70b7b758633398515c22613d773b73c19a6bc1c23435cd6edbf291dd9; demais grupos e hashes na ficha."
+        }
+      }
+    },
+    "✅-alexs-mobs-continued/entities/toucan.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Domesticação, comando, alimentação e transferência de item; estados causais de combate e arrasto delimitados, efeito terminal na ficha Debilitating Sting.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/toucan.md",
+          "reason": "alexsmobs:toucan @1290–1301 bootstrap269, EntityToucan SHA-256 71e7b4f8b78c678d0779c06090e53e3eb9fc6744308e97cb34894a97ed3d19c2."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/toucan.md",
+          "reason": "Mapeia alimento→BlockState, consumo e heal, golden/enchanted e AIPlantTrees solicita setBlockAndUpdate; enchanted retém state; SAPLING_TIME default0, nenhuma referência tipada de caller do setter localizada no JAR. Não inventar cooldown."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/toucan.md",
+          "reason": "HP6 speed.2; heldItemTime>10, heal4; golden12000 ticks, enchanted=-1; cooldown goal50–89 golden não enchanted, demais200–399; plantTime>60; defaults de quatro pares na ficha."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/toucan.md",
+          "reason": "Alimento mapeado, SAPLING_TIME<=0; ItemEntity radius16, tickCount>15, canTargetItem e stack não vazio, Sorter d²; 15 tentativas de bloco, canSurvive, above empty, LOS; alcance e offsets na ficha."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/toucan.md",
+          "reason": "usePlayerItem no recebimento manual, shrink1 original no pickup, shrink1 da mão no consumo e remainder; sem mana, sem débito novo no plantio; bool host ignorado."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/toucan.md",
+          "reason": "Owner do estado e mundo é provider/host; não replicar colocação, débito, heal ou temporizador; NO_MUTATION e fail-closed."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/toucan.md",
+          "reason": "CI 48680423449 SUCCESS, artifact 16471829135 ZIP 902199bc41f758d148fda6eee137dfc68565cb6f65db63d5fabb84654a8b8eb4 JSON fcbd1ba70b7b758633398515c22613d773b73c19a6bc1c23435cd6edbf291dd9; typed_caller_paths=[] para setSaplingTime; demais evidências na ficha."
+        }
+      }
+    },
     "✅-alexs-mobs-continued/equipment/crocodile-chestplate.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",

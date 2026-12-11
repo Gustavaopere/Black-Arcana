@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 77/80.**
+**Fichas catalogadas (somente fichas detectadas): 80/83.**
 
-**Barra das fichas catalogadas:** `███████████████████░ 96.2%`
+**Barra das fichas catalogadas:** `███████████████████░ 96.4%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 77/80.**
+**Homologadas para perks (somente fichas detectadas): 80/83.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████████░ 96.2%`
+**Barra dos contratos técnicos estáticos:** `███████████████████░ 96.4%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -24,6 +24,7 @@
 | ✅ | Anaconda | [ficha/anaconda.md](anaconda.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Anteater | [ficha/anteater.md](anteater.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Bison | [ficha/bison.md](bison.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Blobfish | [ficha/blobfish.md](blobfish.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Blue Jay | [ficha/blue-jay.md](blue-jay.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Bone Serpent | [ficha/bone-serpent.md](bone-serpent.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Bunfungus | [ficha/bunfungus.md](bunfungus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -32,11 +33,13 @@
 | ✅ | Capuchin Monkey | [ficha/capuchin-monkey.md](capuchin-monkey.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Catfish | [ficha/catfish.md](catfish.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Centipede Head | [ficha/centipede-head.md](centipede-head.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Cockroach | [ficha/cockroach.md](cockroach.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cosmaw | [ficha/cosmaw.md](cosmaw.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cosmic Cod | [ficha/cosmic-cod.md](cosmic-cod.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Crimson Mosquito | [ficha/crimson-mosquito.md](crimson-mosquito.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Crocodile | [ficha/crocodile.md](crocodile.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Crow | [ficha/crow.md](crow.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Devils Hole Pupfish | [ficha/devils-hole-pupfish.md](devils-hole-pupfish.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dropbear | [ficha/dropbear.md](dropbear.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Elephant | [ficha/elephant.md](elephant.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Emu | [ficha/emu.md](emu.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -71,14 +74,14 @@
 | ✅ | Murmur | [ficha/murmur.md](murmur.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Orca | [ficha/orca.md](orca.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Platypus | [ficha/platypus.md](platypus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Raccoon | [ficha/raccoon.md](raccoon.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Raccoon | [ficha/raccoon.md](raccoon.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rain Frog | [ficha/rain-frog.md](rain-frog.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rattlesnake | [ficha/rattlesnake.md](rattlesnake.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rhinoceros | [ficha/rhinoceros.md](rhinoceros.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Roadrunner | [ficha/roadrunner.md](roadrunner.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Rocky Roller | [ficha/rocky-roller.md](rocky-roller.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sea Bear | [ficha/sea-bear.md](sea-bear.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Seagull | [ficha/seagull.md](seagull.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Seagull | [ficha/seagull.md](seagull.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Seal | [ficha/seal.md](seal.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Shoebill | [ficha/shoebill.md](shoebill.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Skelewag | [ficha/skelewag.md](skelewag.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -93,7 +96,7 @@
 | ✅ | Tasmanian Devil | [ficha/tasmanian-devil.md](tasmanian-devil.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Terrapin | [ficha/terrapin.md](terrapin.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Tiger | [ficha/tiger.md](tiger.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Toucan | [ficha/toucan.md](toucan.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Toucan | [ficha/toucan.md](toucan.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Triops | [ficha/triops.md](triops.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Tusklin | [ficha/tusklin.md](tusklin.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Underminer | [ficha/underminer.md](underminer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

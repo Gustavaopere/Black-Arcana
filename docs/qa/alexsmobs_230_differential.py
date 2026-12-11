@@ -953,28 +953,19 @@ def interoperability_followup_pass(old, javap, output):
     # Remaining four cards; previous full bodies remain pinned in the cards.
     # Exact prior bodies are pinned in the four cards; select unresolved
     # pickup predicate, sapling timer and residual semantic roots.
-    evidence["remaining_pickup_and_disposition"] = gap_snapshot(old, "2.1.13", javap, {
-        "CreatureAITargetItems$1": None,
-        "CreatureAITargetItems$Sorter": None,
-        "RaccoonAIBeg": {"<clinit>"},
-        "EntityCockroach": {"hurt", "mobInteract", "tellOthersImPlayingLaCucaracha", "shear", "onSheared", "onGetItem", "tick"},
-        "EntityDevilsHolePupfish": {"getFoodLoot", "spawnBabiesWith", "mobInteract", "tick"},
-        "EntityBlobfish": {"tick", "mobInteract", "handleAirSupply"},
-        "EntityCombJelly": {"tick", "mobInteract"},
-        "EntityBananaSlug": {"tick", "onInsideBlock"},
-        "EntityBaldEagle": {"mobInteract"},
-        "EntityPotoo": {"mobInteract"},
-        "EntitySunbird": {"tick"},
-        "EntitySkunk": {"spawnLingeringCloud"},
-        "EntityFart": {"onEntityHit", "onHitBlock"},
-        "BlockCrystalizedMucus": {"randomTick", "tick", "updateShape"},
-        "BlockEnderResidue": {"randomTick", "tick", "neighborChanged"},
-        "ItemModArmor": {"buildAMModifiers", "getDefaultAttributeModifiers"},
-    }, {"setSaplingTime"}, set())
+    # Previous pickup predicates and disposition are preserved in artifact 16471829135.
+    evidence["three_residual_entity_boundaries"] = gap_snapshot(old, "2.1.13", javap, {
+        "EntityBlobfish": {"bakeAttributes", "defineSynchedData", "getDefaultDimensions", "addAdditionalSaveData", "readAdditionalSaveData", "saveToBucketTag", "loadFromBucketTag", "setSlimed", "isSlimed", "setDepressurized", "isDepressurized", "travel"},
+        "EntityCockroach": {"<init>", "bakeAttributes", "registerGoals", "defineSynchedData", "addAdditionalSaveData", "readAdditionalSaveData", "getDefaultLootTable", "isInvulnerableTo", "getMusicianDistance", "getNearestMusician", "setNearestMusician", "setRecordPlayingNearby", "readyForShearing", "isShearable", "canTargetItem", "isFood", "getBreedOffspring"},
+        "EntityCockroachEgg": {"onHitEntity", "onHit", "onHitBlock"},
+        "EntityDevilsHolePupfish": {"<init>", "<clinit>", "bakeAttributes", "registerGoals", "defineSynchedData", "getDefaultDimensions", "addAdditionalSaveData", "readAdditionalSaveData", "saveToBucketTag", "loadFromBucketTag", "getFeedingTime", "setFeedingTime", "getBabyAge", "setBabyAge", "isBaby", "canSeeBlock", "handleAirSupply", "getMaxAirSupply"},
+        "BlockCrystalizedMucus": {"updateDistance", "isDecaying", "getStateForPlacement"},
+        "BlockEnderResidue": {"incrementAge", "onPlace"},
+    }, {"getFoodLoot", "spawnBabiesWith"}, set())
     resource_names = ("leafcutter", "bananas", "insect_items", "gorilla", "grizzly", "komodo_dragon",
                       "orca", "raccoon", "rattlesnake", "roadrunner", "seagull", "tasmanian_devil",
                       "seal", "shoebill", "skelewag", "snow_leopard", "toucan", "triops",
-                      "hammerhead", "soul_vulture", "tarantula_hawk")
+                      "hammerhead", "soul_vulture", "tarantula_hawk", "blobfish", "cockroach", "pupfish", "crystalized_mucus", "ender_residue")
     with ZipFile(old) as archive:
         resources = {}
         for path in sorted(archive.namelist()):
