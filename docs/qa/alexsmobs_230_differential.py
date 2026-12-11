@@ -967,6 +967,8 @@ def interoperability_followup_pass(old, javap, output):
     }, set(), {"CRYSTALIZED_BANANA_SLUG_MUCUS", "FEDORA", "NOVELTY_HAT", "CHORUS_ON_A_STICK", "KOMODO_SPIT_BOTTLE", "POISON_BOTTLE", "LAVA_BOTTLE", "MUNGAL_SPORES", "MOSQUITO_REPELLENT_STEW"})
     evidence["residual_item_boundaries"] = gap_snapshot(old, "2.1.13", javap, {
         "ServerEvents": {"rayTrace", "onUseItem"},
+        "AMPlatform": {"blockReach", "coloredSand"},
+        "BlockRainbowGlass": None,
         "AMItemRegistry": {"lambda$static$8", "lambda$static$41"},
         "AMBlockRegistry": None,
     }, set(), {"LAVA_BOTTLE", "BLOBFISH"})
@@ -1015,7 +1017,7 @@ def host_final_pass(server, srg, universal, javap, output, followup=False):
             p+"item/LeadItem": {"interactLivingEntity"},
             p+"SimpleContainer": {"addItem", "canAddItem", "addItemToExistingStacks", "moveItemToEmptySlots", "moveItemsBetweenStacks"},
             p+"entity/Leashable": None,
-            p+"entity/LivingEntity": {"checkFallDamage", "playBlockFallSound", "getProjectile", "knockback", "collectEquipmentChanges", "detectEquipmentUpdates", "teleportTo", "tick", "getWeaponItem", "getMainHandItem", "eat", "addEffect", "lambda$collectEquipmentChanges$7", "lambda$collectEquipmentChanges$8", "handleEquipmentChanges"},
+            p+"entity/LivingEntity": {"checkFallDamage", "playBlockFallSound", "getProjectile", "knockback", "collectEquipmentChanges", "detectEquipmentUpdates", "teleportTo", "tick", "getWeaponItem", "getMainHandItem", "eat", "addEatEffect", "addEffect", "lambda$collectEquipmentChanges$7", "lambda$collectEquipmentChanges$8", "handleEquipmentChanges"},
             p+"effect/MobEffectInstance": {"<init>"},
             p+"entity/AreaEffectCloud": {"<init>", "tick", "setDuration", "getDuration"},
             p+"level/Explosion": {"<init>", "explode", "makeDamageCalculator", "getSeenPercent"},
@@ -1024,13 +1026,17 @@ def host_final_pass(server, srg, universal, javap, output, followup=False):
             p+"level/block/state/BlockBehaviour$BlockStateBase": {"canHarvestBlock"},
             "net/neoforged/neoforge/common/extensions/IBlockStateExtension": {"canHarvestBlock"},
             "net/neoforged/neoforge/common/extensions/IBlockExtension": {"canHarvestBlock"},
-            "net/neoforged/neoforge/common/CommonHooks": {"getProjectile", "doPlayerHarvestCheck", "firePlayerHarvestCheck"},
+            "net/neoforged/neoforge/common/CommonHooks": {"getProjectile", "doPlayerHarvestCheck", "firePlayerHarvestCheck", "canMobEffectBeApplied"},
             "net/neoforged/neoforge/event/EventHooks": {"doPlayerHarvestCheck", "firePlayerHarvestCheck", "getEntitySizeForge", "onEnderTeleport"},
-            p+"item/ItemStack": {"mineBlock", "finishUsingItem"},
-            p+"item/Item": {"use", "finishUsingItem"},
-            p+"food/FoodProperties$Builder": {"build", "effect", "nutrition", "saturationModifier"},
+            p+"item/ItemStack": {"mineBlock", "finishUsingItem", "consume"},
+            p+"item/Item": {"use", "finishUsingItem", "getUseDuration"},
+            p+"food/FoodProperties$Builder": {"<init>", "build", "effect", "nutrition", "saturationModifier"},
+            p+"food/FoodProperties": {"eatDurationTicks"},
+            p+"food/FoodConstants": {"saturationByModifier"},
+            p+"food/FoodData": {"eat", "needsFood", "add"},
+            p+"entity/player/Inventory": {"add", "addResource"},
             p+"entity/player/Player": {"<clinit>", "updatePlayerPose", "getDefaultDimensions", "setForcedPose", "getForcedPose", "getProjectile", "addItem", "eat", "canEat"},
-            p+"entity/Entity": {"refreshDimensions", "setPose", "tick", "baseTick", "igniteForSeconds", "setRemainingFireTicks", "getRemainingFireTicks", "teleportTo", "startRiding", "canRide", "removeVehicle", "stopRiding", "ejectPassengers", "rideTick", "removePassenger", "canAddPassenger", "addPassenger"},
+            p+"entity/Entity": {"refreshDimensions", "setPose", "tick", "baseTick", "igniteForSeconds", "igniteForTicks", "setRemainingFireTicks", "getRemainingFireTicks", "teleportTo", "startRiding", "canRide", "removeVehicle", "stopRiding", "ejectPassengers", "rideTick", "removePassenger", "canAddPassenger", "addPassenger"},
             p+"entity/EntityDimensions": {"<init>", "scalable", "fixed", "withEyeHeight"},
         }
     records = {}
