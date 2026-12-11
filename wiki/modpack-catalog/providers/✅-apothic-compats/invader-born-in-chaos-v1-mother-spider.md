@@ -70,7 +70,7 @@ ApothMobEvents.trySpawnInvader → InvaderRegistry/Constraints/TieredWeights →
 
 ## Interoperabilidade e validação
 
-[Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) fixa host/Placebo e consumidores. Registry exato comprovado; falta bytecode do createAttributes e fronteiras causais internas da entidade. Ancient Reforging ausente. NO_MUTATION, fail-closed, sem hook ou QA físico.
+[Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) fixa host/Placebo e consumidores. Registry e bases do createAttributes comprovados; fronteiras causais internas parcialmente delimitadas abaixo. Ancient Reforging ausente. NO_MUTATION, fail-closed, sem hook ou QA físico.
 
 ## Evidência residual — bases do target e fronteiras de procedures (10/12/2026)
 
@@ -93,3 +93,14 @@ Callsites de `net.mcreator.borninchaosv.procedures.*Procedure.execute` observado
 - `lambda$init$0@28` → `MotherSpiderSpawnProProcedure.execute`.
 
 Os nomes das procedures não provam seu comportamento. Não atribuir efeitos, dano, drops ou reset de modificadores a partir de seus nomes. Necessário fechar procedimentos e objetivos de IA efetivamente alcançados; o predicado de spawn natural não equivale ao caminho de criação do host. Sem promoção de certificado; NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
+
+## Complemento residual — 10/12/2026 (UTC 11/12)
+
+ZIP [16472466648](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48681276491/artifacts/16472466648), SHA-256 `05f554864037490ee9ab2a1a54efab7278ba2fc5db9f323b5906cd60cb4643ea`; JAR alvo SHA-256 `a0271a24db8622434d9573c5e789d451a05c9211173885049284e1911e2499c7`. `javap -p -s -c -constants`.
+
+- `MotherSpiderEntity$1.canPerformAttack(LivingEntity)Z`: isTimeToAttack, distanceToSqr estritamente menor que 3.61, hasLineOfSight. O alcance fixo desse goal não é multiplicado por generic.scale. Ataque delegado ao MeleeAttackGoal/host; não presumir valor final do dano.
+- `MotherSpiderEntity$2.canUse()Z` @41–56: NearestAttackableTargetGoal.canUse e SpidersMotherAtackCodisionProcedure.execute(LevelAccessor,DDD)Z; esta última retorna brilho bruto local <=9 no BlockPos da aranha. O filtro é do goal de Player (prioridade 6), não universal aos outros goals nem predicado de spawn.
+- `hurt(DamageSource,F)Z` @9 invoca MotherSpiderSummonProcedure antes de rejeitar FALL @18–28 ou delegar Spider.hurt @32. Não depende de aceitação posterior do dano. Procedure `execute(LevelAccessor,D,Entity)V` @20–83: sem BLOCK_BREAK, fora de lava e health < maxHealth; usa os valores efetivos de saúde do host.
+- @116–175 solicita DAMAGE_RESISTANCE 80 ticks amp0 e BLOCK_BREAK 100 ticks amp0, ambos ambient/visible false, guardas LivingEntity e !isClientSide; retorno addEffect ignorado. @176–738 tenta até dois BABY_SPIDER em BlockPos.containing(x±2,y+1,z+0.5), bloco sem oclusão ou SNOW, ServerLevel, MobSpawnType.MOB_SUMMONED; @296 e segundo ramo após @541 chamadas spawn, orientação copiada quando entidade retornada; sem cópia explícita de owner, gear, raridade ou marcas de invader. Partículas POOF/WEB_SPLASH no ramo. Nenhuma garantia de aceitação ou número efetivo.
+- Pendente: consumidor de BLOCK_BREAK, demais objetivos, procedures de morte e spawn. Mantém parcial; NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

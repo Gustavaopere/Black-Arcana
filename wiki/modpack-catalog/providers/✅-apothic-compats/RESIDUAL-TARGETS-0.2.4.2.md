@@ -87,3 +87,8 @@ ZIP 16471256759: Dark Vortex certificado após procedures do projétil; ZombieCl
 ## Aquisição Vallumraptor (10/12/2026)
 
 ZIP 16468193764: VallumraptorEntity.registerGoals @229 refere AnimalLootChestsGoal; $2 deriva de MobTargetItemGoal. Esses produtores alimentam afterSteal/onGetItem e estado relaxed/tame; acrescentados dois nomes exatos ao auditor existente. Contrato de combate documentado; não certificar antes de delimitar aquisição. NO_MUTATION.
+
+
+## Produtores delegados e efeitos residuais (10/12/2026, UTC 11/12)
+
+ZIP 16472407047: AnimalLootChestsGoal @53 chama ChestThief.isLootable(Container); MobTargetItemGoal construtor @44/@56 instancia $Sorter e $1, @227/@205 (métodos distintos) chama TargetsDroppedItems.onFindTarget/onGetItem. Inclusão dos quatro nomes fixos para fechar Vallumraptor, sem repetir certificados. ZIP 16472466648: Bonescaller e SupremeBonescaller performRangedAttack @2 chamam StaffofMagicArrows2ProjectileEntity.shoot; Missioner @2 chama MissionaryChargeEntity.shoot. Registry BornInChaosV1ModMobEffects contém construtores BlockBreakMobEffect, MagicDepletionMobEffect, StunningStrikeMobEffect e UndeadSummonunMobEffect, associados a referências causais em MotherSpider, DireHoundLeader, DoorKnight, SkeletonThrasher, Bonescaller, SirPumpkinhead e Missioner. Seleção fixa desses seis corpos ausentes; novos consumidores posteriores exigem evidência própria. Guardas SHA-256 inalteradas, nenhuma execução do runtime. Mother Spider e Dire Hound Leader complementados, sem promoção. 296 certificados / 803; recorte provisório 296/310, 14 retidas, 493 condicionadas.

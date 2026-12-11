@@ -96,6 +96,7 @@ jobs:
                   VallumraptorEntity$2
                   VallumraptorEntity$FleeGoal
                   AnimalLootChestsGoal MobTargetItemGoal
+                  MobTargetItemGoal$1 MobTargetItemGoal$Sorter ChestThief TargetsDroppedItems
                   GrottoceratopsEatPlantsGoal
                   ACEntityRegistry BrainiacEntity CaniacEntity CorrodentEntity DeepOneEntity
                   DeepOneKnightEntity DeepOneMageEntity FerrouslimeEntity GammaroachEntity GossamerWormEntity
@@ -166,6 +167,8 @@ jobs:
               'born_in_chaos_v1': '''
                   GadflyAttackConditionProcedure
                   StaffofBlindnessProjectileEntity
+                  StaffofMagicArrows2ProjectileEntity MissionaryChargeEntity
+                  BlockBreakMobEffect MagicDepletionMobEffect StunningStrikeMobEffect UndeadSummonunMobEffect
                   StaffofBlindnessKoghdaSnariadPopadaietVSushchnostProcedure
                   StaffofBlindnessProgecProcedure
                   RainPProcedure

@@ -88,7 +88,7 @@ ApothMobEvents.trySpawnInvader → InvaderRegistry/Constraints/TieredWeights →
 
 ## Interoperabilidade e validação
 
-[Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) fixa host/Placebo e consumidores. Registry exato comprovado; falta bytecode do createAttributes e fronteiras causais internas da entidade. Ancient Reforging ausente. NO_MUTATION, fail-closed, sem hook ou QA físico.
+[Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) fixa host/Placebo e consumidores. Registry e bases do createAttributes comprovados; fronteiras causais internas parcialmente delimitadas abaixo. Ancient Reforging ausente. NO_MUTATION, fail-closed, sem hook ou QA físico.
 
 ## Evidência residual — bases do target e fronteiras de procedures (10/12/2026)
 
@@ -111,3 +111,13 @@ Callsites de `net.mcreator.borninchaosv.procedures.*Procedure.execute` observado
 - `lambda$init$0@28` → `DreadHoundSpProcedure.execute`.
 
 Os nomes das procedures não provam seu comportamento. Não atribuir efeitos, dano, drops ou reset de modificadores a partir de seus nomes. Necessário fechar procedimentos e objetivos de IA efetivamente alcançados; o predicado de spawn natural não equivale ao caminho de criação do host. Sem promoção de certificado; NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
+
+## Complemento residual — 10/12/2026 (UTC 11/12)
+
+ZIP [16472466648](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48681276491/artifacts/16472466648), SHA-256 `05f554864037490ee9ab2a1a54efab7278ba2fc5db9f323b5906cd60cb4643ea`; JAR alvo SHA-256 `a0271a24db8622434d9573c5e789d451a05c9211173885049284e1911e2499c7`. `javap -p -s -c -constants`.
+
+- `DireHoundLeaderEntity$1.canPerformAttack(LivingEntity)Z`: isTimeToAttack, distanceToSqr estritamente menor que 2.25 e hasLineOfSight. Alcance fixo desse goal, não inferir multiplicação pelo scale do invader.
+- `hurt(DamageSource,F)Z` @9 invoca DireHoundLeadercallProcedure antes de Monster.hurt @20. Procedure `execute(LevelAccessor,D,Entity)V` @20–86: sem BLOCK_BREAK, fora de lava, health <= maxHealth−20; limiar usa saúde efetiva. @119–180 solicita DAMAGE_RESISTANCE e BLOCK_BREAK, ambos 140 ticks amp0, ambient/visible false, guardas LivingEntity e !isClientSide; retorno ignorado.
+- @295 e @507 tenta EntityType.spawn DREAD_HOUND em BlockPos.containing(x−2,y,z+0.5) e (x+2,y,z+0.5), respectivamente, quando bloco não oclusivo ou SNOW e ServerLevel, MobSpawnType.MOB_SUMMONED. Copia orientação se retorno não nulo, sem atribuir owner, marcas ou modificadores de invader. `DirehoundleaderspawnProcedure` @119/@331 tem as duas mesmas posições, chamada de finalizeSpawn distinta da reação a dano. Não presumir finalizeSpawn na fábrica do host, nem que ambas as tentativas sejam aceitas.
+- Pendente: consumidor BLOCK_BREAK, demais objetivos, predicado natural e demais efeitos relevantes. Mantém parcial; NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
