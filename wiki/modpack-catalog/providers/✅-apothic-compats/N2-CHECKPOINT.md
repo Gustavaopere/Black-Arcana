@@ -591,3 +591,7 @@ HEAD pai 30a81a1bf1bbc0d41c1703a40be1486151c0c2bc; main ec64060203ff64fcb068f3ae
 ## Lote Froststalker / Grizzly Bear — 10/12/2026 (UTC 11/12)
 
 HEAD pai 4a9dfeb3b1ce3488ab14c29ebd9079b9dff68d2e; main ec64060203ff64fcb068f3ae3b310aa22e55e63a; PR #1366. +2 N2: Froststalker (tackle, melee, Ice Shard, liderança) e Grizzly Bear (animação, dano efetivo, owner, montaria e mitigação). ZIP 16467459860 SHA-256 reconferido localmente e hashes target iguais. Modlist blob 5886f09c5e89dc556f402de26edd017e20c705be, dossiê 1d8e494265afe7d32f293ec4ae27718bfb7e0746. Branch 294/803, recorte provisório 294/310 (16 retidas), 493 condicionadas; global 1663/3782; main zero deste provider, 8/164 integrais. Ledger anterior preservado semanticamente. CI pai observada 45 success, 13 in_progress, 2 queued; novo HEAD exige verificação. NO_MUTATION, sem merge parcial.
+
+## Lote Dark Vortex / Zombie Clown — 10/12/2026 (UTC 11/12)
+
+HEAD pai 713e88d60e26c286872e6fff203dffb12c10a5ac; main ec64060203ff64fcb068f3ae3b310aa22e55e63a; PR #1366. +1 N2 Dark Vortex: procedures de impacto/tick, autoria e multiplicadores AA distintos; Zombie Clown complementado sem promoção por efeito STIMULATINGSURGE pendente. ZIP 16471256759 SHA-256 e hashes target conferidos. Branch 295/803, recorte provisório 295/310 (15 retidas), 493 condicionadas; global branch 1664/3782; main zero deste provider, 8/164 integrais. Ledger anterior preservado semanticamente. NO_MUTATION; sem merge parcial; CI novo HEAD a verificar.

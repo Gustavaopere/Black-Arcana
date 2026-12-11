@@ -1,10 +1,10 @@
 # Invader Born In Chaos V1 Zombie Clown
 
-**Estado:** ⚠️ parcial — JSON, registry e ligação ao builder de atributos comprovados; valores e consumidores internos não delimitados. NO_MUTATION; hook/QA não verificados.
+**Estado:** ⚠️ parcial — perfil, atributos, goals, reação, imunidades, morte e spawn natural documentados; definição/consumidor do efeito STIMULATINGSURGE ainda pendente. NO_MUTATION; hook/QA não verificados.
 
 ## Identidade e proveniência
 
-Apothic Compats 0.2.4.2, `apothic_compats-0.2.4.2.jar`, CF 8483936, SHA-1 declarado `46d3699a4af63531fe84c69fdd2623fbe71fbc75`; MC 1.21.1, NeoForge 21.1.250, Java 21. SHA-256/paridade binária do addon não comprovados. Born in Chaos 1.7.6, SHA-1 `73704f38ac368c03716f9cc8f537470d3b352fa2`, SHA-256 `a0271a24db8622434d9573c5e789d451a05c9211173885049284e1911e2499c7`, [artefato 11190708455](https://github.com/Gustavaopere/Black-Arcana/actions/runs/36919074090/artifacts/11190708455). javap-registries.txt: BornInChaosV1ModEntities.<clinit> offset 1163 ID `zombie_clown`, MobCategory.MONSTER; registerAttributes offset 523 chamada `ZombieClownEntity.createAttributes()Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder;`, seguida de EntityAttributeCreationEvent.put. Não comprova conteúdo do builder.
+Apothic Compats 0.2.4.2, `apothic_compats-0.2.4.2.jar`, CF 8483936, SHA-1 declarado `46d3699a4af63531fe84c69fdd2623fbe71fbc75`; MC 1.21.1, NeoForge 21.1.250, Java 21. SHA-256 publisher a03cabe9638a810f214865d1c4ab22651895fb14a2b408bf6f49008af8875930; 1107 recursos data idênticos ao source pinado (ver inventário); sem paridade binária local presumida. Born in Chaos 1.7.6, SHA-1 `73704f38ac368c03716f9cc8f537470d3b352fa2`, SHA-256 `a0271a24db8622434d9573c5e789d451a05c9211173885049284e1911e2499c7`, [artefato 11190708455](https://github.com/Gustavaopere/Black-Arcana/actions/runs/36919074090/artifacts/11190708455). javap-registries.txt: BornInChaosV1ModEntities.<clinit> offset 1163 ID `zombie_clown`, MobCategory.MONSTER; registerAttributes offset 523 chamada `ZombieClownEntity.createAttributes()Lnet/minecraft/world/entity/ai/attributes/AttributeSupplier$Builder;`, seguida de EntityAttributeCreationEvent.put. Não comprova conteúdo do builder.
 
 ## Perfis e parâmetros
 
@@ -70,7 +70,7 @@ ApothMobEvents.trySpawnInvader → InvaderRegistry/Constraints/TieredWeights →
 
 ## Interoperabilidade e validação
 
-[Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) fixa host/Placebo e consumidores. Registry exato comprovado; falta bytecode do createAttributes e fronteiras causais internas da entidade. Ancient Reforging ausente. NO_MUTATION, fail-closed, sem hook ou QA físico.
+[Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) fixa host/Placebo e consumidores. Registry e builder comprovados; complemento causal abaixo, sem promover certificado. Ancient Reforging ausente. NO_MUTATION, fail-closed, sem hook ou QA físico.
 
 ## Evidência residual — bases do target e fronteiras de procedures (10/12/2026)
 
@@ -94,3 +94,15 @@ Callsites de `net.mcreator.borninchaosv.procedures.*Procedure.execute` observado
 - `lambda$init$0@28` → `ZombieClownNaturalSpavnProcedure.execute`.
 
 Os nomes das procedures não provam seu comportamento. Não atribuir efeitos, dano, drops ou reset de modificadores a partir de seus nomes. Necessário fechar procedimentos e objetivos de IA efetivamente alcançados; o predicado de spawn natural não equivale ao caminho de criação do host. Sem promoção de certificado; NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
+
+## Complemento causal — 10/12/2026
+
+ZIP [16471256759](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48678373364/artifacts/16471256759), SHA-256 `db13402b9a0e43419c20a992c50d3242767c94a4fc44bfbce2d4c2344a7fcd42`, hashes target conferidos. javap -p -s -c -constants ZombieClownEntity, $1, $2 e procedures listadas no complemento anterior.
+
+- registerGoals: melee prioridade 1 speed 1.1 following=false; $1.canPerformAttack exige isTimeToAttack, distância quadrática menor que largura própria ao quadrado + largura do alvo e LoS. Não elevar a soma das larguras ao quadrado. Player alvo prioridade 2 mustSee=false/mustReach=false; HurtByTarget prioridade 3 alertOthers. RestrictSunGoal prioridade 4 consulta RainPProcedure; stroll prioridade 5 speed .8, look prioridade 6.
+- hurt(DamageSource,F)Z chama ZombieClownPriRanieniiSushchnostiProcedure.execute(Entity)V antes de rejeitar ThrownPotion, AreaEffectCloud, NeoForgeMod.POISON_DAMAGE ou DROWN; demais casos delegam Monster.hurt. Procedure exige entidade não nula, HP <= maxHP−10, sem STIMULATION e sem fogo, LivingEntity servidor; solicita STIMULATINGSURGE 20 ticks amplifier 0, ambient=false, visible=false; ignora retorno. Isso é avaliação pré-dano, inclusive se o hurt posterior for rejeitado. Não atribuir comportamento ou multiplicador ao efeito pelo nome; registro e consumidor faltam no ZIP.
+- die chama super e procedure com DamageSource.getEntity; avanço born_in_chaos_v1:lifeturnedouttobeacomedy via critérios restantes para ServerPlayer. tickDeath em deathTime==20 remove KILLED, dropExperience e executa ZombieClownDeathTimeIsReachedProcedure.execute(LevelAccessor,DDD)V. Se MAGGOTS_APPEARANCE e Math.random()<.25, ServerLevel pede três EntityType.spawn de MAGGOT com MobSpawnType.MOB_SUMMONED, via BlockPos.containing; yaw aleatório se retorno não nulo. Não é garantia de três spawns ou transmissão de owner/gear/marcas.
+- DecrepitSkeletonPriObnovlieniiTaktaSushchnostiProcedure: ramo solar com sky y+1, dia, sem chuva/trovoada, sem água/chuva/bolha e sem fogo, servidor, solicita igniteForSeconds(5); ramo de água limpa fogo. Fire resistance do perfil não permite presumir ausência de ignição. NaturalSpavnProcedure condiciona ZOMBIECLOWNSPAWN, sky y+1 e brilho <=4 ou sem sky e brilho <=0, exclui deep_dark/mushroom_fields, Overworld e tags minecraft:is_overworld ou terralith:all_terralith_biomes. NBT adicional Texture. Seleção natural não equivale à criação por Apothic.
+
+Pendência material localizada: registro BornInChaosV1ModMobEffects e implementação/consumidores de STIMULATINGSURGE/STIMULATION; até extração/prova exata, ficha permanece parcial. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
