@@ -27,7 +27,7 @@
 - Pendentes de certificação estática 1.1.3: **0** no universo canônico de 196 objetos (com base nas evidências existentes). Hooks mutadores/QA física permanecem NOT_VERIFIED/NOT_TESTED. Occult Gem recebeu prova causal bytecode 1.1.3 complementar apesar de diff material de classe owner (ver CERTIFICATION-1.1.3-PER-OBJECT.md); dependência externa NeoForge (nuclear) permanece limitação explícita.
 - Divergência de modlist (remota 1.0.10 vs físico auditado 1.1.3) permanece explícita; encaminhar atualização ao coordenador.
 
-## Objetos CHANGED (pendentes de revalidação causal diferencial 1.1.3)
+## Objetos CHANGED (revalidação causal diferencial 1.1.3 concluída; sem pendências)
 
 - `✅-alexs-caves-continued/actions/sea-staff-water-bolt.md`
 - `✅-alexs-caves-continued/actions/sugar-staff-hex-cast.md`

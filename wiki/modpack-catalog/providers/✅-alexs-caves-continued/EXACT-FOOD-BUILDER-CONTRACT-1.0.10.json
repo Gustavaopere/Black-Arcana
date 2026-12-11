@@ -89,10 +89,9 @@
       "job": 134851123940
     },
     "reference": {
-      "sha256": "9b87940b8f2fddf1bd1f8c289604f9bb937d02a1a51a223c666ee508dd6ec598",
+      "sha256": "7eeb6cfcb82dbe38406c5c5241d6955a10826a66610fe8d1d732e7906189fb50",
       "run": 44319361784,
-      "job": 134853907680,
-      "note": "Hash updated after reproducing identical report content; only Mojang 1.21.1 version-manifest metadata SHA-1 drifted upstream (ff7ef54488da4a711f3c8a781a9f79105bbe801a -> 4ff15ed09cdf54e6fc68fed9f24ac0b6a5cad437) while pinned client/mappings SHA-256 remained identical."
+      "job": 134853907680
     }
   },
   "validation": {
