@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 304/803.**
+**Fichas catalogadas (somente fichas detectadas): 307/803.**
 
-**Barra das fichas catalogadas:** `███████░░░░░░░░░░░░░ 37.9%`
+**Barra das fichas catalogadas:** `████████░░░░░░░░░░░░ 38.2%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 304/803.**
+**Homologadas para perks (somente fichas detectadas): 307/803.**
 
-**Barra dos contratos técnicos estáticos:** `███████░░░░░░░░░░░░░ 37.9%`
+**Barra dos contratos técnicos estáticos:** `████████░░░░░░░░░░░░ 38.2%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -265,7 +265,7 @@
 | ✅ | Invader Alexscaves Gossamer | [ficha/invader-alexscaves-gossamer.md](invader-alexscaves-gossamer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Alexscaves Grottoceratops | [ficha/invader-alexscaves-grottoceratops.md](invader-alexscaves-grottoceratops.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Alexscaves Gummy Bear | [ficha/invader-alexscaves-gummy-bear.md](invader-alexscaves-gummy-bear.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Invader Alexscaves Licowitch | [ficha/invader-alexscaves-licowitch.md](invader-alexscaves-licowitch.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Alexscaves Licowitch | [ficha/invader-alexscaves-licowitch.md](invader-alexscaves-licowitch.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Alexscaves Magnetron | [ficha/invader-alexscaves-magnetron.md](invader-alexscaves-magnetron.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Alexscaves Teletor | [ficha/invader-alexscaves-teletor.md](invader-alexscaves-teletor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Alexscaves Tremorsaurus | [ficha/invader-alexscaves-tremorsaurus.md](invader-alexscaves-tremorsaurus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -310,7 +310,7 @@
 | ✅ | Invader Born In Chaos V1 Bonescaller | [ficha/invader-born-in-chaos-v1-bonescaller.md](invader-born-in-chaos-v1-bonescaller.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Born In Chaos V1 Dark Vortex | [ficha/invader-born-in-chaos-v1-dark-vortex.md](invader-born-in-chaos-v1-dark-vortex.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Born In Chaos V1 Dire Hound Leader | [ficha/invader-born-in-chaos-v1-dire-hound-leader.md](invader-born-in-chaos-v1-dire-hound-leader.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Invader Born In Chaos V1 Door Knight | [ficha/invader-born-in-chaos-v1-door-knight.md](invader-born-in-chaos-v1-door-knight.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Born In Chaos V1 Door Knight | [ficha/invader-born-in-chaos-v1-door-knight.md](invader-born-in-chaos-v1-door-knight.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Born In Chaos V1 Dread Hound | [ficha/invader-born-in-chaos-v1-dread-hound.md](invader-born-in-chaos-v1-dread-hound.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Born In Chaos V1 Fallen Chaos Knight | [ficha/invader-born-in-chaos-v1-fallen-chaos-knight.md](invader-born-in-chaos-v1-fallen-chaos-knight.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Born In Chaos V1 Krampus Henchman | [ficha/invader-born-in-chaos-v1-krampus-henchman.md](invader-born-in-chaos-v1-krampus-henchman.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -320,7 +320,7 @@
 | ⚠️ | Invader Born In Chaos V1 Mother Spider | [ficha/invader-born-in-chaos-v1-mother-spider.md](invader-born-in-chaos-v1-mother-spider.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Born In Chaos V1 Pumpkin Spirit | [ficha/invader-born-in-chaos-v1-pumpkin-spirit.md](invader-born-in-chaos-v1-pumpkin-spirit.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Born In Chaos V1 Sir Pumpkinhead | [ficha/invader-born-in-chaos-v1-sir-pumpkinhead.md](invader-born-in-chaos-v1-sir-pumpkinhead.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Invader Born In Chaos V1 Skeleton Thrasher | [ficha/invader-born-in-chaos-v1-skeleton-thrasher.md](invader-born-in-chaos-v1-skeleton-thrasher.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Born In Chaos V1 Skeleton Thrasher | [ficha/invader-born-in-chaos-v1-skeleton-thrasher.md](invader-born-in-chaos-v1-skeleton-thrasher.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Born In Chaos V1 Supreme Bonescaller | [ficha/invader-born-in-chaos-v1-supreme-bonescaller.md](invader-born-in-chaos-v1-supreme-bonescaller.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Born In Chaos V1 Zombie Bruiser | [ficha/invader-born-in-chaos-v1-zombie-bruiser.md](invader-born-in-chaos-v1-zombie-bruiser.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Born In Chaos V1 Zombie Clown | [ficha/invader-born-in-chaos-v1-zombie-clown.md](invader-born-in-chaos-v1-zombie-clown.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

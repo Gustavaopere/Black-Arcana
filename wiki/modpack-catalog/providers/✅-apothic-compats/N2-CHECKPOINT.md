@@ -662,3 +662,7 @@ HEAD pai `7a5c40784c293eb00415097bf65e6addea104e43`; PR #1366; base `ec64060203f
 ## Consumidores residuais — 11/12/2026 UTC
 
 HEAD pai `1877a68c1078aa925f2c933205bd6a28bc72a06a`, main `ec64060203ff64fcb068f3ae3b310aa22e55e63a`. Run 48706933787 seis jobs success; ZIPs Born 16484253532 e Alex 16483174029 conferidos. Evidências para três promoções registradas em comentário 7609029317; tentativa atômica com ledger falhou por h2 protocol error, nenhuma promoção publicada. 304/803, 304/310 provisório. Missionary, Mother Spider e Sir Pumpkinhead complementados com consumidores; sete procedures selecionadas por callsite. NO_MUTATION, sem merge parcial. Próximo: recuperar novos ZIPs e publicar certificações sem perder evidências; CI pendente.
+
+## Promoção de três contratos — 11/12/2026 UTC
+
+HEAD pai `400256d021d4938f14a2ad22b428d70736855b75`; +3 certificados (Licowitch, Door Knight, Skeleton Thrasher); 307/803 (38,2%), recorte provisório 307/310 (99,0%), 493 condicionadas preservadas, 3 retidas: Missionary, Mother Spider, Sir Pumpkinhead. Global branch 1676/3782; main 8/164 integrais, zero provider integrado. CI do novo HEAD pendente. NO_MUTATION, sem merge parcial.

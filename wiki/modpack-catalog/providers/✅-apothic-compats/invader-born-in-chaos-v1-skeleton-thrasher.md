@@ -1,6 +1,6 @@
 # Invader Born In Chaos V1 Skeleton Thrasher
 
-**Estado:** ⚠️ parcial — JSON, registry e ligação ao builder de atributos comprovados; valores e consumidores internos não delimitados. NO_MUTATION; hook/QA não verificados.
+**Estado:** ✅ contrato técnico estático N2 certificado — perfil regular; variantes Ancient quando existentes condicionadas. NO_MUTATION; hook/QA não verificados.
 
 ## Identidade e proveniência
 
@@ -114,3 +114,10 @@ Os nomes das procedures não provam seu comportamento. Não atribuir efeitos, da
 
 - `BlockBreakKoghdaEffiektNachatprimienienProcedure.execute(Entity)V` @0–166: null retorna; testa item literal Items.SHIELD na mão secundária e, somente se não for shield, na principal; se a entidade é Player, ItemCooldowns.addCooldown(item,100). Não há alteração de bloco, dano ou destruição de escudo nesse corpo. Nenhum cooldown de item aplicado ao mob por esta procedure; BLOCK_BREAK na defesa/invocação do mob funciona também como gate de presença, não como custo de escudo. Sem side guard explícito no corpo.
 - BlockSkeletonTrasherProcedure.onEntityAttacked(LivingIncomingDamageEvent)V encaminha evento.getEntity ao execute; o corpo testa classe regular ou variante NotDespawn, DAMAGE_RESISTANCE presente, BLOCK_BREAK ausente, !onFire e score "blocc"==1, então grava score0 e animação "block". Não há setAmount/cancel no corpo observado; não confundir animação com cancelamento de dano. Leitor helper interno e vínculo de anotação de subscriber ainda não extraídos; não promover antes de fechar essas duas fronteiras. RainPProcedure.execute(LevelAccessor)Z retorna true somente sem chuva e sem trovão; goal RestrictSun usa super && predicado. NO_MUTATION.
+
+## Fechamento do consumidor de scoreboard — 11/12/2026 UTC
+
+[Run 48706933787, artifact 16484253532](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48706933787/artifacts/16484253532), ZIP SHA-256 `dc98a6ed31f5a9f40ae847996b1c22191ff741cef186b1cfd835d322d3fa4dba`; hashes.txt confirma target CF 8268280 SHA-1 `73704f38ac368c03716f9cc8f537470d3b352fa2`, SHA-256 `a0271a24db8622434d9573c5e789d451a05c9211173885049284e1911e2499c7`.
+
+- `BlockSkeletonTrasherProcedure.verbose.txt` comprova RuntimeVisibleAnnotations EventBusSubscriber na classe e SubscribeEvent em onEntityAttacked(LivingIncomingDamageEvent)V, sem prioridade customizada explícita. Entrada @12 encaminha evento e vítima ao execute(Event,Entity)V. Helpers $1/$2 `getScore(String,Entity)I` @0–40 consultam scoreboard da entidade, getObjective, retornam 0 se ausente, senão ScoreHolder.forNameOnly(entity.getScoreboardName), getOrCreatePlayerScore e ScoreAccess.get. Não é contador por atacante nem cooldown de item; pode materializar score no objective existente.
+- Execute usa literal blocc @70/231, consumidores @73/234, score.set(0) @145/306, animação block @161/322 nas rotas regular/NotDespawn. Gates e produtor detalhados acima; nenhum setAmount/setCanceled. Estado é scoreboard nativo, não um novo campo do addon. O efeito BLOCK_BREAK permanece gate, com cooldown de shield apenas no Player conforme corpo comprovado anteriormente. Autoridade Born in Chaos/NeoForge; não interpretar o listener nativo como hook mutador homologado. N2 regular fechado, NO_MUTATION, sem QA físico.
