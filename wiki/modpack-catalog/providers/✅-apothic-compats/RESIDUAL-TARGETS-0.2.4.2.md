@@ -136,3 +136,7 @@ Missionary: StunningStrike consumer, JAWATTACK hit, weather producer documentado
 ## Última fronteira — 11/12/2026 UTC
 
 ZIP 16484463465 (run 48708061079), hash conferido: sete procedures obtidas. Missionary/Mother Spider certificados; Sir Pumpkinhead recebe timer e HOT_FLOOR, resta corpo exato de FelSoilDestructibleObnovlieniieTikaProcedure$1/$2, selecionados por getValue callsites @67/@117. 309/803; 309/310 provisório. NO_MUTATION.
+
+## Fechamento residual
+
+ZIP 16486221686 (run 48710706834), SHA-256 81b30d4afd2bb853701f542a54183e25627aaa5d5a4f46a30819efff5d9dcdd5, contém os dois helpers e confirma fallback −1 sem BlockEntity e leitura de CompoundTag quando presente. Última ficha Sir Pumpkinhead certificada; zero retidas, 310/310 aplicáveis. [Escopo](EVIDENCE-APPLICABILITY-0.2.4.2.md). Gates finais pendentes.
