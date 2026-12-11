@@ -2,6 +2,98 @@
   "schema_version": 1,
   "definition": "COMPLETE_PERK_READY denotes complete scoped STATIC technical catalog of one object with version, targeting applicability and bounded evidence; it NEVER certifies a mutating hook, live gameplay, installed config or provider-wide 100%.",
   "objects": {
+    "✅-alexs-mobs-continued/entities/cockroach.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Interação com maraca, alimentação, coordenação/dança, imunidades, shearing, loot e reprodução/ooteca.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/cockroach.md",
+          "reason": "Registry alexsmobs:cockroach @525–536 bootstrap224, classe SHA-256 e87abe2498bb0ca2e4008e0a43f2b4a66222a6a6ee61d349af7b307d8e51d913."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/cockroach.md",
+          "reason": "Maraca e alimento alteram flags, cura e coordenação; dança bloqueia entrada travel, breaded suprime início de fuga de Player/luz; shearing/headless, imunidades e produção de ooteca/loot documentadas; callback record e gate jukebox."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/cockroach.md",
+          "reason": "HP6 speed .35; heal5; músico caixa10/distância10; evento 67, sorteio .3 a cada20, danceProgress 0–5; jukebox 3.46; dimensões .7×.9 escaladas durante dança; ooteca 24000–47999 ticks, ovo 0–2 tentativas; loot e condições na ficha."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/cockroach.md",
+          "reason": "Alimentação e pickup com predicate compartilhado, adulto vivo não headless para shear, alvo cockroach sem maraca e NO_SPECTATORS; fuga breaded e jukebox/posição documentados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/cockroach.md",
+          "reason": "shrink1 da maraca no ramo direto, pickup/consumo conforme callback, sem mana; drop e spawn solicitados, não garantidos."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/cockroach.md",
+          "reason": "Flags SynchedEntityData/NBT, RNG, loot, travel, damage e callbacks nativos; sem modificar ou duplicar settlement; NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/cockroach.md",
+          "reason": "CI 48686621243 SUCCESS no HEAD 67f65e445b48da577e5b652ba4c02244e3184bcc; artifact 16474957367 ZIP SHA-256 1d2219a96225efa11b4887adf70e8f6ce742cdc895c2f064a1172546387bbe11 JSON ad8cc96d86ba904ee0cee539b2d22005b8013885574222c33591b8372daafe41, grupo residual_targeting_and_block_producers; host 16475580986 ZIP 13f0da40a679234f411a6b66e1b130d5e00b89f4d534776f43085fff42ef2c5a JSON b2908f63eef7b84c586f2d9c32212cbbd3db4722592ebbdcd8775154a9a08625. Digests recalculados; publisher 2.1.13 confirmado; outras evidências e reprodução nas fichas."
+        }
+      }
+    },
+    "✅-alexs-mobs-continued/entities/devils-hole-pupfish.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Alimentação em blocos marcados, geração de recompensa, perseguição em pares e reprodução, escala e movimento aquático.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/devils-hole-pupfish.md",
+          "reason": "Registry alexsmobs:devils_hole_pupfish @1613–1624 bootstrap288, classe SHA-256 69e766c382af955efc28741dc622a994d1cc9ddff7cf9f5fb1ec43728e6e11de."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/devils-hole-pupfish.md",
+          "reason": "EatMossGoal procura bloco de tag e LOS; alimentação incrementa contador, recompensa 1/3 e flag reprodução 1/3 separada; ChaseGoal liga parceiros e troca driver, stop pode solicitar nascimento; persistência e travel delimitados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/devils-hole-pupfish.md",
+          "reason": "HP2 speed .34; busca 16 anéis (0–15), Y−9..1, intervalo 200–349, alimentação 60–119 limiar >, d²<1.15; chase 600, cooldown100–199, speed1.2+.45r e .2+.7v; reward slime_ball1, filhote escala .65+.35r e idade−24000; ar600/dryOut2."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/devils-hole-pupfish.md",
+          "reason": "Água/bolha no início dos goals, tag pupfish_eatables e LOS, continuação d²<256; parceiro distinto, sem chasePartner, cooldown<=0, AABB10/8/10, ordenação d²; sem requisito de ambos flags ou adultos na seleção."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/devils-hole-pupfish.md",
+          "reason": "Não consome bloco no tick observado, sem mana; duas rolagens e ciclos independentes; loot host, addFreshEntity não garantido."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/devils-hole-pupfish.md",
+          "reason": "Goals, campos/estado sincronizado, NBT e bucket, RNG, loot e spawn nativos; não duplicar recompensa, reprodução ou posição; NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/devils-hole-pupfish.md",
+          "reason": "CI 48686621243 SUCCESS no HEAD 67f65e445b48da577e5b652ba4c02244e3184bcc; artifact 16474957367 ZIP SHA-256 1d2219a96225efa11b4887adf70e8f6ce742cdc895c2f064a1172546387bbe11 JSON ad8cc96d86ba904ee0cee539b2d22005b8013885574222c33591b8372daafe41, grupo residual_targeting_and_block_producers; host 16475580986 ZIP 13f0da40a679234f411a6b66e1b130d5e00b89f4d534776f43085fff42ef2c5a JSON b2908f63eef7b84c586f2d9c32212cbbd3db4722592ebbdcd8775154a9a08625. Digests recalculados; publisher 2.1.13 confirmado; outras evidências e reprodução nas fichas."
+        }
+      }
+    },
     "✅-alexs-mobs-continued/entities/blobfish.md": {"status":"COMPLETE_PERK_READY","claim_scope":"STATIC_TECHNICAL_CATALOG_ONLY","evidence_grade":"SHA_EXACT_BINARY_BEHAVIOR","version":"2.1.13","artifact_sha1":"50ddafdf3d12b33331e4eecb4ab514ae451baadd","artifact_sha256":"eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8","artifact_size_bytes":27452738,"mutating_hook":"NOT_VERIFIED","physical_qa":"NOT_TESTED","perk_certification":"NOT_CERTIFIED","runtime_dispatch":"NOT_VERIFIED","mutation":"NO_MUTATION","provider_universe_closed":false,"scope_note":"Proteção respiratória por SLIME_BALL, estado sincronizado e persistência, deslocamento aquático e dimensões nativas.","evidence":{"identity":{"path":"wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/blobfish.md","reason":"alexsmobs:blobfish; registry @491–502 bootstrap222, EntityBlobfish class SHA-256 1d1de79f7bdbc9478785dc18e6c358ca6caf67f56d559c1b496a804e010a36d1."},"behavior":{"path":"wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/blobfish.md","reason":"mobInteract com SLIME_BALL em animal vivo não slimed grava flag e shrink1; handleAirSupply impede perda de ar fora da água quando slimed, escreve2000; persistência NBT/bucket comprovada; travel aquático nativo."},"parameters":{"path":"wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/blobfish.md","reason":"HP8, speed .25; inputAir−1, ao chegar −20 reseta0 e solicita drown 0 ou 1 com nextInt(2); caso contrário ar2000; travel delta×.9 e Y−.005 se sem target; dimensões escala e eyeHeight .65×altura."},"targeting":{"path":"wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/blobfish.md","reason":"Portador da flag é o próprio Blobfish vivo; stack SLIME_BALL, !isSlimed; gate água/bolhas e ar; sem área ou alvo externo."},"costs":{"path":"wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/blobfish.md","reason":"shrink1 explícito no ramo de slime sem gate creative; sem mana, contador ou custo adicional no callback respiratório."},"integration":{"path":"wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/blobfish.md","reason":"SynchedEntityData SLIMED, NBT Slimed, bucket Slimed; método handleAirSupply(I)V e mobInteract como fronteiras observáveis. Provider/host autoridade; não repetir débito ou escrever ar/flag por hook não homologado."},"validation":{"path":"wiki/modpack-catalog/providers/✅-alexs-mobs-continued/entities/blobfish.md","reason":"CI 48683321585 SUCCESS, HEAD ea0331d54dbca78f479ab2f3b777db3e471869cd, artifact 16473101281 ZIP SHA-256 8b9623f1880bf3ebeb4ca8c5f45e953381b3a7aca946313d071d28fb69858b51 JSON a5eb69aaa03670b8f17ee1116b7b91c7ce3b654a91221e97c8dd907136e7fb11; ambos recalculados; artefato anterior 16471829135 para gatilho/consumidor."}}},
     "✅-alexs-mobs-continued/entities/raccoon.md": {
       "status": "COMPLETE_PERK_READY",

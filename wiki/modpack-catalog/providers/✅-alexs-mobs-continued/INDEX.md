@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 150/152.**
+**Fichas catalogadas (somente fichas detectadas): 152/152.**
 
-**Barra das fichas catalogadas:** `███████████████████░ 98.7%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 150/152.**
+**Homologadas para perks (somente fichas detectadas): 152/152.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████████░ 98.7%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -87,13 +87,13 @@
 | ✅ | Capuchin Monkey | [entities/capuchin-monkey.md](entities/capuchin-monkey.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Catfish | [entities/catfish.md](entities/catfish.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Centipede Head | [entities/centipede-head.md](entities/centipede-head.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Cockroach | [entities/cockroach.md](entities/cockroach.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Cockroach | [entities/cockroach.md](entities/cockroach.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cosmaw | [entities/cosmaw.md](entities/cosmaw.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cosmic Cod | [entities/cosmic-cod.md](entities/cosmic-cod.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Crimson Mosquito | [entities/crimson-mosquito.md](entities/crimson-mosquito.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Crocodile | [entities/crocodile.md](entities/crocodile.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Crow | [entities/crow.md](entities/crow.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Devils Hole Pupfish | [entities/devils-hole-pupfish.md](entities/devils-hole-pupfish.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Devils Hole Pupfish | [entities/devils-hole-pupfish.md](entities/devils-hole-pupfish.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dropbear | [entities/dropbear.md](entities/dropbear.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Elephant | [entities/elephant.md](entities/elephant.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Emu | [entities/emu.md](entities/emu.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -182,7 +182,7 @@
 | ✅ | Damage Types | 2/2 (100.0%) | 2 | [Abrir índice](damage-types/INDEX.md) |
 | ✅ | Effects | 19/19 (100.0%) | 19 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Enchantments | 4/4 (100.0%) | 4 | [Abrir índice](enchantments/INDEX.md) |
-| ⚠️ | Entities | 81/83 (97.6%) | 81 | [Abrir índice](entities/INDEX.md) |
+| ✅ | Entities | 83/83 (100.0%) | 83 | [Abrir índice](entities/INDEX.md) |
 | ✅ | Equipment | 13/13 (100.0%) | 13 | [Abrir índice](equipment/INDEX.md) |
 | ✅ | Items | 1/1 (100.0%) | 1 | [Abrir índice](items/INDEX.md) |
 | ✅ | Potions | 1/1 (100.0%) | 1 | [Abrir índice](potions/INDEX.md) |

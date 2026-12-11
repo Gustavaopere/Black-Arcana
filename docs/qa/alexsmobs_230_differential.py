@@ -955,21 +955,20 @@ def interoperability_followup_pass(old, javap, output):
     # pickup predicate, sapling timer and residual semantic roots.
     # Previous pickup predicates and disposition are preserved in artifact 16471829135.
     # Prior full bodies are pinned in artifact 16473101281.
-    evidence["residual_targeting_and_block_producers"] = gap_snapshot(old, "2.1.13", javap, {
-        "EntityBlobfish": {"hasClearance", "setBlobfishScale", "getBlobfishScale", "finalizeSpawn", "requiresCustomPersistence", "removeWhenFarAway", "getBucketItemStack"},
-        "EntityCockroach$1": None,
-        "EntityCockroach$2": None,
-        "EntityCockroach": {"<clinit>", "setBreaded", "isBreaded", "setHeadless", "isHeadless", "travel", "getDefaultDimensions", "requiresCustomPersistence", "removeWhenFarAway"},
-        "EntityDevilsHolePupfish$ChaseGoal": {"<init>", "canUse", "canContinueToUse", "start", "tick", "lambda$new$0"},
-        "EntityDevilsHolePupfish$EatMossGoal": {"<init>", "canUse", "canContinueToUse", "start", "stop", "searchForDestination", "isMossBlock", "isCloseToMoss"},
-        "EntityDevilsHolePupfish": {"setPupfishScale", "getPupfishScale", "travel", "requiresCustomPersistence", "removeWhenFarAway", "getBucketItemStack"},
-        "BlockCrystalizedMucus": {"<init>", "decaying", "getDistanceAt", "<clinit>"},
-        "BlockEnderResidue": {"<init>", "fewerNeigboursThan", "getCloneItemStack", "<clinit>"},
-    }, {"setRecordPlayingNearby"}, {"CRYSTALIZED_MUCUS", "ENDER_RESIDUE"})
+    # Previous fauna and block bodies are pinned in artifact 16474957367.
+    # Focus only remaining registry disposition, not already certified entity methods.
+    evidence["final_registry_disposition"] = gap_snapshot(old, "2.1.13", javap, {
+        "BlockCrystalizedMucus": {"getStateForPlacement", "isRandomlyTicking", "getLightBlock", "lambda$new$0", "lambda$new$1"},
+        "BlockEnderResidue": {"lambda$new$0", "lambda$new$1", "lambda$new$2"},
+        "EntityCombJelly": {"bakeAttributes", "travel", "finalizeSpawn", "getJellyScale"},
+        "AMItemRegistry": {"<clinit>"},
+        "ItemModArmor": {"getDefaultAttributeModifiers", "buildAMModifiers"},
+        "ServerEvents": {"onLivingUpdate", "onLivingDamageEvent"},
+    }, set(), {"CRYSTALIZED_BANANA_SLUG_MUCUS", "FEDORA", "NOVELTY_HAT", "CHORUS_ON_A_STICK", "KOMODO_SPIT_BOTTLE", "POISON_BOTTLE", "LAVA_BOTTLE", "MUNGAL_SPORES", "MOSQUITO_REPELLENT_STEW"})
     resource_names = ("leafcutter", "bananas", "insect_items", "gorilla", "grizzly", "komodo_dragon",
                       "orca", "raccoon", "rattlesnake", "roadrunner", "seagull", "tasmanian_devil",
                       "seal", "shoebill", "skelewag", "snow_leopard", "toucan", "triops",
-                      "hammerhead", "soul_vulture", "tarantula_hawk", "blobfish", "cockroach", "pupfish", "crystalized_mucus", "ender_residue")
+                      "hammerhead", "soul_vulture", "tarantula_hawk", "blobfish", "cockroach", "pupfish", "crystalized_mucus", "crystalized_banana_slug_mucus", "ender_residue", "fedora", "novelty_hat", "komodo_spit", "poison_bottle", "lava_bottle", "mungal_spores", "mosquito_repellent_stew")
     with ZipFile(old) as archive:
         resources = {}
         for path in sorted(archive.namelist()):

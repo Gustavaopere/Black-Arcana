@@ -2,21 +2,21 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 81/83.**
+**Fichas catalogadas (somente fichas detectadas): 83/83.**
 
-**Barra das fichas catalogadas:** `███████████████████░ 97.6%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 81/83.**
+**Homologadas para perks (somente fichas detectadas): 83/83.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████████░ 97.6%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
@@ -33,13 +33,13 @@
 | ✅ | Capuchin Monkey | [ficha/capuchin-monkey.md](capuchin-monkey.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Catfish | [ficha/catfish.md](catfish.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Centipede Head | [ficha/centipede-head.md](centipede-head.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Cockroach | [ficha/cockroach.md](cockroach.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Cockroach | [ficha/cockroach.md](cockroach.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cosmaw | [ficha/cosmaw.md](cosmaw.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cosmic Cod | [ficha/cosmic-cod.md](cosmic-cod.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Crimson Mosquito | [ficha/crimson-mosquito.md](crimson-mosquito.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Crocodile | [ficha/crocodile.md](crocodile.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Crow | [ficha/crow.md](crow.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Devils Hole Pupfish | [ficha/devils-hole-pupfish.md](devils-hole-pupfish.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Devils Hole Pupfish | [ficha/devils-hole-pupfish.md](devils-hole-pupfish.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dropbear | [ficha/dropbear.md](dropbear.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Elephant | [ficha/elephant.md](elephant.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Emu | [ficha/emu.md](emu.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
