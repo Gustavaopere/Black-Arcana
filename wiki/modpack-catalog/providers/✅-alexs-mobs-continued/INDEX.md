@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 155/159.**
+**Fichas catalogadas (somente fichas detectadas): 159/159.**
 
-**Barra das fichas catalogadas:** `███████████████████░ 97.5%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 155/159.**
+**Homologadas para perks (somente fichas detectadas): 159/159.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████████░ 97.5%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -174,10 +174,10 @@
 | ✅ | Unsettling Kimono | [equipment/unsettling-kimono.md](equipment/unsettling-kimono.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Blobfish Food | [items/blobfish-food.md](items/blobfish-food.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mimicream | [items/mimicream.md](items/mimicream.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ancient Dart Loot | [loot-modifiers/ancient-dart-loot.md](loot-modifiers/ancient-dart-loot.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Banana Drop | [loot-modifiers/banana-drop.md](loot-modifiers/banana-drop.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Blossom Drop | [loot-modifiers/blossom-drop.md](loot-modifiers/blossom-drop.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Pigshoes Loot | [loot-modifiers/pigshoes-loot.md](loot-modifiers/pigshoes-loot.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ancient Dart Loot | [loot-modifiers/ancient-dart-loot.md](loot-modifiers/ancient-dart-loot.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Banana Drop | [loot-modifiers/banana-drop.md](loot-modifiers/banana-drop.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Blossom Drop | [loot-modifiers/blossom-drop.md](loot-modifiers/blossom-drop.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Pigshoes Loot | [loot-modifiers/pigshoes-loot.md](loot-modifiers/pigshoes-loot.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Speed Iii | [potions/speed-iii.md](potions/speed-iii.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
@@ -192,7 +192,7 @@
 | ✅ | Entities | 83/83 (100.0%) | 83 | [Abrir índice](entities/INDEX.md) |
 | ✅ | Equipment | 13/13 (100.0%) | 13 | [Abrir índice](equipment/INDEX.md) |
 | ✅ | Items | 2/2 (100.0%) | 2 | [Abrir índice](items/INDEX.md) |
-| ⚠️ | Loot Modifiers | 0/4 (0.0%) | 0 | [Abrir índice](loot-modifiers/INDEX.md) |
+| ✅ | Loot Modifiers | 4/4 (100.0%) | 4 | [Abrir índice](loot-modifiers/INDEX.md) |
 | ✅ | Potions | 1/1 (100.0%) | 1 | [Abrir índice](potions/INDEX.md) |
 
 ## Critério do ✅
