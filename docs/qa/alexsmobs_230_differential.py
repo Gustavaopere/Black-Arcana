@@ -950,17 +950,19 @@ def interoperability_followup_pass(old, javap, output):
     evidence = {}
     # Prior full method bodies are preserved at artifact 16463353683.
     # Collect only missing producer/host boundaries; no new certificates here.
-    evidence["remaining_fauna_producer_boundaries"] = gap_snapshot(old, "2.1.13", javap, {
-        "AMCompat": {"doHurtTarget", "spawnAtLocation", "lootKey"},
-        "EntitySoulVulture": {"<clinit>"},
-        "EntityShoebill": {"lambda$static$0", "<clinit>"},
-        "EntityTasmanianDevil": {"lambda$registerGoals$0"},
-        "EntitySeagull$AITargetItems": None,
-        "EntityRaccoon": {"<clinit>", "registerGoals"},
-        "EntityRaccoon$AIStealFromVillagers": {"<clinit>"},
-        "EntityToucan": {"isGolden"},
-        "BlockTriopsEggs": {"<init>"},
-        "EntityTriops": {"<init>", "handleAirSupply"},
+    # Remaining four cards; previous full bodies remain pinned in the cards.
+    evidence["remaining_four_causal_boundaries"] = gap_snapshot(old, "2.1.13", javap, {
+        "CreatureAITargetItems": {"<init>", "canUse", "getFollowDistance", "getTargetableArea", "start", "stop"},
+        "ITargetsDroppedItems": {"getMaxDistToItem"},
+        "TameableAIDestroyTurtleEggs": None,
+        "RaccoonAIBeg": {"canUse", "canContinueToUse", "start", "stop", "tick"},
+        "EntityRaccoon": {"shouldFollow", "bondWithBlueJays", "getCarpetItemBeingWorn"},
+        "EntitySeagull": {"getSeagullGround", "getTreasurePos", "setTreasurePos"},
+        "EntityTarantulaHawk": {"registerGoals", "tick", "mobInteract", "positionRider", "setDragging", "setDigging"},
+        "EntityTarantulaHawk$AIMelee": {"canUse", "stop"},
+        "EntityToucan": {"setSaplingState", "getSaplingState", "getSaplingTime", "defineSynchedData"},
+        "AMConfig": {"<clinit>", "bake"},
+        "AMCompat": {"startRiding", "isArthropod"},
     }, set(), set())
     resource_names = ("leafcutter", "bananas", "insect_items", "gorilla", "grizzly", "komodo_dragon",
                       "orca", "raccoon", "rattlesnake", "roadrunner", "seagull", "tasmanian_devil",
