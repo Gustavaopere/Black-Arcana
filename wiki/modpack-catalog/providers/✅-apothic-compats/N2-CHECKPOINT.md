@@ -603,3 +603,8 @@ HEAD pai 5adb903d0cadadf43d45545b47873f3b0ad29bb2. Corrigida coluna de certifica
 ## Vallumraptor — complemento sem promoção (10/12/2026)
 
 HEAD pai 0a35caaeae2e6dbee82640a5b34aa403bb9b4873; combate, targeting, matilha, estado e transição tame demonstrados por ZIP 16468193764. AnimalLootChestsGoal/MobTargetItemGoal pendentes, acrescentados à seleção residual por referências exatas. Branch 295/803, 295/310 provisório, 15 retidas, 493 condicionadas. Ledger preservado. NO_MUTATION; sem merge parcial; CI a verificar.
+
+
+## Retomada — Zombie Clown e aquisição Vallumraptor (10/12/2026, UTC 11/12)
+
+HEAD pai 56b39945331cba98aa5dda4932db3dc5abb628e6; main ec64060203ff64fcb068f3ae3b310aa22e55e63a; PR #1366. CI pai 60 workflows retornados success, run residual 48681276491. ZIPs 16472466648 e 16472407047 SHA-256 calculados localmente e hashes target conferidos. +1 N2 Zombie Clown: registro, área, filtros, duração e consumidores STIMULATINGSURGE/STIMULATION fechados. Vallumraptor complementado com produtores de roubo e aquisição, sem promoção por predicados delegados residuais. Branch 296/803, 296/310 recorte provisório (14 retidas), 493 condicionadas; global branch 1665/3782; main zero deste provider, 8/164 integrais. Ledger anterior preservado semanticamente; NO_MUTATION, sem merge parcial; CI do novo HEAD a verificar.

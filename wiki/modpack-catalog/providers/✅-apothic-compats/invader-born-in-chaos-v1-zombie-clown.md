@@ -1,6 +1,6 @@
 # Invader Born In Chaos V1 Zombie Clown
 
-**Estado:** ⚠️ parcial — perfil, atributos, goals, reação, imunidades, morte e spawn natural documentados; definição/consumidor do efeito STIMULATINGSURGE ainda pendente. NO_MUTATION; hook/QA não verificados.
+**Estado:** ✅ contrato técnico estático N2 certificado — perfil, atributos, goals, reação pré-dano, área e consumidores de STIMULATINGSURGE/STIMULATION, imunidades, morte e spawn natural demonstrados. NO_MUTATION; hook/QA não verificados.
 
 ## Identidade e proveniência
 
@@ -70,7 +70,7 @@ ApothMobEvents.trySpawnInvader → InvaderRegistry/Constraints/TieredWeights →
 
 ## Interoperabilidade e validação
 
-[Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) fixa host/Placebo e consumidores. Registry e builder comprovados; complemento causal abaixo, sem promover certificado. Ancient Reforging ausente. NO_MUTATION, fail-closed, sem hook ou QA físico.
+[Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) fixa host/Placebo e consumidores. Registry, builder e cadeia causal relevante comprovados pelos complementos abaixo. Ancient Reforging ausente. NO_MUTATION, fail-closed, sem hook ou QA físico.
 
 ## Evidência residual — bases do target e fronteiras de procedures (10/12/2026)
 
@@ -105,4 +105,17 @@ ZIP [16471256759](https://github.com/Gustavaopere/Black-Arcana/actions/runs/4867
 - die chama super e procedure com DamageSource.getEntity; avanço born_in_chaos_v1:lifeturnedouttobeacomedy via critérios restantes para ServerPlayer. tickDeath em deathTime==20 remove KILLED, dropExperience e executa ZombieClownDeathTimeIsReachedProcedure.execute(LevelAccessor,DDD)V. Se MAGGOTS_APPEARANCE e Math.random()<.25, ServerLevel pede três EntityType.spawn de MAGGOT com MobSpawnType.MOB_SUMMONED, via BlockPos.containing; yaw aleatório se retorno não nulo. Não é garantia de três spawns ou transmissão de owner/gear/marcas.
 - DecrepitSkeletonPriObnovlieniiTaktaSushchnostiProcedure: ramo solar com sky y+1, dia, sem chuva/trovoada, sem água/chuva/bolha e sem fogo, servidor, solicita igniteForSeconds(5); ramo de água limpa fogo. Fire resistance do perfil não permite presumir ausência de ignição. NaturalSpavnProcedure condiciona ZOMBIECLOWNSPAWN, sky y+1 e brilho <=4 ou sem sky e brilho <=0, exclui deep_dark/mushroom_fields, Overworld e tags minecraft:is_overworld ou terralith:all_terralith_biomes. NBT adicional Texture. Seleção natural não equivale à criação por Apothic.
 
-Pendência material localizada: registro BornInChaosV1ModMobEffects e implementação/consumidores de STIMULATINGSURGE/STIMULATION; até extração/prova exata, ficha permanece parcial. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+A pendência de registro e consumidores STIMULATINGSURGE/STIMULATION foi superada pelo ZIP abaixo. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.
+
+
+## Fechamento da reação de estimulação — 10/12/2026 (UTC 11/12)
+
+[ZIP 16472466648](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48681276491/artifacts/16472466648), SHA-256 `05f554864037490ee9ab2a1a54efab7278ba2fc5db9f323b5906cd60cb4643ea` calculado localmente, hashes.txt confirma SHA-1/SHA-256 do target 1.7.6 acima. Disassembly javap -p -s -c -constants, pacote net.mcreator.borninchaosv:
+
+- init.BornInChaosV1ModMobEffects.<clinit> @474–485 registra stimulation e @491–502 stimulatingsurge. potion.StimulatingsurgeMobEffect é NEUTRAL, sem modificador de atributo no construtor. onEffectStarted(LivingEntity,I)V @0–20 chama procedures.StimulatingsurgePriNalozhieniiEffiektaProcedure.execute(LevelAccessor,DDD,Entity)V; o gatilho é início do efeito, não um pulso periódico durante seus 20 ticks solicitados.
+- A procedure do surge @95–259 busca Entity na AABB centrada em (entidade.x, y recebido, entidade.z), inflada 3.5 em cada eixo; predicado lambda sempre true, ordenação por distanceToSqr, não há filtro radial, limite de quantidade, LoS, aliado ou exclusão da própria entidade nesse corpo. Apenas Monster e LivingEntity, lado não cliente, recebem pedido de STIMULATION por 400 ticks, amplifier 0, ambient=false, visible=false (addEffect retorno ignorado). O próprio clown pode ser incluído. Sons e partículas não equivalem a dano. Nenhuma autoria de dano ou custo de mana é criada por esse caminho; efeitos podem ser recusados/mesclados pelo host.
+- potion.StimulationMobEffect.<init> @9–50: BENEFICIAL, MOVEMENT_SPEED e ATTACK_SPEED recebem ADD_MULTIPLIED_BASE de 0.25, IDs born_in_chaos_v1:effect.stimulation_0 e :effect.stimulation_1; amplifier solicitado 0. O modificador soma-se ao canal multiplicado pela base segundo o pipeline host, não necessariamente +25% do valor efetivo já modificado. Não modifica ATTACK_DAMAGE diretamente; atributo ausente e aplicação/remoção efetiva dependem do host.
+- onEffectStarted(LivingEntity,I)V chama StimulationPriNalozhieniiEffiektaProcedure.execute(Entity)V @17–24: remove MOVEMENT_SLOWDOWN, ignora retorno. shouldApplyEffectTickThisTick(II)Z retorna true; applyEffectTick(LivingEntity,I)Z chama StimulationKazhdyiTikVoVriemiaEffiektaProcedure.execute(LevelAccessor,DDD,Entity)V e delega super. @6–53 partículas ServerLevel; @53–251 exige LivingEntity com INTOXICATION e Player, só ServerPlayer pode receber critérios restantes de born_in_chaos_v1:shakeand_mix; isso não cria efeito adicional no Monster estimulado. Sem dano/cura nesse consumidor.
+- Interoperabilidade: o limiar maxHP−10 lê valores efetivos antes do dano corrente e pode ser alterado pelo modificador permanente de HP do perfil. O efeito MOVEMENT_SPEED compartilha o atributo do invader; não inferir cadência do MeleeAttackGoal a partir de ATTACK_SPEED de jogador. Targeting, alcance, duração, amplificador, filtros e custo do evento são observáveis; não se homologam mutações nem se cria segundo pipeline. Estado de MobEffectInstance segue host, sem persistência autônoma nova demonstrada.
+
+Contrato N2 do perfil regular encerrado com a cadeia causal acima; sem lançamento físico ou hook mutador homologado. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

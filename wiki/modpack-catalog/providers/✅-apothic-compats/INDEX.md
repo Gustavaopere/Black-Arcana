@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 295/803.**
+**Fichas catalogadas (somente fichas detectadas): 296/803.**
 
-**Barra das fichas catalogadas:** `███████░░░░░░░░░░░░░ 36.7%`
+**Barra das fichas catalogadas:** `███████░░░░░░░░░░░░░ 36.9%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 295/803.**
+**Homologadas para perks (somente fichas detectadas): 296/803.**
 
-**Barra dos contratos técnicos estáticos:** `███████░░░░░░░░░░░░░ 36.7%`
+**Barra dos contratos técnicos estáticos:** `███████░░░░░░░░░░░░░ 36.9%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -323,7 +323,7 @@
 | ⚠️ | Invader Born In Chaos V1 Skeleton Thrasher | [ficha/invader-born-in-chaos-v1-skeleton-thrasher.md](invader-born-in-chaos-v1-skeleton-thrasher.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Invader Born In Chaos V1 Supreme Bonescaller | [ficha/invader-born-in-chaos-v1-supreme-bonescaller.md](invader-born-in-chaos-v1-supreme-bonescaller.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Born In Chaos V1 Zombie Bruiser | [ficha/invader-born-in-chaos-v1-zombie-bruiser.md](invader-born-in-chaos-v1-zombie-bruiser.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Invader Born In Chaos V1 Zombie Clown | [ficha/invader-born-in-chaos-v1-zombie-clown.md](invader-born-in-chaos-v1-zombie-clown.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Invader Born In Chaos V1 Zombie Clown | [ficha/invader-born-in-chaos-v1-zombie-clown.md](invader-born-in-chaos-v1-zombie-clown.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Born In Chaos V1 Zombie Lumberjack | [ficha/invader-born-in-chaos-v1-zombie-lumberjack.md](invader-born-in-chaos-v1-zombie-lumberjack.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Cataclysm Amethyst Crab | [ficha/invader-cataclysm-amethyst-crab.md](invader-cataclysm-amethyst-crab.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Invader Cataclysm Berserker | [ficha/invader-cataclysm-berserker.md](invader-cataclysm-berserker.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
