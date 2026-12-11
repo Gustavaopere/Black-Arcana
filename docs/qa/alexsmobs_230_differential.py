@@ -985,7 +985,7 @@ def interoperability_followup_pass(old, javap, output):
     resource_names = ("leafcutter", "bananas", "insect_items", "gorilla", "grizzly", "komodo_dragon",
                       "orca", "raccoon", "rattlesnake", "roadrunner", "seagull", "tasmanian_devil",
                       "seal", "shoebill", "skelewag", "snow_leopard", "toucan", "triops",
-                      "hammerhead", "soul_vulture", "tarantula_hawk", "blobfish", "cockroach", "pupfish", "crystalized_mucus", "crystalized_banana_slug_mucus", "ender_residue", "fedora", "novelty_hat", "komodo_spit", "poison_bottle", "lava_bottle", "mungal_spores", "mosquito_repellent_stew")
+                      "hammerhead", "soul_vulture", "tarantula_hawk", "blobfish", "cockroach", "pupfish", "crystalized_mucus", "crystalized_banana_slug_mucus", "ender_residue", "fedora", "novelty_hat", "komodo_spit", "poison_bottle", "lava_bottle", "mungal_spores", "mosquito_repellent_stew", "rainbow_glass", "ancient_dart")
     with ZipFile(old) as archive:
         resources = {}
         for path in sorted(archive.namelist()):
@@ -1034,9 +1034,13 @@ def host_final_pass(server, srg, universal, javap, output, followup=False):
             p+"level/ExplosionDamageCalculator": {"shouldDamageEntity", "getEntityDamageAmount", "getKnockbackMultiplier"},
             p+"level/EntityBasedExplosionDamageCalculator": None,
             p+"level/block/state/BlockBehaviour$BlockStateBase": {"canHarvestBlock"},
-            p+"level/block/Block": {"getFriction"},
+            p+"level/block/Block": {"getFriction", "<init>"},
+            p+"level/block/TransparentBlock": {"<init>"},
+            p+"level/block/HalfTransparentBlock": {"<init>"},
+            p+"level/block/state/BlockBehaviour": {"<init>"},
+            p+"level/block/state/BlockBehaviour$Properties": {"friction"},
             "net/neoforged/neoforge/common/extensions/IBlockStateExtension": {"getFriction", "canHarvestBlock"},
-            "net/neoforged/neoforge/common/extensions/IBlockExtension": {"canHarvestBlock"},
+            "net/neoforged/neoforge/common/extensions/IBlockExtension": {"canHarvestBlock", "getFriction"},
             "net/neoforged/neoforge/common/CommonHooks": {"getProjectile", "doPlayerHarvestCheck", "firePlayerHarvestCheck", "canMobEffectBeApplied"},
             "net/neoforged/neoforge/event/EventHooks": {"doPlayerHarvestCheck", "firePlayerHarvestCheck", "getEntitySizeForge", "onEnderTeleport"},
             p+"item/ItemStack": {"mineBlock", "finishUsingItem", "consume"},

@@ -2,21 +2,21 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
+**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 8/8.**
+**Fichas catalogadas (somente fichas detectadas): 8/9.**
 
-**Barra das fichas catalogadas:** `████████████████████ 100.0%`
+**Barra das fichas catalogadas:** `█████████████████░░░ 88.9%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 8/8.**
+**Homologadas para perks (somente fichas detectadas): 8/9.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
+**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 88.9%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
+**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
@@ -25,6 +25,7 @@
 | ✅ | Capsid | [ficha/capsid.md](capsid.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gustmaker | [ficha/gustmaker.md](gustmaker.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Hummingbird Feeder | [ficha/hummingbird-feeder.md](hummingbird-feeder.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Rainbow Glass | [ficha/rainbow-glass.md](rainbow-glass.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sculk Boomer | [ficha/sculk-boomer.md](sculk-boomer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Skunk Spray | [ficha/skunk-spray.md](skunk-spray.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Void Worm Beak | [ficha/void-worm-beak.md](void-worm-beak.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

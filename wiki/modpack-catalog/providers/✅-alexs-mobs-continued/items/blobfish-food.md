@@ -1,6 +1,6 @@
 # Blobfish Food
 
-**Estado:** ⚠️ evidência técnica N2 individual completada; registro do certificado no ledger pendente. NO_MUTATION.
+**✅ Contrato técnico estático N2 certificado — publisher primário 2.1.13 — 11/12/2026.** NO_MUTATION.
 
 > Lacunas intermediárias são histórico de coleta; consultar a seção final.
 
@@ -35,4 +35,4 @@ CI [48696143754](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48696
 
 CI [48698608563](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48698608563) SUCCESS no HEAD `734759e43d2d93987760c0dee67a5d7a131e5977`; artifact 16479229552 ZIP SHA-256 `43d1656f138be789cc842918e5379a3de0c05061929d76e64f8b99c59a28fa63`, interoperability-followup.json SHA-256 `1c505dd7f3264038f70408be391ad4d0a9e41b7d41ee4c1cff4b4b257ad6a98e`. Host artifact 16480193023 ZIP SHA-256 `ef5b62ea62a715132d1e46a8a2eced983ab56d94932c0187bdaecd6b5592c320`, host-followup.json SHA-256 `791145f3673056b79645011df83d2504878e46cee547782d01953b24649e14d0`. Digests ZIP confirmados com Actions; ZIPs e JSONs recalculados. Publisher 2.1.13 SHA-exato, NeoForge 21.1.250. Reprodução docs/qa/alexsmobs_230_differential.py --interoperability-followup-output (residual_item_boundaries) e --host-followup-output.
 
-Os sete campos N2 estão documentados para o escopo individual. Formalização no ledger ainda pendente por falha de transporte do conector ao gravar o manifesto global; não alterar os índices nem contar certificado até registrar esse ledger. `NO_MUTATION`; `mutating_hook=NOT_VERIFIED`; `runtime_dispatch=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `perk_certification=NOT_CERTIFIED`; `provider_universe_closed=false`. Não atesta aceitação física ou configuração implantada.
+Os sete campos N2 estão documentados e formalizados no [ledger](../../../meta/PERK-READY-CERTIFICATIONS.json). `static_technical_contract=COMPLETE`; `STATIC_TECHNICAL_CATALOG_ONLY`; `SHA_EXACT_BINARY_BEHAVIOR`. `NO_MUTATION`; `mutating_hook=NOT_VERIFIED`; `runtime_dispatch=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `perk_certification=NOT_CERTIFIED`; `provider_universe_closed=false`. Não atesta aceitação física ou configuração implantada.

@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 152/154.**
+**Fichas catalogadas (somente fichas detectadas): 154/155.**
 
-**Barra das fichas catalogadas:** `███████████████████░ 98.7%`
+**Barra das fichas catalogadas:** `███████████████████░ 99.4%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 152/154.**
+**Homologadas para perks (somente fichas detectadas): 154/155.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████████░ 98.7%`
+**Barra dos contratos técnicos estáticos:** `███████████████████░ 99.4%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -29,7 +29,7 @@
 | ✅ | Ghostly Pickaxe | [actions/ghostly-pickaxe.md](actions/ghostly-pickaxe.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Hemolymph Blaster | [actions/hemolymph-blaster.md](actions/hemolymph-blaster.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Item Transmutation | [actions/item-transmutation.md](actions/item-transmutation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Lava Bottling | [actions/lava-bottling.md](actions/lava-bottling.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Lava Bottling | [actions/lava-bottling.md](actions/lava-bottling.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Leafcutter Ant Pupa | [actions/leafcutter-ant-pupa.md](actions/leafcutter-ant-pupa.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Pocket Sand | [actions/pocket-sand.md](actions/pocket-sand.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Pupfish Locator | [actions/pupfish-locator.md](actions/pupfish-locator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -47,6 +47,7 @@
 | ✅ | Capsid | [blocks/capsid.md](blocks/capsid.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gustmaker | [blocks/gustmaker.md](blocks/gustmaker.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Hummingbird Feeder | [blocks/hummingbird-feeder.md](blocks/hummingbird-feeder.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Rainbow Glass | [blocks/rainbow-glass.md](blocks/rainbow-glass.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sculk Boomer | [blocks/sculk-boomer.md](blocks/sculk-boomer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Skunk Spray | [blocks/skunk-spray.md](blocks/skunk-spray.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Void Worm Beak | [blocks/void-worm-beak.md](blocks/void-worm-beak.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -171,7 +172,7 @@
 | ✅ | Spiked Turtle Shell | [equipment/spiked-turtle-shell.md](equipment/spiked-turtle-shell.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Tarantula Hawk Elytra | [equipment/tarantula-hawk-elytra.md](equipment/tarantula-hawk-elytra.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Unsettling Kimono | [equipment/unsettling-kimono.md](equipment/unsettling-kimono.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Blobfish Food | [items/blobfish-food.md](items/blobfish-food.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Blobfish Food | [items/blobfish-food.md](items/blobfish-food.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Mimicream | [items/mimicream.md](items/mimicream.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Speed Iii | [potions/speed-iii.md](potions/speed-iii.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
@@ -179,14 +180,14 @@
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ⚠️ | Actions | 21/22 (95.5%) | 21 | [Abrir índice](actions/INDEX.md) |
-| ✅ | Blocks | 8/8 (100.0%) | 8 | [Abrir índice](blocks/INDEX.md) |
+| ✅ | Actions | 22/22 (100.0%) | 22 | [Abrir índice](actions/INDEX.md) |
+| ⚠️ | Blocks | 8/9 (88.9%) | 8 | [Abrir índice](blocks/INDEX.md) |
 | ✅ | Damage Types | 2/2 (100.0%) | 2 | [Abrir índice](damage-types/INDEX.md) |
 | ✅ | Effects | 19/19 (100.0%) | 19 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Enchantments | 4/4 (100.0%) | 4 | [Abrir índice](enchantments/INDEX.md) |
 | ✅ | Entities | 83/83 (100.0%) | 83 | [Abrir índice](entities/INDEX.md) |
 | ✅ | Equipment | 13/13 (100.0%) | 13 | [Abrir índice](equipment/INDEX.md) |
-| ⚠️ | Items | 1/2 (50.0%) | 1 | [Abrir índice](items/INDEX.md) |
+| ✅ | Items | 2/2 (100.0%) | 2 | [Abrir índice](items/INDEX.md) |
 | ✅ | Potions | 1/1 (100.0%) | 1 | [Abrir índice](potions/INDEX.md) |
 
 ## Critério do ✅
