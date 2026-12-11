@@ -618,3 +618,8 @@ HEAD pai 42c88bf245ecd311013a20c4f62175baa7c164e2; main ec64060203ff64fcb068f3ae
 ## Lote Alex’s Mobs — 10/12/2026 (UTC 11/12)
 
 HEAD pai af9b180fd280cae379a087a8f18462f31207d53c; main ec64060203ff64fcb068f3ae3b310aa22e55e63a; PR #1366. ZIP 16473151880 SHA-256 local e hashes target conferidos. Crimson Mosquito, Enderiophage, Tarantula Hawk complementados com dano, autoria, duração/amp e efeitos solicitados, estado e bury, sem promoção; quatro classes referenciadas selecionadas no auditor existente. CI pai ainda sem workflows retornados na consulta; CI do novo HEAD a verificar. Branch 296/803, recorte provisório 296/310 (14 retidas), 493 condicionadas; global branch 1665/3782; main zero deste provider, 8/164 integrais. Ledger e índices intactos; NO_MUTATION, sem merge parcial.
+
+
+## Retomada — Enderiophage / seletores Vallumraptor / Sting (11/12/2026 UTC)
+
+HEAD pai bed4aafe06661d37e4cbc13f33c7c3f8c2612c15; main ec64060203ff64fcb068f3ae3b310aa22e55e63a; PR #1366. CI pai 60/60 workflows retornados success; run residual 48687505343. ZIPs 16476022113, 16475641422, 16475626048 obtidos e SHA-256/target conferidos. +1 N2 Enderiophage (registry, alvo, montagem, dano fixo, efeito terminal e novas entidades); Vallumraptor seletores e Tarantula Hawk Sting complementados sem promoção. Branch 297/803, 297/310 recorte provisório (13 retidas), 493 condicionadas; global branch 1666/3782; main zero deste provider, 8/164 integrais. Ledger anterior preservado semanticamente. CI novo HEAD pendente; NO_MUTATION, sem merge parcial.

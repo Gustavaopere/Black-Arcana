@@ -96,4 +96,9 @@ ZIP 16472407047: AnimalLootChestsGoal @53 chama ChestThief.isLootable(Container)
 
 ## Complemento Alex’s Mobs (10/12/2026, UTC 11/12)
 
-ZIP 16473151880 SHA-256 conferido, target 1.0.10 hash igual ao manifesto. Crimson Mosquito, Enderiophage e Tarantula Hawk: complementos de dano, estado, projétil/efeito e bury publicados, sem promoção. EntityMungus referenciado por rideTick @241/@290; EffectEnderFlu, EffectDebilitatingSting e EffectMosquitoRepellent referenciados nos construtores de AMEffectRegistry, com campos de efeito usados pelos consumidores. Quatro classes adicionadas ao auditor, sem trocar hash/gates nem executar JAR. Próximo: ler consumidores e fechar contratos sem ampliar arbitrariamente escopo.
+ZIP 16473151880 SHA-256 conferido, target Alex’s Mobs Continued 2.1.13 hash igual ao manifesto. Crimson Mosquito, Enderiophage e Tarantula Hawk: complementos de dano, estado, projétil/efeito e bury publicados, sem promoção. EntityMungus referenciado por rideTick @241/@290; EffectEnderFlu, EffectDebilitatingSting e EffectMosquitoRepellent referenciados nos construtores de AMEffectRegistry, com campos de efeito usados pelos consumidores. Quatro classes adicionadas ao auditor, sem trocar hash/gates nem executar JAR. Próximo: ler consumidores e fechar contratos sem ampliar arbitrariamente escopo.
+
+
+## Retomada 11/12/2026 UTC
+
+ZIPs novos 16476022113/16475641422/16475626048 com hashes conferidos. Enderiophage certificado; seletores de Vallumraptor fechados, resta caller de onFeedMixture; Tarantula Hawk efeito Sting fechado, filtros e estado restantes. Nenhum certificado reaberto. 297/803 N2; recorte provisório 297/310. NO_MUTATION.
