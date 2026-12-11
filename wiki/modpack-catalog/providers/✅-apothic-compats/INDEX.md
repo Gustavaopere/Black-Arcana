@@ -6,13 +6,13 @@
 
 **Fichas catalogadas (somente fichas detectadas): 307/803.**
 
-**Barra das fichas catalogadas:** `████████░░░░░░░░░░░░ 38.2%`
+**Barra das fichas catalogadas:** `███████░░░░░░░░░░░░░ 38.2%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
 **Homologadas para perks (somente fichas detectadas): 307/803.**
 
-**Barra dos contratos técnicos estáticos:** `████████░░░░░░░░░░░░ 38.2%`
+**Barra dos contratos técnicos estáticos:** `███████░░░░░░░░░░░░░ 38.2%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
