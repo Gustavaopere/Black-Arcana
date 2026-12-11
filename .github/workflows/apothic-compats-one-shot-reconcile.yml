@@ -1,0 +1,80 @@
+name: Apothic Compats one-shot ledger reconciliation
+on:
+  push:
+    branches: [catalog/provider/apothic-compats]
+    paths: [.github/workflows/apothic-compats-one-shot-reconcile.yml]
+permissions:
+  contents: write
+jobs:
+  reconcile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: catalog/provider/apothic-compats
+          fetch-depth: 0
+      - name: Preserve both parents and reconcile only shared catalog files
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(git rev-parse HEAD^)" = "77675bb0693152c93356ac260f92839c7af7fba5"
+          git fetch origin main catalog/provider/apothic-compats
+          test "$(git rev-parse origin/main)" = "130fdca6801d70fdd7c850558aca941387d1eaff"
+          test "$(git rev-parse origin/catalog/provider/apothic-compats)" = "$GITHUB_SHA"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git merge --no-ff --no-commit origin/main || test -f .git/MERGE_HEAD
+          python - <<'PY'
+          import json, pathlib, subprocess
+          ledger = "wiki/modpack-catalog/meta/PERK-READY-CERTIFICATIONS.json"
+          index = "wiki/modpack-catalog/providers/INDEX.md"
+          slug = "✅-apothic-compats"
+          def git(*args):
+              return subprocess.check_output(["git", *args], text=True)
+          conflicts = set(git("diff", "--name-only", "--diff-filter=U", "-z").rstrip("\0").split("\0")) - {""}
+          assert conflicts <= {ledger,index}, conflicts
+          mraw = git("show", "origin/main:" + ledger)
+          m = json.loads(mraw)
+          b = json.loads(git("show", "HEAD:" + ledger))
+          add = {k:v for k,v in b["objects"].items() if k.startswith(slug+"/")}
+          assert len(add)==310 and not (add.keys() & m["objects"].keys())
+          assert slug not in m["providers"]
+          assert b["providers"][slug]["universe_closed"] is True
+          assert b["providers"][slug]["object_count"]==310
+          merged = {**m,"objects":{**add,**m["objects"]},"providers":{**m["providers"],slug:b["providers"][slug]}}
+          assert all(merged["objects"][k]==v for k,v in m["objects"].items())
+          assert all(merged["providers"][k]==v for k,v in m["providers"].items())
+          def compact(v):
+              return json.dumps(v,ensure_ascii=False,separators=(",",":"))
+          def insert(raw,key,records):
+              marker = '  "'+key+'": {\n'
+              assert raw.count(marker)==1
+              new = "".join("    "+compact(k)+": "+compact(v)+",\n" for k,v in records.items())
+              return raw.replace(marker,marker+new,1)
+          raw = insert(insert(mraw,"objects",add),"providers",{slug:b["providers"][slug]})
+          assert json.loads(raw)==merged
+          pathlib.Path(ledger).write_text(raw,encoding="utf-8")
+          pathlib.Path(index).write_text(git("show","origin/main:"+index),encoding="utf-8")
+          print("Preserved all",len(m["objects"]),"main objects; added",len(add),"provider objects; total",len(merged["objects"]))
+          PY
+          git add wiki/modpack-catalog/meta/PERK-READY-CERTIFICATIONS.json wiki/modpack-catalog/providers/INDEX.md
+          python scripts/catalog/generate_perk_ready_indexes.py
+          python scripts/catalog/generate_perk_ready_indexes.py --check
+          git add wiki/modpack-catalog/providers/INDEX.md wiki/modpack-catalog/providers/✅-apothic-compats/INDEX.md
+          git rm .github/workflows/apothic-compats-one-shot-reconcile.yml
+          git diff --quiet
+          test -z "$(git ls-files -u)"
+          python - <<'PY'
+          import subprocess
+          paths = subprocess.check_output(["git","diff","--cached","--name-only","-z","origin/main"],text=True).split("\0")
+          allowed = {"wiki/modpack-catalog/meta/PERK-READY-CERTIFICATIONS.json","wiki/modpack-catalog/providers/INDEX.md",".github/workflows/apothic-compats-residual-contract-audit.yml"}
+          assert all(p in allowed or p.startswith("wiki/modpack-catalog/providers/✅-apothic-compats/") for p in paths if p), paths
+          PY
+          git diff --cached --check origin/main
+          git commit -m "Merge main into Apothic Compats catalog; preserve independent certificates"
+          git fetch origin main catalog/provider/apothic-compats
+          test "$(git rev-parse origin/main)" = "130fdca6801d70fdd7c850558aca941387d1eaff"
+          test "$(git rev-parse origin/catalog/provider/apothic-compats)" = "$GITHUB_SHA"
+          git push origin HEAD:refs/heads/catalog/provider/apothic-compats
