@@ -3091,4 +3091,3 @@ Preservação textual integral dos sete campos reason dos 309 contratos já cert
 - costs: Sem mana, cooldown, charges ou cast próprios; custos e resultado nativos preservados.
 - integration: Apotheosis/Malum/addon authority; distinção codec stock/registrado e NO_MUTATION.
 - validation: JSONs e corpos source pinados, blobs da árvore Git, consumidores host 8.8.0; release SHA-1 proveniência apenas.
-
