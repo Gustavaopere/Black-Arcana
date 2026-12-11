@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 154/155.**
+**Fichas catalogadas (somente fichas detectadas): 155/155.**
 
-**Barra das fichas catalogadas:** `███████████████████░ 99.4%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 154/155.**
+**Homologadas para perks (somente fichas detectadas): 155/155.**
 
-**Barra dos contratos técnicos estáticos:** `███████████████████░ 99.4%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -47,7 +47,7 @@
 | ✅ | Capsid | [blocks/capsid.md](blocks/capsid.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gustmaker | [blocks/gustmaker.md](blocks/gustmaker.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Hummingbird Feeder | [blocks/hummingbird-feeder.md](blocks/hummingbird-feeder.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Rainbow Glass | [blocks/rainbow-glass.md](blocks/rainbow-glass.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Rainbow Glass | [blocks/rainbow-glass.md](blocks/rainbow-glass.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sculk Boomer | [blocks/sculk-boomer.md](blocks/sculk-boomer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Skunk Spray | [blocks/skunk-spray.md](blocks/skunk-spray.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Void Worm Beak | [blocks/void-worm-beak.md](blocks/void-worm-beak.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -181,7 +181,7 @@
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
 | ✅ | Actions | 22/22 (100.0%) | 22 | [Abrir índice](actions/INDEX.md) |
-| ⚠️ | Blocks | 8/9 (88.9%) | 8 | [Abrir índice](blocks/INDEX.md) |
+| ✅ | Blocks | 9/9 (100.0%) | 9 | [Abrir índice](blocks/INDEX.md) |
 | ✅ | Damage Types | 2/2 (100.0%) | 2 | [Abrir índice](damage-types/INDEX.md) |
 | ✅ | Effects | 19/19 (100.0%) | 19 | [Abrir índice](effects/INDEX.md) |
 | ✅ | Enchantments | 4/4 (100.0%) | 4 | [Abrir índice](enchantments/INDEX.md) |
