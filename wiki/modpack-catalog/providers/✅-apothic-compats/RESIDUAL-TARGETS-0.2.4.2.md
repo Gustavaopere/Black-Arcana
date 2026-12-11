@@ -83,3 +83,7 @@ ZIP 16469915676, run 48675051107, classe StaffofBlindnessProjectileEntity verifi
 ## Reação do Zombie Clown (10/12/2026)
 
 ZIP 16471256759: Dark Vortex certificado após procedures do projétil; ZombieClownPriRanieniiSushchnostiProcedure.execute(Entity)V @67 referencia STIMULATION, @113 referencia STIMULATINGSURGE no registry BornInChaosV1ModMobEffects. Seleção residual acrescenta registry exato e conjunto delimitado por referências binárias a esses campos ou nomes de implementação correlatos nos pacotes potion/effect/procedures; teto 60, evidência a inspecionar, sem certificar por nomes. Nenhum gate de hash ou autorização de runtime alterado. 295/803 N2, 15 retidas no recorte provisório de 310. NO_MUTATION.
+
+## Aquisição Vallumraptor (10/12/2026)
+
+ZIP 16468193764: VallumraptorEntity.registerGoals @229 refere AnimalLootChestsGoal; $2 deriva de MobTargetItemGoal. Esses produtores alimentam afterSteal/onGetItem e estado relaxed/tame; acrescentados dois nomes exatos ao auditor existente. Contrato de combate documentado; não certificar antes de delimitar aquisição. NO_MUTATION.

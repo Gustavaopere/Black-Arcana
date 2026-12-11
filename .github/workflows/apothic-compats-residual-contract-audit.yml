@@ -95,6 +95,7 @@ jobs:
                   VallumraptorEntity$1
                   VallumraptorEntity$2
                   VallumraptorEntity$FleeGoal
+                  AnimalLootChestsGoal MobTargetItemGoal
                   GrottoceratopsEatPlantsGoal
                   ACEntityRegistry BrainiacEntity CaniacEntity CorrodentEntity DeepOneEntity
                   DeepOneKnightEntity DeepOneMageEntity FerrouslimeEntity GammaroachEntity GossamerWormEntity

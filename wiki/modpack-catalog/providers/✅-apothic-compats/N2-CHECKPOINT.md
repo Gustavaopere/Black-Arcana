@@ -599,3 +599,7 @@ HEAD pai 713e88d60e26c286872e6fff203dffb12c10a5ac; main ec64060203ff64fcb068f3ae
 ## Correção de consistência / reação Zombie Clown — 10/12/2026
 
 HEAD pai 5adb903d0cadadf43d45545b47873f3b0ad29bb2. Corrigida coluna de certificado Dark Vortex no índice (ledger já certificado); esclarecido consumidor AA para IceShard que não deriva de Projectile. Seleção de auditor existente ampliada apenas para referências observadas a STIMULATION/STIMULATINGSURGE e registry; sem promoção do Zombie Clown. 295/803, 295/310 provisório, 493 condicionadas; sem alteração do ledger. CI novo HEAD pendente. NO_MUTATION.
+
+## Vallumraptor — complemento sem promoção (10/12/2026)
+
+HEAD pai 0a35caaeae2e6dbee82640a5b34aa403bb9b4873; combate, targeting, matilha, estado e transição tame demonstrados por ZIP 16468193764. AnimalLootChestsGoal/MobTargetItemGoal pendentes, acrescentados à seleção residual por referências exatas. Branch 295/803, 295/310 provisório, 15 retidas, 493 condicionadas. Ledger preservado. NO_MUTATION; sem merge parcial; CI a verificar.
