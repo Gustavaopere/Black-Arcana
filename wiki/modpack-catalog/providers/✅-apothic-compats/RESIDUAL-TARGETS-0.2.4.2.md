@@ -112,3 +112,8 @@ ZIPs novos 16476022113/16475641422/16475626048 com hashes conferidos. Enderiopha
 ## Fechamento dos dinossauros (11/12/2026 UTC)
 
 ZIP 16479856762 SHA-256 conferido; PrehistoricMixtureItem é produtor explícito de onFeedMixture, ACFlyingAnimals predicado de classe. Vallumraptor e Tremorsaurus certificados no regular; Ancient permanece condicionado. 301/803, 9 retidas no recorte provisório; resta Licowitch e oito Born in Chaos. NO_MUTATION.
+
+
+## Complemento final parcial (11/12/2026 UTC)
+
+ZIPs 16480050762 e 16479856762: Dire Hound Leader certificado; Licowitch feitiços e goal crucible, Door Knight/Skeleton Thrasher leitores de score documentados parcialmente. 302/803, 8 retidas no recorte provisório. Próximos: ConversionCrucibleBlockEntity e helpers/annotations de score, cinco outros Born in Chaos. NO_MUTATION.

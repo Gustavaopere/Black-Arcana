@@ -638,3 +638,8 @@ HEAD pai 40059a0b6b8bb10e9c0bf4b6a4026b8bf33fafd2; PR #1366. ZIP 16475626048 SHA
 ## Retomada — Tremorsaurus / Vallumraptor (11/12/2026 UTC)
 
 HEAD pai 582fad3c76a0921f3f0c04cdbd8a4b964dd694d7; main ec64060203ff64fcb068f3ae3b310aa22e55e63a; PR #1366. Modlist/dossiê 5886f09c5e89dc556f402de26edd017e20c705be / 1d8e494265afe7d32f293ec4ae27718bfb7e0746 mantidos. CI pai 60/60 success; residual 48695217226, ZIPs 16479856762/16480050762/16478948051 hashes conferidos. +2 N2 com produtor de onFeedMixture, custo e montaria delimitados; 301/803, 301/310 provisório, 9 retidas/493 condicionadas; global branch 1670/3782; main zero deste provider, 8/164 integrais. Ledger preservado. NO_MUTATION, sem merge parcial.
+
+
+## Retomada — Dire Hound Leader e consumidores residuais (11/12/2026 UTC)
+
+HEAD pai 8548f386dc3d61414401a4984d030f23efc5694d; PR #1366; +1 N2 Dire Hound Leader, BLOCK_BREAK e seleção/natural/death fechados. Licowitch, Door Knight e Skeleton Thrasher receberam complemento sem promoção: caldeirão e helpers/annotation de score retidos. 302/803, 302/310 recorte provisório, 8 retidas/493 condicionadas. Global branch 1671/3782; main ec64060203ff64fcb068f3ae3b310aa22e55e63a, 8/164 integrais. NO_MUTATION, sem merge parcial; CI do novo HEAD pendente.

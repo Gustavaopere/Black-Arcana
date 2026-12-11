@@ -1,6 +1,6 @@
 # Invader Born In Chaos V1 Dire Hound Leader
 
-**Estado:** ⚠️ parcial — JSON, registry e ligação ao builder de atributos comprovados; valores e consumidores internos não delimitados. NO_MUTATION; hook/QA não verificados.
+**Estado:** ✅ contrato técnico estático N2 certificado — perfil regular; Ancient condicionado à dependência opcional ausente da modlist. NO_MUTATION; hook/QA não verificados.
 
 ## Identidade e proveniência
 
@@ -128,3 +128,15 @@ ZIP [16472466648](https://github.com/Gustavaopere/Black-Arcana/actions/runs/4868
 [ZIP 16475626048](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48687505343/artifacts/16475626048), SHA-256 `a884105be776f8d76b6709347aa3662cc9f37c2f53e71f58a6e622383edbf5be`, target 1.7.6 SHA-256 conferido. `javap -p -s -c -constants`.
 
 - BlockBreakMobEffect: categoria HARMFUL; onEffectStarted(LivingEntity,I)V chama BlockBreakKoghdaEffiektNachatprimienienProcedure.execute(Entity)V @1. O corpo de inicialização não foi obtido neste ZIP, portanto não confundir presença do efeito com consumidor completo. Extração acrescentada pelo callsite; busca de candidatos de campo BLOCK_BREAK e scoreboard a partir de constant pool, com limites, sem atribuir semântica só pelo nome. Mantém parcial, NO_MUTATION.
+
+
+## Complemento causal — artefato exato (11/12/2026 UTC)
+
+[ZIP 16480050762](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48695217226/artifacts/16480050762), SHA-256 `8f3e3dccb40dae6b5698ef90df9a1ea131a6a97025fff7d1cf8cbcdacc85538d`, conferido localmente; hashes.txt confirma JAR CF 8268280 SHA-256 `a0271a24db8622434d9573c5e789d451a05c9211173885049284e1911e2499c7`. `javap -p -s -c -constants`.
+
+- `BlockBreakKoghdaEffiektNachatprimienienProcedure.execute(Entity)V` @0–166: null retorna; testa item literal Items.SHIELD na mão secundária e, somente se não for shield, na principal; se a entidade é Player, ItemCooldowns.addCooldown(item,100). Não há alteração de bloco, dano ou destruição de escudo nesse corpo. Nenhum cooldown de item aplicado ao mob por esta procedure; BLOCK_BREAK na defesa/invocação do mob funciona também como gate de presença, não como custo de escudo. Sem side guard explícito no corpo.
+
+- DireHoundLeaderEntity.hurt(DamageSource,F)Z @9 chama reação de invocação antes de Monster.hurt @20; não condiciona ao dano aceito. As duas tentativas de summon e os efeitos/limiares foram delimitados acima; não transferem autoria de jogador ou raridade. O corpo de hurt não cancela nem reescreve o float.
+- DreadHoundMirProcedure.execute(Entity)Z retorna false para null ou LivingEntity com DOGTRUCE, true nos demais casos; DireHoundLeaderEntity$2.canUse/canContinueToUse combina super com o predicado aplicado ao próprio hound, não ao alvo. Player prioridade2 mustSee=false/mustReach=false; melee1 speed1 com isTimeToAttack, d²<2.25 e LoS; HurtByTarget prioridade3 alertOthers. Prioridades7–26 incluem BabySkeleton/Minion, BoneImp/Minion, Bonescaller, ControlledBabySkeleton, DecrepitSkeleton, SkeletonThrasher, SupremeBonescaller/Stage2, Skeleton, WitherSkeleton, SpiritGuide/Assistant, variantes NotDespawn de Bonescaller/SupremeBonescaller/SkeletonThrasher e SiameseSkeletons/left/right; filtros vanilla do goal, não um ataque universal. Nenhum dano custom no melee, consumo por atributos efetivos do Mob.
+- DreadHoundSpProcedure.execute: gamerule DREADHOUNDSPAWN, céu em y+1 e brilho<=4 ou sem céu e brilho<=0, exclui deep_dark/mushroom_fields; Overworld e tags minecraft:is_overworld/terralith:all_terralith_biomes. Predicado natural não é prova da chamada no host. finalizeSpawn @17 chama DirehoundleaderspawnProcedure depois de super, distinto da reação ao dano.
+- die(DamageSource)V @0–12 delega super e DireHoundLeaderPriGibieliSushchnostiProcedure.execute(source.getEntity()); para ServerPlayer, advancement born_in_chaos_v1:big_boy, concede critérios restantes. tickDeath remove KILLED e dropExperience no tick30; XP base40; NBT adicional Texture, não atribuir persistência de summons além do que o host salva. Sem custo de mana, item ou carga no produtor; cooldown indireto por efeito BLOCK_BREAK. N2 limitado ao contrato regular, sem prova de spawn/dano final físico. NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

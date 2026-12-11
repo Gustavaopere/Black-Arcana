@@ -103,3 +103,11 @@ Os nomes das procedures não provam seu comportamento. Não atribuir efeitos, da
 [ZIP 16475626048](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48687505343/artifacts/16475626048), SHA-256 `a884105be776f8d76b6709347aa3662cc9f37c2f53e71f58a6e622383edbf5be`, target 1.7.6 SHA-256 conferido. `javap -p -s -c -constants`.
 
 - BlockBreakMobEffect: categoria HARMFUL; onEffectStarted(LivingEntity,I)V chama BlockBreakKoghdaEffiektNachatprimienienProcedure.execute(Entity)V @1. O corpo de inicialização não foi obtido neste ZIP, portanto não confundir presença do efeito com consumidor completo. Extração acrescentada pelo callsite; busca de candidatos de campo BLOCK_BREAK e scoreboard a partir de constant pool, com limites, sem atribuir semântica só pelo nome. Mantém parcial, NO_MUTATION.
+
+
+## Complemento causal — artefato exato (11/12/2026 UTC)
+
+[ZIP 16480050762](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48695217226/artifacts/16480050762), SHA-256 `8f3e3dccb40dae6b5698ef90df9a1ea131a6a97025fff7d1cf8cbcdacc85538d`, conferido localmente; hashes.txt confirma JAR CF 8268280 SHA-256 `a0271a24db8622434d9573c5e789d451a05c9211173885049284e1911e2499c7`. `javap -p -s -c -constants`.
+
+- `BlockBreakKoghdaEffiektNachatprimienienProcedure.execute(Entity)V` @0–166: null retorna; testa item literal Items.SHIELD na mão secundária e, somente se não for shield, na principal; se a entidade é Player, ItemCooldowns.addCooldown(item,100). Não há alteração de bloco, dano ou destruição de escudo nesse corpo. Nenhum cooldown de item aplicado ao mob por esta procedure; BLOCK_BREAK na defesa/invocação do mob funciona também como gate de presença, não como custo de escudo. Sem side guard explícito no corpo.
+- ZombieswithDoorPriObnovlieniiTaktaSushchnostiProcedure.onEntityAttacked(LivingIncomingDamageEvent)V encaminha evento.getEntity ao execute; o corpo testa classe regular ou variante NotDespawn, DAMAGE_RESISTANCE presente, BLOCK_BREAK ausente, !onFire e score "bloc"==1, então grava score0 e animação "block". Não há setAmount/cancel no corpo observado; não confundir animação com cancelamento de dano. Leitor helper interno e vínculo de anotação de subscriber ainda não extraídos; não promover antes de fechar essas duas fronteiras. NO_MUTATION.
