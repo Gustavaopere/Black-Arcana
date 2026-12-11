@@ -998,6 +998,15 @@ def interoperability_followup_pass(old, javap, output):
         "AMItemRegistry$6": None,
         "ItemModFishBucket": {"checkExtraContent", "spawnFish", "emptyContents"},
     }, set(), {"ANCIENT_DART"})
+    # Remaining independently registered loot producers and dispatch; previous bodies are pinned.
+    evidence["loot_dispatch_final"] = gap_snapshot(old, "2.1.13", javap, {
+        "AMPlatform": None,
+        "AMCompat": {"asItemStack", "enchantLevel"},
+        "AMConfig": {"<clinit>", "bake"},
+        "CommonConfig": {"<init>"},
+        "AlexsMobs": None,
+        "EntityTossedItem": None,
+    }, {"resolve"}, set())
     resource_names = ("leafcutter", "bananas", "insect_items", "gorilla", "grizzly", "komodo_dragon",
                       "orca", "raccoon", "rattlesnake", "roadrunner", "seagull", "tasmanian_devil",
                       "seal", "shoebill", "skelewag", "snow_leopard", "toucan", "triops",
@@ -1007,7 +1016,7 @@ def interoperability_followup_pass(old, javap, output):
         for path in sorted(archive.namelist()):
             if (path.endswith(".json") and ((path.startswith("data/alexsmobs/")
                     and (any(name in path for name in resource_names) or "/loot_modifiers/" in path))
-                    or path == "data/neoforge/loot_modifiers/global_loot_modifiers.json")):
+                    or path in {"data/neoforge/loot_modifiers/global_loot_modifiers.json", "alexsmobs.mixins.json"})):
                 raw = archive.read(path)
                 resources[path] = {"sha256": digest(raw), "data": json.loads(raw)}
     write_residual({"scope": "INTEROPERABILITY_REMAINING_NATIVE_BOUNDARIES",
