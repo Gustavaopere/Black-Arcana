@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 3/3.**
+**Fichas catalogadas (somente fichas detectadas): 22/22.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 3/3.**
+**Homologadas para perks (somente fichas detectadas): 22/22.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -20,8 +20,27 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
+| ✅ | Blood Sprayer | [ficha/blood-sprayer.md](blood-sprayer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Dimensional Carver Passage | [ficha/dimensional-carver-passage.md](dimensional-carver-passage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Echolocator | [ficha/echolocator.md](echolocator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Enderiophage Rocket | [ficha/enderiophage-rocket.md](enderiophage-rocket.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Endolocator | [ficha/endolocator.md](endolocator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Falconry Glove | [ficha/falconry-glove.md](falconry-glove.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ghostly Pickaxe | [ficha/ghostly-pickaxe.md](ghostly-pickaxe.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Hemolymph Blaster | [ficha/hemolymph-blaster.md](hemolymph-blaster.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Item Transmutation | [ficha/item-transmutation.md](item-transmutation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Lava Bottling | [ficha/lava-bottling.md](lava-bottling.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Leafcutter Ant Pupa | [ficha/leafcutter-ant-pupa.md](leafcutter-ant-pupa.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Pocket Sand | [ficha/pocket-sand.md](pocket-sand.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Pupfish Locator | [ficha/pupfish-locator.md](pupfish-locator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Shark Tooth Arrow | [ficha/shark-tooth-arrow.md](shark-tooth-arrow.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Shield Of The Deep | [ficha/shield-of-the-deep.md](shield-of-the-deep.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Skelewag Sword | [ficha/skelewag-sword.md](skelewag-sword.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Squid Grapple | [ficha/squid-grapple.md](squid-grapple.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Stink Ray | [ficha/stink-ray.md](stink-ray.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Straddleboard | [ficha/straddleboard.md](straddleboard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Tendon Whip | [ficha/tendon-whip.md](tendon-whip.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Vine Lasso | [ficha/vine-lasso.md](vine-lasso.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Void Worm Summoning | [ficha/void-worm-summoning.md](void-worm-summoning.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅

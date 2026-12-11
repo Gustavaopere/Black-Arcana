@@ -1,6 +1,10 @@
-# Alex's Mobs Continued — 2.1.13
+# Alex's Mobs Continued — 2.1.13 / 2.3.0
 
-Status: `⚠️ HISTORICAL PUBLISHER SCOPE DOCUMENTED / SIBLING MAIN MODLIST ENTRY RECONFIRMED AT 2.1.13 / PHYSICAL ARTIFACT DIVERGENCE 2.3.0 REGISTERED / PHYSICAL RUNTIME QA NOT TESTED / 3 SUPERNATURAL ROOTS IN OBSERVED ARTIFACT / 3 OF 3 STATIC CONTRACTS CERTIFIED IN OBSERVED SCOPE / PROVIDER UNIVERSE NOT CLOSED / NO_MUTATION`
+**Checkpoint 11/12/2026 — fechamento técnico:** 159/159 contratos N2 do universo relevante do publisher 2.1.13, conforme [disposição registral e causal](INTERACTION-DISPOSITION-2.1.13.md#fechamento-integral-do-escopo-n2--11122026). [Índice](INDEX.md). Estado físico atual, mutadores e QA não verificados. Merge final condicionado à CI deste HEAD.
+
+Status: `159/159 STATIC_TECHNICAL_CATALOG_ONLY / MODLIST 2.1.13 / HISTORICAL PHYSICAL 2.3.0 / PROVIDER UNIVERSE CLOSED / NO_MUTATION`
+
+**Histórico da branch (07/12/2026):** 81 fichas observadas, 76 certificados primários 2.1.13; 5 parciais. Sea Bear fechado com calendário, spawn e targeting SHA-exatos. Cosmaw, Leafcutter Ant Pupa e Rain Frog fechados com CI 47979244081; gate índice e CI geral do HEAD anterior aprovados. Skunk Spray e Terrapin fechados; Rain Frog aprofundado e whitespace corrigido. Bison Fur Boots, Fly e Sugar Glider fechados com CI 47973045177 e recursos SHA-exatos. Denominador 80→81: Leafcutter Ant Pupa, alteração de dois blocos e inicialização de colônia confirmada em javap histórico SHA-exato. As ações sonoras Bear Dust/Maraca exibem GameEvent.ITEM_INTERACT_START, som, cooldown3 e stat, sem efeito de combate/magia próprio no corpo use; não criar cast individual apenas por som. Fish Oil é produtor de Oiled, não novo efeito. Rainbow Jelly/RainbowUtil, Pigshoes e ovos de Emu/Cockroach ficam candidatos de revisão de consumidores, sem promoção automática de cosmética ou spawning vanilla. Void Worm Beak certificado por reconciliação da factory do bloco e do registro do tipo, com contrato completo do tick e recipe/loot. Denominador 73→80: Blue Jay, Cosmaw, Mantis Shrimp, Mungus, Spectre, Sugar Glider e Terrapin, raízes mecânicas nativas observadas (alerta, resgate, golpe/trabalho, bioma, tração, buff, giro ofensivo); sem certificação automática de componentes. Denominador 70→73: Void Worm Beak (armadilha redstone), Fly (conversão Nether) e Rain Frog (alteração climática) identificados por censo registral e corpo causal SHA-exato; não são apenas candidatos de nome. Quatro pendências anteriores aprofundadas por artefatos existentes. Fechados Falconry Glove e Spiked Turtle Shell (inclui retaliação e buff aquático). Fechados Mimicube e Rock Shell Chestplate. Fechados Ghostly Pickaxe, Shark Tooth Arrow e Banana Slug Slime com evidência exata. Censo registral SHA-exato revelou Frontiersman Cap (certificado), Bison Fur Boots, Spiked Turtle Shell e Sea Bear (parciais); oito pendências anteriores receberam evidência causal adicional. O denominador permanece observado, não universo fechado. Denominador 63→66 por Shark Tooth Arrow, Banana Slug Slime e Skunk Spray, identificados no artefato histórico exato; Tarantula Hawk Elytra certificada. Certificado adicional Rocky Roller; seis fichas parciais aprofundadas por evidência SHA-exata. Fechamento de Enderiophage Rocket, incluindo componente de explosão stock do host, após coleta SHA-exata. As três raízes sobrenaturais estritas são métrica independente. [Índice](INDEX.md) · [Evidência e continuidade](ARTIFACT-VERSION-DIVERGENCE-2.3.0.md). Universo aberto, NO_MUTATION.
 
 ## Identidade registrada na modlist atual do sibling
 
@@ -139,3 +143,48 @@ O [mapa de operandos e decisões SHA-exatas](EXACT-CONTROL-OPERANDS-2.1.13.md) d
 ## Divergência de artefato físico (2026-11-29)
 
 A instalação local autorizada contém `alexsmobs-2.3.0-neoforge-1.21.1.jar` (SHA-1 `334e83466ebbe1f9261cbe0a313066142c283472`, SHA-256 `6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898`), enquanto a modlist do sibling registra 2.1.13. A divergência foi registrada em [ARTIFACT-VERSION-DIVERGENCE-2.3.0.md](ARTIFACT-VERSION-DIVERGENCE-2.3.0.md) com hashes, metadados e continuidade de offsets nos pontos auditados. As certificações permanecem ancoradas no artefato 2.1.13; valores de release do 2.3.0 não foram transportados para as fichas, nenhuma raiz adicional foi contada e o universo do provider não foi fechado.
+
+## Estado atual do recorte 2.3.0 — 05/12/2026
+
+[Índice atualizado](INDEX.md): 15/37 certificados estáticos observados (11 ações, 4 efeitos); 19/19 registros MobEffect com ficha, quatro encantamentos e dois tipos de dano documentados. Lacunas materiais mantidas nas 22 fichas parciais. O inventário anterior de três raízes sobrenaturais é histórico e não equivale ao recorte atual. [Evidência e continuidade](ARTIFACT-VERSION-DIVERGENCE-2.3.0.md). Universo aberto, sem merge parcial.
+
+
+**Checkpoint 09/12/2026:** 93/98 N2 no recorte observado da branch canônica, publisher selecionado 2.1.13; cinco parciais (Crimson Mosquito, Crocodile, Giant Squid, Void Worm, Warped Mosco). Main mantém os três N2 históricos. A versão 2.3.0 permanece apenas divergência física histórica, sem transporte de certificados. Complementos causais publicados em ed76b5a; nenhum certificado promovido sem fechamento de lacunas. Universo integral aberto. Sem merge parcial.
+
+**Revisão do recorte amplo — 09/12/2026:** 93/100 N2 na branch; duas raízes PARTIAL novas com corpo comprovado (Dropbear e Tiger), além das cinco anteriores. Universo aberto; veja [disposição](INTERACTION-DISPOSITION-2.1.13.md). Main conserva 3 históricos. Nenhuma alteração de ledger ou promoção de certificado.
+
+**Checkpoint complementar:** Cachalot Whale tem ficha PARTIAL por prova causal de eco e carga. 93/101 N2 observados; 8 parciais, universo aberto. Não confundir as duas raízes independentes (Cachalot e Giant Squid) com dois casts do mesmo evento de captura.
+
+**Checkpoint posterior — 09/12/2026:** 96/101 N2 observados, 30/35 entidades. Crimson Mosquito, Crocodile e Giant Squid têm fechamento estático no recorte delimitado; Dropbear, Tiger e Warped Mosco aprofundados, PARTIAL. Main conserva três históricos; universo amplo permanece aberto.
+
+**Revisão posterior:** Warped Mosco certificado; Capuchin Monkey, Rhinoceros e Straddler PARTIAL com corpo causal SHA-exato; 97/104, 31/38 entidades, universo aberto. Main 3 históricos. Nenhum merge parcial.
+
+**Complemento de inventário:** 104→105 objetos, Stradpole independente por transformação acionada via item (chance .45f, custo, criação e discard condicionado). 97/105 N2, 31/39 entidades, universo aberto. Não contar o Stradpole de ataque duas vezes.
+
+**Checkpoint de continuidade:** 101/105 N2 no recorte observado, 35/39 entidades; Cachalot Whale, Dropbear, Stradpole (transformação) e Tiger certificados; Capuchin Monkey, Rhinoceros, Straddler e Void Worm aprofundados e ainda parciais. Universo integral aberto, main três históricos. Sem merge parcial.
+
+**Checkpoint posterior:** 105/105 contratos observados N2; 39/39 entidades observadas. Fechados Capuchin Monkey, Rhinoceros, Straddler e Void Worm. Universo amplo ainda aberto, triagem bounded_candidate_triage em curso; não declarar provider integralmente fechado nem fazer merge parcial.
+
+**Triagem do recorte amplo:** 105/111 certificados, 39/45 entidades; seis novas fichas PARTIAL (Bison, Endergrade, Murmur, Platypus, Underminer, Warped Toad), todas com corpos comprovados. Universo aberto; main três históricos.
+
+**Checkpoint 10/12/2026:** 110/111 N2 observados, 44/45 entidades; Platypus, Endergrade, Murmur, Underminer e Warped Toad certificados, Bison parcial por lifecycle/cooldown. [Disposição residual do censo](INTERACTION-DISPOSITION-2.1.13.md#disposição-residual-por-registro--10122026-revisão-do-recorte-amplo) separa os 48 IDs de entidade ainda não classificados da contagem semântica. Modlist 2.1.13; universo aberto, main três históricos; nenhum merge parcial.
+
+**Checkpoint Bison — 10/12/2026:** 111/111 contratos N2 certificados no recorte observado, 45/45 entidades observadas. Coleta 48464340145 SUCCESS, artifact 16361868835 verificado; cinco etapas de evidência preservadas na ficha. Universo ainda aberto pela disposição residual; não confundir 100% observado com 100% integral, não fazer merge parcial.
+
+**Checkpoint residual — 10/12/2026:** coleta 48465031451 SUCCESS, artifact 16363207583 com digest conferido. Seis raízes independentes comprovadas e fichas parciais criadas: Alligator Snapping Turtle, Anteater, Bone Serpent, Caiman, Centipede Head e Crow. Denominador observado 111→117, 111 certificados preservados (45/51 entidades); universo aberto. Não confundir inclusão por corpo causal com conclusão N2.
+
+**Checkpoint residual II — 10/12/2026:** mais seis raízes independentes comprovadas, fichas PARTIAL: Emu, Flying Fish, Frilled Shark, Froststalker, Gazelle, Gelada Monkey. 111/123 N2 (45/57 entidades), denominador ampliado por corpo causal, nenhum certificado reaberto. Coleta focalizada nos doze parciais; universo aberto.
+
+**Checkpoint residual III — 10/12/2026:** quatro novas raízes comprovadas e fichas PARTIAL (Gorilla, Grizzly Bear, Hummingbird, Komodo Dragon). Jerboa: produtor/remoção do Fleet Footed já certificado e demais ramos observados de cura/befriended e feedback de salto, sem nova raiz independente comprovada. Hammerhead Shark: CirclePreyGoal identificado, aguarda corpo antes de materializar. 111/127 N2, 45/61 entidades; universo aberto.
+
+
+**Checkpoint 10/12/2026:** Emu, Gelada Monkey e Froststalker certificados; seis fichas parciais anteriores aprofundadas; seis novas raízes parciais (Orca, Raccoon, Rattlesnake, Roadrunner, Seagull, Tasmanian Devil) comprovadas por corpo causal. 125/138 N2 observados, 58/71 entidades. Main três históricos, universo integral aberto, sem merge parcial. [Disposição](INTERACTION-DISPOSITION-2.1.13.md).
+
+
+**Checkpoint 10/12/2026:** cinco novas raízes parciais (Seal, Shoebill, Skelewag, Snow Leopard, Toucan), comprovadas por corpo causal; 125/143 N2 observados, 58/76 entidades. Main três históricos, universo integral aberto, sem merge parcial. [Disposição](INTERACTION-DISPOSITION-2.1.13.md).
+
+
+**Checkpoint 10/12/2026 — fechamento residual:** Crow e Maned Wolf certificados no publisher 2.1.13 a partir de artifact 16457616914/CI 48646291697 SUCCESS (ZIP/JSON rehashados); Anteater, Gorilla, Grizzly Bear e Komodo Dragon aprofundados. 127/143 contratos N2 observados, 60/76 entidades; universo integral aberto e main 3 históricos; sem merge parcial.
+
+
+**Checkpoint 10/12/2026 — recursos SHA-exatos:** Anteater e Komodo Dragon certificados após validação dos recursos de tag e do filtro/settlement de pickup; Leafcutter Ant, Gorilla e Grizzly Bear aprofundados sem promoção antecipada. 129/143 N2 observados (62/76 entidades), main três históricos, universo aberto. BANANAS upstream divergente rejeitada. Nenhum merge parcial.
