@@ -654,3 +654,7 @@ HEAD pai 8ae99cd276f29eba14787e03a390bc756fd77b59; +2 N2 Bonescaller e Supreme B
 
 
 HEAD pai 0885f5f59b3fb10d14b7f76220d3bbfbe5720da3; Missionary e Sir Pumpkinhead complementados sem promoção; extração limitada por registry/fields para STUN/JAWATTACK/COBWEB_COVER/FEL_SOIL_DESTRUCTIBLE. 304/803, 304/310 provisório, 6 retidas/493 condicionadas. Sem alteração de ledger, sem merge parcial. CI pendente.
+
+## Reparação da extração residual — 11/12/2026 UTC
+
+HEAD pai `7a5c40784c293eb00415097bf65e6addea104e43`; PR #1366; base `ec64060203ff64fcb068f3ae3b310aa22e55e63a`. CI observada 58 success/2 failure: run 48699785584 sem jobs (YAML corrompido por duplicação de blocos na seleção de classes internas) e run 48699802454 Diff sanity (trailing whitespace em Missionary e Mother Spider). Restaurada estrutura do auditor anterior 066e4a7d4ec144dd2a63025259b356ce1ce92eaa, preservando os novos seletores, classes, evidência verbose e todos os hashes/gates. Removido whitespace final das duas fichas. Validação estrutural de unicidade e preservação dos guardas realizada; execução integral depende de CI do novo HEAD. 304/803 certificados, recorte provisório 304/310, seis retidas e 493 condicionadas; ledger inalterado. Próximo: obter artefatos residuais e validar os consumidores retidos. NO_MUTATION, sem merge parcial.
