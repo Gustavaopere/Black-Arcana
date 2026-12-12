@@ -1,0 +1,1912 @@
+{
+  "archive_inventory": {
+    "class_sha256": {
+      "dev/shadowsoffire/apothic_enchanting/ApothEnchClient$ForgeBusEvents.class": "c82cac77ec1f17e525871f2a1eea2f43a179aa11d887c809bd185954082d12f8",
+      "dev/shadowsoffire/apothic_enchanting/ApothEnchClient.class": "5f8db09d91b870eb75c58b7759f697b792339ff00288bd9aaeb1a60d5b9e9fe6",
+      "dev/shadowsoffire/apothic_enchanting/ApothEnchConfig.class": "f00c5fc28fd006fcaf475be88a23f8c7d66e32ea8c7f2dc574048dbc51d6f753",
+      "dev/shadowsoffire/apothic_enchanting/ApothEnchEvents.class": "4c4b9925b0f08da1e48b643da01cde6cba2fa5f05727f09c419eac793b21f26c",
+      "dev/shadowsoffire/apothic_enchanting/ApothicEnchanting.class": "9c77a665bee8fc8d6c34ed263d17236f06d6f1fd57cf301c461e75f34d687866",
+      "dev/shadowsoffire/apothic_enchanting/Ench$Attributes.class": "bb9db11193841cb5650f8e2098e11938018fadf7c95ac266324f28152a02716e",
+      "dev/shadowsoffire/apothic_enchanting/Ench$Blocks.class": "579b71a9b465c077d87349b5dd3e8cc67cf59533016efd2e4ebd8d8753eaeb72",
+      "dev/shadowsoffire/apothic_enchanting/Ench$Colors.class": "71d4b3fb314b15d1946914fc019feb00efa17b7ee658b84fcac9b78a9dab873c",
+      "dev/shadowsoffire/apothic_enchanting/Ench$Components.class": "0573ce9dd88b7d40072b1dc90a7cae394016e876b7eb3db6530ccb8692b97c79",
+      "dev/shadowsoffire/apothic_enchanting/Ench$DamageTypes.class": "a5d26fc7398cd1e57aed53ea5c593ab10e836351acb99704e8ad41bac27627b1",
+      "dev/shadowsoffire/apothic_enchanting/Ench$EnchantEffects.class": "7db2e1783bbd2368d068cc765706ffa689816673283684ae464fcfb35168d53f",
+      "dev/shadowsoffire/apothic_enchanting/Ench$Enchantments.class": "5414f6fb45be0c31a82f0398ec74e8bf71b66816d6d19ee4fb9af68b851579cc",
+      "dev/shadowsoffire/apothic_enchanting/Ench$Items.class": "fed7a2112f6aea626698f557c5896e04ab866f4f28073c6b784eab825d9b54fc",
+      "dev/shadowsoffire/apothic_enchanting/Ench$LootTables.class": "b589365dcd5350f2dbe04ad75e9758fcaf99147fc3a089565abf6e7bca0b8772",
+      "dev/shadowsoffire/apothic_enchanting/Ench$Menus.class": "6ca007028d132c97916c6a054d52769543320af56fbf1e30c62af1c2ac8b57fd",
+      "dev/shadowsoffire/apothic_enchanting/Ench$Particles.class": "47a20ae81f404a276f82e69cc237d6b87b7c76d0995e09dd9eca255289b2eafb",
+      "dev/shadowsoffire/apothic_enchanting/Ench$RecipeTypes.class": "de0f096a0e561bb5c9d0a1133c61914dbd6c4c796d6af2ffd773d4fa7d7befe5",
+      "dev/shadowsoffire/apothic_enchanting/Ench$Songs.class": "20fd102e5bf02d2a95ae89211497fe4da2027788a65ee2cd30da77c30c61577e",
+      "dev/shadowsoffire/apothic_enchanting/Ench$Sounds.class": "794d8588e804867f9827cea1203d95bfea16c49203f5e5ca4034d5771b4ebe16",
+      "dev/shadowsoffire/apothic_enchanting/Ench$Tabs.class": "0bb04d5bc72b6ef5f8bde84122a49f42cae21e2e0d88bc882de72823585d5f1a",
+      "dev/shadowsoffire/apothic_enchanting/Ench$Tags.class": "99b36adf5763a16f8aad9f819c6bc2d226affa9268247fe0ead86965cc4f941b",
+      "dev/shadowsoffire/apothic_enchanting/Ench$Tiles.class": "14d9fc05346a3d9994f272adf307ca4ea92068b730aa8ee1586599e575e22513",
+      "dev/shadowsoffire/apothic_enchanting/Ench$Triggers.class": "9a82f898a59dc998c52583c3c37c7e7f017618fc49ab4855370bc274000c29c6",
+      "dev/shadowsoffire/apothic_enchanting/Ench.class": "9fdb31c0bd2e8c74d8d6941e31f233d22e8bcad43a8afc27141ebeb183e6c1ad",
+      "dev/shadowsoffire/apothic_enchanting/EnchantmentInfo.class": "a45cef69d608039c6bf27a9cfa7520f09fec0221b91cdeaae0441fb0f2ec9f21",
+      "dev/shadowsoffire/apothic_enchanting/PowerFunction$1.class": "a84b3956da8a9b666d5fd335447aca6a84b51c7b3f6db74b3f2eaa3315f3d5bc",
+      "dev/shadowsoffire/apothic_enchanting/PowerFunction$DefaultMaxPowerFunction.class": "7e10937477f215a383ac32d6f3063f40b1b66e72f77ff52edc3fa408fb5c0f76",
+      "dev/shadowsoffire/apothic_enchanting/PowerFunction$DefaultMinPowerFunction.class": "cad1a72e3c57588b8b992b0d0d8516259823f38c6c558c407a5e2067eaa6f7a6",
+      "dev/shadowsoffire/apothic_enchanting/PowerFunction$ExpressionPowerFunction.class": "14ade52f63fca4f4825f1526168e76e1f02176fde29ed59905f99b9efb91cce9",
+      "dev/shadowsoffire/apothic_enchanting/PowerFunction$Type.class": "b44dc32737f8e087fe2cac494622dba931f6809ef151780e300ca45af60395b0",
+      "dev/shadowsoffire/apothic_enchanting/PowerFunction.class": "eadf1a23387f6f0d341cc172fd5635acf536bbeadcfb65efb802d8132dd7fe51",
+      "dev/shadowsoffire/apothic_enchanting/advancements/EnchantedTrigger$TriggerInstance.class": "25281ab95aa6044c05ec96f06ca76884235529ac935c488fa716477d84a6aac0",
+      "dev/shadowsoffire/apothic_enchanting/advancements/EnchantedTrigger.class": "024a601d5dd0b08446f95d0ba04c09a35bee7b9970a8d749cfada008e01c62c3",
+      "dev/shadowsoffire/apothic_enchanting/api/EnchantableItem.class": "e5355db1d94dc48034cc3c7713b74fe229d6885b78098e65bd21298a2cb5eb51",
+      "dev/shadowsoffire/apothic_enchanting/api/EnchantmentStatBlock.class": "c74da985ed6901a87ed21b0160aa0e41ec8fc1ea2f69b3a2d2a3f6efe384bd27",
+      "dev/shadowsoffire/apothic_enchanting/asm/EnchHooks.class": "5c1c49668813bc0f97a0745cf488d5b46e39b2e4ff12dba9eb509334c71b899b",
+      "dev/shadowsoffire/apothic_enchanting/compat/EnchJEIPlugin.class": "23ca4ce53cd39a943694558ba9c62efc1ac738d5b62d16e878e7e389134bca28",
+      "dev/shadowsoffire/apothic_enchanting/compat/EnchJadePlugin$RavenStatsDataProvider.class": "03d985e0a552cb0d89c8ff244ce871003a630012050547b8ddd9dd3a0039a685",
+      "dev/shadowsoffire/apothic_enchanting/compat/EnchJadePlugin.class": "7224f9ee0f536ee8211c4cda5de6f1cdbc1c5c8c34f3abc0901bbbe8cb4f44d0",
+      "dev/shadowsoffire/apothic_enchanting/compat/InfusionRecipeCategory$Extension.class": "453d9eb9a3f8e641f11799aab34b08b8f4b2ac1a07437729c8b8964fd8ad961b",
+      "dev/shadowsoffire/apothic_enchanting/compat/InfusionRecipeCategory.class": "14f0e6624f5f6ec8356f2979a13f91399c47c5298d1306a59006dc173553e8dd",
+      "dev/shadowsoffire/apothic_enchanting/compat/RavenTransferHandler.class": "7591d66fbeed24e950b49fb7d60e4a2285440d4ae3ee6b19c5dedef8257af6a1",
+      "dev/shadowsoffire/apothic_enchanting/data/ApothEnchantmentProvider$NamedBuilder.class": "6b75f8c198f148f26da854f7bb84136d500b35c83415e66fd2228a963f84ce6d",
+      "dev/shadowsoffire/apothic_enchanting/data/ApothEnchantmentProvider.class": "fc197965ea23e1398e6b10c20a16a7b55e89a702c98562a793882e2d2cbf8be0",
+      "dev/shadowsoffire/apothic_enchanting/data/EnchItemTagsProvider.class": "1d847ba80b17c982d8fb706ba14ddcdf15536226d5675d9a944d797901c03d51",
+      "dev/shadowsoffire/apothic_enchanting/data/EnchRecipeProvider.class": "9a7c07cc6376fa5e290de8d1bfd495e250b67957f4ea333eb980525c3fd5d333",
+      "dev/shadowsoffire/apothic_enchanting/data/EnchTagsProvider.class": "9f092a1ea6b7725e6a1bfd74a98758113904a96f3d09b99336376a13b0e60f74",
+      "dev/shadowsoffire/apothic_enchanting/data/LootProvider$BlockLoot.class": "4b5a79fc144f49b9dc2e4ddcdd852003ec75b74898935714a7a987df5447dd6f",
+      "dev/shadowsoffire/apothic_enchanting/data/LootProvider$BoonLoot.class": "a55a6032a54aecfdd1aa9941109449a03cf91ab0be1e66344216d8b006d85332",
+      "dev/shadowsoffire/apothic_enchanting/data/LootProvider$StackEntryBuilder.class": "220fd1b2980ad43b414336a73271ff0845143313155da65b1733215b6c2dba20",
+      "dev/shadowsoffire/apothic_enchanting/data/LootProvider.class": "584b11e079f684cec79f1b312dab2505c4935dd30ee1008af1d567586d022272",
+      "dev/shadowsoffire/apothic_enchanting/data/SongProvider.class": "da38db0f1079e4801c1b92823cdeabde6993f2ea4f6839a188b79c6bd200d680",
+      "dev/shadowsoffire/apothic_enchanting/enchantments/ChainsawTask.class": "1c0c103d53c300232d16dd4c61b273a416f2551257e7ee93d569a97e27695582",
+      "dev/shadowsoffire/apothic_enchanting/enchantments/CrescendoHooks.class": "a59643289899f97040a624f5b88d0f4edaa254918c6f7352803f6635037b3996",
+      "dev/shadowsoffire/apothic_enchanting/enchantments/ShearsEnchantments.class": "40bfb0d600314b84e11de49d6854923990ad7e93d2a66852a76849cc98e940b0",
+      "dev/shadowsoffire/apothic_enchanting/enchantments/components/BerserkingComponent$VariableMobEffect.class": "27a0a43ec59d053d7adf463f62696e7ce740bff93103bf3c682440b7c6e2fb5b",
+      "dev/shadowsoffire/apothic_enchanting/enchantments/components/BerserkingComponent.class": "6ebc6895006a5208105ed6d93b28af8882379c2372d14e79cda8c496278824ca",
+      "dev/shadowsoffire/apothic_enchanting/enchantments/components/BoonComponent$BoonData.class": "b72062af0043550586e7e2bb3a398523c1033237ed9c5eaf3dc5e556faf1571d",
+      "dev/shadowsoffire/apothic_enchanting/enchantments/components/BoonComponent.class": "713a1785b5094fe8de8b53dd27a646d3ce374f679fffed9b64d18fccf30dee7b",
+      "dev/shadowsoffire/apothic_enchanting/enchantments/components/ReflectiveComponent.class": "894b20728f00983df4e48e041a05ab1947f2791639de1451c27414dd9b1d0454",
+      "dev/shadowsoffire/apothic_enchanting/enchantments/entity_effects/ReboundingEffect.class": "9e271ce96dd28b47b56af74252a0b9ec766981a6bc72fcefabb27cc3daf69c2a",
+      "dev/shadowsoffire/apothic_enchanting/enchantments/values/ExponentialLevelBasedValue.class": "9aaf085c7a2f0880ddbad3a8452a7d490d7cc92b6501fa2252f5cdea7c469a2d",
+      "dev/shadowsoffire/apothic_enchanting/library/EnchLibraryBlock.class": "2e3f46494729e66af767447a049aa17647a33b78fae9717e6a4eb0e906dc440b",
+      "dev/shadowsoffire/apothic_enchanting/library/EnchLibraryContainer$1.class": "eba69444a092c081e8f7c41f32aeff9712421de248a83769f0caa4bfcb9e6901",
+      "dev/shadowsoffire/apothic_enchanting/library/EnchLibraryContainer$2.class": "d00795db65659c733662d7b41ff456d6123c5bff9dfd9d088f0a7132c0cd8f21",
+      "dev/shadowsoffire/apothic_enchanting/library/EnchLibraryContainer$3.class": "ca23a0f371b4940bf70124b2ed0d78d593fb10cd940bf8e1309d259197829902",
+      "dev/shadowsoffire/apothic_enchanting/library/EnchLibraryContainer.class": "90a1c93d5b060138686f44e03fb09e84c4c47922bef0d5abeb6c4d8f978d2ac6",
+      "dev/shadowsoffire/apothic_enchanting/library/EnchLibraryScreen$LibrarySlot.class": "224a5661f87182741a34e1625763d9ec24dc098cc2e7e896669a2bbfefd00119",
+      "dev/shadowsoffire/apothic_enchanting/library/EnchLibraryScreen.class": "8cbe27386aafee23ae25676fa4738ae854003d298cdc61132e7b290489dd2c8d",
+      "dev/shadowsoffire/apothic_enchanting/library/EnchLibraryTile$BasicLibraryTile.class": "f557eafd41a6fa1181cb1a930e9cee2247c53e371749ec481f36febef27bad80",
+      "dev/shadowsoffire/apothic_enchanting/library/EnchLibraryTile$EnchLibItemHandler.class": "9ce60d69d185b9f9dd189d5b9f61cd2bd194b5efda7c2be5f44e64b10a185fef",
+      "dev/shadowsoffire/apothic_enchanting/library/EnchLibraryTile$EnderLibraryTile.class": "08d7f591a07280626123bfccdeb6b6d19723d6f521f5b41b1c93d92c7e3e0ae8",
+      "dev/shadowsoffire/apothic_enchanting/library/EnchLibraryTile.class": "99946917a72556a5d2cf13b7700c125d0fefce5970baf143684389423d31ec3e",
+      "dev/shadowsoffire/apothic_enchanting/mixin/AnvilMenuMixin.class": "5d0505256ebc4c67e61a0de0b6a0816e84bdffdae5dc9d8f4aa81670588afa4f",
+      "dev/shadowsoffire/apothic_enchanting/mixin/BlockMixin.class": "034470a1bc9ae8553aa7b8ed956e54671a197f0120fb2005ae7552b3bfd7ea37",
+      "dev/shadowsoffire/apothic_enchanting/mixin/BlocksMixin.class": "ccedd372080c1087902bbcc2d5639641d23c1f9feed7034fec17243e45c5fe75",
+      "dev/shadowsoffire/apothic_enchanting/mixin/CandleBlockMixin.class": "0034567ee453bb020d91be43a896403c90cb721cdd038b89cada3fb53e77f910",
+      "dev/shadowsoffire/apothic_enchanting/mixin/CrossbowItemMixin.class": "30e5ed9f8ea71cc79cdc0d1682614ead0cfe68c0b7794c4166638fee76ffbb97",
+      "dev/shadowsoffire/apothic_enchanting/mixin/EnchantingTableBlockEntityMixin.class": "0b0ded80de9ea60edbbd0b71c15bd5b217c8d309091469581bb7ae65101f2478",
+      "dev/shadowsoffire/apothic_enchanting/mixin/EnchantmentMixin.class": "101600a3ec832a3ed5952b2b060247c1c8c446e0d80d85f16c9259ae2732f692",
+      "dev/shadowsoffire/apothic_enchanting/mixin/GoldToolsHaveFortuneModuleMixin.class": "5b0250583230d442932697bd652ac93000c6a7c765ca161861ef351b7cb451e9",
+      "dev/shadowsoffire/apothic_enchanting/mixin/IShearableMixin.class": "770206ea359e62094b4082eac8f28c8d8074f84f75bb912004ec901a86acf44f",
+      "dev/shadowsoffire/apothic_enchanting/mixin/ItemMixin.class": "1edad928b97af11553097cc0197f4ec24695ec56a683b7a7606c5bc532294941",
+      "dev/shadowsoffire/apothic_enchanting/mixin/ItemStackMixin.class": "c3b997f455dbaef653e57817cddfc81a0ccf102cbfb1c65a170cde64ea08b7af",
+      "dev/shadowsoffire/apothic_enchanting/mixin/ShearsItemMixin.class": "dc99b769330d9550c6fbfa16743da368cf4f99a70e54712f81d938047f9f5c65",
+      "dev/shadowsoffire/apothic_enchanting/mixin/SheepMixin.class": "a64fdb3484108527071c0d8d7fe238ada7deb3605af79e30ccd8cc2644421f3e",
+      "dev/shadowsoffire/apothic_enchanting/mixin/SpellCrossbowMixin.class": "105aad0cfd42a66a79c626f86939c5f76ded9c057211aa03e054440b19af13c6",
+      "dev/shadowsoffire/apothic_enchanting/mixin/TemptGoalMixin.class": "8b32d8dca469557c86bd70fed0c68dcdab5f5bb715243dd5eae8b04067f9728c",
+      "dev/shadowsoffire/apothic_enchanting/mixin/ThrownTridentMixin.class": "4a99676c646e6a03fba00eb7b25b00cb27b1c90c60a726ca1715c9a8bd514058",
+      "dev/shadowsoffire/apothic_enchanting/mixin/TridentItemMixin.class": "a2c950b3cb9b52181f33743373a689ec1522c5dbbcb52e5004eed6a1cff2aa7c",
+      "dev/shadowsoffire/apothic_enchanting/mixin/client/AnvilScreenMixin.class": "edf751476fcff0ece45931631661b4d73b31e7d2a1af0a3a87163dc5fd59d856",
+      "dev/shadowsoffire/apothic_enchanting/mixin/client/EnchantTableRendererMixin.class": "25362ac6f4ce25b932503802158df24e54cc64740ed1f94a916078aa5373ee3a",
+      "dev/shadowsoffire/apothic_enchanting/mixin/client/EnchantmentScreenMixin.class": "4f2ce851c1c5318ebb972496f9e6311d2863f37e9d1ebcedc30d6a2696eb9856",
+      "dev/shadowsoffire/apothic_enchanting/objects/EnderLeadItem$1.class": "94d9f1cc3a7758a659e93973a06b22ba3668122610361e119609dc1868295e7b",
+      "dev/shadowsoffire/apothic_enchanting/objects/EnderLeadItem$Type.class": "0c901061dbb14cb1be01f5bafb6b0d79c26ef5e6fb6a591c678f7a2aa333b2d8",
+      "dev/shadowsoffire/apothic_enchanting/objects/EnderLeadItem.class": "50b557d74da0c409282de0c4d4a8f08279a6e5db0cc929c70c3215690ff0845a",
+      "dev/shadowsoffire/apothic_enchanting/objects/ExtractionTomeItem.class": "e693d5fb598f1dd13448df091fb634b08d74fcfb4b51af163fc44c73ea367436",
+      "dev/shadowsoffire/apothic_enchanting/objects/FilteringShelfBlock$FilteringShelfTile.class": "c4bf29683597c560b11a3d80867a61081a99470be1bae1621b8692b142b5ce27",
+      "dev/shadowsoffire/apothic_enchanting/objects/FilteringShelfBlock.class": "d6416402fea2ebcd5a79a7102d70332d58ea16909285182b3ce84dbea2f07a2e",
+      "dev/shadowsoffire/apothic_enchanting/objects/GeodeShelfBlock.class": "e578bb4669290d8a576763d11cb6c826ed3c46e35574032423b3f3c228b8b155",
+      "dev/shadowsoffire/apothic_enchanting/objects/GlowyBlockItem$GlowyItem.class": "4efaa41256cf11ac03ef09eb4a6230488e2643fb8a28a94f5f120bde96663453",
+      "dev/shadowsoffire/apothic_enchanting/objects/GlowyBlockItem.class": "2a956e2dedff683a9dcf97b53bbcac99f12b053cf783d5a44e974dd32d1b1b6b",
+      "dev/shadowsoffire/apothic_enchanting/objects/ImprovedScrappingTomeItem.class": "c1e18e385b7322415b744a08b4e9ef39279ba5965b3b81f4f19d3714da5060e0",
+      "dev/shadowsoffire/apothic_enchanting/objects/ScrappingTomeItem.class": "7616ab255e8f7a10d17e2147448b7baae948e20f4df2d6fcd6f507346dcd146b",
+      "dev/shadowsoffire/apothic_enchanting/objects/TomeItem.class": "8bd1eb3a097e2da511e82e66cc96f63d83786ad1877f2ef469727cc58837d1d6",
+      "dev/shadowsoffire/apothic_enchanting/objects/TooltipBlockItem.class": "e9ea35702a42279c4c56c68b09a8baa42c41fc156e58779bca284387feae6c11",
+      "dev/shadowsoffire/apothic_enchanting/objects/TreasureShelfBlock.class": "5bdd03eb8ceeef5744961cf072fa94bd2e6432b09d4b55dc8d4bde53ecd2b0b2",
+      "dev/shadowsoffire/apothic_enchanting/objects/TypedShelfBlock$SculkShelfBlock.class": "81df2efa9592aa1f842ef3b3bfc2c3d26d49d9235133310bb48f5a4f756c47fd",
+      "dev/shadowsoffire/apothic_enchanting/objects/TypedShelfBlock.class": "0ba41b080b1b56a990329b4117b98e92423c0d559c0efc47e3432d6aa34bfcb6",
+      "dev/shadowsoffire/apothic_enchanting/objects/WardenLootModifier.class": "cd6d676dd27a710291a7fea16dbcc81d6229be8868a150201fa60a212d551769",
+      "dev/shadowsoffire/apothic_enchanting/payloads/CluePayload$Provider.class": "3e0d6e96f8ea8448d60fe0bf3bd32086239ec325f3d90abde115a47d0c92bcf6",
+      "dev/shadowsoffire/apothic_enchanting/payloads/CluePayload.class": "4575a74779f2a7a0ddee91b68e5d0014ab89e7beedf5a93c49269d61e109be1a",
+      "dev/shadowsoffire/apothic_enchanting/payloads/EnchantmentInfoPayload$Provider.class": "c369a0545b72613ade525f33c6a8e5eea922345d3e7043f453aaf5f23e4e823c",
+      "dev/shadowsoffire/apothic_enchanting/payloads/EnchantmentInfoPayload.class": "55b22c6cbcbd664327a7e822a15922bfe38385976eb8ab8f97d2aa24848d6de4",
+      "dev/shadowsoffire/apothic_enchanting/payloads/SetRavenStatsPayload$Provider.class": "6f32d473378286c00f269870a9e303d595c1f217d99313e805fd5fad05cfc36a",
+      "dev/shadowsoffire/apothic_enchanting/payloads/SetRavenStatsPayload.class": "daafeb804e83f721b3caabecaf6d80ec5763123785c822c232b77b200b6ae1ca",
+      "dev/shadowsoffire/apothic_enchanting/payloads/StatsPayload$Provider.class": "ef7290e782d76fc6f431f9d53a58fec1145df62732705b6a26d1a7773b91cb0e",
+      "dev/shadowsoffire/apothic_enchanting/payloads/StatsPayload.class": "7459ad2dc1f70eb5b48acb983147f69c6ffa4475a2ea759a04d92da6cb3ad3f1",
+      "dev/shadowsoffire/apothic_enchanting/table/ApothEnchantingTableBlock.class": "d7ae7a90d3948c3ffce8365c3d00b0113fb1743460526cc83a5a4bee0f1a1dcd",
+      "dev/shadowsoffire/apothic_enchanting/table/ApothEnchantmentHelper$ArcanaEnchantmentData.class": "d24436f2eea912545610f2fa0cdc679b5e54cc96390307a735d67febf275a4c0",
+      "dev/shadowsoffire/apothic_enchanting/table/ApothEnchantmentHelper.class": "9197a4365da442bb054b65a861fbaccf7a0ee720e7db4d43c1df1d9bc6e3ebbd",
+      "dev/shadowsoffire/apothic_enchanting/table/ApothEnchantmentMenu$1.class": "d5923e34ef17aae9302b42f03c0ba5e77fd2d9d52f0857a1b6cadab66590a4bf",
+      "dev/shadowsoffire/apothic_enchanting/table/ApothEnchantmentMenu$2.class": "822ab76cc0f43e9942d4721a14dff91ee0ff2fc38084df6effec288c13400a6f",
+      "dev/shadowsoffire/apothic_enchanting/table/ApothEnchantmentMenu$3.class": "04f7f016d6d48a052e3a60e79c0ff2fa7d46fbf9bcd3ca70a6dc5fced583705e",
+      "dev/shadowsoffire/apothic_enchanting/table/ApothEnchantmentMenu$4.class": "fb337c5b292a3700b0fbcc3de9f9828deb62eb46bf34b51b7be3f34771c5b429",
+      "dev/shadowsoffire/apothic_enchanting/table/ApothEnchantmentMenu.class": "3b429e89090b7be8cec1aff8686d93b1836ac3eb7f891a314aa6554398131ac0",
+      "dev/shadowsoffire/apothic_enchanting/table/ApothEnchantmentScreen$SuperRender.class": "6e6efcebcab3851842071f5ba8a4129670b8f7345d6ee9e58283cdf54ed037eb",
+      "dev/shadowsoffire/apothic_enchanting/table/ApothEnchantmentScreen.class": "dc4a93f36d2a333d501d56406821c2b0109a482153b0b1b8ace6045e023a9993",
+      "dev/shadowsoffire/apothic_enchanting/table/ApothicEnchantingTableBlock.class": "40324c29499a1da8c96068e38383d127860f76bba282ac37d10b49d439728f57",
+      "dev/shadowsoffire/apothic_enchanting/table/Arcana.class": "06f0ad39f07aa9266803aeda216fd3ec834edf0d899f096adb81ad4ddaf4fa02",
+      "dev/shadowsoffire/apothic_enchanting/table/BookTexturedTable.class": "e38fcae0b5a115b24641f09fffec7b5e5ec3e1f87a054fd7cd4ca8c2b17864c8",
+      "dev/shadowsoffire/apothic_enchanting/table/EnchantingInfoScreen$EnchantmentDataWrapper.class": "f1640a81f02617335fb02e400154f3d3e8b563950ac0459397ac3670169a253d",
+      "dev/shadowsoffire/apothic_enchanting/table/EnchantingInfoScreen$PowerSlider.class": "d61a08b74047dd295f5ba8c8e4ac3726d686792f1deaa48fff8da212d8f4d68f",
+      "dev/shadowsoffire/apothic_enchanting/table/EnchantingInfoScreen.class": "33b97ddce42cd28608065f37c7e0f53e1fc64302164dc5f0a4efcaf2a977c3ff",
+      "dev/shadowsoffire/apothic_enchanting/table/EnchantingStatRegistry$BlockStats.class": "fd269b974d105ac9de84b18dbe0cfcf67e6ed82749d276b1cc4a8379068a9440",
+      "dev/shadowsoffire/apothic_enchanting/table/EnchantingStatRegistry$Stats.class": "32cffab4fa86a4ff1c12e2644d679c707f7dad3c56eac315c0e7371bd09a40a8",
+      "dev/shadowsoffire/apothic_enchanting/table/EnchantingStatRegistry.class": "6b631675b96cee843e67d3a278fceaadccc0677bf7122965552c62c209d78e77",
+      "dev/shadowsoffire/apothic_enchanting/table/EnchantmentTableItemHandler.class": "7795802bf65b94660e21de0e47735f834c8b2061b59516603716eb4c5b55cbe8",
+      "dev/shadowsoffire/apothic_enchanting/table/EnchantmentTableStats$Builder.class": "44976973aae9faa4ab84c9e20a130ceabd7b9df685a421260d08712bcfafe73b",
+      "dev/shadowsoffire/apothic_enchanting/table/EnchantmentTableStats.class": "936677228613922d262ae4bab6c1bd7f30d3d56b701a48ded4cc0f2b080cbea9",
+      "dev/shadowsoffire/apothic_enchanting/table/LegacyRarity.class": "ad8094cb597f57ba79a7ba4c428ba116036d175f9511c34fb18e3711a48dfb25",
+      "dev/shadowsoffire/apothic_enchanting/table/RavenEnchantingTableBlock.class": "94ef437531272f681cc61755a810a1dd36165a8336ba9788715f952ec482dff0",
+      "dev/shadowsoffire/apothic_enchanting/table/RavenEnchantmentMenu.class": "661940d737e47456381c2775d453b2de7ef256bd20695e6b252790e4facee26f",
+      "dev/shadowsoffire/apothic_enchanting/table/RavenEnchantmentScreen$DraggedStat.class": "f576648a67124c81cf7300b3ad718203349167b1bdb63077599fac547f77338e",
+      "dev/shadowsoffire/apothic_enchanting/table/RavenEnchantmentScreen.class": "af5ff5446074faacec0ea415a38e502ddcbec8698e8f3d9b3e31e540fa1230de",
+      "dev/shadowsoffire/apothic_enchanting/table/RavenTableStats.class": "748963cf51c72e978b57acccde3eb2f7e35549135c7b288ce2da4c37a83bf1ca",
+      "dev/shadowsoffire/apothic_enchanting/table/infusion/InfusionRecipe$Serializer.class": "92b864db8eb95e5b0180ec69c75ec5c28841a652d197a97a0814cf2b1138fd54",
+      "dev/shadowsoffire/apothic_enchanting/table/infusion/InfusionRecipe.class": "2e004fe69c585164692a847d0a27e12154365dcc51433de656053f6d1d28215f",
+      "dev/shadowsoffire/apothic_enchanting/table/infusion/KeepNBTInfusionRecipe$Serializer.class": "78b64116d9c9a5890dc4c4d71d6289ae1e6edd35edd47c0d7a4a2c09400027ef",
+      "dev/shadowsoffire/apothic_enchanting/table/infusion/KeepNBTInfusionRecipe.class": "c386ad4022c2d2fbb2cd535ffb6d4614f8baf946df09401c47728e7bb9fa6801",
+      "dev/shadowsoffire/apothic_enchanting/util/FakeLevelReader.class": "2927aac50f7dcbcc1829317cde211caf26c9db652d7ac6a64bd2c7594643d991",
+      "dev/shadowsoffire/apothic_enchanting/util/MiscUtil.class": "da489a1fd22f7890fe1ecd69d2224ad31e2c158e36db650ba840024c3e7fd552",
+      "dev/shadowsoffire/apothic_enchanting/util/TooltipUtil.class": "7be661edc1a723c3df6718195c52a94b2e72355291beef3e24bbe7f19f387c2f"
+    },
+    "client_mixins": [
+      "client.AnvilScreenMixin",
+      "client.EnchantmentScreenMixin",
+      "client.EnchantTableRendererMixin"
+    ],
+    "common_mixins": [
+      "AnvilMenuMixin",
+      "BlockMixin",
+      "BlocksMixin",
+      "CandleBlockMixin",
+      "CrossbowItemMixin",
+      "EnchantingTableBlockEntityMixin",
+      "EnchantmentMixin",
+      "GoldToolsHaveFortuneModuleMixin",
+      "IShearableMixin",
+      "ItemMixin",
+      "ItemStackMixin",
+      "ShearsItemMixin",
+      "SheepMixin",
+      "SpellCrossbowMixin",
+      "TemptGoalMixin",
+      "ThrownTridentMixin",
+      "TridentItemMixin"
+    ],
+    "coremods": {
+      "apothic_enchanting_ench/ench_info_loot_redirector": "coremods/ench/ench_info_loot_redirector.js",
+      "apothic_enchanting_ench/ench_info_redirector": "coremods/ench/ench_info_redirector.js",
+      "apothic_enchanting_ench/fishing_hook": "coremods/ench/fishing_hook.js"
+    },
+    "data_sha256": {
+      "data/apothic_enchanting/advancement/100ench.json": "9250be5c3b35d0175ae23688bdfd4fadd9b230cc48ed70c97bf88f5b9d1d3b02",
+      "data/apothic_enchanting/advancement/30ench.json": "10bc943200f8d84f9e1b325ffa6ebcd1600897c3f3a0406755e427f9a2d69462",
+      "data/apothic_enchanting/advancement/60ench.json": "d23b4cbbcafab1b0a021908f47152cef9a0d93a42959ea21bd8bd130aac686b1",
+      "data/apothic_enchanting/advancement/80ench.json": "79c9370d2582bad8600e4aff17ec3b985512d526add826d446dade04b60779c6",
+      "data/apothic_enchanting/advancement/arcana100.json": "11b6ba347d35253f68da127cffe7e339c766784a6c99919fe7323e3fe8b12686",
+      "data/apothic_enchanting/advancement/arcana50.json": "53210da4a5280a54c811e8648457ba30934f48fe2bb5705204f7389832744db3",
+      "data/apothic_enchanting/advancement/bookshelf.json": "6bd39384ac82f33e43d079d86b105003d31c6edbc9e0c442855a17b529d83f47",
+      "data/apothic_enchanting/advancement/deepshelf.json": "8e6c5bff26efed2e5f9e4e14d72806f7335efcb34f726f59995950d8ad2ded9e",
+      "data/apothic_enchanting/advancement/enchanter.json": "8035b1a7a26a7c4f8a4b5f41486fa2a2f0e2a9dd9b02f6d0676097178e5c63fa",
+      "data/apothic_enchanting/advancement/enchanting_stats.json": "9b4743814d163b05636238e7aba6bdf3d10f3853951c4475b5842dd3fd4e70a8",
+      "data/apothic_enchanting/advancement/endshelf.json": "9aae2fc67b5ec99cddf1b51c4aefed04353107f64bf45e6f305317a09f26318e",
+      "data/apothic_enchanting/advancement/hellshelf.json": "3722c013056f8747ab3a6cf462c4d028027b6a4de2db84508808b156473339b7",
+      "data/apothic_enchanting/advancement/max_rectified.json": "0eeda8d301681999c95895f567e7104b8564f99f667ee671dc002346041e3c37",
+      "data/apothic_enchanting/advancement/max_stable.json": "17995e8948bdccbbd04c2e5d0a648e3e2fec1f83b379ea2cc176f0e3a23638ca",
+      "data/apothic_enchanting/advancement/max_stats.json": "1f3fb1bc116c1a77fdbf416084f544b2202cfbe2ede46cebfb22b12989761af1",
+      "data/apothic_enchanting/advancement/quanta0.json": "4c6e990ec21f2d0afbe770f1fd4ec80c21b7cf41342c2c9e03c82410ce6d3ea0",
+      "data/apothic_enchanting/advancement/quanta100.json": "963da6e6d1f28bb193d099810703e962ff899ffc72d912258be93704f9a476ac",
+      "data/apothic_enchanting/advancement/quanta50.json": "44773dc577487819f934b4b236fa112b48122306499660971318ac8889c48797",
+      "data/apothic_enchanting/advancement/sculkshelf.json": "e33e54928d2f842d0fb2c39bc35ad0d83f907dc6b385bfb35ac06b8d58c244be",
+      "data/apothic_enchanting/advancement/seashelf.json": "72a12342d36142fa2de42bc8601ec6944b391aa83b669910247516ff036a8292",
+      "data/apothic_enchanting/advancement/upgrade_endshelf.json": "cb907f7ab853cfa711906373c1c35721493c3dbc5b1652c3987567d7e5d43d19",
+      "data/apothic_enchanting/advancement/upgrade_hellshelf.json": "512b72240fe7377c0e5c672b1f3ccdabf6b5baf6ca08d5d44a98ef9911708df6",
+      "data/apothic_enchanting/advancement/upgrade_seashelf.json": "45620b3a952da9525e82b72ae99dcb344e6aabc9c951a04734c4bf8748f9c76d",
+      "data/apothic_enchanting/damage_type/corrupted.json": "fa92e717bdc3d98a5d2d7ab37be816e037c8a5fc686b90349d16c421d4f7e9dd",
+      "data/apothic_enchanting/enchanting_stats/amethyst_cluster.json": "e7c1405dc8432aa103c635bd412841fd03e5962b89489652cd6ae6d0911065ee",
+      "data/apothic_enchanting/enchanting_stats/basic_bookshelf.json": "00ee2f3c8783cbb8fe063f1ca1b2adb5a6be9e4c917ca30f233e9e0053dc40a8",
+      "data/apothic_enchanting/enchanting_stats/basic_skulls.json": "3546aa03c9b4fc8dc4e5f4dcd1e3db09878f34f19f39086f7e48ffc36a59caf1",
+      "data/apothic_enchanting/enchanting_stats/beeshelf.json": "e750d517060e4a6e3f8542afa6aea66860091bf1417bb788e052e194bdced7e1",
+      "data/apothic_enchanting/enchanting_stats/blazing_hellshelf.json": "6267bb6503a720971a645c69605c7a90de5e16f5576b08f1c05f67263aba42df",
+      "data/apothic_enchanting/enchanting_stats/crystal_seashelf.json": "9e3ed866337b9ff9103015b9235152a2598d0247add298f43928262a5625a794",
+      "data/apothic_enchanting/enchanting_stats/deepshelf.json": "23860af0aa9bb155ac3a04b3d3e104bf79b7e6ad81cdf6c87a16cc66c7878925",
+      "data/apothic_enchanting/enchanting_stats/dormant_deepshelf.json": "aeddd97856ae9db914e8aee002f6d1a9ff0777b70e97239777e3d136e90bb7f4",
+      "data/apothic_enchanting/enchanting_stats/draconic_endshelf.json": "74d750e43771a2efe8c5f20f06d0bfa31538a2a3263197f73404545a9c8ffc0c",
+      "data/apothic_enchanting/enchanting_stats/echoing_deepshelf.json": "221379475ed7afca630931554bd206de4ad74a8f675d0835148ae6691cf4a678",
+      "data/apothic_enchanting/enchanting_stats/echoing_sculkshelf.json": "89a3a23900ebf2489d4090c3b3b19e64024fe71dbc2ea4c147ffc2fb762bf80f",
+      "data/apothic_enchanting/enchanting_stats/endshelf.json": "e426b5ccd07fda4c5f73705f90baab4501f2da9b6737ce5a8283ef60e92cdcf9",
+      "data/apothic_enchanting/enchanting_stats/glowing_hellshelf.json": "f145ad86c3e9dd453027116b30e1eed8c200b1194a1a5ec737a7bb839d19690e",
+      "data/apothic_enchanting/enchanting_stats/heart_seashelf.json": "6bd67e5f7e25e7d9cf1b4fc889c76ed62cc48611168d32dc5091e5b074756c93",
+      "data/apothic_enchanting/enchanting_stats/hellshelf.json": "b64cbe13474e1194e361e9f40d131c3a6c97f4e8fd50dd96143d4a5c59da43f1",
+      "data/apothic_enchanting/enchanting_stats/infused_hellshelf.json": "8ef4c64647088b113c3b38c34bc2f2be4f79dc768aa58f6d3b2dd3c1e9050c2c",
+      "data/apothic_enchanting/enchanting_stats/infused_seashelf.json": "fa75c98fee88c5927b067ff4c3b1ae5e5e34659ca23f2c12f402e886fb967b07",
+      "data/apothic_enchanting/enchanting_stats/melonshelf.json": "e68ce2ea1a3d3a87e6e5148f24cab7c26ce1d259fce5becc0a6dde1517bfb3e2",
+      "data/apothic_enchanting/enchanting_stats/pearl_endshelf.json": "0f4aa8fa59778629d238467a583e5e9c541e108da3d5a0fd930fdae44c3dd8dc",
+      "data/apothic_enchanting/enchanting_stats/seashelf.json": "b4e30d876fb804829f7cf3d6e801aa31e110645b453e5df20127c41161b33981",
+      "data/apothic_enchanting/enchanting_stats/sightshelf.json": "24d94a5310d99f7f25470ee1f59f6c70bf366dacac796ca87265c51f55ac0ad1",
+      "data/apothic_enchanting/enchanting_stats/sightshelf_t2.json": "666b7b9570b42ab3a44bb4da1dab340231b35054c0a33e406b8ae312220cc4fb",
+      "data/apothic_enchanting/enchanting_stats/soul_touched_deepshelf.json": "38685388f08220456a5fdd20e081a8407dca17f47eeea42b31f03c88e7293d9b",
+      "data/apothic_enchanting/enchanting_stats/soul_touched_sculkshelf.json": "9d8f6c75a6afbd23c241a11ed0ac25ae3536bf2bfd15e8f8465e167a6a58aa15",
+      "data/apothic_enchanting/enchanting_stats/stoneshelf.json": "b65bcee5d2f0637ad2db5cd2a8b3b2496ef12c4f186f3b7faceb3feaffd5fffa",
+      "data/apothic_enchanting/enchanting_stats/wither_skull.json": "93bc1228e743cafdbe6bc3b239c3f4b85feb79a86175993e10b517d7cb425e4f",
+      "data/apothic_enchanting/enchantment/berserkers_fury.json": "1027fd9ab3585f43d7d448dcbfd4a3d72acd9ebc2427abec824efb4e49676dd6",
+      "data/apothic_enchanting/enchantment/boon_of_the_earth.json": "b726d2ad136fad0994f1d27b15ff173cfe6bde9c97abef6714fa94dd95c4fb59",
+      "data/apothic_enchanting/enchantment/chainsaw.json": "22c540d5c01d79c4493013b2d80547c9b8dd955c7619c73a2e085a4cdb045b7f",
+      "data/apothic_enchanting/enchantment/chromatic.json": "8eaa545923fb74a0c59c0a27183bfc80c09a1c3d5acb2039754465cee7b78bdc",
+      "data/apothic_enchanting/enchantment/crescendo_of_bolts.json": "a4600739272154e67f9cac3f08a950affe7e1d6348e706dfebb68ece6764a9c4",
+      "data/apothic_enchanting/enchantment/endless_quiver.json": "f5676e95f1a7abd3667ddbaad195c612a628150531a85c1cf3bb47e20218846a",
+      "data/apothic_enchanting/enchantment/growth_serum.json": "2bd4bfee87c9216b91fd50a8dc0aa89a978b1cf88cea3eb42b1b61118c38bb52",
+      "data/apothic_enchanting/enchantment/icy_thorns.json": "36a256804bb7af02cdd7e49d33e07ea00666eca8fe42a36dba15628162df44ee",
+      "data/apothic_enchanting/enchantment/infusion.json": "36d1e406c1ec174277a5356a4897250ca81ed009b8a62e423002a50b03bf28bd",
+      "data/apothic_enchanting/enchantment/knowledge_of_the_ages.json": "26736cf244f81a7a8c562e914f1e3c125bd0d97b758a7d0dae5130312ccd79f0",
+      "data/apothic_enchanting/enchantment/life_mending.json": "c0696c98f662d2853c808874b7768e20db090b4e08d915b0fdcc6ba51b8df73c",
+      "data/apothic_enchanting/enchantment/miners_fervor.json": "56543df9b80d32e1e59161e8759acc8bb85b32ef41a8631dd03d28715e00e735",
+      "data/apothic_enchanting/enchantment/natures_blessing.json": "9b3e6bd385b2bcebdb9da36b94a6fd7ca10ca719600069a8c0019df156e14bfe",
+      "data/apothic_enchanting/enchantment/rebounding.json": "7a1f1a9ec00bf4aad97ae3eef54dc6d9ac8fd5294a55098efbb4775d3b0cd5a2",
+      "data/apothic_enchanting/enchantment/reflective_defenses.json": "8ab7c7876eb2a6f3686a71a099faa99fb00ca4bc7d85c75d5cbf4ec5e61c4fe8",
+      "data/apothic_enchanting/enchantment/scavenger.json": "9bff69e32525a93ba8bfd667cc0fe94cf3f5e23dd94e9b7399510b80330b07ba",
+      "data/apothic_enchanting/enchantment/shield_bash.json": "54096ddced5acc5a6c4af8e2efc839a4095f8aa59c4892a1cbb6cb547dadef35",
+      "data/apothic_enchanting/enchantment/stable_footing.json": "3e4522d9c80b6e1988a9fbd927a6f704ba0cf48d0b04a77d2bbb0690f68e907e",
+      "data/apothic_enchanting/enchantment/tempting.json": "b22143eef710dc2f5d6dc023755c993a79aa47183073880ac50b6f49ef32ed66",
+      "data/apothic_enchanting/enchantment/worker_exploitation.json": "decd6f9c6b3f2489074402d5f0a0ed46828a90b19793e12d8700a5ed147d587e",
+      "data/apothic_enchanting/jukebox_song/arcana.json": "c0e0ddd663fe97a65df2c12a3556c09b619280da5c61b470e9758fb1f1e5af69",
+      "data/apothic_enchanting/jukebox_song/eterna.json": "bdd2fd526476056ff1413e180de04d81120fbe7301c75e75c452aa06f7f185fe",
+      "data/apothic_enchanting/jukebox_song/quanta.json": "9e2276c84951326473d9d3e2706b20f5da0e37880bb8e4ab5780048d67ff475a",
+      "data/apothic_enchanting/loot_modifiers/warden_tendril.json": "770b2079139979a792942f41d9aeff3537e13499ec032106442ab841194bf764",
+      "data/apothic_enchanting/loot_table/blocks/apothic_enchanting_table.json": "2e66a508eb6022716536baf7c552276ad8bc44b1de7079d6d2bda60e860bc7a6",
+      "data/apothic_enchanting/loot_table/blocks/basic_bookshelf.json": "5be7e8365edc7ac41d487c5d6036aa12122def26f45cd8fd156edec0b731b4ee",
+      "data/apothic_enchanting/loot_table/blocks/beeshelf.json": "0912dfc0ed87316dd6e57dfe98f9e67fb874fc205ea4f3b8461ccb8d77ba5590",
+      "data/apothic_enchanting/loot_table/blocks/blazing_hellshelf.json": "62338f78404e78f536415d7fa7c6ce0b7946e6cfab8ad080988ec828272c9449",
+      "data/apothic_enchanting/loot_table/blocks/crystal_seashelf.json": "722c58c7fcc7dab107ca28a931e90e2ed784ae6a67fa8c6e47dbbe58179bc43d",
+      "data/apothic_enchanting/loot_table/blocks/deepshelf.json": "30484e858254ad95751e8fd47eb131cf5b18f8927862b9afd03cf4128e7b26cc",
+      "data/apothic_enchanting/loot_table/blocks/dormant_deepshelf.json": "7f10c1b1abe47ea7a19689dc673220c6bad63ff90dda77915b8aedde8e58b55d",
+      "data/apothic_enchanting/loot_table/blocks/draconic_endshelf.json": "d8c9ed62c38004b7f5940569587313d2aa4efa7258e7597403a0ef9f4f6ced59",
+      "data/apothic_enchanting/loot_table/blocks/echoing_deepshelf.json": "168ea249a7746f4b059b441c97e016369e2ac3b986ad89e91bdbb0b986a09cbc",
+      "data/apothic_enchanting/loot_table/blocks/echoing_sculkshelf.json": "c4964dbfe6e4354c44d493888b8ec11231f07506e1d156324d46306236d2ecc2",
+      "data/apothic_enchanting/loot_table/blocks/ender_library.json": "94d232e953b39c791a918ba6f6b41625e6c073f7116b79ef2fc79f70ffb87c22",
+      "data/apothic_enchanting/loot_table/blocks/endshelf.json": "77fc5f3b6147454b6d4b3d58be38ca6858e1ef6ca068c568a68776d0984b5a25",
+      "data/apothic_enchanting/loot_table/blocks/filtering_shelf.json": "9f41c7fb57fb733f4c313443af339828fa2651895759c8b2ffddcbfe6ba798e1",
+      "data/apothic_enchanting/loot_table/blocks/geode_shelf.json": "66b1a64b1c49803bb4ca399ea8b564e00e0ec35a6643f50005bab021c3114484",
+      "data/apothic_enchanting/loot_table/blocks/glowing_hellshelf.json": "757e5bb12170f3c0ec3185f36588d8a1c0f12d16c24b7539f0195acf62a4cacd",
+      "data/apothic_enchanting/loot_table/blocks/heart_seashelf.json": "1e83db76b8032449f3003969b895285b069247fe4aa4e08fb268dfd25f91f568",
+      "data/apothic_enchanting/loot_table/blocks/hellshelf.json": "83e9624fe40336ad0b44a41c63ac22bc9afb6e95f193fc249370cc65727c7ae3",
+      "data/apothic_enchanting/loot_table/blocks/infused_hellshelf.json": "b44c9a3b2b200a295d32752daa0aec9beb622250d79044a488d2ae3b77de8303",
+      "data/apothic_enchanting/loot_table/blocks/infused_seashelf.json": "520e1eefe3a0fef7efa3b2b52569a75038fe3ad305a830e74cdd8616d3703f94",
+      "data/apothic_enchanting/loot_table/blocks/library.json": "901d54e0c4b2bfe10ee1ae588c816917d92612607ee62f66755a9d5df3902a9e",
+      "data/apothic_enchanting/loot_table/blocks/melonshelf.json": "a701ee8f0852a0c435e619318333cd1397cacf4ffa7c3653aa04d8a4478e43a1",
+      "data/apothic_enchanting/loot_table/blocks/pearl_endshelf.json": "59d1a11bc42b6f11afcbd59effd42fa365861bfcd4aefe72c31e7c0170b67c46",
+      "data/apothic_enchanting/loot_table/blocks/raven_enchanting_table.json": "d1bab795ba08136b6385afe1753e2e25020cfc7e19d0d37051ea475de385b514",
+      "data/apothic_enchanting/loot_table/blocks/seashelf.json": "dec2b91f72dfc16be300f6df1f163fd4229b7979a779cebbadb6f2c2e2f5910d",
+      "data/apothic_enchanting/loot_table/blocks/sightshelf.json": "c285b9702ed28b5d8591d9f867b71be88da01da288f9d8d9f3150d54e9d415f4",
+      "data/apothic_enchanting/loot_table/blocks/sightshelf_t2.json": "e48df1a1271003cb4d1f00a16c8726bda5cd264030ca715a70ce6bfe2dfb7173",
+      "data/apothic_enchanting/loot_table/blocks/soul_touched_deepshelf.json": "90d1eed1dac71d41003b4dce7d7a913b702439f2e58df0480d7fee6cba1878f1",
+      "data/apothic_enchanting/loot_table/blocks/soul_touched_sculkshelf.json": "af5b7f9896ee1e502bdc70968174dd39d53c123f4fec6faa095191349850ab26",
+      "data/apothic_enchanting/loot_table/blocks/stoneshelf.json": "0e0373b976e05c923fa11b7f8822b8af9a3b0e1116f6bddf1524b22f0c8d8ce3",
+      "data/apothic_enchanting/loot_table/blocks/treasure_shelf.json": "7b33a62f40fa52394e36714f575aee1bd40b37bf81c50299f3f2af8b0c0d5c35",
+      "data/apothic_enchanting/loot_table/boon_deepslate_drops.json": "bde1b718923c5ed3578c5b64249acc0853ad1082b17efead766069bf3f87aabc",
+      "data/apothic_enchanting/loot_table/boon_netherrack_drops.json": "406b5970b34246426f4b88d38204d4f32b63992f8e8bd75e0390824bcd5bcc03",
+      "data/apothic_enchanting/loot_table/boon_stone_drops.json": "e01a0c5aa32fcf654caa7272ee528c3aeb7dd7b4f67a89e0c47c72eabdb079b7",
+      "data/apothic_enchanting/recipe/apothic_enchanting_table.json": "1cbaa3d77b6752886005848a0b00c743f6c539b123ae93415b85b44a24538e93",
+      "data/apothic_enchanting/recipe/basic_bookshelf.json": "65ef93af8ff10295d5a36ce53c8f2cd4cd7906d68e2edf489f7de57bd2737fa2",
+      "data/apothic_enchanting/recipe/beeshelf.json": "dc2953603e456d170a723a6c5cfac75325ff1968eb63903b1b2ea65a16e9c96f",
+      "data/apothic_enchanting/recipe/blazing_hellshelf.json": "5b6a53c468c25aa1d5c983cdb1e9fc8e6856ea1b153d9740eb94c28309669529",
+      "data/apothic_enchanting/recipe/boots_tome.json": "87ff37df6a9f1658513f20a2cea78b55b4bdd62a98047f9ca1650990d22b8e7f",
+      "data/apothic_enchanting/recipe/bow_tome.json": "d2eda7b399d7996332c242a3106cf2f8de87ad5c8175fd878b5914889354f92f",
+      "data/apothic_enchanting/recipe/chestplate_tome.json": "5ffde296d283990873ab817f7016d9578ed593e9c9b2252fc4699cedcf6af41b",
+      "data/apothic_enchanting/recipe/cobweb.json": "5c7a264afa8288c03d0a42e4ad99c935dde9f767f1cba47c5d498ef096fa9a2d",
+      "data/apothic_enchanting/recipe/crystal_seashelf.json": "d62802b61855ccbf412ced57263a40904ac5cdccc0e5caa7bdcdf7a957264ee9",
+      "data/apothic_enchanting/recipe/dormant_deepshelf.json": "8974f978531135ac82b1eb8ba3f78be783172250a37ce3b959cc2f75c7cb68e4",
+      "data/apothic_enchanting/recipe/draconic_endshelf.json": "5eb73cdb26a761fb52669d1350f983748220339a79947df2294d23f7ec3886f8",
+      "data/apothic_enchanting/recipe/echoing_deepshelf.json": "fbd345df9b1598373ee726b9861d437cdbb01882b46df2eea0689492add59f0e",
+      "data/apothic_enchanting/recipe/echoing_sculkshelf.json": "483219b04d8de48d0c0a64961bece450d65568bd550e32881480216c0232bc00",
+      "data/apothic_enchanting/recipe/endshelf.json": "b51f421e1f3034c4f03081b3eefa296d94cd2e1da2266973a233558e35cb7800",
+      "data/apothic_enchanting/recipe/filtering_shelf.json": "ba2ac445cdd328ecb3c84cdb67f6cc3fa698846deb7bfb5a1f44e92528c509de",
+      "data/apothic_enchanting/recipe/fishing_tome.json": "1f8ad0af2bcb9b3e28c175d32ac485e90af47ba991742a57e91b7596108b1dae",
+      "data/apothic_enchanting/recipe/flimsy_ender_lead.json": "ee062ccb1ad2d3220b5e6fb453f811e3ec30e8a5c21dd13b2091f8ee65a8d828",
+      "data/apothic_enchanting/recipe/geode_shelf.json": "736405e2b5466416d7d9ffb542fc082fcf6c30fe44f0ab8256e3617f80802ce7",
+      "data/apothic_enchanting/recipe/glowing_hellshelf.json": "5fa7521805d6743708ff60c849d2da1487a3075ee2a8668a7cd8e89f33d63097",
+      "data/apothic_enchanting/recipe/heart_seashelf.json": "2cc53ca3408d39d50e16de3a6d98f2c6b2a5f9474bf2ffc43410c8449d67e51d",
+      "data/apothic_enchanting/recipe/hellshelf.json": "df9f6eaeb57e1c7427d6d8f7cae09d0cdc1b1682a2ec75a8c0cdc727aba2e1f4",
+      "data/apothic_enchanting/recipe/helmet_tome.json": "31249082cba6110a548ae72b1d2b9b8c1caada52c7947e30d97d54fe24f18219",
+      "data/apothic_enchanting/recipe/inert_trident.json": "f30f315c0755be2cdd763dc1a239e5084114490d6f9d6609a45970504fa44412",
+      "data/apothic_enchanting/recipe/infusion/budding_amethyst.json": "19026f8da7d8d02288ff036409313259f2bcd7e8d43ec29ce462da9baccdbda5",
+      "data/apothic_enchanting/recipe/infusion/carrot.json": "ff6c1aac05fd036d38423824df0a27d3703fbed310a3291ef334a0f5fa2bef55",
+      "data/apothic_enchanting/recipe/infusion/deepshelf.json": "7c3a92d5518825ccfb1d6b31a031379c095a49927e54b644ffd6ffcc8d357230",
+      "data/apothic_enchanting/recipe/infusion/echo_shard.json": "eb88edcaedbd9861201cb8832bd03b6b1636eb92cf978c901b6ff11509ce6969",
+      "data/apothic_enchanting/recipe/infusion/ender_lead.json": "30649de015a7cb30388441ea7a07c2fa25cc4c97b3eeebb7805c27d4981914c6",
+      "data/apothic_enchanting/recipe/infusion/ender_library.json": "ed2490bf0986137ea7e37e2c6080d7daee63dbcb6646bf7bbcb63405b211e303",
+      "data/apothic_enchanting/recipe/infusion/extraction_tome.json": "0a33f052177d3bf2a36907353188a7db05d1244fbbccb040011830c8b94e0ad0",
+      "data/apothic_enchanting/recipe/infusion/improved_scrap_tome.json": "e7e5dc2a1041fb89c782a427e5b1c9aacfacc7dd63a8091d36c91efae2b60ea7",
+      "data/apothic_enchanting/recipe/infusion/infused_breath.json": "c5cc7cebc607c7720d133db85c3f551f1731b8800fc6a03ad07012297de217c2",
+      "data/apothic_enchanting/recipe/infusion/infused_hellshelf.json": "3052051126d7b5bba0000b77424932c98502ad8df1299c1e31d8a5692e358497",
+      "data/apothic_enchanting/recipe/infusion/infused_seashelf.json": "2beaa575cc6585faced87f01a954c42693bbdbb40716c621c3485c2a1bae8ab0",
+      "data/apothic_enchanting/recipe/infusion/music_disc_arcana.json": "024a77ba35cac50895342b5e9848287b935dec364358107e2d6fc49f8656c5b1",
+      "data/apothic_enchanting/recipe/infusion/music_disc_eterna.json": "47591ab7babc43ed828a9a4648bdb21a87d3f9bc6d8033349010aa206c519114",
+      "data/apothic_enchanting/recipe/infusion/music_disc_quanta.json": "cc5eb70c0b3e094c63361c2c598a46a1e30e1dba72388857b4d3c9c2997ffb24",
+      "data/apothic_enchanting/recipe/infusion/occult_ender_lead.json": "a95262eba70cf37bad1defab612ad8b1192f9645c9b16d00a979d3a66da57629",
+      "data/apothic_enchanting/recipe/infusion/trident.json": "590d0b8541dfa765bb784ff2accc34071df5ac66a747f56c5f45c1a017d7b57a",
+      "data/apothic_enchanting/recipe/infusion/xp_bottle.json": "d1837d5c01657393f248f3b6a5df38db05410c13b0f8bfae13182a186c423c23",
+      "data/apothic_enchanting/recipe/infusion/xp_bottle_2.json": "0561e74b4a34372b843cb32060332a4a9fd4774900558b39012f5376e2c59f8f",
+      "data/apothic_enchanting/recipe/infusion/xp_bottle_3.json": "78b50eeabda3b8116f2c0b1ca8364f486a985f730c6c18ad74b92e3877fab44e",
+      "data/apothic_enchanting/recipe/leggings_tome.json": "c39dc557c0ecbc4249993334ab39da7908e9c70cec0c159030075e947d25d9ae",
+      "data/apothic_enchanting/recipe/library.json": "6715b9c89341df95cb0485d5d88929789aae318487749e377356d544613ce05f",
+      "data/apothic_enchanting/recipe/melonshelf.json": "d64e3404cc429b5d9c8faf84d80c10e04ece72de78619c12e4b096491600b78a",
+      "data/apothic_enchanting/recipe/other_tome.json": "79d44503a8f85b86c033a5360b53bad4487ee3002948b3f4a65175919eae976c",
+      "data/apothic_enchanting/recipe/pearl_endshelf.json": "fc70d7c3d16484b3ac52981e79a38973123d3d0c0dd0ece6fcbe411bdfa4615d",
+      "data/apothic_enchanting/recipe/pickaxe_tome.json": "60f68f3d5174a55f025f0c323f840e6c3f57193cb12264c6661315fba9484898",
+      "data/apothic_enchanting/recipe/prismatic_web.json": "5195c05fdc6b34ea387b3a4913839af65e7d06470300ff33f5b1bb84d3814dd3",
+      "data/apothic_enchanting/recipe/pufferfish.json": "7b18fa8ce6bc6a1d89cc4f159c42e8ebf33763eafbe9d03ecf84fb309f8ea3f1",
+      "data/apothic_enchanting/recipe/scrap_tome.json": "c7c3c52fea8562f4e5d260a00e535fe95c24221b91f9fd13e2d44114dbdc7a49",
+      "data/apothic_enchanting/recipe/seashelf.json": "1014e72b811fe7e90527191f6a7669d78bea839112b82fc38902739b4522987f",
+      "data/apothic_enchanting/recipe/sightshelf.json": "22b422adf2314e9170f2b94424c1b43bd5e1756483378250fcb352ecd30d11ba",
+      "data/apothic_enchanting/recipe/sightshelf_t2.json": "e61ec20e005a54df2385773550766130a5473b42d6de51801568e618fac81edd",
+      "data/apothic_enchanting/recipe/soul_touched_deepshelf.json": "4f6bc20a278e64567138994330d7b8963663cfb33913efcc7c3de462e5a4dab9",
+      "data/apothic_enchanting/recipe/soul_touched_sculkshelf.json": "f36db7988e236ad0d7c4492bfc711c201ba2110b92731c37bda97f224606e7c4",
+      "data/apothic_enchanting/recipe/stoneshelf.json": "a6ef8eece97420169c33b030d655893ffdfd2b7a2d1b66af1237ce6d469504a1",
+      "data/apothic_enchanting/recipe/treasure_shelf.json": "076957d346f468fdfabd90b33eac197a065dda71b1841c24baae41b4c4e17f07",
+      "data/apothic_enchanting/recipe/weapon_tome.json": "4cc64e5f3e271e07dbe077b1fad0389ada0b78b4cdd9c318c94f298d5b77c810",
+      "data/apothic_enchanting/tags/block/basic_skulls.json": "af2f249bc43f7351a1b98ebe0599812b978a46e0c62c7650fbebb3aa64509051",
+      "data/apothic_enchanting/tags/block/deepslate.json": "bf6ebc34b8e1b0781a39f0b743f680123de28236d27cebc6adc8e08bcbbfc0cc",
+      "data/apothic_enchanting/tags/item/infused_shelves.json": "88a224f97581d2698f7837ca5c7eb983b5854407bb9becf8037de028d6c6fff3",
+      "data/apothic_enchanting/tags/item/tomes.json": "0f70e00ea80ee589bbc9e9b54353e8c136c87a398ba45429325bfd176caa60d0",
+      "data/c/tags/item/bookshelves.json": "4d18190484c6991da334853e09a6c126df4468932b30669ac4e56253cbd7cefe",
+      "data/minecraft/enchantment/protection.json": "e432e3205ea3188ca0ec51d5634cf504b3320756d9d3c8b2413d1dbe4dcb987f",
+      "data/minecraft/enchantment/sharpness.json": "26275e0f4db19ed1bdca063aa95e84e99c0065b78d1cc840c6daae67d7ca228f",
+      "data/minecraft/tags/block/mineable/axe.json": "30780ed29a18fc7a24218bf7c19c3bb686f03983fd187f1a3bd4826e710591bb",
+      "data/minecraft/tags/block/mineable/pickaxe.json": "a3215e4874400d21489c69fae974c4e0210e8ae63b25a27faae9f33099d48b70",
+      "data/minecraft/tags/damage_type/bypasses_armor.json": "61896369fbe31dc657076d0cf7a05fd8b727405b7a02bff0bb0b3028449bd782",
+      "data/minecraft/tags/damage_type/bypasses_effects.json": "61896369fbe31dc657076d0cf7a05fd8b727405b7a02bff0bb0b3028449bd782",
+      "data/minecraft/tags/enchantment/curse.json": "cbda01e8d593ae35b9f286a5f2e61e92119f84fe65f31c6a5cbf3f1ec41a2945",
+      "data/minecraft/tags/enchantment/exclusive_set/armor.json": "d193d760321d385988fb5ffccc9e4dd4bae48c582ff1a75d941afaee69d95801",
+      "data/minecraft/tags/enchantment/exclusive_set/damage.json": "0c28208df51e1327b3f13dfa7537a2d9a2a18d47322df129852aecb80a21628e",
+      "data/minecraft/tags/enchantment/non_treasure.json": "efef7205a727504dbedc0a1d75c9747b02d4532f98627f9dc444808c3e11488a",
+      "data/minecraft/tags/item/bookshelf_books.json": "82b982f761d6d5976d10df50c15fa0f8bc0fff5e84cdb96c529adf31da1d93ca",
+      "data/minecraft/tags/item/creeper_drop_music_discs.json": "147d22061d126bf0dd641f37aa880d5525dd50efb423c4303a270c575b961cf3",
+      "data/neoforge/loot_modifiers/global_loot_modifiers.json": "1a164389c775db45a5e768aa994bbf08c2cc071862cefe72292ae8245f199831"
+    },
+    "enchanting_stats": [
+      "data/apothic_enchanting/enchanting_stats/amethyst_cluster.json",
+      "data/apothic_enchanting/enchanting_stats/basic_bookshelf.json",
+      "data/apothic_enchanting/enchanting_stats/basic_skulls.json",
+      "data/apothic_enchanting/enchanting_stats/beeshelf.json",
+      "data/apothic_enchanting/enchanting_stats/blazing_hellshelf.json",
+      "data/apothic_enchanting/enchanting_stats/crystal_seashelf.json",
+      "data/apothic_enchanting/enchanting_stats/deepshelf.json",
+      "data/apothic_enchanting/enchanting_stats/dormant_deepshelf.json",
+      "data/apothic_enchanting/enchanting_stats/draconic_endshelf.json",
+      "data/apothic_enchanting/enchanting_stats/echoing_deepshelf.json",
+      "data/apothic_enchanting/enchanting_stats/echoing_sculkshelf.json",
+      "data/apothic_enchanting/enchanting_stats/endshelf.json",
+      "data/apothic_enchanting/enchanting_stats/glowing_hellshelf.json",
+      "data/apothic_enchanting/enchanting_stats/heart_seashelf.json",
+      "data/apothic_enchanting/enchanting_stats/hellshelf.json",
+      "data/apothic_enchanting/enchanting_stats/infused_hellshelf.json",
+      "data/apothic_enchanting/enchanting_stats/infused_seashelf.json",
+      "data/apothic_enchanting/enchanting_stats/melonshelf.json",
+      "data/apothic_enchanting/enchanting_stats/pearl_endshelf.json",
+      "data/apothic_enchanting/enchanting_stats/seashelf.json",
+      "data/apothic_enchanting/enchanting_stats/sightshelf.json",
+      "data/apothic_enchanting/enchanting_stats/sightshelf_t2.json",
+      "data/apothic_enchanting/enchanting_stats/soul_touched_deepshelf.json",
+      "data/apothic_enchanting/enchanting_stats/soul_touched_sculkshelf.json",
+      "data/apothic_enchanting/enchanting_stats/stoneshelf.json",
+      "data/apothic_enchanting/enchanting_stats/wither_skull.json"
+    ],
+    "enchantments": [
+      "data/apothic_enchanting/enchantment/berserkers_fury.json",
+      "data/apothic_enchanting/enchantment/boon_of_the_earth.json",
+      "data/apothic_enchanting/enchantment/chainsaw.json",
+      "data/apothic_enchanting/enchantment/chromatic.json",
+      "data/apothic_enchanting/enchantment/crescendo_of_bolts.json",
+      "data/apothic_enchanting/enchantment/endless_quiver.json",
+      "data/apothic_enchanting/enchantment/growth_serum.json",
+      "data/apothic_enchanting/enchantment/icy_thorns.json",
+      "data/apothic_enchanting/enchantment/infusion.json",
+      "data/apothic_enchanting/enchantment/knowledge_of_the_ages.json",
+      "data/apothic_enchanting/enchantment/life_mending.json",
+      "data/apothic_enchanting/enchantment/miners_fervor.json",
+      "data/apothic_enchanting/enchantment/natures_blessing.json",
+      "data/apothic_enchanting/enchantment/rebounding.json",
+      "data/apothic_enchanting/enchantment/reflective_defenses.json",
+      "data/apothic_enchanting/enchantment/scavenger.json",
+      "data/apothic_enchanting/enchantment/shield_bash.json",
+      "data/apothic_enchanting/enchantment/stable_footing.json",
+      "data/apothic_enchanting/enchantment/tempting.json",
+      "data/apothic_enchanting/enchantment/worker_exploitation.json"
+    ],
+    "infusion_recipes": {
+      "data/apothic_enchanting/recipe/infusion/budding_amethyst.json": "apothic_enchanting:infusion",
+      "data/apothic_enchanting/recipe/infusion/carrot.json": "apothic_enchanting:infusion",
+      "data/apothic_enchanting/recipe/infusion/deepshelf.json": "apothic_enchanting:infusion",
+      "data/apothic_enchanting/recipe/infusion/echo_shard.json": "apothic_enchanting:infusion",
+      "data/apothic_enchanting/recipe/infusion/ender_lead.json": "apothic_enchanting:infusion",
+      "data/apothic_enchanting/recipe/infusion/ender_library.json": "apothic_enchanting:keep_nbt_infusion",
+      "data/apothic_enchanting/recipe/infusion/extraction_tome.json": "apothic_enchanting:infusion",
+      "data/apothic_enchanting/recipe/infusion/improved_scrap_tome.json": "apothic_enchanting:infusion",
+      "data/apothic_enchanting/recipe/infusion/infused_breath.json": "apothic_enchanting:infusion",
+      "data/apothic_enchanting/recipe/infusion/infused_hellshelf.json": "apothic_enchanting:infusion",
+      "data/apothic_enchanting/recipe/infusion/infused_seashelf.json": "apothic_enchanting:infusion",
+      "data/apothic_enchanting/recipe/infusion/music_disc_arcana.json": "apothic_enchanting:infusion",
+      "data/apothic_enchanting/recipe/infusion/music_disc_eterna.json": "apothic_enchanting:infusion",
+      "data/apothic_enchanting/recipe/infusion/music_disc_quanta.json": "apothic_enchanting:infusion",
+      "data/apothic_enchanting/recipe/infusion/occult_ender_lead.json": "apothic_enchanting:infusion",
+      "data/apothic_enchanting/recipe/infusion/trident.json": "apothic_enchanting:infusion",
+      "data/apothic_enchanting/recipe/infusion/xp_bottle.json": "apothic_enchanting:infusion",
+      "data/apothic_enchanting/recipe/infusion/xp_bottle_2.json": "apothic_enchanting:infusion",
+      "data/apothic_enchanting/recipe/infusion/xp_bottle_3.json": "apothic_enchanting:infusion"
+    },
+    "metadata_sha256": {
+      "META-INF/accesstransformer.cfg": "1bb200c58015057bc265cc80ee7f3841f98b1ff4caa2e5774cbd9a13b5a91413",
+      "META-INF/coremods.json": "271d8704c2ad9fac3da909e988ddc242932d21050d8cb20fe9a80d37cbf23740",
+      "META-INF/neoforge.mods.toml": "a1208fb0b193f8a5fe6cc7de9f6bce03d33856c8ce919235c876dff5f95d5648",
+      "apothic_enchanting.mixins.json": "c8c1dda9f1a9627f9a8f40d0b6201434e6dff0ba246354dc339aec7e9adc8964",
+      "coremods/ench/ench_info_loot_redirector.js": "81a86626320d6b6165e9d94ff0b0d2793529b0bdd58f8322290457e245f6eed1",
+      "coremods/ench/ench_info_redirector.js": "9a79ec85624658c216af6bcfca1119404d4726e3672db791c945bd7017c17225",
+      "coremods/ench/fishing_hook.js": "ff37c7cc57b7f6ac7b30006ee2cd289836f986339eb761dc1eb633ee365d581e"
+    },
+    "recipe_types": {
+      "apothic_enchanting:infusion": 18,
+      "apothic_enchanting:keep_nbt_infusion": 1,
+      "minecraft:crafting_shaped": 38,
+      "minecraft:crafting_shapeless": 2
+    },
+    "vanilla_enchantment_overrides": [
+      "data/minecraft/enchantment/protection.json",
+      "data/minecraft/enchantment/sharpness.json"
+    ]
+  },
+  "binary_methods": {
+    "classes": {
+      "dev/shadowsoffire/apothic_enchanting/ApothEnchEvents": {
+        "class_sha256": "4c4b9925b0f08da1e48b643da01cde6cba2fa5f05727f09c419eac793b21f26c",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "960ff56483a2560dfb10da1c585639f5df4880b472c3877680e4c70f2e1fe74d",
+            "code_size": 197,
+            "descriptor": "(Lnet/neoforged/neoforge/event/AnvilUpdateEvent;)V",
+            "exception_handlers": [],
+            "instruction_count": 90,
+            "max_locals": 5,
+            "max_stack": 3,
+            "name": "anvilEvent"
+          },
+          {
+            "access": 1,
+            "code_sha256": "c215e8980f17104850c3d4ec2731533ab9bc1e8530665ec7c2c914d020ed72c0",
+            "code_size": 9,
+            "descriptor": "(Lnet/neoforged/neoforge/event/entity/player/AnvilRepairEvent;)V",
+            "exception_handlers": [],
+            "instruction_count": 5,
+            "max_locals": 2,
+            "max_stack": 1,
+            "name": "repairEvent"
+          },
+          {
+            "access": 1,
+            "code_sha256": "6daf48adc1c62f342ae5a353ce90aeac7f2b14231a075030be31400bb23f993f",
+            "code_size": 144,
+            "descriptor": "(Lnet/neoforged/neoforge/event/entity/living/LivingDropsEvent;)V",
+            "exception_handlers": [
+              {
+                "catch": "java/lang/Throwable",
+                "end": 130,
+                "start": 30,
+                "target": 133
+              }
+            ],
+            "instruction_count": 66,
+            "max_locals": 4,
+            "max_stack": 4,
+            "name": "drops"
+          },
+          {
+            "access": 1,
+            "code_sha256": "58ee97824c47bf11f0f07ffe777c93b08112a2f4ff63ea057b6dc65dec88acfe",
+            "code_size": 224,
+            "descriptor": "(Lnet/neoforged/neoforge/event/entity/living/LivingDropsEvent;)V",
+            "exception_handlers": [],
+            "instruction_count": 99,
+            "max_locals": 9,
+            "max_stack": 11,
+            "name": "dropsLowest"
+          },
+          {
+            "access": 1,
+            "code_sha256": "b6c37de858513ade56f62c4b1d9f5c028e08fef0a7a411d7030c0e3595362cd5",
+            "code_size": 63,
+            "descriptor": "(Lnet/neoforged/neoforge/event/entity/living/LivingHealEvent;)V",
+            "exception_handlers": [],
+            "instruction_count": 27,
+            "max_locals": 2,
+            "max_stack": 3,
+            "name": "healing"
+          },
+          {
+            "access": 1,
+            "code_sha256": "8f111a71ad03483b9018f68cc0c6279da5622a368fac2c6bded9e2f5f27982e6",
+            "code_size": 168,
+            "descriptor": "(Lnet/neoforged/neoforge/event/entity/living/LivingShieldBlockEvent;)V",
+            "exception_handlers": [],
+            "instruction_count": 72,
+            "max_locals": 10,
+            "max_stack": 4,
+            "name": "block"
+          },
+          {
+            "access": 1,
+            "code_sha256": "c582a4fdfcc4d7710604abbcb305a55264d4df0352a102e310f2d962c00b17f5",
+            "code_size": 70,
+            "descriptor": "(Lnet/neoforged/neoforge/event/entity/player/PlayerEvent$BreakSpeed;)V",
+            "exception_handlers": [],
+            "instruction_count": 34,
+            "max_locals": 4,
+            "max_stack": 3,
+            "name": "breakSpeed"
+          },
+          {
+            "access": 1,
+            "code_sha256": "926022303dc4e06fc34db21059d19c554594fe6d962e335444b0046c44052e46",
+            "code_size": 116,
+            "descriptor": "(Lnet/neoforged/neoforge/event/entity/player/PlayerEvent$BreakSpeed;)V",
+            "exception_handlers": [],
+            "instruction_count": 53,
+            "max_locals": 6,
+            "max_stack": 4,
+            "name": "breakSpeedLow"
+          },
+          {
+            "access": 1,
+            "code_sha256": "d2b3dc8fdc1134dcac21d93670e0221e006ed3a74de18c55072fd623e1c8a3e0",
+            "code_size": 5,
+            "descriptor": "(Lnet/neoforged/neoforge/event/level/BlockEvent$BreakEvent;)V",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 2,
+            "max_stack": 1,
+            "name": "breakSpeed"
+          },
+          {
+            "access": 1,
+            "code_sha256": "db3d8dba82130688c4c65f2bb46f32cf1a1f2e466fc4f04411df519199c4899a",
+            "code_size": 5,
+            "descriptor": "(Lnet/neoforged/neoforge/event/level/BlockDropsEvent;)V",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 2,
+            "max_stack": 1,
+            "name": "blockDrops"
+          },
+          {
+            "access": 1,
+            "code_sha256": "1f5aeb9c3b2351d43ff176730430e77aff51341f2be99bd1606449bbd9b5d605",
+            "code_size": 109,
+            "descriptor": "(Lnet/neoforged/neoforge/event/entity/player/PlayerInteractEvent$RightClickBlock;)V",
+            "exception_handlers": [],
+            "instruction_count": 50,
+            "max_locals": 5,
+            "max_stack": 4,
+            "name": "rightClick"
+          },
+          {
+            "access": 1,
+            "code_sha256": "d37a594dbc5e6a266e391e75dded7bceedafbdf2dc825342d8ad011abbfb1d7d",
+            "code_size": 5,
+            "descriptor": "(Lnet/neoforged/neoforge/event/entity/living/LivingDamageEvent$Post;)V",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 2,
+            "max_stack": 1,
+            "name": "livingHurt"
+          },
+          {
+            "access": 1,
+            "code_sha256": "aa90f57b0ab7bb1873bf26c91813f3783319074e51c09833c7fe3e32d5cfebcd",
+            "code_size": 14,
+            "descriptor": "(Lnet/neoforged/neoforge/event/AddReloadListenerEvent;)V",
+            "exception_handlers": [],
+            "instruction_count": 6,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "reload"
+          },
+          {
+            "access": 1,
+            "code_sha256": "afeaf9dcb5765acc6edd160f0c999c94df0daaa3ad9b17b5bab92db7075d5e8d",
+            "code_size": 15,
+            "descriptor": "(Lnet/neoforged/neoforge/event/OnDatapackSyncEvent;)V",
+            "exception_handlers": [],
+            "instruction_count": 5,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "sync"
+          },
+          {
+            "access": 1,
+            "code_sha256": "326bcf8bde64e24dfccfbfe23b4a2f6e9fda5462ef4d1fdae93fc1bda1aced82",
+            "code_size": 80,
+            "descriptor": "(Lnet/neoforged/neoforge/event/enchanting/GetEnchantmentLevelEvent;)V",
+            "exception_handlers": [],
+            "instruction_count": 34,
+            "max_locals": 6,
+            "max_stack": 3,
+            "name": "clamp"
+          },
+          {
+            "access": 1,
+            "code_sha256": "ccf9d3c3cfbf17de0354bc2688faf6934292022e41628af9eb76c045eb5a27ad",
+            "code_size": 82,
+            "descriptor": "(Lnet/neoforged/neoforge/event/entity/player/PlayerInteractEvent$EntityInteract;)V",
+            "exception_handlers": [],
+            "instruction_count": 39,
+            "max_locals": 5,
+            "max_stack": 5,
+            "name": "captureMobs"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "dev/shadowsoffire/apothic_enchanting/ApothicEnchanting": {
+        "class_sha256": "9c77a665bee8fc8d6c34ed263d17236f06d6f1fd57cf301c461e75f34d687866",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "2629d71e50ac3c1743bfdd6ff34e861d00e110f44c6e1c362d79f999881f9d9e",
+            "code_size": 22,
+            "descriptor": "(Lnet/neoforged/fml/event/lifecycle/InterModProcessEvent;)V",
+            "exception_handlers": [],
+            "instruction_count": 7,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "handleIMC"
+          },
+          {
+            "access": 1,
+            "code_sha256": "205f5cc32cef37f217a0e74dbee1fc83b57ce36edd765682d2ea93ea6261c1d6",
+            "code_size": 16,
+            "descriptor": "(Lnet/neoforged/neoforge/event/entity/EntityAttributeModificationEvent;)V",
+            "exception_handlers": [],
+            "instruction_count": 6,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "applyAttribs"
+          },
+          {
+            "access": 9,
+            "code_sha256": "5c4e47843e2cc27d5ae05871cf2af4becfe8f0663cd02dbf4f6ca8d95456d0ab",
+            "code_size": 100,
+            "descriptor": "(Lnet/minecraft/core/Holder;)I",
+            "exception_handlers": [],
+            "instruction_count": 53,
+            "max_locals": 6,
+            "max_stack": 3,
+            "name": "getDefaultMaxLevel"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "dev/shadowsoffire/apothic_enchanting/Ench$Attributes": {
+        "class_sha256": "bb9db11193841cb5650f8e2098e11938018fadf7c95ac266324f28152a02716e",
+        "methods": [
+          {
+            "access": 8,
+            "code_sha256": "f0a821abb04af744775da5bf5e34c40c1fefa0aaf7ffbe7ffb0ddc4cfad99b1c",
+            "code_size": 17,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 6,
+            "max_locals": 0,
+            "max_stack": 3,
+            "name": "<clinit>"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "dev/shadowsoffire/apothic_enchanting/Ench$Blocks": {
+        "class_sha256": "579b71a9b465c077d87349b5dd3e8cc67cf59533016efd2e4ebd8d8753eaeb72",
+        "methods": [
+          {
+            "access": 8,
+            "code_sha256": "c433a9eaae0d74a5e926846931a8fb1d634e2085cdadce6cc06d2cad97d69977",
+            "code_size": 502,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 173,
+            "max_locals": 0,
+            "max_stack": 4,
+            "name": "<clinit>"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "dev/shadowsoffire/apothic_enchanting/Ench$Enchantments": {
+        "class_sha256": "5414f6fb45be0c31a82f0398ec74e8bf71b66816d6d19ee4fb9af68b851579cc",
+        "methods": [
+          {
+            "access": 8,
+            "code_sha256": "23526b95bf88d0c4ead0e0df56c91f63741b32d17f3464945918873e71f5e0ad",
+            "code_size": 161,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 61,
+            "max_locals": 0,
+            "max_stack": 1,
+            "name": "<clinit>"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "dev/shadowsoffire/apothic_enchanting/Ench$Items": {
+        "class_sha256": "fed7a2112f6aea626698f557c5896e04ab866f4f28073c6b784eab825d9b54fc",
+        "methods": [
+          {
+            "access": 8,
+            "code_sha256": "4c07779ef22eb49d5f09e1ce17dc111dac577df11df975127eca41253d50c7c6",
+            "code_size": 922,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 284,
+            "max_locals": 0,
+            "max_stack": 5,
+            "name": "<clinit>"
+          }
+        ],
+        "superclass": "net/minecraft/world/item/Items"
+      },
+      "dev/shadowsoffire/apothic_enchanting/EnchantmentInfo": {
+        "class_sha256": "a45cef69d608039c6bf27a9cfa7520f09fec0221b91cdeaae0441fb0f2ec9f21",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "0d454b6149f26a491dcc6ba76b81c8fa84ec2c2850017b097500fc98df599904",
+            "code_size": 27,
+            "descriptor": "()I",
+            "exception_handlers": [],
+            "instruction_count": 10,
+            "max_locals": 1,
+            "max_stack": 3,
+            "name": "getMaxLevel"
+          },
+          {
+            "access": 1,
+            "code_sha256": "cb544bafed2583a97a73acf29d4c8f5aeee65166cc24baf1fc337b6e3c3c2de8",
+            "code_size": 27,
+            "descriptor": "()I",
+            "exception_handlers": [],
+            "instruction_count": 10,
+            "max_locals": 1,
+            "max_stack": 3,
+            "name": "getMaxLootLevel"
+          },
+          {
+            "access": 9,
+            "code_sha256": "05b577f6a7aac529349b6e837d947c7597a32be77dd0773d2c89ddd113c7e931",
+            "code_size": 218,
+            "descriptor": "(Lnet/minecraft/core/Holder;Ldev/shadowsoffire/placebo/config/Configuration;)Ldev/shadowsoffire/apothic_enchanting/EnchantmentInfo;",
+            "exception_handlers": [],
+            "instruction_count": 103,
+            "max_locals": 11,
+            "max_stack": 8,
+            "name": "load"
+          }
+        ],
+        "superclass": "java/lang/Record"
+      },
+      "dev/shadowsoffire/apothic_enchanting/advancements/EnchantedTrigger$TriggerInstance": {
+        "class_sha256": "25281ab95aa6044c05ec96f06ca76884235529ac935c488fa716477d84a6aac0",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "c418cb8d6a9b7ea511fe2e5758bf53a226932cee609a0790db8a5edac161dbeb",
+            "code_size": 110,
+            "descriptor": "(Lnet/minecraft/world/item/ItemStack;IFFFZ)Z",
+            "exception_handlers": [],
+            "instruction_count": 49,
+            "max_locals": 7,
+            "max_stack": 3,
+            "name": "test"
+          }
+        ],
+        "superclass": "java/lang/Record"
+      },
+      "dev/shadowsoffire/apothic_enchanting/asm/EnchHooks": {
+        "class_sha256": "5c1c49668813bc0f97a0745cf488d5b46e39b2e4ff12dba9eb509334c71b899b",
+        "methods": [
+          {
+            "access": 9,
+            "code_sha256": "3afb363c4b91a7e90ae4e57f256c30dd822cce7a307c698f857265267930fa54",
+            "code_size": 25,
+            "descriptor": "(Lnet/minecraft/world/item/enchantment/Enchantment;)I",
+            "exception_handlers": [],
+            "instruction_count": 13,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "getMaxLevel"
+          },
+          {
+            "access": 9,
+            "code_sha256": "fbba87192ae318e471bedcc37055aec146e5afecd80452699a60d03421e824a4",
+            "code_size": 25,
+            "descriptor": "(Lnet/minecraft/world/item/enchantment/Enchantment;)I",
+            "exception_handlers": [],
+            "instruction_count": 13,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "getMaxLootLevel"
+          },
+          {
+            "access": 9,
+            "code_sha256": "cb7274a30116079ff2aafefaa95d0a91cea831efee3cc60287b8210dcde0040c",
+            "code_size": 38,
+            "descriptor": "(Lnet/minecraft/world/entity/projectile/FishingHook;)I",
+            "exception_handlers": [],
+            "instruction_count": 21,
+            "max_locals": 3,
+            "max_stack": 3,
+            "name": "getTicksCaughtDelay"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "dev/shadowsoffire/apothic_enchanting/compat/RavenTransferHandler": {
+        "class_sha256": "7591d66fbeed24e950b49fb7d60e4a2285440d4ae3ee6b19c5dedef8257af6a1",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "3d749dc7fdd1dcb9daf8cbb754c0b6410f8c504cb6294e3a58f4f15c5bcfab64",
+            "code_size": 122,
+            "descriptor": "(Ldev/shadowsoffire/apothic_enchanting/table/RavenEnchantmentMenu;Ldev/shadowsoffire/apothic_enchanting/table/infusion/InfusionRecipe;Lmezz/jei/api/gui/ingredient/IRecipeSlotsView;Lnet/minecraft/world/entity/player/Player;ZZ)Lmezz/jei/api/recipe/transfer/IRecipeTransferError;",
+            "exception_handlers": [],
+            "instruction_count": 54,
+            "max_locals": 12,
+            "max_stack": 7,
+            "name": "transferRecipe"
+          },
+          {
+            "access": 4161,
+            "code_sha256": "27170a44e99dd3fc61749d2d4a5be20913babbc70ca969fceabcf2237ad0e300",
+            "code_size": 20,
+            "descriptor": "(Lnet/minecraft/world/inventory/AbstractContainerMenu;Ljava/lang/Object;Lmezz/jei/api/gui/ingredient/IRecipeSlotsView;Lnet/minecraft/world/entity/player/Player;ZZ)Lmezz/jei/api/recipe/transfer/IRecipeTransferError;",
+            "exception_handlers": [],
+            "instruction_count": 11,
+            "max_locals": 7,
+            "max_stack": 7,
+            "name": "transferRecipe"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "dev/shadowsoffire/apothic_enchanting/enchantments/ChainsawTask": {
+        "class_sha256": "1c0c103d53c300232d16dd4c61b273a416f2551257e7ee93d569a97e27695582",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "10ec67544f95391e3715c23b46aa168f38584d64e7888904bea6f6e681fec730",
+            "code_size": 304,
+            "descriptor": "()Ldev/shadowsoffire/placebo/util/PlaceboTaskQueue$Status;",
+            "exception_handlers": [],
+            "instruction_count": 124,
+            "max_locals": 8,
+            "max_stack": 5,
+            "name": "execute"
+          },
+          {
+            "access": 9,
+            "code_sha256": "53e66dc5750a1c46f1d6cd0d88d6fd783cf8a2591a8403bef3b26e19b54a1135",
+            "code_size": 96,
+            "descriptor": "(Lnet/neoforged/neoforge/event/level/BlockEvent$BreakEvent;)V",
+            "exception_handlers": [],
+            "instruction_count": 46,
+            "max_locals": 5,
+            "max_stack": 7,
+            "name": "attemptChainsaw"
+          },
+          {
+            "access": 10,
+            "code_sha256": "15588dd43224fc0cd49dde82e1bc1801b3345d69d3087b8608fbeec35a8f6b7c",
+            "code_size": 104,
+            "descriptor": "(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;)Z",
+            "exception_handlers": [],
+            "instruction_count": 49,
+            "max_locals": 5,
+            "max_stack": 5,
+            "name": "isTree"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "dev/shadowsoffire/apothic_enchanting/enchantments/CrescendoHooks": {
+        "class_sha256": "a59643289899f97040a624f5b88d0f4edaa254918c6f7352803f6635037b3996",
+        "methods": [
+          {
+            "access": 9,
+            "code_sha256": "fa2b1b08e781859bfc21efc1c7c257d20311c42bdb34a80ec17379de2e486da8",
+            "code_size": 71,
+            "descriptor": "(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/item/ItemStack;)V",
+            "exception_handlers": [],
+            "instruction_count": 33,
+            "max_locals": 3,
+            "max_stack": 4,
+            "name": "prepareCrescendoShots"
+          },
+          {
+            "access": 9,
+            "code_sha256": "40df604f5586c4a0dc1a8cef53a2e3fa68efcc7761d4e750f29cce0f4c69bb78",
+            "code_size": 81,
+            "descriptor": "(Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/item/ItemStack;)V",
+            "exception_handlers": [],
+            "instruction_count": 41,
+            "max_locals": 4,
+            "max_stack": 4,
+            "name": "reloadFromCrescendoCharge"
+          },
+          {
+            "access": 9,
+            "code_sha256": "50a6dbf4a2b2b280cc671c722a6121967f0e84fd15ac737db148384d977eaa60",
+            "code_size": 30,
+            "descriptor": "(Lnet/minecraft/world/entity/projectile/Projectile;Lnet/minecraft/world/item/ItemStack;)V",
+            "exception_handlers": [],
+            "instruction_count": 14,
+            "max_locals": 3,
+            "max_stack": 2,
+            "name": "markGeneratedArrows"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "dev/shadowsoffire/apothic_enchanting/enchantments/ShearsEnchantments": {
+        "class_sha256": "40bfb0d600314b84e11de49d6854923990ad7e93d2a66852a76849cc98e940b0",
+        "methods": [
+          {
+            "access": 9,
+            "code_sha256": "1c8fb10e927725d98c622f8b8081b039f3371800feaf47f6bb6d58ba63a5d06f",
+            "code_size": 105,
+            "descriptor": "(Lnet/minecraft/world/entity/animal/Sheep;Lnet/minecraft/world/item/ItemStack;Ljava/util/List;)Ljava/util/List;",
+            "exception_handlers": [],
+            "instruction_count": 44,
+            "max_locals": 4,
+            "max_stack": 7,
+            "name": "applyChromatic"
+          },
+          {
+            "access": 9,
+            "code_sha256": "1220e97fa6f8abe6c883022166d0e23311c59831450ae7a954286057b5f8d4ce",
+            "code_size": 74,
+            "descriptor": "(Lnet/minecraft/world/entity/animal/Sheep;Lnet/minecraft/world/item/ItemStack;Ljava/util/List;)Ljava/util/List;",
+            "exception_handlers": [],
+            "instruction_count": 30,
+            "max_locals": 3,
+            "max_stack": 3,
+            "name": "applyExploitation"
+          },
+          {
+            "access": 9,
+            "code_sha256": "225c8546cce5255fa730ae160510e881d6577971e08ff9ab63e974c436dd1164",
+            "code_size": 41,
+            "descriptor": "(Lnet/minecraft/world/entity/animal/Sheep;Lnet/minecraft/world/item/ItemStack;)V",
+            "exception_handlers": [],
+            "instruction_count": 19,
+            "max_locals": 3,
+            "max_stack": 2,
+            "name": "applyGrowthSerum"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "dev/shadowsoffire/apothic_enchanting/enchantments/components/BoonComponent": {
+        "class_sha256": "713a1785b5094fe8de8b53dd27a646d3ce374f679fffed9b64d18fccf30dee7b",
+        "methods": [
+          {
+            "access": 9,
+            "code_sha256": "27e7d81a2b3b5847b1fb28d352cb3620cbc363f89bdeb5b947d95f692fe1eb7b",
+            "code_size": 35,
+            "descriptor": "(Lnet/neoforged/neoforge/event/level/BlockDropsEvent;)V",
+            "exception_handlers": [],
+            "instruction_count": 17,
+            "max_locals": 2,
+            "max_stack": 3,
+            "name": "provideBenefits"
+          },
+          {
+            "access": 9,
+            "code_sha256": "40cc30582f18b45f5a6444f6e687f8832a4331c3c6ba68be98c5dbb859e10ced",
+            "code_size": 61,
+            "descriptor": "(Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/level/block/state/BlockState;)Lnet/minecraft/world/level/storage/loot/LootContext;",
+            "exception_handlers": [],
+            "instruction_count": 26,
+            "max_locals": 6,
+            "max_stack": 3,
+            "name": "boonContext"
+          }
+        ],
+        "superclass": "java/lang/Record"
+      },
+      "dev/shadowsoffire/apothic_enchanting/enchantments/entity_effects/ReboundingEffect": {
+        "class_sha256": "9e271ce96dd28b47b56af74252a0b9ec766981a6bc72fcefabb27cc3daf69c2a",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "414231056cd95b6b7cb83cdb4a80e91c809ec7cc98752ddb8f49f14db0862ece",
+            "code_size": 121,
+            "descriptor": "(Lnet/minecraft/server/level/ServerLevel;ILnet/minecraft/world/item/enchantment/EnchantedItemInUse;Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/phys/Vec3;)V",
+            "exception_handlers": [],
+            "instruction_count": 56,
+            "max_locals": 7,
+            "max_stack": 10,
+            "name": "apply"
+          }
+        ],
+        "superclass": "java/lang/Record"
+      },
+      "dev/shadowsoffire/apothic_enchanting/library/EnchLibraryTile": {
+        "class_sha256": "99946917a72556a5d2cf13b7700c125d0fefce5970baf143684389423d31ec3e",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "e56df2935140b3659cd20c469fbc51faf84ffc9c666747a211a127004b711886",
+            "code_size": 187,
+            "descriptor": "(Lnet/minecraft/world/item/ItemStack;)V",
+            "exception_handlers": [],
+            "instruction_count": 72,
+            "max_locals": 6,
+            "max_stack": 5,
+            "name": "depositBook"
+          },
+          {
+            "access": 1,
+            "code_sha256": "8194ef55562e8bd6b6822780ee4f47fd0da36680c9f403d5f94d6616fd531671",
+            "code_size": 119,
+            "descriptor": "(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/core/Holder;I)V",
+            "exception_handlers": [],
+            "instruction_count": 58,
+            "max_locals": 6,
+            "max_stack": 5,
+            "name": "extractEnchant"
+          },
+          {
+            "access": 9,
+            "code_sha256": "4cba5371e2ce32ec35bda2f5593a121c89451837307c179eeb33124870c8ef28",
+            "code_size": 12,
+            "descriptor": "(I)I",
+            "exception_handlers": [],
+            "instruction_count": 8,
+            "max_locals": 1,
+            "max_stack": 4,
+            "name": "levelToPoints"
+          },
+          {
+            "access": 1,
+            "code_sha256": "7fb7879fa47a208b87e7cc55fa60afa67b09118b886b52bac2e60c409df725c7",
+            "code_size": 176,
+            "descriptor": "(Lnet/minecraft/nbt/CompoundTag;)V",
+            "exception_handlers": [],
+            "instruction_count": 65,
+            "max_locals": 6,
+            "max_stack": 3,
+            "name": "saveEnchData"
+          },
+          {
+            "access": 1,
+            "code_sha256": "8c4d95ffd45ccbf5480042c4add84df39c39b30102a017863e79b0cf951dea6d",
+            "code_size": 198,
+            "descriptor": "(Lnet/minecraft/nbt/CompoundTag;Lnet/minecraft/core/HolderLookup$RegistryLookup;)V",
+            "exception_handlers": [],
+            "instruction_count": 75,
+            "max_locals": 8,
+            "max_stack": 4,
+            "name": "loadEnchData"
+          }
+        ],
+        "superclass": "net/minecraft/world/level/block/entity/BlockEntity"
+      },
+      "dev/shadowsoffire/apothic_enchanting/mixin/AnvilMenuMixin": {
+        "class_sha256": "5d0505256ebc4c67e61a0de0b6a0816e84bdffdae5dc9d8f4aa81670588afa4f",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "d5676c4f6e3156d3ed9d07e8253f44f8344754c121559779891c914b16ae6a11",
+            "code_size": 3,
+            "descriptor": "(I)I",
+            "exception_handlers": [],
+            "instruction_count": 2,
+            "max_locals": 2,
+            "max_stack": 1,
+            "name": "apoth_removeLevelCap"
+          },
+          {
+            "access": 1,
+            "code_sha256": "507b8389574a345136ad0433e1b3ddde2b9c0471209e573936c108e23f90e7a6",
+            "code_size": 11,
+            "descriptor": "(Lnet/minecraft/world/entity/player/Player;I)V",
+            "exception_handlers": [],
+            "instruction_count": 7,
+            "max_locals": 3,
+            "max_stack": 2,
+            "name": "apoth_chargeOptimalLevels"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "dev/shadowsoffire/apothic_enchanting/mixin/CandleBlockMixin": {
+        "class_sha256": "0034567ee453bb020d91be43a896403c90cb721cdd038b89cada3fb53e77f910",
+        "methods": [
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "float 1.25f",
+                "offset": 0
+              },
+              {
+                "fact": "CandleBlock.CANDLES:",
+                "offset": 3
+              },
+              {
+                "fact": "fmul",
+                "offset": 16
+              }
+            ],
+            "code_sha256": "717ee929a1293e5d3cea736b77c139ade6ce7b6e02b61947ddc8e2d0e34fa4cf",
+            "code_size": 18,
+            "descriptor": "(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/LevelReader;Lnet/minecraft/core/BlockPos;)F",
+            "exception_handlers": [],
+            "instruction_count": 9,
+            "max_locals": 4,
+            "max_stack": 3,
+            "name": "getArcanaBonus"
+          }
+        ],
+        "superclass": "net/minecraft/world/level/block/AbstractCandleBlock"
+      },
+      "dev/shadowsoffire/apothic_enchanting/mixin/IShearableMixin": {
+        "class_sha256": "770206ea359e62094b4082eac8f28c8d8074f84f75bb912004ec901a86acf44f",
+        "methods": [
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "ItemStack.getEnchantmentLevel:",
+                "offset": 37
+              },
+              {
+                "fact": "String apoth.sheep_fortune",
+                "offset": 47
+              },
+              {
+                "fact": "CompoundTag.putInt:",
+                "offset": 51
+              }
+            ],
+            "code_sha256": "6e30ba037ffd78753eb1b020f49d4747ed6f17a75bc722abe1ff252a22b9c585",
+            "code_size": 55,
+            "descriptor": "(Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfoReturnable;)V",
+            "exception_handlers": [],
+            "instruction_count": 24,
+            "max_locals": 8,
+            "max_stack": 3,
+            "name": "apoth_handleShearFortune"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "applyExploitation:",
+                "offset": 42
+              },
+              {
+                "fact": "applyChromatic:",
+                "offset": 61
+              },
+              {
+                "fact": "applyGrowthSerum:",
+                "offset": 70
+              }
+            ],
+            "code_sha256": "a5a4e20f02266890cfd8e35e3ddd1fcb081c932d1ee93ddba58e09764c94b9d0",
+            "code_size": 74,
+            "descriptor": "(Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfoReturnable;)V",
+            "exception_handlers": [],
+            "instruction_count": 32,
+            "max_locals": 8,
+            "max_stack": 4,
+            "name": "apoth_handleShearEnchantments"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "dev/shadowsoffire/apothic_enchanting/mixin/ShearsItemMixin": {
+        "class_sha256": "dc99b769330d9550c6fbfa16743da368cf4f99a70e54712f81d938047f9f5c65",
+        "methods": [
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "Enchantments.FORTUNE:",
+                "offset": 34
+              }
+            ],
+            "code_sha256": "a204c8ea87bc882ce085979aa7cccf3eb71a90a4fab97e1b2d6651538397f177",
+            "code_size": 51,
+            "descriptor": "(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/core/Holder;)Z",
+            "exception_handlers": [],
+            "instruction_count": 21,
+            "max_locals": 3,
+            "max_stack": 3,
+            "name": "supportsEnchantment"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "bipush 15",
+                "offset": 0
+              }
+            ],
+            "code_sha256": "7cbbba3ca52a9125a3f073edd4ba1a09d8f38838299b98c21b878fb3232b269f",
+            "code_size": 3,
+            "descriptor": "()I",
+            "exception_handlers": [],
+            "instruction_count": 2,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "getEnchantmentValue"
+          }
+        ],
+        "superclass": "net/minecraft/world/item/Item"
+      },
+      "dev/shadowsoffire/apothic_enchanting/mixin/SheepMixin": {
+        "class_sha256": "a64fdb3484108527071c0d8d7fe238ada7deb3605af79e30ccd8cc2644421f3e",
+        "methods": [
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "String apoth.sheep_fortune",
+                "offset": 7
+              },
+              {
+                "fact": "imul",
+                "offset": 16
+              },
+              {
+                "fact": "iadd",
+                "offset": 17
+              }
+            ],
+            "code_sha256": "c8ec60c8bd78e1d3d6ad5014fa714b5d36184fe8bb2213cbbf2e07dc766ac91e",
+            "code_size": 19,
+            "descriptor": "(ILnet/minecraft/sounds/SoundSource;)I",
+            "exception_handlers": [],
+            "instruction_count": 12,
+            "max_locals": 4,
+            "max_stack": 3,
+            "name": "apoth_shearFortune"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "dev/shadowsoffire/apothic_enchanting/mixin/TemptGoalMixin": {
+        "class_sha256": "8b32d8dca469557c86bd70fed0c68dcdab5f5bb715243dd5eae8b04067f9728c",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "9162984adcc4ef47eed5c703381af1c0c09ce5881f2ea17c3cc53a48616085e8",
+            "code_size": 29,
+            "descriptor": "(Lnet/minecraft/world/entity/LivingEntity;Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfoReturnable;)V",
+            "exception_handlers": [],
+            "instruction_count": 13,
+            "max_locals": 3,
+            "max_stack": 2,
+            "name": "apoth_tempting"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "dev/shadowsoffire/apothic_enchanting/mixin/ThrownTridentMixin": {
+        "class_sha256": "4a99676c646e6a03fba00eb7b25b00cb27b1c90c60a726ca1715c9a8bd514058",
+        "methods": [
+          {
+            "access": 2,
+            "code_sha256": "7b73e7b6368cd4cf4793e8bf301bed9049985ee3c5121d150e65cbb2828aaa5f",
+            "code_size": 36,
+            "descriptor": "(Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfo;)V",
+            "exception_handlers": [],
+            "instruction_count": 18,
+            "max_locals": 3,
+            "max_stack": 3,
+            "name": "init"
+          },
+          {
+            "access": 1,
+            "code_sha256": "9b16d36aa2c10178f419ffc497ce0dd82785ffde0aeaaa00a031a910c43c0e10",
+            "code_size": 59,
+            "descriptor": "(Lnet/minecraft/world/phys/EntityHitResult;Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfo;)V",
+            "exception_handlers": [],
+            "instruction_count": 27,
+            "max_locals": 3,
+            "max_stack": 4,
+            "name": "startHitEntity"
+          },
+          {
+            "access": 1,
+            "code_sha256": "ac867f94c2c2a6b1af4ff2a925e330232574a37d0715693554b937c05f0659e5",
+            "code_size": 50,
+            "descriptor": "(Lnet/minecraft/world/phys/EntityHitResult;Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfo;)V",
+            "exception_handlers": [],
+            "instruction_count": 24,
+            "max_locals": 3,
+            "max_stack": 2,
+            "name": "endHitEntity"
+          }
+        ],
+        "superclass": "net/minecraft/world/entity/projectile/AbstractArrow"
+      },
+      "dev/shadowsoffire/apothic_enchanting/mixin/TridentItemMixin": {
+        "class_sha256": "a2c950b3cb9b52181f33743373a689ec1522c5dbbcb52e5004eed6a1cff2aa7c",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "a204c8ea87bc882ce085979aa7cccf3eb71a90a4fab97e1b2d6651538397f177",
+            "code_size": 51,
+            "descriptor": "(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/core/Holder;)Z",
+            "exception_handlers": [],
+            "instruction_count": 21,
+            "max_locals": 3,
+            "max_stack": 3,
+            "name": "supportsEnchantment"
+          }
+        ],
+        "superclass": "net/minecraft/world/item/Item"
+      },
+      "dev/shadowsoffire/apothic_enchanting/objects/EnderLeadItem": {
+        "class_sha256": "50b557d74da0c409282de0c4d4a8f08279a6e5db0cc929c70c3215690ff0845a",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "2e616ab0db09186da08a5c7d5dae7b4bbba41bc9b3fb2efe82389f8ee137541a",
+            "code_size": 81,
+            "descriptor": "(Lnet/minecraft/world/entity/Entity;)Z",
+            "exception_handlers": [],
+            "instruction_count": 35,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "canLeash"
+          },
+          {
+            "access": 1,
+            "code_sha256": "665a91177ecc0642c678b2e9da73aa3bc8a85bbec16608ceffd842ee6af3c314",
+            "code_size": 109,
+            "descriptor": "(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/InteractionHand;)Lnet/minecraft/world/InteractionResult;",
+            "exception_handlers": [],
+            "instruction_count": 53,
+            "max_locals": 6,
+            "max_stack": 5,
+            "name": "interactLivingEntity"
+          },
+          {
+            "access": 1,
+            "code_sha256": "dbca33bd153a901518718b02142e4dd44247c1432c7ffc7cc8ed341800530345",
+            "code_size": 364,
+            "descriptor": "(Lnet/minecraft/world/item/context/UseOnContext;)Lnet/minecraft/world/InteractionResult;",
+            "exception_handlers": [],
+            "instruction_count": 164,
+            "max_locals": 15,
+            "max_stack": 5,
+            "name": "useOn"
+          }
+        ],
+        "superclass": "net/minecraft/world/item/Item"
+      },
+      "dev/shadowsoffire/apothic_enchanting/objects/FilteringShelfBlock": {
+        "class_sha256": "d6416402fea2ebcd5a79a7102d70332d58ea16909285182b3ce84dbea2f07a2e",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "123dcc7fe4e1e532808d336c866c41978e802ae7b7564439de3da9bc47e99890",
+            "code_size": 135,
+            "descriptor": "(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/LevelReader;Lnet/minecraft/core/BlockPos;)Ljava/util/Set;",
+            "exception_handlers": [],
+            "instruction_count": 52,
+            "max_locals": 11,
+            "max_stack": 2,
+            "name": "getBlacklistedEnchantments"
+          },
+          {
+            "access": 1,
+            "code_sha256": "9c27b108b1a3bd82bc3080ea5ead82dd774504a20a7ba450d8fe2af9968ac61e",
+            "code_size": 41,
+            "descriptor": "(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/LevelReader;Lnet/minecraft/core/BlockPos;)F",
+            "exception_handlers": [],
+            "instruction_count": 19,
+            "max_locals": 6,
+            "max_stack": 2,
+            "name": "getEnchantPowerBonus"
+          }
+        ],
+        "superclass": "net/minecraft/world/level/block/ChiseledBookShelfBlock"
+      },
+      "dev/shadowsoffire/apothic_enchanting/objects/GeodeShelfBlock": {
+        "class_sha256": "e578bb4669290d8a576763d11cb6c826ed3c46e35574032423b3f3c228b8b155",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "95ef737cd8a13db65e3eb3c18e8816a5179dcbdf341309522ab00e95d5aae6d2",
+            "code_size": 2,
+            "descriptor": "(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/LevelReader;Lnet/minecraft/core/BlockPos;)Z",
+            "exception_handlers": [],
+            "instruction_count": 2,
+            "max_locals": 4,
+            "max_stack": 1,
+            "name": "providesStability"
+          }
+        ],
+        "superclass": "net/minecraft/world/level/block/HorizontalDirectionalBlock"
+      },
+      "dev/shadowsoffire/apothic_enchanting/objects/TomeItem": {
+        "class_sha256": "8bd1eb3a097e2da511e82e66cc96f63d83786ad1877f2ef469727cc58837d1d6",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "de0b2718c20f41dece9a2c8de7fab3f6252229cb11ddb58ade88209093340ee5",
+            "code_size": 58,
+            "descriptor": "(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/core/Holder;)Z",
+            "exception_handlers": [],
+            "instruction_count": 20,
+            "max_locals": 3,
+            "max_stack": 2,
+            "name": "isPrimaryItemFor"
+          },
+          {
+            "access": 1,
+            "code_sha256": "9fb7948bbcb0ec1494054904a9568b178b9862befaf3eb94dc5f50a6e4b38e30",
+            "code_size": 54,
+            "descriptor": "(Lnet/minecraft/world/item/ItemStack;Ljava/util/List;)Lnet/minecraft/world/item/ItemStack;",
+            "exception_handlers": [],
+            "instruction_count": 23,
+            "max_locals": 5,
+            "max_stack": 3,
+            "name": "applyEnchantments"
+          }
+        ],
+        "superclass": "net/minecraft/world/item/BookItem"
+      },
+      "dev/shadowsoffire/apothic_enchanting/objects/TreasureShelfBlock": {
+        "class_sha256": "5bdd03eb8ceeef5744961cf072fa94bd2e6432b09d4b55dc8d4bde53ecd2b0b2",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "95ef737cd8a13db65e3eb3c18e8816a5179dcbdf341309522ab00e95d5aae6d2",
+            "code_size": 2,
+            "descriptor": "(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/LevelReader;Lnet/minecraft/core/BlockPos;)Z",
+            "exception_handlers": [],
+            "instruction_count": 2,
+            "max_locals": 4,
+            "max_stack": 1,
+            "name": "allowsTreasure"
+          }
+        ],
+        "superclass": "dev/shadowsoffire/apothic_enchanting/objects/TypedShelfBlock"
+      },
+      "dev/shadowsoffire/apothic_enchanting/objects/WardenLootModifier": {
+        "class_sha256": "cd6d676dd27a710291a7fea16dbcc81d6229be8868a150201fa60a212d551769",
+        "methods": [
+          {
+            "access": 4,
+            "code_sha256": "532067ef711ece0d049a2eb20a84c202c137d997c4c155315d267f4d4004ed85",
+            "code_size": 107,
+            "descriptor": "(Lit/unimi/dsi/fastutil/objects/ObjectArrayList;Lnet/minecraft/world/level/storage/loot/LootContext;)Lit/unimi/dsi/fastutil/objects/ObjectArrayList;",
+            "exception_handlers": [],
+            "instruction_count": 47,
+            "max_locals": 5,
+            "max_stack": 5,
+            "name": "doApply"
+          }
+        ],
+        "superclass": "net/neoforged/neoforge/common/loot/LootModifier"
+      },
+      "dev/shadowsoffire/apothic_enchanting/table/ApothEnchantmentHelper": {
+        "class_sha256": "9197a4365da442bb054b65a861fbaccf7a0ee720e7db4d43c1df1d9bc6e3ebbd",
+        "methods": [
+          {
+            "access": 9,
+            "code_sha256": "daf09a55ff71f570ab387b79615ba199a59502200ffb8a12feffa50f95af8a69",
+            "code_size": 58,
+            "descriptor": "(Lnet/minecraft/util/RandomSource;IFLnet/minecraft/world/item/ItemStack;)I",
+            "exception_handlers": [],
+            "instruction_count": 37,
+            "max_locals": 7,
+            "max_stack": 5,
+            "name": "getEnchantmentCost"
+          },
+          {
+            "access": 9,
+            "code_sha256": "35ffd26a70c43fa37fd5dc86db09b65a42a35b4da6ef7d84791fd12028cf59a9",
+            "code_size": 53,
+            "descriptor": "(Lnet/minecraft/core/HolderLookup$RegistryLookup;Lnet/minecraft/world/item/ItemStack;Ldev/shadowsoffire/apothic_enchanting/table/EnchantmentTableStats;)Ljava/util/stream/Stream;",
+            "exception_handlers": [],
+            "instruction_count": 17,
+            "max_locals": 4,
+            "max_stack": 2,
+            "name": "getPossibleEnchantments"
+          },
+          {
+            "access": 9,
+            "anchors": [
+              {
+                "fact": "ItemStack.getEnchantmentValue:",
+                "offset": 10
+              },
+              {
+                "fact": "Math.log:",
+                "offset": 231
+              },
+              {
+                "fact": "RandomSource.nextFloat:",
+                "offset": 280
+              },
+              {
+                "fact": "fcmpl",
+                "offset": 287
+              },
+              {
+                "fact": "iflt 320",
+                "offset": 288
+              },
+              {
+                "fact": "EnchantableItem.selectEnchantments:",
+                "offset": 339
+              }
+            ],
+            "code_sha256": "f3a2ca758e3adaaffec680de8b497e09cdebf11a4706e55bfa1b06e11fc78cd2",
+            "code_size": 345,
+            "descriptor": "(Lnet/minecraft/util/RandomSource;Lnet/minecraft/world/item/ItemStack;ILdev/shadowsoffire/apothic_enchanting/table/EnchantmentTableStats;Lnet/minecraft/core/HolderLookup$RegistryLookup;)Ljava/util/List;",
+            "exception_handlers": [],
+            "instruction_count": 158,
+            "max_locals": 14,
+            "max_stack": 8,
+            "name": "selectEnchantment"
+          },
+          {
+            "access": 9,
+            "code_sha256": "a6308f687d8a14bd32603dc14be4c7b120ae19daa855fab501f87dc3f88480e8",
+            "code_size": 50,
+            "descriptor": "(Lnet/minecraft/util/RandomSource;FZ)F",
+            "exception_handlers": [],
+            "instruction_count": 30,
+            "max_locals": 5,
+            "max_stack": 3,
+            "name": "getQuantaFactor"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "dev/shadowsoffire/apothic_enchanting/table/ApothEnchantmentMenu": {
+        "class_sha256": "3b429e89090b7be8cec1aff8686d93b1836ac3eb7f891a314aa6554398131ac0",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "b72e44247119de916bece73185d9e78614f258c335e93bf90387f44e821a66bb",
+            "code_size": 176,
+            "descriptor": "(Lnet/minecraft/world/entity/player/Player;I)Z",
+            "exception_handlers": [],
+            "instruction_count": 87,
+            "max_locals": 8,
+            "max_stack": 8,
+            "name": "clickMenuButton"
+          },
+          {
+            "access": 1,
+            "code_sha256": "9f111352158ef1d37f09cb8e8211826623c634bf0d39be6adfe23c19327a6cd9",
+            "code_size": 18,
+            "descriptor": "(Lnet/minecraft/world/Container;)V",
+            "exception_handlers": [],
+            "instruction_count": 8,
+            "max_locals": 2,
+            "max_stack": 3,
+            "name": "slotsChanged"
+          },
+          {
+            "access": 2,
+            "code_sha256": "2c116f3884b6e62b0860a24a5a86ba3aa8f66a252e61367779a63c0e9156104e",
+            "code_size": 132,
+            "descriptor": "(Lnet/minecraft/world/item/ItemStack;II)Ljava/util/List;",
+            "exception_handlers": [],
+            "instruction_count": 56,
+            "max_locals": 6,
+            "max_stack": 6,
+            "name": "getEnchantmentList"
+          }
+        ],
+        "superclass": "net/minecraft/world/inventory/EnchantmentMenu"
+      },
+      "dev/shadowsoffire/apothic_enchanting/table/Arcana": {
+        "class_sha256": "06f0ad39f07aa9266803aeda216fd3ec834edf0d899f096adb81ad4ddaf4fa02",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "b15e16d9bf92506432f378b9a0338e77ee0e38dfb36b040659d28e30c37894ea",
+            "code_size": 15,
+            "descriptor": "(I)I",
+            "exception_handlers": [],
+            "instruction_count": 9,
+            "max_locals": 3,
+            "max_stack": 2,
+            "name": "adjustWeight"
+          },
+          {
+            "access": 9,
+            "code_sha256": "83bdb0610ac70bd715a255e0115cdf0b697d502330bf0abf8d9ae962804808c5",
+            "code_size": 40,
+            "descriptor": "(F)Ldev/shadowsoffire/apothic_enchanting/table/Arcana;",
+            "exception_handlers": [],
+            "instruction_count": 22,
+            "max_locals": 2,
+            "max_stack": 3,
+            "name": "getForThreshold"
+          }
+        ],
+        "superclass": "java/lang/Enum"
+      },
+      "dev/shadowsoffire/apothic_enchanting/table/EnchantingStatRegistry": {
+        "class_sha256": "6b631675b96cee843e67d3a278fceaadccc0677bf7122965552c62c209d78e77",
+        "methods": [
+          {
+            "access": 4,
+            "code_sha256": "d4a3e8dc989534638802121f49252793dcea0469ee923622e64ec8f4d39d3433",
+            "code_size": 59,
+            "descriptor": "(Ldev/shadowsoffire/placebo/reload/DynamicRegistry$ReloadType;)V",
+            "exception_handlers": [],
+            "instruction_count": 23,
+            "max_locals": 4,
+            "max_stack": 3,
+            "name": "onReload"
+          },
+          {
+            "access": 9,
+            "code_sha256": "2e27339b820c962feeda68c2bcb8095430193e992bd8a95349194072a9312092",
+            "code_size": 48,
+            "descriptor": "(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/LevelReader;Lnet/minecraft/core/BlockPos;)F",
+            "exception_handlers": [],
+            "instruction_count": 22,
+            "max_locals": 4,
+            "max_stack": 3,
+            "name": "getEterna"
+          },
+          {
+            "access": 9,
+            "code_sha256": "0c177c9ce5e0b920fe4dd6bff1a312b074edfaf22b636399975537a5a66253e7",
+            "code_size": 52,
+            "descriptor": "(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/LevelReader;Lnet/minecraft/core/BlockPos;)F",
+            "exception_handlers": [],
+            "instruction_count": 22,
+            "max_locals": 4,
+            "max_stack": 4,
+            "name": "getMaxEterna"
+          },
+          {
+            "access": 9,
+            "code_sha256": "e7552dd396f8a1f5bdf7c0d4aa1b83247a9562ed97e30f6e97b8a76397bb419c",
+            "code_size": 52,
+            "descriptor": "(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/LevelReader;Lnet/minecraft/core/BlockPos;)F",
+            "exception_handlers": [],
+            "instruction_count": 22,
+            "max_locals": 4,
+            "max_stack": 4,
+            "name": "getArcana"
+          }
+        ],
+        "superclass": "dev/shadowsoffire/placebo/reload/DynamicRegistry"
+      },
+      "dev/shadowsoffire/apothic_enchanting/table/EnchantmentTableStats": {
+        "class_sha256": "936677228613922d262ae4bab6c1bd7f30d3d56b701a48ded4cc0f2b080cbea9",
+        "methods": [
+          {
+            "access": 9,
+            "code_sha256": "c3f90903033844623e0d1b137011e6d19ec9258709386469d7d8ac127a822870",
+            "code_size": 66,
+            "descriptor": "(Lnet/minecraft/world/level/LevelReader;Lnet/minecraft/core/BlockPos;)Ldev/shadowsoffire/apothic_enchanting/table/EnchantmentTableStats;",
+            "exception_handlers": [],
+            "instruction_count": 29,
+            "max_locals": 5,
+            "max_stack": 4,
+            "name": "gatherStats"
+          },
+          {
+            "access": 9,
+            "code_sha256": "73d1c5fe46201a260af23a204eb24dde51b3d8773bcc17cc99bd5107b6d0e783",
+            "code_size": 33,
+            "descriptor": "(Lnet/minecraft/world/level/LevelReader;Lnet/minecraft/core/BlockPos;Lnet/minecraft/core/BlockPos;)Z",
+            "exception_handlers": [],
+            "instruction_count": 17,
+            "max_locals": 3,
+            "max_stack": 6,
+            "name": "canReadStatsFrom"
+          },
+          {
+            "access": 9,
+            "code_sha256": "8b47eeca9344bd3a6a972f3625a509d35dadcc545619072faed7ced44097ab2c",
+            "code_size": 142,
+            "descriptor": "(Ldev/shadowsoffire/apothic_enchanting/table/EnchantmentTableStats$Builder;Lnet/minecraft/world/level/LevelReader;Lnet/minecraft/core/BlockPos;)V",
+            "exception_handlers": [],
+            "instruction_count": 74,
+            "max_locals": 7,
+            "max_stack": 4,
+            "name": "gatherStats"
+          }
+        ],
+        "superclass": "java/lang/Record"
+      },
+      "dev/shadowsoffire/apothic_enchanting/table/EnchantmentTableStats$Builder": {
+        "class_sha256": "44976973aae9faa4ab84c9e20a130ceabd7b9df685a421260d08712bcfafe73b",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "fce077c613330066ffd0dbcf83d2477545a8bb438a957f5296c42aaffa2c235c",
+            "code_size": 147,
+            "descriptor": "()Ldev/shadowsoffire/apothic_enchanting/table/EnchantmentTableStats;",
+            "exception_handlers": [],
+            "instruction_count": 63,
+            "max_locals": 4,
+            "max_stack": 9,
+            "name": "build"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "dev/shadowsoffire/apothic_enchanting/table/RavenEnchantmentMenu": {
+        "class_sha256": "661940d737e47456381c2775d453b2de7ef256bd20695e6b252790e4facee26f",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "a9cc4d3877401d3b0091986aaa32486d7e45e95685cbad58d4841d9c71d97c63",
+            "code_size": 16,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 6,
+            "max_locals": 1,
+            "max_stack": 2,
+            "name": "gatherStats"
+          },
+          {
+            "access": 1,
+            "code_sha256": "626598964628aa093536044b03546544724f4ba16fe1e969e5e91710ca0a53c7",
+            "code_size": 16,
+            "descriptor": "(III)V",
+            "exception_handlers": [],
+            "instruction_count": 10,
+            "max_locals": 4,
+            "max_stack": 4,
+            "name": "setPlayerStats"
+          },
+          {
+            "access": 1,
+            "code_sha256": "0cc88e8acc1fb888b2b5539b3c0e6e7e2c5e6ec1676f2e540648d1c5812897c8",
+            "code_size": 42,
+            "descriptor": "(III)V",
+            "exception_handlers": [],
+            "instruction_count": 22,
+            "max_locals": 5,
+            "max_stack": 6,
+            "name": "setRavenStats"
+          }
+        ],
+        "superclass": "dev/shadowsoffire/apothic_enchanting/table/ApothEnchantmentMenu"
+      },
+      "dev/shadowsoffire/apothic_enchanting/table/infusion/InfusionRecipe": {
+        "class_sha256": "2e004fe69c585164692a847d0a27e12154365dcc51433de656053f6d1d28215f",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "fb5ea7503bb0eedfa510bfcbe2f0af770013f9037f5e96fbb4cbcd1ff07dc890",
+            "code_size": 132,
+            "descriptor": "(Lnet/minecraft/world/item/ItemStack;FFF)Z",
+            "exception_handlers": [],
+            "instruction_count": 65,
+            "max_locals": 5,
+            "max_stack": 2,
+            "name": "matches"
+          },
+          {
+            "access": 1,
+            "code_sha256": "6c8c7b2f572ea57abbbecd717b7f68f321277a54cd98e81aae3879e294ea1431",
+            "code_size": 8,
+            "descriptor": "(Lnet/minecraft/world/item/ItemStack;FFF)Lnet/minecraft/world/item/ItemStack;",
+            "exception_handlers": [],
+            "instruction_count": 4,
+            "max_locals": 5,
+            "max_stack": 1,
+            "name": "assemble"
+          },
+          {
+            "access": 9,
+            "code_sha256": "809edac89e2e78726eeb8931865b3ee1302b5897e1458b71ef538bd82dcbbe29",
+            "code_size": 63,
+            "descriptor": "(Lnet/minecraft/world/level/Level;Lnet/minecraft/world/item/ItemStack;FFF)Ldev/shadowsoffire/apothic_enchanting/table/infusion/InfusionRecipe;",
+            "exception_handlers": [],
+            "instruction_count": 20,
+            "max_locals": 5,
+            "max_stack": 5,
+            "name": "findMatch"
+          },
+          {
+            "access": 1,
+            "code_sha256": "42ca1f85243342bd41983ab86f2235408fa46ded7466d4525196f66b9dbb5f3e",
+            "code_size": 2,
+            "descriptor": "(Lnet/minecraft/world/item/crafting/RecipeInput;Lnet/minecraft/world/level/Level;)Z",
+            "exception_handlers": [],
+            "instruction_count": 2,
+            "max_locals": 3,
+            "max_stack": 1,
+            "name": "matches"
+          },
+          {
+            "access": 1,
+            "code_sha256": "088c07c212fdc092133fd854c5d9fe2bf59cbd682157bce271e82c9c535c315e",
+            "code_size": 4,
+            "descriptor": "(Lnet/minecraft/world/item/crafting/RecipeInput;Lnet/minecraft/core/HolderLookup$Provider;)Lnet/minecraft/world/item/ItemStack;",
+            "exception_handlers": [],
+            "instruction_count": 2,
+            "max_locals": 3,
+            "max_stack": 1,
+            "name": "assemble"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "dev/shadowsoffire/apothic_enchanting/table/infusion/KeepNBTInfusionRecipe": {
+        "class_sha256": "c386ad4022c2d2fbb2cd535ffb6d4614f8baf946df09401c47728e7bb9fa6801",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "b193449230ef8b46154f830d129b727e9a191f637490e4e268ac9ffbc1a47341",
+            "code_size": 28,
+            "descriptor": "(Lnet/minecraft/world/item/ItemStack;FFF)Lnet/minecraft/world/item/ItemStack;",
+            "exception_handlers": [],
+            "instruction_count": 13,
+            "max_locals": 6,
+            "max_stack": 2,
+            "name": "assemble"
+          }
+        ],
+        "superclass": "dev/shadowsoffire/apothic_enchanting/table/infusion/InfusionRecipe"
+      },
+      "dev/shadowsoffire/apothic_enchanting/util/MiscUtil": {
+        "class_sha256": "da489a1fd22f7890fe1ecd69d2224ad31e2c158e36db650ba840024c3e7fd552",
+        "methods": [
+          {
+            "access": 9,
+            "code_sha256": "f678ae21299a683b6e45b835dbbe7cc65748fad9fc5475a1c7e7240918fb69b9",
+            "code_size": 28,
+            "descriptor": "(II)I",
+            "exception_handlers": [],
+            "instruction_count": 20,
+            "max_locals": 4,
+            "max_stack": 3,
+            "name": "getExpCostForSlot"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      }
+    },
+    "publisher_artifact": {
+      "bytes": 5415666,
+      "sha1": "2623af251d3ddeae1d8e710afa76afe753834bab",
+      "sha256": "652406bc2e4c2d8488c93d35d38202390897e0ec6b4bc60b4813ce2fb6ad69f6"
+    },
+    "resource_sha256": {}
+  },
+  "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+  "mutating_hook": "NOT_VERIFIED",
+  "mutation": "NO_MUTATION",
+  "physical_qa": "NOT_TESTED",
+  "publisher_file_id": 8797650,
+  "schema_version": 1,
+  "source_revision": "Shadows-of-Fire/Apothic-Enchanting@00fbcf00a2f42701645daf8906e54f67ec65a5dc",
+  "version": "1.6.2"
+}

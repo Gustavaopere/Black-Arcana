@@ -1,8 +1,10 @@
 # Apothic Enchanting 1.6.2 — Evidence and provenance
 
+**Nível 2 · 1.6.2** — [83 fichas e índices](INDEX.md) · [Escopo e reprodução](EXACT-1.6.2-N2-SCOPE.md) · [Selo do JAR](EXACT-1.6.2-N2-EVIDENCE.json). O SHA-1 da distribuição confere com o inventário físico histórico. Os dados da instalação atual vêm da modlist. Hooks mutadores e QA em jogo continuam sem homologação.
+
 ## Physical authority
 
-Current physical modpack authority:
+Historical physical modpack inventory
 
 - Minecraft 1.21.1;
 - NeoForge 21.1.248;
@@ -145,7 +147,7 @@ The exact changelog states:
 
 In the exact 1.6.2 `ApothEnchantmentHelper`, the observed +1-level branch is guarded by `rand.nextFloat() >= chance`.
 
-This audit does not rewrite that expression into the changelog's prose and does not declare a physical runtime bug. Source↔physical-JAR equality is unproven, and no physical runtime reproduction was performed in this tranche. The discrepancy is therefore retained explicitly as QA/fail-closed.
+The [table contract](systems/enchanting-table.md) traces the JAR comparison and the NaN case at enchantability 1–79. This audit does not rewrite that expression into the changelog's prose and does not declare a physical runtime bug. Source↔physical-JAR equality is unproven, and no physical runtime reproduction was performed in this tranche. The discrepancy is therefore retained explicitly as QA/fail-closed.
 
 ## Authority/provenance interpretation
 
@@ -158,7 +160,6 @@ This audit does not rewrite that expression into the changelog's prose and does 
 ## Unproven / intentionally fail-closed
 
 - source/JAR byte reproducibility;
-- direct publisher-file hash equality with the physical artifact;
 - full-modpack datapack reload and event ordering;
 - physical runtime result of the Enchantability comparison;
 - optional compatibility runtime paths;
