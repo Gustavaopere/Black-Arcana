@@ -10,6 +10,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import os
 from pathlib import Path
 import re
 import sys
@@ -51,7 +52,22 @@ def official_get(url: str, cap: int=25000000):
         raise ValueError("MOJANG_DOWNLOAD_SIZE_LIMIT")
     return payload
 
-def official_version_downloads():
+def official_version_downloads(version_json_sha1: str | None = None):
+    if version_json_sha1 is None:
+        version_json_sha1 = os.environ.get("MINECRAFT_VERSION_JSON_SHA1") or None
+    if version_json_sha1:
+        if not re.fullmatch(r"[0-9a-f]{40}", version_json_sha1):
+            raise ValueError("INVALID_PINNED_VERSION_JSON_SHA1")
+        url = f"https://piston-meta.mojang.com/v1/packages/{version_json_sha1}/{MC_VERSION}.json"
+        raw = official_get(url, 300000)
+        actual = hashlib.sha1(raw).hexdigest()
+        if actual != version_json_sha1:
+            raise ValueError("PINNED_VERSION_METADATA_SHA1_MISMATCH")
+        meta = json.loads(raw)
+        if meta["id"] != MC_VERSION:
+            raise ValueError("VERSION_JSON_ID_DRIFT")
+        return {"releaseTime": meta.get("releaseTime"), "json_sha1": actual,
+                "downloads": meta["downloads"], "pinned_version_json_sha1": actual}
     idx=json.loads(official_get(MANIFEST,5000000))
     matches=[v for v in idx["versions"] if v.get("id")==MC_VERSION and v.get("type")=="release"]
     if len(matches)!=1:

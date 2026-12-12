@@ -66,8 +66,8 @@ jobs:
         run: |
           mkdir -p build/food-health-reference
           python3 -m py_compile docs/qa/alexscaves_1010_food_health_reference.py
-          python3 docs/qa/alexscaves_1010_food_health_reference.py --javap "$JAVA_HOME/bin/javap" --output build/food-health-reference/report.json
-          python3 docs/qa/alexscaves_1010_food_health_reference.py --javap "$JAVA_HOME/bin/javap" --output build/food-health-reference/replay.json
+          python3 docs/qa/alexscaves_1010_food_health_reference.py --javap "$JAVA_HOME/bin/javap" --mojang-metadata-sha1 ff7ef54488da4a711f3c8a781a9f79105bbe801a --output build/food-health-reference/report.json
+          python3 docs/qa/alexscaves_1010_food_health_reference.py --javap "$JAVA_HOME/bin/javap" --mojang-metadata-sha1 ff7ef54488da4a711f3c8a781a9f79105bbe801a --output build/food-health-reference/replay.json
           cmp build/food-health-reference/report.json build/food-health-reference/replay.json
           test "$(wc -c < build/food-health-reference/report.json)" -eq 149285
           echo '41e941487c560cc8deb700af7952801d31731c83986e56770c13f29d0dea8e67  build/food-health-reference/report.json' | sha256sum -c -

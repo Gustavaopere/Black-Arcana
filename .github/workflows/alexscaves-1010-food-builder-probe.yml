@@ -53,6 +53,7 @@ jobs:
             --universal build/food-builder-1010/neoforge-universal.jar \
             --userdev build/food-builder-1010/neoforge-userdev.jar \
             --javap "$JAVA_HOME/bin/javap" \
+            --mojang-metadata-sha1 ff7ef54488da4a711f3c8a781a9f79105bbe801a \
             --output build/food-builder-1010/reference.json
       - name: Verify sealed builder, consumption references and ledger
         run: |
