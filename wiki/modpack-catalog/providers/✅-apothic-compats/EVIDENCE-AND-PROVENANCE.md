@@ -1,5 +1,7 @@
 # Apothic Compats 0.2.4.2 — Evidence and provenance
 
+> Contexto histórico: os números do snapshot físico original abaixo não representam a modlist vigente. Revisão atual consultada: [ebc94bc01367bcb02a0364cfbfc33b4d4c6f78bd](https://github.com/Gustavaopere/neoforge-rpg-skilltree/blob/ebc94bc01367bcb02a0364cfbfc33b4d4c6f78bd/PROJECT-INSTRUCTIONS/modlist/modlist.md). A versão do addon continua 0.2.4.2; NeoForge 21.1.250, Ars Nouveau 5.14.0, Curios 9.6.1+1.21.1, Amendments 1.21-2.3.5, Supplementaries 1.21.1-4.1.4 são declarados atualmente. Não presumir hashes binários atuais dos targets nem paridade com o snapshot antigo. Para N2 atual, ver [checkpoint](N2-CHECKPOINT.md) e evidências individuais.
+
 ## Evidence hierarchy used
 
 1. current physical modlist for installed presence/version/hash;

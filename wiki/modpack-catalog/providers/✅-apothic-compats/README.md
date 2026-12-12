@@ -1,5 +1,7 @@
 # Apothic Compats — 0.2.4.2
 
+> Contexto histórico: os números do snapshot físico original abaixo não representam a modlist vigente. Revisão atual consultada: [ebc94bc01367bcb02a0364cfbfc33b4d4c6f78bd](https://github.com/Gustavaopere/neoforge-rpg-skilltree/blob/ebc94bc01367bcb02a0364cfbfc33b4d4c6f78bd/PROJECT-INSTRUCTIONS/modlist/modlist.md). A versão do addon continua 0.2.4.2; NeoForge 21.1.250, Ars Nouveau 5.14.0, Curios 9.6.1+1.21.1, Amendments 1.21-2.3.5, Supplementaries 1.21.1-4.1.4 são declarados atualmente. Não presumir hashes binários atuais dos targets nem paridade com o snapshot antigo. Para N2 atual, ver [fechamento do escopo declarado](EVIDENCE-APPLICABILITY-0.2.4.2.md), [índice](INDEX.md) e [checkpoint](N2-CHECKPOINT.md): 310/310 contratos estáticos certificados; 493 fichas condicionais preservadas. Hooks mutadores e QA física não comprovados.
+
 Status: `EXACT PHYSICAL ARTIFACT + EXACT 0.2.4.2 OFFICIAL SOURCE / APOTHEOSIS COMPAT DATAPACK+RUNTIME HELPERS / ARS NOUVEAU+MALUM MAGIC-ADJACENT SURFACES / 0 SPELLS+0 GLYPHS+0 RITUALS+0 CAST RESOURCE / 3 MIXINS / PROVIDER PROC+PROJECTILE CAUSALITY PRESERVED / FULL-PACK QA FAIL-CLOSED`
 
 ## Installed identity
@@ -151,3 +153,7 @@ Still fail-closed:
 Exact metadata declares `MIT`, and the publisher labels the distributed project MIT. The repository does not expose a normal project `LICENSE` file at the inspected root; `TEMPLATE_LICENSE.txt` explicitly licenses NeoForged MDK template files, not by itself the whole project implementation. This catalog therefore records the metadata/publisher license evidence without treating the template license as a broader grant.
 
 Inspection is factual and read-only for compatibility cataloging. No third-party source, assets, models, textures, sounds or implementation are copied into Black Arcana.
+
+## Retificação N2 — 09/12/2026
+
+Quatro codecs custom Malum registrados não equivalem a quatro consumidores custom ativos. JSONs scythe/staff Thunderstruck stock (regular e ancient) declaram apotheosis:thunderstruck; consumidor nativo. Ver [Scythe](scythe-thunderstruck.md) e [Staff](staff-thunderstruck.md). Cleaving custom descarta retorno getAttackStrengthScale(300), não escreve attackStrengthTicker. [Inventário](SOURCE-ROSTER-0.2.4.2.md) e [checkpoint](N2-CHECKPOINT.md) delimitam a cobertura N2 ainda aberta; fechamento histórico de spells standalone permanece.

@@ -1,0 +1,1196 @@
+#!/usr/bin/env python3
+"""Read-only differential triage of exact Alex's Mobs 2.1.13/2.3.0 artifacts.
+
+Reuses the existing ClassReader and javap parser. A class/hash match is not a
+transitive behavior certificate. No third-party code is executed or committed.
+"""
+import argparse
+import hashlib
+import json
+import re
+import subprocess
+from pathlib import Path
+from zipfile import ZipFile
+from alexscaves_1010_armor_material_audit import ClassReader, canonical, digest, require
+from alexscaves_1010_enchantable_item_probe import disassemble, summarize
+
+PREFIX = "com/github/alexthe666/alexsmobs/"
+PINS = {
+    "2.1.13": (27452738, "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+               "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8", 1270, 5584),
+    "2.3.0": (27476475, "334e83466ebbe1f9261cbe0a313066142c283472",
+              "6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898", 1279, 5606),
+}
+# Existing certified roots plus historically excluded, independently useful
+# combat/mobility candidates. Class basenames are located, not assumed paths.
+ROOTS = {
+    "ItemDimensionalCarver": {"use", "onUseTick", "onPortalOpen", "rayTracePortal", "getUseDuration", "releaseUsing", "releaseUsingImpl"},
+    "EntityVoidPortal": {"tick", "teleportEntityFromDimension", "createAndSetSister", "link", "setDestination", "addAdditionalSaveData", "readAdditionalSaveData"},
+    "AMTeleportQueue": set(),
+    "ServerEvents": {"onLevelTick"},
+    "ItemMysteriousWorm": {"onEntityItemUpdate"},
+    "EntityVoidWorm": {"finalizeSpawn", "setBaseMaxHealth", "setSegmentCount"},
+    "MenuTransmutationTable": {"transmute", "clickMenuButton", "stillValid", "slotsChanged", "removed"},
+    "TileEntityTransmutationTable": {"tick", "commonTick", "postTransmute", "getPossibility", "rollPossiblity", "hasPossibilities", "randomizeResults", "loadAdditional", "saveAdditional"},
+    "MessageTransmuteFromMenu": {"read", "write"},
+    "MessageTransmuteFromMenu$Handler": {"handle", "lambda$handle$0"},
+    "AMNeoNetwork$1": {"enqueueWork", "getSender", "isClientSide", "setPacketHandled"},
+    "BlockTransmutationTable": {"useItemOn", "useWithoutItem", "explodeOnDestroy"},
+    "TransmutationData": {"fromNBT", "saveAsNBT", "onTransmuteItem", "getTotalWeight", "getRandomItem"},
+    "AMCompat": {"kill", "getOrCreateTag", "setTag", "addCooldown", "hurtAndBreak", "isMultipart", "create"},
+    "AMItemRegistry": set(),
+    "AMEntityRegistry": set(),
+    "AMConfig": set(),
+    "CommonConfig": set(),
+}
+CANDIDATES = (
+    "ItemBloodSprayer", "ItemEnderiophageRocket", "ItemHemolymphBlaster",
+    "ItemPocketSand", "ItemShieldOfTheDeep", "ItemSquidGrapple",
+    "ItemStinkRay", "ItemTendonWhip", "ItemVineLasso",
+)
+ACTIVATION = {"use", "useOn", "onUseTick", "releaseUsing", "releaseUsingImpl",
+              "hurtEnemy", "postHurtEnemy", "inventoryTick", "getUseDuration",
+              "getUseAnimation", "interactLivingEntity", "finishUsingItem"}
+TARGETS = {**ROOTS, **{name: ACTIVATION for name in CANDIDATES}}
+
+def fingerprint(path, version):
+    raw = path.read_bytes()
+    size, sha1, sha256, _, _ = PINS[version]
+    require(len(raw) == size and hashlib.sha1(raw).hexdigest() == sha1
+            and digest(raw) == sha256, "artifact identity mismatch: " + version)
+    return {"version": version, "size_bytes": size, "sha1": sha1, "sha256": sha256}
+
+def snapshot(path, version, javap):
+    identity = fingerprint(path, version)
+    with ZipFile(path) as z:
+        names = z.namelist()
+        require(len(names) == len(set(names)) == PINS[version][4], "ZIP roster drift")
+        paths = sorted(n for n in names if n.endswith(".class"))
+        require(len(paths) == PINS[version][3], "class roster drift")
+        data = {n: digest(z.read(n)) for n in sorted(names)
+                if n.startswith("data/alexsmobs/") and not n.endswith("/")}
+        classes = {}
+        for name, selected in sorted(TARGETS.items()):
+            matches = [n for n in paths if n.startswith(PREFIX)
+                       and n.rsplit("/", 1)[-1] == name + ".class"]
+            require(len(matches) <= 1, "ambiguous class: " + name)
+            if not matches:
+                classes[name] = {"status": "NOT_FOUND_BY_EXACT_BASENAME"}
+                continue
+            raw = z.read(matches[0])
+            reader = ClassReader(raw)
+            require(reader.name + ".class" == matches[0], "class name mismatch")
+            decls = {m["name"] + m["descriptor"]: m for m in reader.methods}
+            obj = {"path": matches[0], "class_sha256": digest(raw),
+                   "superclass": reader.parent, "interfaces": reader.interfaces,
+                   "methods": {k: {"access": m["access"], "code_sha256": m.get("code_sha256")}
+                               for k, m in sorted(decls.items())}, "selected": {}}
+            if selected:
+                bodies = disassemble(path, javap, reader.name)
+                for key, body in sorted(bodies.items()):
+                    if key[0] not in selected or not body:
+                        continue
+                    m = summarize(reader, key, body)
+                    # Localizers and operands only; not full implementation bodies.
+                    anchors = [row for row in m["instructions"]
+                               if row["opcode"].startswith(("invoke", "getfield", "putfield", "getstatic", "putstatic",
+                                                           "ldc", "bipush", "sipush", "if", "goto"))]
+                    obj["selected"][key[0] + key[1]] = {
+                        "instruction_count": m["instruction_count"],
+                        "instruction_sha256": m["instruction_sha256"],
+                        "anchors": anchors[:200], "anchor_count": len(anchors)}
+            classes[name] = obj
+        return {"artifact": identity, "class_paths": paths, "data_hashes": data, "classes": classes}
+
+def compare(old, new):
+    out = {}
+    for name in sorted(TARGETS):
+        a, b = old["classes"][name], new["classes"][name]
+        if "path" not in a or "path" not in b:
+            out[name] = {"disposition": "MISSING_IN_ONE_OR_BOTH", "old": a.get("path"), "new": b.get("path")}
+            continue
+        same = a["class_sha256"] == b["class_sha256"]
+        keys = sorted(set(a["methods"]) | set(b["methods"]))
+        changed = [k for k in keys if a["methods"].get(k) != b["methods"].get(k)]
+        out[name] = {"disposition": "CLASS_BYTES_EQUAL" if same else "CLASS_BYTES_DIFFER",
+                     "old_sha256": a["class_sha256"], "new_sha256": b["class_sha256"],
+                     "added_methods": sorted(set(b["methods"]) - set(a["methods"])),
+                     "removed_methods": sorted(set(a["methods"]) - set(b["methods"])),
+                     "changed_declarations_or_code_hashes": changed,
+                     "selected_projection_changes": [k for k in sorted(set(a["selected"]) | set(b["selected"]))
+                         if a["selected"].get(k, {}).get("instruction_sha256") !=
+                            b["selected"].get(k, {}).get("instruction_sha256")]}
+    return out
+
+# Consumer pass: one finite set of effect-bearing classes already identified
+# in the first report's class roster. Renderers and unrelated AI are excluded.
+CONSUMERS = (
+    "EntityMosquitoSpit", "EntityEnderiophageRocket", "EntityHemolymph",
+    "EntitySandShot", "EntitySquidGrapple", "EntityFart", "EntityTendonSegment",
+    "EntityVineLasso", "SquidGrappleUtil", "TendonWhipUtil", "VineLassoUtil",
+)
+EXTRA_ITEM = {"<init>", "<clinit>", "findAmmo", "isUsable", "lambda$static$0",
+              "getPowerForTime", "canPerformAction", "isValidRepairItem",
+              "launchTendonsAt", "onLeftClick", "isActive", "isCharged",
+              "getMaxDamage", "isItemInUse", "inventoryTickImpl"}
+CONFIG_PATTERN = re.compile(r"(?i)(voidWormSummonable|voidWormSpawnDimensions|voidWormMaxHealth|transmuting|transmutationBlacklist|limitTransmutingToLootTables)")
+EFFECT_METHOD = re.compile(r"(?i)(^<init>$|^<clinit>$|tick|hit|hurt|damage|shoot|owner|target|life|discard|remove|save|load|readAdditional|addAdditional|attach|hook|retract|return|grapple|tendon|lasso|launch|pull|push|ride|set|get|can|is|create|spawn|effect|collid|impact)")
+def consumer_pass(jar, javap, output, version="2.3.0"):
+    require(not output.exists(), "consumer output must be new")
+    identity = fingerprint(jar, version)
+    with ZipFile(jar) as z:
+        names = z.namelist()
+        require(len(names) == len(set(names)) == PINS[version][4], "ZIP roster drift")
+        paths = sorted(n for n in names if n.endswith(".class"))
+        require(len(paths) == PINS[version][3], "class roster drift")
+        targets = set(CANDIDATES) | set(CONSUMERS) | {
+            "AMDamageTypes", "AMItemRegistry", "AMEntityRegistry", "AMCompat",
+            "AMConfig", "CommonConfig", "ServerEvents", "ItemShatteredDimensionalCarver",
+            "EntityCrimsonMosquito", "MenuTransmutationTable$1", "MenuTransmutationTable$2", "AMMenuRegistry", "AMBlockRegistry", "AlexsMobs"
+        }
+        records = {}
+        for name in sorted(targets):
+            matches = [p for p in paths if p.startswith(PREFIX) and p.rsplit("/", 1)[-1] == name+".class"]
+            require(len(matches)==1, "missing/ambiguous consumer: "+name)
+            raw = z.read(matches[0])
+            reader = ClassReader(raw)
+            require(reader.name+".class" == matches[0], "class identity mismatch")
+            bodies = disassemble(jar, javap, reader.name)
+            record = {"path":matches[0], "class_sha256":digest(raw),
+                      "superclass":reader.parent, "interfaces":reader.interfaces,
+                      "fields":reader.fields, "methods":{}}
+            # Registry factories whose resolved body references an audited class,
+            # plus exact registration windows and bootstrap handles for those factories.
+            factory_ids = set()
+            if name in {"AMItemRegistry", "AMEntityRegistry"}:
+                wanted = set(CANDIDATES) | set(CONSUMERS) | {"ItemDimensionalCarver", "EntityVoidPortal", "EntityVoidWorm", "ItemMysteriousWorm"}
+                for key, body in bodies.items():
+                    if key[0].startswith("lambda$") and any(any("/"+v in row[2] for v in wanted) for row in body.values()):
+                        factory_ids.add(key[0])
+                boot = reader.attributes.get("bootstrap_methods", [])
+                # Entity constructor method handles are nested bootstraps, not
+                # necessarily explicit new/invokespecial in a registry factory.
+                if name == "AMEntityRegistry":
+                    owners = {PREFIX + "entity/" + v for v in wanted if v.startswith("Entity")}
+                    ctor_boot = {i for i, value in enumerate(boot)
+                                 if any('"' + owner + '"' in json.dumps(value) for owner in owners)}
+                    for key, body in bodies.items():
+                        if key[0].startswith("lambda$") and any(
+                            row[0] == "invokedynamic" and any(row[2].startswith("InvokeDynamic #" + str(i) + ":") for i in ctor_boot)
+                            for row in body.values()):
+                            factory_ids.add(key[0])
+                    require(factory_ids, "entity registry constructor factories not located")
+                selected_boot = {i for i, value in enumerate(boot)
+                                 if any('"' + v + '"' in json.dumps(value) for v in factory_ids)}
+                if name == "AMEntityRegistry":
+                    record["constructor_bootstraps"] = {str(i):boot[i] for i in sorted(ctor_boot)}
+                record["selected_bootstraps"] = {str(i):boot[i] for i in sorted(selected_boot)}
+            for key, body in sorted(bodies.items()):
+                method = key[0]
+                if not body:
+                    continue
+                if name in CANDIDATES:
+                    keep = method in ACTIVATION | EXTRA_ITEM
+                elif name in CONSUMERS:
+                    keep = (method in {"defineSynchedData","onJoinWorld","hasLineOfSight","sync"} or bool(EFFECT_METHOD.search(method))) and not re.search(r"(?i)(render|texture|particle|sound|animation|model|tooltip)",method)
+                elif name == "AMCompat":
+                    keep = method in ROOTS["AMCompat"] | {"swing","drop","swingingArm","shieldProperties","getDamageBonus","hurt","enchantDamageEffects","attackDamageOf","spawnAtLocation","consume","repairableWith","attributeModifier","lambda$attackDamageOf$0","getInt","getUUID","putUUID"}
+                elif name == "ServerEvents":
+                    keep = method in {"onLevelTick","onUseItem","onUseItemAir","interactWithEntity"} or any("SHIELD_OF_THE_DEEP" in row[2] or "LassoRemovedAlexsMobs" in row[2] for row in body.values()) or any(
+                        any("/"+v in row[2] for v in ("TendonWhipUtil","VineLassoUtil","SquidGrappleUtil","ItemTendonWhip","ItemShieldOfTheDeep")) for row in body.values())
+                elif name in {"AMConfig","CommonConfig"}:
+                    keep = method in {"<init>","<clinit>","bake","refresh"} and any(CONFIG_PATTERN.search(row[2]) for row in body.values())
+                elif name in {"AMItemRegistry","AMEntityRegistry"}:
+                    keep = method in factory_ids or method in {"<clinit>","regItem","registerEntity"}
+                elif name == "EntityCrimsonMosquito":
+                    keep = method in {"getBloodLevel","setBloodLevel","defineSynchedData"}
+                elif name in {"MenuTransmutationTable$1", "MenuTransmutationTable$2"}:
+                    keep = True
+                elif name in {"AMMenuRegistry", "AMBlockRegistry", "AlexsMobs"}:
+                    keep = method in {"<clinit>", "setup"}
+                elif name == "ItemShatteredDimensionalCarver":
+                    keep = method in {"onPortalOpen","<init>"}
+                else:
+                    keep = True
+                if not keep:
+                    continue
+                projected = summarize(reader,key,body)
+                ins = projected.pop("instructions")
+                if name in {"AMConfig","CommonConfig"}:
+                    indices = {i for j,row in enumerate(ins) if CONFIG_PATTERN.search(row["symbol"])
+                               for i in range(max(0,j-18),min(len(ins),j+8))}
+                    ins = [ins[i] for i in sorted(indices)]
+                elif name in {"AMItemRegistry","AMEntityRegistry"} and method=="<clinit>":
+                    indices = {i for j,row in enumerate(ins) if (row["opcode"]=="invokedynamic" and
+                               any(row["symbol"].startswith("InvokeDynamic #"+str(k)+":") for k in selected_boot))
+                               for i in range(max(0,j-4),min(len(ins),j+8))}
+                    ins = [ins[i] for i in sorted(indices)]
+                elif name in {"AMMenuRegistry", "AMBlockRegistry", "AlexsMobs"}:
+                    indices = {i for j,row in enumerate(ins) if re.search(r"(?i)transmut",row["symbol"])
+                               for i in range(max(0,j-8),min(len(ins),j+12))}
+                    ins = [ins[i] for i in sorted(indices)]
+                projected["rows"] = ins
+                projected["retained_rows"] = len(ins)
+                record["methods"][method+key[1]] = projected
+            # Resolve dynamic bindings in the bounded retained method rows.
+            used = {int(match.group(1))
+                    for method_data in record["methods"].values()
+                    for row in method_data["rows"]
+                    if (match := re.match(r"InvokeDynamic #(\d+):", row["symbol"]))}
+            boots = reader.attributes.get("bootstrap_methods", [])
+            require(all(i < len(boots) for i in used), "invalid bootstrap index")
+            record["retained_bootstraps"] = {str(i):boots[i] for i in sorted(used)}
+            record["declared_methods"] = [{"name":x["name"], "descriptor":x["descriptor"],
+                                           "code_sha256":x.get("code_sha256")} for x in reader.methods]
+            require(record["methods"], "no relevant method selected: "+name)
+            records[name] = record
+        resources = {}
+        for p in sorted(names):
+            if p.startswith("data/alexsmobs/") and not p.endswith("/") and (
+                any(re.search(r"(?i)(blood_sprayer|enderiophage_rocket|hemolymph_blaster|pocket_sand|shield_of_the_deep|squid_grapple|stink_ray|tendon_whip|vine_lasso|dimensional_carver|void_worm|transmutation_table|mysterious_worm)",p) for _ in [0])
+                or "/damage_type/" in p):
+                if p.endswith(".json"):
+                    raw=z.read(p)
+                    resources[p]={"sha256":digest(raw),"data":json.loads(raw)}
+    report={"artifact":identity,"scope":"STATIC_CAUSAL_CONSUMER_DISCOVERY_ONLY",
+            "records":records,"resources":resources,"mutation":"NO_MUTATION",
+            "physical_qa":"NOT_TESTED","mutating_hook":"NOT_VERIFIED","universe_closed":False}
+    blob=canonical(report).encode("utf8")
+    require(len(blob)<12_000_000,"consumer report exceeds bound")
+    with output.open("xb") as f:
+        f.write(blob)
+    for name, obj in records.items():
+        print("CONSUMER",name,obj["class_sha256"],len(obj["methods"]),
+              sum(v["retained_rows"] for v in obj["methods"].values()))
+    print("CONSUMER_REPORT_BYTES",len(blob),"CONSUMER_REPORT_SHA256",digest(blob))
+
+
+# Final bounded pass: only missing native consumers and changed historical
+# roots. Retain the earlier report modes for reproduction; do not repeat them.
+CLOSURE_ROOTS = {
+    "ItemDimensionalCarver": {"onPortalOpen", "releaseUsing", "releaseUsingImpl", "onUseTick"},
+    "AMCompat": {"swing", "hurt", "getDamageBonus", "attackDamageOf", "lambda$attackDamageOf$0"},
+    "MenuTransmutationTable$1": None,
+    "MenuTransmutationTable$2": None,
+    "AMMenuRegistry": {"<clinit>", "lambda$static$0"},
+    "AMBlockRegistry": {"<clinit>", "registerBlockAndItem", "regBlock", "lambda$registerBlockAndItem$25"},
+    "AlexsMobs": {"setup", "registerMessage"},
+    "AMNeoNetwork": {"registerMessage", "registerPayloads", "register", "lambda$register$0"},
+    "EffectExsanguination": None,
+    "AMEffectRegistry": {"<clinit>"},
+    "ILeftClick": None,
+    "ServerEvents": {"onPlayerLeftClick", "onLivingAttack", "onPlayerAttackEntityEvent"},
+}
+CLOSURE_TOKENS = ("transmut", "exsanguination", "ileftclick", "onleftclick", "shield_of_the_deep")
+def closure_snapshot(jar, version, javap):
+    identity = fingerprint(jar, version)
+    with ZipFile(jar) as z:
+        names = z.namelist()
+        require(len(names) == len(set(names)) == PINS[version][4], "ZIP roster drift")
+        paths = sorted(n for n in names if n.endswith(".class"))
+        require(len(paths) == PINS[version][3], "class roster drift")
+        roots = {}
+        for name, selected in CLOSURE_ROOTS.items():
+            matches = [p for p in paths if p.startswith(PREFIX) and p.rsplit("/",1)[-1] == name+".class"]
+            require(len(matches) == 1, "missing/ambiguous root "+name)
+            roots[matches[0]] = selected
+        # Read typed constants only, not every method body. Select genuine
+        # ILeftClick/Exsanguination and field consumers, not string mentions.
+        targets = (PREFIX+"item/ILeftClick", PREFIX+"effect/EffectExsanguination")
+        field_names = {"SHIELD_OF_THE_DEEP", "EXSANGUINATION"}
+        callers = {}
+        for path in paths:
+            if not path.startswith(PREFIX):
+                continue
+            reader = ClassReader(z.read(path))
+            refs = []
+            for i, entry in enumerate(reader.pool):
+                if entry is None or entry[0] not in (9,10,11):
+                    continue
+                ref = reader.resolve(i)
+                if ref[1] in targets or (entry[0]==9 and ref[2][1] in field_names):
+                    refs.append({"index":i,"reference":ref})
+            if refs:
+                callers[path] = refs
+        require(len(callers) <= 60, "material consumer roster exceeds bound")
+        records = {}
+        for path in sorted(set(roots)|set(callers)):
+            raw = z.read(path)
+            reader = ClassReader(raw)
+            short = reader.name.rsplit("/",1)[-1]
+            selected = roots.get(path,set())
+            coded = any("code_sha256" in method for method in reader.methods)
+            bodies = disassemble(jar,javap,reader.name) if coded else {}
+            boots = reader.attributes.get("bootstrap_methods", [])
+            # Discover suppliers from the actual transmutation/effect
+            # registry windows, then retain their named factories.
+            factory_names = set()
+            if short in {"AMBlockRegistry","AMEffectRegistry","AMMenuRegistry"}:
+                for (name,desc),body in bodies.items():
+                    if name != "<clinit>":
+                        continue
+                    ins = sorted(body.items())
+                    for i,(_,row) in enumerate(ins):
+                        if any(t in row[2].lower() for t in ("transmutation_table","exsanguination")):
+                            for _, nearby in ins[max(0,i-6):i+14]:
+                                match = re.match(r"InvokeDynamic #(\d+):",nearby[2])
+                                if match:
+                                    boot = boots[int(match.group(1))]
+                                    for method in reader.methods:
+                                        if method["name"].startswith("lambda$") and '"'+method["name"]+'"' in json.dumps(boot):
+                                            factory_names.add(method["name"])
+                # Nested handles in factory bodies are retained below.
+            record = {"class_sha256":digest(raw),"path":path,"parent":reader.parent,
+                      "interfaces":reader.interfaces,"fields":reader.fields,
+                      "declared_methods":[{"name":m["name"],"descriptor":m["descriptor"],
+                                           "code_sha256":m.get("code_sha256")} for m in reader.methods],
+                      "methods":{}, "typed_calls":callers.get(path,[])}
+            for key,body in sorted(bodies.items()):
+                if not body:
+                    continue
+                name = key[0]
+                exact_ref = any(any(t in row[2].lower() for t in CLOSURE_TOKENS) for row in body.values())
+                # No blanket audit of unrelated registry/setup bodies.
+                if not ((path in roots and (selected is None or name in selected or name in factory_names))
+                        or (path in callers and exact_ref)):
+                    continue
+                method = summarize(reader,key,body)
+                ins = method.pop("instructions")
+                if name in {"<clinit>","setup"} and short in {"AMBlockRegistry","AMEffectRegistry","AMMenuRegistry","AlexsMobs"}:
+                    indices = {i for j,row in enumerate(ins) if any(t in row["symbol"].lower() for t in ("transmut","exsanguination","swingarm"))
+                               for i in range(max(0,j-8),min(len(ins),j+15))}
+                    ins = [ins[i] for i in sorted(indices)]
+                # Record semantic projection: only remove a leading constant
+                # pool index when javap resolved its symbolic meaning; retain
+                # all other operands, offsets, branch targets and call kind.
+                normal = []
+                for row in ins:
+                    operand = row["operand"]
+                    if row["symbol"]:
+                        operand = re.sub(r"^#\d+", "#CP", operand)
+                    normal.append([row["offset"],row["opcode"],operand,row["symbol"]])
+                used = {int(match.group(1)) for row in ins
+                        if (match := re.match(r"InvokeDynamic #(\d+):",row["symbol"]))}
+                require(all(i<len(boots) for i in used),"bad bootstrap index")
+                method["retained_rows"] = len(ins)
+                method["rows"] = ins
+                method["resolved_projection_sha256"] = digest(canonical(normal).encode())
+                method["bootstraps"] = {str(i):boots[i] for i in sorted(used)}
+                record["methods"][name+key[1]] = method
+            records[short] = record
+        return {"artifact":identity,"class_count":len(paths),"typed_caller_paths":sorted(callers),"records":records}
+
+def closure_pass(old, new, javap, output):
+    require(not output.exists(), "closure output must be new")
+    prior = closure_snapshot(old,"2.1.13",javap)
+    current = closure_snapshot(new,"2.3.0",javap)
+    carver = {}
+    for key, row in prior["records"]["ItemDimensionalCarver"]["methods"].items():
+        other = current["records"]["ItemDimensionalCarver"]["methods"].get(key)
+        carver[key] = {"old":row["resolved_projection_sha256"],
+                       "new":other["resolved_projection_sha256"] if other else None,
+                       "equal":bool(other and row["resolved_projection_sha256"]==other["resolved_projection_sha256"])}
+    report = {"scope":"BOUNDED_REMAINING_NATIVE_CAUSAL_EVIDENCE_ONLY",
+              "old":prior,"new":current,"carver_projection_comparison":carver,
+              "mutation":"NO_MUTATION","physical_qa":"NOT_TESTED","mutating_hook":"NOT_VERIFIED",
+              "universe_closed":False}
+    blob = canonical(report).encode("utf8")
+    require(len(blob)<8_000_000,"closure report exceeds bound")
+    output.parent.mkdir(parents=True,exist_ok=True)
+    with output.open("xb") as f:
+        f.write(blob)
+    print("CARVER_PROJECTIONS",json.dumps(carver,sort_keys=True))
+    for version,data in (("old",prior),("new",current)):
+        print("CLOSURE_CALLERS",version,json.dumps(data["typed_caller_paths"]))
+        for name,obj in data["records"].items():
+            print("CLOSURE_CLASS",version,name,obj["class_sha256"],len(obj["methods"]))
+    print("CLOSURE_REPORT_BYTES",len(blob),"CLOSURE_REPORT_SHA256",digest(blob))
+
+
+
+# Additional independent objects discovered in the exact archive roster.
+# Full native methods are retained for the small effect/enchantment/damage
+# classes, plus methods with direct typed references. This does not establish
+# indirect call-graph closure or a certificate by itself.
+def independent_objects_pass(jar, javap, output, version="2.3.0"):
+    identity = fingerprint(jar, version)
+    require(not output.exists(), "independent output must be new")
+    with ZipFile(jar) as z:
+        names = z.namelist()
+        require(len(names) == len(set(names)) == PINS[version][4], "ZIP roster drift")
+        paths = sorted(n for n in names if n.endswith(".class"))
+        require(len(paths) == PINS[version][3], "class roster drift")
+        roots = {
+            p for p in paths if p.startswith(PREFIX) and (
+                p.startswith(PREFIX + "effect/")
+                or p.startswith(PREFIX + "enchantment/")
+                or p.startswith(PREFIX + "misc/AMDamageTypes")
+            )
+        }
+        if version == "2.3.0":
+            require(sum(p.startswith(PREFIX + "effect/Effect") for p in roots) == 18,
+                    "effect implementation roster drift")
+        owners = {p.removesuffix(".class") for p in roots}
+        # Exsanguination implementation and direct users already have a
+        # certified read-only proof. Registry is retained for all identities.
+        skip_owner = PREFIX + "effect/EffectExsanguination"
+        roots.remove(skip_owner + ".class")
+        owners.remove(skip_owner)
+        callers = {}
+        records = {}
+        for path in paths:
+            if not path.startswith(PREFIX):
+                continue
+            raw = z.read(path)
+            reader = ClassReader(raw)
+            require(reader.name + ".class" == path, "class name mismatch")
+            refs = []
+            for i, entry in enumerate(reader.pool):
+                if entry is None or entry[0] not in (9, 10, 11):
+                    continue
+                ref = reader.resolve(i)
+                if ref[1] not in owners:
+                    continue
+                if ref[1] == PREFIX + "effect/AMEffectRegistry" and ref[2][1] == "EXSANGUINATION":
+                    continue
+                refs.append({"index": i, "reference": ref})
+            if refs:
+                callers[path] = refs
+        require(len(callers) <= 200, "independent typed consumer roster exceeds bound")
+        for path in sorted(roots | set(callers)):
+            raw = z.read(path)
+            reader = ClassReader(raw)
+            refs = callers.get(path, [])
+            boots = reader.attributes.get("bootstrap_methods", [])
+            record = {"path": path, "class_sha256": digest(raw),
+                      "parent": reader.parent, "interfaces": reader.interfaces,
+                      "fields": reader.fields, "typed_calls": refs,
+                      "declared_methods": [{"name": m["name"], "descriptor": m["descriptor"],
+                                            "code_sha256": m.get("code_sha256")} for m in reader.methods],
+                      "methods": {}}
+            bodies = disassemble(jar, javap, reader.name) if any(
+                "code_sha256" in m for m in reader.methods) else {}
+            for key, body in sorted(bodies.items()):
+                if not body:
+                    continue
+                matched = any(
+                    ref["reference"][1] + "." + ref["reference"][2][1] in row[2]
+                    or ref["reference"][1] + '."' + ref["reference"][2][1] + '"' in row[2]
+                    for row in body.values() for ref in refs)
+                # Some javap references are local/unqualified; a root is
+                # fully retained, and missing consumer methods stay explicit.
+                if path not in roots and not matched:
+                    continue
+                method = summarize(reader, key, body)
+                ins = method.pop("instructions")
+                used = {int(m.group(1)) for row in ins
+                        if (m := re.match(r"InvokeDynamic #(\d+):", row["symbol"]))}
+                require(all(i < len(boots) for i in used), "bad bootstrap index")
+                method["rows"] = ins
+                method["retained_rows"] = len(ins)
+                method["bootstraps"] = {str(i): boots[i] for i in sorted(used)}
+                record["methods"][key[0] + key[1]] = method
+            records[path] = record
+        resources = {}
+        for path in sorted(names):
+            if not path.startswith("data/") or not path.endswith(".json"):
+                continue
+            if not any("/" + kind + "/" in path for kind in ("damage_type", "enchantment", "mob_effect", "potion")):
+                continue
+            raw = z.read(path)
+            if not path.startswith("data/alexsmobs/") and b"alexsmobs:" not in raw:
+                continue
+            resources[path] = {"sha256": digest(raw), "data": json.loads(raw)}
+    report = {"artifact": identity, "scope": "INDEPENDENT_EFFECT_ENCHANTMENT_DAMAGE_STATIC_DISCOVERY_ONLY",
+              "root_paths": sorted(roots), "typed_caller_paths": sorted(callers),
+              "records": records, "resources": resources,
+              "new_certificates": 0, "universe_closed": False,
+              "mutation": "NO_MUTATION", "physical_qa": "NOT_TESTED", "mutating_hook": "NOT_VERIFIED"}
+    blob = canonical(report).encode("utf8")
+    require(len(blob) < 24_000_000, "independent report exceeds bound")
+    output.parent.mkdir(parents=True, exist_ok=True)
+    with output.open("xb") as f:
+        f.write(blob)
+    print("INDEPENDENT_ROOTS", len(roots), "TYPED_CALLERS", len(callers),
+          "RESOURCES", len(resources), "REPORT_SHA256", digest(blob))
+
+
+
+# Follow only known, materially missing producer/consumer methods. The previous
+# independent.json remains the evidence for 2.3.0 root bodies, not replayed here.
+GAP_METHODS = {
+    "AMCompat": {"isArthropod", "attrModId", "hasModifier", "rl", "isEdible",
+                 "getFoodProperties", "isMeat", "enchantLevel", "enchantHolder", "effect"},
+    "AMBlockPos": {"fromCoords"},
+    "EffectDebilitatingSting": {"isEntityInsideOpaqueBlock"},
+    "ClientEvents": {"clientTick", "tickClinging", "onRenderWorldLastEvent", "updateAllChunks",
+                     "flipUpsideDown", "onGetStarBrightness"},
+    "CameraMixin": None,
+    "LivingEntityMixin": None,
+    "LavaVisionFluidRenderer": None,
+    "LavaVisionFluidRenderer$1": None,
+    "EntitySunbird": {"getScorchArea", "getScorchingMobs", "setScorching", "isScorching", "defineSynchedData"},
+    "EntityStraddleboard": {"getEnchant", "getItemBoard", "getItemStack", "setItemStack",
+                           "canJump", "onPlayerJump", "tickMovement", "hurt", "isRemoveLogic",
+                           "getControllingPassenger", "getControllingPlayer", "addAdditionalSaveData",
+                           "readAdditionalSaveData", "interact", "defineSynchedData"},
+    "EntityEnderiophage": {"onSpawnFromEffect", "setStandardFleeTime", "setSkinForDimension", "isMissingEye"},
+    "EntityRockyRoller": {"isHangingDripstone", "handleRoll", "launch", "tick"},
+    "EntityTiger": {"getChanceForEffect", "registerGoals", "defineSynchedData", "<clinit>"},
+    "EntityTiger$AIMelee": {"<init>", "canUse", "stop"},
+    "EntityCrimsonMosquito": {"registerGoals", "<clinit>"},
+    "EntityOrca": {"registerGoals"},
+    "EntityOrca$SwimWithPlayerGoal": None,
+    "EntityJerboa": {"isFood"},
+    "EntityTarantulaHawk$AIMelee": {"<init>", "canUse", "start", "stop"},
+    "EntityTarantulaHawk": {"registerGoals", "spawnChildFromBreeding"},
+    "EntityFarseer$AttackGoal": {"willLaserHit", "canUse", "stop"},
+    "GrizzlyBearAIAprilFools": {"<init>", "canUse", "canContinueToUse", "start", "stop"},
+    "EntityGrizzlyBear": {"registerGoals"},
+    "AlexsMobs": {"isAprilFools", "setup", "setupClient", "<clinit>"},
+    "CommonProxy": {"init", "commonInit", "setup"},
+    "ClientProxy": {"init", "clientInit", "setup"},
+    "ServerEvents": {"onInteractWithEntity", "onInteractWithEntitySpecific",
+                     "lambda$onInteractWithEntity$2", "lambda$onInteractWithEntitySpecific$3"},
+    "AMItemRegistry": {"<clinit>"},
+}
+GAP_CALL_NAMES = {"shouldSerpentFriend", "earthquake", "isFlippedUpsideDown", "isUpsideDown",
+                  "applyEarthquakeShake", "tickClinging"}
+GAP_FIELD_NAMES = {"LAST_SCARED_MOB_ID", "jumpFor", "removeIn", "returnToPlayer"}
+GAP_REGISTRY_FIELDS = {"GAZELLE_HORN", "ENDER_FLU", "MOSQUITO_REPELLENT"}
+def gap_snapshot(jar, version, javap, gap_methods=None, call_names=None, field_names=None):
+    gap_methods = GAP_METHODS if gap_methods is None else gap_methods
+    call_names = GAP_CALL_NAMES if call_names is None else call_names
+    field_names = GAP_FIELD_NAMES if field_names is None else field_names
+    identity = fingerprint(jar, version)
+    with ZipFile(jar) as z:
+        names = z.namelist()
+        require(len(names) == len(set(names)) == PINS[version][4], "ZIP roster drift")
+        paths = sorted(n for n in names if n.endswith(".class"))
+        require(len(paths) == PINS[version][3], "class roster drift")
+        roots = {}
+        absent = []
+        for name, selected in gap_methods.items():
+            found = [p for p in paths if p.startswith(PREFIX) and p.rsplit("/",1)[-1] == name+".class"]
+            require(len(found) <= 1, "ambiguous gap root " + name)
+            if found:
+                roots[found[0]] = selected
+            else:
+                absent.append(name)
+        callers = {}
+        for path in paths:
+            if not path.startswith(PREFIX):
+                continue
+            reader = ClassReader(z.read(path))
+            refs = []
+            for i, entry in enumerate(reader.pool):
+                if entry is None or entry[0] not in (9,10,11):
+                    continue
+                ref = reader.resolve(i)
+                owner, name = ref[1], ref[2][1]
+                if owner.startswith(PREFIX) and ((entry[0] in (10,11) and name in call_names)
+                                                  or (entry[0] == 9 and name in field_names)):
+                    refs.append({"index":i,"reference":ref})
+            if refs:
+                callers[path] = refs
+        require(len(callers) <= 60, "gap caller roster exceeds bound")
+        records = {}
+        for path in sorted(set(roots) | set(callers)):
+            raw = z.read(path)
+            reader = ClassReader(raw)
+            short = reader.name.rsplit("/",1)[-1]
+            selected = roots.get(path,set())
+            boots = reader.attributes.get("bootstrap_methods", [])
+            refs = callers.get(path, [])
+            members = [{"name":m["name"],"descriptor":m["descriptor"],"code_sha256":m.get("code_sha256")}
+                       for m in reader.methods]
+            record = {"path":path,"class_sha256":digest(raw),"parent":reader.parent,
+                      "interfaces":reader.interfaces,"fields":reader.fields,
+                      "typed_calls":refs,"declared_methods":members,"methods":{},
+                      "selected_missing":sorted(set(selected or ()) - {m["name"] for m in members})}
+            bodies = disassemble(jar,javap,reader.name) if any("code_sha256" in m for m in reader.methods) else {}
+            factories = set()
+            if short == "AMItemRegistry":
+                # Discover the two effect-food factories and the gazelle horn
+                # binding from actual symbols, not fixed lambda numbers.
+                for key, body in bodies.items():
+                    if key[0].startswith("lambda$") and any(
+                            any(re.search(r"\b"+f+r":", row[2]) for f in ("ENDER_FLU","MOSQUITO_REPELLENT"))
+                            for row in body.values()):
+                        factories.add(key[0])
+            for key, body in sorted(bodies.items()):
+                if not body:
+                    continue
+                name = key[0]
+                matches = any(any(
+                    ref["reference"][1]+"."+ref["reference"][2][1]+":" in row[2]
+                    or (ref["reference"][1] == reader.name and
+                        (" "+ref["reference"][2][1]+":") in row[2])
+                    for ref in refs) for row in body.values())
+                if not ((path in roots and (selected is None or name in selected or name in factories)) or matches):
+                    continue
+                method = summarize(reader,key,body)
+                ins = method.pop("instructions")
+                if short == "AMItemRegistry" and name == "<clinit>":
+                    # Preserve exact registry windows and resolved bootstrap
+                    # targets, not the unrelated item registry body.
+                    factory_boots = {i for i, boot in enumerate(boots)
+                                     if any('"'+f+'"' in json.dumps(boot) for f in factories)}
+                    hits = set()
+                    for i,row in enumerate(ins):
+                        m = re.match(r"InvokeDynamic #(\d+):",row["symbol"])
+                        if (m and int(m.group(1)) in factory_boots) or "GAZELLE_HORN:" in row["symbol"]:
+                            hits.update(range(max(0,i-9),min(len(ins),i+10)))
+                        if "TARANTULA_HAWK_ELYTRA:" in row["symbol"]:
+                            hits.update(range(max(0,i-48),min(len(ins),i+12)))
+                    ins = [ins[i] for i in sorted(hits)]
+                used = {int(m.group(1)) for row in ins
+                        if (m:=re.match(r"InvokeDynamic #(\d+):",row["symbol"]))}
+                require(all(i<len(boots) for i in used),"invalid gap bootstrap")
+                method["rows"] = ins
+                method["retained_rows"] = len(ins)
+                method["bootstraps"] = {str(i):boots[i] for i in sorted(used)}
+                record["methods"][name+key[1]] = method
+            records[path] = record
+        resources = {}
+        # Damage tags may reference other tags. Retain all damage_type tags
+        # shipped by this exact provider archive, not only direct ID hits.
+        for path in sorted(names):
+            if not path.endswith(".json"):
+                continue
+            raw = z.read(path) if path.startswith("data/") else None
+            keep = (raw is not None and (
+                "/tags/damage_type/" in path or "/damage_type/" in path
+                or ("/tags/" in path and (any(x in path.lower() for x in
+                    ("straddleboard_enchantable","jerboa_begs_for","endergrade_breedables","arthropod","meat"))
+                    or any(x in raw for x in (b"alexsmobs:board_return",b"alexsmobs:lavawax",
+                        b"alexsmobs:serpentfriend",b"alexsmobs:straddle_jump"))))))
+            if keep:
+                resources[path] = {"sha256":digest(raw),"data":json.loads(raw)}
+        return {"artifact":identity,"absent_roots":absent,
+                "typed_caller_paths":sorted(callers),"records":records,"resources":resources}
+def remaining_pass(old,new,javap,output):
+    require(not output.exists(), "remaining output must be new")
+    a=gap_snapshot(old,"2.1.13",javap)
+    b=gap_snapshot(new,"2.3.0",javap)
+    report={"scope":"BOUNDED_MISSING_HELPERS_AND_TAGS_ONLY","old":a,"new":b,
+            "mutation":"NO_MUTATION","physical_qa":"NOT_TESTED","mutating_hook":"NOT_VERIFIED",
+            "universe_closed":False,"new_certificates":0}
+    blob=canonical(report).encode("utf8")
+    require(len(blob)<18_000_000,"gap report exceeds bound")
+    output.parent.mkdir(parents=True,exist_ok=True)
+    with output.open("xb") as f:
+        f.write(blob)
+    for v,data in (("old",a),("new",b)):
+        print("GAPS",v,"classes",len(data["records"]),"resources",len(data["resources"]),
+              "absent",data["absent_roots"])
+    print("GAP_REPORT_BYTES",len(blob),"GAP_REPORT_SHA256",digest(blob))
+
+
+
+# The previous remaining/independent reports are immutable evidence. This
+# pass only retains missing native helper/predicate/goal bodies and material
+# config windows; no replay of completed independent effects.
+LAST_GAP_METHODS = {
+    "AMCompat": {"attributeModifier", "spawnAtLocation", "isInvulnerableTo", "getNearestPlayer"},
+    "AMCompat$Meats": {"<clinit>"},
+    "EntityStraddleboard": {"isOnLava", "isInLava"},
+    "EntityBoneSerpent": {"<clinit>", "registerGoals"},
+    "EntitySunbird": {"<clinit>"},
+    "EntityOrca": {"<clinit>"},
+    "EntityCrimsonMosquito$FlyAwayFromTarget": {"<init>", "canUse", "canContinueToUse", "start", "stop", "tick"},
+    "EntityCrimsonMosquito$FlyTowardsTarget": {"<init>", "canUse", "canContinueToUse", "start", "stop", "tick"},
+    "EntityAINearestTarget3D": {"<init>", "canUse", "findTarget"},
+    "EntityFarseer": {"calculateLaserHit", "canUseLaser"},
+    "AMConfig": {"<clinit>", "bake", "refresh"},
+    "CommonConfig": {"<init>", "<clinit>"},
+}
+LAST_GAP_CALLS = {"isOnLava", "shouldSerpentFriend", "calculateLaserHit", "canUseLaser"}
+LAST_GAP_FIELDS = {"REPELLENT", "NO_REPELLENT", "SCORCH_PRED", "PLAYER_PREDICATE"}
+
+def last_gaps_pass(old, new, javap, output):
+    require(not output.exists(), "last gaps output must be new")
+    reports = {}
+    for jar, version, key in ((old, "2.1.13", "old"), (new, "2.3.0", "new")):
+        data = gap_snapshot(jar, version, javap, LAST_GAP_METHODS,
+                            LAST_GAP_CALLS, LAST_GAP_FIELDS)
+        # Retain relevant config operands and neighboring instructions only.
+        # Keep class/method identity and declared hashes. A window is not a
+        # complete method body and cannot prove unrelated configuration.
+        pattern = re.compile(r"(?i)(lavaOpacity|shadersCompat|superSecretSettings)")
+        for path, record in data["records"].items():
+            if path.rsplit("/", 1)[-1] not in {"AMConfig.class", "CommonConfig.class"}:
+                continue
+            for method in record["methods"].values():
+                rows = method["rows"]
+                indices = {i for j, row in enumerate(rows) if pattern.search(row["symbol"])
+                           for i in range(max(0, j-18), min(len(rows), j+8))}
+                method["rows"] = [rows[i] for i in sorted(indices)]
+                method["retained_rows"] = len(method["rows"])
+        reports[key] = data
+    report = {"scope": "BOUNDED_FINAL_MISSING_NATIVE_HELPERS_ONLY", **reports,
+              "mutation": "NO_MUTATION", "physical_qa": "NOT_TESTED",
+              "mutating_hook": "NOT_VERIFIED", "universe_closed": False,
+              "new_certificates": 0}
+    blob = canonical(report).encode("utf8")
+    require(len(blob) < 18_000_000, "last gap report exceeds bound")
+    output.parent.mkdir(parents=True, exist_ok=True)
+    with output.open("xb") as f:
+        f.write(blob)
+    print("LAST_GAPS_REPORT_BYTES", len(blob), "LAST_GAPS_REPORT_SHA256", digest(blob))
+
+
+
+# Residual provider discovery. Reuse the same fingerprint and reader; no
+# replay of already-certified objects and no inferred universe closure.
+def residual_pass(old, javap, output):
+    selectors = {
+        "EntitySunbird$1": None,
+        "EntitySunbird": {"registerGoals", "setScorching", "isScorching"},
+        "EntityBoneSerpent": {"tick", "aiStep"},
+        "EntityTarantulaHawk": {"tick", "aiStep", "addAdditionalSaveData", "readAdditionalSaveData"},
+        "EntityTarantulaHawk$AIMelee": {"tick", "canContinueToUse"},
+        "MessageTarantulaHawkSting$Handler": None,
+        "AMBlockPos": {"fromVec3"},
+    }
+    data = gap_snapshot(old, "2.1.13", javap, selectors,
+                        {"setScorching", "getScorchingMobs", "shouldSerpentFriend"},
+                        {"SCORCH_PRED", "STRADDLEBOARD_FRIENDLY", "DEBILITATING_STING"})
+    with ZipFile(old) as z:
+        roster = sorted(n for n in z.namelist() if n.startswith(PREFIX) and n.endswith(".class"))
+        inventory = {}
+        registries = {}
+        names = {"AMItemRegistry", "AMEntityRegistry", "AMBlockRegistry", "AMTileEntityRegistry"}
+        for path in roster:
+            short = path.rsplit("/", 1)[-1].removesuffix(".class")
+            family = path[len(PREFIX):].split("/", 1)[0]
+            if family not in {"item", "block", "tileentity", "entity", "message"} and short not in names:
+                continue
+            raw = z.read(path)
+            rd = ClassReader(raw)
+            inventory[path] = {"class_sha256": digest(raw), "parent": rd.parent, "interfaces": rd.interfaces,
+                               "methods": [{"name": m["name"], "descriptor": m["descriptor"],
+                                            "access": m["access"]} for m in rd.methods]}
+            if short in names:
+                methods = disassemble(old, javap, rd.name)
+                regs = {}
+                for key, body in methods.items():
+                    if key[0] != "<clinit>" or not body:
+                        continue
+                    regs[key[0]+key[1]] = summarize(rd, key, body)
+                registries[path] = {"fields": rd.fields, "bootstrap_methods": rd.attributes.get("bootstrap_methods", []),
+                                    "initializer": regs}
+        resources = {p: digest(z.read(p)) for p in sorted(z.namelist())
+                     if p.startswith("data/alexsmobs/") and not p.endswith("/")}
+    report = {"scope": "RESIDUAL_NATIVE_BOUNDARIES_AND_ROSTER_DISCOVERY",
+              "old": data, "inventory": inventory, "registries": registries,
+              "resource_hashes": resources, "mutation": "NO_MUTATION",
+              "universe_closed": False, "new_certificates": 0, "physical_qa": "NOT_TESTED"}
+    write_residual(report, output)
+
+
+def write_residual(report, output):
+    blob = canonical(report).encode("utf8")
+    require(len(blob) < 20_000_000, "residual report exceeds bound")
+    output.parent.mkdir(parents=True, exist_ok=True)
+    with output.open("xb") as stream:
+        stream.write(blob)
+    print("RESIDUAL_REPORT_BYTES", len(blob), "SHA256", digest(blob))
+
+
+# Narrow host closure for the three outstanding cards. The host distributions
+# are pinned to the exact previously validated NeoForge 21.1.250 artifacts.
+def host_residual_pass(server, srg, javap, output):
+    pins = [(server, 5675624, "1808fab692dc44b2d474295d1cdd9f1fe8a7dceab4f594210873646fafdf1359"),
+            (srg, 14246609, "26ca9c40d7e1681190b428583c38816852218e78df3f8bdb60a59a78503aec71")]
+    identity = {}
+    for path, size, sha in pins:
+        raw = path.read_bytes()
+        require(len(raw) == size and digest(raw) == sha, "host artifact drift " + path.name)
+        identity[path.name] = {"size_bytes": size, "sha256": sha}
+    p = "net/minecraft/world/"
+    selectors = {
+        p+"effect/MobEffects": {"<clinit>"},
+        p+"entity/ai/attributes/Attributes": {"<clinit>"},
+        p+"entity/ai/attributes/RangedAttribute": {"<init>", "sanitizeValue"},
+        p+"entity/LivingEntity": {"knockback"},
+        p+"entity/projectile/FireworkRocketEntity": {"<init>", "defineSynchedData", "tick", "explode",
+            "dealExplosionDamage", "onHitEntity", "onHitBlock", "onHit", "addAdditionalSaveData",
+            "readAdditionalSaveData", "getItem", "getFireworks", "hasExplosion", "isAttachedToEntity"},
+        p+"entity/projectile/Projectile": {"setOwner", "getOwner", "addAdditionalSaveData", "readAdditionalSaveData"},
+    }
+    records = {}
+    with ZipFile(server) as overlay, ZipFile(srg) as base:
+        for owner, selected in selectors.items():
+            path = owner+".class"
+            source = overlay if path in overlay.namelist() else base
+            require(path in source.namelist(), "host class absent " + owner)
+            raw = source.read(path)
+            rd = ClassReader(raw)
+            methods = {}
+            for key, body in disassemble(str(server)+":"+str(srg), javap, owner).items():
+                if key[0] in selected and body:
+                    methods[key[0]+key[1]] = summarize(rd, key, body)
+            records[owner] = {"source": "overlay" if source is overlay else "srg",
+                              "class_sha256": digest(raw), "fields": rd.fields, "methods": methods,
+                              "selected_missing": sorted(selected - {m["name"] for m in rd.methods})}
+    write_residual({"scope": "HOST_BOUNDARY_DISCOVERY_ONLY", "neoforge": "21.1.250",
+                    "artifact": identity, "records": records, "mutation": "NO_MUTATION",
+                    "physical_qa": "NOT_TESTED", "new_certificates": 0}, output)
+
+
+# Focused successor to residual.json: only the newly inventoried mechanics,
+# and the remaining exact tag/host consumers. Earlier evidence stays immutable.
+def interoperability_pass(old, javap, output):
+    groups = {
+        "blocks": (
+            {"BlockBananaPeel": {"entityInside"},
+             "BlockCapsid": {"useItemOn", "amUse", "onRemove", "getTicker"},
+             "TileEntityCapsid": {"commonTick", "tick", "setItem", "saveAdditional", "loadAdditional"},
+             "BlockGustmaker": {"neighborChanged", "tick", "tickGustmaker", "getDispensePosition"},
+             "EntityGust": None,
+             "BlockSculkBoomer": {"neighborChanged", "getListener", "getTicker", "updateState"},
+             "TileEntitySculkBoomer": None,
+             "AMTagRegistry": {"<clinit>"}},
+            {"tickGustmaker", "handleGameEvent"}, {"SUNBIRD_SCORCH_TARGETS"}),
+        "equipment": (
+            {"AMItemRegistry": {"lambda$static$"+str(i) for i in (7,32,35,38,62,76,77,83,87,98,108,126,131,136,139)},
+             "ItemModArmor": {"<init>", "inventoryTick", "onArmorTick"},
+             "FlyingFishBootsUtil": None, "RockyChestplateUtil": None,
+             "ItemTarantulaHawkElytra": {"use", "canElytraFly", "elytraFlightTick", "isUsable"}},
+            {"tickFlyingFishBoots", "tickRockyRolling", "rollFor"},
+            {"ROADRUNNER_BOOTS", "CENTIPEDE_LEGGINGS", "MOOSE_HEADGEAR", "FROSTSTALKER_HELMET",
+             "ROCKY_CHESTPLATE", "FLYING_FISH_BOOTS", "UNSETTLING_KIMONO"}),
+        "actions": (
+            {"ItemEcholocator": None, "EntityCachalotEcho": {"tick", "onHitBlock", "onEntityHit", "setShooter", "getShooter"},
+             "ItemFalconryGlove": {"onLeftClick", "<init>"}, "ItemGhostlyPickaxe": None,
+             "ItemSkelewagSword": None, "ItemStraddleboard": {"use"},
+             "EntityStraddleboard": {"tick", "tickMovement", "interact", "hurt", "addAdditionalSaveData", "readAdditionalSaveData"}},
+            {"onLeftClick", "shouldStoreInGhost", "putItemInGhostInventoryOrDrop"},
+            {"FALCONRY_GLOVE", "MIMICREAM"}),
+        "entities": (
+            {"EntityGuster": {"aiStep", "spit", "setLiftedEntity", "getLiftedEntity", "hurt"},
+             "EntityMimicOctopus": {"mobInteract", "tick", "mimicEnvironment", "isActiveCamo", "setUpgraded"},
+             "EntityMimicube": {"mimicStack", "setItemSlot", "setCombatTask", "doHurtTarget", "performRangedAttack", "tick"},
+             "EntityRockyRoller": {"isTarget", "isMoving", "rollFor", "registerGoals"},
+             "EntityRockyRoller$AIMelee": None, "EntityRockyRoller$AIRollIdle": None,
+             "EntitySkreecher": {"registerGoals", "tick", "hurt", "angerAllNearbyWardens", "getNearbyWardens"},
+             "EntitySkreecher$FollowTargetGoal": None},
+            set(), set()),
+    }
+    evidence = {}
+    for group, (methods, calls, fields) in groups.items():
+        evidence[group] = gap_snapshot(old, "2.1.13", javap, methods, calls, fields)
+    with ZipFile(old) as archive:
+        resources = {}
+        for path in sorted(archive.namelist()):
+            if (path.startswith("data/alexsmobs/") and path.endswith(".json") and
+                    ("capsid_recipes/" in path or "mimicream" in path or "sunbird_scorch_targets" in path)):
+                raw = archive.read(path)
+                resources[path] = {"sha256": digest(raw), "data": json.loads(raw)}
+        tag = "data/alexsmobs/tags/entity_type/sunbird_scorch_targets.json"
+        require(tag in resources, "missing exact Sunbird target tag")
+        require(resources[tag]["sha256"] == "515ad14808242f8e6b0dac37733afef81dae259fd198283e0401f0d0d473be51", "Sunbird tag drift")
+    write_residual({"scope": "INTEROPERABILITY_NEW_OBJECTS_AND_SUNBIRD_TAG",
+                    "groups": evidence, "resources": resources, "universe_closed": False,
+                    "new_certificates": 0, "mutation": "NO_MUTATION", "physical_qa": "NOT_TESTED"}, output)
+
+
+# Follow-up to the already preserved interoperability.json. Collect only
+# missing native boundaries, material definitions, and exact data resources.
+def catalog_registry_census(jar, javap):
+    """Identity inventory only; no inferred relevance or certificate."""
+    identity = fingerprint(jar, "2.1.13")
+    with ZipFile(jar) as z:
+        paths = sorted(z.namelist())
+        require(len(paths) == len(set(paths)) == PINS["2.1.13"][4], "ZIP roster drift")
+        roots = {}
+        for path in paths:
+            if not path.startswith(PREFIX) or not path.endswith(".class"):
+                continue
+            rel = path[len(PREFIX):]
+            if not rel.startswith(("item/", "block/", "entity/", "effect/", "enchantment/")) or "$" in rel:
+                continue
+            raw = z.read(path)
+            rd = ClassReader(raw)
+            roots[rel] = {"class_sha256": digest(raw), "parent": rd.parent, "interfaces": rd.interfaces,
+                          "methods": [{"name": m["name"], "descriptor": m["descriptor"],
+                                       "code_sha256": m.get("code_sha256")} for m in rd.methods]}
+        registries = {}
+        for name in ("AMItemRegistry", "AMEntityRegistry", "AMBlockRegistry"):
+            matches = [p for p in paths if p.startswith(PREFIX) and p.endswith("/"+name+".class")]
+            require(len(matches) == 1, "registry roster " + name)
+            raw = z.read(matches[0])
+            rd = ClassReader(raw)
+            body = disassemble(jar, javap, rd.name).get(("<clinit>", "()V"))
+            require(bool(body), "registry initializer absent " + name)
+            report = summarize(rd, ("<clinit>", "()V"), body)
+            rows = report["instructions"]
+            chosen = [row for row in rows if row["opcode"] in ("ldc", "ldc_w", "putstatic", "invokedynamic")
+                      or (row["opcode"].startswith("invoke") and "reg" in row["symbol"].lower())]
+            boots = rd.attributes.get("bootstrap_methods", [])
+            used = {int(m.group(1)) for row in chosen
+                    if (m := re.match(r"InvokeDynamic #(\d+):", row["symbol"]))}
+            require(all(i < len(boots) for i in used), "registry bootstrap")
+            registries[name] = {"path": matches[0], "class_sha256": digest(raw),
+                                "code_sha256": report["declaration"]["code_sha256"],
+                                "rows": chosen, "bootstraps": {str(i): boots[i] for i in sorted(used)}}
+        return {"artifact": identity, "classes": roots, "registries": registries,
+                "data_paths": {p: digest(z.read(p)) for p in paths
+                               if p.startswith("data/alexsmobs/") and not p.endswith("/")},
+                "scope": "DISCOVERY_ONLY_NO_UNIVERSE_CLOSURE"}
+
+
+def interoperability_followup_pass(old, javap, output):
+    # Archived full projections remain reproducible at the immutable HEADs in
+    # the object cards (including artifact 16457616914, run 48646291697).
+    # Do not re-collect their already-audited class bodies. The combined legacy
+    # report exceeded the existing 20 MB hard bound in run 48650035463.
+    # Preserve the bound and collect only remaining causal roots and resources.
+    evidence = {}
+    # Prior full method bodies are preserved at artifact 16463353683.
+    # Collect only missing producer/host boundaries; no new certificates here.
+    # Remaining four cards; previous full bodies remain pinned in the cards.
+    # Exact prior bodies are pinned in the four cards; select unresolved
+    # pickup predicate, sapling timer and residual semantic roots.
+    # Previous pickup predicates and disposition are preserved in artifact 16471829135.
+    # Prior full bodies are pinned in artifact 16473101281.
+    # Previous fauna and block bodies are pinned in artifact 16474957367.
+    # Focus only remaining registry disposition, not already certified entity methods.
+    evidence["final_registry_disposition"] = gap_snapshot(old, "2.1.13", javap, {
+        "BlockCrystalizedMucus": {"getStateForPlacement", "isRandomlyTicking", "getLightBlock", "lambda$new$0", "lambda$new$1"},
+        "BlockEnderResidue": {"lambda$new$0", "lambda$new$1", "lambda$new$2"},
+        "EntityCombJelly": {"bakeAttributes", "travel", "finalizeSpawn", "getJellyScale"},
+        "AMItemRegistry": {"<clinit>"},
+        "ItemModArmor": {"getDefaultAttributeModifiers", "buildAMModifiers"},
+        "ServerEvents": {"onLivingUpdate", "onLivingDamageEvent"},
+    }, set(), {"CRYSTALIZED_BANANA_SLUG_MUCUS", "FEDORA", "NOVELTY_HAT", "CHORUS_ON_A_STICK", "KOMODO_SPIT_BOTTLE", "POISON_BOTTLE", "LAVA_BOTTLE", "MUNGAL_SPORES", "MOSQUITO_REPELLENT_STEW"})
+    evidence["residual_item_boundaries"] = gap_snapshot(old, "2.1.13", javap, {
+        "ServerEvents": {"rayTrace", "onUseItem"},
+        "AMPlatform": {"blockReach", "coloredSand"},
+        "BlockRainbowGlass": None,
+        "AMItemRegistry": {"lambda$static$8", "lambda$static$41"},
+        "AMBlockRegistry": None,
+    }, set(), {"LAVA_BOTTLE", "BLOBFISH"})
+    # Exact earlier lava/food and rainbow bodies are pinned in their evidence.
+    # Remaining semantic disposition: sound producers, typed consumers,
+    # special non-static item registration, and vanilla movement boundary.
+    evidence["residual_semantic_disposition"] = gap_snapshot(old, "2.1.13", javap, {
+        "ItemBearDust": None,
+        "ItemMaraca": None,
+        "ItemFuel": None,
+        "ItemCosmicCodBucket": None,
+        "AMItemRegistry": {"init", "initSpawnEggs", "registerPatternItem", "initDispenser"},
+    }, set(), {"BEAR_DUST", "MARACA", "RAINBOW_GLASS", "AMBERGRIS", "COSMIC_COD_BUCKET"})
+    # Final residual registration consumers: preserve the existing report cap.
+    evidence["loot_dispense_fuel_disposition"] = gap_snapshot(old, "2.1.13", javap, {
+        "AMLootModifiers": None,
+        "AMLootModifiers$Appender": None,
+        "AncientDartLootModifier": None,
+        "BananaLootModifier": None,
+        "BlossomLootModifier": None,
+        "PigshoesLootModifier": None,
+        "AMItemRegistry$1": None,
+        "AMItemRegistry$2": None,
+        "AMItemRegistry$3": None,
+        "AMItemRegistry$4": None,
+        "AMItemRegistry$5": None,
+        "AMItemRegistry$6": None,
+        "ItemModFishBucket": {"checkExtraContent", "spawnFish", "emptyContents"},
+    }, set(), {"ANCIENT_DART"})
+    # Remaining independently registered loot producers and dispatch; previous bodies are pinned.
+    evidence["loot_dispatch_final"] = gap_snapshot(old, "2.1.13", javap, {
+        "AMPlatform": None,
+        "AMCompat": {"asItemStack", "enchantLevel"},
+        "AMConfig": {"<clinit>", "bake"},
+        "CommonConfig": {"<init>"},
+        "AlexsMobs": None,
+        "EntityTossedItem": None,
+    }, {"resolve"}, set())
+    resource_names = ("leafcutter", "bananas", "insect_items", "gorilla", "grizzly", "komodo_dragon",
+                      "orca", "raccoon", "rattlesnake", "roadrunner", "seagull", "tasmanian_devil",
+                      "seal", "shoebill", "skelewag", "snow_leopard", "toucan", "triops",
+                      "hammerhead", "soul_vulture", "tarantula_hawk", "blobfish", "cockroach", "pupfish", "crystalized_mucus", "crystalized_banana_slug_mucus", "ender_residue", "fedora", "novelty_hat", "komodo_spit", "poison_bottle", "lava_bottle", "mungal_spores", "mosquito_repellent_stew", "rainbow_glass", "ancient_dart")
+    with ZipFile(old) as archive:
+        resources = {}
+        for path in sorted(archive.namelist()):
+            if (path.endswith(".json") and ((path.startswith("data/alexsmobs/")
+                    and (any(name in path for name in resource_names) or "/loot_modifiers/" in path))
+                    or path in {"data/neoforge/loot_modifiers/global_loot_modifiers.json", "alexsmobs.mixins.json"})):
+                raw = archive.read(path)
+                resources[path] = {"sha256": digest(raw), "data": json.loads(raw)}
+    write_residual({"scope": "INTEROPERABILITY_REMAINING_NATIVE_BOUNDARIES",
+                    "groups": evidence, "resources": resources, "universe_closed": False,
+                    "registry_census": catalog_registry_census(old, javap),
+                    "new_certificates": 0, "mutation": "NO_MUTATION", "physical_qa": "NOT_TESTED"}, output)
+
+
+def host_final_pass(server, srg, universal, javap, output, followup=False):
+    pins = [(server, 5675624, "1808fab692dc44b2d474295d1cdd9f1fe8a7dceab4f594210873646fafdf1359"),
+            (srg, 14246609, "26ca9c40d7e1681190b428583c38816852218e78df3f8bdb60a59a78503aec71"),
+            (universal, 3551255, "1f9cc68fe9ec0416475d34ce76e95a696b9721d5d338168563dab0632c3d2956")]
+    identity = {}
+    for path, size, sha in pins:
+        raw = path.read_bytes()
+        require(len(raw) == size and digest(raw) == sha, "host artifact drift " + path.name)
+        identity[path.name] = {"size_bytes": size, "sha256": sha}
+    p = "net/minecraft/world/"
+    selectors = {
+        "net/neoforged/neoforge/common/PercentageAttribute": None,
+        p+"entity/projectile/FireworkRocketEntity": {"getExplosions", "isShotAtAngle", "getItem"},
+        p+"entity/projectile/Projectile": {"hitTargetOrDeflectSelf", "onHit", "canHitEntity", "deflect"},
+        p+"item/component/Fireworks": {"<init>", "explosions", "flightDuration"},
+    }
+    if followup:
+        selectors = {
+            p+"level/block/FrogspawnBlock": None,
+            p+"entity/projectile/AbstractArrow": {"onHitEntity", "getBaseDamage", "setBaseDamageFromMob"},
+            p+"entity/projectile/ThrownTrident": {"onHitEntity", "<init>"},
+            p+"entity/projectile/ProjectileUtil": {"getMobArrow"},
+            p+"entity/monster/Monster": {"getProjectile", "performRangedAttack"},
+            p+"entity/animal/Animal": {"usePlayerItem"},
+            p+"entity/Mob": {"doHurtTarget", "getProjectile", "canBeLeashed", "checkAndHandleImportantInteractions", "interact", "dropLeash", "tick", "serverAiStep", "readAdditionalSaveData", "addAdditionalSaveData"},
+            p+"item/LeadItem": {"interactLivingEntity"},
+            p+"SimpleContainer": {"addItem", "canAddItem", "addItemToExistingStacks", "moveItemToEmptySlots", "moveItemsBetweenStacks"},
+            p+"entity/Leashable": None,
+            p+"entity/LivingEntity": {"travel", "handleRelativeFrictionAndCalculateMovement", "getFrictionInfluencedSpeed", "checkFallDamage", "playBlockFallSound", "getProjectile", "knockback", "collectEquipmentChanges", "detectEquipmentUpdates", "teleportTo", "tick", "getWeaponItem", "getMainHandItem", "eat", "addEatEffect", "addEffect", "lambda$collectEquipmentChanges$7", "lambda$collectEquipmentChanges$8", "handleEquipmentChanges"},
+            p+"effect/MobEffectInstance": {"<init>"},
+            p+"entity/AreaEffectCloud": {"<init>", "tick", "setDuration", "getDuration"},
+            p+"level/Explosion": {"<init>", "explode", "makeDamageCalculator", "getSeenPercent"},
+            p+"level/ExplosionDamageCalculator": {"shouldDamageEntity", "getEntityDamageAmount", "getKnockbackMultiplier"},
+            p+"level/EntityBasedExplosionDamageCalculator": None,
+            p+"level/block/state/BlockBehaviour$BlockStateBase": {"canHarvestBlock"},
+            p+"level/block/Block": {"getFriction", "<init>"},
+            p+"level/block/TransparentBlock": {"<init>"},
+            p+"level/block/HalfTransparentBlock": {"<init>"},
+            p+"level/block/state/BlockBehaviour": {"<init>"},
+            p+"level/block/state/BlockBehaviour$Properties": {"friction"},
+            "net/neoforged/neoforge/common/extensions/IBlockStateExtension": {"getFriction", "canHarvestBlock"},
+            "net/neoforged/neoforge/common/extensions/IBlockExtension": {"canHarvestBlock", "getFriction"},
+            "net/neoforged/neoforge/common/CommonHooks": {"getProjectile", "doPlayerHarvestCheck", "firePlayerHarvestCheck", "canMobEffectBeApplied"},
+            "net/neoforged/neoforge/event/EventHooks": {"doPlayerHarvestCheck", "firePlayerHarvestCheck", "getEntitySizeForge", "onEnderTeleport"},
+            p+"item/ItemStack": {"mineBlock", "finishUsingItem", "consume", "getBurnTime"},
+            "net/neoforged/neoforge/common/extensions/IItemExtension": {"getBurnTime"},
+            "net/neoforged/neoforge/common/extensions/IItemStackExtension": {"getBurnTime"},
+            p+"level/block/entity/AbstractFurnaceBlockEntity": {"getBurnDuration"},
+            p+"item/Item": {"use", "finishUsingItem", "getUseDuration"},
+            p+"food/FoodProperties$Builder": {"<init>", "build", "effect", "nutrition", "saturationModifier"},
+            p+"food/FoodProperties": {"eatDurationTicks"},
+            p+"food/FoodConstants": {"saturationByModifier"},
+            p+"food/FoodData": {"eat", "needsFood", "add"},
+            p+"entity/player/Inventory": {"add", "addResource"},
+            p+"entity/player/Player": {"<clinit>", "updatePlayerPose", "getDefaultDimensions", "setForcedPose", "getForcedPose", "getProjectile", "addItem", "eat", "canEat"},
+            p+"entity/Entity": {"refreshDimensions", "setPose", "tick", "baseTick", "igniteForSeconds", "igniteForTicks", "setRemainingFireTicks", "getRemainingFireTicks", "teleportTo", "startRiding", "canRide", "removeVehicle", "stopRiding", "ejectPassengers", "rideTick", "removePassenger", "canAddPassenger", "addPassenger"},
+            p+"entity/EntityDimensions": {"<init>", "scalable", "fixed", "withEyeHeight"},
+        }
+    records = {}
+    with ZipFile(server) as overlay, ZipFile(srg) as base, ZipFile(universal) as neo:
+        for owner, selected in selectors.items():
+            path = owner+".class"
+            sources = [(label, z) for label,z in (("overlay",overlay),("universal",neo),("srg",base)) if path in z.namelist()]
+            require(bool(sources), "host class absent " + owner)
+            label, source = sources[0]
+            raw = source.read(path)
+            rd = ClassReader(raw)
+            methods = {}
+            for key, body in disassemble(str(server)+":"+str(universal)+":"+str(srg), javap, owner).items():
+                if body and (selected is None or key[0] in selected or key[0].startswith("lambda$tick$")):
+                    methods[key[0]+key[1]] = summarize(rd, key, body)
+            records[owner] = {"source": label, "class_sha256": digest(raw),
+                              "parent": rd.parent, "interfaces": rd.interfaces,
+                              "declared_methods": rd.methods, "fields": rd.fields,
+                              "bootstrap_methods": rd.attributes.get("bootstrap_methods", []),
+                              "methods": methods,
+                              "selected_missing": sorted(set(selected or ()) - {m["name"] for m in rd.methods})}
+    write_residual({"scope": "HOST_FINAL_BOUNDARY_DISCOVERY_ONLY", "neoforge": "21.1.250",
+                    "artifact": identity, "records": records, "mutation": "NO_MUTATION",
+                    "physical_qa": "NOT_TESTED", "new_certificates": 0}, output)
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    for name in ("old", "new", "javap", "output"):
+        p.add_argument("--" + name, required=True, type=Path)
+    p.add_argument("--consumer-output", type=Path)
+    p.add_argument("--closure-output", type=Path)
+    p.add_argument("--independent-output", type=Path)
+    p.add_argument("--old-independent-output", type=Path)
+    p.add_argument("--remaining-output", type=Path)
+    p.add_argument("--old-consumer-output", type=Path)
+    p.add_argument("--last-gaps-output", type=Path)
+    p.add_argument("--residual-output", type=Path)
+    p.add_argument("--host-residual-output", type=Path)
+    p.add_argument("--host-server", type=Path)
+    p.add_argument("--host-srg", type=Path)
+    p.add_argument("--interoperability-output", type=Path)
+    p.add_argument("--interoperability-followup-output", type=Path)
+    p.add_argument("--host-followup-output", type=Path)
+    p.add_argument("--host-final-output", type=Path)
+    p.add_argument("--host-universal", type=Path)
+    args = p.parse_args()
+    if args.interoperability_followup_output:
+        interoperability_followup_pass(args.old, args.javap, args.interoperability_followup_output)
+        return
+    if args.host_followup_output:
+        require(all(x is not None for x in (args.host_server,args.host_srg,args.host_universal)), "host paths required")
+        host_final_pass(args.host_server,args.host_srg,args.host_universal,args.javap,args.host_followup_output,followup=True)
+        return
+    if args.interoperability_output:
+        interoperability_pass(args.old, args.javap, args.interoperability_output)
+        return
+    if args.host_final_output:
+        require(all(x is not None for x in (args.host_server,args.host_srg,args.host_universal)), "host paths required")
+        host_final_pass(args.host_server,args.host_srg,args.host_universal,args.javap,args.host_final_output)
+        return
+    if args.residual_output:
+        residual_pass(args.old, args.javap, args.residual_output)
+        return
+    if args.host_residual_output:
+        require(args.host_server is not None and args.host_srg is not None, "host paths required")
+        host_residual_pass(args.host_server, args.host_srg, args.javap, args.host_residual_output)
+        return
+    if args.last_gaps_output or args.old_consumer_output:
+        if args.last_gaps_output:
+            last_gaps_pass(args.old, args.new, args.javap, args.last_gaps_output)
+        if args.old_consumer_output:
+            consumer_pass(args.old, args.javap, args.old_consumer_output, version="2.1.13")
+        return
+    if args.remaining_output:
+        remaining_pass(args.old,args.new,args.javap,args.remaining_output)
+        if args.old_independent_output:
+            independent_objects_pass(args.old,args.javap,args.old_independent_output,version="2.1.13")
+        return
+    if args.independent_output:
+        independent_objects_pass(args.new, args.javap, args.independent_output)
+        return
+    if args.closure_output:
+        closure_pass(args.old, args.new, args.javap, args.closure_output)
+        return
+    require(not args.output.exists(), "output must be new")
+    old, new = snapshot(args.old, "2.1.13", args.javap), snapshot(args.new, "2.3.0", args.javap)
+    diff = compare(old, new)
+    oldpaths, newpaths = set(old["class_paths"]), set(new["class_paths"])
+    ad, bd = old["data_hashes"], new["data_hashes"]
+    report = {"scope": "EXACT_ARTIFACT_DIFFERENTIAL_DISCOVERY_ONLY",
+              "old": old, "new": new, "class_comparison": diff,
+              "added_class_paths": sorted(newpaths-oldpaths), "removed_class_paths": sorted(oldpaths-newpaths),
+              "added_data_paths": sorted(set(bd)-set(ad)), "removed_data_paths": sorted(set(ad)-set(bd)),
+              "changed_data_paths": sorted(k for k in set(ad)&set(bd) if ad[k]!=bd[k]),
+              "mutation": "NO_MUTATION", "physical_qa": "NOT_TESTED", "mutating_hook": "NOT_VERIFIED",
+              "new_certificates": 0, "universe_closed": False}
+    blob = canonical(report).encode("utf8")
+    require(len(blob) < 8_000_000, "bounded report exceeded")
+    args.output.parent.mkdir(parents=True, exist_ok=True)
+    with args.output.open("xb") as f:
+        f.write(blob)
+    print("ARTIFACTS", json.dumps([old["artifact"], new["artifact"]], sort_keys=True))
+    for name, row in diff.items():
+        print("CLASS", name, json.dumps(row, sort_keys=True))
+    for k in ("added_class_paths", "removed_class_paths", "added_data_paths", "removed_data_paths", "changed_data_paths"):
+        print(k.upper(), json.dumps(report[k]))
+    print("REPORT_BYTES", len(blob), "REPORT_SHA256", digest(blob))
+    if args.consumer_output:
+        consumer_pass(args.new, args.javap, args.consumer_output)
+
+if __name__ == "__main__":
+    main()

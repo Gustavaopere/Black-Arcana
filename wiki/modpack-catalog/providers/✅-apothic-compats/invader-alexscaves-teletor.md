@@ -1,0 +1,109 @@
+# Invader Alexscaves Teletor
+
+**Estado:** ✅ contrato técnico estático N2 do perfil regular; Ancient condicionado. NO_MUTATION; hook/QA não verificados.
+
+## Identidade e proveniência
+
+Apothic Compats 0.2.4.2, `apothic_compats-0.2.4.2.jar`, CF 8483936, SHA-1 declarado `46d3699a4af63531fe84c69fdd2623fbe71fbc75`; MC 1.21.1, NeoForge 21.1.250, Java 21. SHA-256 publisher a03cabe9638a810f214865d1c4ab22651895fb14a2b408bf6f49008af8875930; 1107 recursos data idênticos ao source (ver [inventário](SOURCE-ROSTER-0.2.4.2.md)), sem paridade de código compilado presumida. Target Alex's Caves Continued 1.0.10, SHA-1 `6960b299a39a039ac8a5eb9b07be4ad0e3e0a570`, SHA-256 `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`. [Artefato](https://github.com/Gustavaopere/Black-Arcana/actions/runs/36947136917/artifacts/11202366754) jar-entries.txt: classe `TeletorEntity.class`, loot `data/alexscaves/loot_table/entities/teletor.json`. Não prova registro ou atributos. Source de outra versão não promovida.
+
+## Perfis e parâmetros
+
+### Regular
+
+ID `apothic_compats:alexscaves/teletor`; [JSON](https://github.com/ianm1647/apothic-compats/blob/0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4/src/generated/resources/data/apothic_compats/apothic_invaders/alexscaves/teletor.json) blob `ccd715a3c8682e15d670afb810d460848a51e9ad`; codec `apotheosis:invader`, alvo `alexscaves:teletor`, size `{"height":1,"width":1}`, gates `[{"type":"neoforge:mod_loaded","modid":"alexscaves"}]`. Basic data: `{"bonus_loot":["apotheosis:entity/boss_drops","apotheosis:entity/rare_boss_drops"],"constraints":{"biomes":"#apothic_compats:is_magnetic_caves"},"name":"use_name_generation","valid_gear_sets":{"haven":["#haven_melee"],"frontier":["#frontier_melee"],"ascent":["#ascent_melee"],"summit":["#summit_melee"],"pinnacle":["#pinnacle_melee"]},"weights":{"ascent":{"quality":0.1,"weight":100},"summit":{"quality":0.1,"weight":100},"pinnacle":{"quality":0.1,"weight":100}}}`.
+
+#### apotheosis:uncommon
+
+Chance de encantamento 0.25; níveis `{"primary":20,"secondary":12}`; efeitos `[{"amplifier":1,"effect":"minecraft:fire_resistance"}]`.
+
+| Atributo | Operação | Valor |
+|---|---|---|
+| `minecraft:generic.max_health` | `add_value` | `{"min":20,"max":60}` |
+| `minecraft:generic.movement_speed` | `add_multiplied_base` | `{"min":0.15,"max":0.2}` |
+| `minecraft:generic.attack_damage` | `add_multiplied_base` | `{"min":0.2,"max":0.4}` |
+| `minecraft:generic.knockback_resistance` | `add_value` | `0.3` |
+| `minecraft:generic.scale` | `add_multiplied_total` | `{"min":-0.15,"max":0.25}` |
+
+#### apotheosis:rare
+
+Chance de encantamento 0.35; níveis `{"primary":23,"secondary":15}`; efeitos `[{"amplifier":1,"effect":"minecraft:fire_resistance"}]`.
+
+| Atributo | Operação | Valor |
+|---|---|---|
+| `minecraft:generic.max_health` | `add_value` | `{"min":40,"max":90}` |
+| `minecraft:generic.movement_speed` | `add_multiplied_base` | `{"min":0.15,"max":0.25}` |
+| `minecraft:generic.attack_damage` | `add_multiplied_base` | `{"min":0.25,"max":0.5}` |
+| `minecraft:generic.knockback_resistance` | `add_value` | `0.4` |
+| `minecraft:generic.scale` | `add_multiplied_total` | `{"min":-0.15,"max":0.25}` |
+
+#### apotheosis:epic
+
+Chance de encantamento 0.6; níveis `{"primary":35,"secondary":25}`; efeitos `[{"amplifier":1,"effect":"minecraft:fire_resistance"}]`.
+
+| Atributo | Operação | Valor |
+|---|---|---|
+| `minecraft:generic.max_health` | `add_value` | `{"min":80,"max":150}` |
+| `minecraft:generic.movement_speed` | `add_multiplied_base` | `{"min":0.25,"max":0.4}` |
+| `minecraft:generic.attack_damage` | `add_multiplied_base` | `{"min":0.3,"max":0.65}` |
+| `minecraft:generic.knockback_resistance` | `add_value` | `0.5` |
+| `minecraft:generic.armor` | `add_value` | `4` |
+| `minecraft:generic.armor_toughness` | `add_value` | `10` |
+| `minecraft:generic.scale` | `add_multiplied_total` | `{"min":-0.15,"max":0.25}` |
+
+#### apotheosis:mythic
+
+Chance de encantamento 0.75; níveis `{"primary":35,"secondary":25}`; efeitos `[{"amplifier":1,"effect":"minecraft:fire_resistance"}]`.
+
+| Atributo | Operação | Valor |
+|---|---|---|
+| `minecraft:generic.max_health` | `add_value` | `{"min":110,"max":180}` |
+| `minecraft:generic.movement_speed` | `add_multiplied_base` | `{"min":0.3,"max":0.65}` |
+| `minecraft:generic.attack_damage` | `add_multiplied_base` | `{"min":0.7,"max":1.05}` |
+| `minecraft:generic.knockback_resistance` | `add_value` | `0.8` |
+| `minecraft:generic.armor` | `add_value` | `10` |
+| `minecraft:generic.armor_toughness` | `add_value` | `20` |
+| `minecraft:generic.scale` | `add_multiplied_total` | `{"min":-0.15,"max":0.25}` |
+
+### Ancient — condicionado
+
+ID `apothic_compats:alexscaves/ancient/teletor`; [JSON](https://github.com/ianm1647/apothic-compats/blob/0b9c900344dc536e4748e3ad0f3f18e03f2c3ba4/src/generated/resources/data/apothic_compats/apothic_invaders/alexscaves/ancient/teletor.json) blob `528f451e9976737c2084419e4acca4994fe37ba9`; codec `apotheosis:invader`, alvo `alexscaves:teletor`, size `{"height":1,"width":1}`, gates `[{"type":"neoforge:mod_loaded","modid":"alexscaves"},{"type":"neoforge:mod_loaded","modid":"ancientreforging"}]`. Basic data: `{"bonus_loot":["apotheosis:entity/boss_drops","apotheosis:entity/rare_boss_drops"],"constraints":{"biomes":"#apothic_compats:is_magnetic_caves"},"name":"use_name_generation","valid_gear_sets":{"haven":["#haven_melee"],"frontier":["#frontier_melee"],"ascent":["#ascent_melee"],"summit":["#summit_melee"],"pinnacle":["#pinnacle_melee"]},"weights":{"pinnacle":{"quality":0.1,"weight":10}}}`.
+
+#### ancientreforging:ancient
+
+Chance de encantamento 0.95; níveis `{"primary":40,"secondary":30}`; efeitos `[{"amplifier":1,"effect":"minecraft:fire_resistance"}]`.
+
+| Atributo | Operação | Valor |
+|---|---|---|
+| `minecraft:generic.max_health` | `add_value` | `{"min":220,"max":450}` |
+| `minecraft:generic.movement_speed` | `add_multiplied_base` | `{"min":0.5,"max":0.8}` |
+| `minecraft:generic.attack_damage` | `add_multiplied_base` | `{"min":0.8,"max":1.5}` |
+| `minecraft:generic.knockback_resistance` | `add_value` | `1.2` |
+| `minecraft:generic.armor` | `add_value` | `20` |
+| `minecraft:generic.armor_toughness` | `add_value` | `25` |
+| `minecraft:generic.scale` | `add_multiplied_total` | `{"min":-0.15,"max":0.25}` |
+
+## Ativação, causalidade, custos e estado
+
+ApothMobEvents.trySpawnInvader → InvaderRegistry/Constraints/TieredWeights → Invader.createBoss/initBoss → ChancedEffectInstance.create/RandomAttributeModifier.apply → BasicBossData.applyGearSet → LootController/NBT/bonus loot. NATURAL/CHUNK_GENERATION de Monster original, jogador, cooldown, chance/superfície por dimensão e checks spawn do host; seleção por ID, createBoss converte para Mob. Peso max(0,weight+Math.round(luck*quality)), tier omitido zero, raridade restrita às chaves stats. AABB declarada não é hitbox real. StepFunction default .01, modificador permanente apenas se atributo presente, chance de efeito default 1, amplifier zero-based, duração 6000 para Creeper e Integer.MAX_VALUE demais. Marcas apoth.boss/raridade, saúde max, gear/bonus loot host; sem mana/charges próprios. IA, owner, bases, estado persistente e dano/loot/spawn final não inferidos.
+
+## Interoperabilidade e validação
+
+[Evidência compartilhada](EVIDENCE-INVADERS-0.2.4.2.md) fixa host/Placebo e consumidores; artefato comprova existência de classes/loot, não registro e bases exatos. Ancient Reforging não localizado na modlist; nenhuma execução presumida. NO_MUTATION, fail-closed, sem hook ou QA físico.
+
+## Evidência residual — registro, builders e consumidores parciais (10/12/2026)
+
+ZIP [16427849799](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48595759071/artifacts/16427849799), SHA-256 `087e957993d19e541aaef7d5decaf5177cff37da4d1755dfd57fa2f92d3121bd`, conferido localmente; `hashes.txt` confirma JAR CF 8856293 SHA-256 `36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c`. Disassembly `javap -p -s -c -constants` de ACEntityRegistry e `com.github.alexmodguy.alexscaves.server.entity.living.TeletorEntity`; literal em static initializer e binding de EntityAttributeCreationEvent.put pelos offsets abaixo. A dimensão é a largura × altura registrada; não é AABB declarada no perfil nem dimensão após escala. As bases explícitas de createAttributes() não são valores efetivos. Os modificadores permanentes do host não substituem bases e não garantem consumo por rotas customizadas. As pendências de registro e bases das seções anteriores foram superadas; consumidores reavaliados no complemento abaixo.
+
+- Registro literal 78 e binding builder 12; categoria MONSTER, dimensão 0.99 × 1.99 blocos.
+- Bases explícitas: ATTACK_DAMAGE 2; FLYING_SPEED 1; MOVEMENT_SPEED .2; FOLLOW_RANGE 32; MAX_HEALTH 18.
+- tick 51 chama MagneticWeaponEntity.setControllerUUID(UUID), 55 lê getTarget; criação transfere ItemStack e UUID (offsets 113/131 no método correspondente). MeleeGoal e MagneticWeaponEntity demonstrados abaixo.
+
+NO_MUTATION / NOT_VERIFIED / NOT_TESTED. Reprodução: JAR pinado e classes acima, complemento abaixo.
+
+## Fechamento causal — extração complementar
+
+[ZIP 16451526289](https://github.com/Gustavaopere/Black-Arcana/actions/runs/48635007187/artifacts/16451526289), SHA-256 60bdc9d6c6770aa312e41b6197160c0995d7a2239f6ec7f750eae87aef365605 verificado; JAR 1.0.10 CF8856293 SHA-256 36ae0a3cbd028df466a37c671ba2fdf021c060ca1c9c1c32e9f2e95bffae0e7c. Disassembly javap -p -s -c -constants de classes indicadas e ACCompat; não executar runtime.
+
+**TeletorEntity.** registerGoals 16–29 MeleeGoal priority1, 87–124 HurtByTarget e Player (mustSee=true/mustReach=false). defineSynchedData 5–28 WEAPON_UUID Optional.empty, WEAPON_ID −1. getWeapon() no servidor retorna null sem UUID ou ServerLevel.getEntity(UUID); no cliente resolve id sincronizado. save/readAdditionalData persistem WeaponUUID, não inventam arma. finalizeSpawn 0–152 é a rota que cria MagneticWeaponEntity e item, chance de encantar .25×(specialMultiplier+.5), nível truncado 5+specialMultiplier×nextInt(18), grava ambas referências e addFreshEntity. Host Invader.createBoss não chama finalizeSpawn e JSON regular não tem NBT; assim não cria arma magnética nem atribui WeaponUUID nessa rota stock; gear host não substitui a entidade weapon. MeleeGoal.canUse 0–34 exige alvo vivo E getWeapon()!=null, tick só navega/strafe (dist<2 escolhe nova origem; <16 navega em oscilação), sem dano direto. Teletor.tick 12–127 somente atualiza controller UUID se arma já existente; não cria fallback. Sem arma, ataque por MagneticWeapon não se inicia pelo perfil stock, mesmo com ATTACK_DAMAGE elevado. Em rota condicional com arma externa ou nativa preexistente, MagneticWeaponEntity.hurtEntity offsets 0–63 usa ATTACK_DAMAGE efetivo do controlador + soma bruta dos amounts ATTACK_DAMAGE dos modifiers MAINHAND da arma (ACCompat.attackDamageBonus/lambda, ignora operation) + bônus de encantamento contra LivingEntity via ACCompat.damageBonus (server EnchantmentHelper.modifyDamage a partir de 0), knockback atributo efetivo + nível KNOCKBACK no controlador. FIRE_ASPECT da arma solicita ignição 4×nível segundos antes de hurt; mobAttack(controlador) 88–102, se aceito postAttackEffects/damageItem(1), knockback .5×K se alvo vivo tipo LivingEntity e K>0; arma em fogo solicita ignição adicional 5s inclusive quando hurt rejeitado. Não atribuir esse dano à entidade weapon como caster; branch jogador não é mob Teletor. canBeAffected rejeita MAGNETIZING, causeFallDamage false/checkFallDamage vazio. Conclusão estática do perfil, sem garantir ausência de arma em modpack com hooks externos.
+
+STATIC_TECHNICAL_CATALOG_ONLY / NO_MUTATION / NOT_VERIFIED / NOT_TESTED.

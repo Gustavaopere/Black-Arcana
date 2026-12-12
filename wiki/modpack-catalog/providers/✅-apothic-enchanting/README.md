@@ -1,8 +1,10 @@
 # Apothic Enchanting — 1.6.2
 
+**Nível 2 · 1.6.2** — [83 fichas e índices](INDEX.md) · [Escopo e reprodução](EXACT-1.6.2-N2-SCOPE.md) · [Selo do JAR](EXACT-1.6.2-N2-EVIDENCE.json). O SHA-1 da distribuição confere com o inventário físico histórico. Os dados da instalação atual vêm da modlist. Hooks mutadores e QA em jogo continuam sem homologação.
+
 Status: `EXACT PHYSICAL + EXACT PUBLISHER + EXACT OFFICIAL 1.6.2 SOURCE / ENCHANTING AUTHORITY / 20 ENCHANTMENT KEYS / ETERNA+QUANTA+ARCANA / MAX_ETERNA / INFUSION / RAVEN PERSISTENCE / 4 PLAY PAYLOADS / 20 MIXINS / ENCHANTABILITY DISCREPANCY QA / BYTE+FULL-PACK FAIL-CLOSED`
 
-## Installed identity
+## Installed identity in the historical inventory
 
 - JAR: `ApothicEnchanting-1.21.1-1.6.2.jar`
 - mod id: `apothic_enchanting`
@@ -88,7 +90,7 @@ The exact required mixin manifest contains 17 common and 3 client mixins at Java
 
 The exact changelog places the Enchantability redesign in **1.6.1**: Enchantability no longer contributes Arcana and is described as a percentage chance to increase individual enchantment levels. Version 1.6.2 itself fixes duplicate level display on star-prefixed enchantments and adds JEI transfer for Raven-table infusion recipes.
 
-The exact 1.6.2 `ApothEnchantmentHelper` computes an Enchantability-derived `chance`, while the observed +1-level branch tests `rand.nextFloat() >= chance`. The audit does not silently rewrite that expression to match changelog prose and does not call it a confirmed physical runtime bug. Source↔physical-JAR equality and runtime reproduction remain unproven, so the discrepancy is explicit fail-closed QA.
+The exact 1.6.2 `ApothEnchantmentHelper` computes an Enchantability-derived `chance`, while the observed +1-level branch tests `rand.nextFloat() >= chance`. The published JAR confirms the comparison through `fcmpl` and `iflt` at offsets 287 and 288. See the [finite and NaN cases](systems/enchanting-table.md). The audit does not silently rewrite that expression to match changelog prose and does not call it a confirmed physical runtime bug. Source↔physical-JAR equality and runtime reproduction remain unproven, so the discrepancy is explicit fail-closed QA.
 
 ## Clean-room / licensing
 
@@ -97,10 +99,9 @@ Evidence remains layered: root source code and generated metadata indicate MIT; 
 ## Remaining fail-closed QA
 
 - source↔physical-JAR byte reproducibility;
-- direct physical-vs-publisher-file hash equality;
 - full-modpack reload/event ordering;
 - physical runtime reproduction of the Enchantability comparison;
 - complete-pack behavior of the 20 mixins;
-- optional JEI/Jade/Curios runtime paths;
+- optional JEI/Jade, Quark and Ars Nouveau runtime paths;
 - stability of implementation classes outside explicit extension surfaces;
 - future provider-version changes.

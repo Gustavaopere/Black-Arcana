@@ -1,0 +1,46 @@
+name: Apothic Enchanting 1.6.2 static catalog
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/apothic-enchanting-162-catalog.yml'
+      - 'docs/qa/apothic_enchanting_162_catalog.py'
+      - 'docs/qa/alexscaves_1010_action_contract_audit.py'
+      - 'docs/qa/alexscaves_1010_armor_material_audit.py'
+      - 'docs/qa/alshanex_403_archmage_ritual_contract.py'
+      - 'docs/qa/alshanex_403_end_mayhem.py'
+      - 'docs/qa/alshanex_403_exact_ritual_spell_abi.py'
+      - 'wiki/modpack-catalog/providers/✅-apothic-enchanting/**'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/apothic-enchanting-162-catalog.yml'
+      - 'docs/qa/apothic_enchanting_162_catalog.py'
+      - 'docs/qa/alexscaves_1010_action_contract_audit.py'
+      - 'docs/qa/alexscaves_1010_armor_material_audit.py'
+      - 'docs/qa/alshanex_403_archmage_ritual_contract.py'
+      - 'docs/qa/alshanex_403_end_mayhem.py'
+      - 'docs/qa/alshanex_403_exact_ritual_spell_abi.py'
+      - 'wiki/modpack-catalog/providers/✅-apothic-enchanting/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  apothic_enchanting_static_catalog:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Verify publisher hashes, bytecode, data and static certificates
+        run: |
+          set -euo pipefail
+          jar="$RUNNER_TEMP/ApothicEnchanting.jar"
+          curl --fail --silent --show-error --location --retry 3 --connect-timeout 20 --max-time 120 \
+            'https://cursemaven.com/curse/maven/apothic-enchanting-1063926/8797650/apothic-enchanting-1063926-8797650.jar' -o "$jar"
+          python3 docs/qa/apothic_enchanting_162_catalog.py --jar "$jar" --verify

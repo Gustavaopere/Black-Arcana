@@ -1,0 +1,78 @@
+name: Alex's Mobs exact 2.1.13 to 2.3.0 differential catalog evidence
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'docs/qa/alexsmobs_230_differential.py'
+      - '.github/workflows/alexsmobs-230-differential.yml'
+      - 'docs/qa/alexscaves_1010_armor_material_audit.py'
+      - 'docs/qa/alexscaves_1010_enchantable_item_probe.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact_alexsmobs_differential:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Compile read-only probe
+        run: python3 -m py_compile docs/qa/alexsmobs_230_differential.py
+      - name: Fetch publisher artifacts
+        run: |
+          mkdir -p build/alexsmobs-differential
+          echo 'Fetch 2.1.13 via previously validated Curse Maven coordinate'
+          curl --fail --silent --show-error --location --retry 2 --max-time 180 'https://cursemaven.com/curse/maven/alexs-mobs-continued-1635121/8856498/alexs-mobs-continued-1635121-8856498.jar' -o build/alexsmobs-differential/old.jar
+          echo 'eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8  build/alexsmobs-differential/old.jar' | sha256sum -c -
+          echo 'Fetch 2.3.0 via published Modrinth version coordinate W1GpuQLg'
+          curl --fail --silent --show-error --location --retry 2 --max-time 180 'https://api.modrinth.com/maven/maven/modrinth/kYIaHHfw/W1GpuQLg/kYIaHHfw-W1GpuQLg.jar' -o build/alexsmobs-differential/new.jar
+          echo '6f97115d2de3fcd770fb8fb1305098daed36e03ea342d3251fc4f299424a5898  build/alexsmobs-differential/new.jar' | sha256sum -c -
+      - name: Collect missing native boundaries of the observed objects
+        run: python3 docs/qa/alexsmobs_230_differential.py --old build/alexsmobs-differential/old.jar --new build/alexsmobs-differential/new.jar --javap "$JAVA_HOME/bin/javap" --output build/alexsmobs-differential/report.json --interoperability-followup-output build/alexsmobs-differential/interoperability-followup.json
+      - uses: actions/upload-artifact@v7
+        with:
+          name: alexsmobs-230-differential-catalog-evidence
+          path: |
+            build/alexsmobs-differential/interoperability-followup.json
+          if-no-files-found: error
+          retention-days: 14
+
+  exact_alexsmobs_host_residual:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Materialize exact NeoForge 21.1.250 host distributions without starting a game
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p build/alexsmobs-host
+          cd build/alexsmobs-host
+          curl --fail --silent --show-error --location --retry 3 --max-time 180 'https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.250/neoforge-21.1.250-installer.jar' -o installer.jar
+          echo '0e47a91ba2139a8db4bf7627af081f7b5789b508bb039ee8dea1272b79693d60  installer.jar' | sha256sum -c -
+          java -jar installer.jar --installServer > install.log 2>&1 || { tail -n 80 install.log; exit 1; }
+          curl --fail --silent --show-error --location --retry 3 --max-time 180 "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.250/neoforge-21.1.250-universal.jar" -o universal.jar
+          echo "1f9cc68fe9ec0416475d34ce76e95a696b9721d5d338168563dab0632c3d2956  universal.jar" | sha256sum -c -
+      - name: Project remaining exact host boundaries of item and entity consumers
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 docs/qa/alexsmobs_230_differential.py --old unused --new unused --output unused --javap "$JAVA_HOME/bin/javap" \
+            --host-server build/alexsmobs-host/libraries/net/neoforged/neoforge/21.1.250/neoforge-21.1.250-server.jar \
+            --host-srg build/alexsmobs-host/libraries/net/minecraft/server/1.21.1-20240808.144430/server-1.21.1-20240808.144430-srg.jar \
+            --host-universal build/alexsmobs-host/universal.jar \
+            --host-followup-output build/alexsmobs-host/host-followup.json
+      - uses: actions/upload-artifact@v7
+        with:
+          name: alexsmobs-213-exact-host-residual
+          path: build/alexsmobs-host/host-followup.json
+          if-no-files-found: error
+          retention-days: 14

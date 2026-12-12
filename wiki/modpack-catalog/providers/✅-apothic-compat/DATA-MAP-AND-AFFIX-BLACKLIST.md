@@ -83,7 +83,7 @@ Both command roots require permission level 2:
 
 The short alias redirects to the same command root.
 
-The reload path tracks file modification time plus a byte-content hash to report no-op edits and returns the count of affixes disabled by the latest apply operation.
+The reload path compares file modification time plus `Arrays.hashCode(byte[])`. A changed-file reload returns the number of distinct matched registered affixes if apply succeeds; an unchanged-file reload instead returns the size of the last parsed blacklist, including unknown IDs. Neither the hash nor the no-op count proves successful application. See the [individual N2 contract](affix-blacklist.md).
 
 ## Exact empty-blacklist asymmetry
 
