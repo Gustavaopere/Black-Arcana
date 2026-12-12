@@ -1,8 +1,12 @@
 # Apothic Spawners 1.4.0 — Evidence and provenance
 
-## Physical authority
+## Revisão N2 da versão 1.4.0
 
-Current physical modpack authority:
+A [prova atual](EXACT-1.4.0-N2-SCOPE.md) reconcilia o inventário da PR #156 com NeoForge 21.1.250, [JAR e código publicado](EXACT-1.4.0-N2-EVIDENCE.json). A contagem anterior de 27 arquivos Java foi corrigida para 24 pela enumeração de `src/main/java` na revisão de lançamento. A revisão não altera os IDs de atributos ou receitas.
+
+## Historical physical inventory
+
+Snapshot retained from PR #156
 
 - Minecraft 1.21.1;
 - NeoForge 21.1.248;
@@ -67,7 +71,7 @@ Physical NeoForge 21.1.248 and Placebo 9.9.2 satisfy the declared minimums. Sati
 
 The release tree is `truncated=false` and closes the following provider surface:
 
-- 27 Java files under the provider package;
+- 24 Java files under the provider package;
 - zero spell/glyph/ritual package or registration surface;
 - exactly 16 `spawner_stat` registrations;
 - exactly 32 stock modifier recipes: 16 direct + 16 inverse;
@@ -107,7 +111,7 @@ This is recorded because it affects Black Arcana world-effect causality. It is n
 ## Unproven / intentionally fail-closed
 
 - source/JAR byte reproducibility;
-- direct CurseForge-file hash equality with the physical artifact;
+- workstation state after the archived physical hash observations;
 - full-modpack reload/event ordering;
 - interaction with protection mods and alternate spawner implementations;
 - external machine-spawner adapter behavior;

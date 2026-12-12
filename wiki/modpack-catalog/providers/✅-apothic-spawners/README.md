@@ -1,8 +1,16 @@
 # Apothic Spawners — 1.4.0
 
-Status: `EXACT PHYSICAL ARTIFACT + EXACT CURSEFORGE RELEASE + EXACT OFFICIAL 1.4.0 RELEASE COMMIT / SPAWNER LIFECYCLE+MODIFIER PROVIDER / 0 SPELLS+GLYPHS+RITUALS / 16 SPAWNER STATS / 32 STOCK MODIFIER RECIPES / 2 MIXINS / PERSISTENT TILE STATE / 1 CLIENTBOUND CONFIG PAYLOAD / NUCLEAR-SPAWNER CASCADE / BYTE+FULL-PACK QA FAIL-CLOSED`
+**✅ Nível 2 · 59/59 contratos técnicos estáticos da versão 1.4.0.** Minecraft 1.21.1, NeoForge 21.1.250, Java 21. Sem magia autônoma. O mod altera geração, captura, saque, progressão e estado persistente do gerador vanilla.
 
-## Installed identity
+[Índice completo](INDEX.md) · [Escopo e reprodução](EXACT-1.4.0-N2-SCOPE.md) · [Evidência binária](EXACT-1.4.0-N2-EVIDENCE.json) · [Proveniência](EVIDENCE-AND-PROVENANCE.md)
+
+- [Capturing](enchantments/capturing.md) liga a morte ao sorteio de um ovo.
+- [32 receitas](modifiers/INDEX.md) operam sobre [16 atributos](stats/INDEX.md). Conferir a [precedência do Apotheosis](systems/modifier-application.md) antes de supor que o ingrediente original está ativo.
+- [10 sistemas](systems/INDEX.md) distinguem aplicação, geração, inspeção, seleção, persistência, coleta, instabilidade, despawn, configuração e progressão.
+
+A classificação cobre o provider publicado. Hooks mutadores e QA física permanecem independentes. `STATIC_TECHNICAL_CATALOG_ONLY` · `NO_MUTATION`.
+
+## Historical inventory from PR #156
 
 - physical JAR: `ApothicSpawners-1.21.1-1.4.0.jar`
 - mod id: `apothic_spawners`
@@ -38,7 +46,7 @@ Exact source metadata declares:
 - Placebo `[9.9.0,)`;
 - generated mod license `MIT License`.
 
-The physical pack uses NeoForge 21.1.248 and Placebo 9.9.2.
+The original inventory recorded NeoForge 21.1.248 and Placebo 9.9.2. The current technical reference is NeoForge 21.1.250 and Placebo 9.9.2.
 
 ## Magic identity result
 
@@ -50,7 +58,7 @@ At the exact 1.4.0 source ceiling:
 - **0 provider mana/cast resource**;
 - **0 provider C2S cast-intent/network pipeline**.
 
-The source package contains 27 Java files. No spell/glyph/ritual registry surface exists. The only provider payload is a clientbound configuration synchronization payload and is unrelated to casting.
+The source package contains 24 Java files. No spell/glyph/ritual registry surface exists. The only provider payload is a clientbound configuration synchronization payload and is unrelated to casting.
 
 Capturing is an enchantment/effect path attached to weapon kills. Echoing is a spawner stat that affects loot/XP of entities produced by that spawner. Neither becomes a Black Arcana spell identity.
 
@@ -195,7 +203,7 @@ This is a critical Black Arcana world-safety boundary:
 ## Remaining QA / fail-closed boundaries
 
 - source↔physical-JAR byte reproducibility is not proven;
-- CurseForge file bytes were not directly compared with the physical artifact;
+- the published hashes match the archived physical hashes. No fresh workstation inspection was performed;
 - full-modpack modifier reload, blacklist interactions, explosion event ordering and external-spawner interoperability remain runtime QA;
 - exact behavior when other mods alter vanilla spawner block/tile factories remains integration QA;
 - provider explosion/loot interactions with protection/world-policy mods remain runtime QA;

@@ -1,0 +1,3658 @@
+{
+  "artifact": "ApothicSpawners-1.21.1-1.4.0.jar",
+  "binary_methods": {
+    "classes": {
+      "dev/shadowsoffire/apothic_spawners/ASConfig": {
+        "class_sha256": "793a062816934200db7a2bdf6a03ffb007da3438d4d866144d521b5dd961b698",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "d6f7264189858f154b120ac2e9b76f4b4dae9ddb629e4ec627af7810207e1a24",
+            "code_size": 5,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "<init>"
+          },
+          {
+            "access": 9,
+            "anchors": [
+              {
+                "fact": "spawnerSilkLevel:I",
+                "offset": 30
+              },
+              {
+                "fact": "spawnerSilkDamage:I",
+                "offset": 48
+              },
+              {
+                "fact": "capturingDropChance:F",
+                "offset": 66
+              },
+              {
+                "fact": "spawnersDropEmpty:Z",
+                "offset": 80
+              },
+              {
+                "fact": "entityDespawnDelay:I",
+                "offset": 100
+              }
+            ],
+            "code_sha256": "069624ceb79449b6047397f4815ea22e04f7baa5c1c2bac4e1f2679fb5120850",
+            "code_size": 115,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 57,
+            "max_locals": 1,
+            "max_stack": 7,
+            "name": "load"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "dev/shadowsoffire/apothic_spawners/ASConfig$ConfigPayload": {
+        "class_sha256": "9e928d36d587ff699e163d65931f660a867e02e7555673c0a80050f13b74c948",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "0f24fe78052de254448fa6bb88d8270df7966674ec4cfc02695381caf20c0f88",
+            "code_size": 11,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 5,
+            "max_locals": 1,
+            "max_stack": 3,
+            "name": "<init>"
+          },
+          {
+            "access": 1,
+            "code_sha256": "68babddfca25a5fbbee8483cac10228ceb3dd850fa50499e4ae3ce5c1bfd1bf6",
+            "code_size": 15,
+            "descriptor": "(IF)V",
+            "exception_handlers": [],
+            "instruction_count": 9,
+            "max_locals": 3,
+            "max_stack": 2,
+            "name": "<init>"
+          },
+          {
+            "access": 1,
+            "code_sha256": "4ab87c737f3fcd9e0d914c75354f687d0b574e384eaca2192885ffd8d40b20db",
+            "code_size": 4,
+            "descriptor": "()Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;",
+            "exception_handlers": [],
+            "instruction_count": 2,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "type"
+          },
+          {
+            "access": 1,
+            "code_sha256": "55c3aec14ab0022b0eee6c40b7da6cc9e9eefbc1127e154a35a5ad79427fd854",
+            "code_size": 5,
+            "descriptor": "()I",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "spawnerSilkLevel"
+          },
+          {
+            "access": 1,
+            "code_sha256": "1b37a24f9380c1b66f3b2adb7cb8035d5e8a9111fba08aeb5edc1a6fe0bfa73f",
+            "code_size": 5,
+            "descriptor": "()F",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "capturingDropChance"
+          },
+          {
+            "access": 8,
+            "code_sha256": "da2d768dbfec4ada18a40d200e36986d64e9cd5ff66f4b7697e16a3d746249d5",
+            "code_size": 43,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 14,
+            "max_locals": 0,
+            "max_stack": 5,
+            "name": "<clinit>"
+          }
+        ],
+        "superclass": "java/lang/Record"
+      },
+      "dev/shadowsoffire/apothic_spawners/ASConfig$ConfigPayload$Provider": {
+        "class_sha256": "90f1008e45c5dad688cf19d0aa73ecea949665ed4140af2f772fe10f26a1f40d",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "d6f7264189858f154b120ac2e9b76f4b4dae9ddb629e4ec627af7810207e1a24",
+            "code_size": 5,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "<init>"
+          },
+          {
+            "access": 1,
+            "code_sha256": "175d7611e15ddf94bc7b3a3d9cab3d8862f9215ade20028a78378158b9b8d0a7",
+            "code_size": 4,
+            "descriptor": "()Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload$Type;",
+            "exception_handlers": [],
+            "instruction_count": 2,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "getType"
+          },
+          {
+            "access": 1,
+            "code_sha256": "fc16f656815240177c1bda87f71429a9065d7f20b8753f70b0a6fe7f8731fdac",
+            "code_size": 4,
+            "descriptor": "()Lnet/minecraft/network/codec/StreamCodec;",
+            "exception_handlers": [],
+            "instruction_count": 2,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "getCodec"
+          },
+          {
+            "access": 1,
+            "code_sha256": "2f515d175c36ff3c5705813754c0142bcdc7b57cf875e8d1ffbd07705489f76d",
+            "code_size": 15,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/ASConfig$ConfigPayload;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V",
+            "exception_handlers": [],
+            "instruction_count": 7,
+            "max_locals": 3,
+            "max_stack": 1,
+            "name": "handle"
+          },
+          {
+            "access": 1,
+            "code_sha256": "429b96d61fd0aa56cf7020ec718f03065a05ceac53c6587fe7b43f94979eb65e",
+            "code_size": 7,
+            "descriptor": "()Ljava/util/List;",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "getSupportedProtocols"
+          },
+          {
+            "access": 1,
+            "code_sha256": "b1fb9ac16020afecdcc3120b01f2397bbc32dc3e64763cbdfd6ea597ccf928a7",
+            "code_size": 7,
+            "descriptor": "()Ljava/util/Optional;",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "getFlow"
+          },
+          {
+            "access": 1,
+            "code_sha256": "81d06ee172d19c4e1f364803fc6f3c00042624eb7f5044624166a892a5d8f902",
+            "code_size": 3,
+            "descriptor": "()Ljava/lang/String;",
+            "exception_handlers": [],
+            "instruction_count": 2,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "getVersion"
+          },
+          {
+            "access": 4161,
+            "code_sha256": "063d1d8c9a31b4d6470448b8bb474b2018f3304a454e879ede8a71684e2a7105",
+            "code_size": 10,
+            "descriptor": "(Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V",
+            "exception_handlers": [],
+            "instruction_count": 6,
+            "max_locals": 3,
+            "max_stack": 3,
+            "name": "handle"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "dev/shadowsoffire/apothic_spawners/ASEvents": {
+        "class_sha256": "41c0f69715312f277def0b5464e175c93dbe0f378b395608dab899c3df1cbe63",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "d6f7264189858f154b120ac2e9b76f4b4dae9ddb629e4ec627af7810207e1a24",
+            "code_size": 5,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "<init>"
+          },
+          {
+            "access": 1,
+            "code_sha256": "2e242618083297b2a9028f82a881029da8fbab8594886144a8a76f277732a769",
+            "code_size": 152,
+            "descriptor": "(Lnet/neoforged/neoforge/event/entity/living/LivingDropsEvent;)V",
+            "exception_handlers": [],
+            "instruction_count": 68,
+            "max_locals": 8,
+            "max_stack": 11,
+            "name": "handleCapturing"
+          },
+          {
+            "access": 1,
+            "code_sha256": "32fad84d0b2db96c4d8412240fb34c4d85d2092fa142f54ce3e35b8245c8e0f1",
+            "code_size": 88,
+            "descriptor": "(Lnet/neoforged/neoforge/event/entity/living/LivingDropsEvent;)V",
+            "exception_handlers": [],
+            "instruction_count": 40,
+            "max_locals": 4,
+            "max_stack": 4,
+            "name": "handleEchoing"
+          },
+          {
+            "access": 1,
+            "code_sha256": "975702750436bceb0496402be13b297a885b7918bcc1df32ed9c4ae52f439033",
+            "code_size": 39,
+            "descriptor": "(Lnet/neoforged/neoforge/event/entity/living/LivingExperienceDropEvent;)V",
+            "exception_handlers": [],
+            "instruction_count": 19,
+            "max_locals": 3,
+            "max_stack": 4,
+            "name": "handleEchoingXp"
+          },
+          {
+            "access": 1,
+            "code_sha256": "c0d2df4e7bbcdc3fec56042ea76cf5220b6cfd306db0792df358d37ee911a673",
+            "code_size": 66,
+            "descriptor": "(Lnet/neoforged/neoforge/event/entity/player/PlayerInteractEvent$RightClickBlock;)V",
+            "exception_handlers": [],
+            "instruction_count": 31,
+            "max_locals": 5,
+            "max_stack": 2,
+            "name": "handleUseItem"
+          },
+          {
+            "access": 1,
+            "code_sha256": "4853cb75774e39b00e7e8534984672b8a0c08911fb1df9c446ac1d38315bf82f",
+            "code_size": 71,
+            "descriptor": "(Lnet/neoforged/neoforge/event/entity/player/ItemTooltipEvent;)V",
+            "exception_handlers": [],
+            "instruction_count": 32,
+            "max_locals": 5,
+            "max_stack": 4,
+            "name": "handleTooltips"
+          },
+          {
+            "access": 1,
+            "code_sha256": "b525d53a941226aab91c5fa70f4594bac802d9a30588fa4df47f458bb56a4399",
+            "code_size": 84,
+            "descriptor": "(Lnet/neoforged/neoforge/event/tick/EntityTickEvent$Pre;)V",
+            "exception_handlers": [],
+            "instruction_count": 42,
+            "max_locals": 4,
+            "max_stack": 9,
+            "name": "tickDumbMobs"
+          },
+          {
+            "access": 1,
+            "code_sha256": "4fd75e08cae31c873fb3005e55020a7f47fe7d907089fe0cd968f80b98fa80a5",
+            "code_size": 22,
+            "descriptor": "(Lnet/neoforged/neoforge/event/entity/EntityTeleportEvent;)V",
+            "exception_handlers": [],
+            "instruction_count": 10,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "dumbMobsCantTeleport"
+          },
+          {
+            "access": 1,
+            "code_sha256": "eee83f63737a24a8bc7f70b9b093cdb4f516b8497247fb543d845832876cc590",
+            "code_size": 14,
+            "descriptor": "(Ldev/shadowsoffire/placebo/events/ResourceReloadEvent;)V",
+            "exception_handlers": [],
+            "instruction_count": 6,
+            "max_locals": 2,
+            "max_stack": 1,
+            "name": "reload"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "sendToPlayer:",
+                "offset": 22
+              },
+              {
+                "fact": "sendToAllPlayers:",
+                "offset": 39
+              }
+            ],
+            "code_sha256": "fb7384e363deba8051b03599fecb122528651a483c4b0eca0c8cc91566347dc3",
+            "code_size": 43,
+            "descriptor": "(Lnet/neoforged/neoforge/event/OnDatapackSyncEvent;)V",
+            "exception_handlers": [],
+            "instruction_count": 19,
+            "max_locals": 2,
+            "max_stack": 3,
+            "name": "sync"
+          },
+          {
+            "access": 1,
+            "code_sha256": "e231c29c5b3f0186d7c592f62f903d45a047fae0754bf7c91f1b0766f8379119",
+            "code_size": 43,
+            "descriptor": "(Lnet/neoforged/neoforge/event/entity/living/MobSplitEvent;)V",
+            "exception_handlers": [],
+            "instruction_count": 17,
+            "max_locals": 3,
+            "max_stack": 2,
+            "name": "split"
+          },
+          {
+            "access": 1,
+            "code_sha256": "b728969d76458f19a20c604722ce9ec03ad5652b54f58d8f8dba7507e1578577",
+            "code_size": 69,
+            "descriptor": "(Lnet/neoforged/neoforge/event/entity/living/MobDespawnEvent;)V",
+            "exception_handlers": [],
+            "instruction_count": 31,
+            "max_locals": 4,
+            "max_stack": 2,
+            "name": "onDespawn"
+          },
+          {
+            "access": 4106,
+            "code_sha256": "577a2f0abccfe538319fdc6053771c059f8358f82ee928dec0fbdff715fed8d9",
+            "code_size": 12,
+            "descriptor": "(Lnet/minecraft/world/entity/Mob;)V",
+            "exception_handlers": [],
+            "instruction_count": 6,
+            "max_locals": 1,
+            "max_stack": 3,
+            "name": "lambda$split$0"
+          },
+          {
+            "access": 8,
+            "code_sha256": "0f99918d2cdb4d39751d4721bbca565f64a77f9f2109b1e35934e552ced476c8",
+            "code_size": 98,
+            "descriptor": "()V",
+            "exception_handlers": [
+              {
+                "catch": "java/lang/IllegalAccessException",
+                "end": 39,
+                "start": 24,
+                "target": 42
+              },
+              {
+                "catch": "java/lang/IllegalAccessException",
+                "end": 82,
+                "start": 67,
+                "target": 85
+              }
+            ],
+            "instruction_count": 49,
+            "max_locals": 2,
+            "max_stack": 6,
+            "name": "<clinit>"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "dev/shadowsoffire/apothic_spawners/ASObjects": {
+        "class_sha256": "c372947def6ba2ce2f2641c45a6d68a2bdaf0294cb138553783cba8858731494",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "d6f7264189858f154b120ac2e9b76f4b4dae9ddb629e4ec627af7810207e1a24",
+            "code_size": 5,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "<init>"
+          },
+          {
+            "access": 9,
+            "code_sha256": "80da865ee59c3b149ceb66d29fd3e6b370e42d6f8831c5307d2c3039388ef263",
+            "code_size": 13,
+            "descriptor": "(Lnet/neoforged/bus/api/IEventBus;)V",
+            "exception_handlers": [],
+            "instruction_count": 5,
+            "max_locals": 1,
+            "max_stack": 2,
+            "name": "bootstrap"
+          },
+          {
+            "access": 4106,
+            "code_sha256": "538ef053b5068a02535e9a0c152cb5b39379ca7278ce567e64c6db73ae08275b",
+            "code_size": 8,
+            "descriptor": "(Lnet/minecraft/core/component/DataComponentType$Builder;)Lnet/minecraft/core/component/DataComponentType$Builder;",
+            "exception_handlers": [],
+            "instruction_count": 4,
+            "max_locals": 1,
+            "max_stack": 2,
+            "name": "lambda$static$2"
+          },
+          {
+            "access": 4106,
+            "code_sha256": "6b3a7278fa3dee33bd273f8991aeb2ea0519ed2cca03b9bd4ce4505b1d6ff51f",
+            "code_size": 4,
+            "descriptor": "()Ldev/shadowsoffire/apothic_spawners/modifiers/SpawnerModifier$Serializer;",
+            "exception_handlers": [],
+            "instruction_count": 2,
+            "max_locals": 0,
+            "max_stack": 1,
+            "name": "lambda$static$1"
+          },
+          {
+            "access": 4106,
+            "code_sha256": "003543c38fcb3bc3f66f6d336ad6e7421cbfa122a237026b9204df1d01857793",
+            "code_size": 8,
+            "descriptor": "()Lnet/minecraft/world/item/crafting/RecipeType;",
+            "exception_handlers": [],
+            "instruction_count": 4,
+            "max_locals": 0,
+            "max_stack": 2,
+            "name": "lambda$static$0"
+          },
+          {
+            "access": 8,
+            "code_sha256": "69cedf6b5ae0b0b7f855f5034dd89ae7cc2544599620258c86d3980eaad9df87",
+            "code_size": 131,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 47,
+            "max_locals": 0,
+            "max_stack": 6,
+            "name": "<clinit>"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "dev/shadowsoffire/apothic_spawners/ASObjects$1": {
+        "class_sha256": "cf951ac82f56151fa6fd88867422d5a16060af7859ea300b314c10404d59b7fb",
+        "methods": [
+          {
+            "access": 0,
+            "code_sha256": "d6f7264189858f154b120ac2e9b76f4b4dae9ddb629e4ec627af7810207e1a24",
+            "code_size": 5,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "<init>"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "dev/shadowsoffire/apothic_spawners/ApothicSpawners": {
+        "class_sha256": "0451fcfacf6216f70f365dfdf56858046f117d7c3551e35aba5a9bcadc18d6a7",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "d5c06590840a5631a124d5a623762d92ca845ea61b2e855f95b9742b7fe703e5",
+            "code_size": 31,
+            "descriptor": "(Lnet/neoforged/bus/api/IEventBus;)V",
+            "exception_handlers": [],
+            "instruction_count": 13,
+            "max_locals": 2,
+            "max_stack": 3,
+            "name": "<init>"
+          },
+          {
+            "access": 1,
+            "code_sha256": "dcb6e2fb8e924351a1861e08f4de0be94fbad60c074e77a6a0a2bba039b36624",
+            "code_size": 11,
+            "descriptor": "(Lnet/neoforged/fml/event/lifecycle/FMLCommonSetupEvent;)V",
+            "exception_handlers": [],
+            "instruction_count": 5,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "setup"
+          },
+          {
+            "access": 1,
+            "code_sha256": "59ad00f1175d05df4dd55192c3e3591d8d64274b5c8e951706e592df284f6024",
+            "code_size": 8,
+            "descriptor": "(Lnet/neoforged/neoforge/registries/NewRegistryEvent;)V",
+            "exception_handlers": [],
+            "instruction_count": 4,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "regs"
+          },
+          {
+            "access": 9,
+            "code_sha256": "425fcc447792a4aeb470ebec4f291e1c4490958b536d0cb763d79f830bb013eb",
+            "code_size": 7,
+            "descriptor": "(Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;",
+            "exception_handlers": [],
+            "instruction_count": 4,
+            "max_locals": 1,
+            "max_stack": 2,
+            "name": "loc"
+          },
+          {
+            "access": 137,
+            "code_sha256": "1711d921b990306b9a7c9a458f0fbd2bca44f5ce419d9235686c5039b8ed1a19",
+            "code_size": 12,
+            "descriptor": "(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)Lnet/minecraft/network/chat/MutableComponent;",
+            "exception_handlers": [],
+            "instruction_count": 6,
+            "max_locals": 3,
+            "max_stack": 2,
+            "name": "lang"
+          },
+          {
+            "access": 4106,
+            "code_sha256": "d044fc71d416e1c112fa00cc9c239f2bfde26080521e6f5ccea8000d4db61ef6",
+            "code_size": 45,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 19,
+            "max_locals": 0,
+            "max_stack": 5,
+            "name": "lambda$setup$0"
+          },
+          {
+            "access": 8,
+            "code_sha256": "56b009b5f66f03330c86290672741c2caaedd8ab90ae6d412d56a98d2805ec4d",
+            "code_size": 9,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 4,
+            "max_locals": 0,
+            "max_stack": 1,
+            "name": "<clinit>"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "dev/shadowsoffire/apothic_spawners/advancements/ModifierTrigger": {
+        "class_sha256": "10ece62fe995790757a6ce16668d0ecd6a9f79d2e22a441a52e1aa165d4aa2d3",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "d6f7264189858f154b120ac2e9b76f4b4dae9ddb629e4ec627af7810207e1a24",
+            "code_size": 5,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "<init>"
+          },
+          {
+            "access": 1,
+            "code_sha256": "175d7611e15ddf94bc7b3a3d9cab3d8862f9215ade20028a78378158b9b8d0a7",
+            "code_size": 4,
+            "descriptor": "()Lcom/mojang/serialization/Codec;",
+            "exception_handlers": [],
+            "instruction_count": 2,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "codec"
+          },
+          {
+            "access": 1,
+            "code_sha256": "6edb0748426ad12fa03c47cbe81ad4b706d12512efdb905f6d08541886eb9894",
+            "code_size": 14,
+            "descriptor": "(Lnet/minecraft/server/level/ServerPlayer;Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;Ldev/shadowsoffire/apothic_spawners/modifiers/SpawnerModifier;)V",
+            "exception_handlers": [],
+            "instruction_count": 8,
+            "max_locals": 4,
+            "max_stack": 5,
+            "name": "trigger"
+          },
+          {
+            "access": 4106,
+            "code_sha256": "6508743447e0c7f9e3be5795ea908183127bfc3ab3f35bc3b1cd3791b28d43e2",
+            "code_size": 8,
+            "descriptor": "(Lnet/minecraft/server/level/ServerPlayer;Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;Ldev/shadowsoffire/apothic_spawners/modifiers/SpawnerModifier;Ldev/shadowsoffire/apothic_spawners/advancements/ModifierTrigger$TriggerInstance;)Z",
+            "exception_handlers": [],
+            "instruction_count": 6,
+            "max_locals": 4,
+            "max_stack": 4,
+            "name": "lambda$trigger$0"
+          }
+        ],
+        "superclass": "net/minecraft/advancements/critereon/SimpleCriterionTrigger"
+      },
+      "dev/shadowsoffire/apothic_spawners/advancements/ModifierTrigger$TriggerInstance": {
+        "class_sha256": "abfd440e4594e7c2370e2e27a9123467c83d88d8860ba39c400b1fec0c92072a",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "6932efd530d6933b7a78662f31eddaba974019d4a80a8b0a746f5e105fb31041",
+            "code_size": 232,
+            "descriptor": "(Lnet/minecraft/server/level/ServerPlayer;Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;Ldev/shadowsoffire/apothic_spawners/modifiers/SpawnerModifier;)Z",
+            "exception_handlers": [],
+            "instruction_count": 117,
+            "max_locals": 5,
+            "max_stack": 4,
+            "name": "test"
+          },
+          {
+            "access": 2,
+            "code_sha256": "cc817cc74b9eb8144749eda301577d05f402365a72ff92d746391e4db3546511",
+            "code_size": 27,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;Ldev/shadowsoffire/apothic_spawners/stats/SpawnerStat;Ljava/util/Optional;)Z",
+            "exception_handlers": [],
+            "instruction_count": 13,
+            "max_locals": 4,
+            "max_stack": 3,
+            "name": "check"
+          },
+          {
+            "access": 1,
+            "code_sha256": "668501b084f2dc96265ceb4e39579391868136fffaeab12c3f93e3c91daee2e4",
+            "code_size": 5,
+            "descriptor": "()Ljava/util/Optional;",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "player"
+          },
+          {
+            "access": 4106,
+            "code_sha256": "b3cc5a9ac1af44fdeb3a636bfbdc7b6446d664e98d301115b66cbd101a97e98b",
+            "code_size": 284,
+            "descriptor": "(Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;",
+            "exception_handlers": [],
+            "instruction_count": 82,
+            "max_locals": 1,
+            "max_stack": 16,
+            "name": "lambda$static$0"
+          },
+          {
+            "access": 8,
+            "code_sha256": "62a0d1bb7b7e5db3ebf704f3143f59bb71382ba03cf7586f2c74c9414e192935",
+            "code_size": 12,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 4,
+            "max_locals": 0,
+            "max_stack": 1,
+            "name": "<clinit>"
+          }
+        ],
+        "superclass": "java/lang/Record"
+      },
+      "dev/shadowsoffire/apothic_spawners/advancements/SpawnEggItemPredicate": {
+        "class_sha256": "54753d04dd383c285cffdf80fb9684d649e0bc3af324eaeeb75d3690771280a2",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "d6f7264189858f154b120ac2e9b76f4b4dae9ddb629e4ec627af7810207e1a24",
+            "code_size": 5,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "<init>"
+          },
+          {
+            "access": 1,
+            "code_sha256": "5c1c57483917118dcd00ae38a2537ae4c5d0c2b78ab7e64e4498b6d464eac891",
+            "code_size": 8,
+            "descriptor": "(Lnet/minecraft/world/item/ItemStack;)Z",
+            "exception_handlers": [],
+            "instruction_count": 4,
+            "max_locals": 2,
+            "max_stack": 1,
+            "name": "matches"
+          },
+          {
+            "access": 8,
+            "code_sha256": "13c5df81bbfc06be50246ce0df12d6c5a728cc035c9bbbd6f076df60f877a7bd",
+            "code_size": 12,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 4,
+            "max_locals": 0,
+            "max_stack": 1,
+            "name": "<clinit>"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "dev/shadowsoffire/apothic_spawners/block/ApothSpawnerBlock": {
+        "class_sha256": "81e2ccdb2b8c0a554afd122762b5e576b0212360344f11482a4dd6abd10821af",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "405f81f0b51683db4ab14a729fb164a2c889439967d0bfe6248ebe8183a4873d",
+            "code_size": 6,
+            "descriptor": "(Lnet/minecraft/world/level/block/state/BlockBehaviour$Properties;)V",
+            "exception_handlers": [],
+            "instruction_count": 4,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "<init>"
+          },
+          {
+            "access": 1,
+            "code_sha256": "6b939eacdff7477baf51b2493274f432afe93a3196cdfb12fad4b2aada04779c",
+            "code_size": 41,
+            "descriptor": "(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/phys/HitResult;Lnet/minecraft/world/level/LevelReader;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/entity/player/Player;)Lnet/minecraft/world/item/ItemStack;",
+            "exception_handlers": [],
+            "instruction_count": 18,
+            "max_locals": 8,
+            "max_stack": 3,
+            "name": "getCloneItemStack"
+          },
+          {
+            "access": 1,
+            "code_sha256": "6788b2bdff0428499b8ac4712ff11b1c943219d8e9f06691aa7515b74812ae94",
+            "code_size": 59,
+            "descriptor": "(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/item/ItemStack;)V",
+            "exception_handlers": [],
+            "instruction_count": 26,
+            "max_locals": 9,
+            "max_stack": 3,
+            "name": "setPlacedBy"
+          },
+          {
+            "access": 1,
+            "code_sha256": "e0ac70129689cf3fb5f2c4aac8834cebf618d3faea010b4ad12bac178e2abe6f",
+            "code_size": 10,
+            "descriptor": "(Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;)Lnet/minecraft/world/level/block/entity/BlockEntity;",
+            "exception_handlers": [],
+            "instruction_count": 6,
+            "max_locals": 3,
+            "max_stack": 4,
+            "name": "newBlockEntity"
+          },
+          {
+            "access": 1,
+            "code_sha256": "c36057c56ead688c649006fdd286e9fa601c63f2077a56f9bca5795a49142156",
+            "code_size": 32,
+            "descriptor": "(Lnet/minecraft/world/level/Level;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/block/entity/BlockEntity;Lnet/minecraft/world/item/ItemStack;)V",
+            "exception_handlers": [],
+            "instruction_count": 16,
+            "max_locals": 7,
+            "max_stack": 7,
+            "name": "playerDestroy"
+          },
+          {
+            "access": 1,
+            "code_sha256": "cf5421e98d04f845c6dcd086fb134762db085354241f4e2354ea1a265362a90c",
+            "code_size": 161,
+            "descriptor": "(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/storage/loot/LootParams$Builder;)Ljava/util/List;",
+            "exception_handlers": [],
+            "instruction_count": 70,
+            "max_locals": 8,
+            "max_stack": 3,
+            "name": "getDrops"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "SpawnerModifier.findMatch:",
+                "offset": 52
+              },
+              {
+                "fact": "SpawnerModifier.apply:",
+                "offset": 66
+              },
+              {
+                "fact": "Level.isClientSide:",
+                "offset": 73
+              },
+              {
+                "fact": "ItemStack.shrink:",
+                "offset": 93
+              },
+              {
+                "fact": "ItemStack.shrink:",
+                "offset": 107
+              },
+              {
+                "fact": "ModifierTrigger.trigger:",
+                "offset": 122
+              },
+              {
+                "fact": "sendBlockUpdated:",
+                "offset": 131
+              },
+              {
+                "fact": "hasBeenModified:Z",
+                "offset": 137
+              }
+            ],
+            "code_sha256": "80232c7d06f83c3a41f8798df6eae0ce36b4f4d0664658a0f4b7fa3baeaf9989",
+            "code_size": 148,
+            "descriptor": "(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/InteractionHand;Lnet/minecraft/world/phys/BlockHitResult;)Lnet/minecraft/world/ItemInteractionResult;",
+            "exception_handlers": [],
+            "instruction_count": 66,
+            "max_locals": 12,
+            "max_stack": 5,
+            "name": "useItemOn"
+          },
+          {
+            "access": 1,
+            "code_sha256": "fe1473689cdc1c3d48ab41d44eddacbd8b6278203adcf870a1e848cd331ca56b",
+            "code_size": 106,
+            "descriptor": "(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/item/Item$TooltipContext;Ljava/util/List;Lnet/minecraft/world/item/TooltipFlag;)V",
+            "exception_handlers": [],
+            "instruction_count": 43,
+            "max_locals": 7,
+            "max_stack": 4,
+            "name": "appendHoverText"
+          },
+          {
+            "access": 1,
+            "code_sha256": "35a33fbe1b8057b5960f178f4f4665c8cf731167c264b9faaffba5bfd7c19a20",
+            "code_size": 4,
+            "descriptor": "()Lnet/minecraft/world/item/Item;",
+            "exception_handlers": [],
+            "instruction_count": 2,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "asItem"
+          },
+          {
+            "access": 1,
+            "code_sha256": "fc259e73eec5256431526bfe164911431ca800de9d6034bbffcbf7406d0af072",
+            "code_size": 36,
+            "descriptor": "(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/Explosion;)V",
+            "exception_handlers": [],
+            "instruction_count": 16,
+            "max_locals": 7,
+            "max_stack": 2,
+            "name": "onBlockExploded"
+          },
+          {
+            "access": 4106,
+            "code_sha256": "4a798bc4383d6536673da69ec0cfb778506858df7a8caeac319f5f11108c62bd",
+            "code_size": 42,
+            "descriptor": "(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/core/Holder$Reference;)V",
+            "exception_handlers": [],
+            "instruction_count": 20,
+            "max_locals": 3,
+            "max_stack": 4,
+            "name": "lambda$playerDestroy$0"
+          }
+        ],
+        "superclass": "net/minecraft/world/level/block/SpawnerBlock"
+      },
+      "dev/shadowsoffire/apothic_spawners/block/ApothSpawnerItem": {
+        "class_sha256": "99b98f0df515179639be8b22352d50eef9b0db8ac6af1d59a6e328b0f7979d2a",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "c9756504eb86647f17f7c3673eb5662a089d87ac1c9f04fe03905f8ecfdc73df",
+            "code_size": 7,
+            "descriptor": "(Lnet/minecraft/world/level/block/Block;Lnet/minecraft/world/item/Item$Properties;)V",
+            "exception_handlers": [],
+            "instruction_count": 5,
+            "max_locals": 3,
+            "max_stack": 3,
+            "name": "<init>"
+          },
+          {
+            "access": 1,
+            "code_sha256": "a5d77aab77307f732217395bf83486bb6486f9dc5a4cf2bb17e6c209346fee7a",
+            "code_size": 3,
+            "descriptor": "(Lnet/minecraft/world/item/ItemStack;)Ljava/lang/String;",
+            "exception_handlers": [],
+            "instruction_count": 2,
+            "max_locals": 2,
+            "max_stack": 1,
+            "name": "getCreatorModId"
+          },
+          {
+            "access": 1,
+            "code_sha256": "7d23803a57dcfba86b8af78b9f07547559f3d239a10f4ad59191f8f270395f84",
+            "code_size": 216,
+            "descriptor": "(Lnet/minecraft/world/item/ItemStack;)Lnet/minecraft/network/chat/Component;",
+            "exception_handlers": [
+              {
+                "catch": "java/lang/Exception",
+                "end": 94,
+                "start": 30,
+                "target": 203
+              },
+              {
+                "catch": "java/lang/Exception",
+                "end": 202,
+                "start": 95,
+                "target": 203
+              }
+            ],
+            "instruction_count": 80,
+            "max_locals": 7,
+            "max_stack": 6,
+            "name": "getName"
+          }
+        ],
+        "superclass": "net/minecraft/world/item/BlockItem"
+      },
+      "dev/shadowsoffire/apothic_spawners/block/ApothSpawnerItem$1": {
+        "class_sha256": "85d8d934f6a3a8ddb862272a5d4fb96d943de37df85d3cb733c2f82eae13dde1",
+        "methods": [
+          {
+            "access": 8,
+            "code_sha256": "edeccefe1e6d8711c3874917fe7c6e0c25111917a524933a9b8374421049842a",
+            "code_size": 117,
+            "descriptor": "()V",
+            "exception_handlers": [
+              {
+                "catch": "java/lang/NoSuchFieldError",
+                "end": 20,
+                "start": 9,
+                "target": 23
+              },
+              {
+                "catch": "java/lang/NoSuchFieldError",
+                "end": 35,
+                "start": 24,
+                "target": 38
+              },
+              {
+                "catch": "java/lang/NoSuchFieldError",
+                "end": 50,
+                "start": 39,
+                "target": 53
+              },
+              {
+                "catch": "java/lang/NoSuchFieldError",
+                "end": 65,
+                "start": 54,
+                "target": 68
+              },
+              {
+                "catch": "java/lang/NoSuchFieldError",
+                "end": 80,
+                "start": 69,
+                "target": 83
+              },
+              {
+                "catch": "java/lang/NoSuchFieldError",
+                "end": 96,
+                "start": 84,
+                "target": 99
+              },
+              {
+                "catch": "java/lang/NoSuchFieldError",
+                "end": 112,
+                "start": 100,
+                "target": 115
+              }
+            ],
+            "instruction_count": 54,
+            "max_locals": 1,
+            "max_stack": 3,
+            "name": "<clinit>"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "dev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile": {
+        "class_sha256": "785cb6e2c72a8cb1e855ebaa8cf67564a7856346dc64ed24040023283e5465ef",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "6af3525880b646ae284c3a19403cb9cb88741ecfd4b02b579b2cc7bfb6e71661",
+            "code_size": 40,
+            "descriptor": "(Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;)V",
+            "exception_handlers": [],
+            "instruction_count": 22,
+            "max_locals": 3,
+            "max_stack": 4,
+            "name": "<init>"
+          },
+          {
+            "access": 1,
+            "code_sha256": "6982fc16a3f2d513c3205bafd3501d644faf329e2e8025b0adc3fcf5173f8147",
+            "code_size": 107,
+            "descriptor": "(Lnet/minecraft/nbt/CompoundTag;Lnet/minecraft/core/HolderLookup$Provider;)V",
+            "exception_handlers": [],
+            "instruction_count": 46,
+            "max_locals": 4,
+            "max_stack": 3,
+            "name": "saveAdditional"
+          },
+          {
+            "access": 1,
+            "code_sha256": "7b0f8bd90bc41a3313d207402f1e27b384f7c219e1ed732b5829d8c0ac975c9b",
+            "code_size": 240,
+            "descriptor": "(Lnet/minecraft/nbt/CompoundTag;Lnet/minecraft/core/HolderLookup$Provider;)V",
+            "exception_handlers": [
+              {
+                "catch": "java/lang/Exception",
+                "end": 115,
+                "start": 71,
+                "target": 118
+              }
+            ],
+            "instruction_count": 94,
+            "max_locals": 9,
+            "max_stack": 5,
+            "name": "loadAdditional"
+          },
+          {
+            "access": 1,
+            "code_sha256": "351482787419cb548e387866a5102826e1a8ad255b201e26e7dfdb36fe9daca7",
+            "code_size": 5,
+            "descriptor": "()Ljava/util/Map;",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "getStatsMap"
+          },
+          {
+            "access": 1,
+            "code_sha256": "85d26770fd4a48de59f70964ff3f08e2243f6d9c897910136273f9d9fa1dbbc0",
+            "code_size": 5,
+            "descriptor": "()Z",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "hasBeenModified"
+          },
+          {
+            "access": 1,
+            "code_sha256": "1bc0742f8eddfe343fdc27796c59d546ad50a2990d8bf38b363685a7a77b2912",
+            "code_size": 13,
+            "descriptor": "()Z",
+            "exception_handlers": [],
+            "instruction_count": 7,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "isUnstable"
+          },
+          {
+            "access": 1,
+            "code_sha256": "ba7ce27e600a06558516365f432197098ab4f42f0479edc9f34ded61554976d8",
+            "code_size": 115,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 54,
+            "max_locals": 2,
+            "max_stack": 5,
+            "name": "beginInstability"
+          },
+          {
+            "access": 2,
+            "code_sha256": "39c73bebabf568b0eceb116513d9b2aa498c4138bcc7a975a92ac9406dbf21db",
+            "code_size": 326,
+            "descriptor": "(Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/core/BlockPos;)V",
+            "exception_handlers": [],
+            "instruction_count": 149,
+            "max_locals": 16,
+            "max_stack": 10,
+            "name": "detonateUnstable"
+          },
+          {
+            "access": 10,
+            "code_sha256": "31ce32be61e88b2bbec65b71e85909c970e2860b95ababac9c2e83d346edaf20",
+            "code_size": 160,
+            "descriptor": "(Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/util/RandomSource;)V",
+            "exception_handlers": [],
+            "instruction_count": 77,
+            "max_locals": 11,
+            "max_stack": 10,
+            "name": "spawnUnstableLoot"
+          },
+          {
+            "access": 4106,
+            "code_sha256": "ecf0a458fe3cfb6b31de30d9e536ef613828c5148cc1a1f3e665a36c657266a7",
+            "code_size": 8,
+            "descriptor": "(Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/core/BlockPos;Lnet/minecraft/util/RandomSource;Lnet/minecraft/world/item/ItemStack;)V",
+            "exception_handlers": [],
+            "instruction_count": 6,
+            "max_locals": 4,
+            "max_stack": 4,
+            "name": "lambda$detonateUnstable$5"
+          },
+          {
+            "access": 4106,
+            "code_sha256": "3ed017cc3f3a4f78f53ccd5598f8c487121dc3b3e1e295f8dac57761a3f91a09",
+            "code_size": 24,
+            "descriptor": "(DDDLnet/minecraft/util/RandomSource;Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/world/entity/Entity;",
+            "exception_handlers": [],
+            "instruction_count": 12,
+            "max_locals": 8,
+            "max_stack": 9,
+            "name": "lambda$detonateUnstable$4"
+          },
+          {
+            "access": 4106,
+            "code_sha256": "1a3a8fa8d94e032684000c82a90b339158e0e6154eb44ab5120bc86462d5f654",
+            "code_size": 13,
+            "descriptor": "(Ljava/lang/String;)V",
+            "exception_handlers": [],
+            "instruction_count": 5,
+            "max_locals": 1,
+            "max_stack": 3,
+            "name": "lambda$loadAdditional$3"
+          },
+          {
+            "access": 4106,
+            "code_sha256": "f207c04b0aa020f289adef57437c22c0ef382be98600f4126728f95ec21a989a",
+            "code_size": 9,
+            "descriptor": "(Lnet/minecraft/nbt/CompoundTag;Lnet/minecraft/nbt/Tag;)V",
+            "exception_handlers": [],
+            "instruction_count": 6,
+            "max_locals": 2,
+            "max_stack": 3,
+            "name": "lambda$saveAdditional$2"
+          },
+          {
+            "access": 4106,
+            "code_sha256": "7639bf2d26f086e5496ee1ea2133d898264830b66f0fc6639a1befb06dbc2d20",
+            "code_size": 13,
+            "descriptor": "(Ljava/lang/String;)V",
+            "exception_handlers": [],
+            "instruction_count": 5,
+            "max_locals": 1,
+            "max_stack": 3,
+            "name": "lambda$saveAdditional$1"
+          },
+          {
+            "access": 4106,
+            "code_sha256": "18185cc3e31385208f9438eca29bfa0d33bdf44ee19711e9a684e70b4c6291e8",
+            "code_size": 67,
+            "descriptor": "(Lnet/minecraft/nbt/CompoundTag;Ldev/shadowsoffire/apothic_spawners/stats/SpawnerStat;Ljava/lang/Object;)V",
+            "exception_handlers": [
+              {
+                "catch": "java/lang/Exception",
+                "end": 39,
+                "start": 0,
+                "target": 42
+              }
+            ],
+            "instruction_count": 25,
+            "max_locals": 4,
+            "max_stack": 3,
+            "name": "lambda$saveAdditional$0"
+          },
+          {
+            "access": 4104,
+            "code_sha256": "8d1865bd647c076749233fa03b80b1af1f6aac4e3f3d452b92461ff796c58a7c",
+            "code_size": 5,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;)Lnet/minecraft/world/level/Level;",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "access$000"
+          }
+        ],
+        "superclass": "net/minecraft/world/level/block/entity/SpawnerBlockEntity"
+      },
+      "dev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile$SpawnerLogicExt": {
+        "class_sha256": "f13554d195044c2ce389eb2b799d4f261d21d46516b342249043515828b1fad7",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "0f128366463ee1bcaa2cbbd3ad67226c501db8e1a667eb970e45c12c87e1da41",
+            "code_size": 10,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;)V",
+            "exception_handlers": [],
+            "instruction_count": 6,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "<init>"
+          },
+          {
+            "access": 1,
+            "code_sha256": "2dc7c981aeb381c55802b33eac13ee2bd86aab6438aa76461fb96399c84d58c8",
+            "code_size": 43,
+            "descriptor": "(Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/level/Level;Lnet/minecraft/util/RandomSource;Lnet/minecraft/core/BlockPos;)V",
+            "exception_handlers": [],
+            "instruction_count": 23,
+            "max_locals": 5,
+            "max_stack": 5,
+            "name": "setEntityId"
+          },
+          {
+            "access": 1,
+            "code_sha256": "f57a7c05ea60e20a7984a9dd2475102287e68c100524091b119b8a3e97fcae87",
+            "code_size": 11,
+            "descriptor": "(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;I)V",
+            "exception_handlers": [],
+            "instruction_count": 7,
+            "max_locals": 4,
+            "max_stack": 5,
+            "name": "broadcastEvent"
+          },
+          {
+            "access": 1,
+            "code_sha256": "e4ef490de413a7c93bf094c5fdc5398799a45c9a8a04b4bad49a7cc7fe892c5f",
+            "code_size": 29,
+            "descriptor": "(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/SpawnData;)V",
+            "exception_handlers": [],
+            "instruction_count": 18,
+            "max_locals": 5,
+            "max_stack": 5,
+            "name": "setNextSpawnData"
+          },
+          {
+            "access": 1,
+            "code_sha256": "61cdc83074fedba0004b656411cc9510d51f1461396ad2ed54bf21f088664afc",
+            "code_size": 8,
+            "descriptor": "()Lcom/mojang/datafixers/util/Either;",
+            "exception_handlers": [],
+            "instruction_count": 4,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "getOwner"
+          },
+          {
+            "access": 4,
+            "code_sha256": "4c1d206eff4318d24a27e8e8a7a39ad78ee8b1b66a02487db34a0654390901e2",
+            "code_size": 71,
+            "descriptor": "(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;)Z",
+            "exception_handlers": [],
+            "instruction_count": 33,
+            "max_locals": 4,
+            "max_stack": 3,
+            "name": "isActivated"
+          },
+          {
+            "access": 2,
+            "code_sha256": "11d7dbc6959bb31f2cf88c6f446e0d95d088e7291ff5727a7b9e4232e919682d",
+            "code_size": 79,
+            "descriptor": "(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;)V",
+            "exception_handlers": [],
+            "instruction_count": 39,
+            "max_locals": 3,
+            "max_stack": 5,
+            "name": "delay"
+          },
+          {
+            "access": 1,
+            "code_sha256": "0a5987b276c9ab5a5c3ff4dd45b3d98882ca1c8a9c8cb8f2d4cb86dc0bc007b0",
+            "code_size": 321,
+            "descriptor": "(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;)V",
+            "exception_handlers": [],
+            "instruction_count": 161,
+            "max_locals": 17,
+            "max_stack": 14,
+            "name": "clientTick"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "spawnCount:I",
+                "offset": 104
+              },
+              {
+                "fact": "spawnRange:I",
+                "offset": 197
+              },
+              {
+                "fact": "IGNORE_CONDITIONS",
+                "offset": 333
+              },
+              {
+                "fact": "IGNORE_LIGHT",
+                "offset": 349
+              },
+              {
+                "fact": "maxNearbyEntities:I",
+                "offset": 543
+              }
+            ],
+            "code_sha256": "35dc8e46507aae3e42079a68d37c627f2d076e40763fcde5846937cc91420109",
+            "code_size": 796,
+            "descriptor": "(Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/core/BlockPos;)V",
+            "exception_handlers": [],
+            "instruction_count": 382,
+            "max_locals": 24,
+            "max_stack": 16,
+            "name": "serverTick"
+          },
+          {
+            "access": 1,
+            "code_sha256": "3f9fe42b20eaf1c4b3cf7fb7138e0ed6f55a2103281b2bfd1394de1cc1854aca",
+            "code_size": 105,
+            "descriptor": "(Lnet/minecraft/world/entity/Mob;Lnet/minecraft/world/level/ServerLevelAccessor;Lnet/minecraft/world/entity/MobSpawnType;Lnet/minecraft/world/level/SpawnData;Lnet/minecraft/world/level/BaseSpawner;)Z",
+            "exception_handlers": [],
+            "instruction_count": 47,
+            "max_locals": 7,
+            "max_stack": 6,
+            "name": "checkSpawnPositionSpawner"
+          },
+          {
+            "access": 2,
+            "code_sha256": "0bf05858f25bc0137909ed1324b360d9651ad9570776b4b8c85bd3d4023b39d7",
+            "code_size": 142,
+            "descriptor": "(Lnet/minecraft/world/level/SpawnData;Lnet/minecraft/world/entity/EntityType;Lnet/minecraft/world/level/ServerLevelAccessor;Lnet/minecraft/core/BlockPos;)Z",
+            "exception_handlers": [],
+            "instruction_count": 60,
+            "max_locals": 6,
+            "max_stack": 5,
+            "name": "checkSpawnRules"
+          },
+          {
+            "access": 2,
+            "code_sha256": "6642680fff7d0bc52bd9a07170f81e5b9a1134f29005789aa3e56b75081a823e",
+            "code_size": 11,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/stats/SpawnerStat;)Ljava/lang/Object;",
+            "exception_handlers": [],
+            "instruction_count": 5,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "getStatValue"
+          },
+          {
+            "access": 4098,
+            "anchors": [
+              {
+                "fact": "NO_AI",
+                "offset": 1
+              },
+              {
+                "fact": "YOUTHFUL",
+                "offset": 45
+              },
+              {
+                "fact": "SILENT",
+                "offset": 78
+              },
+              {
+                "fact": "INITIAL_HEALTH",
+                "offset": 99
+              },
+              {
+                "fact": "BURNING",
+                "offset": 151
+              },
+              {
+                "fact": "ECHOING",
+                "offset": 181
+              }
+            ],
+            "code_sha256": "3f3bef103499053048afa4afadd4f5229aad805243af203a770c1d0e27b226b5",
+            "code_size": 228,
+            "descriptor": "(Lnet/minecraft/world/entity/Entity;)V",
+            "exception_handlers": [],
+            "instruction_count": 98,
+            "max_locals": 3,
+            "max_stack": 4,
+            "name": "lambda$serverTick$2"
+          },
+          {
+            "access": 4106,
+            "code_sha256": "cdbd83584dbf1cf1715bd73268558706ba1781898dc20d905b0710934312757b",
+            "code_size": 22,
+            "descriptor": "(DDDLnet/minecraft/world/entity/Entity;)Lnet/minecraft/world/entity/Entity;",
+            "exception_handlers": [],
+            "instruction_count": 11,
+            "max_locals": 7,
+            "max_stack": 9,
+            "name": "lambda$serverTick$1"
+          },
+          {
+            "access": 4098,
+            "code_sha256": "ed3850286ecc801c8fb79627cac3a4b642bf0c7741cf1fe5cc611a7db44a6113",
+            "code_size": 14,
+            "descriptor": "(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/util/random/WeightedEntry$Wrapper;)V",
+            "exception_handlers": [],
+            "instruction_count": 8,
+            "max_locals": 4,
+            "max_stack": 4,
+            "name": "lambda$delay$0"
+          }
+        ],
+        "superclass": "net/minecraft/world/level/BaseSpawner"
+      },
+      "dev/shadowsoffire/apothic_spawners/block/LyingLevel": {
+        "class_sha256": "de83fec8921a317ad4cd69d3e9372dc7511dbc2d7fd12b86b006bc14a0632bbb",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "9edc539eff98a11be5f63d950f84b10c44a548bdd7d3b30279e5bdf2ceeb34c0",
+            "code_size": 10,
+            "descriptor": "(Lnet/minecraft/server/level/ServerLevel;)V",
+            "exception_handlers": [],
+            "instruction_count": 6,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "<init>"
+          },
+          {
+            "access": 1,
+            "code_sha256": "86b4733a3587c10a3fae65207b13ec07fd794aa774c8b8c1b85ffc55e889bb83",
+            "code_size": 6,
+            "descriptor": "(I)V",
+            "exception_handlers": [],
+            "instruction_count": 4,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "setFakeLightLevel"
+          },
+          {
+            "access": 1,
+            "code_sha256": "a9eca91b278fe9603da6eec5f252197ed62f178aad59949b2979c34497759d65",
+            "code_size": 8,
+            "descriptor": "()Lnet/minecraft/util/RandomSource;",
+            "exception_handlers": [],
+            "instruction_count": 4,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "getRandom"
+          },
+          {
+            "access": 1,
+            "code_sha256": "f650f27a9a39097b899faadb35b267fec7ad01828012dfe22127fbc56ea5e0ab",
+            "code_size": 8,
+            "descriptor": "()I",
+            "exception_handlers": [],
+            "instruction_count": 4,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "getSkyDarken"
+          },
+          {
+            "access": 1,
+            "code_sha256": "68fdbe08cd274c9efb1af59cdf8620e061d1986a67b3d560fff1f69bc6bdfdef",
+            "code_size": 8,
+            "descriptor": "()Lnet/minecraft/world/level/lighting/LevelLightEngine;",
+            "exception_handlers": [],
+            "instruction_count": 4,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "getLightEngine"
+          },
+          {
+            "access": 1,
+            "code_sha256": "668501b084f2dc96265ceb4e39579391868136fffaeab12c3f93e3c91daee2e4",
+            "code_size": 5,
+            "descriptor": "()Lnet/minecraft/server/level/ServerLevel;",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "getLevel"
+          },
+          {
+            "access": 1,
+            "code_sha256": "aceda4608e5634858ac4549a55517bda00affa5bf68ea34f6900b22cd5e1c892",
+            "code_size": 5,
+            "descriptor": "(Lnet/minecraft/world/level/LightLayer;Lnet/minecraft/core/BlockPos;)I",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 3,
+            "max_stack": 1,
+            "name": "getBrightness"
+          },
+          {
+            "access": 1,
+            "code_sha256": "aceda4608e5634858ac4549a55517bda00affa5bf68ea34f6900b22cd5e1c892",
+            "code_size": 5,
+            "descriptor": "(Lnet/minecraft/core/BlockPos;I)I",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 3,
+            "max_stack": 1,
+            "name": "getRawBrightness"
+          },
+          {
+            "access": 1,
+            "code_sha256": "f14085faf2c8182360aca88b124b35583da62c29df20fc3b4efee99e4d4b9591",
+            "code_size": 9,
+            "descriptor": "(Lnet/minecraft/core/BlockPos;)F",
+            "exception_handlers": [],
+            "instruction_count": 6,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "getLightLevelDependentMagicValue"
+          },
+          {
+            "access": 1,
+            "code_sha256": "2f7d799c1932e9e337ba85e42352f60cf44bb79dee662da94492e49d8b3b67fe",
+            "code_size": 12,
+            "descriptor": "(Lnet/minecraft/core/BlockPos;)F",
+            "exception_handlers": [],
+            "instruction_count": 8,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "getPathfindingCostFromLightLevels"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "dev/shadowsoffire/apothic_spawners/compat/SpawnerCategory": {
+        "class_sha256": "aaa6324662d9035baa45c7489d39c0149ce51c97062529a0572e20ad7d6f00c5",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "ddfb1cacba8e48de4027b720699bd434abe467b7cdae0649cacfa20a2456efd8",
+            "code_size": 113,
+            "descriptor": "(Lmezz/jei/api/gui/builder/IRecipeLayoutBuilder;Ldev/shadowsoffire/apothic_spawners/modifiers/SpawnerModifier;Lmezz/jei/api/recipe/IFocusGroup;)V",
+            "exception_handlers": [],
+            "instruction_count": 43,
+            "max_locals": 4,
+            "max_stack": 5,
+            "name": "setRecipe"
+          },
+          {
+            "access": 1,
+            "code_sha256": "f0bb8069d74dd66ea3215232e9a68a02d573c272b3dded5577e36e93c78c041a",
+            "code_size": 1182,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/modifiers/SpawnerModifier;Lmezz/jei/api/gui/ingredient/IRecipeSlotsView;Lnet/minecraft/client/gui/GuiGraphics;DD)V",
+            "exception_handlers": [],
+            "instruction_count": 522,
+            "max_locals": 22,
+            "max_stack": 11,
+            "name": "draw"
+          },
+          {
+            "access": 10,
+            "code_sha256": "07fb13ecca95a641dc1a3884d78503e82178f592247d39b6c92239b6083346e4",
+            "code_size": 52,
+            "descriptor": "(Lnet/minecraft/client/gui/screens/Screen;Lnet/minecraft/client/gui/GuiGraphics;Ljava/util/List;IIILnet/minecraft/client/gui/Font;)V",
+            "exception_handlers": [],
+            "instruction_count": 18,
+            "max_locals": 8,
+            "max_stack": 6,
+            "name": "renderComponentTooltip"
+          },
+          {
+            "access": 4161,
+            "code_sha256": "9a0b2fdf0d999cc6e67c75e58ee5750705ee9aa43c14d623dff9cffa47e0982d",
+            "code_size": 15,
+            "descriptor": "(Ljava/lang/Object;Lmezz/jei/api/gui/ingredient/IRecipeSlotsView;Lnet/minecraft/client/gui/GuiGraphics;DD)V",
+            "exception_handlers": [],
+            "instruction_count": 9,
+            "max_locals": 8,
+            "max_stack": 8,
+            "name": "draw"
+          },
+          {
+            "access": 4161,
+            "code_sha256": "e65170baa478aa1651a0714ca95926f716ea28251a10c3f131614036c1778b1c",
+            "code_size": 11,
+            "descriptor": "(Lmezz/jei/api/gui/builder/IRecipeLayoutBuilder;Ljava/lang/Object;Lmezz/jei/api/recipe/IFocusGroup;)V",
+            "exception_handlers": [],
+            "instruction_count": 7,
+            "max_locals": 4,
+            "max_stack": 4,
+            "name": "setRecipe"
+          },
+          {
+            "access": 4106,
+            "code_sha256": "d2d8cbc3567e9afef89eeac663efb6673579560ae85b772df03dee2f882840a6",
+            "code_size": 16,
+            "descriptor": "(Lnet/minecraft/client/gui/Font;ILnet/minecraft/network/chat/Component;)Ljava/util/List;",
+            "exception_handlers": [],
+            "instruction_count": 8,
+            "max_locals": 3,
+            "max_stack": 4,
+            "name": "lambda$renderComponentTooltip$0"
+          },
+          {
+            "access": 8,
+            "code_sha256": "7350e412b7384911855531c469da4d4d73b2367901a65ff540f6c7b2b5f167a8",
+            "code_size": 33,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 12,
+            "max_locals": 0,
+            "max_stack": 3,
+            "name": "<clinit>"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "dev/shadowsoffire/apothic_spawners/compat/SpawnerCategory$1": {
+        "class_sha256": "b385afa233a323f0c48bc9eeddfeb70908c03b2abfb4733fa125436b2ab68cc7",
+        "methods": [
+          {
+            "access": 8,
+            "code_sha256": "eaf2905718b636ee2d87bbc9af62ec4f64889d769048af30cfab8736576b396d",
+            "code_size": 40,
+            "descriptor": "()V",
+            "exception_handlers": [
+              {
+                "catch": "java/lang/NoSuchFieldError",
+                "end": 20,
+                "start": 9,
+                "target": 23
+              },
+              {
+                "catch": "java/lang/NoSuchFieldError",
+                "end": 35,
+                "start": 24,
+                "target": 38
+              }
+            ],
+            "instruction_count": 19,
+            "max_locals": 1,
+            "max_stack": 3,
+            "name": "<clinit>"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "dev/shadowsoffire/apothic_spawners/compat/SpawnerHwylaPlugin": {
+        "class_sha256": "baed4073adccba1ac94555f437b95cd7bc4a14394138f0b387dc0bdc5b63ceec",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "d6f7264189858f154b120ac2e9b76f4b4dae9ddb629e4ec627af7810207e1a24",
+            "code_size": 5,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "<init>"
+          },
+          {
+            "access": 1,
+            "code_sha256": "5fc58cfaaf7cf20318752716d6352cc73dd5e0b22c253e70e1d204aad07512c7",
+            "code_size": 10,
+            "descriptor": "(Lsnownee/jade/api/IWailaCommonRegistration;)V",
+            "exception_handlers": [],
+            "instruction_count": 5,
+            "max_locals": 2,
+            "max_stack": 3,
+            "name": "register"
+          },
+          {
+            "access": 1,
+            "code_sha256": "4086d1f8e911ed470205d68f46529135f192f60f5fd0cc1c7b6b73e4aa5df4cc",
+            "code_size": 10,
+            "descriptor": "(Lsnownee/jade/api/IWailaClientRegistration;)V",
+            "exception_handlers": [],
+            "instruction_count": 5,
+            "max_locals": 2,
+            "max_stack": 3,
+            "name": "registerClient"
+          },
+          {
+            "access": 1,
+            "code_sha256": "62d244d7093e058fc3068a64bcb3f165f18ddfaa905d3de34d8de8d825b0d93e",
+            "code_size": 81,
+            "descriptor": "(Lsnownee/jade/api/ITooltip;Lsnownee/jade/api/BlockAccessor;Lsnownee/jade/api/config/IPluginConfig;)V",
+            "exception_handlers": [],
+            "instruction_count": 32,
+            "max_locals": 5,
+            "max_stack": 4,
+            "name": "appendTooltip"
+          },
+          {
+            "access": 1,
+            "code_sha256": "855dc1e4a9b6ad48241ed9495886bc29f777c57b30eb6d07dd2177db8aae98dc",
+            "code_size": 37,
+            "descriptor": "(Lnet/minecraft/nbt/CompoundTag;Lsnownee/jade/api/BlockAccessor;)V",
+            "exception_handlers": [],
+            "instruction_count": 16,
+            "max_locals": 5,
+            "max_stack": 3,
+            "name": "appendServerData"
+          },
+          {
+            "access": 1,
+            "code_sha256": "67ad9067b26a8acfba1225786e0da4551fc5a346d80b17d442699e973e7f2c50",
+            "code_size": 6,
+            "descriptor": "()Lnet/minecraft/resources/ResourceLocation;",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "getUid"
+          },
+          {
+            "access": 4161,
+            "code_sha256": "15350fd5d94595491997ca1eae341a6c4f7cf2b92d83502561275874e9a84a65",
+            "code_size": 11,
+            "descriptor": "(Lsnownee/jade/api/ITooltip;Lsnownee/jade/api/Accessor;Lsnownee/jade/api/config/IPluginConfig;)V",
+            "exception_handlers": [],
+            "instruction_count": 7,
+            "max_locals": 4,
+            "max_stack": 4,
+            "name": "appendTooltip"
+          },
+          {
+            "access": 4161,
+            "code_sha256": "79aa8c3d4855f99697611fb46c2fc40cd828c576b0388da0968912692088af64",
+            "code_size": 10,
+            "descriptor": "(Lnet/minecraft/nbt/CompoundTag;Lsnownee/jade/api/Accessor;)V",
+            "exception_handlers": [],
+            "instruction_count": 6,
+            "max_locals": 3,
+            "max_stack": 3,
+            "name": "appendServerData"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "dev/shadowsoffire/apothic_spawners/compat/SpawnerJEIPlugin": {
+        "class_sha256": "e9b12439207ae42d54218da4f5a725401ebcf1986e627515604c05915efaa881",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "d6f7264189858f154b120ac2e9b76f4b4dae9ddb629e4ec627af7810207e1a24",
+            "code_size": 5,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "<init>"
+          },
+          {
+            "access": 1,
+            "code_sha256": "e1eae663f79a8a241d65055c346843a34fdae6c22e9c97bc1900619e0a413e04",
+            "code_size": 271,
+            "descriptor": "(Lmezz/jei/api/registration/IRecipeRegistration;)V",
+            "exception_handlers": [],
+            "instruction_count": 107,
+            "max_locals": 5,
+            "max_stack": 14,
+            "name": "registerRecipes"
+          },
+          {
+            "access": 1,
+            "code_sha256": "1302dc509530a74b24ccc0e3e46586c928c05242dfa796222aae2c25da82f9c1",
+            "code_size": 27,
+            "descriptor": "(Lmezz/jei/api/registration/IRecipeCatalystRegistration;)V",
+            "exception_handlers": [],
+            "instruction_count": 13,
+            "max_locals": 2,
+            "max_stack": 6,
+            "name": "registerRecipeCatalysts"
+          },
+          {
+            "access": 1,
+            "code_sha256": "841b6d8c40eb68350eefc781827385948f91d2abb586adcdf2679e88f7df7010",
+            "code_size": 32,
+            "descriptor": "(Lmezz/jei/api/registration/IRecipeCategoryRegistration;)V",
+            "exception_handlers": [],
+            "instruction_count": 14,
+            "max_locals": 2,
+            "max_stack": 7,
+            "name": "registerCategories"
+          },
+          {
+            "access": 1,
+            "code_sha256": "872d56c11f37cb36a6ea0f290f0347e503095a0fcc90c6db59f110d625318c04",
+            "code_size": 6,
+            "descriptor": "()Lnet/minecraft/resources/ResourceLocation;",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "getPluginUid"
+          },
+          {
+            "access": 4106,
+            "code_sha256": "4d9b89327d3f54a6b163c5f1e05b6e34e6184282d8a06e0240e8a1b5dc5cd5b6",
+            "code_size": 57,
+            "descriptor": "(Lmezz/jei/api/registration/IRecipeRegistration;Lnet/minecraft/core/Holder$Reference;)V",
+            "exception_handlers": [],
+            "instruction_count": 27,
+            "max_locals": 2,
+            "max_stack": 13,
+            "name": "lambda$registerRecipes$1"
+          },
+          {
+            "access": 4106,
+            "code_sha256": "cbd0b60a71cace13bcfd564eb9dcd889eca19bea6b4d38a84fd5230846de70a2",
+            "code_size": 13,
+            "descriptor": "(Lnet/minecraft/world/item/crafting/RecipeHolder;Lnet/minecraft/world/item/crafting/RecipeHolder;)I",
+            "exception_handlers": [],
+            "instruction_count": 7,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "lambda$registerRecipes$0"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "dev/shadowsoffire/apothic_spawners/mixin/BlocksMixin": {
+        "class_sha256": "4f3f26fce25ed9bf2af6f64193b7eb10f3d6f85c3ec0e2e4428bde0512dce19e",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "d6f7264189858f154b120ac2e9b76f4b4dae9ddb629e4ec627af7810207e1a24",
+            "code_size": 5,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "<init>"
+          },
+          {
+            "access": 10,
+            "code_sha256": "e44c22a48499bd7dce73fdc67263104ac4dc9db8316c37ee7f811e9fcfa969a6",
+            "code_size": 9,
+            "descriptor": "(Lnet/minecraft/world/level/block/state/BlockBehaviour$Properties;)Lnet/minecraft/world/level/block/SpawnerBlock;",
+            "exception_handlers": [],
+            "instruction_count": 5,
+            "max_locals": 1,
+            "max_stack": 3,
+            "name": "apoth_overrideSpawnerBlock"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "dev/shadowsoffire/apothic_spawners/mixin/ItemsMixin": {
+        "class_sha256": "cf40a6659281aea212b53bd30ae30f4db7e501a5258e5bb0d4b9b960b70ef202",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "d6f7264189858f154b120ac2e9b76f4b4dae9ddb629e4ec627af7810207e1a24",
+            "code_size": 5,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "<init>"
+          },
+          {
+            "access": 9,
+            "code_sha256": "c2c86aed8795b242141aac670642d9f0047d00ba67872d4e73d0890ffde20f89",
+            "code_size": 10,
+            "descriptor": "(Lnet/minecraft/world/item/BlockItem;)Lnet/minecraft/world/item/Item;",
+            "exception_handlers": [],
+            "instruction_count": 5,
+            "max_locals": 1,
+            "max_stack": 3,
+            "name": "registerBlock"
+          },
+          {
+            "access": 10,
+            "code_sha256": "256d884c558715e33c218d9d37a4bc0c547dd8c02d0959fbe9fa17a51d25c97b",
+            "code_size": 30,
+            "descriptor": "(Lnet/minecraft/world/level/block/Block;Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfoReturnable;)V",
+            "exception_handlers": [],
+            "instruction_count": 14,
+            "max_locals": 2,
+            "max_stack": 6,
+            "name": "apoth_replaceSpawnerItem"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "dev/shadowsoffire/apothic_spawners/modifiers/SpawnerModifier": {
+        "class_sha256": "b4ea96f5609537e9525390173bea211d1e945a1c6e68e0cb84257bd9c993f1d9",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "77c9eacb13022f283a458e289d277cbc80dc8995f9509d268ccd8107bf016a52",
+            "code_size": 29,
+            "descriptor": "(Lnet/minecraft/world/item/crafting/Ingredient;Lnet/minecraft/world/item/crafting/Ingredient;ZLjava/util/List;)V",
+            "exception_handlers": [],
+            "instruction_count": 16,
+            "max_locals": 5,
+            "max_stack": 2,
+            "name": "<init>"
+          },
+          {
+            "access": 1,
+            "code_sha256": "a3bf46a32b383246e1be132bf4896bfd5bb2d5c3cacea0f4932c4a51509bb106",
+            "code_size": 34,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/item/ItemStack;)Z",
+            "exception_handlers": [],
+            "instruction_count": 18,
+            "max_locals": 4,
+            "max_stack": 2,
+            "name": "matches"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "StatModifier.apply:",
+                "offset": 35
+              },
+              {
+                "fact": "setChanged:",
+                "offset": 44
+              }
+            ],
+            "code_sha256": "e79b864b76c8f5182d9e7820450f5c728ad307bed361416bddcf23053f37f51b",
+            "code_size": 52,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;)Z",
+            "exception_handlers": [],
+            "instruction_count": 24,
+            "max_locals": 5,
+            "max_stack": 2,
+            "name": "apply"
+          },
+          {
+            "access": 1,
+            "code_sha256": "e88f57acb743f9814252b0b6da76241e43852e726e8114d0947084449c5d49e9",
+            "code_size": 5,
+            "descriptor": "()Z",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "consumesOffhand"
+          },
+          {
+            "access": 1,
+            "code_sha256": "668501b084f2dc96265ceb4e39579391868136fffaeab12c3f93e3c91daee2e4",
+            "code_size": 5,
+            "descriptor": "()Lnet/minecraft/world/item/crafting/Ingredient;",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "getMainhandInput"
+          },
+          {
+            "access": 1,
+            "code_sha256": "d0cf9f922ab010f8c80625ee6685ff3cb0a085a2217bde1a5d580997c5014bcb",
+            "code_size": 5,
+            "descriptor": "()Lnet/minecraft/world/item/crafting/Ingredient;",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "getOffhandInput"
+          },
+          {
+            "access": 1,
+            "code_sha256": "1ac2df7ba3a2c6e5813993ef99152a042e99a0448328ecb2bc980ff489723a92",
+            "code_size": 5,
+            "descriptor": "()Ljava/util/List;",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "getStatModifiers"
+          },
+          {
+            "access": 1,
+            "code_sha256": "42ca1f85243342bd41983ab86f2235408fa46ded7466d4525196f66b9dbb5f3e",
+            "code_size": 2,
+            "descriptor": "(Lnet/minecraft/world/item/crafting/RecipeInput;Lnet/minecraft/world/level/Level;)Z",
+            "exception_handlers": [],
+            "instruction_count": 2,
+            "max_locals": 3,
+            "max_stack": 1,
+            "name": "matches"
+          },
+          {
+            "access": 1,
+            "code_sha256": "b461d9381149d14efdefed4efa69e77a5eac52b9fb77855496b452373a0bf2cd",
+            "code_size": 4,
+            "descriptor": "(Lnet/minecraft/world/item/crafting/RecipeInput;Lnet/minecraft/core/HolderLookup$Provider;)Lnet/minecraft/world/item/ItemStack;",
+            "exception_handlers": [],
+            "instruction_count": 2,
+            "max_locals": 3,
+            "max_stack": 1,
+            "name": "assemble"
+          },
+          {
+            "access": 1,
+            "code_sha256": "42ca1f85243342bd41983ab86f2235408fa46ded7466d4525196f66b9dbb5f3e",
+            "code_size": 2,
+            "descriptor": "(II)Z",
+            "exception_handlers": [],
+            "instruction_count": 2,
+            "max_locals": 3,
+            "max_stack": 1,
+            "name": "canCraftInDimensions"
+          },
+          {
+            "access": 1,
+            "code_sha256": "b461d9381149d14efdefed4efa69e77a5eac52b9fb77855496b452373a0bf2cd",
+            "code_size": 4,
+            "descriptor": "(Lnet/minecraft/core/HolderLookup$Provider;)Lnet/minecraft/world/item/ItemStack;",
+            "exception_handlers": [],
+            "instruction_count": 2,
+            "max_locals": 2,
+            "max_stack": 1,
+            "name": "getResultItem"
+          },
+          {
+            "access": 1,
+            "code_sha256": "1d4840574d201e7d08989aa18a4c1a7bfcee8f4a11de72030e9dc285adecf38b",
+            "code_size": 4,
+            "descriptor": "()Lnet/minecraft/world/item/crafting/RecipeSerializer;",
+            "exception_handlers": [],
+            "instruction_count": 2,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "getSerializer"
+          },
+          {
+            "access": 1,
+            "code_sha256": "a9e115401ff325a6fc076e4ea9dae36438cb2913f0ef17908bd913ecabdce4bb",
+            "code_size": 12,
+            "descriptor": "()Lnet/minecraft/world/item/crafting/RecipeType;",
+            "exception_handlers": [],
+            "instruction_count": 4,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "getType"
+          },
+          {
+            "access": 9,
+            "anchors": [
+              {
+                "fact": "Stream.sorted:",
+                "offset": 41
+              },
+              {
+                "fact": "Stream.findFirst:",
+                "offset": 59
+              }
+            ],
+            "code_sha256": "5f3207414e7bba3ee5e025557f5eb5587efedbd76c05b737f02871364de278a1",
+            "code_size": 72,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/item/ItemStack;)Ldev/shadowsoffire/apothic_spawners/modifiers/SpawnerModifier;",
+            "exception_handlers": [],
+            "instruction_count": 22,
+            "max_locals": 3,
+            "max_stack": 4,
+            "name": "findMatch"
+          },
+          {
+            "access": 4106,
+            "code_sha256": "2630f92f4ce28a12f7d8330e9ca2ecd495e48b82bf25a2568e5aa3e47d8aafcf",
+            "code_size": 8,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/item/ItemStack;Ldev/shadowsoffire/apothic_spawners/modifiers/SpawnerModifier;)Z",
+            "exception_handlers": [],
+            "instruction_count": 6,
+            "max_locals": 4,
+            "max_stack": 4,
+            "name": "lambda$findMatch$2"
+          },
+          {
+            "access": 4106,
+            "code_sha256": "f1a5f1c67f5b2fd4b06b0f60f3047c93561e666051a10e8305199620a74345b1",
+            "code_size": 30,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/modifiers/SpawnerModifier;Ldev/shadowsoffire/apothic_spawners/modifiers/SpawnerModifier;)I",
+            "exception_handlers": [],
+            "instruction_count": 14,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "lambda$findMatch$1"
+          },
+          {
+            "access": 4106,
+            "code_sha256": "93a50d3dfe972cd630dbe3cb79685c1c61591d7c5cbd0b1a143df1aef3f6d558",
+            "code_size": 98,
+            "descriptor": "(Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;",
+            "exception_handlers": [],
+            "instruction_count": 30,
+            "max_locals": 1,
+            "max_stack": 6,
+            "name": "lambda$static$0"
+          },
+          {
+            "access": 8,
+            "code_sha256": "c4494c632ec2f6e08b00a9cf00ea4ef65b36e0ad52e03190f25d91c2042841ba",
+            "code_size": 22,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 8,
+            "max_locals": 0,
+            "max_stack": 2,
+            "name": "<clinit>"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "dev/shadowsoffire/apothic_spawners/modifiers/SpawnerModifier$Serializer": {
+        "class_sha256": "55d51888f95d3bb8bee88897a81f894bf7228375b35023b5f79d2980fad61a35",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "f505b983c4f4f3c05a3803a2e546ff39a9dc91fe694f2ee5fc0f3dc04fa27cd4",
+            "code_size": 22,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 8,
+            "max_locals": 1,
+            "max_stack": 3,
+            "name": "<init>"
+          },
+          {
+            "access": 1,
+            "code_sha256": "0774eafca420eb9621bd810107fd0d9aa29bd0e4daba9597bd9983ab78b0746a",
+            "code_size": 4,
+            "descriptor": "()Lcom/mojang/serialization/MapCodec;",
+            "exception_handlers": [],
+            "instruction_count": 2,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "codec"
+          },
+          {
+            "access": 1,
+            "code_sha256": "f66e8250518af8e7eba2e824a653290c86670b3fe30fd9f290298cfd4523f135",
+            "code_size": 5,
+            "descriptor": "()Lnet/minecraft/network/codec/StreamCodec;",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "streamCodec"
+          },
+          {
+            "access": 9,
+            "code_sha256": "5dc9fd5c67b0329a4646594d00be4aff21b6c5ba89f445600909762887428c21",
+            "code_size": 87,
+            "descriptor": "(Lnet/minecraft/network/RegistryFriendlyByteBuf;)Ldev/shadowsoffire/apothic_spawners/modifiers/SpawnerModifier;",
+            "exception_handlers": [],
+            "instruction_count": 40,
+            "max_locals": 7,
+            "max_stack": 6,
+            "name": "read"
+          },
+          {
+            "access": 9,
+            "code_sha256": "d6ceba3d25d6499d8e6d42565fec6c05e83af8c081335fc5607575e796ea6f94",
+            "code_size": 65,
+            "descriptor": "(Lnet/minecraft/network/RegistryFriendlyByteBuf;Ldev/shadowsoffire/apothic_spawners/modifiers/SpawnerModifier;)V",
+            "exception_handlers": [],
+            "instruction_count": 27,
+            "max_locals": 2,
+            "max_stack": 3,
+            "name": "write"
+          },
+          {
+            "access": 4106,
+            "code_sha256": "750c57ea29b40467839ef6107c31979ee15e0c47a6e6ca82abf8f893127e2e4a",
+            "code_size": 6,
+            "descriptor": "(Lnet/minecraft/network/RegistryFriendlyByteBuf;Ldev/shadowsoffire/apothic_spawners/modifiers/StatModifier;)V",
+            "exception_handlers": [],
+            "instruction_count": 4,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "lambda$write$0"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "dev/shadowsoffire/apothic_spawners/modifiers/StatModifier": {
+        "class_sha256": "ea0695ed425d0e115bb2472688b0a1a3f1f06af7a6480da631b951ebf10351ee",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "e14c5ce936366bc8b27a452e574437e05f93b893029fb36ff123d26a84355e7d",
+            "code_size": 16,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/stats/SpawnerStat;Ljava/lang/Object;)V",
+            "exception_handlers": [],
+            "instruction_count": 8,
+            "max_locals": 3,
+            "max_stack": 6,
+            "name": "<init>"
+          },
+          {
+            "access": 1,
+            "code_sha256": "e985bb0f9d275a5f4722441a33c6118badcc4ea6ed50bd2ad65233c80bd1883d",
+            "code_size": 32,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/stats/SpawnerStat;Ljava/lang/Object;Ljava/util/Optional;Ljava/util/Optional;Ldev/shadowsoffire/apothic_spawners/modifiers/StatModifier$Mode;)V",
+            "exception_handlers": [],
+            "instruction_count": 18,
+            "max_locals": 6,
+            "max_stack": 2,
+            "name": "<init>"
+          },
+          {
+            "access": 1,
+            "anchors": [
+              {
+                "fact": "SpawnerStat.applyModifier:",
+                "offset": 59
+              },
+              {
+                "fact": "if_acmpne 88",
+                "offset": 81
+              },
+              {
+                "fact": "SpawnerStat.setValue:",
+                "offset": 97
+              }
+            ],
+            "code_sha256": "47e9726937eba5e1b78a04cba5b137879b1d5efb8ed068c59c70d0d54ec3ad7b",
+            "code_size": 104,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;)Z",
+            "exception_handlers": [],
+            "instruction_count": 38,
+            "max_locals": 2,
+            "max_stack": 5,
+            "name": "apply"
+          },
+          {
+            "access": 1,
+            "code_sha256": "711b0159a9017d48b290aad55d66e3571c143d9838143c91ab3d3bf8ce709c38",
+            "code_size": 14,
+            "descriptor": "()Ljava/lang/String;",
+            "exception_handlers": [],
+            "instruction_count": 6,
+            "max_locals": 1,
+            "max_stack": 2,
+            "name": "getFormattedValue"
+          },
+          {
+            "access": 1,
+            "code_sha256": "6fd9f59037935d93e09c70acd370be73aed6f92d0a8b6d920ede1fb5b55650b8",
+            "code_size": 47,
+            "descriptor": "(Lnet/minecraft/network/FriendlyByteBuf;)V",
+            "exception_handlers": [],
+            "instruction_count": 19,
+            "max_locals": 2,
+            "max_stack": 4,
+            "name": "write"
+          },
+          {
+            "access": 9,
+            "code_sha256": "7cbb394f36afa6b67dc2b677c15fb583571c5f732662c6eac05909511cc4dab8",
+            "code_size": 50,
+            "descriptor": "(Lnet/minecraft/network/FriendlyByteBuf;)Ldev/shadowsoffire/apothic_spawners/modifiers/StatModifier;",
+            "exception_handlers": [],
+            "instruction_count": 18,
+            "max_locals": 2,
+            "max_stack": 3,
+            "name": "read"
+          },
+          {
+            "access": 9,
+            "code_sha256": "d644b87aadf43a14134b4b5aa70cb1f39af9847f6bde992d84ed7cb3a8939cb8",
+            "code_size": 18,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/stats/SpawnerStat;)Lcom/mojang/serialization/MapCodec;",
+            "exception_handlers": [],
+            "instruction_count": 6,
+            "max_locals": 1,
+            "max_stack": 3,
+            "name": "modifierCodec"
+          },
+          {
+            "access": 10,
+            "code_sha256": "a5a57bf6d475d38ca52fef0c7b8fbfa8679575c037af6948f6d282135d104a53",
+            "code_size": 10,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/stats/SpawnerStat;)Lcom/mojang/serialization/MapCodec;",
+            "exception_handlers": [],
+            "instruction_count": 4,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "createModifierCodec"
+          },
+          {
+            "access": 1,
+            "code_sha256": "668501b084f2dc96265ceb4e39579391868136fffaeab12c3f93e3c91daee2e4",
+            "code_size": 5,
+            "descriptor": "()Ldev/shadowsoffire/apothic_spawners/stats/SpawnerStat;",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "stat"
+          },
+          {
+            "access": 1,
+            "code_sha256": "d0cf9f922ab010f8c80625ee6685ff3cb0a085a2217bde1a5d580997c5014bcb",
+            "code_size": 5,
+            "descriptor": "()Ljava/lang/Object;",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "value"
+          },
+          {
+            "access": 1,
+            "code_sha256": "81c401d3b165002f08397c47f28abed78c3b534f9c49837b7bc8614c63222be8",
+            "code_size": 5,
+            "descriptor": "()Ljava/util/Optional;",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "min"
+          },
+          {
+            "access": 1,
+            "code_sha256": "f66e8250518af8e7eba2e824a653290c86670b3fe30fd9f290298cfd4523f135",
+            "code_size": 5,
+            "descriptor": "()Ljava/util/Optional;",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "max"
+          },
+          {
+            "access": 1,
+            "code_sha256": "0fbdf12e3c14b4247d4a032174948df3d0189afc28989b2075c42b7c33cae81d",
+            "code_size": 5,
+            "descriptor": "()Ldev/shadowsoffire/apothic_spawners/modifiers/StatModifier$Mode;",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "mode"
+          },
+          {
+            "access": 4106,
+            "code_sha256": "fd0f6fd558da1ff6573986177ab5145751b433da804dc18775df97c72e7cf779",
+            "code_size": 99,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/stats/SpawnerStat;Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;",
+            "exception_handlers": [],
+            "instruction_count": 31,
+            "max_locals": 2,
+            "max_stack": 7,
+            "name": "lambda$createModifierCodec$3"
+          },
+          {
+            "access": 4106,
+            "code_sha256": "34cc7f7884b72c53b74bc5f50073351f398687850db67a6bc13fd90307672659",
+            "code_size": 14,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/stats/SpawnerStat;Ljava/lang/Object;Ljava/util/Optional;Ljava/util/Optional;Ldev/shadowsoffire/apothic_spawners/modifiers/StatModifier$Mode;)Ldev/shadowsoffire/apothic_spawners/modifiers/StatModifier;",
+            "exception_handlers": [],
+            "instruction_count": 9,
+            "max_locals": 5,
+            "max_stack": 7,
+            "name": "lambda$createModifierCodec$2"
+          },
+          {
+            "access": 4106,
+            "code_sha256": "cc444743e79f013c9d58cb0ea5c4da1ded711fe434b02a85fc14e0d3197701ea",
+            "code_size": 5,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/stats/SpawnerStat;)Lcom/mojang/serialization/MapCodec;",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "lambda$modifierCodec$1"
+          },
+          {
+            "access": 4106,
+            "code_sha256": "2aa3d93cea09840b9c160ee0d4350f05a8093e87442ea7e25c1f6a7771098bbe",
+            "code_size": 24,
+            "descriptor": "()Lcom/mojang/serialization/Codec;",
+            "exception_handlers": [],
+            "instruction_count": 6,
+            "max_locals": 0,
+            "max_stack": 3,
+            "name": "lambda$static$0"
+          },
+          {
+            "access": 8,
+            "code_sha256": "209370ed10b229464c2eb67cbab6b3812e3f5d6703f245a08b71c1639882bfc3",
+            "code_size": 22,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 8,
+            "max_locals": 0,
+            "max_stack": 2,
+            "name": "<clinit>"
+          }
+        ],
+        "superclass": "java/lang/Record"
+      },
+      "dev/shadowsoffire/apothic_spawners/modifiers/StatModifier$Mode": {
+        "class_sha256": "f5a5e4d547cd845e0cc76278987b29dc36d12f042aaefc66ed6ddc79514ec969",
+        "methods": [
+          {
+            "access": 2,
+            "code_sha256": "ad7ad13b8166367e3386b61c9aa6a8be96cbd4a6c8017c293763de853a50ad57",
+            "code_size": 12,
+            "descriptor": "(Ljava/lang/String;ILjava/lang/String;)V",
+            "exception_handlers": [],
+            "instruction_count": 8,
+            "max_locals": 4,
+            "max_stack": 3,
+            "name": "<init>"
+          },
+          {
+            "access": 1,
+            "code_sha256": "b3cd15da2b7c2041a0b0821d667e487737d3004b06bd3a3d10954898a3eaa9ce",
+            "code_size": 5,
+            "descriptor": "()Ljava/lang/String;",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "getSerializedName"
+          },
+          {
+            "access": 8,
+            "code_sha256": "a2940734ab2b67a059e66bdb90120f54e7106570c1315cf3d5cdf11b75059abd",
+            "code_size": 79,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 29,
+            "max_locals": 0,
+            "max_stack": 5,
+            "name": "<clinit>"
+          }
+        ],
+        "superclass": "java/lang/Enum"
+      },
+      "dev/shadowsoffire/apothic_spawners/stats/BooleanStat": {
+        "class_sha256": "7362dcc5ac6e58ea74660028e09c490f64945fd7b465db1d866f0460ce08a2a4",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "405f81f0b51683db4ab14a729fb164a2c889439967d0bfe6248ebe8183a4873d",
+            "code_size": 6,
+            "descriptor": "(Ljava/lang/Boolean;)V",
+            "exception_handlers": [],
+            "instruction_count": 4,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "<init>"
+          },
+          {
+            "access": 1,
+            "code_sha256": "175d7611e15ddf94bc7b3a3d9cab3d8862f9215ade20028a78378158b9b8d0a7",
+            "code_size": 4,
+            "descriptor": "()Lcom/mojang/serialization/Codec;",
+            "exception_handlers": [],
+            "instruction_count": 2,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "getValueCodec"
+          },
+          {
+            "access": 1,
+            "code_sha256": "356f34a6a7dd32ea3db2e31e0f2c63c10f1a8b8151b1fc76e07c637f95ce8b2b",
+            "code_size": 11,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;)Lnet/minecraft/network/chat/Component;",
+            "exception_handlers": [],
+            "instruction_count": 5,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "getTooltipImpl"
+          },
+          {
+            "access": 1,
+            "code_sha256": "459ab58ecadd0dea2fb342b87f52ea2fb1fcd7ec3a1f247a8fc3bd9a0dff8e03",
+            "code_size": 41,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;Ljava/lang/Boolean;Ljava/util/Optional;Ljava/util/Optional;)Z",
+            "exception_handlers": [],
+            "instruction_count": 21,
+            "max_locals": 6,
+            "max_stack": 3,
+            "name": "applyModifier"
+          },
+          {
+            "access": 4161,
+            "code_sha256": "754bedb97547e8b0b0df83029734970dd90a02f8e172bc79ae5ac339ea1de1d5",
+            "code_size": 13,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;Ljava/lang/Object;Ljava/util/Optional;Ljava/util/Optional;)Z",
+            "exception_handlers": [],
+            "instruction_count": 8,
+            "max_locals": 5,
+            "max_stack": 5,
+            "name": "applyModifier"
+          }
+        ],
+        "superclass": "dev/shadowsoffire/apothic_spawners/stats/CustomStat"
+      },
+      "dev/shadowsoffire/apothic_spawners/stats/CustomStat": {
+        "class_sha256": "2a2ecca053bcc20510e2d6510259d2bd0ac21d54296234f74db82a4021aeee9a",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "9edc539eff98a11be5f63d950f84b10c44a548bdd7d3b30279e5bdf2ceeb34c0",
+            "code_size": 10,
+            "descriptor": "(Ljava/lang/Object;)V",
+            "exception_handlers": [],
+            "instruction_count": 6,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "<init>"
+          },
+          {
+            "access": 1,
+            "code_sha256": "40a3024376906f47e06008df01dc4a0264a83fe88475c0fed85de6d52d5960c4",
+            "code_size": 15,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;)Ljava/lang/Object;",
+            "exception_handlers": [],
+            "instruction_count": 7,
+            "max_locals": 2,
+            "max_stack": 3,
+            "name": "getValue"
+          },
+          {
+            "access": 1,
+            "code_sha256": "b0a0fb522e6e061d548cbdc0b705c0584b816848c9bc5d13d5cc944270af2ba6",
+            "code_size": 13,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;Ljava/lang/Object;)V",
+            "exception_handlers": [],
+            "instruction_count": 7,
+            "max_locals": 3,
+            "max_stack": 3,
+            "name": "setValue"
+          },
+          {
+            "access": 17,
+            "code_sha256": "6a67ab6ed4057f5556cd6cd6ab777988cebe7617c319c3b7155ea363d2244e37",
+            "code_size": 24,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;)Lnet/minecraft/network/chat/Component;",
+            "exception_handlers": [],
+            "instruction_count": 12,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "getTooltip"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "dev/shadowsoffire/apothic_spawners/stats/LevelStat": {
+        "class_sha256": "338479893d7161f80ef78c9d852bfaba9dc4514353c8f1a7f4c365c537ac6a7a",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "405f81f0b51683db4ab14a729fb164a2c889439967d0bfe6248ebe8183a4873d",
+            "code_size": 6,
+            "descriptor": "(Ljava/lang/Integer;)V",
+            "exception_handlers": [],
+            "instruction_count": 4,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "<init>"
+          },
+          {
+            "access": 1,
+            "code_sha256": "175d7611e15ddf94bc7b3a3d9cab3d8862f9215ade20028a78378158b9b8d0a7",
+            "code_size": 4,
+            "descriptor": "()Lcom/mojang/serialization/Codec;",
+            "exception_handlers": [],
+            "instruction_count": 2,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "getValueCodec"
+          },
+          {
+            "access": 1,
+            "code_sha256": "abe456100e42672ec2f6c11d3dcb9afd7bd70861e9593e5a99b655346fd5fc24",
+            "code_size": 51,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;Ljava/lang/Integer;Ljava/util/Optional;Ljava/util/Optional;)Z",
+            "exception_handlers": [],
+            "instruction_count": 27,
+            "max_locals": 6,
+            "max_stack": 6,
+            "name": "applyModifier"
+          },
+          {
+            "access": 2,
+            "code_sha256": "9d6d9ae13fca65d6dfdb64ec5ab9e060bb451f48662a4907bee011e8c491ec65",
+            "code_size": 58,
+            "descriptor": "(Ljava/lang/Integer;Ljava/util/Optional;Ljava/util/Optional;)Ljava/lang/Integer;",
+            "exception_handlers": [],
+            "instruction_count": 26,
+            "max_locals": 4,
+            "max_stack": 2,
+            "name": "clamp"
+          },
+          {
+            "access": 1,
+            "code_sha256": "3be291621e666ef6c8e4567fb4d79435d7c116bfd1b54b514a017ada99eeda26",
+            "code_size": 17,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;)Lnet/minecraft/network/chat/Component;",
+            "exception_handlers": [],
+            "instruction_count": 9,
+            "max_locals": 2,
+            "max_stack": 4,
+            "name": "getTooltipImpl"
+          },
+          {
+            "access": 1,
+            "code_sha256": "a66e955746aefa2bad59c4f44f744ec924d4e4a82eaecb4742391a6d1761f123",
+            "code_size": 53,
+            "descriptor": "(Ljava/lang/Integer;)Ljava/lang/String;",
+            "exception_handlers": [],
+            "instruction_count": 20,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "formatValue"
+          },
+          {
+            "access": 4161,
+            "code_sha256": "909733d93de080c6fee66d3f09874ef607d1c2f22e6f93873236eae2ac2d90e6",
+            "code_size": 9,
+            "descriptor": "(Ljava/lang/Object;)Ljava/lang/String;",
+            "exception_handlers": [],
+            "instruction_count": 5,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "formatValue"
+          },
+          {
+            "access": 4161,
+            "code_sha256": "fff16472a05a2f7b4a60734dad75dbdf647bde8e08655259d77112aa895490cf",
+            "code_size": 13,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;Ljava/lang/Object;Ljava/util/Optional;Ljava/util/Optional;)Z",
+            "exception_handlers": [],
+            "instruction_count": 8,
+            "max_locals": 5,
+            "max_stack": 5,
+            "name": "applyModifier"
+          }
+        ],
+        "superclass": "dev/shadowsoffire/apothic_spawners/stats/CustomStat"
+      },
+      "dev/shadowsoffire/apothic_spawners/stats/PercentageStat": {
+        "class_sha256": "64d2530d84435c6c18ec8fa16a162dfd0eaf48cc4f2855a5bf83a83675c81c2c",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "405f81f0b51683db4ab14a729fb164a2c889439967d0bfe6248ebe8183a4873d",
+            "code_size": 6,
+            "descriptor": "(Ljava/lang/Float;)V",
+            "exception_handlers": [],
+            "instruction_count": 4,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "<init>"
+          },
+          {
+            "access": 1,
+            "code_sha256": "a5dea2501e5cd97dbe0db19fdf577d73645be6291db903c35be170a7bf7bc6de",
+            "code_size": 7,
+            "descriptor": "()Lcom/mojang/serialization/Codec;",
+            "exception_handlers": [],
+            "instruction_count": 4,
+            "max_locals": 1,
+            "max_stack": 2,
+            "name": "getValueCodec"
+          },
+          {
+            "access": 1,
+            "code_sha256": "a1f76cded131cb01f697f65304395977837d13ba05536700a488b6eeef825361",
+            "code_size": 17,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;)Lnet/minecraft/network/chat/Component;",
+            "exception_handlers": [],
+            "instruction_count": 9,
+            "max_locals": 2,
+            "max_stack": 4,
+            "name": "getTooltipImpl"
+          },
+          {
+            "access": 1,
+            "code_sha256": "2ac0307ad0528c9bc8186179a18252b69bf975e7eacac28749cefd13bba6fad3",
+            "code_size": 67,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;Ljava/lang/Float;Ljava/util/Optional;Ljava/util/Optional;)Z",
+            "exception_handlers": [],
+            "instruction_count": 34,
+            "max_locals": 6,
+            "max_stack": 6,
+            "name": "applyModifier"
+          },
+          {
+            "access": 1,
+            "code_sha256": "6e5298183c2027f161406ae5cc44ae4422e833dcfe70dc877cca9b80577d0eba",
+            "code_size": 20,
+            "descriptor": "(Ljava/lang/Float;)Ljava/lang/String;",
+            "exception_handlers": [],
+            "instruction_count": 9,
+            "max_locals": 2,
+            "max_stack": 3,
+            "name": "formatValue"
+          },
+          {
+            "access": 2,
+            "code_sha256": "e33efeea87b4de7af310afabc930ee05265d21b0693078e66f29a88f9a00636e",
+            "code_size": 58,
+            "descriptor": "(Ljava/lang/Float;Ljava/util/Optional;Ljava/util/Optional;)Ljava/lang/Float;",
+            "exception_handlers": [],
+            "instruction_count": 26,
+            "max_locals": 4,
+            "max_stack": 2,
+            "name": "clamp"
+          },
+          {
+            "access": 4161,
+            "code_sha256": "a2f7500086ed1bf9c69f4625192f512e3b3a5f29ac5be57ec8e1d4741ec35ef9",
+            "code_size": 9,
+            "descriptor": "(Ljava/lang/Object;)Ljava/lang/String;",
+            "exception_handlers": [],
+            "instruction_count": 5,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "formatValue"
+          },
+          {
+            "access": 4161,
+            "code_sha256": "77de43fc040307d8da5fcb900ed24f5cd821718fa5b980166b265cc7780cc38d",
+            "code_size": 13,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;Ljava/lang/Object;Ljava/util/Optional;Ljava/util/Optional;)Z",
+            "exception_handlers": [],
+            "instruction_count": 8,
+            "max_locals": 5,
+            "max_stack": 5,
+            "name": "applyModifier"
+          }
+        ],
+        "superclass": "dev/shadowsoffire/apothic_spawners/stats/CustomStat"
+      },
+      "dev/shadowsoffire/apothic_spawners/stats/SpawnerStat": {
+        "class_sha256": "90fe9622f0be0e08b1436d3d317b89a7f6f5a84c01e9bfabff480b021aab448c",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "791551331fabc91febe9498531ad30419c2c84a0358ed41c2351d179260f3fcf",
+            "code_size": 10,
+            "descriptor": "()Lnet/minecraft/resources/ResourceLocation;",
+            "exception_handlers": [],
+            "instruction_count": 4,
+            "max_locals": 1,
+            "max_stack": 2,
+            "name": "getId"
+          },
+          {
+            "access": 1,
+            "code_sha256": "ea4cd5a034449055c90ddef5e5b77b78d3df6be36e0d7bdfcfc34911be15e572",
+            "code_size": 15,
+            "descriptor": "()Lnet/minecraft/network/chat/MutableComponent;",
+            "exception_handlers": [],
+            "instruction_count": 6,
+            "max_locals": 1,
+            "max_stack": 2,
+            "name": "name"
+          },
+          {
+            "access": 1,
+            "code_sha256": "de9c9b5ef73f4dd7eaf8129647f48f5de0d2f840e136948aee412b86f5298fff",
+            "code_size": 17,
+            "descriptor": "()Lnet/minecraft/network/chat/MutableComponent;",
+            "exception_handlers": [],
+            "instruction_count": 7,
+            "max_locals": 1,
+            "max_stack": 3,
+            "name": "desc"
+          },
+          {
+            "access": 1,
+            "code_sha256": "4e1fefab62f0db650cd94843b1b91db4662651cc04dcb7eea5d1baa3eb94c795",
+            "code_size": 5,
+            "descriptor": "(Ljava/lang/Object;)Ljava/lang/String;",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 2,
+            "max_stack": 1,
+            "name": "formatValue"
+          },
+          {
+            "access": 9,
+            "code_sha256": "1fd9599a4b1d99c96eefbcff5c20b012d27e4665a2b3bcf91b06dac7fc6f77c2",
+            "code_size": 37,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/stats/SpawnerStat;Lnet/minecraft/network/chat/MutableComponent;)Lnet/minecraft/network/chat/Component;",
+            "exception_handlers": [],
+            "instruction_count": 19,
+            "max_locals": 2,
+            "max_stack": 7,
+            "name": "createTooltip"
+          },
+          {
+            "access": 9,
+            "code_sha256": "5f4fb440ffd87b2f8ceec9f0c8edff35fc30cb391cb1c31f03f7836819804fdd",
+            "code_size": 9,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/stats/SpawnerStat;Ljava/lang/String;)Lnet/minecraft/network/chat/Component;",
+            "exception_handlers": [],
+            "instruction_count": 5,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "createTooltip"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "dev/shadowsoffire/apothic_spawners/stats/SpawnerStats": {
+        "class_sha256": "8a01843c78e4a675f645fa382ab434c183b1d30505db3f825a3367042df19136",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "d6f7264189858f154b120ac2e9b76f4b4dae9ddb629e4ec627af7810207e1a24",
+            "code_size": 5,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 3,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "<init>"
+          },
+          {
+            "access": 9,
+            "code_sha256": "149488d869cbef080602a371ab0d39d97af103fb726aaeb02ccd36c06f494e5d",
+            "code_size": 1,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 1,
+            "max_locals": 0,
+            "max_stack": 0,
+            "name": "bootstrap"
+          },
+          {
+            "access": 9,
+            "code_sha256": "e032b20bdaf852d2c98d93a8816d6f3c80713089e229887dcbb5a290a01c32d4",
+            "code_size": 62,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;Ljava/util/function/Consumer;)V",
+            "exception_handlers": [],
+            "instruction_count": 23,
+            "max_locals": 5,
+            "max_stack": 2,
+            "name": "generateTooltip"
+          },
+          {
+            "access": 10,
+            "code_sha256": "34b9ba0f615aa328701bbced474d44f426458ebce4dc8dc3212201c3643b2106",
+            "code_size": 14,
+            "descriptor": "(Ljava/lang/String;Ldev/shadowsoffire/apothic_spawners/stats/SpawnerStat;)Ldev/shadowsoffire/apothic_spawners/stats/SpawnerStat;",
+            "exception_handlers": [],
+            "instruction_count": 8,
+            "max_locals": 2,
+            "max_stack": 3,
+            "name": "register"
+          },
+          {
+            "access": 4106,
+            "code_sha256": "837e60bfcb9843ded5eeb0af66fbbf3ea873d27ad37838ec9e32c82ee8b9c58d",
+            "code_size": 12,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;Ljava/lang/Integer;)V",
+            "exception_handlers": [],
+            "instruction_count": 6,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "lambda$static$11"
+          },
+          {
+            "access": 4106,
+            "code_sha256": "9105d4583e0151131d3f199bb7e6b9876256951aeedc5992501babcce19e3975",
+            "code_size": 11,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;)Ljava/lang/Integer;",
+            "exception_handlers": [],
+            "instruction_count": 5,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "lambda$static$10"
+          },
+          {
+            "access": 4106,
+            "code_sha256": "69b26c2d0fe705c2887aff188cf472953c2bdfde07906816ed6b391cd67e0c21",
+            "code_size": 12,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;Ljava/lang/Integer;)V",
+            "exception_handlers": [],
+            "instruction_count": 6,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "lambda$static$9"
+          },
+          {
+            "access": 4106,
+            "code_sha256": "85cb9b269a181d0c3884d7d3d53db0a38c7dc53f90cabfc37b1dc457fb1e54fc",
+            "code_size": 11,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;)Ljava/lang/Integer;",
+            "exception_handlers": [],
+            "instruction_count": 5,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "lambda$static$8"
+          },
+          {
+            "access": 4106,
+            "code_sha256": "dd81a65081d848277990ad154055e0749342abb5087fc2a8350abb15bcf35b65",
+            "code_size": 12,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;Ljava/lang/Integer;)V",
+            "exception_handlers": [],
+            "instruction_count": 6,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "lambda$static$7"
+          },
+          {
+            "access": 4106,
+            "code_sha256": "04666fede4ef702111e499dcc28e08d46a4b7ed17a8aa2ea0c6ae07702b11abd",
+            "code_size": 11,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;)Ljava/lang/Integer;",
+            "exception_handlers": [],
+            "instruction_count": 5,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "lambda$static$6"
+          },
+          {
+            "access": 4106,
+            "code_sha256": "204273669a2c91b130da355892f9f579e218c174b050e4f2479abeed52e4ae72",
+            "code_size": 12,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;Ljava/lang/Integer;)V",
+            "exception_handlers": [],
+            "instruction_count": 6,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "lambda$static$5"
+          },
+          {
+            "access": 4106,
+            "code_sha256": "4ca730fee3f7956521569040a665638c1dfcf28cb40be0cbce1bcf73279c2e9a",
+            "code_size": 11,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;)Ljava/lang/Integer;",
+            "exception_handlers": [],
+            "instruction_count": 5,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "lambda$static$4"
+          },
+          {
+            "access": 4106,
+            "code_sha256": "da675f7d8c1bab131b2cd2ab08ccdbfb09eeb8eeda22a18611ebfe4032b25bdf",
+            "code_size": 12,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;Ljava/lang/Integer;)V",
+            "exception_handlers": [],
+            "instruction_count": 6,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "lambda$static$3"
+          },
+          {
+            "access": 4106,
+            "code_sha256": "3c7f7a402206e2675586c8d7942e34266485ac99735e81cdd43401389aed016e",
+            "code_size": 11,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;)Ljava/lang/Integer;",
+            "exception_handlers": [],
+            "instruction_count": 5,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "lambda$static$2"
+          },
+          {
+            "access": 4106,
+            "code_sha256": "d1cc02c5b996a3ef932aed4c1d2ebcfa7e1cbdf53059afd379f3bf77efa03d49",
+            "code_size": 12,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;Ljava/lang/Integer;)V",
+            "exception_handlers": [],
+            "instruction_count": 6,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "lambda$static$1"
+          },
+          {
+            "access": 4106,
+            "code_sha256": "1724a35bb13aaf6391c9c07c9ed6990ebea1845cf975473953105b898a0b0375",
+            "code_size": 11,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;)Ljava/lang/Integer;",
+            "exception_handlers": [],
+            "instruction_count": 5,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "lambda$static$0"
+          },
+          {
+            "access": 8,
+            "code_sha256": "40b827fd9b5aaa94d20b0b9f8795c34a0972647dd1f89fc39331325356800d19",
+            "code_size": 362,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 137,
+            "max_locals": 0,
+            "max_stack": 5,
+            "name": "<clinit>"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "dev/shadowsoffire/apothic_spawners/stats/VanillaStat": {
+        "class_sha256": "b8c88b92cff4ea365faa025bf066c6c9286b7a36de01ff2fe8afadc65d8f96f8",
+        "methods": [
+          {
+            "access": 0,
+            "code_sha256": "bb88e49048472c130e613848178e60c66ad267faadaca06fc24389e1515c3add",
+            "code_size": 15,
+            "descriptor": "(Ljava/util/function/Function;Ljava/util/function/BiConsumer;)V",
+            "exception_handlers": [],
+            "instruction_count": 9,
+            "max_locals": 3,
+            "max_stack": 2,
+            "name": "<init>"
+          },
+          {
+            "access": 1,
+            "code_sha256": "5614f0975841a072c334dcb1a5fd35d409bc52bdff8c14cb7f015a45ee4c650c",
+            "code_size": 4,
+            "descriptor": "()Lcom/mojang/serialization/Codec;",
+            "exception_handlers": [],
+            "instruction_count": 2,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "getValueCodec"
+          },
+          {
+            "access": 1,
+            "code_sha256": "c0d1fc1e22977bd9519c30685901186dcf1eb7b8014911348c8ec3f4d81b9e2b",
+            "code_size": 14,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;)Ljava/lang/Integer;",
+            "exception_handlers": [],
+            "instruction_count": 6,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "getValue"
+          },
+          {
+            "access": 1,
+            "code_sha256": "6e2c9c2f52c746efc790048431133d1cb9260e0e9b3b3c414bb7981de0137552",
+            "code_size": 12,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;Ljava/lang/Integer;)V",
+            "exception_handlers": [],
+            "instruction_count": 6,
+            "max_locals": 3,
+            "max_stack": 3,
+            "name": "setValue"
+          },
+          {
+            "access": 1,
+            "code_sha256": "7e54780362beefc94546eacf3fed30cdc6f2076cca637f441e5562184747ef77",
+            "code_size": 13,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;)Lnet/minecraft/network/chat/Component;",
+            "exception_handlers": [],
+            "instruction_count": 7,
+            "max_locals": 2,
+            "max_stack": 3,
+            "name": "getTooltip"
+          },
+          {
+            "access": 1,
+            "code_sha256": "c4c2731b6def428b125864ba92916cbd421efa7971f888f3e6aae377b5b38b77",
+            "code_size": 48,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;Ljava/lang/Integer;Ljava/util/Optional;Ljava/util/Optional;)Z",
+            "exception_handlers": [],
+            "instruction_count": 26,
+            "max_locals": 6,
+            "max_stack": 6,
+            "name": "applyModifier"
+          },
+          {
+            "access": 2,
+            "code_sha256": "d68c59e48f996025e1c236a2db00d07e5fb783adcb2e5419724800c1994399bb",
+            "code_size": 58,
+            "descriptor": "(Ljava/lang/Integer;Ljava/util/Optional;Ljava/util/Optional;)Ljava/lang/Integer;",
+            "exception_handlers": [],
+            "instruction_count": 26,
+            "max_locals": 4,
+            "max_stack": 2,
+            "name": "clamp"
+          },
+          {
+            "access": 4161,
+            "code_sha256": "0659f3948b51b541052238c311cda44d5f99f2da323ecf51b69fb1c45706bcd2",
+            "code_size": 13,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;Ljava/lang/Object;Ljava/util/Optional;Ljava/util/Optional;)Z",
+            "exception_handlers": [],
+            "instruction_count": 8,
+            "max_locals": 5,
+            "max_stack": 5,
+            "name": "applyModifier"
+          },
+          {
+            "access": 4161,
+            "code_sha256": "25d06e73f7ea21de47f969c8c2bc74355d7080ac22c67a26154cea7bbf293a89",
+            "code_size": 10,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;Ljava/lang/Object;)V",
+            "exception_handlers": [],
+            "instruction_count": 6,
+            "max_locals": 3,
+            "max_stack": 3,
+            "name": "setValue"
+          },
+          {
+            "access": 4161,
+            "code_sha256": "aa7ba6048a9a476afbbdeb35854f7b3f1595bfc90da539066e1fe522e270b94a",
+            "code_size": 6,
+            "descriptor": "(Ldev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile;)Ljava/lang/Object;",
+            "exception_handlers": [],
+            "instruction_count": 4,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "getValue"
+          },
+          {
+            "access": 8,
+            "code_sha256": "38e75247b3eb631c808194d32749d30be52112c8a98954e8a9f8d877e6c94184",
+            "code_size": 13,
+            "descriptor": "()V",
+            "exception_handlers": [],
+            "instruction_count": 5,
+            "max_locals": 0,
+            "max_stack": 2,
+            "name": "<clinit>"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      }
+    },
+    "publisher_artifact": {
+      "bytes": 129784,
+      "sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe"
+    },
+    "resource_sha256": {
+      "META-INF/MANIFEST.MF": "410b0fb61e4b7c74a60efdb2e04465e003d82421877e53d625a6836c060df3e1",
+      "META-INF/accesstransformer.cfg": "71a8c2c354ac09facf883e89cc3bf3bfa0ef2e1c32c30425194438c566006245",
+      "META-INF/coremods.json": "f8a5a26e3056eb6fb06deeb3dbccfd88ae74900200c98c70b5966bbb7ec9d4de",
+      "META-INF/neoforge.mods.toml": "c33f5cc2afe2082fab49787c11474f3c18a0116c354a54c0085ea01cc2c34f1f",
+      "apothic_spawners.mixins.json": "079e50f615406ee415e01bc4d1dd1f15f03bd43a4806a9c218eb389cf75b9cb7",
+      "assets/apothic_spawners/lang/en_us.json": "d72d965a9d28338d9669d6220c0dd13f1a04c00afbc17a42284d0bf464796471",
+      "assets/apothic_spawners/lang/pt_br.json": "b5839bb2362763b780168f11d7d93752330ff326ccc11614d5199b5f9a45cf31",
+      "assets/apothic_spawners/lang/ru_ru.json": "442c90194a139cd8d50ffc5dcf12bc81295a2107e5a54dd5e0f485a635b01a66",
+      "assets/apothic_spawners/lang/tr_tr.json": "3bcef9b2c4628fffcd8a9cb44ac0c83e60d59491f171d59ef106f67f1c168061",
+      "assets/apothic_spawners/lang/uk_ua.json": "229ac8d6cd63e0067973d283477d30abf2e03a9890af86a9de18412aa14e1b40",
+      "assets/apothic_spawners/lang/zh_cn.json": "6e6b857df9faca5d011c57f234418c2f61662695fae51d42971afb9097e9dae7",
+      "data/apothic_spawners/advancement/capturing.json": "b2e04e904e83b6838998905958c8d2e736fc20bdd2c10d3934ec5604707da92e",
+      "data/apothic_spawners/advancement/conditions.json": "42550fd13e7488b4f4d92c9bc9358811eb6e6e61d2fc40182491cca2ba512348",
+      "data/apothic_spawners/advancement/light.json": "f21a62c5524dbe6d894504746b1a2956a7096e4d5f39f98ea0b273bbeb0b5887",
+      "data/apothic_spawners/advancement/maxdelay.json": "5c3976abd8052e45b2799a789583b17f780de654e1856855b5d840c09eec9fd7",
+      "data/apothic_spawners/advancement/mindelay.json": "aaef2f5e23f1ab6d34fe82cec4f99e716c633946a2e81ef01cd352eed6ee06b3",
+      "data/apothic_spawners/advancement/modifier.json": "1e6588ef1ed6f0ba9b773e591988ad9009885fc941cc70f8e8e9329e744715c2",
+      "data/apothic_spawners/advancement/nearbyents.json": "ed9a7248b181a42f4d7b26a1ecc367398ade3aeef12394374a0f9614a18723b2",
+      "data/apothic_spawners/advancement/noai.json": "82b2af75fd7cbe669c9ad30682f33c6b8e328ac50f6d6c0250512ae60d02daea",
+      "data/apothic_spawners/advancement/playerrange.json": "e5e6cbf5a77daa9eb4d7ec43ac466d090b1eb5e11df57f50339cca0dda397531",
+      "data/apothic_spawners/advancement/players.json": "1c9b690a00f1c535e29a5bccb33a435ab8fb3154676fb29041801b557f3239b1",
+      "data/apothic_spawners/advancement/redstone.json": "924f3b773df3d80a8e9dacfbda8fd3b3509aff6feb261bf344e73cecfaf6bd90",
+      "data/apothic_spawners/advancement/root.json": "c41da16a5d3796ea20dc6888eb420448cad6a90bf6522dbc15bb7cdc7d715762",
+      "data/apothic_spawners/advancement/spawncount.json": "571e043ca56dec02b6846654c0bd07248a6f52427b5e096a5b443df097593e9c",
+      "data/apothic_spawners/advancement/spawnrange.json": "bb5881449b7e7cb448b84ea9f2d66da8bd069f4cbef550a2a2a388ff65e2f44d",
+      "data/apothic_spawners/advancement/ultimate_spawner.json": "1be7a1ddebbc4e9c745c7ea82b39740739a791fb93e12d6439aafe96174cee2d",
+      "data/apothic_spawners/enchantment/capturing.json": "a7efba569e981a0188b3a3ffb98686e742bf0d8c17d9e88b19588f8331459d07",
+      "data/apothic_spawners/loot_table/gameplay/unstable_spawner.json": "c51b2bc49c6572caba1ed17d86fb4c0a7b7ea10ec74341c8b59678a69cbdce98",
+      "data/apothic_spawners/recipe/spawner_modifiers/_inverse/burning.json": "9f34025f0f19c24daf165cf426fb1baed92e12bf5273338095d0a9324b98e896",
+      "data/apothic_spawners/recipe/spawner_modifiers/_inverse/echoing.json": "e4395fed299b99af6516ab7e423584dba2da2663d0ab3abbc0d7f7c870e536d1",
+      "data/apothic_spawners/recipe/spawner_modifiers/_inverse/ignore_conditions.json": "6dcc870fcad7a83886f2b3353dc4b94cf2ed3cf76ddbc38d213aa945132db7ff",
+      "data/apothic_spawners/recipe/spawner_modifiers/_inverse/ignore_light.json": "1191fb740611019fab384b2dcd52b8eeca52b49516b65395d6ee5c0c5e82314f",
+      "data/apothic_spawners/recipe/spawner_modifiers/_inverse/ignore_players.json": "5a6091c160bcaf45b0307bf39c5f1bd5c7fca6cb498f7e14d834a658f89bf9fd",
+      "data/apothic_spawners/recipe/spawner_modifiers/_inverse/initial_health.json": "4dcd67c934db9901da10a7d92f1edd2dcf19b66ca346a3d8d3bd97aa9d2ce850",
+      "data/apothic_spawners/recipe/spawner_modifiers/_inverse/max_delay.json": "2db1099ed90498913e183185bb43c717a0bafb6ad7a6699eb4677a2e5a515821",
+      "data/apothic_spawners/recipe/spawner_modifiers/_inverse/max_nearby.json": "9ff3ceb58afded6cad935a8e93c51b9f0ca17e89484b8c42543272c3d74ddae2",
+      "data/apothic_spawners/recipe/spawner_modifiers/_inverse/min_delay.json": "a9db4f9f88c9a721c829b26a4c8d66a6d4f4bb4b5b07efafbef0eaf446397313",
+      "data/apothic_spawners/recipe/spawner_modifiers/_inverse/no_ai.json": "493a99c7411ee49311a58e113100e3255744b8b0862e049a94323e90c90970da",
+      "data/apothic_spawners/recipe/spawner_modifiers/_inverse/player_range.json": "7a3c1df2d1e5a9e8849e23a10911d8161bcaf082bd87fbbed2caff86873f22b0",
+      "data/apothic_spawners/recipe/spawner_modifiers/_inverse/redstone_control.json": "e5b6eae9ce04434beecaf377aa4f84d63b4afe32b2ca724dc5a17b7747c936d8",
+      "data/apothic_spawners/recipe/spawner_modifiers/_inverse/silent.json": "c966b75f8b6f708ce5b9461a8936a6ee2bebcb47f0d07d442fddcb4580764d56",
+      "data/apothic_spawners/recipe/spawner_modifiers/_inverse/spawn_count.json": "2e7cf924a28b060ce1e4abac26b5be509cca365a2e5955ac89e6b3990b174554",
+      "data/apothic_spawners/recipe/spawner_modifiers/_inverse/spawn_range.json": "f8472fa6909466941bfecb6cf247d02eae2e10e6d64ccfb281f992b5e156a841",
+      "data/apothic_spawners/recipe/spawner_modifiers/_inverse/youthful.json": "923ae06f69dee34bee29154bf86eb4c45a143db4bc3a34c56e7c6088bf9a723b",
+      "data/apothic_spawners/recipe/spawner_modifiers/burning.json": "57b103eab970a8bf498aec49626ade014adcbb665ea14ad80d4b6b8882a784a0",
+      "data/apothic_spawners/recipe/spawner_modifiers/echoing.json": "633557f98ac80e8559a8f715364c39f0549b26514a80bdd1cb47630fbed481e3",
+      "data/apothic_spawners/recipe/spawner_modifiers/ignore_conditions.json": "9d96e772972c81ee6d6e36fc0ec3308b2bda517d2b6f9250c19097f6e5aa9a7f",
+      "data/apothic_spawners/recipe/spawner_modifiers/ignore_light.json": "7df22e63ac99275b3b04644b53d0ed688e1502866b32dcd073b5b8d94d9a8033",
+      "data/apothic_spawners/recipe/spawner_modifiers/ignore_players.json": "d93bae4dc834e22c88150b669554102de3b081007bc79ae4de04d75b55c88d3f",
+      "data/apothic_spawners/recipe/spawner_modifiers/initial_health.json": "a78a390c9329ecf7158967475ba46b8c8b422d09b033eddcd7b02188df3a3907",
+      "data/apothic_spawners/recipe/spawner_modifiers/max_delay.json": "662152a8d5bcb81bc66908fa984f09ce2292e2442060a00260393aacf70ccb2c",
+      "data/apothic_spawners/recipe/spawner_modifiers/max_nearby.json": "405cbb0e8db45f7600e75206a494d427d6094706ff4e9e7463c755d16a90c38a",
+      "data/apothic_spawners/recipe/spawner_modifiers/min_delay.json": "952001d1cbe5befce6e2cbc2343276987c520633e1aa735d718d5cad87bd0277",
+      "data/apothic_spawners/recipe/spawner_modifiers/no_ai.json": "ee4983334a9ff2f543f5f0aac00e9b0d236ca4e2d7712cfabefbf333ec669e0a",
+      "data/apothic_spawners/recipe/spawner_modifiers/player_range.json": "2f93d5cb5c60c809b2d08370210827e4eb35c0632e09d49c7c4deb9bcd89499d",
+      "data/apothic_spawners/recipe/spawner_modifiers/redstone_control.json": "7781ecd4b38cf0369bd5faab6ede50a19bad87aed52ac6ccbead6995c99ee641",
+      "data/apothic_spawners/recipe/spawner_modifiers/silent.json": "559750d6c17d73bc1d66106d4132e872e14079653dc0268732e7c1f1affc6134",
+      "data/apothic_spawners/recipe/spawner_modifiers/spawn_count.json": "55537249ccbd539d6dfebced2935d17a4f7d5c20b55da913d71a58fc937d3708",
+      "data/apothic_spawners/recipe/spawner_modifiers/spawn_range.json": "cda9356b972652c383dbead6a741e3257942c934e68bb4425ffa020ba6c5b539",
+      "data/apothic_spawners/recipe/spawner_modifiers/youthful.json": "27d73718b8fe2fc03b04d98ed58ec73fe07314000fe8c4d96ea9736f9a82c462",
+      "data/apothic_spawners/tags/entity_type/blacklisted_from_spawners.json": "5eda32e81289088bda2106dcd1e8d54dd43572146462e91649e829f858516807",
+      "data/minecraft/tags/enchantment/non_treasure.json": "3e4163b677e402ce8f41c1b6cd1b757f7770d5d6b1a454d50182acd52a8c2da6"
+    }
+  },
+  "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+  "curseforge": "986583/8469405",
+  "external_apotheosis_8_8_0": {
+    "artifact_sha256": "11848e1129595d1e9ac302679128364d2fedf2085d9539797c808a9929abf972",
+    "modifier_resources_sha256": {
+      "data/apotheosis/recipe/spawner_modifiers/_inverse/burning.json": "92706b15b55775d5158a8b38b0bc4574b4eb975b629fea2d0daf1d77dd10adb7",
+      "data/apotheosis/recipe/spawner_modifiers/_inverse/echoing.json": "77f162e305a134f632ec913fe40decd534e437eb6bd5b6e377747f4673951873",
+      "data/apotheosis/recipe/spawner_modifiers/_inverse/ignore_conditions.json": "b03a39b05f83ff863346d73a6cddd4948057f5e4da0295c7a79b82ccbdbce51e",
+      "data/apotheosis/recipe/spawner_modifiers/_inverse/ignore_light.json": "903a7b9300d930e166d2002eb5d5cb33a101468471795722669a939c98a37a33",
+      "data/apotheosis/recipe/spawner_modifiers/_inverse/ignore_players.json": "8994a9a012f2edf94a29195b43d95dfda8761edb55525defbd41156e12348721",
+      "data/apotheosis/recipe/spawner_modifiers/_inverse/initial_health.json": "896e770c94a310a64a88c4fdd75ae09ca3965fd4a1cae82f5231ba9c875b0eff",
+      "data/apotheosis/recipe/spawner_modifiers/_inverse/no_ai.json": "3347f68c9abbf6f36ae06f5b764e89c2054f86db574954366f1e5fda15fc5bf7",
+      "data/apotheosis/recipe/spawner_modifiers/_inverse/redstone_control.json": "112a77bdca51e55b60e6866cdd67ada6cd93c0b5a176acd00e372638fe05b02b",
+      "data/apotheosis/recipe/spawner_modifiers/_inverse/silent.json": "8fefcb57f73e4de2418cc3527930ab572d3475a7479f49e1d7b9383779724d8d",
+      "data/apotheosis/recipe/spawner_modifiers/_inverse/spawn_range.json": "4626df557b0ad8801d9b6a41cd2962d054e84993a521225f45e2c405d7d3838e",
+      "data/apotheosis/recipe/spawner_modifiers/_inverse/youthful.json": "b076a9c8dd83756aa0227f0463a005fb1dc0978b419a4a6b0a99c7791cfcc8da",
+      "data/apotheosis/recipe/spawner_modifiers/burning.json": "17369f2d6400b0ded520fdc7fa52e102de8c6cd41a808407f1e8f7dc1bd0127d",
+      "data/apotheosis/recipe/spawner_modifiers/echoing.json": "35fb03b5934afee724f3712299678c9a51c21114683682ba8cbbb4c5f4cc3c7e",
+      "data/apotheosis/recipe/spawner_modifiers/ignore_conditions.json": "2e495ccf27ba2e4e25558c41b9687190e6eb567a215bae35863af2add6eb6b2d",
+      "data/apotheosis/recipe/spawner_modifiers/ignore_light.json": "de91fcf3a484e09be73d268cd025c4f8cea9b48702c9900951dc8374213cfdd3",
+      "data/apotheosis/recipe/spawner_modifiers/ignore_players.json": "a6bd22e059d0ac3159c2369786de3fc0da4b2bdaeebc19dbd33dabe51e803d0c",
+      "data/apotheosis/recipe/spawner_modifiers/initial_health.json": "5b1f291de68dbc6107905e00893dfbfdd8061ca32725ef05ba8138ee9244e0a8",
+      "data/apotheosis/recipe/spawner_modifiers/no_ai.json": "e0e6b3e38df0aae96457da03270a859fd3a5afa7b4631433f579677b13ab1a4e",
+      "data/apotheosis/recipe/spawner_modifiers/redstone_control.json": "3c02e624c3637641c4a7af30a49d0f2b52119b93c5c1a638e01f64d848bffc56",
+      "data/apotheosis/recipe/spawner_modifiers/silent.json": "8f50561bf56d5e3b09c1dfe28a6c2f4bcf7b1c6e7f3491d372722b9aebe84e60",
+      "data/apotheosis/recipe/spawner_modifiers/spawn_range.json": "3beebad303734262675e2bbadca47349aeabcb06ebbc2323241f6734e3369eae",
+      "data/apotheosis/recipe/spawner_modifiers/tier/ascent.json": "1ae5ac1c453b42f5d5b5981f61f40d1833cb9f636914517d5ec894ccce3e2ffb",
+      "data/apotheosis/recipe/spawner_modifiers/tier/frontier.json": "cc1c4fd0d9f3a9cc324c16271b38710e19be19898d72da6519ae9b12bdc9f194",
+      "data/apotheosis/recipe/spawner_modifiers/tier/pinnacle.json": "7154b01451cd560a8e6d257ea61d89fb448de8c9d1ab6da950a2aedec10275c0",
+      "data/apotheosis/recipe/spawner_modifiers/tier/summit.json": "a1789a67aef2fd6de353780031bb0400fd35c137042ca5eee7a25c7c713172e2",
+      "data/apotheosis/recipe/spawner_modifiers/youthful.json": "0ad6a4c93f5e1e2036f73acd3ba7714a4d06314bb5e49df87b445dc5d157d06e",
+      "data/apothic_spawners/recipe/spawner_modifiers/_inverse/burning.json": "d3bb02739a1cd3552a460e6976489c1c73cce050c043820d6a668f90d22660ef",
+      "data/apothic_spawners/recipe/spawner_modifiers/_inverse/echoing.json": "d3bb02739a1cd3552a460e6976489c1c73cce050c043820d6a668f90d22660ef",
+      "data/apothic_spawners/recipe/spawner_modifiers/_inverse/ignore_conditions.json": "d3bb02739a1cd3552a460e6976489c1c73cce050c043820d6a668f90d22660ef",
+      "data/apothic_spawners/recipe/spawner_modifiers/_inverse/ignore_light.json": "d3bb02739a1cd3552a460e6976489c1c73cce050c043820d6a668f90d22660ef",
+      "data/apothic_spawners/recipe/spawner_modifiers/_inverse/ignore_players.json": "d3bb02739a1cd3552a460e6976489c1c73cce050c043820d6a668f90d22660ef",
+      "data/apothic_spawners/recipe/spawner_modifiers/_inverse/initial_health.json": "d3bb02739a1cd3552a460e6976489c1c73cce050c043820d6a668f90d22660ef",
+      "data/apothic_spawners/recipe/spawner_modifiers/_inverse/max_delay.json": "d3bb02739a1cd3552a460e6976489c1c73cce050c043820d6a668f90d22660ef",
+      "data/apothic_spawners/recipe/spawner_modifiers/_inverse/max_nearby.json": "d3bb02739a1cd3552a460e6976489c1c73cce050c043820d6a668f90d22660ef",
+      "data/apothic_spawners/recipe/spawner_modifiers/_inverse/min_delay.json": "d3bb02739a1cd3552a460e6976489c1c73cce050c043820d6a668f90d22660ef",
+      "data/apothic_spawners/recipe/spawner_modifiers/_inverse/no_ai.json": "d3bb02739a1cd3552a460e6976489c1c73cce050c043820d6a668f90d22660ef",
+      "data/apothic_spawners/recipe/spawner_modifiers/_inverse/player_range.json": "d3bb02739a1cd3552a460e6976489c1c73cce050c043820d6a668f90d22660ef",
+      "data/apothic_spawners/recipe/spawner_modifiers/_inverse/redstone_control.json": "d3bb02739a1cd3552a460e6976489c1c73cce050c043820d6a668f90d22660ef",
+      "data/apothic_spawners/recipe/spawner_modifiers/_inverse/silent.json": "d3bb02739a1cd3552a460e6976489c1c73cce050c043820d6a668f90d22660ef",
+      "data/apothic_spawners/recipe/spawner_modifiers/_inverse/spawn_count.json": "d3bb02739a1cd3552a460e6976489c1c73cce050c043820d6a668f90d22660ef",
+      "data/apothic_spawners/recipe/spawner_modifiers/_inverse/spawn_range.json": "d3bb02739a1cd3552a460e6976489c1c73cce050c043820d6a668f90d22660ef",
+      "data/apothic_spawners/recipe/spawner_modifiers/_inverse/youthful.json": "d3bb02739a1cd3552a460e6976489c1c73cce050c043820d6a668f90d22660ef",
+      "data/apothic_spawners/recipe/spawner_modifiers/burning.json": "d3bb02739a1cd3552a460e6976489c1c73cce050c043820d6a668f90d22660ef",
+      "data/apothic_spawners/recipe/spawner_modifiers/echoing.json": "d3bb02739a1cd3552a460e6976489c1c73cce050c043820d6a668f90d22660ef",
+      "data/apothic_spawners/recipe/spawner_modifiers/ignore_conditions.json": "d3bb02739a1cd3552a460e6976489c1c73cce050c043820d6a668f90d22660ef",
+      "data/apothic_spawners/recipe/spawner_modifiers/ignore_light.json": "d3bb02739a1cd3552a460e6976489c1c73cce050c043820d6a668f90d22660ef",
+      "data/apothic_spawners/recipe/spawner_modifiers/ignore_players.json": "d3bb02739a1cd3552a460e6976489c1c73cce050c043820d6a668f90d22660ef",
+      "data/apothic_spawners/recipe/spawner_modifiers/initial_health.json": "d3bb02739a1cd3552a460e6976489c1c73cce050c043820d6a668f90d22660ef",
+      "data/apothic_spawners/recipe/spawner_modifiers/max_delay.json": "d3bb02739a1cd3552a460e6976489c1c73cce050c043820d6a668f90d22660ef",
+      "data/apothic_spawners/recipe/spawner_modifiers/max_nearby.json": "d3bb02739a1cd3552a460e6976489c1c73cce050c043820d6a668f90d22660ef",
+      "data/apothic_spawners/recipe/spawner_modifiers/min_delay.json": "d3bb02739a1cd3552a460e6976489c1c73cce050c043820d6a668f90d22660ef",
+      "data/apothic_spawners/recipe/spawner_modifiers/no_ai.json": "d3bb02739a1cd3552a460e6976489c1c73cce050c043820d6a668f90d22660ef",
+      "data/apothic_spawners/recipe/spawner_modifiers/player_range.json": "d3bb02739a1cd3552a460e6976489c1c73cce050c043820d6a668f90d22660ef",
+      "data/apothic_spawners/recipe/spawner_modifiers/redstone_control.json": "d3bb02739a1cd3552a460e6976489c1c73cce050c043820d6a668f90d22660ef",
+      "data/apothic_spawners/recipe/spawner_modifiers/silent.json": "d3bb02739a1cd3552a460e6976489c1c73cce050c043820d6a668f90d22660ef",
+      "data/apothic_spawners/recipe/spawner_modifiers/spawn_count.json": "d3bb02739a1cd3552a460e6976489c1c73cce050c043820d6a668f90d22660ef",
+      "data/apothic_spawners/recipe/spawner_modifiers/spawn_range.json": "d3bb02739a1cd3552a460e6976489c1c73cce050c043820d6a668f90d22660ef",
+      "data/apothic_spawners/recipe/spawner_modifiers/youthful.json": "d3bb02739a1cd3552a460e6976489c1c73cce050c043820d6a668f90d22660ef"
+    }
+  },
+  "external_placebo_9_9_2": {
+    "classes": {
+      "dev/shadowsoffire/placebo/Placebo": {
+        "class_sha256": "91403aeee185787bc37e7a3393fb3deea3a349122de2de0ecc91a5c8d47d73c8",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "6a330f41a46e27c98cf449bd262aface72e414cf8ecd75179889336387a9d9bb",
+            "code_size": 10,
+            "descriptor": "(Lnet/neoforged/neoforge/event/AddReloadListenerEvent;)V",
+            "exception_handlers": [],
+            "instruction_count": 4,
+            "max_locals": 2,
+            "max_stack": 2,
+            "name": "serverReload"
+          },
+          {
+            "access": 4106,
+            "code_sha256": "2e08091f6af790992735dc928de6f0054cc5ebcec166d0f4d5eb753acef1d6dd",
+            "code_size": 21,
+            "descriptor": "(Lnet/minecraft/server/packs/resources/ResourceManager;)V",
+            "exception_handlers": [],
+            "instruction_count": 9,
+            "max_locals": 1,
+            "max_stack": 5,
+            "name": "lambda$serverReload$2"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "dev/shadowsoffire/placebo/config/Configuration": {
+        "class_sha256": "9e00d34e623f66e377f577bb777eeefcbdaa175d4bd46dee492a3007818e32df",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "3db07f335e8b919caeb1dbbe48b4afcfd5495476983c964a48740c9dd8731f38",
+            "code_size": 126,
+            "descriptor": "(Ljava/io/File;)V",
+            "exception_handlers": [
+              {
+                "catch": "java/lang/Throwable",
+                "end": 56,
+                "start": 52,
+                "target": 59
+              }
+            ],
+            "instruction_count": 62,
+            "max_locals": 4,
+            "max_stack": 6,
+            "name": "<init>"
+          },
+          {
+            "access": 1,
+            "code_sha256": "9417ec33591c581653a1afc6bf63dfef4e4f59fce2775bc2cb7e4667e2779f0e",
+            "code_size": 29,
+            "descriptor": "(Ljava/lang/String;)V",
+            "exception_handlers": [],
+            "instruction_count": 11,
+            "max_locals": 2,
+            "max_stack": 5,
+            "name": "<init>"
+          },
+          {
+            "access": 1,
+            "code_sha256": "a8ee5968308f0b8b3791a91ab6e4a2a9da6a057dca12a1fb422692e21f0a60cb",
+            "code_size": 11,
+            "descriptor": "(Ljava/lang/String;Ljava/lang/String;ZLjava/lang/String;)Z",
+            "exception_handlers": [],
+            "instruction_count": 8,
+            "max_locals": 5,
+            "max_stack": 6,
+            "name": "getBoolean"
+          },
+          {
+            "access": 1,
+            "code_sha256": "c1eb024a473a971533994cc6ed56b2e08f22886d8977eb150b1c781c91bdeca6",
+            "code_size": 37,
+            "descriptor": "(Ljava/lang/String;Ljava/lang/String;ZLjava/lang/String;Ljava/lang/String;)Z",
+            "exception_handlers": [],
+            "instruction_count": 19,
+            "max_locals": 7,
+            "max_stack": 4,
+            "name": "getBoolean"
+          },
+          {
+            "access": 1,
+            "code_sha256": "551601b7b13f9183b0aa459db5e7a5a597fcd0d6656679d95f4aa118059c710f",
+            "code_size": 15,
+            "descriptor": "(Ljava/lang/String;Ljava/lang/String;IIILjava/lang/String;)I",
+            "exception_handlers": [],
+            "instruction_count": 10,
+            "max_locals": 7,
+            "max_stack": 8,
+            "name": "getInt"
+          },
+          {
+            "access": 1,
+            "code_sha256": "32475a73f3f82c8b04799a129c1dd612937a8bfe8c96499cf626764250fe2524",
+            "code_size": 89,
+            "descriptor": "(Ljava/lang/String;Ljava/lang/String;IIILjava/lang/String;Ljava/lang/String;)I",
+            "exception_handlers": [],
+            "instruction_count": 43,
+            "max_locals": 9,
+            "max_stack": 5,
+            "name": "getInt"
+          },
+          {
+            "access": 1,
+            "code_sha256": "b17efcd5014052eab17fa483da69a5d24735c2a58cc5d0dd91db3d3f03305f89",
+            "code_size": 15,
+            "descriptor": "(Ljava/lang/String;Ljava/lang/String;FFFLjava/lang/String;)F",
+            "exception_handlers": [],
+            "instruction_count": 10,
+            "max_locals": 7,
+            "max_stack": 8,
+            "name": "getFloat"
+          },
+          {
+            "access": 1,
+            "code_sha256": "a6f6b78cfc01ac2d41140ffcdac4a2b166de6883b14f3c97f5475079431b0148",
+            "code_size": 95,
+            "descriptor": "(Ljava/lang/String;Ljava/lang/String;FFFLjava/lang/String;Ljava/lang/String;)F",
+            "exception_handlers": [
+              {
+                "catch": "java/lang/Exception",
+                "end": 75,
+                "start": 56,
+                "target": 76
+              }
+            ],
+            "instruction_count": 47,
+            "max_locals": 10,
+            "max_stack": 5,
+            "name": "getFloat"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "dev/shadowsoffire/placebo/config/Property": {
+        "class_sha256": "6d426af0414e29c1ae3ed126e7d6ba91089d1c879f48200497420bf8e9f7c2cb",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "f88e36f62ab23f09250a2dc481c536ea30b588d27568fabb8e291cd9ff6a276d",
+            "code_size": 12,
+            "descriptor": "()I",
+            "exception_handlers": [],
+            "instruction_count": 6,
+            "max_locals": 1,
+            "max_stack": 2,
+            "name": "getInt"
+          },
+          {
+            "access": 1,
+            "code_sha256": "3878af011458296529f25a2c2546024910f344364bc205ea765292074d4b60c8",
+            "code_size": 11,
+            "descriptor": "(I)I",
+            "exception_handlers": [
+              {
+                "catch": "java/lang/NumberFormatException",
+                "end": 7,
+                "start": 0,
+                "target": 8
+              }
+            ],
+            "instruction_count": 7,
+            "max_locals": 3,
+            "max_stack": 1,
+            "name": "getInt"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "dev/shadowsoffire/placebo/network/PayloadHelper": {
+        "class_sha256": "b8f002eea2ef245fe4acf9461b1adec49cef495b351d6350f824d6da39419145",
+        "methods": [
+          {
+            "access": 9,
+            "code_sha256": "fc581fcce7f9578975d0b612feb352975b224a6ffca5ab9e8e279c7cca5adc91",
+            "code_size": 96,
+            "descriptor": "(Ldev/shadowsoffire/placebo/network/PayloadProvider;)V",
+            "exception_handlers": [
+              {
+                "catch": null,
+                "end": 87,
+                "start": 11,
+                "target": 90
+              },
+              {
+                "catch": null,
+                "end": 93,
+                "start": 90,
+                "target": 90
+              }
+            ],
+            "instruction_count": 43,
+            "max_locals": 3,
+            "max_stack": 3,
+            "name": "registerPayload"
+          },
+          {
+            "access": 1,
+            "code_sha256": "f46b789b542ef91c29762015996641190c71cf8a5201f44586de49bff620fbab",
+            "code_size": 114,
+            "descriptor": "(Lnet/neoforged/neoforge/network/event/RegisterPayloadHandlersEvent;)V",
+            "exception_handlers": [
+              {
+                "catch": null,
+                "end": 103,
+                "start": 6,
+                "target": 106
+              },
+              {
+                "catch": null,
+                "end": 110,
+                "start": 106,
+                "target": 106
+              }
+            ],
+            "instruction_count": 44,
+            "max_locals": 6,
+            "max_stack": 7,
+            "name": "registerProviders"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "dev/shadowsoffire/placebo/network/PayloadHelper$PayloadHandler": {
+        "class_sha256": "e5206af3f7d7d303916a1234bae70a475824c9f09c503185ad21db3404af1a8a",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "e3f4ae138b3483b9155b504953f7ab7ea35feb67f2dd44d27e72537e625f45cb",
+            "code_size": 158,
+            "descriptor": "(Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V",
+            "exception_handlers": [],
+            "instruction_count": 51,
+            "max_locals": 3,
+            "max_stack": 4,
+            "name": "handle"
+          },
+          {
+            "access": 4098,
+            "code_sha256": "43863a745a1f1e8104fe36f3ab82cb9e438f04835ea9d6a02694aa332525b0c0",
+            "code_size": 12,
+            "descriptor": "(Lnet/minecraft/network/protocol/common/custom/CustomPacketPayload;Lnet/neoforged/neoforge/network/handling/IPayloadContext;)V",
+            "exception_handlers": [],
+            "instruction_count": 6,
+            "max_locals": 3,
+            "max_stack": 3,
+            "name": "lambda$handle$0"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      },
+      "dev/shadowsoffire/placebo/network/PayloadProvider": {
+        "class_sha256": "b5631837947585151fe50a71a4bb0adb49d7dae24f5adea5c5a587196c47c2ea",
+        "methods": [
+          {
+            "access": 1,
+            "code_sha256": "42ca1f85243342bd41983ab86f2235408fa46ded7466d4525196f66b9dbb5f3e",
+            "code_size": 2,
+            "descriptor": "()Z",
+            "exception_handlers": [],
+            "instruction_count": 2,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "isOptional"
+          },
+          {
+            "access": 1,
+            "code_sha256": "ff368472f62e74f69dbfff78e39f8b0455e3d0906ad70662754e822f17fc0fce",
+            "code_size": 4,
+            "descriptor": "()Lnet/neoforged/neoforge/network/registration/HandlerThread;",
+            "exception_handlers": [],
+            "instruction_count": 2,
+            "max_locals": 1,
+            "max_stack": 1,
+            "name": "getHandlerThread"
+          }
+        ],
+        "superclass": "java/lang/Object"
+      }
+    },
+    "publisher_artifact": {
+      "bytes": 324058,
+      "sha1": "d44335094cf2db64998cb3ee31e58d8c01e80b4a",
+      "sha256": "1a844a5b081813b1edb82656329e54d38389ed470f6a6516a5887f5303d7daad"
+    },
+    "resource_sha256": {}
+  },
+  "host_21_1_250_neoform_transformed_sources_sha256": {
+    "net/minecraft/advancements/critereon/InventoryChangeTrigger.java": "c0310fcb9f5de03220fa6a85d2001866b9dd501dfc5a53cd7482c0e7900dac60",
+    "net/minecraft/advancements/critereon/MinMaxBounds.java": "473658becb9d31b3a114db8e25df28ef71f6dfeedc8894bfbe2fe4290b812b91",
+    "net/minecraft/advancements/critereon/SimpleCriterionTrigger.java": "56ad78423929b7391f080adf2551ffbaf1a6252d8539985c1b86b8dc826491db",
+    "net/minecraft/data/loot/packs/VanillaBlockLoot.java": "70fc6c496079ba69305896203fc38af9fd4cbe16c050d1a38ebc78c2787f4905",
+    "net/minecraft/network/protocol/game/ClientboundBlockEntityDataPacket.java": "280bd0a6b2c8534c17f7af52f08f8da6fb4577030754746e5af7da2e326bcbe5",
+    "net/minecraft/resources/FileToIdConverter.java": "0342a31bb90b0c0fca892d836510c22b9112555949f85d45ebf0a796ca30a414",
+    "net/minecraft/server/PlayerAdvancements.java": "a692ce6eb5c64f116b3ab5fed4de16ee0522e0bf20a7df8899a14dc031d0d725",
+    "net/minecraft/server/level/ServerLevel.java": "8d1086b8e63b11d340853e7595a63f2f27edc0d690311c9a0d46d5098eb21925",
+    "net/minecraft/server/level/ServerPlayer.java": "8e0aef1d589ae453b70ff98d6c8be37fd80c4f9480a68c468a0876c25f2ca969",
+    "net/minecraft/server/level/ServerPlayerGameMode.java": "ea25b1726825e42e607498d62b6e3148be0868e07cd2da2e4ff6636b8e256606",
+    "net/minecraft/server/packs/resources/FallbackResourceManager.java": "6edeb196f3290b18fd0ac5e81638e8da93f14132aff37eef3e64722c3f5281c4",
+    "net/minecraft/server/packs/resources/SimpleJsonResourceReloadListener.java": "5575d1c919c0cf8d541c6eb27a1a2d008d9d3ff9ce1cc092de758d79654f7629",
+    "net/minecraft/world/damagesource/DamageSources.java": "60d17da8d58d3d1e2db618043fca3da7879d1f8bddaf86bf331b1c487d513d68",
+    "net/minecraft/world/damagesource/DamageTypes.java": "9fdcce10e7e654683cdbeb1100032c62c33e800cff2f8e84eee85cf3a87601b2",
+    "net/minecraft/world/entity/AgeableMob.java": "972a939d71bd8dd7401de88a69b94a8bce021b57fe4284c9cd9d7c7abbd001bd",
+    "net/minecraft/world/entity/Entity.java": "ca0586cb259e95dbd29524bf2db0ed7eaccfa5ca3a3c21492f5072c6ceef44bb",
+    "net/minecraft/world/entity/LivingEntity.java": "1bbe1b37d6f73eadefdcdfe6f5822106e410fbc80d20c163a4eb5feefb317731",
+    "net/minecraft/world/entity/Mob.java": "018c676ace0c958ecd3b377a044f19ec0332ac2045f9d3174a7a7aaf537e446c",
+    "net/minecraft/world/entity/MobCategory.java": "74c33022e6fe93e20418a51557611d492a94fb791986cc36609c1fa029d485f2",
+    "net/minecraft/world/entity/MobSpawnType.java": "3144edc05bc33774d7d915cbb2c9bc5eab39e7561db0effe91c38966a95ccfd2",
+    "net/minecraft/world/entity/SpawnPlacements.java": "744d01adb9519d9e151a25c54b558edf65921d7e6dc293d4c7bc246cd9bc3bd8",
+    "net/minecraft/world/entity/item/ItemEntity.java": "a6bb79f156a1ae177f369b0c88c61fb56181a4a0e294daa278a3d4c72e20018f",
+    "net/minecraft/world/entity/monster/Monster.java": "859538903077b9ec1dfc85bae940bde6ead71a50dafb18db3a3e71ff3f214820",
+    "net/minecraft/world/entity/monster/Slime.java": "052c8b3ae82a42226e492fa2db6bc25c7d2d70bee814ce94d9893bfd814baa26",
+    "net/minecraft/world/entity/monster/Zombie.java": "6e81364f075d223909ee90cd24a9e32656720c9d7aef6fd58652a7518345ff8c",
+    "net/minecraft/world/item/BlockItem.java": "009eca2e0db9bd24119304c3de18d622cf819d815140bbf1f533c379f0d48626",
+    "net/minecraft/world/item/Item.java": "d176c58aee3e1698000514bf00f01ddf495f7dcd8c89fb2acd832391aae1be48",
+    "net/minecraft/world/item/ItemStack.java": "b35770a757f0c62a88276a38c36763d26e204d1a6210ea3fcac71a53526bc389",
+    "net/minecraft/world/item/SpawnEggItem.java": "70ce191327710ee9a1c073716c8ee7b4f5fdcc2afa43632f47721659b2b2e898",
+    "net/minecraft/world/item/component/CustomData.java": "65256bf1cb47445ec7b4a5939dac089be61fd53309a9bee6cf7f33f6ec2df3a9",
+    "net/minecraft/world/item/component/ItemAttributeModifiers.java": "e490d0e4b7da90f6fe32ac563d26db88761db88eeab5f0780b65035f08eb3db1",
+    "net/minecraft/world/item/component/Tool.java": "330118bccfcf5b99279fc66807ed6b89579e9e83fa3edcf89293a97314e1814e",
+    "net/minecraft/world/item/crafting/RecipeManager.java": "955a549a5e0f5e49899a457cde1b62f3193eb24fbc2d42e889e09c6c53895d62",
+    "net/minecraft/world/item/enchantment/EnchantmentHelper.java": "92ceaeddf88d6d6e5f6ef16fdcb75a414e102eab37f351dddf37223df8124eb6",
+    "net/minecraft/world/item/enchantment/Enchantments.java": "daadf80534f9c6f22c27df5cba6bcebf28c2463764460bfc38ca54c31f4d38c0",
+    "net/minecraft/world/level/BaseSpawner.java": "eb50669d22af2f966c21e580018490abe8930a88b32dd38407c46b3f50f2e969",
+    "net/minecraft/world/level/EntityGetter.java": "2cbe77592cec911d8c2d942a887cd38a717787ba5cfa165ed8ae5f4d12079e7e",
+    "net/minecraft/world/level/Explosion.java": "4daa0180f9ca9d8d472a75b46a655c4c98da7627b74a8bfe82b8b36615981bc7",
+    "net/minecraft/world/level/ExplosionDamageCalculator.java": "9375d0ad67fd031a0f30b89c75730ec3b98391509f3879e7807664c962caa1dd",
+    "net/minecraft/world/level/Level.java": "47ff78754901fad8a193669d28b260e836b1ac32ff06c7614c9900f0a5f8da7c",
+    "net/minecraft/world/level/ServerLevelAccessor.java": "e6d2524abe8e08c83ace5ed842edb75add23cb5664ae7391b3ce814b74ddcb12",
+    "net/minecraft/world/level/SignalGetter.java": "ace22b2911f09cd31b05a25a1991ef3b28badabca65c4b29a8e7735fb3cc9659",
+    "net/minecraft/world/level/SpawnData.java": "17f232065c931602185cf8fbf9d0cdc84c1ae5fc8cde6554b80e5fba7290d751",
+    "net/minecraft/world/level/block/Block.java": "fe57fd48e078ed5a72a3309ac63ac615aa4aed4d7e6cf0d52754b2c06fe27533",
+    "net/minecraft/world/level/block/Blocks.java": "c38a694404ba0e0317f744f368ae9a3a44a8bd95f03f3ac65ec9bc78d5d96a58",
+    "net/minecraft/world/level/block/SpawnerBlock.java": "761557cc91f7c9e04ff84c4d45610aa7e0fb3f47f3dbb6b4d882f827d9c6beb1",
+    "net/minecraft/world/level/block/entity/BlockEntity.java": "913d46bfe34c525ab11bafe996f7569390b3b76a712b8290fb0b53bd526a087c",
+    "net/minecraft/world/level/block/entity/BlockEntityType.java": "4883305676756df769f5df5c6e5a3c5f1daa80b33df349b4c636240cdce60f7f",
+    "net/minecraft/world/level/block/entity/SpawnerBlockEntity.java": "fa118ba390b93c11e2024a5cd9d4ad6ad6c8718e30a675dbfef3756b4d240401",
+    "net/minecraft/world/level/block/state/BlockBehaviour.java": "410ae028d36585b6c210e853720ea3fb973154a4d7800a082d541293cf355014",
+    "net/minecraft/world/level/entity/EntitySection.java": "cd126ac76f9bce92a4c9bbe6228758c8b9514d76ed20aa1c690d5a398abcd436",
+    "net/minecraft/world/level/entity/EntityTypeTest.java": "2c24852185d2ac594ebb81e1c9eb80a267caac70cb8873def97d8c61fb222f2a",
+    "net/minecraft/world/level/entity/PersistentEntitySectionManager.java": "12122c6cd7e2645f9e8d1f3f495298e70e68b9631da5d5ea883199718c255395",
+    "net/minecraft/world/level/storage/loot/LootTable.java": "5b9c391cb8c665ad45ff2dbecf50e757014d4c8810c42fd850097698817f89f2",
+    "net/minecraft/world/level/storage/loot/providers/number/UniformGenerator.java": "f7b72ac569b602b8e3891bbc433c4da0e744d3de04a418fec1fbb45526e94507"
+  },
+  "mod_id": "apothic_spawners",
+  "mutating_hook": "NOT_VERIFIED",
+  "mutation": "NO_MUTATION",
+  "neoforge_21_1_250_source_sha256": {
+    "net/neoforged/neoforge/common/CommonHooks.java": "1c01b3c4aabdfeb9b0bc74ddbe3f481bc1762ce8e5e4cfb550417fd7e0f0b929",
+    "net/neoforged/neoforge/common/NeoForgeEventHandler.java": "0b0e5ff0af64cc6ac0b209c1a675ade40670b44ba1f0f510565ff3f3b9c1380d",
+    "net/neoforged/neoforge/common/conditions/FalseCondition.java": "a71448747634386e8eb01103969b1f83eb5d8008dfc02990f79b25e64862d75c",
+    "net/neoforged/neoforge/common/conditions/ModLoadedCondition.java": "2a07de4ee9467f01866b6bc180c5cd05c9b1ccdcd9889799533191d781d7a795",
+    "net/neoforged/neoforge/common/extensions/IItemStackExtension.java": "a10a653804d14f37b42c95fdcfb28d43c75d75fc8e5283e852387847908bc7ec",
+    "net/neoforged/neoforge/event/EventHooks.java": "83f577d8c146b0bb80e359054cc490829b3664ffbaf3b61a2cb141c6d2cc61ff",
+    "net/neoforged/neoforge/event/entity/living/FinalizeSpawnEvent.java": "29b352829340cdbddc58a487c425b697605c1a5128d7d01c15c063d964137bdb",
+    "net/neoforged/neoforge/event/entity/living/MobDespawnEvent.java": "0eb65a30707ec49616d812f3654b7b834c9434d64ed1d8eae72436528ff1728a",
+    "net/neoforged/neoforge/event/level/BlockDropsEvent.java": "818bf8ec4260b30ceb941e895da03c43cf4af93d9dcb3a7feefc48779c9a5d28"
+  },
+  "physical_qa": "NOT_TESTED",
+  "release_java_sha256": {
+    "dev/shadowsoffire/apothic_spawners/ASConfig.java": "0d9ce8f1e1737974febb6d3b0bf649e8c65fdb04626496cfb0c5c83da583e93b",
+    "dev/shadowsoffire/apothic_spawners/ASEvents.java": "c79ac73e8fcbb8a4aecbf75d0f5e026dba51d2652488591242fa212b3f77ff5e",
+    "dev/shadowsoffire/apothic_spawners/ASObjects.java": "bdf708f031b752d6be806478c246fa0c2845cd874c2f067d620ab4c20783de7c",
+    "dev/shadowsoffire/apothic_spawners/ApothicSpawners.java": "d3b2c7f9f2b3e90258805f680b131589d0e9131f1f8d04277d9f18c9e80a2cd4",
+    "dev/shadowsoffire/apothic_spawners/advancements/ModifierTrigger.java": "278639c464d028bc447802853bdb11c0d6556e3198747d70187d63703ee36231",
+    "dev/shadowsoffire/apothic_spawners/advancements/SpawnEggItemPredicate.java": "3ac7ad329bc589049798b8665a8ef3d2bf5cc447f75827263e954c21f1adea76",
+    "dev/shadowsoffire/apothic_spawners/block/ApothSpawnerBlock.java": "8029cc8c07b00ff0bf577d75d7f11fdd063462ef594df4cc3f3b0a4ebc505b4a",
+    "dev/shadowsoffire/apothic_spawners/block/ApothSpawnerItem.java": "53271d3773d8885b651f6d8df874e0716d02a00c4312a0b2da894ef63b02c2dd",
+    "dev/shadowsoffire/apothic_spawners/block/ApothSpawnerTile.java": "0cfd5bd2fcf12397724f50c31126b900c23b1a8de8670ace1bb35c8382838007",
+    "dev/shadowsoffire/apothic_spawners/block/LyingLevel.java": "7bf755b8e07f0f85d00c1e28a5fd41d2823a62bc34c5ebe7ab190eb238f98357",
+    "dev/shadowsoffire/apothic_spawners/compat/SpawnerCategory.java": "d1890f953a4ba6afdb5ba5b57f33550d3c1f3028605386b9c730e103d554a417",
+    "dev/shadowsoffire/apothic_spawners/compat/SpawnerHwylaPlugin.java": "5448498ac1eb6ced64434dbb0ff6d04908e3d41652020294c1755f581fcb6ada",
+    "dev/shadowsoffire/apothic_spawners/compat/SpawnerJEIPlugin.java": "bff6033ed134d57e6a84cc7ab000215fe309fed6f4b81bed817cd06cd148407f",
+    "dev/shadowsoffire/apothic_spawners/mixin/BlocksMixin.java": "dbc66f43ee5166b7486964c4915fb2fb271e5e4bb70261c48a2580fad481726a",
+    "dev/shadowsoffire/apothic_spawners/mixin/ItemsMixin.java": "a2c27b8558fe17abb0b03a6f5d307ea2fe6356dc1f1c4594e1c813be31a4a245",
+    "dev/shadowsoffire/apothic_spawners/modifiers/SpawnerModifier.java": "b2b1cd37f4a893324320cdc08dd56523b901c0930602ea8523be7335f43a49f9",
+    "dev/shadowsoffire/apothic_spawners/modifiers/StatModifier.java": "93598e6306ed07d6010586e98eabaefa762b035d97894dfcc2cbc1a0d7ab0b10",
+    "dev/shadowsoffire/apothic_spawners/stats/BooleanStat.java": "c7df00fcbe91af1a1891ef6cafd960bfe28ef49beccc0b97c5e00dff174651a6",
+    "dev/shadowsoffire/apothic_spawners/stats/CustomStat.java": "ceb6218f7c9372210cd550db5a865040deee03a214898fbf0ad7af5128d5bbcd",
+    "dev/shadowsoffire/apothic_spawners/stats/LevelStat.java": "187c1deccca6dd97fe25299601dbf18737867275bcb3176d4d457302088114de",
+    "dev/shadowsoffire/apothic_spawners/stats/PercentageStat.java": "accb7b9595833b6354d27d4d74d29abaeeb8aacfb7065874cabac543ab10e815",
+    "dev/shadowsoffire/apothic_spawners/stats/SpawnerStat.java": "069978c1c1776bf339e8a8d1f9f2d8aa2763ab39f462b2dad73ae2d4b21aa279",
+    "dev/shadowsoffire/apothic_spawners/stats/SpawnerStats.java": "6a04bfbd9422a20316bb8f978fc39fed968f1e018d41eb2415b8a964aa5a5c72",
+    "dev/shadowsoffire/apothic_spawners/stats/VanillaStat.java": "80a12562a98a8df806e81da9da46aa1a417771bb1c056d94247eabd5f6a7aa17"
+  },
+  "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+  "version": "1.4.0"
+}

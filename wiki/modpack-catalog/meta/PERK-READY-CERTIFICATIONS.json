@@ -2,6 +2,2543 @@
   "schema_version": 1,
   "definition": "COMPLETE_PERK_READY denotes complete scoped STATIC technical catalog of one object with version, targeting applicability and bounded evidence; it NEVER certifies a mutating hook, live gameplay, installed config or provider-wide 100%.",
   "objects": {
+    "✅-apothic-spawners/enchantments/capturing.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/enchantments/capturing.md",
+          "reason": "Chave de encantamento e componente de efeito no JAR."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/enchantments/capturing.md",
+          "reason": "Caminho de morte até o pedido de inclusão do ovo."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/enchantments/capturing.md",
+          "reason": "Faixas por nível e probabilidade condicionada à configuração."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/enchantments/capturing.md",
+          "reason": "Causador, vítima, blacklist e mapeamento para ovo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/enchantments/capturing.md",
+          "reason": "Custo de aquisição e ausência de débito próprio no sorteio."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/enchantments/capturing.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/modifiers/burning-inverse.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/burning-inverse.md",
+          "reason": "ID, sentido e recurso da receita no JAR."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/burning-inverse.md",
+          "reason": "Resolução, aplicação e consumidor do atributo no gerador."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/burning-inverse.md",
+          "reason": "Operação, passo, limites e exemplo numérico ou lógico."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/burning-inverse.md",
+          "reason": "Bloco, tile, mão de interação e ingrediente oposto."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/burning-inverse.md",
+          "reason": "Quantidade, exceção do criativo e retorno sem consumo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/burning-inverse.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/modifiers/burning.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/burning.md",
+          "reason": "ID, sentido e recurso da receita no JAR."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/burning.md",
+          "reason": "Resolução, aplicação e consumidor do atributo no gerador."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/burning.md",
+          "reason": "Operação, passo, limites e exemplo numérico ou lógico."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/burning.md",
+          "reason": "Bloco, tile, mão de interação e ingrediente oposto."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/burning.md",
+          "reason": "Quantidade, exceção do criativo e retorno sem consumo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/burning.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/modifiers/echoing-inverse.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/echoing-inverse.md",
+          "reason": "ID, sentido e recurso da receita no JAR."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/echoing-inverse.md",
+          "reason": "Resolução, aplicação e consumidor do atributo no gerador."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/echoing-inverse.md",
+          "reason": "Operação, passo, limites e exemplo numérico ou lógico."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/echoing-inverse.md",
+          "reason": "Bloco, tile, mão de interação e ingrediente oposto."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/echoing-inverse.md",
+          "reason": "Quantidade, exceção do criativo e retorno sem consumo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/echoing-inverse.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/modifiers/echoing.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/echoing.md",
+          "reason": "ID, sentido e recurso da receita no JAR."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/echoing.md",
+          "reason": "Resolução, aplicação e consumidor do atributo no gerador."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/echoing.md",
+          "reason": "Operação, passo, limites e exemplo numérico ou lógico."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/echoing.md",
+          "reason": "Bloco, tile, mão de interação e ingrediente oposto."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/echoing.md",
+          "reason": "Quantidade, exceção do criativo e retorno sem consumo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/echoing.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/modifiers/ignore-conditions-inverse.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/ignore-conditions-inverse.md",
+          "reason": "ID, sentido e recurso da receita no JAR."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/ignore-conditions-inverse.md",
+          "reason": "Resolução, aplicação e consumidor do atributo no gerador."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/ignore-conditions-inverse.md",
+          "reason": "Operação, passo, limites e exemplo numérico ou lógico."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/ignore-conditions-inverse.md",
+          "reason": "Bloco, tile, mão de interação e ingrediente oposto."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/ignore-conditions-inverse.md",
+          "reason": "Quantidade, exceção do criativo e retorno sem consumo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/ignore-conditions-inverse.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/modifiers/ignore-conditions.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/ignore-conditions.md",
+          "reason": "ID, sentido e recurso da receita no JAR."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/ignore-conditions.md",
+          "reason": "Resolução, aplicação e consumidor do atributo no gerador."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/ignore-conditions.md",
+          "reason": "Operação, passo, limites e exemplo numérico ou lógico."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/ignore-conditions.md",
+          "reason": "Bloco, tile, mão de interação e ingrediente oposto."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/ignore-conditions.md",
+          "reason": "Quantidade, exceção do criativo e retorno sem consumo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/ignore-conditions.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/modifiers/ignore-light-inverse.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/ignore-light-inverse.md",
+          "reason": "ID, sentido e recurso da receita no JAR."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/ignore-light-inverse.md",
+          "reason": "Resolução, aplicação e consumidor do atributo no gerador."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/ignore-light-inverse.md",
+          "reason": "Operação, passo, limites e exemplo numérico ou lógico."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/ignore-light-inverse.md",
+          "reason": "Bloco, tile, mão de interação e ingrediente oposto."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/ignore-light-inverse.md",
+          "reason": "Quantidade, exceção do criativo e retorno sem consumo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/ignore-light-inverse.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/modifiers/ignore-light.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/ignore-light.md",
+          "reason": "ID, sentido e recurso da receita no JAR."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/ignore-light.md",
+          "reason": "Resolução, aplicação e consumidor do atributo no gerador."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/ignore-light.md",
+          "reason": "Operação, passo, limites e exemplo numérico ou lógico."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/ignore-light.md",
+          "reason": "Bloco, tile, mão de interação e ingrediente oposto."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/ignore-light.md",
+          "reason": "Quantidade, exceção do criativo e retorno sem consumo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/ignore-light.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/modifiers/ignore-players-inverse.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/ignore-players-inverse.md",
+          "reason": "ID, sentido e recurso da receita no JAR."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/ignore-players-inverse.md",
+          "reason": "Resolução, aplicação e consumidor do atributo no gerador."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/ignore-players-inverse.md",
+          "reason": "Operação, passo, limites e exemplo numérico ou lógico."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/ignore-players-inverse.md",
+          "reason": "Bloco, tile, mão de interação e ingrediente oposto."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/ignore-players-inverse.md",
+          "reason": "Quantidade, exceção do criativo e retorno sem consumo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/ignore-players-inverse.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/modifiers/ignore-players.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/ignore-players.md",
+          "reason": "ID, sentido e recurso da receita no JAR."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/ignore-players.md",
+          "reason": "Resolução, aplicação e consumidor do atributo no gerador."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/ignore-players.md",
+          "reason": "Operação, passo, limites e exemplo numérico ou lógico."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/ignore-players.md",
+          "reason": "Bloco, tile, mão de interação e ingrediente oposto."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/ignore-players.md",
+          "reason": "Quantidade, exceção do criativo e retorno sem consumo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/ignore-players.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/modifiers/initial-health-inverse.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/initial-health-inverse.md",
+          "reason": "ID, sentido e recurso da receita no JAR."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/initial-health-inverse.md",
+          "reason": "Resolução, aplicação e consumidor do atributo no gerador."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/initial-health-inverse.md",
+          "reason": "Operação, passo, limites e exemplo numérico ou lógico."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/initial-health-inverse.md",
+          "reason": "Bloco, tile, mão de interação e ingrediente oposto."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/initial-health-inverse.md",
+          "reason": "Quantidade, exceção do criativo e retorno sem consumo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/initial-health-inverse.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/modifiers/initial-health.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/initial-health.md",
+          "reason": "ID, sentido e recurso da receita no JAR."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/initial-health.md",
+          "reason": "Resolução, aplicação e consumidor do atributo no gerador."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/initial-health.md",
+          "reason": "Operação, passo, limites e exemplo numérico ou lógico."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/initial-health.md",
+          "reason": "Bloco, tile, mão de interação e ingrediente oposto."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/initial-health.md",
+          "reason": "Quantidade, exceção do criativo e retorno sem consumo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/initial-health.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/modifiers/max-delay-inverse.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/max-delay-inverse.md",
+          "reason": "ID, sentido e recurso da receita no JAR."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/max-delay-inverse.md",
+          "reason": "Resolução, aplicação e consumidor do atributo no gerador."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/max-delay-inverse.md",
+          "reason": "Operação, passo, limites e exemplo numérico ou lógico."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/max-delay-inverse.md",
+          "reason": "Bloco, tile, mão de interação e ingrediente oposto."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/max-delay-inverse.md",
+          "reason": "Quantidade, exceção do criativo e retorno sem consumo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/max-delay-inverse.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/modifiers/max-delay.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/max-delay.md",
+          "reason": "ID, sentido e recurso da receita no JAR."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/max-delay.md",
+          "reason": "Resolução, aplicação e consumidor do atributo no gerador."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/max-delay.md",
+          "reason": "Operação, passo, limites e exemplo numérico ou lógico."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/max-delay.md",
+          "reason": "Bloco, tile, mão de interação e ingrediente oposto."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/max-delay.md",
+          "reason": "Quantidade, exceção do criativo e retorno sem consumo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/max-delay.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/modifiers/max-nearby-inverse.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/max-nearby-inverse.md",
+          "reason": "ID, sentido e recurso da receita no JAR."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/max-nearby-inverse.md",
+          "reason": "Resolução, aplicação e consumidor do atributo no gerador."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/max-nearby-inverse.md",
+          "reason": "Operação, passo, limites e exemplo numérico ou lógico."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/max-nearby-inverse.md",
+          "reason": "Bloco, tile, mão de interação e ingrediente oposto."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/max-nearby-inverse.md",
+          "reason": "Quantidade, exceção do criativo e retorno sem consumo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/max-nearby-inverse.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/modifiers/max-nearby.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/max-nearby.md",
+          "reason": "ID, sentido e recurso da receita no JAR."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/max-nearby.md",
+          "reason": "Resolução, aplicação e consumidor do atributo no gerador."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/max-nearby.md",
+          "reason": "Operação, passo, limites e exemplo numérico ou lógico."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/max-nearby.md",
+          "reason": "Bloco, tile, mão de interação e ingrediente oposto."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/max-nearby.md",
+          "reason": "Quantidade, exceção do criativo e retorno sem consumo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/max-nearby.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/modifiers/min-delay-inverse.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/min-delay-inverse.md",
+          "reason": "ID, sentido e recurso da receita no JAR."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/min-delay-inverse.md",
+          "reason": "Resolução, aplicação e consumidor do atributo no gerador."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/min-delay-inverse.md",
+          "reason": "Operação, passo, limites e exemplo numérico ou lógico."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/min-delay-inverse.md",
+          "reason": "Bloco, tile, mão de interação e ingrediente oposto."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/min-delay-inverse.md",
+          "reason": "Quantidade, exceção do criativo e retorno sem consumo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/min-delay-inverse.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/modifiers/min-delay.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/min-delay.md",
+          "reason": "ID, sentido e recurso da receita no JAR."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/min-delay.md",
+          "reason": "Resolução, aplicação e consumidor do atributo no gerador."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/min-delay.md",
+          "reason": "Operação, passo, limites e exemplo numérico ou lógico."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/min-delay.md",
+          "reason": "Bloco, tile, mão de interação e ingrediente oposto."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/min-delay.md",
+          "reason": "Quantidade, exceção do criativo e retorno sem consumo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/min-delay.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/modifiers/no-ai-inverse.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/no-ai-inverse.md",
+          "reason": "ID, sentido e recurso da receita no JAR."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/no-ai-inverse.md",
+          "reason": "Resolução, aplicação e consumidor do atributo no gerador."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/no-ai-inverse.md",
+          "reason": "Operação, passo, limites e exemplo numérico ou lógico."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/no-ai-inverse.md",
+          "reason": "Bloco, tile, mão de interação e ingrediente oposto."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/no-ai-inverse.md",
+          "reason": "Quantidade, exceção do criativo e retorno sem consumo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/no-ai-inverse.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/modifiers/no-ai.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/no-ai.md",
+          "reason": "ID, sentido e recurso da receita no JAR."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/no-ai.md",
+          "reason": "Resolução, aplicação e consumidor do atributo no gerador."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/no-ai.md",
+          "reason": "Operação, passo, limites e exemplo numérico ou lógico."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/no-ai.md",
+          "reason": "Bloco, tile, mão de interação e ingrediente oposto."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/no-ai.md",
+          "reason": "Quantidade, exceção do criativo e retorno sem consumo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/no-ai.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/modifiers/player-range-inverse.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/player-range-inverse.md",
+          "reason": "ID, sentido e recurso da receita no JAR."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/player-range-inverse.md",
+          "reason": "Resolução, aplicação e consumidor do atributo no gerador."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/player-range-inverse.md",
+          "reason": "Operação, passo, limites e exemplo numérico ou lógico."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/player-range-inverse.md",
+          "reason": "Bloco, tile, mão de interação e ingrediente oposto."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/player-range-inverse.md",
+          "reason": "Quantidade, exceção do criativo e retorno sem consumo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/player-range-inverse.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/modifiers/player-range.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/player-range.md",
+          "reason": "ID, sentido e recurso da receita no JAR."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/player-range.md",
+          "reason": "Resolução, aplicação e consumidor do atributo no gerador."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/player-range.md",
+          "reason": "Operação, passo, limites e exemplo numérico ou lógico."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/player-range.md",
+          "reason": "Bloco, tile, mão de interação e ingrediente oposto."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/player-range.md",
+          "reason": "Quantidade, exceção do criativo e retorno sem consumo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/player-range.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/modifiers/redstone-control-inverse.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/redstone-control-inverse.md",
+          "reason": "ID, sentido e recurso da receita no JAR."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/redstone-control-inverse.md",
+          "reason": "Resolução, aplicação e consumidor do atributo no gerador."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/redstone-control-inverse.md",
+          "reason": "Operação, passo, limites e exemplo numérico ou lógico."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/redstone-control-inverse.md",
+          "reason": "Bloco, tile, mão de interação e ingrediente oposto."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/redstone-control-inverse.md",
+          "reason": "Quantidade, exceção do criativo e retorno sem consumo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/redstone-control-inverse.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/modifiers/redstone-control.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/redstone-control.md",
+          "reason": "ID, sentido e recurso da receita no JAR."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/redstone-control.md",
+          "reason": "Resolução, aplicação e consumidor do atributo no gerador."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/redstone-control.md",
+          "reason": "Operação, passo, limites e exemplo numérico ou lógico."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/redstone-control.md",
+          "reason": "Bloco, tile, mão de interação e ingrediente oposto."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/redstone-control.md",
+          "reason": "Quantidade, exceção do criativo e retorno sem consumo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/redstone-control.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/modifiers/silent-inverse.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/silent-inverse.md",
+          "reason": "ID, sentido e recurso da receita no JAR."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/silent-inverse.md",
+          "reason": "Resolução, aplicação e consumidor do atributo no gerador."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/silent-inverse.md",
+          "reason": "Operação, passo, limites e exemplo numérico ou lógico."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/silent-inverse.md",
+          "reason": "Bloco, tile, mão de interação e ingrediente oposto."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/silent-inverse.md",
+          "reason": "Quantidade, exceção do criativo e retorno sem consumo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/silent-inverse.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/modifiers/silent.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/silent.md",
+          "reason": "ID, sentido e recurso da receita no JAR."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/silent.md",
+          "reason": "Resolução, aplicação e consumidor do atributo no gerador."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/silent.md",
+          "reason": "Operação, passo, limites e exemplo numérico ou lógico."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/silent.md",
+          "reason": "Bloco, tile, mão de interação e ingrediente oposto."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/silent.md",
+          "reason": "Quantidade, exceção do criativo e retorno sem consumo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/silent.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/modifiers/spawn-count-inverse.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/spawn-count-inverse.md",
+          "reason": "ID, sentido e recurso da receita no JAR."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/spawn-count-inverse.md",
+          "reason": "Resolução, aplicação e consumidor do atributo no gerador."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/spawn-count-inverse.md",
+          "reason": "Operação, passo, limites e exemplo numérico ou lógico."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/spawn-count-inverse.md",
+          "reason": "Bloco, tile, mão de interação e ingrediente oposto."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/spawn-count-inverse.md",
+          "reason": "Quantidade, exceção do criativo e retorno sem consumo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/spawn-count-inverse.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/modifiers/spawn-count.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/spawn-count.md",
+          "reason": "ID, sentido e recurso da receita no JAR."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/spawn-count.md",
+          "reason": "Resolução, aplicação e consumidor do atributo no gerador."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/spawn-count.md",
+          "reason": "Operação, passo, limites e exemplo numérico ou lógico."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/spawn-count.md",
+          "reason": "Bloco, tile, mão de interação e ingrediente oposto."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/spawn-count.md",
+          "reason": "Quantidade, exceção do criativo e retorno sem consumo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/spawn-count.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/modifiers/spawn-range-inverse.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/spawn-range-inverse.md",
+          "reason": "ID, sentido e recurso da receita no JAR."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/spawn-range-inverse.md",
+          "reason": "Resolução, aplicação e consumidor do atributo no gerador."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/spawn-range-inverse.md",
+          "reason": "Operação, passo, limites e exemplo numérico ou lógico."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/spawn-range-inverse.md",
+          "reason": "Bloco, tile, mão de interação e ingrediente oposto."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/spawn-range-inverse.md",
+          "reason": "Quantidade, exceção do criativo e retorno sem consumo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/spawn-range-inverse.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/modifiers/spawn-range.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/spawn-range.md",
+          "reason": "ID, sentido e recurso da receita no JAR."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/spawn-range.md",
+          "reason": "Resolução, aplicação e consumidor do atributo no gerador."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/spawn-range.md",
+          "reason": "Operação, passo, limites e exemplo numérico ou lógico."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/spawn-range.md",
+          "reason": "Bloco, tile, mão de interação e ingrediente oposto."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/spawn-range.md",
+          "reason": "Quantidade, exceção do criativo e retorno sem consumo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/spawn-range.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/modifiers/youthful-inverse.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/youthful-inverse.md",
+          "reason": "ID, sentido e recurso da receita no JAR."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/youthful-inverse.md",
+          "reason": "Resolução, aplicação e consumidor do atributo no gerador."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/youthful-inverse.md",
+          "reason": "Operação, passo, limites e exemplo numérico ou lógico."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/youthful-inverse.md",
+          "reason": "Bloco, tile, mão de interação e ingrediente oposto."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/youthful-inverse.md",
+          "reason": "Quantidade, exceção do criativo e retorno sem consumo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/youthful-inverse.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/modifiers/youthful.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/youthful.md",
+          "reason": "ID, sentido e recurso da receita no JAR."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/youthful.md",
+          "reason": "Resolução, aplicação e consumidor do atributo no gerador."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/youthful.md",
+          "reason": "Operação, passo, limites e exemplo numérico ou lógico."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/youthful.md",
+          "reason": "Bloco, tile, mão de interação e ingrediente oposto."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/youthful.md",
+          "reason": "Quantidade, exceção do criativo e retorno sem consumo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/modifiers/youthful.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/stats/burning.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/burning.md",
+          "reason": "Chave no registro spawner_stat e classe de armazenamento."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/burning.md",
+          "reason": "Escrita no gerador e uso no ciclo ou nos eventos de entidade."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/burning.md",
+          "reason": "Valor inicial, limites de receita e operação efetiva."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/burning.md",
+          "reason": "Condições de ativação e alcance ou alvos do atributo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/burning.md",
+          "reason": "Custo do modificador e efeito da saturação no retorno."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/burning.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/stats/echoing.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/echoing.md",
+          "reason": "Chave no registro spawner_stat e classe de armazenamento."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/echoing.md",
+          "reason": "Escrita no gerador e uso no ciclo ou nos eventos de entidade."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/echoing.md",
+          "reason": "Valor inicial, limites de receita e operação efetiva."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/echoing.md",
+          "reason": "Condições de ativação e alcance ou alvos do atributo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/echoing.md",
+          "reason": "Custo do modificador e efeito da saturação no retorno."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/echoing.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/stats/ignore-conditions.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/ignore-conditions.md",
+          "reason": "Chave no registro spawner_stat e classe de armazenamento."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/ignore-conditions.md",
+          "reason": "Escrita no gerador e uso no ciclo ou nos eventos de entidade."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/ignore-conditions.md",
+          "reason": "Valor inicial, limites de receita e operação efetiva."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/ignore-conditions.md",
+          "reason": "Condições de ativação e alcance ou alvos do atributo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/ignore-conditions.md",
+          "reason": "Custo do modificador e efeito da saturação no retorno."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/ignore-conditions.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/stats/ignore-light.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/ignore-light.md",
+          "reason": "Chave no registro spawner_stat e classe de armazenamento."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/ignore-light.md",
+          "reason": "Escrita no gerador e uso no ciclo ou nos eventos de entidade."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/ignore-light.md",
+          "reason": "Valor inicial, limites de receita e operação efetiva."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/ignore-light.md",
+          "reason": "Condições de ativação e alcance ou alvos do atributo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/ignore-light.md",
+          "reason": "Custo do modificador e efeito da saturação no retorno."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/ignore-light.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/stats/ignore-players.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/ignore-players.md",
+          "reason": "Chave no registro spawner_stat e classe de armazenamento."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/ignore-players.md",
+          "reason": "Escrita no gerador e uso no ciclo ou nos eventos de entidade."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/ignore-players.md",
+          "reason": "Valor inicial, limites de receita e operação efetiva."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/ignore-players.md",
+          "reason": "Condições de ativação e alcance ou alvos do atributo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/ignore-players.md",
+          "reason": "Custo do modificador e efeito da saturação no retorno."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/ignore-players.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/stats/initial-health.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/initial-health.md",
+          "reason": "Chave no registro spawner_stat e classe de armazenamento."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/initial-health.md",
+          "reason": "Escrita no gerador e uso no ciclo ou nos eventos de entidade."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/initial-health.md",
+          "reason": "Valor inicial, limites de receita e operação efetiva."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/initial-health.md",
+          "reason": "Condições de ativação e alcance ou alvos do atributo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/initial-health.md",
+          "reason": "Custo do modificador e efeito da saturação no retorno."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/initial-health.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/stats/max-delay.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/max-delay.md",
+          "reason": "Chave no registro spawner_stat e classe de armazenamento."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/max-delay.md",
+          "reason": "Escrita no gerador e uso no ciclo ou nos eventos de entidade."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/max-delay.md",
+          "reason": "Valor inicial, limites de receita e operação efetiva."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/max-delay.md",
+          "reason": "Condições de ativação e alcance ou alvos do atributo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/max-delay.md",
+          "reason": "Custo do modificador e efeito da saturação no retorno."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/max-delay.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/stats/max-nearby-entities.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/max-nearby-entities.md",
+          "reason": "Chave no registro spawner_stat e classe de armazenamento."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/max-nearby-entities.md",
+          "reason": "Escrita no gerador e uso no ciclo ou nos eventos de entidade."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/max-nearby-entities.md",
+          "reason": "Valor inicial, limites de receita e operação efetiva."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/max-nearby-entities.md",
+          "reason": "Condições de ativação e alcance ou alvos do atributo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/max-nearby-entities.md",
+          "reason": "Custo do modificador e efeito da saturação no retorno."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/max-nearby-entities.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/stats/min-delay.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/min-delay.md",
+          "reason": "Chave no registro spawner_stat e classe de armazenamento."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/min-delay.md",
+          "reason": "Escrita no gerador e uso no ciclo ou nos eventos de entidade."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/min-delay.md",
+          "reason": "Valor inicial, limites de receita e operação efetiva."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/min-delay.md",
+          "reason": "Condições de ativação e alcance ou alvos do atributo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/min-delay.md",
+          "reason": "Custo do modificador e efeito da saturação no retorno."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/min-delay.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/stats/no-ai.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/no-ai.md",
+          "reason": "Chave no registro spawner_stat e classe de armazenamento."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/no-ai.md",
+          "reason": "Escrita no gerador e uso no ciclo ou nos eventos de entidade."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/no-ai.md",
+          "reason": "Valor inicial, limites de receita e operação efetiva."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/no-ai.md",
+          "reason": "Condições de ativação e alcance ou alvos do atributo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/no-ai.md",
+          "reason": "Custo do modificador e efeito da saturação no retorno."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/no-ai.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/stats/redstone-control.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/redstone-control.md",
+          "reason": "Chave no registro spawner_stat e classe de armazenamento."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/redstone-control.md",
+          "reason": "Escrita no gerador e uso no ciclo ou nos eventos de entidade."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/redstone-control.md",
+          "reason": "Valor inicial, limites de receita e operação efetiva."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/redstone-control.md",
+          "reason": "Condições de ativação e alcance ou alvos do atributo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/redstone-control.md",
+          "reason": "Custo do modificador e efeito da saturação no retorno."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/redstone-control.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/stats/req-player-range.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/req-player-range.md",
+          "reason": "Chave no registro spawner_stat e classe de armazenamento."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/req-player-range.md",
+          "reason": "Escrita no gerador e uso no ciclo ou nos eventos de entidade."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/req-player-range.md",
+          "reason": "Valor inicial, limites de receita e operação efetiva."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/req-player-range.md",
+          "reason": "Condições de ativação e alcance ou alvos do atributo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/req-player-range.md",
+          "reason": "Custo do modificador e efeito da saturação no retorno."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/req-player-range.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/stats/silent.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/silent.md",
+          "reason": "Chave no registro spawner_stat e classe de armazenamento."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/silent.md",
+          "reason": "Escrita no gerador e uso no ciclo ou nos eventos de entidade."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/silent.md",
+          "reason": "Valor inicial, limites de receita e operação efetiva."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/silent.md",
+          "reason": "Condições de ativação e alcance ou alvos do atributo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/silent.md",
+          "reason": "Custo do modificador e efeito da saturação no retorno."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/silent.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/stats/spawn-count.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/spawn-count.md",
+          "reason": "Chave no registro spawner_stat e classe de armazenamento."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/spawn-count.md",
+          "reason": "Escrita no gerador e uso no ciclo ou nos eventos de entidade."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/spawn-count.md",
+          "reason": "Valor inicial, limites de receita e operação efetiva."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/spawn-count.md",
+          "reason": "Condições de ativação e alcance ou alvos do atributo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/spawn-count.md",
+          "reason": "Custo do modificador e efeito da saturação no retorno."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/spawn-count.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/stats/spawn-range.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/spawn-range.md",
+          "reason": "Chave no registro spawner_stat e classe de armazenamento."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/spawn-range.md",
+          "reason": "Escrita no gerador e uso no ciclo ou nos eventos de entidade."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/spawn-range.md",
+          "reason": "Valor inicial, limites de receita e operação efetiva."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/spawn-range.md",
+          "reason": "Condições de ativação e alcance ou alvos do atributo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/spawn-range.md",
+          "reason": "Custo do modificador e efeito da saturação no retorno."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/spawn-range.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/stats/youthful.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/youthful.md",
+          "reason": "Chave no registro spawner_stat e classe de armazenamento."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/youthful.md",
+          "reason": "Escrita no gerador e uso no ciclo ou nos eventos de entidade."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/youthful.md",
+          "reason": "Valor inicial, limites de receita e operação efetiva."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/youthful.md",
+          "reason": "Condições de ativação e alcance ou alvos do atributo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/youthful.md",
+          "reason": "Custo do modificador e efeito da saturação no retorno."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/stats/youthful.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/systems/configuration.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/configuration.md",
+          "reason": "Classe ou chave do mecanismo na distribuição 1.4.0."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/configuration.md",
+          "reason": "Entrada causal, processamento e resultado observado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/configuration.md",
+          "reason": "Parâmetros, cálculos e condições do consumidor."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/configuration.md",
+          "reason": "Sujeito, filtros e limites de aplicação do mecanismo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/configuration.md",
+          "reason": "Condições de uso e custos próprios ou delegados ao host."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/configuration.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/systems/despawn.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/despawn.md",
+          "reason": "Classe ou chave do mecanismo na distribuição 1.4.0."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/despawn.md",
+          "reason": "Entrada causal, processamento e resultado observado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/despawn.md",
+          "reason": "Parâmetros, cálculos e condições do consumidor."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/despawn.md",
+          "reason": "Sujeito, filtros e limites de aplicação do mecanismo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/despawn.md",
+          "reason": "Condições de uso e custos próprios ou delegados ao host."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/despawn.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/systems/entity-selection.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/entity-selection.md",
+          "reason": "Classe ou chave do mecanismo na distribuição 1.4.0."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/entity-selection.md",
+          "reason": "Entrada causal, processamento e resultado observado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/entity-selection.md",
+          "reason": "Parâmetros, cálculos e condições do consumidor."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/entity-selection.md",
+          "reason": "Sujeito, filtros e limites de aplicação do mecanismo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/entity-selection.md",
+          "reason": "Condições de uso e custos próprios ou delegados ao host."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/entity-selection.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/systems/inspection.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/inspection.md",
+          "reason": "Classe ou chave do mecanismo na distribuição 1.4.0."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/inspection.md",
+          "reason": "Entrada causal, processamento e resultado observado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/inspection.md",
+          "reason": "Parâmetros, cálculos e condições do consumidor."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/inspection.md",
+          "reason": "Sujeito, filtros e limites de aplicação do mecanismo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/inspection.md",
+          "reason": "Condições de uso e custos próprios ou delegados ao host."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/inspection.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/systems/instability.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/instability.md",
+          "reason": "Classe ou chave do mecanismo na distribuição 1.4.0."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/instability.md",
+          "reason": "Entrada causal, processamento e resultado observado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/instability.md",
+          "reason": "Parâmetros, cálculos e condições do consumidor."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/instability.md",
+          "reason": "Sujeito, filtros e limites de aplicação do mecanismo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/instability.md",
+          "reason": "Condições de uso e custos próprios ou delegados ao host."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/instability.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/systems/modifier-application.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/modifier-application.md",
+          "reason": "Classe ou chave do mecanismo na distribuição 1.4.0."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/modifier-application.md",
+          "reason": "Entrada causal, processamento e resultado observado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/modifier-application.md",
+          "reason": "Parâmetros, cálculos e condições do consumidor."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/modifier-application.md",
+          "reason": "Sujeito, filtros e limites de aplicação do mecanismo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/modifier-application.md",
+          "reason": "Condições de uso e custos próprios ou delegados ao host."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/modifier-application.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/systems/persistence.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/persistence.md",
+          "reason": "Classe ou chave do mecanismo na distribuição 1.4.0."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/persistence.md",
+          "reason": "Entrada causal, processamento e resultado observado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/persistence.md",
+          "reason": "Parâmetros, cálculos e condições do consumidor."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/persistence.md",
+          "reason": "Sujeito, filtros e limites de aplicação do mecanismo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/persistence.md",
+          "reason": "Condições de uso e custos próprios ou delegados ao host."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/persistence.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/systems/progression.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/progression.md",
+          "reason": "Classe ou chave do mecanismo na distribuição 1.4.0."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/progression.md",
+          "reason": "Entrada causal, processamento e resultado observado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/progression.md",
+          "reason": "Parâmetros, cálculos e condições do consumidor."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/progression.md",
+          "reason": "Sujeito, filtros e limites de aplicação do mecanismo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/progression.md",
+          "reason": "Condições de uso e custos próprios ou delegados ao host."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/progression.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/systems/silk-touch.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/silk-touch.md",
+          "reason": "Classe ou chave do mecanismo na distribuição 1.4.0."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/silk-touch.md",
+          "reason": "Entrada causal, processamento e resultado observado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/silk-touch.md",
+          "reason": "Parâmetros, cálculos e condições do consumidor."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/silk-touch.md",
+          "reason": "Sujeito, filtros e limites de aplicação do mecanismo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/silk-touch.md",
+          "reason": "Condições de uso e custos próprios ou delegados ao host."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/silk-touch.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
+    "✅-apothic-spawners/systems/spawn-cycle.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/spawn-cycle.md",
+          "reason": "Classe ou chave do mecanismo na distribuição 1.4.0."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/spawn-cycle.md",
+          "reason": "Entrada causal, processamento e resultado observado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/spawn-cycle.md",
+          "reason": "Parâmetros, cálculos e condições do consumidor."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/spawn-cycle.md",
+          "reason": "Sujeito, filtros e limites de aplicação do mecanismo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/spawn-cycle.md",
+          "reason": "Condições de uso e custos próprios ou delegados ao host."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/systems/spawn-cycle.md",
+          "reason": "Autoridade do provider e limites de integração por perks."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+          "reason": "Fonte fixa, reprodução dos hashes e limites da prova N2."
+        }
+      }
+    },
     "✅-apothic-enchanting/enchantments/berserkers-fury.md": {
       "status": "COMPLETE_PERK_READY",
       "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
@@ -8889,6 +11426,18 @@
     }
   },
   "providers": {
+    "✅-apothic-spawners": {
+      "universe_closed": true,
+      "evidence": "wiki/modpack-catalog/providers/✅-apothic-spawners/EXACT-1.4.0-N2-SCOPE.md",
+      "version": "1.4.0",
+      "artifact_sha1": "b3be29751daea738e691db8949cce079e5aae3be",
+      "artifact_sha256": "f0cbc52ad606997789c36fac94ae651ab7e2e21c841e26a952c64041cad9cdbe",
+      "artifact_size_bytes": 129784,
+      "source_revision": "Shadows-of-Fire/Apothic-Spawners@d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "object_count": 59,
+      "scope_note": "1 encantamento, 32 receitas de modificação, 16 atributos de gerador e 10 sistemas. Escopo documental 1.4.0. Sem mutação ou QA física."
+    },
     "✅-apothic-enchanting": {
       "universe_closed": true,
       "evidence": "wiki/modpack-catalog/providers/✅-apothic-enchanting/EXACT-1.6.2-N2-SCOPE.md",
