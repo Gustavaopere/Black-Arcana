@@ -2,13 +2,13 @@
 
 > ✅ na coluna Catálogo indica documentação comprovada no escopo informado. Contratos estáticos, hooks mutadores e QA físico têm estados separados; prefixos ✅ antigos não constituem prova.
 
-**Providers com catálogo concluído: 13/164.**
+**Providers com catálogo concluído: 14/164.**
 
-**Barra dos providers catalogados:** `█░░░░░░░░░░░░░░░░░░░ 7.9%`
+**Barra dos providers catalogados:** `█░░░░░░░░░░░░░░░░░░░ 8.5%`
 
-**Fichas catalogadas (somente fichas detectadas): 1918/4021.**
+**Fichas catalogadas (somente fichas detectadas): 1977/4080.**
 
-**Barra das fichas catalogadas:** `█████████░░░░░░░░░░░ 47.7%`
+**Barra das fichas catalogadas:** `█████████░░░░░░░░░░░ 48.5%`
 
 **Escopo:** pastas atuais de providers; a modlist pode conter outros mods/sistemas ainda não representados. Objetos ausentes do catálogo não são presumidos inexistentes.
 
@@ -18,13 +18,13 @@
 
 **Próximo na fila alfabética:** Alexs Caves Continued.
 
-**Fichas com contrato técnico estático certificado: 1918/4021.**
+**Fichas com contrato técnico estático certificado: 1977/4080.**
 
-**Barra das fichas estáticas observadas:** `█████████░░░░░░░░░░░ 47.7%`
+**Barra das fichas estáticas observadas:** `█████████░░░░░░░░░░░ 48.5%`
 
-**Mods com escopo integral certificado: 11/164.**
+**Mods com escopo integral certificado: 12/164.**
 
-**Progresso global confirmado (homologação integral para perks):** `█░░░░░░░░░░░░░░░░░░░ 6.7%`
+**Progresso global confirmado (homologação integral para perks):** `█░░░░░░░░░░░░░░░░░░░ 7.3%`
 
 **Limite da homologação:** catálogo concluído não certifica contratos de perks, hooks mutadores nem QA físico. Os contadores técnicos acima continuam independentes.
 
@@ -44,7 +44,7 @@
 | ✅ | Apothic Compat | 2/2 (100.0%) | 2 | ✅ | ⚠️ 0/2 verificados | ⚠️ 0/2 testados | [Ver fichas](✅-apothic-compat/INDEX.md) |
 | ✅ | Apothic Compats — escopo declarado 0.2.4.2 | 310/803 (38.6%) | 310 | ✅ | ⚠️ 0/803 verificados | ⚠️ 0/803 testados | [Ver fichas](✅-apothic-compats/INDEX.md) |
 | ✅ | Apothic Enchanting | 83/83 (100.0%) | 83 | ✅ | ⚠️ 0/83 verificados | ⚠️ 0/83 testados | [Ver fichas](✅-apothic-enchanting/INDEX.md) |
-| ⚠️ | Apothic Spawners | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-apothic-spawners/INDEX.md) |
+| ✅ | Apothic Spawners | 59/59 (100.0%) | 59 | ✅ | ⚠️ 0/59 verificados | ⚠️ 0/59 testados | [Ver fichas](✅-apothic-spawners/INDEX.md) |
 | ⚠️ | Apprentice Codex | 94/94 (100.0%) | 94 | ⚠️ | ⚠️ 0/94 verificados | ⚠️ 0/94 testados | [Ver fichas](✅-apprentice-codex/INDEX.md) |
 | ⚠️ | Ars Additions | 36/36 (100.0%) | 36 | ⚠️ | ⚠️ 0/36 verificados | ⚠️ 0/36 testados | [Ver fichas](✅-ars-additions/INDEX.md) |
 | ⚠️ | Ars Controle | 15/15 (100.0%) | 15 | ⚠️ | ⚠️ 0/15 verificados | ⚠️ 0/15 testados | [Ver fichas](✅-ars-controle/INDEX.md) |

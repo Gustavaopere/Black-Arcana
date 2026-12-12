@@ -1,0 +1,36 @@
+# Limite inferior do intervalo · receita direta
+
+**`apothic_spawners:spawner_modifiers/min_delay`** · Apothic Spawners (`apothic_spawners`) · Minecraft 1.21.1 · NeoForge 21.1.250 · Java 21
+`ApothicSpawners-1.21.1-1.4.0.jar` · SHA-1 `b3be29751daea738e691db8949cce079e5aae3be`
+
+Nome e leitura funcional em português da equipe. A receita do tipo `apothic_spawners:spawner_modifier` modifica [`apothic_spawners:min_delay`](../stats/min-delay.md) em um gerador. [Sentido oposto](./min-delay-inverse.md).
+
+## Uso e cálculo
+
+Use `minecraft:sugar` na mão da interação com `minecraft:spawner` que tenha `ApothSpawnerTile`. A outra mão é livre. Com quartzo e a inversa carregada, a inversa tem prioridade. A direta não consome a pilha oposta. A resolução considera as receitas do nível no momento do uso. A pilha chamada `mainhand` pode ser a da mão secundária se ela iniciou a interação.
+
+| Unidade | Inicial do gerador novo | Operação sobre x | Exemplo antes → depois |
+|---|---|---|---|
+| ticks | `200` | `max(20, x − 10)` | 200 → 190 |
+
+O único elemento de `stat_changes` omite o modo e entra em `StatModifier.apply(ApothSpawnerTile)@59` como `add`. [`VanillaStat.applyModifier`](https://github.com/Shadows-of-Fire/Apothic-Spawners/blob/d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3/src/main/java/dev/shadowsoffire/apothic_spawners/stats/VanillaStat.java) executa a operação. Comparação por referência Integer em @39. No piso 20 há cache de boxing. No teto 1600 podem existir referências distintas para o mesmo número e cobrança mesmo na saturação, conforme o cache da JVM.
+
+**Efeito no ciclo normal.** `ApothSpawnerTile$SpawnerLogicExt.delay@5–36`. Define A em ticks. Se o máximo B supera A, o próximo atraso é A + nextInt(B − A). Caso contrário é A. O contador em curso permanece separado e requer ticks ativos. A alteração do bloco não reprocessa entidades já criadas. Dano imediato, projétil, mana, duração de cast e cooldown são N/A na receita, que grava estado persistente.
+
+## Aplicação e autoridade
+
+[`ApothSpawnerBlock.useItemOn`](https://github.com/Shadows-of-Fire/Apothic-Spawners/blob/d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3/src/main/java/dev/shadowsoffire/apothic_spawners/block/ApothSpawnerBlock.java#L111-L137) seleciona o primeiro resultado de `SpawnerModifier.findMatch` e chama `apply` (@52/66) antes de verificar o lado (@73). Falha passa à interação padrão sem débito desta receita ou segunda escolha. Sucesso marca a tile alterada. Só o servidor desconta uma unidade de `minecraft:sugar` fora do criativo, dispara `ModifierTrigger` para o jogador e pede atualização com flag 3 antes de marcar `modified` (@93–137).
+
+Campo de BaseSpawner, serializado como short em `MinSpawnDelay`. O codec da receita limita os operandos ao intervalo de short. Não grava o jogador como dono. [Persistência](../systems/persistence.md) inclui as condições de coleta e recolocação. Um reload pode mudar a receita para usos futuros.
+
+**Modpack.** Apotheosis 8.8.0 fornece uma substituição condicionalmente descartada (`neoforge:false`) no mesmo caminho. Se prevalecer, a receita acima fica ausente. O conjunto externo usa quatro receitas de tier sem inversa equivalente. Frontier, Ascent, Summit e Pinnacle atribuem respectivamente 150, 100, 50, 20 para este atributo, junto com outros quatro. Prioridade efetiva dos packs em jogo — NÃO VERIFICADO. Ver [resolução, codecs e precedência](../systems/modifier-application.md).
+
+**Perks.** O recurso de dados e o registro de atributos são extensões nativas. Alterar `value` para esta receita afeta todos os usuários. Uma perk individual sobre a operação seria hipótese no limite de aplicação do servidor. Validar o valor anterior e o efetivo de `min_delay` antes de creditar Mastery no RPG Skill Tree. Black Arcana não deve repetir a operação e Enshrouded apenas apresenta o estado confirmado.
+
+## Evidência e teste
+
+[JSON da versão](https://github.com/Shadows-of-Fire/Apothic-Spawners/blob/d3bc0b40d46bee476fc770f8e4e44a1c35ecddd3/src/main/resources/data/apothic_spawners/recipe/spawner_modifiers/min_delay.json) · SHA-256 do recurso no JAR `952001d1cbe5befce6e2cbc2343276987c520633e1aa735d718d5cad87bd0277`. Reproduzir com `unzip -p "$JAR" data/apothic_spawners/recipe/spawner_modifiers/min_delay.json | sha256sum` e o [roteiro de bytecode](../EXACT-1.4.0-N2-SCOPE.md) contra o [manifesto](../EXACT-1.4.0-N2-EVIDENCE.json).
+
+Em servidor, confirmar o ID ativo com e sem o pacote externo, comparar as duas mãos, custo em saturação e valor salvo, depois testar A = B e a saturação da inversa.
+
+`STATIC_TECHNICAL_CATALOG_ONLY` · `mutating_hook=NOT_VERIFIED` · `physical_qa=NOT_TESTED` · `NO_MUTATION`
