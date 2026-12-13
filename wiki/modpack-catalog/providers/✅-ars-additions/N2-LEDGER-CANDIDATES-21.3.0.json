@@ -285,5 +285,63 @@
         }
       }
     }
-  }
+  },
+  "providers": {
+    "✅-ars-additions": {
+      "universe_closed": true,
+      "evidence": "wiki/modpack-catalog/providers/✅-ars-additions/RELEASE-PROVENANCE-21.3.0.md",
+      "version": "21.3.0",
+      "source_revision": "Jarva/Ars-Additions@91f102a90dc058cf40e4eac5a67a881e48b856b4",
+      "artifact_sha1": "ce2440b606acb20b79a42bf7c6c24d163c93241f",
+      "artifact_sha256": "e634a3f0c39cd38007608cce1974a7c9bbad7d8202bfb6c75f17c2901f362c9b",
+      "artifact_size_bytes": 1458261,
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "object_count": 42,
+      "scope_note": "Fechamento proposto do universo semântico estático da versão publisher 21.3.0: 36 contratos binários históricos + 6 contratos da fonte oficial com SHA de release; host 5.13.1 source-bounded para os seis. Disposições, registros, 25 templates e consumidores em RELEASE-PROVENANCE e WORLDGEN. Config implantada, identidade local binária e QA não promovidas; NO_MUTATION."
+    }
+  },
+  "roster": [
+    "✅-ars-additions/charms/darkvision.md",
+    "✅-ars-additions/charms/decays-end.md",
+    "✅-ars-additions/charms/emberward.md",
+    "✅-ars-additions/charms/ender-serenity.md",
+    "✅-ars-additions/charms/featherlight.md",
+    "✅-ars-additions/charms/gilded-friendship.md",
+    "✅-ars-additions/charms/oceans-breath.md",
+    "✅-ars-additions/charms/resonant-shield.md",
+    "✅-ars-additions/charms/second-wind.md",
+    "✅-ars-additions/charms/snowstride.md",
+    "✅-ars-additions/charms/unyielding-magic.md",
+    "✅-ars-additions/charms/voids-salvation.md",
+    "✅-ars-additions/effects/marked.md",
+    "✅-ars-additions/glyphs/mark.md",
+    "✅-ars-additions/glyphs/recall.md",
+    "✅-ars-additions/glyphs/retaliate.md",
+    "✅-ars-additions/items/codex-entries.md",
+    "✅-ars-additions/items/exploration-warp-scroll.md",
+    "✅-ars-additions/items/imbued-spell-parchment.md",
+    "✅-ars-additions/items/nexus-warp-scroll.md",
+    "✅-ars-additions/items/unstable-reliquary.md",
+    "✅-ars-additions/items/wayfinder.md",
+    "✅-ars-additions/perks/reach.md",
+    "✅-ars-additions/rituals/arcane-permanence.md",
+    "✅-ars-additions/rituals/locate-structure.md",
+    "✅-ars-additions/systems/advanced-dominion-wand.md",
+    "✅-ars-additions/systems/arcane-library.md",
+    "✅-ars-additions/systems/bulk-scribing.md",
+    "✅-ars-additions/systems/enchanting-wixie.md",
+    "✅-ars-additions/systems/ender-source.md",
+    "✅-ars-additions/systems/experience-gem-dispenser.md",
+    "✅-ars-additions/systems/handy-haversack.md",
+    "✅-ars-additions/systems/local-weather-infrastructure.md",
+    "✅-ars-additions/systems/magelight-lantern.md",
+    "✅-ars-additions/systems/memory-crystal.md",
+    "✅-ars-additions/systems/nexus-tower.md",
+    "✅-ars-additions/systems/ruined-warp-portals.md",
+    "✅-ars-additions/systems/source-spawner.md",
+    "✅-ars-additions/systems/spellweave.md",
+    "✅-ars-additions/systems/structure-locator.md",
+    "✅-ars-additions/systems/warp-and-nexus.md",
+    "✅-ars-additions/systems/xp-jar.md"
+  ]
 }
