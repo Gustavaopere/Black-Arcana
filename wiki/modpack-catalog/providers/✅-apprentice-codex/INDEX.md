@@ -4,13 +4,13 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 94/94.**
+**Fichas catalogadas (somente fichas detectadas): 116/116.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 94/94.**
+**Homologadas para perks (somente fichas detectadas): 116/116.**
 
 **Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
@@ -20,6 +20,18 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
+| ✅ | Comfort Berries | [alchemy/comfort-berries.md](alchemy/comfort-berries.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Comfort Sandwich | [alchemy/comfort-sandwich.md](alchemy/comfort-sandwich.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Intelligence | [alchemy/intelligence.md](alchemy/intelligence.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Meditation | [alchemy/meditation.md](alchemy/meditation.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | School Affinity | [alchemy/school-affinity.md](alchemy/school-affinity.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Copper Spell Amplifier | [amplifiers/copper-spell-amplifier.md](amplifiers/copper-spell-amplifier.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Diamond Spell Amplifier | [amplifiers/diamond-spell-amplifier.md](amplifiers/diamond-spell-amplifier.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gold Spell Amplifier | [amplifiers/gold-spell-amplifier.md](amplifiers/gold-spell-amplifier.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Iron Spell Amplifier | [amplifiers/iron-spell-amplifier.md](amplifiers/iron-spell-amplifier.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Netherite Spell Amplifier | [amplifiers/netherite-spell-amplifier.md](amplifiers/netherite-spell-amplifier.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Silver Spell Amplifier | [amplifiers/silver-spell-amplifier.md](amplifiers/silver-spell-amplifier.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Soulstained Steel Spell Amplifier | [amplifiers/soulstained-steel-spell-amplifier.md](amplifiers/soulstained-steel-spell-amplifier.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Blood Arrow | [blood/blood-arrow.md](blood/blood-arrow.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Blood Brand | [blood/blood-brand.md](blood/blood-brand.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Higanbana | [blood/higanbana.md](blood/higanbana.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -91,6 +103,14 @@
 | ✅ | Inscribe Ice | [ice/inscribe-ice.md](ice/inscribe-ice.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Lunar Aim | [ice/lunar-aim.md](ice/lunar-aim.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Totem Of Permafrost | [ice/totem-of-permafrost.md](ice/totem-of-permafrost.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Bullet Rune | [jewelry/bullet-rune.md](jewelry/bullet-rune.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Crystalline Arcane | [jewelry/crystalline-arcane.md](jewelry/crystalline-arcane.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Emberstained Netherite | [jewelry/emberstained-netherite.md](jewelry/emberstained-netherite.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Mana Enveloped Silver | [jewelry/mana-enveloped-silver.md](jewelry/mana-enveloped-silver.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Spellstained Arcane | [jewelry/spellstained-arcane.md](jewelry/spellstained-arcane.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Spellstained Diamond | [jewelry/spellstained-diamond.md](jewelry/spellstained-diamond.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Triggers Irons Jewelry Projectile Hit | [jewelry/triggers-irons-jewelry-projectile-hit.md](jewelry/triggers-irons-jewelry-projectile-hit.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wisdom | [jewelry/wisdom.md](jewelry/wisdom.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Breaching Enemy | [lightning/breaching-enemy.md](lightning/breaching-enemy.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Bullet Stream | [lightning/bullet-stream.md](lightning/bullet-stream.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Commence Fire | [lightning/commence-fire.md](lightning/commence-fire.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -102,6 +122,8 @@
 | ✅ | Shiden | [lightning/shiden.md](lightning/shiden.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Shock | [lightning/shock.md](lightning/shock.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sky Edge | [lightning/sky-edge.md](lightning/sky-edge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Anti Mana Arrow | [materials/anti-mana-arrow.md](materials/anti-mana-arrow.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Arcane Cinder | [materials/arcane-cinder.md](materials/arcane-cinder.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Compound Phial | [nature/compound-phial.md](nature/compound-phial.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Earth Forge | [nature/earth-forge.md](nature/earth-forge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Extract | [nature/extract.md](nature/extract.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -119,6 +141,8 @@
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
+| ✅ | Alchemy | 5/5 (100.0%) | 5 | [Abrir índice](alchemy/INDEX.md) |
+| ✅ | Amplifiers | 7/7 (100.0%) | 7 | [Abrir índice](amplifiers/INDEX.md) |
 | ✅ | Blood | 4/4 (100.0%) | 4 | [Abrir índice](blood/INDEX.md) |
 | ✅ | Eldritch | 9/9 (100.0%) | 9 | [Abrir índice](eldritch/INDEX.md) |
 | ✅ | Ender | 17/17 (100.0%) | 17 | [Abrir índice](ender/INDEX.md) |
@@ -126,7 +150,9 @@
 | ✅ | Fire | 6/6 (100.0%) | 6 | [Abrir índice](fire/INDEX.md) |
 | ✅ | Holy | 14/14 (100.0%) | 14 | [Abrir índice](holy/INDEX.md) |
 | ✅ | Ice | 4/4 (100.0%) | 4 | [Abrir índice](ice/INDEX.md) |
+| ✅ | Jewelry | 8/8 (100.0%) | 8 | [Abrir índice](jewelry/INDEX.md) |
 | ✅ | Lightning | 11/11 (100.0%) | 11 | [Abrir índice](lightning/INDEX.md) |
+| ✅ | Materials | 2/2 (100.0%) | 2 | [Abrir índice](materials/INDEX.md) |
 | ✅ | Nature | 12/12 (100.0%) | 12 | [Abrir índice](nature/INDEX.md) |
 
 ## Critério do ✅

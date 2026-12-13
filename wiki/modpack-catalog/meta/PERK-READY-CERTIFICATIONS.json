@@ -2,6 +2,952 @@
   "schema_version": 1,
   "definition": "COMPLETE_PERK_READY denotes complete scoped STATIC technical catalog of one object with version, targeting applicability and bounded evidence; it NEVER certifies a mutating hook, live gameplay, installed config or provider-wide 100%.",
   "objects": {
+    "✅-apprentice-codex/alchemy/comfort-berries.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "source_revision": "hexqua/apprentice_codex@ba81b0486aa39e125d2f23ed628c4d3348c6d492",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/alchemy/comfort-berries.md",
+          "reason": "Identidade e versão de Comfort Berries · frutos e arbusto."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/alchemy/comfort-berries.md",
+          "reason": "Ativação, condições e consumidores de Comfort Berries · frutos e arbusto."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/alchemy/comfort-berries.md",
+          "reason": "Parâmetros e limites documentados para Comfort Berries · frutos e arbusto."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/alchemy/comfort-berries.md",
+          "reason": "Alvo ou portador, filtros e aplicabilidade em Comfort Berries · frutos e arbusto."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/alchemy/comfort-berries.md",
+          "reason": "Recursos próprios ou delegados e condições de uso de Comfort Berries · frutos e arbusto."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/alchemy/comfort-berries.md",
+          "reason": "Autoridade nativa e limites das integrações de Comfort Berries · frutos e arbusto."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-1.0.1.1-N2-SCOPE.md",
+          "reason": "Escopo e reprodução da prova estática do JAR e da revisão do autor."
+        }
+      }
+    },
+    "✅-apprentice-codex/alchemy/comfort-sandwich.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "source_revision": "hexqua/apprentice_codex@ba81b0486aa39e125d2f23ed628c4d3348c6d492",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/alchemy/comfort-sandwich.md",
+          "reason": "Identidade e versão de Comfort Sandwich · regeneração prolongada."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/alchemy/comfort-sandwich.md",
+          "reason": "Ativação, condições e consumidores de Comfort Sandwich · regeneração prolongada."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/alchemy/comfort-sandwich.md",
+          "reason": "Parâmetros e limites documentados para Comfort Sandwich · regeneração prolongada."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/alchemy/comfort-sandwich.md",
+          "reason": "Alvo ou portador, filtros e aplicabilidade em Comfort Sandwich · regeneração prolongada."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/alchemy/comfort-sandwich.md",
+          "reason": "Recursos próprios ou delegados e condições de uso de Comfort Sandwich · regeneração prolongada."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/alchemy/comfort-sandwich.md",
+          "reason": "Autoridade nativa e limites das integrações de Comfort Sandwich · regeneração prolongada."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-1.0.1.1-N2-SCOPE.md",
+          "reason": "Escopo e reprodução da prova estática do JAR e da revisão do autor."
+        }
+      }
+    },
+    "✅-apprentice-codex/alchemy/intelligence.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "source_revision": "hexqua/apprentice_codex@ba81b0486aa39e125d2f23ed628c4d3348c6d492",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/alchemy/intelligence.md",
+          "reason": "Identidade e versão de Intelligence · potência mágica."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/alchemy/intelligence.md",
+          "reason": "Ativação, condições e consumidores de Intelligence · potência mágica."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/alchemy/intelligence.md",
+          "reason": "Parâmetros e limites documentados para Intelligence · potência mágica."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/alchemy/intelligence.md",
+          "reason": "Alvo ou portador, filtros e aplicabilidade em Intelligence · potência mágica."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/alchemy/intelligence.md",
+          "reason": "Recursos próprios ou delegados e condições de uso de Intelligence · potência mágica."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/alchemy/intelligence.md",
+          "reason": "Autoridade nativa e limites das integrações de Intelligence · potência mágica."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-1.0.1.1-N2-SCOPE.md",
+          "reason": "Escopo e reprodução da prova estática do JAR e da revisão do autor."
+        }
+      }
+    },
+    "✅-apprentice-codex/alchemy/meditation.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "source_revision": "hexqua/apprentice_codex@ba81b0486aa39e125d2f23ed628c4d3348c6d492",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/alchemy/meditation.md",
+          "reason": "Identidade e versão de Meditation · regeneração de mana."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/alchemy/meditation.md",
+          "reason": "Ativação, condições e consumidores de Meditation · regeneração de mana."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/alchemy/meditation.md",
+          "reason": "Parâmetros e limites documentados para Meditation · regeneração de mana."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/alchemy/meditation.md",
+          "reason": "Alvo ou portador, filtros e aplicabilidade em Meditation · regeneração de mana."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/alchemy/meditation.md",
+          "reason": "Recursos próprios ou delegados e condições de uso de Meditation · regeneração de mana."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/alchemy/meditation.md",
+          "reason": "Autoridade nativa e limites das integrações de Meditation · regeneração de mana."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-1.0.1.1-N2-SCOPE.md",
+          "reason": "Escopo e reprodução da prova estática do JAR e da revisão do autor."
+        }
+      }
+    },
+    "✅-apprentice-codex/alchemy/school-affinity.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "source_revision": "hexqua/apprentice_codex@ba81b0486aa39e125d2f23ed628c4d3348c6d492",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/alchemy/school-affinity.md",
+          "reason": "Identidade e versão de School Affinity · afinidade por escola."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/alchemy/school-affinity.md",
+          "reason": "Ativação, condições e consumidores de School Affinity · afinidade por escola."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/alchemy/school-affinity.md",
+          "reason": "Parâmetros e limites documentados para School Affinity · afinidade por escola."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/alchemy/school-affinity.md",
+          "reason": "Alvo ou portador, filtros e aplicabilidade em School Affinity · afinidade por escola."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/alchemy/school-affinity.md",
+          "reason": "Recursos próprios ou delegados e condições de uso de School Affinity · afinidade por escola."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/alchemy/school-affinity.md",
+          "reason": "Autoridade nativa e limites das integrações de School Affinity · afinidade por escola."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-1.0.1.1-N2-SCOPE.md",
+          "reason": "Escopo e reprodução da prova estática do JAR e da revisão do autor."
+        }
+      }
+    },
+    "✅-apprentice-codex/amplifiers/copper-spell-amplifier.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "source_revision": "hexqua/apprentice_codex@ba81b0486aa39e125d2f23ed628c4d3348c6d492",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/amplifiers/copper-spell-amplifier.md",
+          "reason": "Identidade e versão de Amplificador · Copper."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/amplifiers/copper-spell-amplifier.md",
+          "reason": "Ativação, condições e consumidores de Amplificador · Copper."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/amplifiers/copper-spell-amplifier.md",
+          "reason": "Parâmetros e limites documentados para Amplificador · Copper."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/amplifiers/copper-spell-amplifier.md",
+          "reason": "Alvo ou portador, filtros e aplicabilidade em Amplificador · Copper."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/amplifiers/copper-spell-amplifier.md",
+          "reason": "Recursos próprios ou delegados e condições de uso de Amplificador · Copper."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/amplifiers/copper-spell-amplifier.md",
+          "reason": "Autoridade nativa e limites das integrações de Amplificador · Copper."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-1.0.1.1-N2-SCOPE.md",
+          "reason": "Escopo e reprodução da prova estática do JAR e da revisão do autor."
+        }
+      }
+    },
+    "✅-apprentice-codex/amplifiers/diamond-spell-amplifier.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "source_revision": "hexqua/apprentice_codex@ba81b0486aa39e125d2f23ed628c4d3348c6d492",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/amplifiers/diamond-spell-amplifier.md",
+          "reason": "Identidade e versão de Amplificador · Diamond."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/amplifiers/diamond-spell-amplifier.md",
+          "reason": "Ativação, condições e consumidores de Amplificador · Diamond."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/amplifiers/diamond-spell-amplifier.md",
+          "reason": "Parâmetros e limites documentados para Amplificador · Diamond."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/amplifiers/diamond-spell-amplifier.md",
+          "reason": "Alvo ou portador, filtros e aplicabilidade em Amplificador · Diamond."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/amplifiers/diamond-spell-amplifier.md",
+          "reason": "Recursos próprios ou delegados e condições de uso de Amplificador · Diamond."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/amplifiers/diamond-spell-amplifier.md",
+          "reason": "Autoridade nativa e limites das integrações de Amplificador · Diamond."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-1.0.1.1-N2-SCOPE.md",
+          "reason": "Escopo e reprodução da prova estática do JAR e da revisão do autor."
+        }
+      }
+    },
+    "✅-apprentice-codex/amplifiers/gold-spell-amplifier.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "source_revision": "hexqua/apprentice_codex@ba81b0486aa39e125d2f23ed628c4d3348c6d492",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/amplifiers/gold-spell-amplifier.md",
+          "reason": "Identidade e versão de Amplificador · Gold."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/amplifiers/gold-spell-amplifier.md",
+          "reason": "Ativação, condições e consumidores de Amplificador · Gold."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/amplifiers/gold-spell-amplifier.md",
+          "reason": "Parâmetros e limites documentados para Amplificador · Gold."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/amplifiers/gold-spell-amplifier.md",
+          "reason": "Alvo ou portador, filtros e aplicabilidade em Amplificador · Gold."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/amplifiers/gold-spell-amplifier.md",
+          "reason": "Recursos próprios ou delegados e condições de uso de Amplificador · Gold."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/amplifiers/gold-spell-amplifier.md",
+          "reason": "Autoridade nativa e limites das integrações de Amplificador · Gold."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-1.0.1.1-N2-SCOPE.md",
+          "reason": "Escopo e reprodução da prova estática do JAR e da revisão do autor."
+        }
+      }
+    },
+    "✅-apprentice-codex/amplifiers/iron-spell-amplifier.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "source_revision": "hexqua/apprentice_codex@ba81b0486aa39e125d2f23ed628c4d3348c6d492",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/amplifiers/iron-spell-amplifier.md",
+          "reason": "Identidade e versão de Amplificador · Iron."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/amplifiers/iron-spell-amplifier.md",
+          "reason": "Ativação, condições e consumidores de Amplificador · Iron."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/amplifiers/iron-spell-amplifier.md",
+          "reason": "Parâmetros e limites documentados para Amplificador · Iron."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/amplifiers/iron-spell-amplifier.md",
+          "reason": "Alvo ou portador, filtros e aplicabilidade em Amplificador · Iron."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/amplifiers/iron-spell-amplifier.md",
+          "reason": "Recursos próprios ou delegados e condições de uso de Amplificador · Iron."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/amplifiers/iron-spell-amplifier.md",
+          "reason": "Autoridade nativa e limites das integrações de Amplificador · Iron."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-1.0.1.1-N2-SCOPE.md",
+          "reason": "Escopo e reprodução da prova estática do JAR e da revisão do autor."
+        }
+      }
+    },
+    "✅-apprentice-codex/amplifiers/netherite-spell-amplifier.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "source_revision": "hexqua/apprentice_codex@ba81b0486aa39e125d2f23ed628c4d3348c6d492",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/amplifiers/netherite-spell-amplifier.md",
+          "reason": "Identidade e versão de Amplificador · Netherite."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/amplifiers/netherite-spell-amplifier.md",
+          "reason": "Ativação, condições e consumidores de Amplificador · Netherite."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/amplifiers/netherite-spell-amplifier.md",
+          "reason": "Parâmetros e limites documentados para Amplificador · Netherite."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/amplifiers/netherite-spell-amplifier.md",
+          "reason": "Alvo ou portador, filtros e aplicabilidade em Amplificador · Netherite."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/amplifiers/netherite-spell-amplifier.md",
+          "reason": "Recursos próprios ou delegados e condições de uso de Amplificador · Netherite."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/amplifiers/netherite-spell-amplifier.md",
+          "reason": "Autoridade nativa e limites das integrações de Amplificador · Netherite."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-1.0.1.1-N2-SCOPE.md",
+          "reason": "Escopo e reprodução da prova estática do JAR e da revisão do autor."
+        }
+      }
+    },
+    "✅-apprentice-codex/amplifiers/silver-spell-amplifier.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "source_revision": "hexqua/apprentice_codex@ba81b0486aa39e125d2f23ed628c4d3348c6d492",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/amplifiers/silver-spell-amplifier.md",
+          "reason": "Identidade e versão de Amplificador · Silver."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/amplifiers/silver-spell-amplifier.md",
+          "reason": "Ativação, condições e consumidores de Amplificador · Silver."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/amplifiers/silver-spell-amplifier.md",
+          "reason": "Parâmetros e limites documentados para Amplificador · Silver."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/amplifiers/silver-spell-amplifier.md",
+          "reason": "Alvo ou portador, filtros e aplicabilidade em Amplificador · Silver."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/amplifiers/silver-spell-amplifier.md",
+          "reason": "Recursos próprios ou delegados e condições de uso de Amplificador · Silver."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/amplifiers/silver-spell-amplifier.md",
+          "reason": "Autoridade nativa e limites das integrações de Amplificador · Silver."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-1.0.1.1-N2-SCOPE.md",
+          "reason": "Escopo e reprodução da prova estática do JAR e da revisão do autor."
+        }
+      }
+    },
+    "✅-apprentice-codex/amplifiers/soulstained-steel-spell-amplifier.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "source_revision": "hexqua/apprentice_codex@ba81b0486aa39e125d2f23ed628c4d3348c6d492",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/amplifiers/soulstained-steel-spell-amplifier.md",
+          "reason": "Identidade e versão de Amplificador · SoulstainedSteel."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/amplifiers/soulstained-steel-spell-amplifier.md",
+          "reason": "Ativação, condições e consumidores de Amplificador · SoulstainedSteel."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/amplifiers/soulstained-steel-spell-amplifier.md",
+          "reason": "Parâmetros e limites documentados para Amplificador · SoulstainedSteel."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/amplifiers/soulstained-steel-spell-amplifier.md",
+          "reason": "Alvo ou portador, filtros e aplicabilidade em Amplificador · SoulstainedSteel."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/amplifiers/soulstained-steel-spell-amplifier.md",
+          "reason": "Recursos próprios ou delegados e condições de uso de Amplificador · SoulstainedSteel."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/amplifiers/soulstained-steel-spell-amplifier.md",
+          "reason": "Autoridade nativa e limites das integrações de Amplificador · SoulstainedSteel."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-1.0.1.1-N2-SCOPE.md",
+          "reason": "Escopo e reprodução da prova estática do JAR e da revisão do autor."
+        }
+      }
+    },
+    "✅-apprentice-codex/jewelry/bullet-rune.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "source_revision": "hexqua/apprentice_codex@ba81b0486aa39e125d2f23ed628c4d3348c6d492",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/bullet-rune.md",
+          "reason": "Identidade e versão de Material de joia · Bullet Rune."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/bullet-rune.md",
+          "reason": "Ativação, condições e consumidores de Material de joia · Bullet Rune."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/bullet-rune.md",
+          "reason": "Parâmetros e limites documentados para Material de joia · Bullet Rune."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/bullet-rune.md",
+          "reason": "Alvo ou portador, filtros e aplicabilidade em Material de joia · Bullet Rune."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/bullet-rune.md",
+          "reason": "Recursos próprios ou delegados e condições de uso de Material de joia · Bullet Rune."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/bullet-rune.md",
+          "reason": "Autoridade nativa e limites das integrações de Material de joia · Bullet Rune."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-1.0.1.1-N2-SCOPE.md",
+          "reason": "Escopo e reprodução da prova estática do JAR e da revisão do autor."
+        }
+      }
+    },
+    "✅-apprentice-codex/jewelry/crystalline-arcane.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "source_revision": "hexqua/apprentice_codex@ba81b0486aa39e125d2f23ed628c4d3348c6d492",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/crystalline-arcane.md",
+          "reason": "Identidade e versão de Material de joia · Crystalline Arcane."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/crystalline-arcane.md",
+          "reason": "Ativação, condições e consumidores de Material de joia · Crystalline Arcane."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/crystalline-arcane.md",
+          "reason": "Parâmetros e limites documentados para Material de joia · Crystalline Arcane."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/crystalline-arcane.md",
+          "reason": "Alvo ou portador, filtros e aplicabilidade em Material de joia · Crystalline Arcane."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/crystalline-arcane.md",
+          "reason": "Recursos próprios ou delegados e condições de uso de Material de joia · Crystalline Arcane."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/crystalline-arcane.md",
+          "reason": "Autoridade nativa e limites das integrações de Material de joia · Crystalline Arcane."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-1.0.1.1-N2-SCOPE.md",
+          "reason": "Escopo e reprodução da prova estática do JAR e da revisão do autor."
+        }
+      }
+    },
+    "✅-apprentice-codex/jewelry/emberstained-netherite.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "source_revision": "hexqua/apprentice_codex@ba81b0486aa39e125d2f23ed628c4d3348c6d492",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/emberstained-netherite.md",
+          "reason": "Identidade e versão de Material de joia · Emberstained Netherite."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/emberstained-netherite.md",
+          "reason": "Ativação, condições e consumidores de Material de joia · Emberstained Netherite."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/emberstained-netherite.md",
+          "reason": "Parâmetros e limites documentados para Material de joia · Emberstained Netherite."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/emberstained-netherite.md",
+          "reason": "Alvo ou portador, filtros e aplicabilidade em Material de joia · Emberstained Netherite."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/emberstained-netherite.md",
+          "reason": "Recursos próprios ou delegados e condições de uso de Material de joia · Emberstained Netherite."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/emberstained-netherite.md",
+          "reason": "Autoridade nativa e limites das integrações de Material de joia · Emberstained Netherite."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-1.0.1.1-N2-SCOPE.md",
+          "reason": "Escopo e reprodução da prova estática do JAR e da revisão do autor."
+        }
+      }
+    },
+    "✅-apprentice-codex/jewelry/mana-enveloped-silver.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "source_revision": "hexqua/apprentice_codex@ba81b0486aa39e125d2f23ed628c4d3348c6d492",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/mana-enveloped-silver.md",
+          "reason": "Identidade e versão de Material de joia · Mana Enveloped Silver."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/mana-enveloped-silver.md",
+          "reason": "Ativação, condições e consumidores de Material de joia · Mana Enveloped Silver."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/mana-enveloped-silver.md",
+          "reason": "Parâmetros e limites documentados para Material de joia · Mana Enveloped Silver."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/mana-enveloped-silver.md",
+          "reason": "Alvo ou portador, filtros e aplicabilidade em Material de joia · Mana Enveloped Silver."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/mana-enveloped-silver.md",
+          "reason": "Recursos próprios ou delegados e condições de uso de Material de joia · Mana Enveloped Silver."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/mana-enveloped-silver.md",
+          "reason": "Autoridade nativa e limites das integrações de Material de joia · Mana Enveloped Silver."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-1.0.1.1-N2-SCOPE.md",
+          "reason": "Escopo e reprodução da prova estática do JAR e da revisão do autor."
+        }
+      }
+    },
+    "✅-apprentice-codex/jewelry/spellstained-arcane.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "source_revision": "hexqua/apprentice_codex@ba81b0486aa39e125d2f23ed628c4d3348c6d492",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/spellstained-arcane.md",
+          "reason": "Identidade e versão de Material de joia · Spellstained Arcane."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/spellstained-arcane.md",
+          "reason": "Ativação, condições e consumidores de Material de joia · Spellstained Arcane."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/spellstained-arcane.md",
+          "reason": "Parâmetros e limites documentados para Material de joia · Spellstained Arcane."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/spellstained-arcane.md",
+          "reason": "Alvo ou portador, filtros e aplicabilidade em Material de joia · Spellstained Arcane."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/spellstained-arcane.md",
+          "reason": "Recursos próprios ou delegados e condições de uso de Material de joia · Spellstained Arcane."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/spellstained-arcane.md",
+          "reason": "Autoridade nativa e limites das integrações de Material de joia · Spellstained Arcane."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-1.0.1.1-N2-SCOPE.md",
+          "reason": "Escopo e reprodução da prova estática do JAR e da revisão do autor."
+        }
+      }
+    },
+    "✅-apprentice-codex/jewelry/spellstained-diamond.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "source_revision": "hexqua/apprentice_codex@ba81b0486aa39e125d2f23ed628c4d3348c6d492",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/spellstained-diamond.md",
+          "reason": "Identidade e versão de Material de joia · Spellstained Diamond."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/spellstained-diamond.md",
+          "reason": "Ativação, condições e consumidores de Material de joia · Spellstained Diamond."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/spellstained-diamond.md",
+          "reason": "Parâmetros e limites documentados para Material de joia · Spellstained Diamond."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/spellstained-diamond.md",
+          "reason": "Alvo ou portador, filtros e aplicabilidade em Material de joia · Spellstained Diamond."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/spellstained-diamond.md",
+          "reason": "Recursos próprios ou delegados e condições de uso de Material de joia · Spellstained Diamond."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/spellstained-diamond.md",
+          "reason": "Autoridade nativa e limites das integrações de Material de joia · Spellstained Diamond."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-1.0.1.1-N2-SCOPE.md",
+          "reason": "Escopo e reprodução da prova estática do JAR e da revisão do autor."
+        }
+      }
+    },
+    "✅-apprentice-codex/jewelry/triggers-irons-jewelry-projectile-hit.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "source_revision": "hexqua/apprentice_codex@ba81b0486aa39e125d2f23ed628c4d3348c6d492",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/triggers-irons-jewelry-projectile-hit.md",
+          "reason": "Identidade e versão de Impactos elegíveis para joias."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/triggers-irons-jewelry-projectile-hit.md",
+          "reason": "Ativação, condições e consumidores de Impactos elegíveis para joias."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/triggers-irons-jewelry-projectile-hit.md",
+          "reason": "Parâmetros e limites documentados para Impactos elegíveis para joias."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/triggers-irons-jewelry-projectile-hit.md",
+          "reason": "Alvo ou portador, filtros e aplicabilidade em Impactos elegíveis para joias."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/triggers-irons-jewelry-projectile-hit.md",
+          "reason": "Recursos próprios ou delegados e condições de uso de Impactos elegíveis para joias."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/triggers-irons-jewelry-projectile-hit.md",
+          "reason": "Autoridade nativa e limites das integrações de Impactos elegíveis para joias."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-1.0.1.1-N2-SCOPE.md",
+          "reason": "Escopo e reprodução da prova estática do JAR e da revisão do autor."
+        }
+      }
+    },
+    "✅-apprentice-codex/jewelry/wisdom.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "source_revision": "hexqua/apprentice_codex@ba81b0486aa39e125d2f23ed628c4d3348c6d492",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/wisdom.md",
+          "reason": "Identidade e versão de Material de joia · Wisdom."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/wisdom.md",
+          "reason": "Ativação, condições e consumidores de Material de joia · Wisdom."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/wisdom.md",
+          "reason": "Parâmetros e limites documentados para Material de joia · Wisdom."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/wisdom.md",
+          "reason": "Alvo ou portador, filtros e aplicabilidade em Material de joia · Wisdom."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/wisdom.md",
+          "reason": "Recursos próprios ou delegados e condições de uso de Material de joia · Wisdom."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/jewelry/wisdom.md",
+          "reason": "Autoridade nativa e limites das integrações de Material de joia · Wisdom."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-1.0.1.1-N2-SCOPE.md",
+          "reason": "Escopo e reprodução da prova estática do JAR e da revisão do autor."
+        }
+      }
+    },
+    "✅-apprentice-codex/materials/anti-mana-arrow.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "source_revision": "hexqua/apprentice_codex@ba81b0486aa39e125d2f23ed628c4d3348c6d492",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/materials/anti-mana-arrow.md",
+          "reason": "Identidade e versão de Anti-Mana Arrow · dissipação."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/materials/anti-mana-arrow.md",
+          "reason": "Ativação, condições e consumidores de Anti-Mana Arrow · dissipação."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/materials/anti-mana-arrow.md",
+          "reason": "Parâmetros e limites documentados para Anti-Mana Arrow · dissipação."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/materials/anti-mana-arrow.md",
+          "reason": "Alvo ou portador, filtros e aplicabilidade em Anti-Mana Arrow · dissipação."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/materials/anti-mana-arrow.md",
+          "reason": "Recursos próprios ou delegados e condições de uso de Anti-Mana Arrow · dissipação."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/materials/anti-mana-arrow.md",
+          "reason": "Autoridade nativa e limites das integrações de Anti-Mana Arrow · dissipação."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-1.0.1.1-N2-SCOPE.md",
+          "reason": "Escopo e reprodução da prova estática do JAR e da revisão do autor."
+        }
+      }
+    },
+    "✅-apprentice-codex/materials/arcane-cinder.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "1.0.1.1",
+      "artifact_sha1": "a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf",
+      "artifact_sha256": "9c5244e75dbca95bdaf48a85f0c189f8456149d1220bad5ff339a86bce04ac86",
+      "artifact_size_bytes": 11870671,
+      "source_revision": "hexqua/apprentice_codex@ba81b0486aa39e125d2f23ed628c4d3348c6d492",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/materials/arcane-cinder.md",
+          "reason": "Identidade e versão de Arcane Cinder · combustível e alquimia."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/materials/arcane-cinder.md",
+          "reason": "Ativação, condições e consumidores de Arcane Cinder · combustível e alquimia."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/materials/arcane-cinder.md",
+          "reason": "Parâmetros e limites documentados para Arcane Cinder · combustível e alquimia."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/materials/arcane-cinder.md",
+          "reason": "Alvo ou portador, filtros e aplicabilidade em Arcane Cinder · combustível e alquimia."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/materials/arcane-cinder.md",
+          "reason": "Recursos próprios ou delegados e condições de uso de Arcane Cinder · combustível e alquimia."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/materials/arcane-cinder.md",
+          "reason": "Autoridade nativa e limites das integrações de Arcane Cinder · combustível e alquimia."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-1.0.1.1-N2-SCOPE.md",
+          "reason": "Escopo e reprodução da prova estática do JAR e da revisão do autor."
+        }
+      }
+    },
     "✅-apothic-spawners/enchantments/capturing.md": {
       "status": "COMPLETE_PERK_READY",
       "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",

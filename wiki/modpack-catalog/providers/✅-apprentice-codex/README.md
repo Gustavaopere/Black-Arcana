@@ -1,4 +1,11 @@
-# Apprentice's Codex 0.9.7.1 — exact spell/content provider catalog
+# Apprentice’s Codex 1.0.1.1
+
+Consulte o [índice atual](INDEX.md), o [escopo técnico e a reprodução](EXACT-1.0.1.1-N2-SCOPE.md) e o [manifesto do JAR](EXACT-1.0.1.1-N2-EVIDENCE.json). A modlist identifica `apprentice_codex-1.0.1.1-mc1.21.1.jar`. As 94 magias estão reconciliadas com o registro dessa versão.
+
+## Arquivo histórico de 0.9.7.1
+
+As versões, contagens, referências ao ambiente instalado e estados de auditoria abaixo pertencem ao levantamento anterior. Para a versão vigente use as fichas do índice.
+
 
 ## Status
 
