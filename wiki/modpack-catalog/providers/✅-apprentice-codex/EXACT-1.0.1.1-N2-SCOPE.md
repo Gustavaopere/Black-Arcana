@@ -17,7 +17,6 @@ O [dossiê original das 94 magias](EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md) e seus 
 
 | Grupo complementar | Fichas individuais |
 |---|---:|
-
 | [accessories](accessories/INDEX.md) | 24 |
 | [alchemy](alchemy/INDEX.md) | 5 |
 | [amplifiers](amplifiers/INDEX.md) | 7 |
@@ -52,7 +51,7 @@ Os GameTests do autor referenciados nas fichas pertencem à árvore de fonte fix
 
 ## Como reproduzir sem iniciar o jogo
 
-Na pasta deste documento, com JDK 21, Python 3 e acesso ao CDN, descarregar em diretório temporário. O trecho confere o artefato, as entradas seladas, os sete registros com nomes literais e os dois conjuntos declarados por JSON. Os registros de efeito incluem aqui somente os nomes fixos. A expansão programática está em [School Affinity](alchemy/school-affinity.md).
+Na pasta deste documento, com JDK 21, Python 3.9 ou superior e acesso ao CDN, descarregar em diretório temporário. O trecho confere o artefato, as entradas seladas, os sete registros com nomes literais e os dois conjuntos declarados por JSON. A segunda parte reconcilia as cinco tabelas de componentes e resolve as inclusões entre tags de dano do próprio arquivo. Os registros de efeito incluem aqui somente os nomes fixos. A expansão programática está em [School Affinity](alchemy/school-affinity.md).
 
 ```bash
 export JAR="$(mktemp -d)/apprentice_codex-1.0.1.1-mc1.21.1.jar"
@@ -82,6 +81,42 @@ with zipfile.ZipFile(jar) as z:
         print(name, len(actual))
 paths = m["registries"]["SpellRegistry"].values()
 assert len(set(paths)) == 94 and all(pathlib.Path(k).is_file() for k in paths)
+
+# O mapa usa os nomes sem o namespace local. IDs compostos e nomes de arquivos
+# são confrontados pelas tabelas, mantendo a ordem original dos itens.
+page = pathlib.Path("EXACT-1.0.1.1-N2-COMPONENTS.md").read_text()
+sections = [s for s in page.split("\n## ")[1:] if "\n| " in s]
+assert len(sections) == 5
+def rows(n):
+    return [[c.strip().strip("`") for c in line.strip("|").split("|")]
+            for line in sections[n].splitlines() if line.startswith("| `") or re.match(r"^\| [0-9]+ \|", line)]
+regs = m["registries"]
+assert [r[1] for r in rows(0)] == regs["ItemRegistry"]
+assert set(r[1] for r in rows(1)) - {"—"} == set(regs["BlockEntityRegistry"])
+for i, name in enumerate(["BlockRegistry", "EffectRegistry", "EntityRegistry"], 1):
+    assert sorted(r[0] for r in rows(i)) == sorted(regs[name])
+with zipfile.ZipFile(jar) as z:
+    damage = [k for k in z.namelist() if k.startswith("data/apprenticecodex/damage_type/") and k.endswith(".json")]
+    assert sorted(pathlib.Path(k).stem for k in damage) == sorted(r[0] for r in rows(4))
+    tags = {}
+    for k in z.namelist():
+        if "/tags/damage_type/" in k and k.endswith(".json"):
+            for member in json.loads(z.read(k))["values"]:
+                tags.setdefault(member, set()).add(k.split("/")[1] + ":" + pathlib.Path(k).stem)
+    for key, display, _ in rows(4):
+        seen, todo = set(), ["apprenticecodex:" + key]
+        while todo:
+            for tag in tags.get(todo.pop(), set()) - seen:
+                seen.add(tag)
+                todo.append("#" + tag)
+        names = sorted(t.removeprefix("apprenticecodex:") for t in seen)
+        assert display.replace("`", "") == (", ".join(names) or "—"), key
+for i in range(5):
+    for row in rows(i):
+        links = re.findall(r"\]\(([^)]+\.md)\)", row[-1])
+        assert links or (i == 0 and row[1] == "mithril_weave_offcuts")
+        assert all(pathlib.Path(k).is_file() for k in links)
+print("Linhas reconciliadas", [len(rows(i)) for i in range(5)])
 PY
 ```
 
