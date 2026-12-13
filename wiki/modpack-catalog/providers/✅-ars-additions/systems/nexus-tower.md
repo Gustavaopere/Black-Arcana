@@ -1,0 +1,34 @@
+# Nexus Tower
+
+## 1. Identidade e proveniência
+
+Estrutura `ars_additions:nexus_tower` (structure, structure_set, template_pool e processor_list). Ars Additions 21.3.0, Minecraft 1.21.1 / NeoForge / Java 21; `ars_additions-1.21.1-21.3.0.jar`, 1458261 bytes, SHA-1 histórico `ce2440b606acb20b79a42bf7c6c24d163c93241f`, SHA-256 publisher `e634a3f0c39cd38007608cce1974a7c9bbad7d8202bfb6c75f17c2901f362c9b`. [Proveniência oficial da tag e limites](../RELEASE-PROVENANCE-21.3.0.md). Fonte fixada `Jarva/Ars-Additions@91f102a90dc058cf40e4eac5a67a881e48b856b4`. Estado parcial até registro/certificação; não afirmar equivalência de bytecode ou QA.
+
+## 2. Ativação e condições
+
+[Structure set](https://github.com/Jarva/Ars-Additions/blob/91f102a90dc058cf40e4eac5a67a881e48b856b4/src/main/resources/data/ars_additions/worldgen/structure_set/nexus_tower.json) usa `nexus_tower_enabled`. O consumidor [ConfigCondition.test(IContext)](https://github.com/Jarva/Ars-Additions/blob/91f102a90dc058cf40e4eac5a67a881e48b856b4/src/main/java/com/github/jarva/arsadditions/datagen/conditions/ConfigCondition.java) consulta `CommonConfig.COMMON.config.get(configPath).get()`; [CommonConfig](https://github.com/Jarva/Ars-Additions/blob/91f102a90dc058cf40e4eac5a67a881e48b856b4/src/main/java/com/github/jarva/arsadditions/setup/config/CommonConfig.java) define a chave true por padrão. A condição controla o structure set, não prova existência de uma estrutura em uma seed. [Structure](https://github.com/Jarva/Ars-Additions/blob/91f102a90dc058cf40e4eac5a67a881e48b856b4/src/main/resources/data/ars_additions/worldgen/structure/nexus_tower.json) usa biomes [tag](https://github.com/Jarva/Ars-Additions/blob/91f102a90dc058cf40e4eac5a67a881e48b856b4/src/main/resources/data/ars_additions/tags/worldgen/biome/has_structure/nexus_tower.json) = #ars_additions:has_structure/ruined_portal + #minecraft:has_structure/end_city. Não há spawn_overrides próprios.
+
+## 3. Efeitos
+
+Encontro de exploração com infraestrutura Warp Nexus pré-configurável e loot de codex/pods. [Loot](https://github.com/Jarva/Ars-Additions/blob/91f102a90dc058cf40e4eac5a67a881e48b856b4/src/main/resources/data/ars_additions/loot_table/chests/nexus_tower.json) tem um roll de 1–4 codex_entry e outro de 1–8 de um dos quatro pods host; random_sequence ars_additions:chests/warp_nexus. Não confundir estrutura com cast/teleporte; o player usa a infraestrutura existente.
+
+## 4. Parâmetros e fórmulas
+
+Random spread spacing 80 chunks, separation 20, salt 72147935, weight 1. Jigsaw surface_structures, size 1, max_distance_from_center 80, height 0 projetada em WORLD_SURFACE_WG, beard_thin, use_expansion_hack false. [Pool](https://github.com/Jarva/Ars-Additions/blob/91f102a90dc058cf40e4eac5a67a881e48b856b4/src/main/resources/data/ars_additions/worldgen/template_pool/nexus_tower.json): 4 cores com variante normal peso 30 cada e _empty peso 150 cada; total 720. Pesos relativos 120/720 normal e 600/720 empty, não probabilidade absoluta de gerar torre.
+
+[Processor JSON](https://github.com/Jarva/Ars-Additions/blob/91f102a90dc058cf40e4eac5a67a881e48b856b4/src/generated/resources/data/ars_additions/worldgen/processor_list/nexus_tower.json) contém 33 regras: 13 substituições de material (0.5 para mossy/cracked stone e cracked sourcestone, 0.1 para stone/andesite/tuff/cobblestone, 0.2 para as demais substituições listadas no gerador), 8 regras Nexus e 12 scribes_table. [ProcessorDatagen](https://github.com/Jarva/Ars-Additions/blob/91f102a90dc058cf40e4eac5a67a881e48b856b4/src/main/java/com/github/jarva/arsadditions/datagen/worldgen/ProcessorDatagen.java) define Nexus lower/upper requires_source=false; lower recebe nexus_warp_scroll x1. Para scribes block HEAD, regras de probabilidade 0.5 por estado/helper (Eru cinza, Rozeta rosa, Pug verde) gravam itemStack Starbuncle Charm com dados host; probabilidades não somadas como se fossem independentes. setupSourceJars está comentado para esta estrutura.
+
+## 5. Grafo técnico
+
+CommonConfig -> ConfigCondition -> set -> structure -> rigid pool -> 8 templates Git -> processor_list -> blockstate/NBT. [Warp and Nexus](warp-and-nexus.md) documenta consumidor de requires_source e inventário. Template NBT não foi decodificado aqui; não atribuir quantidade de Starbuncles ou Nexus por torre.
+
+## 6. Autoria e estado
+
+A infraestrutura pertence à estrutura, addon e host; NBT guarda charm/scroll no tile, não owner RPG. Dano, cura, mana e cooldown próprios: N/A; custo de uso do Nexus depende do consumidor e flag real.
+
+## 7. Interoperabilidade
+
+Eixos: distribuição, variantes, aquisição, estado pré-configurado do Nexus e helpers. Não reproduzir itens ou teleporte pela própria geração; sem mutação, sem derivar direito a free Source para outros sistemas.
+## 8. Validação
+
+Reproduzir a leitura dos links imutáveis e comparar com os recursos/classes correspondentes no JAR publisher hash-matched; esta sessão leu os arquivos da tag e os metadados oficiais do asset, não baixou o JAR. A presença dos templates foi confirmada pela árvore Git; conteúdo NBT comprimido, estado efetivamente gerado e compatibilidade final de datapacks não foram testados. `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `runtime_dispatch=NOT_VERIFIED`; `mutation=NO_MUTATION`. Sem novo certificado no ledger.
