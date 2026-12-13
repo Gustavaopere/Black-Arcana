@@ -268,6 +268,20 @@ class IndexTests(unittest.TestCase):
             self.assertFalse(c.is_card(evidence))
             self.assertFalse(c.is_card(other))
 
+    def test_only_exact_ars_additions_source_spawner_escapes_source_filter(self):
+        systems = self.mods / "✅-ars-additions" / "systems"
+        systems.mkdir(parents=True)
+        other = self.mods / "✅-other" / "systems"
+        other.mkdir(parents=True)
+        paths = [systems / "source-spawner.md", systems / "source-evidence.md",
+                 other / "source-spawner.md"]
+        for path in paths:
+            path.write_text("# fixture\n", encoding="utf8")
+        with patch.object(c, "PROVIDERS", self.mods):
+            self.assertTrue(c.is_card(paths[0]))
+            self.assertFalse(c.is_card(paths[1]))
+            self.assertFalse(c.is_card(paths[2]))
+
     def full_synthetic_certificate(self):
         return {
             "status": "COMPLETE_PERK_READY",
