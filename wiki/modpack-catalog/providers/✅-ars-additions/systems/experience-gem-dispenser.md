@@ -31,3 +31,7 @@ Eixos: quantidade/valor de XP, consumo, tentativa de spawn, cadência do dispens
 ## 8. Validação
 
 Leitura direta do pin da tag oficial e do host de referência. Reproduzir javap -p -c -s em ArsAdditions e common.util.DispenserExperienceGemBehavior e as factories de ItemsRegistry no host SHA-exato; confirmar que o registro de dispenser não foi substituído pelo modpack. Sem nova inspeção binária, teste de mundo ou aprovação de hook. `NO_MUTATION`, `physical_qa=NOT_TESTED`, `mutating_hook=NOT_VERIFIED`. Sem certificado no ledger.
+
+## Complemento de proveniência e contrato delimitado
+
+A tag oficial aponta para o commit exato e asset publisher SHA-256 coincide com o dossiê; a fonte do host 5.13.1 foi lida no pin declarado e auditoria source do host no HEAD anterior [#49165063968](https://github.com/Gustavaopere/Black-Arcana/actions/runs/49165063968) concluiu sucesso. O valor das gems decorre das factories do host; não é um valor inscrito no bytecode addon, nem afirma compatibilidade runtime com host mais novo. O nível 2 estático source-bounded tem evidência suficiente para a proposta `PINNED_SOURCE_WITH_RELEASE_SHA_ONLY`; não promover `SHA_EXACT_BINARY_BEHAVIOR`. A entrada canônica no ledger permanece pendente. `NO_MUTATION`.

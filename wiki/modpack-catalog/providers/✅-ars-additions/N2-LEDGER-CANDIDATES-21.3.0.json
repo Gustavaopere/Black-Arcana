@@ -1,0 +1,289 @@
+{
+  "state": "PROPOSED_NOT_CANONICAL",
+  "base_main": "72ddfd6dccc153cb1d27ab8c483ad6639a2625b2",
+  "source_revision": "Jarva/Ars-Additions@91f102a90dc058cf40e4eac5a67a881e48b856b4",
+  "objects": {
+    "✅-ars-additions/systems/arcane-library.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Jarva/Ars-Additions@91f102a90dc058cf40e4eac5a67a881e48b856b4",
+      "version": "21.3.0",
+      "artifact_sha1": "ce2440b606acb20b79a42bf7c6c24d163c93241f",
+      "artifact_sha256": "e634a3f0c39cd38007608cce1974a7c9bbad7d8202bfb6c75f17c2901f362c9b",
+      "artifact_size_bytes": 1458261,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Proposta de contrato estático da fonte oficial 21.3.0 de Arcane Library; host 5.13.1 fonte de referência e SHA publisher; sem alegar inspeção binária nova, runtime, configuração implantada ou QA. Não vigente até aplicação e validação no ledger canônico.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/arcane-library.md",
+          "reason": "Structure/set/pool e NBT da tag; blob e parâmetros de geração identificados."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/arcane-library.md",
+          "reason": "Jigsaw, processadores de runa/Source/Nexus e loot básico/adicional; 53 referências cruas de loot."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/arcane-library.md",
+          "reason": "Spacing 50, separation 25, size 1, 80 de distância, 308 regras e rolls/chances fixados."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/arcane-library.md",
+          "reason": "Archwood Forest, MONSTER override com Wilden e conditions no structure set."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/arcane-library.md",
+          "reason": "Loot/estado pré-configurado; sem mana/cast próprio; custo Nexus delegado."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/arcane-library.md",
+          "reason": "Worldgen e host são authorities; não repetir loot nem inferir autorização de mutação."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/RELEASE-PROVENANCE-21.3.0.md",
+          "reason": "Tag oficial e NBT direto com CRC; fonte host e recursos pinados, DFU/placement/QA não testados."
+        }
+      }
+    },
+    "✅-ars-additions/systems/experience-gem-dispenser.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Jarva/Ars-Additions@91f102a90dc058cf40e4eac5a67a881e48b856b4",
+      "version": "21.3.0",
+      "artifact_sha1": "ce2440b606acb20b79a42bf7c6c24d163c93241f",
+      "artifact_sha256": "e634a3f0c39cd38007608cce1974a7c9bbad7d8202bfb6c75f17c2901f362c9b",
+      "artifact_size_bytes": 1458261,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Proposta de contrato estático da fonte oficial 21.3.0 de Experience Gem Dispenser; host 5.13.1 fonte de referência e SHA publisher; sem alegar inspeção binária nova, runtime, configuração implantada ou QA. Não vigente até aplicação e validação no ledger canônico.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/experience-gem-dispenser.md",
+          "reason": "Registro no FMLLoadCompleteEvent para dois itens host; tag publisher fixada."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/experience-gem-dispenser.md",
+          "reason": "split(1), ExperienceOrb(getValue), velocidade e tentativa de inserção; coleta vanilla."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/experience-gem-dispenser.md",
+          "reason": "Valores 3/12 host; y offset 0.125/0.15625; triângulo de velocidade e speed=6."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/experience-gem-dispenser.md",
+          "reason": "Posição e facing do dispenser; orb sem recipient/caster explícito."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/experience-gem-dispenser.md",
+          "reason": "Consome 1 gem; sem mana ou Source; refund não explícito."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/experience-gem-dispenser.md",
+          "reason": "Dispenser/vanilla controlam spawn e coleta; sem duplicação XP e NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/RELEASE-PROVENANCE-21.3.0.md",
+          "reason": "Fonte tag e host 5.13.1 fixados, digest publisher concordante; sem nova prova binária ou QA."
+        }
+      }
+    },
+    "✅-ars-additions/systems/magelight-lantern.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Jarva/Ars-Additions@91f102a90dc058cf40e4eac5a67a881e48b856b4",
+      "version": "21.3.0",
+      "artifact_sha1": "ce2440b606acb20b79a42bf7c6c24d163c93241f",
+      "artifact_sha256": "e634a3f0c39cd38007608cce1974a7c9bbad7d8202bfb6c75f17c2901f362c9b",
+      "artifact_size_bytes": 1458261,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Proposta de contrato estático da fonte oficial 21.3.0 de Magelight Lantern; host 5.13.1 fonte de referência e SHA publisher; sem alegar inspeção binária nova, runtime, configuração implantada ou QA. Não vigente até aplicação e validação no ledger canônico.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/magelight-lantern.md",
+          "reason": "Seis IDs e tile compartilhado; factory e herança SconceTile."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/magelight-lantern.md",
+          "reason": "Host ILightable onLight/onDispel, blockstate level, cor/timeline e tick de partículas."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/magelight-lantern.md",
+          "reason": "Clamp(15-Dampen,0,15), dez partículas/tick client; level cru NBT e sete receitas."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/magelight-lantern.md",
+          "reason": "Bloco atingido pelo glyph e claim guard do host; sem alvo de combate."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/magelight-lantern.md",
+          "reason": "Cinco shaped e duas conversões; mana do cast host, sem débito Source próprio."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/magelight-lantern.md",
+          "reason": "Autoridade de glyph/settlement host, estado tile addon; sem hook mutador."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/RELEASE-PROVENANCE-21.3.0.md",
+          "reason": "Tag oficial, recipes, NBT worldgen e host source fixados; sem bytecode/QA nova."
+        }
+      }
+    },
+    "✅-ars-additions/systems/nexus-tower.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Jarva/Ars-Additions@91f102a90dc058cf40e4eac5a67a881e48b856b4",
+      "version": "21.3.0",
+      "artifact_sha1": "ce2440b606acb20b79a42bf7c6c24d163c93241f",
+      "artifact_sha256": "e634a3f0c39cd38007608cce1974a7c9bbad7d8202bfb6c75f17c2901f362c9b",
+      "artifact_size_bytes": 1458261,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Proposta de contrato estático da fonte oficial 21.3.0 de Nexus Tower; host 5.13.1 fonte de referência e SHA publisher; sem alegar inspeção binária nova, runtime, configuração implantada ou QA. Não vigente até aplicação e validação no ledger canônico.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/nexus-tower.md",
+          "reason": "Structure/set/pool, oito templates e processor da tag."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/nexus-tower.md",
+          "reason": "Nexus sem Source por regra, helpers condicionais, loot básico e adicional; variantes vazias distintas."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/nexus-tower.md",
+          "reason": "Spacing 80/separation 20; pesos 30/150, 33 regras, rolls/chances; contagens NBT."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/nexus-tower.md",
+          "reason": "Biomas tags de portal/end_city, jigsaw e config."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/nexus-tower.md",
+          "reason": "Loot de codex/pods e pools; custo Nexus depende de flag efetiva, sem cast próprio."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/nexus-tower.md",
+          "reason": "Worldgen não é caster; autoridade host/addon sobre Nexus e helpers."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/RELEASE-PROVENANCE-21.3.0.md",
+          "reason": "Tag oficial + oito blobs NBT parseados com CRC; placement/DFU e QA não testados."
+        }
+      }
+    },
+    "✅-ars-additions/systems/ruined-warp-portals.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Jarva/Ars-Additions@91f102a90dc058cf40e4eac5a67a881e48b856b4",
+      "version": "21.3.0",
+      "artifact_sha1": "ce2440b606acb20b79a42bf7c6c24d163c93241f",
+      "artifact_sha256": "e634a3f0c39cd38007608cce1974a7c9bbad7d8202bfb6c75f17c2901f362c9b",
+      "artifact_size_bytes": 1458261,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Proposta de contrato estático da fonte oficial 21.3.0 de Ruined Warp Portals; host 5.13.1 fonte de referência e SHA publisher; sem alegar inspeção binária nova, runtime, configuração implantada ou QA. Não vigente até aplicação e validação no ledger canônico.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/ruined-warp-portals.md",
+          "reason": "Dois IDs, set compartilhado, dois pools, 16 templates e tag."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/ruined-warp-portals.md",
+          "reason": "Geração, loot de scroll e seus modificadores; trigger de discovery; consumidor scroll separado."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/ruined-warp-portals.md",
+          "reason": "Spacing 40/separation 15/exclusion 10; pesos, processor, loot/chances, NBT."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/ruined-warp-portals.md",
+          "reason": "Tags biome distintas e tag ruined_portals, discovery a cada 20 ticks."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/ruined-warp-portals.md",
+          "reason": "Loot e aquisição do scroll; sem mana/teleporte de geração próprio."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/ruined-warp-portals.md",
+          "reason": "Worldgen, scroll e host com authorities distintas; sem force-load ou crédito de cast."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/RELEASE-PROVENANCE-21.3.0.md",
+          "reason": "Tag oficial + 16 NBT com CRC, source/recursos e consumidor host fixados; sem placement/QA."
+        }
+      }
+    },
+    "✅-ars-additions/systems/source-spawner.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "PINNED_SOURCE_WITH_RELEASE_SHA_ONLY",
+      "source_revision": "Jarva/Ars-Additions@91f102a90dc058cf40e4eac5a67a881e48b856b4",
+      "version": "21.3.0",
+      "artifact_sha1": "ce2440b606acb20b79a42bf7c6c24d163c93241f",
+      "artifact_sha256": "e634a3f0c39cd38007608cce1974a7c9bbad7d8202bfb6c75f17c2901f362c9b",
+      "artifact_size_bytes": 1458261,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Proposta de contrato estático da fonte oficial 21.3.0 de Source Spawner; host 5.13.1 fonte de referência e SHA publisher; sem alegar inspeção binária nova, runtime, configuração implantada ou QA. Não vigente até aplicação e validação no ledger canônico.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/source-spawner.md",
+          "reason": "Block/BlockItem/tile/recipe source_spawner e codec; tag fixada."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/source-spawner.md",
+          "reason": "Tick, delay, filtros, tentativa de spawn seguida de cobrança, modificação NBT e falhas."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/source-spawner.md",
+          "reason": "Delay 20/200..799, count 4/cap 6, range 16/4/10/5, fórmula de Source e comparator."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/source-spawner.md",
+          "reason": "Jars de LivingEntity, denylist, dificuldade, colisão, AABB, jogador próximo."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/source-spawner.md",
+          "reason": "Override receita ou 200+bonuses+trunc(maxHealth*50); débito em parcelas e limites."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/systems/source-spawner.md",
+          "reason": "Addon controla spawn e Source host; preservar settlement e fail-closed."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-additions/RELEASE-PROVENANCE-21.3.0.md",
+          "reason": "Fonte tag/JSON gerado e host fixados; sem afirmar resultado de reload, runtime ou QA."
+        }
+      }
+    }
+  }
+}

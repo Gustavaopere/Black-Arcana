@@ -100,3 +100,7 @@ Na base `72ddfd6dccc153cb1d27ab8c483ad6639a2625b2`, as 36 fichas certificadas pe
 ### Segundo lote de reconciliação — 2026-12-13
 
 [Tag/release e triagem de universo](RELEASE-PROVENANCE-21.3.0.md) confirmam pin oficial 21.3.0 e SHA-256 publicado pelo GitHub. Quatro raízes adicionais: Arcane Library, Nexus Tower, Ruined Warp Portals e Experience Gem Dispenser, separadas por comportamento causal; o denominador observado passa de 38 a 42. O universo permanece aberto e os 36 certificados anteriores intactos. Não afirmar bytecode ou QA de objetos novos. As três famílias de worldgen têm loot/estado relevantes, não somente decoração. CI de índices do HEAD anterior #49164204276 aprovou a exceção Source Spawner; novo HEAD exige nova CI.
+
+### Terceiro lote — validação causal de recursos
+
+25/25 templates oficiais NBT decodificados com CRC e tamanho validados, [WORLDGEN](WORLDGEN.md). Três modificadores globais de loot e consumidor host 5.13.1 conferidos. Complemento de aquisição Magelight e consumidores Source Spawner/Experience Gem. Nenhum novo objeto independente encontrado neste lote; 36/42 no ledger canônico da branch, seis propostas source-bounded a aplicar. [Candidatos](N2-LEDGER-CANDIDATES-21.3.0.json) não são certificados integrados. NO_MUTATION.

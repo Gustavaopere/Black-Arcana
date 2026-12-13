@@ -2,7 +2,7 @@
 
 ## 1. Identidade e proveniência
 
-Estrutura `ars_additions:nexus_tower` (structure, structure_set, template_pool e processor_list). Ars Additions 21.3.0, Minecraft 1.21.1 / NeoForge / Java 21; `ars_additions-1.21.1-21.3.0.jar`, 1458261 bytes, SHA-1 histórico `ce2440b606acb20b79a42bf7c6c24d163c93241f`, SHA-256 publisher `e634a3f0c39cd38007608cce1974a7c9bbad7d8202bfb6c75f17c2901f362c9b`. [Proveniência oficial da tag e limites](../RELEASE-PROVENANCE-21.3.0.md). Fonte fixada `Jarva/Ars-Additions@91f102a90dc058cf40e4eac5a67a881e48b856b4`. Estado parcial até registro/certificação; não afirmar equivalência de bytecode ou QA.
+Estrutura `ars_additions:nexus_tower` (structure, structure_set, template_pool e processor_list). Ars Additions 21.3.0, Minecraft 1.21.1 / NeoForge / Java 21; `ars_additions-1.21.1-21.3.0.jar`, 1458261 bytes, SHA-1 histórico `ce2440b606acb20b79a42bf7c6c24d163c93241f`, SHA-256 publisher `e634a3f0c39cd38007608cce1974a7c9bbad7d8202bfb6c75f17c2901f362c9b`. [Proveniência oficial da tag e limites](../RELEASE-PROVENANCE-21.3.0.md). Fonte fixada `Jarva/Ars-Additions@91f102a90dc058cf40e4eac5a67a881e48b856b4`. Contrato estático da fonte oficial da release com evidência NBT; candidato a PINNED_SOURCE_WITH_RELEASE_SHA_ONLY, publicação canônica pendente. Não afirmar equivalência de bytecode ou QA.
 
 ## 2. Ativação e condições
 
@@ -20,7 +20,7 @@ Random spread spacing 80 chunks, separation 20, salt 72147935, weight 1. Jigsaw 
 
 ## 5. Grafo técnico
 
-CommonConfig -> ConfigCondition -> set -> structure -> rigid pool -> 8 templates Git -> processor_list -> blockstate/NBT. [Warp and Nexus](warp-and-nexus.md) documenta consumidor de requires_source e inventário. Template NBT não foi decodificado aqui; não atribuir quantidade de Starbuncles ou Nexus por torre.
+CommonConfig -> ConfigCondition -> set -> structure -> rigid pool -> 8 templates Git -> processor_list -> blockstate/NBT. [Warp and Nexus](warp-and-nexus.md) documenta consumidor de requires_source e inventário. NBT cru decodificado (seção abaixo); não atribuir quantidade de Starbuncles após processamento.
 
 ## 6. Autoria e estado
 
@@ -31,4 +31,14 @@ A infraestrutura pertence à estrutura, addon e host; NBT guarda charm/scroll no
 Eixos: distribuição, variantes, aquisição, estado pré-configurado do Nexus e helpers. Não reproduzir itens ou teleporte pela própria geração; sem mutação, sem derivar direito a free Source para outros sistemas.
 ## 8. Validação
 
-Reproduzir a leitura dos links imutáveis e comparar com os recursos/classes correspondentes no JAR publisher hash-matched; esta sessão leu os arquivos da tag e os metadados oficiais do asset, não baixou o JAR. A presença dos templates foi confirmada pela árvore Git; conteúdo NBT comprimido, estado efetivamente gerado e compatibilidade final de datapacks não foram testados. `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `runtime_dispatch=NOT_VERIFIED`; `mutation=NO_MUTATION`. Sem novo certificado no ledger.
+Reproduzir a leitura dos links imutáveis e comparar com os recursos/classes correspondentes no JAR publisher hash-matched; esta sessão leu os arquivos da tag e os metadados oficiais do asset, não baixou o JAR. Os templates relevantes foram recuperados diretamente pelo commit, descomprimidos e parseados com CRC/tamanho gzip conferidos; estado efetivamente gerado e compatibilidade final de datapacks não foram testados. `mutating_hook=NOT_VERIFIED`; `physical_qa=NOT_TESTED`; `runtime_dispatch=NOT_VERIFIED`; `mutation=NO_MUTATION`. Sem novo certificado no ledger.
+
+## Complemento causal e prova dos recursos da release
+
+### NBT dos oito templates — inspeção direta
+
+Todos: DataVersion=3465, dimensões 20×48×19, 17947 entradas de blocks. Cada variante preenchida tem 98 estados de palette, um block entry com nbt.LootTable=ars_additions:chests/nexus_tower, uma painting e um armor_stand, 2 metades de scribes_table, 1 Source Jar comum fill=0, 2 metades Nexus requires_source=true e 27 Magelight Lanterns level=15 (10 archwood, 15 sourcestone, 2 soul). Cada variante _empty tem 63 estados de palette, zero loot table e zero entidade em entities, 2 metades Nexus requires_source=true e 23 lanternas level=15 (8 archwood,15 sourcestone); não contém scribes_table ou Source Jar. Fonte: [templates](https://github.com/Jarva/Ars-Additions/blob/91f102a90dc058cf40e4eac5a67a881e48b856b4/src/main/resources/data/ars_additions/structure/nexus_tower/), [tabela de hashes](../WORLDGEN.md#inspeção-direta-dos-25-templates-nbt--2026-12-13). A ausência de waterlogged na propriedade antiga Nexus e DataVersion=3465 exigem distinguir NBT cru de estado após DFU/processadores. Não presumir que nenhuma torre vazia tem Nexus, nem afirmar helper gerado em toda torre.
+
+### Loot adicional — consumidor host
+
+[Global loot modifier](https://github.com/Jarva/Ars-Additions/blob/91f102a90dc058cf40e4eac5a67a881e48b856b4/src/main/resources/data/ars_additions/loot_modifiers/nexus_tower.json) e [lista NeoForge](https://github.com/Jarva/Ars-Additions/blob/91f102a90dc058cf40e4eac5a67a881e48b856b4/src/main/resources/data/neoforge/loot_modifiers/global_loot_modifiers.json) adicionam `ars_nouveau:dungeon_loot` condicionado ao ID exato da loot table; replace=false. Common 8 rolls × chance 0.8; uncommon 4 × 0.5; rare 1 × 0.2. Host 5.13.1 [DungeonLootEnhancerModifier.doApply](https://github.com/baileyholl/Ars-Nouveau/blob/112920ff774831f204031da75b4c4e73d3765157/src/main/java/com/hollingsworth/arsnouveau/api/loot/DungeonLootEnhancerModifier.java) anexa os stacks retornados por [DungeonLootTables.getRandomRoll](https://github.com/baileyholl/Ars-Nouveau/blob/112920ff774831f204031da75b4c4e73d3765157/src/main/java/com/hollingsworth/arsnouveau/api/loot/DungeonLootTables.java). Cada tentativa usa Random estático do host e comparação nextDouble() <= chance; em sucesso seleciona uniformemente um supplier do pool correspondente (pool vazio devolve ItemStack.EMPTY). Se Config.SPAWN_TOMES estiver true, há um segundo loop de rare rolls/chance para CASTER_TOMES. Valores esperados de tentativas aceitas (não quantidade garantida de itens): 6.4 common, 2 uncommon, 0.2 rare, e 0.2 tomes condicionais. Outros addons/datapacks podem modificar pools/lista. Codex e Imbued Parchment entram no BASIC_LOOT; o fornecedor de RitualTablet em UNCOMMON_LOOT é substituído pelo addon no ServerStarted, excluindo RitualChunkLoading quando ritual_enabled=false (não reproduz explicitamente o filtro host RITUAL_LOOT_BLACKLIST nesse lambda). Ver [proveniência](../RELEASE-PROVENANCE-21.3.0.md).
