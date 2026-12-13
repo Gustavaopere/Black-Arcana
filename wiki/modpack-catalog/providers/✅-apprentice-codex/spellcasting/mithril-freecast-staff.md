@@ -1,0 +1,39 @@
+# Mithril Freecast Staff
+
+**Cajado mágico · `ItemRegistry.<clinit>` @2670** · `apprenticecodex:mithril_freecast_staff`
+
+Apprentice's Codex 1.0.1.1 (`apprenticecodex`) · Minecraft 1.21.1 · NeoForge 21.1.250 · Java 21 · `apprentice_codex-1.0.1.1-mc1.21.1.jar` · SHA-1 `a3f9c73ebd77d15b7e77ae14f4d0f695fec3b7cf`
+
+**Leitura técnica em português.** Converte a magia selecionada na roda em uma tentativa por ataque. A seleção também informa o cálculo do cooldown.
+
+## Ativação e consumidores
+
+No [fluxo de ataque compartilhado](copper-swingcast-staff.md#entrada-compartilhada-e-epic-fight), o servidor resolve a mão e a stack do jogador. `AttackcastRingAttackTrigger.tryTriggerAttack` exige `MagicData` fora de conjuração e `getAttackStrengthScale(0.5) > 0.9` salvo dispensa de carga. A tentativa do item precede os anéis equipados. `MithrilFreecastStaff.tryTriggerSpellOnSwing` revalida a stack, lê `SpellSelectionManager.getSelection`, exige magia válida `INSTANT` ou `LONG` com ajuste e rejeita cooldown. Abre os contextos de swing e de origem selecionada. O lançamento efetivo por ataque usa `attemptInitiateCast` (@194) com `SWORD`, o nível de `getLevelFor` e a mão correspondente. Se aceito, retém a origem até o cooldown e para `LONG` ajustado pede duração 0. `TriggeredSpellCastHelper` conclui no servidor em `castSpell → onServerCastTick → onServerCastComplete`. O uso secundário em `AbstractRightClickMagicWeaponItem.use` só segue na mão principal sem prioridade da outra mão. Tenta a seleção de `SpellSelectionManager` com a origem dela, independentemente da ação de ataque.
+
+## Parâmetros e custos
+
+Raro, pilha 1, encantabilidade 15. `getDefaultAttributeModifiers` monta dano +7, velocidade −2,2 e bônus de poder na mão principal. `SchoolRuneSpellPowerTuning` usa +10% geral sem atributo de escola resolvido, ou +5% geral e +15% para a escola resolvida, por `ADD_MULTIPLIED_BASE`. Há três posições de ajuste. A primeira runa de escola resolvida grava `SpellCalibration.SchoolPowerSchool` em `CUSTOM_DATA` e a remoção limpa essa chave. O anel de prata de Iron’s habilita `LONG`. Uma runa de escola e um anel no máximo. Aceita diretamente Alacrity, Reflux, Reservoir e Tense. Rejeita Transcendence e bloqueia inscrição pela Arcane Anvil. O construtor passa 8 como argumento de dano da superclasse, mas o método de atributos monta 8 − 1. Conferir os componentes efetivos da stack antes de aplicar bônus.
+
+`MithrilFreecastStaffCastEvent.onSpellCooldownAdded` consome a origem em `SpellCooldownAddedEvent.Pre` e substitui o valor efetivo (@116). `WeaponImbueCooldownHelper` parte de `B = max(0, spell.getSpellCooldown())` e, se positivo, escolhe o menor valor positivo entre B e os descontos elegíveis de Craftsmans Delight e botas Magi Agent. Multiplica por `2 − Utils.softCapFormula(COOLDOWN_REDUCTION)` e por `swordsCooldownMultiplier` (padrão 0,5) somente se a origem **selecionada** for `SWORD`, senão usa 1. Trunca o produto para inteiro. Soma em ticks `getEffectiveCastTime` apenas em `LONG`. Prioridade do nível para essa parcela é conjuração correspondente positiva, seleção correspondente ou `getLevelFor(1, jogador)`.
+
+Em Iron’s 3.16.4, `CastSource.SWORD.consumesMana()` depende de `swordsConsumeMana` (padrão verdadeiro). Para o custo padrão, `AbstractSpell.getManaCost(L)` trunca `(base + incremento × (L − 1)) × MANA_MULTIPLIER`. O débito em `castSpell` considera `SpellOnCastEvent.getManaCost()`, recast e configuração criativa, com piso zero. Alvo, alcance, área, dano, duração do efeito e projéteis são da magia aceita. N/A como parâmetros fixos adicionais do cajado.
+
+## Autoria e ciclo de vida
+
+O jogador é o caster. `inventoryTick` do servidor descarta `ISpellContainer` antigo e estado lembrado de preset. `MithrilFreecastStaffCastContext` distingue contexto ativo, fontes pendentes e resolvidas em memória por UUID, tipo de item e ID de magia, com busca alternativa por UUID e magia. Após consumo síncrono evita reter de novo. O evento em `LOWEST` limpa a fonte resolvida. `AbstractSpellMixin` limpa a pendente em cancelamento ou ausência de recast e `PlayerRecastsMixin` também trata limpeza. Nenhuma identidade persistente de stack é garantida por essa chave.
+
+## Contrato de integração
+
+Uma perk de redução precisa observar a origem conservada, o evento de cooldown e a parcela `LONG`. Contar para Mastery uma conjuração aceita do jogador, sem somar retenção, término e aplicação do cooldown. O RPG Skill Tree controla perks e Mastery. O Black Arcana preserva as regras de mundo e não repete a ação nativa. Enshrouded apresenta o estado confirmado.
+
+## Evidência e teste
+
+Classes no [manifesto](../EXACT-1.0.1.1-N2-EVIDENCE.json), com prefixos SHA-256 do bytecode. [Roteiro de reprodução](../EXACT-1.0.1.1-N2-SCOPE.md).
+
+[MithrilFreecastStaff](https://github.com/hexqua/apprentice_codex/blob/ba81b0486aa39e125d2f23ed628c4d3348c6d492/src/main/java/jp/aquafactory/apprenticecodex/item/mithrilfreecaststaff/MithrilFreecastStaff.java) · `94a9b1559f64cb08` · [MithrilFreecastStaffCastContext](https://github.com/hexqua/apprentice_codex/blob/ba81b0486aa39e125d2f23ed628c4d3348c6d492/src/main/java/jp/aquafactory/apprenticecodex/item/mithrilfreecaststaff/MithrilFreecastStaffCastContext.java) · `89ca892c4810c0c7` · [MithrilFreecastStaffCastEvent](https://github.com/hexqua/apprentice_codex/blob/ba81b0486aa39e125d2f23ed628c4d3348c6d492/src/main/java/jp/aquafactory/apprenticecodex/item/mithrilfreecaststaff/MithrilFreecastStaffCastEvent.java) · `1f0c6bc866d26467` · [WeaponImbueCooldownHelper](https://github.com/hexqua/apprentice_codex/blob/ba81b0486aa39e125d2f23ed628c4d3348c6d492/src/main/java/jp/aquafactory/apprenticecodex/item/WeaponImbueCooldownHelper.java) · `f3aad252a6b05437` · [AbstractSpellMixin](https://github.com/hexqua/apprentice_codex/blob/ba81b0486aa39e125d2f23ed628c4d3348c6d492/src/main/java/jp/aquafactory/apprenticecodex/mixin/AbstractSpellMixin.java) · `5f0e55b9508a9180` · [PlayerRecastsMixin](https://github.com/hexqua/apprentice_codex/blob/ba81b0486aa39e125d2f23ed628c4d3348c6d492/src/main/java/jp/aquafactory/apprenticecodex/mixin/PlayerRecastsMixin.java) · `cf1f7528bdbb3bb8` · [SchoolRuneSpellPowerTuning](https://github.com/hexqua/apprentice_codex/blob/ba81b0486aa39e125d2f23ed628c4d3348c6d492/src/main/java/jp/aquafactory/apprenticecodex/item/SchoolRuneSpellPowerTuning.java) · `435488128b6d5a7c` · [ScrollcasterSchoolRuneResolver](https://github.com/hexqua/apprentice_codex/blob/ba81b0486aa39e125d2f23ed628c4d3348c6d492/src/main/java/jp/aquafactory/apprenticecodex/utility/ScrollcasterSchoolRuneResolver.java) · `ef4331c49e414115` · [CalibrationAdjustmentStorage](https://github.com/hexqua/apprentice_codex/blob/ba81b0486aa39e125d2f23ed628c4d3348c6d492/src/main/java/jp/aquafactory/apprenticecodex/item/CalibrationAdjustmentStorage.java) · `9616ffffd43f941f` · [AbstractRightClickMagicWeaponItem](https://github.com/hexqua/apprentice_codex/blob/ba81b0486aa39e125d2f23ed628c4d3348c6d492/src/main/java/jp/aquafactory/apprenticecodex/item/AbstractRightClickMagicWeaponItem.java) · `31565f4ef54157d1` · [TriggeredSpellCastHelper](https://github.com/hexqua/apprentice_codex/blob/ba81b0486aa39e125d2f23ed628c4d3348c6d492/src/main/java/jp/aquafactory/apprenticecodex/item/TriggeredSpellCastHelper.java) · `13d32ed0891a53db` · [SwingcastStaffCastContext](https://github.com/hexqua/apprentice_codex/blob/ba81b0486aa39e125d2f23ed628c4d3348c6d492/src/main/java/jp/aquafactory/apprenticecodex/item/swingstaff/SwingcastStaffCastContext.java) · `9701ae8d9467ec87`
+
+`javap -p -s -c -classpath "$JAR" jp.aquafactory.apprenticecodex.item.mithrilfreecaststaff.MithrilFreecastStaff`
+
+**NÃO VERIFICADO em jogo.** Comparar fontes SWORD e SPELLBOOK para a mesma magia, alteração do multiplicador, recast tardio, troca de item, anel removido e configuração efetiva dos atributos.
+
+`STATIC_TECHNICAL_CATALOG_ONLY` · `mutating_hook=NOT_VERIFIED` · `physical_qa=NOT_TESTED` · `NO_MUTATION`

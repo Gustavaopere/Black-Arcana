@@ -18,16 +18,41 @@ O [dossiê original das 94 magias](EXACT-TECHNICAL-CONTRACTS-1.0.1.1.md) e seus 
 | Grupo complementar | Fichas individuais |
 |---|---:|
 
+| [accessories](accessories/INDEX.md) | 24 |
 | [alchemy](alchemy/INDEX.md) | 5 |
 | [amplifiers](amplifiers/INDEX.md) | 7 |
+| [armor](armor/INDEX.md) | 7 |
+| [attributes](attributes/INDEX.md) | 2 |
+| [blocks](blocks/INDEX.md) | 12 |
+| [enchantments](enchantments/INDEX.md) | 17 |
+| [equipment](equipment/INDEX.md) | 7 |
+| [implements](implements/INDEX.md) | 8 |
 | [jewelry](jewelry/INDEX.md) | 8 |
 | [materials](materials/INDEX.md) | 2 |
+| [modules](modules/INDEX.md) | 3 |
+| [skills](skills/INDEX.md) | 2 |
+| [spellcasting](spellcasting/INDEX.md) | 21 |
+| [systems](systems/INDEX.md) | 10 |
+| [tools](tools/INDEX.md) | 22 |
 
-**116 fichas** no recorte documentado, com 94 magias preservadas e 22 contratos complementares. A classificação do conjunto permanece aberta. Faltam os grupos de equipamentos, bancadas, encantamentos, sistemas compartilhados e habilidades condicionais.
+**251 fichas** no recorte documentado, com 94 magias preservadas e 157 contratos complementares. O [mapa de componentes](EXACT-1.0.1.1-N2-COMPONENTS.md) identifica a ficha responsável por cada um dos 188 itens, 20 blocos, 13 tipos de entidade de bloco, 81 tipos de entidade, 24 efeitos fixos e 69 tipos de dano. A leitura combinada dos registros, dos recursos e dos consumidores fecha este universo de Nível 2 para o JAR indicado.
+
+### O que mudou na contagem
+
+A [PR anterior](https://github.com/Gustavaopere/Black-Arcana/pull/1274) sustentava os contratos das magias. O índice já indicava 94/94 nos arquivos existentes, com o universo do provider aberto. Esta revisão amplia a contagem por mecânicas que não eram capturadas por aquela lista. Um exemplo é [Wind Leap](skills/wind-leap.md), ação de carga e movimento acessível pela integração com Epic Fight, com regras diferentes das do próprio cetro. Outro é o [perfil Wisdom de joias](jewelry/wisdom.md), cuja aplicação difere da do [encantamento Wisdom](enchantments/wisdom.md).
+
+- Os 17 JSONs de encantamento, dois atributos e dois parâmetros de habilidade correspondem individualmente a fichas. A contribuição do Codex para uma dependência é catalogada no ponto em que modifica o resultado. Ver a condição de Apotheosis em [nível da mesa](attributes/max-enchantment-table-level.md), os perfis de [execução remota](systems/remote-owner-cast.md) e o [bônus Haunted](systems/haunted-bonus.md) do [Malum 1.8.2](https://modrinth.com/mod/jgzwYsAN/version/BIbVs1fo).
+- As 28 peças de armadura têm parâmetros por slot em sete fichas de conjunto. Três níveis de Mana Force Release Device compartilham implementação e ficha, com parâmetros por nível. Os sete pares de recursos do [sistema de cargas](implements/spellcaster-rounds.md) incluem os cinco componentes de fabricação. O fragmento de extração é consumido pela [bancada](blocks/spellcaster-workbench.md). Um molde, uma aparência, um intermediário de receita ou um estado de tinta sem efeito independente não constitui uma habilidade.
+- As condições de presença do mod são parte dos contratos. Epic Fight, Malum e Create constam da modlist de referência. Magitech e Iron’s Artifice não foram encontrados nela. A publicação de um item condicional não assegura sua obtenção. Recursos de idioma, modelos, som, renderização, geração de dados, visualização no JEI e GameTests servem de suporte. Eventos, pacotes, mixins e integrações que afetam autorização, custo, autoria ou estado estão vinculados às respectivas fichas.
+- As fontes de dano e tags são classificadores. [Combat Tools](systems/combat-damage.md) mostra onde surgem fatores adicionais e o que o evento realmente observa. A tabela de [55 multiplicadores](systems/damage-multipliers.md) tem granulometria diferente da lista de fontes. Um componente com comportamento reutilizável próprio, como [Arcane Charge](systems/arcane-charge.md), tem contrato individual mesmo quando o produtor já estava certificado.
+
+Os contratos adicionais usam `PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY`. A prova anterior das magias conserva o grau registrado em cada certificado. Todas as conclusões se limitam ao conteúdo publicado na versão fixada. Mudança relevante de versão, pacote ou evidência de uma lacuna funcional exige reconciliação do que mudou.
+
+Os GameTests do autor referenciados nas fichas pertencem à árvore de fonte fixada. Não há classes no pacote `/gametest/` do JAR publicado. Seus cenários orientam QA futura. A CI do Black Arcana valida outro projeto e não executa esses cenários do provider.
 
 ## Como reproduzir sem iniciar o jogo
 
-Na pasta deste documento, com JDK 21, Python 3 e acesso ao CDN, descarregar em diretório temporário. O trecho confere o artefato, as entradas seladas, os cinco registros com nomes literais e os dois conjuntos declarados por JSON. Os registros de efeito incluem aqui somente os nomes fixos. A expansão programática está em [School Affinity](alchemy/school-affinity.md).
+Na pasta deste documento, com JDK 21, Python 3 e acesso ao CDN, descarregar em diretório temporário. O trecho confere o artefato, as entradas seladas, os sete registros com nomes literais e os dois conjuntos declarados por JSON. Os registros de efeito incluem aqui somente os nomes fixos. A expansão programática está em [School Affinity](alchemy/school-affinity.md).
 
 ```bash
 export JAR="$(mktemp -d)/apprentice_codex-1.0.1.1-mc1.21.1.jar"
@@ -48,7 +73,7 @@ with zipfile.ZipFile(jar) as z:
         if name.endswith("Registry"):
             cls = "jp.aquafactory.apprenticecodex.registry." + name
             code = subprocess.check_output(["javap", "-p", "-s", "-c", "-classpath", str(jar), cls], text=True)
-            keys = re.findall(r"// String ([a-z_0-9]+)$", code, re.M)
+            keys = re.findall(r"// String ([a-z_0-9]+)$", code.split("static {};")[-1], re.M)
             actual = list(dict.fromkeys(k for k in keys if k != "apprenticecodex"))
         else:
             prefix = "data/apprenticecodex/" + name + "/"
