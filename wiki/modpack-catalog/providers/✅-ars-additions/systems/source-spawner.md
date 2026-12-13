@@ -1,50 +1,50 @@
 # Source Spawner
 
-Status: `SOURCE-PINNED 21.3.0 / SEMANTICS+BOUNDS AUDITED / RUNTIME+PACK QA PENDING`
+**Estado:** ⚠️ contrato source-pinned parcial, aguardando correspondência binária. `NO_MUTATION`.
 
-Exact source pin: `Jarva/Ars-Additions@91f102a90dc058cf40e4eac5a67a881e48b856b4`.
+## 1. Identidade e proveniência
 
-Registry block: `ars_additions:source_spawner`.
+Bloco funcional, BlockItem, BlockEntityType e tipo/serializer de receita `ars_additions:source_spawner`. Provider Ars Additions 21.3.0 (runtime 1.21.1-21.3.0, NeoForge, Java 21), `ars_additions-1.21.1-21.3.0.jar`; SHA-1 histórico `ce2440b606acb20b79a42bf7c6c24d163c93241f`, SHA-256 histórico `e634a3f0c39cd38007608cce1974a7c9bbad7d8202bfb6c75f17c2901f362c9b`, 1458261 bytes (PR #1300). A modlist em `ebc94bc01367bcb02a0364cfbfc33b4d4c6f78bd` confirma versão. A presente análise é da fonte oficial fixada `Jarva/Ars-Additions@91f102a90dc058cf40e4eac5a67a881e48b856b4`, não uma nova leitura do JAR.
 
-Source acquisition from the 21.3.0 Enchanting Apparatus provider:
+## 2. Ativação e causalidade
 
-- reagent: `ars_nouveau:drygmy_charm`;
-- pedestal items: `ars_nouveau:summoning_focus` and `ars_nouveau:conjuration_essence`.
+[AddonBlockRegistry](https://github.com/Jarva/Ars-Additions/blob/91f102a90dc058cf40e4eac5a67a881e48b856b4/src/main/java/com/github/jarva/arsadditions/setup/registry/AddonBlockRegistry.java) registra bloco/item e tile. [SourceSpawner (bloco)](https://github.com/Jarva/Ars-Additions/blob/91f102a90dc058cf40e4eac5a67a881e48b856b4/src/main/java/com/github/jarva/arsadditions/common/block/SourceSpawner.java) recebe neighborChanged e atribui disabled ao estado do sinal redstone. [SourceSpawnerTile.tick(Level,BlockState,BlockPos)](https://github.com/Jarva/Ars-Additions/blob/91f102a90dc058cf40e4eac5a67a881e48b856b4/src/main/java/com/github/jarva/arsadditions/common/block/tile/SourceSpawnerTile.java) separa serverTick e clientTick. [SourceSpawner (util)](https://github.com/Jarva/Ars-Additions/blob/91f102a90dc058cf40e4eac5a67a881e48b856b4/src/main/java/com/github/jarva/arsadditions/common/util/SourceSpawner.java) controla ciclo: retorna sem jogador vivo próximo; delay -1 gera novo delay; delay positivo decrementa e retorna; disabled é avaliado somente após esses ramos. Após delay, refaz pool de MobJarTile contendo LivingEntity, exclui tipos na denylist; cada jar elegível acrescenta peso 1. Escolhe aleatoriamente entradas, resolve tipo/posição, testa colisão e dificuldade, carrega entidade/passengers, checa vizinhança, tenta inserção no mundo e só depois cobra Source. Falha na cobrança descarta a entidade principal e remove a entrada do pool; não se afirma rollback de efeitos de entrada ou passengers. Sucesso reduz contador e emite evento de mundo/animação. Falhas de tipo/instanciação/cap/inserção removem entrada; colisão usa continue sem reduzir contador ou remover entrada, portanto não há cap explícito de tentativas nesse ramo. Pool vazio reinicia delay.
 
-## Provider-native operation
+## 3. Efeitos
 
-`SourceSpawnerTile` delegates server execution to `SourceSpawner`, a `BaseSpawner` implementation with persisted delay/range/count/disabled values.
+Produz novas entidades a partir de tipos existentes em Mob Jars (não um EntityType próprio e não uma nova magia). A fonte não consome o jar ou transfere ownership de caster. Tags de entidade podem ser modificadas antes da carga; UUID principal removido, tag ars_additions:source_spawner acrescentada. Em caso de inserção e Source aceitos: evento 2004, GameEvent.ENTITY_PLACE, spawnAnim de Mob. Tick cliente apenas partículas de fumaça/chama e decremento visual. Dano direto, cura, knockback e cooldown de magia: N/A; entidades resultantes mantêm comportamento próprio.
 
-Source defaults in the exact pin:
+## 4. Parâmetros e fórmulas
 
-- initial delay: 20 ticks;
-- min spawn delay: 200 ticks;
-- max spawn delay: 800 ticks;
-- spawn count: 4;
-- max nearby entities: 6;
-- required player range: 16;
-- spawn range: 4.
+| Parâmetro | Fonte fixada |
+|---|---|
+| Delay inicial / mínimo / máximo | 20 / 200 / 800 ticks; novos delays 200..799 no default, ou mínimo se máximo <= mínimo |
+| Jogador vivo próximo | 16 blocos, centro do bloco |
+| Busca de jars | BlockPos.withinManhattan(pos,10,10,10); não equivale a raio euclidiano |
+| Quantidade / vizinhança | 4 sucessos por ciclo; limite 6 da classe da entidade, AABB do bloco inflada em 4 blocos |
+| Posição | x/z = centro + (U1-U2)*spawnRange, default 4; y = y do bloco + inteiro aleatório -1..1; yaw aleatório 0..<360 |
+| Source por entidade | Override de recipe.source se presente; senão 200 + 10000 se c:bosses + 1000 se categoria persistente + trunc(maxHealth*50) se Mob |
+| Cobrança | AddonSourceUtil.takeSource(pos,level,5,custo), após inserção; divide necessidade em parcelas de até 10000, seleciona um provider com saldo suficiente por parcela, não soma livremente jars parcialmente cheios |
+| Comparator | ceil(15*spawnDelay/maxSpawnDelay); sem clamp explícito no método |
 
-When a spawn cycle is eligible, the provider scans `BlockPos.withinManhattan(pos, 10, 10, 10)` for Ars Mob Jars containing living entities. Entity types on `source_spawner_denylist` are excluded. Optional Source Spawner recipes may also alter the cloned entity NBT through provider tag modifiers.
+[AddonSourceUtil](https://github.com/Jarva/Ars-Additions/blob/91f102a90dc058cf40e4eac5a67a881e48b856b4/src/main/java/com/github/jarva/arsadditions/common/util/AddonSourceUtil.java) consulta host SourceUtil.canTakeSource; mantém mapa de débitos, trata CreativeSourceJarTile e permite considerar no máximo um EnderSourceJarTile; revalida saldo e debita sequencialmente. Não há rollback explícito de débitos anteriores se revalidação posterior falhar. Não inferir resultado em Creative ou concorrência apenas pelo nome da classe.
 
-The entity is spawned first and removed again if required Source cannot be taken. Source payment uses provider `AddonSourceUtil.takeSource` with radius **5**.
+## 5. Receitas e consumidores
 
-Default Source cost, when no recipe override supplies a fixed amount:
+[SourceSpawnerRecipe](https://github.com/Jarva/Ars-Additions/blob/91f102a90dc058cf40e4eac5a67a881e48b856b4/src/main/java/com/github/jarva/arsadditions/common/recipe/SourceSpawnerRecipe.java): codec id obrigatório, entity resource/tag, source inteiro e tag_modifiers opcionais; match por tipo/tag, não receita de crafting normal. [SourceSpawnerRegistry.reload(RecipeManager)](https://github.com/Jarva/Ars-Additions/blob/91f102a90dc058cf40e4eac5a67a881e48b856b4/src/main/java/com/github/jarva/arsadditions/setup/registry/recipes/SourceSpawnerRegistry.java) separa receitas sem entity em DEFAULTS e as demais em RECIPES; limpa RECIPES mas não DEFAULTS nesse método. getRecipe(Entity) usa getRecipes().stream().filter(...).findFirst(); [GenericRecipeRegistry](https://github.com/baileyholl/Ars-Nouveau/blob/112920ff774831f204031da75b4c4e73d3765157/src/main/java/com/hollingsworth/arsnouveau/api/registry/GenericRecipeRegistry.java) retorna RECIPES. Não presumir aplicação de DEFAULTS. Mapa de recipes do util não é limpo em getEntities; possível retenção após reload exige validação.
 
-`200 + boss bonus + persistent-category bonus + health term`
+[SourceSpawnerProvider](https://github.com/Jarva/Ars-Additions/blob/91f102a90dc058cf40e4eac5a67a881e48b856b4/src/main/java/com/github/jarva/arsadditions/datagen/recipes/SourceSpawnerProvider.java) declara default (remoção de drops garantidos e inventários) e blacklist; escreve ambos no mesmo caminho. A [receita gerada presente](https://github.com/Jarva/Ars-Additions/blob/91f102a90dc058cf40e4eac5a67a881e48b856b4/src/generated/resources/data/ars_additions/recipe/source_spawner/source_spawner.json) é apenas blacklist com remove_tag; não afirmar que a receita default é publicada. [Denylist](https://github.com/Jarva/Ars-Additions/blob/91f102a90dc058cf40e4eac5a67a881e48b856b4/src/generated/resources/data/ars_additions/tags/entity_type/source_spawner_denylist.json) inclui #ars_nouveau:jar_release_blacklist e #c:bosses; [NBT blacklist](https://github.com/Jarva/Ars-Additions/blob/91f102a90dc058cf40e4eac5a67a881e48b856b4/src/generated/resources/data/ars_additions/tags/entity_type/source_spawner_nbt_blacklist.json) vazia no snapshot. Tags/datapacks efetivos podem diferir.
 
-where:
+[ModifyTagRegistry](https://github.com/Jarva/Ars-Additions/blob/91f102a90dc058cf40e4eac5a67a881e48b856b4/src/main/java/com/github/jarva/arsadditions/setup/registry/ModifyTagRegistry.java) implementa quatro codecs dependentes deste fluxo: remove_guaranteed_drops altera entradas de chance 2.0 para -327.67 em HandDropChances/ArmorDropChances; remove_tag remove caminhos separados por ponto (lista vazia tenta remover todas as chaves); set_tag atribui valor e append_tag adiciona à lista do tipo informado. Métodos recursivos usam getCompound, não comprovam criação automática de intermediários ausentes. A remoção total pode também remover id; o util não o repõe explicitamente após os modificadores. A consequência efetiva depende do NBT e da implementação Minecraft. Estes quatro codecs são componentes do spawner, não quatro casts. Aquisição na [receita apparatus](https://github.com/Jarva/Ars-Additions/blob/91f102a90dc058cf40e4eac5a67a881e48b856b4/src/generated/resources/data/ars_additions/recipe/apparatus/source_spawner.json): Drygmy Charm, Summon Focus e Conjuration Essence nos pedestais/reagente conforme JSON; saída 1 bloco; sourceCost 0 nessa receita, não no spawning.
 
-- boss bonus = 10,000 when the entity type is tagged `c:bosses`;
-- persistent-category bonus = 1,000 when the entity category is persistent;
-- health term = `maxHealth × 50` for mobs.
+## 6. Estado, autoria, persistência
 
-The spawner also enforces peaceful-mode rejection for hostile categories, collision checks and maximum-nearby-entity limits.
+Tile possui util como campo final e owner do BaseSpawner é Either.left(blockEntity). load/save usam Delay, MinSpawnDelay, MaxSpawnDelay, SpawnCount, MaxNearbyEntities, RequiredPlayerRange, SpawnRange e Disabled; valores shorts exceto Disabled. UpdateTag remove SpawnPotentials; pacote de tile repassa tag. Pool e mapa de receitas não são persistidos por esses métodos. Fonte de MobJarTile.getEntity no host: [classe](https://github.com/baileyholl/Ars-Nouveau/blob/112920ff774831f204031da75b4c4e73d3765157/src/main/java/com/hollingsworth/arsnouveau/common/block/tile/MobJarTile.java); cache pode reconstruir entidade a partir de tag. Não há caster/jogador owner persistente explicitamente neste fluxo.
 
-## Performance boundary
+## 7. Interoperabilidade
 
-The Mob Jar search is bounded to the local 10-block Manhattan volume and occurs at an eligible spawn cycle, not as an unrestricted global entity scan every tick.
+Possíveis eixos: custo, delay, cap de vizinhança, seleção/denylist, filtros de inserção e settlement de Source. O addon controla spawning/estado; Ars Nouveau detém Source e Mob Jar. Nenhuma API mutadora homologada; campos e métodos observados são localizadores, não autorização. Não duplicar spawn, debitar Source em paralelo, ignorar tags ou tratar mob spawn como summon pessoal. Falha de cobrança após inserção e loop sem limite no ramo de colisão merecem QA própria antes de integrar.
 
-## Black Arcana boundary
+## 8. Validação
 
-Source Spawner owns entity cloning/spawn settlement, recipe modifiers and Source consumption. Black Arcana must not duplicate the spawn, re-charge Source, award offensive cast credit merely from the spawned entity or introduce a parallel global scan around this provider system.
+Leitura direta do commit fonte e JSONs acima. Reproduzir com git show no pin e javap -p -c -s nas classes common.block.SourceSpawner, common.block.tile.SourceSpawnerTile, common.util.SourceSpawner, common.util.AddonSourceUtil, common.recipe.SourceSpawnerRecipe, setup.registry.ModifyTagRegistry e setup.registry.recipes.SourceSpawnerRegistry do JAR SHA-exato; comparar recursos e tags do ZIP. Host fonte em baileyholl/Ars-Nouveau@112920ff774831f204031da75b4c4e73d3765157 é referência de 5.13.1 já usada no projeto; equivalência desses métodos compilados não foi comprovada nesta sessão. Pendente confirmar se o recurso gerado e as cadeias de custo/loop/codec correspondem ao publisher; não substituir esta lacuna por QA fictícia. Mutating hook NOT_VERIFIED, QA NOT_TESTED, runtime_dispatch NOT_VERIFIED. Sem certificação no ledger.

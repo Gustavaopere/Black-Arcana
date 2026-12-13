@@ -2,21 +2,21 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
+**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 11/11.**
+**Fichas catalogadas (somente fichas detectadas): 11/13.**
 
-**Barra das fichas catalogadas:** `████████████████████ 100.0%`
+**Barra das fichas catalogadas:** `████████████████░░░░ 84.6%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 11/11.**
+**Homologadas para perks (somente fichas detectadas): 11/13.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████░░░░ 84.6%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
+**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
@@ -26,7 +26,9 @@
 | ✅ | Ender Source | [ficha/ender-source.md](ender-source.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Handy Haversack | [ficha/handy-haversack.md](handy-haversack.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Local Weather Infrastructure | [ficha/local-weather-infrastructure.md](local-weather-infrastructure.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Magelight Lantern | [ficha/magelight-lantern.md](magelight-lantern.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Memory Crystal | [ficha/memory-crystal.md](memory-crystal.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Source Spawner | [ficha/source-spawner.md](source-spawner.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Spellweave | [ficha/spellweave.md](spellweave.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Structure Locator | [ficha/structure-locator.md](structure-locator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Warp And Nexus | [ficha/warp-and-nexus.md](warp-and-nexus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

@@ -6,9 +6,9 @@
 
 **Barra dos providers catalogados:** `█░░░░░░░░░░░░░░░░░░░ 9.8%`
 
-**Fichas catalogadas (somente fichas detectadas): 2134/4237.**
+**Fichas catalogadas (somente fichas detectadas): 2134/4239.**
 
-**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 50.4%`
+**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 50.3%`
 
 **Escopo:** pastas atuais de providers; a modlist pode conter outros mods/sistemas ainda não representados. Objetos ausentes do catálogo não são presumidos inexistentes.
 
@@ -18,9 +18,9 @@
 
 **Próximo na fila alfabética:** Alexs Mobs Continued.
 
-**Fichas com contrato técnico estático certificado: 2134/4237.**
+**Fichas com contrato técnico estático certificado: 2134/4239.**
 
-**Barra das fichas estáticas observadas:** `██████████░░░░░░░░░░ 50.4%`
+**Barra das fichas estáticas observadas:** `██████████░░░░░░░░░░ 50.3%`
 
 **Mods com escopo integral certificado: 14/164.**
 
@@ -46,7 +46,7 @@
 | ✅ | Apothic Enchanting | 83/83 (100.0%) | 83 | ✅ | ⚠️ 0/83 verificados | ⚠️ 0/83 testados | [Ver fichas](✅-apothic-enchanting/INDEX.md) |
 | ✅ | Apothic Spawners | 59/59 (100.0%) | 59 | ✅ | ⚠️ 0/59 verificados | ⚠️ 0/59 testados | [Ver fichas](✅-apothic-spawners/INDEX.md) |
 | ✅ | Apprentice Codex | 251/251 (100.0%) | 251 | ✅ | ⚠️ 0/251 verificados | ⚠️ 0/251 testados | [Ver fichas](✅-apprentice-codex/INDEX.md) |
-| ⚠️ | Ars Additions | 36/36 (100.0%) | 36 | ⚠️ | ⚠️ 0/36 verificados | ⚠️ 0/36 testados | [Ver fichas](✅-ars-additions/INDEX.md) |
+| ⚠️ | Ars Additions | 36/38 (94.7%) | 36 | ⚠️ | ⚠️ 0/38 verificados | ⚠️ 0/38 testados | [Ver fichas](✅-ars-additions/INDEX.md) |
 | ⚠️ | Ars Controle | 15/15 (100.0%) | 15 | ⚠️ | ⚠️ 0/15 verificados | ⚠️ 0/15 testados | [Ver fichas](✅-ars-controle/INDEX.md) |
 | ⚠️ | Ars Creo | 7/7 (100.0%) | 7 | ⚠️ | ⚠️ 0/7 verificados | ⚠️ 0/7 testados | [Ver fichas](✅-ars-creo/INDEX.md) |
 | ⚠️ | Ars Elemancy | 7/7 (100.0%) | 7 | ⚠️ | ⚠️ 0/7 verificados | ⚠️ 0/7 testados | [Ver fichas](✅-ars-elemancy/INDEX.md) |

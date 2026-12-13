@@ -92,3 +92,7 @@ No Ars Additions adapter is implemented by this phase and no Black Arcana runtim
 - ✅ 5/5 raízes mágicas, sendo 3 Glyphs e 2 Rituals receberam dossiê individual source-located no draft PR #796. Matriz: [PERK-ENGINEERING-MATRIX-21.3.0.md](PERK-ENGINEERING-MATRIX-21.3.0.md).
 - ⚠️ Host/API, config instalada, equivalência da implementação Java com os bytes físicos do JAR e Survival/client/server QA condicionados. ⛔ Nenhuma perk/bridge do RPG Skill Tree implementada ou validada.
 - Black Arcana não se apropria de mana, Source, casting, efeitos derivados, estado de entidade ou world settlement dos addons. +0 identidades semânticas, nenhum Stage promovido.
+
+## Reconciliação de universo — 2026-12-13
+
+Na base `72ddfd6dccc153cb1d27ab8c483ad6639a2625b2`, as 36 fichas certificadas permanecem válidas, mas o inventário de 35 blocos/5 tiles revela duas raízes funcionais não desmembradas: [Magelight Lantern](systems/magelight-lantern.md) (seis variantes, um contrato de luz) e [Source Spawner](systems/source-spawner.md) (um contrato de spawning/Source, codecs auxiliares descritos na ficha). Ambas foram investigadas no pin 21.3.0 e registradas como parciais, sem promoção no ledger. Denominador observado passa de 36 para 38; universo integral ainda aberto. A documentação [WORLDGEN.md](WORLDGEN.md) permanece inventário agregado: verificar se suas três famílias de exploração e seus processadores exigem fichas independentes e confirmar mixins/loot/config relevantes antes de fechar. Não confundir 38 fichas observadas com o universo integral. NO_MUTATION, QA NOT_TESTED.
