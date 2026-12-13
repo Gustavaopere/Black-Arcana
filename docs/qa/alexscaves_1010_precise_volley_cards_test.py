@@ -103,7 +103,7 @@ class PreciseVolleyStatic(unittest.TestCase):
         self.assertEqual(cert["physical_qa"],"NOT_TESTED")
         self.assertEqual(set(cert["evidence"]),{"identity","behavior","parameters","targeting","costs","integration","validation"})
         self.assertEqual({v["path"] for v in cert["evidence"].values()},
-                         {str((P/CARD).relative_to(ROOT))})
+                         {(P/CARD).relative_to(ROOT).as_posix()})
         cross=(P/"ENCHANTMENT-PERK-CROSSWALK-1.0.10.md").read_text()
         cards=[p for p in (P/"enchantments").glob("*.md") if p.name not in ("INDEX.md","README.md")]
         done=[k for k in ledger["objects"] if k.startswith(P.name+"/enchantments/")]

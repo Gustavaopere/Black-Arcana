@@ -42,8 +42,8 @@ def download(out,record,cap):
     return {"sha1":record["sha1"],"sha256":digest(b),"size_bytes":len(b),"url":record["url"]}
 
 
-def vanilla(tmp,javap):
-    metadata=official_version_downloads()
+def vanilla(tmp,javap,metadata_sha1=None):
+    metadata=official_version_downloads(metadata_sha1)
     d=metadata["downloads"]
     require(d["client"]["sha1"]==CLIENT_SHA1,"version hash drift")
     jar=tmp/"mojang-1.21.1-client.jar"
@@ -199,17 +199,18 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     for name in ("jar","universal","javap","native-report","output"):
         p.add_argument("--"+name,type=Path,required=True)
+    p.add_argument("--mojang-metadata-sha1")
     a=p.parse_args()
     require(not a.output.exists() and a.output.suffix==".json","new output required")
     require(digest(a.native_report.read_bytes())==NATIVE_REPORT_SHA256,"native discovery report drift")
     tmp=a.output.parent/"mojang-downloads"
     tmp.mkdir(parents=True,exist_ok=False)
     doc={"schema":"AC_ENCHANTABLE_REFERENCE_V1","scope":"STATIC_REFERENCE_NOT_CERTIFIED",
-         "native_report_sha256":NATIVE_REPORT_SHA256,"vanilla":vanilla(tmp,a.javap),
+         "native_report_sha256":NATIVE_REPORT_SHA256,"vanilla":vanilla(tmp,a.javap,a.mojang_metadata_sha1),
          "publisher_resources":resources(a.jar),"neoforge_universal":neoforge(a.universal,a.javap),
          "mutation":"NO_MUTATION","mutating_hook":"NOT_VERIFIED","physical_qa":"NOT_TESTED",
          "provider_universe_closed":False}
-    a.output.write_text(canonical(doc),encoding="utf8")
+    a.output.write_text(canonical(doc),encoding="utf-8",newline="\n")
     print("BOUNDARY_SHA256",digest(a.output.read_bytes()))
     print("MOJANG_IDENTITY",json.dumps(doc["vanilla"]["identity"]))
     for owner,data in doc["vanilla"]["classes"].items():

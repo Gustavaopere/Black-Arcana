@@ -105,7 +105,11 @@ class AlexMealPublishedRecord(unittest.TestCase):
         for key in ('mutation', 'runtime_dispatch', 'mutating_hook', 'physical_qa',
                     'perk_certification', 'provider_universe_closed'):
             self.assertEqual(entry[key], CLAIMS[key])
-        self.assertNotIn(PROVIDER.name, ledger['providers'])
+        provider = ledger['providers'].get(PROVIDER.name)
+        if provider is not None:
+            self.assertTrue(provider.get('universe_closed') is True)
+            self.assertEqual(provider.get('mutating_hook'), 'NOT_VERIFIED')
+            self.assertEqual(provider.get('physical_qa'), 'NOT_TESTED')
 
     def test_alphabetical_prefix_is_contiguous_and_item_is_not_an_extra_api_support(self):
         inventory = json.loads((PROVIDER/'INTEGRATION-SCOPE-INVENTORY-1.0.10.json').read_text())

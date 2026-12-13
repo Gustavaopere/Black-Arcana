@@ -126,7 +126,7 @@ class RelentlessDarknessContract(unittest.TestCase):
             "identity", "behavior", "parameters", "targeting", "costs", "integration", "validation",
         })
         self.assertEqual({e["path"] for e in certificate["evidence"].values()},
-                         {str((P / CARD).relative_to(ROOT))})
+                         {(P / CARD).relative_to(ROOT).as_posix()})
         self.assertIn("| ✅ | `alexscaves:relentless_darkness`", (P / "ENCHANTMENT-PERK-CROSSWALK-1.0.10.md").read_text())
 
 

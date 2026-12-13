@@ -8,7 +8,11 @@
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
-**Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
+**Catalogação do artefato publisher (independente da homologação de perks):** ✅ 8/8 fichas do escopo documentado; versão 1.1.3. [Fechamento e limites](../ARTIFACT-CATALOG-CLOSURE-1.1.3.md). Hooks mutadores e QA físico continuam pendentes.
+
+**Barra do catálogo do artefato publisher:** `████████████████████ 100.0%`
+
+**Limite da prova do catálogo:** A prova cobre o artefato publisher; paridade de fonte e identidade do artefato instalado não são inferidas.
 
 **Homologadas para perks (somente fichas detectadas): 8/8.**
 

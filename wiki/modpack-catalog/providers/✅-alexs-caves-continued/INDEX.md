@@ -2,15 +2,17 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
 **Fichas catalogadas (somente fichas detectadas): 196/196.**
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
-**Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
+**Catalogação do artefato publisher (independente da homologação de perks):** ✅ 196/196 fichas do escopo documentado; versão 1.1.3. [Fechamento e limites](ARTIFACT-CATALOG-CLOSURE-1.1.3.md). Hooks mutadores e QA físico continuam pendentes.
 
-**Fila alfabética:** 🟡 próximo provider a concluir. Não presumir 100% a partir de inventário agregado.
+**Barra do catálogo do artefato publisher:** `████████████████████ 100.0%`
+
+**Limite da prova do catálogo:** A prova cobre o artefato publisher; paridade de fonte e identidade do artefato instalado não são inferidas.
 
 **Homologadas para perks (somente fichas detectadas): 196/196.**
 
@@ -20,7 +22,7 @@
 
 **Registro específico confirmado:** raízes sobrenaturais do recorte SHA-exato 1.0.10 (não universo integral de integrações): 8 ([fonte](EXACT-TECHNICAL-CONTRACTS-1.0.10.md)). Outros sistemas/objetos podem existir.
 
-**Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; universo integral ainda depende de validação.
+**Homologação integral para perks:** ✅ 100% certificado com escopo fechado.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|

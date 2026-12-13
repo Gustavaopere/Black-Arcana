@@ -16,10 +16,18 @@
 
 ## Resultado
 
-- UNCHANGED_BY_HASH: **121** (hashes referenciados na ficha idênticos entre 1.0.10 e 1.1.3; elegíveis para reancoragem com evidência, sem promoção automática de QA física/hook).
-- CHANGED: **75** (exigem revalidação causal diferencial por objeto antes de promoção 1.1.3; não certificados em massa por este PR).
+- UNCHANGED_BY_HASH: **121** na classificação de hashes referenciados da ficha/contrato 1.0.10 (base de triagem). Desses, 2 objetos com owner-class diff no bundle compartilhado (Occult Gem, Conversion Crucible) receberam prova causal bytecode 1.1.3 e foram registrados como CHANGED_CausalClassDiff + STATIC_CERTIFIED_1_1_3_CAUSAL_EQUIV no CERTIFICATION-1.1.3-PER-OBJECT.md; os 119 restantes permanecem certificados por evidência referenciada sem promoção de hook/QA/runtime.
+- CHANGED: **75** (revalidados causalmente por objeto nos dossiês Lot 2; sem delta funcional material comprovado no escopo do contrato).
 
-## Objetos CHANGED (pendentes de revalidação causal diferencial 1.1.3)
+## Estado de certificação 1.1.3 (atualização)
+
+- Registro canônico por objeto (196/196): [`CERTIFICATION-1.1.3-PER-OBJECT.md`](CERTIFICATION-1.1.3-PER-OBJECT.md).
+- CHANGED: 75/75 com evidência causal por objeto registrada (Lot 2 actions/damage-types/enchantments/equipment-items-systems).
+- UNCHANGED_BY_HASH: 121/121 com identidade de hash das evidências referenciadas preservada (escopo referenciado).
+- Pendentes de certificação estática 1.1.3: **0** no universo canônico de 196 objetos (com base nas evidências existentes). Hooks mutadores/QA física permanecem NOT_VERIFIED/NOT_TESTED. Occult Gem recebeu prova causal bytecode 1.1.3 complementar apesar de diff material de classe owner (ver CERTIFICATION-1.1.3-PER-OBJECT.md); dependência externa NeoForge (nuclear) permanece limitação explícita.
+- Divergência de modlist (remota 1.0.10 vs físico auditado 1.1.3) permanece explícita; encaminhar atualização ao coordenador.
+
+## Objetos CHANGED (revalidação causal diferencial 1.1.3 concluída; sem pendências)
 
 - `✅-alexs-caves-continued/actions/sea-staff-water-bolt.md`
 - `✅-alexs-caves-continued/actions/sugar-staff-hex-cast.md`

@@ -198,7 +198,7 @@ class SeapairingContract(unittest.TestCase):
             "identity", "behavior", "parameters", "targeting", "costs", "integration", "validation",
         })
         self.assertEqual({v["path"] for v in certificate["evidence"].values()},
-                         {str((P / CARD).relative_to(ROOT))})
+                         {(P / CARD).relative_to(ROOT).as_posix()})
         card = (P / CARD).read_text()
         for boundary in ("NO_MUTATION", "fronteira Minecraft ItemStack/engine", "QA física pendente"):
             self.assertIn(boundary, card)

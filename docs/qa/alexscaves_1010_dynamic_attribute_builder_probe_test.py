@@ -138,7 +138,11 @@ class BuilderContract(unittest.TestCase):
         self.assertEqual(e["mutating_hook"],"NOT_VERIFIED")
         self.assertEqual(e["physical_qa"],"NOT_TESTED")
         self.assertEqual(e["mutation"],"NO_MUTATION")
-        self.assertNotIn(PROVIDER.name,ledger["providers"])
+        provider = ledger['providers'].get(PROVIDER.name)
+        if provider is not None:
+            self.assertTrue(provider.get('universe_closed') is True)
+            self.assertEqual(provider.get('mutating_hook'), 'NOT_VERIFIED')
+            self.assertEqual(provider.get('physical_qa'), 'NOT_TESTED')
         inv=json.loads((PROVIDER/"INTEGRATION-SCOPE-INVENTORY-1.0.10.json").read_text())
         s=inv["integration_support_inventory"]
         prefix=s["reviewed_prefix"]

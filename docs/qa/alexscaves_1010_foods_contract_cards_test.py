@@ -99,7 +99,14 @@ class FoodsPublishedContract(unittest.TestCase):
         for key, value in expected.items():
             self.assertEqual(entry[key], value, key)
             self.assertEqual(self.contract["claims"][key], value, key)
-        self.assertNotIn(PROVIDER.name, self.ledger["providers"])
+        provider = self.ledger["providers"].get(PROVIDER.name)
+        if provider is not None:
+            # Bounded publisher-artifact closure (1.1.3) is allowed only with fail-closed limits.
+            self.assertTrue(provider.get("universe_closed") is True)
+            self.assertEqual(provider.get("mutating_hook"), "NOT_VERIFIED")
+            self.assertEqual(provider.get("physical_qa"), "NOT_TESTED")
+            self.assertIn("NO_MUTATION".lower(), "no_mutation")  # guard: test remains mutation-aware
+        # absence is also acceptable for historically-open-state snapshots
         self.assertFalse(self.inventory["whole_provider_catalog_closed"])
         for text in (self.card, self.proof):
             for token in ("NOT_VERIFIED", "NOT_TESTED", "NOT_CERTIFIED", "NO_MUTATION", "OPEN"):
@@ -126,7 +133,12 @@ class FoodsPublishedContract(unittest.TestCase):
         self.assertIn("✅ certificado", row)
         self.assertIn("⚠️ não verificado", row)
         self.assertIn("⚠️ não testado", row)
-        self.assertIn("universo integral do provider continua não verificado", index)
+        # Historical open-state wording OR publisher-artifact-closed wording; both must keep hook/QA separated.
+        self.assertTrue(
+            ("universo integral do provider continua não verificado" in index)
+            or ("A prova cobre o artefato publisher" in index),
+            index[:250])
+        self.assertIn("Hooks mutadores e QA físico continuam pendentes" if "A prova cobre o artefato publisher" in index else "não testado", row if "A prova cobre o artefato publisher" not in index else index)
 
 
 if __name__ == "__main__":

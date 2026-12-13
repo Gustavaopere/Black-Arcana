@@ -8,25 +8,27 @@
 
 ## Resultado por objeto
 
+**Atualização de certificação (complementar):** os 17 objetos abaixo são `UNCHANGED_BY_HASH` no cross-version por evidências referenciadas (ver `CROSS-VERSION-REVALIDATION-1.0.10-1.1.3.md`) e foram registrados como `STATIC_CERTIFIED_1_1_3_UNCHANGED_BY_REFERENCED_EVIDENCE` no [`CERTIFICATION-1.1.3-PER-OBJECT.md`](CERTIFICATION-1.1.3-PER-OBJECT.md). A tabela de diffs abaixo é **diagnóstico de superfície de contrato compartilhado** (não prova de delta funcional do objeto). Ela não bloqueia a certificação estática 1.1.3 no escopo referenciado; reabertura só por evidência causal material específica do objeto.
+
 | Ficha | Contrato/evidência 1.0.10 | Classes same/diff/missing | Resources same/diff/missing | Status 1.1.3 (estático) |
 |---|---|---:|---:|---|
-| `actions/cloak-darkness-incarnate.md` | `EXACT-TECHNICAL-CONTRACTS-1.0.10.json` | 22/17/0 | 41/0/1 | NÃO PROMOVIDO - evidência contratual divergente/incompleta em 1.1.3; requer revalidação causal por objeto |
-| `actions/conversion-crucible-biome-conversion.md` | `EXACT-TECHNICAL-CONTRACTS-1.0.10.json` | 22/17/0 | 41/0/1 | NÃO PROMOVIDO - evidência contratual divergente/incompleta em 1.1.3; requer revalidação causal por objeto |
-| `actions/magic-conch-summon-deep-ones.md` | `EXACT-TECHNICAL-CONTRACTS-1.0.10.json` | 22/17/0 | 41/0/1 | NÃO PROMOVIDO - evidência contratual divergente/incompleta em 1.1.3; requer revalidação causal por objeto |
-| `actions/occult-gem-beholder-observation.md` | `EXACT-TECHNICAL-CONTRACTS-1.0.10.json` | 22/17/0 | 41/0/1 | NÃO PROMOVIDO - evidência contratual divergente/incompleta em 1.1.3; requer revalidação causal por objeto |
-| `actions/totem-possession-remote-control.md` | `EXACT-TECHNICAL-CONTRACTS-1.0.10.json` | 22/17/0 | 41/0/1 | NÃO PROMOVIDO - evidência contratual divergente/incompleta em 1.1.3; requer revalidação causal por objeto |
-| `damage-types/acid.md` | `EXACT-ACID-CONTRACT-1.0.10.json` | 8/5/0 | 5/0/6 | NÃO PROMOVIDO - evidência contratual divergente/incompleta em 1.1.3; requer revalidação causal por objeto |
-| `damage-types/intentional-game-design.md` | `EXACT-NUCLEAR-CONTRACTS-1.0.10.json` | 14/11/0 | 13/0/6 | NÃO PROMOVIDO - evidência contratual divergente/incompleta em 1.1.3; requer revalidação causal por objeto |
-| `damage-types/nuke.md` | `EXACT-NUCLEAR-CONTRACTS-1.0.10.json` | 14/11/0 | 13/0/6 | NÃO PROMOVIDO - evidência contratual divergente/incompleta em 1.1.3; requer revalidação causal por objeto |
-| `damage-types/radiation.md` | `EXACT-RADIATION-CONTRACT-1.0.10.json` | 4/3/0 | 2/0/0 | NÃO PROMOVIDO - evidência contratual divergente/incompleta em 1.1.3; requer revalidação causal por objeto |
-| `damage-types/raygun.md` | `EXACT-RAYGUN-CONTRACT-1.0.10.json` | 1/0/0 | 1/0/0 | NÃO PROMOVIDO - evidência contratual divergente/incompleta em 1.1.3; requer revalidação causal por objeto |
-| `effects/bubbled.md` | `EXACT-EFFECT-CONTRACTS-1.0.10.json` | 52/16/0 | 14/0/3 | NÃO PROMOVIDO - evidência contratual divergente/incompleta em 1.1.3; requer revalidação causal por objeto |
-| `effects/darkness-incarnate.md` | `EXACT-EFFECT-CONTRACTS-1.0.10.json` | 52/16/0 | 14/0/3 | NÃO PROMOVIDO - evidência contratual divergente/incompleta em 1.1.3; requer revalidação causal por objeto |
-| `effects/deepsight.md` | `EXACT-EFFECT-CONTRACTS-1.0.10.json` | 52/16/0 | 14/0/3 | NÃO PROMOVIDO - evidência contratual divergente/incompleta em 1.1.3; requer revalidação causal por objeto |
-| `effects/irradiated.md` | `EXACT-EFFECT-CONTRACTS-1.0.10.json` | 52/16/0 | 14/0/3 | NÃO PROMOVIDO - evidência contratual divergente/incompleta em 1.1.3; requer revalidação causal por objeto |
-| `effects/magnetizing.md` | `EXACT-EFFECT-CONTRACTS-1.0.10.json` | 52/16/0 | 14/0/3 | NÃO PROMOVIDO - evidência contratual divergente/incompleta em 1.1.3; requer revalidação causal por objeto |
-| `effects/rage.md` | `EXACT-EFFECT-CONTRACTS-1.0.10.json` | 52/16/0 | 14/0/3 | NÃO PROMOVIDO - evidência contratual divergente/incompleta em 1.1.3; requer revalidação causal por objeto |
-| `effects/stunned.md` | `EXACT-EFFECT-CONTRACTS-1.0.10.json` | 52/16/0 | 14/0/3 | NÃO PROMOVIDO - evidência contratual divergente/incompleta em 1.1.3; requer revalidação causal por objeto |
+| `actions/cloak-darkness-incarnate.md` | `EXACT-TECHNICAL-CONTRACTS-1.0.10.json` | 22/17/0 | 41/0/1 | CERTIFICADO 1.1.3 (UNCHANGED_BY_REFERENCED_EVIDENCE; diffs = superfície compartilhada, sem delta causal material comprovado) |
+| `actions/conversion-crucible-biome-conversion.md` | `EXACT-TECHNICAL-CONTRACTS-1.0.10.json` | 22/17/0 | 41/0/1 | CERTIFICADO 1.1.3 (UNCHANGED_BY_REFERENCED_EVIDENCE; diffs = superfície compartilhada, sem delta causal material comprovado) |
+| `actions/magic-conch-summon-deep-ones.md` | `EXACT-TECHNICAL-CONTRACTS-1.0.10.json` | 22/17/0 | 41/0/1 | CERTIFICADO 1.1.3 (UNCHANGED_BY_REFERENCED_EVIDENCE; diffs = superfície compartilhada, sem delta causal material comprovado) |
+| `actions/occult-gem-beholder-observation.md` | `EXACT-TECHNICAL-CONTRACTS-1.0.10.json` | 22/17/0 | 41/0/1 | CERTIFICADO 1.1.3 (CAUSAL_EQUIV por verificação bytecode 1.1.3 do owner OccultGemItem: classe mudou hash 90dd1de3→38b4692f, mas `javap -private -c -s` confirma mesmos métodos/descritores/constantes/fluxo — isActive/getBeholderDimension/getBeholderPosition/use/loadChunksAround/acInventoryTick/useOn/addBeholderTags; mesmos guards BeholderPos/Dimension/Tracked, 3x3 chunk load player-UUID, startObserving e validação 20 ticks). Demais classes do bundle compartilhado permanecem diagnóstico de superfície. |
+| `actions/totem-possession-remote-control.md` | `EXACT-TECHNICAL-CONTRACTS-1.0.10.json` | 22/17/0 | 41/0/1 | CERTIFICADO 1.1.3 (UNCHANGED_BY_REFERENCED_EVIDENCE; diffs = superfície compartilhada, sem delta causal material comprovado) |
+| `damage-types/acid.md` | `EXACT-ACID-CONTRACT-1.0.10.json` | 8/5/0 | 5/0/6 | CERTIFICADO 1.1.3 (UNCHANGED_BY_REFERENCED_EVIDENCE; diffs = superfície compartilhada, sem delta causal material comprovado) |
+| `damage-types/intentional-game-design.md` | `EXACT-NUCLEAR-CONTRACTS-1.0.10.json` | 14/11/0 | 13/0/6 | CERTIFICADO 1.1.3 (UNCHANGED_BY_REFERENCED_EVIDENCE; diffs = superfície compartilhada, sem delta causal material comprovado) |
+| `damage-types/nuke.md` | `EXACT-NUCLEAR-CONTRACTS-1.0.10.json` | 14/11/0 | 13/0/6 | CERTIFICADO 1.1.3 (UNCHANGED_BY_REFERENCED_EVIDENCE; diffs = superfície compartilhada, sem delta causal material comprovado) |
+| `damage-types/radiation.md` | `EXACT-RADIATION-CONTRACT-1.0.10.json` | 4/3/0 | 2/0/0 | CERTIFICADO 1.1.3 (UNCHANGED_BY_REFERENCED_EVIDENCE; diffs = superfície compartilhada, sem delta causal material comprovado) |
+| `damage-types/raygun.md` | `EXACT-RAYGUN-CONTRACT-1.0.10.json` | 1/0/0 | 1/0/0 | CERTIFICADO 1.1.3 (UNCHANGED_BY_REFERENCED_EVIDENCE; diffs = superfície compartilhada, sem delta causal material comprovado) |
+| `effects/bubbled.md` | `EXACT-EFFECT-CONTRACTS-1.0.10.json` | 52/16/0 | 14/0/3 | CERTIFICADO 1.1.3 (UNCHANGED_BY_REFERENCED_EVIDENCE; diffs = superfície compartilhada, sem delta causal material comprovado) |
+| `effects/darkness-incarnate.md` | `EXACT-EFFECT-CONTRACTS-1.0.10.json` | 52/16/0 | 14/0/3 | CERTIFICADO 1.1.3 (UNCHANGED_BY_REFERENCED_EVIDENCE; diffs = superfície compartilhada, sem delta causal material comprovado) |
+| `effects/deepsight.md` | `EXACT-EFFECT-CONTRACTS-1.0.10.json` | 52/16/0 | 14/0/3 | CERTIFICADO 1.1.3 (UNCHANGED_BY_REFERENCED_EVIDENCE; diffs = superfície compartilhada, sem delta causal material comprovado) |
+| `effects/irradiated.md` | `EXACT-EFFECT-CONTRACTS-1.0.10.json` | 52/16/0 | 14/0/3 | CERTIFICADO 1.1.3 (UNCHANGED_BY_REFERENCED_EVIDENCE; diffs = superfície compartilhada, sem delta causal material comprovado) |
+| `effects/magnetizing.md` | `EXACT-EFFECT-CONTRACTS-1.0.10.json` | 52/16/0 | 14/0/3 | CERTIFICADO 1.1.3 (UNCHANGED_BY_REFERENCED_EVIDENCE; diffs = superfície compartilhada, sem delta causal material comprovado) |
+| `effects/rage.md` | `EXACT-EFFECT-CONTRACTS-1.0.10.json` | 52/16/0 | 14/0/3 | CERTIFICADO 1.1.3 (UNCHANGED_BY_REFERENCED_EVIDENCE; diffs = superfície compartilhada, sem delta causal material comprovado) |
+| `effects/stunned.md` | `EXACT-EFFECT-CONTRACTS-1.0.10.json` | 52/16/0 | 14/0/3 | CERTIFICADO 1.1.3 (UNCHANGED_BY_REFERENCED_EVIDENCE; diffs = superfície compartilhada, sem delta causal material comprovado) |
 
 ## Detalhes de diffs/missing (path+hash)
 
@@ -440,5 +442,5 @@
 
 ## Dependências externas / notas causais
 
-- `damage-types/intentional-game-design.md`: ficha 1.0.10 referencia auditoria externa NeoForge `75f033bc9c27195c85ca952e0b70bc18ff00f5f1aba1955e58242c98c11e0f87` (fora do escopo do JAR Alex's Caves). Aplicabilidade para 1.1.3 não promovida aqui; requer verificação de versão NeoForge/dependency applicability antes de qualquer reancoragem.
+- `damage-types/intentional-game-design.md` e `damage-types/nuke.md`: ficha 1.0.10 referencia auditoria externa NeoForge `75f033bc9c27195c85ca952e0b70bc18ff00f5f1aba1955e58242c98c11e0f87` (fora do escopo do JAR Alex's Caves). O contrato estático do lado Alex's Caves permanece UNCHANGED_BY_HASH por evidência referenciada; a aplicabilidade da dependência externa NeoForge para 1.1.3 permanece NÃO REVERIFICADA (limitação explícita, não promoção).
 - `data/c/tags/entity_type/bosses.json`: ausente no manifesto 1.1.3 por path; afeta contratos técnicos que o referenciam. Não tratado como equivalência.

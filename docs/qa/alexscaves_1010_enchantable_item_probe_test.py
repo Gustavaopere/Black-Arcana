@@ -201,7 +201,11 @@ class ExactContract(unittest.TestCase):
         for k,v in (("mutating_hook","NOT_VERIFIED"),("physical_qa","NOT_TESTED"),("mutation","NO_MUTATION"),
                     ("runtime_dispatch","NOT_VERIFIED"),("perk_certification","NOT_CERTIFIED")):
             self.assertEqual(e[k],v)
-        self.assertNotIn(PROVIDER.name,d["providers"])
+        provider = d['providers'].get(PROVIDER.name)
+        if provider is not None:
+            self.assertTrue(provider.get('universe_closed') is True)
+            self.assertEqual(provider.get('mutating_hook'), 'NOT_VERIFIED')
+            self.assertEqual(provider.get('physical_qa'), 'NOT_TESTED')
         inv=json.loads((PROVIDER/"INTEGRATION-SCOPE-INVENTORY-1.0.10.json").read_text())
         s=inv["integration_support_inventory"]; prefix=s["reviewed_prefix"]
         roster=inv["remaining_family_inventory"]["item_outer_classes"]

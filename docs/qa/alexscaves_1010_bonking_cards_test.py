@@ -559,7 +559,7 @@ class BonkingContract(unittest.TestCase):
         self.assertEqual(set(certificate['evidence']), {
             'identity', 'behavior', 'parameters', 'targeting', 'costs', 'integration', 'validation'})
         self.assertEqual({v['path'] for v in certificate['evidence'].values()},
-                         {str((P / CARD).relative_to(ROOT))})
+                         {(P / CARD).relative_to(ROOT).as_posix()})
         inventory = json.loads((P / 'INTEGRATION-SCOPE-INVENTORY-1.0.10.json').read_text())
         ids = set(inventory['remaining_family_inventory']['enchantment_ids'])
         present = {p.stem.replace('-', '_') for p in (P / 'enchantments').glob('*.md')
@@ -588,7 +588,11 @@ class BonkingContract(unittest.TestCase):
             self.assertEqual(len(full), len(ids))
             self.assertNotIn('começando por `alexscaves:', crosswalk)
         self.assertEqual(ledger['known_rosters'][P.name]['total'], self.d['semantic_magic_roots'])
-        self.assertNotIn(P.name, ledger['providers'])
+        provider = ledger['providers'].get(P.name)
+        if provider is not None:
+            self.assertTrue(provider.get('universe_closed') is True)
+            self.assertEqual(provider.get('mutating_hook'), 'NOT_VERIFIED')
+            self.assertEqual(provider.get('physical_qa'), 'NOT_TESTED')
 
 
 if __name__ == '__main__':

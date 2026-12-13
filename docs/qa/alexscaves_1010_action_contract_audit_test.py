@@ -5,6 +5,7 @@ import contextlib
 import hashlib
 import io
 import json
+import os
 from pathlib import Path
 import subprocess
 import tempfile
@@ -515,7 +516,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-effect.md"
         outside.write_bytes(original)
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaises(ValueError):
             self.inspect(doc, profile="effects")
 
@@ -749,7 +753,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-acid.md"
         outside.write_bytes(original)
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaises(ValueError):
             self.inspect(doc, profile="acid")
 
@@ -871,7 +878,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-dagger.md"
         outside.write_bytes(original)
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaises(ValueError):
             self.inspect(doc, profile="desolate_dagger")
 
@@ -984,7 +994,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-forsaken.md"
         outside.write_bytes(original)
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaises(ValueError):
             self.inspect(doc, profile="forsaken")
 
@@ -1143,7 +1156,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-gumball.md"
         outside.write_bytes(original)
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaises(ValueError):
             self.inspect(doc, profile="gumball")
 
@@ -1284,7 +1300,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-nuclear.md"
         outside.write_bytes(original)
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaises(ValueError):
             self.inspect(doc, profile="nuclear")
 
@@ -1410,7 +1429,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-spirit.md"
         outside.write_bytes(card.read_bytes())
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaisesRegex(ValueError, "escapes provider root"):
             self.inspect(doc, profile="spirit_dinosaur")
 
@@ -1548,7 +1570,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-heavy-slam.md"
         outside.write_bytes(card.read_bytes())
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaisesRegex(ValueError, "escapes provider root"):
             self.inspect(doc, profile="heavy_slam")
 
@@ -1727,7 +1752,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-herd-phalanx.md"
         outside.write_bytes(card.read_bytes())
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaisesRegex(ValueError, "escapes provider root"):
             self.inspect(doc, profile="herd_phalanx")
 
@@ -1915,7 +1943,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-impending-stab.md"
         outside.write_bytes(card.read_bytes())
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaisesRegex(ValueError, "escapes provider root"):
             self.inspect(doc, profile="impending_stab")
 
@@ -2111,7 +2142,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-lasting-morale.md"
         outside.write_bytes(card.read_bytes())
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaisesRegex(ValueError, "escapes provider root"):
             self.inspect(doc, profile="lasting_morale")
 
@@ -2337,7 +2371,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-multiple-mint.md"
         outside.write_bytes(card.read_bytes())
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaisesRegex(ValueError, "escapes provider root"):
             self.inspect(doc, profile="multiple_mint")
 
@@ -2566,7 +2603,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-relentless-darkness.md"
         outside.write_bytes(card.read_bytes())
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaisesRegex(ValueError, "escapes provider root"):
             self.inspect(doc, profile="relentless_darkness")
 
@@ -2797,7 +2837,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-sated-blade.md"
         outside.write_bytes(card.read_bytes())
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaisesRegex(ValueError, "escapes provider root"):
             self.inspect(doc, profile="sated_blade")
 
@@ -3030,7 +3073,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-seapairing.md"
         outside.write_bytes(card.read_bytes())
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaisesRegex(ValueError, "escapes provider root"):
             self.inspect(doc, profile="seapairing")
 
@@ -3263,7 +3309,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-shaded_respite.md"
         outside.write_bytes(card.read_bytes())
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaisesRegex(ValueError, "escapes provider root"):
             self.inspect(doc, profile="shaded_respite")
 
@@ -3499,7 +3548,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-sharp_cane.md"
         outside.write_bytes(card.read_bytes())
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaisesRegex(ValueError, "escapes provider root"):
             self.inspect(doc, profile="sharp_cane")
 
@@ -3753,7 +3805,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-triple_splash.md"
         outside.write_bytes(card.read_bytes())
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaisesRegex(ValueError, "escapes provider root"):
             self.inspect(doc, profile="triple_splash")
 
@@ -4009,7 +4064,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-triple_split.md"
         outside.write_bytes(card.read_bytes())
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaisesRegex(ValueError, "escapes provider root"):
             self.inspect(doc, profile="triple_split")
 
@@ -4266,7 +4324,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-tsunami.md"
         outside.write_bytes(card.read_bytes())
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaisesRegex(ValueError, "escapes provider root"):
             self.inspect(doc, profile="tsunami")
 
@@ -4524,7 +4585,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-arrow_inducting.md"
         outside.write_bytes(card.read_bytes())
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaisesRegex(ValueError, "escapes provider root"):
             self.inspect(doc, profile="arrow_inducting")
 
@@ -4782,7 +4846,10 @@ class ContractAuditTests(unittest.TestCase):
         outside = Path(self.temp.name) / "outside-astral_transferring.md"
         outside.write_bytes(card.read_bytes())
         card.unlink()
-        card.symlink_to(outside)
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaisesRegex(ValueError, "escapes provider root"):
             self.inspect(doc, profile="astral_transferring")
 
@@ -4973,7 +5040,11 @@ class ContractAuditTests(unittest.TestCase):
         with self.assertRaises(ValueError): audit.validate_cards(self.doc, self.root)
         outside = Path(self.temp.name) / "outside.md"
         outside.write_bytes(card.read_bytes()); self.doc["cards"][ACTIONS[0]] = sha256(outside.read_bytes())
-        card.unlink(); card.symlink_to(outside)
+        card.unlink()
+        try:
+            card.symlink_to(outside)
+        except OSError as exc:
+            self.skipTest(f'symlink unavailable: {exc}')
         with self.assertRaises(ValueError): audit.validate_cards(self.doc, self.root)
 
     def test_valid_synthetic_archive_and_read_only_javap_arguments(self):

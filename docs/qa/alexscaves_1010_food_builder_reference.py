@@ -38,8 +38,8 @@ TARGETS={
 EXPECTED_BUILDER=TARGETS[BUILDER]-{"<init>"}
 
 
-def vanilla(tmp,javap):
-    metadata=official_version_downloads()
+def vanilla(tmp,javap,metadata_sha1=None):
+    metadata=official_version_downloads(metadata_sha1)
     d=metadata["downloads"]
     require(d["client"]["sha1"]==CLIENT_SHA1,"unexpected vanilla version")
     jar=tmp/"client.jar"; mapping=tmp/"client.txt"
@@ -144,15 +144,16 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     for n in ("native-report","universal","userdev","javap","output"):
         p.add_argument("--"+n,type=Path,required=True)
+    p.add_argument("--mojang-metadata-sha1")
     a=p.parse_args()
     require(not a.output.exists() and a.output.suffix==".json","new JSON required")
     require(digest(a.native_report.read_bytes())==PRIOR,"native report drift")
     tmp=a.output.parent/"mojang-downloads";tmp.mkdir(exist_ok=False)
     result={"schema":"AC_FOOD_BUILDER_REFERENCE_V1","native_sha256":PRIOR,
-            "scope":"REFERENCE_ONLY_NOT_INSTALLED_EXECUTION","vanilla":vanilla(tmp,a.javap),
+            "scope":"REFERENCE_ONLY_NOT_INSTALLED_EXECUTION","vanilla":vanilla(tmp,a.javap,a.mojang_metadata_sha1),
             "neoforge":neo(a.universal,a.userdev,a.javap),
             "mutation":"NO_MUTATION","mutating_hook":"NOT_VERIFIED","physical_qa":"NOT_TESTED","provider_universe_closed":False}
-    a.output.write_text(canonical(result),encoding="utf8")
+    a.output.write_text(canonical(result),encoding="utf-8",newline="\n")
     print("REFERENCE_SHA256",digest(a.output.read_bytes()))
     print("MOJANG",json.dumps(result["vanilla"]["identity"]))
     for owner,data in result["vanilla"]["classes"].items():

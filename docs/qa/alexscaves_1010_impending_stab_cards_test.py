@@ -63,7 +63,7 @@ class ImpendingStabContract(unittest.TestCase):
     def test_certificate_seven_axes_and_crosswalk(self):
         self.contract();ledger=json.loads((ROOT/'wiki/modpack-catalog/meta/PERK-READY-CERTIFICATIONS.json').read_text());cert=ledger['objects'][P.name+'/'+CARD]
         self.assertEqual(set(cert['evidence']),{'identity','behavior','parameters','targeting','costs','integration','validation'})
-        self.assertEqual({e['path'] for e in cert['evidence'].values()},{str((P/CARD).relative_to(ROOT))})
+        self.assertEqual({e['path'] for e in cert['evidence'].values()},{(P/CARD).relative_to(ROOT).as_posix()})
         self.assertEqual(cert['claim_scope'],'STATIC_TECHNICAL_CATALOG_ONLY');self.assertEqual(cert['mutating_hook'],'NOT_VERIFIED');self.assertEqual(cert['physical_qa'],'NOT_TESTED')
         self.assertIn('| ✅ | `alexscaves:impending_stab`',(P/'ENCHANTMENT-PERK-CROSSWALK-1.0.10.md').read_text())
 if __name__=='__main__':unittest.main()

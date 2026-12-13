@@ -34,8 +34,8 @@ TARGETS={
 }
 
 
-def vanilla(tmp,javap):
-    metadata=official_version_downloads()
+def vanilla(tmp,javap,metadata_sha1=None):
+    metadata=official_version_downloads(metadata_sha1)
     d=metadata["downloads"]
     require(d["client"]["sha1"]==CLIENT_SHA1,"unexpected vanilla version")
     jar=tmp/"client.jar"; mapping=tmp/"client.txt"
@@ -118,9 +118,10 @@ def vanilla(tmp,javap):
 def main():
     p=argparse.ArgumentParser()
     p.add_argument("--javap",type=Path,required=True);p.add_argument("--output",type=Path,required=True)
+    p.add_argument("--mojang-metadata-sha1")
     a=p.parse_args();require(not a.output.exists(),"write once")
     tmp=a.output.parent/(a.output.stem+"-download");tmp.mkdir(exist_ok=False)
-    report={"schema":"FOOD_HEALTH_REFERENCE_V1","scope":"OFFICIAL_VANILLA_REFERENCE_ONLY","vanilla":vanilla(tmp,a.javap),"mutation":"NO_MUTATION","physical_qa":"NOT_TESTED"}
+    report={"schema":"FOOD_HEALTH_REFERENCE_V1","scope":"OFFICIAL_VANILLA_REFERENCE_ONLY","vanilla":vanilla(tmp,a.javap,a.mojang_metadata_sha1),"mutation":"NO_MUTATION","physical_qa":"NOT_TESTED"}
     a.output.write_text(canonical(report),encoding="utf8")
     print("HEALTH_REFERENCE_SHA256",digest(a.output.read_bytes()),"BYTES",len(a.output.read_bytes()))
     for owner,data in report["vanilla"]["classes"].items():

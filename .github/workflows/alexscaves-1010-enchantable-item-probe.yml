@@ -53,6 +53,7 @@ jobs:
             --universal build/enchantable-item-1010/neoforge-universal.jar \
             --javap "$JAVA_HOME/bin/javap" \
             --native-report build/enchantable-item-1010/report.json \
+            --mojang-metadata-sha1 ff7ef54488da4a711f3c8a781a9f79105bbe801a \
             --output build/enchantable-item-1010/boundary.json
       - name: Verify sealed interface, bindings, references and resources
         run: |
