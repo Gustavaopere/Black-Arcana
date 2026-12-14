@@ -22,9 +22,9 @@
 
 **Barra das fichas estáticas observadas:** `██████████░░░░░░░░░░ 50.4%`
 
-**Mods com escopo integral certificado: 17/164.**
+**Mods com escopo integral certificado: 18/164.**
 
-**Progresso global confirmado (homologação integral para perks):** `██░░░░░░░░░░░░░░░░░░ 10.4%`
+**Progresso global confirmado (homologação integral para perks):** `██░░░░░░░░░░░░░░░░░░ 11.0%`
 
 **Limite da homologação:** catálogo concluído não certifica contratos de perks, hooks mutadores nem QA físico. Os contadores técnicos acima continuam independentes.
 
@@ -32,7 +32,7 @@
 |---|---|---:|---:|---|---|---|---|
 | ✅ | A Good Place — ✅ escopo semântico encerrado (0 ações mágicas) | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-a-good-place/INDEX.md) |
 | ✅ | Aces Spell Utils — ✅ catálogo da versão-fonte documentado | 118/118 (100.0%) | 118 | ✅ | ⚠️ 0/118 verificados | ⚠️ 0/118 testados | [Ver fichas](✅-aces-spell-utils/INDEX.md) |
-| ✅ | Acolyte — ✅ catálogo do artefato publisher documentado | 74/74 (100.0%) | 74 | ⚠️ | ⚠️ 0/74 verificados | ⚠️ 0/74 testados | [Ver fichas](✅-acolyte/INDEX.md) |
+| ✅ | Acolyte — ✅ catálogo do artefato publisher documentado | 74/74 (100.0%) | 74 | ✅ | ⚠️ 0/74 verificados | ⚠️ 0/74 testados | [Ver fichas](✅-acolyte/INDEX.md) |
 | ✅ | Aeromancy Additions — ✅ catálogo da versão-fonte documentado | 58/58 (100.0%) | 58 | ✅ | ⚠️ 0/58 verificados | ⚠️ 0/58 testados | [Ver fichas](✅-aeromancy-additions/INDEX.md) |
 | ✅ | Alexs Caves Continued — ✅ catálogo do artefato publisher documentado | 196/196 (100.0%) | 196 | ✅ | ⚠️ 0/196 verificados | ⚠️ 0/196 testados | [Ver fichas](✅-alexs-caves-continued/INDEX.md) |
 | ✅ | Alexs Mobs Continued — 🟡 próximo na fila | 159/159 (100.0%) | 159 | ✅ | ⚠️ 0/159 verificados | ⚠️ 0/159 testados | [Ver fichas](✅-alexs-mobs-continued/INDEX.md) |
