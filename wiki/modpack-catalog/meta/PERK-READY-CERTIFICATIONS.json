@@ -18177,6 +18177,17 @@
     }
   },
   "providers": {
+    "✅-acolyte": {
+      "universe_closed": true,
+      "evidence": "wiki/modpack-catalog/providers/✅-acolyte/ARTIFACT-CATALOG-CLOSURE-1.0.3.md",
+      "version": "1.0.3",
+      "artifact_sha1": "ad0abc821f3f8a6573ac19a50970fc1bc46b4275",
+      "artifact_sha256": "73fe745bbb0016fbc00af9ba14c0ecfe0a1d8a7d72a7892557739182b3486256",
+      "artifact_size_bytes": 621837,
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "object_count": 74,
+      "scope_note": "Universo semântico estático do publisher: 359 arquivos/93 classes, 74 fichas; identidade instalada canônica NOT_VERIFIED, NO_MUTATION, QA NOT_TESTED."
+    },
     "✅-apprentice-codex": {
       "universe_closed": true,
       "evidence": "wiki/modpack-catalog/providers/✅-apprentice-codex/EXACT-1.0.1.1-N2-SCOPE.md",
