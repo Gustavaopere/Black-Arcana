@@ -2,9 +2,9 @@
 
 > ✅ na coluna Catálogo indica documentação comprovada no escopo informado. Contratos estáticos, hooks mutadores e QA físico têm estados separados; prefixos ✅ antigos não constituem prova.
 
-**Providers com catálogo concluído: 17/164.**
+**Providers com catálogo concluído: 19/164.**
 
-**Barra dos providers catalogados:** `██░░░░░░░░░░░░░░░░░░ 10.4%`
+**Barra dos providers catalogados:** `██░░░░░░░░░░░░░░░░░░ 11.6%`
 
 **Fichas catalogadas (somente fichas detectadas): 2140/4243.**
 
@@ -22,9 +22,9 @@
 
 **Barra das fichas estáticas observadas:** `██████████░░░░░░░░░░ 50.4%`
 
-**Mods com escopo integral certificado: 15/164.**
+**Mods com escopo integral certificado: 17/164.**
 
-**Progresso global confirmado (homologação integral para perks):** `█░░░░░░░░░░░░░░░░░░░ 9.1%`
+**Progresso global confirmado (homologação integral para perks):** `██░░░░░░░░░░░░░░░░░░ 10.4%`
 
 **Limite da homologação:** catálogo concluído não certifica contratos de perks, hooks mutadores nem QA físico. Os contadores técnicos acima continuam independentes.
 
@@ -47,8 +47,8 @@
 | ✅ | Apothic Spawners | 59/59 (100.0%) | 59 | ✅ | ⚠️ 0/59 verificados | ⚠️ 0/59 testados | [Ver fichas](✅-apothic-spawners/INDEX.md) |
 | ✅ | Apprentice Codex | 251/251 (100.0%) | 251 | ✅ | ⚠️ 0/251 verificados | ⚠️ 0/251 testados | [Ver fichas](✅-apprentice-codex/INDEX.md) |
 | ✅ | Ars Additions | 42/42 (100.0%) | 42 | ✅ | ⚠️ 0/42 verificados | ⚠️ 0/42 testados | [Ver fichas](✅-ars-additions/INDEX.md) |
-| ⚠️ | Ars Controle | 15/15 (100.0%) | 15 | ⚠️ | ⚠️ 0/15 verificados | ⚠️ 0/15 testados | [Ver fichas](✅-ars-controle/INDEX.md) |
-| ⚠️ | Ars Creo | 7/7 (100.0%) | 7 | ⚠️ | ⚠️ 0/7 verificados | ⚠️ 0/7 testados | [Ver fichas](✅-ars-creo/INDEX.md) |
+| ✅ | Ars Controle | 15/15 (100.0%) | 15 | ✅ | ⚠️ 0/15 verificados | ⚠️ 0/15 testados | [Ver fichas](✅-ars-controle/INDEX.md) |
+| ✅ | Ars Creo | 7/7 (100.0%) | 7 | ✅ | ⚠️ 0/7 verificados | ⚠️ 0/7 testados | [Ver fichas](✅-ars-creo/INDEX.md) |
 | ⚠️ | Ars Elemancy | 7/7 (100.0%) | 7 | ⚠️ | ⚠️ 0/7 verificados | ⚠️ 0/7 testados | [Ver fichas](✅-ars-elemancy/INDEX.md) |
 | ⚠️ | Ars Elemental | 48/48 (100.0%) | 48 | ⚠️ | ⚠️ 0/48 verificados | ⚠️ 0/48 testados | [Ver fichas](✅-ars-elemental/INDEX.md) |
 | ⚠️ | Ars Hex | 0/5 (0.0%) | 0 | ⚠️ | ⚠️ 0/5 verificados | ⚠️ 0/5 testados | [Ver fichas](✅-ars-hex/INDEX.md) |
