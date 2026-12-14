@@ -43,6 +43,8 @@
 - [SYSTEMS.md](SYSTEMS.md) — sistemas e integração
 - [PERK-CAUSAL-ENGINEERING-MATRIX-5.0.4b.md](PERK-CAUSAL-ENGINEERING-MATRIX-5.0.4b.md) — matriz de engenharia causal (histórico 5.0.4b)
 - [MIXIN-NETWORK-BOUNDARIES.md](MIXIN-NETWORK-BOUNDARIES.md) — fronteiras de mixin/rede
+- [EXACT-BINARY-GLYPH-5.0.4b.md](EXACT-BINARY-GLYPH-5.0.4b.md) — prova binária física do glyph único (histórico 5.0.4b)
+- [GLYPH-CARDS-5.0.4b.md](GLYPH-CARDS-5.0.4b.md) — ficha única Soul Shatter consolidada (histórico 5.0.4b)
 - Ledger: `wiki/modpack-catalog/meta/PERK-READY-CERTIFICATIONS.json` — entradas 5.0.6 para os 5 objetos
 
 ## Clean-room
