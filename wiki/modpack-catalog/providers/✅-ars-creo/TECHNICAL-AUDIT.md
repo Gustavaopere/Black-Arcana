@@ -1,6 +1,6 @@
 # Ars Creo 5.4.0 — technical audit
 
-Status: `SOURCE-PINNED STATIC/RUNTIME-PATH AUDIT / INSTALLED-JAR QA PENDING`
+[Revisão do Nível 2 e inventário reproduzível](EXACT-5.4.0-N2-SCOPE.md) de 14/12/2026. A execução física no modpack permanece pendente.
 
 Source pin: `baileyholl/Ars-Creo@6a99d36fab441653478fc49de8f28164f0894eb2`.
 
@@ -17,7 +17,7 @@ Source pin: `baileyholl/Ars-Creo@6a99d36fab441653478fc49de8f28164f0894eb2`.
 - creates an Ars `SpellContext` with `ANFakePlayer` and Ars Creo `ContraptionCaster`;
 - marks wrapped caster type `OTHER`;
 - charges Source from jars on the contraption first;
-- if insufficient, falls back to Ars `SourceUtil` within range 6;
+- if insufficient, falls back to Ars `SourceUtil` with search argument 6. The [availability query](systems/contraption-source-provider.md) can itself alter a finite contraption balance in Ars Nouveau 5.14.0.
 - resolves Projectile or Touch through Ars resolver paths.
 
 `ContraptionCaster.expendMana` is intentionally empty because cost is settled manually as Source. This does not authorize a second mana/Source charge outside the provider path.
@@ -30,11 +30,11 @@ Basic turret casts from server-side player interaction with the moving actor. Ti
 
 Normal Source Jar info uses source NBT, max Source 10,000 and transfer rate 10,000. Add/remove updates the contraption block info when the rendered fill state changes. Creative Source Jar makes `hasInfiniteSource()` true.
 
-`SourceJarBehavior` adds one `ContraptionSourceProvider` to Ars `SourceManager` per moving contraption and removes it on stop. `SourceUtilMixin` special-cases infinite contraption Source and refunds already-taken providers before returning the creative provider.
+`SourceJarBehavior` adds one `ContraptionSourceProvider` to Ars `SourceManager` per moving contraption and removes it on stop. `SourceUtilMixin` special-cases infinite contraption Source and attempts to refund previously recorded withdrawals before returning the creative provider.
 
 ## Portal bridge
 
-`PortalBehavior` reconstructs portal destination data from the moving block's stored NBT and delegates teleport to Ars `PortalTile.teleportEntityTo`. It ignores the contraption entity itself, handles entities in the moving portal cell on tick/new-position/collision paths and clears fall distance after handling.
+`PortalBehavior` reconstructs portal destination data from the moving block's stored NBT and delegates teleport to Ars `PortalTile.teleportEntityTo`. It ignores the contraption entity itself, handles entities in the moving portal cell on tick/new-position/collision paths and clears fall distance only on reaching the [epilogue](systems/moving-portals.md) at offset 198. Return paths at 24 and 92 skip the reset. The host can return the same entity without moving it.
 
 No Black Arcana teleport authorization follows from this provider behavior.
 
@@ -57,7 +57,7 @@ Two payload types are registered as play-to-client:
 - `ars_creo:update_jar`;
 - `ars_creo:update_contraption`.
 
-Both mutate client-side contraption representation only. In the exact 5.4.0 source search, no active production send call for either packet was located; the `PacketUpdateContraption` send appears in a commented Ritual block and `PacketUpdateJarContraption` only appears in registration/class definitions. Therefore the catalog classifies them as `REGISTERED S2C SURFACE / ACTIVE SEND PATH NOT PROVEN`.
+`ACNetworking.register` @19/35 uses protocol `2` for both. The client jar handler rebuilds the local block with the supplied fill level and tag and invalidates the structure. The other updates the block, writes `blockEntityData` to the corresponding actor and invalidates the children. This assumes an actor with context at the supplied position. In the exact 5.4.0 source search, no active production send call for either packet was located; the `PacketUpdateContraption` send appears in a commented Ritual block and `PacketUpdateJarContraption` only appears in registration/class definitions. Therefore the catalog classifies them as `REGISTERED S2C SURFACE / ACTIVE SEND PATH NOT PROVEN`.
 
 ## Mixins
 
