@@ -170,6 +170,10 @@ def is_card(path: Path) -> bool:
     if path.suffix != ".md" or len(rel.parts) < 2:
         return False
     name = path.name
+    # A real registered Ars Additions system, not a source-evidence document.
+    # Preserve the historical individual card path without broadening source-*.
+    if rel.parts == ("✅-ars-additions", "systems", "source-spawner.md"):
+        return True
     if name in {"README.md", "INDEX.md"} or not re.match(r"^[a-z]", name) or IGNORED_NAME.match(name):
         return False
     if (len(rel.parts) == 3

@@ -92,3 +92,15 @@ No Ars Additions adapter is implemented by this phase and no Black Arcana runtim
 - ✅ 5/5 raízes mágicas, sendo 3 Glyphs e 2 Rituals receberam dossiê individual source-located no draft PR #796. Matriz: [PERK-ENGINEERING-MATRIX-21.3.0.md](PERK-ENGINEERING-MATRIX-21.3.0.md).
 - ⚠️ Host/API, config instalada, equivalência da implementação Java com os bytes físicos do JAR e Survival/client/server QA condicionados. ⛔ Nenhuma perk/bridge do RPG Skill Tree implementada ou validada.
 - Black Arcana não se apropria de mana, Source, casting, efeitos derivados, estado de entidade ou world settlement dos addons. +0 identidades semânticas, nenhum Stage promovido.
+
+## Reconciliação de universo — 2026-12-13
+
+Na base `72ddfd6dccc153cb1d27ab8c483ad6639a2625b2`, as 36 fichas certificadas permanecem válidas, mas o inventário de 35 blocos/5 tiles revela duas raízes funcionais não contabilizadas no índice (Magelight Lantern não tinha ficha; Source Spawner já tinha ficha source-pinned omitida por filtro genérico source-*): [Magelight Lantern](systems/magelight-lantern.md) (seis variantes, um contrato de luz) e [Source Spawner](systems/source-spawner.md) (um contrato de spawning/Source, codecs auxiliares descritos na ficha). Ambas foram investigadas no pin 21.3.0 e registradas como parciais, sem promoção no ledger. A ficha existente Source Spawner foi aprofundada no caminho original, com exceção estritamente localizada no auditor e teste de regressão para não incluir evidências source-*. Denominador observado passa de 36 para 38; universo integral ainda aberto. A documentação [WORLDGEN.md](WORLDGEN.md) permanece inventário agregado: verificar se suas três famílias de exploração e seus processadores exigem fichas independentes e confirmar mixins/loot/config relevantes antes de fechar. Não confundir 38 fichas observadas com o universo integral. NO_MUTATION, QA NOT_TESTED.
+
+### Segundo lote de reconciliação — 2026-12-13
+
+[Tag/release e triagem de universo](RELEASE-PROVENANCE-21.3.0.md) confirmam pin oficial 21.3.0 e SHA-256 publicado pelo GitHub. Quatro raízes adicionais: Arcane Library, Nexus Tower, Ruined Warp Portals e Experience Gem Dispenser, separadas por comportamento causal; o denominador observado passa de 38 a 42. O universo permanece aberto e os 36 certificados anteriores intactos. Não afirmar bytecode ou QA de objetos novos. As três famílias de worldgen têm loot/estado relevantes, não somente decoração. CI de índices do HEAD anterior #49164204276 aprovou a exceção Source Spawner; novo HEAD exige nova CI.
+
+### Terceiro lote — validação causal de recursos
+
+25/25 templates oficiais NBT decodificados com CRC e tamanho validados, [WORLDGEN](WORLDGEN.md). Três modificadores globais de loot e consumidor host 5.13.1 conferidos. Complemento de aquisição Magelight e consumidores Source Spawner/Experience Gem. Nenhum novo objeto independente encontrado neste lote; 36/42 no ledger canônico da branch, seis propostas source-bounded a aplicar. [Candidatos](N2-LEDGER-CANDIDATES-21.3.0.json) não são certificados integrados. NO_MUTATION.
