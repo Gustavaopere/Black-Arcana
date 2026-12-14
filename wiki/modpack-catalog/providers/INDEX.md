@@ -2,13 +2,13 @@
 
 > ✅ na coluna Catálogo indica documentação comprovada no escopo informado. Contratos estáticos, hooks mutadores e QA físico têm estados separados; prefixos ✅ antigos não constituem prova.
 
-**Providers com catálogo concluído: 20/164.**
+**Providers com catálogo concluído: 21/164.**
 
-**Barra dos providers catalogados:** `██░░░░░░░░░░░░░░░░░░ 12.2%`
+**Barra dos providers catalogados:** `██░░░░░░░░░░░░░░░░░░ 12.8%`
 
-**Fichas catalogadas (somente fichas detectadas): 2140/4243.**
+**Fichas catalogadas (somente fichas detectadas): 2145/4243.**
 
-**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 50.4%`
+**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 50.6%`
 
 **Escopo:** pastas atuais de providers; a modlist pode conter outros mods/sistemas ainda não representados. Objetos ausentes do catálogo não são presumidos inexistentes.
 
@@ -18,13 +18,13 @@
 
 **Próximo na fila alfabética:** Alexs Mobs Continued.
 
-**Fichas com contrato técnico estático certificado: 2140/4243.**
+**Fichas com contrato técnico estático certificado: 2145/4243.**
 
-**Barra das fichas estáticas observadas:** `██████████░░░░░░░░░░ 50.4%`
+**Barra das fichas estáticas observadas:** `██████████░░░░░░░░░░ 50.6%`
 
-**Mods com escopo integral certificado: 19/164.**
+**Mods com escopo integral certificado: 20/164.**
 
-**Progresso global confirmado (homologação integral para perks):** `██░░░░░░░░░░░░░░░░░░ 11.6%`
+**Progresso global confirmado (homologação integral para perks):** `██░░░░░░░░░░░░░░░░░░ 12.2%`
 
 **Limite da homologação:** catálogo concluído não certifica contratos de perks, hooks mutadores nem QA físico. Os contadores técnicos acima continuam independentes.
 
@@ -51,7 +51,7 @@
 | ✅ | Ars Creo | 7/7 (100.0%) | 7 | ✅ | ⚠️ 0/7 verificados | ⚠️ 0/7 testados | [Ver fichas](✅-ars-creo/INDEX.md) |
 | ⚠️ | Ars Elemancy | 7/7 (100.0%) | 7 | ⚠️ | ⚠️ 0/7 verificados | ⚠️ 0/7 testados | [Ver fichas](✅-ars-elemancy/INDEX.md) |
 | ✅ | Ars Elemental | 48/48 (100.0%) | 48 | ✅ | ⚠️ 0/48 verificados | ⚠️ 0/48 testados | [Ver fichas](✅-ars-elemental/INDEX.md) |
-| ⚠️ | Ars Hex | 0/5 (0.0%) | 0 | ⚠️ | ⚠️ 0/5 verificados | ⚠️ 0/5 testados | [Ver fichas](✅-ars-hex/INDEX.md) |
+| ✅ | Ars Hex | 5/5 (100.0%) | 5 | ✅ | ⚠️ 0/5 verificados | ⚠️ 0/5 testados | [Ver fichas](✅-ars-hex/INDEX.md) |
 | ⚠️ | Ars Morph | 0/8 (0.0%) | 0 | ⚠️ | ⚠️ 0/8 verificados | ⚠️ 0/8 testados | [Ver fichas](✅-ars-morph/INDEX.md) |
 | ⚠️ | Ars N Spells | 14/14 (100.0%) | 14 | ⚠️ | ⚠️ 0/14 verificados | ⚠️ 0/14 testados | [Ver fichas](✅-ars-n-spells/INDEX.md) |
 | ⚠️ | Ars Nouveau | 138/138 (100.0%) | 138 | ⚠️ | ⚠️ 0/138 verificados | ⚠️ 0/138 testados | [Ver fichas](✅-ars-nouveau/INDEX.md) |
