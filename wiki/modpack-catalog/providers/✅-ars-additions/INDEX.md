@@ -2,21 +2,21 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 36/42.**
+**Fichas catalogadas (somente fichas detectadas): 42/42.**
 
-**Barra das fichas catalogadas:** `█████████████████░░░ 85.7%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
-**Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
+**Limite da prova do catálogo:** universo integral fechado pela evidência do certificado técnico estático do provider. Configuração implantada, hooks mutadores e QA físico não são presumidos.
 
-**Homologadas para perks (somente fichas detectadas): 36/42.**
+**Homologadas para perks (somente fichas detectadas): 42/42.**
 
-**Barra dos contratos técnicos estáticos:** `█████████████████░░░ 85.7%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; universo integral ainda depende de validação.
+**Homologação integral para perks:** ✅ 100% certificado com escopo fechado.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
@@ -46,18 +46,18 @@
 | ✅ | Arcane Permanence | [rituals/arcane-permanence.md](rituals/arcane-permanence.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Locate Structure | [rituals/locate-structure.md](rituals/locate-structure.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Advanced Dominion Wand | [systems/advanced-dominion-wand.md](systems/advanced-dominion-wand.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Arcane Library | [systems/arcane-library.md](systems/arcane-library.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Arcane Library | [systems/arcane-library.md](systems/arcane-library.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Bulk Scribing | [systems/bulk-scribing.md](systems/bulk-scribing.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Enchanting Wixie | [systems/enchanting-wixie.md](systems/enchanting-wixie.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ender Source | [systems/ender-source.md](systems/ender-source.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Experience Gem Dispenser | [systems/experience-gem-dispenser.md](systems/experience-gem-dispenser.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Experience Gem Dispenser | [systems/experience-gem-dispenser.md](systems/experience-gem-dispenser.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Handy Haversack | [systems/handy-haversack.md](systems/handy-haversack.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Local Weather Infrastructure | [systems/local-weather-infrastructure.md](systems/local-weather-infrastructure.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Magelight Lantern | [systems/magelight-lantern.md](systems/magelight-lantern.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Magelight Lantern | [systems/magelight-lantern.md](systems/magelight-lantern.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Memory Crystal | [systems/memory-crystal.md](systems/memory-crystal.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Nexus Tower | [systems/nexus-tower.md](systems/nexus-tower.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ruined Warp Portals | [systems/ruined-warp-portals.md](systems/ruined-warp-portals.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Source Spawner | [systems/source-spawner.md](systems/source-spawner.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Nexus Tower | [systems/nexus-tower.md](systems/nexus-tower.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ruined Warp Portals | [systems/ruined-warp-portals.md](systems/ruined-warp-portals.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Source Spawner | [systems/source-spawner.md](systems/source-spawner.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Spellweave | [systems/spellweave.md](systems/spellweave.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Structure Locator | [systems/structure-locator.md](systems/structure-locator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Warp And Nexus | [systems/warp-and-nexus.md](systems/warp-and-nexus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
@@ -73,7 +73,7 @@
 | ✅ | Items | 6/6 (100.0%) | 6 | [Abrir índice](items/INDEX.md) |
 | ✅ | Perks | 1/1 (100.0%) | 1 | [Abrir índice](perks/INDEX.md) |
 | ✅ | Rituals | 2/2 (100.0%) | 2 | [Abrir índice](rituals/INDEX.md) |
-| ⚠️ | Systems | 11/17 (64.7%) | 11 | [Abrir índice](systems/INDEX.md) |
+| ✅ | Systems | 17/17 (100.0%) | 17 | [Abrir índice](systems/INDEX.md) |
 
 ## Critério do ✅
 
