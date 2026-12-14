@@ -2,9 +2,9 @@
 
 > ✅ na coluna Catálogo indica documentação comprovada no escopo informado. Contratos estáticos, hooks mutadores e QA físico têm estados separados; prefixos ✅ antigos não constituem prova.
 
-**Providers com catálogo concluído: 17/164.**
+**Providers com catálogo concluído: 18/164.**
 
-**Barra dos providers catalogados:** `██░░░░░░░░░░░░░░░░░░ 10.4%`
+**Barra dos providers catalogados:** `██░░░░░░░░░░░░░░░░░░ 11.0%`
 
 **Fichas catalogadas (somente fichas detectadas): 2134/4237.**
 
@@ -22,9 +22,9 @@
 
 **Barra das fichas estáticas observadas:** `██████████░░░░░░░░░░ 50.4%`
 
-**Mods com escopo integral certificado: 15/164.**
+**Mods com escopo integral certificado: 16/164.**
 
-**Progresso global confirmado (homologação integral para perks):** `█░░░░░░░░░░░░░░░░░░░ 9.1%`
+**Progresso global confirmado (homologação integral para perks):** `█░░░░░░░░░░░░░░░░░░░ 9.8%`
 
 **Limite da homologação:** catálogo concluído não certifica contratos de perks, hooks mutadores nem QA físico. Os contadores técnicos acima continuam independentes.
 
@@ -48,7 +48,7 @@
 | ✅ | Apprentice Codex | 251/251 (100.0%) | 251 | ✅ | ⚠️ 0/251 verificados | ⚠️ 0/251 testados | [Ver fichas](✅-apprentice-codex/INDEX.md) |
 | ⚠️ | Ars Additions | 36/36 (100.0%) | 36 | ⚠️ | ⚠️ 0/36 verificados | ⚠️ 0/36 testados | [Ver fichas](✅-ars-additions/INDEX.md) |
 | ✅ | Ars Controle | 15/15 (100.0%) | 15 | ✅ | ⚠️ 0/15 verificados | ⚠️ 0/15 testados | [Ver fichas](✅-ars-controle/INDEX.md) |
-| ⚠️ | Ars Creo | 7/7 (100.0%) | 7 | ⚠️ | ⚠️ 0/7 verificados | ⚠️ 0/7 testados | [Ver fichas](✅-ars-creo/INDEX.md) |
+| ✅ | Ars Creo | 7/7 (100.0%) | 7 | ✅ | ⚠️ 0/7 verificados | ⚠️ 0/7 testados | [Ver fichas](✅-ars-creo/INDEX.md) |
 | ⚠️ | Ars Elemancy | 7/7 (100.0%) | 7 | ⚠️ | ⚠️ 0/7 verificados | ⚠️ 0/7 testados | [Ver fichas](✅-ars-elemancy/INDEX.md) |
 | ⚠️ | Ars Elemental | 48/48 (100.0%) | 48 | ⚠️ | ⚠️ 0/48 verificados | ⚠️ 0/48 testados | [Ver fichas](✅-ars-elemental/INDEX.md) |
 | ⚠️ | Ars Hex | 0/5 (0.0%) | 0 | ⚠️ | ⚠️ 0/5 verificados | ⚠️ 0/5 testados | [Ver fichas](✅-ars-hex/INDEX.md) |

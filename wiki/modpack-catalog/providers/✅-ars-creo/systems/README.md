@@ -1,6 +1,8 @@
 # Ars Creo 5.4.0 — bridge/system catalog
 
-Status: `7/7 MATERIAL BRIDGE SURFACES SOURCE-PINNED / RUNTIME+PACK QA PENDING`
+Status: `7/7 STATIC_TECHNICAL_CATALOG_ONLY / RUNTIME+PACK QA PENDING`
+
+[Sete fichas de Nível 2](INDEX.md) · [Fechamento e artefatos da versão](../EXACT-5.4.0-N2-SCOPE.md)
 
 Ars Creo 5.4.0 is not a glyph provider. Its material player/runtime surface is seven bridge families:
 
