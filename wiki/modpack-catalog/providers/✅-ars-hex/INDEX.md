@@ -2,37 +2,37 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 0/5.**
+**Fichas catalogadas (somente fichas detectadas): 5/5.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
-**Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
+**Limite da prova do catálogo:** universo integral fechado pela evidência do certificado técnico estático do provider. Configuração implantada, hooks mutadores e QA físico não são presumidos.
 
-**Homologadas para perks (somente fichas detectadas): 0/5.**
+**Homologadas para perks (somente fichas detectadas): 5/5.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; universo integral ainda depende de validação.
+**Homologação integral para perks:** ✅ 100% certificado com escopo fechado.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Enchanters Scythe | [equipment/enchanters-scythe.md](equipment/enchanters-scythe.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Soul Shatter | [glyphs/soul-shatter.md](glyphs/soul-shatter.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Magic Proficiency | [perks/magic-proficiency.md](perks/magic-proficiency.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Soul Ward | [perks/soul-ward.md](perks/soul-ward.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Spirit Spoils | [perks/spirit-spoils.md](perks/spirit-spoils.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Enchanters Scythe | [equipment/enchanters-scythe.md](equipment/enchanters-scythe.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Soul Shatter | [glyphs/soul-shatter.md](glyphs/soul-shatter.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Magic Proficiency | [perks/magic-proficiency.md](perks/magic-proficiency.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Soul Ward | [perks/soul-ward.md](perks/soul-ward.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Spirit Spoils | [perks/spirit-spoils.md](perks/spirit-spoils.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ⚠️ | Equipment | 0/1 (0.0%) | 0 | [Abrir índice](equipment/INDEX.md) |
-| ⚠️ | Glyphs | 0/1 (0.0%) | 0 | [Abrir índice](glyphs/INDEX.md) |
-| ⚠️ | Perks | 0/3 (0.0%) | 0 | [Abrir índice](perks/INDEX.md) |
+| ✅ | Equipment | 1/1 (100.0%) | 1 | [Abrir índice](equipment/INDEX.md) |
+| ✅ | Glyphs | 1/1 (100.0%) | 1 | [Abrir índice](glyphs/INDEX.md) |
+| ✅ | Perks | 3/3 (100.0%) | 3 | [Abrir índice](perks/INDEX.md) |
 
 ## Critério do ✅
 

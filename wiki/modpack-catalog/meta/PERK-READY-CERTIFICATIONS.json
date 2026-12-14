@@ -93182,6 +93182,216 @@
           "reason": "Fonte tag/JSON gerado e host fixados; sem afirmar resultado de reload, runtime ou QA."
         }
       }
+    },
+    "✅-ars-hex/glyphs/soul-shatter.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.0.6",
+      "artifact_sha1": "c29a6e3c883bd2f74c08ba06bf92bc88b0407b78",
+      "artifact_sha256": "C64F79A5909DC9B5BAFF54407F1153717F416871583FC845DD3F8F74959FB2B4",
+      "artifact_size_bytes": 374913,
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/glyphs/soul-shatter.md",
+          "reason": "Identidade de registry glyph_soul_shatter, escola, dano, augments, gate Malum comprovados no classfile."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/glyphs/soul-shatter.md",
+          "reason": "Ativacao, condicoes, efeito de dano Voodoo e target exclusion em applyEffect."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/glyphs/soul-shatter.md",
+          "reason": "DAMAGE=5.0, AMP_VALUE=3.0, maxAmplify=2, augments compativeis, mana=30, tier=II."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/glyphs/soul-shatter.md",
+          "reason": "Target entity, exclusao de ItemEntity, resolucao via attemptDamage host."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/glyphs/soul-shatter.md",
+          "reason": "Mana base 30, formula de amplify, custo delegado ao host Ars/Malum."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/glyphs/soul-shatter.md",
+          "reason": "Autoridade Ars/Malum/Ars Elemental, boundary fail-closed, sem hook mutador."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/glyphs/soul-shatter.md",
+          "reason": "Evidencia SHA-exata do classfile EffectSoulShatter, bytecode reproduzivel."
+        }
+      }
+    },
+    "✅-ars-hex/equipment/enchanters-scythe.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.0.6",
+      "artifact_sha1": "c29a6e3c883bd2f74c08ba06bf92bc88b0407b78",
+      "artifact_sha256": "C64F79A5909DC9B5BAFF54407F1153717F416871583FC845DD3F8F74959FB2B4",
+      "artifact_size_bytes": 374913,
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/equipment/enchanters-scythe.md",
+          "reason": "Registro item enchanter_scythe, factory Netherite, gate Malum, implements ICasterTool/IManaDiscountEquipment."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/equipment/enchanters-scythe.md",
+          "reason": "hurtEnemy spell-on-hit, scribing com MethodTouch, boomerang/Reactive seam, repair via RepairingPerk."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/equipment/enchanters-scythe.md",
+          "reason": "Mana discount formula: ceil(SUM NECROMANCY parts 0.2 * castingCost); constructor floats -4, 0, 3.0."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/equipment/enchanters-scythe.md",
+          "reason": "Target entity atingida, EntityHitResult, SpellContext MAIN_HAND, boomerang owner LivingEntity."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/equipment/enchanters-scythe.md",
+          "reason": "Desconto de mana via IManaDiscountEquipment; cobranca/fracasso delegados ao resolver host."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/equipment/enchanters-scythe.md",
+          "reason": "SpellResolver host autoridade; boomerang/Reactive riscos; fail-closed para adapter/Mastery."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/equipment/enchanters-scythe.md",
+          "reason": "Evidencia SHA-exata do classfile EnchanterScythe, bytecode reproduzivel."
+        }
+      }
+    },
+    "✅-ars-hex/perks/magic-proficiency.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.0.6",
+      "artifact_sha1": "c29a6e3c883bd2f74c08ba06bf92bc88b0407b78",
+      "artifact_sha256": "C64F79A5909DC9B5BAFF54407F1153717F416871583FC845DD3F8F74959FB2B4",
+      "artifact_size_bytes": 374913,
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/perks/magic-proficiency.md",
+          "reason": "Registry ID thread_magic_proficiency, classe MagicProficencyPerk, gate Malum, atributo Lodestone MAGIC_PROFICIENCY."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/perks/magic-proficiency.md",
+          "reason": "applyAttributeModifiers adiciona modifier ADD_MULTIPLIED_BASE 0.1 * slotValue ao atributo."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/perks/magic-proficiency.md",
+          "reason": "Formula: proficiency_base_multiplier = 0.1 x slotValue; operation ADD_MULTIPLIED_BASE; modifier ID from registryName."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/perks/magic-proficiency.md",
+          "reason": "EquipmentSlotGroup retransmitido; sem selecao ativa de alvo, raycast ou AOE (perk de atributo)."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/perks/magic-proficiency.md",
+          "reason": "Sem custo proprio; preparacao de atributo delegada a Lodestone/Ars."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/perks/magic-proficiency.md",
+          "reason": "Lodestone atributo; Ars thread; RPG Skill Tree somente gate; fail-closed adapter/Mastery."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/perks/magic-proficiency.md",
+          "reason": "Evidencia SHA-exata do classfile MagicProficencyPerk, bytecode reproduzivel."
+        }
+      }
+    },
+    "✅-ars-hex/perks/soul-ward.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.0.6",
+      "artifact_sha1": "c29a6e3c883bd2f74c08ba06bf92bc88b0407b78",
+      "artifact_sha256": "C64F79A5909DC9B5BAFF54407F1153717F416871583FC845DD3F8F74959FB2B4",
+      "artifact_size_bytes": 374913,
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/perks/soul-ward.md",
+          "reason": "Registry ID thread_soul_ward, classe SoulWardPerk, gate Malum, dois atributos Malum SOUL_WARD_CAPACITY/INTEGRITY."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/perks/soul-ward.md",
+          "reason": "applyAttributeModifiers adiciona dois modifiers: CAPACITY ADD_VALUE 2*slotValue, INTEGRITY ADD_MULTIPLIED_BASE 0.5*slotValue."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/perks/soul-ward.md",
+          "reason": "capacity_delta = 2 x slotValue (ADD_VALUE); integrity_base_multiplier = 0.5 x slotValue (ADD_MULTIPLIED_BASE); modifier ID from registryName."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/perks/soul-ward.md",
+          "reason": "EquipmentSlotGroup passado a ambos modifiers; sem target ativo (perk de atributo)."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/perks/soul-ward.md",
+          "reason": "Sem custo proprio; preparacao de atributos delegada a Malum."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/perks/soul-ward.md",
+          "reason": "Malum atributos; Ars thread; risco amplificacao dupla; fail-closed adapter."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/perks/soul-ward.md",
+          "reason": "Evidencia SHA-exata do classfile SoulWardPerk, bytecode reproduzivel."
+        }
+      }
+    },
+    "✅-ars-hex/perks/spirit-spoils.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "5.0.6",
+      "artifact_sha1": "c29a6e3c883bd2f74c08ba06bf92bc88b0407b78",
+      "artifact_sha256": "C64F79A5909DC9B5BAFF54407F1153717F416871583FC845DD3F8F74959FB2B4",
+      "artifact_size_bytes": 374913,
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/perks/spirit-spoils.md",
+          "reason": "Registry ID thread_soul_spoils, classe SpiritSpoilsPerk, gate Malum, atributo Malum SPIRIT_SPOILS."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/perks/spirit-spoils.md",
+          "reason": "applyAttributeModifiers adiciona modifier ADD_VALUE slotValue ao atributo SPIRIT_SPOILS."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/perks/spirit-spoils.md",
+          "reason": "spirit_spoils_attribute_delta = slotValue (linear, ADD_VALUE); modifier ID from registryName."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/perks/spirit-spoils.md",
+          "reason": "EquipmentSlotGroup passado ao modifier; sem target ativo, kill event ou spell (perk de atributo)."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/perks/spirit-spoils.md",
+          "reason": "Sem custo proprio; payout de espiritos delegado a Malum."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/perks/spirit-spoils.md",
+          "reason": "Malum atributo e liquidacao; Ars thread; sem segundo payout; fail-closed reward hook."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-ars-hex/perks/spirit-spoils.md",
+          "reason": "Evidencia SHA-exata do classfile SpiritSpoilsPerk, bytecode reproduzivel."
+        }
+      }
     }
   },
   "providers": {
@@ -95972,6 +96182,19 @@
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
       "object_count": 48,
       "scope_note": "Universo semântico estático comprovado: 40 glifos (6 filtros + 34 não-filtro, incluindo Carian Phalanx incondicional e EffectNullify) + 8 rituais (incl. ArchwoodForest 50, ArchwoodForestation 0 herdados do host AR 5.14.0). 4 holders de familiar (Firenando 50%, Wraith novo). Identidade instalada canônica, NO_MUTATION, QA NOT_TESTED."
+    },
+    "✅-ars-hex": {
+      "universe_closed": true,
+      "evidence": "wiki/modpack-catalog/providers/✅-ars-hex/README.md",
+      "version": "5.0.6",
+      "artifact_sha1": "c29a6e3c883bd2f74c08ba06bf92bc88b0407b78",
+      "artifact_sha256": "C64F79A5909DC9B5BAFF54407F1153717F416871583FC845DD3F8F74959FB2B4",
+      "artifact_size_bytes": 374913,
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "object_count": 5,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Universo semantico estatico comprovado: 1 glyph (Soul Shatter), 1 equipment (Enchanter's Scythe), 3 perks (Magic Proficiency, Soul Ward, Spirit Spoils). Todos com evidencia SHA_EXACT_BINARY_BEHAVIOR do JAR fisico 5.0.6. Registro condicionado a Malum (presente); Hexerei/hexcasting ausentes. NO_MUTATION, QA NOT_TESTED."
     }
   },
   "known_rosters": {

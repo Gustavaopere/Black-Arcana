@@ -1,35 +1,37 @@
-# Magic Proficiency — ficha técnica para perks | Ars Hex 5.0.4b
+# Magic Proficiency — ficha técnica para perks | Ars Hex 5.0.6
 
-**Tipo de evidência:** `SOURCE_CAUSALITY`, fonte exata de revisão alinhada à release 5.0.4b; **não** há prova de equivalência integral de bytecode com o JAR instalado nem QA de equip/unequip em jogador real. JAR físico `ars_hex-1.21.1-5.0.4b.jar`, SHA-1 documentado `2354710ea312e2a6e0fbc3eb2dbafb8e06f10cf4`. Minecraft 1.21.1, NeoForge; Malum presente na modlist.
-
-## Delimitação adicional de constantes compiladas — 17/10/2026
-
-✅ [Prova SHA-exata de operandos Java21 #39089774180](../EXACT-PUBLISHER-NUMERIC-OPERANDS-5.0.4b.md): double `0.1`, multiplicação e leitura de `slotValue` presentes em `applyAttributeModifiers`. O impacto real sobre qualquer dano depende de consumidores Lodestone não testados; nenhuma prova de dataflow integral ou adapter.
-
-## Prova binária adicional — 17/10/2026
-
-✅ [JAR publisher SHA-1 exato, auditoria Java21 #39087382649](../EXACT-PUBLISHER-PERK-SCYTHE-REFERENCES-5.0.4b.md): método `applyAttributeModifiers` referência `MAGIC_PROFICIENCY`, `ADD_MULTIPLIED_BASE`, `withModifierAdded`; **0,1 × slotValue** permanece fórmula da fonte, sem fluxo de operandos ou consumidores de dano comprovados. ⚠️ Player equipado e efeitos finais não testados / ⛔ adapter.
-
-## Evidência binária de dataflow concluída — 18/10/2026
-
-✅ [Auditoria Java21 #39093013655](../EXACT-BINARY-PERK-SCYTHE-DATAFLOW-5.0.4b.md): `MagicProficencyPerk.applyAttributeModifiers` envia **`0.1 * slotValue`** ao `AttributeModifier` do atributo `MAGIC_PROFICIENCY`, operação `ADD_MULTIPLIED_BASE`, e à chamada `withModifierAdded`. Prova delimitada ao bytecode publisher; efeito percentual total, consumidores de dano Lodestone, player real e progressão continuam **não verificados**. ⚠️ runtime / ⛔ adapter.
+**Tipo de evidência:** `SHA_EXACT_BINARY_BEHAVIOR` — identidade de registry, atributo, fórmula, operação e modifier ID comprovados no classfile do JAR físico 5.0.6; **⚠️ execução/configuração/recipe/Survival condicionados**.
 
 ## Identidade e propósito
-- ID source: `ars_hex:thread_magic_proficiency`; classe compilável no source `MagicProficencyPerk` (**grafia efetiva**, sem corrigir artificialmente).
-- Descrição técnica (paráfrase): thread que aumenta o atributo de proficiência mágica do Lodestone; quais tipos de ataque são afetados e em que magnitude final depende do provider.
-- `ArsNouveauRegistry.registerCompatPerks()` o registra somente se Malum estiver carregado, apesar de o atributo projetado pertencer a Lodestone. Isto **não** comprova execução sem Lodestone.
+- **ID source/registry no JAR físico 5.0.6:** `ars_hex:thread_magic_proficiency`; classe compilável `MagicProficencyPerk` (**grafia efetiva do bytecode**, sem corrigir artificialmente).
+- **Mod ID:** `ars_hex`; JAR instalado `ars_hex-1.21.1-5.0.6.jar`; SHA-256 físico `C64F79A5909DC9B5BAFF54407F1153717F416871583FC845DD3F8F74959FB2B4`; SHA-1 `C29A6E3C883BD2F74C08BA06BF92BC88B0407B78`; 374.913 bytes.
+- **Classfile auditado:** `com.alexthw.ars_hex.malum.perks.MagicProficencyPerk`; major version 65 (Java 21); flags `ACC_PUBLIC, ACC_SUPER`.
+- **Descrição técnica (paráfrase):** thread que aumenta o atributo de proficiência mágica do Lodestone; quais tipos de ataque são afetados e em que magnitude final depende do provider.
+- **Ativação:** `ArsNouveauRegistry.registerCompatPerks()` o registra somente se `ModList.isLoaded("malum")` (bytecode: invokestatic `ModList.isLoaded` + ifeq guard). Apesar de o atributo projetado pertencer a Lodestone, isto **não** comprova execução sem Lodestone.
 
-## Contrato exato observado no source
+## Contrato exato observado no bytecode 5.0.6
 
-| Eixo | Observação |
-|---|---|
-| Atributo | `LodestoneAttributes.MAGIC_PROFICIENCY` |
-| Quantidade | `0.1 * slotValue` |
-| Operação | `AttributeModifier.Operation.ADD_MULTIPLIED_BASE` |
-| Modifier ID | `INSTANCE.getRegistryName()`, derivado do ID da perk |
-| Equipamento | `equipmentSlotGroup` recebido é retransmitido a `withModifierAdded` |
-| Técnica | override `applyAttributeModifiers(ItemAttributeModifiers, ItemStack, int, EquipmentSlotGroup)` |
-| Não aplicáveis | range, AOE, targeting ativo, dano direto, projétil, cast time, cooldown, ticking ofensivo |
+| Eixo | Observação | Evidência bytecode |
+|---|---|---|
+| Atributo | `LodestoneAttributes.MAGIC_PROFICIENCY` | `getstatic LodestoneAttributes.MAGIC_PROFICIENCY` |
+| Quantidade | `0.1 * slotValue` | `iload slotValue` → `i2d` → `ldc2_w 0.1` → `dmul` |
+| Operação | `AttributeModifier.Operation.ADD_MULTIPLIED_BASE` | `getstatic AttributeModifier$Operation.ADD_MULTIPLIED_BASE` |
+| Modifier ID | `INSTANCE.getRegistryName()`, derivado do ID da perk (`thread_magic_proficiency`) | `aload_0` → `getfield INSTANCE` → `invokevirtual getRegistryName` |
+| Equipamento | `equipmentSlotGroup` recebido é retransmitido a `withModifierAdded` | `aload equipmentSlotGroup` → passado ao método |
+| Técnica | override `applyAttributeModifiers(ItemAttributeModifiers, ItemStack, int, EquipmentSlotGroup)` | Method descriptor: `(Lnet/neoforged/neoforge/common/ItemAttributeModifiers;Lnet/minecraft/world/item/ItemStack;ILnet/minecraft/world/entity/EquipmentSlotGroup;)Lnet/neoforged/neoforge/common/ItemAttributeModifiers;` |
+
+### Bytecode de `applyAttributeModifiers` (resumo)
+```java
+// slotValue = parameter 3 (int)
+double value = slotValue * 0.1;
+AttributeModifier modifier = new AttributeModifier(
+    INSTANCE.getRegistryName(),
+    value,
+    AttributeModifier.Operation.ADD_MULTIPLIED_BASE
+);
+return modifiers.withModifierAdded(LodestoneAttributes.MAGIC_PROFICIENCY, modifier, equipmentSlotGroup);
+```
+- Bytecode: `iload 3` (slotValue) → `i2d` → `ldc2_w 0.1` → `dmul` → `new AttributeModifier` (registryName, value, ADD_MULTIPLIED_BASE) → `invokevirtual withModifierAdded` → `areturn`.
 
 **Equação de entrada:** `proficiency_base_multiplier = 0.1 × slotValue`. Não interpretar `0.1` como aumento final fixo de 10% sobre todos os danos mágicos: seria necessário observar os consumidores de `MAGIC_PROFICIENCY` e as outras fontes de modifiers.
 
@@ -40,8 +42,10 @@
 - **⚠️** Validar combinação multisslot, remoção/reload do equipment modifier, lookup exato do atributo em Lodestone 1.8.2, `AttributeInstance` no servidor e configuração efetiva; **⛔** perk adapter/Mastery não homologados.
 
 ## Proveniência
-- [Registro condicionado — `ArsNouveauRegistry.java#L43-L48`](https://github.com/Alexthw46/Ars-Unity/blob/b25528adf8c0135585cd6d654582efa147e0a227/src/main/java/com/alexthw/ars_hex/ArsNouveauRegistry.java#L43-L48)
-- [ID e modificador real — `MagicProficencyPerk.java#L14-L34`](https://github.com/Alexthw46/Ars-Unity/blob/b25528adf8c0135585cd6d654582efa147e0a227/src/main/java/com/alexthw/ars_hex/malum/perks/MagicProficencyPerk.java#L14-L34)
+- Classfile: `com.alexthw.ars_hex.malum.perks.MagicProficencyPerk` (extraído de `ars_hex-1.21.1-5.0.6.jar`)
+- `javap -cp scratch/ars-hex-506 -p -c com.alexthw.ars_hex.malum.perks.MagicProficencyPerk`
+- [Registro condicionado — `ArsNouveauRegistry.java#L43-L48`](https://github.com/Alexthw46/Ars-Unity/blob/b25528adf8c0135585cd6d654582efa147e0a227/src/main/java/com/alexthw/ars_hex/ArsNouveauRegistry.java#L43-L48) — histórico source 5.0.4b
+- [ID e modificador real — `MagicProficencyPerk.java#L14-L34`](https://github.com/Alexthw46/Ars-Unity/blob/b25528adf8c0135585cd6d654582efa147e0a227/src/main/java/com/alexthw/ars_hex/malum/perks/MagicProficencyPerk.java#L14-L34) — histórico source 5.0.4b
 - [Índice local](../PERK-CAUSAL-ENGINEERING-MATRIX-5.0.4b.md)
 
-**Clean-room:** somente fatos de registry, atributo e operação observáveis.
+**Clean-room:** somente fatos de registry, atributo e operação observáveis no bytecode 5.0.6; nenhum código ou asset do provider foi reutilizado.
