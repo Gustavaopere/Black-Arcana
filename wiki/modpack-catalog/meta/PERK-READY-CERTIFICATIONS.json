@@ -18177,6 +18177,18 @@
     }
   },
   "providers": {
+    "✅-ars-controle": {
+      "universe_closed": true,
+      "evidence": "wiki/modpack-catalog/providers/✅-ars-controle/EXACT-1.6.16-CLOSURE.md",
+      "version": "1.6.16",
+      "artifact_sha1": "795567371450debec83fe634fd0114c295f7da5a",
+      "artifact_sha256": "595990b532b7e8cf23a5897c39edcdd9add52f208be9517ff7304e3b35361441",
+      "artifact_size_bytes": 313828,
+      "source_revision": "Vonr/Ars-Controle@14c5f4770a9ec265491fb9a7ae1a60a2123dfbc0",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "object_count": 15,
+      "scope_note": "9 glifos, 6 sistemas/blocos/itens. Censo binário 1.6.16 fechado; sem identidade física atual, mutação ou QA físico."
+    },
     "✅-ars-creo": {
       "universe_closed": true,
       "evidence": "wiki/modpack-catalog/providers/✅-ars-creo/EXACT-5.4.0-N2-SCOPE.md",
