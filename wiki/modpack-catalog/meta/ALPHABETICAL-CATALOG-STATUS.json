@@ -62,7 +62,35 @@
       "evidence": "✅-alexs-caves-continued/ARTIFACT-CATALOG-CLOSURE-1.1.3.md",
       "catalog_manifest": "✅-alexs-caves-continued/ARTIFACT-CATALOG-MANIFEST-1.1.3.json",
       "note": "196 canonical static object cards (8 actions, 11 damage types, 8 effects, 51 enchantments, 9 equipment, 81 items, 12 potions, 16 systems) revalidated per-object for 1.1.3 (77 CAUSAL_EQUIV + 119 UNCHANGED_BY_REFERENCED_EVIDENCE). 51/51 enchantment and 11/11 damage-type resources mapped; deep_one_ignores.json is a tag. Publisher artifact closure only; hooks/QA/installed identity NOT_VERIFIED."
+    },
+    {
+      "provider": "✅-alexs-mobs-continued",
+      "state": "PUBLISHER_ARTIFACT_CATALOG_CLOSED",
+      "version": "2.1.13",
+      "artifact_sha1": "50ddafdf3d12b33331e4eecb4ab514ae451baadd",
+      "artifact_sha256": "eef0b4d36f1e40292b23f90ad3052e2e9aace3a33c6a48c65b8b5f2b061ab6c8",
+      "artifact_size_bytes": 27452738,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutating_hook": "NOT_VERIFIED",
+      "evidence": "✅-alexs-mobs-continued/ARTIFACT-CATALOG-CLOSURE-2.1.13.md",
+      "catalog_manifest": "✅-alexs-mobs-continued/ARTIFACT-CATALOG-MANIFEST-2.1.13.json",
+      "note": "159 canonical static object cards (22 actions, 9 blocks, 2 damage types, 19 effects, 4 enchantments, 83 entities, 13 equipment, 2 items, 4 loot modifiers, 1 potion) sealed against the 2.1.13 publisher artifact; 5414 archive files (1270 classes) inventoried; installed MODS_PATH 2.3.0 divergence documented separately and out of scope. Publisher artifact closure only; hooks/QA/installed identity NOT_VERIFIED/NOT_TESTED."
+    },
+    {
+      "provider": "✅-alshanex-familiars",
+      "state": "PUBLISHER_ARTIFACT_CATALOG_CLOSED",
+      "version": "5.1",
+      "artifact_sha1": "063a3422929d55ff2d96f5a3b4822ef3d933ac8e",
+      "artifact_sha256": "5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2",
+      "artifact_size_bytes": 27068800,
+      "installed_artifact_identity": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutating_hook": "NOT_VERIFIED",
+      "evidence": "✅-alshanex-familiars/PUBLISHER-5.1-CATALOG-CLOSURE.md",
+      "catalog_manifest": "✅-alshanex-familiars/PUBLISHER-5.1-CATALOG-MANIFEST.json",
+      "note": "116 canonical static object cards (55 items, 19 rituals, 7 spells, 35 systems) sealed against the 5.1 publisher artifact; 1126 archive files (339 classes) inventoried; discovery roster reconciles the bounded 5.1 universe. Publisher artifact closure only; hooks/QA/installed identity NOT_VERIFIED/NOT_TESTED."
     }
   ],
-  "next_provider": "✅-alexs-mobs-continued"
+  "next_provider": "✅-apokinetics"
 }

@@ -8,7 +8,11 @@
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
-**Limite da prova do catálogo:** universo integral fechado pela evidência do certificado técnico estático do provider. Configuração implantada, hooks mutadores e QA físico não são presumidos.
+**Catalogação do artefato publisher (independente da homologação de perks):** ✅ 159/159 fichas do escopo documentado; versão 2.1.13. [Fechamento e limites](ARTIFACT-CATALOG-CLOSURE-2.1.13.md). Hooks mutadores e QA físico continuam pendentes.
+
+**Barra do catálogo do artefato publisher:** `████████████████████ 100.0%`
+
+**Limite da prova do catálogo:** A prova cobre o artefato publisher; paridade de fonte e identidade do artefato instalado não são inferidas.
 
 **Homologadas para perks (somente fichas detectadas): 159/159.**
 

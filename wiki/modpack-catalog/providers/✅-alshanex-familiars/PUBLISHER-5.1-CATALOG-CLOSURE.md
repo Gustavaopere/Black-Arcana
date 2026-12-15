@@ -1,5 +1,14 @@
 # Fechamento do universo estático — Alshanex Familiars 5.1
 
+CATALOG_PUBLISHER_ARTIFACT_SCOPE_ONLY
+version=5.1
+artifact_sha1=063a3422929d55ff2d96f5a3b4822ef3d933ac8e
+artifact_sha256=5044b0c905e73d3c986e395fa0e8c68eff509b4aba6e735c9639bb42d55d86d2
+artifact_size_bytes=27068800
+installed_artifact_identity=NOT_VERIFIED
+physical_qa=NOT_TESTED
+mutating_hook=NOT_VERIFIED
+
 **116/116 contratos individuais certificados · STATIC_TECHNICAL_CATALOG_ONLY · SHA_EXACT_BINARY_BEHAVIOR.**
 
 ## Identidade
