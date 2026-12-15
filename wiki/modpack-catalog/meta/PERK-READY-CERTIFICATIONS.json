@@ -96608,24 +96608,8 @@
       "provider_universe_closed": true,
       "universe_scope": "8 player-owned supernatural action roots confirmed by exact physical/publisher artifact audit (IceGauntletItem/SandwormGauntletItem/UndyingTentacleItem/KnightSwordItem/PirateSaberItem); non-action items and passive/proc/boss-AI excluded per audit.",
       "scope_note": "Provider integralmente catalogado no nivel 2 para as 8 raizes de acao sobrenatural player-owned confirmadas no artefato exato 2.1.2. Nao homologa hooks mutadores, QA fisico/runtime, nem implementacao em Black Arcana.",
-      "evidence": {
-        "identity": {
-          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/EXACT-2.1.2-ARTIFACT-ACTION-AUDIT.md",
-          "reason": "Identidade exata do JAR fisico/publisher (SHA-1/256, modId, versao) e fechamento do universo de 8 raizes player-owned."
-        },
-        "behavior": null,
-        "parameters": null,
-        "targeting": null,
-        "costs": null,
-        "integration": {
-          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/README.md",
-          "reason": "Boundary de autoridade: Bosses'Rise controla input/cooldown/entidades/settlement; Black Arcana nao replica nem duplica cooldown/custo."
-        },
-        "validation": {
-          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/EXACT-2.1.2-ARTIFACT-ACTION-AUDIT.md",
-          "reason": "Segunda leitura local: hashes SHA-1/256 do JAR fisico + javap -private -s -c das classes de item no JAR instalado; evidencia de acao cruzada com auditoria de artefato exato."
-        }
-      }
+      "evidence": "wiki/modpack-catalog/providers/✅-bosses-rise/EXACT-2.1.2-ARTIFACT-ACTION-AUDIT.md",
+      "universe_closed": true
     }
   },
   "known_rosters": {

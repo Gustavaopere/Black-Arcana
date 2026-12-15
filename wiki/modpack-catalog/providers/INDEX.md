@@ -2,9 +2,9 @@
 
 > ✅ na coluna Catálogo indica documentação comprovada no escopo informado. Contratos estáticos, hooks mutadores e QA físico têm estados separados; prefixos ✅ antigos não constituem prova.
 
-**Providers com catálogo concluído: 22/164.**
+**Providers com catálogo concluído: 23/164.**
 
-**Barra dos providers catalogados:** `██░░░░░░░░░░░░░░░░░░ 13.4%`
+**Barra dos providers catalogados:** `██░░░░░░░░░░░░░░░░░░ 14.0%`
 
 **Fichas catalogadas (somente fichas detectadas): 2163/4243.**
 
@@ -22,9 +22,9 @@
 
 **Barra das fichas estáticas observadas:** `██████████░░░░░░░░░░ 50.7%`
 
-**Mods com escopo integral certificado: 21/164.**
+**Mods com escopo integral certificado: 22/164.**
 
-**Progresso global confirmado (homologação integral para perks):** `██░░░░░░░░░░░░░░░░░░ 12.8%`
+**Progresso global confirmado (homologação integral para perks):** `██░░░░░░░░░░░░░░░░░░ 13.4%`
 
 **Limite da homologação:** catálogo concluído não certifica contratos de perks, hooks mutadores nem QA físico. Os contadores técnicos acima continuam independentes.
 
@@ -70,7 +70,7 @@
 | ⚠️ | Bloodlines | 28/29 (96.6%) | 28 | ⚠️ | ⚠️ 0/29 verificados | ⚠️ 0/29 testados | [Ver fichas](✅-bloodlines/INDEX.md) |
 | ⚠️ | Born In Chaos | 17/17 (100.0%) | 17 | ⚠️ | ⚠️ 0/17 verificados | ⚠️ 0/17 testados | [Ver fichas](✅-born-in-chaos/INDEX.md) |
 | ⚠️ | Bosses Of Mass Destruction | 5/5 (100.0%) | 5 | ⚠️ | ⚠️ 0/5 verificados | ⚠️ 0/5 testados | [Ver fichas](✅-bosses-of-mass-destruction/INDEX.md) |
-| ⚠️ | Bosses Rise | 8/8 (100.0%) | 8 | ⚠️ | ⚠️ 0/8 verificados | ⚠️ 0/8 testados | [Ver fichas](✅-bosses-rise/INDEX.md) |
+| ✅ | Bosses Rise | 8/8 (100.0%) | 8 | ✅ | ⚠️ 0/8 verificados | ⚠️ 0/8 testados | [Ver fichas](✅-bosses-rise/INDEX.md) |
 | ⚠️ | Cataclysm | 0/27 (0.0%) | 0 | ⚠️ | ⚠️ 0/27 verificados | ⚠️ 0/27 testados | [Ver fichas](✅-cataclysm/INDEX.md) |
 | ⚠️ | Cataclysm Spellbooks | 0/59 (0.0%) | 0 | ⚠️ | ⚠️ 0/59 verificados | ⚠️ 0/59 testados | [Ver fichas](✅-cataclysm-spellbooks/INDEX.md) |
 | ⚠️ | Cold Sweat | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-cold-sweat/INDEX.md) |
