@@ -2,38 +2,38 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 0/8.**
+**Fichas catalogadas (somente fichas detectadas): 8/8.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
-**Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
+**Limite da prova do catálogo:** universo integral fechado pela evidência do certificado técnico estático do provider. Configuração implantada, hooks mutadores e QA físico não são presumidos.
 
-**Homologadas para perks (somente fichas detectadas): 0/8.**
+**Homologadas para perks (somente fichas detectadas): 8/8.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; universo integral ainda depende de validação.
+**Homologação integral para perks:** ✅ 100% certificado com escopo fechado.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Helvar Sword Wave | [actions/helvar-sword-wave.md](actions/helvar-sword-wave.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Pirate Crew Summon | [actions/pirate-crew-summon.md](actions/pirate-crew-summon.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Sirok Earthquake | [actions/sirok-earthquake.md](actions/sirok-earthquake.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Sirok Poison Barrage | [actions/sirok-poison-barrage.md](actions/sirok-poison-barrage.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Skor Ice Slam Leap | [actions/skor-ice-slam-leap.md](actions/skor-ice-slam-leap.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Skor Ice Spike Wave | [actions/skor-ice-spike-wave.md](actions/skor-ice-spike-wave.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Undying Tentacle Hook | [actions/undying-tentacle-hook.md](actions/undying-tentacle-hook.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Undying Tentacle Summon | [actions/undying-tentacle-summon.md](actions/undying-tentacle-summon.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Helvar Sword Wave | [actions/helvar-sword-wave.md](actions/helvar-sword-wave.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Pirate Crew Summon | [actions/pirate-crew-summon.md](actions/pirate-crew-summon.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sirok Earthquake | [actions/sirok-earthquake.md](actions/sirok-earthquake.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sirok Poison Barrage | [actions/sirok-poison-barrage.md](actions/sirok-poison-barrage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Skor Ice Slam Leap | [actions/skor-ice-slam-leap.md](actions/skor-ice-slam-leap.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Skor Ice Spike Wave | [actions/skor-ice-spike-wave.md](actions/skor-ice-spike-wave.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Undying Tentacle Hook | [actions/undying-tentacle-hook.md](actions/undying-tentacle-hook.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Undying Tentacle Summon | [actions/undying-tentacle-summon.md](actions/undying-tentacle-summon.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
-| ⚠️ | Actions | 0/8 (0.0%) | 0 | [Abrir índice](actions/INDEX.md) |
+| ✅ | Actions | 8/8 (100.0%) | 8 | [Abrir índice](actions/INDEX.md) |
 
 ## Critério do ✅
 
