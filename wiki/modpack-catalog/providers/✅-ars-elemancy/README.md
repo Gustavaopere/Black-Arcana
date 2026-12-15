@@ -8,7 +8,7 @@ Código fixo `Lyrellion/Ars-Elemancy@dfb18286106aca1ca39a9b0053d64a1ef5041751`, 
 
 **Barras:** GLOBAL **—%** (piso **1.857/1.855 estritos**, denominador não consolidado); ARS ELEMANCY **7/7 famílias** com fichas causais (100% documental) e **105/105 itens source-pinned**, mas aplicação de perks/atributos **⚠️ QA**, e adapters homologados **⛔ 0**. Stage 06.05 🟡, Stage 09 físico pendente, PR #825 draft sem merge.
 
-Status: `PHASE 2T / SOURCE-PINNED 1.18.3 CATALOG COMPLETE / RUNTIME+PACK QA PENDING`
+Status: `NÍVEL 2 CATALOG CLOSED / 7/7 EQUIPMENT FICHAS ✅ STATIC CONTRACT / 105/105 ITEMS SOURCE-PINNED / RUNTIME+PACK QA PENDING / NO_MUTATION`
 
 ## Installed identity
 
