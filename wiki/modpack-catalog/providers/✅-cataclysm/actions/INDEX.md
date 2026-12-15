@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 0/27.**
+**Fichas catalogadas (somente fichas detectadas): 11/27.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `██████████░░░░░░░░░░░ 40.7%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/27.**
+**Homologadas para perks (somente fichas detectadas): 11/27.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░░ 40.7%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -20,33 +20,32 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Ancient Spear Sandstorm Launch | [ficha/ancient-spear-sandstorm-launch.md](ancient-spear-sandstorm-launch.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Astrape Lightning Spear | [ficha/astrape-lightning-spear.md](astrape-lightning-spear.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Bloom Stone Pauldrons Amethyst Cluster Burst | [ficha/bloom-stone-pauldrons-amethyst-cluster-burst.md](bloom-stone-pauldrons-amethyst-cluster-burst.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Bulwark Of The Flame Charge | [ficha/bulwark-of-the-flame-charge.md](bulwark-of-the-flame-charge.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ceraunus Wave Fan | [ficha/ceraunus-wave-fan.md](ceraunus-wave-fan.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Cursium Boots Back Step | [ficha/cursium-boots-back-step.md](cursium-boots-back-step.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Cursium Helmet Ghost Vision | [ficha/cursium-helmet-ghost-vision.md](cursium-helmet-ghost-vision.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gauntlet Of Bulwark Blazing Push | [ficha/gauntlet-of-bulwark-blazing-push.md](gauntlet-of-bulwark-blazing-push.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gauntlet Of Bulwark Charge | [ficha/gauntlet-of-bulwark-charge.md](gauntlet-of-bulwark-charge.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gauntlet Of Guard Pull Field | [ficha/gauntlet-of-guard-pull-field.md](gauntlet-of-guard-pull-field.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gauntlet Of Maelstrom Void Vortex | [ficha/gauntlet-of-maelstrom-void-vortex.md](gauntlet-of-maelstrom-void-vortex.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ignis Summoning | [ficha/ignis-summoning.md](ignis-summoning.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ignitium Helmet Gaze Of Heat | [ficha/ignitium-helmet-gaze-of-heat.md](ignitium-helmet-gaze-of-heat.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Infernal Forge Earthquake | [ficha/infernal-forge-earthquake.md](infernal-forge-earthquake.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Leviathan Summoning | [ficha/leviathan-summoning.md](leviathan-summoning.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Maledictus Summoning | [ficha/maledictus-summoning.md](maledictus-summoning.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Sandstorm In A Bottle Orbiting Sandstorms | [ficha/sandstorm-in-a-bottle-orbiting-sandstorms.md](sandstorm-in-a-bottle-orbiting-sandstorms.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Soul Render Phantom Halberd Spiral | [ficha/soul-render-phantom-halberd-spiral.md](soul-render-phantom-halberd-spiral.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Soul Render Render Rush | [ficha/soul-render-render-rush.md](soul-render-render-rush.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | The Annihilator Dual Wield Burst | [ficha/the-annihilator-dual-wield-burst.md](the-annihilator-dual-wield-burst.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | The Immolator Flame Strike | [ficha/the-immolator-flame-strike.md](the-immolator-flame-strike.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | The Incinerator Flame Strike Line | [ficha/the-incinerator-flame-strike-line.md](the-incinerator-flame-strike-line.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Tidal Claws Grappling Hook | [ficha/tidal-claws-grappling-hook.md](tidal-claws-grappling-hook.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Tidal Claws Tentacle Attack | [ficha/tidal-claws-tentacle-attack.md](tidal-claws-tentacle-attack.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Void Core Void Rune Formation | [ficha/void-core-void-rune-formation.md](void-core-void-rune-formation.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Void Forge Void Rune Fan | [ficha/void-forge-void-rune-fan.md](void-forge-void-rune-fan.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Wrath Of The Desert Cursed Sandstorm Volley | [ficha/wrath-of-the-desert-cursed-sandstorm-volley.md](wrath-of-the-desert-cursed-sandstorm-volley.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ancient Spear — Sandstorm Launch | [ancient-spear.md](ancient-spear.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Astrape — Lightning Spear | [astrape.md](astrape.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Bloom Stone Pauldrons — Amethyst Cluster Burst | [bloom-stone-pauldrons.md](bloom-stone-pauldrons.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Bulwark of the Flame — Charge | [bulwark-of-the-flame.md](bulwark-of-the-flame.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ceraunus — Wave Fan | [ceraunus.md](ceraunus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Cursium Armor (Full Set) — Keybind Ability | [cursium-armor.md](cursium-armor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gauntlet of Bulwark — Blazing Push | [gauntlet-of-bulwark-blazing-push.md](gauntlet-of-bulwark-blazing-push.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Gauntlet of Bulwark — Charge | [gauntlet-of-bulwark-charge.md](gauntlet-of-bulwark-charge.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gauntlet of Guard — Shield Ward | [gauntlet-of-guard.md](gauntlet-of-guard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gauntlet of Maelstrom — Maelstrom Charge | [gauntlet-of-maelstrom.md](gauntlet-of-maelstrom.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Ignis Summoning | [ignis-summoning.md](ignis-summoning.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ignitium Armor (Full Set) — Keybind Ability | [ignitium-armor.md](ignitium-armor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Infernal Forge — Smelting Pickaxe | [infernal-forge.md](infernal-forge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Leviathan Summoning | [leviathan-summoning.md](leviathan-summoning.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Maledictus Summoning | [maledictus-summoning.md](maledictus-summoning.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Sandstorm in a Bottle — Orbiting Sandstorms | [sandstorm-in-a-bottle-orbiting-sandstorms.md](sandstorm-in-a-bottle-orbiting-sandstorms.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Soul Render — Render Rush | [soul-render-render-rush.md](soul-render-render-rush.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Soul Render — Phantom Halberd Spiral | [soul-render-phantom-halberd-spiral.md](soul-render-phantom-halberd-spiral.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | The Annihilator — Dual Wield Burst | [the-annihilator-dual-wield-burst.md](the-annihilator-dual-wield-burst.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | The Immolator — Flame Strike | [the-immolator-flame-strike.md](the-immolator-flame-strike.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | The Incinerator — Flame Strike Line | [the-incinerator-flame-strike-line.md](the-incinerator-flame-strike-line.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Tidal Claws — Grappling Hook | [tidal-claws-grappling-hook.md](tidal-claws-grappling-hook.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Tidal Claws — Tentacle Attack | [tidal-claws-tentacle-attack.md](tidal-claws-tentacle-attack.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Void Core — Void Rune Formation | [void-core-void-rune-formation.md](void-core-void-rune-formation.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Void Forge — Void Rune Fan | [void-forge-void-rune-fan.md](void-forge-void-rune-fan.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ⚠️ | Wrath of the Desert — Cursed Sandstorm Volley | [wrath-of-the-desert-cursed-sandstorm-volley.md](wrath-of-the-desert-cursed-sandstorm-volley.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 
