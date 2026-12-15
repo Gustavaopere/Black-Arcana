@@ -8,7 +8,11 @@
 
 **Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
-**Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
+**Catalogação da versão-fonte (independente da homologação de perks):** ✅ 8/8 fichas do escopo documentado; versão 8.8.0. [Fechamento e limites](../../../SOURCE-CATALOG-CLOSURE-8.8.0.md). Hooks mutadores e QA físico continuam pendentes.
+
+**Barra do catálogo da versão-fonte:** `████████████████████ 100.0%`
+
+**Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
 **Homologadas para perks (somente fichas detectadas): 8/8.**
 

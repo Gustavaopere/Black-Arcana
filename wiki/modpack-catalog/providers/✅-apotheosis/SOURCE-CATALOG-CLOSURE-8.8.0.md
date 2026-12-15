@@ -1,5 +1,14 @@
 # Fechamento estático — Apotheosis 8.8.0, composição declarada
 
+```text
+CATALOG_SOURCE_SCOPE_ONLY
+Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6
+version=8.8.0
+artifact_sha1=1e4837fcaf24fe73dba1082656736d872690b303
+physical_qa=NOT_TESTED
+mutating_hook=NOT_VERIFIED
+```
+
 ## Autoridade e alcance
 
 `STATIC_TECHNICAL_CATALOG_ONLY`; versão 8.8.0, Minecraft 1.21.1 / Java 21 / NeoForge 21.1.250 conforme modlist atual. JAR `Apotheosis-1.21.1-8.8.0.jar`, SHA-1 histórico `1e4837fcaf24fe73dba1082656736d872690b303`. Fonte pinada `Shadows-of-Fire/Apotheosis@e825cd9dcb9a6fff5e163659812ff32390e343a6` ([árvore](https://github.com/Shadows-of-Fire/Apotheosis/tree/e825cd9dcb9a6fff5e163659812ff32390e343a6)); modlist `Gustavaopere/neoforge-rpg-skilltree@6dd67543e5f9093225778120d2a3236c3d7d5605`, blob `15bf19431be467532d97acd3d44ed5d567b44f36`, #030, upgrade bloqueado descrito em #033. [Modlist](https://github.com/Gustavaopere/neoforge-rpg-skilltree/blob/6dd67543e5f9093225778120d2a3236c3d7d5605/PROJECT-INSTRUCTIONS/modlist/modlist.md). Dossiê individual blob ea82780c430d257ca4f9e331d5ddd4e491516f2c. Dependências declaradas AA 2.10.1, AE 1.6.2, Spawners 1.4.0, Placebo 9.9.2. O escopo é o conteúdo nativo stock da versão declarada e suas rotas nas dependências declaradas, não todo conteúdo de addons, datapacks privados, ou qualquer instalação diferente. O snapshot 8.9.0 anterior é histórico, não prova de versão instalada atual. Grau dos 246 contratos ativos: PINNED_SOURCE_WITH_RELEASE_SHA_ONLY; sem nova paridade binária ou prova de carregamento físico.
