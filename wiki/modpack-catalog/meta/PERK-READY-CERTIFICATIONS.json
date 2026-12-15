@@ -93406,6 +93406,374 @@
           "reason": "Evidencia SHA-exata do classfile SpiritSpoilsPerk, bytecode reproduzivel."
         }
       }
+    },
+    "✅-bosses-rise/actions/helvar-sword-wave.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.2",
+      "artifact_sha1": "249a5f2ba43fd341d4a2831691c154d92aa5a12d",
+      "artifact_sha256": "9e230bd509e7aeb3af4c08125db0340734c0179d83483649a16e45c0ea085e8c",
+      "artifact_size_bytes": 23943105,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico da raiz Bosses'Rise helvar-sword-wave no JAR fisico 2.1.2; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/EXACT-2.1.2-ARTIFACT-ACTION-AUDIT.md",
+          "reason": "Identidade exata do JAR fisico/publisher (SHA-1/256, modId, versao) e fechamento do universo de 8 raizes player-owned."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/actions/helvar-sword-wave.md",
+          "reason": "KnightSwordItem.releaseUsing: calcula count por carga e cria SwordWaveEntity(s) com owner, baseDamage 5.0, shoot power 2.0, inaccuracy 0."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/actions/helvar-sword-wave.md",
+          "reason": "useDuration 1200; count 0 se <5 else min((held-5)/20*2+1,7); cooldown 80; baseDamage 5.0; knockback 0; shoot 2.0/0.0."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/actions/helvar-sword-wave.md",
+          "reason": "Projeteis na direcao do olhar (getLookAngle), origem eyeY-0.1; hit/area delegados ao SwordWaveEntity."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/actions/helvar-sword-wave.md",
+          "reason": "Cooldown 80 ticks; sem mana/XP."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/README.md",
+          "reason": "Boundary de autoridade: Bosses'Rise controla input/cooldown/entidades/settlement; Black Arcana nao replica nem duplica cooldown/custo."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/EXACT-2.1.2-ARTIFACT-ACTION-AUDIT.md",
+          "reason": "Segunda leitura local: hashes SHA-1/256 do JAR fisico + javap -private -s -c das classes de item no JAR instalado; evidencia de acao cruzada com auditoria de artefato exato."
+        }
+      }
+    },
+    "✅-bosses-rise/actions/pirate-crew-summon.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.2",
+      "artifact_sha1": "249a5f2ba43fd341d4a2831691c154d92aa5a12d",
+      "artifact_sha256": "9e230bd509e7aeb3af4c08125db0340734c0179d83483649a16e45c0ea085e8c",
+      "artifact_size_bytes": 23943105,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico da raiz Bosses'Rise pirate-crew-summon no JAR fisico 2.1.2; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/EXACT-2.1.2-ARTIFACT-ACTION-AUDIT.md",
+          "reason": "Identidade exata do JAR fisico/publisher (SHA-1/256, modId, versao) e fechamento do universo de 8 raizes player-owned."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/actions/pirate-crew-summon.md",
+          "reason": "PirateSaberItem.finishUsingItem: no servidor cria CrossbowPirateEntity e PirateRookEntity com owner UUID, equips e offsets +/-90 graus; aplica cooldown/awardStat/durabilidade."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/actions/pirate-crew-summon.md",
+          "reason": "useDuration 14; cooldown 80; hurtAndBreak 10 (nao criativo); offsets rotacao 1.5707964f; 2 entidades."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/actions/pirate-crew-summon.md",
+          "reason": "Sem alvo; summons posicionados relativos ao jogador (direita/esquerda)."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/actions/pirate-crew-summon.md",
+          "reason": "Cooldown 80 ticks e durabilidade 10; sem mana/XP."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/README.md",
+          "reason": "Boundary de autoridade: Bosses'Rise controla input/cooldown/entidades/settlement; Black Arcana nao replica nem duplica cooldown/custo."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/EXACT-2.1.2-ARTIFACT-ACTION-AUDIT.md",
+          "reason": "Segunda leitura local: hashes SHA-1/256 do JAR fisico + javap -private -s -c das classes de item no JAR instalado; evidencia de acao cruzada com auditoria de artefato exato."
+        }
+      }
+    },
+    "✅-bosses-rise/actions/sirok-earthquake.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.2",
+      "artifact_sha1": "249a5f2ba43fd341d4a2831691c154d92aa5a12d",
+      "artifact_sha256": "9e230bd509e7aeb3af4c08125db0340734c0179d83483649a16e45c0ea085e8c",
+      "artifact_size_bytes": 23943105,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico da raiz Bosses'Rise sirok-earthquake no JAR fisico 2.1.2; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/EXACT-2.1.2-ARTIFACT-ACTION-AUDIT.md",
+          "reason": "Identidade exata do JAR fisico/publisher (SHA-1/256, modId, versao) e fechamento do universo de 8 raizes player-owned."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/actions/sirok-earthquake.md",
+          "reason": "SandwormGauntletItem: onItemUseFirst seta mode earthquake em crouch+UP; onUseTickWithEarthquake roda server-side e chama SandColumnEntity.spawnSandColumn para ate 4 posicoes."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/actions/sirok-earthquake.md",
+          "reason": "Delay 30 ticks, intervalo 20 ticks, hurtAndBreak 10 por pulso, AABB 28x8x28, max 4 colunas, raio aleatorio 3..14, angle 2*pi*random."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/actions/sirok-earthquake.md",
+          "reason": "Busca LivingEntity em AABB ao redor do usuario (exclui self) e completa com pontos aleatorios; spawn em posicoes no nivel."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/actions/sirok-earthquake.md",
+          "reason": "Custo de durabilidade 10 por pulso; imobiliza usuario com MOVEMENT_SPEED/JUMP_STRENGTH ADD_VALUE -Infinity durante modo."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/README.md",
+          "reason": "Boundary de autoridade: Bosses'Rise controla input/cooldown/entidades/settlement; Black Arcana nao replica nem duplica cooldown/custo."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/EXACT-2.1.2-ARTIFACT-ACTION-AUDIT.md",
+          "reason": "Segunda leitura local: hashes SHA-1/256 do JAR fisico + javap -private -s -c das classes de item no JAR instalado; evidencia de acao cruzada com auditoria de artefato exato."
+        }
+      }
+    },
+    "✅-bosses-rise/actions/sirok-poison-barrage.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.2",
+      "artifact_sha1": "249a5f2ba43fd341d4a2831691c154d92aa5a12d",
+      "artifact_sha256": "9e230bd509e7aeb3af4c08125db0340734c0179d83483649a16e45c0ea085e8c",
+      "artifact_size_bytes": 23943105,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico da raiz Bosses'Rise sirok-poison-barrage no JAR fisico 2.1.2; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/EXACT-2.1.2-ARTIFACT-ACTION-AUDIT.md",
+          "reason": "Identidade exata do JAR fisico/publisher (SHA-1/256, modId, versao) e fechamento do universo de 8 raizes player-owned."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/actions/sirok-poison-barrage.md",
+          "reason": "SandwormGauntletItem: modo default poison_barrage; onPoisonBarrageStart aplica slow; releaseUsingWithPoisonBarrage calcula count/force e lanca PoisonSpitProjectileEntity server-side."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/actions/sirok-poison-barrage.md",
+          "reason": "Formulas: count=clamp((tick+4)/10,0,4), force=clamp(0.5+(tick-7)/5,0.5,1.0); slow MOVEMENT_SPEED ADD_MULTIPLIED_BASE 0.5."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/actions/sirok-poison-barrage.md",
+          "reason": "Disparo na direcao do olhar (eyePos/viewVector); alvos finais dependem do projetil (NAO VERIFICADO)."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/actions/sirok-poison-barrage.md",
+          "reason": "Sem mana/XP; custo principal e durabilidade/uso do item e slow temporario no caster durante carga."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/README.md",
+          "reason": "Boundary de autoridade: Bosses'Rise controla input/cooldown/entidades/settlement; Black Arcana nao replica nem duplica cooldown/custo."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/EXACT-2.1.2-ARTIFACT-ACTION-AUDIT.md",
+          "reason": "Segunda leitura local: hashes SHA-1/256 do JAR fisico + javap -private -s -c das classes de item no JAR instalado; evidencia de acao cruzada com auditoria de artefato exato."
+        }
+      }
+    },
+    "✅-bosses-rise/actions/skor-ice-slam-leap.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.2",
+      "artifact_sha1": "249a5f2ba43fd341d4a2831691c154d92aa5a12d",
+      "artifact_sha256": "9e230bd509e7aeb3af4c08125db0340734c0179d83483649a16e45c0ea085e8c",
+      "artifact_size_bytes": 23943105,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico da raiz Bosses'Rise skor-ice-slam-leap no JAR fisico 2.1.2; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main. Parametros internos de GauntletAttachment.onFall/onJump nao extraidos; identidade da raiz comprovada por eventos/animacoes.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/EXACT-2.1.2-ARTIFACT-ACTION-AUDIT.md",
+          "reason": "Identidade exata do JAR fisico/publisher (SHA-1/256, modId, versao) e fechamento do universo de 8 raizes player-owned."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/actions/skor-ice-slam-leap.md",
+          "reason": "IceGauntletItem.use inicia ATTACK_AND_HOLD; GauntletAttachment registra onJump(LivingJumpEvent) e preFall(LivingFallEvent)->onFall(ServerPlayer) com strings leap_smash_start/loop_air/hit e JUMP_AND_HOLD."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/actions/skor-ice-slam-leap.md",
+          "reason": "Constantes observaveis: ATTACK_AND_HOLD/JUMP_AND_HOLD/ATTACK_END e cadeia de eventos jump/fall; parametros internos do slam (dano/raio/impulso) NAO VERIFICADOS no corpo do attachment."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/actions/skor-ice-slam-leap.md",
+          "reason": "Gatilho por salto durante uso do item e settlement no pouso (evento de queda); alvo/area definidos no attachment (NAO VERIFICADO)."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/actions/skor-ice-slam-leap.md",
+          "reason": "Sem custo explicito no item alem do uso/hold; durabilidade/cooldown do slam NAO VERIFICADOS nesta ficha."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/README.md",
+          "reason": "Boundary de autoridade: Bosses'Rise controla input/cooldown/entidades/settlement; Black Arcana nao replica nem duplica cooldown/custo."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/EXACT-2.1.2-ARTIFACT-ACTION-AUDIT.md",
+          "reason": "Segunda leitura local: hashes SHA-1/256 do JAR fisico + javap -private -s -c das classes de item no JAR instalado; evidencia de acao cruzada com auditoria de artefato exato."
+        }
+      }
+    },
+    "✅-bosses-rise/actions/skor-ice-spike-wave.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.2",
+      "artifact_sha1": "249a5f2ba43fd341d4a2831691c154d92aa5a12d",
+      "artifact_sha256": "9e230bd509e7aeb3af4c08125db0340734c0179d83483649a16e45c0ea085e8c",
+      "artifact_size_bytes": 23943105,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico da raiz Bosses'Rise skor-ice-spike-wave no JAR fisico 2.1.2; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/EXACT-2.1.2-ARTIFACT-ACTION-AUDIT.md",
+          "reason": "Identidade exata do JAR fisico/publisher (SHA-1/256, modId, versao) e fechamento do universo de 8 raizes player-owned."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/actions/skor-ice-spike-wave.md",
+          "reason": "use/releaseUsing de IceGauntletItem: secondary use + sem cooldown + raycast COLLIDER; chama GauntletAttachment.iceWave com radius=min(charge/32+0.5,1.5)*12, count=min(charge,32), params 10.0f/1.0f."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/actions/skor-ice-spike-wave.md",
+          "reason": "Constantes/derivacoes: range=blockInteractionRange*1.1, charge=useDuration-remaining, radius/count formulas, iceWave args (10.0f,1.0f), hurtAndBreak 1, cooldown 80; hurtEnemy separado aplica frozenTicks=400."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/actions/skor-ice-spike-wave.md",
+          "reason": "Raycast de bloco (ClipContext COLLIDER/NONE) a partir do eyePos; hit MISS cancela; ajuste de pitch para +-85 graus."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/actions/skor-ice-spike-wave.md",
+          "reason": "Cooldown 80 ticks (addCooldown) e durabilidade 1 por disparo; sem custo de mana/XP no item."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/README.md",
+          "reason": "Boundary de autoridade: Bosses'Rise controla input/cooldown/entidades/settlement; Black Arcana nao replica nem duplica cooldown/custo."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/EXACT-2.1.2-ARTIFACT-ACTION-AUDIT.md",
+          "reason": "Segunda leitura local: hashes SHA-1/256 do JAR fisico + javap -private -s -c das classes de item no JAR instalado; evidencia de acao cruzada com auditoria de artefato exato."
+        }
+      }
+    },
+    "✅-bosses-rise/actions/undying-tentacle-hook.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.2",
+      "artifact_sha1": "249a5f2ba43fd341d4a2831691c154d92aa5a12d",
+      "artifact_sha256": "9e230bd509e7aeb3af4c08125db0340734c0179d83483649a16e45c0ea085e8c",
+      "artifact_size_bytes": 23943105,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico da raiz Bosses'Rise undying-tentacle-hook no JAR fisico 2.1.2; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/EXACT-2.1.2-ARTIFACT-ACTION-AUDIT.md",
+          "reason": "Identidade exata do JAR fisico/publisher (SHA-1/256, modId, versao) e fechamento do universo de 8 raizes player-owned."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/actions/undying-tentacle-hook.md",
+          "reason": "UndyingTentacleItem.use (sem secondary use): triggerAnim whip, server-side cooldown 40, hurtAndBreak 1, busca entidade em AABB inflate 40 ou fallback clip de bloco 40 e puxa com fator 0.25."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/actions/undying-tentacle-hook.md",
+          "reason": "Range 40 (AABB e clip), cooldown 40, hurtAndBreak 1, pull factor 0.25 para fallback de bloco."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/actions/undying-tentacle-hook.md",
+          "reason": "Selecao por entidade mais proxima na AABB 40 ou bloco COLLIDER no raycast de 40 blocos."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/actions/undying-tentacle-hook.md",
+          "reason": "Cooldown 40 ticks e durabilidade 1 por uso."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/README.md",
+          "reason": "Boundary de autoridade: Bosses'Rise controla input/cooldown/entidades/settlement; Black Arcana nao replica nem duplica cooldown/custo."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/EXACT-2.1.2-ARTIFACT-ACTION-AUDIT.md",
+          "reason": "Segunda leitura local: hashes SHA-1/256 do JAR fisico + javap -private -s -c das classes de item no JAR instalado; evidencia de acao cruzada com auditoria de artefato exato."
+        }
+      }
+    },
+    "✅-bosses-rise/actions/undying-tentacle-summon.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.2",
+      "artifact_sha1": "249a5f2ba43fd341d4a2831691c154d92aa5a12d",
+      "artifact_sha256": "9e230bd509e7aeb3af4c08125db0340734c0179d83483649a16e45c0ea085e8c",
+      "artifact_size_bytes": 23943105,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico da raiz Bosses'Rise undying-tentacle-summon no JAR fisico 2.1.2; nao homologa mutacao, config efetiva, QA fisico, universo integral do provider nem implementacao na main.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/EXACT-2.1.2-ARTIFACT-ACTION-AUDIT.md",
+          "reason": "Identidade exata do JAR fisico/publisher (SHA-1/256, modId, versao) e fechamento do universo de 8 raizes player-owned."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/actions/undying-tentacle-summon.md",
+          "reason": "UndyingTentacleItem secondary use: startUsingItem+som charging; finishUsingItem spawna GhostTentacleEntity nas 4 direcoes cardeais (dist 3) com owner UUID; releaseUsing aplica cooldown/anim end."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/actions/undying-tentacle-summon.md",
+          "reason": "getUseDuration 40; distancia 3.0; cooldown 40 sucesso/release e 10 falha; AABB smash 3.0; knockup +3.0Y quando distancia <3."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/actions/undying-tentacle-summon.md",
+          "reason": "Spawn condicionado a noBlockCollision; alvos do knockup sao entidades na AABB inflate 3.0."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/actions/undying-tentacle-summon.md",
+          "reason": "Cooldown 40/10 ticks; sem custo de mana/XP; consumo de durabilidade nao observado no fluxo summon (hook usa hurtAndBreak)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/README.md",
+          "reason": "Boundary de autoridade: Bosses'Rise controla input/cooldown/entidades/settlement; Black Arcana nao replica nem duplica cooldown/custo."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/EXACT-2.1.2-ARTIFACT-ACTION-AUDIT.md",
+          "reason": "Segunda leitura local: hashes SHA-1/256 do JAR fisico + javap -private -s -c das classes de item no JAR instalado; evidencia de acao cruzada com auditoria de artefato exato."
+        }
+      }
     }
   },
   "providers": {
@@ -96223,6 +96591,41 @@
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
       "scope_note": "Universo semantico estatico comprovado: 7 familias de equipamento (Cinder, Elemancer, Lava, Mire, Silt, Tempest, Vapor) com 105 items (7 foci + 7 essences + 7 bangles + 84 armors), 33 ArmorMaterials, 3 PerkSlots (4,5,6), 1 local RecipeType. 0 glyphs, 0 provider-owned perks. Registries source-pinned, NO_MUTATION, QA NOT_TESTED."
+    },
+    "✅-bosses-rise": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "2.1.2",
+      "artifact_sha1": "249a5f2ba43fd341d4a2831691c154d92aa5a12d",
+      "artifact_sha256": "9e230bd509e7aeb3af4c08125db0340734c0179d83483649a16e45c0ea085e8c",
+      "artifact_size_bytes": 23943105,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "universe_scope": "8 player-owned supernatural action roots confirmed by exact physical/publisher artifact audit (IceGauntletItem/SandwormGauntletItem/UndyingTentacleItem/KnightSwordItem/PirateSaberItem); non-action items and passive/proc/boss-AI excluded per audit.",
+      "scope_note": "Provider integralmente catalogado no nivel 2 para as 8 raizes de acao sobrenatural player-owned confirmadas no artefato exato 2.1.2. Nao homologa hooks mutadores, QA fisico/runtime, nem implementacao em Black Arcana.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/EXACT-2.1.2-ARTIFACT-ACTION-AUDIT.md",
+          "reason": "Identidade exata do JAR fisico/publisher (SHA-1/256, modId, versao) e fechamento do universo de 8 raizes player-owned."
+        },
+        "behavior": null,
+        "parameters": null,
+        "targeting": null,
+        "costs": null,
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/README.md",
+          "reason": "Boundary de autoridade: Bosses'Rise controla input/cooldown/entidades/settlement; Black Arcana nao replica nem duplica cooldown/custo."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-bosses-rise/EXACT-2.1.2-ARTIFACT-ACTION-AUDIT.md",
+          "reason": "Segunda leitura local: hashes SHA-1/256 do JAR fisico + javap -private -s -c das classes de item no JAR instalado; evidencia de acao cruzada com auditoria de artefato exato."
+        }
+      }
     }
   },
   "known_rosters": {
