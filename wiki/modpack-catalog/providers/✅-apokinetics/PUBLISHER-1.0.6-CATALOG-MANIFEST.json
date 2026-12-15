@@ -1,0 +1,3426 @@
+{
+  "schema_version": 1,
+  "claim_scope": "CATALOG_PUBLISHER_ARTIFACT_SCOPE_ONLY",
+  "version": "1.0.6",
+  "artifact_sha1": "8af4fc7fb17f4d60ead9d0c098d0650d6fdefa68",
+  "artifact_sha256": "ca4f24cec8f5c9b5126989967498bb4857225a062f183e54000f17a4ca2a74fb",
+  "artifact_size_bytes": 1323324,
+  "installed_artifact_identity": "NOT_VERIFIED",
+  "physical_qa": "NOT_TESTED",
+  "mutating_hook": "NOT_VERIFIED",
+  "publisher": {
+    "mod_id": "apokinetics",
+    "display_name": "Create: Apokinetics",
+    "loader": "neoforge",
+    "minecraft": "1.21.1",
+    "source": "CurseForge publisher file 8790422 in project 1606442 (1.0.6, NeoForge 1.21.1), cross-identical to Modrinth project jRFvnLpf version En6Zf987 by SHA-1; the installed MODS_PATH copy is the divergent 1.0.12 and is out of scope"
+  },
+  "scope_note": "Frozen publisher artifact documentation for Create: Apokinetics 1.0.6. 17 canonical object cards cover the static catalog scope (12 machine gem capability types, Rotation, Factory Locator, Factory Scanner, Kinetic Pylon, Machine Sockets); all 17 ledger certifications are COMPLETE_PERK_READY at 1.0.6 with SHA-exact publisher artifact evidence, universe closed. Hooks/QA remain NOT_VERIFIED/NOT_TESTED. No runtime mutation.",
+  "cards": {
+    "✅-apokinetics/conveyance.md": "cba1991660de62537a65970907e6c19ea75a08ea548103ed6b722d0c45d3e038",
+    "✅-apokinetics/equilibrium.md": "d70bee4c3477f9d20d7fdbefbfa9f4f722ff4a28db879460ead02f02aa67c603",
+    "✅-apokinetics/extension.md": "96cebdcd2f412eabb7ff8cb63f8f4532d4f26e77dce279d76fb2d7f1f97548d4",
+    "✅-apokinetics/factory-locator.md": "43dba14f1a05d4bbf9e6fa66ef5b97cb2a3f80350fbb1154122878e69a7fd339",
+    "✅-apokinetics/factory-scanner.md": "bd7afcbbd2a8eea1c6ce49830d55d0f332011509dc677bc698b0672b79b6da36",
+    "✅-apokinetics/flowing.md": "f1db105185c15d5afbff84bb42e8693cc14cc5f259993a7997f590e1d40fdf46",
+    "✅-apokinetics/frostwork.md": "55d13c00705e2fdb57e866f0a099367655aa4b68bb9fa34955e5fec9dfddf188",
+    "✅-apokinetics/ignition.md": "c9cbd2f3a1f2c3bcc1e255a46e1cd3a240adb167d0034ed2fe0ba84c5473e377",
+    "✅-apokinetics/impact.md": "9224afe1abb9032c86a2575e70b110a5e6cbfb30f0b9ada5cf23f33aba72d2e5",
+    "✅-apokinetics/kinetic-pylon.md": "8d92cfd9e1d4039cc8f5e93a545da25b69a58f35edf92b53d1bf4018d867f486",
+    "✅-apokinetics/machine-sockets.md": "e6c06e662b7c5991957b42e01beed2777da301e1bc9c6f7ce9b215a9aa683037",
+    "✅-apokinetics/momentum.md": "ca0eb31ab69809179f0bed79752b580d4c221682ce83c757304d091bb333c1aa",
+    "✅-apokinetics/precision.md": "621eb13b77c3db792f08cc4796e0adb09962a9267d0cce0a01f28af053044f2c",
+    "✅-apokinetics/rotation.md": "8b47b3bbd92b1f9cc13973da588f97abc5f0642a6c507d4e3e3bb1bf36bc4e60",
+    "✅-apokinetics/rupture.md": "df8aaf777aee3db2fad467d4dfd0e399b8834e1992b7d636868bb0c65656ab1c",
+    "✅-apokinetics/velocity.md": "4ea84657c021b02f59065dd6f161c97fd204356f56bd5ed60b36f7619998cb08",
+    "✅-apokinetics/yielding.md": "a4da7dfaecce23bc2d2cf5c8080ea3daa61ab64d712b2ea3d31a4c3374d4ae20"
+  },
+  "catalog_objects": {
+    "conveyance": "✅-apokinetics/conveyance.md",
+    "equilibrium": "✅-apokinetics/equilibrium.md",
+    "extension": "✅-apokinetics/extension.md",
+    "factory-locator": "✅-apokinetics/factory-locator.md",
+    "factory-scanner": "✅-apokinetics/factory-scanner.md",
+    "flowing": "✅-apokinetics/flowing.md",
+    "frostwork": "✅-apokinetics/frostwork.md",
+    "ignition": "✅-apokinetics/ignition.md",
+    "impact": "✅-apokinetics/impact.md",
+    "kinetic-pylon": "✅-apokinetics/kinetic-pylon.md",
+    "machine-sockets": "✅-apokinetics/machine-sockets.md",
+    "momentum": "✅-apokinetics/momentum.md",
+    "precision": "✅-apokinetics/precision.md",
+    "rotation": "✅-apokinetics/rotation.md",
+    "rupture": "✅-apokinetics/rupture.md",
+    "velocity": "✅-apokinetics/velocity.md",
+    "yielding": "✅-apokinetics/yielding.md"
+  },
+  "aggregates": {
+    "apokinetics-1.0.6-jar-archive": {
+      "reason": "Aggregate archive entry covering all 396 non-directory files in apokinetics-1.0.6.jar (273 classes, 123 non-class resources, 63 directory entries inventoried separately); individual object cards provide per-object static contracts and evidence.",
+      "evidence": "✅-apokinetics/EXACT-1.0.6-BINARY-SEMANTIC-AUDIT.md"
+    }
+  },
+  "artifact_files": [
+    {
+      "path": "META-INF/MANIFEST.MF",
+      "sha256": "566ad1a80220026d05099562645ce968ff0e7c36cde22634332605bb34cc3eff",
+      "bytes": 25,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "conveyance"
+      ]
+    },
+    {
+      "path": "META-INF/neoforge.mods.toml",
+      "sha256": "5efc0c2608fccd5311f0711fbbc714b06f636d5b5713b7f5dd9c30fd97e97529",
+      "bytes": 1259,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "equilibrium"
+      ]
+    },
+    {
+      "path": "apokinetics.mixins.json",
+      "sha256": "1199ec685ad19e48d778d2592f5e8cb636f44f67bd4c6d919b26b3f67b004c65",
+      "bytes": 2838,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "extension"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/blockstates/apokinetic_table.json",
+      "sha256": "1b9dafc111b7d6112d9caf8497332b4b9b67e2450f343404fc4e48ee7e5de351",
+      "bytes": 91,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "factory-locator"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/blockstates/kinetic_pylon.json",
+      "sha256": "f88a68ca8a51f85a16ed32e884bce4053644e3b29443c1a72bee32e8161e80fb",
+      "bytes": 89,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "factory-scanner"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/lang/en_us.json",
+      "sha256": "10d3f339d284d30007636991ba0cca3a1e2a4db94af739287cc757c7839c7950",
+      "bytes": 33760,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "flowing"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/models/block/apokinetic_table.json",
+      "sha256": "00fd31b08bbf60faf2b9d47ce8cdd11465c137faed18159018db426379096071",
+      "bytes": 169,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "frostwork"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/models/block/apokinetic_table/arm_bottom.json",
+      "sha256": "05b28b3557e99d807d6bd7ba77f12b0b63a62fab287503fa5ad1c565921eb553",
+      "bytes": 8923,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "ignition"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/models/block/apokinetic_table/arm_top.json",
+      "sha256": "24d4d1327b5ab31b0b0a972f94ecdd37424ae61eb3d07410fad194bf995754b7",
+      "bytes": 8932,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "impact"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/models/block/apokinetic_table/axis.json",
+      "sha256": "625513728f6dfcdc25da57cb29071d4f870dc57ae88eee00cae5fa24745bd2e6",
+      "bytes": 1290,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "kinetic-pylon"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/models/block/apokinetic_table/base_top.json",
+      "sha256": "049cdfb2c01297a015b3944da3d32a9bd7fbf0ee76684f22e84f9026279ad8ff",
+      "bytes": 7347,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "machine-sockets"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/models/block/apokinetic_table_item.json",
+      "sha256": "774b7ee9f023bc07c0de62424d9e45a95aabcabc0e52270a71f91e6ac1555819",
+      "bytes": 38616,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "momentum"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/models/block/kinetic_pylon.json",
+      "sha256": "06c5593001edff9ac4d8bb92863002483bf41d4e1987d60bfe65598e6ad13060",
+      "bytes": 1530,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "precision"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/models/block/kinetic_pylon/cogwheel.json",
+      "sha256": "1c0bf2ab24d97fdf7621b1d7d13643743243776d8c20d93c6f64543ca4bca547",
+      "bytes": 50,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "rotation"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/models/block/kinetic_pylon/create_cogwheel.json",
+      "sha256": "1c0bf2ab24d97fdf7621b1d7d13643743243776d8c20d93c6f64543ca4bca547",
+      "bytes": 50,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "rupture"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/models/item/apokinetic_shard.json",
+      "sha256": "6591aff0905fe9f3cb4d3d457bd84bbdf1b876878358085b11ca5dc7d7fa3d54",
+      "bytes": 114,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "velocity"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/models/item/apokinetic_table.json",
+      "sha256": "e2e736969214888632804ec645e859f22b334ac099c291b538fcd54567423e65",
+      "bytes": 57,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "yielding"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/models/item/apokinetic_wrench.json",
+      "sha256": "8bba0cbce5f6727aac760711ece665710dda03897253db04a076d0c9eeb893dd",
+      "bytes": 58,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "conveyance"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/models/item/apokinetic_wrench/gear.json",
+      "sha256": "f4012cd88831cecd0a41e8c9c27b79f8805f6500cf64aed5f53e7394d311dc48",
+      "bytes": 163,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "equilibrium"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/models/item/apokinetic_wrench/item.json",
+      "sha256": "b6db3e83359fa393ab491b3c29394d09aafb255c8929a92627e72c8ffccbf607",
+      "bytes": 163,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "extension"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/models/item/factory_locator.json",
+      "sha256": "0578fc28db10a294d65912bba7ab2e4dc992c3b955d7bfcb46c974dd942b090e",
+      "bytes": 113,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "factory-locator"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/models/item/factory_scanner.json",
+      "sha256": "04f097ed92db50a8adda16e673981dda52dcbefeb7c2775e5f02cf912690ddc4",
+      "bytes": 113,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "factory-scanner"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/models/item/kinetic_pylon.json",
+      "sha256": "4019e03f34766c586f001f77370a4e1fc3ff9b5b15b837e9a6fa699a702725bc",
+      "bytes": 50,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "flowing"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/textures/block/apokinetic_table.png",
+      "sha256": "756f65657929c30f05ee63dd5c6ec3414935518847571ad3b070a21d61995cb8",
+      "bytes": 4109,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "frostwork"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/textures/block/apokinetic_table.png.mcmeta",
+      "sha256": "965526b97e676489782cb0fc16d1f4f898df6a5d61d2c8c2c52961bf225eb800",
+      "bytes": 60,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "ignition"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/textures/block/kinetic_pylon_front.png",
+      "sha256": "94bce7d037a7b1e5caddf686afcfd4e8741a38249e25e786d103cf226e786cc2",
+      "bytes": 841,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "impact"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/textures/block/kinetic_pylon_sides.png",
+      "sha256": "de82ccb1c7498bd8e831b84276215a40bdd83e178a52afacb743a44d4eb54396",
+      "bytes": 722,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "kinetic-pylon"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/textures/block/kinetic_pylon_top.png",
+      "sha256": "2574973c711561693a24b0aa2f95a2d44184a6b244c5cf1bf78ad2ad5ecdd656",
+      "bytes": 822,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "machine-sockets"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/textures/gui/container/apokinetic_table_gui.png",
+      "sha256": "01343c163f132c05e143acfc61786934f7fd84f9ec26de4ea7c1b50a5f1a42b0",
+      "bytes": 5994,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "momentum"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/textures/gui/container/enchanted_wrench_gui.png",
+      "sha256": "0c1159af500b9fb3da44a45618bbb29519f795f876bb2e4bb012b9be6c34d619",
+      "bytes": 5532,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "precision"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/textures/item/apokinetic_shard.png",
+      "sha256": "61bd991e99538f81189ca2d4813b4d5945f948879be5fd73f7fa477c4cbf04c9",
+      "bytes": 641,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "rotation"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/textures/item/apokinetic_wrench.png",
+      "sha256": "601b677d97083e9c313a4399fc45835b767dcfe7b51ff48796063cc7a1a17b0d",
+      "bytes": 897,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "rupture"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/textures/item/factory_locator.png",
+      "sha256": "29272759a423d3c1568987912515782de3ed6ddebcb5fcbfef1985c6def2d6b1",
+      "bytes": 806,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "velocity"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/textures/item/factory_scanner.png",
+      "sha256": "b816e9d47c0fa0c6764304a7d334dced4d809cbb8c269a8b9d78e22f4ad7817f",
+      "bytes": 912,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "yielding"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/textures/item/gems/conveyance_gem.png",
+      "sha256": "4e1904d6feb95f0cb717e5f14f55f0c97f44f8fc596c9dea68149b19897aae2b",
+      "bytes": 632,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "conveyance"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/textures/item/gems/equilibrium_gem.png",
+      "sha256": "2c0a2377488b003cc4cff67a1173f390dbc7ca30a6c1ee262abec79b65f08426",
+      "bytes": 544,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "equilibrium"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/textures/item/gems/extension_gem.png",
+      "sha256": "eefa616d5b20ead7059f6217b0136fb1467a7a0e82b6237995820c421bd57f2b",
+      "bytes": 601,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "extension"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/textures/item/gems/flowing_gem.png",
+      "sha256": "9ae6c9cb1d4de309458c36e5fc33a5fc2974a22253580b62c2fbde60d03cb3fe",
+      "bytes": 4694,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "factory-locator"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/textures/item/gems/flowing_gem.png.mcmeta",
+      "sha256": "e9b8025fde1b09b0a4d2a38427b04f98f28a593045be6d177eb2b29164c872b0",
+      "bytes": 44,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "factory-scanner"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/textures/item/gems/frostwork_gem.png",
+      "sha256": "474bd2717c48c3c8820ae9127d6feb826ddac9e12fad549b14ca8b52a81070c2",
+      "bytes": 616,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "flowing"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/textures/item/gems/ignition_gem.png",
+      "sha256": "710ff787ff24c8a8dadee1578772279ce9079535c47f25bdcf7882560212c62f",
+      "bytes": 4515,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "frostwork"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/textures/item/gems/ignition_gem.png.mcmeta",
+      "sha256": "e9b8025fde1b09b0a4d2a38427b04f98f28a593045be6d177eb2b29164c872b0",
+      "bytes": 44,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "ignition"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/textures/item/gems/impact_gem.png",
+      "sha256": "ebf2bf6891a52d5fc0378c3c8c5be717caddf326b6f4ff1a9ee889fd307ac7ae",
+      "bytes": 591,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "impact"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/textures/item/gems/machine_gem_placeholder.png",
+      "sha256": "d17ebf13604c96bddc8969e40467bfebaaaeec66764edacde5f1bdbe43f4a31b",
+      "bytes": 202,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "kinetic-pylon"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/textures/item/gems/momentum_gem.png",
+      "sha256": "1959708aa06985ac0ce8cdb3e6d27c747bd215da52b240dedd6215053689b377",
+      "bytes": 1152,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "machine-sockets"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/textures/item/gems/momentum_gem.png.mcmeta",
+      "sha256": "b4297339c84c86a52c920f0314557de6d9fca46beac3940817c5185387f7cd73",
+      "bytes": 30,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "momentum"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/textures/item/gems/precision_gem.png",
+      "sha256": "0afbf8bc82bd677be34f9ff124dc3d6a4ede5b415c447635403eba54f08ba2c4",
+      "bytes": 741,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "precision"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/textures/item/gems/rupture_gem.png",
+      "sha256": "cff018dd0057a74e41cb541e845561e83480ac6102f3e551bf8434e7a6981eab",
+      "bytes": 1105,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "rotation"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/textures/item/gems/rupture_gem.png.mcmeta",
+      "sha256": "e9b8025fde1b09b0a4d2a38427b04f98f28a593045be6d177eb2b29164c872b0",
+      "bytes": 44,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "rupture"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/textures/item/gems/velocity_gem.png",
+      "sha256": "f9800c1a433dd07dd745469ad48d5fe75a9739d8df7a096fc9d8f99498c2e597",
+      "bytes": 840,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "velocity"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/textures/item/gems/yield_gem.png",
+      "sha256": "3692ad20b7ab321f8ead262274e69434b913c3039b8921a6faf157b1ba0daf3f",
+      "bytes": 590,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "yielding"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/textures/misc/pylon_aether.png",
+      "sha256": "c2cd7db1afb8c36e05fa3cc0995bf3735964702165f181ad9a4425d4cb2f72c6",
+      "bytes": 16290,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "conveyance"
+      ]
+    },
+    {
+      "path": "assets/apokinetics/textures/misc/pylon_aether_orb.png",
+      "sha256": "a6f8c4b45ef7e935ff07a4cf9e7a72528e2b7fe2d99eda85b6d7c8c17a7eaa26",
+      "bytes": 8094,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "equilibrium"
+      ]
+    },
+    {
+      "path": "assets/apokinetics_logo.png",
+      "sha256": "a08d095954bf765503d20802e1f1109e951a68c490ced1b2d6e875b91bbbe849",
+      "bytes": 472481,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "extension"
+      ]
+    },
+    {
+      "path": "assets/apotheosis/models/item/gems/apokinetics/conveyance.json",
+      "sha256": "facbeedebdbd240adc6446efe889cc94765227c6c98f8d94230eb3e9986cd565",
+      "bytes": 107,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "factory-locator"
+      ]
+    },
+    {
+      "path": "assets/apotheosis/models/item/gems/apokinetics/equilibrium.json",
+      "sha256": "d2925376c3a2e58e89e7136c5e8bc8a6c568d5e1ccfc85e210300e3bd5f6ad12",
+      "bytes": 108,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "factory-scanner"
+      ]
+    },
+    {
+      "path": "assets/apotheosis/models/item/gems/apokinetics/extension.json",
+      "sha256": "bf30987f72e3f669ed0c48a7ccd9c968fd83feb8998f941c48466d4c301c5760",
+      "bytes": 106,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "flowing"
+      ]
+    },
+    {
+      "path": "assets/apotheosis/models/item/gems/apokinetics/flowing.json",
+      "sha256": "8e94ad48609964b0e42c23158250ab7d9951ed790eac6005d9d97d5628411933",
+      "bytes": 116,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "frostwork"
+      ]
+    },
+    {
+      "path": "assets/apotheosis/models/item/gems/apokinetics/frostwork.json",
+      "sha256": "71f038d64671606640743f9fbb9fd627e275ebf48a9021e776e62fd05a261e80",
+      "bytes": 106,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "ignition"
+      ]
+    },
+    {
+      "path": "assets/apotheosis/models/item/gems/apokinetics/ignition.json",
+      "sha256": "b77a35ddf36be30424dbc63daf315221f60534f983c1a252e46158de4c9a4b21",
+      "bytes": 105,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "impact"
+      ]
+    },
+    {
+      "path": "assets/apotheosis/models/item/gems/apokinetics/impact.json",
+      "sha256": "05fcd2776a57c0cbdeec562755b7d96953d24b06be0c4e938d7928387ef698fd",
+      "bytes": 103,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "kinetic-pylon"
+      ]
+    },
+    {
+      "path": "assets/apotheosis/models/item/gems/apokinetics/momentum.json",
+      "sha256": "4af29ad0a6382fecc7d870719c5a9250af64252e9990cbbbe097c1387c27bd76",
+      "bytes": 105,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "machine-sockets"
+      ]
+    },
+    {
+      "path": "assets/apotheosis/models/item/gems/apokinetics/precision.json",
+      "sha256": "a2d2b62b8ca9877142e96bb94be332330be52c7380043da9839cfb85b15d8b72",
+      "bytes": 106,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "momentum"
+      ]
+    },
+    {
+      "path": "assets/apotheosis/models/item/gems/apokinetics/rupture.json",
+      "sha256": "b96a342ca782492ca7890c9f16036e26c90426d6c96be5e57516747ebfa7f66b",
+      "bytes": 104,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "precision"
+      ]
+    },
+    {
+      "path": "assets/apotheosis/models/item/gems/apokinetics/velocity.json",
+      "sha256": "6df490290cd70cb6d3aa9098e5a592808e3f4d1abf429b46651438647351d64b",
+      "bytes": 105,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "rotation"
+      ]
+    },
+    {
+      "path": "assets/apotheosis/models/item/gems/apokinetics/yielding.json",
+      "sha256": "8e94ad48609964b0e42c23158250ab7d9951ed790eac6005d9d97d5628411933",
+      "bytes": 116,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "rupture"
+      ]
+    },
+    {
+      "path": "assets/apotheosis/models/item/gems/conveyance.json",
+      "sha256": "facbeedebdbd240adc6446efe889cc94765227c6c98f8d94230eb3e9986cd565",
+      "bytes": 107,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "velocity"
+      ]
+    },
+    {
+      "path": "assets/apotheosis/models/item/gems/equilibrium.json",
+      "sha256": "d2925376c3a2e58e89e7136c5e8bc8a6c568d5e1ccfc85e210300e3bd5f6ad12",
+      "bytes": 108,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "yielding"
+      ]
+    },
+    {
+      "path": "assets/apotheosis/models/item/gems/extension.json",
+      "sha256": "bf30987f72e3f669ed0c48a7ccd9c968fd83feb8998f941c48466d4c301c5760",
+      "bytes": 106,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "conveyance"
+      ]
+    },
+    {
+      "path": "assets/apotheosis/models/item/gems/flowing.json",
+      "sha256": "b306a62cb71e981fe41ee305c58bc299f5fb20c8039645a5ee528ed16872c0f4",
+      "bytes": 104,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "equilibrium"
+      ]
+    },
+    {
+      "path": "assets/apotheosis/models/item/gems/frostwork.json",
+      "sha256": "71f038d64671606640743f9fbb9fd627e275ebf48a9021e776e62fd05a261e80",
+      "bytes": 106,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "extension"
+      ]
+    },
+    {
+      "path": "assets/apotheosis/models/item/gems/ignition.json",
+      "sha256": "b77a35ddf36be30424dbc63daf315221f60534f983c1a252e46158de4c9a4b21",
+      "bytes": 105,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "factory-locator"
+      ]
+    },
+    {
+      "path": "assets/apotheosis/models/item/gems/impact.json",
+      "sha256": "05fcd2776a57c0cbdeec562755b7d96953d24b06be0c4e938d7928387ef698fd",
+      "bytes": 103,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "factory-scanner"
+      ]
+    },
+    {
+      "path": "assets/apotheosis/models/item/gems/momentum.json",
+      "sha256": "4af29ad0a6382fecc7d870719c5a9250af64252e9990cbbbe097c1387c27bd76",
+      "bytes": 105,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "flowing"
+      ]
+    },
+    {
+      "path": "assets/apotheosis/models/item/gems/precision.json",
+      "sha256": "a2d2b62b8ca9877142e96bb94be332330be52c7380043da9839cfb85b15d8b72",
+      "bytes": 106,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "frostwork"
+      ]
+    },
+    {
+      "path": "assets/apotheosis/models/item/gems/rupture.json",
+      "sha256": "b96a342ca782492ca7890c9f16036e26c90426d6c96be5e57516747ebfa7f66b",
+      "bytes": 104,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "ignition"
+      ]
+    },
+    {
+      "path": "assets/apotheosis/models/item/gems/velocity.json",
+      "sha256": "6df490290cd70cb6d3aa9098e5a592808e3f4d1abf429b46651438647351d64b",
+      "bytes": 105,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "impact"
+      ]
+    },
+    {
+      "path": "assets/apotheosis/models/item/gems/yielding.json",
+      "sha256": "edba96fd498840ba617c6b809f4a9bf6fd378a1aca33d54bf6ca933f636331cb",
+      "bytes": 102,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "kinetic-pylon"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/Apokinetics.class",
+      "sha256": "fa86792d5eb24f19eb1192e630b49195118830bdfbdc923ba928c9e9d03ce9c7",
+      "bytes": 5225,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/client/AKPartialModels.class",
+      "sha256": "6672a1180dc92d73b858cf2322f1a4ac7eb854dc17a6622b64167cf9df48aa55",
+      "bytes": 2731,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/client/AKRenderTypes.class",
+      "sha256": "f313c9bb0a0a9837fc5af6089d81d1d2c74257b2a81d9ca9842b4604899212f8",
+      "bytes": 8966,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/client/ApokineticTableRenderer$ClientFxState.class",
+      "sha256": "4b3e2aa1629909cee7cefaa3abbf4aa2972f4f1a1d6f21a010a1d081225016b4",
+      "bytes": 1005,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/client/ApokineticTableRenderer.class",
+      "sha256": "9cd28e10d869a0527a42386656f9a7a8dbd42003a12975b546dfa3b56db2c246",
+      "bytes": 19297,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/client/ApokineticWrenchItemRenderer.class",
+      "sha256": "20e6a4f25aae8ac962a2b4b611683cf58984c4963e7173e02609f67befbfebf2",
+      "bytes": 2651,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/client/ApokineticsClient.class",
+      "sha256": "1b7c23a62a36e19987693a169871a60e9e67087a9e5c2df881f62768c077203c",
+      "bytes": 7832,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/client/DonationPromptClient.class",
+      "sha256": "31775f83bc63e06eea532b2da41eeb251624709d92a95d6740a833f9b692e246",
+      "bytes": 8623,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/client/DonationPromptPreferences.class",
+      "sha256": "470d9e91952c4eab2258140a58737651e37ff8593b0b301141deca5393a674f1",
+      "bytes": 4838,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/client/FactoryLocatorClient$CameraTurn.class",
+      "sha256": "003161283cfdb026d1222cb825c3806300ea83aeb5abf7e8eb66db0e74b294ea",
+      "bytes": 2350,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/client/FactoryLocatorClient$Candidate.class",
+      "sha256": "cd8fe5caca3428c6f6be8afe273d50de853cc0492f1ffc198f7c671a04b751dc",
+      "bytes": 7837,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/client/FactoryLocatorClient$DepotRenderMethod.class",
+      "sha256": "97e53a2b77aa593c73877eac5580203456f48a153c3f1d75ee3ea861d8f057e0",
+      "bytes": 1918,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/client/FactoryLocatorClient$DepotRendererCompat.class",
+      "sha256": "efa230e9ff643a06cc61a0c58fa3e2e530fdb8a636c5115aca459365f132b611",
+      "bytes": 4112,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/client/FactoryLocatorClient$DiscardingVertexConsumer.class",
+      "sha256": "92d2d2306a8fb801b4706fa01f41e8f999cc0ec4bf798b5eaa93b3f3b14fb23c",
+      "bytes": 1413,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/client/FactoryLocatorClient$LocatorRenderTypes.class",
+      "sha256": "4cc92711a41dca698de88e72b431dc467d68e34a0b2c9ef45b5388ffdcef64a4",
+      "bytes": 5119,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/client/FactoryLocatorClient$OutlineOnlyBufferSource.class",
+      "sha256": "e9fde1d845c701dd7776318f126a337d2a63ecedeca8a474329b81844b472e9e",
+      "bytes": 3302,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/client/FactoryLocatorClient$Rotation.class",
+      "sha256": "00981dd9cb3c6bb8df0d103422fe38345ec51fd66e49138a654e7f4d8e1def29",
+      "bytes": 1763,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/client/FactoryLocatorClient$TrackedItem.class",
+      "sha256": "be0efe62e415c95b05f5646e5af3b7dfd34b8b595f8ec32bcc480c863abf2b35",
+      "bytes": 2280,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/client/FactoryLocatorClient$TrackingMode.class",
+      "sha256": "3185d56490494b5d6823ae8f6fa39211bd619d6c77996f03148baba1d4fa1483",
+      "bytes": 1472,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/client/FactoryLocatorClient.class",
+      "sha256": "c33db6566db08ba584f7db37d0ca0447fa55681a84c2497affc95bc4931eec78",
+      "bytes": 56819,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/client/FactoryLocatorColorScreen$ColorChoice.class",
+      "sha256": "cf90aba88e878d6e0ff6f5be482016a23a8edb6d75c817da7595f2eebfb514e0",
+      "bytes": 1850,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/client/FactoryLocatorColorScreen.class",
+      "sha256": "8fcbded7914f76312f8d5d63e8b67cf6870b2447ad28f17e2ce8600135708630",
+      "bytes": 12485,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/client/FactoryLocatorColorWheelScreen.class",
+      "sha256": "deedb0bf3b064397a4fcabddebb9778e2782d74a5bacd60bb2d461e575705d01",
+      "bytes": 26748,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/client/FactoryScannerClient.class",
+      "sha256": "35b62a337ef37df6ce45ad35a7e8fe497030938c5d010d179209cef23db24a29",
+      "bytes": 1283,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/client/FactoryScannerNetworkNames.class",
+      "sha256": "187ba3a94cc4a762c0c6da50a7e5afa0c2afeca74db4f8a082b1f3e32abbb0f4",
+      "bytes": 10321,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/client/FactoryScannerScreen$1.class",
+      "sha256": "0241f98d3a9ab64c19b6c71b5706d369456e2b225a3df32fd4b3df67bbb933a2",
+      "bytes": 1712,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/client/FactoryScannerScreen$RenameKind.class",
+      "sha256": "ef06540a415e8c4a5405a34ceb00def9f3cdf71dac3dfb00e81451efd2c21acb",
+      "bytes": 1500,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/client/FactoryScannerScreen.class",
+      "sha256": "e19df9d1ca10076dad95184de0608763a2010332a2028fd496283a476dbae202",
+      "bytes": 64398,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/client/GemRotationClientEvents.class",
+      "sha256": "b3ea2712b1691e98fd430995feaf26d10891f6ed5bbefa4c43785d87a7a19b96",
+      "bytes": 10781,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/client/KineticPylonClientEvents.class",
+      "sha256": "6c3bdb2282e8718ee842210b8e48ec6c44058a2fc770f7d2a2a80e688dbce7b0",
+      "bytes": 2658,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/client/KineticPylonParticles$ClientState.class",
+      "sha256": "62d83ab7ed6e5e00cd9c421d2e623a3f3f6b694b52b6c8511c258e0eddbc88f0",
+      "bytes": 1310,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/client/KineticPylonParticles.class",
+      "sha256": "6be195cb5bc699bd1ac048a96f67bbd328a17c5a87bb0b3d459536c5b94fdbda",
+      "bytes": 6513,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/client/KineticPylonRenderer$CogAnimationState.class",
+      "sha256": "44f89e1eddb8455af4cb25007c819080395f0e7ba66f9ef165c0e80846637d11",
+      "bytes": 1186,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/client/KineticPylonRenderer.class",
+      "sha256": "b94709e7c28e73126676133a5426d807bc3f6e3baefd1fa5fa91b3a2af2b53cd",
+      "bytes": 21354,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/client/KineticPylonTooltip.class",
+      "sha256": "eacbee11f221e9127113204d17f8431a8f71863e05fb66cca622a860e8a4e899",
+      "bytes": 4253,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/client/MachineGemOverlayRenderer.class",
+      "sha256": "742aea4681975c7e02446bc7caa9b70c7983a7ec61d47910482ed2c943b26293",
+      "bytes": 5093,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/client/MachineGemWorldOutlineRenderer$RenderTypes.class",
+      "sha256": "692fdedf620508c2fc297a42947fdd8063a0a4be1470f97dffb28178cf4fa46d",
+      "bytes": 5154,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/client/MachineGemWorldOutlineRenderer.class",
+      "sha256": "c2ca424eadc2520f9236f05882624c3b30ed42274c755ebcd1d215eb8c3adb15",
+      "bytes": 12286,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/client/ponder/AKPonderPlugin.class",
+      "sha256": "cb2c040f0e666b6503123ece104b543f7c3f2112e463fdf881db87560f88f88a",
+      "bytes": 1748,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/client/ponder/AKPonderScenes$1.class",
+      "sha256": "f5b3c529f43f4f9bf0818931dc78940d8e2c13ee682698204a672802b4f994b1",
+      "bytes": 1346,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/client/ponder/AKPonderScenes.class",
+      "sha256": "dadad0040de6e0e4ae0017aeb92f175b88f2578b4e66b8d3b4ae86ae8570cae8",
+      "bytes": 49786,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/client/ponder/AKPonderTags.class",
+      "sha256": "f30139f9ae23b81d22fd522574287d78e7541b91bfcda7cb82e6fe7b947b4467",
+      "bytes": 3787,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/client/ponder/AKPonderUI.class",
+      "sha256": "21a374e1aeebe493703c3c0c7b9962953abdc89e960cbfbb28750ebffd2ff33c",
+      "bytes": 976,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/compat/apotheosis/ApotheosisGemCompat$1.class",
+      "sha256": "a0510b655bb79f1db62ca99a5d2a8ace1fffb031fa60595ec20ea23fbecd6bfb",
+      "bytes": 1062,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/compat/apotheosis/ApotheosisGemCompat.class",
+      "sha256": "57aa76cba51814f72246991b1ab6665b6c06a6f719f989888e248813cf4bad26",
+      "bytes": 5759,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/compat/apotheosis/GemCooldowns.class",
+      "sha256": "fa92437bfddffe4fbf736db3607b8b9024861a52c31f5955d24c028601a349a5",
+      "bytes": 2309,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/compat/apotheosis/MachineGemBonus.class",
+      "sha256": "ac0be4bd157d91f0b2038b02a118a97c69b1573b0d831d459d7f0e749ff51ef6",
+      "bytes": 7255,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/compat/jade/ApokineticTableJadeProvider.class",
+      "sha256": "8b8a95ef6c70a653f955c04e0fcdf7e58367d446740dce1dcee2fb3c60d43441",
+      "bytes": 7553,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/compat/jade/ApokineticsJadePlugin.class",
+      "sha256": "74f272e66cb6da2a5315d95c036654c1d87370bbdeffb2ed03b4fbc294d7e9d7",
+      "bytes": 2571,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/compat/jade/KineticPylonJadeProvider.class",
+      "sha256": "7e47ef2f6a7019ff8b3dbddb3707637a94b9066cc67acb1f7c5afc0a91e8c833",
+      "bytes": 10808,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/compat/jade/KineticPylonPlayerJadeProvider.class",
+      "sha256": "1189be2a7832d74fa1fb96dc4ff6ec94ec52d6c0fa2cabad5d318b8bfdf7a591",
+      "bytes": 6531,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/compat/jade/MachineSocketJadeProvider$GemSummary.class",
+      "sha256": "d61814c25135e16b4e0127935d59df3a4c051c0c7c877b448d9c9b591c36809e",
+      "bytes": 2131,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/compat/jade/MachineSocketJadeProvider.class",
+      "sha256": "aebaad9c0df7c6a8822c35dd1c03c6f76437dabc000d3b9ed38cd3a1a39e3c2f",
+      "bytes": 11584,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/compat/jei/AKProcessingRecipeCategory$1.class",
+      "sha256": "a1ac05ab15b10de4ed6c2a2901872dce9335bb4262e3d3b20504bfa4d83c2cf1",
+      "bytes": 887,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/compat/jei/AKProcessingRecipeCategory$Kind.class",
+      "sha256": "68e7177a793d7187757ba5b5826bbd7752a7b34ef122e0a76adefe4e05536803",
+      "bytes": 1802,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/compat/jei/AKProcessingRecipeCategory.class",
+      "sha256": "fecf4213706126cddf4374480b7a1394601ff69625bb6db1aa723fc8720c4816",
+      "bytes": 19929,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/compat/jei/ApokineticsJeiPlugin.class",
+      "sha256": "5cf0e824b1ec0fdcb1f127b710a44241c88d9f7e5172d47c1b049ed6dd2489ff",
+      "bytes": 8808,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/config/AKConfig$1.class",
+      "sha256": "08bc0043e6a4d97493e6dd0bb741df0ec8c20fc84ae9c875d55fea0142f046c5",
+      "bytes": 1007,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/config/AKConfig$RotationThresholdCache.class",
+      "sha256": "b81fc852d8868b990f746f084c9af6586cca6d7044d13e8503323f9c8356cd48",
+      "bytes": 2187,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/config/AKConfig.class",
+      "sha256": "0ce5c3054d2fd85a0cd0d6804e21ba7d554cbd04beae337db977e4fc76eb66b9",
+      "bytes": 39109,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/MachineGem.class",
+      "sha256": "bf4930706b0ea0bd5c6976934d7a2f9b541828c2ead208bcc707216bf45a6822",
+      "bytes": 5205,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/frostwork/FrostworkFanProcessingType$AvailableStack.class",
+      "sha256": "f7e7f7f2a5d128eea66cc1e1503969664bb643702ac66cd58049b7afa950d28e",
+      "bytes": 1909,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/frostwork/FrostworkFanProcessingType$Match.class",
+      "sha256": "2d529e7da1d089906449de89d71dabd244ff89cbb63ae644671c85e85f20de9b",
+      "bytes": 4995,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/frostwork/FrostworkFanProcessingType.class",
+      "sha256": "96b678d9ecad979a61a7db6094153bfa5626779632e212a6e2cf26acd20192ec",
+      "bytes": 21693,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/item/ApokineticTableItem$LevelRow.class",
+      "sha256": "d0c45298dc6fd44b3880f900e6cfd7eebdc6f2fa36b7ec373c124b08f399f536",
+      "bytes": 1958,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/item/ApokineticTableItem.class",
+      "sha256": "5681b463f240866851d08282af3484893b5fdff9e9906131edbdb737ec88e2e6",
+      "bytes": 7060,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/item/ApokineticWrenchItem.class",
+      "sha256": "e46079af6f29ff0bcf41f7a35d6f4900036dd4e0a778d63dec76b81ae6ef894f",
+      "bytes": 7700,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/locator/FactoryLocatorData.class",
+      "sha256": "df4f75eccbaf871f3efe43a3b22fd6ccb8b0839851b5bd8479934af6952c8835",
+      "bytes": 6066,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/locator/FactoryLocatorEvents$ResultConsumer.class",
+      "sha256": "65aa5d2898f0a65d042f4c5f312454ee82838d18e8069146d134d718b5aa4cc3",
+      "bytes": 451,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/locator/FactoryLocatorEvents.class",
+      "sha256": "81c45c29e756ccc5403542cce85ebc195ce9f1e8209f80342da2d214eca0260f",
+      "bytes": 6652,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/locator/FactoryLocatorItem.class",
+      "sha256": "fdc4a705c548bfa051f0191f86c78b3f4fc99df745bbd5dc06579eed4b89f4af",
+      "bytes": 5962,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/locator/FactoryLocatorServerTracker$1.class",
+      "sha256": "4c62e67ab6305178a1dec35d943d1c704fcb406aadca0b581cb1d100887faad3",
+      "bytes": 1286,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/locator/FactoryLocatorServerTracker$SearchResult.class",
+      "sha256": "f55b6aa5596dbeea68f84ebcd6534a9239c5733a9d165d45a3f36c843d8c3e55",
+      "bytes": 2610,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/locator/FactoryLocatorServerTracker$TrackedItem.class",
+      "sha256": "e72e5bfc226a536c91cdf283d1197a31bd2985ce90085f84cd7114b3eb3cb44d",
+      "bytes": 2484,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/locator/FactoryLocatorServerTracker.class",
+      "sha256": "63cc35334b8ffc046a23238e177778061dc160f2d7ca63cb80ff98a269344504",
+      "bytes": 39656,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/locator/FactoryLocatorTargets$BasinItemTarget.class",
+      "sha256": "022d5a6cf513cb727d5bcbc62b1384529f3dfa83fc440101fcaf3c6cf511dbad",
+      "bytes": 2344,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/locator/FactoryLocatorTargets$BasinSlot.class",
+      "sha256": "e4753ebcfeab3c74c0e739d55f287002c622a1937be76d6ba372b766eb62eb17",
+      "bytes": 1941,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/locator/FactoryLocatorTargets$LocatedStack.class",
+      "sha256": "13b3875db04301612a5880554216d8472c310a0aacfe216eb0837b175b5126ea",
+      "bytes": 3760,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/locator/FactoryLocatorTargets$TargetKey.class",
+      "sha256": "f2f7f0207e51c36436ef2dfa53e600067d0dded0e1cc0f68b581fe61847fb451",
+      "bytes": 2555,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/locator/FactoryLocatorTargets$TargetType.class",
+      "sha256": "4c66e64fc50f5ec130cfd0a65840a2b33634d026fd4e5d279cc1a0b99b6f9fd1",
+      "bytes": 1740,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/locator/FactoryLocatorTargets$TargetVisual.class",
+      "sha256": "ddb76e80f596e01851745d156b84f716e3e236eee3472325aca7d3d213f41274",
+      "bytes": 1737,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/locator/FactoryLocatorTargets.class",
+      "sha256": "10ddcfa35e1e46843a949891b859444ef34473c421cd686e8bda3e4d6e75f83e",
+      "bytes": 16818,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/momentum/MomentumProcessing$AvailableStack.class",
+      "sha256": "1cd2122fae4a8130f74da94ee4f7e9ddaea3973bd884f290f462d4886b6a71f3",
+      "bytes": 1372,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/momentum/MomentumProcessing$Match.class",
+      "sha256": "f66f821006c4cb252b4ec7dc39641affec8e8cd9ac9e007608da310d159dacf4",
+      "bytes": 3609,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/momentum/MomentumProcessing.class",
+      "sha256": "d8ddddcaa664fb7c386f6e50d0838f4673760aa6fa0f22410bfa62669732deee",
+      "bytes": 18647,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/pylon/KineticPylonBlock.class",
+      "sha256": "b89e656eda4a3e3f9cf69044e452ac10ba96ef39e7de36d0597f7e5e9ff2d7df",
+      "bytes": 7160,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/pylon/KineticPylonBlockEntity$ConfiguredSources.class",
+      "sha256": "c1db4ddabed1083cc77b6f496af0566b1d96486a789df5a0d23e20043e7a4767",
+      "bytes": 4902,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/pylon/KineticPylonBlockEntity$KineticCandidate.class",
+      "sha256": "1f867f28906cc4767b8316c38c3cfe57cc4c12e08433f08f230ac1b5d76d52df",
+      "bytes": 1827,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/pylon/KineticPylonBlockEntity$MachineLink.class",
+      "sha256": "0164f7f556641720eda7ef3c7c72a220c7415265deed10839092f7c6f730ce3a",
+      "bytes": 2071,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/pylon/KineticPylonBlockEntity$ScanProgress.class",
+      "sha256": "5b976330fcf60deaa7bc0c151bd94a73b2008ddbbd1ea46c43a862061a538f2b",
+      "bytes": 6033,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/pylon/KineticPylonBlockEntity$ScanResult.class",
+      "sha256": "7e22a2c03d13400ccf822583f99f8dc550bd12c4fdb3b8da2c6ccbb06a09ae97",
+      "bytes": 3714,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/pylon/KineticPylonBlockEntity$SourceLink.class",
+      "sha256": "050627a0bdb729c2cd7b6d5546d7d04a5152eebedf7abbbf7b53c5ff496fb0e0",
+      "bytes": 2189,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/pylon/KineticPylonBlockEntity$SourceMatcher.class",
+      "sha256": "ae28ac7cad919f3009352fd3ffe6326b5c510303236b6b9eef67a2897698b8a7",
+      "bytes": 5537,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/pylon/KineticPylonBlockEntity.class",
+      "sha256": "a5308e1fe424b665032e5687fed494b9557905644d1401f520a64ddd3daa0c41",
+      "bytes": 28573,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/pylon/KineticPylonBlockItem.class",
+      "sha256": "7e888dc81c7308194343f1bb9e88126aa72936aebc761566168fc2ff322b1a8e",
+      "bytes": 3686,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/pylon/KineticPylonCuriosCompat$EquippedCurio.class",
+      "sha256": "e222f7fd7fc5e4181ae947b29181be523b750e0686fe7a6a824782e9d1e62023",
+      "bytes": 2287,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/pylon/KineticPylonCuriosCompat.class",
+      "sha256": "ba52873fbeed85982947f94e2af45965232e852a6dbee837f1d85c30e7bc274b",
+      "bytes": 11944,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/pylon/KineticPylonEffect$1.class",
+      "sha256": "02b1ee3203b51ad4eb7587035e52f5140d3e0311bbd79f3f99dd388eae22cb88",
+      "bytes": 1071,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/pylon/KineticPylonEffect.class",
+      "sha256": "cfa987a738f706732066a5d7d9c403d20b61c2aa27b174926179f93842e47df2",
+      "bytes": 4827,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/pylon/KineticPylonGemHooks.class",
+      "sha256": "2c47f309617a5e61d4671fe8fb00ff846f361c2adcd849bc99dc600bb34e9fbc",
+      "bytes": 2272,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/pylon/KineticPylonManager$CachedNetworkSources.class",
+      "sha256": "2fa91db415f918d6b99f3cbf358a60fa9a576c575e7dba1a58a817f0efa8dd8e",
+      "bytes": 2370,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/pylon/KineticPylonManager$Energy.class",
+      "sha256": "39a7278757f4fbe6b6ea0e9c8a897683cc96210f333418bf400acfe4e1d883c6",
+      "bytes": 1513,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/pylon/KineticPylonManager$NetworkSources.class",
+      "sha256": "f7830940dd84adec7ec2bf23cd0437cef1ec85728e87d86638cabaed9fe54e79",
+      "bytes": 3377,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/pylon/KineticPylonManager$Selection.class",
+      "sha256": "7bef2f98127bfda9f15e5ae98195b48eea9c2bac8bfd9c74990d0881e175a4c4",
+      "bytes": 2132,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/pylon/KineticPylonManager$Source.class",
+      "sha256": "1f0ce2d5a851c59426ae90abd515a5a57f1b5bcfb402238594e5f867bf699221",
+      "bytes": 2156,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/pylon/KineticPylonManager.class",
+      "sha256": "bb11080d3ce48e676c5c6542059193198bda06e81629172269d20dcaf9a37315",
+      "bytes": 22083,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/pylon/KineticPylonMenu$1.class",
+      "sha256": "ed657c1006690f051ba3ccf7a85633786d139b6f653c8e5e2d5daf6baf9cd49a",
+      "bytes": 1279,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/pylon/KineticPylonMenu.class",
+      "sha256": "1481ed13317d7478a9e1ccc448bb474b8c94355b3b60134d5e80e4c8481b0e70",
+      "bytes": 9058,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/pylon/KineticPylonNetworkData.class",
+      "sha256": "8ba04b57780aa57172f385f28d25e2ff22d3c30d24103d86e35aa339bf9e1664",
+      "bytes": 582,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/pylon/KineticPylonNetworkState.class",
+      "sha256": "da369bf125ca44fc9fed5d2eeb544aa565ed83ad15a7b9beb0b310321fec9543",
+      "bytes": 377,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/pylon/KineticPylonPlayerEvents$PlayerQuantaState.class",
+      "sha256": "2b05d1c995b21a39326d18c4dcb56776f3bc6640494b9f2261c657311289679e",
+      "bytes": 2214,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/pylon/KineticPylonPlayerEvents.class",
+      "sha256": "0468cc8cf971b6222dc45a7ed3e5a10e995c3a8a62c792ee8215789788e71b6f",
+      "bytes": 14318,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/pylon/KineticPylonScreen.class",
+      "sha256": "fc5e42c3e73273a3d1b1311d7b0898d2f0f399a1f4ecd676ddc608e76ee506f6",
+      "bytes": 13242,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/pylon/KineticPylonStressMath.class",
+      "sha256": "94ab9a02ae590be922b82e306b58fdda1a47789b37c623eb258e202149f38381",
+      "bytes": 1139,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/pylon/KineticPylonWorldEvents.class",
+      "sha256": "8c7d02f3b040b7f08bd3b3af0c43318103463f46bef54c9039a4c0fcfa9432b2",
+      "bytes": 6275,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/recipe/AKProcessingRecipe$Serializer.class",
+      "sha256": "78319c5127f81125fb0bb6776dcedb01cb89f7f3fece487c7840f97b7c9f8e5f",
+      "bytes": 3764,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/recipe/AKProcessingRecipe.class",
+      "sha256": "8cadd9823b13337f36765c7138830abc17edcf8449d0e6c9e29c8c3a2a1b5933",
+      "bytes": 14139,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/recipe/BasinPrecision$PrecisionItemHandler.class",
+      "sha256": "5fe0546e51ae0ed15629a594389ca6157189ed72735354a17e58f56ba5e69478",
+      "bytes": 2511,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/recipe/BasinPrecision.class",
+      "sha256": "d39f387d037c5a786c69b1039ed0337591bb261de30af225b355aaa3f328d12a",
+      "bytes": 1320,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/rotation/GemBonusIds.class",
+      "sha256": "dc005ac8a47f03f2550e7b24799c0f44291ea329e384dbbeea6df5a656cbd95a",
+      "bytes": 2708,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/rotation/GemCaseRotationAccess.class",
+      "sha256": "c0e449bd00790f0bd657ef47e27c1081ff66fb1fbe2f4bc6f539b88667b3a17f",
+      "bytes": 552,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/rotation/GemRotation$ThresholdCache.class",
+      "sha256": "f6a68ca99418033dcb5ed816d6892ac302af30649374101f4f014b6d3a2bb290",
+      "bytes": 3549,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/rotation/GemRotation.class",
+      "sha256": "e62fd097e61114de2845a62f09dc83507c10a7322e4167e3e6282a5c35575163",
+      "bytes": 12286,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/rotation/QuantaTooltip$1.class",
+      "sha256": "70b456b2def6bb28d46e82bc112e72f58380d04c37ae0d104820b63c6993f89a",
+      "bytes": 1097,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/rotation/QuantaTooltip.class",
+      "sha256": "2d9728709b952560cb409425412fa70e80109b3a050a6c27ebc9ac373a21811c",
+      "bytes": 3341,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/scanner/FactoryScannerItem.class",
+      "sha256": "2c30194dd54d4db9e3277c18293cb77048385fa00a130ac60d121cb0e96ecf10",
+      "bytes": 5232,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/scanner/FactoryScannerServer$FluidStatus.class",
+      "sha256": "5627e309c67b1d0394c1201506300a2fed6bb72d2bc83e8f9e2a9436e7cd71fc",
+      "bytes": 2180,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/scanner/FactoryScannerServer$InventoryStatus.class",
+      "sha256": "3fa88c3fa73eaaeb82a07154c833169ff99b6f39252849ce5e4302fbee28fc0c",
+      "bytes": 2186,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/scanner/FactoryScannerServer$MachineReading.class",
+      "sha256": "12409be1d745ac6b69bd35865b9eadaf446f69552b1e192ba2bf19d09edc7670",
+      "bytes": 5217,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/scanner/FactoryScannerServer$NetworkGroup.class",
+      "sha256": "7a0d57a00159c1825a42cc52b896f61b74878252816f85bfeba3ce22f16efb59",
+      "bytes": 2272,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/scanner/FactoryScannerServer$ProcessStatus.class",
+      "sha256": "9179fd4d0f77b81ecd3c61f46c8d920f039c6b540ec342d13b0e68fb2b7dc6ce",
+      "bytes": 2061,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/scanner/FactoryScannerServer$ScanResult.class",
+      "sha256": "498558a5e97a9ea37f06fec7412000f39fb6ecaa90074c05aa91a65d51cbf946",
+      "bytes": 2246,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/scanner/FactoryScannerServer.class",
+      "sha256": "bfed41458c91bdbc725c1be67606989421ac77db0ce91c191c6266c7902ac386",
+      "bytes": 30719,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/scanner/FactoryScannerSnapshot$MachineSnapshot.class",
+      "sha256": "819037ec897c83cd5469ca7e10e955a2c53a20e60829f3c81d76d7b8fdca0293",
+      "bytes": 6434,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/scanner/FactoryScannerSnapshot$MachineState.class",
+      "sha256": "b5c2d382fdeb10dce4482008769b3e6802164415fcd078ad4de3dedfccf7ae16",
+      "bytes": 1651,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/scanner/FactoryScannerSnapshot$NetworkSnapshot.class",
+      "sha256": "09410b89cba86e7a5f7392b6999434471e28f0bbfe8e3c8591d64ad2c12ec482",
+      "bytes": 3974,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/scanner/FactoryScannerSnapshot$NetworkStatus.class",
+      "sha256": "ecb034143c29931e3bb7b587f43a8475b4db98c346b4cf809cd5a92bf0396360",
+      "bytes": 1604,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/scanner/FactoryScannerSnapshot.class",
+      "sha256": "68e97659a8c82e67e33090f54ce37b81ec62db777e141d26eed15bc03f71b322",
+      "bytes": 3194,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/socket/BlazeBurnerFuelExtension.class",
+      "sha256": "9cf73afa9c03149410bb3272da746665933c006c186be709369c1f7f037dc3ab",
+      "bytes": 271,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/socket/GemChanceMath.class",
+      "sha256": "b8184ee7cad17d971da1c511f8295670a4c5f7ee2c28ffb256f86306274b3aee",
+      "bytes": 2418,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/socket/MachineCompatibility$ConfiguredCompatibility.class",
+      "sha256": "ae57487418ad18403a748c839b09cf849f9642faa83bfc67a922b3dfbb686ef5",
+      "bytes": 7445,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/socket/MachineCompatibility.class",
+      "sha256": "18b2a238dbc5ca16602e4561e48204620db1aba16b8637489472fbd7af3865b2",
+      "bytes": 14792,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/socket/MachineEffectiveness$Snapshot.class",
+      "sha256": "3bd2e5ae7ddb53a7d2a7384b23d5d9ddba73a464b48b7fc47d70356c2467499a",
+      "bytes": 4353,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/socket/MachineEffectiveness.class",
+      "sha256": "db11edbf6d3c40653fca5f7f2a1fc99e063cb2d6c85d0ed87c4df86adb048084",
+      "bytes": 3440,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/socket/MachineGemEffects$1.class",
+      "sha256": "d10b6b8a19006ae82d87238adce82bc63b15145a10224acbd1e0abc2fd5e7cd3",
+      "bytes": 1357,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/socket/MachineGemEffects.class",
+      "sha256": "873c972267b1493add490f8f1150f62b90e7e8e8167092c050054817c79e1cfa",
+      "bytes": 16126,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/socket/MachineGemGameplayEvents.class",
+      "sha256": "8d2f9e62dbfa055cae1393d4809bbb6c3595619efd24579bb68c847a49c80acb",
+      "bytes": 5941,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/socket/MachineGemRuntime$GeneratorBonusCache.class",
+      "sha256": "292865259a2147707c230e828bcf81c4d78254eb5e4acdd802342a785ebc8c3e",
+      "bytes": 659,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/socket/MachineGemRuntime.class",
+      "sha256": "64a4a6fb43b46fa43f8a0c83a74f7d77cb1a190372968e88d2506f3feb4922d2",
+      "bytes": 39662,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/socket/MachineSocketContainer.class",
+      "sha256": "c5babda83789b7b0da99767f46df458566cec68cb0b14a87c1818f388ba2249f",
+      "bytes": 8449,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/socket/MachineSocketData.class",
+      "sha256": "e8dbab2155b81006487eec0bacce69aa4ad2f004e0a690f6a536d17fc4ec46a5",
+      "bytes": 3919,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/socket/MachineSocketEvents.class",
+      "sha256": "e1fcef8f98f3c427652fcada7ccabd5996f55f142a9bd10b33646d2d49674052",
+      "bytes": 6938,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/socket/MachineSocketItemData.class",
+      "sha256": "02a7935f56dd5662cbbe2cfc27d353a466a85cc2187216bc72dc7561dd914982",
+      "bytes": 14836,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/socket/MachineSocketMenu.class",
+      "sha256": "ac5292f6dc7a07e498132d597f472bec9dd15daa304f6379c5d171bf5070fec6",
+      "bytes": 6934,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/socket/MachineSocketMenuProvider.class",
+      "sha256": "2cc317f676b1ac11c199f4d8cf96e13ac0e5590d6f2dd31534d5d2ac68f1256e",
+      "bytes": 1467,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/socket/MachineSocketScreen$CachedPanelText.class",
+      "sha256": "225495f2140fcd015b0a10c499fd27e0009a3601910e244e79566ae79eebe6ee",
+      "bytes": 2232,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/socket/MachineSocketScreen$GemAura.class",
+      "sha256": "15f99595bc4a17c1886c615a9ae01022ee61cb25f0821ca134703461e9bd40c3",
+      "bytes": 779,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/socket/MachineSocketScreen$MagicParticle.class",
+      "sha256": "f118c25cb3979f6c53390cc76f0566e6202b6cd9b2ad669c4de0d72efdbf960d",
+      "bytes": 964,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/socket/MachineSocketScreen$MouseTrailPoint.class",
+      "sha256": "a09a4fe13aec928a80977d9e8b305cb498666a015500e66dd9d4a46ae5630948",
+      "bytes": 742,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/socket/MachineSocketScreen$RippleBurst.class",
+      "sha256": "86154eecbef6d8195a1bc4e5ead944e1f9148a8f1f6c5268faf8219e2d2e366c",
+      "bytes": 785,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/socket/MachineSocketScreen$RuneBurst.class",
+      "sha256": "bf7758bac56a4b1da52ef373c3d44a3a41b0a8875c6af5786e318d1409a9567b",
+      "bytes": 835,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/socket/MachineSocketScreen$SocketBurst.class",
+      "sha256": "706a0c7f98f6960aaebca589be003327b0eefce564977cebb5669d940e0d6a73",
+      "bytes": 887,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/socket/MachineSocketScreen$TravelingSpark.class",
+      "sha256": "8cd86a1ee7abd64b54199488fafff5615765cc51bb6ddbd48c08acc88bfe2904",
+      "bytes": 948,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/socket/MachineSocketScreen.class",
+      "sha256": "4d334b5ad372c0e578f3db8652590b4227b20293c5bde06106f7405d4322f13e",
+      "bytes": 62262,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/socket/MachineSocketSlot.class",
+      "sha256": "94e7509c1a0a8de2de1d08a8c4f609d9e54c50e3508c99eb49e06ef53a1c3ac1",
+      "bytes": 2866,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/socket/MachineSocketTarget.class",
+      "sha256": "54228977c36d444590638485fd4ba2d0af1e8c1fa55ed91e82b7bf19a5454eff",
+      "bytes": 8385,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/table/ApokineticTableBlock.class",
+      "sha256": "2513c17495d4b65262f7005cb3d6b05b539f5d6a597d7aa942d895fae844bb14",
+      "bytes": 9874,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/table/ApokineticTableBlockEntity$1.class",
+      "sha256": "559435011c4398cca514284d20ad8bf8bc9c8059369b38ec0ad0b531952acaac",
+      "bytes": 1433,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/table/ApokineticTableBlockEntity.class",
+      "sha256": "f595f87a54b725a63efa6c1ac39eb36128dea845fd5748d196d464fe6c7c2975",
+      "bytes": 9868,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/table/ApokineticTableMenu$1.class",
+      "sha256": "01fe2bde91cc95ce744c64e25953354a21adc903e007349753a7135c63866b2b",
+      "bytes": 1397,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/table/ApokineticTableMenu.class",
+      "sha256": "b0aa7425ddf342bcd3e80fa7cdd876869f827d48244946f5a444e1c9f465ea8c",
+      "bytes": 6238,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/table/ApokineticTableScreen$CachedPanelText.class",
+      "sha256": "0120ad16fa2f7b03b9bf38144c1eef1bd577b9bcf6bf601b6dd35640af0fb15b",
+      "bytes": 2240,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/table/ApokineticTableScreen$GemAura.class",
+      "sha256": "383279493fba5f5916ad61a340e06b3a5bf83ffd56ebb8bbca1ead8c1697e078",
+      "bytes": 784,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/table/ApokineticTableScreen$MagicParticle.class",
+      "sha256": "1af2d0a722e46927c981602589faff2250329cfb7a7a838a121d8280bc0eb1d4",
+      "bytes": 969,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/table/ApokineticTableScreen$MouseTrailPoint.class",
+      "sha256": "bcd76fde85152eece61ce447de3a15c589ee0e80eb4337e1f4453f3abdb7d457",
+      "bytes": 747,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/table/ApokineticTableScreen$RippleBurst.class",
+      "sha256": "1368f8eeef6215e117d88c930eeb914041c38c42f995004330dbb611370adeb7",
+      "bytes": 790,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/table/ApokineticTableScreen$RuneBurst.class",
+      "sha256": "5cb80fe37debd30c6a24606ba26647dbb4cd844c24965ef82a7e5a455916f6a5",
+      "bytes": 840,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/table/ApokineticTableScreen$SlotBurst.class",
+      "sha256": "60762938689688a683273492aab89885b65b5f4ea154cb8e163583e137e90ecf",
+      "bytes": 839,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/table/ApokineticTableScreen.class",
+      "sha256": "b0a755bfbc7c957f41db19c3fe3bd7632be914f6d3950a028bfa3a6c11aa6393",
+      "bytes": 67494,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/content/table/ApokineticTableSlot.class",
+      "sha256": "d30a3e874b78e0981d94bfda84450c6ac4d0b9ac67c26c1157e9fac62f51245f",
+      "bytes": 1038,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/AirCurrentMixin.class",
+      "sha256": "7f11f75d888b5b4d9dcb9a5bbb49f15aaba1ac9616ea26467c82f83779c98d2f",
+      "bytes": 5725,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/AllStatsBonusMixin.class",
+      "sha256": "f68b9c280b2501a166ad5adb567b7fdbb798472aeb7d3d4d3147e1e58ecaf019",
+      "bytes": 6801,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/ArmBlockEntityMixin.class",
+      "sha256": "edfe7eca8a87d29b4d952601b693acb84844b68ef410fffbcffcf1cd6153c8f5",
+      "bytes": 1219,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/ArmItemMixin.class",
+      "sha256": "3c5ece2f292e455b29c6f641a4d87a23e0cf33d6ab2949c33e82bad4482b7805",
+      "bytes": 2115,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/AttributeBonusMixin.class",
+      "sha256": "120733d1f4cac8b2187c282d45b208ad2afd6f7445e6e4b7798f8b45781e2fb8",
+      "bytes": 4327,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/BasinOperatingBlockEntityMixin.class",
+      "sha256": "cd46235ca9b5b34053b931f72bddb50d0616177c5d1fc49032de4146594ab264",
+      "bytes": 1795,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/BasinRecipeMixin.class",
+      "sha256": "de3e406d0f1b606df7ffbfea3775edbde76993c265cc31d2b05f8e1967b16250",
+      "bytes": 3656,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/BeltBlockEntityMixin.class",
+      "sha256": "f4d78c43f41379b4f23be91da6804f5d90f6f0579875e4dfc32dec8705163cb1",
+      "bytes": 1711,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/BeltConnectorItemMixin.class",
+      "sha256": "72f3e810d5a78f4f3eb0381c790a96b4c19d4e76a2722533f3b1bbc502b08889",
+      "bytes": 2710,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/BeltDeployerCallbacksMixin.class",
+      "sha256": "b8710e351a9141423c1b402163bb8d2da07319532025ec7be0393012a147f5fc",
+      "bytes": 9493,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/BeltInventoryMixin.class",
+      "sha256": "b591d2a3c152aea9a61bc82150b86335b95c105970e6d859358fae4716b44504",
+      "bytes": 1883,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/BlazeBurnerBlockEntityMixin.class",
+      "sha256": "73aa3412a82270d7157686e04e629373b8e51a3db5ab7840fc047c75479906d9",
+      "bytes": 6806,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/BlazeBurnerHandlerMixin.class",
+      "sha256": "93d9b6c409cbf8592cac14af98462d89462990032e54030bf1e0b9d61a03131e",
+      "bytes": 2026,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/BlockBreakingKineticBlockEntityMixin.class",
+      "sha256": "82807c5a0ac8ed2e866f605bbfee44c125bc4306ef84015253afd83326861e6d",
+      "bytes": 5038,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/BlockBreakingMovementBehaviourMixin.class",
+      "sha256": "c325d1bb5d75cff89126c9ddba7c8fca1cf8ab1133782eb5a79747ee8426a394",
+      "bytes": 6820,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/BlockDropsMixin.class",
+      "sha256": "704ba968e3ff4aaf92edf90aa72dc399a25053a3ff4356817970221130b7af93",
+      "bytes": 6065,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/BlockEntityMenuAccessor.class",
+      "sha256": "ce07b0b61bbc1d30e7bbd5cae96ec37b84f26d763807d292b10edc5ae9fa0b6b",
+      "bytes": 491,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/BlockItemMixin.class",
+      "sha256": "5539186b62b212b32d7ba761164eab73f4f935aea11f38ec863e1855eeba20d9",
+      "bytes": 2053,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/BloodyArrowBonusMixin.class",
+      "sha256": "3539fd122000b40f7cc7311e60d79cb367ae96bca9ba0e9d0de8939dd041bfc1",
+      "bytes": 6857,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/ChassisBlockEntityMixin.class",
+      "sha256": "3ce9be6261c37c92dc3bab8cead1971712558303da440053f34a37ecfaaa8cb3",
+      "bytes": 1620,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/ChuteBlockEntityAccessor.class",
+      "sha256": "8bda79e886fea39c1dfc6b32c16d4bed1b3005faa8c6c91fcf5fc36ed6dbff5b",
+      "bytes": 610,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/ChuteBlockEntityMixin.class",
+      "sha256": "3448249920caa08df41561219bb9dbfdd92a7578753cb9eed72cd9341f5f7678",
+      "bytes": 1707,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/ContraptionColliderMixin.class",
+      "sha256": "9a49b59fa45fddb6c81cf12d9f8f05f8f325099e7ad678a879933af9889e7bdd",
+      "bytes": 1987,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/ContraptionMixin.class",
+      "sha256": "8fe1a656db6e844292de155aef7d3f4488d5462ff0a9b2f1259730dd52d98a7e",
+      "bytes": 997,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/ControlledContraptionEntityAccessor.class",
+      "sha256": "55fce89e664bf856ea0973b8a6db4527b01d5d717328c63bbd446046b274bd44",
+      "bytes": 532,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/CreativeMotorBlockEntityMixin.class",
+      "sha256": "fe137fdeb382a716cb80a788557606ae8fe5a893d3924c99cb21e1112e8e586e",
+      "bytes": 1773,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/CrushingWheelControllerBlockEntityMixin.class",
+      "sha256": "e14879abc7899a3492bc38cc7b0f8a3665c647ce5a4c750560222eb6eaef8c53",
+      "bytes": 7192,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/DamageReductionBonusMixin.class",
+      "sha256": "b9c8b4a7f4dd47bf097f130a480d66f5dc9cb3c5fb02cb11d0d766f1678a9886",
+      "bytes": 4417,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/DrillBlockMixin.class",
+      "sha256": "7ee31e8edbb2c0bc5e56f7dbecc045fdbc90ff106d37ba30ef2258e9e6a4731b",
+      "bytes": 2470,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/DropTransformBonusMixin.class",
+      "sha256": "218cf531cc2daa8c102eea8ebef33de065e7d622f1190a89f5362ae2b1395322",
+      "bytes": 5920,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/DurabilityBonusMixin.class",
+      "sha256": "b7242a4cf8c68c421d4d8c2e1db50b97d78d4da76599d0c1e39a34d5a9090f7d",
+      "bytes": 4140,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/EjectorBlockEntityMixin.class",
+      "sha256": "33d78b0a73c3f81ffe69d7733c78aa3ceefc4a7841f04117eb6079ef186a69a9",
+      "bytes": 2746,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/EjectorItemMixin.class",
+      "sha256": "de9df844a0db013f47e09d69b9c011553c5266e353a3863f47019c114f0b849e",
+      "bytes": 2124,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/ElevatorPulleyBlockEntityMixin.class",
+      "sha256": "6b9ad84c94155375ef0ebfb7a8393495c345d89c057d10cb3e651a6e2a8e371b",
+      "bytes": 1205,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/EnchantmentBonusMixin.class",
+      "sha256": "e0cb902b79f6cf46f8a15c200562060c6ecac28d77c635162fc8b1622134fae4",
+      "bytes": 6935,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/EnchantmentHelperMixin.class",
+      "sha256": "887db7cd4b27faa8866f96a7d249d63d2d87e3627955c030fd65e4b1cd557b09",
+      "bytes": 4876,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/FanProcessingMixin.class",
+      "sha256": "816b563257ab8611e728bda920b9ef745944cbb8be8ea23543d5123091d8d8ad",
+      "bytes": 6807,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/FillingBySpoutMixin.class",
+      "sha256": "e3a4ac7a7ac120d0af024b829cbced0171b11fcf8a4d2bc420c4e9d9c82a3a96",
+      "bytes": 2190,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/FrozenDropsBonusMixin.class",
+      "sha256": "ded2e6412bfb6cc437c39802fcf2c8b2690244d963385eeb7471751f5dbc5c8f",
+      "bytes": 8268,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/FunnelBlockEntityMixin.class",
+      "sha256": "735de2aa1aa35022b6115efafa4fe5a4452845c4a350688dffbb01d22a876236",
+      "bytes": 1831,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/GemCaseMenuMixin.class",
+      "sha256": "00b9c976baf8301085429130cf10c572a0b087ce444af7dd0c1b7b57032f7489",
+      "bytes": 3737,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/GemCaseSlotMixin.class",
+      "sha256": "340912bc6c1543274c66bdd4a3ae59c2663df90e6fbc63e71970c18ebaa4e259",
+      "bytes": 3960,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/GemCaseTileMixin.class",
+      "sha256": "0513b90dd84eb28b6e761615a8859c96c33d037688e942ee4353419bdd3a4d69",
+      "bytes": 16750,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/GemInstanceMixin.class",
+      "sha256": "47a05f4ae60150bb50fdc48fd7d221eeddaab9b72ef8d787706e3a82a4501f83",
+      "bytes": 5742,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/GenericItemFillingMixin.class",
+      "sha256": "7e68e5b7e6e37fe6bfcf0e0854a8f69f4ddb181f8cccf88a77abd4c62a786b65",
+      "bytes": 2210,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/HandCrankBlockEntityMixin.class",
+      "sha256": "9408b327ca062772eda9b901f69660c9cba057657f7ed928e3d079a20f852627",
+      "bytes": 1753,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/ItemDrainBlockEntityMixin.class",
+      "sha256": "d0a4b70783d825720830b34fb271e4006c4a0cc3611ceef287ee48950c1bc537",
+      "bytes": 2705,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/ItemEntityMixin.class",
+      "sha256": "28fae53e03ad9420a50eadbaac0a252c1ca0d1024d0c836f5762d6aa6c7b1ff8",
+      "bytes": 1683,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/KineticBlockEntityAccessor.class",
+      "sha256": "cff0dde7104d6500b13cd345d16d32ff2371d35233ed1a776d6a46f1579c603a",
+      "bytes": 493,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/KineticBlockEntityMixin.class",
+      "sha256": "20c4ff367b4fe514098136c0c4bc1280281e98cb9eefcbc266d37161e827628f",
+      "bytes": 12520,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/KineticNetworkMixin.class",
+      "sha256": "3d281cd459d86e3b27314a893364ef66ca47ab1c4bcc999bb93741cf5233491f",
+      "bytes": 8274,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/LeechBlockBonusMixin.class",
+      "sha256": "83b8cf8106e231ae2a7748daba6aa280de9a207edad2d908e3e4e2521574d1df",
+      "bytes": 6368,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/MageSlayerBonusMixin.class",
+      "sha256": "209a6ada31da7b60a1124840354d1e587fa5b1d0b1cafea3bd286ab4172665c6",
+      "bytes": 5655,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/MechanicalPistonBlockEntityMixin.class",
+      "sha256": "c85aa2a6682329184e9740458540ccb2c33558f50f1683a288d077738b969888",
+      "bytes": 2758,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/MechanicalPressBlockEntityMixin.class",
+      "sha256": "3dede3a1f1790d644271c2b50ef1ac9916541043a98583b5b276b6ca2e14a01e",
+      "bytes": 7869,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/MillstoneBlockEntityMixin.class",
+      "sha256": "f4f0c012b15cfb3afb46e99f2b0f669ba042ea43d09369e866799bbfa84adab4",
+      "bytes": 4210,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/MobEffectBonusMixin.class",
+      "sha256": "9a44e218590215df37a64e81f21615d1a2e81f55a68b3ae7f6a5ebd2af1e669d",
+      "bytes": 8184,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/MultiAttrBonusMixin.class",
+      "sha256": "3fc27738a6d0a2f1feb69c374039afd6e1cbb7801668530fd66039ca7bb24296",
+      "bytes": 7141,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/PackagerBlockEntityMixin.class",
+      "sha256": "e30acf248d41db8cb4d5908f02eef5b5ac1699daf78f006244181ced5e2279a3",
+      "bytes": 2922,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/PistonContraptionMixin.class",
+      "sha256": "f886fb72b852381ce74f894ab92005023845c3a2722c991c48c881781dd6c286",
+      "bytes": 1317,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/PoweredShaftBlockEntityMixin.class",
+      "sha256": "b6abddac38c204ce04d1bc8e746c307d294bb46ea4350a181d795503d658354a",
+      "bytes": 2264,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/ProcessingRecipeMixin.class",
+      "sha256": "2881cc8a7ff9d8f367a8b880f2e9dba8d321d0b79accbd413b680f3de2262c32",
+      "bytes": 1740,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/PulleyBlockEntityMixin.class",
+      "sha256": "b76c7817dcfb8f2e11b1d49a8dcfea1deaab4f78030320cfb497ba0efd02c913",
+      "bytes": 1353,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/RepackagerBlockEntityMixin.class",
+      "sha256": "e59f55f8837c8b51d51db99a2fbb3a1076f9dd739189c5dcd2aeb7eb70dc8aa6",
+      "bytes": 2492,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/SawBlockEntityMixin.class",
+      "sha256": "bcde280b4dd6dff1d2c8344663f6b93e2b14ccdb6896159efa71631263678809",
+      "bytes": 8680,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/SawBlockMixin.class",
+      "sha256": "5fd3a17835b3eff319ac5ad659e7116c2d25eea58f2157438a2faea4b5abf49c",
+      "bytes": 2448,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/SawMovementBehaviourMixin.class",
+      "sha256": "e493b71e59d501aae6c62ae698aa5097b16f7ca290c6a1f21ce53771f4f1616e",
+      "bytes": 7257,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/SocketedGemsMixin.class",
+      "sha256": "8f82b12e069dac11fa76bdaba2ef7b3994402342e2b04bbdfcf32924cd3b699c",
+      "bytes": 7829,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/SpoutBlockEntityMixin.class",
+      "sha256": "2933b2668d0b3fcb7c4a15d70fe2f254db4742b9aa55df108696c24637864c4a",
+      "bytes": 3751,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/WaterWheelBlockEntityMixin.class",
+      "sha256": "cdeed94c52a4b58beceaf07a51177be460f1b8c308979b33b649c07ed574565f",
+      "bytes": 1768,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/WindmillBearingBlockEntityMixin.class",
+      "sha256": "e409c2b70a3c119d80d0226b8b03cc8c3211c8678373636c8bb2277582c820a0",
+      "bytes": 1795,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/client/ArmInteractionPointHandlerMixin.class",
+      "sha256": "b77b599c937e7b0682280ac72ac5da18c44d031456c8013c02b7705dc378e4f9",
+      "bytes": 2993,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/client/DonationPromptClickMixin.class",
+      "sha256": "f3fe4ec475f72c0af6bed29b0ccae8a54eac30941f1a96d30c3f86577f0c666f",
+      "bytes": 1755,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/client/EjectorTargetHandlerMixin.class",
+      "sha256": "b0acca559c22b761404d2ca58f63c7e66b8b17f7ef94f1136594e598066bc7b0",
+      "bytes": 2915,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/client/GeneratingKineticBlockEntityMixin.class",
+      "sha256": "8e4e4bf0ba3cdabc713bc8ea134a1ffed85bb9bdee1613629d556178df760549",
+      "bytes": 1464,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/client/KineticPylonDeployerGoggleMixin.class",
+      "sha256": "526c1fba8be25f7bd4924f4af26cde170f6a774a007b694bf2e3743ea4bdd445",
+      "bytes": 2144,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/client/KineticPylonGaugeGoggleMixin.class",
+      "sha256": "b0fe6525fa6940663ff85203d07b5065f08984b248267361d734a336548f1cea",
+      "bytes": 2129,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/client/KineticPylonGoggleTooltipMixin.class",
+      "sha256": "fe90e4de6049e8fe75d44011adf2afaa11daf76e9f8076837d9a9617d8c60294",
+      "bytes": 2123,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/client/KineticPylonPoweredShaftGoggleMixin.class",
+      "sha256": "550d48b8b62233450a94f04614ed29b90e5e827bde04dc4d8f1c115503d312d0",
+      "bytes": 2163,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/client/PonderUIMixin.class",
+      "sha256": "fa2be5d979d06232ea284224652c7135287fad480005804fb3d0759be06670e9",
+      "bytes": 5517,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/client/SocketTooltipRendererMixin.class",
+      "sha256": "c380d6d4f6c52cbda63203ce1be688391f78dda6fcecb925ed60883a8aa479ea",
+      "bytes": 3836,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/mixin/client/SteamEngineKineticPylonGoggleTooltipMixin.class",
+      "sha256": "8eb4fb3593950d158bcef608aa5020b23f4c8dbc70a3837433686a865f43326b",
+      "bytes": 2380,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/network/AKNetwork.class",
+      "sha256": "7beeda00a6fcbc1f46e4e89bf83a5a4461f0bda70d0a78d8149e8647a1441925",
+      "bytes": 3863,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/network/ClientboundFactoryLocatorTrackingPacket.class",
+      "sha256": "c134bbf673ad72271530f4e38ee79250bccdba13c1143bf67c4c8530357e31db",
+      "bytes": 7649,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/network/ClientboundFactoryScannerPacket.class",
+      "sha256": "f087505dac6e3f13791b3b98929e5af9d67085cf84bba2f39a70a301a6776819",
+      "bytes": 12927,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/network/ServerboundFactoryLocatorColorPacket.class",
+      "sha256": "6fa9c9bc21eac9e80cef76c1ba1a1a68f16aa0724fb50111e9b8893a30f41e7c",
+      "bytes": 5970,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/network/ServerboundFactoryLocatorTrackingPacket.class",
+      "sha256": "0e5cd806d367c00760e175d8c60c1ed1219a347b0fe20b73e5d325600fbd519e",
+      "bytes": 7426,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/network/ServerboundFactoryScannerRefreshPacket.class",
+      "sha256": "70cf822d2f7d004a089149ebdde53de7a264be42aea3752793beca99685b2eae",
+      "bytes": 6035,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/registry/AKFanProcessingTypes.class",
+      "sha256": "f6b62f5612b73a77c44a799c710e71706e4f21bbad8bba8089ffe7d50b04dc2e",
+      "bytes": 2211,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/registry/AKRegistries$1.class",
+      "sha256": "f819d1acc11ced61a2a1ff41b85cfc6a2e0c0b50c145ba37c56c6da972e0cdb1",
+      "bytes": 983,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/registry/AKRegistries$2.class",
+      "sha256": "73542eff9a5794cf51e87570f45c7b0d7b60e9f8e1057d90e27fbb1ed1620bca",
+      "bytes": 982,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/registry/AKRegistries.class",
+      "sha256": "5500d49a8cb6fadd0d35b16666298bf1bab44b864da8c56c42926edf30750892",
+      "bytes": 26069,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "com/fishguy129/apokinetics/registry/AKTags.class",
+      "sha256": "cdbc16ff54543065d1f7b4781e70f254f947adca42fadf870e9f214d6f09a60d",
+      "bytes": 1122,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive"
+      ]
+    },
+    {
+      "path": "data/apokinetics/gems/conveyance.json",
+      "sha256": "d9e9b7015c4946c9cd31bbc810b2f6d3f2b4a464223f3c85f35831a18b4b6e4e",
+      "bytes": 313,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "machine-sockets"
+      ]
+    },
+    {
+      "path": "data/apokinetics/gems/equilibrium.json",
+      "sha256": "ebfb196c1694277e7642396396f15321d0a3a8b29c5418eae9a2f54612136be6",
+      "bytes": 313,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "momentum"
+      ]
+    },
+    {
+      "path": "data/apokinetics/gems/extension.json",
+      "sha256": "6c861bbcc076b7c640aa90ca9b2f80e80a28339ea3cdb3a7f244972a5e7d4f7b",
+      "bytes": 325,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "precision"
+      ]
+    },
+    {
+      "path": "data/apokinetics/gems/flowing.json",
+      "sha256": "e4fd5f5a993c35f78d6b16fe68a55090eea80497e0478776a73bca03298c1212",
+      "bytes": 303,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "rotation"
+      ]
+    },
+    {
+      "path": "data/apokinetics/gems/frostwork.json",
+      "sha256": "dad9b2b751aa759420fb2f3e83faad9b8f7992d4c40c85b066a1cbfbe13f9940",
+      "bytes": 290,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "rupture"
+      ]
+    },
+    {
+      "path": "data/apokinetics/gems/ignition.json",
+      "sha256": "20c571ca10517390d57d69a7d5f97d7f39350c2e64f35f9b571e11a31c41cb19",
+      "bytes": 311,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "velocity"
+      ]
+    },
+    {
+      "path": "data/apokinetics/gems/impact.json",
+      "sha256": "687c866c5cddf134b15f8fb60f2bb0818b4f6ae9696292a5b952019472634eb3",
+      "bytes": 309,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "yielding"
+      ]
+    },
+    {
+      "path": "data/apokinetics/gems/momentum.json",
+      "sha256": "eaf897725f2756505289a8b417a5113fd554f437c759b2ae0cc618232960f080",
+      "bytes": 289,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "conveyance"
+      ]
+    },
+    {
+      "path": "data/apokinetics/gems/precision.json",
+      "sha256": "65814dec23a249e0d6c4f9eb66ad76fec5ffeda876f543939dea0175b915bc93",
+      "bytes": 308,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "equilibrium"
+      ]
+    },
+    {
+      "path": "data/apokinetics/gems/rupture.json",
+      "sha256": "21bd367ec0a52242afbd3aaf97421d76ada0bab8522ec988d20ee9ded320e8b8",
+      "bytes": 310,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "extension"
+      ]
+    },
+    {
+      "path": "data/apokinetics/gems/velocity.json",
+      "sha256": "d31a9f1b31aeb209ca859e21983dcc212c16210d221ae3ad2c977be5c295add3",
+      "bytes": 404,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "factory-locator"
+      ]
+    },
+    {
+      "path": "data/apokinetics/gems/yielding.json",
+      "sha256": "d65e9babf5f255501b2340e7296cb11f8d9999282b0d2cb27cf36fd9a7f63447",
+      "bytes": 304,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "factory-scanner"
+      ]
+    },
+    {
+      "path": "data/apokinetics/loot_table/blocks/apokinetic_table.json",
+      "sha256": "b8234fb2aa465302c56add49d2548b0f1143dbfcdf492be19c68fc3b55d15776",
+      "bytes": 377,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "flowing"
+      ]
+    },
+    {
+      "path": "data/apokinetics/loot_table/blocks/kinetic_pylon.json",
+      "sha256": "91e158af5ed26f14c40292661ad612130004646ff64e601fcc29ef0838ac439a",
+      "bytes": 371,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "frostwork"
+      ]
+    },
+    {
+      "path": "data/apokinetics/recipe/apokinetic_shard.json",
+      "sha256": "1082a7737141b1e8cd28c0fa18cec551d5cc53c5f1dd1caf6b14c47d9c5d4dd9",
+      "bytes": 338,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "ignition"
+      ]
+    },
+    {
+      "path": "data/apokinetics/recipe/apokinetic_shard_crafting.json",
+      "sha256": "89e81d923dd80c941e31f8bb0d7f2e544691d6eed2f187dd5dbf383d558d4d9f",
+      "bytes": 379,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "impact"
+      ]
+    },
+    {
+      "path": "data/apokinetics/recipe/apokinetic_table.json",
+      "sha256": "b31d895b92c76b060ebcb371a60c14646436b9c9e606da74504f2aef6a1095dc",
+      "bytes": 425,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "kinetic-pylon"
+      ]
+    },
+    {
+      "path": "data/apokinetics/recipe/apokinetic_wrench.json",
+      "sha256": "4bde8446b882e4f87a7103a9e6df264c8f59faea857f2c9f0ac4c5204986a246",
+      "bytes": 366,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "machine-sockets"
+      ]
+    },
+    {
+      "path": "data/apokinetics/recipe/factory_locator.json",
+      "sha256": "fd0a7a95fa8c50a0f28afe0a0fd747af6b173562394a65601abe46818a0c7a51",
+      "bytes": 484,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "momentum"
+      ]
+    },
+    {
+      "path": "data/apokinetics/recipe/factory_scanner.json",
+      "sha256": "6acf82bb5feca840fb4a0031190c3ce677479bb52e25ff7587e435485074343b",
+      "bytes": 554,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "precision"
+      ]
+    },
+    {
+      "path": "data/apokinetics/recipe/frostwork/packed_ice_from_ice.json",
+      "sha256": "039a97ebc2e669d97bc3a70a684606f1b60610d0a3cb9f9a6a0a144b82fee5f2",
+      "bytes": 192,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "rotation"
+      ]
+    },
+    {
+      "path": "data/apokinetics/recipe/frostwork/slime_ball_to_snowball.json",
+      "sha256": "1f55d2fe9fe198f36f048e353acf58ef28149f4f7a61d7d1f955799dbe179bb6",
+      "bytes": 226,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "rupture"
+      ]
+    },
+    {
+      "path": "data/apokinetics/recipe/frostwork/snowball_to_snow.json",
+      "sha256": "8bec8008b816f04ef7b34a0c81c4dad9309f14683b2d821949deb1087c9b0cda",
+      "bytes": 220,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "velocity"
+      ]
+    },
+    {
+      "path": "data/apokinetics/recipe/frostwork/water_bucket_to_powder_snow_bucket.json",
+      "sha256": "f3f562c7699cf9565673b5b9397fbef7ebd612e1722de4214906b27820675fbc",
+      "bytes": 239,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "yielding"
+      ]
+    },
+    {
+      "path": "data/apokinetics/recipe/gem_conveyance.json",
+      "sha256": "9ba81fc00bf832ad1f3ac68ee0abd17d5a130bda7dd97c9f6dd643a3a654899d",
+      "bytes": 584,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "conveyance"
+      ]
+    },
+    {
+      "path": "data/apokinetics/recipe/gem_equilibrium.json",
+      "sha256": "48826a6e4d944a4a8435445cb239dad2b7d89e20502be4d68fd6dce04753a7f6",
+      "bytes": 568,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "equilibrium"
+      ]
+    },
+    {
+      "path": "data/apokinetics/recipe/gem_extension.json",
+      "sha256": "d45206f0a65ae114ec592626352eec30fbdc478e06a00a4b79d0722f856f0aa3",
+      "bytes": 587,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "extension"
+      ]
+    },
+    {
+      "path": "data/apokinetics/recipe/gem_flowing.json",
+      "sha256": "7a2c6d46fa62a7e9542a20f8bc8df93520713418ce7386a9241beb92285c0c87",
+      "bytes": 570,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "factory-locator"
+      ]
+    },
+    {
+      "path": "data/apokinetics/recipe/gem_frostwork.json",
+      "sha256": "04c5cfb853ed48abc81e64f7ba7fb4a5f3a88fd329870f425e7bf09b27bba126",
+      "bytes": 588,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "factory-scanner"
+      ]
+    },
+    {
+      "path": "data/apokinetics/recipe/gem_ignition.json",
+      "sha256": "0e486c20c69a6e2414421b02d82c249d51b182f16bf4212c5253ab5f9f3c71df",
+      "bytes": 561,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "flowing"
+      ]
+    },
+    {
+      "path": "data/apokinetics/recipe/gem_impact.json",
+      "sha256": "d13803b37e6cab9cabcb795efa752c561a29f8a7421729a7bdbddbc8eb244401",
+      "bytes": 576,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "frostwork"
+      ]
+    },
+    {
+      "path": "data/apokinetics/recipe/gem_momentum.json",
+      "sha256": "47d946312ec4433de8f0510ee359cbfd4cfec4fef62939efbb70ac7fac1bc9a1",
+      "bytes": 523,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "ignition"
+      ]
+    },
+    {
+      "path": "data/apokinetics/recipe/gem_precision.json",
+      "sha256": "f1eaa23eadadcefd3d81d05add914a9932d3a595e9e74bc83c46383afac854ad",
+      "bytes": 580,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "impact"
+      ]
+    },
+    {
+      "path": "data/apokinetics/recipe/gem_rupture.json",
+      "sha256": "83bf0464fdc2462d8bad01d3dfba345d8e47d9142fa454d1532c73de73735b34",
+      "bytes": 582,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "kinetic-pylon"
+      ]
+    },
+    {
+      "path": "data/apokinetics/recipe/gem_velocity.json",
+      "sha256": "73f35b48861fe2986eafcca6e41dc02220675a802411f8fd80a974b9597578fb",
+      "bytes": 592,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "machine-sockets"
+      ]
+    },
+    {
+      "path": "data/apokinetics/recipe/gem_yielding.json",
+      "sha256": "a514068b4db09ad0a79d35307fc35246073c4ac5e581be2df332e7addfb93e22",
+      "bytes": 564,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "momentum"
+      ]
+    },
+    {
+      "path": "data/apokinetics/recipe/kinetic_pylon.json",
+      "sha256": "091f11270d4f3a64a7f8b7f36e89bfd9a896dc72ba8e82bd2685fdbba7c384ea",
+      "bytes": 543,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "precision"
+      ]
+    },
+    {
+      "path": "data/apokinetics/recipe/momentum/cobblestone_to_gravel.json",
+      "sha256": "62e61f295376e1f2cd0da8ae0b293fef9bb2fc36549246607d4d7aa80920ab74",
+      "bytes": 224,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "rotation"
+      ]
+    },
+    {
+      "path": "data/apokinetics/recipe/momentum/gravel_to_sand.json",
+      "sha256": "1230876062538aa7baf884c57e156056e15d1bd13822465ae51bb84f370585f8",
+      "bytes": 217,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "rupture"
+      ]
+    },
+    {
+      "path": "data/apokinetics/recipe/momentum/polished_andesite.json",
+      "sha256": "e867c0b595c8251a8e5a02b05802515e4226a7e6a4ec5c6bd935fbf6583a456c",
+      "bytes": 202,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "velocity"
+      ]
+    },
+    {
+      "path": "data/apokinetics/recipe/momentum/sandstone_to_sand.json",
+      "sha256": "93bf8bc6612ee5238a2cf833acfa92d96afd3ead71983704811bdf8004204a7b",
+      "bytes": 220,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "yielding"
+      ]
+    },
+    {
+      "path": "data/apokinetics/tags/block/cold_sources.json",
+      "sha256": "958d151a6b1dd50175a9449c5cb07f4d1860611c510337c30398b28746b45769",
+      "bytes": 173,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "conveyance"
+      ]
+    },
+    {
+      "path": "data/apokinetics/tags/item/precision_preservation_allowlist.json",
+      "sha256": "f3480ebbab06279b95fbbea3f7d1067d1e77d75a5398337379d2fd4859a7c3fb",
+      "bytes": 95,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "equilibrium"
+      ]
+    },
+    {
+      "path": "data/apokinetics/tags/item/yielding_bonus_allowlist.json",
+      "sha256": "85f924840abd688ca3b2bfc2e703c64a26440c314131656170336d5b7ae8327f",
+      "bytes": 97,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "extension"
+      ]
+    },
+    {
+      "path": "data/minecraft/tags/block/mineable/pickaxe.json",
+      "sha256": "95e6c28b38f7e15818e96d96f6bb31306c5e324c1a6e3053dae9186f50b176d9",
+      "bytes": 110,
+      "catalog_refs": [
+        "apokinetics-1.0.6-jar-archive",
+        "factory-locator"
+      ]
+    }
+  ],
+  "artifact_file_count": 396,
+  "class_file_count": 273,
+  "outer_class_file_count": 181,
+  "archive_entry_count": 459,
+  "artifact_directories": [
+    "META-INF",
+    "assets",
+    "assets/apokinetics",
+    "assets/apokinetics/blockstates",
+    "assets/apokinetics/lang",
+    "assets/apokinetics/models",
+    "assets/apokinetics/models/block",
+    "assets/apokinetics/models/block/apokinetic_table",
+    "assets/apokinetics/models/block/kinetic_pylon",
+    "assets/apokinetics/models/item",
+    "assets/apokinetics/models/item/apokinetic_wrench",
+    "assets/apokinetics/textures",
+    "assets/apokinetics/textures/block",
+    "assets/apokinetics/textures/gui",
+    "assets/apokinetics/textures/gui/container",
+    "assets/apokinetics/textures/item",
+    "assets/apokinetics/textures/item/gems",
+    "assets/apokinetics/textures/misc",
+    "assets/apotheosis",
+    "assets/apotheosis/models",
+    "assets/apotheosis/models/item",
+    "assets/apotheosis/models/item/gems",
+    "assets/apotheosis/models/item/gems/apokinetics",
+    "com",
+    "com/fishguy129",
+    "com/fishguy129/apokinetics",
+    "com/fishguy129/apokinetics/client",
+    "com/fishguy129/apokinetics/client/ponder",
+    "com/fishguy129/apokinetics/compat",
+    "com/fishguy129/apokinetics/compat/apotheosis",
+    "com/fishguy129/apokinetics/compat/jade",
+    "com/fishguy129/apokinetics/compat/jei",
+    "com/fishguy129/apokinetics/config",
+    "com/fishguy129/apokinetics/content",
+    "com/fishguy129/apokinetics/content/frostwork",
+    "com/fishguy129/apokinetics/content/item",
+    "com/fishguy129/apokinetics/content/locator",
+    "com/fishguy129/apokinetics/content/momentum",
+    "com/fishguy129/apokinetics/content/pylon",
+    "com/fishguy129/apokinetics/content/recipe",
+    "com/fishguy129/apokinetics/content/rotation",
+    "com/fishguy129/apokinetics/content/scanner",
+    "com/fishguy129/apokinetics/content/socket",
+    "com/fishguy129/apokinetics/content/table",
+    "com/fishguy129/apokinetics/mixin",
+    "com/fishguy129/apokinetics/mixin/client",
+    "com/fishguy129/apokinetics/network",
+    "com/fishguy129/apokinetics/registry",
+    "data",
+    "data/apokinetics",
+    "data/apokinetics/gems",
+    "data/apokinetics/loot_table",
+    "data/apokinetics/loot_table/blocks",
+    "data/apokinetics/recipe",
+    "data/apokinetics/recipe/frostwork",
+    "data/apokinetics/recipe/momentum",
+    "data/apokinetics/tags",
+    "data/apokinetics/tags/block",
+    "data/apokinetics/tags/item",
+    "data/minecraft",
+    "data/minecraft/tags",
+    "data/minecraft/tags/block",
+    "data/minecraft/tags/block/mineable"
+  ],
+  "artifact_directory_count": 63
+}
