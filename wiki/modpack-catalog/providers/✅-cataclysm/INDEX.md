@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 11/27.**
+**Fichas catalogadas (somente fichas detectadas): 16/27.**
 
-**Barra das fichas catalogadas:** `██████████░░░░░░░░░░░ 40.7%`
+**Barra das fichas catalogadas:** `██████████████░░░░░░ 59.3%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 11/27.**
+**Homologadas para perks (somente fichas detectadas): 16/27.**
 
-**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░░ 40.7%`
+**Barra dos contratos técnicos estáticos:** `██████████████░░░░░░ 59.3%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -30,12 +30,12 @@
 | ⚠️ | Gauntlet of Bulwark — Charge | [actions/gauntlet-of-bulwark-charge.md](actions/gauntlet-of-bulwark-charge.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gauntlet of Guard — Shield Ward | [actions/gauntlet-of-guard.md](actions/gauntlet-of-guard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gauntlet of Maelstrom — Maelstrom Charge | [actions/gauntlet-of-maelstrom.md](actions/gauntlet-of-maelstrom.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ignis Summoning | [actions/ignis-summoning.md](actions/ignis-summoning.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ignis Summoning | [actions/ignis-summoning.md](actions/ignis-summoning.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ignitium Armor (Full Set) — Keybind Ability | [actions/ignitium-armor.md](actions/ignitium-armor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Infernal Forge — Smelting Pickaxe | [actions/infernal-forge.md](actions/infernal-forge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Leviathan Summoning | [actions/leviathan-summoning.md](actions/leviathan-summoning.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Maledictus Summoning | [actions/maledictus-summoning.md](actions/maledictus-summoning.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Sandstorm in a Bottle — Orbiting Sandstorms | [actions/sandstorm-in-a-bottle-orbiting-sandstorms.md](actions/sandstorm-in-a-bottle-orbiting-sandstorms.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Leviathan Summoning | [actions/leviathan-summoning.md](actions/leviathan-summoning.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Maledictus Summoning | [actions/maledictus-summoning.md](actions/maledictus-summoning.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sandstorm in a Bottle — Orbiting Sandstorms | [actions/sandstorm-in-a-bottle.md](actions/sandstorm-in-a-bottle.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Soul Render — Render Rush | [actions/soul-render-render-rush.md](actions/soul-render-render-rush.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Soul Render — Phantom Halberd Spiral | [actions/soul-render-phantom-halberd-spiral.md](actions/soul-render-phantom-halberd-spiral.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | The Annihilator — Dual Wield Burst | [actions/the-annihilator-dual-wield-burst.md](actions/the-annihilator-dual-wield-burst.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -45,13 +45,13 @@
 | ⚠️ | Tidal Claws — Tentacle Attack | [actions/tidal-claws-tentacle-attack.md](actions/tidal-claws-tentacle-attack.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Void Core — Void Rune Formation | [actions/void-core-void-rune-formation.md](actions/void-core-void-rune-formation.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Void Forge — Void Rune Fan | [actions/void-forge-void-rune-fan.md](actions/void-forge-void-rune-fan.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Wrath of the Desert — Cursed Sandstorm Volley | [actions/wrath-of-the-desert-cursed-sandstorm-volley.md](actions/wrath-of-the-desert-cursed-sandstorm-volley.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wrath of the Desert — Cursed Sandstorm Volley | [actions/wrath-of-the-desert.md](actions/wrath-of-the-desert.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---|---|---|
-| ⚠️ | Actions | 11/27 (40.7%) | 11 | [Abrir índice](actions/INDEX.md) |
+| ✅ | Actions | 16/27 (59.3%) | 16 | [Abrir índice](actions/INDEX.md) |
 
 ## Critério do ✅
 

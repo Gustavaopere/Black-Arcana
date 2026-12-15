@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 11/27.**
+**Fichas catalogadas (somente fichas detectadas): 16/27.**
 
-**Barra das fichas catalogadas:** `██████████░░░░░░░░░░░ 40.7%`
+**Barra das fichas catalogadas:** `██████████████░░░░░░ 59.3%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 11/27.**
+**Homologadas para perks (somente fichas detectadas): 16/27.**
 
-**Barra dos contratos técnicos estáticos:** `██████████░░░░░░░░░░░ 40.7%`
+**Barra dos contratos técnicos estáticos:** `██████████████░░░░░░ 59.3%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -30,12 +30,12 @@
 | ⚠️ | Gauntlet of Bulwark — Charge | [gauntlet-of-bulwark-charge.md](gauntlet-of-bulwark-charge.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gauntlet of Guard — Shield Ward | [gauntlet-of-guard.md](gauntlet-of-guard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gauntlet of Maelstrom — Maelstrom Charge | [gauntlet-of-maelstrom.md](gauntlet-of-maelstrom.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Ignis Summoning | [ignis-summoning.md](ignis-summoning.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Ignis Summoning | [ignis-summoning.md](ignis-summoning.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ignitium Armor (Full Set) — Keybind Ability | [ignitium-armor.md](ignitium-armor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Infernal Forge — Smelting Pickaxe | [infernal-forge.md](infernal-forge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Leviathan Summoning | [leviathan-summoning.md](leviathan-summoning.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Maledictus Summoning | [maledictus-summoning.md](maledictus-summoning.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Sandstorm in a Bottle — Orbiting Sandstorms | [sandstorm-in-a-bottle-orbiting-sandstorms.md](sandstorm-in-a-bottle-orbiting-sandstorms.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Leviathan Summoning | [leviathan-summoning.md](leviathan-summoning.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Maledictus Summoning | [maledictus-summoning.md](maledictus-summoning.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sandstorm in a Bottle — Orbiting Sandstorms | [sandstorm-in-a-bottle.md](sandstorm-in-a-bottle.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Soul Render — Render Rush | [soul-render-render-rush.md](soul-render-render-rush.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Soul Render — Phantom Halberd Spiral | [soul-render-phantom-halberd-spiral.md](soul-render-phantom-halberd-spiral.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | The Annihilator — Dual Wield Burst | [the-annihilator-dual-wield-burst.md](the-annihilator-dual-wield-burst.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -45,7 +45,7 @@
 | ⚠️ | Tidal Claws — Tentacle Attack | [tidal-claws-tentacle-attack.md](tidal-claws-tentacle-attack.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Void Core — Void Rune Formation | [void-core-void-rune-formation.md](void-core-void-rune-formation.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Void Forge — Void Rune Fan | [void-forge-void-rune-fan.md](void-forge-void-rune-fan.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Wrath of the Desert — Cursed Sandstorm Volley | [wrath-of-the-desert-cursed-sandstorm-volley.md](wrath-of-the-desert-cursed-sandstorm-volley.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Wrath of the Desert — Cursed Sandstorm Volley | [wrath-of-the-desert.md](wrath-of-the-desert.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 
