@@ -2,13 +2,17 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 21/23.**
+**Fichas catalogadas (somente fichas detectadas): 23/23.**
 
-**Barra das fichas catalogadas:** `██████████████████░░ 91.3%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
-**Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
+**Catalogação da versão-fonte (independente da homologação de perks):** ✅ 23/23 fichas do escopo documentado; versão 8.8.0. [Fechamento e limites](../SOURCE-CATALOG-CLOSURE-8.8.0.md). Hooks mutadores e QA físico continuam pendentes.
+
+**Barra do catálogo da versão-fonte:** `████████████████████ 100.0%`
+
+**Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
 **Homologadas para perks (somente fichas detectadas): 21/23.**
 
@@ -41,8 +45,8 @@
 | ✅ | Blood Lord | [the_nether/blood_lord.md](the_nether/blood_lord.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Inferno | [the_nether/inferno.md](the_nether/inferno.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Molten Breach | [the_nether/molten_breach.md](the_nether/molten_breach.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Forest | [twilight/forest.md](twilight/forest.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Queen | [twilight/queen.md](twilight/queen.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Forest | [twilight/forest.md](twilight/forest.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Queen | [twilight/queen.md](twilight/queen.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
@@ -52,7 +56,7 @@
 | ✅ | Overworld | 3/3 (100.0%) | 3 | [Abrir índice](overworld/INDEX.md) |
 | ✅ | The End | 2/2 (100.0%) | 2 | [Abrir índice](the_end/INDEX.md) |
 | ✅ | The Nether | 3/3 (100.0%) | 3 | [Abrir índice](the_nether/INDEX.md) |
-| ⚠️ | Twilight | 0/2 (0.0%) | 0 | [Abrir índice](twilight/INDEX.md) |
+| ✅ | Twilight | 2/2 (100.0%) | 0 | [Abrir índice](twilight/INDEX.md) |
 
 ## Critério do ✅
 

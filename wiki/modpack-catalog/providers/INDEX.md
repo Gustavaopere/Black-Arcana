@@ -6,17 +6,17 @@
 
 **Barra dos providers catalogados:** `██░░░░░░░░░░░░░░░░░░ 13.4%`
 
-**Fichas catalogadas (somente fichas detectadas): 2145/4243.**
+**Fichas catalogadas (somente fichas detectadas): 2155/4243.**
 
-**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 50.6%`
+**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 50.8%`
 
 **Escopo:** pastas atuais de providers; a modlist pode conter outros mods/sistemas ainda não representados. Objetos ausentes do catálogo não são presumidos inexistentes.
 
-**Revisão alfabética do catálogo semântico:** 8/164 providers com escopo explicitamente encerrado: 1 sem ações mágicas próprias e 2 com catálogo da versão-fonte documentado e 5 com catálogo do artefato publisher documentado. Esse contador NÃO equivale a providers perk-ready.
+**Revisão alfabética do catálogo semântico:** 9/164 providers com escopo explicitamente encerrado: 1 sem ações mágicas próprias e 3 com catálogo da versão-fonte documentado e 5 com catálogo do artefato publisher documentado. Esse contador NÃO equivale a providers perk-ready.
 
-**Barra da revisão alfabética:** `░░░░░░░░░░░░░░░░░░░░ 4.9%`
+**Barra da revisão alfabética:** `█░░░░░░░░░░░░░░░░░░░ 5.5%`
 
-**Próximo na fila alfabética:** Apotheosis.
+**Próximo na fila alfabética:** Apotheotic Creation.
 
 **Fichas com contrato técnico estático certificado: 2145/4243.**
 
@@ -38,8 +38,8 @@
 | ✅ | Alexs Mobs Continued — ✅ catálogo do artefato publisher documentado | 159/159 (100.0%) | 159 | ✅ | ⚠️ 0/159 verificados | ⚠️ 0/159 testados | [Ver fichas](✅-alexs-mobs-continued/INDEX.md) |
 | ✅ | Alshanex Familiars — ✅ catálogo do artefato publisher documentado | 116/116 (100.0%) | 116 | ✅ | ⚠️ 0/116 verificados | ⚠️ 0/116 testados | [Ver fichas](✅-alshanex-familiars/INDEX.md) |
 | ✅ | Apokinetics — ✅ catálogo do artefato publisher documentado | 17/17 (100.0%) | 17 | ✅ | ⚠️ 0/17 verificados | ⚠️ 0/17 testados | [Ver fichas](✅-apokinetics/INDEX.md) |
-| ✅ | Apotheosis — 🟡 próximo na fila — escopo declarado 8.8.0 | 252/262 (96.2%) | 252 | ✅ | ⚠️ 0/262 verificados | ⚠️ 0/262 testados | [Ver fichas](✅-apotheosis/INDEX.md) |
-| ✅ | Apotheotic Creation | 2/2 (100.0%) | 2 | ✅ | ⚠️ 0/2 verificados | ⚠️ 0/2 testados | [Ver fichas](✅-apotheotic-creation/INDEX.md) |
+| ✅ | Apotheosis — ✅ catálogo da versão-fonte documentado — escopo declarado 8.8.0 | 262/262 (100.0%) | 252 | ✅ | ⚠️ 0/262 verificados | ⚠️ 0/262 testados | [Ver fichas](✅-apotheosis/INDEX.md) |
+| ✅ | Apotheotic Creation — 🟡 próximo na fila | 2/2 (100.0%) | 2 | ✅ | ⚠️ 0/2 verificados | ⚠️ 0/2 testados | [Ver fichas](✅-apotheotic-creation/INDEX.md) |
 | ✅ | Apothic Attributes | 72/72 (100.0%) | 72 | ✅ | ⚠️ 0/72 verificados | ⚠️ 0/72 testados | [Ver fichas](✅-apothic-attributes/INDEX.md) |
 | ✅ | Apothic Compat | 2/2 (100.0%) | 2 | ✅ | ⚠️ 0/2 verificados | ⚠️ 0/2 testados | [Ver fichas](✅-apothic-compat/INDEX.md) |
 | ✅ | Apothic Compats — escopo declarado 0.2.4.2 | 310/803 (38.6%) | 310 | ✅ | ⚠️ 0/803 verificados | ⚠️ 0/803 testados | [Ver fichas](✅-apothic-compats/INDEX.md) |

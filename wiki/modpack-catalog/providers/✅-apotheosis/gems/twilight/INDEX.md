@@ -2,13 +2,17 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 0/2.**
+**Fichas catalogadas (somente fichas detectadas): 2/2.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
-**Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
+**Catalogação da versão-fonte (independente da homologação de perks):** ✅ 2/2 fichas do escopo documentado; versão 8.8.0. [Fechamento e limites](../../SOURCE-CATALOG-CLOSURE-8.8.0.md). Hooks mutadores e QA físico continuam pendentes.
+
+**Barra do catálogo da versão-fonte:** `████████████████████ 100.0%`
+
+**Limite da prova do catálogo:** A prova cobre a versão-fonte fixada; identidade do binário instalado não é inferida.
 
 **Homologadas para perks (somente fichas detectadas): 0/2.**
 
@@ -20,8 +24,8 @@
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Forest | [ficha/forest.md](forest.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Queen | [ficha/queen.md](queen.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Forest | [ficha/forest.md](forest.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Queen | [ficha/queen.md](queen.md) | ⚠️ condicional fora do escopo declarado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 
