@@ -2,32 +2,32 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ documentado no escopo indicado abaixo.
 
-**Fichas catalogadas (somente fichas detectadas): 0/8.**
+**Fichas catalogadas (somente fichas detectadas): 8/8.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/8.**
+**Homologadas para perks (somente fichas detectadas): 8/8.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ contratos técnicos estáticos de todas as fichas detectadas certificados; recorte documental, sem homologação de hooks mutadores, QA físico ou universo integral do provider.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Helvar Sword Wave | [ficha/helvar-sword-wave.md](helvar-sword-wave.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Pirate Crew Summon | [ficha/pirate-crew-summon.md](pirate-crew-summon.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Sirok Earthquake | [ficha/sirok-earthquake.md](sirok-earthquake.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Sirok Poison Barrage | [ficha/sirok-poison-barrage.md](sirok-poison-barrage.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Skor Ice Slam Leap | [ficha/skor-ice-slam-leap.md](skor-ice-slam-leap.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Skor Ice Spike Wave | [ficha/skor-ice-spike-wave.md](skor-ice-spike-wave.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Undying Tentacle Hook | [ficha/undying-tentacle-hook.md](undying-tentacle-hook.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Undying Tentacle Summon | [ficha/undying-tentacle-summon.md](undying-tentacle-summon.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Helvar Sword Wave | [ficha/helvar-sword-wave.md](helvar-sword-wave.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Pirate Crew Summon | [ficha/pirate-crew-summon.md](pirate-crew-summon.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sirok Earthquake | [ficha/sirok-earthquake.md](sirok-earthquake.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Sirok Poison Barrage | [ficha/sirok-poison-barrage.md](sirok-poison-barrage.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Skor Ice Slam Leap | [ficha/skor-ice-slam-leap.md](skor-ice-slam-leap.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Skor Ice Spike Wave | [ficha/skor-ice-spike-wave.md](skor-ice-spike-wave.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Undying Tentacle Hook | [ficha/undying-tentacle-hook.md](undying-tentacle-hook.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Undying Tentacle Summon | [ficha/undying-tentacle-summon.md](undying-tentacle-summon.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 
