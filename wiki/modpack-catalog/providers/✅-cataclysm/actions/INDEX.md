@@ -4,19 +4,19 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 23/27.**
+**Fichas catalogadas (somente fichas detectadas): 27/27.**
 
-**Barra das fichas catalogadas:** `██████████████████░░ 85.2%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 23/27.**
+**Homologadas para perks (somente fichas detectadas): 27/27.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████████░░ 85.2%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ 27/27 validados — universo semântico estático comprovado.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
@@ -27,7 +27,7 @@
 | ✅ | Ceraunus — Wave Fan | [ceraunus.md](ceraunus.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Cursium Armor (Full Set) — Keybind Ability | [cursium-armor.md](cursium-armor.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gauntlet of Bulwark — Blazing Push | [gauntlet-of-bulwark-blazing-push.md](gauntlet-of-bulwark-blazing-push.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Gauntlet of Bulwark — Charge | [gauntlet-of-bulwark-charge.md](gauntlet-of-bulwark-charge.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Gauntlet of Bulwark — Charge | [gauntlet-of-bulwark-charge.md](gauntlet-of-bulwark-charge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gauntlet of Guard — Shield Ward | [gauntlet-of-guard.md](gauntlet-of-guard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gauntlet of Maelstrom — Maelstrom Charge | [gauntlet-of-maelstrom.md](gauntlet-of-maelstrom.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Ignis Summoning | [ignis-summoning.md](ignis-summoning.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |

@@ -96223,6 +96223,19 @@
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
       "scope_note": "Universo semantico estatico comprovado: 7 familias de equipamento (Cinder, Elemancer, Lava, Mire, Silt, Tempest, Vapor) com 105 items (7 foci + 7 essences + 7 bangles + 84 armors), 33 ArmorMaterials, 3 PerkSlots (4,5,6), 1 local RecipeType. 0 glyphs, 0 provider-owned perks. Registries source-pinned, NO_MUTATION, QA NOT_TESTED."
+    },
+    "✅-cataclysm": {
+      "universe_closed": true,
+      "evidence": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "object_count": 27,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Universo semantico estatico comprovado: 27 raizes semanticas de acao-ritual (24 equipamentos/armas com ativação por uso direito/esquerdo/keybind + 3 rituais de invocação deliberada via block entities). Todos os 27 contratos tecnicos estaticos nivel 2 certificados com evidencia SHA-exata do artefato fisico 3.33 (SHA-1 5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce). Raizes: ancient-spear, astrape, bloom-stone-pauldrons, bulwark-of-the-flame, ceraunus, cursium-armor (set completo), gauntlet-of-bulwark-blazing-push, gauntlet-of-bulwark-charge, gauntlet-of-guard, gauntlet-of-maelstrom, ignis-summoning (AltarOfFire), ignitium-armor (set completo), infernal-forge, leviathan-summoning (AltarOfAbyss), maledictus-summoning (CursedTombstone), sandstorm-in-a-bottle, soul-render, the-annihilator, the-immolator, the-incinerator, tidal-claws, void-core, void-forge, wrath-of-the-desert. NO_MUTATION, QA NOT_TESTED."
     }
   },
   "known_rosters": {
