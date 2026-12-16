@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 16/27.**
+**Fichas catalogadas (somente fichas detectadas): 23/27.**
 
-**Barra das fichas catalogadas:** `██████████████░░░░░░ 59.3%`
+**Barra das fichas catalogadas:** `██████████████████░░ 85.2%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 16/27.**
+**Homologadas para perks (somente fichas detectadas): 23/27.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████░░░░░░ 59.3%`
+**Barra dos contratos técnicos estáticos:** `██████████████████░░ 85.2%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -36,15 +36,13 @@
 | ✅ | Leviathan Summoning | [leviathan-summoning.md](leviathan-summoning.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Maledictus Summoning | [maledictus-summoning.md](maledictus-summoning.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sandstorm in a Bottle — Orbiting Sandstorms | [sandstorm-in-a-bottle.md](sandstorm-in-a-bottle.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Soul Render — Render Rush | [soul-render-render-rush.md](soul-render-render-rush.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Soul Render — Phantom Halberd Spiral | [soul-render-phantom-halberd-spiral.md](soul-render-phantom-halberd-spiral.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | The Annihilator — Dual Wield Burst | [the-annihilator-dual-wield-burst.md](the-annihilator-dual-wield-burst.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | The Immolator — Flame Strike | [the-immolator-flame-strike.md](the-immolator-flame-strike.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | The Incinerator — Flame Strike Line | [the-incinerator-flame-strike-line.md](the-incinerator-flame-strike-line.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Tidal Claws — Grappling Hook | [tidal-claws-grappling-hook.md](tidal-claws-grappling-hook.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Tidal Claws — Tentacle Attack | [tidal-claws-tentacle-attack.md](tidal-claws-tentacle-attack.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Void Core — Void Rune Formation | [void-core-void-rune-formation.md](void-core-void-rune-formation.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Void Forge — Void Rune Fan | [void-forge-void-rune-fan.md](void-forge-void-rune-fan.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Soul Render — Dual-Action Greatsword (Left-Click Melee + Right-Click Charged Soul Beam) | [soul-render.md](soul-render.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | The Annihilator — Charged Spear (Right-Click Charge + Release Burst) | [the-annihilator.md](the-annihilator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | The Immolator — Charged Spear (Right-Click Charge + Release Fire Ring) | [the-immolator.md](the-immolator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | The Incinerator — Charged Bow (Right-Click Charge + Release Flame Strike Spiral) | [the-incinerator.md](the-incinerator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Tidal Claws — Dual-Action Claws (Left-Click Charged Tendon Launch + Right-Click Tidal Hook) | [tidal-claws.md](tidal-claws.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Void Core — Right-Click Instant Void Rune Spiral (Conditional on Pitch) | [void-core.md](void-core.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Void Forge — Pickaxe + Right-Click on Block (7-Direction Void Rune Burst) | [void-forge.md](void-forge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Wrath of the Desert — Cursed Sandstorm Volley | [wrath-of-the-desert.md](wrath-of-the-desert.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅

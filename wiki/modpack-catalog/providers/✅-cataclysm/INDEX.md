@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 16/27.**
+**Fichas catalogadas (somente fichas detectadas): 23/27.**
 
-**Barra das fichas catalogadas:** `██████████████░░░░░░ 59.3%`
+**Barra das fichas catalogadas:** `██████████████████░░ 85.2%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 16/27.**
+**Homologadas para perks (somente fichas detectadas): 23/27.**
 
-**Barra dos contratos técnicos estáticos:** `██████████████░░░░░░ 59.3%`
+**Barra dos contratos técnicos estáticos:** `██████████████████░░ 85.2%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -36,22 +36,20 @@
 | ✅ | Leviathan Summoning | [actions/leviathan-summoning.md](actions/leviathan-summoning.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Maledictus Summoning | [actions/maledictus-summoning.md](actions/maledictus-summoning.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Sandstorm in a Bottle — Orbiting Sandstorms | [actions/sandstorm-in-a-bottle.md](actions/sandstorm-in-a-bottle.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Soul Render — Render Rush | [actions/soul-render-render-rush.md](actions/soul-render-render-rush.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Soul Render — Phantom Halberd Spiral | [actions/soul-render-phantom-halberd-spiral.md](actions/soul-render-phantom-halberd-spiral.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | The Annihilator — Dual Wield Burst | [actions/the-annihilator-dual-wield-burst.md](actions/the-annihilator-dual-wield-burst.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | The Immolator — Flame Strike | [actions/the-immolator-flame-strike.md](actions/the-immolator-flame-strike.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | The Incinerator — Flame Strike Line | [actions/the-incinerator-flame-strike-line.md](actions/the-incinerator-flame-strike-line.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Tidal Claws — Grappling Hook | [actions/tidal-claws-grappling-hook.md](actions/tidal-claws-grappling-hook.md) | ⚠️ pendente | ⚠️ não verificado | ⚂️ não testado |
-| ⚠️ | Tidal Claws — Tentacle Attack | [actions/tidal-claws-tentacle-attack.md](actions/tidal-claws-tentacle-attack.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Void Core — Void Rune Formation | [actions/void-core-void-rune-formation.md](actions/void-core-void-rune-formation.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Void Forge — Void Rune Fan | [actions/void-forge-void-rune-fan.md](actions/void-forge-void-rune-fan.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Soul Render — Dual-Action Greatsword (Left-Click Melee + Right-Click Charged Soul Beam) | [actions/soul-render.md](actions/soul-render.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | The Annihilator — Charged Spear (Right-Click Charge + Release Burst) | [actions/the-annihilator.md](actions/the-annihilator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | The Immolator — Charged Spear (Right-Click Charge + Release Fire Ring) | [actions/the-immolator.md](actions/the-immolator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | The Incinerator — Charged Bow (Right-Click Charge + Release Flame Strike Spiral) | [actions/the-incinerator.md](actions/the-incinerator.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Tidal Claws — Dual-Action Claws (Left-Click Charged Tendon Launch + Right-Click Tidal Hook) | [actions/tidal-claws.md](actions/tidal-claws.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Void Core — Right-Click Instant Void Rune Spiral (Conditional on Pitch) | [actions/void-core.md](actions/void-core.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Void Forge — Pickaxe + Right-Click on Block (7-Direction Void Rune Burst) | [actions/void-forge.md](actions/void-forge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Wrath of the Desert — Cursed Sandstorm Volley | [actions/wrath-of-the-desert.md](actions/wrath-of-the-desert.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---|---|---|
-| ✅ | Actions | 16/27 (59.3%) | 16 | [Abrir índice](actions/INDEX.md) |
+| ✅ | Actions | 23/27 (85.2%) | 23 | [Abrir índice](actions/INDEX.md) |
 
 ## Critério do ✅
 
