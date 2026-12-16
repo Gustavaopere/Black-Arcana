@@ -21,7 +21,7 @@
 
 ### 2.2 UseOn (clique direito em bloco)
 - **Gatilho**: `useOn(UseOnContext)` — chamado ao clicar direito em bloco com o item.
-- **Condição de ativação especial**: 
+- **Condição de ativação especial**:
   - `context.getItemInHand() == player.getMainHandItem()` (item na mão principal).
   - Se não → delega para `super.useOn` (comportamento padrão de picareta).
 - **Execução**: imediata (não usa `startUsingItem`, sem animação de carga).
