@@ -93774,6 +93774,1248 @@
           "reason": "Segunda leitura local: hashes SHA-1/256 do JAR fisico + javap -private -s -c das classes de item no JAR instalado; evidencia de acao cruzada com auditoria de artefato exato."
         }
       }
+    },
+    "✅-cataclysm/actions/ancient-spear-sandstorm-launch.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 da raiz semantica Cataclysm 3.33 (27 raizes auditadas). Evidencia SHA-exata do artefato fisico/publisher. Sem promocao de mutacao, hooks, QA fisico ou universo integral alem do recorte auditado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes semanticas."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/ancient-spear-sandstorm-launch.md",
+          "reason": "Contrato estatico nivel 2: cadeia causal, classes/metodos/descriptors e fronteira funcional documentados para a raiz semantica."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/ancient-spear-sandstorm-launch.md",
+          "reason": "Constantes/operandos/defaults observados no bytecode/JAR exato."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/ancient-spear-sandstorm-launch.md",
+          "reason": "Alvo/gatilho/area/condicoes registrados no contrato estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/ancient-spear-sandstorm-launch.md",
+          "reason": "Custos/cooldown/consumo ou ausencia comprovada no recorte estatico."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary de interoperabilidade: provider controla dispatch/estado; Black Arcana apenas documenta contrato estatico."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato exato e auditoria de classes/roots; validadores de indice/ledger executados no workspace."
+        }
+      }
+    },
+    "✅-cataclysm/actions/astrape-lightning-spear.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 da raiz semantica Cataclysm 3.33 (27 raizes auditadas). Evidencia SHA-exata do artefato fisico/publisher. Sem promocao de mutacao, hooks, QA fisico ou universo integral alem do recorte auditado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes semanticas."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/astrape-lightning-spear.md",
+          "reason": "Contrato estatico nivel 2: cadeia causal, classes/metodos/descriptors e fronteira funcional documentados para a raiz semantica."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/astrape-lightning-spear.md",
+          "reason": "Constantes/operandos/defaults observados no bytecode/JAR exato."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/astrape-lightning-spear.md",
+          "reason": "Alvo/gatilho/area/condicoes registrados no contrato estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/astrape-lightning-spear.md",
+          "reason": "Custos/cooldown/consumo ou ausencia comprovada no recorte estatico."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary de interoperabilidade: provider controla dispatch/estado; Black Arcana apenas documenta contrato estatico."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato exato e auditoria de classes/roots; validadores de indice/ledger executados no workspace."
+        }
+      }
+    },
+    "✅-cataclysm/actions/bulwark-of-the-flame-charge.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 da raiz semantica Cataclysm 3.33 (27 raizes auditadas). Evidencia SHA-exata do artefato fisico/publisher. Sem promocao de mutacao, hooks, QA fisico ou universo integral alem do recorte auditado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes semanticas."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/bulwark-of-the-flame-charge.md",
+          "reason": "Contrato estatico nivel 2: cadeia causal, classes/metodos/descriptors e fronteira funcional documentados para a raiz semantica."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/bulwark-of-the-flame-charge.md",
+          "reason": "Constantes/operandos/defaults observados no bytecode/JAR exato."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/bulwark-of-the-flame-charge.md",
+          "reason": "Alvo/gatilho/area/condicoes registrados no contrato estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/bulwark-of-the-flame-charge.md",
+          "reason": "Custos/cooldown/consumo ou ausencia comprovada no recorte estatico."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary de interoperabilidade: provider controla dispatch/estado; Black Arcana apenas documenta contrato estatico."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato exato e auditoria de classes/roots; validadores de indice/ledger executados no workspace."
+        }
+      }
+    },
+    "✅-cataclysm/actions/ceraunus-wave-fan.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 da raiz semantica Cataclysm 3.33 (27 raizes auditadas). Evidencia SHA-exata do artefato fisico/publisher. Sem promocao de mutacao, hooks, QA fisico ou universo integral alem do recorte auditado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes semanticas."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/ceraunus-wave-fan.md",
+          "reason": "Contrato estatico nivel 2: cadeia causal, classes/metodos/descriptors e fronteira funcional documentados para a raiz semantica."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/ceraunus-wave-fan.md",
+          "reason": "Constantes/operandos/defaults observados no bytecode/JAR exato."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/ceraunus-wave-fan.md",
+          "reason": "Alvo/gatilho/area/condicoes registrados no contrato estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/ceraunus-wave-fan.md",
+          "reason": "Custos/cooldown/consumo ou ausencia comprovada no recorte estatico."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary de interoperabilidade: provider controla dispatch/estado; Black Arcana apenas documenta contrato estatico."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato exato e auditoria de classes/roots; validadores de indice/ledger executados no workspace."
+        }
+      }
+    },
+    "✅-cataclysm/actions/gauntlet-of-bulwark-blazing-push.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 da raiz semantica Cataclysm 3.33 (27 raizes auditadas). Evidencia SHA-exata do artefato fisico/publisher. Sem promocao de mutacao, hooks, QA fisico ou universo integral alem do recorte auditado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes semanticas."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/gauntlet-of-bulwark-blazing-push.md",
+          "reason": "Contrato estatico nivel 2: cadeia causal, classes/metodos/descriptors e fronteira funcional documentados para a raiz semantica."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/gauntlet-of-bulwark-blazing-push.md",
+          "reason": "Constantes/operandos/defaults observados no bytecode/JAR exato."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/gauntlet-of-bulwark-blazing-push.md",
+          "reason": "Alvo/gatilho/area/condicoes registrados no contrato estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/gauntlet-of-bulwark-blazing-push.md",
+          "reason": "Custos/cooldown/consumo ou ausencia comprovada no recorte estatico."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary de interoperabilidade: provider controla dispatch/estado; Black Arcana apenas documenta contrato estatico."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato exato e auditoria de classes/roots; validadores de indice/ledger executados no workspace."
+        }
+      }
+    },
+    "✅-cataclysm/actions/gauntlet-of-bulwark-charge.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 da raiz semantica Cataclysm 3.33 (27 raizes auditadas). Evidencia SHA-exata do artefato fisico/publisher. Sem promocao de mutacao, hooks, QA fisico ou universo integral alem do recorte auditado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes semanticas."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/gauntlet-of-bulwark-charge.md",
+          "reason": "Contrato estatico nivel 2: cadeia causal, classes/metodos/descriptors e fronteira funcional documentados para a raiz semantica."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/gauntlet-of-bulwark-charge.md",
+          "reason": "Constantes/operandos/defaults observados no bytecode/JAR exato."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/gauntlet-of-bulwark-charge.md",
+          "reason": "Alvo/gatilho/area/condicoes registrados no contrato estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/gauntlet-of-bulwark-charge.md",
+          "reason": "Custos/cooldown/consumo ou ausencia comprovada no recorte estatico."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary de interoperabilidade: provider controla dispatch/estado; Black Arcana apenas documenta contrato estatico."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato exato e auditoria de classes/roots; validadores de indice/ledger executados no workspace."
+        }
+      }
+    },
+    "✅-cataclysm/actions/gauntlet-of-guard-pull-field.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 da raiz semantica Cataclysm 3.33 (27 raizes auditadas). Evidencia SHA-exata do artefato fisico/publisher. Sem promocao de mutacao, hooks, QA fisico ou universo integral alem do recorte auditado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes semanticas."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/gauntlet-of-guard-pull-field.md",
+          "reason": "Contrato estatico nivel 2: cadeia causal, classes/metodos/descriptors e fronteira funcional documentados para a raiz semantica."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/gauntlet-of-guard-pull-field.md",
+          "reason": "Constantes/operandos/defaults observados no bytecode/JAR exato."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/gauntlet-of-guard-pull-field.md",
+          "reason": "Alvo/gatilho/area/condicoes registrados no contrato estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/gauntlet-of-guard-pull-field.md",
+          "reason": "Custos/cooldown/consumo ou ausencia comprovada no recorte estatico."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary de interoperabilidade: provider controla dispatch/estado; Black Arcana apenas documenta contrato estatico."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato exato e auditoria de classes/roots; validadores de indice/ledger executados no workspace."
+        }
+      }
+    },
+    "✅-cataclysm/actions/gauntlet-of-maelstrom-void-vortex.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 da raiz semantica Cataclysm 3.33 (27 raizes auditadas). Evidencia SHA-exata do artefato fisico/publisher. Sem promocao de mutacao, hooks, QA fisico ou universo integral alem do recorte auditado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes semanticas."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/gauntlet-of-maelstrom-void-vortex.md",
+          "reason": "Contrato estatico nivel 2: cadeia causal, classes/metodos/descriptors e fronteira funcional documentados para a raiz semantica."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/gauntlet-of-maelstrom-void-vortex.md",
+          "reason": "Constantes/operandos/defaults observados no bytecode/JAR exato."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/gauntlet-of-maelstrom-void-vortex.md",
+          "reason": "Alvo/gatilho/area/condicoes registrados no contrato estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/gauntlet-of-maelstrom-void-vortex.md",
+          "reason": "Custos/cooldown/consumo ou ausencia comprovada no recorte estatico."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary de interoperabilidade: provider controla dispatch/estado; Black Arcana apenas documenta contrato estatico."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato exato e auditoria de classes/roots; validadores de indice/ledger executados no workspace."
+        }
+      }
+    },
+    "✅-cataclysm/actions/infernal-forge-earthquake.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 da raiz semantica Cataclysm 3.33 (27 raizes auditadas). Evidencia SHA-exata do artefato fisico/publisher. Sem promocao de mutacao, hooks, QA fisico ou universo integral alem do recorte auditado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes semanticas."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/infernal-forge-earthquake.md",
+          "reason": "Contrato estatico nivel 2: cadeia causal, classes/metodos/descriptors e fronteira funcional documentados para a raiz semantica."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/infernal-forge-earthquake.md",
+          "reason": "Constantes/operandos/defaults observados no bytecode/JAR exato."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/infernal-forge-earthquake.md",
+          "reason": "Alvo/gatilho/area/condicoes registrados no contrato estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/infernal-forge-earthquake.md",
+          "reason": "Custos/cooldown/consumo ou ausencia comprovada no recorte estatico."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary de interoperabilidade: provider controla dispatch/estado; Black Arcana apenas documenta contrato estatico."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato exato e auditoria de classes/roots; validadores de indice/ledger executados no workspace."
+        }
+      }
+    },
+    "✅-cataclysm/actions/sandstorm-in-a-bottle-orbiting-sandstorms.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 da raiz semantica Cataclysm 3.33 (27 raizes auditadas). Evidencia SHA-exata do artefato fisico/publisher. Sem promocao de mutacao, hooks, QA fisico ou universo integral alem do recorte auditado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes semanticas."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/sandstorm-in-a-bottle-orbiting-sandstorms.md",
+          "reason": "Contrato estatico nivel 2: cadeia causal, classes/metodos/descriptors e fronteira funcional documentados para a raiz semantica."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/sandstorm-in-a-bottle-orbiting-sandstorms.md",
+          "reason": "Constantes/operandos/defaults observados no bytecode/JAR exato."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/sandstorm-in-a-bottle-orbiting-sandstorms.md",
+          "reason": "Alvo/gatilho/area/condicoes registrados no contrato estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/sandstorm-in-a-bottle-orbiting-sandstorms.md",
+          "reason": "Custos/cooldown/consumo ou ausencia comprovada no recorte estatico."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary de interoperabilidade: provider controla dispatch/estado; Black Arcana apenas documenta contrato estatico."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato exato e auditoria de classes/roots; validadores de indice/ledger executados no workspace."
+        }
+      }
+    },
+    "✅-cataclysm/actions/soul-render-render-rush.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 da raiz semantica Cataclysm 3.33 (27 raizes auditadas). Evidencia SHA-exata do artefato fisico/publisher. Sem promocao de mutacao, hooks, QA fisico ou universo integral alem do recorte auditado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes semanticas."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/soul-render-render-rush.md",
+          "reason": "Contrato estatico nivel 2: cadeia causal, classes/metodos/descriptors e fronteira funcional documentados para a raiz semantica."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/soul-render-render-rush.md",
+          "reason": "Constantes/operandos/defaults observados no bytecode/JAR exato."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/soul-render-render-rush.md",
+          "reason": "Alvo/gatilho/area/condicoes registrados no contrato estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/soul-render-render-rush.md",
+          "reason": "Custos/cooldown/consumo ou ausencia comprovada no recorte estatico."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary de interoperabilidade: provider controla dispatch/estado; Black Arcana apenas documenta contrato estatico."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato exato e auditoria de classes/roots; validadores de indice/ledger executados no workspace."
+        }
+      }
+    },
+    "✅-cataclysm/actions/soul-render-phantom-halberd-spiral.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 da raiz semantica Cataclysm 3.33 (27 raizes auditadas). Evidencia SHA-exata do artefato fisico/publisher. Sem promocao de mutacao, hooks, QA fisico ou universo integral alem do recorte auditado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes semanticas."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/soul-render-phantom-halberd-spiral.md",
+          "reason": "Contrato estatico nivel 2: cadeia causal, classes/metodos/descriptors e fronteira funcional documentados para a raiz semantica."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/soul-render-phantom-halberd-spiral.md",
+          "reason": "Constantes/operandos/defaults observados no bytecode/JAR exato."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/soul-render-phantom-halberd-spiral.md",
+          "reason": "Alvo/gatilho/area/condicoes registrados no contrato estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/soul-render-phantom-halberd-spiral.md",
+          "reason": "Custos/cooldown/consumo ou ausencia comprovada no recorte estatico."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary de interoperabilidade: provider controla dispatch/estado; Black Arcana apenas documenta contrato estatico."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato exato e auditoria de classes/roots; validadores de indice/ledger executados no workspace."
+        }
+      }
+    },
+    "✅-cataclysm/actions/the-annihilator-dual-wield-burst.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 da raiz semantica Cataclysm 3.33 (27 raizes auditadas). Evidencia SHA-exata do artefato fisico/publisher. Sem promocao de mutacao, hooks, QA fisico ou universo integral alem do recorte auditado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes semanticas."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/the-annihilator-dual-wield-burst.md",
+          "reason": "Contrato estatico nivel 2: cadeia causal, classes/metodos/descriptors e fronteira funcional documentados para a raiz semantica."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/the-annihilator-dual-wield-burst.md",
+          "reason": "Constantes/operandos/defaults observados no bytecode/JAR exato."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/the-annihilator-dual-wield-burst.md",
+          "reason": "Alvo/gatilho/area/condicoes registrados no contrato estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/the-annihilator-dual-wield-burst.md",
+          "reason": "Custos/cooldown/consumo ou ausencia comprovada no recorte estatico."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary de interoperabilidade: provider controla dispatch/estado; Black Arcana apenas documenta contrato estatico."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato exato e auditoria de classes/roots; validadores de indice/ledger executados no workspace."
+        }
+      }
+    },
+    "✅-cataclysm/actions/the-immolator-flame-strike.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 da raiz semantica Cataclysm 3.33 (27 raizes auditadas). Evidencia SHA-exata do artefato fisico/publisher. Sem promocao de mutacao, hooks, QA fisico ou universo integral alem do recorte auditado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes semanticas."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/the-immolator-flame-strike.md",
+          "reason": "Contrato estatico nivel 2: cadeia causal, classes/metodos/descriptors e fronteira funcional documentados para a raiz semantica."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/the-immolator-flame-strike.md",
+          "reason": "Constantes/operandos/defaults observados no bytecode/JAR exato."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/the-immolator-flame-strike.md",
+          "reason": "Alvo/gatilho/area/condicoes registrados no contrato estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/the-immolator-flame-strike.md",
+          "reason": "Custos/cooldown/consumo ou ausencia comprovada no recorte estatico."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary de interoperabilidade: provider controla dispatch/estado; Black Arcana apenas documenta contrato estatico."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato exato e auditoria de classes/roots; validadores de indice/ledger executados no workspace."
+        }
+      }
+    },
+    "✅-cataclysm/actions/the-incinerator-flame-strike-line.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 da raiz semantica Cataclysm 3.33 (27 raizes auditadas). Evidencia SHA-exata do artefato fisico/publisher. Sem promocao de mutacao, hooks, QA fisico ou universo integral alem do recorte auditado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes semanticas."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/the-incinerator-flame-strike-line.md",
+          "reason": "Contrato estatico nivel 2: cadeia causal, classes/metodos/descriptors e fronteira funcional documentados para a raiz semantica."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/the-incinerator-flame-strike-line.md",
+          "reason": "Constantes/operandos/defaults observados no bytecode/JAR exato."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/the-incinerator-flame-strike-line.md",
+          "reason": "Alvo/gatilho/area/condicoes registrados no contrato estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/the-incinerator-flame-strike-line.md",
+          "reason": "Custos/cooldown/consumo ou ausencia comprovada no recorte estatico."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary de interoperabilidade: provider controla dispatch/estado; Black Arcana apenas documenta contrato estatico."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato exato e auditoria de classes/roots; validadores de indice/ledger executados no workspace."
+        }
+      }
+    },
+    "✅-cataclysm/actions/tidal-claws-tentacle-attack.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 da raiz semantica Cataclysm 3.33 (27 raizes auditadas). Evidencia SHA-exata do artefato fisico/publisher. Sem promocao de mutacao, hooks, QA fisico ou universo integral alem do recorte auditado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes semanticas."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/tidal-claws-tentacle-attack.md",
+          "reason": "Contrato estatico nivel 2: cadeia causal, classes/metodos/descriptors e fronteira funcional documentados para a raiz semantica."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/tidal-claws-tentacle-attack.md",
+          "reason": "Constantes/operandos/defaults observados no bytecode/JAR exato."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/tidal-claws-tentacle-attack.md",
+          "reason": "Alvo/gatilho/area/condicoes registrados no contrato estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/tidal-claws-tentacle-attack.md",
+          "reason": "Custos/cooldown/consumo ou ausencia comprovada no recorte estatico."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary de interoperabilidade: provider controla dispatch/estado; Black Arcana apenas documenta contrato estatico."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato exato e auditoria de classes/roots; validadores de indice/ledger executados no workspace."
+        }
+      }
+    },
+    "✅-cataclysm/actions/tidal-claws-grappling-hook.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 da raiz semantica Cataclysm 3.33 (27 raizes auditadas). Evidencia SHA-exata do artefato fisico/publisher. Sem promocao de mutacao, hooks, QA fisico ou universo integral alem do recorte auditado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes semanticas."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/tidal-claws-grappling-hook.md",
+          "reason": "Contrato estatico nivel 2: cadeia causal, classes/metodos/descriptors e fronteira funcional documentados para a raiz semantica."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/tidal-claws-grappling-hook.md",
+          "reason": "Constantes/operandos/defaults observados no bytecode/JAR exato."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/tidal-claws-grappling-hook.md",
+          "reason": "Alvo/gatilho/area/condicoes registrados no contrato estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/tidal-claws-grappling-hook.md",
+          "reason": "Custos/cooldown/consumo ou ausencia comprovada no recorte estatico."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary de interoperabilidade: provider controla dispatch/estado; Black Arcana apenas documenta contrato estatico."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato exato e auditoria de classes/roots; validadores de indice/ledger executados no workspace."
+        }
+      }
+    },
+    "✅-cataclysm/actions/void-core-void-rune-formation.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 da raiz semantica Cataclysm 3.33 (27 raizes auditadas). Evidencia SHA-exata do artefato fisico/publisher. Sem promocao de mutacao, hooks, QA fisico ou universo integral alem do recorte auditado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes semanticas."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/void-core-void-rune-formation.md",
+          "reason": "Contrato estatico nivel 2: cadeia causal, classes/metodos/descriptors e fronteira funcional documentados para a raiz semantica."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/void-core-void-rune-formation.md",
+          "reason": "Constantes/operandos/defaults observados no bytecode/JAR exato."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/void-core-void-rune-formation.md",
+          "reason": "Alvo/gatilho/area/condicoes registrados no contrato estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/void-core-void-rune-formation.md",
+          "reason": "Custos/cooldown/consumo ou ausencia comprovada no recorte estatico."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary de interoperabilidade: provider controla dispatch/estado; Black Arcana apenas documenta contrato estatico."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato exato e auditoria de classes/roots; validadores de indice/ledger executados no workspace."
+        }
+      }
+    },
+    "✅-cataclysm/actions/void-forge-void-rune-fan.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 da raiz semantica Cataclysm 3.33 (27 raizes auditadas). Evidencia SHA-exata do artefato fisico/publisher. Sem promocao de mutacao, hooks, QA fisico ou universo integral alem do recorte auditado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes semanticas."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/void-forge-void-rune-fan.md",
+          "reason": "Contrato estatico nivel 2: cadeia causal, classes/metodos/descriptors e fronteira funcional documentados para a raiz semantica."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/void-forge-void-rune-fan.md",
+          "reason": "Constantes/operandos/defaults observados no bytecode/JAR exato."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/void-forge-void-rune-fan.md",
+          "reason": "Alvo/gatilho/area/condicoes registrados no contrato estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/void-forge-void-rune-fan.md",
+          "reason": "Custos/cooldown/consumo ou ausencia comprovada no recorte estatico."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary de interoperabilidade: provider controla dispatch/estado; Black Arcana apenas documenta contrato estatico."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato exato e auditoria de classes/roots; validadores de indice/ledger executados no workspace."
+        }
+      }
+    },
+    "✅-cataclysm/actions/wrath-of-the-desert-cursed-sandstorm-volley.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 da raiz semantica Cataclysm 3.33 (27 raizes auditadas). Evidencia SHA-exata do artefato fisico/publisher. Sem promocao de mutacao, hooks, QA fisico ou universo integral alem do recorte auditado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes semanticas."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/wrath-of-the-desert-cursed-sandstorm-volley.md",
+          "reason": "Contrato estatico nivel 2: cadeia causal, classes/metodos/descriptors e fronteira funcional documentados para a raiz semantica."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/wrath-of-the-desert-cursed-sandstorm-volley.md",
+          "reason": "Constantes/operandos/defaults observados no bytecode/JAR exato."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/wrath-of-the-desert-cursed-sandstorm-volley.md",
+          "reason": "Alvo/gatilho/area/condicoes registrados no contrato estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/wrath-of-the-desert-cursed-sandstorm-volley.md",
+          "reason": "Custos/cooldown/consumo ou ausencia comprovada no recorte estatico."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary de interoperabilidade: provider controla dispatch/estado; Black Arcana apenas documenta contrato estatico."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato exato e auditoria de classes/roots; validadores de indice/ledger executados no workspace."
+        }
+      }
+    },
+    "✅-cataclysm/actions/ignitium-helmet-gaze-of-heat.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 da raiz semantica Cataclysm 3.33 (27 raizes auditadas). Evidencia SHA-exata do artefato fisico/publisher. Sem promocao de mutacao, hooks, QA fisico ou universo integral alem do recorte auditado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes semanticas."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/ignitium-helmet-gaze-of-heat.md",
+          "reason": "Contrato estatico nivel 2: cadeia causal, classes/metodos/descriptors e fronteira funcional documentados para a raiz semantica."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/ignitium-helmet-gaze-of-heat.md",
+          "reason": "Constantes/operandos/defaults observados no bytecode/JAR exato."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/ignitium-helmet-gaze-of-heat.md",
+          "reason": "Alvo/gatilho/area/condicoes registrados no contrato estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/ignitium-helmet-gaze-of-heat.md",
+          "reason": "Custos/cooldown/consumo ou ausencia comprovada no recorte estatico."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary de interoperabilidade: provider controla dispatch/estado; Black Arcana apenas documenta contrato estatico."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato exato e auditoria de classes/roots; validadores de indice/ledger executados no workspace."
+        }
+      }
+    },
+    "✅-cataclysm/actions/cursium-helmet-ghost-vision.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 da raiz semantica Cataclysm 3.33 (27 raizes auditadas). Evidencia SHA-exata do artefato fisico/publisher. Sem promocao de mutacao, hooks, QA fisico ou universo integral alem do recorte auditado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes semanticas."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/cursium-helmet-ghost-vision.md",
+          "reason": "Contrato estatico nivel 2: cadeia causal, classes/metodos/descriptors e fronteira funcional documentados para a raiz semantica."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/cursium-helmet-ghost-vision.md",
+          "reason": "Constantes/operandos/defaults observados no bytecode/JAR exato."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/cursium-helmet-ghost-vision.md",
+          "reason": "Alvo/gatilho/area/condicoes registrados no contrato estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/cursium-helmet-ghost-vision.md",
+          "reason": "Custos/cooldown/consumo ou ausencia comprovada no recorte estatico."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary de interoperabilidade: provider controla dispatch/estado; Black Arcana apenas documenta contrato estatico."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato exato e auditoria de classes/roots; validadores de indice/ledger executados no workspace."
+        }
+      }
+    },
+    "✅-cataclysm/actions/cursium-boots-back-step.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 da raiz semantica Cataclysm 3.33 (27 raizes auditadas). Evidencia SHA-exata do artefato fisico/publisher. Sem promocao de mutacao, hooks, QA fisico ou universo integral alem do recorte auditado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes semanticas."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/cursium-boots-back-step.md",
+          "reason": "Contrato estatico nivel 2: cadeia causal, classes/metodos/descriptors e fronteira funcional documentados para a raiz semantica."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/cursium-boots-back-step.md",
+          "reason": "Constantes/operandos/defaults observados no bytecode/JAR exato."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/cursium-boots-back-step.md",
+          "reason": "Alvo/gatilho/area/condicoes registrados no contrato estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/cursium-boots-back-step.md",
+          "reason": "Custos/cooldown/consumo ou ausencia comprovada no recorte estatico."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary de interoperabilidade: provider controla dispatch/estado; Black Arcana apenas documenta contrato estatico."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato exato e auditoria de classes/roots; validadores de indice/ledger executados no workspace."
+        }
+      }
+    },
+    "✅-cataclysm/actions/bloom-stone-pauldrons-amethyst-cluster-burst.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 da raiz semantica Cataclysm 3.33 (27 raizes auditadas). Evidencia SHA-exata do artefato fisico/publisher. Sem promocao de mutacao, hooks, QA fisico ou universo integral alem do recorte auditado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes semanticas."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/bloom-stone-pauldrons-amethyst-cluster-burst.md",
+          "reason": "Contrato estatico nivel 2: cadeia causal, classes/metodos/descriptors e fronteira funcional documentados para a raiz semantica."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/bloom-stone-pauldrons-amethyst-cluster-burst.md",
+          "reason": "Constantes/operandos/defaults observados no bytecode/JAR exato."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/bloom-stone-pauldrons-amethyst-cluster-burst.md",
+          "reason": "Alvo/gatilho/area/condicoes registrados no contrato estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/bloom-stone-pauldrons-amethyst-cluster-burst.md",
+          "reason": "Custos/cooldown/consumo ou ausencia comprovada no recorte estatico."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary de interoperabilidade: provider controla dispatch/estado; Black Arcana apenas documenta contrato estatico."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato exato e auditoria de classes/roots; validadores de indice/ledger executados no workspace."
+        }
+      }
+    },
+    "✅-cataclysm/actions/ignis-summoning.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 da raiz semantica Cataclysm 3.33 (27 raizes auditadas). Evidencia SHA-exata do artefato fisico/publisher. Sem promocao de mutacao, hooks, QA fisico ou universo integral alem do recorte auditado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes semanticas."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/ignis-summoning.md",
+          "reason": "Contrato estatico nivel 2: cadeia causal, classes/metodos/descriptors e fronteira funcional documentados para a raiz semantica."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/ignis-summoning.md",
+          "reason": "Constantes/operandos/defaults observados no bytecode/JAR exato."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/ignis-summoning.md",
+          "reason": "Alvo/gatilho/area/condicoes registrados no contrato estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/ignis-summoning.md",
+          "reason": "Custos/cooldown/consumo ou ausencia comprovada no recorte estatico."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary de interoperabilidade: provider controla dispatch/estado; Black Arcana apenas documenta contrato estatico."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato exato e auditoria de classes/roots; validadores de indice/ledger executados no workspace."
+        }
+      }
+    },
+    "✅-cataclysm/actions/leviathan-summoning.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 da raiz semantica Cataclysm 3.33 (27 raizes auditadas). Evidencia SHA-exata do artefato fisico/publisher. Sem promocao de mutacao, hooks, QA fisico ou universo integral alem do recorte auditado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes semanticas."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/leviathan-summoning.md",
+          "reason": "Contrato estatico nivel 2: cadeia causal, classes/metodos/descriptors e fronteira funcional documentados para a raiz semantica."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/leviathan-summoning.md",
+          "reason": "Constantes/operandos/defaults observados no bytecode/JAR exato."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/leviathan-summoning.md",
+          "reason": "Alvo/gatilho/area/condicoes registrados no contrato estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/leviathan-summoning.md",
+          "reason": "Custos/cooldown/consumo ou ausencia comprovada no recorte estatico."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary de interoperabilidade: provider controla dispatch/estado; Black Arcana apenas documenta contrato estatico."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato exato e auditoria de classes/roots; validadores de indice/ledger executados no workspace."
+        }
+      }
+    },
+    "✅-cataclysm/actions/maledictus-summoning.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 da raiz semantica Cataclysm 3.33 (27 raizes auditadas). Evidencia SHA-exata do artefato fisico/publisher. Sem promocao de mutacao, hooks, QA fisico ou universo integral alem do recorte auditado.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes semanticas."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/maledictus-summoning.md",
+          "reason": "Contrato estatico nivel 2: cadeia causal, classes/metodos/descriptors e fronteira funcional documentados para a raiz semantica."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/maledictus-summoning.md",
+          "reason": "Constantes/operandos/defaults observados no bytecode/JAR exato."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/maledictus-summoning.md",
+          "reason": "Alvo/gatilho/area/condicoes registrados no contrato estatico."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/maledictus-summoning.md",
+          "reason": "Custos/cooldown/consumo ou ausencia comprovada no recorte estatico."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary de interoperabilidade: provider controla dispatch/estado; Black Arcana apenas documenta contrato estatico."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato exato e auditoria de classes/roots; validadores de indice/ledger executados no workspace."
+        }
+      }
     }
   },
   "providers": {
@@ -96610,6 +97852,23 @@
       "scope_note": "Provider integralmente catalogado no nivel 2 para as 8 raizes de acao sobrenatural player-owned confirmadas no artefato exato 2.1.2. Nao homologa hooks mutadores, QA fisico/runtime, nem implementacao em Black Arcana.",
       "evidence": "wiki/modpack-catalog/providers/✅-bosses-rise/EXACT-2.1.2-ARTIFACT-ACTION-AUDIT.md",
       "universe_closed": true
+    },
+    "✅-cataclysm": {
+      "universe_closed": false,
+      "evidence": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "object_count": 27,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Recorte observado: 27 raizes semanticas de acao/ritual identificadas no artefato 3.33 (24 item/equipment + 3 rituais), todas com ficha de nivel 2 e entrada no ledger. Outras fichas/READMEs do provider permanecem como suporte/agregado e nao sao promovidas como universo integral fechado. NO_MUTATION, hooks NOT_VERIFIED, QA NOT_TESTED.",
+      "status": "CATALOGED_STATIC_REVIEW_PENDING",
+      "semantic_root_count": 27,
+      "cataloged_semantic_roots": 27,
+      "certified_semantic_roots": 27
     }
   },
   "known_rosters": {

@@ -6,9 +6,9 @@
 
 **Barra dos providers catalogados:** `██░░░░░░░░░░░░░░░░░░ 14.0%`
 
-**Fichas catalogadas (somente fichas detectadas): 2163/4243.**
+**Fichas catalogadas (somente fichas detectadas): 2190/4273.**
 
-**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 51.0%`
+**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 51.3%`
 
 **Escopo:** pastas atuais de providers; a modlist pode conter outros mods/sistemas ainda não representados. Objetos ausentes do catálogo não são presumidos inexistentes.
 
@@ -18,9 +18,9 @@
 
 **Próximo na fila alfabética:** Apotheotic Creation.
 
-**Fichas com contrato técnico estático certificado: 2153/4243.**
+**Fichas com contrato técnico estático certificado: 2180/4273.**
 
-**Barra das fichas estáticas observadas:** `██████████░░░░░░░░░░ 50.7%`
+**Barra das fichas estáticas observadas:** `██████████░░░░░░░░░░ 51.0%`
 
 **Mods com escopo integral certificado: 22/164.**
 
@@ -71,7 +71,7 @@
 | ⚠️ | Born In Chaos | 17/17 (100.0%) | 17 | ⚠️ | ⚠️ 0/17 verificados | ⚠️ 0/17 testados | [Ver fichas](✅-born-in-chaos/INDEX.md) |
 | ⚠️ | Bosses Of Mass Destruction | 5/5 (100.0%) | 5 | ⚠️ | ⚠️ 0/5 verificados | ⚠️ 0/5 testados | [Ver fichas](✅-bosses-of-mass-destruction/INDEX.md) |
 | ✅ | Bosses Rise | 8/8 (100.0%) | 8 | ✅ | ⚠️ 0/8 verificados | ⚠️ 0/8 testados | [Ver fichas](✅-bosses-rise/INDEX.md) |
-| ⚠️ | Cataclysm | 0/27 (0.0%) | 0 | ⚠️ | ⚠️ 0/27 verificados | ⚠️ 0/27 testados | [Ver fichas](✅-cataclysm/INDEX.md) |
+| ⚠️ | Cataclysm | 27/57 (47.4%) | 27 | ⚠️ | ⚠️ 0/57 verificados | ⚠️ 0/57 testados | [Ver fichas](✅-cataclysm/INDEX.md) |
 | ⚠️ | Cataclysm Spellbooks | 0/59 (0.0%) | 0 | ⚠️ | ⚠️ 0/59 verificados | ⚠️ 0/59 testados | [Ver fichas](✅-cataclysm-spellbooks/INDEX.md) |
 | ⚠️ | Cold Sweat | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-cold-sweat/INDEX.md) |
 | ⚠️ | Companions | 0/9 (0.0%) | 0 | ⚠️ | ⚠️ 0/9 verificados | ⚠️ 0/9 testados | [Ver fichas](✅-companions/INDEX.md) |
