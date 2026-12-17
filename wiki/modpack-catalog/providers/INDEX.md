@@ -2,13 +2,13 @@
 
 > ✅ na coluna Catálogo indica documentação comprovada no escopo informado. Contratos estáticos, hooks mutadores e QA físico têm estados separados; prefixos ✅ antigos não constituem prova.
 
-**Providers com catálogo concluído: 24/164.**
+**Providers com catálogo concluído: 25/164.**
 
-**Barra dos providers catalogados:** `██░░░░░░░░░░░░░░░░░░ 14.6%`
+**Barra dos providers catalogados:** `███░░░░░░░░░░░░░░░░░ 15.2%`
 
-**Fichas catalogadas (somente fichas detectadas): 2249/4273.**
+**Fichas catalogadas (somente fichas detectadas): 2279/4273.**
 
-**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 52.6%`
+**Barra das fichas catalogadas:** `██████████░░░░░░░░░░ 53.3%`
 
 **Escopo:** pastas atuais de providers; a modlist pode conter outros mods/sistemas ainda não representados. Objetos ausentes do catálogo não são presumidos inexistentes.
 
@@ -18,13 +18,13 @@
 
 **Próximo na fila alfabética:** Apotheotic Creation.
 
-**Fichas com contrato técnico estático certificado: 2239/4273.**
+**Fichas com contrato técnico estático certificado: 2269/4273.**
 
-**Barra das fichas estáticas observadas:** `██████████░░░░░░░░░░ 52.4%`
+**Barra das fichas estáticas observadas:** `██████████░░░░░░░░░░ 53.1%`
 
-**Mods com escopo integral certificado: 23/164.**
+**Mods com escopo integral certificado: 24/164.**
 
-**Progresso global confirmado (homologação integral para perks):** `██░░░░░░░░░░░░░░░░░░ 14.0%`
+**Progresso global confirmado (homologação integral para perks):** `██░░░░░░░░░░░░░░░░░░ 14.6%`
 
 **Limite da homologação:** catálogo concluído não certifica contratos de perks, hooks mutadores nem QA físico. Os contadores técnicos acima continuam independentes.
 
@@ -71,7 +71,7 @@
 | ⚠️ | Born In Chaos | 17/17 (100.0%) | 17 | ⚠️ | ⚠️ 0/17 verificados | ⚠️ 0/17 testados | [Ver fichas](✅-born-in-chaos/INDEX.md) |
 | ⚠️ | Bosses Of Mass Destruction | 5/5 (100.0%) | 5 | ⚠️ | ⚠️ 0/5 verificados | ⚠️ 0/5 testados | [Ver fichas](✅-bosses-of-mass-destruction/INDEX.md) |
 | ✅ | Bosses Rise | 8/8 (100.0%) | 8 | ✅ | ⚠️ 0/8 verificados | ⚠️ 0/8 testados | [Ver fichas](✅-bosses-rise/INDEX.md) |
-| ⚠️ | Cataclysm | 27/57 (47.4%) | 27 | ⚠️ | ⚠️ 0/57 verificados | ⚠️ 0/57 testados | [Ver fichas](✅-cataclysm/INDEX.md) |
+| ✅ | Cataclysm | 57/57 (100.0%) | 57 | ✅ | ⚠️ 0/57 verificados | ⚠️ 0/57 testados | [Ver fichas](✅-cataclysm/INDEX.md) |
 | ✅ | Cataclysm Spellbooks | 59/59 (100.0%) | 59 | ✅ | ⚠️ 0/59 verificados | ⚠️ 0/59 testados | [Ver fichas](✅-cataclysm-spellbooks/INDEX.md) |
 | ⚠️ | Cold Sweat | 0/0 | 0 | ⚠️ | ⚠️ 0/0 verificados | ⚠️ 0/0 testados | [Ver fichas](✅-cold-sweat/INDEX.md) |
 | ⚠️ | Companions | 0/9 (0.0%) | 0 | ⚠️ | ⚠️ 0/9 verificados | ⚠️ 0/9 testados | [Ver fichas](✅-companions/INDEX.md) |

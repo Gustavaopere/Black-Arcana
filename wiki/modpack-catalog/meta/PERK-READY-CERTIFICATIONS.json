@@ -95017,6 +95017,1386 @@
         }
       }
     },
+    "✅-cataclysm/actions/ancient-spear-void-impale.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 (ficha base/componente) certificado no artefato Cataclysm 3.33 pinned; objeto documental do provider. Raiz semantica contabilizada conforme inventario de 27 raizes (EXACT-3.33-ARTIFACT-AUDIT). Sem mutacao/hooks/QA fisico.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato Cataclysm 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/ancient-spear-void-impale.md",
+          "reason": "Ausencia comprovada no 3.33: nenhum releaseUsing/VOID_SPEAR/Player_Ancient_Spear_Entity; comportamento real e sandstorm launch (ancient-spear.md)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/ancient-spear-void-impale.md",
+          "reason": "N/A (alias de nome legado); parametros reais documentados na ficha ancient-spear.md."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/ancient-spear-void-impale.md",
+          "reason": "N/A (alias de nome legado); gatilho real e LeftClickEmpty/hurtEnemy conforme ancient-spear.md."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/ancient-spear-void-impale.md",
+          "reason": "N/A (alias de nome legado); custos reais (durabilidade) documentados em ancient-spear.md."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary: provider controla dispatch/estado; Black Arcana documenta contrato estatico (NO_MUTATION/fail-closed)."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato pinned + evidencias javap/corpus referenciadas na ficha; validadores de indice/ledger executados."
+        }
+      }
+    },
+    "✅-cataclysm/actions/ancient-spear.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 (ficha base/componente) certificado no artefato Cataclysm 3.33 pinned; objeto documental do provider. Raiz semantica contabilizada conforme inventario de 27 raizes (EXACT-3.33-ARTIFACT-AUDIT). Sem mutacao/hooks/QA fisico.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato Cataclysm 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/ancient-spear.md",
+          "reason": "Contrato estatico nivel 2: onLeftClick/hurtEnemy/launchTornado dispatch ServerEventHandler, Sandstorm_Projectile spawn, guards/stun, bytecode javap."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/ancient-spear.md",
+          "reason": "Defaults/config CMCommonConfig$AncientSpear (attackDamage/attackSpeed/sandstormdamage), durabilidade 1800, alcance +2.0, carga >0.9."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/ancient-spear.md",
+          "reason": "Gatilho LeftClickEmpty (ILeftClick) + hurtEnemy; alvo player/atacante; spawn projetil server-side."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/ancient-spear.md",
+          "reason": "Durabilidade hurtAndBreak(1) em launchTornado e postHurtEnemy; sem cooldown NBT (ausencia comprovada)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary: provider controla dispatch/estado; Black Arcana documenta contrato estatico (NO_MUTATION/fail-closed)."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato pinned + evidencias javap/corpus referenciadas na ficha; validadores de indice/ledger executados."
+        }
+      }
+    },
+    "✅-cataclysm/actions/astrape-lightning-bolt.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 (ficha base/componente) certificado no artefato Cataclysm 3.33 pinned; objeto documental do provider. Raiz semantica contabilizada conforme inventario de 27 raizes (EXACT-3.33-ARTIFACT-AUDIT). Sem mutacao/hooks/QA fisico.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato Cataclysm 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/astrape-lightning-bolt.md",
+          "reason": "Ausencia comprovada: releaseUsing nao spawna LightningBolt vanilla nem usa isShiftKeyDown/SHOCK/NBT Cooldown; fluxo real = Lightning_Spear_Entity."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/astrape-lightning-bolt.md",
+          "reason": "N/A (ausencia/alias); parametros reais documentados na ficha astrape.md."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/astrape-lightning-bolt.md",
+          "reason": "N/A (ausencia/alias); targeting real documentado na ficha astrape.md."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/astrape-lightning-bolt.md",
+          "reason": "N/A (ausencia/alias); custo real e cooldown de player documentado em astrape.md."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary: provider controla dispatch/estado; Black Arcana documenta contrato estatico (NO_MUTATION/fail-closed)."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato pinned + evidencias javap/corpus referenciadas na ficha; validadores de indice/ledger executados."
+        }
+      }
+    },
+    "✅-cataclysm/actions/astrape.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 (ficha base/componente) certificado no artefato Cataclysm 3.33 pinned; objeto documental do provider. Raiz semantica contabilizada conforme inventario de 27 raizes (EXACT-3.33-ARTIFACT-AUDIT). Sem mutacao/hooks/QA fisico.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato Cataclysm 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/astrape.md",
+          "reason": "Contrato estatico nivel 2: use/startUsingItem + releaseUsing carrega/lanca Lightning_Spear_Entity; som EMP_ACTIVATED; cooldown apos spawn."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/astrape.md",
+          "reason": "damage/areaDamage/cooldown/attackDamage/attackSpeed (CMCommonConfig$Astrape); raio area 1.0f; carga min 0.5; UseAnim.SPEAR; 72000 ticks."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/astrape.md",
+          "reason": "Uso carregado (hold/release) pelo jogador; projetil Lightning_Spear_Entity na direcao do look; hit entity/block handlers."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/astrape.md",
+          "reason": "Cooldown player.getCooldowns().addCooldown(this,cooldown) apos addFreshEntity true; sem consumo de item."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary: provider controla dispatch/estado; Black Arcana documenta contrato estatico (NO_MUTATION/fail-closed)."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato pinned + evidencias javap/corpus referenciadas na ficha; validadores de indice/ledger executados."
+        }
+      }
+    },
+    "✅-cataclysm/actions/bloom-stone-pauldrons.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 (ficha base/componente) certificado no artefato Cataclysm 3.33 pinned; objeto documental do provider. Raiz semantica contabilizada conforme inventario de 27 raizes (EXACT-3.33-ARTIFACT-AUDIT). Sem mutacao/hooks/QA fisico.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato Cataclysm 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/bloom-stone-pauldrons.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha bloom-stone-pauldrons.md (bytecode/JAR 3.33 pinned)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/bloom-stone-pauldrons.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha bloom-stone-pauldrons.md (bytecode/JAR 3.33 pinned)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/bloom-stone-pauldrons.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha bloom-stone-pauldrons.md (bytecode/JAR 3.33 pinned)."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/bloom-stone-pauldrons.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha bloom-stone-pauldrons.md (bytecode/JAR 3.33 pinned)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary: provider controla dispatch/estado; Black Arcana documenta contrato estatico (NO_MUTATION/fail-closed)."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato pinned + evidencias javap/corpus referenciadas na ficha; validadores de indice/ledger executados."
+        }
+      }
+    },
+    "✅-cataclysm/actions/bulwark-of-the-flame-fire-explosion.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 (ficha base/componente) certificado no artefato Cataclysm 3.33 pinned; objeto documental do provider. Raiz semantica contabilizada conforme inventario de 27 raizes (EXACT-3.33-ARTIFACT-AUDIT). Sem mutacao/hooks/QA fisico.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato Cataclysm 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/bulwark-of-the-flame-fire-explosion.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha bulwark-of-the-flame-fire-explosion.md (bytecode/JAR 3.33 pinned)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/bulwark-of-the-flame-fire-explosion.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha bulwark-of-the-flame-fire-explosion.md (bytecode/JAR 3.33 pinned)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/bulwark-of-the-flame-fire-explosion.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha bulwark-of-the-flame-fire-explosion.md (bytecode/JAR 3.33 pinned)."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/bulwark-of-the-flame-fire-explosion.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha bulwark-of-the-flame-fire-explosion.md (bytecode/JAR 3.33 pinned)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary: provider controla dispatch/estado; Black Arcana documenta contrato estatico (NO_MUTATION/fail-closed)."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato pinned + evidencias javap/corpus referenciadas na ficha; validadores de indice/ledger executados."
+        }
+      }
+    },
+    "✅-cataclysm/actions/bulwark-of-the-flame-flame-shield.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 (ficha base/componente) certificado no artefato Cataclysm 3.33 pinned; objeto documental do provider. Raiz semantica contabilizada conforme inventario de 27 raizes (EXACT-3.33-ARTIFACT-AUDIT). Sem mutacao/hooks/QA fisico.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato Cataclysm 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/bulwark-of-the-flame-flame-shield.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha bulwark-of-the-flame-flame-shield.md (bytecode/JAR 3.33 pinned)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/bulwark-of-the-flame-flame-shield.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha bulwark-of-the-flame-flame-shield.md (bytecode/JAR 3.33 pinned)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/bulwark-of-the-flame-flame-shield.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha bulwark-of-the-flame-flame-shield.md (bytecode/JAR 3.33 pinned)."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/bulwark-of-the-flame-flame-shield.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha bulwark-of-the-flame-flame-shield.md (bytecode/JAR 3.33 pinned)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary: provider controla dispatch/estado; Black Arcana documenta contrato estatico (NO_MUTATION/fail-closed)."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato pinned + evidencias javap/corpus referenciadas na ficha; validadores de indice/ledger executados."
+        }
+      }
+    },
+    "✅-cataclysm/actions/bulwark-of-the-flame.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 (ficha base/componente) certificado no artefato Cataclysm 3.33 pinned; objeto documental do provider. Raiz semantica contabilizada conforme inventario de 27 raizes (EXACT-3.33-ARTIFACT-AUDIT). Sem mutacao/hooks/QA fisico.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato Cataclysm 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/bulwark-of-the-flame.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha bulwark-of-the-flame.md (bytecode/JAR 3.33 pinned)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/bulwark-of-the-flame.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha bulwark-of-the-flame.md (bytecode/JAR 3.33 pinned)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/bulwark-of-the-flame.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha bulwark-of-the-flame.md (bytecode/JAR 3.33 pinned)."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/bulwark-of-the-flame.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha bulwark-of-the-flame.md (bytecode/JAR 3.33 pinned)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary: provider controla dispatch/estado; Black Arcana documenta contrato estatico (NO_MUTATION/fail-closed)."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato pinned + evidencias javap/corpus referenciadas na ficha; validadores de indice/ledger executados."
+        }
+      }
+    },
+    "✅-cataclysm/actions/ceraunus-thunder-strike.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 (ficha base/componente) certificado no artefato Cataclysm 3.33 pinned; objeto documental do provider. Raiz semantica contabilizada conforme inventario de 27 raizes (EXACT-3.33-ARTIFACT-AUDIT). Sem mutacao/hooks/QA fisico.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato Cataclysm 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/ceraunus-thunder-strike.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha ceraunus-thunder-strike.md (bytecode/JAR 3.33 pinned)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/ceraunus-thunder-strike.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha ceraunus-thunder-strike.md (bytecode/JAR 3.33 pinned)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/ceraunus-thunder-strike.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha ceraunus-thunder-strike.md (bytecode/JAR 3.33 pinned)."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/ceraunus-thunder-strike.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha ceraunus-thunder-strike.md (bytecode/JAR 3.33 pinned)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary: provider controla dispatch/estado; Black Arcana documenta contrato estatico (NO_MUTATION/fail-closed)."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato pinned + evidencias javap/corpus referenciadas na ficha; validadores de indice/ledger executados."
+        }
+      }
+    },
+    "✅-cataclysm/actions/ceraunus.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 (ficha base/componente) certificado no artefato Cataclysm 3.33 pinned; objeto documental do provider. Raiz semantica contabilizada conforme inventario de 27 raizes (EXACT-3.33-ARTIFACT-AUDIT). Sem mutacao/hooks/QA fisico.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato Cataclysm 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/ceraunus.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha ceraunus.md (bytecode/JAR 3.33 pinned)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/ceraunus.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha ceraunus.md (bytecode/JAR 3.33 pinned)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/ceraunus.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha ceraunus.md (bytecode/JAR 3.33 pinned)."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/ceraunus.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha ceraunus.md (bytecode/JAR 3.33 pinned)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary: provider controla dispatch/estado; Black Arcana documenta contrato estatico (NO_MUTATION/fail-closed)."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato pinned + evidencias javap/corpus referenciadas na ficha; validadores de indice/ledger executados."
+        }
+      }
+    },
+    "✅-cataclysm/actions/cursium-armor.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 (ficha base/componente) certificado no artefato Cataclysm 3.33 pinned; objeto documental do provider. Raiz semantica contabilizada conforme inventario de 27 raizes (EXACT-3.33-ARTIFACT-AUDIT). Sem mutacao/hooks/QA fisico.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato Cataclysm 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/cursium-armor.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha cursium-armor.md (bytecode/JAR 3.33 pinned)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/cursium-armor.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha cursium-armor.md (bytecode/JAR 3.33 pinned)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/cursium-armor.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha cursium-armor.md (bytecode/JAR 3.33 pinned)."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/cursium-armor.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha cursium-armor.md (bytecode/JAR 3.33 pinned)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary: provider controla dispatch/estado; Black Arcana documenta contrato estatico (NO_MUTATION/fail-closed)."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato pinned + evidencias javap/corpus referenciadas na ficha; validadores de indice/ledger executados."
+        }
+      }
+    },
+    "✅-cataclysm/actions/gauntlet-of-guard-parry-shockwave.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 (ficha base/componente) certificado no artefato Cataclysm 3.33 pinned; objeto documental do provider. Raiz semantica contabilizada conforme inventario de 27 raizes (EXACT-3.33-ARTIFACT-AUDIT). Sem mutacao/hooks/QA fisico.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato Cataclysm 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/gauntlet-of-guard-parry-shockwave.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha gauntlet-of-guard-parry-shockwave.md (bytecode/JAR 3.33 pinned)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/gauntlet-of-guard-parry-shockwave.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha gauntlet-of-guard-parry-shockwave.md (bytecode/JAR 3.33 pinned)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/gauntlet-of-guard-parry-shockwave.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha gauntlet-of-guard-parry-shockwave.md (bytecode/JAR 3.33 pinned)."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/gauntlet-of-guard-parry-shockwave.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha gauntlet-of-guard-parry-shockwave.md (bytecode/JAR 3.33 pinned)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary: provider controla dispatch/estado; Black Arcana documenta contrato estatico (NO_MUTATION/fail-closed)."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato pinned + evidencias javap/corpus referenciadas na ficha; validadores de indice/ledger executados."
+        }
+      }
+    },
+    "✅-cataclysm/actions/gauntlet-of-guard-release-shockwave.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 (ficha base/componente) certificado no artefato Cataclysm 3.33 pinned; objeto documental do provider. Raiz semantica contabilizada conforme inventario de 27 raizes (EXACT-3.33-ARTIFACT-AUDIT). Sem mutacao/hooks/QA fisico.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato Cataclysm 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/gauntlet-of-guard-release-shockwave.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha gauntlet-of-guard-release-shockwave.md (bytecode/JAR 3.33 pinned)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/gauntlet-of-guard-release-shockwave.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha gauntlet-of-guard-release-shockwave.md (bytecode/JAR 3.33 pinned)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/gauntlet-of-guard-release-shockwave.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha gauntlet-of-guard-release-shockwave.md (bytecode/JAR 3.33 pinned)."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/gauntlet-of-guard-release-shockwave.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha gauntlet-of-guard-release-shockwave.md (bytecode/JAR 3.33 pinned)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary: provider controla dispatch/estado; Black Arcana documenta contrato estatico (NO_MUTATION/fail-closed)."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato pinned + evidencias javap/corpus referenciadas na ficha; validadores de indice/ledger executados."
+        }
+      }
+    },
+    "✅-cataclysm/actions/gauntlet-of-guard.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 (ficha base/componente) certificado no artefato Cataclysm 3.33 pinned; objeto documental do provider. Raiz semantica contabilizada conforme inventario de 27 raizes (EXACT-3.33-ARTIFACT-AUDIT). Sem mutacao/hooks/QA fisico.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato Cataclysm 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/gauntlet-of-guard.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha gauntlet-of-guard.md (bytecode/JAR 3.33 pinned)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/gauntlet-of-guard.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha gauntlet-of-guard.md (bytecode/JAR 3.33 pinned)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/gauntlet-of-guard.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha gauntlet-of-guard.md (bytecode/JAR 3.33 pinned)."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/gauntlet-of-guard.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha gauntlet-of-guard.md (bytecode/JAR 3.33 pinned)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary: provider controla dispatch/estado; Black Arcana documenta contrato estatico (NO_MUTATION/fail-closed)."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato pinned + evidencias javap/corpus referenciadas na ficha; validadores de indice/ledger executados."
+        }
+      }
+    },
+    "✅-cataclysm/actions/gauntlet-of-maelstrom-tidal-barrier.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 (ficha base/componente) certificado no artefato Cataclysm 3.33 pinned; objeto documental do provider. Raiz semantica contabilizada conforme inventario de 27 raizes (EXACT-3.33-ARTIFACT-AUDIT). Sem mutacao/hooks/QA fisico.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato Cataclysm 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/gauntlet-of-maelstrom-tidal-barrier.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha gauntlet-of-maelstrom-tidal-barrier.md (bytecode/JAR 3.33 pinned)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/gauntlet-of-maelstrom-tidal-barrier.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha gauntlet-of-maelstrom-tidal-barrier.md (bytecode/JAR 3.33 pinned)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/gauntlet-of-maelstrom-tidal-barrier.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha gauntlet-of-maelstrom-tidal-barrier.md (bytecode/JAR 3.33 pinned)."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/gauntlet-of-maelstrom-tidal-barrier.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha gauntlet-of-maelstrom-tidal-barrier.md (bytecode/JAR 3.33 pinned)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary: provider controla dispatch/estado; Black Arcana documenta contrato estatico (NO_MUTATION/fail-closed)."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato pinned + evidencias javap/corpus referenciadas na ficha; validadores de indice/ledger executados."
+        }
+      }
+    },
+    "✅-cataclysm/actions/gauntlet-of-maelstrom-water-projectiles.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 (ficha base/componente) certificado no artefato Cataclysm 3.33 pinned; objeto documental do provider. Raiz semantica contabilizada conforme inventario de 27 raizes (EXACT-3.33-ARTIFACT-AUDIT). Sem mutacao/hooks/QA fisico.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato Cataclysm 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/gauntlet-of-maelstrom-water-projectiles.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha gauntlet-of-maelstrom-water-projectiles.md (bytecode/JAR 3.33 pinned)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/gauntlet-of-maelstrom-water-projectiles.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha gauntlet-of-maelstrom-water-projectiles.md (bytecode/JAR 3.33 pinned)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/gauntlet-of-maelstrom-water-projectiles.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha gauntlet-of-maelstrom-water-projectiles.md (bytecode/JAR 3.33 pinned)."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/gauntlet-of-maelstrom-water-projectiles.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha gauntlet-of-maelstrom-water-projectiles.md (bytecode/JAR 3.33 pinned)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary: provider controla dispatch/estado; Black Arcana documenta contrato estatico (NO_MUTATION/fail-closed)."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato pinned + evidencias javap/corpus referenciadas na ficha; validadores de indice/ledger executados."
+        }
+      }
+    },
+    "✅-cataclysm/actions/gauntlet-of-maelstrom.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 (ficha base/componente) certificado no artefato Cataclysm 3.33 pinned; objeto documental do provider. Raiz semantica contabilizada conforme inventario de 27 raizes (EXACT-3.33-ARTIFACT-AUDIT). Sem mutacao/hooks/QA fisico.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato Cataclysm 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/gauntlet-of-maelstrom.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha gauntlet-of-maelstrom.md (bytecode/JAR 3.33 pinned)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/gauntlet-of-maelstrom.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha gauntlet-of-maelstrom.md (bytecode/JAR 3.33 pinned)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/gauntlet-of-maelstrom.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha gauntlet-of-maelstrom.md (bytecode/JAR 3.33 pinned)."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/gauntlet-of-maelstrom.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha gauntlet-of-maelstrom.md (bytecode/JAR 3.33 pinned)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary: provider controla dispatch/estado; Black Arcana documenta contrato estatico (NO_MUTATION/fail-closed)."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato pinned + evidencias javap/corpus referenciadas na ficha; validadores de indice/ledger executados."
+        }
+      }
+    },
+    "✅-cataclysm/actions/ignitium-armor.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 (ficha base/componente) certificado no artefato Cataclysm 3.33 pinned; objeto documental do provider. Raiz semantica contabilizada conforme inventario de 27 raizes (EXACT-3.33-ARTIFACT-AUDIT). Sem mutacao/hooks/QA fisico.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato Cataclysm 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/ignitium-armor.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha ignitium-armor.md (bytecode/JAR 3.33 pinned)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/ignitium-armor.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha ignitium-armor.md (bytecode/JAR 3.33 pinned)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/ignitium-armor.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha ignitium-armor.md (bytecode/JAR 3.33 pinned)."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/ignitium-armor.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha ignitium-armor.md (bytecode/JAR 3.33 pinned)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary: provider controla dispatch/estado; Black Arcana documenta contrato estatico (NO_MUTATION/fail-closed)."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato pinned + evidencias javap/corpus referenciadas na ficha; validadores de indice/ledger executados."
+        }
+      }
+    },
+    "✅-cataclysm/actions/infernal-forge-flame-burst.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 (ficha base/componente) certificado no artefato Cataclysm 3.33 pinned; objeto documental do provider. Raiz semantica contabilizada conforme inventario de 27 raizes (EXACT-3.33-ARTIFACT-AUDIT). Sem mutacao/hooks/QA fisico.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato Cataclysm 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/infernal-forge-flame-burst.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha infernal-forge-flame-burst.md (bytecode/JAR 3.33 pinned)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/infernal-forge-flame-burst.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha infernal-forge-flame-burst.md (bytecode/JAR 3.33 pinned)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/infernal-forge-flame-burst.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha infernal-forge-flame-burst.md (bytecode/JAR 3.33 pinned)."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/infernal-forge-flame-burst.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha infernal-forge-flame-burst.md (bytecode/JAR 3.33 pinned)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary: provider controla dispatch/estado; Black Arcana documenta contrato estatico (NO_MUTATION/fail-closed)."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato pinned + evidencias javap/corpus referenciadas na ficha; validadores de indice/ledger executados."
+        }
+      }
+    },
+    "✅-cataclysm/actions/infernal-forge.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 (ficha base/componente) certificado no artefato Cataclysm 3.33 pinned; objeto documental do provider. Raiz semantica contabilizada conforme inventario de 27 raizes (EXACT-3.33-ARTIFACT-AUDIT). Sem mutacao/hooks/QA fisico.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato Cataclysm 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/infernal-forge.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha infernal-forge.md (bytecode/JAR 3.33 pinned)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/infernal-forge.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha infernal-forge.md (bytecode/JAR 3.33 pinned)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/infernal-forge.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha infernal-forge.md (bytecode/JAR 3.33 pinned)."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/infernal-forge.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha infernal-forge.md (bytecode/JAR 3.33 pinned)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary: provider controla dispatch/estado; Black Arcana documenta contrato estatico (NO_MUTATION/fail-closed)."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato pinned + evidencias javap/corpus referenciadas na ficha; validadores de indice/ledger executados."
+        }
+      }
+    },
+    "✅-cataclysm/actions/sandstorm-in-a-bottle-sandstorm-dash.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 (ficha base/componente) certificado no artefato Cataclysm 3.33 pinned; objeto documental do provider. Raiz semantica contabilizada conforme inventario de 27 raizes (EXACT-3.33-ARTIFACT-AUDIT). Sem mutacao/hooks/QA fisico.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato Cataclysm 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/sandstorm-in-a-bottle-sandstorm-dash.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha sandstorm-in-a-bottle-sandstorm-dash.md (bytecode/JAR 3.33 pinned)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/sandstorm-in-a-bottle-sandstorm-dash.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha sandstorm-in-a-bottle-sandstorm-dash.md (bytecode/JAR 3.33 pinned)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/sandstorm-in-a-bottle-sandstorm-dash.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha sandstorm-in-a-bottle-sandstorm-dash.md (bytecode/JAR 3.33 pinned)."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/sandstorm-in-a-bottle-sandstorm-dash.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha sandstorm-in-a-bottle-sandstorm-dash.md (bytecode/JAR 3.33 pinned)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary: provider controla dispatch/estado; Black Arcana documenta contrato estatico (NO_MUTATION/fail-closed)."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato pinned + evidencias javap/corpus referenciadas na ficha; validadores de indice/ledger executados."
+        }
+      }
+    },
+    "✅-cataclysm/actions/sandstorm-in-a-bottle.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 (ficha base/componente) certificado no artefato Cataclysm 3.33 pinned; objeto documental do provider. Raiz semantica contabilizada conforme inventario de 27 raizes (EXACT-3.33-ARTIFACT-AUDIT). Sem mutacao/hooks/QA fisico.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato Cataclysm 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/sandstorm-in-a-bottle.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha sandstorm-in-a-bottle.md (bytecode/JAR 3.33 pinned)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/sandstorm-in-a-bottle.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha sandstorm-in-a-bottle.md (bytecode/JAR 3.33 pinned)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/sandstorm-in-a-bottle.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha sandstorm-in-a-bottle.md (bytecode/JAR 3.33 pinned)."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/sandstorm-in-a-bottle.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha sandstorm-in-a-bottle.md (bytecode/JAR 3.33 pinned)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary: provider controla dispatch/estado; Black Arcana documenta contrato estatico (NO_MUTATION/fail-closed)."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato pinned + evidencias javap/corpus referenciadas na ficha; validadores de indice/ledger executados."
+        }
+      }
+    },
+    "✅-cataclysm/actions/soul-render.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 (ficha base/componente) certificado no artefato Cataclysm 3.33 pinned; objeto documental do provider. Raiz semantica contabilizada conforme inventario de 27 raizes (EXACT-3.33-ARTIFACT-AUDIT). Sem mutacao/hooks/QA fisico.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato Cataclysm 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/soul-render.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha soul-render.md (bytecode/JAR 3.33 pinned)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/soul-render.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha soul-render.md (bytecode/JAR 3.33 pinned)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/soul-render.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha soul-render.md (bytecode/JAR 3.33 pinned)."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/soul-render.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha soul-render.md (bytecode/JAR 3.33 pinned)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary: provider controla dispatch/estado; Black Arcana documenta contrato estatico (NO_MUTATION/fail-closed)."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato pinned + evidencias javap/corpus referenciadas na ficha; validadores de indice/ledger executados."
+        }
+      }
+    },
+    "✅-cataclysm/actions/the-annihilator.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 (ficha base/componente) certificado no artefato Cataclysm 3.33 pinned; objeto documental do provider. Raiz semantica contabilizada conforme inventario de 27 raizes (EXACT-3.33-ARTIFACT-AUDIT). Sem mutacao/hooks/QA fisico.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato Cataclysm 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/the-annihilator.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha the-annihilator.md (bytecode/JAR 3.33 pinned)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/the-annihilator.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha the-annihilator.md (bytecode/JAR 3.33 pinned)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/the-annihilator.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha the-annihilator.md (bytecode/JAR 3.33 pinned)."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/the-annihilator.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha the-annihilator.md (bytecode/JAR 3.33 pinned)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary: provider controla dispatch/estado; Black Arcana documenta contrato estatico (NO_MUTATION/fail-closed)."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato pinned + evidencias javap/corpus referenciadas na ficha; validadores de indice/ledger executados."
+        }
+      }
+    },
+    "✅-cataclysm/actions/the-immolator.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 (ficha base/componente) certificado no artefato Cataclysm 3.33 pinned; objeto documental do provider. Raiz semantica contabilizada conforme inventario de 27 raizes (EXACT-3.33-ARTIFACT-AUDIT). Sem mutacao/hooks/QA fisico.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato Cataclysm 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/the-immolator.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha the-immolator.md (bytecode/JAR 3.33 pinned)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/the-immolator.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha the-immolator.md (bytecode/JAR 3.33 pinned)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/the-immolator.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha the-immolator.md (bytecode/JAR 3.33 pinned)."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/the-immolator.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha the-immolator.md (bytecode/JAR 3.33 pinned)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary: provider controla dispatch/estado; Black Arcana documenta contrato estatico (NO_MUTATION/fail-closed)."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato pinned + evidencias javap/corpus referenciadas na ficha; validadores de indice/ledger executados."
+        }
+      }
+    },
+    "✅-cataclysm/actions/the-incinerator.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 (ficha base/componente) certificado no artefato Cataclysm 3.33 pinned; objeto documental do provider. Raiz semantica contabilizada conforme inventario de 27 raizes (EXACT-3.33-ARTIFACT-AUDIT). Sem mutacao/hooks/QA fisico.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato Cataclysm 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/the-incinerator.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha the-incinerator.md (bytecode/JAR 3.33 pinned)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/the-incinerator.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha the-incinerator.md (bytecode/JAR 3.33 pinned)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/the-incinerator.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha the-incinerator.md (bytecode/JAR 3.33 pinned)."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/the-incinerator.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha the-incinerator.md (bytecode/JAR 3.33 pinned)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary: provider controla dispatch/estado; Black Arcana documenta contrato estatico (NO_MUTATION/fail-closed)."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato pinned + evidencias javap/corpus referenciadas na ficha; validadores de indice/ledger executados."
+        }
+      }
+    },
+    "✅-cataclysm/actions/tidal-claws.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 (ficha base/componente) certificado no artefato Cataclysm 3.33 pinned; objeto documental do provider. Raiz semantica contabilizada conforme inventario de 27 raizes (EXACT-3.33-ARTIFACT-AUDIT). Sem mutacao/hooks/QA fisico.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato Cataclysm 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/tidal-claws.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha tidal-claws.md (bytecode/JAR 3.33 pinned)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/tidal-claws.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha tidal-claws.md (bytecode/JAR 3.33 pinned)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/tidal-claws.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha tidal-claws.md (bytecode/JAR 3.33 pinned)."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/tidal-claws.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha tidal-claws.md (bytecode/JAR 3.33 pinned)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary: provider controla dispatch/estado; Black Arcana documenta contrato estatico (NO_MUTATION/fail-closed)."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato pinned + evidencias javap/corpus referenciadas na ficha; validadores de indice/ledger executados."
+        }
+      }
+    },
+    "✅-cataclysm/actions/void-core.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 (ficha base/componente) certificado no artefato Cataclysm 3.33 pinned; objeto documental do provider. Raiz semantica contabilizada conforme inventario de 27 raizes (EXACT-3.33-ARTIFACT-AUDIT). Sem mutacao/hooks/QA fisico.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato Cataclysm 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/void-core.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha void-core.md (bytecode/JAR 3.33 pinned)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/void-core.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha void-core.md (bytecode/JAR 3.33 pinned)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/void-core.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha void-core.md (bytecode/JAR 3.33 pinned)."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/void-core.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha void-core.md (bytecode/JAR 3.33 pinned)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary: provider controla dispatch/estado; Black Arcana documenta contrato estatico (NO_MUTATION/fail-closed)."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato pinned + evidencias javap/corpus referenciadas na ficha; validadores de indice/ledger executados."
+        }
+      }
+    },
+    "✅-cataclysm/actions/void-forge.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 (ficha base/componente) certificado no artefato Cataclysm 3.33 pinned; objeto documental do provider. Raiz semantica contabilizada conforme inventario de 27 raizes (EXACT-3.33-ARTIFACT-AUDIT). Sem mutacao/hooks/QA fisico.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato Cataclysm 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/void-forge.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha void-forge.md (bytecode/JAR 3.33 pinned)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/void-forge.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha void-forge.md (bytecode/JAR 3.33 pinned)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/void-forge.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha void-forge.md (bytecode/JAR 3.33 pinned)."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/void-forge.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha void-forge.md (bytecode/JAR 3.33 pinned)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary: provider controla dispatch/estado; Black Arcana documenta contrato estatico (NO_MUTATION/fail-closed)."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato pinned + evidencias javap/corpus referenciadas na ficha; validadores de indice/ledger executados."
+        }
+      }
+    },
+    "✅-cataclysm/actions/wrath-of-the-desert.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "3.33",
+      "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
+      "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
+      "artifact_size_bytes": 73375667,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": false,
+      "scope_note": "Contrato tecnico estatico nivel 2 (ficha base/componente) certificado no artefato Cataclysm 3.33 pinned; objeto documental do provider. Raiz semantica contabilizada conforme inventario de 27 raizes (EXACT-3.33-ARTIFACT-AUDIT). Sem mutacao/hooks/QA fisico.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do artefato Cataclysm 3.33 (SHA-1/256/tamanho/modId/NeoForge) e inventario das 27 raizes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/wrath-of-the-desert.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha wrath-of-the-desert.md (bytecode/JAR 3.33 pinned)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/wrath-of-the-desert.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha wrath-of-the-desert.md (bytecode/JAR 3.33 pinned)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/wrath-of-the-desert.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha wrath-of-the-desert.md (bytecode/JAR 3.33 pinned)."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/actions/wrath-of-the-desert.md",
+          "reason": "Contrato estatico nivel 2 documentado na ficha wrath-of-the-desert.md (bytecode/JAR 3.33 pinned)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/README.md",
+          "reason": "Boundary: provider controla dispatch/estado; Black Arcana documenta contrato estatico (NO_MUTATION/fail-closed)."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
+          "reason": "Artefato pinned + evidencias javap/corpus referenciadas na ficha; validadores de indice/ledger executados."
+        }
+      }
+    },
     "✅-cataclysm-spellbooks/spells/abyssal-blast.md": {
       "status": "COMPLETE_PERK_READY",
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
@@ -100568,17 +101948,17 @@
       "universe_closed": true
     },
     "✅-cataclysm": {
-      "universe_closed": false,
+      "universe_closed": true,
       "evidence": "wiki/modpack-catalog/providers/✅-cataclysm/EXACT-3.33-ARTIFACT-AUDIT.md",
       "version": "3.33",
       "artifact_sha1": "5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce",
       "artifact_sha256": "23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6",
       "artifact_size_bytes": 73375667,
       "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
-      "object_count": 27,
+      "object_count": 57,
       "mutating_hook": "NOT_VERIFIED",
       "physical_qa": "NOT_TESTED",
-      "scope_note": "Recorte observado: 27 raizes semanticas de acao/ritual identificadas no artefato 3.33 (24 item/equipment + 3 rituais), todas com ficha de nivel 2 e entrada no ledger. Outras fichas/READMEs do provider permanecem como suporte/agregado e nao sao promovidas como universo integral fechado. NO_MUTATION, hooks NOT_VERIFIED, QA NOT_TESTED.",
+      "scope_note": "Universo de 27 raizes semanticas (24 item/equipment + 3 rituais) identificado no artefato Cataclysm 3.33 pinned (SHA-1 5ff39c0e..., SHA-256 23921a26..., 73375667) conforme EXACT-3.33-ARTIFACT-AUDIT. Fichas base/companion documentais no ledger (57 objetos de action) para as acoes auditadas; sem promocao de hooks mutadores, QA fisica ou mutacao. Divergencia de container do JAR fisico (reempacote, SHA-1 f0310277) anotada nas fichas; claims estaticos referem-se ao artefato pinned.",
       "status": "CATALOGED_STATIC_REVIEW_PENDING",
       "semantic_root_count": 27,
       "cataloged_semantic_roots": 27,
