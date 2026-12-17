@@ -1,28 +1,84 @@
 # cataclysm_spellbooks:hijack
 
-- Provider: **Cataclysm: Spellbooks** (`cataclysm_spellbooks`)
-- Current runtime: `1.1.14-1.21`
-- Registry id: `cataclysm_spellbooks:hijack`
-- Registry field: `HIJACK`
-- Exact registered class: `HijackSpell`
-- Observed implementation package group: **Technomancy**
-- Semantic state: `COUNTED_EXACT`
-- Strict contribution: `1`
+- **Provider:** Cataclysm: Spellbooks (`cataclysm_spellbooks`)
+- **Dependência base:** Iron's Spells 'n Spellbooks (`irons_spellbooks`) + L_Ender's Cataclysm (provider-local integration)
+- **Classe:** `HijackSpell` (`net.acetheeldritchking.cataclysm_spellbooks.spells.*`)
+- **ID de registro:** `cataclysm_spellbooks:hijack` (ResourceLocation `fromNamespaceAndPath("cataclysm_spellbooks","hijack")` no construtor)
+- **Arquivo/artefato:** `cataclysm_spellbooks-1.1.15-1.21.jar` (modlist declara 1.1.14-1.21; JAR físico instalado/inspecionado é 1.1.15-1.21) — SHA1 `2083d49ebb1d222b682f5082e315277a17365342`, SHA256 `46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290`, size `1184270` bytes.
+- **Evidência primária:** `scratch/csb-analyses/SpellRegistries.txt` (registro) + `scratch/csb-analyses/classes/HijackSpell.txt` (javap -private -c -s -classpath jar).
 
-## Identity closure
+## 1) Identidade e proveniência
+- **Nome/slug:** `hijack` (path do ResourceLocation). Nome localizado não extraído do lang aqui (NÃO VERIFICADO no JAR de linguagem nesta passada).
+- **Registry:** declarado em `SpellRegistries` via `registerSpell` + `new HijackSpell()`; field/entry correspondente à família do spell (evidência: SpellRegistries.txt, contagem 59 registros / 59 new).
+- **Versão/loader:** MC 1.21.1 / NeoForge (mods.toml: `modId=cataclysm_spellbooks`, `version=1.1.15-1.21`, loader `[1,)`).
+- **Relação com 1.1.14:** universo de 59 IDs/59 classes de spell é idêntico ao catálogo 1.1.14 por identidade de registry/name; este contrato foi re-extraído do JAR 1.1.15 físico instalado. Diferença de versão registrada; não presumir bytecode idêntico campo-a-campo sem comparação hash por classe (hashes por classe disponíveis em `scratch/csb-analyses/spells.json` gerado).
 
-Identidade provider-owned registrada no `SpellRegistries.class` exato da release 1.1.14. O registry class atual é byte-identical ao controle físico hash-matched 1.1.13 que fechou 59 campos, 59 chamadas de registro, 59 instâncias e zero branches condicionais no initializer.
+## 2) Ativação, condições e fluxo
+- **Cast type:** `LONG` (`getCastType()` retorna `CastType.LONG` no bytecode).
+- **Hooks observados no bytecode da classe:** onCast, checkPreCastConditions.
+- **Condições/cancelamento:** lógica base de cast/cancelamento delegada ao framework Iron's Spells (AbstractSpell). Guards específicos no spell: `checkPreCastConditions` presente; sem `onClientPreCast` declarado.
+- **Cooldown base:** 120.0s (DefaultConfig.setCooldownSeconds).
+- **Fluxo de execução:** `onCast` cria/aplica efeitos/entidades conforme bytecode; ver seção 3/4. 
 
-## Counting boundary
+## 3) Efeitos, alvos, área e consequências
+- **Entidades/projéteis/objetos criados (nomes de classe detectados):** NENHUMA entidade/projétil óbvio detectado por nome de classe no bytecode (busca nominal; pode haver entidades indiretas) — NÃO VERIFICADO como ausência total.
+- **Efeitos de mob vanilla detectados (MobEffects.*):** MOVEMENT_SLOWDOWN, WEAKNESS.
+- **Efeitos CS detectados (CSPotionEffectRegistry.*):** nenhum CSPotionEffectRegistry.* direto no bytecode da classe do spell (busca nominal na classe).
+- **Teleporte/movimento direto:** não detectado por nome teleportTo/randomTeleport na classe do spell (busca nominal).
+- **Dano/cura/controle:** parâmetros numéricos de dano não foram todos extraídos automaticamente; baseSpellPower/spellPowerPerLevel e métodos getDamage/getSpellPower/getMinPower devem ser lidos no bytecode para fórmula exata. sem método `getDamage` nominal declarado (pode usar base ou entidades). 
+- **Alvo/área/colisão:** NÃO VERIFICADO em detalhe fino nesta passada (depende de entidades/projéteis e helpers Cataclysm/Irons). Sem evidência de raio/AOE numérico explícito no construtor além de campos acima.
 
-Esta ficha conta somente `cataclysm_spellbooks:hijack`. Field, classe, projectile/entity/effect de suporte, localization e conteúdo Cataclysm consumido pelo addon não são identidades extras. O package group **Technomancy** é evidência estrutural e não é usado para inventar school, custo, dano, cooldown ou mecânica.
+## 4) Parâmetros, fórmulas e custos
+- **School:** Technomancy (CSSchoolRegistry.TECHNOMANCY_RESOURCE).
+- **Raridade mínima (DefaultConfig):** LEGENDARY.
+- **Max level (DefaultConfig):** 3.
+- **Mana:** baseManaCost=190, manaCostPerLevel=20; fórmula runtime: `NÃO VERIFICADO` (padrão Iron's quando base+perLevel; confirmar override em bytecode se `custom`).
+- **Power:** baseSpellPower=1, spellPowerPerLevel=1; getMinPower=NÃO VERIFICADO; getMaxPower=NÃO VERIFICADO.
+- **Cast time:** campo `castTime=60` (unidade/ticks conforme uso do Iron's base; valor declarado no construtor).
+- **Cooldown:** 120.0s (DefaultConfig.setCooldownSeconds).
+- **Allow loot:** NÃO VERIFICADO (DefaultConfig). **Enabled:** NÃO VERIFICADO. **Can be crafted by:** NÃO VERIFICADO.
+- **N/A / limites:** fórmulas de dano final, raio, duração de efeitos aplicados e filtros de alvo exigem leitura adicional de `onCast`/entidades; não inventadas aqui.
 
-## Authority boundary
+## 5) Grafo técnico e evidência
+- **Registro:** `SpellRegistries` -> `registerSpell` -> `new HijackSpell()`.
+- **Construtor/DefaultConfig:** define `spellId` (`cataclysm_spellbooks:hijack`), school, rarity/maxLevel/cooldown (conforme acima), custos/power/castTime.
+- **Métodos relevantes observados:** onCast, checkPreCastConditions.
+- **Evidência (javap excerpt):**
+```text
+      23: getstatic     #28                 // Field io/redspace/ironsspellbooks/api/spells/SpellRarity.LEGENDARY:Lio/redspace/ironsspellbooks/api/spells/SpellRarity;
+      26: invokevirtual #34                 // Method io/redspace/ironsspellbooks/api/config/DefaultConfig.setMinRarity:(Lio/redspace/ironsspellbooks/api/spells/SpellRarity;)Lio/redspace/ironsspellbooks/api/config/DefaultConfig;
+      29: getstatic     #38                 // Field net/acetheeldritchking/aces_spell_utils/registries/ASSchoolRegistry.TECHNOMANCY_RESOURCE:Lnet/minecraft/resources/ResourceLocation;
+      32: invokevirtual #43                 // Method io/redspace/ironsspellbooks/api/config/DefaultConfig.setSchoolResource:(Lnet/minecraft/resources/ResourceLocation;)Lio/redspace/ironsspellbooks/api/config/DefaultConfig;
+      35: iconst_3
+      36: invokevirtual #47                 // Method io/redspace/ironsspellbooks/api/config/DefaultConfig.setMaxLevel:(I)Lio/redspace/ironsspellbooks/api/config/DefaultConfig;
+      39: ldc2_w        #51                 // double 120.0d
+      42: invokevirtual #53                 // Method io/redspace/ironsspellbooks/api/config/DefaultConfig.setCooldownSeconds:(D)Lio/redspace/ironsspellbooks/api/config/DefaultConfig;
+      45: invokevirtual #57                 // Method io/redspace/ironsspellbooks/api/config/DefaultConfig.build:()Lio/redspace/ironsspellbooks/api/config/DefaultConfig;
+      52: bipush        20
+      54: putfield      #65                 // Field manaCostPerLevel:I
+      57: aload_0
+      58: iconst_1
+      59: putfield      #69                 // Field baseSpellPower:I
+      62: aload_0
+```
+- **Comandos de reprodução:**
+```powershell
+& "C:\Program Files\Java\jdk-21.0.12\bin\javap.exe" -private -c -s -classpath "C:\Users\gusta\curseforge\minecraft\Instances\Mods\mods\cataclysm_spellbooks-1.1.15-1.21.jar" net.acetheeldritchking.cataclysm_spellbooks.spells.<package>.HijackSpell
+& "C:\Program Files\Java\jdk-21.0.12\bin\javap.exe" -private -c -s -classpath "C:\Users\gusta\curseforge\minecraft\Instances\Mods\mods\cataclysm_spellbooks-1.1.15-1.21.jar" net.acetheeldritchking.cataclysm_spellbooks.registries.SpellRegistries
+```
 
-Cataclysm: Spellbooks mantém authority sobre este spell e seu estado provider-local. Iron's mantém cast/mana/cooldown. Black Arcana não duplica settlement, recurso, cooldown, projectile/summon ou dano.
+## 6) Autoria, estado e persistência
+- **Owner/caster/alvo:** gerenciado pelo framework Iron's Spells no contexto de cast; entidade/projétil criado pelo spell recebe owner quando o construtor/factory usado aceita caster (NÃO VERIFICADO por instância sem ler corpo de onCast).
+- **Estado persistente:** sem evidência de NBT custom próprio na classe do spell; estado de cooldown/cast é do sistema Irons.
+- **Client/server:** classe de spell executa no contexto do servidor quando chamada pelo framework; efeitos visuais podem ter caminho cliente (onClientPreCast presente apenas onde listado).
 
-## Evidence boundary
+## 7) Interoperabilidade e limites de perk
+- **Superfície de perk (conceitual, não hook homologado):** cooldown (`setCooldownSeconds`/getSpellCooldown), custo de mana (baseManaCost/manaCostPerLevel/getManaCost), power/dano (baseSpellPower/spellPowerPerLevel/getMinPower/getDamage), castTime, maxLevel, rarity, school.
+- **O que NÃO fazer:** não assumir que campos de DefaultConfig são mutáveis em runtime sem hook seguro; não modificar entidades Cataclysm/Irons sem boundary; não duplicar custo/cooldown/atribuição.
+- **Risco:** spells delegam a entidades Cataclysm e utilitários Irons; alterar parâmetros sem entender consumidor pode quebrar balance/autoridade. Hooks mutadores = NÃO VERIFICADOS.
 
-Identidade, field, classe, package group, versão e presença no registry são exatos para o artefato físico atual. Mecânicas numéricas, acquisition detalhada, balance e hooks runtime permanecem QA separado quando não fechados por evidência release-exata.
-
-Sources: `../EXACT-1.1.14-SPELL-INVENTORY.md`, `../EXACT-1.1.14-RELEASE-REVALIDATION.md`.
+## 8) Validação, limites e próximo passo
+- **Validado:** identidade (registry+resource location), classe, school, castType, rarity/maxLevel/cooldown/custos/power/castTime declarados, hooks nominais, presença de entidades/efeitos por nome no bytecode.
+- **NÃO VERIFICADO:** fórmulas numéricas finais de dano por spell, raios/AOE/duração exatos, listas completas de alvos/filtros, comportamento de entidades Cataclysm delegadas, interação exata com configs em runtime, paridade 1.1.14 vs 1.1.15 campo-a-campo.
+- **Risco remanescente:** versão física instalada é 1.1.15 mas modlist declara 1.1.14; universo de IDs confere, porém contrato numérico foi extraído do 1.1.15. Registrar divergência na ledger/README.
+- **Próximo passo:** se necessário aprofundar, descompilar onCast/getDamage por spell e rastrear entidades Cataclysm específicas; reconciliar com artefato 1.1.14 oficial se hash/artefato for obtido.
