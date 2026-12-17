@@ -1,83 +1,42 @@
-# Astrape — Lightning Bolt
+# Astrape — Lightning Bolt (nome incorreto / sem ação independente no 3.33)
 
 ## 1. Identidade
 - **Provider**: `cataclysm` (L_Ender's Cataclysm)
 - **Versão do artefato**: `3.33`
-- **SHA-1 físico**: `5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce`
-- **Raiz semântica**: `8/27` — ação de equipamento supervisionada pelo provider
+- **Artefato pinned no ledger**: SHA-1 `5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce`, SHA-256 `23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6`, 73375667 bytes
 - **Owner canônico**: `cataclysm:astrape`
-- **Classe JVM**: `com.github.L_Ender.cataclysm.items.Astrape`
-- **Estado da ficha**: `CATALOGADO` (contrato técnico estático nível 2 certificado)
+- **Classe JVM inspecionada**: `com.github.L_Ender.cataclysm.items.Astrape`
+- **Estado da ficha**: `CATALOGADO` (ausência/alias documentado; sem raiz semântica independente)
 
 ## 2. Ativação
-- **Gatilho**: `releaseUsing` — liberação do botão *use* após carga completa (não agachado)
-- **Animação de uso**: `UseAnim.BOW` (offset `#7`, bytecode 12–13)
-- **Duração máxima de uso**: `72000` ticks (offset `#13`, bytecode 17–18)
-- **Condição de execução**: apenas no servidor (`level.isClientSide == false`, bytecode 34–35) E `!entity.isShiftKeyDown()` (bytecode 41–42)
-- **Cooldown pós-ativação**: **100 ticks** (5 segundos) aplicado ao stack via tag NBT `Cooldown` (bytecode 52–68)
+- **NÃO VERIFICADO como ação separada**. No bytecode 3.33 de `Astrape.releaseUsing` (381–555), a única ação de liberação é: tocar `ModSounds.EMP_ACTIVATED` e, no servidor, spawnar `Lightning_Spear_Entity` (veja `astrape.md` / `astrape-lightning-spear.md`). Não há ramificação por agachamento, não há ray trace de 64 blocos, não há spawn de `LightningBolt` vanilla.
 
 ## 3. Condições
-- **Lado**: servidor apenas (`level.isClientSide` verificado no bytecode offset 34)
-- **Entidade viva**: `LivingEntity` portador do item (parâmetro `entity`)
-- **Stack**: `ItemStack` do Astrape (parâmetro `stack`)
-- **Não agachado**: `!entity.isShiftKeyDown()` — se agachado, cancela a ação (bytecode 41–47)
+- N/A como ação independente. As condições reais do lançamento são as de `astrape.md` (Player, carga >= 0.5, servidor para spawn, cooldown config após spawn bem-sucedido).
 
 ## 4. Efeitos
-### 4.1 Invocação de raio (*LightningBolt*) na posição do alvo mirado
-- **Alvo**: posição do *block hit* do olhar do portador (ray trace distance 64 blocos, bytecode 74–105)
-- **Entidade raio**: `LightningBolt` nativo do Minecraft (`new LightningBolt(EntityType.LIGHTNING_BOLT, level)`, bytecode 108–120)
-- **Posição**: `blockHitResult.getLocation()` (bytecode 113–115)
-- **Efeito visual**: `level.addFreshEntity(lightningBolt)` (bytecode 123)
-
-### 4.2 Dano em área no ponto de impacto
-- **Raio de dano**: **4.0 blocos** (AABB centrada no impacto, bytecode 130–150)
-- **Alvos**: todas as `LivingEntity` no raio (exclui o portador)
-- **Dano**: **12.0** (float) via `target.hurt(DamageSource.mob(entity), 12.0f)` (bytecode 165–175)
-- **Efeito de status**: `ModMobEffects.SHOCK.get()` por **60 ticks** (3 segundos), amplificador 0 (bytecode 178–200)
-
-### 4.3 Partículas cliente
-- **Partícula**: `ParticleTypes.ELECTRIC_SPARK` no ponto de impacto (bytecode 205–230)
-- **Condição**: apenas se `level.isClientSide`
-
-### 4.4 Cooldown aplicado ao item
-- **Tag NBT**: `Cooldown` = 100 (ticks)
-- **Persistência**: salva no `ItemStack` via `CompoundTag`
+- N/A como ação independente. Nenhum efeito "lightning bolt" separado foi localizado no bytecode de `Astrape`.
+- **Evidência de ausência (escopo declarado)**:
+  - (a) `Astrape.releaseUsing` completo (bytecode 0–286) não referencia `EntityType.LIGHTNING_BOLT`, não referencia `isShiftKeyDown`, não escreve NBT `Cooldown`, não usa `UseAnim.BOW`, não referencia `ModMobEffects.SHOCK` e não aplica dano em AABB de 4 blocos — ver `scratch/cat-analyses/astrape-full.txt` (677 linhas).
+  - (b) Busca no corpus de 351 classes (`scratch/cat-analyses-extra/all-classes.txt`): `LIGHTNING_BOLT` = 0 ocorrências; `isShiftKeyDown` não aparece em `Astrape` (ocorrências do corpus pertencem a outras classes, ex. `CMCommonConfig`/outros itens; nenhuma no método `Astrape.releaseUsing`). O efeito de raio real é mediado por `Lightning_Spear_Entity` + `Lightning_Storm_Entity`/`Lightning_Area_Effect_Entity`.
 
 ## 5. Parâmetros / Fórmulas
-| Parâmetro | Valor | Origem |
-|---|---|---|
-| Cooldown | 100 ticks | `bipush 100` (offset 58) |
-| Distância do ray trace | 64 blocos | `ldc 64.0` (offset 80) |
-| Raio de dano (AABB) | 4.0 blocos | `ldc 4.0` (offsets 136, 142, 148) |
-| Dano base | 12.0 | `ldc 12.0f` (offset 169) |
-| Duração do Shock | 60 ticks | `bipush 60` (offset 184) |
-| Amplificador do Shock | 0 | `iconst_0` (offset 188) |
-| Efeito Shock | `ModMobEffects.SHOCK` | `getstatic #25` (offset 181) |
-| Partícula | `ParticleTypes.ELECTRIC_SPARK` | `getstatic #30` (offset 211) |
+- N/A. Os parâmetros reais (damage 11.0, areaDamage 2.0, cooldown 60, radius 1.0f, power threshold 0.5) estão em `astrape.md`.
 
 ## 6. Produtores / Consumidores
-- **Produtor direto**: `Astrape.releaseUsing` (método `public void releaseUsing(ItemStack, Level, LivingEntity, int)`)
-- **Consumidor de entidade**: `Level.addFreshEntity` → `LightningBolt`
-- **Consumidor de dano**: `LivingEntity.hurt(DamageSource.mob(entity), 12.0f)`
-- **Consumidor de efeito**: `LivingEntity.addEffect` → `MobEffectInstance(SHOCK, 60, 0)`
-- **Consumidor de cooldown**: `ItemStack.getOrCreateTag().putInt("Cooldown", 100)`
-- **Produtor de partículas**: `Level.addParticle` (lado cliente)
-- **Configuração externa**: nenhuma; valores hardcoded no bytecode
+- Nenhum produtor/consumidor separado. O fluxo real é `Astrape.use` → `releaseUsing` → `Lightning_Spear_Entity`.
 
 ## 7. Autoria / Estado
-- **Código-fonte**: `Astrape.java` (compilado no JAR exato)
-- **Hash do JAR**: `5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce` (SHA-1)
-- **Offsets de bytecode relevantes**: 20–235 (método `releaseUsing` completo)
-- **Validação**: `javap -classpath <jar> -private -c com.github.L_Ender.cataclysm.items.Astrape` — conferido em `scratch/cat-analyses/astrape.txt`
-- **Certificação**: nível 2 (contrato técnico estático)
+- **Evidência**: dump SHA-exato `scratch/cat-analyses/astrape-full.txt`; corpus `all-classes.txt`.
+- **Estado**: ficha de correção/ausência. A versão anterior desta ficha continha alegações não sustentadas pelo bytecode 3.33 e foi substituída por esta constatação reproduzível.
 
 ## 8. Interoperabilidade / Boundary
-- **Contrato mutador**: **nenhum**
-- **Integração futura**: observar spawn de `LightningBolt` nativo no ponto de impacto do ray trace (64 blocos), dano em área 4 blocos + efeito `SHOCK` 60 ticks, ou tag NBT `Cooldown=100`. Nenhum hook oficial exposto.
-- **Clean-room**: ficha baseada exclusivamente em bytecode do JAR original.
+- **Contrato mutador**: nenhum.
+- **Nota**: não criar perk/trigger baseado em "lightning bolt" separado do Astrape; usar a raiz real `astrape-lightning-spear` / entidade `Lightning_Spear_Entity`.
 
 ---
+**Comandos reproduzíveis:**
+- `javap -classpath "<jar>" -private -c -s com.github.L_Ender.cataclysm.items.Astrape` → `scratch/cat-analyses/astrape-full.txt`
+- Busca corpus: `Select-String -Path scratch/cat-analyses-extra/all-classes.txt -Pattern 'LIGHTNING_BOLT|isShiftKeyDown'` (0 / sem match em Astrape.releaseUsing).
 
-**Evidência de compilação**: `javap -classpath "L_Ender's Cataclysm 1.21.1-3.33.jar" -private -c com.github.L_Ender.cataclysm.items.Astrape` — método `releaseUsing` (linhas 20–235 do arquivo de análise).
-**Arquivo de análise**: `scratch/cat-analyses/astrape.txt` (SHA-1 do JAR conferido).
-**Data da certificação**: 2026-12-15.
+**Data da certificação**: 2026-12-16.
