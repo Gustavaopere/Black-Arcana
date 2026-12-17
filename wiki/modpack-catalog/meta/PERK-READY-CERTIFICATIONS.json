@@ -101982,6 +101982,25 @@
       "certified_semantic_roots": 59,
       "modlist_declared_version": "1.1.14-1.21",
       "modlist_declared_jar": "cataclysm_spellbooks-1.1.14-1.21.jar"
+    },
+    "✅-cold-sweat": {
+      "universe_closed": true,
+      "evidence": "wiki/modpack-catalog/providers/✅-cold-sweat/EXACT-2.4.5-PHYSICAL-ARTIFACT-AUDIT.md",
+      "version": "2.4.5",
+      "artifact_sha1": "4e598de6bb2d792ac3855bee445081c9456b613b",
+      "artifact_sha256": "94998dcaa29fe02ef1c610b775c0134ecece4249271773af216be6c8ff0c0f17",
+      "artifact_size_bytes": 2749625,
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "object_count": 0,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Cold Sweat 2.4.5 (JAR físico MODS_PATH) é provider de temperatura/sobrevivência. Inventário exato: 1456 entries, 700 classes, 756 non-class, 178 data/cold_sweat, 10 item classes, 10 block classes, 4 effects, 23 temperature modifiers. Busca nominal spell/ritual/glyph (excl. compat irons_spellbooks) sem registry de magia própria; ModRegistries expõe apenas registries de dados/config térmicos. Itens com hooks (use/useOn/inventoryTick/finishUsingItem/releaseUsing) são utilitários térmicos, sem cast/spell/ritual/glyph discreto. Universo semântico-mágico fechado em 0 (ZERO_SEMANTIC_TEMPERATURE_SURVIVAL_INFRA). DIVERGÊNCIA: modlist declara ColdSweat-2.4.3.1.jar/2.4.3.1; JAR físico é 2.4.5 (reancorado). NO_MUTATION/fail-closed.",
+      "status": "CATALOGED_STATIC_REVIEW_PENDING",
+      "semantic_root_count": 0,
+      "cataloged_semantic_roots": 0,
+      "certified_semantic_roots": 0,
+      "modlist_declared_version": "2.4.3.1",
+      "modlist_declared_jar": "ColdSweat-2.4.3.1.jar"
     }
   },
   "known_rosters": {
