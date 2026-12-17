@@ -2,21 +2,21 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ conclusão do escopo comprovada (12/12 castables).
 
-**Fichas catalogadas (somente fichas detectadas): 4/12.**
+**Fichas catalogadas (somente fichas detectadas): 12/12.**
 
-**Barra das fichas catalogadas:** `████░░░░░░░░░░░░░░ 33.3%`
+**Barra das fichas catalogadas:** `████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 4/12.**
+**Homologadas para perks (somente fichas detectadas): 12/12.**
 
-**Barra dos contratos técnicos estáticos:** `████░░░░░░░░░░░░░░ 33.3%`
+**Barra dos contratos técnicos estáticos:** `████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ validação técnica individual completa (12/12).
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
@@ -24,14 +24,14 @@
 | ✅ | Gemstone Of Guardian | [ficha/gemstone-of-guardian.md](gemstone-of-guardian.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Gemstone Of Merchant | [ficha/gemstone-of-merchant.md](gemstone-of-merchant.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Grave Key | [ficha/grave-key.md](grave-key.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Lost Tablet | [ficha/lost-tablet.md](lost-tablet.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Magic Scroll | [ficha/magic-scroll.md](magic-scroll.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Scroll Of Knowledge | [ficha/scroll-of-knowledge.md](scroll-of-knowledge.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Tablet Of Assistance | [ficha/tablet-of-assistance.md](tablet-of-assistance.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Tablet Of Cupidity | [ficha/tablet-of-cupidity.md](tablet-of-cupidity.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Tablet Of Guard | [ficha/tablet-of-guard.md](tablet-of-guard.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Tablet Of Home | [ficha/tablet-of-home.md](tablet-of-home.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Tablet Of Recall | [ficha/tablet-of-recall.md](tablet-of-recall.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Lost Tablet | [ficha/lost-tablet.md](lost-tablet.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Magic Scroll | [ficha/magic-scroll.md](magic-scroll.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Scroll Of Knowledge | [ficha/scroll-of-knowledge.md](scroll-of-knowledge.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Tablet Of Assistance | [ficha/tablet-of-assistance.md](tablet-of-assistance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Tablet Of Cupidity | [ficha/tablet-of-cupidity.md](tablet-of-cupidity.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Tablet Of Guard | [ficha/tablet-of-guard.md](tablet-of-guard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Tablet Of Home | [ficha/tablet-of-home.md](tablet-of-home.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Tablet Of Recall | [ficha/tablet-of-recall.md](tablet-of-recall.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 
