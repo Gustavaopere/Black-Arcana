@@ -96396,6 +96396,2720 @@
           "reason": "Artefato pinned + evidencias javap/corpus referenciadas na ficha; validadores de indice/ledger executados."
         }
       }
+    },
+    "✅-cataclysm-spellbooks/spells/abyssal-blast.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/abyssal-blast.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/abyssal-blast.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/abyssal-blast.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/abyssal-blast.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/abyssal-predator.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/abyssal-predator.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/abyssal-predator.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/abyssal-predator.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/abyssal-predator.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/abyssal-slash.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/abyssal-slash.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/abyssal-slash.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/abyssal-slash.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/abyssal-slash.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/depth-charge.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/depth-charge.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/depth-charge.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/depth-charge.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/depth-charge.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/dimensional-rift.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/dimensional-rift.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/dimensional-rift.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/dimensional-rift.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/dimensional-rift.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/tidal-grab.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/tidal-grab.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/tidal-grab.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/tidal-grab.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/tidal-grab.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/void-beam.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/void-beam.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/void-beam.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/void-beam.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/void-beam.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/gravitation-pull.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/gravitation-pull.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/gravitation-pull.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/gravitation-pull.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/gravitation-pull.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/gravity-storm.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/gravity-storm.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/gravity-storm.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/gravity-storm.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/gravity-storm.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/void-bulwark.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/void-bulwark.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/void-bulwark.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/void-bulwark.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/void-bulwark.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/void-rune.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/void-rune.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/void-rune.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/void-rune.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/void-rune.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/pilfer.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/pilfer.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/pilfer.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/pilfer.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/pilfer.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/abyss-fireball.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/abyss-fireball.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/abyss-fireball.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/abyss-fireball.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/abyss-fireball.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/ashen-breath.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/ashen-breath.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/ashen-breath.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/ashen-breath.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/ashen-breath.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/piercing-bone.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/piercing-bone.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/piercing-bone.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/piercing-bone.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/piercing-bone.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/bone-storm.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/bone-storm.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/bone-storm.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/bone-storm.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/bone-storm.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/comet-shower.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/comet-shower.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/comet-shower.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/comet-shower.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/comet-shower.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/conjure-ignited-reinforcement.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/conjure-ignited-reinforcement.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/conjure-ignited-reinforcement.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/conjure-ignited-reinforcement.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/conjure-ignited-reinforcement.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/hellish-blade.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/hellish-blade.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/hellish-blade.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/hellish-blade.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/hellish-blade.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/incineration.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/incineration.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/incineration.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/incineration.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/incineration.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/infernal-strike.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/infernal-strike.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/infernal-strike.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/infernal-strike.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/infernal-strike.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/meteor-spew.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/meteor-spew.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/meteor-spew.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/meteor-spew.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/meteor-spew.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/tectonic-tremble.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/tectonic-tremble.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/tectonic-tremble.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/tectonic-tremble.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/tectonic-tremble.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/conjure-koboldiator.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/conjure-koboldiator.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/conjure-koboldiator.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/conjure-koboldiator.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/conjure-koboldiator.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/summon-koboleton.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/summon-koboleton.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/summon-koboleton.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/summon-koboleton.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/summon-koboleton.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/monolith-crash.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/monolith-crash.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/monolith-crash.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/monolith-crash.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/monolith-crash.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/pharaohs-wrath.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/pharaohs-wrath.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/pharaohs-wrath.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/pharaohs-wrath.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/pharaohs-wrath.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/thoths-witness.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/thoths-witness.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/thoths-witness.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/thoths-witness.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/thoths-witness.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/conjure-thralls.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/conjure-thralls.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/conjure-thralls.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/conjure-thralls.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/conjure-thralls.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/cursed-rush.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/cursed-rush.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/cursed-rush.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/cursed-rush.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/cursed-rush.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/forgone-rage.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/forgone-rage.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/forgone-rage.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/forgone-rage.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/forgone-rage.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/malevolent-battlefield.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/malevolent-battlefield.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/malevolent-battlefield.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/malevolent-battlefield.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/malevolent-battlefield.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/phantasmal-blade.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/phantasmal-blade.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/phantasmal-blade.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/phantasmal-blade.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/phantasmal-blade.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/amethyst-puncture.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/amethyst-puncture.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/amethyst-puncture.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/amethyst-puncture.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/amethyst-puncture.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/conjure-amethyst-crab.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/conjure-amethyst-crab.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/conjure-amethyst-crab.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/conjure-amethyst-crab.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/conjure-amethyst-crab.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/desert-winds.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/desert-winds.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/desert-winds.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/desert-winds.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/desert-winds.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/sandstorm.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/sandstorm.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/sandstorm.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/sandstorm.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/sandstorm.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/aerial-assault.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/aerial-assault.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/aerial-assault.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/aerial-assault.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/aerial-assault.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/atomic-laser.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/atomic-laser.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/atomic-laser.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/atomic-laser.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/atomic-laser.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/construct-prowler.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/construct-prowler.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/construct-prowler.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/construct-prowler.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/construct-prowler.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/construct-watchers.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/construct-watchers.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/construct-watchers.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/construct-watchers.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/construct-watchers.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/ddos.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/ddos.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/ddos.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/ddos.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/ddos.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/disabling-swipe.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/disabling-swipe.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/disabling-swipe.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/disabling-swipe.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/disabling-swipe.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/dos-swarm.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/dos-swarm.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/dos-swarm.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/dos-swarm.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/dos-swarm.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/emp-blast.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/emp-blast.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/emp-blast.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/emp-blast.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/emp-blast.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/flash-bang.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/flash-bang.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/flash-bang.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/flash-bang.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/flash-bang.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/gear-shift.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/gear-shift.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/gear-shift.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/gear-shift.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/gear-shift.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/hardware-update.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/hardware-update.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/hardware-update.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/hardware-update.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/hardware-update.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/hijack.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/hijack.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/hijack.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/hijack.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/hijack.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/intrusion-prevention-system.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/intrusion-prevention-system.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/intrusion-prevention-system.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/intrusion-prevention-system.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/intrusion-prevention-system.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/laserbolt.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/laserbolt.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/laserbolt.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/laserbolt.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/laserbolt.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/lock-on.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/lock-on.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/lock-on.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/lock-on.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/lock-on.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/missile-launch.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/missile-launch.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/missile-launch.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/missile-launch.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/missile-launch.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/overcharged.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/overcharged.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/overcharged.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/overcharged.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/overcharged.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/reboot.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/reboot.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/reboot.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/reboot.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/reboot.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/rewire.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/rewire.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/rewire.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/rewire.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/rewire.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/shutdown.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/shutdown.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/shutdown.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/shutdown.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/shutdown.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/software-update.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/software-update.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/software-update.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/software-update.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/software-update.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
+    },
+    "✅-cataclysm-spellbooks/spells/surveillance-drone.md": {
+      "status": "COMPLETE_PERK_READY",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "evidence_grade": "SHA_EXACT_BINARY_BEHAVIOR",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "perk_certification": "NOT_CERTIFIED",
+      "runtime_dispatch": "NOT_VERIFIED",
+      "mutation": "NO_MUTATION",
+      "provider_universe_closed": true,
+      "scope_note": "Contrato técnico estático nível 2 para spell Cataclysm Spellbooks (raiz semântica de registro). Evidência bytecode/javap do JAR físico 1.1.15-1.21 instalado; modlist declara 1.1.14-1.21. Sem hook mutador/QA físico/dispatch runtime verificado além de bytecode.",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Identidade exata do JAR físico 1.1.15 (SHA1/256/size/modId) e contagem 59 registros/classes."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/surveillance-drone.md",
+          "reason": "Contrato estático: hooks, fluxo onCast/tick/precast, entidades/efeitos observados."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/surveillance-drone.md",
+          "reason": "DefaultConfig/constantes/campos (maxLevel,cooldown,mana,power,castTime,rarity,school) extraídos por javap."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/surveillance-drone.md",
+          "reason": "CastType e indícios de alvo/área/entidades; limites explicitados quando não comprovados."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/spells/surveillance-drone.md",
+          "reason": "Custos de mana/cooldown/castTime conforme DefaultConfig e campos declarados."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/README.md",
+          "reason": "Authority: provider/Irons controlam runtime; Black Arcana apenas documentação estática NO_MUTATION."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+          "reason": "Javap SpellRegistries + classes; hashes; índices regenerados."
+        }
+      }
     }
   },
   "providers": {
@@ -99249,6 +101963,25 @@
       "semantic_root_count": 27,
       "cataloged_semantic_roots": 27,
       "certified_semantic_roots": 27
+    },
+    "✅-cataclysm-spellbooks": {
+      "universe_closed": true,
+      "evidence": "wiki/modpack-catalog/providers/✅-cataclysm-spellbooks/EXACT-1.1.15-PHYSICAL-ARTIFACT-AUDIT.md",
+      "version": "1.1.15-1.21",
+      "artifact_sha1": "2083d49ebb1d222b682f5082e315277a17365342",
+      "artifact_sha256": "46e66d47204a5e4d68e146b23920255d6958a22b10371f7365716b427c75d290",
+      "artifact_size_bytes": 1184270,
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "object_count": 59,
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "scope_note": "Universo fechado por identidade de registro: SpellRegistries declara 59 campos Supplier<AbstractSpell>, 59 registerSpell(...) e 59 new <SpellClass>() (javap). 59 classes concretas em spells/** (exclui CSSpellAnimations). Evidência extraída do JAR físico instalado cataclysm_spellbooks-1.1.15-1.21.jar (SHA1/256/size). DIVERGÊNCIA: modlist neoforge-rpg-skilltree declara cataclysm_spellbooks-1.1.14-1.21.jar; este contrato estático foi ancorado no JAR físico 1.1.15 presente no MODS_PATH. IDs/contagem coincidem com catálogo 1.1.14 existente (59). Sem hooks mutadores, sem QA físico, NO_MUTATION.",
+      "status": "CATALOGED_STATIC_REVIEW_PENDING",
+      "semantic_root_count": 59,
+      "cataloged_semantic_roots": 59,
+      "certified_semantic_roots": 59,
+      "modlist_declared_version": "1.1.14-1.21",
+      "modlist_declared_jar": "cataclysm_spellbooks-1.1.14-1.21.jar"
     }
   },
   "known_rosters": {
