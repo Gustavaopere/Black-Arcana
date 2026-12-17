@@ -102757,6 +102757,178 @@
         }
       }
     },
+    "✅-corail-tombstone/actions/ritual-flute/coral-chant.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "9.5.6",
+      "artifact_sha1": "D830D16CAA20B0D23A44ED6B1D339BC22AFC2460",
+      "artifact_sha256": "520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B",
+      "artifact_size_bytes": 2520705,
+      "source_revision": "Corail/Tombstone@9.5.6",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/coral-chant.md",
+          "reason": "Identidade e versão da ação Coral Chant via Ritual Flute."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/coral-chant.md",
+          "reason": "Ativação, condições e efeitos da ação Coral Chant (bloco living_corals, scroll CORAL_CHANT ≥ count)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/coral-chant.md",
+          "reason": "Parâmetros e limites: NOTES_CORAL_CHANT (13 NoteStep), global cooldown, ModEffects.aquatic_life, knowledge reward 10."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/coral-chant.md",
+          "reason": "Alvo: jogador ativador (self), efeito aquatic_life, desbloqueio watcher knowledge CORAL_CHANT."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/coral-chant.md",
+          "reason": "Cooldown global (EntityHelper), exigência scroll CORAL_CHANT descoberto ≥ count, sem durabilidade."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/coral-chant.md",
+          "reason": "TBPlayerCapabilityHandler (watcher knowledge BitSet, rewardKnowledge), CMessagePlayerCapSetWatcherKnowledge, ModTags.Blocks.living_corals, ReadableScrollType.CORAL_CHANT, ModEffects.aquatic_life."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/coral-chant.md",
+          "reason": "Evidência SHA-exata: JAR tombstone-neoforge-1.21.1-9.5.6.jar (SHA-256 520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B). Classe ItemRitualFlute (SHA-256 E6B9D9FE3BD6B9B09A39F443A9768FBFB9D16BFCB47BDE9511D982D78C55100E). Bytecode verificado via javap -p -c: tryCoralChant, playMelody, playNote, lambda$tryCoralChant$1, constructor NOTES_CORAL_CHANT."
+        }
+      }
+    },
+    "✅-corail-tombstone/actions/ritual-flute/heal-dead-coral.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "9.5.6",
+      "artifact_sha1": "D830D16CAA20B0D23A44ED6B1D339BC22AFC2460",
+      "artifact_sha256": "520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B",
+      "artifact_size_bytes": 2520705,
+      "source_revision": "Corail/Tombstone@9.5.6",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/heal-dead-coral.md",
+          "reason": "Identidade e versão da ação Heal Dead Coral via Ritual Flute."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/heal-dead-coral.md",
+          "reason": "Ativação, condições e efeitos da ação Heal Dead Coral (bloco dead_corals, scroll CORAL_CHANT ≥ 1, não player-placed)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/heal-dead-coral.md",
+          "reason": "Parâmetros e limites: NOTES_HEAL_DEAD_CORAL (10 NoteStep), global cooldown, getCoralItemFrom 16 mappings, scroll reward 2× se first, ModStats.HEALED_CORAL +1."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/heal-dead-coral.md",
+          "reason": "Alvo: bloco dead coral (removido) + jogador (recebe item living coral), sem watcher knowledge unlock."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/heal-dead-coral.md",
+          "reason": "Cooldown global (EntityHelper), exigência scroll CORAL_CHANT descoberto ≥ 1, bloco consumido (sem drop)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/heal-dead-coral.md",
+          "reason": "TBPlayerCapabilityHandler (scroll count), ModTags.Blocks.dead_corals, ModTags.Blocks.living_corals (mapping), ReadableScrollType.CORAL_CHANT, ModStats.HEALED_CORAL, PlacedBlocksTracker."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/heal-dead-coral.md",
+          "reason": "Evidência SHA-exata: JAR tombstone-neoforge-1.21.1-9.5.6.jar (SHA-256 520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B). Classe ItemRitualFlute (SHA-256 E6B9D9FE3BD6B9B09A39F443A9768FBFB9D16BFCB47BDE9511D982D78C55100E). Bytecode verificado via javap -p -c: tryHealDeadCoral, playMelody, playNote, lambda$tryHealDeadCoral$0, getCoralItemFrom, constructor NOTES_HEAL_DEAD_CORAL, useOn dispatch."
+        }
+      }
+    },
+    "✅-corail-tombstone/actions/ritual-flute/remanence.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "9.5.6",
+      "artifact_sha1": "D830D16CAA20B0D23A44ED6B1D339BC22AFC2460",
+      "artifact_sha256": "520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B",
+      "artifact_size_bytes": 2520705,
+      "source_revision": "Corail/Tombstone@9.5.6",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/remanence.md",
+          "reason": "Identidade e versão da ação Remanence via Ritual Flute."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/remanence.md",
+          "reason": "Ativação, condições e efeitos da ação Remanence (bloco LECTERN, scroll ERDOS_FRAGMENTS ≥ count)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/remanence.md",
+          "reason": "Parâmetros e limites: NOTES_REMANENCE (10 NoteStep), global cooldown, knowledge reward 10, watcher knowledge ERDOS_FRAGMENTS unlock, sem efeito de status."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/remanence.md",
+          "reason": "Alvo: jogador ativador (self), desbloqueio watcher knowledge ERDOS_FRAGMENTS, sem efeito de status."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/remanence.md",
+          "reason": "Cooldown global (EntityHelper), exigência scroll ERDOS_FRAGMENTS descoberto ≥ count, sem durabilidade."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/remanence.md",
+          "reason": "TBPlayerCapabilityHandler (watcher knowledge BitSet, rewardKnowledge), CMessagePlayerCapSetWatcherKnowledge, ReadableScrollType.ERDOS_FRAGMENTS, Blocks.LECTERN."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/remanence.md",
+          "reason": "Evidência SHA-exata: JAR tombstone-neoforge-1.21.1-9.5.6.jar (SHA-256 520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B). Classe ItemRitualFlute (SHA-256 E6B9D9FE3BD6B9B09A39F443A9768FBFB9D16BFCB47BDE9511D982D78C55100E). Bytecode verificado via javap -p -c: tryRemanence, playMelody, playNote, lambda$tryRemanence$2, constructor NOTES_REMANENCE, useOn dispatch."
+        }
+      }
+    },
+    "✅-corail-tombstone/actions/ritual-flute/silent-bond.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "9.5.6",
+      "artifact_sha1": "D830D16CAA20B0D23A44ED6B1D339BC22AFC2460",
+      "artifact_sha256": "520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B",
+      "artifact_size_bytes": 2520705,
+      "source_revision": "Corail/Tombstone@9.5.6",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/silent-bond.md",
+          "reason": "Identidade e versão da ação Silent Bond via Ritual Flute. Código usa RITE_OF_SILENT_BOND (não Silent Bound)."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/silent-bond.md",
+          "reason": "Ativação, condições e efeitos da ação Silent Bond (bloco decorative_graves, sneak obrigatório, scroll RITE_OF_SILENT_BOND ≥ count)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/silent-bond.md",
+          "reason": "Parâmetros e limites: NOTES_SILENT_BOND (6 NoteStep), global cooldown, knowledge reward 10, watcher knowledge RITE_OF_SILENT_BOND unlock, ModEffects.silent_bond 15 min (18000 ticks)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/silent-bond.md",
+          "reason": "Alvo: jogador ativador (self), efeito silent_bond 15 min, desbloqueio watcher knowledge RITE_OF_SILENT_BOND."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/silent-bond.md",
+          "reason": "Cooldown global (EntityHelper), exigência scroll RITE_OF_SILENT_BOND descoberto ≥ count, sneak obrigatório (isCrouching)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/silent-bond.md",
+          "reason": "TBPlayerCapabilityHandler (watcher knowledge BitSet, rewardKnowledge), CMessagePlayerCapSetWatcherKnowledge, ModTags.Blocks.decorative_graves, ReadableScrollType.RITE_OF_SILENT_BOND, ModEffects.silent_bond, TimeHelper.tickFromMinute(15)."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/ritual-flute/silent-bond.md",
+          "reason": "Evidência SHA-exata: JAR tombstone-neoforge-1.21.1-9.5.6.jar (SHA-256 520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B). Classe ItemRitualFlute (SHA-256 E6B9D9FE3BD6B9B09A39F443A9768FBFB9D16BFCB47BDE9511D982D78C55100E). Bytecode verificado via javap -p -c: trySilentBond, playMelody, playNote, lambda$trySilentBond$3, constructor NOTES_SILENT_BOND, useOn dispatch."
+        }
+      }
+    },
     "✅-cold-sweat": {
       "universe_closed": true,
       "evidence": "wiki/modpack-catalog/providers/✅-cold-sweat/EXACT-2.4.5-PHYSICAL-ARTIFACT-AUDIT.md",

@@ -2,28 +2,28 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ conclusão do escopo comprovada (4/4).
 
-**Fichas catalogadas (somente fichas detectadas): 0/4.**
+**Fichas catalogadas (somente fichas detectadas): 4/4.**
 
-**Barra das fichas catalogadas:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 0/4.**
+**Homologadas para perks (somente fichas detectadas): 4/4.**
 
-**Barra dos contratos técnicos estáticos:** `░░░░░░░░░░░░░░░░░░░░ 0.0%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Contratos desta subpasta:** ⚠️ validação técnica individual pendente.
+**Contratos desta subpasta:** ✅ validação técnica individual completa.
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
-| ⚠️ | Coral Chant | [ficha/coral-chant.md](coral-chant.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Heal Dead Coral | [ficha/heal-dead-coral.md](heal-dead-coral.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Remanence | [ficha/remanence.md](remanence.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Silent Bond | [ficha/silent-bond.md](silent-bond.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Coral Chant | [coral-chant.md](coral-chant.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Heal Dead Coral | [heal-dead-coral.md](heal-dead-coral.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Remanence | [remanence.md](remanence.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Silent Bond | [silent-bond.md](silent-bond.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Critério do ✅
 

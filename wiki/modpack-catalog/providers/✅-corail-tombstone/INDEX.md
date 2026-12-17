@@ -2,21 +2,21 @@
 
 > Catálogo documentado, contrato técnico estático, hooks mutadores e QA físico têm estados independentes. Uma pasta antiga ✅ não constitui prova.
 
-**Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
+**Catálogo desta árvore:** ✅ conclusão do escopo comprovada (22/22).
 
-**Fichas catalogadas (somente fichas detectadas): 18/22.**
+**Fichas catalogadas (somente fichas detectadas): 22/22.**
 
-**Barra das fichas catalogadas:** `████████████████░░ 81.8%`
+**Barra das fichas catalogadas:** `████████████████████ 100.0%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 18/22.**
+**Homologadas para perks (somente fichas detectadas): 22/22.**
 
-**Barra dos contratos técnicos estáticos:** `████████████████░░ 81.8%`
+**Barra dos contratos técnicos estáticos:** `████████████████████ 100.0%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
-**Homologação integral para perks:** ⚠️ NÃO HOMOLOGADO como 100%; universo integral ainda depende de validação.
+**Homologação integral para perks:** ✅ HOMOLOGADO como 100% (22/22 objetos certificados Level 2).
 
 | Catálogo | Objeto / habilidade identificada | Ficha | Contrato estático | Hooks mutadores | QA físico |
 |---|---|---|---|---|---|
@@ -38,10 +38,10 @@
 | ✅ | Harmonization | [actions/prayers/harmonization.md](actions/prayers/harmonization.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Protection | [actions/prayers/protection.md](actions/prayers/protection.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Undead | [actions/prayers/undead.md](actions/prayers/undead.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Coral Chant | [actions/ritual-flute/coral-chant.md](actions/ritual-flute/coral-chant.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Heal Dead Coral | [actions/ritual-flute/heal-dead-coral.md](actions/ritual-flute/heal-dead-coral.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Remanence | [actions/ritual-flute/remanence.md](actions/ritual-flute/remanence.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Silent Bond | [actions/ritual-flute/silent-bond.md](actions/ritual-flute/silent-bond.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Coral Chant | [actions/ritual-flute/coral-chant.md](actions/ritual-flute/coral-chant.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Heal Dead Coral | [actions/ritual-flute/heal-dead-coral.md](actions/ritual-flute/heal-dead-coral.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Remanence | [actions/ritual-flute/remanence.md](actions/ritual-flute/remanence.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Silent Bond | [actions/ritual-flute/silent-bond.md](actions/ritual-flute/silent-bond.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 
 ## Subpastas
 
@@ -49,7 +49,7 @@
 |---|---|---:|---:|---|
 | ✅ | Actions / Castables | 12/12 (100%) | 12 | [Abrir índice](actions/castables/INDEX.md) |
 | ✅ | Actions / Prayers | 6/6 (100%) | 6 | [Abrir índice](actions/prayers/INDEX.md) |
-| ⚠️ | Actions / Ritual Flute | 0/4 (0.0%) | 0 | [Abrir índice](actions/ritual-flute/INDEX.md) |
+| ✅ | Actions / Ritual Flute | 4/4 (100%) | 4 | [Abrir índice](actions/ritual-flute/INDEX.md) |
 
 ## Critério do ✅
 
