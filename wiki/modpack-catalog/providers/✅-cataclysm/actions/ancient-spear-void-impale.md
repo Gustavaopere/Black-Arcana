@@ -1,71 +1,55 @@
-# Ancient Spear — Void Impale
+# Ancient Spear — Void Impale (claim ausente em 3.33 — alias)
 
 ## 1. Identidade
 - **Provider**: `cataclysm` (L_Ender's Cataclysm)
-- **Versão do artefato**: `3.33`
-- **SHA-1 físico**: `5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce`
-- **Raiz semântica**: `7/27` — ação de equipamento supervisionada pelo provider
-- **Owner canônico**: `cataclysm:ancient_spear`
+- **Versão do artefato**: `3.33` (NeoForge, Minecraft 1.21.1, mod id `cataclysm`)
+- **Artefato pinned no ledger**: SHA-1 `5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce`, SHA-256 `23921a268acc8b695291f12e89c5e4c261ee5f59a3b6d763793461efb3e7e1d6`, 73375667 bytes
+- **Raiz semântica**: `1/27` — **alias da raiz `ancient-spear`** (mesmo owner, mesmo item)
+- **Owner canônico**: `cataclysm:ancient_spear` (idêntico a `ancient-spear.md`)
 - **Classe JVM**: `com.github.L_Ender.cataclysm.items.Ancient_Spear`
-- **Estado da ficha**: `CATALOGADO` (contrato técnico estático nível 2 certificado)
+- **Estado da ficha**: `CATALOGADO` — resolução de claim: **mecanismo "void impale" ausente na 3.33**; contrato real documentado em `ancient-spear.md` (lançamento de vendaval)
 
 ## 2. Ativação
-- **Gatilho**: `releaseUsing` — liberação do botão *use* após carga completa (não agachado)
-- **Animação de uso**: `UseAnim.SPEAR` (offset `#7`, bytecode 12–13)
-- **Duração máxima de uso**: `72000` ticks (offset `#13`, bytecode 17–18)
-- **Condição de execução**: apenas no servidor (`level.isClientSide == false`, bytecode 34–35) E `!entity.isShiftKeyDown()` (bytecode 41–42)
-- **Cooldown pós-ativação**: **80 ticks** (4 segundos) aplicado ao stack via tag NBT `Cooldown` (bytecode 52–68)
+- **Claim original (rejeitado)**: gatilho `releaseUsing` (botão direito pós-carga), animação `UseAnim.SPEAR`, duração de uso 72000 ticks, tag NBT `Cooldown`.
+- **Realidade 3.33 (bytecode)**: a classe `Ancient_Spear` (dump completo, 13 métodos) **não possui** `releaseUsing` nem nenhum uso do botão direito; o gatilho efetivo é o dispatch `ILeftClick.onLeftClick` via `PlayerInteractEvent.LeftClickEmpty` (`ServerEventHandler.onPlayerInteract2`) + callback vanilla `Item#hurtEnemy`, ambos condicionados à carga de ataque (`getAttackStrengthScale(0.5f) > 0.9f`). Detalhes: `ancient-spear.md`, seções 2–3.
+- **Conclusão**: a ativação "void impale" não existe; a ativação real é a do contrato sandstorm.
 
 ## 3. Condições
-- **Lado**: servidor apenas (`level.isClientSide` verificado no bytecode offset 34)
-- **Entidade viva**: `LivingEntity` portador do item (parâmetro `entity`)
-- **Stack**: `ItemStack` do Ancient Spear (parâmetro `stack`)
-- **Não agachado**: `!entity.isShiftKeyDown()` — se agachado, cancela a ação (bytecode 41–47)
+- Mesmas condições do contrato real (servidor, carga > 0.9, estase inibe clique esquerdo): ver `ancient-spear.md` seção 3.
+- Não há condição adicional de "void" no bytecode 3.33.
 
 ## 4. Efeitos
-### 4.1 Disparo de projétil *VoidSpear*
-- **Entidade projetil**: `ModEntities.VOID_SPEAR.get()` (offset `#22`, `DeferredHolder.get()`)
-- **Posição inicial**: olhar do portador (`entity.getEyePosition()`, bytecode 74–76)
-- **Velocidade**: vetor olhar normalizado × **3.0** + movimento do portador (bytecode 86–120)
-- **Dano base**: **18.0** (float, bytecode 127)
-- **Knockback**: **4** (inteiro, bytecode 131)
-- **Owner**: portador (`projectile.setOwner(entity)`, bytecode 134)
-- **Spawn**: `level.addFreshEntity(projectile)` (bytecode 137)
-
-### 4.2 Cooldown aplicado ao item
-- **Tag NBT**: `Cooldown` = 80 (ticks)
-- **Persistência**: salva no `ItemStack` via `CompoundTag`
+- **Efeito "void impale" (claim rejeitado)**: `N/A` — ausente na 3.33.
+  - Não existe entidade `Player_Ancient_Spear_Entity` nem qualquer entidade de lança "void": zero ocorrências de `VOID_SPEAR` no corpus javap de 351 classes e nas seções de registro `ModItems`/`ModEntities` (registrados apenas `ancient_spear`, `sandstorm_in_a_bottle`, `sandstorm_projectile`, etc.).
+  - `Sandstorm_Projectile.STATE` é um flag de spawn/despawn de animação (0/1) — não há estado "void" no contrato do projétil (evidência: `scratch/sandstorm_proj.txt`, construtor e `tick`).
+- **Efeito real**: lançamento de `Sandstorm_Projectile` (dano default 6.0 via `CMCommonConfig$AncientSpear.sandstormdamage`), durabilidade −1 por lançamento: ver `ancient-spear.md` seção 4.
+- **Ausências comprovadas (escopo exato)**:
+  - No dump completo da classe `Ancient_Spear`: 0 ocorrências de `releaseUsing`, `UseAnim`, `getUseDuration`, tag NBT `Cooldown` (verificação 2026-12-16).
+  - No corpus de 351 classes: `VOID_SPEAR` e `Player_Ancient_Spear_Entity` → 0 hits (não existe entidade de lança "void").
+  - `releaseUsing`/`UseAnim` existem em ~20 outras classes de arma do provider; `THROWN_ANCHOR` apenas em `Ceraunus`; `HEAVY_SMASH` (som `heavy_smash`) em Ceraunus/Brontes — **nenhum** desses contratos está na `Ancient_Spear`.
 
 ## 5. Parâmetros / Fórmulas
-| Parâmetro | Valor | Origem |
-|---|---|---|
-| Cooldown | 80 ticks | `bipush 80` (offset 58) |
-| Velocidade do projétil | 3.0 × vetor olhar | `ldc 3.0f` (offset 95) |
-| Dano base do projétil | 18.0 | `ldc 18.0f` (offset 127) |
-| Knockback do projétil | 4 | `iconst_4` (offset 131) |
-| Entidade do projétil | `ModEntities.VOID_SPEAR` | `getstatic #22` (offset 71) |
-| Animação de uso | `UseAnim.SPEAR` | `getstatic #7` (offset 12) |
+- Nenhum parâmetro "void" existe na 3.33.
+- Parâmetros do contrato real (sandstorm): ver `ancient-spear.md` seção 5.
 
 ## 6. Produtores / Consumidores
-- **Produtor direto**: `Ancient_Spear.releaseUsing` (método `public void releaseUsing(ItemStack, Level, LivingEntity, int)`)
-- **Consumidor de entidade**: `Level.addFreshEntity` → `VoidSpearEntity`
-- **Consumidor de cooldown**: `ItemStack.getOrCreateTag().putInt("Cooldown", 80)`
-- **Configuração externa**: nenhuma; valores hardcoded no bytecode
+- Idênticos ao contrato real (`ancient-spear.md` seção 6): produtor = evento `LeftClickEmpty` / callback `hurtEnemy`; consumidor = `Sandstorm_Projectile` + durabilidade + `ANCIENT_METAL_INGOT` (reparo).
 
 ## 7. Autoria / Estado
-- **Código-fonte**: `Ancient_Spear.java` (compilado no JAR exato)
-- **Hash do JAR**: `5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce` (SHA-1)
-- **Offsets de bytecode relevantes**: 20–140 (método `releaseUsing` completo)
-- **Validação**: `javap -classpath <jar> -private -c com.github.L_Ender.cataclysm.items.Ancient_Spear` — conferido em `scratch/cat-analyses/ancient-spear.txt`
-- **Certificação**: nível 2 (contrato técnico estático)
+- **Código-fonte**: `Ancient_Spear.java` do JAR 3.33 (dump: `scratch/cat-analyses/ancient-spear-full.txt`, 766 linhas).
+- **Evidência SHA-exata**: artefato pinned SHA-1 `5ff39c0eddfa08ea0e921bdcb17da7f32f0b00ce`; JAR físico é reempacote 3.33 (divergência de container apenas; classes byte-idênticas).
+- **Estado**: claim resolvido como **ausente na versão 3.33**; ficha funciona como alias documentado da raiz `ancient-spear`. Sem efeito mutador homologado (fail-closed, `NO_MUTATION`).
 
 ## 8. Interoperabilidade / Boundary
-- **Contrato mutador**: **nenhum**
-- **Integração futura**: observar spawn de `VoidSpearEntity` com owner = portador, dano 18.0, velocidade 3.0, ou tag NBT `Cooldown=80`. Nenhum hook oficial exposto.
-- **Clean-room**: ficha baseada exclusivamente em bytecode do JAR original.
+- Nenhum surface "void" para integrar: a única surface observável desta raiz é o spawn de `cataclysm:sandstorm_projectile` (ver `ancient-spear.md` seção 8).
+- **Clean-room**: apenas documentação própria + evidência mínima de ausência (tokens não encontrados); nenhum asset ou implementação redistribuído.
 
 ---
 
-**Evidência de compilação**: `javap -classpath "L_Ender's Cataclysm 1.21.1-3.33.jar" -private -c com.github.L_Ender.cataclysm.items.Ancient_Spear` — método `releaseUsing` (linhas 20–140 do arquivo de análise).
-**Arquivo de análise**: `scratch/cat-analyses/ancient-spear.txt` (SHA-1 do JAR conferido).
-**Data da certificação**: 2026-12-15.
+**Comandos reproduzíveis**:
+- `javap -classpath "<jar>" -p -s -c com.github.L_Ender.cataclysm.items.Ancient_Spear` → ausência de `releaseUsing`/`Cooldown`/`UseAnim` (dump completo, 13 métodos).
+- Busca de tokens no corpus (2026-12-16, `Select-String` em `scratch/cat-analyses-extra/all-classes.txt`): `VOID_SPEAR` → 0; `Player_Ancient_Spear_Entity` → 0; `releaseUsing`/`UseAnim` → somente em outras classes de arma (não na `Ancient_Spear`); `THROWN_ANCHOR` → somente `Ceraunus`; `HEAVY_SMASH` → `ModSounds` + Ceraunus/Brontes.
+- No dump da classe: `Select-String -Path scratch/cat-analyses/ancient-spear-full.txt -Pattern "releaseUsing|UseAnim|getUseDuration|Cooldown"` → 0 resultados.
+- Seções de registro: `scratch/moditems_entities.txt` (extrator `scratch/get_moditems.py`): `ModItems` (`ancient_spear`), `ModEntities` (`sandstorm_projectile`, `cursed_sandstorm`, …), `ILeftClick`, `Cataclysm_Weapon`.
+
+**Data da certificação**: 2026-12-16.
