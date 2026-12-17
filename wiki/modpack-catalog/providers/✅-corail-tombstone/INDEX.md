@@ -4,15 +4,15 @@
 
 **Catálogo desta árvore:** ⚠️ conclusão do escopo ainda não comprovada.
 
-**Fichas catalogadas (somente fichas detectadas): 12/22.**
+**Fichas catalogadas (somente fichas detectadas): 18/22.**
 
-**Barra das fichas catalogadas:** `████████████░░░░░░ 54.5%`
+**Barra das fichas catalogadas:** `████████████████░░ 81.8%`
 
 **Limite da prova do catálogo:** apenas fichas com contratos técnicos estáticos certificados sustentam ✅ individual. O universo integral do provider continua não verificado; contagens observadas não encerram esse escopo.
 
-**Homologadas para perks (somente fichas detectadas): 12/22.**
+**Homologadas para perks (somente fichas detectadas): 18/22.**
 
-**Barra dos contratos técnicos estáticos:** `████████████░░░░░░ 54.5%`
+**Barra dos contratos técnicos estáticos:** `████████████████░░ 81.8%`
 
 **Limite da homologação:** os certificados acima cobrem contratos técnicos estáticos; catálogo concluído não promove hooks mutadores nem QA físico.
 
@@ -32,12 +32,12 @@
 | ✅ | Tablet Of Guard | [actions/castables/tablet-of-guard.md](actions/castables/tablet-of-guard.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Tablet Of Home | [actions/castables/tablet-of-home.md](actions/castables/tablet-of-home.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ✅ | Tablet Of Recall | [actions/castables/tablet-of-recall.md](actions/castables/tablet-of-recall.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Dissonance | [actions/prayers/dissonance.md](actions/prayers/dissonance.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Empathy | [actions/prayers/empathy.md](actions/prayers/empathy.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Grave Prayer | [actions/prayers/grave-prayer.md](actions/prayers/grave-prayer.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Harmonization | [actions/prayers/harmonization.md](actions/prayers/harmonization.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Protection | [actions/prayers/protection.md](actions/prayers/protection.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
-| ⚠️ | Undead | [actions/prayers/undead.md](actions/prayers/undead.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Dissonance | [actions/prayers/dissonance.md](actions/prayers/dissonance.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Empathy | [actions/prayers/empathy.md](actions/prayers/empathy.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Grave Prayer | [actions/prayers/grave-prayer.md](actions/prayers/grave-prayer.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Harmonization | [actions/prayers/harmonization.md](actions/prayers/harmonization.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Protection | [actions/prayers/protection.md](actions/prayers/protection.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
+| ✅ | Undead | [actions/prayers/undead.md](actions/prayers/undead.md) | ✅ certificado | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Coral Chant | [actions/ritual-flute/coral-chant.md](actions/ritual-flute/coral-chant.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Heal Dead Coral | [actions/ritual-flute/heal-dead-coral.md](actions/ritual-flute/heal-dead-coral.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
 | ⚠️ | Remanence | [actions/ritual-flute/remanence.md](actions/ritual-flute/remanence.md) | ⚠️ pendente | ⚠️ não verificado | ⚠️ não testado |
@@ -48,7 +48,7 @@
 | Catálogo | Subpasta | Fichas catalogadas / observadas | Contratos estáticos | Índice |
 |---|---|---:|---:|---|
 | ✅ | Actions / Castables | 12/12 (100%) | 12 | [Abrir índice](actions/castables/INDEX.md) |
-| ⚠️ | Actions / Prayers | 0/6 (0.0%) | 0 | [Abrir índice](actions/prayers/INDEX.md) |
+| ✅ | Actions / Prayers | 6/6 (100%) | 6 | [Abrir índice](actions/prayers/INDEX.md) |
 | ⚠️ | Actions / Ritual Flute | 0/4 (0.0%) | 0 | [Abrir índice](actions/ritual-flute/INDEX.md) |
 
 ## Critério do ✅

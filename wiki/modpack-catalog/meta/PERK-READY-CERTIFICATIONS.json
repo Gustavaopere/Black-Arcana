@@ -102499,6 +102499,264 @@
         }
       }
     },
+    "✅-corail-tombstone/actions/prayers/dissonance.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "9.5.6",
+      "artifact_sha1": "D830D16CAA20B0D23A44ED6B1D339BC22AFC2460",
+      "artifact_sha256": "520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B",
+      "artifact_size_bytes": 2520705,
+      "source_revision": "Corail/Tombstone@9.5.6",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/dissonance.md",
+          "reason": "Identidade e versão da oração Dissonance via Ankh of Prayer."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/dissonance.md",
+          "reason": "Ativação, condições e efeitos da oração Dissonance."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/dissonance.md",
+          "reason": "Parâmetros e limites da oração Dissonance (alignment ≤ -2, TamableType.UNDEAD, owner null)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/dissonance.md",
+          "reason": "Alvo: entidade UNDEAD sem dono, alinhamento jogador ≤ -2, dificuldade ≠ PEACEFUL."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/dissonance.md",
+          "reason": "USE_COUNT -1 (de 40), cooldown global 10 ticks, NEXT_PRAY configurável (padrão 12 min)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/dissonance.md",
+          "reason": "ModTriggers.prayer_of_undead (compartilhado), ServantUndeadHandler, TBPlayerCapabilityHandler, ConfigTombstone, perk necromancer."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/dissonance.md",
+          "reason": "Evidência SHA-exata: JAR tombstone-neoforge-1.21.1-9.5.6.jar (SHA-256 520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B). Bytecode verificado via javap -p -c nas classes ItemAnkhOfPrayer (hash CA5BF886B2408AFA80800A351B074E0039AB88CFC96904F9EC7D589A790DC8D2) e PrayerHelper (hash FF8BF88765E6D92A64EA9E06B981FFAF548507968902D913DE5306C414AF0303)."
+        }
+      }
+    },
+    "✅-corail-tombstone/actions/prayers/empathy.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "9.5.6",
+      "artifact_sha1": "D830D16CAA20B0D23A44ED6B1D339BC22AFC2460",
+      "artifact_sha256": "520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B",
+      "artifact_size_bytes": 2520705,
+      "source_revision": "Corail/Tombstone@9.5.6",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/empathy.md",
+          "reason": "Identidade e versão da oração Empathy via Ankh of Prayer."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/empathy.md",
+          "reason": "Ativação, condições e efeitos da oração Empathy."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/empathy.md",
+          "reason": "Parâmetros e limites da oração Empathy (alignment ≥ 3, TamableType != UNDEAD, EnhancedFamiliar)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/empathy.md",
+          "reason": "Alvo: entidade domesticável (≠ UNDEAD) com capability EnhancedFamiliar, alinhamento jogador ≥ 3."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/empathy.md",
+          "reason": "USE_COUNT -1 (de 40), cooldown global 10 ticks, NEXT_PRAY configurável (padrão 12 min)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/empathy.md",
+          "reason": "ModTriggers.prayer_of_empathy, EnhancedFamiliarHandler, TBPlayerCapabilityHandler, ConfigTombstone, perk priest."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/empathy.md",
+          "reason": "Evidência SHA-exata: JAR tombstone-neoforge-1.21.1-9.5.6.jar (SHA-256 520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B). Bytecode verificado via javap -p -c nas classes ItemAnkhOfPrayer (hash CA5BF886B2408AFA80800A351B074E0039AB88CFC96904F9EC7D589A790DC8D2) e PrayerHelper (hash FF8BF88765E6D92A64EA9E06B981FFAF548507968902D913DE5306C414AF0303)."
+        }
+      }
+    },
+    "✅-corail-tombstone/actions/prayers/grave-prayer.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "9.5.6",
+      "artifact_sha1": "D830D16CAA20B0D23A44ED6B1D339BC22AFC2460",
+      "artifact_sha256": "520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B",
+      "artifact_size_bytes": 2520705,
+      "source_revision": "Corail/Tombstone@9.5.6",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/grave-prayer.md",
+          "reason": "Identidade e versão da Grave Prayer via Ankh of Prayer."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/grave-prayer.md",
+          "reason": "Ativação, condições e efeitos da Grave Prayer (onGrave)."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/grave-prayer.md",
+          "reason": "Parâmetros e limites da Grave Prayer (bloco decorative_grave, alinhamento não gate, sem alvo entidade)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/grave-prayer.md",
+          "reason": "Alvo: bloco de túmulo decorativo (ModTags.Blocks.decorative_graves), uso direto no bloco."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/grave-prayer.md",
+          "reason": "USE_COUNT -1 (de 40), cooldown global 10 ticks, NEXT_PRAY configurável via prayerCooldown (padrão 12 min)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/grave-prayer.md",
+          "reason": "ModTriggers.pray_of_grave, SharedConfigTombstone.decorative_grave.prayerCooldown, TBPlayerCapabilityHandler (rewardKnowledge 5, rewardAlignment pointsPrayOfGrave), perk priest."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/grave-prayer.md",
+          "reason": "Evidência SHA-exata: JAR tombstone-neoforge-1.21.1-9.5.6.jar (SHA-256 520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B). Bytecode verificado via javap -p -c nas classes ItemAnkhOfPrayer (hash CA5BF886B2408AFA80800A351B074E0039AB88CFC96904F9EC7D589A790DC8D2) e PrayerHelper (hash FF8BF88765E6D92A64EA9E06B981FFAF548507968902D913DE5306C414AF0303)."
+        }
+      }
+    },
+    "✅-corail-tombstone/actions/prayers/harmonization.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "9.5.6",
+      "artifact_sha1": "D830D16CAA20B0D23A44ED6B1D339BC22AFC2460",
+      "artifact_sha256": "520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B",
+      "artifact_size_bytes": 2520705,
+      "source_revision": "Corail/Tombstone@9.5.6",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/harmonization.md",
+          "reason": "Identidade e versão da oração Harmonization via Ankh of Prayer."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/harmonization.md",
+          "reason": "Ativação, condições e efeitos da oração Harmonization."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/harmonization.md",
+          "reason": "Parâmetros e limites da oração Harmonization (alignment ≥ 3, TamableType != UNDEAD, EnhancedFamiliar capability)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/harmonization.md",
+          "reason": "Alvo: entidade domesticável (≠ UNDEAD) com capability EnhancedFamiliar, alinhamento jogador ≥ 3."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/harmonization.md",
+          "reason": "USE_COUNT -1 (de 40), cooldown global 10 ticks, NEXT_PRAY configurável (padrão 12 min)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/harmonization.md",
+          "reason": "ModTriggers.prayer_of_empathy (compartilhado com Empathy), EnhancedFamiliarHandler, TBPlayerCapabilityHandler, ConfigTombstone, perk priest."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/harmonization.md",
+          "reason": "Evidência SHA-exata: JAR tombstone-neoforge-1.21.1-9.5.6.jar (SHA-256 520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B). Bytecode verificado via javap -p -c nas classes ItemAnkhOfPrayer (hash CA5BF886B2408AFA80800A351B074E0039AB88CFC96904F9EC7D589A790DC8D2) e PrayerHelper (hash FF8BF88765E6D92A64EA9E06B981FFAF548507968902D913DE5306C414AF0303)."
+        }
+      }
+    },
+    "✅-corail-tombstone/actions/prayers/protection.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "9.5.6",
+      "artifact_sha1": "D830D16CAA20B0D23A44ED6B1D339BC22AFC2460",
+      "artifact_sha256": "520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B",
+      "artifact_size_bytes": 2520705,
+      "source_revision": "Corail/Tombstone@9.5.6",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/protection.md",
+          "reason": "Identidade e versão da oração Protection via Ankh of Prayer."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/protection.md",
+          "reason": "Ativação, condições e efeitos da oração Protection."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/protection.md",
+          "reason": "Parâmetros e limites da oração Protection (alignment > 0, ProtectedEntityHandler capability, proteção não ativa)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/protection.md",
+          "reason": "Alvo: entidade com capability ProtectedEntityHandler sem proteção ativa, alinhamento jogador > 0."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/protection.md",
+          "reason": "USE_COUNT -1 (de 40), cooldown global 10 ticks, NEXT_PRAY configurável (padrão 12 min), rewardKnowledge 3, rewardAlignment pointsPrayOfProtection."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/protection.md",
+          "reason": "ModTriggers.pray_of_protection, ProtectedEntityHandler, TBPlayerCapabilityHandler, ConfigTombstone.alignment.pointsPrayOfProtection, perk priest."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/protection.md",
+          "reason": "Evidência SHA-exata: JAR tombstone-neoforge-1.21.1-9.5.6.jar (SHA-256 520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B). Bytecode verificado via javap -p -c nas classes ItemAnkhOfPrayer (hash CA5BF886B2408AFA80800A351B074E0039AB88CFC96904F9EC7D589A790DC8D2) e PrayerHelper (hash FF8BF88765E6D92A64EA9E06B981FFAF548507968902D913DE5306C414AF0303)."
+        }
+      }
+    },
+    "✅-corail-tombstone/actions/prayers/undead.md": {
+      "status": "COMPLETE_PERK_READY",
+      "evidence_grade": "PINNED_SOURCE_PLUS_SHA_EXACT_BINARY_IDENTITY",
+      "version": "9.5.6",
+      "artifact_sha1": "D830D16CAA20B0D23A44ED6B1D339BC22AFC2460",
+      "artifact_sha256": "520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B",
+      "artifact_size_bytes": 2520705,
+      "source_revision": "Corail/Tombstone@9.5.6",
+      "claim_scope": "STATIC_TECHNICAL_CATALOG_ONLY",
+      "mutating_hook": "NOT_VERIFIED",
+      "physical_qa": "NOT_TESTED",
+      "mutation": "NO_MUTATION",
+      "evidence": {
+        "identity": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/undead.md",
+          "reason": "Identidade e versão da oração Undead via Ankh of Prayer."
+        },
+        "behavior": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/undead.md",
+          "reason": "Ativação, condições e efeitos da oração Undead."
+        },
+        "parameters": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/undead.md",
+          "reason": "Parâmetros e limites da oração Undead (alignment < -1 per bytecode, TamableType.UNDEAD, owner null, dificuldade ≠ PEACEFUL)."
+        },
+        "targeting": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/undead.md",
+          "reason": "Alvo: entidade UNDEAD sem dono, alinhamento jogador < -1 (≤ -2 per bytecode), dificuldade ≠ PEACEFUL."
+        },
+        "costs": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/undead.md",
+          "reason": "USE_COUNT -1 (de 40), cooldown global 10 ticks, NEXT_PRAY configurável (padrão 12 min), necromancer perk chance (level × 20%)."
+        },
+        "integration": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/undead.md",
+          "reason": "ModTriggers.prayer_of_undead (compartilhado com Dissonance), ServantUndeadHandler, TamableType, TBPlayerCapabilityHandler, perk necromancer, perk priest."
+        },
+        "validation": {
+          "path": "wiki/modpack-catalog/providers/✅-corail-tombstone/actions/prayers/undead.md",
+          "reason": "Evidência SHA-exata: JAR tombstone-neoforge-1.21.1-9.5.6.jar (SHA-256 520E2A3CB5FB8001DA20A23AAF39A7FD8FD937AF962C2B43C55460099E30B23B). Bytecode verificado via javap -p -c nas classes ItemAnkhOfPrayer (hash CA5BF886B2408AFA80800A351B074E0039AB88CFC96904F9EC7D589A790DC8D2) e PrayerHelper (hash FF8BF88765E6D92A64EA9E06B981FFAF548507968902D913DE5306C414AF0303). Observação: bytecode exige alignment < -1, sobreposto com Dissonance; ativação efetiva NÃO VERIFICADA funcionalmente."
+        }
+      }
+    },
     "✅-cold-sweat": {
       "universe_closed": true,
       "evidence": "wiki/modpack-catalog/providers/✅-cold-sweat/EXACT-2.4.5-PHYSICAL-ARTIFACT-AUDIT.md",
